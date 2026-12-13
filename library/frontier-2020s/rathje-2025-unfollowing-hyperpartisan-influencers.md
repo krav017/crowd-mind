@@ -14,10 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (8 authors, posted content, version 2 issued 23 August 2025, CC BY 4.0, is-version-of acbwg) and OpenAlex (is_retracted false; serves the version 1 abstract and dates the work 2024). Year 2025 for the version 2 DOI is correct."
+    - "Version 2 full text re-opened (https://osf.io/download/uwjsm/). Checked at location: 494 and 1,133 participants, 803 Democrats; 60 and 112 accounts (56 each side), 17 science accounts, placebo accounts such as Walmart; follow-ups at 1, 6 and 11 months and weekly X data from one week before to 12 weeks after (Experiment 2, Procedure); March 2023 to March 2024; compliance 9.11 (7.89 to 10.33); beta = 0.14 (0.05 to 0.24, p = 0.003) and pilot 0.13 (p = 0.025); in-party null and polarization index p = 0.089; feed rating 0.13; durability 0.13 (p = 0.017), 0.14 (p = 0.019), 11 months p = 0.238, non-refollowers p = 0.049; follow treatment 0.15 versus unfollow-only, p = 0.107 versus control."
+    - "Abstract inconsistency confirmed in version 2 itself: 1,447 in the abstract, 1,477 in the correlational section. The 23.5% figure is absent from version 2, as the note says."
+    - "Retraction and comment search: 23 citing works in OpenAlex screened by title; none is a comment, reply or replication. Still a preprint."
+    - "Close wording: one 7-word run with the full text (the behavioural-outcome bullet) was reworded."
+  fixes:
+    - "The one- and six-month durability results come from a section the authors title 'Exploratory Analysis of Enduring Effects'. The note gave the section name but did not say the analyses were exploratory; now it does. The title word 'durably' rests on exploratory follow-ups."
+    - "Behavioural-outcome bullet reworded to remove a 7-word run shared with the text, and the two significant coefficients (0.45 and 0.90) added from the same paragraph; locator given as the full section title."
 ---
 ## Thesis
 Paying X (Twitter) users to unfollow a set of hyperpartisan accounts made them feel warmer toward the other party, and the effect lasted at least six months. Removing a few accounts, rather than quitting the platform, was enough.
@@ -31,10 +43,10 @@ Sources opened on 2026-12-13. Record: Crossref (above): 8 authors, posted conten
 From the version 2 full text, with locations.
 - Compliance in Experiment 2: the unfollow groups followed 9.11 fewer hyperpartisan accounts on average than control during the treatment month (95% CI 7.89 to 10.33) (Experiment 2, Compliance). In the pilot the gap was under one account (Experiment 1, Compliance).
 - Out-party feeling, Experiment 2: warmer in the unfollow groups than control, beta = 0.14 (95% CI 0.05 to 0.24, p = 0.003). The pilot found beta = 0.13 (p = 0.025) (Experiment 2, main outcomes; Experiment 1, Results).
-- Durability: beta = 0.13 at one month (p = 0.017) and 0.14 at six months (p = 0.019) after treatment ended; not significant at 11 months (p = 0.238). An exploratory subset analysis of people who did not re-follow found an effect at 11 months, p = 0.049 (Exploratory Analysis of Enduring Effects).
+- Durability, from analyses the authors label exploratory: beta = 0.13 at one month (p = 0.017) and 0.14 at six months (p = 0.019) after treatment ended; not significant at 11 months (p = 0.238). An exploratory subset analysis of people who did not re-follow found an effect at 11 months, p = 0.049 (Exploratory Analysis of Enduring Effects).
 - In-party feeling did not change; the polarization index (in-party minus out-party) was not significant in Experiment 2 (p = 0.089) (Experiment 2, main outcomes).
 - The unfollow groups rated their feeds more positively (beta = 0.13) and reported seeing less political content, less news and fewer politicians; some of these reports persisted at 11 months (Effects on Information Diet).
-- Quality of news accounts reposted and liked rose; quality of news links posted or liked did not (Impact on Behavioral Outcomes).
+- NewsGuard scores of the news accounts people reposted (beta = 0.45) and liked (beta = 0.90) went up; scores of the news links they posted or liked did not change significantly (Impact of Unfollowing on Pre-Registered Behavioral Outcomes).
 - No drop in self-reported use, likes or posts (Exploratory Analysis of Long-Term Changes).
 - Following science accounts raised well-being relative to unfollowing alone (beta = 0.15), but not relative to control (p = 0.107) (Impact of Follow Treatment).
 - Mediation through out-party meta-perceptions is reported in an appendix not opened (Discussion).

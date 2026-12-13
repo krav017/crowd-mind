@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: beknazar-stalinski-toxicity-extension
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at OpenAlex for doi 10.2139/ssrn.5130929 (W4313300628: same 4 authors, merges SSRN 4307346, Warwick and CESifo copies; is_retracted false; no abstract served). Crossref still has no record for this SSRN DOI."
+    - "Full text re-opened (Warwick Economics Research Paper 1543, draft of 19 January 2025, first draft 29 December 2022). Checked at location: AEARCTR-0009628 and AEARCTR-0010138 (title-page note); 742 users mostly via Twitter ads, Detoxify, 0.3 threshold, two-week baseline, six weeks (Introduction); 73% (0.9 s.d.), 7% hidden; 1.3 minutes and 9.2%; 2.3 and 0.5 ad impressions, 27% and 6%; 1.8 minutes and 22% on 38 sites, mainly Reddit; own-post toxicity down 30% and 25%; attrition 10.6%; 4,120 Prolific participants; mobile substitution checked on Twitter only."
+    - "Retraction and comment search: 99 citing works in OpenAlex screened by title; none is a comment, reply or replication. Working paper, not peer reviewed."
+    - "Independence: overlap with stray-2026-prosocial-ranking-challenge confirmed at the arXiv record (Beknazar-Yuzbashev and Stalinski are authors there); the group with the 2026 paper is correct."
+    - "Close wording: no 7-word run shared with the full text."
+  fixes:
+    - "Wrong label on a number: 0.054 s.d. is the authors' preferred index, which adds outcomes they did not preregister (section 3.1.5). The preregistered original index fell by 0.032 s.d., significant at 5% (Table 6). The note called 0.054 preregistered; corrected and the preregistered figure added."
 ---
 ## Thesis
 Hiding toxic posts and comments from users for six weeks made them engage less with social media and post less toxic content themselves. Platforms that curb toxicity may give up some engagement.
@@ -30,7 +41,7 @@ Sources opened on 2026-12-13. Record: OpenAlex (verified_via), which lists this 
 ## Key findings
 From the abstract and the Introduction of the Warwick version.
 - The treatment lowered the average toxicity of displayed text by 73% (0.9 s.d.) and hid 7% of the posts, comments and replies users saw in the browser (Introduction).
-- A preregistered engagement index fell by 0.054 s.d. across the three platforms, most on Facebook. Facebook time fell 1.3 minutes a day, 9.2% of the mean (Introduction).
+- The authors' preferred engagement index fell by 0.054 s.d. across the three platforms, most on Facebook. This index adds outcomes not in the preregistration, such as ads and post clicks; the narrower preregistered index fell by 0.032 s.d. (p < 0.05) (Introduction; section 3.1.5; section 3.2.6, Table 6). Facebook time fell 1.3 minutes a day, 9.2% of the mean (Introduction).
 - Ad impressions fell by 2.3 a day on Facebook (27%) and 0.5 a day on Twitter (6%) (Introduction).
 - Users spent 1.8 more minutes a day (22%) on 38 untreated related sites, mainly other social media such as Reddit (Introduction).
 - The toxicity of users' own posts and comments fell by 30% on Facebook and 25% on Twitter, although none of their own content was hidden (Introduction).

@@ -14,10 +14,20 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref and OpenAlex: Garz and Szucs (Szücs in OpenAlex), Information Economics and Policy 62, article 101020, March 2023 issue, online 21 January 2023; Crossref licence list includes CC BY 4.0; no update-to or updated-by; OpenAlex is_retracted false."
+    - "All three findings checked against the OpenAlex abstract: about 30% more substantive political news against the print counterfactual; balanced except a disproportionate rise for Die Linke; within-outlet viewpoint concentration down about half a standard deviation."
+    - "Full text still not reachable (SSOAR copy returns a bot-check page on 2026-12-13); the note correctly limits findings to the abstract."
+    - "Retraction and comment search: OpenAlex citing works (22) screened by title for comment, reply, reanalysis, replication, correction; none found."
+    - "Close wording: no run of 7 or more words shared with the abstract."
+    - "independence_group empty: no other note in the library shares this team or dataset."
 ---
 ## Thesis
 A change in how a platform ranks posts can change what publishers write for it. When Facebook said its feed would favour quality news, German newspapers posted more substantive political stories there, and their political coverage on the platform became more balanced.

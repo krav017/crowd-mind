@@ -14,10 +14,19 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: beknazar-stalinski-toxicity-extension
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (report, CESifo Working Papers 12855, 4 authors, issued 22 July 2026) and OpenAlex (W7171648479, is_retracted false, 0 citing works)."
+    - "Every finding checked against the abstract, the only text the note claims to have read: N = 664, six weeks, two waves (one during the 2024 campaign); +0.15 s.d. on the GAD-7 and PHQ-8 index; about 12 percentage points more above the moderate cutoff; about 158 US dollars per treated participant; loneliness and relative moral self-view as potential channels."
+    - "Independence: Beknazar-Yuzbashev, Rutherford and Stalinski are also authors of stray-2026-prosocial-ranking-challenge (arXiv author list re-checked). Group with the 2025 paper is correct."
+    - "Retraction and comment search: no citing works yet. Working paper, not peer reviewed; the note says so and asks for replication."
+    - "Close wording: no 7-word run shared with the abstract."
 ---
 ## Thesis
 Hiding toxic posts and comments, while leaving platform access unchanged, made users' mental-health scores worse, not better. The authors point to loneliness and to a weaker sense of moral standing relative to others as possible channels.

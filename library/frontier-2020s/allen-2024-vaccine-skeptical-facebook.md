@@ -14,10 +14,21 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (Allen, Watts, Rand; Science 384(6699) eadk3451, 31 May 2024, no update notice) and OpenAlex (W4399167792, is_retracted false). Abstract matches: N = 18,725, 13,206 URLs, about 233 million users, 46-fold, flagged content more harmful per view but little seen, rare-death stories among the most viewed."
+    - "OSF working paper re-opened (https://osf.io/nwsqa/download, 'Last Updated: 5/20/24'). Checked at location: Study 1 N = 8,603, 1.5 points (p = .00004); Study 2 N = 10,122 and 90 articles; 13,206 URLs from the first 3 months of 2021; 8.7 million views, 0.3% of 2.7 billion, 5.1% for low-credibility domains; 54.9 million for the Chicago Tribune story; 2.3 points per user (Discussion; -2.28 points in the harm section); about 3 million people under the 60% assumption; differential-privacy noise."
+    - "Retraction and comment search: all 247 citing works in OpenAlex screened by title (two pages); no comment, reanalysis or failed replication."
+    - "Close wording: 7-word runs shared with the working paper are section titles used as locators."
+  fixes:
+    - "The selection limit was stated as an unsourced speculation. Reworded as the gap between assigned and chosen exposure, with the paper's own test that the Study 1 effect did not vary by prior intention."
+    - "Added the time gap the authors list as their first limitation: view data from early 2021, experiments in mid-2022."
 ---
 ## Thesis
 During the 2021 COVID-19 vaccine rollout, content flagged by fact-checkers did less total harm to vaccination intentions on Facebook than unflagged, mostly mainstream stories that raised doubts about vaccines. Flagged items were more persuasive per view but were seen far less.
@@ -42,7 +53,7 @@ From the OSF working paper (not the published version):
 ## Replication and critique
 OpenAlex is_retracted false. No formal comment or reanalysis was found (OpenAlex search of citing works, queries "comment", "critique", "reanalysis", 2026-12-13). No replication found.
 
-Limits. The impact estimate is a model chain: lab effects on stated intention, generalised to unseen URLs by crowd ratings and machine learning, then multiplied by view counts that carry differential-privacy noise. Each link adds error. Intentions are not vaccinations. The exposure data count URL views only, not posts, videos or groups without links. The 3 million figure depends on an assumed 60% pass-through. The study does not separate persuasion from selection: people already hesitant may have sought out the stories.
+Limits. The impact estimate is a model chain: lab effects on stated intention, generalised to unseen URLs by crowd ratings and machine learning, then multiplied by view counts that carry differential-privacy noise. Each link adds error. Intentions are not vaccinations. The exposure data count URL views only, not posts, videos or groups without links. The 3 million figure depends on an assumed 60% pass-through. The per-view effects come from randomly assigned exposure in the lab, while real viewers chose what they saw; if real viewers differed from lab participants, the effect per real view could differ. The working paper reports that the Study 1 effect did not vary significantly by prior intention, party, age, gender or vaccine status (persuasive effects section). The authors also note a time gap: view data are from the first quarter of 2021, the experiments from mid-2022 (Limitations, in the Discussion).
 
 ## What it changes in the map
 It moves attention from false content to true-but-misleading content from mainstream outlets, and it shows why exposure must be multiplied by per-view effect. It fits [[budak-2024-misinformation-harms]] on low average exposure to false content, and it supports [[hypothesis-fact-check-selection-spread-gap]] in the narrow sense that what fact-checkers flag is not what carries most impact.

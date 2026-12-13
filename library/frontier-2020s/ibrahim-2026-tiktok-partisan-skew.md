@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (6 authors, Nature 654(8120) 1004-1011, online 6 May 2026, print 25 June 2026, CC BY 4.0, no update notice) and OpenAlex (W7160402440, is_retracted false). Abstract matches: 323 audits, over 280,000 recommendations, 27 weeks, about 11.5% and 7.5%, high-reach Republican channels, topic list."
+    - "Full text re-opened at PMC13293873. Checked at location: 21 accounts a week, seven conditions, Neutral only in Georgia, 30 April to 4 November 2024, AsPredicted preregistration, 323 runs, 284,093 (176,252 unique) (Experimental setup); 1 day conditioning and 6 days recommendations, up to 400 and 1,200 videos (Main); 40,264 transcripts, 22.8% and 26.2%, majority vote of three LLMs (Measuring political content); 11.8% in Results against 11.5% in abstract and Discussion; 48 counterfactual models (Political recommendation rates); tone (Discussion); 8 of 12 Democratic seeds from office holders, ages 22 to 24, bot detection after 11 November (Limitations)."
+    - "Retraction and comment search: 48 citing works in OpenAlex screened by title; one related audit, no comment or failed replication."
+    - "Close wording: the only 7-word run shared with the full text is a list of three state names."
 ---
 ## Thesis
 On TikTok's For You feed during the 2024 US campaign, bot accounts trained on Republican videos were fed more same-side content than bots trained on Democratic videos, and the Democratic bots were fed more opposing content, mostly attacks on Democrats. Engagement metrics that the authors could observe do not explain the gap.

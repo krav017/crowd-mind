@@ -2,7 +2,7 @@
 id: hypothesis-forum-fame-dilutes-signal
 type: note
 title: "Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -29,7 +29,7 @@ review:
     - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; K undefined counts as (b) failing. Exact complements for every run that meets the precondition. Power precondition fixed before return data are opened; below it no test is run and the grade stays hypothesis."
     - "Searched list checked: the three OpenAlex finds and the Akimitsu-Hounyo lead re-opened at OpenAlex (titles, authors, years match); none is used as support. Library grep confirms only cookson-2024, bradley-2024 and jin-2026 split signal by tenure. Grades beside card and claim links match (all contested). No trading advice; wording is the file's own."
     - "Not blocking, for the theorist: condition (c) needs control forums; if none can be matched, H cannot be computed and the run would count as a refutation under the rule. Consider adding the control-forum count to the precondition."
-redteam:
+previous_redteam:
   date: 2026-12-13
   verdict: pass
   auditor: skeptic
@@ -43,6 +43,25 @@ redteam:
     - "Untested check: OpenAlex searches from 2024 (forum newcomers and return predictability; StockTwits tenure; Wallstreetbets newcomers; membership surge informativeness; subreddit growth newcomers) found no test that splits forum signal by join date around a surge outside the discovery samples. Library grep confirms only cookson-2024, bradley-2024 and jin-2026 split signal by tenure."
     - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; precondition fixed before returns are opened. Exact complements. Non-blocking for the theorist: if no control forum can be matched, H is undefined and the run counts as a refutation; consider adding a minimum control-forum count to the precondition."
     - "No 7-word run shared with the fetched abstracts. Describes evidence; no trading advice."
+redteam:
+  date: 2026-12-13
+  verdict: fail
+  auditor: skeptic
+  defects:
+    - "Power (bar e): the precondition sets the minimum number of post-surge established-author posts by a power calculation 'to detect a gap of half the pooled pre-surge signal', and says the minimum is 'fixed before return data are opened'. The pre-surge signal is a mean signed abnormal return, so it cannot be known before return data are opened: the rule is circular as written. No input is given (assumed signal size, s.d. of 21-day signed abnormal returns, clustering of posts within authors and stocks, overlap of 21-day windows), none is labelled as an assumption, no minimum is stated, and the power of the joint Confirms rule (a), (b) and (c) is not addressed. There is no stated power to recompute."
+    - "Not-run precondition (bar d): incomplete. It covers only too few established-author posts. If no no-surge control forum can be matched, H is undefined and the run counts as a refutation; if fewer surge events than the target of 8 (2 off Reddit) exist, nothing says whether the test was run. Earlier reviews flagged the control-forum gap twice as non-blocking; under the reopen bar it is a defect, because a missing input would refute the claim."
+    - "Decision rule form (bar c): (a) is 'significant at the 5% level, two-sided' with a sign requirement, which is a one-sided test at 2.5% but not stated as one; (c) says 'significant at the 5% level' with no side given; (b) is a point-estimate threshold on K with no rule for its uncertainty. The thresholds are preregistered and Refutes is every other result, so the complement holds, but the sidedness of (c) must be fixed before the rule is decidable."
+    - "Time window (bar b): the Hypothesis sentence gives the 21-trading-day horizon and the 6-month and 12-month cohort cut-offs, but not the surge definition (distinct posting accounts at least doubling within 30 days) or the 12-month post-surge observation window; both sit only in the test."
+  reasons:
+    - "Theorist: replace the circular power rule with a calculation on labelled assumptions (for example, a pre-surge signal taken from the discovery samples or from a stated value, with its s.d. and clustering), state the minimum number of established-author posts, and give the power of the joint rule."
+    - "Theorist: extend the not-run precondition to at least one matched control forum per surge forum (or a stated pooled minimum) and to a minimum number of surge forums; below these the test was not run."
+    - "Theorist: state (a) and (c) as one-sided tests with alpha; say whether (b) uses the point estimate or an interval bound."
+    - "Theorist: put the 30-day doubling definition of a surge and the 12-month post-surge window in the Hypothesis sentence."
+  notes:
+    - "Phase 5 reopen sweep 2026-12-13, audited from scratch. All 12 wikilinks opened; grade labels match (wisdom-of-crowds, attention-driven-trading, meme-stocks and retail-attention-herds-predict-poor-returns all contested). Statements and numbers traced to notes: cookson-2024 section 4.2.2 (11 months each side, January 2021 left out, 12.5, 11.1 and 10.3 bps, 1 January 2020 split, 4,300 to over 17,000, 8,040 to 8,180, -0.096 at the 10% level, footnote 7, published Table A16 at 10%); bradley-2024 Table IA.6 (4.99%, t = 0.94; 0.13%, t = 0.08; t = -2.64 and -2.35; 93.5%); jin-2026 (abstract only, no effect sizes); dim-2025 (56%, 44%, 13%, 61 and 6 bps, 2005 to 2019); desiderio-2025 and chen-2014 match. Locators present in What is already tested."
+    - "No 7-word run shared with the fetched abstracts of cookson-2024 (IDEAS), jin-2026 (Crossref), dim-2025, Semenova 2024 and Breuer 2024 (OpenAlex). No trading advice; no manipulation recipe."
+    - "Untested check (bar a): no new direct test found; the re-scoped claim stays untested. Fixed in place: the Akimitsu and Hounyo lead, listed as not read, now has its abstract read at Crossref and is described; a skeptic search record is added to Searched with the related finds (Huang, Wang, Wong and Zhang 2026, real-name rule on Chinese investor sites, gain carried by continuing users; Quiring 2026, Wallstreetbets segregation after thirty-fold growth, no returns)."
+    - "Searches 2026-12-13: OpenAlex from 2023 ('new users stock message board return predictability influx'; 'newcomers investment forum information quality GameStop'; 'user tenure social media sentiment stock returns'; 'retail investor social media platform growth signal dilution'; 'Reddit investing community growth newcomers prediction accuracy'; 'StockTwits new users sentiment informativeness'; 'experienced versus inexperienced users investment social media predictive'); arXiv API by date (abs wallstreetbets AND returns; abs stocktwits; abs stocktwits AND users AND returns; abs newcomers AND subreddit; abs 'Seeking Alpha' AND users); Crossref from 2023 ('new users social media stock return predictability GameStop'; 'wallstreetbets newcomers information content returns'; 'investor forum user tenure informativeness'; 'membership growth online investor community signal quality')."
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 
@@ -113,7 +132,8 @@ Searched 2026-12-13 for tests of forum signal by author tenure or join date.
 
 - Library grep for StockTwits, Seeking Alpha, Wallstreetbets and newcomer. Relevant notes: [[cookson-2024-social-signal]], [[bradley-2024-wallstreetbets-research]], [[jin-2026-learning-digital-crowd]], [[dim-2025-social-media-analysts-skill]], [[chen-2014-stock-opinions-social-media]], [[desiderio-2025-gamestop-collective-action]] and [[kakhbod-2023-finfluencers]]. Other hits (Lucchini 2022, Mancini 2022, Cookson 2023 on echo chambers, and background notes) concern GameStop dynamics or who follows whom, not tenure. Only Cookson, Bradley and Jin split signal by author tenure.
 - OpenAlex, 2021 onward: "new users investor forum signal return predictability", "wallstreetbets new members information quality", "stocktwits user tenure sentiment return predictability", "subreddit growth newcomers quality finance". Abstracts opened at OpenAlex for the closest finds, none with a note, so not cited as support: Semenova and colleagues 2024, doi 10.3905/jpm.2024.1.581 (Wallstreetbets topics and clusters; forum activity Granger-leads some returns); Buz and de Melo 2021, arXiv doi 10.48550/arxiv.2105.02728 (Wallstreetbets buy and sell signals, January 2019 to April 2021); Breuer and colleagues 2024, doi 10.1080/0015198x.2024.2403359 (influence and predictive value of Seeking Alpha articles). None splits signal by author join date.
-- Lead named in the Cookson note and not read here: Akimitsu and Hounyo 2026, SSRN doi 10.2139/ssrn.7682885, on sentiment reliability and contributor mix.
+- Lead named in the Cookson note: Akimitsu and Hounyo 2026, SSRN doi 10.2139/ssrn.7682885. Abstract read at Crossref on 2026-12-13 by the skeptic: on English-language Twitter, sentiment for foreign stocks carries a less precise signal than for domestic stocks, which the authors trace to contributor mix (repeat authors, one-off attention posters, automated accounts). No surge and no split by join date; no note, so not cited as support.
+- Skeptic reopen search, 2026-12-13: OpenAlex from 2023 (seven queries on new users, newcomers, tenure and platform growth against return signal); arXiv API by date (Wallstreetbets and returns; StockTwits; newcomers in subreddits; Seeking Alpha users); Crossref from 2023 (four queries on new users, Wallstreetbets newcomers, forum tenure and community growth). No test that splits forum signal by join date around a surge outside the discovery samples. Nearest finds, abstracts opened at OpenAlex, no notes, so not cited as support: Huang, Wang, Wong and Zhang 2026, doi 10.1007/s11142-026-09953-4 (a real-name rule on one of two Chinese investor sites made its posts more informative, and the gain came mainly from continuing users who had posted actively before; a rule change, not a surge); Quiring 2026, SocArXiv doi 10.31235/osf.io/s4gpb_v2 (Wallstreetbets topic mixing changed after thirty-fold growth in the squeeze; no return outcome).
 
 ## Current grade
 

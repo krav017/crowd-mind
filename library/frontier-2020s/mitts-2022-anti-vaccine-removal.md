@@ -14,10 +14,20 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (3 authors, 14th ACM Web Science Conference 2022, pages 319-326, 26 June 2022, no update notice) and OpenAlex (W4283448514, is_retracted false). ACM full text not opened; the note limits findings to the abstract."
+    - "Every finding checked against the abstract: 160 Facebook groups, removals tracked April to September 2021, Twitter users who cited the groups, stacked difference-in-differences, 10% to 33% more anti-vaccine keywords in the month after removal, cross-platform reading."
+    - "Retraction and comment search: 24 citing works in OpenAlex screened by title; no comment, reply or replication."
+    - "Links checked: mccabe-2024-deplatforming-january-6 exists in library/frontier-2020s."
+  fixes:
+    - "One 7-word run shared with the abstract (the 10-33% sentence) reworded."
 ---
 ## Thesis
 When Facebook removed groups that pushed anti-vaccine content, the Twitter users linked to those groups posted more anti-vaccine language on Twitter afterwards. Moderation on one platform can push the same talk onto another.
@@ -29,7 +39,7 @@ Design, from the abstract. The authors watched 160 Facebook groups that discusse
 
 ## Key findings
 All from the abstract (OpenAlex record above).
-- In the month after a removal, accounts that had cited the removed group used 10% to 33% more anti-vaccine keywords on Twitter than accounts citing groups that stayed up.
+- In the month after a removal, accounts that had cited the removed group posted between 10% and 33% more anti-vaccine terms in their tweets than accounts citing groups that stayed up.
 - The authors read this as cross-platform spillover: a takedown on one site can raise similar output on another.
 - Sample size in accounts, the keyword list and the size of each estimate within the 10-33% range: not verified (full text not opened).
 

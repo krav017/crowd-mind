@@ -14,13 +14,23 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (3 authors, Political Studies Review 24(1) 113-125, online 15 March 2025, print February 2026, no update notice) and OpenAlex (W4408479419, is_retracted false, closed access). Full text not opened; the note limits findings to the abstract and lists what is not verified."
+    - "Every finding checked against the abstract: field experiment at a large American public university; more negative emotional affect; seemingly no effect on political attitudes; early results; call for further studies."
+    - "Retraction and comment search: 15 citing works in OpenAlex screened by title; no comment, reply or replication."
+    - "Close wording: no 7-word run shared with the abstract."
+  fixes:
+    - "Thesis said 'students'; the abstract says young adults at a university. Changed to match."
 ---
 ## Thesis
-In a field experiment with students at one large US public university, watching political influencers on TikTok made participants feel worse but did not move their political attitudes.
+In a field experiment with young adults at one large US public university, watching political influencers on TikTok made participants feel worse but did not move their political attitudes.
 
 ## Method
 Record opened at Crossref (https://api.crossref.org/works/10.1177/14789299251323741): three authors, Political Studies Review 24(1), pages 113-125, published online 15 March 2025, no update or retraction notice. Year set to 2025, the online date, which OpenAlex also uses. OpenAlex (https://api.openalex.org/works/doi:10.1177/14789299251323741, W4408479419) lists the same authors, is_retracted false, closed access. The abstract was read on both. Full text not opened (paywalled).

@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (8 authors, Social Science Computer Review 41(6) 2188-2210, online 8 January 2023, CC BY-NC 4.0, no update notice) and OpenAlex (is_retracted false). Abstract matches n = 750 and the two time-moderated effects."
+    - "Full text re-opened (KIT repository copy). Checked at location: 750 respondi AG panelists aged 18 to 74, quota on age, gender and education, desktop only (Sample and Procedure); 3,827 articles from 39 outlets, 1 January 2019 to 20 October 2020 (Corpus); six recommendations, four rounds; Wagner index, 12 items folded at the mid-score, 6 perceived-polarization items (Measures); no Model 1 effect in Tables 1 to 4; negative-sentiment by time interaction significant at p <= .05 in Table 1 and balanced-sentiment by time at p <= .01 in Table 2; very small effects (Discussion); no pre-exposure measure (Limitations)."
+    - "Retraction and comment search: 54 citing works in OpenAlex screened by title; none is a comment, reply or replication."
+    - "Close wording: no 7-word run shared with the abstract or the full text."
 ---
 ## Thesis
 A plain "more of the same" news recommender did not polarize German readers in a single session. Adding sentiment to the recommender mattered only for people who spent longer with it: a negativity-weighted recommender went with more affective polarization, and a balanced-sentiment one with less ideological polarization.
