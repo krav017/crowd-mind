@@ -1,0 +1,38 @@
+---
+id: mackay-1841-delusions
+type: source-note
+title: "Memoirs of Extraordinary Popular Delusions and the Madness of Crowds"
+authors: ["Mackay, Charles"]
+year: 1841
+venue: "Richard Bentley, London"
+doi_or_url: https://www.gutenberg.org/ebooks/24518
+verified: true
+verified_via: https://www.gutenberg.org/ebooks/24518
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: A
+evidence_type: book
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Whole communities fix on one object and lose their judgment together. They recover slowly and singly. Mackay presents this as a pattern that repeats in money, belief and fashion.
+
+## Method
+Popular narrative history by a journalist. Mackay compiled stories from earlier printed accounts. He gave no systematic data. His tulip chapter cites Beckmann's history of inventions, a second-hand account. Open Library lists the first edition as Memoirs of Extraordinary Popular Delusions, R. Bentley, London, 1841. The words about the madness of crowds are on the title page of the 1852 edition, which is the text Project Gutenberg reproduces. The title field above follows that edition; the year is that of the first.
+
+## Key findings
+The book tells episodes, it does not test a claim. In the 1852 text the opening chapters cover three financial stories: the Mississippi Scheme, the South-Sea Bubble and the Dutch tulip trade. Later chapters cover alchemists, the crusades, the witch mania and other fads. The implied mechanism is imitation: people buy or believe because others do, and prices or beliefs detach from reasons.
+
+## Replication and critique
+The tulip chapter has not survived checking. Garber 1989 in the Journal of Political Economy (https://api.openalex.org/works/doi:10.1086/261615) compiled price series for single bulb varieties. He concluded that the high and falling prices of rare bulbs fit normal flower-trade patterns. He left one candidate for a bubble: the final month, when common bulbs shot up and collapsed. Goldgar's archival book Tulipmania, 2007 (DOI 10.7208/chicago/9780226301303.001.0001, seen at https://api.crossref.org/works?query.bibliographic=Goldgar+Tulipmania+Money+Honor+Knowledge+Dutch+Golden+Age&rows=4) attacks the legend, not the bubble. Its publisher abstract accepts that prices did bubble in the 1630s but says the peak and the fall were far less dramatic than the stories claim. The Economic History Review notice of it (https://api.openalex.org/works/doi:10.1111/j.1468-0289.2008.00436_15.x) reports that only a limited set of connected traders took part, not Dutch society as a whole, and that the wider legend grew from satirical pamphlets. The reviewer also notes that modern retellings all lean on the same few older accounts. The opened records do not trace Mackay's sources line by line, so this note claims only that his version matches the legend the archival work rejects. No source in this batch checks his South Sea or Mississippi chapters.
+
+## What it changes in the map
+Mackay is a source of case stories and of the phrase, not of evidence. The map grades the popular tulip-mania story as dead in its strong form and holds the South Sea and Mississippi accounts loosely until checked against modern financial history. The book warns analysts that vivid crowd stories are often second-hand.
+
+## Cards that depend on it
+Speculative bubble narrative. Herding in markets. Tulip mania case autopsy. Moral panic, for the witch mania chapters. Narrative fallacy in crowd history.

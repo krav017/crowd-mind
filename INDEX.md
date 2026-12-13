@@ -33,11 +33,23 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[04-rival-explanations]] · Rival explanations
 - [[05-forecasting-protocol]] · Forecasting protocol
 - [[06-intervention-design]] · Intervention design
-- [[07-failure-modes]] · Failure modes
+- [[07-failure-modes]] · Failure modes: how the expert goes wrong
 - [[08-ethics-line]] · The ethics line
 
-### Playbooks (0)
+### Playbooks (12)
 
+- [[assess-a-claim-of-mass-panic]] · Assess a claim of mass panic
+- [[audit-a-pop-science-claim]] · Audit a pop-science claim about crowds
+- [[break-pluralistic-ignorance]] · Break pluralistic ignorance
+- [[design-a-social-proof-message]] · Design a social-proof message with real evidence
+- [[detect-a-late-stage-mania]] · Detect a late-stage mania
+- [[detect-capitulation]] · Detect capitulation
+- [[detect-synthetic-consensus]] · Detect synthetic consensus
+- [[explain-a-market-move]] · Explain a market move
+- [[explain-a-viral-event]] · Explain a viral event
+- [[seed-adoption-of-a-costly-behaviour]] · Seed adoption of a costly behaviour
+- [[tell-herding-from-common-information]] · Tell herding from common information
+- [[write-a-forecast]] · Write a forecast
 
 ### Claims (0)
 
@@ -45,14 +57,99 @@ Map of every note, by branch and by type. Links are file slugs.
 ### Cases (0)
 
 
-### Sources: core-50 (0)
+### Sources: core-50 (60)
 
+- [[aliber-2023-manias-panics-crashes]] · Manias, Panics, and Crashes: A History of Financial Crises (8th edition)
+- [[asch-1956-minority-of-one]] · Studies of independence and conformity: I. A minority of one against a unanimous majority
+- [[bail-2021-social-media-prism]] · Breaking the Social Media Prism: How to Make Our Platforms Less Polarizing
+- [[bak-coleman-2021-stewardship]] · Stewardship of global collective behavior
+- [[baker-2006-investor-sentiment]] · Investor Sentiment and the Cross-Section of Stock Returns
+- [[barber-2022-attention-induced-trading]] · Attention-Induced Trading and Returns: Evidence from Robinhood Users
+- [[bernays-1928-propaganda]] · Propaganda
+- [[bikhchandani-1992-informational-cascades]] · A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades
+- [[bond-1996-culture-conformity]] · Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task
+- [[brady-2017-moral-contagion]] · Emotion shapes the diffusion of moralized content in social networks
+- [[canetti-1960-crowds-power]] · Crowds and Power
+- [[capraro-2025-consensus-statement]] · A collective review on some potential negative impacts of smartphone and social media use on adolescent mental health: Results from a Delphi process
+- [[centola-2018-how-behavior-spreads]] · How Behavior Spreads: The Science of Complex Contagions
+- [[cialdini-2021-influence]] · Influence, New and Expanded: The Psychology of Persuasion
+- [[costello-2024-ai-conspiracy-dialogues]] · Durably reducing conspiracy beliefs through dialogues with AI
+- [[delong-1990-noise-trader-risk]] · Noise Trader Risk in Financial Markets
+- [[drury-2018-emergency-identity]] · The role of social identity processes in mass emergency behaviour: An integrative review
+- [[easley-2010-networks-crowds-markets]] · Networks, Crowds, and Markets: Reasoning about a Highly Connected World
+- [[freud-1921-group-psychology]] · Group Psychology and the Analysis of the Ego
+- [[gonzalez-bailon-2023-ideological-segregation]] · Asymmetric ideological segregation in exposure to political news on Facebook
+- [[granovetter-1978-threshold]] · Threshold Models of Collective Behavior
+- [[guess-2023-feed-algorithms]] · How do social media feed algorithms affect attitudes and behavior in an election campaign?
+- [[guess-2023-reshares]] · Reshares on social media amplify political news but do not detectably affect beliefs or opinions
+- [[haidt-2024-anxious-generation]] · The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness
+- [[haslam-2012-contesting-conformity]] · Contesting the "Nature" Of Conformity: What Milgram and Zimbardo's Studies Really Show
+- [[haslam-2020-leadership]] · The New Psychology of Leadership: Identity, Influence and Power (2nd edition)
+- [[henrich-2016-secret-of-our-success]] · The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter
+- [[hoffer-1951-true-believer]] · The True Believer: Thoughts on the Nature of Mass Movements
+- [[kahneman-1979-prospect-theory]] · Prospect Theory: An Analysis of Decision under Risk
+- [[kahneman-2011-thinking-fast-slow]] · Thinking, Fast and Slow
+- [[kuran-1995-private-truths]] · Private Truths, Public Lies: The Social Consequences of Preference Falsification
+- [[lebon-1895-crowd]] · The Crowd: A Study of the Popular Mind
+- [[lippmann-1922-public-opinion]] · Public Opinion
+- [[lorenz-2011-social-influence-wisdom]] · How social influence can undermine the wisdom of crowd effect
+- [[mackay-1841-delusions]] · Memoirs of Extraordinary Popular Delusions and the Madness of Crowds
+- [[mcphail-1991-madding-crowd]] · The Myth of the Madding Crowd
+- [[milgram-1974-obedience]] · Obedience to Authority: An Experimental View
+- [[moscovici-1980-conversion]] · Toward a Theory of Conversion Behavior
+- [[nyhan-2023-like-minded-sources]] · Like-minded sources on Facebook are prevalent but not polarizing
+- [[osc-2015-reproducibility]] · Estimating the reproducibility of psychological science
+- [[postmes-1998-deindividuation]] · Deindividuation and antinormative behavior: A meta-analysis
+- [[reicher-1984-st-pauls]] · The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model
+- [[reicher-2011-mad-mobs]] · Mad Mobs and Englishmen? Myths and Realities of the 2011 Riots
+- [[richerson-2004-not-by-genes-alone]] · Not By Genes Alone: How Culture Transformed Human Evolution
+- [[rogers-2003-diffusion-innovations]] · Diffusion of Innovations, 5th Edition
+- [[ruggeri-2024-covid-synthesis]] · A synthesis of evidence for policy from behavioural science during COVID-19
+- [[salganik-2006-music-lab]] · Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market
+- [[schelling-1978-micromotives]] · Micromotives and Macrobehavior
+- [[schroeder-2026-ai-swarms]] · How malicious AI swarms can threaten democracy
+- [[sherif-1936-social-norms]] · The Psychology of Social Norms
+- [[shiller-2015-irrational-exuberance]] · Irrational Exuberance: Revised and Expanded Third Edition
+- [[shiller-2019-narrative-economics]] · Narrative Economics: How Stories Go Viral and Drive Major Economic Events
+- [[soros-1987-alchemy-finance]] · The Alchemy of Finance: Reading the Mind of the Market
+- [[sunstein-2009-going-to-extremes]] · Going to Extremes: How Like Minds Unite and Divide
+- [[surowiecki-2004-wisdom-of-crowds]] · The Wisdom of Crowds: Why the Many Are Smarter Than the Few and How Collective Wisdom Shapes Business, Economies, Societies and Nations
+- [[tajfel-1979-intergroup-conflict]] · An integrative theory of intergroup conflict
+- [[tetlock-2015-superforecasting]] · Superforecasting: The Art and Science of Prediction
+- [[van-bavel-2020-covid-response]] · Using social and behavioural science to support COVID-19 pandemic response
+- [[vosoughi-2018-true-false-news]] · The spread of true and false news online
+- [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (0)
+### Sources: bench (16)
 
+- [[aronson-2018-social-animal]] · The Social Animal (12th edition)
+- [[berger-2012-viral-content]] · What Makes Online Content Viral?
+- [[ellul-1965-propaganda]] · Propaganda: The Formation of Men's Attitudes
+- [[girard-1961-deceit-desire-novel]] · Deceit, Desire, and the Novel: Self and Other in Literary Structure
+- [[goldenberg-2020-digital-emotion-contagion]] · Digital Emotion Contagion
+- [[goldgar-2007-tulipmania]] · Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age
+- [[hatfield-1994-emotional-contagion]] · Emotional Contagion
+- [[helbing-2000-escape-panic]] · Simulating dynamical features of escape panic
+- [[janis-1982-groupthink]] · Groupthink: Psychological Studies of Policy Decisions and Fiascoes
+- [[letexier-2019-debunking-spe]] · Debunking the Stanford Prison Experiment
+- [[mercier-2020-not-born-yesterday]] · Not Born Yesterday: The Science of Who We Trust and What We Believe
+- [[minsky-1986-stabilizing-unstable-economy]] · Stabilizing an Unstable Economy
+- [[noelle-neumann-1984-spiral-of-silence]] · The Spiral of Silence: Public Opinion - Our Social Skin
+- [[scharfstein-1990-herd-behavior-investment]] · Herd Behavior and Investment
+- [[sornette-2003-stock-markets-crash]] · Why Stock Markets Crash: Critical Events in Complex Financial Systems
+- [[tufekci-2017-twitter-tear-gas]] · Twitter and Tear Gas: The Power and Fragility of Networked Protest
 
-### Sources: frontier-2020s (0)
+### Sources: frontier-2020s (9)
 
+- [[drury-2020-covid-emergencies]] · COVID-19 in context: Why do people die in emergencies? It's probably not because of collective psychology
+- [[ferguson-2025-social-media-experiments]] · Do social media experiments prove a link with mental health: A methodological and meta-analytic review
+- [[haidt-2026-social-media-harm]] · Social media is harming adolescents at a scale large enough to cause changes at the population level
+- [[maier-2022-nudging-publication-bias]] · No evidence for nudging after adjusting for publication bias
+- [[mueller-vahl-2022-social-media-illness]] · Stop that! It's not Tourette's but a new type of mass sociogenic illness
+- [[nguyen-2025-short-form-video]] · Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use
+- [[odgers-2024-great-rewiring]] · The great rewiring: is social media really behind an epidemic of teenage mental illness?
+- [[piccardi-2025-feed-reranking]] · Reranking partisan animosity in algorithmic social media feeds alters affective polarization
+- [[tang-2026-short-form-video]] · Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis
 
 ### Frontier (0)
 

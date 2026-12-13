@@ -2,19 +2,104 @@
 
 # Bibliography
 
-0 sources, 0 verified.
+85 sources, 85 verified.
 
-## core-50 (0)
-
-| id | authors | year | title | venue | DOI or URL | verified | tier |
-|---|---|---|---|---|---|---|---|
-
-## bench (0)
+## core-50 (60)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
+| [[bernays-1928-propaganda]] | Bernays, Edward L. | 1928 | Propaganda | Horace Liveright, New York | https://www.gutenberg.org/ebooks/78634 | yes | A |
+| [[canetti-1960-crowds-power]] | Canetti, Elias | 1960 | Crowds and Power | Claassen, Hamburg (as Masse und Macht); English translation by Carol Stewart, Gollancz and Viking Press, 1962 | https://openlibrary.org/works/OL1411628W | yes | A |
+| [[freud-1921-group-psychology]] | Freud, Sigmund | 1921 | Group Psychology and the Analysis of the Ego | Internationaler Psychoanalytischer Verlag (as Massenpsychologie und Ich-Analyse); English translation by James Strachey, International Psycho-Analytical Press, 1922 | https://www.gutenberg.org/ebooks/35877 | yes | A |
+| [[hoffer-1951-true-believer]] | Hoffer, Eric | 1951 | The True Believer: Thoughts on the Nature of Mass Movements | Harper & Brothers, New York | https://openlibrary.org/works/OL927028W | yes | A |
+| [[lebon-1895-crowd]] | Le Bon, Gustave | 1895 | The Crowd: A Study of the Popular Mind | French original Psychologie des foules, 1895; English edition T. Fisher Unwin, London, 1896 | https://www.gutenberg.org/ebooks/445 | yes | A |
+| [[lippmann-1922-public-opinion]] | Lippmann, Walter | 1922 | Public Opinion | Harcourt, Brace and Company, New York | https://www.gutenberg.org/ebooks/6456 | yes | A |
+| [[mackay-1841-delusions]] | Mackay, Charles | 1841 | Memoirs of Extraordinary Popular Delusions and the Madness of Crowds | Richard Bentley, London | https://www.gutenberg.org/ebooks/24518 | yes | A |
+| [[drury-2018-emergency-identity]] | Drury, John | 2018 | The role of social identity processes in mass emergency behaviour: An integrative review | European Review of Social Psychology, 29(1), 38-81 | 10.1080/10463283.2018.1471948 | yes | B |
+| [[haslam-2020-leadership]] | Haslam, S. Alexander et al. | 2020 | The New Psychology of Leadership: Identity, Influence and Power (2nd edition) | Routledge | 10.4324/9781351108232 | yes | B |
+| [[mcphail-1991-madding-crowd]] | McPhail, Clark | 1991 | The Myth of the Madding Crowd | Aldine de Gruyter (reissued by Routledge, 2017) | 10.4324/9781315133270 | yes | B |
+| [[postmes-1998-deindividuation]] | Postmes, Tom and Spears, Russell | 1998 | Deindividuation and antinormative behavior: A meta-analysis | Psychological Bulletin, 123(3), 238-259 | 10.1037/0033-2909.123.3.238 | yes | B |
+| [[reicher-1984-st-pauls]] | Reicher, S. D. | 1984 | The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model | European Journal of Social Psychology, 14(1), 1-21 | 10.1002/ejsp.2420140102 | yes | B |
+| [[reicher-2011-mad-mobs]] | Reicher, Stephen and Stott, Clifford | 2011 | Mad Mobs and Englishmen? Myths and Realities of the 2011 Riots | Little, Brown Book Group | https://openlibrary.org/books/OL33408345M | yes | B |
+| [[tajfel-1979-intergroup-conflict]] | Tajfel, Henri and Turner, John C. | 1979 | An integrative theory of intergroup conflict | In W. G. Austin and S. Worchel (Eds.), The Social Psychology of Intergroup Relations (pp. 33-47). Brooks/Cole | https://openlibrary.org/books/OL4725536M | yes | B |
+| [[asch-1956-minority-of-one]] | Asch, Solomon E. | 1956 | Studies of independence and conformity: I. A minority of one against a unanimous majority | Psychological Monographs: General and Applied, 70(9), 1-70 | 10.1037/h0093718 | yes | C |
+| [[bond-1996-culture-conformity]] | Bond, Rod and Smith, Peter B. | 1996 | Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task | Psychological Bulletin, 119(1), 111-137 | 10.1037/0033-2909.119.1.111 | yes | C |
+| [[cialdini-2021-influence]] | Cialdini, Robert B. | 2021 | Influence, New and Expanded: The Psychology of Persuasion | Harper Business (HarperCollins), New York | https://openlibrary.org/books/OL32241488M | yes | C |
+| [[haslam-2012-contesting-conformity]] | Haslam, S. Alexander and Reicher, Stephen D. | 2012 | Contesting the "Nature" Of Conformity: What Milgram and Zimbardo's Studies Really Show | PLoS Biology, 10(11), e1001426 | 10.1371/journal.pbio.1001426 | yes | C |
+| [[kuran-1995-private-truths]] | Kuran, Timur | 1995 | Private Truths, Public Lies: The Social Consequences of Preference Falsification | Harvard University Press | https://openlibrary.org/works/OL3527602W | yes | C |
+| [[milgram-1974-obedience]] | Milgram, Stanley | 1974 | Obedience to Authority: An Experimental View | Harper & Row, New York | https://openlibrary.org/books/OL5758144M | yes | C |
+| [[moscovici-1980-conversion]] | Moscovici, Serge | 1980 | Toward a Theory of Conversion Behavior | Advances in Experimental Social Psychology, vol. 13, pp. 209-239 (Academic Press / Elsevier) | 10.1016/S0065-2601(08)60133-1 | yes | C |
+| [[sherif-1936-social-norms]] | Sherif, Muzafer | 1936 | The Psychology of Social Norms | Harper & Brothers, New York and London | https://openlibrary.org/books/OL6340210M | yes | C |
+| [[sunstein-2009-going-to-extremes]] | Sunstein, Cass R. | 2009 | Going to Extremes: How Like Minds Unite and Divide | Oxford University Press | 10.1093/oso/9780195378016.001.0001 | yes | C |
+| [[bikhchandani-1992-informational-cascades]] | Bikhchandani, Sushil et al. | 1992 | A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades | Journal of Political Economy, 100(5), 992-1026 | 10.1086/261849 | yes | D |
+| [[centola-2018-how-behavior-spreads]] | Centola, Damon | 2018 | How Behavior Spreads: The Science of Complex Contagions | Princeton University Press | 10.23943/9781400890095 | yes | D |
+| [[easley-2010-networks-crowds-markets]] | Easley, David and Kleinberg, Jon | 2010 | Networks, Crowds, and Markets: Reasoning about a Highly Connected World | Cambridge University Press | 10.1017/cbo9780511761942 | yes | D |
+| [[granovetter-1978-threshold]] | Granovetter, Mark | 1978 | Threshold Models of Collective Behavior | American Journal of Sociology, 83(6), 1420-1443 | 10.1086/226707 | yes | D |
+| [[rogers-2003-diffusion-innovations]] | Rogers, Everett M. | 2003 | Diffusion of Innovations, 5th Edition | Free Press | https://openlibrary.org/books/OL27967671M | yes | D |
+| [[salganik-2006-music-lab]] | Salganik, Matthew J. et al. | 2006 | Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market | Science, 311(5762), 854-856 | 10.1126/science.1121066 | yes | D |
+| [[schelling-1978-micromotives]] | Schelling, Thomas C. | 1978 | Micromotives and Macrobehavior | W. W. Norton | https://openlibrary.org/works/OL2259853W | yes | D |
+| [[watts-2002-global-cascades]] | Watts, Duncan J. | 2002 | A simple model of global cascades on random networks | Proceedings of the National Academy of Sciences, 99(9), 5766-5771 | 10.1073/pnas.082090499 | yes | D |
+| [[henrich-2016-secret-of-our-success]] | Henrich, Joseph | 2016 | The Secret of Our Success: How Culture Is Driving Human Evolution, Domesticating Our Species, and Making Us Smarter | Princeton University Press | 10.1515/9781400873296 | yes | E |
+| [[kahneman-1979-prospect-theory]] | Kahneman, Daniel and Tversky, Amos | 1979 | Prospect Theory: An Analysis of Decision under Risk | Econometrica, 47(2), 263 | 10.2307/1914185 | yes | E |
+| [[kahneman-2011-thinking-fast-slow]] | Kahneman, Daniel | 2011 | Thinking, Fast and Slow | Farrar, Straus and Giroux | https://openlibrary.org/works/OL15992072W | yes | E |
+| [[lorenz-2011-social-influence-wisdom]] | Lorenz, Jan et al. | 2011 | How social influence can undermine the wisdom of crowd effect | Proceedings of the National Academy of Sciences, 108(22), 9020-9025 | 10.1073/pnas.1008636108 | yes | E |
+| [[osc-2015-reproducibility]] | Open Science Collaboration | 2015 | Estimating the reproducibility of psychological science | Science, 349(6251), aac4716 | 10.1126/science.aac4716 | yes | E |
+| [[richerson-2004-not-by-genes-alone]] | Richerson, Peter J. and Boyd, Robert | 2004 | Not By Genes Alone: How Culture Transformed Human Evolution | University of Chicago Press | 10.7208/chicago/9780226712130.001.0001 | yes | E |
+| [[surowiecki-2004-wisdom-of-crowds]] | Surowiecki, James | 2004 | The Wisdom of Crowds: Why the Many Are Smarter Than the Few and How Collective Wisdom Shapes Business, Economies, Societies and Nations | Doubleday | https://openlibrary.org/works/OL8036447W | yes | E |
+| [[tetlock-2015-superforecasting]] | Tetlock, Philip E. and Gardner, Dan | 2015 | Superforecasting: The Art and Science of Prediction | Crown (Penguin Random House) | https://openlibrary.org/works/OL18233878W | yes | E |
+| [[aliber-2023-manias-panics-crashes]] | Aliber, Robert Z. et al. | 2023 | Manias, Panics, and Crashes: A History of Financial Crises (8th edition) | Palgrave Macmillan (Springer International Publishing), Cham | 10.1007/978-3-031-16008-0 | yes | F |
+| [[baker-2006-investor-sentiment]] | Baker, Malcolm and Wurgler, Jeffrey | 2006 | Investor Sentiment and the Cross-Section of Stock Returns | The Journal of Finance, 61(4), 1645-1680 | 10.1111/j.1540-6261.2006.00885.x | yes | F |
+| [[barber-2022-attention-induced-trading]] | Barber, Brad M. et al. | 2022 | Attention-Induced Trading and Returns: Evidence from Robinhood Users | The Journal of Finance, 77(6), 3141-3190 | 10.1111/jofi.13183 | yes | F |
+| [[delong-1990-noise-trader-risk]] | De Long, J. Bradford et al. | 1990 | Noise Trader Risk in Financial Markets | Journal of Political Economy, 98(4), 703-738 | 10.1086/261703 | yes | F |
+| [[shiller-2015-irrational-exuberance]] | Shiller, Robert J. | 2015 | Irrational Exuberance: Revised and Expanded Third Edition | Princeton University Press | 10.2307/j.ctt1287kz5 | yes | F |
+| [[shiller-2019-narrative-economics]] | Shiller, Robert J. | 2019 | Narrative Economics: How Stories Go Viral and Drive Major Economic Events | Princeton University Press | 10.2307/j.ctvdf0jm5 | yes | F |
+| [[soros-1987-alchemy-finance]] | Soros, George | 1987 | The Alchemy of Finance: Reading the Mind of the Market | Simon and Schuster, New York | https://openlibrary.org/books/OL2376425M | yes | F |
+| [[bail-2021-social-media-prism]] | Bail, Chris | 2021 | Breaking the Social Media Prism: How to Make Our Platforms Less Polarizing | Princeton University Press | 10.1515/9780691216508 | yes | G |
+| [[bak-coleman-2021-stewardship]] | Bak-Coleman, Joseph B. et al. | 2021 | Stewardship of global collective behavior | Proceedings of the National Academy of Sciences, 118(27) | 10.1073/pnas.2025764118 | yes | G |
+| [[brady-2017-moral-contagion]] | Brady, William J. et al. | 2017 | Emotion shapes the diffusion of moralized content in social networks | Proceedings of the National Academy of Sciences | 10.1073/pnas.1618923114 | yes | G |
+| [[capraro-2025-consensus-statement]] | Capraro, Valerio et al. | 2025 | A collective review on some potential negative impacts of smartphone and social media use on adolescent mental health: Results from a Delphi process | PsyArXiv (preprint, version 3) | 10.31234/osf.io/b94dy_v3 | yes | G |
+| [[costello-2024-ai-conspiracy-dialogues]] | Costello, Thomas H. et al. | 2024 | Durably reducing conspiracy beliefs through dialogues with AI | Science, 385(6714), eadq1814 | 10.1126/science.adq1814 | yes | G |
+| [[gonzalez-bailon-2023-ideological-segregation]] | González-Bailón, Sandra et al. | 2023 | Asymmetric ideological segregation in exposure to political news on Facebook | Science | 10.1126/science.ade7138 | yes | G |
+| [[guess-2023-feed-algorithms]] | Guess, Andrew M. et al. | 2023 | How do social media feed algorithms affect attitudes and behavior in an election campaign? | Science | 10.1126/science.abp9364 | yes | G |
+| [[guess-2023-reshares]] | Guess, Andrew M. et al. | 2023 | Reshares on social media amplify political news but do not detectably affect beliefs or opinions | Science | 10.1126/science.add8424 | yes | G |
+| [[haidt-2024-anxious-generation]] | Haidt, Jonathan | 2024 | The Anxious Generation: How the Great Rewiring of Childhood Is Causing an Epidemic of Mental Illness | Penguin Press | https://openlibrary.org/works/OL37575384W | yes | G |
+| [[nyhan-2023-like-minded-sources]] | Nyhan, Brendan et al. | 2023 | Like-minded sources on Facebook are prevalent but not polarizing | Nature | 10.1038/s41586-023-06297-w | yes | G |
+| [[ruggeri-2024-covid-synthesis]] | Ruggeri, Kai et al. | 2024 | A synthesis of evidence for policy from behavioural science during COVID-19 | Nature, 625(7993), 134-147 | 10.1038/s41586-023-06840-9 | yes | G |
+| [[schroeder-2026-ai-swarms]] | Schroeder, Daniel Thilo et al. | 2026 | How malicious AI swarms can threaten democracy | Science, 391(6783), 354-357 | 10.1126/science.adz1697 | yes | G |
+| [[van-bavel-2020-covid-response]] | Van Bavel, Jay J. et al. | 2020 | Using social and behavioural science to support COVID-19 pandemic response | Nature Human Behaviour, 4(5), 460-471 | 10.1038/s41562-020-0884-z | yes | G |
+| [[vosoughi-2018-true-false-news]] | Vosoughi, Soroush et al. | 2018 | The spread of true and false news online | Science | 10.1126/science.aap9559 | yes | G |
 
-## frontier-2020s (0)
+## bench (16)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
+| [[aronson-2018-social-animal]] | Aronson, Elliot and Aronson, Joshua | 2018 | The Social Animal (12th edition) | Worth Publishers | https://www.macmillanlearning.com/college/us/product/The-Social-Animal/p/1464144184 | yes | bench |
+| [[berger-2012-viral-content]] | Berger, Jonah and Milkman, Katherine L. | 2012 | What Makes Online Content Viral? | Journal of Marketing Research | 10.1509/jmr.10.0353 | yes | bench |
+| [[ellul-1965-propaganda]] | Ellul, Jacques | 1965 | Propaganda: The Formation of Men's Attitudes | Alfred A. Knopf (translated by Konrad Kellen and Jean Lerner) | https://openlibrary.org/books/OL5915163M | yes | bench |
+| [[girard-1961-deceit-desire-novel]] | Girard, René | 1961 | Deceit, Desire, and the Novel: Self and Other in Literary Structure | Bernard Grasset, Paris (as Mensonge romantique et vérité romanesque); English translation by Yvonne Freccero, Johns Hopkins Press, 1965 | 10.56021/9780801802201 | yes | bench |
+| [[goldenberg-2020-digital-emotion-contagion]] | Goldenberg, Amit and Gross, James J. | 2020 | Digital Emotion Contagion | Trends in Cognitive Sciences | 10.1016/j.tics.2020.01.009 | yes | bench |
+| [[goldgar-2007-tulipmania]] | Goldgar, Anne | 2007 | Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age | University of Chicago Press | 10.7208/chicago/9780226301303.001.0001 | yes | bench |
+| [[hatfield-1994-emotional-contagion]] | Hatfield, Elaine et al. | 1994 | Emotional Contagion | Cambridge University Press (Studies in Emotion and Social Interaction) | 10.1017/CBO9781139174138 | yes | bench |
+| [[helbing-2000-escape-panic]] | Helbing, Dirk et al. | 2000 | Simulating dynamical features of escape panic | Nature | 10.1038/35035023 | yes | bench |
+| [[janis-1982-groupthink]] | Janis, Irving L. | 1982 | Groupthink: Psychological Studies of Policy Decisions and Fiascoes | Houghton Mifflin (2nd edition) | https://openlibrary.org/books/OL3513757M | yes | bench |
+| [[letexier-2019-debunking-spe]] | Le Texier, Thibault | 2019 | Debunking the Stanford Prison Experiment | American Psychologist, 74(7), 823-839 | 10.1037/amp0000401 | yes | bench |
+| [[mercier-2020-not-born-yesterday]] | Mercier, Hugo | 2020 | Not Born Yesterday: The Science of Who We Trust and What We Believe | Princeton University Press | 10.1515/9780691198842 | yes | bench |
+| [[minsky-1986-stabilizing-unstable-economy]] | Minsky, Hyman P. | 1986 | Stabilizing an Unstable Economy | Yale University Press | https://openlibrary.org/books/OL2541428M | yes | bench |
+| [[noelle-neumann-1984-spiral-of-silence]] | Noelle-Neumann, Elisabeth | 1984 | The Spiral of Silence: Public Opinion - Our Social Skin | University of Chicago Press | https://openlibrary.org/books/OL22229810M | yes | bench |
+| [[scharfstein-1990-herd-behavior-investment]] | Scharfstein, David S. and Stein, Jeremy C. | 1990 | Herd Behavior and Investment | American Economic Review, 80(3), 465-479 | https://econpapers.repec.org/article/aeaaecrev/v_3a80_3ay_3a1990_3ai_3a3_3ap_3a465-79.htm | yes | bench |
+| [[sornette-2003-stock-markets-crash]] | Sornette, Didier | 2003 | Why Stock Markets Crash: Critical Events in Complex Financial Systems | Princeton University Press | 10.1515/9781400829552 | yes | bench |
+| [[tufekci-2017-twitter-tear-gas]] | Tufekci, Zeynep | 2017 | Twitter and Tear Gas: The Power and Fragility of Networked Protest | Yale University Press | 10.12987/9780300228175 | yes | bench |
+
+## frontier-2020s (9)
+
+| id | authors | year | title | venue | DOI or URL | verified | tier |
+|---|---|---|---|---|---|---|---|
+| [[drury-2020-covid-emergencies]] | Drury, John et al. | 2020 | COVID-19 in context: Why do people die in emergencies? It's probably not because of collective psychology | British Journal of Social Psychology, 59(3), 686-693 | 10.1111/bjso.12393 | yes | frontier |
+| [[ferguson-2025-social-media-experiments]] | Ferguson, Christopher J. | 2025 | Do social media experiments prove a link with mental health: A methodological and meta-analytic review | Psychology of Popular Media, 14(2), 201-206 | 10.1037/ppm0000541 | yes | frontier |
+| [[haidt-2026-social-media-harm]] | Haidt, Jonathan and Rausch, Zachary | 2026 | Social media is harming adolescents at a scale large enough to cause changes at the population level | World Happiness Report 2026, Chapter 3 | 10.18724/WHR-G490-BG86 | yes | frontier |
+| [[maier-2022-nudging-publication-bias]] | Maier, Maximilian et al. | 2022 | No evidence for nudging after adjusting for publication bias | Proceedings of the National Academy of Sciences, 119(31), e2200300119 | 10.1073/pnas.2200300119 | yes | frontier |
+| [[mueller-vahl-2022-social-media-illness]] | Müller-Vahl, Kirsten R. et al. | 2022 | Stop that! It's not Tourette's but a new type of mass sociogenic illness | Brain, 145(2), 476-480 | 10.1093/brain/awab316 | yes | frontier |
+| [[nguyen-2025-short-form-video]] | Nguyen, Lan et al. | 2025 | Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use | Psychological Bulletin, 151(9), 1125-1146 | 10.1037/bul0000498 | yes | frontier |
+| [[odgers-2024-great-rewiring]] | Odgers, Candice L. | 2024 | The great rewiring: is social media really behind an epidemic of teenage mental illness? | Nature, 628(8006), 29-30 | 10.1038/d41586-024-00902-2 | yes | frontier |
+| [[piccardi-2025-feed-reranking]] | Piccardi, Tiziano et al. | 2025 | Reranking partisan animosity in algorithmic social media feeds alters affective polarization | Science, 390(6776), eadu5584 | 10.1126/science.adu5584 | yes | frontier |
+| [[tang-2026-short-form-video]] | Tang, Di et al. | 2026 | Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis | Journal of Medical Internet Research, 28, e82503 | 10.2196/82503 | yes | frontier |

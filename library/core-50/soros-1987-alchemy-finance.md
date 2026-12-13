@@ -1,0 +1,41 @@
+---
+id: soros-1987-alchemy-finance
+type: source-note
+title: "The Alchemy of Finance: Reading the Mind of the Market"
+authors: ["Soros, George"]
+year: 1987
+venue: "Simon and Schuster, New York"
+doi_or_url: https://openlibrary.org/books/OL2376425M
+verified: true
+verified_via: https://openlibrary.org/books/OL2376425M.json
+verified_on: 2026-12-13
+unverified_reason:
+access: book
+tier: F
+evidence_type: book
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Market participants act on flawed views, and their actions change the very facts those views are about. Soros calls this two-way loop reflexivity. Prices do not only reflect fundamentals; they also alter them, for example through the credit that rising collateral values unlock. The loop can reinforce itself for a long time, then reverse. Markets therefore tend toward boom and bust, not toward a resting point.
+
+## Method
+A practitioner's book. It sets out the theory in words, applies it to historical cases and records the author's own trading decisions as a running test. There is no formal model and no statistical test. The Open Library record shows a 1987 Simon and Schuster edition of 351 pages, Library of Congress number 87004745. Open Library also lists Wiley editions dated 1994 and 2003. The book was not opened. Content was oriented from https://en.wikipedia.org/wiki/Reflexivity_(social_theory) and from Soros's own 2013 restatement.
+
+## Key findings
+- Beliefs and fundamentals feed each other. Rising prices can improve the fundamentals that are used to justify them.
+- Lending is the standard example. Banks relax standards when property prices rise and tighten them when prices fall, which amplifies both phases.
+- Self-reinforcing runs end when sentiment turns, and the same loop then works downward.
+- These are qualitative claims. The book offers no measured effect sizes.
+
+## Replication and critique
+The theory is a framework, not a tested model. The Wikipedia page above says mainstream economics showed little interest for decades and more after the 2008 crash; that is a secondary report, not a measured fact. In 2013 the Journal of Economic Methodology ran a special issue on it, with Soros's restatement (doi 10.1080/1350178x.2013.859415) and replies, found at https://api.openalex.org/works?search=Soros+reflexivity+fallibility+human+uncertainty+principle. Notturno (doi 10.1080/1350178x.2013.859412, opening text read at OpenAlex) accepts that fallibility and reflexivity matter but disputes Soros's account of scientific method. Bronk (2018, doi 10.4324/9781315471617-23, opening text read at OpenAlex) says Soros worked the ideas out mostly alone and that they are bold but unrefined. He adds that uncertainty was already central for Knight, Keynes, Hayek and Shackle. The trading diary is a single self-reported track record. It cannot separate skill from luck. The theory does not say when a loop will reverse, so it is hard to falsify.
+
+## What it changes in the map
+It gives the map the idea that crowd beliefs can make themselves true for a while through credit and prices. Use it as a lens for feedback, with the grade of a plausible but weakly tested theory.
+
+## Cards that depend on it
+Reflexivity. Self-fulfilling and self-defeating beliefs. Procyclical credit. Boom-bust sequence. Limits of equilibrium thinking. Related sources: [[aliber-2023-manias-panics-crashes]] and [[delong-1990-noise-trader-risk]].
