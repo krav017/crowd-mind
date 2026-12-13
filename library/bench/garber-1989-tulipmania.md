@@ -32,9 +32,9 @@ Most of the Dutch tulip episode was not madness. High prices for rare bulbs, fal
 Economic history. The author compiles time series of prices for individual tulip varieties and examines the market fundamentals that could have driven them. Abstract read on OpenAlex.
 
 ## Key findings
-- The paper says no serious effort had been made before it to study the fundamentals behind the tulip speculation.
-- A pattern of high but rapidly depreciating prices for rare bulbs is typical of the flower bulb industry.
-- The last month of the speculation saw prices of common bulbs rise fast and then crash. That part remains a potential bubble.
+- By the paper's account, earlier writers listed the tulips as a mania without checking whether supply and demand could explain the prices.
+- Bulb growers routinely see a new, scarce variety sell dear at first and then lose value quickly. The tulip prices of the 1630s fit that ordinary cycle.
+- The exception is the final month, when ordinary varieties shot up and then collapsed. The author leaves open that this was a bubble.
 - The abstract makes no claim about damage to the Dutch economy. No price figures are given in it.
 
 ## Replication and critique

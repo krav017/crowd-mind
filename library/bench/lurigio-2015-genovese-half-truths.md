@@ -32,10 +32,10 @@ The Genovese story as the public knows it rests on badly inaccurate reporting. A
 Review essay in a criminal justice journal. It discusses two true-crime books published for the 50th anniversary of the case in 2014 and the revisionist literature. Abstract read on OpenAlex. The subtitle comes from the OpenAlex record; Crossref lists the title without it. The two books are not named in the abstract.
 
 ## Key findings
-- The murder fed public fear of city life and the stereotype of the apathetic American.
-- The abstract speaks of gross inaccuracies in the reporting of the story.
-- It also blames a short, sensationalist book by the editor who commissioned the story, which is [[rosenthal-1964-thirty-eight-witnesses]].
-- Together these produced a lasting tale of witness indifference and prompted bystander research.
+- The killing made many people see cities as dangerous and Americans as people who do not care.
+- The essay says the original newspaper coverage got the facts badly wrong.
+- A second cause it names is the brief, lurid book that the commissioning editor wrote afterwards, which is [[rosenthal-1964-thirty-eight-witnesses]].
+- Coverage and book together fixed the story of neighbours who did nothing, and that story set off the research programme on bystanders.
 - The dramatised reporting turned the victim into an icon in victim narratives and textbooks.
 - No numbers in the abstract.
 

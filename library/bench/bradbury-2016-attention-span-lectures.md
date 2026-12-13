@@ -34,9 +34,9 @@ A literature review by a physiology educator. It traces the chain of citations b
 
 ## Key findings
 - Many texts repeat the 10 to 15 minute limit, but few primary studies exist.
-- The most cited source for the limit hardly deals with student attention.
-- The studies that did measure attention often had weak methods and subjective data collection.
-- The available primary data do not support a 10 to 15 minute limit.
+- The source that authors cite most for the limit says very little about attention in students.
+- Where researchers did try to measure attention, the designs were often faulty and the observations depended on personal judgment.
+- Once the weak studies are set aside, nothing in the original measurements backs a cut-off at 10 to 15 minutes.
 - The most consistent finding is that attention varies mostly with the teacher, not with the lecture format.
 - Some institutions had already cut lectures to 15 minutes on the strength of the claim.
 

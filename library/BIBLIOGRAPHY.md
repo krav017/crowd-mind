@@ -2,7 +2,7 @@
 
 # Bibliography
 
-500 sources, 499 verified.
+500 sources, 500 verified.
 
 ## core-50 (60)
 
@@ -176,7 +176,7 @@
 | [[garber-1989-tulipmania]] | Garber, Peter M. | 1989 | Tulipmania | Journal of Political Economy, 97(3), 535-560 | 10.1086/261615 | yes | bench |
 | [[garber-2000-famous-first-bubbles]] | Garber, Peter M. | 2000 | Famous First Bubbles: The Fundamentals of Early Manias | The MIT Press, Cambridge, MA | 10.7551/mitpress/2958.001.0001 | yes | bench |
 | [[garcia-2019-collective-emotions-paris]] | Garcia, David and Rimé, Bernard | 2019 | Collective Emotions and Social Resilience in the Digital Traces After a Terrorist Attack | Psychological Science | 10.1177/0956797619831964 | yes | bench |
-| [[gausby-2015-microsoft-attention-spans]] | Gausby, Alyson | 2015 | Attention spans (Consumer Insights, Microsoft Canada, Spring 2015) | Microsoft Canada, Consumer Insights report | https://www.theglobeandmail.com/report-on-business/industry-news/marketing/microsoft-study-looks-at-attention-span-of-digitally-savvy-canadians/article24359527/ | NO | bench |
+| [[gausby-2015-microsoft-attention-spans]] | Gausby, Alyson | 2015 | Attention spans (Consumer Insights, Microsoft Canada, Spring 2015) | Microsoft Canada, Consumer Insights report | https://web.archive.org/web/20160602051702id_/https://advertising.microsoft.com/en/WWDocs/User/display/cl/researchreport/31966/en/microsoft-attention-spans-research-report.pdf | yes | bench |
 | [[gee-2017-paradox-weak-ties]] | Gee, Laura et al. | 2017 | The paradox of weak ties in 55 countries | Journal of Economic Behavior & Organization, 133, 362-372 | 10.1016/j.jebo.2016.12.004 | yes | bench |
 | [[gee-2017-strong-ties-job-finding]] | Gee, Laura et al. | 2017 | Social Networks and Labor Markets: How Strong Ties Relate to Job Finding on Facebook's Social Network | Journal of Labor Economics, 35(2), 485-518 | 10.1086/686225 | yes | bench |
 | [[girard-1961-deceit-desire-novel]] | Girard, René | 1961 | Deceit, Desire, and the Novel: Self and Other in Literary Structure | Bernard Grasset, Paris (as Mensonge romantique et vérité romanesque); English translation by Yvonne Freccero, Johns Hopkins Press, 1965 | 10.56021/9780801802201 | yes | bench |

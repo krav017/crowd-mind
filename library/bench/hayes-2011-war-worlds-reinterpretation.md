@@ -33,9 +33,9 @@ Two media scholars analysed the sound and script of the broadcast and the audien
 
 ## Key findings
 - The play staged radio as a hub linking many channels of communication, with the listener placed inside that loop.
-- Many audience members were frightened or disturbed.
-- The main response was to contact other people through social ties and through technology such as the telephone.
-- Listeners used those contacts to question what the broadcast meant, to pass on information and to answer back to the media.
+- The authors accept that the programme scared or upset a large number of listeners.
+- What most listeners then did was reach out: to people they knew, and over the telephone and other channels.
+- Through those contacts they tested whether the story was real, swapped news with relatives and friends, and sent their reactions back to broadcasters and the press.
 - No effect sizes or sample sizes are in the abstract.
 
 ## Replication and critique

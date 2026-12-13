@@ -32,11 +32,11 @@ The extreme tulip prices were an artifact of a change in contract terms. Futures
 Economic analysis of the contract regime in the Dutch tulip market. Abstract read on the RePEc record (IDEAS and EconPapers); Crossref confirms the journal, volume and pages. Full text not read. The record's keywords mention the Thirty Years War and Black-Scholes, which suggests an option-pricing argument with a wartime demand backdrop.
 
 ## Key findings
-- Reported prices for some bulbs rose above the value of a furnished luxury house in Amsterdam.
-- The author attributes this to an implicit conversion of ordinary futures into options.
-- He presents the conversion as an attempt by futures buyers and public officials to bail themselves out of earlier speculative losses.
-- He calls the underlying market for tulip contracts price-efficient and driven by fundamentals.
-- A bubble needs mutually agreed prices above fundamental value. Option strike prices are not such prices.
+- The quoted price of a single bulb of certain varieties climbed past what a fully fitted grand Amsterdam home cost.
+- The author's cause: contracts that obliged the buyer to pay were quietly changed into contracts that only gave a right to buy.
+- He reads the change as self-rescue. Contract buyers and Dutch officials had lost money on earlier bulb bets and wanted out. He adds that the rescue only partly worked.
+- He judges that the contract market itself priced bulbs well and tracked real supply and demand.
+- By his definition a bubble exists only when both sides commit to a price above real worth. A strike price that the buyer may walk away from does not qualify.
 
 ## Replication and critique
 No retraction on the Crossref or OpenAlex record. This is the most radical revision and rests on one author's reading of the legal changes. [[garber-1989-tulipmania]] still allows a bubble in common bulbs in the final month. [[mcclure-2017-tulipmania-timing]] calls the episode a bubble and offers a rival explanation. [[goldgar-2007-tulipmania]], working from archives, accepts that prices rose and fell but finds the drama overstated. I found no independent test of the options argument.

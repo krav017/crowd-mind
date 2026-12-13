@@ -34,9 +34,9 @@ An experimental case study run with the BBC. Men were randomly divided into pris
 ## Key findings
 - Prisoners came to identify with their group. Guards did not identify with theirs.
 - Guards were reluctant to impose authority. The prisoners eventually overcame them.
-- Participants then set up an egalitarian system. It proved unsustainable.
-- Moves to impose a tyrannical regime then met weakening resistance.
-- The authors' framework: powerlessness and the failure of groups make tyranny psychologically acceptable.
+- The whole group next tried to run the place as equals. That arrangement broke down.
+- After the breakdown some participants pushed for a harsh, authoritarian order, and the others opposed it less and less.
+- The authors' framework: people come to tolerate tyranny when their own group has failed and they feel they have no power.
 
 ## Replication and critique
 No retraction on the Crossref or OpenAlex record. This is the closest thing to a re-run of [[haney-1973-simulated-prison]], and it did not reproduce guard cruelty. It is not a strict replication. The authors call it an experimental case study, and it was made with a broadcaster. One run with one sample cannot show that the Stanford result was wrong; it shows the result is not automatic. Zimbardo published a commentary in the same issue (DOI 10.1348/014466605x81720), which I did not open; his later defence is [[zimbardo-2020-dehumanizing-environments]]. The same pair wrote [[haslam-2019-rethinking-cruelty]] and [[haslam-2012-contesting-conformity]], so these count as one research group.

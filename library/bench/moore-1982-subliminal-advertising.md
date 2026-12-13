@@ -32,10 +32,10 @@ The evidence does not support the idea that subliminal advertising techniques ch
 A critical review in a marketing journal. It weighs the evidence and arguments offered for several subliminal techniques against research on perception and motivation. The abstract was read at OpenAlex. It is a narrative review with no pooled statistics.
 
 ## Key findings
-- There is some marginal evidence that stimuli below awareness can shift affective reactions.
-- No one had shown that this matters for marketing outcomes.
-- The stronger claim, that hidden directives can change motives or actions, is contradicted by a large body of research.
-- That claim also conflicts with accepted theory of how perception and motivation work.
+- Weak evidence exists that a stimulus too faint to notice can nudge how a person feels about something.
+- Whether that nudge has any use for a marketer was, in 1982, undemonstrated.
+- The stronger claim is that a hidden command can alter what people want or do. Many studies say it cannot.
+- The stronger claim also does not fit what psychology knows about perceiving and wanting.
 - No numbers are given in the abstract.
 
 ## Replication and critique

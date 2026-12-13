@@ -32,10 +32,10 @@ Calling an episode a bubble or a mania is often a way to skip the work of explai
 Book-length economic history covering the Dutch tulip episode (1634-1637), the Mississippi Bubble (1719-1720) and the South Sea Bubble (1720). Publisher abstract read on OpenAlex; Crossref confirms the MIT Press monograph. Full text not read. An article version appeared in the Journal of Economic Perspectives in 1990 (DOI 10.1257/jep.4.2.35).
 
 ## Key findings
-- Most space goes to the tulips, because modern readers see that case as plainly crazy.
-- The author compares price declines of initially rare bulbs in the eighteenth century with those of the seventeenth century.
-- He concludes that very high prices for rare bulbs and their fast decline are normal pricing behaviour.
-- For the Mississippi and South Sea cases he describes the asset markets and financial manipulations and treats them as fundamentals.
+- The tulips get the most pages, because they are the case people today find hardest to see as rational.
+- The test is a comparison across two centuries: how fast did scarce varieties lose value in the 1700s, and how fast in the 1600s?
+- His verdict: a scarce new variety that starts very dear and cheapens quickly is how the bulb market ordinarily works, in both centuries.
+- For the Mississippi and South Sea cases he sets out how the shares were traded and how the schemes were engineered, and counts that engineering as part of the real economic basis for the prices.
 - No figures in the abstract.
 
 ## Replication and critique

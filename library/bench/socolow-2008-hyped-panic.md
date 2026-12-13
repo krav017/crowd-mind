@@ -27,18 +27,18 @@ review:
     - "metadata confirmed on the History News Network page (author, title, 24 October 2008); only the excerpt was read, so the note cannot carry more than the excerpt says"
 ---
 ## Thesis
-The panic of 30 October 1938 was neither as wide nor as serious as people believed then or believe now. The event is a weak case for the claim that media can seize a nation's mind.
+The fright on 30 October 1938 was small and mild compared with the legend, both the 1938 version and today's. So the broadcast is poor proof that media can take over a whole country's thinking.
 
 ## Method
 An essay by a media historian for the 70th anniversary. The publisher page returned 403 to scripts. The record, date, author and the opening section were confirmed on the History News Network page, which reprints the first paragraphs with attribution. Only that excerpt was read.
 
 ## Key findings
-- Nobody died of fright or in flight, and no suicide could be traced to the broadcast.
-- Hospital emergency visits did not spike. Calls to police rose only in a few jurisdictions.
-- Streets did not fill with frightened people. A newspaper radio columnist recalled calm outside CBS while the building inside was chaotic.
-- Telephone lines jammed in New York City and a few other cities, partly because the network of the time could not carry the load.
-- The famous photograph of a farmer with a gun was staged for a magazine.
-- CBS executive Frank Stanton and Paul Lazarsfeld moved that night to measure the reaction.
+- The essay reports zero deaths linked to the programme, whether from shock, accidents or people taking their own lives.
+- Emergency rooms saw no surge. Police switchboards were busier than normal in only a handful of places.
+- There were no fleeing crowds. A New York radio columnist later remembered a quiet street outside CBS and a packed, disorderly building inside.
+- The phone system did clog in New York City and some other cities. The author puts that down to 1930s equipment with little spare capacity.
+- The well-known picture of an armed farmer waiting for Martians was posed for Life magazine.
+- CBS executive Frank Stanton rang the sociologist Paul Lazarsfeld that same night, and the two set about measuring the reaction.
 No counts or percentages appear in the excerpt.
 
 ## Replication and critique

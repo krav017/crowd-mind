@@ -32,9 +32,9 @@ The people who answer an advert for a study of prison life are not a random draw
 Recruitment experiment. Students were recruited with a newspaper advert almost identical to the Stanford one, or with the same advert minus the words about prison life. Volunteers from both adverts completed personality measures. Abstract read on OpenAlex. The number of volunteers is not in the abstract.
 
 ## Key findings
-- Volunteers for the prison study scored significantly higher on aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance.
-- They scored lower on empathy and altruism.
-- The authors say the implication for the original study remains conjecture.
+- Five traits linked to abuse were reliably stronger among people who answered the prison-life advert: aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance.
+- The same group was weaker on two traits that work against abuse: empathy and altruism.
+- The authors admit they cannot show that this is what happened at Stanford in 1971.
 - They favour a person-by-situation reading over strict situationism.
 - No effect sizes in the abstract.
 
