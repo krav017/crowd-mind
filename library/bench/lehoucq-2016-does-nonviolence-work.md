@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Dworschak 2023 replication (abstract opened at OpenAlex)"
+    - "red-team: reworded the Dworschak sentence, which tracked that abstract's list too closely"
 ---
 ## Thesis
 Unarmed protest fails to bring down authoritarian regimes about as often as armed struggle does. What dictators choose to do decides whether an opposition stays peaceful or takes up arms.
@@ -39,7 +40,7 @@ A review essay. Lehoucq reads [[chenoweth-2011-why-civil-resistance-works]] alon
 - No numbers are given in the abstract.
 
 ## Replication and critique
-No retraction on the record. The selection argument, that movements choose nonviolence where regimes are already weaker, is shared by [[anisin-2020-debunking-nonviolent-myths]] and answered in part by [[onken-2021-criticisms-civil-resistance]]. The essay does not offer a new dataset, so it weakens the causal reading without replacing the count. Dworschak 2023 (Comparative Politics 55(4), 639-651, doi 10.5129/001041523x16745900727169; abstract opened on OpenAlex, no note in the library yet) reproduces the original result and finds it highly sensitive to variable selection, undercoverage of cases, bootstrapping and omitted variables.
+No retraction on the record. The selection argument, that movements choose nonviolence where regimes are already weaker, is shared by [[anisin-2020-debunking-nonviolent-myths]] and answered in part by [[onken-2021-criticisms-civil-resistance]]. The essay does not offer a new dataset, so it weakens the causal reading without replacing the count. Dworschak 2023 (Comparative Politics 55(4), 639-651, doi 10.5129/001041523x16745900727169; abstract opened on OpenAlex, no note in the library yet) first reproduces the book's result, then shows by simulation that it is fragile. The finding shifts with the choice of variables, with resampling, with cases the dataset may have missed and with confounders left out.
 
 ## What it changes in the map
 It is the main political-science objection to the two-to-one success claim: the comparison is not between like cases. Method choice is endogenous to regime behaviour, so a raw success gap cannot be read as the effect of method.

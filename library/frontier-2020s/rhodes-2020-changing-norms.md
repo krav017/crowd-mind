@@ -4,7 +4,7 @@ type: source-note
 title: "Changing Norms: A Meta-Analytic Integration of Research on Social Norms Appeals"
 authors: ["Rhodes, Nancy", "Shulman, Hillary C.", "McClaran, Nikki"]
 year: 2020
-venue: "Human Communication Research"
+venue: "Human Communication Research, 46(2-3), 161-191"
 doi_or_url: 10.1093/hcr/hqz023
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1093/hcr/hqz023
@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+    - "red-team 2026-12-13 (second pass): venue lacked volume, issue and pages; added from Crossref and OpenAlex (46(2-3), 161-191). The 110 articles and all findings re-confirmed in the abstract."
 ---
 ## Thesis
 Messages that change what people think others do or approve of have a consistent effect on outcomes. The effect is small and varies a lot between studies.

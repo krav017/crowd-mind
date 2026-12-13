@@ -1,0 +1,42 @@
+---
+id: gershon-2012-wtc-evacuation-study
+type: source-note
+title: "The World Trade Center evacuation study: Factors associated with initiation and length of time for evacuation"
+authors: ["Gershon, Robyn R. M.", "Magda, Lori A.", "Riley, Halley E. M.", "Sherman, Martin F."]
+year: 2012
+venue: "Fire and Materials, 36(5-6), 481-500 (online 10 February 2011)"
+doi_or_url: 10.1002/fam.1080
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1002/fam.1080
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: columbia-wtc-evacuation-study
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The evacuation of the two towers largely worked, but individual exit times varied widely and building engineering alone does not explain the spread. Personal, organizational and structural factors each sped people up or slowed them down.
+
+## Method
+A survey of 1444 people who evacuated WTC Towers 1 and 2, run by public health researchers at Columbia University's Mailman School. The analysis looked for factors linked to two outcomes: time to start leaving and time to get fully out. An earlier qualitative phase used interviews and focus groups (Prehospital and Disaster Medicine, 10.1017/S1049023X0000460X, record opened on OpenAlex).
+
+## Key findings
+From the abstract on the opened OpenAlex record.
+- An estimated 87% of all occupants of the two towers got out in under two hours.
+- Individual factors: sociodemographic and job variables, health, sensory cues, perceived risk, delaying activities, and following a group or an emergent leader.
+- Organizational factors: the workplace's preparedness and safety climate.
+- Structural factors: blocked routes, poor signage, congestion and failed communication systems.
+
+## Replication and critique
+OpenAlex shows no retraction. The sample is survivors who chose to answer, years later, so it cannot speak for the dead and may over-represent the motivated. Independent teams reached compatible factors with other samples: the federal study in [[averill-2005-wtc-occupant-behavior]] and the interview analysis in [[kuligowski-2011-wtc-pre-evacuation]]. Sherman and colleagues re-ran a delay model by regression (Fire Safety Journal, 10.1016/j.firesaf.2011.07.001, seen in OpenAlex search; not read).
+
+## What it changes in the map
+It adds survey evidence that leaving is social: people followed groups and leaders who emerged on the spot, and workplace preparation changed timing.
+
+## Cards that depend on it
+Milling and emergent norms. Emergent leadership in emergencies. The World Trade Center evacuation case autopsy.

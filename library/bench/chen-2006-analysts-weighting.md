@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+    - "Red-team re-audit 2026-12-13: OpenAlex and Crossref re-fetched. Metadata match (Crossref online date 2005-10-28, print 2006). All findings are in the abstract. Minor fix: three finding bullets shadowed the abstract's sentence structure; reworded."
 ---
 ## Thesis
 On average, analysts put too much weight on their own private information when forecasting earnings, not too little. That is the opposite of herding. The pattern follows incentives more than psychological bias.
@@ -32,9 +33,9 @@ The authors compare the weight analysts place on private information with the we
 
 ## Key findings
 - Analysts overweight private information on average.
-- Overweighting is stronger when the forecast is more favourable than the consensus.
-- When the forecast is less favourable than the consensus, analysts overweight less and may underweight.
-- The departure from efficient weighting grows when its benefits are high or its costs are low.
+- The tilt toward private information is largest for optimistic forecasts, those above what other analysts expect.
+- For pessimistic forecasts, below what others expect, the tilt shrinks and can flip, so that the analyst leans on public information instead.
+- Misweighting follows the payoff: analysts stray further from the accuracy-maximizing weight when straying pays more or costs less.
 - The authors conclude incentives matter more than behavioural bias.
 - No sample size or weight estimate was read on an opened page. Not verified.
 

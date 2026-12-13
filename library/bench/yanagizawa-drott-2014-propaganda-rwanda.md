@@ -4,7 +4,7 @@ type: source-note
 title: "Propaganda and Conflict: Evidence from the Rwandan Genocide"
 authors: ["Yanagizawa-Drott, David"]
 year: 2014
-venue: "The Quarterly Journal of Economics"
+venue: "The Quarterly Journal of Economics, 129(4), 1947-1994"
 doi_or_url: 10.1093/qje/qju020
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1093/qje/qju020
@@ -23,12 +23,13 @@ review:
   date: 2026-12-13
   fixes:
     - "reworded a finding that tracked the abstract"
+    - "red-team: added volume, issue and pages from Crossref; marked two Method statements that are not in the opened abstract"
 ---
 ## Thesis
 Mass media can drive participation in mass violence. Broadcasts by a popular Rwandan radio station that urged violence against the Tutsi minority raised killing in the villages that could receive them, and in neighbouring villages too.
 
 ## Method
-An observational study using village-level data from the 1994 genocide. Radio reception varied between villages for reasons the author treats as unrelated to violence, so reception serves as a natural experiment. Participation is measured from prosecution records for militia and civilian violence. The paper also estimates spillovers between nearby villages. The identification details were not in the abstract opened.
+An observational study using village-level data from the 1994 genocide. The abstract confirms the village-level data, the comparison of villages with and without reception, and the estimate of spillovers between nearby villages. Two further points are not in the abstract opened and are not verified here: that variation in reception is treated as unrelated to violence, which would make it a natural experiment, and that participation is measured from prosecution records.
 
 ## Key findings
 - The broadcasts had a significant effect on participation in killings by militias and by ordinary civilians.

@@ -1,0 +1,44 @@
+---
+id: scraton-2013-legacy-hillsborough
+type: source-note
+title: "The legacy of Hillsborough: liberating truth, challenging power"
+authors: ["Scraton, Phil"]
+year: 2013
+venue: "Race & Class, 55(2), 1-27"
+doi_or_url: 10.1177/0306396813499488
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1177/0306396813499488
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: critique
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The official story of Hillsborough was shaped by institutions protecting themselves. Survivors and families told a different story from the start, and full disclosure of documents later proved them right.
+
+## Method
+A critical essay by a criminologist who researched the disaster for two decades and served on the 2012 panel. It draws on interviews with bereaved families and survivors and contrasts their accounts with the official one. The abstract was read on OpenAlex; the full text was not.
+
+## Key findings
+From the abstract:
+- 96 Liverpool supporters died in a crush at an FA Cup semi-final in April 1989. Hundreds were injured.
+- A judicial inquiry found serious failures in policing and crowd management.
+- Even so, no criminal prosecution followed and the first inquests returned accidental death.
+- Authorities claimed at once that drunken, violent fans caused the crush.
+- Survivors instead described a poor stadium, weak stewarding, negligent policing and a failed emergency response.
+- The 2012 panel exonerated the fans.
+
+## Replication and critique
+OpenAlex flags no retraction. The author is an advocate and a panel member, so this is not an independent test of the panel's work. It is a critique of official process, not a study of crowd motion. His earlier legal analysis (Journal of Law and Society, 1999, DOI 10.1111/1467-6478.00126) has no note here. The documents behind the argument are in [[hillsborough-independent-panel-2012-report]]; the later inquest outcome is in [[jones-2017-hillsborough-families]].
+
+## What it changes in the map
+It is the main scholarly source contesting the first popular account. It shows who framed the crowd as the cause, and how early.
+
+## Cards that depend on it
+Blame narratives after disasters. Media framing of crowds. Panic myth.

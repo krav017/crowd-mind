@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1126/science.1081058; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "evidence_type replication kept: it is a conceptual replication, as the note says, and it shares an author with watts-1998-small-world-networks, so those two count as one team"
+    - "red-team 2026-12-13 (second pass): first Key findings bullet repeated a 9-word run from the abstract; reworded. Numbers 60,000, 18, 13 and 5 to 7 re-confirmed in the abstract."
 ---
 ## Thesis
 A modern, global repeat of the small-world experiment. It asks whether ordinary people can route a message to a distant stranger, and which ties they use.
@@ -32,7 +33,7 @@ A modern, global repeat of the small-world experiment. It asks whether ordinary 
 Field experiment by e-mail. The abstract reports more than 60,000 participants trying to reach one of 18 targets in 13 countries by forwarding a message to an acquaintance. The authors model the dropout of chains to estimate what path lengths would be without attrition. Record and abstract opened on OpenAlex. This is a conceptual replication of [[travers-1969-small-world-experiment]] in a new medium and at larger scale.
 
 ## Key findings
-- Estimated typical chain length, after correcting for attrition, is a median of five to seven steps, depending on how far apart source and target are.
+- After correcting for attrition, the estimated median chain is 5 to 7 steps long. The figure varies with how far apart source and target are.
 - Successful chains ran mainly through ties of intermediate to weak strength.
 - Success did not depend on highly connected hubs.
 - Successful chains leaned on professional ties more than failed ones did.

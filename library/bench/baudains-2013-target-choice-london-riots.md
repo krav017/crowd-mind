@@ -1,0 +1,44 @@
+---
+id: baudains-2013-target-choice-london-riots
+type: source-note
+title: "Target Choice During Extreme Events: A Discrete Spatial Choice Model of the 2011 London Riots"
+authors: ["Baudains, Peter", "Braithwaite, Alex", "Johnson, Shane D."]
+year: 2013
+venue: "Criminology, 51(2), 251-285"
+doi_or_url: 10.1111/1745-9125.12004
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/1745-9125.12004
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Rioters choose where to offend in patterned ways. The old view held that riot decisions were irrational and belonged to a collective mind. This study tests that view against theories built for everyday urban crime, and against contagion.
+
+## Method
+Police data on all riot-related incidents detected in London in August 2011. The authors fit a random utility (discrete choice) model. It relates each offender's choice of area to features of the area, the home location and offender traits. The abstract gives no sample size.
+
+## Key findings
+- Target choice was far from random.
+- Three families of theory gained support: crime pattern theory, social disorganisation theory and contagion. Crime pattern theory did best.
+- Rioters tended to offend near home.
+- They favoured areas with routine activity nodes and transport hubs.
+- They were less likely to cross the River Thames.
+- Areas that had seen rioting in the previous 24 hours were more likely to be picked again.
+- The abstract reports directions of effects, not effect sizes.
+
+## Replication and critique
+No retraction flag in OpenAlex. The sample is offenders the police detected, which is the bias [[ball-2012-representing-riots]] describes for arrest data. A separate team simulated the same events with contagion, travel distance and police deterrence (Davies and colleagues, DOI 10.1038/srep01303, abstract read, no note yet); that is not a replication. The model treats choice as individual and says little about crowd-police interaction, the focus of [[stott-2017-tottenham-hackney-riots]].
+
+## What it changes in the map
+It gives an independent, quantitative rebuttal of "mindless" rioting, from a lab outside the social identity network. It also adds geography: distance, hubs and barriers shape where a riot goes.
+
+## Cards that depend on it
+Riot target selectivity. Spatial contagion of disorder. Distance decay in offending.

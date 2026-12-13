@@ -1,0 +1,45 @@
+---
+id: adelino-2016-middle-class-mortgage-crisis
+type: source-note
+title: "Loan Originations and Defaults in the Mortgage Crisis: The Role of the Middle Class"
+authors: ["Adelino, Manuel", "Schoar, Antoinette", "Severino, Felipe"]
+year: 2016
+venue: "The Review of Financial Studies, 29(7), 1635-1670"
+doi_or_url: 10.1093/rfs/hhw018
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1093/rfs/hhw018
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The US mortgage crisis was not mainly a story of poor and subprime borrowers. Borrowing rose at every income level and credit score, and better-off, higher-score borrowers took a sharply larger share of the defaults.
+
+## Method
+An observational study of US mortgage originations and delinquencies before 2007 and during the crisis, split by borrower income and FICO credit score. Only the abstract was read, on OpenAlex.
+
+## Key findings
+- Mortgage originations grew for borrowers across all income levels and all credit-score bands.
+- At the individual level, mortgage growth stayed positively related to income growth through the pre-2007 period.
+- Middle-income, high-income and prime borrowers all sharply raised their share of delinquencies in the crisis.
+- The authors read this as a demand-side story: buyers and lenders alike trusted rising house values, and defaults followed when prices fell.
+- Sample sizes and shares: not read on an opened page. Not verified.
+
+## Replication and critique
+- No retraction on the OpenAlex or Crossref records.
+- This paper is itself the critique of the popular account and of [[mian-2009-mortgage-credit-expansion]], which found credit and income moving apart at ZIP-code level.
+- Mian and Sufi replied in 2017 (DOI 10.1093/rfs/hhw104, record confirmed on Crossref, abstract not read).
+- Two later papers on the same question exist on Crossref and were not read: Foote, Loewenstein and Willen (10.1093/restud/rdaa034) and Albanesi, De Giorgi and Nosal (10.1016/j.jmoneco.2022.09.001).
+
+## What it changes in the map
+It moves the housing bubble from a tale of reckless lending to a few towards a shared belief in rising prices held across the population. That is a crowd-belief mechanism, close to [[shiller-2015-irrational-exuberance]].
+
+## Cards that depend on it
+None yet. Intended for the US housing bubble 2008 case autopsy.

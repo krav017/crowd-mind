@@ -21,12 +21,14 @@ last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+  redteam:
+    - "2026-12-13 red-team re-audit: minor; the abstract does not say the evidence reviewed is the authors' own experiments; wording corrected"
 ---
 ## Thesis
 Anonymity in a group does not strip away the self. It shifts people from personal identity to a group identity. They then follow the group's norms more closely, whatever those norms are. This is the SIDE model.
 
 ## Method
-Theory paper with a review of the authors' experiments. Abstract read on OpenAlex. Full text not read.
+Theory chapter. The abstract says evidence is presented but does not say whose studies or how many. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - Classic deindividuation theory assumes one unitary self that can only be lost. The authors reject that. The self has a personal level and a categorical level.

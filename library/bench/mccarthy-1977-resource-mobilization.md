@@ -24,9 +24,10 @@ review:
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
     - "evidence_type theory is honest: the abstract describes concepts and propositions, no data. No numbers in the note. Main critique (Piven and Cloward 1991) is linked. Wording is not close to the abstract."
+    - "red-team 2026-12-13 (second pass): the Thesis said grievances are common and fairly constant. The abstract, the only text opened, does not say that; it only questions the assumed link. Thesis reworded to what the abstract supports."
 ---
 ## Thesis
-Grievances are common and fairly constant, so they cannot explain when movements rise and fall. What varies is the supply of resources and the organizations that collect and spend them. Movements should be studied like an industry of competing organizations, not as an outburst of frustrated individuals.
+Earlier work assumed that movement activity tracks how aggrieved a group is. The essay questions that assumption and looks instead at the supply of resources and the organizations that collect and spend them. Movements should be studied like an industry of competing organizations, not as an outburst of frustrated individuals.
 
 ## Method
 A theoretical essay. It defines a vocabulary with three levels: the social movement organization, the social movement industry (all organizations pursuing one broad goal) and the social movement sector (all industries together). It then states propositions at each level. No new data. Abstract read on OpenAlex. Full text not read.

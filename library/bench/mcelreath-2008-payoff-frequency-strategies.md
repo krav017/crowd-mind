@@ -25,6 +25,8 @@ review:
     - "Crossref and OpenAlex records and abstract re-fetched. 363(1509), 3515-3528, six authors match. No sample size in the abstract and none in the note. No retraction flag."
     - "independence_group efferson-richerson-lab is right: Efferson, Lubell, Richerson and McElreath are on both papers."
     - "Added by skeptic: Watson et al. 2021 as a partly conflicting result."
+  red_team_2:
+    - "red-team 2: three Key findings bullets tracked the last sentence of the abstract too closely; reworded. Record, abstract and Watson 2021 re-fetched; all match."
 ---
 ## Thesis
 Showing that social learning exists is no longer enough. The useful question is which rule a learner follows. In this study most people followed a layered rule that used both how well options paid others and how many others chose them.
@@ -33,9 +35,9 @@ Showing that social learning exists is no longer enough. The useful question is 
 Two parts, per the abstract. First, an evolutionary model of several social learning heuristics, built to predict which should win under which conditions. Second, a group experiment in which the social information came from the participants' own choices, as it does outside the laboratory, with no experimenter-scripted demonstrators. The authors built statistical models to tell strategies apart from such uncontrolled data. Record and abstract opened on OpenAlex. The abstract gives no sample size.
 
 ## Key findings
-- The data strongly suggested that most participants used a hierarchical strategy.
-- That strategy drew on the average observed payoff of each option and on frequency information.
-- The same strategy was the one the evolutionary model predicted to dominate across a wide range of conditions.
+- The best-fitting rule for the majority of participants was layered, not a single cue.
+- It combined two inputs: how well each option had paid the people observed, on average, and how many people chose it.
+- The evolutionary model had picked out this same rule as the winner under most of the conditions it explored.
 - No effect sizes in the abstract.
 
 ## Replication and critique

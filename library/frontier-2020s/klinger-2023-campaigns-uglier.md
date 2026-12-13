@@ -23,12 +23,13 @@ review:
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; 14,293 posts, 111 and 116 parties, 12 countries are in the abstract"
+    - "red-team 2026-12-13: removed coded by hand and the flat not-preregistered statement, neither of which is in the opened abstract; Crossref and OpenAlex metadata confirmed"
 ---
 ## Thesis
 Parties in Europe campaign more negatively on Facebook than they used to, and it pays: negative posts get more engagement.
 
 ## Method
-Quantitative content analysis of 14,293 Facebook posts by political parties in 12 countries during the 2014 and 2019 European Parliament election campaigns: 111 parties in 2014 and 116 in 2019. Posts were coded by hand for negative emotion, negative campaigning, dramatization and populist content, and related to likes, shares and comments. Record and abstract opened at OpenAlex; record also at Crossref, which gives online publication in October 2022 and print in May 2023. The abstract gives no effect sizes and does not mention preregistration.
+Quantitative content analysis of 14,293 Facebook posts by political parties in 12 countries during the 2014 and 2019 European Parliament election campaigns: 111 parties in 2014 and 116 in 2019. Posts were coded for negative emotion, negative campaigning, dramatization and populist content, and related to likes, shares and comments. Record and abstract opened at OpenAlex; record also at Crossref, which gives online publication in October 2022 and print in May 2023. The abstract gives no effect sizes and does not mention preregistration.
 
 ## Key findings
 - Negative emotion, negative campaigning, dramatization and populist content all rose from 2014 to 2019.
@@ -36,7 +37,7 @@ Quantitative content analysis of 14,293 Facebook posts by political parties in 1
 - Populist content drew more reactions in 2014 but not in 2019.
 
 ## Replication and critique
-No retraction (OpenAlex, Crossref). No replication found. The team is independent of the US studies. Negative campaigning, meaning attacks on opponents, is close to out-group hostility but not the same measure as in [[rathje-2021-outgroup-animosity]], and the comparison is with all other posts, not with posts praising one's own party. So it is supporting evidence from outside the US, not a direct repeat. It is not preregistered and uses party pages only, about 14 thousand posts. It points the other way from [[martin-gutierrez-2024-in-party-love]] on Spanish Twitter, which used a community-level measure.
+No retraction (OpenAlex, Crossref). No replication found. The team is independent of the US studies. Negative campaigning, meaning attacks on opponents, is close to out-group hostility but not the same measure as in [[rathje-2021-outgroup-animosity]], and the comparison is with all other posts, not with posts praising one's own party. So it is supporting evidence from outside the US, not a direct repeat. The abstract mentions no preregistration, and the study uses party pages only, about 14 thousand posts. It points the other way from [[martin-gutierrez-2024-in-party-love]] on Spanish Twitter, which used a community-level measure.
 
 ## What it changes in the map
 Shows that the engagement premium for attacking opponents is not confined to the United States: it appears for party pages across 12 European countries on Facebook. It leaves the stricter question open, whether attacks beat in-party praise per post in a preregistered non-US test.

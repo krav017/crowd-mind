@@ -5,9 +5,9 @@ title: "Public Trust in Government: 1958-2025"
 authors: ["Pew Research Center"]
 year: 2025
 venue: "Pew Research Center"
-doi_or_url: https://www.pewresearch.org/politics/2024/06/24/public-trust-in-government-1958-2024/
+doi_or_url: https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/
 verified: true
-verified_via: https://www.pewresearch.org/politics/2024/06/24/public-trust-in-government-1958-2024/
+verified_via: https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/
 verified_on: 2026-12-13
 unverified_reason:
 access: open
@@ -18,12 +18,17 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: page re-fetched; the 2024 address redirects to the 2025-12-04 fact sheet, so doi_or_url, verified_via and the sentence about the address were corrected; all six figures confirmed on the page"
 ---
 ## Thesis
 A data series, not an argument. It tracks the share of Americans who say they trust the government in Washington to do what is right always or most of the time, from 1958 to 2025.
 
 ## Method
-A compilation of individual polls from the National Election Studies, Gallup, ABC and Washington Post, CBS and New York Times, CNN and Pew itself. From 1976 the trend line is a moving average of three surveys. The page was opened on 2026-12-13. Its address still carries the 2024 date, but the title and data run to September 2025.
+A compilation of individual polls from the National Election Studies, Gallup, ABC and Washington Post, CBS and New York Times, CNN and Pew itself. From 1976 the trend line is a moving average of three surveys. The page was opened on 2026-12-13. The older 2024 address redirects to this fact sheet, dated 4 December 2025; its data run to September 2025. From 1976 to February 2025 the line is smoothed; earlier points and the September 2025 point are single polls.
 
 ## Key findings
 As read on the page:

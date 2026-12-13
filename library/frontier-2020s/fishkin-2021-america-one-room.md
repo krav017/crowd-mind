@@ -4,7 +4,7 @@ type: source-note
 title: "Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on \"America in One Room\""
 authors: ["Fishkin, James", "Siu, Alice", "Diamond, Larry", "Bradburn, Norman"]
 year: 2021
-venue: "American Political Science Review"
+venue: "American Political Science Review, 115(4), 1464-1481"
 doi_or_url: 10.1017/s0003055421000642
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1017/s0003055421000642
@@ -23,21 +23,24 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+  redteam:
+    - "2026-12-13 red-team re-audit: minor; mixed group composition was stated as fact but is not in the opened abstract; marked as inferred. Volume, issue and pages added to venue from Crossref"
+    - "2026-12-13 red-team re-audit, second pass: open-access article PDF opened; random assignment to moderated small groups, vetted briefings, 526 deliberators and a control group of 844 read there and recorded; two phrases close to the abstract reworded"
 ---
 ## Thesis
-Structured deliberation in mixed company reduces polarization. That is the opposite of what a group polarization reading of political talk would predict.
+Structured deliberation among a national cross-section of voters reduces polarization. That is the opposite of what a group polarization reading of political talk would predict.
 
 ## Method
-A national field experiment in the United States. More than 500 registered voters from around the country deliberated over a long weekend on five major issues. A control group answered the same questions before and after without deliberating. Record and abstract were read via OpenAlex; volume 115, issue 4, pages 1464 to 1481 via Crossref.
+A national field experiment in the United States. A stratified random sample of 526 registered voters met for a long weekend and discussed five policy areas. They were randomly assigned to moderated small groups and given briefing materials vetted for balance. A control group of 844 answered essentially the same questions before and after without deliberating. Record and abstract were read via OpenAlex; volume 115, issue 4, pages 1464 to 1481 via Crossref. The design details and the two counts were read in the open-access article PDF at cambridge.org (location listed by OpenAlex).
 
 ## Key findings
-- Deliberators showed large depolarizing changes in policy attitudes.
+- Policy attitudes of those who deliberated moved a long way toward each other across party lines.
 - Affective polarization, meaning dislike of the other side, fell by a large amount.
 - The authors contrast this with literature that would have predicted the reverse.
 - The abstract gives no effect sizes, so none are recorded here.
 
 ## Replication and critique
-No retraction found. The authors run the Deliberative Polling programme, so this is not an independent evaluation. The event was an in-depth weekend with a national sample, which is far from ordinary political talk. Moderation and balanced briefings are usual in this method but were not read on an opened page. A follow-up by overlapping authors (2024, doi 10.1017/s0003055423001363, abstract opened via OpenAlex) reports differences in voting a year later, but the abstract does not say whether attitude changes lasted. Groups were mixed, so the study does not contradict polarization among the like-minded as in [[schkade-2010-deliberation-extremism]]. It marks its limit. See also [[luskin-2002-considered-opinions]].
+No retraction found. The authors run the Deliberative Polling programme, so this is not an independent evaluation. The event was an in-depth weekend with a national sample, which is far from ordinary political talk. Moderated small groups and vetted, balanced briefings are part of the design, as read in the article PDF. A follow-up by overlapping authors (2024, doi 10.1017/s0003055423001363, abstract opened via OpenAlex) reports differences in voting a year later, but the abstract does not say whether attitude changes lasted. The abstract does not describe how the discussion groups were composed, but the article does: participants from a national random sample were assigned to small groups at random. The groups were therefore mixed by design and not self-selected, so the study does not contradict polarization among the like-minded as in [[schkade-2010-deliberation-extremism]]. It marks its limit. See also [[luskin-2002-considered-opinions]].
 
 ## What it changes in the map
 Limit case for group polarization: mixed membership in a structured, in-depth event reverses the direction. Composition and procedure decide the outcome, not discussion as such.

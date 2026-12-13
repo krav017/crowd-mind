@@ -24,17 +24,20 @@ review:
   fixes:
     - "reworded one bullet that sat too close to the abstract"
     - "added Aldag and Fuller 1993 to the critique section"
+  redteam:
+    - "red-team 2026-12-13: '25-year special issue' was not on the Crossref or Europe PMC record; replaced with what those records show"
+    - "red-team 2026-12-13 (second pass): minor: one bullet still followed the abstract's phrasing; reworded. Record and abstract re-fetched at Europe PMC and OpenAlex"
 ---
 ## Thesis
 Groupthink has very little empirical support, yet textbooks and articles present it as fact. The authors call this a collective failure to speak up against a popular error.
 
 ## Method
-An argumentative essay in the 25-year special issue. The Crossref record and the abstract at Europe PMC were opened. The authors take the role of devil's advocate by design. Tonypandy is their label for a false account that informed people let stand. The essay reports no new data.
+An argumentative essay written a quarter century after the groupthink model appeared, in double issue 73(2-3) of the journal. The Crossref record and the abstract at Europe PMC were opened. The authors take the role of devil's advocate by design. Tonypandy is their label for a false account that informed people let stand. The essay reports no new data.
 
 ## Key findings
 - In the authors' reading, groupthink has almost no empirical backing.
 - The model rests on assumptions that can be disputed.
-- Published critiques were mostly ignored by groupthink researchers.
+- Researchers working on the model largely did not answer its critics.
 - The model is nonetheless taught as fact.
 - They urge researchers to drop the fixed groupthink sequence and study group decision making in general.
 

@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+    - "red-team 2026-12-13: arXiv record re-opened at https://export.arxiv.org/api/query?id_list=2601.05050 (now version 3, no journal reference listed); one finding reworded because it tracked the abstract closely"
 ---
 ## Thesis
 The persuasive power of language models has no built-in bias toward truth. A model told to argue for a conspiracy raises belief about as readily as one told to argue against it lowers belief.
@@ -32,7 +33,7 @@ A preprint with four experiments, N = 3,996 Americans. Each participant discusse
 
 ## Key findings
 - Models could both raise and lower average conspiracy belief by substantial amounts.
-- People in the pro-conspiracy condition rated the model as more informative and collaborative, and reported more trust in AI.
+- Participants argued toward the conspiracy gave the model higher marks for being informative and for working with them than participants in the debunking condition did. They also came away trusting AI more.
 - Debunking produced more large belief changes, and a later correction reversed the pro-conspiracy effect.
 - Prompting the model to give only accurate information sharply cut its power to mislead. One model mostly refused the task.
 - Debunking changed what participants wrote in mock social posts; the opposite condition had little effect there.

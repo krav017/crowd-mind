@@ -23,9 +23,10 @@ review:
   date: 2026-12-13
   checks:
     - "Crossref re-fetched and PubMed abstract (PMID 36138223) opened: metadata match; no retraction flag in OpenAlex. Every finding is in the abstract; no numbers used; the one quote is three words."
+    - "red-team 2026-12-13: PubMed abstract and OpenAlex record re-fetched, all confirmed; the thesis opened with a second near-quote of the abstract beside the one allowed quote and was reworded"
 ---
 ## Thesis
-Tipping is powerful and unreliable. When a choice is tied to group identity, even by a label that changes no payoff, a norm that should tip stays stuck.
+Tipping can move a group fast, but it cannot be counted on. When a choice is tied to group identity, even by a label that changes no payoff, a norm that should tip stays stuck.
 
 ## Method
 Coordination experiment run around the 2020 US federal elections. Participants were paid to coordinate. After a group had settled on a norm, an intervention created pressure to move to a new one. The control arm labelled the choices neutrally. The identity arm labelled them with partisan political images. Payoffs were the same in both arms. Abstract opened at PubMed (PMID 36138223); authors and pages cross-checked at https://api.crossref.org/works/10.1038/s41562-022-01440-5. Sample size, group size, the form of the intervention and preregistration status are not in the abstract, so none are given here.

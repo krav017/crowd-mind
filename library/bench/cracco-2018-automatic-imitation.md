@@ -22,13 +22,14 @@ review:
   date: 2026-12-13
   notes:
     - "re-fetched the OpenAlex abstract: 161 studies, 226 experiments, gz = 0.95, CI 0.88 to 1.02 and all moderator statements confirmed; Genschow 2017 abstract opened and confirmed"
+    - "red-team 2026-12-13: abstract re-fetched, all figures confirmed; removed the statement that tasks were mostly finger or hand movements, which is not in the opened abstract"
 last_checked: 2026-12-13
 ---
 ## Thesis
 People copy observed movements without meaning to. Watching a movement speeds up making the same movement and slows down making a different one. The paper pools the evidence for this effect and tests what strengthens or weakens it.
 
 ## Method
-A meta-analysis. The abstract reports 161 studies containing 226 experiments. The authors posed seven questions about the effect and tested them with moderator analyses. The tasks are laboratory reaction-time tasks, mostly simple finger or hand movements. They are not studies of crowds or of everyday copying.
+A meta-analysis. The abstract reports 161 studies containing 226 experiments. The authors posed seven questions about the effect and tested them with moderator analyses. The tasks are laboratory reaction-time tasks. The abstract does not list the movements used. They are not studies of crowds or of everyday copying.
 
 ## Key findings
 All figures are from the abstract.

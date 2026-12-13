@@ -1,6 +1,6 @@
 # Ledger changelog
 
-Every grade change, newest first. Format: date, claim, old grade, new grade, reason, who.
+Every grade change, oldest first. Format: date, claim, old grade, new grade, reason, who.
 
 | date | claim | from | to | reason | by |
 |---|---|---|---|---|---|
@@ -23,7 +23,7 @@ Every grade change, newest first. Format: date, claim, old grade, new grade, rea
 | 2026-12-13 | [[identification-predicts-collective-action-participation]] | (new) | solid | narrow version split from crowds-follow-shared-identity-and-norms: two meta-analyses from one lab (182 effects, then 403 samples) and an independent German lab with one experiment and one two-wave panel agree, and no failed replication of the link was found | skeptic, countersigned by librarian |
 | 2026-12-13 | [[lab-cascades-form-but-subjects-under-follow]] | (new) | solid | narrow version split from rational-herding-and-fragile-cascades: three labs observe cascades, one of them a direct replication, and a 13-experiment meta-dataset plus an independent comment confirm under-following | skeptic, countersigned by librarian |
 | 2026-12-13 | [[limits-to-arbitrage-let-mispricing-persist]] | solid | contested | No supporting source is a replication, meta-analysis or large preregistered study, and none was found. The evidence is three independent sets of case studies plus theory. The rule for solid is not met. | skeptic, countersigned by librarian |
-| 2026-12-13 | [[mass-panic-in-disasters-is-rare]] | solid | contested | Many independent lines agree, but none is a replication, meta-analysis or large preregistered study. Panic has no agreed definition, so rarity is hard to test. Large-N maritime data without a note yet point against the cooperation half. | skeptic, countersigned by librarian |
+| 2026-12-13 | [[mass-panic-in-disasters-is-rare]] | solid | contested | Many independent lines agree, but none is a replication, meta-analysis or large preregistered study. Panic has no agreed definition, so rarity is hard to test. Large-N maritime survival data point against the cooperation half. | skeptic, countersigned by librarian |
 | 2026-12-13 | [[moral-outgroup-content-spreads-further]] | solid | contested | Second-key review. The moral-emotional half has only a same-lab replication, and an independent re-analysis contradicts it on the same test with no adjudication. The out-group half holds for US political elites but a Spanish Twitter study, opened in review, reports the opposite. The claim joins both halves, so the lower grade stands. | skeptic, countersigned by librarian |
 | 2026-12-13 | [[rational-herding-and-fragile-cascades]] | solid | contested | Herding in the lab is replicated, but a 13-experiment meta-dataset shows subjects under-follow, and the fragility half has direct evidence on both sides (Goeree 2007 for, Ziegelmeyer 2010 against). | skeptic, countersigned by librarian |
 | 2026-12-13 | [[retail-attention-herds-predict-poor-returns]] | solid | contested | Three of four supporting studies come from one team, no replication, meta-analysis or preregistered study exists, and three studies of retail order flow find positive short-horizon returns. The sign depends on horizon and on how concentrated the buying is. | skeptic, countersigned by librarian |

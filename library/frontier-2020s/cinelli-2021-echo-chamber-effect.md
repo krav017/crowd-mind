@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "red-team 2026-12-13: one finding reworded (it tracked the abstract word for word); the algorithm finding softened, because the abstract presents platform design as a likely influence, not as a tested cause"
 ---
 ## Thesis
 On controversial topics, users of Facebook and Twitter sort into like-minded clusters and pass information mostly within them. The degree of sorting depends on the platform.
@@ -31,9 +32,9 @@ On controversial topics, users of Facebook and Twitter sort into like-minded clu
 Comparative observational analysis of more than 100 million pieces of content on controversial topics, such as gun control, vaccination and abortion, from Gab, Facebook, Reddit and Twitter. Echo chambers were measured by homophily in interaction networks and by bias in diffusion toward like-minded peers. Record and abstract opened on OpenAlex.
 
 ## Key findings
-- Homophilic clusters dominated online interactions on Facebook and Twitter.
+- On Facebook and Twitter, most interaction took place inside clusters of like-minded users.
 - News consumption was more segregated on Facebook than on Reddit.
-- Platform design and feed algorithms are offered as the likely reason for the difference.
+- The paper frames platform differences in interaction design and feed algorithms as likely influences on echo chambers. The abstract does not report a test that isolates them as the cause.
 - The abstract gives no segregation scores.
 
 ## Replication and critique

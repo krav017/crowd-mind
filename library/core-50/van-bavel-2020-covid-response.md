@@ -18,12 +18,17 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: record re-fetched at Crossref and OpenAlex (42 authors, volume 4, issue 5, pages 460-471, online 30 April 2020, no retraction); abstract re-opened on PubMed. The list of section topics repeated a 10-word run from the abstract; reworded. The 19 claims and the shared authorship with the 2024 synthesis confirmed in the Crossref record of 10.1038/s41586-023-06840-9."
 ---
 ## Thesis
 A pandemic demands mass behavior change. Existing social and behavioral science can help bring public behavior in line with what epidemiologists recommend. The paper collects that knowledge and flags where it is thin.
 
 ## Method
-A narrative review by 42 authors, published online on 30 April 2020, weeks into the pandemic. It is expert synthesis of earlier, mostly pre-pandemic research. It is not a systematic review and reports no new data. The sections cover threat perception, social and cultural influences, science communication, moral decision-making, leadership, and stress and coping.
+A narrative review by 42 authors, published online on 30 April 2020, weeks into the pandemic. It is expert synthesis of earlier, mostly pre-pandemic research. It is not a systematic review and reports no new data. It has six sections: threat perception; social and cultural influence; communicating science; moral choices; leadership; coping with stress.
 
 ## Key findings
 From the abstract opened on PubMed (PMID 32355299):

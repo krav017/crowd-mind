@@ -1,0 +1,48 @@
+---
+id: griffin-2011-tech-bubble
+type: source-note
+title: "Who Drove and Burst the Tech Bubble?"
+authors: ["Griffin, John M.", "Harris, Jeffrey H.", "Shu, Tao", "Topaloglu, Selim"]
+year: 2011
+venue: "The Journal of Finance, 66(4), 1251-1290"
+doi_or_url: 10.1111/j.1540-6261.2011.01663.x
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/j.1540-6261.2011.01663.x
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Institutions, not small investors, were the main buyers of technology stocks on the way up. When prices turned in March 2000, institutions sold broadly and individuals bought more.
+
+## Method
+The authors classify trading in technology stocks by investor type: hedge funds, independent investment advisors, mutual funds and individuals, including clients of discount brokers. They follow each group's net buying through the rise and through the reversal. Only the abstract was read. Data source and sample size not verified.
+
+## Key findings
+From the abstract:
+- Technology stocks rose more than five-fold from 1997 to March 2000.
+- Over that rise, institutions bought more of the new supply of technology shares than individuals did.
+- Hedge funds were the most aggressive buyers. Independent investment advisors and mutual funds, net of flows, put in the most capital.
+- The reversal in March 2000 came with a broad institutional sell-off.
+- Individuals, especially discount brokerage clients, bought faster as prices fell.
+- The authors read this as support for a model in which rational traders ride a bubble until they sell together.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- The finding contests the popular account that naive day traders inflated the bubble.
+- It agrees with [[brunnermeier-2004-hedge-funds-bubble]], a separate team with separate data on hedge fund holdings. That is independent support.
+- [[ofek-2003-dotcom-mania]] puts the trigger in lockup expirations and insider selling, a different seller.
+- Who traded does not settle whether prices were wrong. See [[pastor-2006-nasdaq-bubble]].
+
+## What it changes in the map
+First movers in and first movers out were professionals. Retail buyers arrived late and absorbed the selling. This describes a past episode and is not a strategy.
+
+## Cards that depend on it
+Riding bubbles; coordinated exit; late-entry retail buying; limits to arbitrage; dot-com bubble case.

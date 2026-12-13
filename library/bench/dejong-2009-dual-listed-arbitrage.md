@@ -28,6 +28,7 @@ review:
     - "removed an unverified statement of the Froot and Dabora 1999 result (record confirmed, abstract not opened)"
   redteam:
     - "red-team 2026-12-13: record re-fetched at OpenAlex and Crossref; 12 companies, 1980-2002 and almost 10% confirmed; two bullets reworded because they still ran verbatim with the abstract"
+    - "red-team 2026-12-13 (second pass): record and abstract re-fetched at OpenAlex and Crossref; numbers match; flagged that the Froot 1999 records opened do not list the co-author the note names"
 ---
 ## Thesis
 Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.
@@ -44,7 +45,7 @@ The authors study 12 dual-listed companies from 1980 to 2002. They test simple t
 
 ## Replication and critique
 - No retraction (OpenAlex record).
-- It extends the twin-share evidence of Froot and Dabora (1999, Journal of Financial Economics, DOI 10.1016/s0304-405x(99)00020-3). The skeptic confirmed that record at OpenAlex but could not open its abstract, so its result is not restated here. That paper has no note yet. This is an extension to more companies by a different team, not a formal replication.
+- It extends the twin-share evidence of Froot and Dabora (1999, Journal of Financial Economics, DOI 10.1016/s0304-405x(99)00020-3). The skeptic confirmed that record at OpenAlex but could not open its abstract, so its result is not restated here. The OpenAlex and Crossref records list Froot only; the second author name is not on an opened record. That paper has no note yet. This is an extension to more companies by a different team, not a formal replication.
 - It agrees with [[mitchell-2002-limited-arbitrage]] from a separate setting and separate authors.
 - Tax and ownership differences between the twins could explain part of a gap. The abstract does not say how much.
 - Twelve companies is a small sample.

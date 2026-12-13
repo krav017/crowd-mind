@@ -1,0 +1,41 @@
+---
+id: vakili-2016-mina-news-discourse
+type: source-note
+title: "Discourse and Ideology Variation: A Critical Functional Approach To Mina Stampede News Reports"
+authors: ["Vakili Latif, Shokoufeh"]
+year: 2016
+venue: "Iranian Journal of Applied Linguistics, 19(1), 207-231"
+doi_or_url: 10.18869/acadpub.ijal.19.1.207
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.18869/acadpub.ijal.19.1.207
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Iranian and Saudi news reports described the same crush with different language patterns. Those patterns can steer how readers assign power and blame.
+
+## Method
+Text analysis of 24 news reports from the two countries, published in the week after the event. The author applies systemic functional linguistics and critical discourse analysis. Abstract read on OpenAlex. Crossref gives the surname as Vakili Latif and holds an empty second author entry.
+
+## Key findings
+- The two countries' reports differ in the variation patterns they use.
+- The author argues these differences can shape readers' views of power relations and of who acted on whom.
+- The paper claims discourse variation is under-theorised and offers a tentative account.
+- The abstract reports no counts or effect sizes beyond the 24 reports.
+
+## Replication and critique
+No retraction on the record. The sample is small and the coding is by one analyst. The abstract gives the sampling window as 24 to 31 September 2015, a date range that cannot exist as written. The author works in Iran, one of the two parties. A second discourse study of Arab News and Tehran Times appeared in an OpenAlex search but has no DOI and was not opened. The study measures texts, not readers, so effects on opinion are inferred. It does not settle what happened at Mina. It pairs with the official first account in [[saudi-moh-2015-mina-statements]] and the Iranian medical account in [[mehrvarz-2021-mina-trauma-management]].
+
+## What it changes in the map
+Evidence that the public record of Mina 2015 split along state lines within a week. Any case autopsy must name the national origin of each fact.
+
+## Cards that depend on it
+Blaming the crowd. Media framing of crowd events. Official casualty counts.

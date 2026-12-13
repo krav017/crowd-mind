@@ -22,7 +22,7 @@ review:
   verdict: pass
   date: 2026-12-13
   checks:
-    - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. Crossref gives online 2013-12-10 and print January 2014; the note states both."
+    - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. Crossref gives online 2013-12-10 and print January 2014; the note states both (print date added in the red-team pass of 2026-12-13; the earlier text gave only the online year)."
     - "Seven countries and five event types are in the abstract. No interviewee count is given there, and none is recorded."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
 ---
@@ -30,7 +30,7 @@ review:
 Survivors of very different disasters describe similar responses. Most often these were adaptive and not selfish.
 
 ## Method
-Part of the European multi-centre BeSeCu project. Group and one-to-one interviews with survivors in seven countries, organised by event type: building collapse, earthquake, fire, flood and terror attack. Content analysis produced a framework of behaviour, emotion and thinking over the course of an event. Abstract read on OpenAlex. The OpenAlex record gives 2013 (online); the issue is volume 38, number 1. The number of interviewees is not in the abstract.
+Part of the European multi-centre BeSeCu project. Group and one-to-one interviews with survivors in seven countries, organised by event type: building collapse, earthquake, fire, flood and terror attack. Content analysis produced a framework of behaviour, emotion and thinking over the course of an event. Abstract read on OpenAlex. The year field is the online date, 10 December 2013 (Crossref and OpenAlex); the print issue, volume 38, number 1, is dated January 2014 (Crossref). The number of interviewees is not in the abstract.
 
 ## Key findings
 - Cues and the ability to recognise the danger differed by disaster type.

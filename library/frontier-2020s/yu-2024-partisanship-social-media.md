@@ -25,16 +25,17 @@ review:
     - "wording moved further from the abstract: third key finding"
     - "2026-12-13 second pass: evidence_type changed from primary-study to large-preregistered. The abstract, re-fetched at OpenAlex, calls the project pre-registered and gives 1,195,844 tweets from 564 politicians"
     - "stale sentence fixed: the Scientific Reports paper now has a note and is linked"
+    - "red-team 2026-12-13 (third pass): FAIL on wording, fixed in place. The Method list of offices repeated an 18-word run from the abstract and two Key findings bullets were near-verbatim. All three rewritten. Metadata, both numbers and the pre-registered label re-confirmed at OpenAlex and Crossref."
 ---
 ## Thesis
 Politicians post more praise of their own party than attacks on the other. Their audiences do the opposite of rewarding that balance: attacks on the out-party get more likes and shares.
 
 ## Method
-Preregistered observational study. The authors collected 1,195,844 tweets from 564 US political elites: members of the House and Senate, presidential and vice-presidential nominees from 2000 to 2020, and members of the Trump Cabinet. Machine learning classified each tweet's tone toward the in-party and the out-party. Engagement was measured through likes and shares. Record and abstract opened via OpenAlex; Crossref gives online publication in January 2023 and print in June 2024.
+Preregistered observational study. The authors collected 1,195,844 tweets from 564 US political elites. The set covers Congress (both chambers), people who ran for president or vice-president on a major ticket between 2000 and 2020, and Trump's Cabinet. Machine learning classified each tweet's tone toward the in-party and the out-party. Engagement was measured through likes and shares. Record and abstract opened via OpenAlex; Crossref gives online publication in January 2023 and print in June 2024.
 
 ## Key findings
-- Politicians posted more tweets positive toward their in-party than tweets negative toward the out-party.
-- More ideologically extreme politicians and those in the opposition party were more negative toward the out-party.
+- Praise of the politician's own side outnumbered attacks on the other side in what politicians posted.
+- Attacks were more common from politicians far from the centre and from the party out of power, which the abstract identifies as the Democrats.
 - Audiences liked and shared attacks on the other party more than praise of the politician's own party.
 - The abstract gives no effect sizes.
 

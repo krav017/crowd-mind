@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Red-team re-audit 2026-12-13: OpenAlex and Crossref re-fetched. Title, authors, EPJ Data Science 1, article 7, DOI and open access match. The note carries no numbers beyond the event date, which is in the abstract. Minor fix: two finding bullets reused short runs of the abstract's wording; reworded. Sieben and Seyfried 2023 abstract re-fetched; the comparison is fair."
 ---
 ## Thesis
 The deaths at the 2010 Love Parade in Duisburg came from a breakdown of the whole system of planning and crowd management, not from a crowd that lost its mind or pushed on purpose.
@@ -26,10 +31,10 @@ The deaths at the 2010 Love Parade in Duisburg came from a breakdown of the whol
 Qualitative analysis of public videos and planning documents for the event of 24 July 2010. The authors map contributing causes and how they depended on each other. They leave legal blame aside. Abstract read on OpenAlex.
 
 ## Key findings
-- People stumbled and piled up in a domino effect.
+- The videos show one fall causing the next, until people lay on top of each other.
 - The cause was crowd turbulence, also called a crowd quake.
 - The authors separate crowd quakes from mass panic and from crowd crushes as types of disaster.
-- Amplifying feedback and cascading effects drove the turbulence, so the outcome needed no bad intent from anyone.
+- The turbulence came from a self-reinforcing chain of failures in the system, so the outcome needed no bad intent from anyone.
 - They propose a scale for rating how critical crowd conditions are.
 
 ## Replication and critique

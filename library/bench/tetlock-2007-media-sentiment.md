@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; the note carries no effect sizes; Garcia 2013 abstract re-opened and the 1905-2005 span confirmed; no failed replication found in an OpenAlex search"
+    - "red-team 2026-12-13 (second pass): the first and third Key findings bullets repeated abstract clauses almost word for word; all three reworded. Record and abstract re-fetched at OpenAlex; Garcia 2013 re-opened."
 ---
 ## Thesis
 The tone of financial news can serve as a sentiment measure. Pessimistic news pushes prices down for a short time. The drop then reverses. That pattern fits mood-driven trading and does not fit news that carries new information about value.
@@ -31,9 +32,9 @@ The tone of financial news can serve as a sentiment measure. Pessimistic news pu
 A time-series study. The author scores the daily text of one widely read Wall Street Journal column for pessimism. He relates the score to later market returns and trading volume. He compares four readings of media content: sentiment, information about fundamentals, a proxy for volatility, and a sideshow with no link to prices. Only the abstract was read. Sample period and coefficients are not verified.
 
 ## Key findings
-- High media pessimism predicts downward pressure on market prices.
-- That pressure is followed by a return toward fundamentals.
-- Unusually high or unusually low pessimism predicts high trading volume.
+- When the column is very gloomy, the market tends to fall afterwards.
+- The fall is then undone as prices move back to fundamental value.
+- Trading volume rises after pessimism scores at either extreme, high or low.
 - The author reads these results as consistent with models of noise and liquidity traders, such as [[delong-1990-noise-trader-risk]], and as inconsistent with the three other readings.
 
 ## Replication and critique

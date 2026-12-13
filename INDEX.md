@@ -462,13 +462,14 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (574)
+### Sources: bench (619)
 
 - [[abeliuk-2017-taming-unpredictability]] · Taming the Unpredictability of Cultural Markets with Social Influence
 - [[abrams-1990-knowing-what-to-think]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
 - [[abrams-1990-self-categorization-influence]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
 - [[acerbi-2016-conformity-signatures]] · Conformity cannot be identified based on population-level signatures
 - [[adang-2015-project-x-haren]] · Contextual and Individual Factors Determining Escalation of Collective Violence: Case Study of the Project X Riot in Haren, the Netherlands
+- [[adelino-2016-middle-class-mortgage-crisis]] · Loan Originations and Defaults in the Mortgage Crisis: The Role of the Middle Class
 - [[adena-2015-radio-nazis]] · Radio and the Rise of the Nazis in Prewar Germany
 - [[aguirre-2011-station-fire]] · Normative Collective Behavior in The Station Building Fire
 - [[alevy-2007-cascades-market-professionals]] · Information Cascades: Evidence from a Field Experiment with Financial Market Professionals
@@ -477,6 +478,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[allcott-2015-site-selection-bias]] · Site Selection Bias in Program Evaluation
 - [[allport-1924-social-psychology]] · Social Psychology
 - [[alnabulsi-2014-hajj-density-safety]] · Social identification moderates the effect of crowd density on safety at the Hajj
+- [[ammon-1999-crowd-management-practices]] · Crowd Management Practices
 - [[anderson-1997-cascades-laboratory]] · Information Cascades in the Laboratory
 - [[anderson-2015-desire-for-status]] · Is the desire for status a fundamental human motive? A review of the empirical literature
 - [[antonakis-2010-causal-claims]] · On making causal claims: A review and recommendations
@@ -487,6 +489,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[arendt-1951-origins-totalitarianism]] · The Origins of Totalitarianism
 - [[aronson-2018-social-animal]] · The Social Animal (12th edition)
 - [[atkisson-2012-prestige-arrowheads]] · Adult Learners in a Novel Environment Use Prestige-Biased Social Learning
+- [[averill-2005-wtc-occupant-behavior]] · Occupant Behavior, Egress, and Emergency Communications. Federal Building and Fire Safety Investigation of the World Trade Center Disaster (NIST NCSTAR 1-7)
 - [[backstrom-2011-four-degrees]] · Four Degrees of Separation
 - [[bail-2018-opposing-views-polarization]] · Exposure to opposing views on social media can increase political polarization
 - [[baker-2007-investor-sentiment-stock-market]] · Investor Sentiment in the Stock Market
@@ -494,6 +497,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[bakshy-2011-everyones-influencer]] · Everyone's an Influencer: Quantifying Influence on Twitter
 - [[bakshy-2012-social-networks-diffusion]] · The role of social networks in information diffusion
 - [[bakshy-2015-ideologically-diverse-news]] · Exposure to ideologically diverse news and opinion on Facebook
+- [[ball-2012-representing-riots]] · Representing the riots: the (mis)use of statistics to sustain ideological explanation
+- [[ball-2012-violent-urban-disturbance]] · Violent urban disturbance in England 1980-81
 - [[balliet-2014-ingroup-favoritism-meta]] · Ingroup favoritism in cooperation: A meta-analysis
 - [[banas-2010-inoculation-meta]] · A Meta-Analysis of Research on Inoculation Theory
 - [[banerjee-1992-herd-behavior]] · A Simple Model of Herd Behavior
@@ -511,6 +516,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[bass-1969-new-product-growth]] · A New Product Growth for Model Consumer Durables
 - [[batson-2007-anger-at-unfairness]] · Anger at unfairness: is it moral outrage?
 - [[battalio-2006-options-bubble]] · Options and the Bubble
+- [[baudains-2013-target-choice-london-riots]] · Target Choice During Extreme Events: A Discrete Spatial Choice Model of the 2011 London Riots
 - [[bauer-2016-war-cooperation]] · Can War Foster Cooperation?
 - [[baumeister-1995-need-to-belong]] · The need to belong: Desire for interpersonal attachments as a fundamental human motivation
 - [[baumeister-1998-ego-depletion]] · Ego depletion: Is the active self a limited resource?
@@ -579,10 +585,12 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[chen-2006-analysts-weighting]] · Analysts' Weighting of Private and Public Information
 - [[chen-2014-stock-opinions-social-media]] · Wisdom of Crowds: The Value of Stock Opinions Transmitted Through Social Media
 - [[cheng-2014-cascades-predicted]] · Can cascades be predicted?
+- [[cheng-2014-wall-street-housing-bubble]] · Wall Street and the Housing Bubble
 - [[chenoweth-2011-why-civil-resistance-works]] · Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict
 - [[chenoweth-2015-violent-flanks]] · Do Contemporaneous Armed Challenges Affect the Outcomes of Mass Nonviolent Campaigns?
 - [[chenoweth-2017-structural-conditions]] · Can Structural Conditions Explain the Onset of Nonviolent Uprisings?
 - [[chenoweth-2019-physics-dissent]] · The physics of dissent and the effects of movement momentum
+- [[chertkoff-1999-dont-panic]] · Don't Panic: The Psychology of Emergency Egress and Ingress
 - [[chevalier-1999-career-concerns-fund-managers]] · Career Concerns of Mutual Fund Managers
 - [[choi-2009-industry-herding]] · Institutional industry herding
 - [[choi-2019-self-uncertainty-meta]] · Self-uncertainty and group identification: A meta-analysis
@@ -595,6 +603,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[cipriani-2009-herding-professionals]] · Herd Behavior in Financial Markets: An Experiment with Financial Market Professionals
 - [[clement-2005-analyst-herding]] · Financial Analyst Characteristics and Herding Behavior in Forecasting
 - [[clingingsmith-2009-impact-hajj]] · Estimating the Impact of the Hajj: Religion and Tolerance in Islam's Global Gathering
+- [[cocking-2013-talking-hillsborough]] · Talking about Hillsborough: 'Panic' as Discourse in Survivors' Accounts of the 1989 Football Stadium Disaster
 - [[cohen-cole-2008-implausible-network-effects]] · Detecting implausible social network effects in acne, height, and headaches: longitudinal analysis
 - [[cohen-cole-2008-obesity-contagious]] · Is obesity contagious? Social networks vs. environmental factors in the obesity epidemic
 - [[couch-1968-collective-behavior-stereotypes]] · Collective Behavior: An Examination of Some Stereotypes
@@ -607,6 +616,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[cross-2013-reflections-soros]] · Reflections on Soros: Mach, Quine, Arthur and far-from-equilibrium dynamics
 - [[cuddy-2018-postural-feedback-p-curve]] · P-Curving a More Comprehensive Body of Research on Postural Feedback Reveals Clear Evidential Value for Power-Posing Effects: Reply to Simmons and Simonsohn (2017)
 - [[da-2011-in-search-of-attention]] · In Search of Attention
+- [[dale-2005-south-sea-irrational]] · Financial markets can go mad: evidence of irrational behaviour during the South Sea Bubble
 - [[darley-1968-bystander-intervention]] · Bystander intervention in emergencies: Diffusion of responsibility
 - [[dasgupta-2011-trade-persistence]] · Institutional Trade Persistence and Long-Term Equity Returns
 - [[de-almeida-2019-human-stampedes]] · Human Stampedes: An Updated Review of Current Literature
@@ -645,6 +655,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[efferson-2019-harmful-traditions]] · The promise and the peril of using social influence to reverse harmful traditions
 - [[eisinger-1973-conditions-protest]] · The Conditions of Protest Behavior in American Cities
 - [[elinder-2012-maritime-disasters]] · Gender, social norms, and survival in maritime disasters
+- [[elliott-1993-football-stadia-disasters]] · Football stadia disasters in the United Kingdom: learning from tragedy?
 - [[ellul-1965-propaganda]] · Propaganda: The Formation of Men's Attitudes
 - [[eriksson-2007-conformist-critique]] · Critical points in current theory of conformist social learning
 - [[esser-1998-groupthink-review]] · Alive and Well after 25 Years: A Review of Groupthink Research
@@ -653,6 +664,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[fahy-2012-panic-fire]] · Panic or not in fire: Clarifying the misconception
 - [[fama-2014-two-pillars]] · Two Pillars of Asset Pricing
 - [[farrell-2011-social-influence-letter]] · Social influence benefits the wisdom of individuals in the crowd
+- [[fcic-2011-financial-crisis-inquiry-report]] · The Financial Crisis Inquiry Report: Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States
 - [[feeley-2012-door-in-the-face-meta]] · The Door-in-the-Face Persuasive Message Strategy: A Meta-Analysis of the First 35 Years
 - [[fernandez-gracia-2014-voter-model-voters]] · Is the Voter Model a Model for Voters?
 - [[ferrara-2015-measuring-emotional-contagion]] · Measuring Emotional Contagion in Social Media
@@ -664,6 +676,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[flaxman-2016-filter-bubbles]] · Filter Bubbles, Echo Chambers, and Online News Consumption
 - [[fowler-2008-spread-happiness]] · Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study
 - [[foxcroft-2015-social-norms-alcohol]] · Social norms information for alcohol misuse in university and college students
+- [[french-2006-dutch-monetary-tulipmania]] · The Dutch Monetary Environment During Tulipmania
 - [[frey-2010-titanic-lusitania]] · Interaction of natural survival instincts and internalized social norms exploring the Titanic and Lusitania disasters
 - [[frey-2014-measuring-fund-herding]] · Measuring mutual fund herding - A structural approach
 - [[friend-1990-asch-misinterpretation]] · A puzzling misinterpretation of the Asch 'conformity' study
@@ -681,6 +694,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[gausby-2015-microsoft-attention-spans]] · Attention spans (Consumer Insights, Microsoft Canada, Spring 2015)
 - [[gee-2017-paradox-weak-ties]] · The paradox of weak ties in 55 countries
 - [[gee-2017-strong-ties-job-finding]] · Social Networks and Labor Markets: How Strong Ties Relate to Job Finding on Facebook's Social Network
+- [[gershon-2012-wtc-evacuation-study]] · The World Trade Center evacuation study: Factors associated with initiation and length of time for evacuation
 - [[gigerenzer-1996-narrow-norms]] · On narrow norms and vague heuristics: A reply to Kahneman and Tversky
 - [[gigerenzer-2004-dread-risk]] · Dread Risk, September 11, and Fatal Traffic Accidents
 - [[girard-1961-deceit-desire-novel]] · Deceit, Desire, and the Novel: Self and Other in Literary Structure
@@ -703,6 +717,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[greenhalgh-2004-diffusion-service-organizations]] · Diffusion of Innovations in Service Organizations: Systematic Review and Recommendations
 - [[greenwald-1991-subliminal-audiotapes]] · Double-Blind Tests of Subliminal Self-Help Audiotapes
 - [[greenwood-2019-bubbles-for-fama]] · Bubbles for Fama
+- [[griffin-2011-tech-bubble]] · Who Drove and Burst the Tech Bubble?
 - [[griggs-2015-genovese-textbooks]] · The Kitty Genovese Story in Introductory Psychology Textbooks: Fifty Years Later
 - [[grimm-2013-european-disasters]] · Behavioural, emotional, and cognitive responses in European disasters: results of survivor interviews
 - [[grinberg-2019-fake-news-twitter]] · Fake news on Twitter during the 2016 U.S. presidential election
@@ -734,6 +749,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[helbing-2005-self-organized-pedestrian]] · Self-Organized Pedestrian Crowd Dynamics: Experiments, Simulations, and Design Solutions
 - [[helbing-2007-crowd-disasters]] · Dynamics of Crowd Disasters: An Empirical Study
 - [[helbing-2012-love-parade]] · Crowd Disasters as Systemic Failures: Analysis of the Love Parade Disaster
+- [[henein-2008-crowds-made-of-people]] · Crowds are made of people: human factors in microscopic crowd models
 - [[henrich-1998-conformist-transmission]] · The Evolution of Conformist Transmission and the Emergence of Between-Group Differences
 - [[henrich-2001-evolution-of-prestige]] · The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission
 - [[hertwig-2004-decisions-from-experience]] · Decisions from Experience and the Effect of Rare Events in Risky Choice
@@ -744,12 +760,17 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[holbrook-2011-unconscious-vigilance]] · Unconscious vigilance: Worldview defense without adaptations for terror, coalition, or uncertainty management
 - [[hollander-2017-normalizing-trust]] · Normalizing trust: Participants' immediately post-hoc explanations of behaviour in Milgram's 'obedience' experiments
 - [[holley-1975-voter-model]] · Ergodic Theorems for Weakly Interacting Infinite Systems and the Voter Model
+- [[home-office-2006-london-bombings-account]] · Report of the Official Account of the Bombings in London on 7th July 2005
+- [[home-office-2011-disorder-overview]] · An Overview of Recorded Crimes and Arrests Resulting from Disorder Events in August 2011
 - [[hommes-2013-reflexivity-expectations-feedback]] · Reflexivity, expectations feedback and almost self-fulfilling equilibria: economic theory, empirical evidence and laboratory experiments
 - [[hong-2000-analysts-career-concerns]] · Security Analysts' Career Concerns and Herding of Earnings Forecasts
 - [[hopkins-2015-explaining-effervescence]] · Explaining effervescence: Investigating the relationship between shared social identity and positive experience in crowds
+- [[hoppit-2002-myths-south-sea-bubble]] · The Myths of the South Sea Bubble
 - [[hornsey-2008-historical-review]] · Social Identity Theory and Self-categorization Theory: A Historical Review
 - [[horton-1956-para-social-interaction]] · Mass Communication and Para-Social Interaction: Observations on Intimacy at a Distance
 - [[hou-2020-replicating-anomalies]] · Replicating Anomalies
+- [[house-of-commons-1721-committee-of-secrecy]] · The Several Reports of the Committee of Secrecy to the Honourable House of Commons, Relating to the Late South-Sea Directors, &c.
+- [[house-of-commons-1980-bristol-disturbance]] · Bristol (Disturbance): statement by the Secretary of State for the Home Department, House of Commons, 3 April 1980
 - [[hovland-1951-source-credibility]] · The Influence of Source Credibility on Communication Effectiveness
 - [[hsieh-2009-human-stampedes-epidemiology]] · Epidemiological Characteristics of Human Stampedes
 - [[huang-2015-sentiment-aligned]] · Investor Sentiment Aligned: A Powerful Predictor of Stock Returns
@@ -758,7 +779,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hung-2001-cascades-replication]] · Information Cascades: Replication and an Extension to Majority Rule and Conformity-Rewarding Institutions
 - [[hvidkjaer-2008-small-trades]] · Small Trades and the Cross-Section of Stock Returns
 - [[isenberg-1986-group-polarization-meta]] · Group polarization: A critical review and meta-analysis
-- [[iyengar-2012-affect-not-ideology]] · Affect, Not Ideology
+- [[iyengar-2012-affect-not-ideology]] · Affect, Not Ideology: A Social Identity Perspective on Polarization
 - [[jachimowicz-2019-default-effects-meta-analysis]] · When and why defaults influence decisions: a meta-analysis of default effects
 - [[janis-1982-groupthink]] · Groupthink: Psychological Studies of Policy Decisions and Fiascoes
 - [[jayles-2017-social-information]] · How social information can improve estimation accuracy in human groups
@@ -769,6 +790,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[johnson-1979-valence-of-cues]] · Deindividuation and valence of cues: Effects on prosocial and antisocial behavior
 - [[johnson-1987-who-concert]] · Panic at "The Who Concert Stampede": An Empirical Assessment
 - [[johnson-1994-continued-influence]] · Sources of the continued influence effect: When misinformation in memory affects later inferences
+- [[jones-2017-hillsborough-families]] · The patronising disposition of unaccountable power: A report to ensure the pain and suffering of the Hillsborough families is not repeated
 - [[jordan-2016-third-party-punishment-signal]] · Third-party punishment as a costly signal of trustworthiness
 - [[jussim-2015-stereotype-accuracy]] · Stereotype (In)Accuracy in Perceptions of Groups and Individuals
 - [[kadivar-2018-unarmed-collective-violence]] · Sticks, Stones, and Molotov Cocktails: Unarmed Collective Violence and Democratization
@@ -793,6 +815,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[kruglanski-2014-significance-quest]] · The Psychology of Radicalization and Deradicalization: How Significance Quest Impacts Violent Extremism
 - [[krumme-2012-quantifying-social-influence]] · Quantifying Social Influence in an Online Cultural Market
 - [[kubler-2004-limited-depth-reasoning]] · Limited Depth of Reasoning and Failure of Cascade Formation in the Laboratory
+- [[kuligowski-2011-wtc-pre-evacuation]] · Terror Defeated: Occupant Sensemaking, Decision-Making and Protective Action in the 2001 World Trade Center Disaster
 - [[kumar-2006-retail-sentiment-comovement]] · Retail Investor Sentiment and Return Comovements
 - [[kumkale-2004-sleeper-effect-meta]] · The Sleeper Effect in Persuasion: A Meta-Analytic Review
 - [[kuran-1991-now-out-of-never]] · Now out of Never: The Element of Surprise in the East European Revolution of 1989
@@ -812,6 +835,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[liebst-2019-cctv-bystander]] · Social relations and presence of others predict bystander intervention: Evidence from violent incidents captured on CCTV
 - [[liebst-2019-sources-effervescence]] · Exploring the Sources of Collective Effervescence: A Multilevel Study
 - [[lohmann-1994-informational-cascades]] · The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989-91
+- [[london-assembly-2006-7-july-review]] · Report of the 7 July Review Committee
 - [[lorenz-spreen-2019-accelerating-attention]] · Accelerating dynamics of collective attention
 - [[lowenthal-1949-prophets-deceit]] · Prophets of Deceit: A Study of the Techniques of the American Agitator
 - [[luo-2018-agenda-setting-meta]] · A Meta-Analysis of News Media's Public Agenda-Setting Effects, 1972-2015
@@ -838,6 +862,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mccombs-1972-agenda-setting]] · The Agenda-Setting Function of Mass Media
 - [[mcdougall-1920-group-mind]] · The Group Mind: A Sketch of the Principles of Collective Psychology with Some Attempt to Apply Them to the Interpretation of National Life and Character
 - [[mcelreath-2008-payoff-frequency-strategies]] · Beyond existence and aiming outside the laboratory: estimating frequency-dependent and pay-off-biased social learning strategies
+- [[mcgrattan-2004-irving-fisher-right]] · The 1929 Stock Market: Irving Fisher Was Right
 - [[mcguire-1961-belief-defense-immunity]] · The relative efficacy of various types of prior belief-defense in producing immunity against persuasion
 - [[mclean-2016-academic-research-predictability]] · Does Academic Research Destroy Stock Return Predictability?
 - [[mcphail-1983-gatherings]] · Individual and Collective Behaviors Within Gatherings, Demonstrations, and Riots
@@ -851,6 +876,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[merton-1948-self-fulfilling-prophecy]] · The Self-Fulfilling Prophecy
 - [[merton-1968-matthew-effect]] · The Matthew Effect in Science
 - [[meyer-2004-protest-opportunities]] · Protest and Political Opportunities
+- [[mian-2009-mortgage-credit-expansion]] · The Consequences of Mortgage Credit Expansion: Evidence from the U.S. Mortgage Default Crisis
 - [[milgram-1963-behavioral-study]] · Behavioral Study of obedience
 - [[milgram-1969-drawing-power-crowds]] · Note on the drawing power of crowds of different size
 - [[minsky-1986-stabilizing-unstable-economy]] · Stabilizing an Unstable Economy
@@ -873,6 +899,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[myers-1976-group-polarization]] · The group polarization phenomenon
 - [[nagin-2017-procedural-justice-compliance]] · Procedural Justice and Legal Compliance
 - [[nassauer-2019-situational-breakdowns]] · Situational Breakdowns: Understanding Protest Violence and Other Surprising Outcomes
+- [[national-commission-2004-911-report]] · The 9/11 Commission Report: Final Report of the National Commission on Terrorist Attacks Upon the United States
 - [[navajas-2018-debates]] · Aggregated knowledge from a small number of debates outperforms the wisdom of large crowds
 - [[nelson-2018-small-disloyal-fake-news-audience]] · The small, disloyal fake news audience: The role of audience availability in fake news consumption
 - [[neville-2011-experience-collective-participation]] · The experience of collective participation: shared identity, relatedness and emotionality
@@ -883,6 +910,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[novelli-2013-crowdedness-identification]] · Crowdedness Mediates the Effect of Social Identification on Positive Emotion in a Crowd: A Survey of Two Crowd Events
 - [[nyhan-2010-when-corrections-fail]] · When Corrections Fail: The Persistence of Political Misperceptions
 - [[odonnell-2018-professor-priming-rrr]] · Registered Replication Report: Dijksterhuis and van Knippenberg (1998)
+- [[ofek-2003-dotcom-mania]] · DotCom Mania: The Rise and Fall of Internet Stock Prices
 - [[ogorman-1986-discovery-pluralistic-ignorance]] · The discovery of pluralistic ignorance: An ironic lesson
 - [[oliver-1985-critical-mass]] · A Theory of the Critical Mass. I. Interdependence, Group Heterogeneity, and the Production of Collective Action
 - [[orben-2019-adolescent-wellbeing-digital-technology]] · The association between adolescent well-being and digital technology use
@@ -895,8 +923,10 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[park-2018-long-range-ties]] · The strength of long-range ties in population-scale social networks
 - [[parkinson-2009-affecting-others]] · Affecting Others: Social Appraisal and Emotion Contagion in Everyday Decision Making
 - [[parkinson-2011-interpersonal-emotion-transfer]] · Interpersonal Emotion Transfer: Contagion and Social Appraisal
+- [[pastor-2006-nasdaq-bubble]] · Was there a Nasdaq bubble in the late 1990s?
 - [[pastor-2015-faster-is-slower]] · Experimental proof of faster-is-slower in systems of frictional particles flowing through constrictions
 - [[peisakhin-2018-russian-television-ukraine]] · Electoral Effects of Biased Media: Russian Television in Ukraine
+- [[peplow-2018-public-inquiries-bristol-riot]] · 'A Tactical Manoeuvre to Apply Pressure': Race and the Role of Public Inquiries in the 1980 Bristol 'Riot'
 - [[perrin-1981-asch-child-of-time]] · Independence or conformity in the Asch experiment as a reflection of cultural and situational factors
 - [[perry-2019-credibility-incredulity]] · Credibility and Incredulity in Milgram's Obedience Experiments: A Reanalysis of an Unpublished Test
 - [[petty-1986-elaboration-likelihood-model]] · The Elaboration Likelihood Model of Persuasion
@@ -908,8 +938,11 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[pooley-2013-panic-myth]] · The Myth of the War of the Worlds Panic
 - [[pratkanis-1992-cargo-cult-subliminal]] · The Cargo-Cult Science of Subliminal Persuasion
 - [[prentice-1993-pluralistic-ignorance]] · Pluralistic ignorance and alcohol use on campus: Some consequences of misperceiving the social norm
+- [[pretorius-2013-love-parade-modelling]] · Large crowd modelling: an analysis of the Duisburg Love Parade disaster
 - [[quarantelli-1954-panic]] · The Nature and Conditions of Panic
 - [[ranehill-2015-power-posing-robustness]] · Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women
+- [[rappoport-1993-bubble-1929]] · Was There a Bubble in the 1929 Stock Market?
+- [[reicher-1985-psychological-theory-intergroup]] · Psychological Theory as Intergroup Perspective: A Comparative Analysis of 'Scientific' and 'Lay' Accounts of Crowd Events
 - [[reicher-1995-side-model]] · A Social Identity Model of Deindividuation Phenomena
 - [[reicher-1996-battle-westminster]] · 'The Battle of Westminster': developing the social identity model of crowd behaviour in order to explain the initiation and development of collective conflict
 - [[reicher-2001-crowd-dynamics]] · The Psychology of Crowd Dynamics
@@ -918,16 +951,20 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[reicher-2007-knowledge-based-policing]] · Knowledge-Based Public Order Policing: Principles and Practice
 - [[reicher-2012-working-toward-experimenter]] · Working Toward the Experimenter: Reconceptualizing Obedience Within the Milgram Paradigm as Identification-Based Followership
 - [[rennung-2016-synchrony-prosociality-meta]] · Prosocial Consequences of Interpersonal Synchrony: A Meta-Analysis
+- [[richardson-2013-stock-market-crash-1929]] · Stock Market Crash of 1929
 - [[roider-2016-reputational-herding-lab]] · Reputational Herding in Financial Markets: A Laboratory Experiment
 - [[romero-2011-hashtag-diffusion]] · Differences in the mechanics of information diffusion across topics: idioms, political hashtags, and complex contagion on Twitter
 - [[rosenbusch-2019-emotion-transfer-youtube]] · Multilevel Emotion Transfer on YouTube: Disentangling the Effects of Emotional Contagion and Homophily on Video Audiences
 - [[rosenthal-1964-thirty-eight-witnesses]] · Thirty-Eight Witnesses
 - [[rost-2016-online-firestorms]] · Digital Social Norm Enforcement: Online Firestorms in Social Media
 - [[rubin-1998-self-esteem-hypothesis]] · Social Identity Theory's Self-Esteem Hypothesis: A Review and Some Suggestions for Clarification
+- [[rubin-2005-london-bombings-stress]] · Psychological and behavioural reactions to the bombings in London on 7 July 2005: cross sectional survey of a representative sample of Londoners
 - [[ruck-2019-ira-twitter-polls]] · Internet Research Agency Twitter activity predicted 2016 U.S. election polls
+- [[salamati-2016-mina-stampede-intervention]] · Hajj Stampede in Mina, 2015: Need for Intervention
 - [[salganik-2008-leading-herd-astray]] · Leading the Herd Astray: An Experimental Study of Self-fulfilling Prophecies in an Artificial Cultural Market
 - [[salganik-2009-web-experiments-cultural-markets]] · Web-Based Experiments for the Study of Collective Social Dynamics in Cultural Markets
 - [[satyanath-2017-bowling-for-fascism]] · Bowling for Fascism: Social Capital and the Rise of the Nazi Party
+- [[saudi-moh-2015-mina-statements]] · Al-Falih: The Stampede Was Tragic, All Cases Transferred to Mina's Hospitals, Hospitals Ready to Receive More Patients (Ministry of Health news release, 24 September 2015)
 - [[sawaoka-2018-paradox-viral-outrage]] · The Paradox of Viral Outrage
 - [[scharfstein-1990-herd-behavior-investment]] · Herd Behavior and Investment
 - [[scheibehenne-2016-towel-reuse-synthesis]] · Bayesian Evidence Synthesis Can Reconcile Seemingly Inconsistent Results: The Case of Hotel Towel Reuse
@@ -939,10 +976,13 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[schularick-2012-credit-booms-gone-bust]] · Credit Booms Gone Bust: Monetary Policy, Leverage Cycles, and Financial Crises, 1870-2008
 - [[schultz-2007-power-social-norms]] · The Constructive, Destructive, and Reconstructive Power of Social Norms
 - [[schweingruber-2005-crowd-myths]] · The Madding Crowd Goes to School: Myths about Crowds in Introductory Sociology Textbooks
+- [[scraton-2013-legacy-hillsborough]] · The legacy of Hillsborough: liberating truth, challenging power
+- [[sec-2003-global-research-settlement]] · Ten of Nation's Top Investment Firms Settle Enforcement Actions Involving Conflicts of Interest Between Research and Investment Banking (Press Release 2003-54)
 - [[selb-2018-hitler-speeches]] · Examining a Most Likely Case for Strong Campaign Effects: Hitler's Speeches and the Rise of the Nazi Party, 1927-1933
 - [[seyfried-2005-fundamental-diagram]] · The fundamental diagram of pedestrian movement revisited
 - [[shalizi-2011-homophily-contagion]] · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies
 - [[shanks-2013-priming-intelligent-behavior]] · Priming Intelligent Behavior: An Elusive Phenomenon
+- [[sheppard-2006-panic-prone-public]] · Viewpoint: Terrorism and Dispelling the Myth of a Panic Prone Public
 - [[shiwakoti-2019-obstacle-near-exit]] · A review on the performance of an obstacle near an exit on pedestrian crowd evacuation
 - [[shleifer-1992-liquidation-values]] · Liquidation Values and Debt Capacity: A Market Equilibrium Approach
 - [[shleifer-1997-limits-of-arbitrage]] · The Limits of Arbitrage
@@ -970,6 +1010,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[stephan-2008-why-civil-resistance-works]] · Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict
 - [[stott-1998-how-conflict-escalates]] · How Conflict Escalates: The Inter-Group Dynamics of Collective Football Crowd 'Violence'
 - [[stott-2008-tackling-hooliganism]] · Tackling Football Hooliganism: A Quantitative Study of Public Order, Policing and Crowd Psychology
+- [[stott-2017-tottenham-hackney-riots]] · On the Role of a Social Identity Analysis in Articulating Structure and Collective Action: The 2011 Riots in Tottenham and Hackney
 - [[stott-2018-normative-dimensions-riot]] · The evolving normative dimensions of 'riot': Towards an elaborated social identity explanation
 - [[strandberg-2017-like-minded-deliberation-norms]] · Do discussions in like-minded groups necessarily lead to more extreme opinions? Deliberative democracy and group polarization
 - [[straus-2007-hate-radio]] · What Is the Relationship between Hate Radio and Violence? Rethinking Rwanda's "Radio Machete"
@@ -980,6 +1021,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tajfel-1971-social-categorization]] · Social categorization and intergroup behaviour
 - [[tannenbaum-2015-fear-appeals-meta]] · Appealing to fear: A meta-analysis of fear appeal effectiveness and theories
 - [[tarde-1890-laws-of-imitation]] · The Laws of Imitation
+- [[temin-2004-riding-south-sea-bubble]] · Riding the South Sea Bubble
 - [[templeton-2018-walking-together]] · Walking together: behavioural signatures of psychological crowds
 - [[tetlock-1992-groupthink-test]] · Assessing political group dynamics: A test of the groupthink model
 - [[tetlock-2005-expert-political-judgment]] · Expert Political Judgment: How Good Is It? How Can We Know?
@@ -997,6 +1039,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tversky-1974-heuristics-biases]] · Judgment under Uncertainty: Heuristics and Biases
 - [[tversky-1981-framing-decisions]] · The Framing of Decisions and the Psychology of Choice
 - [[ugander-2012-structural-diversity]] · Structural diversity in social contagion
+- [[vakili-2016-mina-news-discourse]] · Discourse and Ideology Variation: A Critical Functional Approach To Mina Stampede News Reports
 - [[van-de-rijt-2014-success-breeds-success]] · Field experiments of success-breeds-success dynamics
 - [[van-de-rijt-2019-self-correcting]] · Self-Correcting Dynamics in Social Influence Processes
 - [[van-den-bulte-1997-bass-estimation-bias]] · Bias and Systematic Change in the Parameter Estimates of Macro-Level Diffusion Models
@@ -1007,6 +1050,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[van-knippenberg-2013-charisma-critique]] · A Critical Assessment of Charismatic-Transformational Leadership Research: Back to the Drawing Board?
 - [[vanderweele-2011-sensitivity-contagion]] · Sensitivity Analysis for Contagion Effects in Social Networks
 - [[vanzomeren-2008-simca]] · Toward an integrative social identity model of collective action: A quantitative research synthesis of three socio-psychological perspectives
+- [[ventre-1981-crowd-ingress]] · Crowd ingress to places of assembly: summary and proceedings of an experts' workshop
 - [[verma-2014-expression-of-concern-kramer]] · Editorial Expression of Concern: Experimental evidence of massive-scale emotional contagion through social networks
 - [[voigtlander-2015-nazi-indoctrination]] · Nazi indoctrination and anti-Semitic beliefs in Germany
 - [[von-rueden-2016-status-reproductive-success]] · Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy
@@ -1022,6 +1066,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[weng-2012-competition-memes-attention]] · Competition among memes in a world with limited attention
 - [[weng-2013-virality-community]] · Virality Prediction and Community Structure in Social Networks
 - [[wermers-1999-mutual-fund-herding]] · Mutual Fund Herding and the Impact on Stock Prices
+- [[white-1990-boom-crash-1929]] · The Stock Market Boom and Crash of 1929 Revisited
 - [[wilson-1993-source-effects-meta]] · Source effects in communication and persuasion research: A meta-analysis of effect size
 - [[wimmer-2010-beyond-racial-homophily]] · Beyond and Below Racial Homophily: ERG Models of a Friendship Network Documented on Facebook
 - [[windrum-2007-empirical-validation-abm]] · Empirical Validation of Agent-Based Models: Alternatives and Prospects
@@ -1039,7 +1084,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (277)
+### Sources: frontier-2020s (293)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1114,14 +1159,18 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[chenoweth-2020-three-point-five-rule]] · Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule
 - [[chenoweth-2023-role-of-violence]] · The Role of Violence in Nonviolent Resistance
 - [[chiossi-2023-short-form-videos-prospective-memory]] · Short-Form Videos Degrade Our Capacity to Retain Intentions: Effect of Context Switching On Prospective Memory
+- [[choi-2024-itaewon-victim-blaming]] · Victims of the Itaewon crowd crush died twice: The role of justice beliefs (general vs. personal) and fatalism in predicting victim-blaming
+- [[choi-2025-itaewon-bystander-cpr]] · Bystander cardiopulmonary resuscitation and outcomes of mass cardiac arrests caused by a crowd crush
 - [[chu-2020-causal-limits-arbitrage]] · The Causal Effect of Limits to Arbitrage on Asset Pricing Anomalies
 - [[chu-2026-anonymity-cyber-aggression]] · Anonymity, Online Disinhibition, and Cyber Aggression: A Systematic Review and Meta-Analysis
 - [[cinelli-2020-covid-infodemic]] · The COVID-19 social media infodemic
 - [[cinelli-2021-echo-chamber-effect]] · The echo chamber effect on social media
+- [[cipriani-2024-tracing-bank-runs]] · Tracing Bank Runs in Real Time
 - [[coles-2022-many-smiles]] · A multi-lab test of the facial feedback hypothesis by the Many Smiles Collaboration
 - [[cologna-2025-trust-scientists-68-countries]] · Trust in scientists and their role in society across 68 countries
 - [[conelea-2022-call-for-caution]] · A call for caution: 'stop that' sentiments threaten tic research, healthcare and advocacy
 - [[cookson-2023-echo-chambers]] · Echo Chambers
+- [[cookson-2026-social-media-bank-run]] · Social media as a bank run catalyst
 - [[coppock-2020-political-advertising]] · The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments
 - [[corcoran-2020-goal-contagion-null]] · When your goals inspire my goals: the role of effort, personal value, and inference in goal contagion
 - [[costello-2025-just-the-facts]] · Just the facts: How dialogues with AI reduce conspiracy beliefs
@@ -1153,6 +1202,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[everall-2025-pareto-tipping]] · The Pareto effect in tipping social networks: from minority to majority
 - [[fang-2025-chatbot-psychosocial-rct]] · How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study
 - [[fatfouta-2021-collective-narcissism-replication]] · Collective narcissism and explicit and implicit collective self-esteem revisited: A preregistered replication and extension
+- [[federal-reserve-2023-svb-review]] · Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank
 - [[feliciani-2023-crowd-accident-trends]] · Trends in Crowd Accidents Based on an Analysis of Press Reports
 - [[ferguson-2025-social-media-experiments]] · Do social media experiments prove a link with mental health: A methodological and meta-analytic review
 - [[fichera-2022-mass-formation-fact-check]] · FACT FOCUS: Unfounded theory used to dismiss COVID measures
@@ -1163,6 +1213,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[frey-2021-sequential-wisdom]] · Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making
 - [[gallup-2026-confidence-institutions]] · Confidence in Institutions (Gallup Historical Trends)
 - [[genschow-2021-door-in-the-face-replication]] · Does social psychology persist over half a century? A direct replication of Cialdini et al.'s (1975) classic door-in-the-face technique
+- [[gerlach-2021-loveparade-ursachen]] · Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010
 - [[goldstein-2024-ai-generated-propaganda]] · How persuasive is AI-generated propaganda?
 - [[gonzalez-bailon-2021-bots-less-central]] · Bots are less central than verified accounts during contentious political events
 - [[gorton-2020-good-booms-bad-booms]] · Good Booms, Bad Booms
@@ -1188,6 +1239,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[holland-2021-facial-mimicry-meta]] · Facial mimicry, empathy, and emotion recognition: a meta-analysis of correlations
 - [[holliday-2025-depolarization-hard]] · Why depolarization is hard: Evaluating attempts to decrease partisan animosity in America
 - [[hosseinmardi-2021-radical-content-youtube]] · Examining the consumption of radical content on YouTube
+- [[house-oversight-2021-astroworld-letter]] · Maloney, Comer Lead Members in Launching Bipartisan Investigation into Live Nation's Role in Astroworld Tragedy
 - [[hsieh-2020-attention-herding]] · Retail investor attention and herding behavior
 - [[huang-2023-ai-persuasion-meta-analysis]] · Is artificial intelligence more persuasive than humans? A meta-analysis
 - [[hull-2021-tics-tiktok]] · Tics and TikTok: Functional Tics Spread Through Social Media
@@ -1196,6 +1248,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ivandic-2024-football-alcohol-domestic-abuse]] · Football, alcohol, and domestic abuse
 - [[jacobs-2020-anomalies-across-globe]] · Anomalies across the globe: Once public, no longer existent?
 - [[jahani-2023-long-ties-prosperity]] · Long ties, disruptive life events, and economic prosperity
+- [[jiang-2024-bank-fragility-2023]] · Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs?
 - [[jones-2025-retail-trading-china]] · Retail Trading and Return Predictability in China
 - [[juul-2021-cascade-size-matching]] · Comparing information diffusion mechanisms by matching on cascade size
 - [[kakhbod-2023-finfluencers]] · Finfluencers
@@ -1215,6 +1268,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[kwon-2022-team-identification-meta-analysis]] · Relationship Between Team Identification and Consumption Behaviors: Using a Meta-Analysis
 - [[kyrychenko-2024-social-identity-ukraine]] · Social identity correlates of social media engagement before and after the 2022 Russian invasion of Ukraine
 - [[laestadius-2022-replika-emotional-dependence]] · Too human and not human enough: A grounded theory analysis of mental health harms from emotional dependence on the social chatbot Replika
+- [[landgericht-duisburg-2020-loveparade-einstellung]] · Loveparade-Strafverfahren eingestellt: Presseerklärung vom 04.05.2020
 - [[lee-2025-complex-contagion-field-experiment]] · Complex Contagion in Social Networks: Causal Evidence from a Country-Scale Field Experiment
 - [[leitner-2022-ghost-games-home-advantage]] · The cauldron has cooled down: a systematic literature review on home advantage in football during the COVID-19 pandemic from a socio-economic and psychological perspective
 - [[lemahieu-2025-social-media-abstinence]] · The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis
@@ -1237,6 +1291,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[martin-gutierrez-2024-in-party-love]] · In-party love spreads more efficiently than out-party hate in online communities
 - [[martino-2022-functional-tic-registry]] · The spectrum of functional tic-like behaviours: Data from an international registry
 - [[marwick-2021-networked-harassment]] · Morally Motivated Networked Harassment as Normative Reinforcement
+- [[mehrvarz-2021-mina-trauma-management]] · Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede
 - [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
 - [[meyer-2024-street-epistemologist-chatbot]] · Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs
 - [[milli-2025-engagement-divisive-content]] · Engagement, user satisfaction, and the amplification of divisive content on social media
@@ -1246,6 +1301,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mrkva-2020-moderating-loss-aversion]] · Moderating Loss Aversion: Loss Aversion Has Moderators, But Reports of its Death are Greatly Exaggerated
 - [[mueller-vahl-2022-social-media-illness]] · Stop that! It's not Tourette's but a new type of mass sociogenic illness
 - [[muravyev-2025-anomalies-short-sale-costs]] · Anomalies and Their Short-Sale Costs
+- [[murray-2024-astroworld-crisis-management]] · The Astroworld tragedy as an argument for proactive crisis management
 - [[newburn-2021-urban-riot]] · The Causes and Consequences of Urban Riot and Unrest
 - [[nguyen-2025-short-form-video]] · Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use
 - [[ntontis-2020-emergent-groups]] · Endurance or decline of emergent groups following a flood disaster: Implications for community resilience
@@ -1288,21 +1344,25 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[st-onge-2023-nonlinear-bias]] · Nonlinear bias toward complex contagion in uncertain transmission settings
 - [[steffens-2021-leader-prototypicality]] · Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality
 - [[sternisko-2021-national-narcissism]] · National Narcissism predicts the Belief in and the Dissemination of Conspiracy Theories During the COVID-19 Pandemic: Evidence From 56 Countries
+- [[su-2024-itaewon-preventable]] · Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush
 - [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
 - [[sutin-2022-personality-change-pandemic]] · Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States
 - [[swire-thompson-2020-backfire-review]] · Searching for the backfire effect: Measurement and design considerations
 - [[szaszi-2022-no-large-consistent-nudge-effects]] · No reason to expect large and consistent effects of nudge interventions
 - [[tang-2026-short-form-video]] · Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis
 - [[terren-2021-echo-chambers-systematic-review]] · Echo Chambers on Social Media: A Systematic Review of the Literature
+- [[texas-task-force-2022-concert-safety]] · Report from the Texas Task Force on Concert Safety
 - [[thrul-2025-reanalysis-abstinence-length]] · Social media reduction or abstinence interventions are providing mental health benefits: Reanalysis of a published meta-analysis
 - [[tiratelli-2021-riot-patterns]] · Crowds, Police and Provocations: Temporal Patterns of Rioting in Britain, 1800-1939
 - [[tukachinsky-2020-parasocial-meta-analysis]] · Antecedents and Effects of Parasocial Relationships: A Meta-Analysis
+- [[un-hrc-2023-korea-concluding-observations]] · Concluding observations on the fifth periodic report of the Republic of Korea (CCPR/C/KOR/CO/5)
 - [[uscinski-2022-conspiracy-beliefs-over-time]] · Have beliefs in conspiracy theories increased over time?
 - [[valgardsson-2025-crisis-political-trust]] · A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019
 - [[valkenburg-2022-umbrella-review]] · Social media use and its impact on adolescent mental health: An umbrella review of the evidence
 - [[van-der-wal-2021-incident-videos]] · Evacuation behaviors and emergency communications: An analysis of real-world incident videos
 - [[vanumu-2020-human-stampedes-overview]] · Human stampedes at mass gatherings: An overview
 - [[varmann-2023-fusion-meta]] · How identity fusion predicts extreme pro-group orientations: A meta-analysis
+- [[vilanova-2025-astroworld-blame]] · Blaming Blackness: Travis Scott, the Astroworld concert tragedy, and news media's racialized search for responsibility
 - [[vohs-2021-ego-depletion-multisite]] · A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect
 - [[walasek-2024-loss-aversion-meta]] · A meta-analysis of loss aversion in risky contexts
 - [[wan-2025-reach-reinforcement]] · Diffusion of complex contagions is shaped by a trade-off between reach and reinforcement
@@ -1316,6 +1376,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[yu-2024-partisanship-social-media]] · Partisanship on Social Media: In-Party Love Among American Politicians, Greater Engagement with Out-Party Hate Among Ordinary Users
 - [[yudkin-2022-transformative-mass-gatherings]] · Prosocial correlates of transformative experiences at secular multi-day mass gatherings
 - [[zeif-2022-loss-aversion-small-losses]] · Loss aversion (simply) does not materialize for smaller losses
+- [[zhao-2020-love-parade-simulation]] · Assessing crowd management strategies for the 2010 Love Parade disaster using computer simulations and virtual reality
 - [[zhuravskaya-2020-political-effects-internet]] · Political Effects of the Internet and Social Media
 - [[zimbardo-2020-dehumanizing-environments]] · Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019)
 

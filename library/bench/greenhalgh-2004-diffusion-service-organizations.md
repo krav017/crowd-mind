@@ -21,6 +21,8 @@ last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+  redteam:
+    - "red-team 2026-12-13: record and abstract re-fetched at Crossref and OpenAlex; metadata and findings match; an unsupported superlative (broadest modern stocktake) and a claim about thin evidence that the abstract does not make were reworded"
 ---
 ## Thesis
 Spreading and sustaining an innovation inside service organizations depends on more than the traits of the innovation and of individual adopters. The review offers a compact, evidence-based model of diffusion in health service organizations and lists what is still unknown.
@@ -39,7 +41,7 @@ A systematic review of a wide, mixed literature on how innovations in health ser
 OpenAlex shows no retraction. The review is not a meta-analysis and gives no quantitative test of the adopter categories in [[rogers-2003-diffusion-innovations]]. Its model is offered for testing, by the authors' own statement. Its scope is health services, so transfer to consumer markets is unproven. For causal tests of the interpersonal part of diffusion theory, see [[banerjee-2013-diffusion-microfinance]]; for a failed re-test of a classic case, see [[van-den-bulte-2001-medical-innovation-revisited]].
 
 ## What it changes in the map
-It is the broadest modern stocktake of diffusion research outside marketing. It moves the card from a story about individual adopters toward organizational context, and it marks which parts of the theory rest on thin evidence.
+It is a wide systematic stocktake of diffusion research in health service organizations. It moves the card from a story about individual adopters toward organizational context, and it lists gaps where research is still needed. Whether it is the broadest such review was not checked.
 
 ## Cards that depend on it
 Diffusion of innovations.

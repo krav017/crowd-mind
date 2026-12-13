@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: OpenAlex record and abstract re-fetched; 41 participants, 3 weeks, volume, issue and pages confirmed; one finding was near the abstract's wording and was rewritten"
 ---
 ## Thesis
 In daily decisions, another person's anxiety or excitement shifts one's own. Part of the shift runs through changed judgments of the situation, as social appraisal theory predicts. Part does not, which points to a more direct route as well.
@@ -27,7 +32,7 @@ A diary study. 41 participants recorded decisions that involved other people ove
 
 ## Key findings
 - Own anxiety and excitement tracked the other person's perceived anxiety and excitement.
-- Risk and importance appraisals partly mediated the effect of the other's anxiety on own anxiety.
+- For anxiety, part of the link ran through how risky and how important the participant judged the decision to be.
 - The other's emotion still predicted own emotion after appraisals were controlled.
 - Transfer remained after also controlling for the participant's perception of the other's emotion, so explicit noticing is not required.
 - The abstract gives no coefficients. Not verified.

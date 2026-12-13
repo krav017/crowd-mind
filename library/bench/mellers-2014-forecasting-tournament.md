@@ -23,12 +23,13 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "Red-team re-audit 2026-12-13: OpenAlex and Europe PMC records re-fetched; metadata, the top 2% figure and all findings match the abstract. Minor fix: 'randomly assigned' is not in the abstract and the open copy could not be fetched, so the Method now says only what the opened pages support. Hauenstein 2024 abstract re-fetched; the critique is stated fairly."
 ---
 ## Thesis
 Forecast accuracy on world events can be raised by three behavioural steps: train people in probability, put them in teams, and group the best performers together.
 
 ## Method
-Field experiment inside a 2-year geopolitical forecasting tournament in which five university groups competed. This group randomly assigned forecasters to training and teaming conditions and, in year 2, placed the top 2% from year 1 in elite teams. Accuracy was scored on calibration and resolution. Record and abstract opened on OpenAlex. The number of forecasters is not in the abstract.
+Field experiment inside a 2-year geopolitical forecasting tournament in which five university groups competed. This group tested training and teaming conditions as experimental manipulations and, in year 2, placed the top 2% from year 1 in elite teams. Accuracy was scored on calibration and resolution. Record and abstract opened on OpenAlex. The number of forecasters and the assignment procedure are not in the abstract. Whether assignment was random was not verified on an opened page.
 
 ## Key findings
 - Probability training, team collaboration and tracking each improved calibration and resolution.

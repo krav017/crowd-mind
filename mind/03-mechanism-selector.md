@@ -9,9 +9,11 @@ last_checked: 2026-12-13
 ---
 # Mechanism selector
 
-Version 1. This file turns eight observable features into candidate mechanisms. It serves step 3 of [[01-reasoning-protocol]]. Mechanisms are named in plain text until the model cards exist. Empirical claims carry their seed ledger grade in backticks.
+Version 2. This file turns eight observable features into candidate model cards. It serves step 3 of [[01-reasoning-protocol]]. Every candidate is a link. Grades were read from the cards and ledger claims on the date above.
 
-The selector proposes candidates. It does not confirm them. Every candidate must pass the step 4 check and face the rivals in [[04-rival-explanations]].
+**Grade rule for this file.** Every card named below is `contested` unless a different grade follows it in backticks. That is the true state of the map. A candidate from this tree is a lead to test, never a finding.
+
+The selector proposes. It does not confirm. Every candidate must pass the step 4 check and face the rivals in [[04-rival-explanations]].
 
 ## How to use it
 
@@ -19,89 +21,103 @@ The selector proposes candidates. It does not confirm them. Every candidate must
 2. Walk the tree below. Collect every candidate you reach.
 3. Use the lookup table to see what else must be true for each one.
 4. Keep three to five candidates. Always carry common signal as a standing rival.
+5. Open each kept card before using it.
 
 ## Decision tree
 
 **1. Ambiguity**
 
 - If ambiguity is high:
-  - and others' choices are visible in sequence, then consider an **information cascade** (`solid` in theory and the lab, and fragile).
-  - and others' choices are visible but not ordered, then consider **informational social influence**: people use others as evidence (`solid`).
-  - and no one acts while each waits for a cue, then consider **pluralistic ignorance** and **diffusion of responsibility**. "Bystanders do nothing" is `contested` in the field.
-  - and others' choices are not visible, then favour **common signal**.
-- If ambiguity is low and people still follow a unanimous group, then consider **normative conformity** (`solid`; most responses stay independent).
+  - and others' choices are visible in sequence, consider [[informational-cascades]]. The lab core is `solid` ([[lab-cascades-form-but-subjects-under-follow]]); the field claim is not.
+  - and others' choices are visible but not ordered, consider [[informational-conformity]], [[social-proof]] and [[conformist-transmission]].
+  - and skill is hard to see, consider [[prestige-bias]] and [[source-credibility]].
+  - and no one acts while each waits for a cue, consider [[pluralistic-ignorance]] and [[bystander-intervention]].
+  - and others' choices are not visible, favour common signal.
+- If ambiguity is low and people still follow a unanimous group, consider [[normative-conformity]]. The narrow lab claim is `solid` ([[asch-minority-yields-to-wrong-majority]]): a minority of answers yield and most stay independent.
 
 **2. Visibility of others' choices**
 
-- If popularity counts are shown, then consider **cumulative advantage**: early leads grow (`solid`).
-- If public acts are visible but private views are hidden, then consider **preference falsification**.
-- If a small, consistent group is visibly committed to a new convention, then consider **tipping by a committed minority** (`solid` in experiments, open in the field).
+- If popularity counts are shown, consider [[cumulative-advantage]] and [[social-proof]].
+- If public acts are visible but private views are hidden, consider [[preference-falsification]], [[pluralistic-ignorance]] and [[spiral-of-silence-model]].
+- If a small group is visibly and consistently committed to a new convention, consider [[committed-minorities]] and [[minority-influence-and-conversion]]. No fixed share holds.
+- If people are told what others do or that a behaviour is growing, consider [[descriptive-and-injunctive-norms]] and [[dynamic-norms]].
 
 **3. Identity salience**
 
 - If a shared identity is active:
-  - then consider **social identity and norm-following** (`solid`).
-  - and an outgroup treats the whole crowd as hostile, then consider **escalation through perceived illegitimacy**.
-  - and the event is an emergency, then consider **collective resilience** (`solid`), not mass panic.
-  - and members are anonymous, then expect **stronger conformity to the local norm**, good or bad (`solid`). "Anonymity makes crowds antisocial" is `dead`.
+  - consider [[social-identity-model-of-crowds]] and [[self-categorization-theory]]. Favouring the in-group is `solid` ([[ingroup-and-outgroup]], `solid`).
+  - and an outgroup treats the whole crowd as dangerous, consider [[elaborated-social-identity-model]], [[riot-escalation]] and [[policing-legitimacy]].
+  - and a threat falls on everyone present, consider [[shared-fate]] and [[collective-resilience]] before any panic story. See [[panic-myth]].
+  - and members are anonymous, consider [[deindividuation-and-side]]: closer conformity to the local norm, good or bad.
+  - and a leader is followed, consider [[identity-leadership-model]] and [[engaged-followership]] before [[charisma]] or [[demagoguery]].
+  - and members accept high personal cost, consider [[identity-fusion]] and [[significance-quest]].
+  - and the event is a ritual gathering, consider [[collective-effervescence]], [[festival-crowds]], [[pilgrimage-crowds]] and [[sport-crowds]].
+- If no shared identity is active, drop the identity cards and look at information and incentives.
 
 **4. Cost of the behaviour**
 
-- If cost is low, then consider **simple contagion**: one exposure can be enough.
+- If cost is low, consider simple spread under [[simple-versus-complex-contagion]], and [[structural-virality]].
 - If cost is high:
-  - then consider **complex contagion**: several contacts must reinforce (`solid`).
-  - and people join at different levels of prior participation, then consider a **threshold model** of joining.
-  - and adoption came without reinforcement, then suspect incentives or selection.
+  - consider reinforcement under [[simple-versus-complex-contagion]]. The ledger claim [[complex-contagion]] is `contested`.
+  - and people join at different levels of prior participation, consider [[threshold-models]] and [[critical-mass]].
+  - and the act is protest, consider [[collective-action-framing]], [[resource-mobilization]], [[political-opportunity]] and [[networked-protest]].
+  - and adoption came without reinforcement, suspect incentives or selection.
 
 **5. Network clustering**
 
-- If clustering is high and the behaviour is costly, then complex contagion is plausible.
-- If clustering is high and views grow more uniform, then consider **echo-chamber reinforcement**. Its link to polarization is `contested`.
-- If clustering is low and spread is wide, then consider simple contagion or **broadcast** from one large source.
-- If similar people are linked, then raise the **homophily** rival before any contagion claim. Network contagion of traits such as obesity is `contested`.
+- If clustering is high and the behaviour is costly, reinforcement is plausible: [[clustering-and-weak-ties]].
+- If clustering is high and views grow more uniform, consider [[group-polarization]], [[echo-chambers]] and [[bounded-confidence-models]]. That most users are enclosed is `contested` ([[echo-chambers-enclose-most-users]]).
+- If clustering is low and spread is wide, consider simple spread, or broadcast through hubs: [[network-degree-and-hubs]], [[small-world-networks]] (`solid`).
+- If similar people are linked, raise [[homophily]] before any contagion claim. [[network-contagion-of-obesity-and-happiness]] is `contested` for this reason.
 
 **6. Speed**
 
 - If the change took minutes to hours:
-  - and it happened in a market, then consider **forced flows and liquidity cascades**.
-  - and it happened online, then consider **broadcast** or **algorithmic amplification**.
-  - and everyone moved at once, then favour **common signal**. Imitation needs time to pass from person to person.
-- If the change took days to weeks, then consider contagion, cascades or thresholds.
-- If the change took months to years, then consider **norm change** or, in markets, the build-up of a **mania**.
+  - and it happened in a market, consider [[forced-selling]], [[liquidity-cascades]] and [[short-squeezes]].
+  - and it happened online, consider broadcast ([[structural-virality]]) or [[engagement-ranking]].
+  - and it happened in a dense physical space, consider [[crowd-crush]] and [[crowd-density-and-flow]]. Collective motion at extreme density is `solid` ([[dense-crowds-move-collectively-without-intent]]).
+  - and everyone moved at once, favour common signal. Imitation needs time to pass between people.
+- If the change took days to weeks, consider [[informational-cascades]], [[threshold-models]], [[attention-economy]] and [[virality-drivers]].
+- If the change took months to years, consider [[diffusion-of-innovations]], [[bass-diffusion-model]], [[dynamic-norms]] or, in markets, [[minsky-kindleberger-anatomy]] and [[narrative-economics]].
 
 **7. Presence of forced actors**
 
-- If some actors were compelled, by margin calls, redemptions or mandates, then consider **forced selling or buying**, **squeezes** and **liquidity spirals** before any sentiment story.
-- If one actor's exit pushes others to exit, then consider a **run**.
-- If actors are judged against peers, then consider **reputational herding**.
-- If no one was forced, then sentiment and attention explanations stay open: **attention-driven buying** (`solid` for retail herds), **narrative spread** and **reflexivity**.
+- If some actors were compelled by margin, redemptions or mandates, consider [[forced-selling]], [[short-squeezes]], [[liquidity-cascades]] and [[positioning-and-crowding]] before any sentiment story.
+- If one actor's exit pushes others to exit, consider [[feedback-loops]] and [[reflexivity]].
+- If actors are judged against peers, consider [[reputational-herding]], [[analyst-herding]] and [[institutional-herding]].
+- If an authority gave instructions, consider [[obedience-to-authority]] and [[engaged-followership]]. [[automatic-obedience]] is `contested`.
+- If no one was forced, sentiment and attention stay open: [[attention-driven-trading]], [[retail-herding]], [[noise-traders]], [[market-reflexivity]], [[meme-stocks]], [[crypto-cycles]]. Ask why the move was not corrected: [[limits-to-arbitrage]].
 
 **8. Algorithmic mediation**
 
 - If a ranking system chose exposure:
-  - then consider **algorithmic amplification** of engaging content. Moral and outgroup-hostile content travels further (`solid`).
-  - and the agreeing accounts may not be independent people, then consider **synthetic consensus** (`hypothesis` at scale).
-- Shaped exposure is not changed belief. That step is `contested`.
+  - consider [[engagement-ranking]] and [[attention-economy]].
+  - and the content is moral or hostile, consider [[moral-outrage]], [[virality-drivers]] and [[pile-ons]].
+  - and the agreeing accounts may not be independent people, consider [[synthetic-consensus]] (`hypothesis`). Use [[detect-synthetic-consensus]].
+  - and false content is involved, consider [[misinformation-spread]]; for responses, [[debunking]] (`solid`) and [[prebunking]].
+  - and the app points users at the same items, consider [[trading-apps]] and [[finfluencers]].
+- Shaped exposure is not changed belief. [[algorithms-drive-polarization]] is `contested`.
 
 ## Lookup table
 
-| Feature observed | Candidate mechanisms | What else must be true |
+| Feature observed | Candidate cards | What else must be true |
 | --- | --- | --- |
-| High ambiguity | Informational influence; information cascade; pluralistic ignorance | People with good private information follow less. Behaviour reverses when clear public information arrives. |
-| Low ambiguity, unanimous group | Normative conformity | Conformity drops in private or when one ally dissents. |
-| Others' choices visible, with counts | Cumulative advantage; cascade | Early random leads predict final rank. Hiding the counts flattens outcomes. |
-| Public acts visible, private views hidden | Preference falsification; pluralistic ignorance | Anonymous surveys differ from public behaviour. Revealing true views shifts behaviour fast. |
-| Identity salient | Social identity norms; collective resilience; escalation through perceived illegitimacy | Behaviour is selective and matches group norms. Targets are not random. Members describe events as "we". |
-| High cost | Complex contagion; threshold joining | Adoption follows several adopting contacts, not one. Spread is clustered. |
-| Low cost | Simple contagion; broadcast | One exposure is enough. Long ties carry the spread. |
-| High clustering | Complex contagion; echo-chamber reinforcement; homophily (rival) | Adoption timing follows ties, after controlling for prior similarity. |
-| Very high speed | Forced flows; broadcast; common signal | A dated trigger precedes the move. There is no person-to-person chain. |
-| Forced actors present | Forced selling or buying; squeeze; run; liquidity spiral | Actors hit a known limit. The move ignores news. Part of it reverses when the forcing ends. |
-| Algorithmic mediation | Algorithmic amplification; cumulative advantage; synthetic consensus | Reach changes when ranking changes. Chronological feeds show a different pattern. Account checks pass or fail. |
+| High ambiguity | [[informational-conformity]]; [[informational-cascades]]; [[pluralistic-ignorance]]; [[prestige-bias]] | People who can check the answer alone follow less. The shift persists in private. Behaviour reverses when clear public information arrives. |
+| Low ambiguity, unanimous group | [[normative-conformity]] | Agreement drops on a private ballot or when one ally dissents. Most responses still stay independent. |
+| Others' choices visible, with counts | [[cumulative-advantage]]; [[social-proof]]; [[informational-cascades]] | Early arbitrary leads predict final rank. Hiding the counts flattens outcomes. Clear quality differences weaken the effect. |
+| Public acts visible, private views hidden | [[preference-falsification]]; [[pluralistic-ignorance]]; [[spiral-of-silence-model]] | Anonymous answers differ from public behaviour. Dissent is costly. Revealing true views shifts beliefs, and behaviour only sometimes. |
+| Identity salient | [[social-identity-model-of-crowds]]; [[collective-resilience]]; [[elaborated-social-identity-model]]; [[identity-leadership-model]] | Behaviour is selective and fits group norms. Targets are not random. Members say "we". Conflict follows treatment of the whole crowd as one. |
+| High cost | [[simple-versus-complex-contagion]]; [[threshold-models]]; [[critical-mass]]; [[committed-minorities]] | Adoption follows several adopting contacts, not one. Spread is clustered. Early joiners differ from late ones. |
+| Low cost | [[simple-versus-complex-contagion]]; [[structural-virality]]; [[network-degree-and-hubs]] | One exposure is enough. Most reach sits one step from a few large accounts. |
+| High clustering | [[clustering-and-weak-ties]]; [[group-polarization]]; [[echo-chambers]]; [[homophily]] (rival) | Adoption timing follows ties after controlling for prior similarity. Similarity did not come before the tie. |
+| Very high speed | [[forced-selling]]; [[liquidity-cascades]]; [[structural-virality]]; [[crowd-crush]] | A dated trigger precedes the move. There is no person-to-person chain. In a crush, density passed the point where people control their own movement. |
+| Forced actors present | [[forced-selling]]; [[short-squeezes]]; [[liquidity-cascades]]; [[reputational-herding]] | Actors hit a named constraint and cannot wait. No news about the asset arrived. The price recovers after the forcing ends. |
+| Algorithmic mediation | [[engagement-ranking]]; [[attention-economy]]; [[virality-drivers]]; [[synthetic-consensus]] (`hypothesis`) | Content mix differs from a time-ordered feed for the same user. Users did not arrive by search or subscription. Accounts pass or fail independence checks. |
 
 ## Limits of this version
 
 - Features interact. Collect candidates from every branch you reach.
 - Several mechanisms can run at once. Rank them; do not hunt for one winner.
-- The tree rests on seed grades and is rebuilt against verified cards at the next gate.
+- Almost every leaf is `contested`. The tree narrows the search. Only traces from step 4 raise confidence.
+- Classic cards are never candidates: [[le-bon-group-mind]], [[freud-leader-identification]] and [[bernays-engineering-consent]] are `dead`. [[canetti-crowd-types]], [[collective-euphoria]] and [[mimetic-desire]] are `hypothesis` and can be named only with their test.
 - Known selection errors are listed in [[07-failure-modes]].

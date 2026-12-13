@@ -1,0 +1,45 @@
+---
+id: reicher-1985-psychological-theory-intergroup
+type: source-note
+title: "Psychological Theory as Intergroup Perspective: A Comparative Analysis of 'Scientific' and 'Lay' Accounts of Crowd Events"
+authors: ["Reicher, Stephen", "Potter, Jonathan"]
+year: 1985
+venue: "Human Relations, 38(2), 167-189"
+doi_or_url: 10.1177/001872678503800206
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1177/001872678503800206
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: critique
+independence_group: social-identity-crowd-network
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Classic crowd psychology is popular partly because it sees the crowd the way outsiders do. The theory and the outsider share the same blind spots. People who were in the crowd describe the same event in different terms.
+
+## Method
+A comparison of two bodies of text. One is traditional crowd theory. The other is everyday accounts of the street disturbances in St Pauls, Bristol, in 1980, given by people outside the crowd and by people in it. The abstract gives no count of accounts. The paywalled full text was not read.
+
+## Key findings
+The abstract names five recurring errors in crowd psychology:
+- It cuts the crowd episode out of the conflict between groups that produced it.
+- It ignores the processes that unfold during the event.
+- It overstates how anonymous crowd members are.
+- It misses what crowd members want.
+- It dwells on the negative side of crowds.
+
+Outsider accounts of St Pauls showed these same errors. Crowd members stressed meaning, solidarity and positive feeling. The paper reports no statistics.
+
+## Replication and critique
+No retraction flag in OpenAlex. It is interpretive and shares an author and an event with [[reicher-1984-st-pauls]], so it is not independent support. A companion paper by the same pair analyses how "community" was used in accounts of the riot (DOI 10.1111/j.2044-8309.1987.tb00758.x, abstract read, no note yet). Participant accounts can also be self-serving; the abstract does not address that. Compare the official version in [[house-of-commons-1980-bristol-disturbance]]. No formal rebuttal was found on 2026-12-13.
+
+## What it changes in the map
+It explains why the "mad mob" picture persists: it matches the view from outside. Record who is describing a riot before trusting the description.
+
+## Cards that depend on it
+Critique of Le Bon. Outsider bias in riot accounts. Social identity model of crowd behaviour.

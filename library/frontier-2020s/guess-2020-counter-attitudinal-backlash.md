@@ -23,12 +23,13 @@ review:
   date: 2026-12-13
   fixes:
     - "reworded one bullet that sat too close to the abstract"
+    - "red-team 2026-12-13 (second pass): Method sentence on the samples repeated a 10-word run from the abstract; reworded. Record, abstract and corrigendum record re-fetched at OpenAlex and Crossref."
 ---
 ## Thesis
 Showing people evidence against their views does not push them further into those views. Backlash is much rarer than a loose reading of the literature suggests.
 
 ## Method
-Three survey experiments, abstract read via OpenAlex. Two ran on Mechanical Turk and one on a nationally representative sample. The paper first defines backlash formally and states how to measure it. Crossref dates the article online in November 2018 and in print in October 2020, and lists a corrigendum (DOI 10.1017/s0007123419000024) whose content was not opened. The abstract gives no participant counts.
+Three survey experiments, abstract read via OpenAlex. Two used Mechanical Turk workers. The third used a sample built to represent the national population. The paper first defines backlash formally and states how to measure it. Crossref dates the article online in November 2018 and in print in October 2020, and lists a corrigendum (DOI 10.1017/s0007123419000024) whose content was not opened. The abstract gives no participant counts.
 
 ## Key findings
 - No evidence of backlash in any of the three experiments.

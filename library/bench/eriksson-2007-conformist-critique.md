@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "red-team 2026-12-13: one finding sat too close to the abstract's wording and was rewritten; metadata and all other findings confirmed"
 ---
 ## Thesis
 The models that say evolution favours copying the majority depend on unrealistic assumptions. Remove them and a conformist rule loses to simply copying someone at random.
@@ -34,7 +35,7 @@ Two mathematical models, a literature review and a vignette study. The models dr
 - Culture evolved faster and was more useful in populations that picked variants at random than in conformist populations.
 - In genetic competition, the random strategy beat the conformist one unless cultural change was very slow, when the two coexisted.
 - The ability to judge a variant's quality mattered more than any frequency-based rule.
-- The review found neither strong empirical evidence nor a strong theoretical reason for a general conformist bias.
+- The literature review concludes that a general conformist bias lacks solid backing, both in the data and in game-theoretic argument.
 - The vignette study suggested people switch strategies by context.
 
 ## Replication and critique

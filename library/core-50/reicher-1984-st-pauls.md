@@ -18,6 +18,12 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  redteam:
+    - "2026-12-13 red-team re-audit: minor; the Haringey abstract speaks of the elaborated model and of earlier research in general, not of the 1984 account; sentence corrected"
+    - "2026-12-13 red-team re-audit, second pass: one phrase repeated the Tottenham abstract word for word; put in the note's own words"
 ---
 ## Thesis
 A riot has limits, and the limits have a social pattern. Who joins, what gets attacked and where the action stops all follow from how the crowd defines itself. Theories that treat rioters as isolated individuals who have lost control cannot explain those limits. A social identity account can.
@@ -33,7 +39,7 @@ A detailed case study of one event: the disturbances in the St Pauls district of
 - No effect sizes exist. This is a qualitative field study of a single riot.
 
 ## Replication and critique
-OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102). A single case cannot be replicated in the strict sense. The pattern was re-examined in later riots by overlapping author teams: Stott, Drury and Reicher on Tottenham and Hackney in 2011 (DOI 10.1093/bjc/azw036) and Stott and colleagues on Haringey (DOI 10.1002/ejsp.2376). The Tottenham and Hackney abstract argues that identity-based crowd dynamics were critically important. The Haringey abstract reports targets shifting from police to looting and says the result both confirms and extends the model, so the 1984 account did not cover target change. The evidence is one author's qualitative reading of one event, and the abstract gives no data sources. I found no failed replication or formal rebuttal in OpenAlex searches run on 2026-12-13, which is not proof that none exists. Independent confirmation by other labs is thin, so claims resting on this paper alone stay contested. See also [[postmes-1998-deindividuation]] for quantitative evidence on the same question, and [[reicher-2011-mad-mobs]].
+OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102). A single case cannot be replicated in the strict sense. The pattern was re-examined in later riots by overlapping author teams: Stott, Drury and Reicher on Tottenham and Hackney in 2011 (DOI 10.1093/bjc/azw036) and Stott and colleagues on Haringey (DOI 10.1002/ejsp.2376). The Tottenham and Hackney abstract argues that the riots cannot be understood without the identity dynamics of crowd interaction. The Haringey abstract reports targets shifting from police to looting. It says earlier research neglected how the form of a riot changes, and that the result confirms and extends the later elaborated model. It does not comment on the 1984 paper by name. The evidence is one author's qualitative reading of one event, and the abstract gives no data sources. I found no failed replication or formal rebuttal in OpenAlex searches run on 2026-12-13, which is not proof that none exists. Independent confirmation by other labs is thin, so claims resting on this paper alone stay contested. See also [[postmes-1998-deindividuation]] for quantitative evidence on the same question, and [[reicher-2011-mad-mobs]].
 
 ## What it changes in the map
 It proposes replacing "the mob loses its mind" with "the crowd follows an identity". It is the founding field study for the social identity model of crowd behaviour and the starting point for the later elaborated model.

@@ -1,0 +1,45 @@
+---
+id: cookson-2026-social-media-bank-run
+type: source-note
+title: "Social media as a bank run catalyst"
+authors: ["Cookson, J. Anthony", "Fox, Corbin", "Gil-Bazo, Javier", "Imbet, Juan F.", "Schiller, Christoph"]
+year: 2026
+venue: "Journal of Financial Economics, 176, 104218"
+doi_or_url: 10.1016/j.jfineco.2025.104218
+verified: true
+verified_via: https://ideas.repec.org/a/eee/jfinec/v176y2026ics0304405x25002260.html
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Twitter made the March 2023 bank runs worse. Banks that were already much discussed on Twitter lost more market value and more deposits, and the effect was strongest where classic run risk was already high.
+
+## Method
+An observational study of US banks around the Silicon Valley Bank run, using comprehensive Twitter data. It relates each bank's Twitter exposure before the run to stock losses and to deposit outflows in the first quarter of 2023,. The abstract was read on IDEAS/RePEc.
+
+## Key findings
+- Banks with high prior Twitter exposure lost 4.3 percentage points more stock market value in the run period.
+- Prior Twitter exposure combined with classic run risk predicts more severe runs and larger deposit outflows.
+- Hour by hour, heavy Twitter attention over the previous four hours predicts stock losses, mostly at banks with high run risk.
+- Negative sentiment in tweets does not amplify run risk.
+- Number of banks and tweets: not read on an opened page. Not verified.
+
+## Replication and critique
+- No retraction on the Crossref record. No independent replication was found.
+- The design is correlational. Banks with a Twitter-active client base differ in other ways.
+- Most outcomes are stock prices. Deposit data are quarterly, so the direct link from tweets to withdrawals is indirect.
+- [[cipriani-2024-tracing-bank-runs]] finds the runs were driven by large institutional depositors, which limits a story of a retail crowd stampeding online.
+
+## What it changes in the map
+It is the first measured test of the claim in [[federal-reserve-2023-svb-review]] that social media fuelled the run. It supports a catalyst role with a modest measured size.
+
+## Cards that depend on it
+None yet. Intended for the Silicon Valley Bank run 2023 case autopsy.

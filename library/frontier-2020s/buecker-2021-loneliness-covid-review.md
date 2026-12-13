@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: removed two time claims that are not in the opened abstract (within weeks; first months of 2020); 53 studies, N = 4,823, volume, issue and pages confirmed"
 ---
 ## Thesis
 Early research on pandemic loneliness was mostly too weak to show change. Where change could be measured, the answer depended on when the comparison point was taken.
@@ -36,11 +41,11 @@ Two parts, in volume 26, issue 4, pages 272 to 284. First, a systematic review o
 - No retraction on the OpenAlex record.
 - The later pooled estimate is a small rise: [[ernst-2022-loneliness-meta-analysis]].
 - The diary study asked people to compare with their own memory of earlier life. That is open to recall bias.
-- The review covers only the first months of 2020. It has no follow-up after restrictions ended.
+- The review covers only the early phase of the pandemic. The abstract gives no dates and no follow-up after restrictions ended.
 - The sample for the diary study is not described as representative in the abstract. Not verified.
 
 ## What it changes in the map
-It shows quick adaptation: the felt loss of contact eased within weeks. That counts against a strong residue claim for the general population. It also warns that the choice of baseline can create or erase an effect, which any test of lasting residue must control.
+It suggests adaptation: the felt loss of contact eased steadily over the study. The abstract does not give the study's length, so no time span is stated here. That counts against a strong residue claim for the general population. It also warns that the choice of baseline can create or erase an effect, which any test of lasting residue must control.
 
 ## Cards that depend on it
 Isolation residue; loneliness; adaptation to shocks; baseline effects.

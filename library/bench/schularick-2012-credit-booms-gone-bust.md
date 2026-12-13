@@ -27,6 +27,7 @@ review:
     - Removed "advanced economies" and "historians'", which the abstract does not state.
   redteam:
     - "red-team 2026-12-13: record and abstract re-fetched at OpenAlex; 14 countries and 1870-2008 confirmed; Bordo-Meissner and Baron-Verner-Xiong abstracts re-opened and match; one sentence reworded away from the Baron abstract; Minsky-Kindleberger attribution marked as not in the abstract"
+    - "red-team 2026-12-13 (second pass): record and abstract re-fetched at OpenAlex; numbers match; a loose phrase about the Greenwood comparison baseline corrected to match that note"
 ---
 ## Thesis
 Financial crises are not random accidents. They tend to follow periods of fast credit growth. The link to Minsky and Kindleberger is this repository's reading; the abstract does not name them. Policymakers who watch money and ignore credit miss the main warning sign.
@@ -42,7 +43,7 @@ The authors built a new long-run dataset of money, credit and macroeconomic indi
 
 ## Replication and critique
 - No retraction (OpenAlex record).
-- [[greenwood-2022-predictable-financial-crises]] confirms and sharpens the result with post-war data: credit growth plus asset-price growth gives a much higher crisis probability than either calm baseline.
+- [[greenwood-2022-predictable-financial-crises]] confirms and sharpens the result with post-war data: credit growth plus asset-price growth gives a much higher crisis probability than in normal times.
 - [[gorton-2020-good-booms-bad-booms]] is the main qualifier: many credit booms end without a crisis, so credit growth alone gives false alarms.
 - Crisis dating is disputed. The abstract of Bordo and Meissner (2016, NBER working paper, DOI 10.3386/w22059, opened via OpenAlex) says the leading crisis data sets differ. Baron, Verner and Xiong (2020, DOI 10.1093/qje/qjaa034, abstract opened via OpenAlex) built a separate chronology from bank equity falls in 46 countries from 1870 to 2016 and report that panics tend to follow large bank equity losses. On that reading the losses come first and the panic follows.
 - The sample covers 14 countries; the abstract does not describe them further. Crises are rare events, and crisis dates rest on judgment.

@@ -1,0 +1,42 @@
+---
+id: fcic-2011-financial-crisis-inquiry-report
+type: source-note
+title: "The Financial Crisis Inquiry Report: Final Report of the National Commission on the Causes of the Financial and Economic Crisis in the United States"
+authors: ["Financial Crisis Inquiry Commission"]
+year: 2011
+venue: "U.S. Government Publishing Office, official government edition (SuDoc Y 3.2:F 49/2/C 86)"
+doi_or_url: https://www.govinfo.gov/app/details/GPO-FCIC
+verified: true
+verified_via: https://www.govinfo.gov/wssearch/getContentDetail?packageId=GPO-FCIC
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.
+
+## Method
+A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings. The report was issued on 25 February 2011.
+
+## Key findings
+- The majority lists its conclusions as: the crisis was avoidable; regulation and supervision failed widely; governance and risk management failed at systemically important firms; excess borrowing and opacity made the system fragile; government was unprepared; accountability and ethics broke down.
+- Falling lending standards and the securitization pipeline spread the damage. Over-the-counter derivatives and credit rating agencies were essential contributors.
+- Fannie Mae and Freddie Mac contributed but were not a primary cause, in the majority's view.
+- Dollar figures in the report: the text layer of the PDF dropped digits when extracted. Not verified.
+
+## Replication and critique
+- Six commissioners adopted the report. Four dissented: Hennessey, Holtz-Eakin, Thomas and Wallison. The record says the volume holds 126 pages of dissenting views.
+- Academic work disputes parts of the lending story. [[mian-2009-mortgage-credit-expansion]] supports a credit-supply account. [[adelino-2016-middle-class-mortgage-crisis]] finds the boom and the defaults ran across all income groups. [[cheng-2014-wall-street-housing-bubble]] finds securitization insiders did not act as if they saw a bubble.
+
+## What it changes in the map
+It supplies the official timeline and the list of institutional actors for the housing-bubble case.
+
+## Cards that depend on it
+None yet. Intended for the US housing bubble 2008 case autopsy and the mania anatomy cards.

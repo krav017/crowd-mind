@@ -22,7 +22,8 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
-    - "none; record re-fetched and abstract compared with the note"
+    - "record re-fetched and abstract compared with the note"
+    - "red-team 2026-12-13: OpenAlex and Crossref re-fetched, five authors, pages and 10 episodes confirmed; one finding repeated the abstract's phrase and was rewritten"
 ---
 ## Thesis
 Janis sorted his historical cases correctly into good and bad decision processes, but his causal story is wrong in part. Cohesion and stress do not predict groupthink symptoms; faulty procedures do.
@@ -35,7 +36,7 @@ A quantitative test on historical cases, abstract read via OpenAlex. Coders desc
 - The causal model fared worse.
 - Group cohesiveness did not independently predict groupthink symptoms.
 - Situational stress did not either.
-- Structural and procedural faults of the organisation were a strong predictor.
+- What did predict the symptoms was how the organisation was set up and run: its structure and its procedures.
 - Little support for Janis's view that the Mayaguez and Iran rescue decisions were groupthink.
 
 ## Replication and critique

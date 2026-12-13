@@ -23,6 +23,8 @@ review:
   date: 2026-12-13
   fixes:
     - "reworded two findings that tracked the abstract"
+  redteam:
+    - "red-team 2026-12-13: counter-evidence sentence overgeneralised across three studies; replaced with what each linked note records"
 ---
 ## Thesis
 A long tradition says humans readily accept harmful messages. Mercier argues the opposite. A species that depends on communication should be vigilant, and the evidence shows it is. Mass communication changes minds far less than is commonly believed.
@@ -39,7 +41,7 @@ A narrative review. The first part covers experiments on how people evaluate mes
 - No numbers on the opened page.
 
 ## Replication and critique
-OpenAlex lists no retraction. The book [[mercier-2020-not-born-yesterday]] expands this article, so the two count as one source. Independent quantitative support comes from [[kalla-2018-minimal-persuasive-effects]], [[coppock-2020-political-advertising]] and [[shapiro-2021-tv-advertising]]. The counter-evidence is that media exposure has shifted votes and violence in some settings: [[dellavigna-2007-fox-news]], [[yanagizawa-drott-2014-propaganda-rwanda]], [[adena-2015-radio-nazis]]. Those effects are modest in size and depend on prior leanings, which fits the review's last point. A narrative review can select its cases, so treat it as argument and take sizes from the experiments.
+OpenAlex lists no retraction. The book [[mercier-2020-not-born-yesterday]] expands this article, so the two count as one source. Independent quantitative support comes from [[kalla-2018-minimal-persuasive-effects]], [[coppock-2020-political-advertising]] and [[shapiro-2021-tv-advertising]]. The counter-evidence is that media exposure has shifted votes and violence in some settings: [[dellavigna-2007-fox-news]], [[yanagizawa-drott-2014-propaganda-rwanda]], [[adena-2015-radio-nazis]]. The vote effect in the first is under one percentage point. The second attributes about 10% of the violence to one station, and its size is disputed. Only the third shows dependence on prior prejudice, which fits the review's last point. The Rwanda estimate is not small and is the hardest case for the review. A narrative review can select its cases, so treat it as argument and take sizes from the experiments.
 
 ## What it changes in the map
 It states the modern position against the hypodermic picture in [[lebon-1895-crowd]] and [[bernays-1928-propaganda]]: influence is conditional on trust and prior belief.

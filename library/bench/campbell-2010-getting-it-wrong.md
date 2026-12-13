@@ -24,6 +24,8 @@ review:
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (Open Library editions record for 2010; OpenAlex and Crossref for the 2016 edition; chapter 2 title and pages 26-43 confirmed at Crossref)"
     - "limit kept visible: chapter text not read, so the note supports only that the book classes the panic as a myth"
+  redteam:
+    - "red-team 2026-12-13: Open Library editions record, Crossref and OpenAlex records for the 2016 edition and the chapter 2 record (pages 26-43) re-fetched and match; one bullet read more into the chapter title than the title says (never reliably counted) and was reworded"
 ---
 ## Thesis
 Many of the best-known stories about American journalism are exaggerated or false. These media-driven myths credit the news media with far more power than they have. The War of the Worlds panic is one of the cases.
@@ -33,7 +35,7 @@ A book of case studies by a journalism historian. Each chapter tests one famous 
 
 ## Key findings
 - The book classes the radio panic as a media-driven myth, alongside a famous Hearst war quotation and the claim that Watergate reporting brought down a president.
-- The chapter title frames the fright as beyond measure, that is, never reliably counted.
+- The chapter title puts the idea of fright beyond measure as a question and calls the War of the Worlds story a myth. What the chapter argues in detail was not read.
 - The abstract argues such myths feed stereotypes and shift blame away from policymakers.
 - No numbers were read.
 

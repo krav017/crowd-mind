@@ -1,0 +1,41 @@
+---
+id: henein-2008-crowds-made-of-people
+type: source-note
+title: "Crowds are made of people: human factors in microscopic crowd models"
+authors: ["Henein, Colin Marc"]
+year: 2008
+venue: "Doctoral dissertation, Carleton University"
+doi_or_url: 10.22215/etd/2008-06602
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.22215/etd/2008-06602
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Crowd simulations that model only physics miss what people know, intend and tell each other. Putting simple human behaviours inside a microscopic movement model reproduces how crushes build.
+
+## Method
+A doctoral thesis in computer simulation. It extends an existing agent-based crowd model with three behaviours: voluntary pushing with a force and injury measure, spreading of spatial information, and communication from the front of a crowd to the back. The third demonstration includes a reconstruction of the 1979 crush at Riverfront Coliseum. The abstract was read on OpenAlex; Crossref lists the work as a Carleton University dissertation. The full text was not read.
+
+## Key findings
+From the abstract; no numbers are given there.
+- A small number of agents pushing at the rear can cause injuries and jamming near the front.
+- When agents hold different knowledge they work at cross-purposes, and in a strongly driven crowd this produces injuries. Communication resolves it.
+- When people at the front can signal backwards, force in the crowd falls and injuries drop, often at the cost of slower movement.
+
+## Replication and critique
+OpenAlex flags no retraction. A thesis is examined but is not a journal article; a related conference chapter exists (Henein and White, 2009, DOI 10.1007/978-3-642-04504-2_28). A simulation shows that a mechanism is sufficient, not that it operated on the night. The model's rules were set by the author. Its picture matches the interviews in [[johnson-1987-who-concert]]: people at the back could not know what was happening at the doors. Compare the panic-driven model in [[helbing-2000-escape-panic]].
+
+## What it changes in the map
+It gives the Cincinnati case a mechanism other than panic: missing front-to-back information in a dense queue.
+
+## Cards that depend on it
+Crowd crush versus stampede. Crowd crushes from density. Information gaps in crowds.

@@ -23,6 +23,9 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref and OpenAlex; metadata, numbers and wording compared with the opened abstract; abstract-only note, no numbers recorded, no change needed"
+  redteam:
+    - "red-team 2026-12-13: 'larger' compared two sample sizes when this study's size was never read; changed to 'large'"
+    - "red-team 2026-12-13 (second pass): minor: 'matched' overstated the link to Hobolt 2023, which compares same-party with mixed groups, not rules with no rules; changed to 'is consistent with'"
 ---
 ## Thesis
 Like-minded groups polarize when they talk freely. Rules of deliberation can stop that.
@@ -36,7 +39,7 @@ Experiment by a team at a Finnish university; the abstract does not name the cou
 - The abstract reports no effect sizes and no sample size.
 
 ## Replication and critique
-No retraction (OpenAlex). The team overlaps with [[gronlund-2015-enclave-deliberation]], which found that like-minded groups under deliberative rules became more tolerant. The two papers fit together: the 2015 study had no free-discussion arm, and this one adds it. Because of the shared authors the two count as one group. For the polarization claim this paper is independent of [[schkade-2010-deliberation-extremism]], and its free-discussion result was later matched by the larger preregistered experiment in [[hobolt-2023-partisan-echo-chambers]]. Limits: one issue, and no preregistration stated in the abstract. The abstract does not say whether the norms effect differed between online and face-to-face groups.
+No retraction (OpenAlex). The team overlaps with [[gronlund-2015-enclave-deliberation]], which found that like-minded groups under deliberative rules became more tolerant. The two papers fit together: the 2015 study had no free-discussion arm, and this one adds it. Because of the shared authors the two count as one group. For the polarization claim this paper is independent of [[schkade-2010-deliberation-extremism]], and its free-discussion result is consistent with the large preregistered experiment in [[hobolt-2023-partisan-echo-chambers]]. Limits: one issue, and no preregistration stated in the abstract. The abstract does not say whether the norms effect differed between online and face-to-face groups.
 
 ## What it changes in the map
 It turns an apparent contradiction into a boundary condition. Polarization in like-minded groups depends on how the talk is run. Unstructured talk polarizes; talk with rules and facilitation need not.

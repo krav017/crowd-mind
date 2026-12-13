@@ -23,6 +23,8 @@ review:
   date: 2026-12-13
   checks:
     - "Crossref and OpenAlex re-fetched: metadata and dates match; no retraction flag. Every finding, including the November 2015 switch, is in the abstract; no sample or effect sizes used."
+  redteam:
+    - "red-team 2026-12-13 (second pass): FAIL, fixed in place: the first finding repeated a 17-word abstract sentence almost word for word (rule 3); rewritten in own words. Metadata, findings and the November 2015 date re-checked on OpenAlex and Crossref"
 ---
 ## Thesis
 Seeing others' forecasts first makes each forecaster better and the crowd worse. People lean on the public numbers, so their private information never reaches the average.
@@ -31,7 +33,7 @@ Seeing others' forecasts first makes each forecaster better and the crowd worse.
 Field data and field experiments on Estimize.com, a platform where users post corporate earnings forecasts. The authors tracked how much public information each user viewed before forecasting. Because viewing is a choice, they then ran experiments with the platform that withheld others' forecasts for randomly selected stocks and users. Record and abstract opened via OpenAlex; volume, issue and pages cross-checked at https://api.crossref.org/works/10.1287/mnsc.2019.3294. OpenAlex dates online release August 2019; the issue is May 2020. Sample sizes and effect sizes are not in the abstract, so none are given here.
 
 ## Key findings
-- The more public information users viewed, the less weight they put on their own private information.
+- Users who looked at more of the public forecasts leaned less on what they knew privately.
 - That raised the accuracy of individual forecasts and lowered the accuracy of the consensus.
 - In the randomized experiments, forecasts made without sight of others gave a more accurate consensus.
 - The platform switched to a blind design from November 2015.

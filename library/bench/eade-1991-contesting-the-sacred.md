@@ -25,18 +25,19 @@ review:
     - "Open Library search re-fetched: editors Eade and Sallnow, Routledge 1991, University of Illinois Press 2000. OpenAlex W2085455921 publisher description and W2111576866 (Di Giovine 2011, Tourism 59(3), 247-269) opened; the note's case list and the Di Giovine summary match."
     - "Fix: added Coleman 2002 as the main critique of the book's own position (abstract opened)."
     - "The book was not opened; the note says so. It supports only the general claim that shrines hold competing meanings."
+    - "Red-team re-audit 2026-12-13, verdict fail, fixed in place: the first Key findings bullet reused a clause of the publisher description almost word for word (rule 3). Rewritten in own words, and the San Giovanni Rotondo bullet loosened. Also corrected the description of OpenAlex W2085455921: it is the record of a 1992 journal review (Stewart, Journal for the Scientific Study of Religion 31(3), 390, doi 10.2307/1387142) whose abstract field holds the publisher text for the 2000 edition. Open Library, Di Giovine 2011 and Coleman 2002 re-fetched; metadata and summaries match."
 ---
 ## Thesis
 A pilgrimage shrine is not a place where differences dissolve. It is a place where pilgrims, clergy, custodians and townspeople bring rival meanings and interests and compete over them.
 
 ## Method
-Edited volume of ethnographic case studies of Christian pilgrimage. Open Library confirms editors, first publication in 1991 and Routledge as publisher, with a 2000 University of Illinois Press edition. The publisher's description of that edition was read on an OpenAlex record (W2085455921). It lists cases from Lourdes, San Giovanni Rotondo in Italy, Jerusalem, Sri Lanka and Peru. The book itself was not opened.
+Edited volume of ethnographic case studies of Christian pilgrimage. Open Library confirms editors, first publication in 1991 and Routledge as publisher, with a 2000 University of Illinois Press edition. The publisher's description of that edition was read on OpenAlex record W2085455921. That record is filed as a 1992 review of the book by Charles Stewart in the Journal for the Scientific Study of Religion (doi 10.2307/1387142), but its abstract field holds the publisher's text. It lists cases from Lourdes, San Giovanni Rotondo in Italy, Jerusalem, Sri Lanka and Peru. The book itself was not opened.
 
 ## Key findings
-- Shrines hold several, often competing, meanings and practices at once, among pilgrims and between custodians and devotees.
+- One shrine means different things to different people. Pilgrims disagree with each other, and the people who run a shrine disagree with the people who visit it.
 - Sacred and commercial interests mix at the same site.
 - In Jerusalem, Greek Orthodox, Roman Catholic and Christian Zionist pilgrims hold different images of the same land.
-- At San Giovanni Rotondo, interests of townspeople and pilgrims clash around a holy man.
+- At San Giovanni Rotondo, locals and visiting pilgrims want different things from the cult of Padre Pio.
 - No quantitative findings.
 
 ## Replication and critique

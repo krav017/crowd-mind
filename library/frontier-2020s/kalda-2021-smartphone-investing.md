@@ -22,19 +22,21 @@ review:
   verdict: pass
   date: 2026-12-13
   checks:
-    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year and working paper number match (a working paper has no volume or pages); is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  red_team_2:
+    - "red-team 2: one Key findings bullet tracked the abstract wording; reworded. Added the two SSRN copies seen in an OpenAlex title search. Abstract re-fetched; findings match."
 ---
 ## Thesis
 The device changes the trade. The same person, in the same month, buys riskier and more lottery-like assets on a phone than on other platforms.
 
 ## Method
-Observational study of transaction-level records from two German banks. The key comparison holds the investor and the month fixed and varies only the platform used for each trade. That removes differences between people and between market periods. Record and abstract opened via OpenAlex; DOI and authors confirmed on Crossref. This is a working paper. No journal version was found on Crossref or OpenAlex.
+Observational study of transaction-level records from two German banks. The key comparison holds the investor and the month fixed and varies only the platform used for each trade. That removes differences between people and between market periods. Record and abstract opened via OpenAlex; DOI and authors confirmed on Crossref. This is a working paper. No journal version was found on Crossref or OpenAlex; OpenAlex also lists two SSRN copies (10.2139/ssrn.3765652 and 10.2139/ssrn.3772602).
 
 ## Key findings
 - Phone trades tilt toward riskier assets, lottery-type assets and assets with high recent returns.
 - After adopting a phone app, investors do not simply move trades across platforms. Their trades on other platforms also shift toward risky, lottery-type and hot assets.
 - Part of the effect comes from trading particular assets, or trading at particular hours, on the phone.
-- Digital nudges and small screens do not mechanically explain the result.
+- The authors rule out two simple causes: app nudges and the size of the screen.
 - The effect does not fade with time.
 The abstract gives no effect sizes or sample size; none are recorded here.
 

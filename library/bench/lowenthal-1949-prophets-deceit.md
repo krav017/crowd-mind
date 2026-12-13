@@ -24,6 +24,8 @@ review:
   fixes:
     - "edition record re-fetched on Open Library (1949, Harper, 164 pages, Studies in Prejudice); contents checked against the Wikipedia article Prophets of Deceit, which the note names as its content source"
     - "no change needed; the 1950 review record (DOI 10.1086/220725) was confirmed on OpenAlex"
+  red_team_2:
+    - "red-team 2: 'never tested' was a universal claim with no search behind it; narrowed. Open Library record, the 1950 review record and the Wikipedia article re-opened; contents match."
 ---
 ## Thesis
 Agitators use a small, repeating set of themes. They take vague discontent, point it at a named enemy, and offer themselves as the only leader who can remove that enemy.
@@ -38,7 +40,7 @@ A qualitative content analysis of radio speeches and writings by American pro-fa
 - The authors judged American fascist tendencies to be at an early stage and warned that audiences could become susceptible later.
 
 ## Replication and critique
-The book shows what agitators say. It does not show that the speech works. Its psychoanalytic reading of the audience was never tested. The 1950 review in the American Journal of Sociology (DOI 10.1086/220725) was opened as a record only. Modern evidence cuts both ways. [[bos-2020-populist-identity-framing]] finds that blaming elites persuades in a 15-country experiment. [[selb-2018-hitler-speeches]] finds almost no vote gain from Hitler's speeches, and [[mercier-2017-how-gullible]] argues that mass persuasion by demagogues is weaker than assumed.
+The book shows what agitators say. It does not show that the speech works. The book itself does not test its psychoanalytic reading of the audience; no later test was searched for. The 1950 review in the American Journal of Sociology (DOI 10.1086/220725) was opened as a record only. Modern evidence cuts both ways. [[bos-2020-populist-identity-framing]] finds that blaming elites persuades in a 15-country experiment. [[selb-2018-hitler-speeches]] finds almost no vote gain from Hitler's speeches, and [[mercier-2017-how-gullible]] argues that mass persuasion by demagogues is weaker than assumed.
 
 ## What it changes in the map
 It is the founding catalogue of demagogic technique. Use it to recognise the pattern of grievance, enemy and saviour. Do not use it as evidence that the pattern changes minds.

@@ -18,12 +18,17 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  redteam:
+    - "red-team 2026-12-13: the list of study designs in Method (experiments, natural experiments, no new study) was not on any opened page; cut back to what the summary shows"
 ---
 ## Thesis
 Adolescent mental health worsened sharply from the early 2010s. Haidt attributes this to two linked shifts: less free, unsupervised play, and a childhood moved onto smartphones and social media. He calls the result a rewiring of childhood and says girls were hit harder. This is the author's argument, not an established finding.
 
 ## Method
-A trade book, published by Penguin Press on 26 March 2024 (Open Library edition record). It assembles trend data, correlational studies, some experiments and natural experiments, and leaked company documents into one causal story. It is advocacy built on a literature review. It reports no new study. This note rests on the Open Library record, the Wikipedia summary and the records of two reviews, not on a reading of the full text. A 2025 paperback edition in the same Open Library record changes the subtitle verb to "Caused".
+A trade book, published by Penguin Press on 26 March 2024 (Open Library edition record). Per the opened summary, it assembles trend statistics on youth mental health, time-use and sleep figures, and leaked company documents into one causal story. It is advocacy. Which study designs it draws on was not read on an opened page. This note rests on the Open Library record, the Wikipedia summary and the records of two reviews, not on a reading of the full text. A 2025 paperback edition in the same Open Library record changes the subtitle verb to "Caused".
 
 ## Key findings
 As described in the summary opened at https://en.wikipedia.org/wiki/The_Anxious_Generation:

@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  redteam:
+    - "red-team 2026-12-13: minor: 'classic demonstrations can be explained by other processes' was attributed to the authors but is not in the opened abstract; replaced with what the abstract and the Mrkva abstract show"
 ---
 ## Thesis
 Loss aversion is treated as a general law, but the evidence does not show that losses are, on balance, more impactful than gains. The belief persists for reasons that have more to do with how scientific ideas stick than with the data.
@@ -27,7 +32,7 @@ Narrative review and critique in four parts, as laid out in the abstract: what t
 
 ## Key findings
 - The authors conclude that current evidence does not support a general tendency for losses to outweigh gains.
-- They argue that classic demonstrations can be explained by other processes; the later reply by Mrkva and colleagues names status quo bias and risk aversion as the rival accounts at issue.
+- The abstract does not say which rival processes the authors prefer. The later reply by Mrkva and colleagues names status quo bias and risk aversion as the rival accounts at issue.
 - They recommend treating the gain-loss balance as dependent on context.
 - No effect sizes are given in the abstract.
 

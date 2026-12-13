@@ -1,0 +1,42 @@
+---
+id: vilanova-2025-astroworld-blame
+type: source-note
+title: "Blaming Blackness: Travis Scott, the Astroworld concert tragedy, and news media's racialized search for responsibility"
+authors: ["Vilanova, John"]
+year: 2025
+venue: "Critical Studies in Media Communication, 43(1), 36-54"
+doi_or_url: 10.1080/15295036.2025.2533469
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1080/15295036.2025.2533469
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: frontier
+evidence_type: critique
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.
+
+## Method
+Textual analysis of the festival's coverage in 11 major news and popular culture publications. Abstract read on OpenAlex; record confirmed on Crossref. Crossref dates first publication to July 2025; the journal issue is volume 43, number 1.
+
+## Key findings
+- The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others.
+- Coverage centred on why and how the disaster happened and on who was responsible.
+- Existing interpretive frames for Black music and Black audiences shaped the explanations offered.
+- The result was an unequal pattern of blame and perceived risk, tied to race.
+- The number of articles coded is not in the abstract: not verified.
+
+## Replication and critique
+Crossref shows no retraction or correction on 2026-12-13. This is interpretive media research by one author. It shows how the story was told; it cannot show what caused the crush. It does not clear the performer or the organisers. The injury figure in the abstract (thousands) is higher than the hundreds given in [[texas-task-force-2022-concert-safety]] and [[house-oversight-2021-astroworld-letter]]; the analyst should state the range. No independent replication found.
+
+## What it changes in the map
+This is the source that contests the popular account. The common story put the performer and a wild audience at the centre. The paper argues that this focus came partly from prior frames, not from evidence. It fits the wider record that crowds get blamed after crushes.
+
+## Cards that depend on it
+Panic myth. Blame after crowd disasters. Case autopsy astroworld-2021.

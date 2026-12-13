@@ -18,6 +18,12 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team: record and abstract re-fetched on Crossref and OpenAlex; metadata and findings match"
+    - "red-team: added the published reply by Haney and Zimbardo 2009, which the note had missed"
 ---
 ## Thesis
 The people who answer an advert for a study of prison life are not a random draw. They lean towards traits tied to abuse. So the Stanford result may reflect who volunteered as well as the situation.
@@ -33,7 +39,7 @@ Recruitment experiment. Students were recruited with a newspaper advert almost i
 - No effect sizes in the abstract.
 
 ## Replication and critique
-No retraction on the Crossref or OpenAlex record. I found no direct replication in OpenAlex searches on 2026-12-13. The study tested students decades later, not the 1971 volunteers, so it shows a plausible selection effect and not a proven one. It does not show that the traits measured turn into abusive acts. Its authors are not among the parties to the later archive dispute, which makes it a useful independent strand next to [[letexier-2019-debunking-spe]] and [[haslam-2019-rethinking-cruelty]]. The defence of the original study is [[zimbardo-2020-dehumanizing-environments]].
+No retraction on the Crossref or OpenAlex record. I found no direct replication in OpenAlex searches on 2026-12-13. The original experimenters replied in the same journal: Haney and Zimbardo (2009), Personality and Social Psychology Bulletin 35(6), 807-814, DOI 10.1177/0146167208322864, abstract opened on OpenAlex, no note yet. They restate their situational reading and say they did check participants' personality traits in 1971. The title of the reply treats the self-selection argument as a dispositional error. The study tested students decades later, not the 1971 volunteers, so it shows a plausible selection effect and not a proven one. It does not show that the traits measured turn into abusive acts. Its authors are not among the parties to the later archive dispute, which makes it a useful independent strand next to [[letexier-2019-debunking-spe]] and [[haslam-2019-rethinking-cruelty]]. The defence of the original study is [[zimbardo-2020-dehumanizing-environments]].
 
 ## What it changes in the map
 "Roles alone" fails on a second ground. Even before coaching by experimenters, the sample was probably tilted. Any claim from [[haney-1973-simulated-prison]] about ordinary people needs this caveat.
