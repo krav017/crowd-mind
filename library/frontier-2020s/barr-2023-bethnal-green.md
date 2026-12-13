@@ -40,6 +40,7 @@ Analysis of all 85 declassified witness transcripts (79 witnesses) from the offi
 - Perceptions of danger matched a situation of real threat.
 - Only a small minority misread the sound, so misperception cannot explain the surge of the majority.
 - Flight was structured by norms, not uncontrolled.
+- Protecting the vulnerable was one of these norms. "Helping the vulnerable" is a code under research question 2 (Table 1, p. 6). Most shelter seekers among the witnesses said they gathered family and went to the shelter together, guarding weaker members (Analysis, question 2, p. 7). At the entrance, families went in together with children shielded (question 4, p. 11). The Discussion names protection of the vulnerable, mainly within families, as evident in flight, and treats the two apparent exceptions as not selfish (p. 12). Page numbers are those of the St Andrews repository PDF (early-view pagination, 1 to 18), not the issue pages 52-69. This is a theme in the statements, not a count; the paper gives no number of witnesses who described it, only the phrase overwhelming majority for gathering family.
 - The crush arose from density, limited information about the obstruction ahead, and normal entry behaviour.
 
 ## Replication and critique

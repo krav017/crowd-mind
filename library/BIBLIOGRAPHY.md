@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1116 sources, 1116 verified.
+1126 sources, 1126 verified.
 
 ## core-50 (60)
 
@@ -69,7 +69,7 @@
 | [[van-bavel-2020-covid-response]] | Van Bavel, Jay J. et al. | 2020 | Using social and behavioural science to support COVID-19 pandemic response | Nature Human Behaviour, 4(5), 460-471 | 10.1038/s41562-020-0884-z | yes | G |
 | [[vosoughi-2018-true-false-news]] | Vosoughi, Soroush et al. | 2018 | The spread of true and false news online | Science | 10.1126/science.aap9559 | yes | G |
 
-## bench (674)
+## bench (675)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -734,6 +734,7 @@
 | [[yanagizawa-drott-2014-propaganda-rwanda]] | Yanagizawa-Drott, David | 2014 | Propaganda and Conflict: Evidence from the Rwandan Genocide | The Quarterly Journal of Economics, 129(4), 1947-1994 | 10.1093/qje/qju020 | yes | bench |
 | [[yechiam-2019-acceptable-losses]] | Yechiam, Eldad | 2019 | Acceptable losses: the debatable origins of loss aversion | Psychological Research, 83(7), 1327-1339 | 10.1007/s00426-018-1013-8 | yes | bench |
 | [[yong-2012-kahneman-priming-letter]] | Yong, Ed | 2012 | Nobel laureate challenges psychologists to clean up their act | Nature (news), 3 October 2012 | 10.1038/nature.2012.11535 | yes | bench |
+| [[zadrozny-2018-three-conspiracy-theorists-qanon]] | Zadrozny, Brandy and Collins, Ben | 2018 | How three conspiracy theorists took 'Q' and sparked Qanon | NBC News, 14 August 2018 | https://www.nbcnews.com/tech/tech-news/how-three-conspiracy-theorists-took-q-sparked-qanon-n900531 | yes | bench |
 | [[ziegelmeyer-2010-fragility-cascades]] | Ziegelmeyer, Anthony et al. | 2010 | Fragility of information cascades: an experimental study using elicited beliefs | Experimental Economics, 13(2), 121-145 | 10.1007/s10683-009-9232-x | yes | bench |
 | [[ziegelmeyer-2013-weizsacker-comment]] | Ziegelmeyer, Anthony et al. | 2013 | Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment | American Economic Review, 103(6), 2633-2642 | 10.1257/aer.103.6.2633 | yes | bench |
 | [[zimbardo-1969-human-choice]] | Zimbardo, Philip G. | 1969 | The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos | In Nebraska Symposium on Motivation, vol. 17, from p. 237. University of Nebraska Press | https://openalex.org/W3161615994 | yes | bench |
@@ -748,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (382)
+## frontier-2020s (391)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -805,6 +806,7 @@
 | [[bikhchandani-2024-cascades-social-learning]] | Bikhchandani, Sushil et al. | 2024 | Information Cascades and Social Learning | Journal of Economic Literature, 62(3), 1040-1093 | 10.1257/jel.20241472 | yes | frontier |
 | [[birney-2022-toxic-science]] | Birney, Megan E. et al. | 2022 | Engaged followership and toxic science: Exploring the effect of prototypicality on willingness to follow harmful experimental instructions | British Journal of Social Psychology, 62(2), 866-882 | 10.1111/bjso.12603 | yes | frontier |
 | [[blair-2020-sensitivity-bias]] | Blair, Graeme et al. | 2020 | When to Worry about Sensitivity Bias: A Social Reference Theory and Evidence from 30 Years of List Experiments | American Political Science Review | 10.1017/s0003055420000374 | yes | frontier |
+| [[pew-2020-qanon-five-facts]] | Blazina, Carrie | 2020 | 5 facts about the QAnon conspiracy theories | Pew Research Center, Short Reads, 16 November 2020 | https://www.pewresearch.org/short-reads/2020/11/16/5-facts-about-the-qanon-conspiracy-theories/ | yes | frontier |
 | [[federal-reserve-2023-svb-review]] | Board of Governors of the Federal Reserve System | 2023 | Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank | Board of Governors of the Federal Reserve System, report led by Vice Chair for Supervision Michael S. Barr, 28 April 2023 | https://www.federalreserve.gov/publications/review-of-the-federal-reserves-supervision-and-regulation-of-silicon-valley-bank.htm | yes | frontier |
 | [[boehmer-2021-tracking-retail]] | Boehmer, Ekkehart et al. | 2021 | Tracking Retail Investor Activity | The Journal of Finance, 76(5), 2249-2305 | 10.1111/jofi.13033 | yes | frontier |
 | [[boissin-2025-ai-perceived-human]] | Boissin, Esther et al. | 2025 | Dialogues with large language models reduce conspiracy beliefs even when the AI is perceived as human | PNAS Nexus, 4(11), pgaf325 | 10.1093/pnasnexus/pgaf325 | yes | frontier |
@@ -845,6 +847,7 @@
 | [[chiossi-2023-short-form-videos-prospective-memory]] | Chiossi, Francesco et al. | 2023 | Short-Form Videos Degrade Our Capacity to Retain Intentions: Effect of Context Switching On Prospective Memory | Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems | 10.1145/3544548.3580778 | yes | frontier |
 | [[choi-2024-itaewon-victim-blaming]] | Choi, Hoon-Seok and Seo, Jeong-Gil | 2024 | Victims of the Itaewon crowd crush died twice: The role of justice beliefs (general vs. personal) and fatalism in predicting victim-blaming | Asian Journal of Social Psychology, 28(1), e12657 | 10.1111/ajsp.12657 | yes | frontier |
 | [[choi-2025-itaewon-bystander-cpr]] | Choi, Seulki et al. | 2025 | Bystander cardiopulmonary resuscitation and outcomes of mass cardiac arrests caused by a crowd crush | Resuscitation, 206, 110476 | 10.1016/j.resuscitation.2024.110476 | yes | frontier |
+| [[chowhan-2026-stampede-prevention-review]] | Chowhan, Rahul Singh et al. | 2026 | Preventive Measures and Crowd Management Strategies to Mitigate the Risk of Stampedes in Public Gatherings: A Systematic Review | Public Health Reviews, 47, article 1609310 | 10.3389/phrs.2026.1609310 | yes | frontier |
 | [[chu-2026-anonymity-cyber-aggression]] | Chu, Xiaowei et al. | 2026 | Anonymity, Online Disinhibition, and Cyber Aggression: A Systematic Review and Meta-Analysis | Trauma, Violence, & Abuse (online first) | 10.1177/15248380261476605 | yes | frontier |
 | [[chu-2020-causal-limits-arbitrage]] | Chu, Yongqiang et al. | 2020 | The Causal Effect of Limits to Arbitrage on Asset Pricing Anomalies | The Journal of Finance, 75(5), 2631-2672 | 10.1111/jofi.12947 | yes | frontier |
 | [[cinelli-2020-covid-infodemic]] | Cinelli, Matteo et al. | 2020 | The COVID-19 social media infodemic | Scientific Reports, 10(1), 16598 | 10.1038/s41598-020-73510-5 | yes | frontier |
@@ -946,6 +949,7 @@
 | [[huszar-2022-algorithmic-amplification-politics]] | Huszár, Ferenc et al. | 2022 | Algorithmic amplification of politics on Twitter | Proceedings of the National Academy of Sciences, 119(1), e2025334119 | 10.1073/pnas.2025334119 | yes | frontier |
 | [[holbling-2025-llm-persuasion-meta-analysis]] | Hölbling, Lukas et al. | 2025 | A meta-analysis of the persuasive power of large language models | Scientific Reports, 15(1), 43818 | 10.1038/s41598-025-30783-y | yes | frontier |
 | [[iacopini-2022-critical-mass-groups]] | Iacopini, Iacopo et al. | 2022 | Group interactions modulate critical mass dynamics in social convention | Communications Physics, 5, 64 | 10.1038/s42005-022-00845-y | yes | frontier |
+| [[iida-2026-rescue-breathing-non-cardiac-arrest]] | Iida, Yukino et al. | 2026 | Rescue-breathing versus chest compression-only bystander cardiopulmonary resuscitation in non-cardiac out-of-hospital cardiac arrest: a nationwide retrospective cohort study | Resuscitation, 228, article 111332 | 10.1016/j.resuscitation.2026.111332 | yes | frontier |
 | [[ipcc-2020-thematic-study-public-order-events]] | Independent Police Complaints Council (Hong Kong) | 2020 | A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019 | Independent Police Complaints Council, Hong Kong SAR, four volumes | https://www.ipcc.gov.hk/en/public_communications/ipcc_thematic_study_report.html | yes | frontier |
 | [[institute-for-government-2021-lockdown-timeline]] | Institute for Government | 2021 | Timeline of UK coronavirus lockdowns, March 2020 to March 2021 | Institute for Government (chart released with the report Lifting lockdown in 2021, 18 February 2021) | https://www.instituteforgovernment.org.uk/sites/default/files/timeline-lockdown-web.pdf | yes | frontier |
 | [[islam-2020-covid-infodemic-public-health]] | Islam, Md Saiful et al. | 2020 | COVID-19-Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis | American Journal of Tropical Medicine and Hygiene, 103(4), 1621-1629 | 10.4269/ajtmh.20-0812 | yes | frontier |
@@ -1029,7 +1033,9 @@
 | [[murray-2024-astroworld-crisis-management]] | Murray, Margaret Anne and Marvin, April | 2024 | The Astroworld tragedy as an argument for proactive crisis management | Corporate Communications: An International Journal, 29(4), 516-532 | 10.1108/ccij-03-2023-0043 | yes | frontier |
 | [[mueller-vahl-2022-social-media-illness]] | Müller-Vahl, Kirsten R. et al. | 2022 | Stop that! It's not Tourette's but a new type of mass sociogenic illness | Brain, 145(2), 476-480 | 10.1093/brain/awab316 | yes | frontier |
 | [[nagy-2025-online-media-fuel-panic-buying]] | Nagy, Ákos András et al. | 2025 | Online media and fuel panic buying: unraveling causality under fixed prices in Hungary | Journal of Marketing Theory and Practice, 34(3), 439-460 | 10.1080/10696679.2025.2449923 | yes | frontier |
+| [[korea-2023-disaster-safety-act-crowd-duty]] | National Assembly of the Republic of Korea | 2023 | Framework Act on the Management of Disasters and Safety (Republic of Korea), crowd-safety provisions as amended after the 2022 Itaewon crush | Statute of the Republic of Korea, consolidated text on the National Law Information Center (law.go.kr); version opened: Act No. 21313, amended 21 January 2026, in force 22 July 2026 | https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282883 | yes | frontier |
 | [[nyc-doi-2020-nypd-floyd-protests]] | New York City Department of Investigation | 2020 | Investigation into NYPD Response to the George Floyd Protests | New York City Department of Investigation report, December 2020 | https://www.nyc.gov/assets/doi/reports/pdf/2020/DOIRpt.NYPD%20Reponse.%20GeorgeFloyd%20Protests.12.18.2020.pdf | yes | frontier |
+| [[ipsos-2020-npr-misinformation-poll]] | Newall, Mallory | 2020 | More than 1 in 3 Americans believe a 'deep state' is working to undermine Trump | Ipsos, press release for an NPR/Ipsos poll, 30 December 2020 | https://www.ipsos.com/en-us/news-polls/npr-misinformation-123020 | yes | frontier |
 | [[newburn-2021-urban-riot]] | Newburn, Tim | 2021 | The Causes and Consequences of Urban Riot and Unrest | Annual Review of Criminology, 4(1), 53-73 | 10.1146/annurev-criminol-061020-124931 | yes | frontier |
 | [[nguyen-2025-short-form-video]] | Nguyen, Lan et al. | 2025 | Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use | Psychological Bulletin, 151(9), 1125-1146 | 10.1037/bul0000498 | yes | frontier |
 | [[ntontis-2020-emergent-groups]] | Ntontis, Evangelos et al. | 2020 | Endurance or decline of emergent groups following a flood disaster: Implications for community resilience | International Journal of Disaster Risk Reduction, 45, 101493 | 10.1016/j.ijdrr.2020.101493 | yes | frontier |
@@ -1039,6 +1045,8 @@
 | [[onken-2021-criticisms-civil-resistance]] | Onken, Monika et al. | 2021 | Learning from Criticisms of Civil Resistance | Critical Sociology | 10.1177/08969205211025819 | yes | frontier |
 | [[orben-2020-social-deprivation-adolescence]] | Orben, Amy et al. | 2020 | The effects of social deprivation on adolescent development and mental health | The Lancet Child & Adolescent Health | 10.1016/S2352-4642(20)30186-3 | yes | frontier |
 | [[orben-2022-windows-developmental-sensitivity]] | Orben, Amy et al. | 2022 | Windows of developmental sensitivity to social media | Nature Communications, 13(1), 1649 | 10.1038/s41467-022-29296-3 | yes | frontier |
+| [[prri-2021-qanon-american-politics]] | PRRI Staff | 2021 | Understanding QAnon's Connection to American Politics, Religion, and Media Consumption | PRRI (Public Religion Research Institute), survey report, 27 May 2021 | https://www.prri.org/research/qanon-conspiracy-american-politics-report/ | yes | frontier |
+| [[prri-2022-persistence-of-qanon]] | PRRI Staff | 2022 | The Persistence of QAnon in the Post-Trump Era: An Analysis of Who Believes the Conspiracies | PRRI (Public Religion Research Institute), survey report, 24 February 2022 | https://www.prri.org/research/the-persistence-of-qanon-in-the-post-trump-era-an-analysis-of-who-believes-the-conspiracies/ | yes | frontier |
 | [[papasavva-2022-gospel-according-to-q]] | Papasavva, Antonis et al. | 2022 | The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information | Proceedings of the International AAAI Conference on Web and Social Media, 16, 735-746 | 10.1609/icwsm.v16i1.19330 | yes | frontier |
 | [[pedersen-2022-game-on]] | Pedersen, Lasse Heje | 2022 | Game on: Social networks and markets | Journal of Financial Economics, 146(3), 1097-1119 | 10.1016/j.jfineco.2022.05.002 | yes | frontier |
 | [[pew-2025-public-trust-government]] | Pew Research Center | 2025 | Public Trust in Government: 1958-2025 | Pew Research Center | https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/ | yes | frontier |
@@ -1084,6 +1092,7 @@
 | [[steffens-2021-leader-prototypicality]] | Steffens, Niklas K. et al. | 2021 | Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality | Organizational Psychology Review | 10.1177/2041386620962569 | yes | frontier |
 | [[sternisko-2021-national-narcissism]] | Sternisko, Anni et al. | 2021 | National Narcissism predicts the Belief in and the Dissemination of Conspiracy Theories During the COVID-19 Pandemic: Evidence From 56 Countries | Personality and Social Psychology Bulletin, 49(1), 48-65 | 10.1177/01461672211054947 | yes | frontier |
 | [[stott-2020-patterns-disorder-hong-kong]] | Stott, Clifford et al. | 2020 | Patterns of 'Disorder' During the 2019 Protests in Hong Kong: Policing, Social Identity, Intergroup Dynamics, and Radicalization | Policing: A Journal of Policy and Practice, 14(4), 814-835 | 10.1093/police/paaa073 | yes | frontier |
+| [[stott-2025-columbus-dialogue-policing]] | Stott, Clifford et al. | 2025 | The Columbus model: crowd psychology, dialogue policing and protest management in the U.S.A. | Policing and Society, 36(2), 155-177 | 10.1080/10439463.2025.2532546 | yes | frontier |
 | [[stray-2026-prosocial-ranking-challenge]] | Stray, Jonathan et al. | 2026 | The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement | arXiv preprint 2603.19626 (cs.SI), version 2 | https://arxiv.org/abs/2603.19626 | yes | frontier |
 | [[su-2024-itaewon-preventable]] | Su, Zhaohui et al. | 2024 | Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush | Disaster Medicine and Public Health Preparedness, 18, e116 | 10.1017/dmp.2024.94 | yes | frontier |
 | [[sun-2023-mental-health-134-cohorts]] | Sun, Ying et al. | 2023 | Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts | BMJ | 10.1136/bmj-2022-074224 | yes | frontier |
@@ -1133,4 +1142,5 @@
 | [[zhuravskaya-2020-political-effects-internet]] | Zhuravskaya, Ekaterina et al. | 2020 | Political Effects of the Internet and Social Media | Annual Review of Economics, 12, 415-438 | 10.1146/annurev-economics-081919-050239 | yes | frontier |
 | [[zimbardo-2020-dehumanizing-environments]] | Zimbardo, Philip G. and Haney, Craig | 2020 | Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019) | American Psychologist, 75(3), 400-402 | 10.1037/amp0000593 | yes | frontier |
 | [[da-costa-2023-collective-behavior-review]] | da Costa, Silvia et al. | 2023 | Social movements and collective behavior: an integration of meta-analysis and systematic review of social psychology studies | Frontiers in Psychology, 14, 1096877 | 10.3389/fpsyg.2023.1096877 | yes | frontier |
+| [[dezeeuw-2020-tracing-normiefication]] | de Zeeuw, Daniel et al. | 2020 | Tracing normiefication: A cross-platform analysis of the QAnon conspiracy theory | First Monday, 25(11) | 10.5210/fm.v25i11.10643 | yes | frontier |
 | [[van-der-wal-2021-incident-videos]] | van der Wal, C. Natalie et al. | 2021 | Evacuation behaviors and emergency communications: An analysis of real-world incident videos | Safety Science, 136, 105121 | 10.1016/j.ssci.2020.105121 | yes | frontier |

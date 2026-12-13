@@ -502,7 +502,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (674)
+### Sources: bench (675)
 
 - [[abeliuk-2017-taming-unpredictability]] · Taming the Unpredictability of Cultural Markets with Social Influence
 - [[abrams-1990-knowing-what-to-think]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
@@ -1175,11 +1175,12 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[yanagizawa-drott-2014-propaganda-rwanda]] · Propaganda and Conflict: Evidence from the Rwandan Genocide
 - [[yechiam-2019-acceptable-losses]] · Acceptable losses: the debatable origins of loss aversion
 - [[yong-2012-kahneman-priming-letter]] · Nobel laureate challenges psychologists to clean up their act
+- [[zadrozny-2018-three-conspiracy-theorists-qanon]] · How three conspiracy theorists took 'Q' and sparked Qanon
 - [[ziegelmeyer-2010-fragility-cascades]] · Fragility of information cascades: an experimental study using elicited beliefs
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (382)
+### Sources: frontier-2020s (391)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1272,6 +1273,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[chiossi-2023-short-form-videos-prospective-memory]] · Short-Form Videos Degrade Our Capacity to Retain Intentions: Effect of Context Switching On Prospective Memory
 - [[choi-2024-itaewon-victim-blaming]] · Victims of the Itaewon crowd crush died twice: The role of justice beliefs (general vs. personal) and fatalism in predicting victim-blaming
 - [[choi-2025-itaewon-bystander-cpr]] · Bystander cardiopulmonary resuscitation and outcomes of mass cardiac arrests caused by a crowd crush
+- [[chowhan-2026-stampede-prevention-review]] · Preventive Measures and Crowd Management Strategies to Mitigate the Risk of Stampedes in Public Gatherings: A Systematic Review
 - [[chu-2020-causal-limits-arbitrage]] · The Causal Effect of Limits to Arbitrage on Asset Pricing Anomalies
 - [[chu-2026-anonymity-cyber-aggression]] · Anonymity, Online Disinhibition, and Cyber Aggression: A Systematic Review and Meta-Analysis
 - [[cinelli-2020-covid-infodemic]] · The COVID-19 social media infodemic
@@ -1300,6 +1302,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[desmet-2022-psychology-totalitarianism]] · The Psychology of Totalitarianism
 - [[deverna-2024-superspreaders-low-credibility]] · Identifying and characterizing superspreaders of low-credibility content on Twitter
 - [[dezecache-2021-mass-shooting]] · Nature and determinants of social actions during a mass shooting
+- [[dezeeuw-2020-tracing-normiefication]] · Tracing normiefication: A cross-platform analysis of the QAnon conspiracy theory
 - [[dim-2025-social-media-analysts-skill]] · Social Media Analysts' Skill: Evidence from Text-Implied Beliefs
 - [[doj-oig-2024-fbi-sources-january-6]] · A Review of the Federal Bureau of Investigation's Handling of Its Confidential Human Sources and Intelligence Collection Efforts in the Lead Up to the January 6, 2021 Electoral Certification
 - [[douven-2026-llm-crowds]] · Wisdom of LLM Crowds: Aggregation and Contamination in Language Model Ensembles
@@ -1377,8 +1380,10 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hull-2021-tics-tiktok]] · Tics and TikTok: Functional Tics Spread Through Social Media
 - [[huszar-2022-algorithmic-amplification-politics]] · Algorithmic amplification of politics on Twitter
 - [[iacopini-2022-critical-mass-groups]] · Group interactions modulate critical mass dynamics in social convention
+- [[iida-2026-rescue-breathing-non-cardiac-arrest]] · Rescue-breathing versus chest compression-only bystander cardiopulmonary resuscitation in non-cardiac out-of-hospital cardiac arrest: a nationwide retrospective cohort study
 - [[institute-for-government-2021-lockdown-timeline]] · Timeline of UK coronavirus lockdowns, March 2020 to March 2021
 - [[ipcc-2020-thematic-study-public-order-events]] · A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019
+- [[ipsos-2020-npr-misinformation-poll]] · More than 1 in 3 Americans believe a 'deep state' is working to undermine Trump
 - [[islam-2020-covid-infodemic-public-health]] · COVID-19-Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis
 - [[ivandic-2024-football-alcohol-domestic-abuse]] · Football, alcohol, and domestic abuse
 - [[jack-2023-tic-incidence-covid]] · Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study
@@ -1407,6 +1412,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[klinger-2023-campaigns-uglier]] · Are Campaigns Getting Uglier, and Who Is to Blame? Negativity, Dramatization and Populism on Facebook in the 2014 and 2019 EP Election Campaigns
 - [[kogan-2024-cryptos-different]] · Are cryptos different? Evidence from retail trading
 - [[kontalexi-2026-mean-vs-median]] · Social influence and collective wisdom in sequential estimation
+- [[korea-2023-disaster-safety-act-crowd-duty]] · Framework Act on the Management of Disasters and Safety (Republic of Korea), crowd-safety provisions as amended after the 2022 Itaewon crush
 - [[kreps-2023-ai-constituent-letters]] · The potential impact of emerging technologies on democratic representation: Evidence from a field experiment
 - [[kruglanski-2022-significance-quest-theory]] · Significance-Quest Theory
 - [[kwon-2022-team-identification-meta-analysis]] · Relationship Between Team Identification and Consumption Behaviors: Using a Meta-Analysis
@@ -1474,6 +1480,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[orben-2022-windows-developmental-sensitivity]] · Windows of developmental sensitivity to social media
 - [[papasavva-2022-gospel-according-to-q]] · The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information
 - [[pedersen-2022-game-on]] · Game on: Social networks and markets
+- [[pew-2020-qanon-five-facts]] · 5 facts about the QAnon conspiracy theories
 - [[pew-2025-public-trust-government]] · Public Trust in Government: 1958-2025
 - [[pfander-2025-news-judgements-meta]] · Spotting false news and doubting true news: a systematic review and meta-analysis of news judgements
 - [[pfundmair-2022-exclusion-radicalism]] · How social exclusion makes radicalism flourish: A review of empirical evidence
@@ -1484,6 +1491,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[pressman-2022-protests-under-trump]] · Protests under Trump, 2017-2021
 - [[prime-ministers-office-2021-step-4]] · Prime Minister confirms move to Step 4
 - [[pringsheim-2021-functional-tic-like-behaviors]] · Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic
+- [[prri-2021-qanon-american-politics]] · Understanding QAnon's Connection to American Politics, Religion, and Media Consumption
+- [[prri-2022-persistence-of-qanon]] · The Persistence of QAnon in the Post-Trump Era: An Analysis of Who Believes the Conspiracies
 - [[qin-2024-social-media-china]] · Social Media and Collective Action in China
 - [[radhakrishnan-2022-pediatric-ed-mental-health]] · Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022
 - [[rajkumar-2022-weak-ties-causal]] · A causal test of the strength of weak ties
@@ -1520,6 +1529,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[steffens-2021-leader-prototypicality]] · Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality
 - [[sternisko-2021-national-narcissism]] · National Narcissism predicts the Belief in and the Dissemination of Conspiracy Theories During the COVID-19 Pandemic: Evidence From 56 Countries
 - [[stott-2020-patterns-disorder-hong-kong]] · Patterns of 'Disorder' During the 2019 Protests in Hong Kong: Policing, Social Identity, Intergroup Dynamics, and Radicalization
+- [[stott-2025-columbus-dialogue-policing]] · The Columbus model: crowd psychology, dialogue policing and protest management in the U.S.A.
 - [[stray-2026-prosocial-ranking-challenge]] · The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement
 - [[su-2024-itaewon-preventable]] · Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush
 - [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
