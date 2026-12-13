@@ -14,6 +14,23 @@ review:
     - "Fixed in place: the Refutes line did not negate the hypothesis as stated (it tested the per-impression edge, not the total edge). It now does."
     - "Fixed in place: the moral-outrage card was credited with a statement only the ingroup-and-outgroup card makes; kasper-2025 marked as stated intention; milli-2025 wording aligned with its abstract; the two-source overlap is shares, not all engagement."
     - "Hypothesis is falsifiable with a numeric threshold. No trading advice, no manipulation recipe, no close wording found."
+redteam:
+  date: 2026-12-13
+  verdict: minor
+  auditor: skeptic
+  defects:
+    - "Absence claim (1): 'No source in the library separates user choice from what the feed shows' was too wide; milli-2025, cited a few lines above, compares ranking's selection with users' stated preferences. No search list was given."
+    - "Decision rule (1): Confirms used 'a small share of users' and Refutes 'broadly spread' with no threshold, so the vocal-minority part had no exact complement; a ranked-arm edge of zero or below was unassigned."
+    - "Search for a direct test (1): the file recorded none. Gauthier and colleagues 2026 (Nature, X, random time-ordered or ranked feed for seven weeks, engagement measured) is the closest test and was not named."
+  fixes:
+    - "Absence claim narrowed to engagement with attack and praise posts across feed arms, with the library search and its six hits listed."
+    - "Confirms rewritten as (a) a positive ranked-arm edge with the time-ordered edge under half of it and (b) the most active 10% producing more than half of attack-post engagement, using the file's own measure 3; Refutes is every other result; the per-impression comparison is reported, not decisive."
+    - "Current grade now records the OpenAlex search and the Gauthier 2026 abstract (read at OpenAlex), with the instruction to re-scope if the full paper splits engagement by post type."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 15 wikilinks opened; grade labels match (ingroup-and-outgroup solid, others contested)."
+    - "Abstracts re-fetched at OpenAlex: milli-2025 (ranking amplified hostile out-group content; users did not prefer the political tweets chosen), kasper-2025 (three studies, N = 609, preferred in-party favouring posts), rebasso-2026 (did not select moral-emotional content), marks-2025 (62,118 posts, 484 accounts, in-group solidarity surged after the July 2024 crises), martin-gutierrez-2024 (in-party love spread more efficiently), Gauthier 2026. All match."
+    - "Untested check: OpenAlex searches from 2025 (chronological feed with out-group animosity and engagement; engagement ranking and out-party hostility; reverse-chronological experiment and hostility) found no test of attack versus praise engagement across feed arms; the Prosocial Ranking Challenge (arXiv 2603.19626) measured use time and polarization, not the attack edge."
+    - "No 7-word run shared with the fetched abstracts after one added phrase was reworded. No trading advice; no manipulation recipe."
 ---
 
 Part of [[frontier-feeds-and-polarization]].

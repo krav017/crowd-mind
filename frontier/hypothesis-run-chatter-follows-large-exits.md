@@ -13,6 +13,22 @@ review:
     - "Opened all cited notes and cards: liu-2026, cipriani-2024, cornelli-2023, cookson-2026, panic-myth and informational-cascades; grades beside links match (both contested). Abstracts re-fetched: liu-2026 and cipriani-2024 at OpenAlex, cookson-2026 at IDEAS. Larger, sophisticated Terra investors reacted faster and catalysed the run; March 2023 runs were driven by large depositors rather than many small ones; negative tweet sentiment did not amplify run risk. All match."
     - "Fixed in place: the cipriani bullet said many small depositors did not move; the abstract says the runs were driven by large rather than small depositors, and it does not measure order, which the bullet now states. The panic-myth card concerns physical emergencies; the bullet now marks the financial reading as an untested analogue. The event rule now requires on-chain flows, because centralised lender freezes have no public ledger."
     - "Absence check: no direct lead-lag test of wallet outflows against post volume found; the search and two indirect results are now named in Current grade (arXiv 2612.14298 abstract read at arXiv; SSRN 6878555 abstract read at Crossref). Neither needs a re-scope. Falsifiable, with a refuting threshold and an inconclusive zone between one half and two thirds. Framed as research on run order, not as a trading signal. No close wording."
+redteam:
+  date: 2026-12-13
+  verdict: minor
+  auditor: skeptic
+  defects:
+    - "Decision rule (1): Confirms and Refutes were not complements. A large-wallet-first share between one half and two thirds, or a result that held only with exchange wallets included, confirmed nothing and refuted nothing; ties and events without an onset were not assigned; no minimum event count."
+    - "Counter-evidence (1): cookson-2026 was cited only for its null on tone; its own hourly result, Twitter attention in the previous four hours predicting bank stock losses, runs against the hypothesised order and was not stated."
+  fixes:
+    - "Refutes is now every other result; ties and events with no onset count against; precondition added from the file's own target: fewer than 15 qualifying events means no test and the grade stays hypothesis."
+    - "Cookson bullet now states the hourly lead of Twitter attention over stock losses and its limit (stock prices, not flows), from the verified note."
+    - "Searched record extended: a 2025 dissertation on Terra (doi 10.31390/gradschool_dissertations.6886, abstract read at OpenAlex) has outflows and sentiment but no order test."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 7 wikilinks opened; grade labels match (both contested)."
+    - "Re-fetched: OpenAlex abstracts for liu-2026 (larger, sophisticated investors reacted faster and catalysed the run), cipriani-2024 (22 banks; large institutional depositors drove the runs), cookson-2026 (record; abstract via note on IDEAS); arXiv API for 2612.14298 (large-transfer anomalies more frequent before depegs; no social series); Crossref for SSRN 6878555 (2,683 Reddit posts; UST sentiment 100% negative on 7 May 2022). All match the file."
+    - "Untested check: OpenAlex searches from 2025 (stablecoin run with social media and on-chain outflows; whale outflows and depeg; Terra UST with Twitter and wallet timing; crypto lending runs and social media; depeg sentiment and large holders) found no lead-lag test of large-wallet outflows against post volume. Closest: the dissertation above and a 2026 cusp-model preprint (doi 10.21203/rs.3.rs-11131248/v1) on on-chain flows with no social series."
+    - "Framed as research on run order; no trading advice. No 7-word run shared with the fetched abstracts."
 ---
 
 Part of [[frontier-retail-investors-and-social-finance]].

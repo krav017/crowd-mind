@@ -29,6 +29,20 @@ review:
     - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; K undefined counts as (b) failing. Exact complements for every run that meets the precondition. Power precondition fixed before return data are opened; below it no test is run and the grade stays hypothesis."
     - "Searched list checked: the three OpenAlex finds and the Akimitsu-Hounyo lead re-opened at OpenAlex (titles, authors, years match); none is used as support. Library grep confirms only cookson-2024, bradley-2024 and jin-2026 split signal by tenure. Grades beside card and claim links match (all contested). No trading advice; wording is the file's own."
     - "Not blocking, for the theorist: condition (c) needs control forums; if none can be matched, H cannot be computed and the run would count as a refutation under the rule. Consider adding the control-forum count to the precondition."
+redteam:
+  date: 2026-12-13
+  verdict: pass
+  auditor: skeptic
+  defects:
+    []
+  fixes:
+    - "None needed."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 12 wikilinks opened; grade labels match (all contested); all sources verified: true."
+    - "Re-fetched: Crossref records for cookson-2024 (JFE 158, four authors) and jin-2026 (abstract read); OpenAlex abstracts for bradley-2024, dim-2025, desiderio-2025 and chen-2014. Re-opened in full text: the Cookson working paper (runi.ac.il, May 2023), section 4.2.2: 12.5 and 11.1 bps, 10.3 bps for users registered after 1 January 2020, 6,200 to 13,000, 4,300 to over 17,000, 8,040 to 8,180, triple interaction -0.096 at the 10% level. Bradley internet appendix Table IA.6 (russelljame.com): 4.99% (t = 0.94) with GME and AMC, 0.13% (t = 0.08) without, Ret[1,21], Net DD x Post t = -2.64 and -2.35, 93.5% new contributors; working paper footnote 22 matches. Dim 56%, 44%, 13%, 61 and 6 bps match."
+    - "Untested check: OpenAlex searches from 2024 (forum newcomers and return predictability; StockTwits tenure; Wallstreetbets newcomers; membership surge informativeness; subreddit growth newcomers) found no test that splits forum signal by join date around a surge outside the discovery samples. Library grep confirms only cookson-2024, bradley-2024 and jin-2026 split signal by tenure."
+    - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; precondition fixed before returns are opened. Exact complements. Non-blocking for the theorist: if no control forum can be matched, H is undefined and the run counts as a refutation; consider adding a minimum control-forum count to the precondition."
+    - "No 7-word run shared with the fetched abstracts. Describes evidence; no trading advice."
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 

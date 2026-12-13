@@ -2,7 +2,7 @@
 id: hypothesis-hostile-content-dose
 type: note
 title: "Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -14,6 +14,21 @@ review:
     - "Fixed in place: the file said the ingroup-and-outgroup card names threat as the trigger for hostility. The card says its sources do not settle the trigger. Sentence downgraded to a stated guess."
     - "Fixed in place: one experiment was written as several; milli-2025 scoped to Twitter; a power caveat added to the test."
     - "Hypothesis is falsifiable and the three-arm design can refute it. No trading advice, no manipulation recipe, no close wording found."
+redteam:
+  date: 2026-12-13
+  verdict: fail
+  auditor: skeptic
+  defects:
+    - "Untested status (1): a near-direct test exists and the file does not know it. The Prosocial Ranking Challenge (arXiv 2603.19626, 2026, abstract read at OpenAlex): 9,386 desktop users randomly assigned to control or one of five alternative rankers via a browser extension, across three platforms for six months in the 2024 US election; the preregistered affective polarization index fell by 0.03 SD, including a 1.5-degree drop in the in-party minus out-party thermometer gap. That is a 3-month-plus reranking test with a small positive result, though the rankers favoured bridging content rather than only demoting hostile posts, and there is no time-ordered arm."
+    - "Untested status (2): the time-ordered arm has been run on a second platform. Gauthier and colleagues 2026 (Nature, doi 10.1038/s41586-026-10098-2, abstract read at OpenAlex): seven weeks on X, random time-ordered or ranked feed; neither switch changed affective polarization. The file cites only guess-2023-feed-algorithms for this arm."
+    - "Decision rule (1): Confirms and Refutes are not complements. A down-ranking gap above zero but smaller than, yet not equal to, the time-ordered gap; or a week-12 gap that has gone by week 16, confirms nothing and refutes nothing. Week-16 persistence is required to confirm but is not part of the Hypothesis statement. 'Equal gaps' has no tolerance."
+  reasons:
+    - "Theorist: add a 'What is already tested' section with the Prosocial Ranking Challenge and Gauthier 2026, decide whether the claim must be re-scoped (for example to demotion of hostile posts alone, against a bridging ranker, or to effects beyond six months), and redesign the test against them."
+    - "Theorist: make Confirms and Refutes exact complements, put the persistence condition either in the Hypothesis or among reported results, and give 'equal' a preregistered tolerance or replace it with a one-sided test."
+    - "Librarian: source notes for arXiv 2603.19626 and doi 10.1038/s41586-026-10098-2."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 10 wikilinks opened; grade labels match. piccardi-2025 abstract re-fetched at OpenAlex (1,256 participants, 10 days, more than 2 points) and milli-2025; both match. holliday-2025 decay statement matches its note."
+    - "Not a wording or number problem: no 7-word run shared with the fetched abstracts; no trading advice; no manipulation recipe."
 ---
 
 Part of [[frontier-feeds-and-polarization]].

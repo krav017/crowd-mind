@@ -2,7 +2,7 @@
 id: hypothesis-network-level-feed-effects
 type: note
 title: "Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -14,6 +14,20 @@ review:
     - "Fixed in place: brady-2021 was stated as a causal effect of feedback; the note says the Twitter studies are observational and from one group. Sentence downgraded."
     - "Fixed in place: the proposed test could not refute the hypothesis as specified, because the single-member arm treats only 50 people. A design-gap line now says so and the one-year feasibility claim was removed. The hypothesis itself is falsifiable."
     - "Request to the theorist: add a power calculation and resize the single-member arm."
+redteam:
+  date: 2026-12-13
+  verdict: fail
+  auditor: skeptic
+  defects:
+    - "Falsifiability of the test (1): the file itself says the proposed test cannot refute the hypothesis (50 people treated in the single-member arm, no power calculation). The first review requested a power calculation and a resized arm; neither was done. A test that cannot refute does not meet the bar for a verified hypothesis file."
+    - "Decision rule (1): Confirms ('clearly larger' and own hostile posting falls) and Refutes ('do not differ, with a tight interval') are not complements. A difference that is real but small, a larger effect with no fall in hostile posting, or a wide interval confirms nothing and refutes nothing. 'Clearly larger' has no threshold."
+  reasons:
+    - "Theorist: add a power calculation, resize the single-member arm (or switch to a saturation design with several treated shares per cluster), and state the smallest per-person difference of interest."
+    - "Theorist: rewrite Confirms as numbered conditions with thresholds and make Refutes every other result, with a precondition under which no test has been run."
+    - "Theorist: add a searched record for direct tests; this audit's OpenAlex searches from mid-2024 (cluster-randomized feed experiments with spillover; saturation designs for deactivation; network-level feed interventions; spillovers to untreated friends) found none, which can be cited."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 14 wikilinks opened; grade labels match. hobolt-2023 abstract re-fetched at OpenAlex (preregistered, echo chambers raise policy and affective polarization; 724 people, about 5 points on -100 to +100 and one 30-minute meeting from the verified note); brady-2021 abstract (7,331 users, 12.7 million tweets, N = 240) matches. guess-2023-reshares and allcott-2024 notes do name individual-only treatment as a limit, as the file says."
+    - "No 7-word run shared with the fetched abstracts; no trading advice; no manipulation recipe."
 ---
 
 Part of [[frontier-feeds-and-polarization]].

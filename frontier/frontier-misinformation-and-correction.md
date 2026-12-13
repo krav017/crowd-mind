@@ -7,7 +7,7 @@ author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: minor
   date: 2026-12-13
   notes:
     - "Every cited source note opened; all are verified. Abstracts re-fetched on OpenAlex for bergeron-boutin-2026 (10.1126/sciadv.adz6502), pfander-2025 (10.1038/s41562-024-02086-1), drolsbach-2023 (10.1145/3610058), juul-2021 and deverna-2024, and on PubMed for mccabe-2024 (PMID 38840016). Numbers match; none is flagged retracted."
@@ -22,6 +22,26 @@ review:
     - "Shown item on discernment rests on one preregistered meta-analysis of 67 articles. Kept under Shown and labelled as one synthesis; a second independent source would remove the caveat."
     - "Counter-evidence added from verified notes: truth effect, outcome limits of the inoculation videos, scope of the backlash study, correction history of costello-2024, one-sided record of the Meta critiques."
     - "No close wording found. No trading advice. Manipulation is described for detection only."
+    - "Verdict reconciled 2026-12-13 by the Phase 5 red-team: the earlier 'fail' meant failed and fixed in place in the same pass; every listed fix was mechanical, so the block now reads minor, matching status verified."
+redteam:
+  date: 2026-12-13
+  verdict: minor
+  auditor: skeptic
+  defects:
+    - "Bin (1): 'Cutting feed exposure for three months did not move attitudes' sat under Shown on one collaboration (bergeron-boutin-2026 and guess-2023-reshares share independence_group meta-2020-election). The Shown rule caps one collaboration at Suspected."
+    - "Precision (1): the Loomba figures (6.2 and 6.4) were given without their scope; the abstract reports percentage points among people who would definitely accept a vaccine, relative to factual information."
+    - "Counter-evidence (1): the AI-dialogue item said 'One lab' and 'no outside lab has published a replication' without the two outside tests the library holds (meyer-2024, ballot-2026)."
+    - "Absence claims (1): the Unknown section named no search."
+  fixes:
+    - "Moved the feed-cut item to the top of Suspected, with the reason stated; text otherwise unchanged."
+    - "Loomba item now gives percentage points, the 'definitely accept' subgroup and the factual-information comparison, as in the PubMed abstract (PMID 33547453)."
+    - "AI-dialogue item: 'direct replication'; added meyer-2024 (weaker conviction after a questioning chatbot, also after reflection alone) and ballot-2026 (confidence fell against control, more with a human label). Both notes verified."
+    - "Added a Searched line to Unknown. Library and frontier grep on 2026-12-13: accuracy prompts appear only in the roozenbeek-2022 note; community-note effects only in drolsbach-2023 (selection, not effect); WhatsApp and Telegram hits (urman-2021, cheng-2022) do not measure misinformation exposure; no misinformation exposure series after 2021; no field experiment in which added exposure changed beliefs; no Loomba replication. All Unknown items hold."
+  notes:
+    - "Phase 5 red-team, random.seed(20261216). All 63 wikilinks opened; every card and claim grade label matches (0 mismatches); all sources verified: true."
+    - "Abstracts re-fetched: OpenAlex for bergeron-boutin-2026 (10.1126/sciadv.adz6502), pfander-2025, deverna-2024, grinberg-2019, drolsbach-2023, roozenbeek-2022, juul-2021, islam-2020, capewell-2024; PubMed for moore-2023 (PMID 37055575), loomba-2021 (PMID 33547453) and mccabe-2024 (PMID 38840016). Every number matches: 1%/80%, 23%/11%/80%, 1.1%, 70%, 8,164 and 7,764 (note, full text), 0.25% and 73-78%, 34%, 0.15%, 2.3%/14.0%, 26.2% and 44.3% with 1,151 adults, d = 1.12 and 0.32 with 67 articles, 194,438 and 40 countries, 36.62%, 22,632, 48 h, 70,000, 2,311 reports. None retracted."
+    - "Critique search (OpenAlex citing works with comment, reply, critique, reanalysis, replication, correction, retraction in the title) for bergeron-boutin-2026, pfander-2025, moore-2023 and deverna-2024: none found."
+    - "Bins after the move: every Shown item rests on two or more independent teams or a meta-analysis of many studies (pfander-2025 labelled as one synthesis). Close wording: no 7-word run shared with the nine fetched abstracts. No trading advice; manipulation described for detection only."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 
