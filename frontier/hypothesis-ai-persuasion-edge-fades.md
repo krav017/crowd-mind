@@ -2,10 +2,18 @@
 id: hypothesis-ai-persuasion-edge-fades
 type: note
 title: "Hypothesis: the AI edge over trained human persuaders disappears over repeated contact"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  notes:
+    - "Opened all 7 cited notes, cards and claims; grades beside links match. liu-2025 abstract re-fetched at arXiv (2505.09662, version of August 2026): the model advantage waned over repeated interactions, unlike human persuasiveness. hackenburg-2026 abstract re-fetched at arXiv (2606.16475): coached experts tied an AI held to human speed and message length. Both match the file."
+    - "Searched for a direct test since (OpenAlex and web, 2026-12-13). None compares AI with human persuaders over repeated contact. Talk2AI (arXiv 2604.04354) and Velez 2026 (arXiv 2611.36730) are AI-only; the search is now named in Current grade."
+    - "Fixed in place: 'the one study with repeated contact' narrowed, because AI-only repeated-contact studies now exist; the design now keeps the same persuader across weeks, as the hypothesis states, and says what new weekly issues do and do not test; confirmation now needs an equivalence test, not a null."
+    - "Plausible, falsifiable, with a two-arm design that can refute it. No close wording, no manipulation recipe."
 ---
 
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
@@ -16,7 +24,7 @@ When the same person talks by text with the same persuader once a week for four 
 
 ## Why it is plausible
 
-- The one study with repeated contact saw it. The model's advantage over paid humans waned across interactions, while human persuasiveness held ([[liu-2025-llm-incentivized-humans]], preprint, quiz answers).
+- The one study in the library that compares AI and human persuaders over repeated contact saw it. The model's advantage over paid humans waned across interactions, while human persuasiveness held ([[liu-2025-llm-incentivized-humans]], preprint, quiz answers).
 - The edge is volume and speed. Coached experts tied the AI once it was held to human typing speed and message length ([[hackenburg-2026-ai-out-persuades-experts]], preprint). A stock of facts runs out; a listener hears the best ones first.
 - Models gain by information density ([[hackenburg-2025-levers-political-persuasion]]). [[ai-persuasion]] (contested) lists durability as not verified.
 - Listeners adapt. [[epistemic-vigilance]] (contested) predicts that people learn to discount a source that pushes every time.
@@ -30,11 +38,11 @@ When the same person talks by text with the same persuader once a week for four 
 
 ## Proposed test
 
-- **Design:** preregistered experiment with two arms: AI persuader or trained human persuader, both by text chat, both disclosed. Each participant gets a new issue each week from a fixed set, in random order.
+- **Design:** preregistered experiment with two arms: AI persuader or trained human persuader, both by text chat, both disclosed. Each participant keeps the same persuader for all four weeks and gets a new issue each week from a fixed set, in random order. New issues test whether listeners learn to discount the source; they do not test a stock of facts running out on one issue.
 - **Human arm:** paid professional canvassers or debate-trained persuaders, with a bonus for attitude change.
 - **Sample:** 1,600 adults, 800 per arm; a power analysis on the week-1 gap sets the final number.
 - **Measures:** attitude on a 100-point scale before and after each chat; fact-checked accuracy of claims; one follow-up survey four weeks after the last chat.
-- **Confirms:** a positive AI-minus-human gap in week 1 and an arm-by-week interaction that brings the gap to zero by week 4.
+- **Confirms:** a positive AI-minus-human gap in week 1 and an arm-by-week interaction that brings the gap to zero by week 4, shown by an equivalence test with a bound set in the preregistration, not by a non-significant result alone.
 - **Refutes:** no interaction, or a gap that widens.
 - **Feasibility:** one platform, eight weeks in the field. It fits within a year.
 
@@ -48,3 +56,5 @@ When the same person talks by text with the same persuader once a week for four 
 ## Current grade
 
 `hypothesis`. The broad claim [[llms-persuade-as-well-as-humans]] is `contested` in the ledger; it does not grade change over repeated contact.
+
+No direct test found (searched 2026-12-13: OpenAlex and web, for repeated or multi-session AI persuasion against human persuaders). The nearest studies have no human arm: a four-session weekly dataset of AI conversations with 770 Italian adults (Talk2AI, arXiv 2604.04354) and an eight-week field experiment with a covertly persuasive chatbot (Velez, Nikolovski and Kalla 2026, arXiv 2611.36730). Neither has a note. A planned multi-wave study that compares repeated with one-shot chatbot contact is listed by the CAISI research programme at CIFAR (project page opened 2026-12-13); it reports no results and names no human persuader arm.

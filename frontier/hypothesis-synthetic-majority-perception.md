@@ -2,10 +2,18 @@
 id: hypothesis-synthetic-majority-perception
 type: note
 title: "Hypothesis: planted AI voices shift the perceived majority more than private opinion"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  notes:
+    - "Opened all 13 cited notes, cards and claims; grades beside links match (synthetic-consensus hypothesis; social-proof, informational-conformity, pluralistic-ignorance, spiral-of-silence-model, ai-persuasion contested; mass-persuasion-is-easy dead; spiral-of-silence and social-proof-messaging-effects contested). Numbers trace to notes: 6,119 adults and 80 to 90% (sparkman-2022), 17 to 33% and 16 of 20 groups (ye-2021), near-equal reply rates (kreps-2023)."
+    - "Searched for a direct test since (OpenAlex and web, 2026-12-13). None plants AI personas and measures perceived majority against private view. Nearest: a 2019 experiment with human-written comments (Lewandowsky and colleagues) and a 2026 Reddit field experiment in which bot awards did not raise activity (arXiv 2607.00854); neither tests this chain."
+    - "Fixed in place: the absence claim now names its search and the nearest precedent, which cuts partly against the 'less than half' prediction."
+    - "Plausible and falsifiable: the refutation rule (gap under 5 points, or equal shifts) is stated, and the labelled-AI arm separates counting from argument quality. Ethics hold: closed study forums, consent to undisclosed features, full debrief, framed to size a risk for defence. No close wording."
 ---
 
 Part of [[frontier-generative-ai-and-synthetic-crowds]]. It sizes a risk for defence.
@@ -16,7 +24,7 @@ In a discussion group, raising the share of undisclosed AI personas that back on
 
 ## Why it is plausible
 
-- [[synthetic-consensus]] (hypothesis) proposes the chain and has no direct test. Its supply steps have support: machine letters drew replies at nearly the human rate ([[kreps-2023-ai-constituent-letters]]).
+- [[synthetic-consensus]] (hypothesis) proposes the chain and has no direct test (searched 2026-12-13: OpenAlex and web, for bots, AI personas or AI comments and perceived majority or opinion climate). The nearest experiment used human-written blog comments: comments that rejected a post lowered perceived reader consensus, and that perception partly shaped belief (Lewandowsky and colleagues 2019, Memory & Cognition, 10.3758/s13421-019-00948-y, abstract opened at OpenAlex, no note). That result also warns that private views may follow the perceived majority. The supply steps have support: machine letters drew replies at nearly the human rate ([[kreps-2023-ai-constituent-letters]]).
 - People count voices: [[social-proof]] (contested), [[informational-conformity]] (contested).
 - Estimates of majority opinion are easy to get wrong. In a survey of 6,119 United States adults, 80 to 90% underestimated support for climate policies ([[sparkman-2022-false-social-reality]]). See [[pluralistic-ignorance]] (contested).
 - Private views are harder to move. Field persuasion effects are small; the ledger grades [[mass-persuasion-is-easy]] as dead.
