@@ -22,3 +22,5 @@ Every judgment call, dated, newest last.
 | 2026-12-13 | The map is planned as 136 cards in 42 sub-branches, above the 80 minimum. | Every leaf in section 3 of the brief gets its own card. |
 | 2026-12-13 | Card slugs that would collide with a claim slug get a suffix: `spiral-of-silence-model`, `identity-leadership-model`, `loss-aversion-model`, `social-media-induced-illness`. | Slugs are unique across the repo. |
 | 2026-12-13 | Claims downgraded from solid keep the lower grade. Where the evidence supports a narrower statement under the solid rule, the narrow statement becomes a new claim linked to its parent. | The lower grade stands until new sources are added; a compound seed claim should not hide a solid core. |
+| 2026-12-13 | One red-team pass covers gates 1, 2 and 3 together: a seeded 20% sample of all verified source notes, claims and cards. | Library, ledger and map finished within hours of each other; one sample over all three is the same audit. |
+| 2026-12-13 | Phase 6 (simulations, methods, forecast machinery) runs while the phase 3 red-team is in flight. | It is independent of the map; the brief asks for parallel work where work is independent. |
