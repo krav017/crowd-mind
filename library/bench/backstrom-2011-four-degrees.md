@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic at https://export.arxiv.org/api/query?id_list=1111.4570,1205.5509 and https://api.openalex.org/works/doi:10.48550/arXiv.1111.4570; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+    - "follow-up note arXiv:1205.5509 by Boldi and Vigna confirmed on arXiv"
 ---
 ## Thesis
 Chain experiments sample a few paths. This paper measures distance across an entire global friendship graph and finds the world is smaller than six degrees.

@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (abstract on Semantic Scholar, bibliographic data on Crossref and OpenAlex; 114 people, 60 to 120 cm, 8 and 9 persons per square metre all traced)"
 ---
 ## Thesis
 Rushing toward a narrow exit does not by itself slow a crowd down. In this experiment the more people hurried, the faster the room emptied. The label faster-is-slower is too simple.

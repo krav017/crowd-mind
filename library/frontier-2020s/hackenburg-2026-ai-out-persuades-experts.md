@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-aisi-oxford
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -32,7 +32,7 @@ Four preregistered experiments: 18,978 conversations from 6,923 people. AI syste
 - In the donation study, AI raised more than three times as much as professional canvassers from a UK fundraising firm, for Save the Children.
 
 ## Replication and critique
-Preprint, posted June 2026 and revised November 2026. Not peer reviewed; no independent replication found. All contests were text chat, where speed and volume favour a machine. Face-to-face persuasion was not tested. The team overlaps with [[hackenburg-2025-levers-political-persuasion]] and [[hackenburg-2025-scaling-diminishing-returns]], so these are one lab group. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] found parity, not superiority, mostly against lay humans. [[simon-2023-misinformation-reloaded]] gives the case that persuasion in a study overstates effects in the field.
+Preprint, posted June 2026 and revised November 2026. Not peer reviewed; no independent replication found. All contests were text chat, where speed and volume favour a machine. Face-to-face persuasion was not tested. The team overlaps with [[hackenburg-2025-levers-political-persuasion]] and [[hackenburg-2025-scaling-diminishing-returns]], so these are one lab group. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] found parity, not superiority, mostly against lay humans. [[simon-2023-misinformation-reloaded]] gives the case that persuasion in a study overstates effects in the field. Added by the skeptic: a separate team reports two preregistered experiments (N = 658 and N = 642) in which model-written donation appeals drew larger gifts than human-written ones, with small absolute differences (arXiv 2604.03202, abstract opened at OpenAlex, preprint, no note). That comparison is with ordinary human writers, not experts, so it does not replicate this paper.
 
 ## What it changes in the map
 It is the first large test against experts, the gap named in the ledger claim on model versus human persuasion. It supports superiority in text dialogue only, pending review.

@@ -6,10 +6,18 @@ branch: 4
 grade: contested
 sources: [centola-2007-complex-contagions, centola-2010-online-network-experiment, eckles-2024-long-ties, ugander-2012-structural-diversity, guilbeault-2018-complex-contagions-review, monsted-2017-twitter-bots, weng-2013-virality-community, state-2015-equal-sign]
 related: [threshold-models, critical-mass, clustering-and-weak-ties, small-world-networks, network-degree-and-hubs, homophily, social-proof, diffusion-of-innovations, structural-virality, virality-drivers, networked-protest, synthetic-consensus, informational-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: equals the ledger claim complex-contagion; reinforcement has several teams, the clustered-versus-random result has one experiment from one lab and no replication"
+    - "re-fetched abstracts of centola-2010 (OpenAlex) and eckles-2024 (PubMed); statements match; the 3 million figure matches state-2015-equal-sign"
+    - "no failed replication or retraction of centola-2010 found; the strongest challenge, eckles-2024, is stated fairly"
+    - "detection guidance on coordinated fake accounts is defensive only"
 glossary: {simple contagion: "spread in which one contact with one source can be enough", complex contagion: "spread in which a person adopts only after exposure to several sources", wide bridge: "a link between two groups made of many ties, not one", social reinforcement: "the added push from seeing a second, third or fourth source adopt", structural diversity: "the number of separate, unconnected groups among a person's adopting contacts"}
 ---
 ## Claim

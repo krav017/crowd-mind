@@ -6,14 +6,24 @@ branch: 1
 grade: contested
 sources: [lippmann-1922-public-opinion, mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, jussim-2015-stereotype-accuracy, bursztyn-2022-misperceptions-about-others, sparkman-2022-false-social-reality, kalla-2018-minimal-persuasive-effects, borch-2012-politics-of-crowds]
 related: [bernays-engineering-consent, ellul-total-propaganda, agenda-setting, framing-effects, pluralistic-ignorance, echo-chambers, propaganda, epistemic-vigilance, heuristics-and-biases, narrative-economics, attention-economy, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   pseudo-environment: "Lippmann's term for the simplified picture of the world that stands between a person and events they cannot see."
   stereotype (Lippmann): "A ready-made picture of a group or situation that saves effort and protects the holder's position."
   issue salience: "How important the public rates an issue, as distinct from which side people take on it."
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all are verified: true and passed review. Re-fetched the abstracts of Luo 2018 and McCombs 1972 (OpenAlex) and Jussim 2015: 67 studies, 0.487 and 0.51 match. Bursztyn (434 perceptions, over one million observations), Sparkman (6,119; 66 to 80%; 37 to 43%) and Kalla (40 plus 9, average zero) match their verified notes."
+    - "Grade contested stands. Salience alone has a meta-analysis plus an independent first study, but the pooled studies are mostly correlational, a 2014 study (Neuman, abstract opened) finds two-way attention, the card also covers stereotypes and opinion control, and the agenda-setting card is contested. No ledger claim is out-graded."
+    - "Lippmann is framed as history with no data. Counter-evidence (stereotype accuracy, minimal persuasion) is fair. Four rivals, ten sections, six usable diagnostic questions. No close wording, no trade instructions."
+  fixes:
+    - "Evidence: \"the first test\" was not traceable; now \"an early and much-cited test\"."
+    - "Evidence: \"most studies are cross-sectional\" is not in the Luo abstract; marked as the note's reading."
 ---
 ## Claim
 Lippmann argued in 1922 that people act on pictures of a world they mostly cannot see, so whoever supplies the pictures steers attention; the salience part has measured support, the "distorting stereotype" part is disputed, and the step from pictures to controlled opinion is not supported.
@@ -37,8 +47,8 @@ The modern, testable version of step 6 is agenda setting: coverage moves which i
 - The pooled agenda-setting evidence ends in 2015. Its fit to personal feeds is not established here.
 
 ## Evidence
-- [[mccombs-1972-agenda-setting]]: the first test. It compared what news outlets stressed in an election campaign with what voters ranked as important. The design is a correlation at one point in time. Sample size and correlations: not verified.
-- [[luo-2018-agenda-setting-meta]]: meta-analysis of 67 studies from 1972 to 2015. Grand mean effect 0.487. Studies that correlated across content categories averaged 0.51. Most studies are cross-sectional, and correlations over a few issue categories overstate the effect on any one person.
+- [[mccombs-1972-agenda-setting]]: an early and much-cited test. It compared what news outlets stressed in an election campaign with what voters ranked as important. The design is a correlation at one point in time. Sample size and correlations: not verified.
+- [[luo-2018-agenda-setting-meta]]: meta-analysis of 67 studies from 1972 to 2015. Grand mean effect 0.487. Studies that correlated across content categories averaged 0.51. Correlations over a few issue categories can overstate the effect on any one person, and cross-sectional designs cannot show direction. These two limits are the source note's reading; the abstract does not state them.
 - [[bursztyn-2022-misperceptions-about-others]]: review pooling 434 elicited perceptions and more than one million observations. Pictures of what other people think are often wrong, lean to one side, and are worst for out-groups. This supports step 4 for one class of facts.
 - [[borch-2012-politics-of-crowds]]: history of crowd and mass theory. Context, not a test.
 

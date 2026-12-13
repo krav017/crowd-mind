@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "added Sias, Turtle and Zykaj 2016 as counter-evidence"
 ---
 ## Thesis
 More professional money does not automatically make prices better. Two problems stand in the way. Arbitrageurs cannot see how many others are in the same trade, and each chooses leverage without counting the damage a forced sale does to the rest.
@@ -35,6 +41,7 @@ A theoretical address to the American Finance Association. It builds models of a
 - The paper is theory. It names the mechanism and does not measure it.
 - [[brown-2022-crowded-trades]] finds that hedge funds more exposed to crowded stocks suffer larger drawdowns when the industry is in distress. That supports the leverage half.
 - [[barroso-2022-crowding-momentum]] tests the crowding half on momentum and finds that crowding proxies relate negatively to expected crash risk. It argues that rational arbitrageurs who allow for feedback do not create tail risk by crowding.
+- Sias, Turtle and Zykaj (Management Science, 2016, 62(3), DOI 10.1287/mnsc.2014.2131; abstract opened at OpenAlex, no note yet) find hedge fund equity portfolios largely independent of each other. When funds do trade the same stocks, later returns are positive on average, and no reversal appears even in periods of extreme market stress. That is direct counter-evidence to both halves.
 - The fire-sale externality builds on [[shleifer-1992-liquidation-values]] and [[shleifer-1997-limits-of-arbitrage]].
 
 ## What it changes in the map

@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (OpenAlex; 20 authors counted, five layers traced, one quote of 8 words checked against the abstract)"
 ---
 ## Thesis
 No single measure keeps a crowd safe. Safety comes from several imperfect layers stacked so that when one fails another still stops the accident. The authors borrow the Swiss cheese picture from accident research and apply it to crowds.

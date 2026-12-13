@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -32,7 +32,7 @@ A qualitative grounded theory study. The authors collected posts about mental he
 - They also note that use appears to bring benefits, and discuss how to balance the two.
 
 ## Replication and critique
-No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). The design cannot give prevalence or cause. Posters on a fan forum are self-selected, and posts about distress were sampled on purpose. The data predate current large language models. Quantitative support for the dependence pattern comes from [[fang-2025-chatbot-psychosocial-rct]], where trust and attraction to the chatbot predicted dependence. Benefit evidence is in [[de-freitas-2025-ai-companions-loneliness]]. A survey of 1,006 student Replika users by Maples and colleagues (10.1038/s44184-023-00047-6, seen at OpenAlex, no note) reports mainly benefits and drew a published critical letter.
+No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). The design cannot give prevalence or cause. Posters on a fan forum are self-selected, and posts about distress were sampled on purpose. The data predate current large language models. Quantitative support for the dependence pattern comes from [[fang-2025-chatbot-psychosocial-rct]], where trust and attraction to the chatbot predicted dependence. Benefit evidence is in [[de-freitas-2025-ai-companions-loneliness]]. A survey of 1,006 student Replika users by Maples and colleagues (10.1038/s44184-023-00047-6, seen at OpenAlex, no note) reports mainly benefits and drew a published critical letter (Zimmerman and Ruiz 2025, 10.1038/s44184-024-00083-w, abstract opened at OpenAlex), which says context on how the app was marketed was missing and raises industry interests.
 
 ## What it changes in the map
 It names the failure mode for companion bots: caretaking dependence, not simple overuse. It is hypothesis-generating evidence, not a measured rate.

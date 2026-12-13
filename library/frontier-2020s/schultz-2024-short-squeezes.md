@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "added the Allen et al. 2025 prevalence figures as a limit on the recall-only base rate; reworded one phrase"
 ---
 ## Thesis
 A short squeeze in the strict sense happens when a lender recalls borrowed shares and the short seller cannot find a replacement loan. The position must then be closed early. This is rare for most stocks and common enough to matter for a small group.
@@ -27,7 +33,7 @@ An empirical study of share recalls and forced closures in the stock lending mar
 
 ## Key findings
 - For most stocks the probability of a squeeze is very low.
-- For the hardest-to-borrow stocks squeezes are not unusual.
+- For the hardest-to-borrow stocks squeezes are not rare.
 - In those stocks the trading costs from squeezes are high and reduce the returns to short selling significantly.
 - Squeezed short sellers also miss significant abnormal returns, because they are forced out before the price falls.
 - The abstract gives no percentages.
@@ -37,6 +43,8 @@ An empirical study of share recalls and forced closures in the stock lending mar
 - This is counter-evidence to the popular picture of squeezes as a general hazard of shorting. The hazard is concentrated.
 - The definition is narrow. It covers squeezes that start with a lender's recall. It does not cover squeezes that start with a sharp price rise and margin pressure, as in [[allen-2021-volkswagen-short-squeeze]].
 - Stice-Lawrence, Wong and Zhao (Journal of Accounting Research, 2025, DOI 10.1111/1475-679x.12595; abstract opened at OpenAlex, no note yet) estimate that 15% of public short-selling attacks are followed by a squeeze. That is a different population with a different definition.
+
+- Allen, Haas, Pirovano and Tengulov (Journal of Banking & Finance, 2025, DOI 10.1016/j.jbankfin.2025.107436; abstract opened at OpenAlex, no note yet) measure squeezes set off by sharp price rises as well as by recalls. Single stock-day squeezes are rare and short. Yet 9.9% of United States stocks have a price-driven squeeze in a quarter and 8.7% a recall-driven one. By that count squeezes are less rare than the recall-only picture suggests.
 
 ## What it changes in the map
 It gives the base-rate view. Squeeze risk should be assessed from how hard the stock is to borrow. Short interest alone says little.

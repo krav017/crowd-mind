@@ -6,14 +6,23 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   post-training: extra training of a language model for one task, here persuasion
   microtargeting: tailoring a message to one person's demographic or political profile
   information density: the number of relevant facts and arguments delivered per message
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true. Re-fetched the abstracts of Hackenburg 2026 (arXiv 2606.16475) and the Salvi author correction (10.1038/s41562-026-02588-0); every number in the card matches a verified note."
+    - "Grade contested stands and equals the ledger claim llms-persuade-as-well-as-humans. Parity has a meta-analysis plus independent teams, but superiority rests on one unreviewed preprint from one lab group, and outcomes are short-term survey answers."
+    - "No retraction flags at Crossref or OpenAlex. The Salvi correction and the microtargeting null are stated. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. No buy or sell instruction; undisclosed AI persuasion is ruled out of scope."
+  fixes:
+    - "Real example: 'the only behavioural result in the cited sources' was wrong, because the Huang meta-analysis pools behaviour outcomes; narrowed to current language models."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
@@ -57,7 +66,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 - Independent people responding to the same signal. In the field, an opinion shift after an AI campaign may follow a news event that reached everyone at once.
 
 ## Real example
-The 2026 preprint ran a donation study with a UK fundraising firm. Professional canvassers and an AI system each asked people by text to give to Save the Children. The AI raised more than three times as much as the canvassers ([[hackenburg-2026-ai-out-persuades-experts]]). This is the only behavioural result in the cited sources. It awaits peer review and replication.
+The 2026 preprint ran a donation study with a UK fundraising firm. Professional canvassers and an AI system each asked people by text to give to Save the Children. The AI raised more than three times as much as the canvassers ([[hackenburg-2026-ai-out-persuades-experts]]). This is the only behavioural result for a current language model in the cited sources. It awaits peer review and replication.
 
 ## How to use it
 - Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as tailored copy in the main test.

@@ -14,10 +14,19 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: kruglanski-significance-quest
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1111/pops.12163 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Author spelling Hetiarachchi follows the Crossref record. The three-part model and the graded definition are in the abstract."
+    - "Evidence type theory is honest; the note says most support comes from the authors' group."
+  fixes:
+    - "Wolfowicz line: \"no single class of factors has a large effect\" is not what that abstract says (it ranks criminogenic and psychological factors largest); reworded."
+    - "Jasko 2016 line: abstract opened on Crossref; finding and sample added."
 ---
 ## Thesis
 People turn to violent extremism when they seek to matter. The need for personal significance is the motive; an ideology and a network turn that motive into violence.
@@ -33,8 +42,8 @@ A theory paper with a review of supporting studies by the authors and others. It
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- Much of the supporting evidence comes from the authors' own group. A later test from the same group, Jasko and colleagues (2016, Political Psychology, DOI 10.1111/pops.12376), appears in Crossref and was not opened.
-- A field-wide meta-analysis finds that no single class of factors has a large effect: [[wolfowicz-2021-radicalization-risk-factors]].
+- Much of the supporting evidence comes from the authors' own group. A later test from the same group, Jasko and colleagues (2016, Political Psychology, DOI 10.1111/pops.12376), is in Crossref. Its abstract, read there, reports a sample of 1,496 people who committed ideologically motivated crimes in the United States; economic and social loss of significance and radicalized friends each predicted use of violence. Same group, so not independent.
+- A field-wide meta-analysis spreads risk over more than 100 factors and finds attitudinal and experiential factors too small for interventions on them to cut risk much: [[wolfowicz-2021-radicalization-risk-factors]].
 - The significance motive is broad. It can explain joining a movement, a career or a sport, so it predicts weakly on its own. This is the librarian's assessment.
 
 ## What it changes in the map

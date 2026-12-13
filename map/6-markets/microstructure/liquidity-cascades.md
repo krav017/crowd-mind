@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [brunnermeier-2009-market-funding-liquidity, kirilenko-2017-flash-crash, brogaard-2018-hft-extreme-price-movements, brunnermeier-2005-predatory-trading, shleifer-1992-liquidation-values, stein-2009-sophisticated-investors]
 related: [forced-selling, short-squeezes, positioning-and-crowding, limits-to-arbitrage, feedback-loops, threshold-models, informational-cascades, market-reflexivity, collective-fear, panic-myth]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   market liquidity: How easily an asset can be traded without moving its price.
@@ -16,6 +16,12 @@ glossary:
   margin: The cash or collateral a lender requires against a financed position.
   liquidity spiral: A loop in which losses raise margins, margins force sales, and sales cause more losses.
   high-frequency trader: A firm that trades by computer at very short horizons and holds little inventory.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
+    - "removed three statements about intermediaries' inventories that the opened Kirilenko abstract does not support"
 ---
 ## Claim
 A price fall can feed on itself when the traders who normally absorb selling lose the capital or the will to do so, because each sale then causes the next.
@@ -41,7 +47,7 @@ The loop needs no shared mood. Each actor follows its own constraint.
 
 ## Evidence
 - [[brunnermeier-2009-market-funding-liquidity]]: the founding model. It reproduces five known patterns: liquidity can vanish suddenly, moves together across securities, tracks volatility, shows flight to quality and moves with the market. It predicts that speculators' capital drives market liquidity. Theory, no new data.
-- [[kirilenko-2017-flash-crash]]: account-level audit data for one futures contract on 6 May 2010 and the three days before. The crash followed the rapid execution of one large automated selling program. The most active intermediaries traded during the fall as they had before it. They did not take on more inventory. One event.
+- [[kirilenko-2017-flash-crash]]: account-level audit data for one futures contract on 6 May 2010 and the three days before. The crash followed the rapid execution of one large automated selling program. The most active intermediaries traded during the fall as they had before it. One event.
 - [[brogaard-2018-hft-extreme-price-movements]]: fast traders around many extreme stock moves. They supply liquidity on net in single-stock moves. When several stocks move at once they take more than they supply. This matches the commonality the model predicts.
 - [[shleifer-1992-liquidation-values]] and [[stein-2009-sophisticated-investors]]: theory on why buyers are missing and why private leverage choices harm other holders.
 
@@ -49,7 +55,7 @@ Independence note: the 2005 and 2009 Brunnermeier and Pedersen papers share both
 
 ## Best counter-evidence
 - [[brogaard-2018-hft-extreme-price-movements]] cuts against the popular claim that voluntary liquidity always flees in stress. On average the fast traders absorbed the imbalance, and the study found little sign that they caused the moves.
-- [[kirilenko-2017-flash-crash]] does not test the margin loop. The intermediaries it tracks held small inventories and were not the leveraged holders of the model. The best-documented crash therefore supports "nobody stepped in to hold more" and not "margin calls forced sales".
+- [[kirilenko-2017-flash-crash]] does not test the margin loop. The intermediaries it tracks are intraday traders, not the leveraged position holders of the model. The best-documented crash therefore supports "the fastest intermediaries did not change course" and not "margin calls forced sales".
 - Direct evidence that margin increases cause sales in real crises is not in this library.
 
 ## Rival explanations
@@ -59,7 +65,7 @@ Independence note: the 2005 and 2009 Brunnermeier and Pedersen papers share both
 - Crowd fear. The lay story is panic (see [[panic-myth]]). The mechanism here runs on constraints.
 
 ## Real example
-The Flash Crash of 6 May 2010 in E-mini S&P 500 futures. Audit-trail data show a large automated sell program executed quickly. The most active intraday intermediaries kept to their usual pattern and did not expand their holdings to absorb it. The selling pressure was large and temporary. One day cannot show how often such days occur.
+The Flash Crash of 6 May 2010 in E-mini S&P 500 futures. Audit-trail data show a large automated sell program executed quickly. The most active intraday intermediaries kept to their usual pattern. The selling pressure was large and temporary. One day cannot show how often such days occur.
 
 ## How to use it
 - Trading analysis: watch breadth, not speed. Simultaneous extreme moves in many assets are the condition under which liquidity supply failed in the data.

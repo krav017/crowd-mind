@@ -14,16 +14,24 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://openlibrary.org/works/OL10460640W.json and its editions list on 2026-12-13: author, title and the 1951 Harcourt, Brace edition confirmed. The description supports classes-into-masses, propaganda aimed at the non-totalitarian world, terror, and isolation and loneliness as preconditions."
+    - "Opened the Wikipedia article source to check \"terror is the core of rule\": it says terror is essential to this form of government. Berman 1997 abstract opened on Crossref and matches. Evidence type book is honest and the note treats it as history."
+  fixes:
+    - "Record note corrected: the 1951 date comes from the editions list, not the work record."
 ---
 ## Thesis
 Totalitarian movements recruit from masses, not classes. When class ties collapse, people are left isolated, and isolated people are available for a movement that demands total loyalty.
 
 ## Method
-A work of political theory and history in three parts: antisemitism, imperialism and totalitarianism. It argues from the record of Nazi Germany and Stalin's Soviet Union. It contains no survey data. Record note: Open Library lists the first edition from Harcourt, Brace, New York, 1951, and 1958 editions from Meridian and from Allen and Unwin. The summary rests on the Open Library description and the Wikipedia article. The book itself was not opened.
+A work of political theory and history in three parts: antisemitism, imperialism and totalitarianism. It argues from the record of Nazi Germany and Stalin's Soviet Union. It contains no survey data. Record note: the Open Library editions list (https://openlibrary.org/works/OL10460640W/editions.json?limit=100) shows the first edition from Harcourt, Brace, 1951, and 1958 editions from Meridian and from Allen and Unwin. The work record's own first-publish field wrongly reads 2003. The summary rests on the Open Library description and the Wikipedia article. The book itself was not opened.
 
 ## Key findings
 - Classes turned into masses before the movements rose.

@@ -6,15 +6,21 @@ branch: 6
 grade: contested
 sources: [shleifer-1992-liquidation-values, coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, brunnermeier-2005-predatory-trading, brunnermeier-2009-market-funding-liquidity, stein-2009-sophisticated-investors, shleifer-1997-limits-of-arbitrage, welch-2022-robinhood-crowd]
 related: [liquidity-cascades, short-squeezes, positioning-and-crowding, limits-to-arbitrage, institutional-herding, retail-herding, noise-traders, feedback-loops, minsky-kindleberger-anatomy]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   fire sale: A sale made under compulsion at a price below what the asset fetches in calm conditions.
   natural buyer: A holder who values an asset most because it knows or uses that asset best.
   flow pressure: A measure of how much a stock is traded by funds that face large investor inflows or outflows.
   redemption: A withdrawal of money from a fund by its investors.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
+    - "reworded one phrase close to the Wardlaw abstract"
 ---
 ## Claim
 When holders must sell for reasons unrelated to the asset, and the usual buyers are constrained at the same moment, the price falls below its calm-market level until fresh capital arrives.
@@ -43,7 +49,7 @@ When holders must sell for reasons unrelated to the asset, and the usual buyers 
 The library holds one empirical study and one critique of its method, and no replication or meta-analysis. The grade is contested. The related ledger claim [[limits-to-arbitrage-let-mispricing-persist]] is also graded contested.
 
 ## Best counter-evidence
-[[wardlaw-2020-flow-pressure]] is the strongest. The standard flow-pressure measure, used by the papers that built on the 2007 design, contains the stock's own return in the same quarter. It partly measures the thing it is meant to explain. With that component removed, outflows produce a fairly negligible quarterly decline. No later reversal appears, and a reversal is what a temporary discount should leave. Many published results that used the measure no longer hold.
+[[wardlaw-2020-flow-pressure]] is the strongest. The standard flow-pressure measure, used by the papers that built on the 2007 design, contains the stock's own return in the same quarter. It partly measures the thing it is meant to explain. With that component removed, outflows are followed by only a very small quarterly decline. No later reversal appears, and a reversal is what a temporary discount should leave. Many published results that used the measure no longer hold.
 
 The critique has limits. It tests one measure, in equity mutual funds, at quarterly frequency. It does not test leveraged holders facing margin calls. The library has no data study of that case.
 

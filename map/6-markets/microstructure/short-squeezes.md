@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [brunnermeier-2005-predatory-trading, allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, lamont-2003-carve-outs, battalio-2006-options-bubble]
 related: [forced-selling, liquidity-cascades, positioning-and-crowding, limits-to-arbitrage, meme-stocks, retail-herding, trading-apps, noise-traders, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   short sale: Selling a borrowed share in order to buy it back later at a lower price.
@@ -16,9 +16,15 @@ glossary:
   share recall: A lender's demand for the return of shares it has lent to a short seller.
   hard-to-borrow stock: A stock with few shares available to lend and a high lending fee.
   free float: The shares of a company that are available for public trading.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
+    - "claim narrowed to what the recall-only base-rate study shows; added the 2025 prevalence study to counter-evidence and adjusted the base-rate line in How to use it; reworded Volkswagen phrases close to the abstract"
 ---
 ## Claim
-When short sellers are forced to buy back shares at the same time, their buying lifts the price and forces more of them out, but the evidence says this is rare outside the hardest-to-borrow stocks.
+When short sellers are forced to buy back shares at the same time, their buying lifts the price and forces more of them out, but the one base-rate study, which covers recall-driven squeezes only, finds this very unlikely outside the hardest-to-borrow stocks.
 
 ## Mechanism
 1. Short sellers borrow shares and sell them. Their loss grows as the price rises and has no ceiling.
@@ -39,7 +45,7 @@ When short sellers are forced to buy back shares at the same time, their buying 
 ## Evidence
 - [[brunnermeier-2005-predatory-trading]]: the founding logic. When a trader must exit, others trade the same way first and reverse later. Prices overshoot. Theory, no data.
 - [[allen-2021-volkswagen-short-squeeze]]: a case study with hand-collected data. A surprise disclosure by a large holder on 26 October 2008 set off a squeeze that damaged price efficiency. One event.
-- [[schultz-2024-short-squeezes]]: share recalls and forced closures in the stock lending market. In the hardest-to-borrow stocks squeezes are not unusual. Their costs cut the returns to shorting significantly. Squeezed shorts are forced out before the price falls and miss those gains. The abstract gives no percentages.
+- [[schultz-2024-short-squeezes]]: share recalls and forced closures in the stock lending market. In the hardest-to-borrow stocks squeezes are not rare. Their costs cut the returns to shorting significantly. Squeezed shorts are forced out before the price falls and miss those gains. The abstract gives no percentages.
 - [[shleifer-1997-limits-of-arbitrage]] and [[gromb-2010-limits-of-arbitrage]]: squeeze risk is one cost that keeps traders from correcting overpricing.
 - [[lamont-2003-carve-outs]]: technology carve-outs, 1998 to 2000, where shorting the overpriced share was costly or impossible.
 
@@ -48,6 +54,7 @@ The base is one case study, one lending-market study and theory. There is no rep
 ## Best counter-evidence
 - [[schultz-2024-short-squeezes]] is also the base-rate check. For most stocks the probability of a recall-driven squeeze is very low. The hazard is concentrated, not general. The definition is narrow: squeezes that begin with a lender's recall, not with a price rise.
 - [[battalio-2006-options-bubble]]: at the height of the internet boom, option-implied prices matched stock prices and shorting through options was cheap. This conflicts with the shorting costs inferred in the carve-out study.
+- The base rate depends on the definition. Allen, Haas, Pirovano and Tengulov (Journal of Banking & Finance, 2025, DOI 10.1016/j.jbankfin.2025.107436; abstract opened at OpenAlex, no note yet) measure squeezes set off by sharp price rises as well as by recalls. Single stock-day squeezes are rare and short. Yet 9.9% of United States stocks have a price-driven squeeze in a quarter and 8.7% a recall-driven one. That paper has no note in the library yet and shares three authors with the Volkswagen study.
 - The Volkswagen case is a single extreme event. The manipulation reading is the authors' argument and not a court finding.
 
 ## Rival explanations
@@ -56,10 +63,10 @@ The base is one case study, one lending-market study and theory. There is no rep
 - Coordinated retail buying. A crowd buys for its own reasons, and shorts are incidental (see [[meme-stocks]] and [[retail-herding]]).
 
 ## Real example
-Volkswagen, October 2008. On 26 October Porsche announced a largely unexpected plan to take control of the company. Short sellers had to buy shares that were suddenly scarce. Volkswagen briefly became the most valuable listed company in the world. [[allen-2021-volkswagen-short-squeeze]] documents that prices stopped carrying information while the squeeze lasted. The authors argue that it was a manipulation meant to save Porsche from insolvency. That is their reading.
+Volkswagen, October 2008. On 26 October Porsche announced a plan to take control of the company that few had expected. A short squeeze followed. Volkswagen was for a short time the world's most valuable listed company. [[allen-2021-volkswagen-short-squeeze]] documents that prices stopped carrying information while the squeeze lasted. The authors argue that it was a deliberate manipulation aimed at keeping Porsche solvent. That is their reading.
 
 ## How to use it
-- Trading analysis: start from the base rate, which is very low for most stocks. Raise the estimate only for hard-to-borrow names with scarce float.
+- Trading analysis: start from the base rate, which is very low for recall-driven squeezes in most stocks and higher when price-driven squeezes are counted. Raise the estimate only for hard-to-borrow names with scarce float.
 - Judge squeeze risk from borrow conditions and float, not from short interest alone.
 - A surprise disclosure by a large holder is the documented trigger.
 - This card describes mechanisms and probabilities. It gives no instruction to buy or sell.

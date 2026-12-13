@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1146/annurev.soc.27.1.415; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
 ---
 ## Thesis
 People connect to people like themselves. This tendency, homophily, shapes every kind of tie and makes personal networks far more uniform than the population around them.

@@ -1,13 +1,13 @@
 ---
 id: dense-crowds-move-collectively-without-intent
 type: claim
-claim: At extreme density a crowd starts to move as one mass, in waves or swings that no one intends or controls, and this needs no panic or emergency
+claim: At extreme density, large parts of a crowd start to move together, in waves or swings that no one intends or controls; this has been measured in a crowd with no panic or emergency
 grade: solid
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, ma-2013-crowd-quakes, gu-2025-collective-oscillations]
 opposing: [pastor-2015-faster-is-slower, liang-2024-seoul-crowd-crush, helbing-2000-escape-panic]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-crushes-come-from-density-not-panic: three labs measured involuntary collective motion on video in three settings, one of them an independent conceptual replication on a second disaster, and no failed replication was found"}
@@ -20,9 +20,9 @@ This is the physical core of the parent. It makes no statement about what causes
 
 Three labs measured the motion on video. [[helbing-2007-crowd-disasters]] saw flow at Mina in 2006 pass from smooth to stop-and-go to turbulent. [[ma-2013-crowd-quakes]], a team in China, applied the same kind of analysis to footage from Duisburg in 2010 and found the same signature; [[helbing-2012-love-parade]] covers that event too. [[gu-2025-collective-oscillations]], a team in Lyon, measured a festival crowd of more than 5,000 in four separate years. It swung in large orbits with no emergency. The same team found the motion in the Duisburg footage at about 8 people per square metre.
 
-Ruling on the rule. Ma 2013 counts as a conceptual replication: second team, second event, own measurements. The note records this.
+Ruling on the rule. Ma 2013 counts as a conceptual replication: second team, second event, own measurements. The note records this. The paper does not call itself a replication. The second key accepted the ruling on 2026-12-13 for one more reason: the Lyon team ran its own analysis on the raw Duisburg videos and also found collective oscillation, so two teams measured the motion on the same event.
 
-Limits. The teams disagree on the description. Gu and colleagues call the Duisburg motion periodic, not turbulent. The claim therefore names the motion, not its type. Ma's statement that nobody pushed on purpose is a judgment from video. The link from this motion to the deaths is inferred, not measured.
+Limits. Mina and Duisburg were disasters, so the measurement without any emergency comes from one team at one festival. The motion involves clusters or hundreds of people, not the whole crowd as a single body. The teams disagree on the description. Gu and colleagues call the Duisburg motion periodic, not turbulent. The claim therefore names the motion, not its type. Ma's statement that nobody pushed on purpose is a judgment from video. The link from this motion to the deaths is inferred, not measured.
 
 Strongest counter-evidence. [[pastor-2015-faster-is-slower]] shows that how hard people push changes flow at an exit, so behaviour matters at bottlenecks. [[liang-2024-seoul-crowd-crush]] names panic among the causes in Seoul, inferred from police calls. [[helbing-2000-escape-panic]] models exit crushes as escape panic. None shows a dense crowd that stayed still.
 

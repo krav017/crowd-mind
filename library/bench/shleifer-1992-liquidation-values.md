@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: shleifer-vishny
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
 ---
 ## Thesis
 The price a distressed seller gets depends on who is able to buy. The natural buyers of a specialised asset are firms in the same industry. When one firm is in trouble, its peers usually are too. So the asset goes to an outsider who values it less, and the sale clears below the asset's value in its best use.

@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (abstract on Semantic Scholar, bibliographic data on Crossref: volume 113, pages 54 to 67, March 2019)"
 ---
 ## Thesis
 The well-known idea that a column or barrier placed in front of an exit speeds up escape is not yet a tested design rule. It started as a simulation prediction and its empirical support in humans is thin.

@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [stein-2009-sophisticated-investors, brown-2022-crowded-trades, barroso-2022-crowding-momentum, brunnermeier-2004-hedge-funds-bubble, brunnermeier-2005-predatory-trading, coval-2007-asset-fire-sales, sias-2004-institutional-herding, dasgupta-2011-trade-persistence]
 related: [forced-selling, liquidity-cascades, short-squeezes, limits-to-arbitrage, institutional-herding, reputational-herding, informational-cascades, sentiment-measures, homophily, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   crowded trade: A position held by many similar investors who would exit under the same conditions.
@@ -16,6 +16,12 @@ glossary:
   unanchored strategy: A trading rule with no fundamental value estimate to show when too much capital has entered.
   drawdown: The fall in value from a peak to the following low.
   momentum: A strategy that buys recent winners and sells recent losers.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
+    - "added Sias, Turtle and Zykaj 2016 to Best counter-evidence: hedge fund portfolios largely independent, no reversal under stress"
 ---
 ## Claim
 A position held by many similar, leveraged investors carries a hidden exit risk, but the evidence that crowding by itself predicts crashes is mixed.
@@ -48,6 +54,8 @@ The two modern studies partly conflict, and none is a replication or meta-analys
 
 ## Best counter-evidence
 [[barroso-2022-crowding-momentum]] tests the crowding half on momentum, the best-known crash-prone strategy. Its model produces tail risk only when arbitrageurs ignore the effect of their own demand on prices. In the data, crowding proxies built from institutional holdings relate negatively to expected crash risk. Crowding alone is a doubtful source of tail risk.
+
+Sias, Turtle and Zykaj (Management Science, 2016, 62(3), DOI 10.1287/mnsc.2014.2131; abstract opened at OpenAlex, no note yet) find hedge fund equity portfolios largely independent of each other. When funds do trade the same stocks, later returns are positive on average, and no reversal appears even in periods of extreme market stress. That paper has no note in the library yet.
 
 The conflict with Brown and colleagues is partial. One study measures all institutions and one strategy. The other measures hedge funds and fund drawdowns. Both can hold if leverage, not head count, is what matters.
 

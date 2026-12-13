@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1080/08821127.2015.1064681 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The four findings match the abstract; the one quote is two words."
+    - "Evidence type critique is honest. The limit (coverage measured, not smoking) is stated."
+  fixes:
+    - "Topić 2021 line: abstract opened on Crossref; description corrected to what it says."
 ---
 ## Thesis
 The 1929 march, in which women smoked in public as a staged protest, is the stock proof of Bernays's power over the press. The march was staged as described. The story of its sweeping press success is largely Bernays's own.
@@ -34,7 +42,7 @@ Archival history. The author examined how news media covered the event at the ti
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
 - This is a single historian's reading of press archives. It measures coverage, not smoking. It cannot say how many women took up smoking because of the march.
-- A Crossref record shows a related study by Topic (2021, Journal of Historical Research in Marketing, DOI 10.1108/jhrm-05-2021-0019) on the press debate about women smoking before 1929. It was not opened.
+- A Crossref record shows a related study by Topic (2021, Journal of Historical Research in Marketing, DOI 10.1108/jhrm-05-2021-0019) on the debate about women and smoking in the New York Times from 1870 to 1929. Its abstract, read on Crossref, reports 294 articles analysed. Only the abstract was read.
 - The finding fits the general pattern in [[mercier-2017-how-gullible]]: famous cases of mass persuasion shrink when checked.
 
 ## What it changes in the map

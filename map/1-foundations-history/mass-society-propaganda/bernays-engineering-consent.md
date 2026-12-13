@@ -6,14 +6,25 @@ branch: 1
 grade: dead
 sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday]
 related: [lippmann-pseudo-environment, ellul-total-propaganda, le-bon-group-mind, propaganda, source-credibility, social-proof, cialdini-principles, epistemic-vigilance, agenda-setting, synthetic-consensus, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   engineering of consent: "Bernays's 1947 name for planned use of the communication system to win public support."
   staged event: "An event created so that the press will report it as news."
   third-party technique: "Delivering a message through a trusted group leader or outside body instead of the sponsor."
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all verified: true. Re-fetched the abstracts of Bernays 1947 and Murphree 2015 (OpenAlex): the channel counts, the confirmed staging and the \"Bernays-driven myth\" verdict match. Kalla (40 plus 9, zero), Coppock (59 experiments, 49 advertisements, about 34,000 people) and Shapiro (288 brands, more than 80% negative marginal return) match their verified notes."
+    - "Grade dead stands for the claim as stated (reliable arrangement of mass wants). Three independent teams, one a meta-analysis, find small or zero average effects; the only support is the seller's own account; the ledger grades mass-persuasion-is-easy dead and the card does not out-grade it."
+    - "Classic theory framed as history. Counter-evidence is fair: real staging, two exceptions in Kalla, slow custom change untested, norm messages contested. Three rivals, ten sections. Concealed sponsors and manufactured crowds are named only for detection; real endorsers only. No trade instructions."
+  fixes:
+    - "Boundary conditions: \"for unknown products or candidates\" overstated the Shapiro note, which says new products may differ; reworded to the two situations Kalla reports."
+    - "Rival explanations: \"which shows\" softened to \"which suggests\"."
+    - "Real example: removed \"New York\", \"during a parade\" and \"for a tobacco client\"; none is in the Murphree abstract or note."
 ---
 ## Claim
 Bernays claimed that a small group of specialists can reliably arrange what a mass public wants by working through trusted leaders and staged events; as stated this is `dead`, because measured effects of mass persuasion are small and his proof cases rest on his own telling.
@@ -33,7 +44,7 @@ The book calls the people who do this an "invisible government". It borrows its 
 ## Boundary conditions
 - The tactics exist and are used. That part is not in doubt.
 - The claimed result, reliable control of mass wants, fails wherever it has been measured: United States general elections and established consumer brands.
-- Effects can appear early in a campaign, for unknown products or candidates, and where a position is unusually unpopular. They are small and they decay.
+- Effects appeared in two uncommon situations: contact long before election day, which decays, and an unusually unpopular candidate position with heavy targeting. New products may differ from established brands; that is untested here.
 - Reach is not persuasion. A count of channels says nothing about minds changed.
 
 ## Evidence
@@ -56,10 +67,10 @@ Three independent teams agree. The ledger grades [[mass-persuasion-is-easy]] `de
 ## Rival explanations
 - Independent people responding to the same signal. Customs Bernays claimed to change were often already changing. Adopters were answering the same shifts in wages, law and fashion, and the campaign rode the trend.
 - Selection, not influence. A consultant takes clients whose products already have a tailwind, then reports the wins. [[shapiro-2021-tv-advertising]] shows how selecting successful cases inflates published advertising effects.
-- Self-promotion. The reputation for power is itself the product. Firms keep buying advertising with negative marginal returns, which shows belief in persuasion outruns its effect.
+- Self-promotion. The reputation for power is itself the product. Firms keep buying advertising with negative marginal returns, which suggests that belief in persuasion outruns its effect.
 
 ## Real example
-The "Torches of Freedom" march, New York, 1929. Women smoked in public during a parade as a staged protest arranged by Bernays for a tobacco client. Textbooks present it as proof that he broke a taboo through the press. [[murphree-2015-torches-of-freedom]] compared press coverage at the time with later accounts. The staging held up. The sweeping press success did not: coverage was real but less celebratory than Bernays said, and the author calls the larger story a "Bernays-driven myth". The study measured coverage, not smoking, so it cannot say how many women changed their habit.
+The "Torches of Freedom" march, 1929. Women smoked in public as a staged protest arranged by Bernays. Textbooks present it as proof that he broke a taboo through the press. [[murphree-2015-torches-of-freedom]] compared press coverage at the time with later accounts. The staging held up. The sweeping press success did not: coverage was real but less celebratory than Bernays said, and the author calls the larger story a "Bernays-driven myth". The study measured coverage, not smoking, so it cannot say how many women changed their habit.
 
 ## How to use it
 - Trading: a large promotional campaign around an asset is evidence of spending, not of demand. Ask for independent measures of adoption. Mechanism only.

@@ -6,13 +6,24 @@ branch: 1
 grade: contested
 sources: [hoffer-1951-true-believer, wolfowicz-2021-radicalization-risk-factors, mcadam-1986-high-risk-activism, kruglanski-2014-significance-quest, pfundmair-2022-exclusion-radicalism, satyanath-2017-bowling-for-fascism]
 related: [arendt-mass-atomization, ellul-total-propaganda, canetti-crowd-types, significance-quest, need-to-belong, uncertainty-identity, identity-fusion, resource-mobilization, clustering-and-weak-ties, ingroup-and-outgroup, collective-narcissism, social-identity-theory, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   true believer: "Hoffer's name for the convert who joins a mass movement to escape a self he finds spoiled."
   interchangeability: "Hoffer's claim that opposite movements compete for the same recruits because the motive, not the doctrine, drives joining."
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all six source notes; all verified: true. Re-fetched the abstracts of Wolfowicz 2021 and McAdam 1986 (OpenAlex), plus Kruglanski 2014, Pfundmair 2022 and Satyanath 2017: 127 studies, 206 samples, 1,302 effect sizes, 720 and 241, 229 towns and 15 percent match."
+    - "Grade contested stands. For the motive: a theory paper and a narrative review of intention experiments. Against the misfit portrait: one meta-analysis that bears on it indirectly, one case study, and one town-level study that is itself disputed in print (Hoffman and Guinnane 2025, abstract opened). That is real evidence on both sides, not enough for dead. No ledger claim covers it; the significance-quest card is contested."
+    - "Hoffer framed as an essayist with no data. Four rivals, ten sections, six diagnostic questions. \"Do not manufacture grievance or an enemy\" keeps the use section inside the ethics rule. No trade instructions."
+  fixes:
+    - "Wolfowicz bullet: removed \"such as age and income\" and \"No single trait\"; the abstract names no specific factors. Reworded the inference about the misfit."
+    - "McAdam bullet and Real example: \"did not separate\" and \"both groups shared the values\" overstated the abstract (\"primarily\"); reworded."
+    - "Real example: removed \"mostly college students\", \"register Black voters\" and \"broad moral support\"; not on the opened page."
 ---
 ## Claim
 Hoffer claimed in 1951 that mass movements of every kind recruit the same frustrated person who wants to escape a spoiled self; the misfit portrait fares badly against recruitment data, while a narrower motive, the wish to matter combined with a network that offers a route, keeps partial support.
@@ -41,8 +52,8 @@ This is an essayist's portrait. Treat it as a lens.
 Neither source is a replication or a meta-analysis of Hoffer's claim. No direct test of interchangeability was found.
 
 ## Best counter-evidence
-- [[wolfowicz-2021-radicalization-risk-factors]]: systematic review and meta-analysis of 127 studies, 206 samples and 1,302 effect sizes across more than 100 factors. No single trait marks the person who radicalizes. Sociodemographic factors such as age and income gave the smallest estimates. The pooled data do not show Hoffer's poor, displaced misfit. Most studies were cross-sectional.
-- [[mcadam-1986-high-risk-activism]]: applications for the 1964 Freedom Summer project. The 720 who went had more organizational memberships, more prior activism and stronger ties to other volunteers than the 241 who withdrew. Agreement with the cause did not separate the two groups.
+- [[wolfowicz-2021-radicalization-risk-factors]]: systematic review and meta-analysis of 127 studies, 206 samples and 1,302 effect sizes across more than 100 factors. Risk is spread over many factors. Sociodemographic factors gave the smallest estimates, which does not fit a portrait built on social position. The abstract reports no separate estimate for poverty or displacement. Most studies were cross-sectional.
+- [[mcadam-1986-high-risk-activism]]: applications for the 1964 Freedom Summer project. The 720 who went had more organizational memberships, more prior activism and stronger ties to other volunteers than the 241 who withdrew. The abstract names structure, not values, as what mainly separated the two groups.
 - [[satyanath-2017-bowling-for-fascism]]: 229 German towns. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. A 2025 critique disputes the econometrics, and the dispute is open.
 
 No ledger claim covers "movements recruit frustrated misfits". The nearest are [[mass-formation-psychosis]], graded `dead`, and [[crowds-follow-shared-identity-and-norms]], graded `contested`. Evidence sits on both sides of the motive question, so the card is `contested`. The misfit portrait alone would grade lower.
@@ -54,7 +65,7 @@ No ledger claim covers "movements recruit frustrated misfits". The nearest are [
 - Group identity. People join to act for a group they value, not to escape themselves. See [[social-identity-theory]].
 
 ## Real example
-Freedom Summer, Mississippi, 1964. Volunteers, mostly college students, went south to register Black voters at real personal risk. [[mcadam-1986-high-risk-activism]] used the original applications of 720 participants and 241 accepted applicants who stayed home. Both groups shared the movement's values. What separated them was structure: participants belonged to more organizations, had done more civil rights work and knew more people who were also going. One campaign with broad moral support; it may not transfer to extremist movements.
+Freedom Summer, Mississippi, 1964. Volunteers went to Mississippi for a civil rights project that the study classes as high-risk. [[mcadam-1986-high-risk-activism]] used the original applications of 720 participants and 241 accepted applicants who stayed home. Identification with the movement's values disposed people to take part. What mainly separated the two groups was structure: participants belonged to more organizations, had done more civil rights work and knew more people who were also going. One campaign in one movement; it may not transfer to extremist movements.
 
 ## How to use it
 - Trading: a committed holder community is better predicted by its internal ties and shared identity than by members' hardship. Mechanism only. See [[meme-stocks]].

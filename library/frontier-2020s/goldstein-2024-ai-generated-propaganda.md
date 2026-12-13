@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -32,7 +32,7 @@ One preregistered survey experiment with US respondents. Readers saw either an a
 - The authors conclude that a propagandist can produce convincing content with little effort.
 
 ## Replication and critique
-No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). The outcome is survey agreement measured right after reading. The study shows cheap production, not reach or belief change in the field. The model is GPT-3 davinci, now old. [[simon-2023-misinformation-reloaded]] argues that cheaper supply changes little because demand and attention limit exposure. [[bail-2020-ira-twitter-attitudes]] found no detectable attitude effect from a real human-run operation.
+No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). No independent replication found. The outcome is survey agreement measured right after reading. The study shows cheap production, not reach or belief change in the field. The model is GPT-3 davinci, now old. [[simon-2023-misinformation-reloaded]] argues that cheaper supply changes little because demand and attention limit exposure. [[bail-2020-ira-twitter-attitudes]] found no detectable attitude effect from a real human-run operation.
 
 ## What it changes in the map
 It fixes the supply side of synthetic consensus: the cost of varied, native-sounding text falls close to zero. It says nothing about whether many such texts create a false impression of majority opinion.

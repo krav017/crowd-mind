@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1177/1077699018804500 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. 67 studies, grand mean 0.487 and subgroup mean 0.51 are in the abstract."
+    - "Evidence type meta-analysis is honest. Wording is not close to the abstract."
+  fixes:
+    - "Added the Neuman 2014 two-way-attention finding as a critique of the one-way reading (abstract opened)."
 ---
 ## Thesis
 Across four decades of studies, the issues that news media stress and the issues the public calls important are linked, and the link is of moderate to large size.
@@ -36,6 +44,7 @@ A meta-analysis of empirical agenda-setting studies published from 1972 to 2015.
 - Correlations computed over a handful of issue categories are aggregate. They can be much higher than the effect on any single person. The split by unit of analysis in the abstract points at this problem.
 - Most pooled studies are cross-sectional, so the direction of influence between media and public stays open in many of them.
 - The window ends in 2015. It says little about feed-driven news. For field experiments on feeds see [[guess-2023-feed-algorithms]].
+- Direction of influence is disputed in the wider literature. Neuman and colleagues (2014, Journal of Communication, DOI 10.1111/jcom.12088, abstract read on OpenAlex, no library note yet) tracked 29 political issues in 2012 and report that attention does not run one way from traditional media to the audience; traditional and social media interact.
 - No direct critique of this meta-analysis was found in the Crossref searches run for this note.
 
 ## What it changes in the map

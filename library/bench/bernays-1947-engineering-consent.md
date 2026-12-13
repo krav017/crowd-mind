@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1177/000271624725000116 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The channel counts (1,800 dailies, 44,000,000 circulation, 10,000 weeklies, 6,000 magazines, 2,000 stations, 60,000,000 sets, 16,500 cinemas) are in the text shown in the OpenAlex record."
+    - "Evidence type theory is honest: a practitioner essay with no measured outcome. The Murphree critique and the minimal-effects sources are linked."
 ---
 ## Thesis
 In a democracy, leaders win public support by planned use of the communication system. Bernays calls this planning the engineering of consent and presents it as a normal, legitimate craft.

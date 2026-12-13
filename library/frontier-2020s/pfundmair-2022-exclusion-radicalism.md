@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1111/josi.12520 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The three claimed effects and the word \"initial\" are in the abstract."
+    - "Evidence type review is honest: narrative, no pooled effect. The 2026 preprint DOI resolves on Crossref to a paper from the same group. Field counter-evidence is linked."
 ---
 ## Thesis
 Being shut out by others pushes people toward radical groups and radical acts. Exclusion is one of the triggers of radicalization, and experiments have begun to show it.

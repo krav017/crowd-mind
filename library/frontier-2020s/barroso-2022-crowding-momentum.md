@@ -12,12 +12,18 @@ verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: frontier
-evidence_type: critique
+evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "evidence_type changed from critique to primary-study: the paper is a model plus an empirical test"
 ---
 ## Thesis
 Several theories say that crowding by arbitrageurs pushes prices past fair value and sets up crashes. For momentum, the best-known crash-prone strategy, the data do not show it. Crowding on its own is a doubtful source of tail risk.

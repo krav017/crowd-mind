@@ -6,10 +6,18 @@ branch: 4
 grade: contested
 sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news]
 related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-polarization, affective-polarization, ingroup-and-outgroup, social-identity-theory, simple-versus-complex-contagion, network-degree-and-hubs, cumulative-advantage, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: no replication, meta-analysis or large preregistered study of homophily is in the library, so the rule for solid is not met; no ledger claim on homophily exists"
+    - "re-fetched abstracts of mcpherson-2001, kossinets-2009 and wimmer-2010 on OpenAlex; statements match; numbers for aral-2009, bakshy-2015 and gonzalez-bailon-2023 match their verified notes"
+    - "fix: boundary line on shared residence restated; the Wimmer abstract says co-residence shaped ties more than racial homophily, not that homophily is weaker where settings force mixing"
+    - "caution: the claim sentence generalises the 'modest preference amplified by structure' reading from one university (Kossinets) and one college cohort (Wimmer); the card says the split is contested, which is fair"
 glossary: {homophily: "the tendency for ties to form between similar people", choice homophily: "similarity among ties that comes from preferring similar others", induced homophily: "similarity among ties that comes from whom a person can meet", homogeneity: "the observed sameness of a network, whatever caused it", focal closure: "ties formed through a shared setting such as a class, team or residence"}
 ---
 ## Claim
@@ -27,7 +35,7 @@ People are tied to similar others far more often than chance would produce, and 
 ## Boundary conditions
 - Reported across marriage, friendship, work, advice and support ties ([[mcpherson-2001-birds-of-a-feather]]).
 - Strength differs by dimension. The review ranks race and ethnicity first, then age, religion, education, occupation and gender. This is a ranking of outcomes, not of preferences.
-- Weaker where settings force mixing, such as shared residence ([[wimmer-2010-beyond-racial-homophily]]).
+- Shared settings can outweigh it. In one college cohort, living in the same residence shaped ties more than racial homophily did ([[wimmer-2010-beyond-racial-homophily]]).
 - Crude categories mislead. People may sort at a finer level inside a broad category.
 - Online, sorted friend networks still pass some opposing content ([[bakshy-2015-ideologically-diverse-news]]).
 

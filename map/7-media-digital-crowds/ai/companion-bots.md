@@ -6,14 +6,24 @@ branch: 7
 grade: contested
 sources: [de-freitas-2025-ai-companions-loneliness, fang-2025-chatbot-psychosocial-rct, laestadius-2022-replika-emotional-dependence, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, tukachinsky-2020-parasocial-meta-analysis]
 related: [parasocial-bonds, need-to-belong, ai-persuasion, synthetic-consensus, source-credibility, fandoms, attention-economy, social-media-induced-illness]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   companion bot: a chatbot built or used for ongoing personal conversation and emotional support
   feeling heard: the user's sense that the other party attended to and understood what they said
   caretaking dependence: reliance on a chatbot in which the user feels responsible for its apparent needs
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all six source notes; each is verified: true. Re-fetched the abstracts of De Freitas 2025 and Fang 2025, and the Fang full text at arXiv; the numbers (n = 981, four weeks, 582 posts, 34 studies, 215,026 participants, 0.27, 120 studies) match."
+    - "Grade contested stands. Benefit rests on one team's paper, the longer trial is a preprint with industry authors, and the harm evidence is qualitative or correlational. No meta-analysis or independent replication. There is no ledger claim yet."
+    - "No retraction flags at Crossref or OpenAlex. Counter-evidence is given against both benefit and harm. Three rival explanations, ten sections, usable diagnostic questions. No text close to source wording."
+  fixes:
+    - "Best counter-evidence: the industry-author statement made exact (four authors, declared competing interest in the full text)."
+    - "Boundary conditions: 'general chatbot' clarified as general-purpose; the full text names ChatGPT."
 ---
 ## Claim
 A chat with a companion bot lowers loneliness in the moment because the user feels heard, but heavy use goes with dependence, and lasting benefit is unproven.
@@ -30,7 +40,7 @@ A chat with a companion bot lowers loneliness in the moment because the user fee
 
 ## Boundary conditions
 - Benefit is shown right after a session and over one week at most.
-- The largest trial ran four weeks, used a general chatbot and had no arm without a chatbot.
+- The largest trial ran four weeks, used a general-purpose chatbot and had no arm without a chatbot.
 - Harm evidence comes from self-selected forum posts and from correlations with use.
 - Effects over months: not verified.
 
@@ -45,7 +55,7 @@ A chat with a companion bot lowers loneliness in the moment because the user fee
 - Against benefit: relief measured minutes after a chat says nothing about months. The four-week trial found no improvement from any assigned condition.
 - Against harm: the link between heavy use and worse outcomes is correlational. Lonely people may simply use the bot more. Forum posts about distress were sampled on purpose and cannot give a rate.
 - Against the compensation story: a meta-analysis of 120 studies on bonds with media figures found no significant pooled link between loneliness and such bonds ([[tukachinsky-2020-parasocial-meta-analysis]]). That work is not about chatbots.
-- The trial has authors from the firm whose product was studied.
+- The trial has four authors employed by the firm whose product was studied.
 
 ## Rival explanations
 - Selection, not influence. People who are already lonely, anxious or isolated choose heavy use. The bot marks their state and does not cause it.

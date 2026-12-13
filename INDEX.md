@@ -17,12 +17,12 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **mass-society-propaganda**
 
-- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · draft
-- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · draft
-- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · draft
-- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · draft
-- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · draft
-- [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · draft
+- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · verified
+- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
+- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
+- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
+- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · verified
+- [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · verified
 
 **modern-turn**
 
@@ -131,11 +131,11 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **networks**
 
-- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · draft
-- [[homophily]] · Homophily · `contested` · draft
-- [[network-degree-and-hubs]] · Degree and hubs · `contested` · draft
-- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · draft
-- [[small-world-networks]] · Small-world networks · `solid` · draft
+- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · verified
+- [[homophily]] · Homophily · `contested` · verified
+- [[network-degree-and-hubs]] · Degree and hubs · `contested` · verified
+- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · verified
+- [[small-world-networks]] · Small-world networks · `solid` · verified
 
 **simulation**
 
@@ -159,8 +159,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **forecasting-mimesis**
 
-- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · draft
-- [[mimetic-desire]] · Mimetic desire (Girard), a philosophical lens · `hypothesis` · draft
+- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · verified
+- [[mimetic-desire]] · Mimetic desire (Girard), a philosophical lens · `hypothesis` · verified
 
 **heuristics-prospect**
 
@@ -192,10 +192,10 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **microstructure**
 
-- [[forced-selling]] · Forced selling · `contested` · draft
-- [[liquidity-cascades]] · Liquidity cascades · `contested` · draft
-- [[positioning-and-crowding]] · Positioning and crowded trades · `contested` · draft
-- [[short-squeezes]] · Short squeezes · `contested` · draft
+- [[forced-selling]] · Forced selling · `contested` · verified
+- [[liquidity-cascades]] · Liquidity cascades · `contested` · verified
+- [[positioning-and-crowding]] · Positioning and crowded trades · `contested` · verified
+- [[short-squeezes]] · Short squeezes · `contested` · verified
 
 **retail-era**
 
@@ -214,9 +214,9 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · draft
-- [[companion-bots]] · Companion bots · `contested` · draft
-- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · draft
+- [[ai-persuasion]] · AI persuasion · `contested` · verified
+- [[companion-bots]] · Companion bots · `contested` · verified
+- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
 **attention-ranking**
 
@@ -257,9 +257,9 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **crowd-physics**
 
-- [[crowd-crush]] · Crowd crush · `contested` · draft
-- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · draft
-- [[crowd-safety-engineering]] · Crowd safety engineering · `contested` · draft
+- [[crowd-crush]] · Crowd crush · `contested` · verified
+- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · verified
+- [[crowd-safety-engineering]] · Crowd safety engineering · `contested` · verified
 
 **emergencies**
 
@@ -334,7 +334,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[crowd-crushes-come-from-density-not-panic]] · Crowd disasters come from density and design failures, not from stampeding panic · `contested`
 - [[crowd-wisdom-needs-independence]] · Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge · `contested`
 - [[crowds-follow-shared-identity-and-norms]] · Crowds act on shared identity and group norms, not mindlessness · `contested`
-- [[dense-crowds-move-collectively-without-intent]] · At extreme density a crowd starts to move as one mass, in waves or swings that no one intends or controls, and this needs no panic or emergency · `solid`
+- [[dense-crowds-move-collectively-without-intent]] · At extreme density, large parts of a crowd start to move together, in waves or swings that no one intends or controls; this has been measured in a crowd with no panic or emergency · `solid`
 - [[echo-chambers-enclose-most-users]] · Most people online live in ideological echo chambers · `contested`
 - [[ego-depletion]] · Self-control is a limited resource that is depleted by use · `dead`
 - [[emotional-contagion-through-feeds]] · Emotions spread from person to person through social media feeds · `contested`

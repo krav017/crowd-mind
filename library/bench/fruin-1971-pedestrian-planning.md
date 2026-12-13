@@ -14,10 +14,16 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (Open Library edition OL5706190M: 206 pages, LCCN 70159312, bibliography pages 199 to 203)"
+    - "catalogue record only: the note supports the book's existence and subject, no threshold or level-of-service figure"
 ---
 ## Thesis
 Walking space can be engineered like road space. Measure how many people pass a point, how fast they walk and how much room each has, then size walkways, stairs and queues to match. This is the founding handbook of pedestrian capacity design. The thesis line is the librarian's summary of the book's catalogued subject; the text itself was not opened.

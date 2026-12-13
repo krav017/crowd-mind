@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: brunnermeier-pedersen
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
 ---
 ## Thesis
 Two kinds of liquidity feed each other. Market liquidity is how easily an asset trades. Funding liquidity is how easily traders can finance their positions. Traders supply the first only while they have the second, and their margins depend on how liquid the asset is. Under some conditions the loop runs downhill.

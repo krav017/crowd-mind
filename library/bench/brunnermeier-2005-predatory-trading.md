@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: brunnermeier-pedersen
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "marked the short-squeeze extension as the library's reading, not a finding; reworded one line close to the abstract"
 ---
 ## Thesis
 When one trader must cut a position, other traders have a reason to trade in the same direction first and reverse later. Their trading forces or exploits the victim's exit. Liquidity is therefore lowest at the moment it is most needed.
@@ -26,11 +32,11 @@ When one trader must cut a position, other traders have a reason to trade in the
 A theoretical model of strategic traders, one or more of whom may be forced to liquidate. The authors solve for how the others trade around that need. Only the abstract was read. It reports no data.
 
 ## Key findings
-- If one trader needs to sell, others sell too and buy back afterwards.
+- When one trader has to sell, the others sell alongside and repurchase later.
 - Prices overshoot, and the distressed trader receives less for the position.
 - A trader can profit from setting off another trader's crisis.
 - A crisis can spread from one trader to others and from one market to others.
-- The model is stated for forced sellers. A short squeeze is the same logic with signs reversed: others buy ahead of a short seller who must buy.
+- The model is stated for forced sellers. Applying it to short squeezes (others buy ahead of a short seller who must buy) is this library's reading. The abstract does not mention squeezes.
 
 ## Replication and critique
 - No retraction (OpenAlex record).

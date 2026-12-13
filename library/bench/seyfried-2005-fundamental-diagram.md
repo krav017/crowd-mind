@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: juelich-single-file
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (OpenAlex and arXiv physics/0506170; the range of 1 to 5 persons per square metre is in the arXiv abstract)"
 ---
 ## Thesis
 Walking speed falls as density rises, and the simplest setting is enough to show why. People walking in one line slow down because each needs a certain length of free space ahead, and that length grows with speed.

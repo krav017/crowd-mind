@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1177/1468795x10379675 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The summary follows the abstract in different words."
+    - "Evidence type theory is honest: a conceptual essay with no data."
 ---
 ## Thesis
 Tarde, Canetti and Deleuze share one idea: crowds and packs are neither a sum of individuals nor a single collective subject. The author calls this third kind of thing a multiplicity.

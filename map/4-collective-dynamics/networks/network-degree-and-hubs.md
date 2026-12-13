@@ -6,10 +6,20 @@ branch: 4
 grade: contested
 sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy]
 related: [cumulative-advantage, small-world-networks, clustering-and-weak-ties, simple-versus-complex-contagion, threshold-models, critical-mass, diffusion-of-innovations, structural-virality, finfluencers, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: equals the ledger claim influencers-start-cascades; degree inequality is supported, the causal role of hubs is mixed"
+    - "re-fetched abstracts of kim-2015 (PubMed), broido-2019, barabasi-1999 and aral-2012 (OpenAlex); all numbers match"
+    - "fix: 'influence differs between people in a stable way' removed; the Aral and Walker abstract does not say it; replaced with the traits it reports"
+    - "fix: 'hubs are often less susceptible' narrowed to what the experiment measured (influential people, not high-degree people)"
+    - "fix: friend-nomination seeding labelled as tested in health trials only"
+    - "caution: Hinz 2011 and Beaman 2021, field tests that favour seeding central people, are described in watts-2007-influentials but have no source notes; the card cannot cite them until the librarian adds notes"
 glossary: {degree: "the number of ties a node has", hub: "a node with far more ties than the typical node", preferential attachment: "new ties go more often to nodes that already have many ties", scale-free network: "a network whose degree distribution follows a power law", friendship paradox: "on average, a person's friends have more friends than the person does", indegree: "the number of ties pointing at a node, such as followers or nominations"}
 ---
 ## Claim
@@ -33,7 +43,7 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 - [[barabasi-1999-emergence-scaling]]: theory. Growth plus preferential linking generates stable hubs with no planner.
 - [[bakshy-2011-everyones-influencer]]: observational, 1.6 million Twitter users and 74 million diffusion events. The largest cascades came, on average, from users with many followers. Predicting which user would produce one was unreliable.
 - [[banerjee-2013-diffusion-microfinance]]: field study in 43 villages in India. The network position of the first informed people predicted later take-up. Non-participants still carried about one-third of the spread.
-- [[aral-2012-influential-susceptible]]: randomized experiment in a sample of 1.3 million Facebook users. Influence differs between people in a stable way, and influential people cluster together.
+- [[aral-2012-influential-susceptible]]: randomized experiment in a sample of 1.3 million Facebook users. Influence and susceptibility differed with age, sex and marital status. Influential people were less susceptible than others and clustered together in the network.
 - [[kim-2015-network-targeting-trial]]: registered cluster randomised trial, 32 villages and 5773 people in Honduras. Seeding the highest-indegree villagers did no better than random seeding for either product. Seeding friends named by random villagers beat random seeding by 12.2% for multivitamins (95% CI 6.9 to 17.9).
 - The ledger claim [[influencers-start-cascades]] is graded contested. This card takes the same grade. Degree inequality is well supported. The causal role of hubs in spread is not settled.
 
@@ -54,12 +64,12 @@ In the Honduras trial, 5% of villagers in each village were given a health produ
 
 ## How to use it
 - Marketing: treat large accounts as broadcast media. Price them by measured response, not by follower count. Many ordinary seeds were the more cost-effective option under a wide range of cost assumptions in [[bakshy-2011-everyones-influencer]].
-- Seeding without a network map: ask random customers to name a friend, and seed the friend.
+- Seeding without a network map: ask random customers to name a friend, and seed the friend. This has been tested for health products in villages, not in commercial marketing.
 - Sales: a referral from a named friend is real proof. Use real customers only. See [[social-proof]].
 - Trading: a post by a large account is an attention shock with wide reach. Whether it moves a crowd depends on the receivers' state. Treat any single post as a low-probability trigger. See [[finfluencers]].
 
 ## How it fails or backfires
-- Hubs are costly and often less susceptible themselves ([[aral-2012-influential-susceptible]]).
+- Hubs are costly. In one experiment, influential people were themselves less susceptible to influence ([[aral-2012-influential-susceptible]]); that study measured influence, not tie count.
 - A hub's audience may be broad and weakly tied, so each receiver gets one exposure and no reinforcement.
 - Purchased or fake followers inflate degree. Buying or faking reach is out of scope. Detect it by comparing follower count with response.
 

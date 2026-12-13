@@ -6,14 +6,25 @@ branch: 1
 grade: contested
 sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."
   hard propaganda: "Crude, heavy-handed state messaging that few believe but all must sit through."
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all verified: true. Re-fetched the abstracts of Voigtlander 2015, Cantoni 2017 and Huang 2018 (OpenAlex): survey years, the 2 to 3 times ratio, the pre-1914 result, the 2004 to 2010 rollout and the backfire-plus-deterrence finding match. Adena and Yanagizawa-Drott (about 51,000 perpetrators, roughly 10%) match their verified notes. Ellul's steps 2, 3 and 6 were checked against the Wikipedia article source (dual need, total use of media, encirclement)."
+    - "Grade contested stands. Support is single primary studies under narrow conditions, none a replication or meta-analysis of the total-environment idea; the counter-side has a meta-analysis. Voigtlander 2015 sits in independence group voigtlander-voth and is counted once. The ledger grades mass-persuasion-is-easy dead; the card's strong version is marked unsupported."
+    - "Searched for failed replications, critiques and retractions of Voigtlander 2015, Cantoni 2017 and Huang 2018: none; found extensions of Huang. Four rivals, ten sections, six diagnostic questions. Ellul framed as a lens with no measurements."
+  fixes:
+    - "Boundary conditions: the near-zero sentence was broader than the cited evidence; tied to the United States studies."
+    - "Best counter-evidence: \"not replicated\" corrected after finding the Lutscher and Donnay 2024 extension."
+    - "Real example: \"no clear shift\" changed to \"mixed\", the abstract's word."
 ---
 ## Claim
 Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
@@ -37,7 +48,7 @@ The supporting evidence comes from a narrow set of conditions:
 - A state monopoly over school and media.
 - A local culture already leaning the same way.
 
-Outside those conditions, in plural media systems with adult audiences, measured effects are near zero.
+Outside those conditions, the adult studies cited below, from United States elections, find average effects near zero.
 
 ## Evidence
 - [[voigtlander-2015-nazi-indoctrination]]: cohort comparison using German surveys from 1996 and 2006. People who grew up under the Nazi regime held more anti-Semitic views decades later. The share of committed anti-Semites in those cohorts was 2 to 3 times the share in the whole population. The effect was largest in districts that had voted for anti-Semitic parties before 1914. Observational design.
@@ -48,7 +59,7 @@ Outside those conditions, in plural media systems with adult audiences, measured
 These are single primary studies. None is a replication or meta-analysis, and none tests the total-environment idea itself. The grade is `contested`.
 
 ## Best counter-evidence
-- [[huang-2018-hard-propaganda]]: a survey experiment in China. Crude state messages lowered opinion of the regime. They also lowered stated willingness to protest, because they signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment, one country, not replicated.
+- [[huang-2018-hard-propaganda]]: a survey experiment in China. Crude state messages lowered opinion of the regime. They also lowered stated willingness to protest, because they signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment in one country. The source note records a 2024 choice experiment in Venezuela by a different team with a similar pattern; it is an extension, not a direct replication.
 - [[adena-2015-radio-nazis]]: Nazi radio moved people most where anti-Semitism was long established and pushed the other way where it was not.
 - [[kalla-2018-minimal-persuasive-effects]]: 40 pooled field experiments plus 9 new ones, average persuasion effect zero in United States general elections.
 - [[mercier-2020-not-born-yesterday]]: people filter messages by source and prior belief. Volume and repetition are weak.
@@ -61,7 +72,7 @@ These are single primary studies. None is a replication or meta-analysis, and no
 - Coordination, not persuasion. A broadcast tells already-willing people that others will act. The Rwanda spillover result points this way.
 
 ## Real example
-China's high-school textbook reform, 2004 to 2010. The government rewrote the curriculum, and provinces adopted it in different years. [[cantoni-2017-curriculum-ideology]] compared students just before and just after the change. Students taught from the new books held more favourable views of China's governance and were more sceptical of free markets. Their behaviour showed no clear shift. The case fits Ellul's slow integration channel and shows the gap between stated attitude and action.
+China's high-school textbook reform, 2004 to 2010. The government rewrote the curriculum, and provinces adopted it in different years. [[cantoni-2017-curriculum-ideology]] compared students just before and just after the change. Students taught from the new books held more favourable views of China's governance and were more sceptical of free markets. Evidence on their behaviour was mixed. The case fits Ellul's slow integration channel and shows the gap between stated attitude and action.
 
 ## How to use it
 - Trading: in markets with state-directed media, unanimous official messaging is a signal of state intent and capacity. It is weak evidence of what holders privately believe. Mechanism only.

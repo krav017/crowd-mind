@@ -4,11 +4,11 @@ type: model-card
 title: Crowd density and flow
 branch: 8
 grade: contested
-sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, templeton-2018-walking-together]
+sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together]
 related: [crowd-crush, crowd-safety-engineering, panic-myth, collective-resilience, agent-based-models, feedback-loops, pilgrimage-crowds, festival-crowds, sport-crowds, social-identity-model-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   density: Number of people per square metre of floor.
@@ -16,6 +16,13 @@ glossary:
   fundamental diagram: The curve that links walking speed or flow to density.
   headway: The free length a walker needs ahead in order to keep moving.
   bottleneck: The narrowest point on a route, which sets the capacity of the whole route.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "removed 'toward the Jamarat bridge' from the real example: not in the cited note or the opened abstract of helbing-2007-crowd-disasters"
+    - "added pastor-2015-faster-is-slower to the faster-is-slower sentence and to sources, so the support side is stated fairly"
+    - "grade contested confirmed: the two single-file studies share an author and a lab, and the curve did not transfer"
 ---
 ## Claim
 As a crowd gets denser, each person walks slower, so the number of people a route can carry first rises with density and then falls, but the exact curve differs between populations and settings.
@@ -43,7 +50,7 @@ As a crowd gets denser, each person walks slower, so the number of people a rout
 
 ## Best counter-evidence
 - [[chattaraj-2009-fundamental-diagram-cultures]] repeated the single-file design in India. Speed there depended less on density than in the German data, and a statistical test confirmed the difference. Textbook and measured values also disagreed. The study shares an author with the original: the method replicated, the curve did not transfer.
-- [[haghani-2019-push-shove]]: 114 people left a room through doors 60 to 120 cm wide. Density behind the door reached 8 to 9 persons per square metre for short periods, and more rush still gave faster exit. This conflicts with [[garcimartin-2014-faster-is-slower]], where harder pushing by students slowed the exit. So no single density number marks the point where flow breaks down.
+- [[haghani-2019-push-shove]]: 114 people left a room through doors 60 to 120 cm wide. Density behind the door reached 8 to 9 persons per square metre for short periods, and more rush still gave faster exit. This conflicts with [[garcimartin-2014-faster-is-slower]], where harder pushing by students slowed the exit, as the same group found again in [[pastor-2015-faster-is-slower]]. So no single density number marks the point where flow breaks down.
 
 ## Rival explanations
 - Independent people responding to the same signal. A slow crowd may be slow because everyone is watching the same stage, sign or closed gate. Density is then a result, not a cause.
@@ -51,7 +58,7 @@ As a crowd gets denser, each person walks slower, so the number of people a rout
 - Psychology, not physics. Shared identity changes spacing and speed by choice. See [[social-identity-model-of-crowds]].
 
 ## Real example
-At Mina in January 2006, pilgrims moved toward the Jamarat bridge. Video analysed afterwards shows the flow turning from smooth to stop-and-go and then to turbulent before people fell. See [[pilgrimage-crowds]].
+At Mina in January 2006, pilgrims moved in a very dense stream. Video analysed afterwards shows the flow turning from smooth to stop-and-go and then to turbulent before people fell. See [[pilgrimage-crowds]].
 
 ## How to use it
 - Venue and event planning: find the narrowest point on each route. Compare expected arrivals per minute with what it can pass. Measure local crowds instead of importing a handbook curve.

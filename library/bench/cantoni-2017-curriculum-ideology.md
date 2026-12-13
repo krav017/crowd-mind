@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1086/690951 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Reform dates 2004 to 2010, the staggered rollout, the attitude results and \"mixed\" behaviour evidence are in the abstract. No sample size is given, and the note gives none."
+    - "Searched OpenAlex for a failed replication or critique: none found. Evidence type primary-study is honest."
 ---
 ## Thesis
 A state can shift the political attitudes of students by rewriting school textbooks. The shift shows up in stated views more clearly than in behaviour.

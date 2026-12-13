@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: voigtlander-voth
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1086/690949 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. 229 towns and cities, at least 15 percent faster entry per standard deviation, and the stable-government exception are in the abstract."
+    - "Critique check: Hoffman and Guinnane 2025 (OpenAlex abstract opened) and the 2022 Voigtlander and Voth reply (title confirmed, no abstract) are both real. The note states the dispute and shares independence_group voigtlander-voth with the 2015 paper."
+  fixes:
+    - "Critique line: stated where the abstract was read and how the critique is tied to this paper."
 ---
 ## Thesis
 The Nazi Party did not grow among isolated people. It grew fastest where clubs and associations were thickest. Social networks carried the movement.
@@ -33,7 +41,7 @@ Observational study of towns. The authors collected new data on the density of a
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- Hoffman and Guinnane (2025, Vierteljahrschrift für Sozial- und Wirtschaftsgeschichte, DOI 10.25162/vswg-2025-0011) examine two prominent papers that root the Nazi rise in deep history. Their abstract says econometric and historical errors undermine the claim that social capital fuelled it. The abstract does not name the papers.
+- Hoffman and Guinnane (2025, Vierteljahrschrift für Sozial- und Wirtschaftsgeschichte, DOI 10.25162/vswg-2025-0011) examine two prominent papers that root the Nazi rise in deep history. Their abstract, read on OpenAlex, says econometric and historical errors undermine the claim that deep culture and social capital fuelled it. The abstract does not name the papers; the title of the authors' reply, below, ties the critique to this one.
 - Crossref lists a reply by Voigtländer and Voth (2022, SSRN, DOI 10.2139/ssrn.4316007) whose title names Weimar social capital. Its text was not opened. The dispute is open.
 - The result is a correlation across towns.
 - An earlier, qualitative version of the argument is Berman (1997, World Politics, DOI 10.1353/wp.1997.0008), which has no library note yet.

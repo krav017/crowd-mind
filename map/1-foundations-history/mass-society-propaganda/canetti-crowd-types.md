@@ -6,15 +6,24 @@ branch: 1
 grade: hypothesis
 sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, borch-2012-politics-of-crowds, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   open crowd: "Canetti's term for a crowd with no boundary that seeks to keep growing."
   closed crowd: "Canetti's term for a crowd that accepts a boundary and a limit on its size."
   discharge: "Canetti's term for the moment when crowd members drop distinctions of rank and feel equal."
   pack: "Canetti's term for the small, bounded band he treats as the ancestor of the crowd."
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all verified: true. Re-fetched the abstracts of Novelli 2013 and Brighenti 2010 (OpenAlex) and the Borch record with its chapter list (Crossref): n = 48, n = 112, both indirect effects and the rise in positive emotion match. Helbing (Mina, 12 January 2006, laminar to stop-and-go to turbulent) and Drury 2018 match their verified notes."
+    - "Grade hypothesis stands. No study tests the typology; the one examined piece rests on a single small study from the reicher-crowd-identity group with no independent replication. A concrete test is stated (blind coding, inter-coder agreement, prediction against density plus identification). The grade is the lowest that still asks for a test and does not out-grade the-group-mind (dead), which the card cites against Canetti's single-subject language."
+    - "Canetti framed as literary vocabulary. Four rivals, ten sections, six diagnostic questions. Safety use warns against reading enjoyment as safe density. The trading bullet is labelled metaphor, not evidence."
+  fixes:
+    - "Mechanism step 5: the five type names could not be traced (Open Library has no description, the Wikipedia article does not list them, OpenAlex abstracts searched); flagged in place as unconfirmed."
 ---
 ## Claim
 Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and the one piece that has been examined holds only for people who identify with the crowd.
@@ -26,7 +35,7 @@ The steps follow [[canetti-1960-crowds-power]]. The book was not opened. The typ
 2. In a dense crowd that fear reverses. The closer the bodies, the greater the relief.
 3. At the moment of discharge, differences of rank fall away and members feel equal.
 4. By shape, a crowd is open, with no boundary and a drive to grow, or closed, with a boundary and a limit.
-5. By ruling emotion, Canetti names baiting, flight, prohibition, reversal and feast crowds.
+5. By ruling emotion, he sorts crowds into named types. Standard descriptions list baiting, flight, prohibition, reversal and feast crowds. These five names were not confirmed on any page opened for this card or its source note.
 6. The crowd descends from the pack, a small bounded band. Symbols such as fire, sea and forest stand for the crowd in thought.
 
 Canetti built his own terms and set aside the psychology of his day. [[brighenti-2010-crowds-packs]] reads the result as a vocabulary of forms. It is a lens.

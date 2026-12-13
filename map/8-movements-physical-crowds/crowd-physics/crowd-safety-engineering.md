@@ -6,9 +6,9 @@ branch: 8
 grade: contested
 sources: [helbing-2005-self-organized-pedestrian, haghani-2023-swiss-cheese-crowd-safety, shiwakoti-2019-obstacle-near-exit, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, feliciani-2023-crowd-accident-trends, chattaraj-2009-fundamental-diagram-cultures, helbing-2007-crowd-disasters]
 related: [crowd-density-and-flow, crowd-crush, panic-myth, collective-resilience, policing-legitimacy, agent-based-models, elaborated-social-identity-model, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   Swiss cheese model: Safety as several imperfect layers, where an accident needs the holes in all layers to line up.
@@ -16,6 +16,12 @@ glossary:
   capacity planning: Sizing routes and spaces from expected numbers and measured flow rates.
   Vision Zero: A target of no deaths or severe injuries, borrowed from road safety.
   systemic failure: Harm caused by several small faults that combine, with no single decisive error.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "all numbers traced: 20 authors, five layers, 64 publications, 96 deaths, 1900 to 2019 (Feliciani abstract re-opened on OpenAlex)"
+    - "grade contested confirmed: no outcome evaluation of any measure exists in the library, and the card cannot out-grade crowd-crushes-come-from-density-not-panic"
 ---
 ## Claim
 Crowd deaths can be reduced by changing venues, schedules and management instead of trying to change the crowd, but no opened study has measured how much any single measure lowers deaths.

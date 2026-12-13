@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -33,7 +33,7 @@ Five studies. Study 1 analysed user reviews of companion apps. Study 2 compared 
 - Feeling heard explained more of the effect than chatbot performance. Self-disclosure and distraction alone did not explain it.
 
 ## Replication and critique
-No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). The effects are momentary, measured right after use, over one week at most. They do not show lasting change. The four-week trial in [[fang-2025-chatbot-psychosocial-rct]] found that heavier voluntary use went with worse psychosocial outcomes. [[laestadius-2022-replika-emotional-dependence]] documents dependence harms. Trait loneliness baselines are in [[ernst-2022-loneliness-meta-analysis]].
+No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). No independent replication found; all five studies come from one team. The effects are momentary, measured right after use, over one week at most. They do not show lasting change. The four-week trial in [[fang-2025-chatbot-psychosocial-rct]] found that heavier voluntary use went with worse psychosocial outcomes. [[laestadius-2022-replika-emotional-dependence]] documents dependence harms. Trait loneliness baselines are in [[ernst-2022-loneliness-meta-analysis]].
 
 ## What it changes in the map
 It is the main experimental support for the benefit side of companion bots. It supports short-term relief only. Claims about curing loneliness go beyond it.

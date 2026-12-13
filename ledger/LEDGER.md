@@ -6,10 +6,10 @@
 | id | claim | grade | supporting | opposing | status | last checked |
 |---|---|---|---|---|---|---|
 | [[asch-minority-yields-to-wrong-majority]] | In Asch-type line tasks a minority of answers yield to a wrong majority, most answers stay independent, and the rate varies by era and population | solid | 4 | 3 | verified | 2026-12-13 |
-| [[dense-crowds-move-collectively-without-intent]] | At extreme density a crowd starts to move as one mass, in waves or swings that no one intends or controls, and this needs no panic or emergency | solid | 4 | 3 | draft | 2026-12-13 |
-| [[exchange-after-first-estimates-helps]] | On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average | solid | 5 | 3 | draft | 2026-12-13 |
+| [[dense-crowds-move-collectively-without-intent]] | At extreme density, large parts of a crowd start to move together, in waves or swings that no one intends or controls; this has been measured in a crowd with no panic or emergency | solid | 4 | 3 | verified | 2026-12-13 |
+| [[exchange-after-first-estimates-helps]] | On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average | solid | 5 | 3 | verified | 2026-12-13 |
 | [[forecasting-accuracy-differences-persist]] | Some people forecast geopolitical questions more accurately than others, and those who score better on earlier questions tend to score better on later ones | solid | 4 | 1 | draft | 2026-12-13 |
-| [[identification-predicts-collective-action-participation]] | People who identify more strongly with a group or movement are more likely to intend, and to report, taking part in its collective action; the pooled link is medium-sized and varies by culture | solid | 5 | 2 | draft | 2026-12-13 |
+| [[identification-predicts-collective-action-participation]] | People who identify more strongly with a group or movement are more likely to intend, and to report, taking part in its collective action; the pooled link is medium-sized and varies by culture | solid | 5 | 2 | verified | 2026-12-13 |
 | [[lab-cascades-form-but-subjects-under-follow]] | In sequential-choice experiments with fixed payoffs and no price, cascades form, but on average subjects follow their predecessors less often than would pay | solid | 6 | 3 | verified | 2026-12-13 |
 | [[loss-aversion]] | Losses weigh more than equal gains | solid | 3 | 3 | verified | 2026-12-13 |
 | [[minimal-group-favouritism]] | People favour their in-group even when groups are arbitrary | solid | 5 | 2 | verified | 2026-12-13 |

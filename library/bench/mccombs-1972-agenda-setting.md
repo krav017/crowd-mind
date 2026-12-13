@@ -14,13 +14,21 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1086/267990 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Abstract supports the three findings; it carries no sample size or correlation, and the note reports none."
+    - "Evidence type primary-study is honest. The cross-sectional limit and the reverse-direction problem are stated."
+  fixes:
+    - "Thesis: \"the first empirical test\" was not traceable to the abstract; reworded."
 ---
 ## Thesis
-News media may not tell people what to think, but they tell people which issues matter. The amount and placement of coverage teaches readers how much weight to give each issue. This is the first empirical test of the idea behind Lippmann's "pictures in our heads".
+News media may not tell people what to think, but they tell people which issues matter. The amount and placement of coverage teaches readers how much weight to give each issue. It is an early and much-cited empirical test of the idea behind Lippmann's pictures in the head. That it was the first is not stated on the opened page.
 
 ## Method
 The abstract describes a comparison between what news outlets emphasized during an election campaign and which issues voters ranked as important. The paper itself is paywalled and was not opened. Sample size, place and the size of the correlations are therefore not reported here: not verified.

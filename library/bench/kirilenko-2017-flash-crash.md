@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "removed two statements about intermediaries' inventory size that are not in the abstract; added a pointer to the Aldrich, Grundfest and Laughlin working paper"
 ---
 ## Thesis
 The Flash Crash of 6 May 2010 followed the rapid execution of one large automated selling program in E-mini S&P 500 futures. The most active intraday intermediaries traded during the fall the same way they had traded before it.
@@ -35,10 +41,11 @@ The authors use audit-trail, transaction-level data for the E-mini contract on 6
 - This is a single event over four trading days. It cannot show how often such episodes happen.
 - [[brogaard-2018-hft-extreme-price-movements]] studies many extreme moves in stocks and finds that fast traders supply liquidity in isolated moves and demand it when several stocks move together.
 - A different reading exists. Menkveld and Yueshen (Management Science, 2019, DOI 10.1287/mnsc.2018.3040; abstract opened at OpenAlex, no note yet) give suggestive evidence that a breakdown of cross-market arbitrage made the large seller depend on one venue's liquidity.
-- The paper does not test the margin loop in [[brunnermeier-2009-market-funding-liquidity]]. Intraday intermediaries with small inventories are not the leveraged holders that model describes.
+- Aldrich, Grundfest and Laughlin (SSRN working paper, 2016, DOI 10.2139/ssrn.2721922; record opened at OpenAlex, no abstract available, no note yet) offer a competing reconstruction of the day. Its content was not read, so it is listed only as a pointer.
+- The paper does not test the margin loop in [[brunnermeier-2009-market-funding-liquidity]]. Intraday intermediaries are not the leveraged position holders that model describes.
 
 ## What it changes in the map
-It gives the best-documented anatomy of a fast liquidity cascade. The lesson is narrow: intermediaries that never held much inventory did not step in to hold more.
+It gives the best-documented anatomy of a fast liquidity cascade. The lesson is narrow: the most active intermediaries kept trading as before while one large seller pushed the price down. Their inventory levels were not read on an opened page.
 
 ## Cards that depend on it
 Liquidity cascades; forced selling.

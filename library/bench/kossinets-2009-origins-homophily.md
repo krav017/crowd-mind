@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1086/599247; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
 ---
 ## Thesis
 Observed homophily has two sources. One is choice: people prefer similar others. The other is induced: structure limits whom people can meet. The paper asks how the two combine over time.

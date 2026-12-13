@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
+    - "added the Berger 2023 selection-bias critique"
 ---
 ## Thesis
 Mutual funds that lose a lot of investor money must sell what they hold. When several such funds hold the same stocks, their sales push those prices down for reasons unrelated to the companies. Large inflows do the reverse.
@@ -35,6 +41,7 @@ The authors use mutual fund holdings and flows from 1980 to 2003. They identify 
 ## Replication and critique
 - No retraction notice on the Crossref or OpenAlex records.
 - [[wardlaw-2020-flow-pressure]] is the main critique. It shows that the flow-pressure measure built by later papers on this design contains the stock's own realised return. Once that is removed, outflows produce a negligible quarterly decline and no later reversal.
+- Berger (Journal of Financial and Quantitative Analysis, 2023, 58(3), DOI 10.1017/s0022109022001223; abstract opened at OpenAlex, no note yet) adds a second critique. Flow-based instruments assume managers sell in proportion to portfolio weights. They do not, and the resulting selection bias is reported to double regression coefficients in simulations.
 - The mechanism comes from [[shleifer-1992-liquidation-values]].
 
 ## What it changes in the map

@@ -6,10 +6,19 @@ branch: 4
 grade: contested
 sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties]
 related: [small-world-networks, homophily, network-degree-and-hubs, simple-versus-complex-contagion, diffusion-of-innovations, informational-cascades, echo-chambers, networked-protest, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: equals the ledger claim weak-ties-carry-novel-opportunities"
+    - "re-fetched abstracts of rajkumar-2022, gee-2017-paradox, kim-2023 and aral-2011 on OpenAlex; all numbers match"
+    - "fix: 'new ties form mostly through shared friends and shared settings' softened; the Kossinets abstract says tie formation is heavily biased by closure and gives no share"
+    - "fix: the Kim and Fernandez review 'raises two challenges'; the abstract does not say the links are 'assumed, not shown'"
+    - "caution: the claim that weak ties as a group carry most new information rests in the ledger on bakshy-2012-social-networks-diffusion, which this card does not cite; the theorist should add it"
 glossary: {clustering: "how often two contacts of the same person are also tied to each other", triadic closure: "the tendency for two people with a shared contact to become tied", weak tie: "a tie with little contact, intimacy or overlap of friends", bridge: "a tie that links groups which otherwise share few or no ties", bandwidth: "the volume of information that flows over one tie", tie strength: "how close a tie is, measured by contact or by shared contacts"}
 ---
 ## Claim
@@ -35,7 +44,7 @@ Social networks are made of tight clusters joined by sparser ties, and as a grou
 ## Evidence
 - [[granovetter-1973-weak-ties]]: theory. It is the origin of the claim, not proof of it.
 - [[watts-1998-small-world-networks]]: model plus three real networks. High clustering and short paths can coexist.
-- [[kossinets-2009-origins-homophily]]: longitudinal data from one university. New ties form mostly through shared friends and shared settings.
+- [[kossinets-2009-origins-homophily]]: longitudinal data from one university. New ties were heavily shaped by shared friends and shared settings. The abstract gives no share.
 - [[rajkumar-2022-weak-ties-causal]]: randomized experiments on LinkedIn's recommendation algorithm, more than 20 million people over 5 years. Weaker ties raised job moves up to a point, then returns fell: an inverted U. The abstract gives no effect sizes. One platform; no replication.
 - [[gee-2017-paradox-weak-ties]]: observational Facebook data, almost 17 million ties in 55 countries. More people ended up at a weak tie's employer, because weak ties are numerous.
 - The ledger claim [[weak-ties-carry-novel-opportunities]] is graded contested. No replication, meta-analysis or large preregistered study is in the library. This card is contested too.
@@ -44,7 +53,7 @@ Social networks are made of tight clusters joined by sparser ties, and as a grou
 - Per tie, strong ties win. In every one of the 55 countries, the chance of joining a given friend's employer rose with tie strength ([[gee-2017-paradox-weak-ties]]).
 - Bridging ties can deliver less novelty than strong, high-volume ties. Shown at one recruiting firm ([[aral-2011-diversity-bandwidth]]).
 - Bridges may not be weak. Across 11 population-scale networks, long-range ties were nearly as strong as ties among close friends ([[park-2018-long-range-ties]]).
-- A review inside sociology finds that two links in the argument are assumed, not shown: that weak ties are bridges, and that they pass information well ([[kim-2023-weak-ties-review]]).
+- A review inside sociology raises two challenges to the argument: whether weak ties really are bridges, and whether they pass information well enough to be the more useful ties ([[kim-2023-weak-ties-review]]).
 
 ## Rival explanations
 - Counting, not strength. Weak ties deliver more only because people have far more of them. This fits both Gee studies.

@@ -14,10 +14,16 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1017/cbo9780511842160 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Crossref types it a monograph, Cambridge University Press, 2012."
+    - "Queried Crossref for the chapter DOIs: ten chapters (.001 to .010) plus references; the four chapter titles named in the note are there. The one quote is one word."
 ---
 ## Thesis
 Crowd theory was never neutral science. From the 1890s on, what scholars said about crowds followed their fears about society and their fights over the borders of sociology and psychology.

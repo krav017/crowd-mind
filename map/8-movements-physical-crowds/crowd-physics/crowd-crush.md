@@ -4,11 +4,11 @@ type: model-card
 title: Crowd crush
 branch: 8
 grade: contested
-sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove]
+sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove, liang-2024-seoul-crowd-crush]
 related: [crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, collective-fear, feedback-loops, le-bon-group-mind, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   crowd crush: Death or injury caused by pressure inside a packed crowd, not by people running over others.
@@ -16,6 +16,14 @@ glossary:
   stop-and-go flow: Dense flow that moves in waves, with people halting and starting in turn.
   crowd pressure: A warning measure built from local density and the variation of velocity.
   stampede: Press word for a crush that wrongly implies people fleeing and trampling.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "corrected 'None of these is a replication': ma-2013-crowd-quakes is filed as a conceptual replication, which supports only the narrow physical claim dense-crowds-move-collectively-without-intent (solid)"
+    - "replaced the uncited mention of the 2024 Seoul study with a link to liang-2024-seoul-crowd-crush, now a verified note, and added it to sources"
+    - "real example: removed 'on one ramp', not traceable to an opened page; kept counterflow, which ma-2013-crowd-quakes reports"
+    - "grade contested confirmed: the card cannot out-grade crowd-crushes-come-from-density-not-panic"
 ---
 ## Claim
 Most deadly crowd disasters are crushes that start when density in a confined space passes the point where people control their own movement, and fear or flight is at most a late contributor.
@@ -43,14 +51,14 @@ Most deadly crowd disasters are crushes that start when density in a confined sp
 - [[gu-2025-collective-oscillations]]: thousands of people at the San Fermin festival began to move in large orbits from density alone, with no emergency. Similar motion appeared at the onset of Duisburg.
 - [[hillsborough-independent-panel-2012-report]]: an archival review traced the 96 deaths of 1989 to overcrowded fenced pens and failed crowd management.
 - [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications reports a shift in the literature from panic to systemic failure.
-- None of these is a replication, a meta-analysis or a large preregistered study. The ledger claims [[crowd-crushes-come-from-density-not-panic]] and [[mass-panic-in-disasters-is-rare]] are both contested. This card cannot grade higher.
+- [[ma-2013-crowd-quakes]] is filed as a conceptual replication of the Mina finding. It supports the narrow physical claim [[dense-crowds-move-collectively-without-intent]], graded solid. It does not test what causes deaths. No meta-analysis or large preregistered study exists. The ledger claims [[crowd-crushes-come-from-density-not-panic]] and [[mass-panic-in-disasters-is-rare]] are both contested. This card cannot grade higher.
 
 ## Best counter-evidence
 - The Duisburg witnesses also described people reaching the staircase and the pole at the expense of others.
 - [[helbing-2012-love-parade]] keeps mass panic as a separate type of disaster.
 - The review warns that the case base is narrow. Love Parade and Hillsborough dominate it.
 - [[haghani-2019-push-shove]]: in an exit experiment density reached 8 to 9 persons per square metre for short periods with no harm. Density alone, without duration and confinement, does not predict a crush.
-- The ledger records a 2024 study of the 2022 Seoul crush that lists escalating panic among its causes. It has no source note and is not cited.
+- [[liang-2024-seoul-crowd-crush]]: a study of the 2022 Seoul crush lists escalating panic among its causes.
 
 ## Rival explanations
 - Panic stampede. People flee in fear and trample others. This is the popular account, in the line of [[le-bon-group-mind]]. See [[panic-myth]].
@@ -59,7 +67,7 @@ Most deadly crowd disasters are crushes that start when density in a confined sp
 - Deliberate pushing by a few. The Duisburg video analysis did not find it at the start.
 
 ## Real example
-At the Love Parade in Duisburg on 24 July 2010, visitors entering and leaving met on one ramp. Density rose, waves moved through the crowd, and people fell and were wedged. The disaster killed 21 visitors and injured more than 500. See [[festival-crowds]].
+At the Love Parade in Duisburg on 24 July 2010, streams of visitors moving in opposite directions met in a confined space. Density rose, waves moved through the crowd, and people fell and were wedged. The disaster killed 21 visitors and injured more than 500. See [[festival-crowds]].
 
 ## How to use it
 - Event operations: watch flow, not mood. Stop-and-go waves are the warning. Stop inflow upstream first.

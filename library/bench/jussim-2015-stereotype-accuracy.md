@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1177/0963721415605257 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The one quote is 11 words and is in the abstract. No pooled effect is reported, correctly."
+    - "Evidence type review is honest; the note says it is narrative and disputed."
+  fixes:
+    - "Bian and Cimpian line: the abstract was opened on Crossref; the description now follows it and states that the commentary answers the 2012 book, not this article."
 ---
 ## Thesis
 Stereotypes are often accurate. The authors argue that social psychology has stressed stereotype error for decades without good grounds, and that beliefs about groups frequently match measured group differences.
@@ -33,7 +41,7 @@ A short narrative review of studies that compare beliefs about groups with measu
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- The claim is disputed. A Crossref record shows a commentary by Bian and Cimpian (2017, Behavioral and Brain Sciences, DOI 10.1017/s0140525x15002307) that questions stereotype accuracy from the cognitive science of concepts. Its text was not opened and it has no library note yet.
+- The claim is disputed. A Crossref record shows a commentary by Bian and Cimpian (2017, Behavioral and Brain Sciences, DOI 10.1017/s0140525x15002307) that responds to Jussim's 2012 book. Its abstract, read on Crossref, separates generic from statistical beliefs about groups and concludes that doubt remains about the rationality of social judgments either way. Only that abstract was read and it has no library note yet.
 - Accuracy about a group average says nothing about fairness when the belief is applied to one person.
 - The evidence is strongest for demographic stereotypes with clear criteria. Political and national stereotypes are less well covered; this limit is the librarian's reading, not a number from the abstract.
 

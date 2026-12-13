@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1126/science.1081058; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+    - "evidence_type replication kept: it is a conceptual replication, as the note says, and it shares an author with watts-1998-small-world-networks, so those two count as one team"
 ---
 ## Thesis
 A modern, global repeat of the small-world experiment. It asks whether ordinary people can route a message to a distant stranger, and which ties they use.
