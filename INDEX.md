@@ -1588,10 +1588,10 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-ai-persuasion-edge-fades]] · Hypothesis: the AI edge over trained human persuaders disappears over repeated contact
 - [[hypothesis-blind-first-forecast-gain]] · Hypothesis: blind first forecasts improve the consensus outside earnings
 - [[hypothesis-exchange-helps-mean-hurts-vote]] · Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority
-- [[hypothesis-fact-check-selection-spread-gap]] · Hypothesis: fact-check selection sets the sign of the false-versus-true reach gap
+- [[hypothesis-fact-check-selection-spread-gap]] · Hypothesis: fact-check selection inflates the false-news reshare edge, which is under 10% within author in unselected posts
 - [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: finfluencer audiences grow with bullish tone, not with past accuracy
 - [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such
-- [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: readers discriminate much worse on claims not yet fact-checked
+- [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: discernment of fresh articles is under half that of the same articles two months later
 - [[hypothesis-hostile-content-dose]] · Hypothesis: demoting hostile out-party posts alone warms out-party feeling, more at a higher dose, over 26 weeks
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
 - [[hypothesis-identity-tags-block-tipping]] · Hypothesis: a committed minority that tips a neutral convention fails when the choice carries a partisan label
@@ -1604,7 +1604,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-science-trust-fall-is-partisan]] · Hypothesis: trust in scientists fell after 2020 only where the pandemic response split along party lines
 - [[hypothesis-staff-guidance-cuts-delay]] · Hypothesis: staff giving directive guidance in person shorten evacuation delay more than the same directive announcement
 - [[hypothesis-stockpiling-follows-announcements]] · Hypothesis: stockpiling spikes followed official announcements, not the sight of other people buying
-- [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers replace removed superspreader supply
+- [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts
 - [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI voices shift the perceived majority more than private opinion
 - [[hypothesis-tic-wave-recedes-with-restrictions]] · Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online
 - [[hypothesis-warning-to-stop-interval]] · Hypothesis: the delay between first distress signal and stopping inflow predicts deaths better than crowd size
