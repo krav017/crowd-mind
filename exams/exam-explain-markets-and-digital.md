@@ -32,6 +32,20 @@ review:
     - "Q38: question said 'press attention rose sharply' between 2018 and 2020; no source in the case measures coverage. Replaced with the traced Pew awareness rise (23% to 47% in 2020) and the more than 80 candidates in 2020 primaries; 'polled support' scoped to the QAnon label. Two absence claims narrowed to the five and eleven sources read. Wrong answer overstated: the tenet polls skew Republican; now stated."
     - "Q40: 'about 40% reported none' now 'did not report exposure', as the registry abstract allows. The social media time finding scoped to the 30-patient follow-up and total time. 'no study tests' narrowed to the ten records read. Added that anxiety and depression visits did not rise in 2020, and the clinicians' counter-account (the registry ranks social modelling first)."
   blocked_on: []
+  redteam:
+    date: 2026-12-13
+    seed: 20261218
+    by: skeptic
+    units: [Q25, Q29, Q30, Q35]
+    checked: "Re-audited from scratch; earlier review lines not relied on. 15 distinct links opened; every grade label matches its file (untrustworthy-source-volume-is-concentrated solid, the rest contested), every file reads status verified, and the four cases (us-housing-bubble-2008, gamestop-2021, bitcoin-bubble-2017, covid-infodemic-2020) carry procedure 2. Every answer cites a model card. Sources re-opened: FCIC report PDF from govinfo (adopting and dissenting commissioners, six and four; 'crisis was avoidable'; regulation, supervision and risk-management conclusions); OpenAlex abstracts of Adelino 2016, Mian and Sufi 2009, Gorton 2019; SEC staff report PDF printed p. 26 (short buying a small fraction of buy volume; positive sentiment sustained the weeks-long rise) and p. 21 (122.97% of float); Lucchini 2022 abstract; San Francisco Fed letter (no derivatives before December 2017, peak 19,511 dollars on 17 December with CME futures, CBOE thin, CME-era volume about six times larger, which supports 'larger futures market'); Crossref abstract of the Benedetti working paper (2,390 sales, nearly all since January 2017); OpenAlex abstracts of Kogan 2024, Griffin 2020 and Howell 2019; Crossref abstract of Wei (VAR, no effect on later returns); Altay 2022 (2.3% and 14.0%, four countries, Facebook gains in three) and Cinelli 2020 abstracts. None retracted. No trading instruction; mechanisms and limits only."
+    verdicts:
+      Q25: "minor"
+      Q29: "pass"
+      Q30: "pass"
+      Q35: "pass"
+    fixes:
+      - "Q25: 'Borrowers depended on rising prices, not income, to repay' stated as fact what the case gives as a prediction and the Adelino abstract gives as a reading; now framed as a fit, with the reading attributed to the study authors."
+    fail_count: 0
 ---
 
 # Exam: explain, markets and digital crowds
@@ -80,7 +94,7 @@ Before 2008, US mortgage borrowing grew in every income and credit-score band. D
 
 **Model answer**
 
-Case: [[us-housing-bubble-2008]]. Mechanism: [[minsky-kindleberger-anatomy]] (`contested`), used as a checklist. Credit grew faster than income in the areas that later defaulted most. Borrowers depended on rising prices, not income, to repay. [[market-reflexivity]] (`contested`) supplies the loop: a house is the collateral for its own mortgage, so a higher price supports a larger loan. The weakest link is [[narrative-economics]] (`contested`): the sources searched do not measure belief rising after exposure to a story. Stage labels are applied afterwards. Rival 1: independent people responding to the same signal. Every buyer and lender saw the same rising prices and the same available credit. The sources searched do not separate this from a spreading story. The official account, the Financial Crisis Inquiry Commission majority (adopted 6 to 4), needs no crowd belief: it calls the crisis avoidable and blames failed regulation, supervision and risk management. It is alive. Rival 2: selection. This boom is studied because it ended in a crisis; some credit booms do not. See [[bubbles-are-identifiable-in-advance]] (`contested`).
+Case: [[us-housing-bubble-2008]]. Mechanism: [[minsky-kindleberger-anatomy]] (`contested`), used as a checklist. Credit grew faster than income in the areas that later defaulted most. Defaults rising across all income groups once prices fell fits borrowers who counted on rising prices, not income, to repay; that reading is the study authors', not a measurement. [[market-reflexivity]] (`contested`) supplies the loop: a house is the collateral for its own mortgage, so a higher price supports a larger loan. The weakest link is [[narrative-economics]] (`contested`): the sources searched do not measure belief rising after exposure to a story. Stage labels are applied afterwards. Rival 1: independent people responding to the same signal. Every buyer and lender saw the same rising prices and the same available credit. The sources searched do not separate this from a spreading story. The official account, the Financial Crisis Inquiry Commission majority (adopted 6 to 4), needs no crowd belief: it calls the crisis avoidable and blames failed regulation, supervision and risk management. It is alive. Rival 2: selection. This boom is studied because it ended in a crisis; some credit booms do not. See [[bubbles-are-identifiable-in-advance]] (`contested`).
 Common wrong answer: Reckless lending to poor borrowers explains it; prime and middle-income borrowers sharply raised their share of defaults.
 
 ### Q26

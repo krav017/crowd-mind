@@ -24,6 +24,19 @@ review:
     - "Q77: 'exposure as the main failure'; the card lists it first, without ranking. Reworded."
     - "Q80: 'information value ended once the forum became famous'; the case and Bradley abstract say research posts lost predictive power after the squeeze. Reworded."
   blocked_on: []
+  redteam:
+    date: 2026-12-13
+    seed: 20261218
+    by: skeptic
+    units: [Q61, Q64, Q68, Q79]
+    checked: "Re-audited from scratch; earlier review lines not relied on. 16 distinct links opened; every grade label matches its file (debunking solid for direction only, backfire-effect dead, the rest contested), every file reads status verified, and silicon-valley-bank-run-2023 carries procedure 2. Every answer cites a model card. Lever statements traced to card sections: boomerang, ceiling and the less certain remedy (descriptive-and-injunctive-norms, Allcott line); playbook steps 2, 6, 7, 8, 9, 10, 11 (design-a-social-proof-message); correction weak for a repeated habit and the one-off success (pluralistic-ignorance boundary); two private questions, flip test, response-rate check, publish to all, cheap first move, insiders first, re-measure twice (break-pluralistic-ignorance); ideal over average member, pandering, serving outsiders (identity-leadership-model); expertise strongest trait, discounting cue across groups (source-credibility); replacement cause, early correction, trusted source, repeat (debunking); runs as sensible copying (panic-myth); uninsured depositors with reason to move and real losses (SVB case, Fed review pp. 21, 24). Ethics: true counts only, consent and disclosed payment for the messenger, no targeting of individuals, no fabricated proof, Q79 states that no trading instruction follows."
+    verdicts:
+      Q61: "pass"
+      Q64: "pass"
+      Q68: "pass"
+      Q79: "pass"
+    fixes: []
+    fail_count: 0
 ---
 
 # Exam: intervene ethically

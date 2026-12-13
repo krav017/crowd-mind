@@ -30,6 +30,19 @@ review:
       - "Q57: 'the library holds no base rate' was wider than the case, which says the sources it read hold none (with a searched list). Narrowed."
       - "Q59: the re-audited IRA case now calls a null on vote choice a reasonable prior in 2016 and says its firm base-rate status is hindsight. 'The base-rate expectation' narrowed to that wording."
     verdict: "minor; status verified. No trading instruction, no manipulation recipe."
+  redteam:
+    date: 2026-12-13
+    seed: 20261218
+    by: skeptic
+    units: [Q46, Q47, Q56, Q58]
+    checked: "Re-audited from scratch; earlier review lines not relied on. 16 distinct links opened; every grade label matches its file (forecasting-accuracy-differences-persist solid, the rest contested), every file reads status verified, and london-bombings-2005 carries procedure 2. Every answer cites a model card. Q46: contagion README confirms the below flag (default 0.0, adoption with 1 to m-1 active neighbours) and the below=0.05 sweep that restores spread on random ties; card boundary line and complex-contagion claim upgrade route read; Eckles 2024 PubMed abstract re-fetched (small sub-threshold adoption makes rewiring speed spread). Q47: Brier recomputed, (0.8-1)^2 + 0.3^2 + 0.9^2 = 0.94, mean 0.3133 against 0.25; forecasting note section 5, protocol step 4 and scoring paragraph read; log.csv holds 12 seed forecasts, 11 between 0.30 and 0.70. Q56: claim text read; Elinder 2012 abstract (18 disasters, over 15,000 people, no association between duration and norms) and Frey 2010 abstract (Lusitania 18 minutes, selfish behaviour dominated) re-fetched; Drury 2009 note and London Assembly paragraphs as cited in the case. Q58: Ye 2021 full text re-opened at Europe PMC (2, 3 or 4 bots, 17%, 25%, 33%; 20 groups; 16 of 20 trials diffused; group money reward); Everall 2025 abstract (10% to 43%); Ehret 2022 PubMed abstract (payoff-irrelevant partisan relabelling destroyed tipping); Centola 2018 abstract. None retracted. Ranges are labelled judgments; resolution criteria checkable (adoption beyond seeds at a fixed date; coded behaviour under a prior definition; audit date). No trading instruction, no manipulation recipe."
+    verdicts:
+      Q46: "pass"
+      Q47: "pass"
+      Q56: "pass"
+      Q58: "pass"
+    fixes: []
+    fail_count: 0
 ---
 ## Purpose
 

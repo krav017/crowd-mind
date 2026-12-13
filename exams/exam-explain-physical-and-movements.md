@@ -31,6 +31,23 @@ review:
     - "Q19: 'no daily counts exist' narrowed to the sources read. Added the HRW reading that police violence hardened resolve."
     - "Q20: the rain rival verdict now carries the case's condition, 'if the rain assumption holds'. Added the authors' own second path (media coverage). 'No independent re-analysis' narrowed to the sources read. Added the Williamson counter-account (elite funding, conservative media, mixed November result)."
   blocked_on: []
+  redteam:
+    date: 2026-12-13
+    seed: 20261218
+    by: skeptic
+    units: [Q9, Q10, Q13, Q14, Q16]
+    checked: "Re-audited from scratch; earlier review lines not relied on. 20 distinct links opened (cards, claims, cases); every grade label matches its file, every file reads status verified, and the five cases (london-riots-2011, st-pauls-riot-1980, freedom-summer-1964, gezi-park-2013, hong-kong-protests-2019) carry procedure 2. Every answer cites a model card. Facts traced to the case and then to the source: Home Office overview PDF re-downloaded (50% acquisitive and 51% commercial, p. 4; 13% and 417 gang, p. 5; 88% known to police in nine forces, p. 16); Hansard HC Deb 3 April 1980 col. 659 re-opened (search warrant, 200 to 300, cars set alight, withdrawal, bank fired, looting, 21 arrests); IPCC Chapter 1 and Chapter 4 PDFs re-downloaded (paras 1.17, 1.18, 4.17, 4.18, 4.19, 4.24, 4.26, 4.27, 4.28, 4.104: 1.03 million and 240,000; 2 million and 338,000; suspension 15 June; five demands incl. police accountability; withdrawal 4 September; protester-first order on 9 and 12 June; named calling groups); OpenAlex abstracts re-fetched for Baudains 2013, Stott 2018, McAdam 1986, Budak 2015, Stott 2020 and Reicher 1984, none retracted. Rivals and verdicts match each case's rival list and counter-account. No manipulation recipe, no private individual named."
+    verdicts:
+      Q9: "minor"
+      Q10: "pass"
+      Q13: "minor"
+      Q14: "pass"
+      Q16: "minor"
+    fixes:
+      - "Q9: 'offended near home and near transport hubs, and seldom crossed the Thames' overstated the Baudains abstract, which gives likelihoods; now 'more likely to offend near home and in areas with transport hubs, and less likely to cross the Thames', as the case has it."
+      - "Q13: 'Surviving applications' is in no opened page, and the 1986 abstract does not say its 241 no-shows were accepted (only the 1989 abstract defines its own no-shows that way). Now 'Project applications cover 720 who went and 241 no shows who withdrew'."
+      - "Q16: 'Police inaction at critical moments ... deepened the view that police were illegitimate' sat close to the Stott 2020 abstract wording; reworded."
+    fail_count: 0
 ---
 ## Purpose
 
@@ -116,7 +133,7 @@ In the August 2011 English riots, 51% of recorded crimes were against commercial
 
 **Model answer**
 
-The candidate mechanism is the [[social-identity-model-of-crowds]] (`contested`), which predicts bounded targets. In [[london-riots-2011]], 41 participant interviews describe an anti-police identity that set aside local rivalries. Pattern is shown. Identity as its cause is not. Rival 1 is opportunity and ordinary crime geography. An independent study found rioters offended near home and near transport hubs, and seldom crossed the Thames. Low police presence would cut the cost of theft. This rival is strong for the looting phase. Rival 2 is selection: career criminals and gangs converged. Only 13% of arrestees were recorded as gang-affiliated. 88% of arrestees in nine forces were known to police, but that describes who was caught: people known to police are easiest to identify. It is weakened, not dead. A test of identity against gain as motive, and a sample of participants that is not an arrest list, would separate them ([[mcphail-critique]], `contested`). [[crowds-follow-shared-identity-and-norms]] stays `contested`.
+The candidate mechanism is the [[social-identity-model-of-crowds]] (`contested`), which predicts bounded targets. In [[london-riots-2011]], 41 participant interviews describe an anti-police identity that set aside local rivalries. Pattern is shown. Identity as its cause is not. Rival 1 is opportunity and ordinary crime geography. An independent study found rioters more likely to offend near home and in areas with transport hubs, and less likely to cross the Thames. Low police presence would cut the cost of theft. This rival is strong for the looting phase. Rival 2 is selection: career criminals and gangs converged. Only 13% of arrestees were recorded as gang-affiliated. 88% of arrestees in nine forces were known to police, but that describes who was caught: people known to police are easiest to identify. It is weakened, not dead. A test of identity against gain as motive, and a sample of participants that is not an arrest list, would separate them ([[mcphail-critique]], `contested`). [[crowds-follow-shared-identity-and-norms]] stays `contested`.
 Common wrong answer: "Patterned targets prove shared identity"; geography predicts targets too.
 
 ### Q10
@@ -148,7 +165,7 @@ Common wrong answer: "A mob lost control"; planning was detected beforehand and 
 
 ### Q13
 
-Before the summer of 1964, people applied to a dangerous voter registration project in Mississippi. Surviving applications cover 720 who went and 241 accepted applicants who withdrew. Those who went had more organizational memberships and stronger ties to other participants. Explain the split, name the two strongest rivals, and say what would test them.
+Before the summer of 1964, people applied to a dangerous voter registration project in Mississippi. Project applications cover 720 who went and 241 "no shows" who withdrew. Those who went had more organizational memberships and stronger ties to other participants. Explain the split, name the two strongest rivals, and say what would test them.
 
 **Model answer**
 
@@ -179,7 +196,7 @@ In Hong Kong the government suspended a disputed bill on 15 June 2019. The march
 
 **Model answer**
 
-One candidate is [[policing-legitimacy]] (`contested`), working with the [[elaborated-social-identity-model]] (`contested`). In [[hong-kong-protests-2019]], protest spread and changed form after police dispersal tactics. Police inaction at critical moments, as well as force, deepened the view that police were illegitimate. The crowd's aims may have moved from the bill to the police. Rival 1 is the official account: police responded to escalating violence. That is reverse causation, from a body that could not compel evidence. It is alive. Rival 2 is selection: those who stayed through the clashes were the most committed from the start. The crowd may have narrowed, not radicalized. The later demands are on record: by 16 June one of five demands concerned police accountability, which fits aims moving from the bill to the police. The decisive evidence is an independent dated series of dispersals and violence. The sources read hold none: the official series was built from police and public-domain material and puts protester violence first on 9 and 12 June. The identity sources come from one research network. [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`.
+One candidate is [[policing-legitimacy]] (`contested`), working with the [[elaborated-social-identity-model]] (`contested`). In [[hong-kong-protests-2019]], protest spread and changed form after police dispersal tactics. When police failed to act at key moments, and when they used force, the view that the police were illegitimate deepened. The crowd's aims may have moved from the bill to the police. Rival 1 is the official account: police responded to escalating violence. That is reverse causation, from a body that could not compel evidence. It is alive. Rival 2 is selection: those who stayed through the clashes were the most committed from the start. The crowd may have narrowed, not radicalized. The later demands are on record: by 16 June one of five demands concerned police accountability, which fits aims moving from the bill to the police. The decisive evidence is an independent dated series of dispersals and violence. The sources read hold none: the official series was built from police and public-domain material and puts protester violence first on 9 and 12 June. The identity sources come from one research network. [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`.
 Common wrong answer: "Outside agitators drove it"; that claim is weakened: the calls the official study records came from named, known groups, and channel leadership turned over each month.
 
 ### Q17

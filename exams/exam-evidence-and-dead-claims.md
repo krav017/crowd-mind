@@ -24,6 +24,19 @@ review:
     - "Q100: the first statement is a case verdict, not a ledger grade; labelled so. 'Fought for the stairs' was stronger than the claim, which says witnesses described people reaching exits at others' expense; reworded to that."
   blocked_on: []
   note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified. theorist fix 2026-12-13: Q95 anchored to dual-process-thinking. Skeptic recheck 2026-12-13: Q95 re-checked alone. It now cites the card dual-process-thinking (contested, verified), and its numbers (21 labs, -0.37 against 8.6 points, consistent with no causal effect, recovery only when non-compliers were dropped, read as selection bias) match the card and the verified bouwmeester-2017 source note. The ego-depletion numbers (83 studies, d = 0.62; 23 labs, 2,141 participants, d = 0.04; 36 labs, 3,531, d = 0.06; 12 labs, d = 0.10) match the verified ledger claim ego-depletion (dead), and the design ranking matches evidence-literacy section 1. Grade labels match. Q95 passes; the file verdict moves from fail to minor and status to verified."
+  redteam:
+    date: 2026-12-13
+    seed: 20261218
+    by: skeptic
+    units: [Q87, Q92, Q94]
+    checked: "Re-audited from scratch; earlier review lines not relied on. 9 distinct links opened; every grade label matches its file (backfire-effect dead, debunking solid, asch-minority-yields-to-wrong-majority solid, the rest contested), every file reads status verified. Every answer cites a model card (debunking; normative-conformity; homophily). Abstracts re-fetched: Guess and Coppock (three experiments, two on Mechanical Turk, one national sample, no backlash), Swire-Thompson 2022 (N = 388 and 532, 21 items, none backfired against test-retest control), Nyhan 2021 (corrections typically somewhat effective; effects decay); Bond and Smith 1996 (133 studies, 17 countries), Franzen and Mader 2023 (N = 210, 33%, 25% paid), Mori and Arai 2010 (sincere majorities, unanimity made almost no difference), Perrin and Spencer 1981 (1 of 396 critical trials); Christakis and Fowler 2007 (12,067 people, 1971 to 2003, 57%, 95% CI 6 to 123), Cohen-Cole and Fletcher 2008 (acne, headaches and height). Two thirds independent recomputed from 33%. None retracted. Evidence-literacy section 5 and networks section on assignment read."
+    verdicts:
+      Q87: "pass"
+      Q92: "pass"
+      Q94: "minor"
+    fixes:
+      - "Q94: '6 to 123' had no unit and no interval label; now 'the 95% interval runs from 6% to 123%', as the NEJM abstract gives it."
+    fail_count: 0
 ---
 ## Purpose
 
@@ -169,7 +182,7 @@ A health campaign cites a study that followed 12,067 people for 32 years. A frie
 
 **Model answer**
 
-[[network-contagion-of-obesity-and-happiness]] is `contested`. The clustering is real. The causal step is not established. [[evidence-literacy]] lists three explanations for friends who behave alike: influence, [[homophily]] (`contested`) and shared context. Observational network data cannot in general separate the first two. The same method found "spread" of height and acne. Read the interval, not the headline: it runs from 6 to 123, so its lower end is near zero. Large and long is not the same as causal. [[networks]] names what would separate the rivals: random assignment of exposure or of peers, or an outside shock that hits one person and not the friend. The critiques show the method cannot prove spread. They do not show spread is absent.
+[[network-contagion-of-obesity-and-happiness]] is `contested`. The clustering is real. The causal step is not established. [[evidence-literacy]] lists three explanations for friends who behave alike: influence, [[homophily]] (`contested`) and shared context. Observational network data cannot in general separate the first two. The same method found "spread" of height and acne. Read the interval, not the headline: the 95% interval runs from 6% to 123%, so its lower end is near zero. Large and long is not the same as causal. [[networks]] names what would separate the rivals: random assignment of exposure or of peers, or an outside shock that hits one person and not the friend. The critiques show the method cannot prove spread. They do not show spread is absent.
 
 Common wrong answer: "Thirty-two years and twelve thousand people make it causal."
 
