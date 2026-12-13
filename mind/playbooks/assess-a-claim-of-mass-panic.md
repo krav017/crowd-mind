@@ -11,67 +11,72 @@ last_checked: 2026-12-13
 
 ## When to use
 
-Use this when a report says a crowd "panicked", "stampeded" or "went wild", whether in a disaster, at an event or in response to a broadcast. Start from the prior. Mass panic in disasters is rare; cooperation is the common response, and deaths come mainly from design, density and management failures (`solid`). The older picture of a crowd with a primitive group mind is `dead`. So the claim needs evidence, and the default explanation is physical and organisational.
+Use this when a report says a crowd "panicked", "stampeded" or "went wild", in a disaster, at an event or after a broadcast.
 
-"Panic" here means selfish, irrational flight that breaks social bonds. Fear alone is not panic. Running from real danger is not panic.
+Start from the prior, and hold it at its real strength. That mass panic is rare in disasters and cooperation is common is `contested` ([[mass-panic-in-disasters-is-rare]]; card [[panic-myth]], `contested`). Many independent lines point that way. None is a replication or a meta-analysis, and none gives a frequency. That crowd disasters come from density and design, not panic, is also `contested` ([[crowd-crushes-come-from-density-not-panic]]; card [[crowd-crush]], `contested`). One nearby claim is `solid`: at extreme density, large parts of a crowd move together in waves that no one intends ([[dense-crowds-move-collectively-without-intent]]). The crowd with a primitive group mind is `dead` ([[the-group-mind]], [[le-bon-group-mind]]).
+
+So the panic claim needs evidence, and the physical account is checked first. Neither side wins by default.
+
+"Panic" here means selfish, unreasoning flight that breaks social bonds. Fear alone is not panic. The word has no agreed definition in the literature, which makes any claim about its frequency hard to test ([[collective-fear]], `contested`).
 
 ## Inputs needed
 
 - The earliest reports and who made them: witnesses, officials, organisers, press.
-- Survivor and witness accounts, ideally many and collected independently.
+- Survivor and witness accounts, many and collected independently.
 - Video or CCTV, with times.
 - The site: capacity, exits, barriers, slopes, bottlenecks.
 - Crowd numbers and flow over time.
-- What information the crowd received, when and from whom.
-- Any official inquiry and its findings.
+- What the crowd was told, when and by whom.
+- Any official inquiry, and any later inquiry that revised it.
 
 ## Steps
 
 1. **Record the claim exactly.** Who said "panic", when, and on what basis? Had they seen the crowd?
-2. **Check the speaker's interest.** Organisers, authorities and venue owners can face blame. "The crowd panicked" moves blame onto the victims.
-3. **Separate behaviour from label.** List what people did: moved, fell, pushed, helped, queued, waited. Leave out the adjectives.
-4. **Check density.** Was the crowd packed so tightly that people could not choose their movement? In a crush, pressure passes through bodies. People at the back cannot see the front. No one needs to behave badly for people to die.
-5. **Check the site.** Look for blocked or narrow exits, converging flows, barriers that trapped people, and capacity exceeded.
-6. **Check management.** Were entry rates controlled? Were warnings acted on? Was there a delay in stopping the event or opening exits?
-7. **Check information.** Did people know what was happening and where to go? Delay and confusion often come from too little alarm, not too much.
-8. **Look for helping.** Count accounts of strangers assisting each other, sharing, lifting, waiting. Their presence argues against a breakdown of social bonds.
-9. **Look for true panic markers.** Evidence of people trampling others they could have avoided, ignoring kin, or fleeing where no danger existed.
-10. **For media-caused panic claims, look for behaviour, not reports.** Seek hospital records, traffic data, call logs or surveys taken at the time. Newspaper accounts alone are not evidence of mass behaviour.
-11. **Build the rivals.** Independent people responding to the same signal: each person fled a real threat they could see. Selection: the press interviewed the most distressed witnesses, and dramatic footage was the footage shown. Physical constraint: density and layout alone produced the harm.
-12. **Give a graded answer.** Choose: no panic; fear with orderly or cooperative response; localised competitive behaviour under constraint; widespread panic. Attach a confidence level and what would change it.
+2. **Check the speaker's interest.** Organisers and authorities can face blame. Officials tend to expect panic and act on that expectation ([[panic-myth]]).
+3. **Separate behaviour from label.** List what people did: moved, fell, pushed, helped, waited. Count before you explain ([[mcphail-critique]], `contested`).
+4. **Check density.** As density rises, walking slows and flow first rises, then falls. At the highest densities contact forces move people ([[crowd-density-and-flow]], `contested`). No one needs to behave badly for people to die.
+5. **Check confinement and inflow.** A crush needs walls, fences, a tunnel or a slope, and inflow that nobody stops or watches ([[crowd-crush]]).
+6. **Check management.** Was entry counted and controlled? Did someone hold authority to stop inflow and use it in time ([[crowd-safety-engineering]], `contested`)?
+7. **Check information.** Did people know what was happening and where to go?
+8. **Look for helping.** A shared threat tends to turn strangers into a temporary group that helps and coordinates ([[collective-resilience]], [[shared-fate]], both `contested`). Record what you find either way.
+9. **Look for true panic markers.** Search honestly for people trampling others they could have avoided, or fleeing where no danger existed. The cards concede that flight occurs when escape routes seem to be closing, and that very short time raises competitive behaviour.
+10. **Ask how fear spread.** People read each other's reactions as information about a shared event ([[emotional-contagion-appraisal]], `contested`). That is reasoned use of evidence, not a lost mind.
+11. **For media-caused panic, look for behaviour, not reports.** Seek records made at the time. Press accounts alone are not evidence of mass behaviour.
+12. **Build the rivals.** Common signal: each person fled a real threat they could see. Selection: the press chose the most distressed witnesses and the most dramatic footage. Physical constraint: density and layout alone produced the harm. Real competitive flight: exits were few and closing.
+13. **Give a graded answer.** Choose one: no panic; fear with orderly or cooperative response; local competitive behaviour under constraint; widespread panic. Attach confidence and what would change it.
 
 ## Checks
 
 - The earliest source of the word "panic" was traced.
-- Site capacity and exit evidence were examined before any psychological explanation.
+- Site, density and inflow evidence were examined before any psychological account.
 - Witness accounts come from more than one part of the crowd.
-- Helping behaviour was searched for, and the result recorded either way.
-- If an official inquiry exists, its findings were read, along with any later inquiry that revised it.
+- Helping was searched for and the result recorded either way.
+- Step 9 was done in earnest. The ledger lists opposing evidence, including one crush study that names escalating panic among primary causes.
 - The write-up does not blame the dead or injured without direct evidence.
 
 ## Common errors
 
-- **Accepting first reports.** Early accounts are often wrong and often self-serving.
-- **Reading motion as mind.** A surge in a dense crowd is physics.
-- **Using "stampede" loosely.** The word implies wilful trampling. Most deaths in crushes come from compression.
-- **Citing classic theory as fact.** Le Bon's account is history. See [[07-failure-modes]].
-- **Overcorrecting.** Rare is not never. Competitive pushing can occur when exits are few and closing. Look for it honestly.
-- **Trusting the legend.** The claim that the 1938 War of the Worlds broadcast caused nationwide panic is `dead`.
+- **Accepting first reports.** Early accounts are often wrong and sometimes self-serving.
+- **Reading motion as mind.** A surge in a dense crowd can be physics ([[dense-crowds-move-collectively-without-intent]], `solid`).
+- **Citing classic theory as fact.** Le Bon is history, graded `dead`. See [[what-died-and-why]] and [[07-failure-modes]].
+- **Overcorrecting.** "Panic is a myth" is not a `solid` finding. Absence of panic also does not mean people survive: in one severe fire, close ties stopped being protective ([[panic-myth]]).
+- **Stretching the claim to runs.** For bank runs and panic buying, copying under uncertainty can be sensible, and the card says the claim is weaker there.
+- **Trusting the legend.** Nationwide panic after the 1938 War of the Worlds broadcast is `dead` ([[war-of-the-worlds-mass-panic]]).
 
 ## Worked example
 
-The Hillsborough stadium disaster, Sheffield, April 1989, in general terms. Many football supporters died in a crush in fenced standing pens at the start of a match.
+Hillsborough stadium, 1989, as described in [[crowd-safety-engineering]] and [[sport-crowds]] (both `contested`). 96 people died.
 
-Step 1 and 2: early official and press accounts blamed supporters. They were described as arriving late, drunk and forcing their way in. Those making the claims included the police force responsible for managing the crowd.
+Steps 1 and 2: early accounts blamed the fans. This playbook has no verified record of who first used which words, so the speakers' interests are flagged and not scored.
 
-Step 4 and 5: the central pens were already over capacity. They were enclosed by fences at the sides and front. A large exit gate was opened to relieve a crowd outside the turnstiles, and the incoming supporters flowed down a tunnel into the full pens. People at the back could not see the front.
+Steps 4 and 5: fans entered through a tunnel into two central pens that were already full. A fence stood at the front. Confinement and unchecked inflow were both present. That is the setting [[crowd-crush]] describes.
 
-Step 6: the flow into the pens was not directed elsewhere, and the response to the developing crush was slow.
+Step 6: there were too few turnstiles and no count of people per pen. Earlier crushing at the ground had shown the risk.
 
-Step 8: witness accounts and footage show supporters pulling others to safety, giving first aid and carrying the injured on improvised stretchers.
+Step 8: the cards hold no count of helping at Hillsborough. The result is recorded as "not verified here", not as absent.
 
-Step 9: no sound evidence emerged of supporters attacking or wilfully trampling each other.
+Step 9: the cards record no evidence of wilful trampling. The 2012 panel found no evidence that alcohol played a part.
 
-Step 11, rivals. The physical-constraint account fits every observation. Selection explains the first press story: it relied on a narrow set of interested sources.
+Step 12, rivals. Physical constraint fits every recorded observation. Selection: events that draw excited or intoxicated crowds may also have poor venues; the panel rejects that account for this case. The first story fits an expectation of unruly fans more than it fits the site record.
 
-Later independent review and fresh inquests rejected the blame placed on supporters and found failures of crowd management. Graded answer: no panic; fear and cooperation under lethal physical constraint. Confidence is high, because several independent inquiries with full evidence converge.
+Graded answer: no panic shown; deaths under lethal physical constraint and failed crowd management. Confidence is high for this case, because a full archival review supports it. Confidence in the general rule stays lower. The parent claims are `contested`, and the ledger warns that a few well-known cases dominate the evidence.

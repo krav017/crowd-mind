@@ -61,7 +61,7 @@ The output describes who is selling and why, with a probability. It is not a cal
 
 United States corporate bonds in the financial crisis, as described in [[institutional-herding]].
 
-Step 2: bad news was real and continuing in that period. So common information explains part of the selling, and no card says how much.
+Step 2: the period was a financial crisis, so bad news was arriving. Common information explains part of the selling, and no card says how much.
 
 Steps 3 and 6: institutions sold the same bonds in the same direction. Sell herds were concentrated in speculative-grade and illiquid issues. The card says price distortion from sell herding was worst in that period.
 
@@ -71,6 +71,6 @@ The outcome supports the concept in part. Sell herds were followed by large pric
 
 Step 11, rivals. Common information: funds receive the same news and ratings, which the card calls the known weak point of every herding measure. Selection: funds with the same style or mandate hold the same bonds and sell them together. Client flows: outflows force funds to sell, so the clients herd, not the managers.
 
-Now the contrast. The Flash Crash of 6 May 2010, in [[liquidity-cascades]], looked like a climax on the chart. Audit data traced it to one large automated sell program. The most active intermediaries traded as they had before. A fast fall and a fast recovery, with no funding loop shown.
+Now the contrast. The Flash Crash of 6 May 2010, in [[liquidity-cascades]], looked like a climax on the chart. Audit data traced it to one large automated sell program. The most active intermediaries traded as they had before. The selling pressure was large and temporary, and no funding loop was shown.
 
 Lesson: the checks can show that constrained, same-direction selling was likely. The reversal was visible only afterwards. An honest note at the time would give a high probability to pressure-driven selling and a much lower one to any single day being the low.
