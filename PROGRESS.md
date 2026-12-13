@@ -10,7 +10,7 @@ Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved
 
 **2. Phase 5 (gate 5 open).** Red-team round 1 (seed 20261216, 18 units) failed: 2 of 18 (hostile-content-dose, network-level-feed-effects). The from-scratch re-audit of the 4 other first-session files failed all 4 (missed direct tests; non-complementary rules). Reopen widened to a full sweep (DECISIONS.md). Done: hostile-content-dose, network-level-feed-effects and frontier-crowd-safety-and-dynamics rewritten and re-verified; librarian batches 4-7 added about 30 notes. Running: skeptic recheck of the reworked feeds theme and the fact-check, fresh-falsehood and superspreader hypotheses. Owed: (a) skeptic signature on the batch 5 and 7 notes; (b) sweep of the remaining 19 hypotheses and 6 themes against the reopen bar, with one fix loop (misinformation theme lines 100-102 and review.md line 29 known stale); (c) round 2 red-team, `random.seed(20261217)`, same unit mix; gate at 10% or fewer fails, all fixed.
 
-**3. Phase 7 (gate 7 open).** Trading and sales manuals verified (minor). Running: skeptic review of exam-evidence-and-dead-claims and exam-intervene-ethically, and finalizing exam-predict-and-forecast (blockers now verified). Owed: exam-explain-markets-and-digital and exam-explain-physical-and-movements; methods/forecasting.md ~119 stale label (modeler); recheck manual rows against final case states; red-team 20%; gate at 10% or fewer fails.
+**3. Phase 7: gate 7 passed.** Trading, sales and marketing manuals verified and rechecked against procedure-2 cases; all five exam files verified (100 questions, every answer cites cards with grades). Red-team 38 of 190 units (seed 20261218): 0 fails (part A 20 questions: 14 pass, 6 minor; part B 18 rows: 16 pass, 2 minor).
 
 **4. Handoff.** HANDOFF.md, then stop. Phase 8 is not to be started in this session.
 
@@ -25,7 +25,7 @@ Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved
 | 4 cases | 40 verified cases, every mechanism linked | passed 2026-12-13: all 40 cases converted to case procedure version 2 and strictly audited (verdicts pass or minor after at most one fix loop); red-team round 1 (earlier session) failed 2 of 8; round 2 (`random.seed(20261214)`, 8 cases re-audited from scratch, every timeline entry checked at its location) 0 of 8 failed, 29 mechanical fixes made in place; `CASE_V2_REQUIRED = True` in the validator |
 | 5 frontier | 60 verified frontier studies; review passes red-team | open: 335 verified frontier notes; 8 of 32 frontier files verified; `review.md` not written |
 | 6 models and methods | tests pass; each simulation documents one result | passed 2026-12-13: 85 tests pass, three simulations each with a reviewed surprising result, six methods guides, scoring script, 12 forecasts logged |
-| 7 applications and exams | every application row traces to verified cards; 100 questions | open: 3 manuals and 100 questions written; 1 of 8 files verified |
+| 7 applications and exams | every application row traces to verified cards; 100 questions | passed 2026-12-13: 3 manuals (90 rows) and 5 exam files (100 questions) skeptic-verified; manuals rechecked against procedure-2 cases (15 fixes, 0 fails); red-team (`random.seed(20261218)`, 38 of 190 units = 20%) 0 fails, 8 mechanical fixes |
 | 8 synthesis | full red-team pass, validator clean, README stats accurate | open |
 
 ## Counts
