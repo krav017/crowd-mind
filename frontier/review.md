@@ -33,7 +33,7 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 
 - **Distress rose early, in step with strict measures.** One meta-analysis of 41 studies: symptoms rose in the first two months with stringency, cases and deaths; the authors rate certainty low to very low ([[salanti-2024-mental-health-dose-response]]). This qualifies the small average; it does not refute it.
 - **The young carried the cost.** Youth depression rose by a standardized mean change of 0.26, and 0.32 in girls, across 53 cohorts ([[madigan-2023-youth-depression-anxiety-meta]]). Pre-post cohorts cannot separate the pandemic from the normal rise with age. Young adults became the loneliest group in one panel with no pre-2020 baseline ([[rebechi-2024-loneliness-five-countries]]). Ledger: [[lasting-isolation-residue]] (hypothesis).
-- **Adherence followed norms and trusted leaders, not appeals to benefit.** One evidence group: [[ruggeri-2024-covid-synthesis]] scored the claims of [[van-bavel-2020-covid-response]], with many shared authors. Ledger: [[social-proof-messaging-effects]] (contested). A 2026 Perspective questions compliance as the yardstick ([[graso-2026-behavioural-science-pandemic-response]]).
+- **Adherence followed norms and trusted leaders, not appeals to benefit.** One evidence group: [[ruggeri-2024-covid-synthesis]] scored [[van-bavel-2020-covid-response]], with many shared authors. Ledger: [[social-proof-messaging-effects]] (contested). A 2026 Perspective questions compliance as the yardstick ([[graso-2026-behavioural-science-pandemic-response]]).
 - **Announced internal movement restrictions set off buying bursts.** In one model on search data, each burst largely faded within a week to ten days; travel restrictions did not set off panic ([[keane-2021-consumer-panic-covid]]).
 - **The buying crowd was many households buying a little more, not a few hoarders.** One country, one wave ([[oconnell-2021-pandemic-panic-buying-uk]]).
 - **Crowd failure was under-reaction, not panic.** A position paper ([[drury-2020-covid-emergencies]]) against an argument that panic buying is real imitative panic ([[fletcher-2024-understanding-mass-panic]]). "Panic" has no agreed definition ([[haghani-2019-panic-irrationality-herding]]). Ledger: [[mass-panic-in-disasters-is-rare]] (contested).
@@ -43,7 +43,7 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 
 - Whether isolation left a lasting mark. No pooled data after 2022, and no source measures social behaviour itself (searched: [[frontier-pandemic-collective-behaviour]], Unknown, and [[lasting-isolation-residue]]).
 - Whether announcements or the sight of others buying set off panic buying. No study sets announcement windows against shortage coverage on purchase data. See [[hypothesis-stockpiling-follows-announcements]].
-- Whether adherence decayed, and whether shared identity caused it. [[drury-2020-covid-emergencies]] treats solidarity as a resource; no note reports a causal test.
+- Whether adherence decayed, and whether shared identity caused it. No note reports a causal test.
 - Vaccination uptake as behaviour. The library holds intent only.
 
 ## 2. Algorithmic feeds
@@ -52,7 +52,7 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 
 - **Ranking changes what people see.** Three teams at two companies agree. A newest-first Meta feed for 3 months cut time on the platform and raised political and untrustworthy content ([[guess-2023-feed-algorithms]]). In Twitter's experiment with nearly 2 million accounts, ranking gave the mainstream right more reach in six of seven countries ([[huszar-2022-algorithmic-amplification-politics]]). An outside audit found ranking pushed up hostile out-group posts that users did not prefer ([[milli-2025-engagement-divisive-content]]). All three concern exposure, not attitudes. Card: [[engagement-ranking]] (contested).
 - **Changing one person's Meta feed for weeks to months did not move polarization or beliefs.** A one-third cut in like-minded content for 23,377 users ([[nyhan-2023-like-minded-sources]]), six weeks of deactivation ([[allcott-2024-deactivation-2020-election]]), removing reshares ([[guess-2023-reshares]]) and a cut of about 70% in untrustworthy sources ([[bergeron-boutin-2026-untrustworthy-sources-meta]]) all left attitudes in place. One collaboration, one company, one election: one independent source, kept here because the studies are large and preregistered. Limits: emergency ranking changes in the window ([[bagchi-2024-algorithms-curb-misinformation]]) and classifiers outsiders cannot audit ([[freiling-2025-industry-control-reply]]). Ledger: [[algorithms-drive-polarization]] (contested).
-- **Most people are not sealed in; a small partisan minority is.** US browsing data show overlapping news diets ([[guess-2021-online-media-diets]], [[flaxman-2016-filter-bubbles]]). Inside platforms, like-minded clusters dominate ([[cinelli-2021-echo-chamber-effect]], [[gonzalez-bailon-2023-ideological-segregation]]). A review of 55 studies found the answer tracks the method: trace data find chambers, self-reports do not ([[terren-2021-echo-chambers-systematic-review]]). Ledger: [[echo-chambers-enclose-most-users]] (contested).
+- **Most people are not sealed in; a small partisan minority is.** US browsing data show overlapping news diets ([[guess-2021-online-media-diets]], [[flaxman-2016-filter-bubbles]]); inside platforms, like-minded clusters dominate ([[cinelli-2021-echo-chamber-effect]], [[gonzalez-bailon-2023-ideological-segregation]]). Across 55 studies, trace data find chambers and self-reports do not ([[terren-2021-echo-chambers-systematic-review]]). Ledger: [[echo-chambers-enclose-most-users]] (contested).
 - **In two US panels of real YouTube users, 2016 to 2020, extremist viewing followed prior taste more than recommendations.** More than 300,000 people ([[hosseinmardi-2021-radical-content-youtube]]) and 1,181 tracked people ([[chen-2023-youtube-subscriptions]]). Audits with automated accounts point the other way and have no notes.
 - **US politicians' posts about the other party are shared more than posts about their own.** Two independent teams ([[rathje-2021-outgroup-animosity]], [[yu-2024-partisanship-social-media]]). An association, limited to US elites. Ledger: [[us-elite-outparty-posts-draw-more-engagement]] (contested).
 
@@ -69,8 +69,8 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 
 Searched: the Unknown list of [[frontier-feeds-and-polarization]].
 
-- Effects beyond 3 months. No feed experiment runs longer.
-- Network-level effects. Every experiment treats individuals whose contacts stay untreated. See [[hypothesis-network-level-feed-effects]].
+- Effects beyond 3 months.
+- Network-level effects: every experiment treats individuals whose contacts stay untreated. See [[hypothesis-network-level-feed-effects]].
 - The supply side: whether ranking changes what politicians and publishers write.
 - Who produces hostile engagement: ranking, a vocal few, or typical users. See [[hypothesis-hostility-edge-from-ranking]].
 - Attitude effects outside the United States, and behaviour (votes, violence).
@@ -102,8 +102,8 @@ Mechanisms and probabilities only. Nothing here is an instruction to buy or sell
 **Shown**
 
 - **Retail investors are not one crowd.** Three teams, three designs. A strategy on US retail order imbalance earned -14.8% a year in heavily retail-traded stocks and 6.6% in the rest ([[barber-2024-resolving-paradox]]). In Chinese account data, small accounts predicted returns with the wrong sign and large accounts with the right one ([[jones-2025-retail-trading-china]]). Broker outages showed Robinhood users and traditional clients moving market quality in opposite directions ([[eaton-2022-brokerage-outages]]). Card: [[retail-herding]] (contested).
-- **The GameStop buying halt of 28 January 2021 came from clearing collateral, not hedge fund orders.** Two official inquiries: [[sec-2021-gamestop-staff-report]] and, partisan, [[house-financial-services-2022-game-stopped]] (a deposit demand of about $3.7 billion). Cards: [[short-squeezes]] (contested), [[forced-selling]] (contested).
-- **Forum activity rose before the price did.** Two teams with no shared author found Reddit commitment and comment counts rising ahead of the January 2021 surge ([[lucchini-2022-reddit-committed-minorities]], [[mancini-2022-gamestop-consensus]]). Timing in one episode; posts are not trades. Card: [[meme-stocks]] (contested).
+- **The GameStop buying halt of 28 January 2021 came from clearing collateral, not hedge fund orders.** Two staff inquiries, one partisan ([[sec-2021-gamestop-staff-report]], [[house-financial-services-2022-game-stopped]]). Cards: [[short-squeezes]] (contested), [[forced-selling]] (contested).
+- **Forum activity rose before the price did.** Two teams with no shared author found Reddit commitment and comments rising before the January 2021 surge ([[lucchini-2022-reddit-committed-minorities]], [[mancini-2022-gamestop-consensus]]). Timing in one episode; posts are not trades. Card: [[meme-stocks]] (contested).
 - **In the 2022 to 2023 runs, large holders moved first or drove the outflows.** Large institutional depositors drove the March 2023 bank runs ([[cipriani-2024-tracing-bank-runs]]). Big, expert holders reacted first in the Terra run of May 2022 ([[liu-2026-terra-luna-run]]). Large crypto holders sold after the 2022 shocks while small users bought ([[cornelli-2023-crypto-shocks-retail-losses]]).
 - **Funding structure set run risk in 2023.** Uninsured leverage marked the fragile banks ([[jiang-2024-bank-fragility-2023]]). Silicon Valley Bank had about 94% uninsured deposits and lost over $40 billion in one day ([[federal-reserve-2023-svb-review]]).
 
@@ -114,9 +114,9 @@ Mechanisms and probabilities only. Nothing here is an instruction to buy or sell
 - **Phones and game design raise risk-taking.** Direction agrees, cause does not ([[kalda-2021-smartphone-investing]], [[chapkovski-2025-gamified-risk-taking]]).
 - **Popularity selects against skill among finfluencers.** One working paper ([[kakhbod-2023-finfluencers]]); a peer-reviewed study with no source note yet finds a different skill split. Ledger: [[influencers-start-cascades]] (contested).
 - **Investors build echo chambers.** Selective following on StockTwits is shown; harm from exposure is not ([[cookson-2023-echo-chambers]]).
-- **Fame degraded the forum.** Wallstreetbets research posts predicted returns before the squeeze and not after ([[bradley-2024-wallstreetbets-research]]). Whether newcomers carry the loss is open; see [[hypothesis-forum-fame-dilutes-signal]], in review.
+- **Fame degraded the forum.** Wallstreetbets research posts predicted returns before the squeeze, not after ([[bradley-2024-wallstreetbets-research]]). Whether newcomers carry the loss: [[hypothesis-forum-fame-dilutes-signal]], in review.
 - **Crypto traders chase price.** The same eToro traders were contrarian in stocks and trend-following in crypto ([[kogan-2024-cryptos-different]]). Card: [[crypto-cycles]] (contested).
-- **A committed core caused the meme surge.** Modelled ([[pedersen-2022-game-on]]); observed only as timing.
+- **A committed core caused the meme surge.** A model ([[pedersen-2022-game-on]]), seen in data only as timing.
 
 **Unknown**
 
@@ -132,13 +132,13 @@ Searched: the Unknown list of [[frontier-retail-investors-and-social-finance]].
 
 **Shown**
 
-- **Per conversation, models move stated attitudes about as much as people do.** A meta-analysis of 7 head-to-head studies with 17,422 people found g = 0.02, not significant, with high heterogeneity ([[holbling-2025-llm-persuasion-meta-analysis]]). Three preregistered experiments with 4,829 people found model and lay messages equal ([[bai-2025-llm-messages-policy]]); an older meta-analysis of 121 experiments agrees ([[huang-2023-ai-persuasion-meta-analysis]]). The model sometimes wins, as against untrained debaters ([[salvi-2025-conversational-persuasiveness-gpt4]]). Every study makes the conversation happen, with paid participants. Ledger: [[llms-persuade-as-well-as-humans]] (contested). Card: [[ai-persuasion]] (contested).
-- **Models can push people toward false claims, not only true ones.** Four papers agree, with overlapping teams; [[goldstein-2024-ai-generated-propaganda]] is the fully independent one. A model told to argue for a conspiracy raised belief ([[costello-2026-llm-bunking-conspiracies]], preprint). Deceptive persuasion lowered quiz accuracy ([[liu-2025-llm-incentivized-humans]], preprint). In a study of 76,977 people, the methods that raised persuasiveness also lowered the factual accuracy of the model's claims ([[hackenburg-2025-levers-political-persuasion]]). Limits: debunking produced more large belief changes, and an accuracy-only instruction cut the model's power to mislead.
+- **Per conversation, models move stated attitudes about as much as people do.** Pooling 7 head-to-head studies with 17,422 people gave g = 0.02, not significant, with high heterogeneity ([[holbling-2025-llm-persuasion-meta-analysis]]). Model and lay messages were equal in 4,829 people ([[bai-2025-llm-messages-policy]]) and across 121 older experiments ([[huang-2023-ai-persuasion-meta-analysis]]). The model sometimes wins, as against untrained debaters ([[salvi-2025-conversational-persuasiveness-gpt4]]). Every study makes the conversation happen, with paid participants. Ledger: [[llms-persuade-as-well-as-humans]] (contested). Card: [[ai-persuasion]] (contested).
+- **Models can push people toward false claims, not only true ones.** Four papers with overlapping teams agree; [[goldstein-2024-ai-generated-propaganda]] is fully independent. A model told to argue for a conspiracy raised belief ([[costello-2026-llm-bunking-conspiracies]], preprint). Deceptive persuasion lowered quiz accuracy ([[liu-2025-llm-incentivized-humans]], preprint). In a study of 76,977 people, the methods that raised persuasiveness also lowered the factual accuracy of the model's claims ([[hackenburg-2025-levers-political-persuasion]]). Limits: debunking produced more large changes, and an accuracy-only instruction cut the power to mislead.
 
 **Suspected**
 
 - **In ordinary covert use, the effect is tiny because the topic rarely comes up.** One preregistered preprint: 3,160 voters used a team-built chatbot for eight weeks. The covert persuasion arm moved attitudes 0.034 standard deviations, an interval touching zero; one overt persuasive chat moved them 0.36. After five weeks only about a third of treated users had met the topic. Pay for weekly use may have raised exposure above normal ([[velez-2026-stealth-ai-persuasion]]).
-- **Tailoring to the person adds little, at least on demographic and political traits.** Tailored GPT-4 messages moved 4.83 points, generic ones 6.20, difference not significant, n = 8,587 ([[hackenburg-2024-llm-microtargeting]]). Two independent teams found that matching to personality helped ([[matz-2024-generative-ai-personalized-persuasion]], [[simchon-2024-ai-political-microtargeting]]). The split by kind of trait is untested.
+- **Tailoring on demographic and political traits adds little.** Tailored GPT-4 messages moved 4.83 points, generic ones 6.20, not significantly different, n = 8,587 ([[hackenburg-2024-llm-microtargeting]]). Two independent teams found matching to personality helped ([[matz-2024-generative-ai-personalized-persuasion]], [[simchon-2024-ai-political-microtargeting]]).
 - **AI beats expert persuaders.** One preprint, 6,923 people; coached experts tied an AI held to human speed and length ([[hackenburg-2026-ai-out-persuades-experts]]).
 - **The edge fades with repeated contact.** One preprint ([[liu-2025-llm-incentivized-humans]]); see [[hypothesis-ai-persuasion-edge-fades]].
 - **Training matters more than model size.** One lab group ([[hackenburg-2025-levers-political-persuasion]], [[hackenburg-2025-scaling-diminishing-returns]]).
@@ -172,7 +172,7 @@ Searched: the Unknown list of [[frontier-generative-ai-and-synthetic-crowds]].
 
 - Whether fake accounts or AI voices change what people think the majority believes. No note tests it. The nearest experiment used human comments, not presented as fake, which shifted perceived consensus and, partly through it, readers' views ([[lewandowsky-2019-science-by-social-media]]). An AI-swarm forecast is not a measurement ([[schroeder-2026-ai-swarms]]). Card: [[synthetic-consensus]] (hypothesis). See [[hypothesis-synthetic-majority-perception]].
 - How a crowd estimate changes when some inputs are machine-written (searched: [[frontier-collective-intelligence-and-forecasting]], Unknown).
-- Detection accuracy of bot classifiers, human judges or watermarks; deepfakes and cloned voice. The library has no note on any of them.
+- Detection accuracy of bot classifiers, human judges or watermarks; deepfakes and cloned voice. No note covers them.
 - Troll or bot exposure beyond Twitter and outside the United States.
 
 ## 7. Parasocial crowds
@@ -300,20 +300,20 @@ Every open hypothesis file in `frontier/`. "In review" means the file is still a
 
 ## What changed in the map
 
-1. **Crowd disasters are density problems, not mass panic.** Dense crowds move collectively without any intent or emergency ([[dense-crowds-move-collectively-without-intent]], solid). Whether crushes come from density rather than panic is narrower and less settled ([[crowd-crushes-come-from-density-not-panic]], contested). The group-mind picture found no support in any post-2020 source read ([[le-bon-group-mind]], dead).
-2. **Feeds change exposure far more than attitudes.** Ranking moves what people see; month-scale feed changes for single users did not move polarization. The question is now which content, at what dose, for how long ([[algorithms-drive-polarization]], contested; [[echo-chambers-enclose-most-users]], contested).
+1. **In dense crowds, physics comes before psychology.** Dense crowds move as one with no intent or emergency ([[dense-crowds-move-collectively-without-intent]], solid). That crushes come from density rather than panic is less settled ([[crowd-crushes-come-from-density-not-panic]], contested). No post-2020 source read supports a group mind ([[le-bon-group-mind]], dead).
+2. **Feeds change exposure far more than attitudes.** Ranking moves what people see; feed changes for single users over weeks to months did not move polarization. The question is now which content, at what dose, for how long ([[algorithms-drive-polarization]], contested; [[echo-chambers-enclose-most-users]], contested).
 3. **Misinformation is a narrow supply to a narrow heavy audience, read by a sceptical majority.** ([[untrustworthy-source-volume-is-concentrated]], solid.) Correction does not usually backfire ([[backfire-effect]], dead); the live problem is fading ([[prebunking-durability]], contested).
-4. **Cheap persuasion is still small persuasion.** Models persuade about as well as people per conversation ([[llms-persuade-as-well-as-humans]], contested), and the best direct tests of a troll operation are nulls ([[troll-farms-shift-opinion]], contested). Effect in use is power per conversation times how often such conversations happen ([[mass-persuasion-is-easy]], dead).
+4. **Cheap persuasion is still small persuasion.** Models persuade about as well as people per conversation ([[llms-persuade-as-well-as-humans]], contested), and the best direct tests of a troll operation are nulls ([[troll-farms-shift-opinion]], contested). Effect in use is power per conversation times how often such conversations occur ([[mass-persuasion-is-easy]], dead).
 5. **"Retail" is not one herd, and the fastest runs were not retail.** Small and large investors trade with opposite signs; large holders drove the 2022 and 2023 runs, and in Terra the big, expert holders moved first ([[retail-attention-herds-predict-poor-returns]], contested).
 6. **Crowd wisdom needs order, not just independence.** A private first answer, then evenly spread exchange, helps the mean ([[exchange-after-first-estimates-helps]], contested); visible earlier answers hurt ([[crowd-wisdom-needs-independence]], contested).
-7. **The magic numbers of mobilization died.** The 3.5% rule fails as stated ([[the-3-5-percent-rule]], dead); tipping points vary from about 10% to 43% and fail under partisan labels ([[committed-minorities-flip-conventions]], contested).
+7. **The magic numbers of mobilization died.** The 3.5% rule fails as stated ([[the-3-5-percent-rule]], dead); tipping points range from about 10% to 43%, and a partisan label blocked tipping in one experiment ([[committed-minorities-flip-conventions]], contested).
 8. **The pandemic did not bring a pooled mental-health catastrophe or a group-mind psychosis.** Averages moved little; the early phase and the young moved more ([[lasting-isolation-residue]], hypothesis). "Mass formation" restated Le Bon and failed ([[mass-formation-psychosis]], dead).
 
 ## How a reader should use this file
 
-- **Start from the bin, not the headline.** Treat Shown as a working fact with its stated limits. Treat Suspected as a lead to check before relying on it. Treat Unknown as a question with no library answer.
+- **Start from the bin, not the headline.** Shown is a working fact within its stated limits. Suspected is a lead to check before use. Unknown is a question the library cannot answer.
 - **Separate exposure from effect.** For any feed, bot or AI claim, ask what was measured: what people saw, what they said in a survey, or what they did. Most post-2020 outcomes are ratings and intentions, not behaviour.
 - **Ask who moved first and which crowd.** In markets, runs and protests, pooled counts hide subgroups that move in opposite directions.
-- **Check whether a "replication" is really independent.** Several Shown items rest on one collaboration or overlapping authors; the item says so.
-- **Use the hypothesis table to turn gaps into tests.** When a case or forecast hits an Unknown, find the matching hypothesis and state what result would change your view.
-- **Follow the links before acting.** This file compresses. The theme files carry the limits, errata and counter-evidence. No item here is an instruction to buy, sell or manipulate.
+- **Check independence.** Several items rest on one collaboration or overlapping authors; the item says so.
+- **Turn gaps into tests.** When a case or forecast hits an Unknown, find the matching hypothesis and state which result would change your view.
+- **Follow the links before acting.** The theme files carry the limits, errata and counter-evidence. Nothing here is an instruction to buy, sell or manipulate.
