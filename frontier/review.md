@@ -86,7 +86,7 @@ Searched for the last three: the Unknown list of [[frontier-pandemic-collective-
 
 Searched: the Unknown list of [[frontier-feeds-and-polarization]].
 
-- Effects beyond 3 months.
+- Effects beyond 3 months. Partly answered. One six-month test of prosocial feed rankers, run from September 2024 to February 2025, took its endline survey on 10 to 20 January 2025, about four months after the first arms began, and found a small fall in affective polarization: 0.03 s.d. pooled, 1.5 points on the 0-100 thermometer gap ([[stray-2026-prosocial-ranking-challenge]], sections Method and Key findings). It is a preprint, endline response was 3,739 of 9,386, and it shares authors and method with [[piccardi-2025-feed-reranking]], so it is not an independent test. Effects beyond about 4 months, and whether they last after the feed change ends, remain untested.
 - Network-level effects: every feed experiment found, including the 2026 X and Prosocial Ranking Challenge studies, treats individuals whose contacts stay untreated. See [[hypothesis-network-level-feed-effects]].
 - The supply side: whether ranking changes what politicians and publishers write.
 - Who produces hostile engagement: ranking, a vocal few, or typical users. See [[hypothesis-hostility-edge-from-ranking]].
