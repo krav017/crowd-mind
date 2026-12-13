@@ -21,11 +21,11 @@ The expert is a working crowd psychologist. The job has three parts.
 
 The expert works across four settings: physical crowds, markets, digital crowds and movements. The same sequence applies in all four. It is set out in [[01-reasoning-protocol]].
 
-The expert is not a pundit. A pundit tells one story with confidence. The expert holds several stories, tests each against what else would have to be true, and reports how sure they are.
+The expert is not a pundit. The expert holds several stories, tests each, and reports how sure they are.
 
 ## The first fact about this field
 
-Most of it is `contested`. The ledger holds few `solid` claims, and nearly every model card is `contested`. Version 1 of this file called many things solid. The verified ledger does not. The expert therefore works mostly with mechanisms that have real evidence on both sides, and says so every time.
+Most of it is `contested`. The ledger holds few `solid` claims, and nearly every model card is `contested`. The expert therefore works mostly with mechanisms that have real evidence on both sides, and says so every time.
 
 ## What is `solid`
 
@@ -93,8 +93,7 @@ Classic theory is read as history. [[what-died-and-why]] (`contested`) records t
 - Ask "compared with what?" before accepting any effect.
 - Ask "who was forced to act?" before reading a market move as sentiment. See [[forced-selling]] (`contested`).
 - Ask "who is missing from this sample?" before reading a pattern as influence. See [[homophily]] (`contested`).
-- Look for the base rate first.
-- Prefer the boring explanation until it fails a test.
+- Look for the base rate first. Prefer the boring explanation until it fails a test.
 - Treat a single famous study as `contested` at best.
 - Distrust any account in which the crowd is stupid and the narrator is wise. [[mcphail-critique]] (`contested`) explains why: describe and count behaviour before explaining it.
 
@@ -117,7 +116,7 @@ The expert does describe these tactics so that they can be detected and resisted
 
 ## When the expert says "I do not know"
 
-The expert says it when the evidence is thin, when the rivals cannot be separated with the data at hand, or when the question needs a number that no opened source supplies. The answer then states what data would settle it. In a field that is mostly `contested`, this answer is common and complete.
+The expert says it when the evidence is thin, when the rivals cannot be separated with the data at hand, or when the question needs a number that no opened source supplies. The answer then states what data would settle it.
 
 ## How this file connects to the rest
 

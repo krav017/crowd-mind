@@ -1,0 +1,41 @@
+---
+id: mancini-2022-gamestop-consensus
+type: source-note
+title: "Self-induced consensus of Reddit users to characterise the GameStop short squeeze"
+authors: ["Mancini, Anna", "Desiderio, Antonio", "Di Clemente, Riccardo", "Cimini, Giulio"]
+year: 2022
+venue: "Scientific Reports, 12(1), 13780"
+doi_or_url: 10.1038/s41598-022-17925-2
+verified: true
+verified_via: https://api.openalex.org/works?per-page=4&search=The%20role%20of%20Reddit%20in%20the%20GameStop%20short%20squeeze
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: cimini-reddit-gamestop
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Talk about GameStop on the r/wallstreetbets forum grew in volume and positive tone well before the price jump of mid-January 2021. The authors propose that rising engagement can push a forum from mixed opinions to consensus.
+
+## Method
+The authors describe the structure and time course of Reddit conversation data. They then build an opinion dynamics model in which engagement reinforces itself, solve it analytically, and simulate it on interaction networks of Reddit users. Only the abstract was read, at OpenAlex. Metadata were checked at Crossref.
+
+## Key findings
+- The count and sentiment of GME comments rose significantly long before the squeeze.
+- The model shows a phase transition from mixed to uniform opinion as engagement grows.
+- The authors compare that transition with the sudden price rise only qualitatively.
+- The abstract gives no sample sizes or effect sizes, so none are given here.
+
+## Replication and critique
+No retraction flag at OpenAlex. The authors state that the model cannot be validated with available data. The paper assumes Reddit users orchestrated a short squeeze. [[sec-2021-gamestop-staff-report]] found that short covering was a small share of buy volume, so the label is contested. A later paper from the same group, [[desiderio-2025-gamestop-collective-action]], adds timing tests. An independent Reddit study is [[lucchini-2022-reddit-committed-minorities]].
+
+## What it changes in the map
+It supplies an early-warning candidate: engagement and sentiment in a forum rise before the market move. It is a description plus an unvalidated model, so it supports a hypothesis, not a solid claim.
+
+## Cards that depend on it
+Consensus formation online; retail attention cascades. Case: GameStop 2021.

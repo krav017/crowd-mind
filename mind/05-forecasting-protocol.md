@@ -27,7 +27,7 @@ Three findings set the ceiling. None is `solid`, so hold each loosely.
 - Herds can form on thin information: [[informational-cascades]] (`contested`). The fragility of such herds is split evidence: [[rational-herding-and-fragile-cascades]] (`contested`). Do not forecast a reversal because cascades are "fragile". In the laboratory, cascades form but subjects follow less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
 - Outcomes that depend on who joins after whom turn on the spread of thresholds, not on average attitude: [[threshold-models]] (`contested`). The card warns that [[preference-falsification]] (`contested`) explains surprise after the fact. It does not say when.
 
-In markets the same caution holds. [[bubbles-are-identifiable-in-advance]] is `contested`. [[minsky-kindleberger-anatomy]] (`contested`) warns that a stage is not a clock. [[sentiment-measures]] (`contested`) can stay high.
+In markets the same caution holds: [[bubbles-are-identifiable-in-advance]] is `contested`, and [[minsky-kindleberger-anatomy]] (`contested`) warns that a stage is not a clock.
 
 Forecast the features that are more stable: shape, inequality, conditions and base rates. Be modest about the winner and the day.
 
@@ -35,7 +35,7 @@ Forecast the features that are more stable: shape, inequality, conditions and ba
 
 Do the steps in this order. Do not skip step 4 to reach step 6.
 
-1. **Write the question as a binary statement.** It is true or false on a date. A stranger with public records can check it. Bad: "the protest movement will fade". Good: "Fewer than three marches above the organisers' own stated threshold take place in the capital between 1 March and 31 May, as counted by the named monitor."
+1. **Write the question as a binary statement.** It is true or false on a date. A stranger with public records can check it. "The protest movement will fade" fails this test.
 2. **Name the resolution source and the resolve date.** One source, named in advance. One date. If the source may vanish, name a backup.
 3. **Pick the reference class.** Ask: what is this a case of? List at least two candidate classes, one narrow and one broad. Include the quiet cases: the crowds that went home and the posts that went nowhere.
 4. **Find the base rate.** How often did the outcome occur in each class? Use counted records from a verified source. If no count exists, write "base rate not verified" and widen your uncertainty. Never invent a rate.
@@ -54,7 +54,7 @@ Each resolved forecast gets a Brier score:
 
 `brier = (probability - outcome)^2`
 
-`probability` is a decimal from 0 to 1. `outcome` is 1 if the statement came true and 0 if it did not. Lower is better. A perfect forecast scores 0. A confident wrong forecast scores close to 1. Saying 0.5 every time scores 0.25, so 0.25 is the line a forecaster must beat.
+`probability` is a decimal from 0 to 1. `outcome` is 1 if the statement came true and 0 if it did not. Lower is better. A perfect forecast scores 0. Saying 0.5 every time scores 0.25, so 0.25 is the line a forecaster must beat.
 
 The record over N forecasts is the mean:
 
@@ -69,7 +69,6 @@ One score means little. Luck dominates a single outcome. Judge the method on the
 - Update on evidence, not on mood or on the volume of commentary. Volume can come from few accounts: [[untrustworthy-source-volume-is-concentrated]] (`solid`), [[structural-virality]] (`contested`).
 - Update in small steps for ordinary news. Update in large steps only for evidence that would be unlikely if your current view were true.
 - Do not update on the same fact twice because two outlets repeated it. Correlated reports are one report.
-- A trigger you wrote in advance counts for more than a reason you found afterwards.
 - If nothing happens, time passing is itself evidence. For "X occurs by date D" statements, the probability should drift down as D approaches with no sign of X.
 - Never edit an old row. An update is a new row.
 
@@ -79,13 +78,11 @@ The file is `forecasts/log.csv`. One row per forecast. Columns:
 
 `id, date, statement, probability, resolve_by, outcome, brier`
 
-- `id`: the next free identifier, following the pattern already in the file.
-- `date`: the day the forecast is made, as YYYY-MM-DD.
-- `statement`: the binary statement, with the resolution source named inside it. Quote the field if it contains commas.
+- `id`: the next free identifier, in the pattern already in the file.
+- `date` and `resolve_by`: YYYY-MM-DD.
+- `statement`: the binary statement, with the resolution source named inside it.
 - `probability`: decimal, 0.01 to 0.99.
-- `resolve_by`: the resolve date, as YYYY-MM-DD.
-- `outcome`: empty at logging. Filled with 1 or 0 on resolution.
-- `brier`: empty at logging. Filled on resolution.
+- `outcome` and `brier`: empty at logging, filled on resolution.
 
 Rules for the log:
 

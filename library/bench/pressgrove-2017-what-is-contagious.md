@@ -1,0 +1,40 @@
+---
+id: pressgrove-2017-what-is-contagious
+type: source-note
+title: "What is Contagious? Exploring why content goes viral on Twitter: A case study of the ALS Ice Bucket Challenge"
+authors: ["Pressgrove, Geah", "McKeever, Brooke Weberling", "Jang, S. Mo"]
+year: 2017
+venue: "International Journal of Nonprofit and Voluntary Sector Marketing, 23(1), e1586"
+doi_or_url: 10.1002/nvsm.1586
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1002/nvsm.1586
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Berger's six-factor account of why content spreads (social currency, triggers, emotion, practical value, public visibility, stories) can be coded in charity messages. In the Ice Bucket Challenge some factors were common and others rare.
+
+## Method
+A content analysis of 1,000 tweets about the challenge and the videos they linked to. The authors first defined each of the six factors for the nonprofit setting, then coded their presence and related them to engagement counts. Record and abstract opened on OpenAlex. Sampling window and coder agreement are not in the abstract.
+
+## Key findings
+From the opened abstract; it reports no percentages.
+- Social currency, triggers, high-arousal emotion and public visibility appeared more often than practical value or story.
+- The factors related differently to engagement depending on whether users posted their own content or passed on someone else's. The abstract does not say which factors predicted which outcome: not verified.
+
+## Replication and critique
+No replication found in OpenAlex searches on 2026-12-13; no retraction flag. The sample contains only content from a campaign that had already gone viral. With no failed campaigns for comparison, the design cannot show that these factors cause spread. The coding scheme was built to fit one framework, so rival factors went uncounted. Donations were not measured. [[ni-2014-ice-bucket-transmissibility]] measures spread directly on a different sample.
+
+## What it changes in the map
+It describes the message features of the challenge: visible, emotional, status-giving, low on information. That fits the finding in [[sohn-2017-ice-bucket-delivers]] that many videos never named the disease.
+
+## Cards that depend on it
+None yet. Intended for the Ice Bucket Challenge case autopsy. Do not cite it as proof of what makes content go viral.

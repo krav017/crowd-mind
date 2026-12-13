@@ -11,13 +11,13 @@ last_checked: 2026-12-13
 
 Version 2. This file turns eight observable features into candidate model cards. It serves step 3 of [[01-reasoning-protocol]]. Every candidate is a link. Grades were read from the cards and ledger claims on the date above.
 
-**Grade rule for this file.** Every card named below is `contested` unless a different grade follows it in backticks. That is the true state of the map. A candidate from this tree is a lead to test, never a finding.
+**Grade rule for this file.** Every card named below is `contested` unless a different grade follows it in backticks. A candidate from this tree is a lead to test, never a finding.
 
-The selector proposes. It does not confirm. Every candidate must pass the step 4 check and face the rivals in [[04-rival-explanations]].
+Every candidate must pass the step 4 check and face the rivals in [[04-rival-explanations]].
 
 ## How to use it
 
-1. Score each of the eight features as high, low or unknown, using [[02-diagnostic-questions]]. The features are ambiguity, visibility of others' choices, identity salience, cost of the behaviour, network clustering, speed, forced actors and algorithmic mediation.
+1. Score each of the eight features as high, low or unknown, using [[02-diagnostic-questions]].
 2. Walk the tree below. Collect every candidate you reach.
 3. Use the lookup table to see what else must be true for each one.
 4. Keep three to five candidates. Always carry common signal as a standing rival.
@@ -116,8 +116,7 @@ The selector proposes. It does not confirm. Every candidate must pass the step 4
 
 ## Limits of this version
 
-- Features interact. Collect candidates from every branch you reach.
-- Several mechanisms can run at once. Rank them; do not hunt for one winner.
+- Features interact and several mechanisms can run at once. Collect from every branch, then rank.
 - Almost every leaf is `contested`. The tree narrows the search. Only traces from step 4 raise confidence.
 - Classic cards are never candidates: [[le-bon-group-mind]], [[freud-leader-identification]] and [[bernays-engineering-consent]] are `dead`. [[canetti-crowd-types]], [[collective-euphoria]] and [[mimetic-desire]] are `hypothesis` and can be named only with their test.
 - Known selection errors are listed in [[07-failure-modes]].

@@ -1,0 +1,41 @@
+---
+id: house-financial-services-2022-game-stopped
+type: source-note
+title: "Game Stopped: How the Meme Stock Market Event Exposed Troubling Business Practices, Inadequate Risk Management, and the Need for Regulatory and Legislative Reform"
+authors: ["U.S. House Committee on Financial Services Majority Staff"]
+year: 2022
+venue: "U.S. House of Representatives, Committee on Financial Services, majority staff report, June 2022"
+doi_or_url: https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf
+verified: true
+verified_via: https://democrats-financialservices.house.gov/uploadedfiles/6.22_hfsc_gs.report_hmsmeetbp.irm.nlrf.pdf
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: report
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The trading restrictions of 28 January 2021 came from a collateral shortfall at thinly capitalised retail brokers, above all Robinhood.
+
+## Method
+Majority staff of the House Committee on Financial Services ran three hearings and an investigation with interviews, briefings and documents from brokers, market makers and the clearing corporation. It is a partisan staff product. Figures below were read in the executive summary and Key Finding 1 of the PDF. The title was read on the committee's press release page.
+
+## Key findings
+- At about 5:11 a.m. EST on 28 January 2021 Robinhood's clearing broker received a deposit requirement of about $3.7 billion. About $700 million was already on deposit.
+- The two largest parts were a value-at-risk charge of $1.3 billion and an excess capital premium charge of $2.2 billion. Robinhood had not modelled the second charge.
+- The clearing corporation waived $9.7 billion of collateral requirements across members that day. Without the waiver Robinhood would have defaulted on its obligation.
+- GME held by Robinhood customers fell from $2.6 billion before the restrictions to $1.2 billion the next day.
+
+## Replication and critique
+No retraction. The report was issued by one party's staff, so its judgments on conduct are contested. Its facts on margin agree with [[sec-2021-gamestop-staff-report]], which also traces restrictions to clearing margin calls. It contests the popular claim that hedge funds ordered the buying halt. The mechanism matches the margin loop in [[brunnermeier-2009-market-funding-liquidity]].
+
+## What it changes in the map
+The fall after 28 January had a plumbing cause. A crowd can break its own access route when its volume raises broker collateral needs.
+
+## Cards that depend on it
+Forced selling and margin; liquidity cascades. Case: GameStop 2021.

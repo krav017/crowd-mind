@@ -13,9 +13,9 @@ Version 2. This file serves step 5 of [[01-reasoning-protocol]]. It shows how to
 
 ## Why rivals come first
 
-Most crowd explanations claim influence: people did it because others did it. Influence is hard to prove. Five other processes produce the same surface pattern of many people doing the same thing in a short time. An influence claim stands only after these five have been tested.
+Most crowd explanations claim influence: people did it because others did it. Influence is hard to prove. Five other processes produce the same surface pattern of many people doing the same thing in a short time.
 
-The ledger shows why this matters. Most influence claims in it are `contested`, and in most of those the opposing sources argue one of the five rivals below. The rivals are the main reason the field's grades are low.
+The ledger shows why this matters. Most influence claims in it are `contested`, and in most of those the opposing sources argue one of the five rivals below.
 
 Two rivals are mandatory in every answer: common signal, and selection. The other three are checked whenever the data allow.
 
@@ -23,9 +23,9 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 ### 1. Common signal
 
-**The story.** Each person received the same information and responded alone. No one needed to watch anyone else. A weather warning empties a beach. An earnings report moves every holder of a stock.
+**The story.** Each person received the same information and responded alone. No one needed to watch anyone else. A weather warning empties a beach.
 
-**Generate.** Ask what public event came just before the behaviour. List news, prices, announcements, weather, deadlines and platform-wide notices.
+**Generate.** Ask what public event came just before the behaviour.
 
 **Test.** Compare people who could see others with people who could not, given the same signal. Influence predicts a difference. Common signal predicts none. Also look at timing: a common signal gives one sharp, simultaneous step, while influence gives a chain that passes along ties.
 
@@ -35,7 +35,7 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 ### 2. Selection and homophily
 
-**The story.** The people who look influenced were already alike. Similar people become friends, join the same forums and hold the same assets. Or only a certain kind of person was observed.
+**The story.** The people who look influenced were already alike. Similar people become friends and join the same forums. Or only one kind of person was observed.
 
 **Generate.** Ask how members came to be connected and how the sample was collected. Ask who is missing.
 
@@ -47,7 +47,7 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 ### 3. Incentives
 
-**The story.** People acted alike because the same payoffs or rules pushed them. Fund managers judged against peers hold similar portfolios. Traders at the same limit sell together. Staff follow a policy. No belief or norm moved.
+**The story.** People acted alike because the same payoffs or rules pushed them. Traders at the same limit sell together. Staff follow a policy. No belief or norm moved.
 
 **Generate.** Ask who pays, who ranks, who can punish, and who was forced by a rule, contract or limit.
 
@@ -59,11 +59,11 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 ### 4. Measurement artefact
 
-**The story.** The pattern is a product of how it was counted. A platform changed its metric. A camera filmed the one empty shelf. A survey question led people. Bots or duplicate accounts inflated the count. A report repeated a claim that no one checked.
+**The story.** The pattern is a product of how it was counted. A platform changed its metric. A camera filmed the one empty shelf. Duplicate accounts inflated the count.
 
 **Generate.** Ask who measured, with what instrument, and what changed in the instrument. Ask for the denominator. Ask whether the record is a fact or a report.
 
-**Test.** Find a second, independent measure of the same behaviour. Sales data against shelf photos. Attendance counts against organiser claims. Archives against newspaper accounts.
+**Test.** Find a second, independent measure of the same behaviour. Sales data against shelf photos. Archives against newspaper accounts.
 
 **What kills it.** Two independent measures agree, and the denominator confirms the scale.
 
@@ -71,7 +71,7 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 ### 5. Chance
 
-**The story.** Nothing systematic happened. Among many posts, stocks or towns, a few will show extreme patterns by luck. Cases picked because they were extreme tend to drift back toward the average afterwards.
+**The story.** Nothing systematic happened. Among many posts, stocks or towns, a few show extreme patterns by luck, then drift back toward the average.
 
 **Generate.** Ask how many similar cases existed and how this one was chosen. Ask what the normal variation looks like.
 
@@ -85,7 +85,7 @@ Where popularity is visible, early luck is amplified: [[cumulative-advantage]], 
 
 1. Write the influence story in one sentence and link its card.
 2. Open that card's "Rival explanations" section. The card's own rivals come first.
-3. Write one sentence for each of the five rivals, fitted to this case. Do not skip one because it seems unlikely.
+3. Write one sentence for each of the five rivals, fitted to this case.
 4. For each rival, name the one observation that would separate it from the influence story.
 5. Collect that observation if you can. If you cannot, mark the rival "alive, untested".
 6. Give each explanation a share of belief. Rivals left untested keep a real share. When the influence card is `contested`, an untested rival keeps a large one.
@@ -94,8 +94,8 @@ Where popularity is visible, early luck is amplified: [[cumulative-advantage]], 
 ## Rules of thumb
 
 - Simultaneous action points to a common signal. Sequential action along ties points to influence.
-- If someone was forced, start with incentives. If the evidence is one clip or one headline, start with measurement. If the case was picked for being striking, start with chance.
-- Rivals are not exclusive. A common signal can start a move that influence then extends.
+- Forced actors: start with incentives. One clip or headline: start with measurement. A striking case: start with chance.
+- Rivals are not exclusive. A common signal can start what influence extends.
 - A rival is killed by a test, not by an argument, and not by the fame of the influence story.
 - A rival can itself be `contested`. The claim that people filter what they hear, [[epistemic-vigilance]], supports the common-signal reading but is not settled either.
 

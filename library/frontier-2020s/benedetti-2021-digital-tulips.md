@@ -7,7 +7,7 @@ year: 2021
 venue: "Journal of Corporate Finance, 66, 101786"
 doi_or_url: 10.1016/j.jcorpfin.2020.101786
 verified_via: https://api.crossref.org/works/10.1016/j.jcorpfin.2020.101786
-access: paywalled
+access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:

@@ -23,7 +23,7 @@ last_checked: 2026-12-13
 Crypto markets in 2022 were too small and too weakly linked to banks to threaten the wider system, but inside the sector the same old weaknesses were present: runs, leverage and tight interconnection.
 
 ## Method
-An official report by the council of US financial regulators. The PDF was opened on the Treasury site and the market background, Box B (Three Arrows Capital) and Box C (TerraUSD) were read. The report relies on industry data and press accounts and says so; many figures are marked as reported. It was written before the FTX failure.
+An official report by the council of US financial regulators. The PDF was opened on the Treasury site and the market background, Box B (Three Arrows Capital) and Box C (TerraUSD) were read. The report relies on industry data and press accounts and says so; many figures are marked as reported. Its market figures run to July 2022; the FTX failure of November 2022 is not covered.
 
 ## Key findings
 All figures are from the opened PDF.

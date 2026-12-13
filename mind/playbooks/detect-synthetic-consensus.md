@@ -15,7 +15,7 @@ Use this when a view, a product or a cause appears to have broad support and you
 
 This playbook is for detection and defence only. Producing fake support is out of scope under [[08-ethics-line]].
 
-The claim that machine-generated accounts now manufacture consensus at scale is a `hypothesis`: plausible, recent and not yet tested directly. Treat any single case as open until the checks below are done.
+The card [[synthetic-consensus]] is a `hypothesis`. No measured AI swarm attack is documented in its sources. Older human-run operations lower the prior: the ledger claim [[troll-farms-shift-opinion]] is `contested` and sits near the bottom of that grade. Treat any single case as open until the checks below are done.
 
 ## Inputs needed
 
@@ -27,47 +27,52 @@ The claim that machine-generated accounts now manufacture consensus at scale is 
 ## Steps
 
 1. **State the claim of consensus precisely.** Who agrees, on what, where, since when?
-2. **Ask what independence would look like.** Independent people differ in wording, timing, history and ties.
-3. **Check for a common signal first.** Did a news event, a celebrity post or a broadcast hit just before the surge? Independent people responding to the same signal produce a real, fast, similar-looking wave.
-4. **Examine timing.** Look for machine-regular bursts, activity that ignores the sleep cycle of the stated location, and synchronised starts and stops.
-5. **Examine accounts.** Look for batches created close together, thin or absent history before the topic, and sudden switches of topic or language.
-6. **Examine text.** Look for identical or near-identical phrasing, the same unusual errors, the same links, and template structure with swapped words.
-7. **Examine the network.** Do the accounts mostly amplify each other? Do they sit in a dense isolated cluster?
-8. **Compare with the baseline.** Run the same four checks on an organic event in the same venue. Real fan groups and real activists also coordinate and repeat slogans.
-9. **Check outside the venue.** Does the apparent support show up in independent places: surveys, sales, attendance, other platforms?
-10. **Follow the benefit and the cost.** Who gains from the appearance of agreement?
-11. **Grade your conclusion.** Choose one: organic, organic but amplified, coordinated by real people, likely automated, cannot tell. State a probability, not a verdict. Use [[05-forecasting-protocol]].
-12. **Record what would change your mind.**
+2. **Ask whether the venue is vulnerable.** The hypothesis needs a place where people judge opinion by counting visible voices, with weak identity checks. It should work best in small or new communities. Counting voices is [[social-proof]] (`contested`).
+3. **Ask what independence would look like.** Independent people differ in wording, timing, history and ties.
+4. **Check for a common signal first.** Did a news event, a celebrity post or a broadcast hit just before the surge? Independent people responding to the same signal produce a real, fast, similar-looking wave.
+5. **Check for selection.** A venue may simply attract people who agree. [[homophily]] is `contested` as a full account, but sorted networks are well described. Agreement inside a sorted venue is not evidence of fabrication.
+6. **Examine timing.** Look for machine-regular bursts, activity that ignores the sleep cycle of the stated location, and synchronised starts and stops.
+7. **Examine accounts.** Look for batches created close together, thin or absent history before the topic, and sudden switches of topic or language.
+8. **Examine text.** Look for identical or near-identical phrasing, the same unusual errors, the same links, and template structure with swapped words. Fluent, varied text does not clear a set of accounts: [[ai-persuasion]] (`contested`) describes models that produce many relevant arguments fast.
+9. **Examine the network.** Do the accounts mostly amplify each other? Do they sit in a dense isolated cluster?
+10. **Compare with the baseline.** Run the same four checks on an organic event in the same venue. Real groups also coordinate and repeat slogans. See [[fandoms]] and [[pile-ons]], both `contested`.
+11. **Allow for concentration.** A few very active real accounts can produce most of the volume. The ledger claim [[untrustworthy-source-volume-is-concentrated]] is `solid` for the United States platform data it covers. Heavy skew alone is not proof of fakes.
+12. **Check outside the venue.** Does the apparent support show up in independent places: surveys, sales, attendance, other platforms?
+13. **Follow the benefit and the cost.** Who gains from the appearance of agreement?
+14. **Grade your conclusion.** Choose one: organic, organic but amplified, coordinated by real people, likely automated, cannot tell. State a probability, not a verdict. Use [[05-forecasting-protocol]].
+15. **Judge presence and effect separately.** Fake support that exists has not necessarily moved anyone. The ledger grades [[mass-persuasion-is-easy]] as `dead`.
+16. **Record what would change your mind.**
 
 ## Checks
 
-- At least three of the four signal families (timing, accounts, text, network) point the same way before you call it synthetic. One family alone is weak.
+- Working rule, not an evidence finding: most of the four signal families (timing, accounts, text, network) point the same way before you call it synthetic. One family alone is weak.
 - The same tests, run on the baseline event, do not flag it.
 - A common external signal has been searched for and its timestamp compared with the surge.
 - The conclusion carries a probability and a named alternative.
-- No individual account holder is named or accused in the write-up. Report patterns, not persons.
+- The write-up says whether it claims presence only, or also effect.
+- No individual account holder is named or accused. Report patterns, not persons.
 
 ## Common errors
 
-- **Calling disagreement fake.** "They are all bots" is the cheapest way to dismiss real opponents.
+- **Calling disagreement fake.** "They are all bots" is the cheapest way to dismiss real opponents. The card lists over-suspicion as a failure mode of its own.
 - **Mistaking genuine coordination for fabrication.** Real communities share templates and post together. Coordination by real, disclosed supporters is not synthetic consensus.
 - **Ignoring the common-signal rival.** See [[04-rival-explanations]].
-- **Trusting one detector.** Automated bot scores misclassify real accounts, especially new, very active or non-native-language users.
-- **Forgetting selection.** A venue may simply attract people who agree.
-- **Assuming it worked.** Fake support that exists has not necessarily persuaded anyone. Presence and effect are separate questions.
+- **Trusting one detector.** Automated scores can misclassify real accounts. Use several signal families.
+- **Assuming reach.** Accounts that get no attention change nothing, per the card.
+- **Assuming it worked.** Presence and effect are separate questions.
 
 ## Worked example
 
-Illustrative case. No figures here are data.
+Illustrative case, not data.
 
 A small kitchen-appliance brand shows a sudden run of top-rated reviews on a retail site. Is the praise real?
 
-Step 3: was there a trigger? A search finds no press coverage, no sale and no creator video in the days before. The common-signal rival has no support, though a missed trigger remains possible.
+Step 2: a review page is a venue where people count voices, and the product is new, so a few accounts are a large share. Step 4: was there a trigger? A search finds no press coverage, no sale and no creator video in the days before. The common-signal rival has no support, though a missed trigger remains possible.
 
-Step 4: the reviews arrive in a tight block within a few days, after months of sparse activity. Step 5: many reviewing accounts have no earlier reviews, or earlier reviews only of unrelated products from one seller. Step 6: several reviews share an odd phrase and the same sentence order.
+Step 6: the reviews arrive in a tight block, after a long sparse period. Step 7: many reviewing accounts have no earlier reviews, or earlier reviews only of unrelated products from one seller. Step 8: several reviews share an odd phrase and the same sentence order.
 
-Step 8: a comparable product that did get a creator video shows a similar burst, but its reviewers have varied histories and varied wording. Step 9: the product's rating on a second, unrelated site is middling.
+Step 10: a comparable product that did get a creator video shows a similar burst, but its reviewers have varied histories and varied wording. Step 12: the product's rating on a second, unrelated site is middling.
 
-Conclusion: three signal families agree, the baseline does not trip them, and outside evidence does not match. The analyst writes "likely coordinated and inauthentic", with high but not full confidence. The stated alternative: a real promotion to an existing customer list. Proof of one with matching dates would change the call.
+Conclusion: three signal families agree, the baseline does not trip them, and outside evidence does not match. The analyst writes "likely coordinated and inauthentic", with high but not full confidence. The stated alternative: a real promotion to an existing customer list. Proof of one with matching dates would change the call. Step 15: the write-up claims presence only. Whether the reviews moved sales is not known.
 
 The write-up describes the review pattern. It names no reviewer.

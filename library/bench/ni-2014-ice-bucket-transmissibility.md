@@ -1,0 +1,42 @@
+---
+id: ni-2014-ice-bucket-transmissibility
+type: source-note
+title: "Transmissibility of the Ice Bucket Challenge among globally influential celebrities: retrospective cohort study"
+authors: ["Ni, Michael Yuxuan", "Chan, Brandford H. Y.", "Leung, Gabriel Matthew", "Lau, Eric H. Y.", "Pang, Herbert"]
+year: 2014
+venue: "BMJ, 349, g7185"
+doi_or_url: 10.1136/bmj.g7185
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1136/bmj.g7185
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The nomination chain of the Ice Bucket Challenge can be measured like an infection. Among famous participants it spread at a moderate rate, and richer people passed it on more.
+
+## Method
+A retrospective cohort built from public posts on YouTube, Facebook, Twitter and Instagram. Eight famous participants, two of them fictional characters, served as index cases. The authors followed nominations for up to five generations and enrolled 99 participants. They fitted a branching process to fully observed chains. Record and abstract opened on OpenAlex.
+
+## Key findings
+All from the opened abstract.
+- Mean reproduction number 1.43 (95% CI 1.23 to 1.65): each participant produced about 1.4 new participants.
+- Mean time from one person's video to the next person's: 2.1 days, median 1 day.
+- Higher net worth predicted transmission: odds ratio 1.63 per tenfold increase (95% CI 1.06 to 2.50), adjusted for age and sex.
+- The authors place the spread rate in the range of the 2009 pandemic influenza.
+
+## Replication and critique
+No replication found in OpenAlex searches on 2026-12-13; no retraction flag. The cohort is 99 celebrities picked from eight seeds, so it says nothing about ordinary users. The abstract does not report how many people each participant nominated. Net worth may stand in for follower count. Donations were not measured. For lasting effects see [[fazio-2023-ice-bucket-prosocial]].
+
+## What it changes in the map
+It gives a rare measured reproduction number for a named-nomination cascade. A value just above 1 fits a fast rise and a fast burnout.
+
+## Cards that depend on it
+None yet. Intended for the Ice Bucket Challenge case autopsy: mechanism of spread, role of high-status nodes.

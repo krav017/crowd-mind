@@ -9,16 +9,16 @@ last_checked: 2026-12-13
 ---
 # Diagnostic questions
 
-Version 2. These are the 40 questions the expert asks first. They feed steps 1 and 2 of [[01-reasoning-protocol]] and set the features used in [[03-mechanism-selector]]. After each question comes "Detects": the cards it helps find. Grades in backticks were read from each card or ledger claim on the date above. Unless marked otherwise, every card listed is `contested`. Open the card for its own, sharper diagnostic questions.
+Version 2. These are the 40 questions the expert asks first. They feed steps 1 and 2 of [[01-reasoning-protocol]] and set the features used in [[03-mechanism-selector]]. After each question comes "Detects": the cards it helps find. Grades in backticks were read from each card or ledger claim on the date above. Unless marked otherwise, every card listed is `contested`.
 
 Ask all 40 on a hard case. On a quick case, ask the first two in each group.
 
 ## A. The crowd (1-6)
 
-1. **Who exactly acted, and how many?** Counts from participants, organisers, police and platforms differ. A smaller crowd needs less explaining. Detects: [[mcphail-critique]], [[critical-mass]].
+1. **Who exactly acted, and how many?** Counts from organisers, police and platforms differ. Detects: [[mcphail-critique]], [[critical-mass]].
 2. **Is this one crowd or several groups counted together?** Sub-groups often behave differently. The single crowd mind is `dead`: [[the-group-mind]]. Detects: [[social-identity-model-of-crowds]], [[elaborated-social-identity-model]], [[le-bon-group-mind]] (`dead`, as the error to avoid).
 3. **Who moved first, and what did they know or risk?** First movers show whether the start was informed, committed or accidental. Detects: [[committed-minorities]], [[threshold-models]], [[informational-cascades]].
-4. **Who did not join, and how do they differ from those who did?** Non-joiners are the comparison group. Without them, selection cannot be ruled out. Detects: [[homophily]], [[threshold-models]], [[resource-mobilization]].
+4. **Who did not join, and how do they differ from those who did?** Without non-joiners, selection cannot be ruled out. Detects: [[homophily]], [[threshold-models]], [[resource-mobilization]].
 5. **Is the gathering physical, mediated or both?** Physical crowds add density and flow. Mediated crowds add ranking and reach. Detects: [[crowd-density-and-flow]], [[crowd-crush]], [[engagement-ranking]], [[networked-protest]].
 6. **What is the base rate for crowds like this?** Start from how such events usually go. That mass panic in disasters is rare is `contested`, not settled: [[mass-panic-in-disasters-is-rare]]. Detects: [[panic-myth]], [[collective-resilience]], [[forecasting-and-calibration]].
 

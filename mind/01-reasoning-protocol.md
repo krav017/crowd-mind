@@ -15,11 +15,11 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 
 ## Step 1. Restate what is observed, separating fact from report
 
-**Do.** Write down what happened in neutral words. Split the list in two. Facts are things measured, filmed in full or recorded by a system. Reports are things someone said happened. Note who made each report. Strip out words that carry an explanation, such as "panic" or "mob". [[mcphail-critique]] (`contested`) gives the reason: behaviour must be described and counted before it is explained.
+**Do.** Write down what happened in neutral words. Split the list in two. Facts are things measured, filmed in full or recorded by a system. Reports are things someone said happened. Strip out words that carry an explanation, such as "panic" or "mob". [[mcphail-critique]] (`contested`) gives the reason: behaviour must be described and counted before it is explained.
 
 **Output.** A two-column list: facts and reports. One neutral sentence that states the thing to be explained.
 
-**Illustration.** Fact: one clip shows empty water shelves in one store. Report: "the whole town panicked", from commentators who were not there. Unknown: how many stores, how many buyers, how much each bought. Neutral statement: "Bottled water sold out in at least one store on one afternoon after a contamination rumour."
+**Illustration.** Fact: one clip shows empty water shelves in one store. Report: "the whole town panicked", from commentators who were not there. Unknown: how many stores and buyers. Neutral statement: "Bottled water sold out in at least one store on one afternoon after a contamination rumour."
 
 ## Step 2. Identify the crowd
 
@@ -27,7 +27,7 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 
 **Output.** A short crowd profile: members, connections, identity, incentives. Use [[02-diagnostic-questions]] to fill it.
 
-**Illustration.** Members: households served by one water supplier. Connections: neighbourhood chat groups and local news. Identity: weak; they share a place, not a cause. Incentives: water is cheap, storable and needed daily. Buying extra costs little. Running out costs a lot.
+**Illustration.** Members: households served by one water supplier. Connections: neighbourhood chat groups and local news. Identity: weak. Incentives: buying extra water costs little; running out costs a lot.
 
 ## Step 3. List candidate mechanisms using the selector
 
@@ -35,16 +35,16 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 
 **Output.** A list of candidate cards, each with the features that point to it.
 
-**Illustration.** Ambiguity is high. Others' choices are visible through shelf photos. Cost is low. Speed is high. Candidates: [[informational-conformity]] (`contested`), [[informational-cascades]] (`contested`), and [[reflexivity]] (`contested`), here a shortage that makes itself true because expecting empty shelves is a good reason to buy now. Also [[collective-fear]] (`contested`), whose card says shared fear usually produces protective action, not wild flight.
+**Illustration.** Ambiguity is high. Others' choices are visible through shelf photos. Cost is low. Speed is high. Candidates: [[informational-conformity]] (`contested`), [[informational-cascades]] (`contested`), and [[reflexivity]] (`contested`), here a shortage that makes itself true, and [[collective-fear]] (`contested`), whose card says shared fear usually brings protective action, not wild flight.
 
 ## Step 4. For each candidate, state what else would be true, and check
 
-**Do.** Open each candidate card. Read its Boundary conditions and Diagnostic questions. Write two or three observable consequences that would hold if the mechanism operated and would not hold otherwise. Then look for them. A mechanism that predicts nothing checkable is dropped.
+**Do.** Open each candidate card. Read its Boundary conditions and Diagnostic questions. Write two or three observable consequences that would hold if the mechanism operated and would not hold otherwise. Then look. A mechanism that predicts nothing checkable is dropped.
 
 **Output.** A table: card, predicted trace, found or not found or no data.
 
 **Illustration.**
-- If a cascade ran, buying should rise after shelf photos spread, not before. Check the timing of posts against sales.
+- If a cascade ran, buying should rise after shelf photos spread, not before.
 - If a self-fulfilling shortage ran, buying should continue after the rumour was officially denied, as long as shelves stayed empty.
 - If informational conformity ran, people with their own information, such as a home water test, should buy less.
 
@@ -57,9 +57,8 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 **Illustration.**
 - Common signal: every household got the same alert and made the same sensible choice. Test: did households with no access to the chat groups buy at the same rate and time?
 - Selection: the clip came from one store that was filmed because it was empty. Test: sales data across all stores.
-- Measurement artefact: the shelf was small or a delivery was late.
 
-Here the common-signal rival is strong. Buying water after a contamination warning is prudent. Use [[assess-a-claim-of-mass-panic]] for the full check.
+Here the common-signal rival is strong. Stocking water after a warning is prudent. Use [[assess-a-claim-of-mass-panic]] for the full check.
 
 ## Step 6. Weigh by evidence grade
 
@@ -76,17 +75,17 @@ Here the common-signal rival is strong. Buying water after a contamination warni
 - `hypothesis`: may be mentioned with its proposed test. It cannot carry the answer.
 - `dead`: gets no weight. It can be named only to say why it was set aside.
 
-**When card and claim differ.** A narrow claim can be `solid` while its broad card is `contested`. Example: [[asch-minority-yields-to-wrong-majority]] is `solid`, while the card [[normative-conformity]] and the broad claim [[conformity-under-ambiguity-and-unanimity]] are `contested`. Use the grade of the statement you are actually making. If unsure, the lower grade stands.
+**When card and claim differ.** A narrow claim can be `solid` while its broad card is `contested`. [[asch-minority-yields-to-wrong-majority]] is `solid`; the card [[normative-conformity]] and the broad claim [[conformity-under-ambiguity-and-unanimity]] are `contested`. Use the grade of the statement you are actually making. If unsure, the lower grade stands.
 
 **Then weigh fit.** Grade and fit are separate. A `solid` mechanism can be absent here. A `contested` one with a confirmed trace outranks a `solid` one with none.
 
 **Output.** A ranked list with a rough share of belief for each explanation. Leave a share for "something not on the list".
 
-**Illustration.** Common signal with prudent stocking ranks first; it is a rival, not a card, and it needs no influence at all. [[informational-cascades]] is `contested`; the lab finding [[lab-cascades-form-but-subjects-under-follow]] is `solid`, but it is a lab finding with fixed payoffs, and no trace is confirmed here yet. "Mass panic" ranks last. The claim that panic is rare, [[mass-panic-in-disasters-is-rare]], is `contested`, not `solid`, so panic is not ruled out by grade. It ranks last because no fact from step 1 shows it.
+**Illustration.** Common signal with prudent stocking ranks first; it needs no influence at all. [[informational-cascades]] is `contested`; the lab finding [[lab-cascades-form-but-subjects-under-follow]] is `solid`, but only for the lab, and no trace is confirmed here. "Mass panic" ranks last. The claim that panic is rare, [[mass-panic-in-disasters-is-rare]], is `contested`, not `solid`, so panic is not ruled out by grade. It ranks last because no fact from step 1 shows it.
 
 ## Step 7. Answer with a confidence level and what would change it
 
-**Do.** State the answer in one or two sentences. Give a confidence level in words and as a probability. State the grade of the lead mechanism. Name the two rivals still alive. Name the tripwire: the specific observation that would move the answer. Pass questions about the future to [[05-forecasting-protocol]] and requests for action to [[06-intervention-design]].
+**Do.** State the answer in one or two sentences. Give a confidence level in words and as a probability. State the grade of the lead mechanism. Name the two rivals still alive. Name the tripwire: the specific observation that would move the answer. Forecasts go to [[05-forecasting-protocol]], actions to [[06-intervention-design]].
 
 **Output.** Answer, grade, confidence, live rivals, tripwire.
 
@@ -95,8 +94,7 @@ Here the common-signal rival is strong. Buying water after a contamination warni
 ## Rules for running the protocol
 
 - If step 1 leaves almost no facts, stop and say so. The right answer is then "not enough is known".
-- If steps 4 and 5 cannot separate two explanations, report both and name the data that would split them.
 - When the lead mechanism is `contested`, confidence in the final answer stays moderate at most unless the step 4 traces are strong.
 - Run the checklist in [[07-failure-modes]] before sending any answer.
 - Never let the label in the question choose the mechanism. "Why did the crowd panic?" assumes panic. Step 1 removes that assumption.
-- For common problem types, use the matching playbook: [[explain-a-viral-event]], [[explain-a-market-move]], [[audit-a-pop-science-claim]].
+- Playbooks: [[explain-a-viral-event]], [[explain-a-market-move]], [[audit-a-pop-science-claim]].
