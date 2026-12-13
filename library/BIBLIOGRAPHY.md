@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1096 sources, 1096 verified.
+1103 sources, 1103 verified.
 
 ## core-50 (60)
 
@@ -748,12 +748,13 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (362)
+## frontier-2020s (369)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
 | [[levy-2021-social-media-news-polarization]] | Levy, Ro'ee | 2021 | Social Media, News Consumption, and Polarization: Evidence from a Field Experiment | American Economic Review, 111(3), 831-870 | 10.1257/aer.20191777 | yes | frontier |
 | [[oconnell-2021-pandemic-panic-buying-uk]] | O'Connell, Martin et al. | 2021 | Preparing for a pandemic: spending dynamics and panic buying during the COVID-19 first wave | Fiscal Studies, 42(2), 249-264 | 10.1111/1475-5890.12271 | yes | frontier |
+| [[prime-ministers-office-2021-step-4]] | Prime Minister's Office, 10 Downing Street | 2021 | Prime Minister confirms move to Step 4 | GOV.UK press release, 12 July 2021 | https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4 | yes | frontier |
 | [[agostini-2021-collective-action-meta]] | Agostini, Maximilian and van Zomeren, Martijn | 2021 | Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints | Psychological Bulletin, 147(7), 667-700 | 10.1037/bul0000256 | yes | frontier |
 | [[aldoh-2021-dynamic-norms-replication]] | Aldoh, Alaa et al. | 2021 | Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption | Sustainability, 13(15), 8315 | 10.3390/su13158315 | yes | frontier |
 | [[alexander-2022-seeding-urban-india]] | Alexander, Marcus et al. | 2022 | Algorithms for seeding social networks can enhance the adoption of a public health intervention in urban India | Proceedings of the National Academy of Sciences, 119(30), e2120742119 | 10.1073/pnas.2120742119 | yes | frontier |
@@ -774,6 +775,7 @@
 | [[anisin-2020-debunking-nonviolent-myths]] | Anisin, Alexei | 2020 | Debunking the Myths Behind Nonviolent Civil Resistance | Critical Sociology | 10.1177/0896920520913982 | yes | frontier |
 | [[antonakis-2021-charismatic-speech]] | Antonakis, John et al. | 2021 | "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership | Management Science, 68(9), 6355-6381 | 10.1287/mnsc.2021.4219 | yes | frontier |
 | [[arbuckle-2022-functional-tic-vs-provisional]] | Arbuckle, Amanda L. et al. | 2022 | Functional tic-like presentations differ strikingly from Provisional Tic Disorder | F1000Research, 11, 1566 (version 2, 2023) | 10.12688/f1000research.129252.2 | yes | frontier |
+| [[ardia-2025-revisiting-retail-order-imbalance]] | Ardia, David et al. | 2025 | Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions | Financial Markets and Portfolio Management, 40(2), 273-306 | 10.1007/s11408-025-00487-4 | yes | frontier |
 | [[ashery-2025-llm-conventions]] | Ashery, Ariel Flint et al. | 2025 | Emergent social conventions and collective bias in LLM populations | Science Advances, 11(20), eadu9368 | 10.1126/sciadv.adu9368 | yes | frontier |
 | [[assemblee-nationale-2021-maintien-ordre]] | Assemblée nationale et al. | 2021 | Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786) | Assemblée nationale, 15e législature, rapport n° 3786 | https://www.assemblee-nationale.fr/dyn/15/rapports/ceordre/l15b3786_rapport-enquete | yes | frontier |
 | [[atwood-2022-expectancy-synchrony]] | Atwood, Stephanie et al. | 2022 | Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research | Open Mind, 6, 1-11 | 10.1162/opmi_a_00067 | yes | frontier |
@@ -851,6 +853,7 @@
 | [[cftc-2022-ftx-complaint]] | Commodity Futures Trading Commission | 2022 | CFTC Charges Sam Bankman-Fried, FTX Trading and Alameda with Fraud and Material Misrepresentations (Release 8638-22) | U.S. Commodity Futures Trading Commission, press release 8638-22, 13 December 2022 | https://www.cftc.gov/PressRoom/PressReleases/8638-22 | yes | frontier |
 | [[conelea-2022-call-for-caution]] | Conelea, Christine A. et al. | 2022 | A call for caution: 'stop that' sentiments threaten tic research, healthcare and advocacy | Brain, 145(4), e18-e20 | 10.1093/brain/awac028 | yes | frontier |
 | [[cookson-2023-echo-chambers]] | Cookson, J. Anthony et al. | 2023 | Echo Chambers | The Review of Financial Studies, 36(2), 450-500 | 10.1093/rfs/hhac058 | yes | frontier |
+| [[cookson-2024-social-signal]] | Cookson, J. Anthony et al. | 2024 | The social signal | Journal of Financial Economics, 158, 103870 | 10.1016/j.jfineco.2024.103870 | yes | frontier |
 | [[cookson-2026-social-media-bank-run]] | Cookson, J. Anthony et al. | 2026 | Social media as a bank run catalyst | Journal of Financial Economics, 176, 104218 | 10.1016/j.jfineco.2025.104218 | yes | frontier |
 | [[coppock-2020-political-advertising]] | Coppock, Alexander et al. | 2020 | The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments | Science Advances | 10.1126/sciadv.abc4046 | yes | frontier |
 | [[corcoran-2020-goal-contagion-null]] | Corcoran, Katja et al. | 2020 | When your goals inspire my goals: the role of effort, personal value, and inference in goal contagion | Comprehensive Results in Social Psychology, 4(1), 78-108 | 10.1080/23743603.2020.1767502 | yes | frontier |
@@ -868,6 +871,7 @@
 | [[desiderio-2025-gamestop-collective-action]] | Desiderio, Antonio et al. | 2025 | The dynamics of the Reddit collective action leading to the GameStop short squeeze | npj Complexity, 2(1), 5 | 10.1038/s44260-025-00029-z | yes | frontier |
 | [[desmet-2022-psychology-totalitarianism]] | Desmet, Mattias | 2022 | The Psychology of Totalitarianism | Chelsea Green Publishing | https://openlibrary.org/works/OL27299886W | yes | frontier |
 | [[dezecache-2021-mass-shooting]] | Dezecache, Guillaume et al. | 2021 | Nature and determinants of social actions during a mass shooting | PLOS ONE, 16(12), e0260392 | 10.1371/journal.pone.0260392 | yes | frontier |
+| [[dim-2025-social-media-analysts-skill]] | Dim, Chukwuma | 2025 | Social Media Analysts' Skill: Evidence from Text-Implied Beliefs | Journal of Financial and Quantitative Analysis, 60(7), 3081-3115 | 10.1017/S0022109024000930 | yes | frontier |
 | [[douven-2026-llm-crowds]] | Douven, Igor | 2026 | Wisdom of LLM Crowds: Aggregation and Contamination in Language Model Ensembles | ACM Transactions on Social Computing, 9(3), 1-18 | 10.1145/3839337 | yes | frontier |
 | [[drolsbach-2023-community-fact-checked]] | Drolsbach, Chiara and Pröllochs, Nicolas | 2023 | Diffusion of Community Fact-Checked Misinformation on Twitter | Proceedings of the ACM on Human-Computer Interaction, 7(CSCW2), 1-22 | 10.1145/3610058 | yes | frontier |
 | [[drury-2020-covid-emergencies]] | Drury, John et al. | 2020 | COVID-19 in context: Why do people die in emergencies? It's probably not because of collective psychology | British Journal of Social Psychology, 59(3), 686-693 | 10.1111/bjso.12393 | yes | frontier |
@@ -936,12 +940,14 @@
 | [[holbling-2025-llm-persuasion-meta-analysis]] | Hölbling, Lukas et al. | 2025 | A meta-analysis of the persuasive power of large language models | Scientific Reports, 15(1), 43818 | 10.1038/s41598-025-30783-y | yes | frontier |
 | [[iacopini-2022-critical-mass-groups]] | Iacopini, Iacopo et al. | 2022 | Group interactions modulate critical mass dynamics in social convention | Communications Physics, 5, 64 | 10.1038/s42005-022-00845-y | yes | frontier |
 | [[ipcc-2020-thematic-study-public-order-events]] | Independent Police Complaints Council (Hong Kong) | 2020 | A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019 | Independent Police Complaints Council, Hong Kong SAR, four volumes | https://www.ipcc.gov.hk/en/public_communications/ipcc_thematic_study_report.html | yes | frontier |
+| [[institute-for-government-2021-lockdown-timeline]] | Institute for Government | 2021 | Timeline of UK coronavirus lockdowns, March 2020 to March 2021 | Institute for Government (chart released with the report Lifting lockdown in 2021, 18 February 2021) | https://www.instituteforgovernment.org.uk/sites/default/files/timeline-lockdown-web.pdf | yes | frontier |
 | [[islam-2020-covid-infodemic-public-health]] | Islam, Md Saiful et al. | 2020 | COVID-19-Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis | American Journal of Tropical Medicine and Hygiene, 103(4), 1621-1629 | 10.4269/ajtmh.20-0812 | yes | frontier |
 | [[ivandic-2024-football-alcohol-domestic-abuse]] | Ivandić, Ria et al. | 2024 | Football, alcohol, and domestic abuse | Journal of Public Economics, 230, 105031 | 10.1016/j.jpubeco.2023.105031 | yes | frontier |
 | [[jack-2023-tic-incidence-covid]] | Jack, Ruth H. et al. | 2023 | Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study | eClinicalMedicine, 57, 101857 | 10.1016/j.eclinm.2023.101857 | yes | frontier |
 | [[jacobs-2020-anomalies-across-globe]] | Jacobs, Heiko and Müller, Sebastian | 2020 | Anomalies across the globe: Once public, no longer existent? | Journal of Financial Economics, 135(1), 213-230 | 10.1016/j.jfineco.2019.06.004 | yes | frontier |
 | [[jahani-2023-long-ties-prosperity]] | Jahani, Eaman et al. | 2023 | Long ties, disruptive life events, and economic prosperity | Proceedings of the National Academy of Sciences, 120(28), e2211062120 | 10.1073/pnas.2211062120 | yes | frontier |
 | [[jiang-2024-bank-fragility-2023]] | Jiang, Erica Xuewei et al. | 2024 | Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs? | Journal of Financial Economics, 159, 103899 | 10.1016/j.jfineco.2024.103899 | yes | frontier |
+| [[jin-2026-learning-digital-crowd]] | Jin, Hengda et al. | 2026 | Learning in the Digital Crowd? The Evolution of User Behavior on Financial Social Media | SSRN working paper | 10.2139/ssrn.6804820 | yes | frontier |
 | [[jones-2025-retail-trading-china]] | Jones, Charles M. et al. | 2025 | Retail Trading and Return Predictability in China | Journal of Financial and Quantitative Analysis, 60(1), 68-104 | 10.1017/s0022109024000085 | yes | frontier |
 | [[juul-2021-cascade-size-matching]] | Juul, Jonas L. and Ugander, Johan | 2021 | Comparing information diffusion mechanisms by matching on cascade size | Proceedings of the National Academy of Sciences, 118(46), e2100786118 | 10.1073/pnas.2100786118 | yes | frontier |
 | [[kakhbod-2023-finfluencers]] | Kakhbod, Ali et al. | 2023 | Finfluencers | Swiss Finance Institute Research Paper No. 23-30 (SSRN working paper) | 10.2139/ssrn.4428232 | yes | frontier |
@@ -1000,6 +1006,7 @@
 | [[matz-2024-generative-ai-personalized-persuasion]] | Matz, S. C. et al. | 2024 | The potential of generative AI for personalized persuasion at scale | Scientific Reports, 14, article 4692 | 10.1038/s41598-024-53755-0 | yes | frontier |
 | [[mccabe-2024-deplatforming-january-6]] | McCabe, Stefan D. et al. | 2024 | Post-January 6th deplatforming reduced the reach of misinformation on Twitter | Nature, 630(8015), 132-140 | 10.1038/s41586-024-07524-8 | yes | frontier |
 | [[mehrvarz-2021-mina-trauma-management]] | Mehrvarz, S. H. et al. | 2021 | Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede | Iranian Red Crescent Medical Journal | 10.32592/ircmj.2021.23.3.92 | yes | frontier |
+| [[mercier-2022-discussion-crowds-wiser]] | Mercier, Hugo and Claidière, Nicolas | 2022 | Does discussion make crowds any wiser? | Cognition, 222, 104912 | 10.1016/j.cognition.2021.104912 | yes | frontier |
 | [[mertens-2021-effectiveness-of-nudging]] | Mertens, Stephanie et al. | 2021 | The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains | Proceedings of the National Academy of Sciences, 119(1), e2107346118 | 10.1073/pnas.2107346118 | yes | frontier |
 | [[meyer-2024-street-epistemologist-chatbot]] | Meyer, Marco et al. | 2024 | Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs | Harvard Kennedy School Misinformation Review | 10.37016/mr-2020-164 | yes | frontier |
 | [[milli-2025-engagement-divisive-content]] | Milli, Smitha et al. | 2025 | Engagement, user satisfaction, and the amplification of divisive content on social media | PNAS Nexus | 10.1093/pnasnexus/pgaf062 | yes | frontier |

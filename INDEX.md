@@ -1179,7 +1179,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (362)
+### Sources: frontier-2020s (369)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1201,6 +1201,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[anisin-2020-debunking-nonviolent-myths]] · Debunking the Myths Behind Nonviolent Civil Resistance
 - [[antonakis-2021-charismatic-speech]] · "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership
 - [[arbuckle-2022-functional-tic-vs-provisional]] · Functional tic-like presentations differ strikingly from Provisional Tic Disorder
+- [[ardia-2025-revisiting-retail-order-imbalance]] · Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions
 - [[ashery-2025-llm-conventions]] · Emergent social conventions and collective bias in LLM populations
 - [[assemblee-nationale-2021-maintien-ordre]] · Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786)
 - [[atwood-2022-expectancy-synchrony]] · Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research
@@ -1277,6 +1278,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[cologna-2025-trust-scientists-68-countries]] · Trust in scientists and their role in society across 68 countries
 - [[conelea-2022-call-for-caution]] · A call for caution: 'stop that' sentiments threaten tic research, healthcare and advocacy
 - [[cookson-2023-echo-chambers]] · Echo Chambers
+- [[cookson-2024-social-signal]] · The social signal
 - [[cookson-2026-social-media-bank-run]] · Social media as a bank run catalyst
 - [[coppock-2020-political-advertising]] · The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments
 - [[corcoran-2020-goal-contagion-null]] · When your goals inspire my goals: the role of effort, personal value, and inference in goal contagion
@@ -1295,6 +1297,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[desmet-2022-psychology-totalitarianism]] · The Psychology of Totalitarianism
 - [[deverna-2024-superspreaders-low-credibility]] · Identifying and characterizing superspreaders of low-credibility content on Twitter
 - [[dezecache-2021-mass-shooting]] · Nature and determinants of social actions during a mass shooting
+- [[dim-2025-social-media-analysts-skill]] · Social Media Analysts' Skill: Evidence from Text-Implied Beliefs
 - [[doj-oig-2024-fbi-sources-january-6]] · A Review of the Federal Bureau of Investigation's Handling of Its Confidential Human Sources and Intelligence Collection Efforts in the Lead Up to the January 6, 2021 Electoral Certification
 - [[douven-2026-llm-crowds]] · Wisdom of LLM Crowds: Aggregation and Contamination in Language Model Ensembles
 - [[drolsbach-2023-community-fact-checked]] · Diffusion of Community Fact-Checked Misinformation on Twitter
@@ -1367,6 +1370,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hull-2021-tics-tiktok]] · Tics and TikTok: Functional Tics Spread Through Social Media
 - [[huszar-2022-algorithmic-amplification-politics]] · Algorithmic amplification of politics on Twitter
 - [[iacopini-2022-critical-mass-groups]] · Group interactions modulate critical mass dynamics in social convention
+- [[institute-for-government-2021-lockdown-timeline]] · Timeline of UK coronavirus lockdowns, March 2020 to March 2021
 - [[ipcc-2020-thematic-study-public-order-events]] · A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019
 - [[islam-2020-covid-infodemic-public-health]] · COVID-19-Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis
 - [[ivandic-2024-football-alcohol-domestic-abuse]] · Football, alcohol, and domestic abuse
@@ -1374,6 +1378,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[jacobs-2020-anomalies-across-globe]] · Anomalies across the globe: Once public, no longer existent?
 - [[jahani-2023-long-ties-prosperity]] · Long ties, disruptive life events, and economic prosperity
 - [[jiang-2024-bank-fragility-2023]] · Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs?
+- [[jin-2026-learning-digital-crowd]] · Learning in the Digital Crowd? The Evolution of User Behavior on Financial Social Media
 - [[jones-2025-retail-trading-china]] · Retail Trading and Return Predictability in China
 - [[juul-2021-cascade-size-matching]] · Comparing information diffusion mechanisms by matching on cascade size
 - [[kakhbod-2023-finfluencers]] · Finfluencers
@@ -1433,6 +1438,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[matz-2024-generative-ai-personalized-persuasion]] · The potential of generative AI for personalized persuasion at scale
 - [[mccabe-2024-deplatforming-january-6]] · Post-January 6th deplatforming reduced the reach of misinformation on Twitter
 - [[mehrvarz-2021-mina-trauma-management]] · Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede
+- [[mercier-2022-discussion-crowds-wiser]] · Does discussion make crowds any wiser?
 - [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
 - [[meyer-2024-street-epistemologist-chatbot]] · Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs
 - [[milli-2025-engagement-divisive-content]] · Engagement, user satisfaction, and the amplification of divisive content on social media
@@ -1465,6 +1471,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[pizarro-2022-collective-effervescence-meta]] · Emotional Processes, Collective Behavior, and Social Movements: A Meta-Analytic Review of Collective Effervescence Outcomes during Collective Gatherings and Demonstrations
 - [[prati-2021-lockdown-meta-analysis]] · The psychological impact of COVID-19 pandemic lockdowns: a review and meta-analysis of longitudinal studies and natural experiments
 - [[pressman-2022-protests-under-trump]] · Protests under Trump, 2017-2021
+- [[prime-ministers-office-2021-step-4]] · Prime Minister confirms move to Step 4
 - [[pringsheim-2021-functional-tic-like-behaviors]] · Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic
 - [[qin-2024-social-media-china]] · Social Media and Collective Action in China
 - [[radhakrishnan-2022-pediatric-ed-mental-health]] · Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022
@@ -1544,7 +1551,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[zhuravskaya-2020-political-effects-internet]] · Political Effects of the Internet and Social Media
 - [[zimbardo-2020-dehumanizing-environments]] · Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019)
 
-### Frontier (32)
+### Frontier (33)
 
 - [[frontier-collective-intelligence-and-forecasting]] · Frontier review: collective intelligence and forecasting after 2020
 - [[frontier-crowd-safety-and-dynamics]] · Frontier review: crowd safety and crowd dynamics after 2020
@@ -1560,7 +1567,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-exchange-helps-mean-hurts-vote]] · Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority
 - [[hypothesis-fact-check-selection-spread-gap]] · Hypothesis: fact-check selection sets the sign of the false-versus-true reach gap
 - [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: finfluencer audiences grow with bullish tone, not with past accuracy
-- [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge lowers forum signal through newcomers, not veterans
+- [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such
 - [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: readers discriminate much worse on claims not yet fact-checked
 - [[hypothesis-hostile-content-dose]] · Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
@@ -1578,6 +1585,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI voices shift the perceived majority more than private opinion
 - [[hypothesis-tic-wave-recedes-with-restrictions]] · Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online
 - [[hypothesis-warning-to-stop-interval]] · Hypothesis: the delay between first distress signal and stopping inflow predicts deaths better than crowd size
+- [[review]] · The post-2020 crowd: shown, suspected, unknown
 
 ### Methods (6)
 
