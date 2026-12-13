@@ -23,17 +23,19 @@ review:
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  redteam:
+    - "2026-12-13 Phase 5 red-team, from scratch: minor. Crossref and OpenAlex re-fetched; title, author, JFE 146(3) 1097-1119, 2022 and DOI match; is_retracted false; no Crossref update-to; CC BY licence confirms access open. Publisher version opened at the CBS repository (research-api.cbs.dk) to check the model: naive agents update as in DeGroot (1974), fanatics are stubborn. Fixes: two runs of 7 or more words shared with the abstract (the solutions list and the list of market patterns) reworded; 'which of the two wins' overstated the abstract's 'relative importance' and was softened. OpenAlex citing works (260) searched for comment, reply, replication, reanalysis, correction, retraction: nothing on this paper. frontier/review.md line 135 (a model, seen in data only as timing) matches."
 ---
 ## Thesis
 Prices can be driven by who listens to whom. A formal model puts a social network inside an asset market and derives bubbles, volume bursts, momentum and reversal from it.
 
 ## Method
-Theory paper with closed-form solutions for prices, portfolios and beliefs. Four investor types trade over time: naive investors who learn from their network, fanatics who hold fixed views and may spread false news, and rational investors with short and long horizons. The author applies the model to the GameStop episode and to older bubbles. Record and abstract opened via OpenAlex.
+Theory paper. The model is solved exactly, giving formulas for asset prices, holdings and what each investor believes. Four investor types trade over time: naive investors who learn from their network, fanatics who hold fixed views and may spread false news, and rational investors with short and long horizons. The author applies the model to the GameStop episode and to older bubbles. Record and abstract opened via OpenAlex; the published PDF (CC BY) was opened at the CBS repository to confirm that naive investors update by DeGroot-style averaging.
 
 ## Key findings
 - Over time, the views of fanatics and of rational investors come to dominate naive investors' beliefs.
-- Which of the two wins depends on how many influencers follow each.
-- The model produces spillovers across the network, large effects from influencers and thought leaders, bubbles, bursts of high volume, price momentum and later reversal.
+- How much weight each of the two carries depends on how many influencers follow it.
+- In the model, shocks spread along the network, influencers and thought leaders move prices a lot, and markets show bubbles, spikes in trading volume, momentum in prices and fundamentals, and later reversal.
 These are model results. The abstract reports no empirical estimates.
 
 ## Replication and critique

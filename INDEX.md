@@ -1179,7 +1179,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (369)
+### Sources: frontier-2020s (371)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1332,6 +1332,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[frey-2021-sequential-wisdom]] · Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making
 - [[fsoc-2022-digital-asset-risks]] · Report on Digital Asset Financial Stability Risks and Regulation
 - [[gallup-2026-confidence-institutions]] · Confidence in Institutions (Gallup Historical Trends)
+- [[gauthier-2026-x-feed-algorithm]] · The political effects of X's feed algorithm
 - [[genschow-2021-door-in-the-face-replication]] · Does social psychology persist over half a century? A direct replication of Cialdini et al.'s (1975) classic door-in-the-face technique
 - [[gerlach-2021-loveparade-ursachen]] · Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010
 - [[goldstein-2024-ai-generated-propaganda]] · How persuasive is AI-generated propaganda?
@@ -1508,6 +1509,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[steffens-2021-leader-prototypicality]] · Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality
 - [[sternisko-2021-national-narcissism]] · National Narcissism predicts the Belief in and the Dissemination of Conspiracy Theories During the COVID-19 Pandemic: Evidence From 56 Countries
 - [[stott-2020-patterns-disorder-hong-kong]] · Patterns of 'Disorder' During the 2019 Protests in Hong Kong: Policing, Social Identity, Intergroup Dynamics, and Radicalization
+- [[stray-2026-prosocial-ranking-challenge]] · The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement
 - [[su-2024-itaewon-preventable]] · Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush
 - [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
 - [[sutin-2022-personality-change-pandemic]] · Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States

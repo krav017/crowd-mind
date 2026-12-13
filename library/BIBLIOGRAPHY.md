@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1103 sources, 1103 verified.
+1105 sources, 1105 verified.
 
 ## core-50 (60)
 
@@ -748,7 +748,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (369)
+## frontier-2020s (371)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -904,6 +904,7 @@
 | [[freiling-2025-industry-control-reply]] | Freiling, Isabelle and Scheufele, Dietram A. | 2025 | Reply to González-Bailón and Lazer: Industry control and conflicts of interest in social media research | Proceedings of the National Academy of Sciences, 122(47), e2522924122 | 10.1073/pnas.2522924122 | yes | frontier |
 | [[frey-2021-sequential-wisdom]] | Frey, Vincenz and van de Rijt, Arnout | 2021 | Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making | Management Science, 67(7), 4273-4286 | 10.1287/mnsc.2020.3713 | yes | frontier |
 | [[gallup-2026-confidence-institutions]] | Gallup | 2026 | Confidence in Institutions (Gallup Historical Trends) | Gallup | https://news.gallup.com/poll/1597/confidence-institutions.aspx | yes | frontier |
+| [[gauthier-2026-x-feed-algorithm]] | Gauthier, Germain et al. | 2026 | The political effects of X's feed algorithm | Nature, 652(8109), 416-423 | 10.1038/s41586-026-10098-2 | yes | frontier |
 | [[genschow-2021-door-in-the-face-replication]] | Genschow, Oliver et al. | 2021 | Does social psychology persist over half a century? A direct replication of Cialdini et al.'s (1975) classic door-in-the-face technique | Journal of Personality and Social Psychology, 120(2), e1-e7 | 10.1037/pspa0000261 | yes | frontier |
 | [[gerlach-2021-loveparade-ursachen]] | Gerlach, Jürgen | 2021 | Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010 | Bergische Universität Wuppertal, first revised edition, May 2021 | https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Loveparade_2010/Loveparade_Aufarbeitung_Gerlach.pdf | yes | frontier |
 | [[goldstein-2024-ai-generated-propaganda]] | Goldstein, Josh A. et al. | 2024 | How persuasive is AI-generated propaganda? | PNAS Nexus, 3(2), pgae034 | 10.1093/pnasnexus/pgae034 | yes | frontier |
@@ -1072,6 +1073,7 @@
 | [[steffens-2021-leader-prototypicality]] | Steffens, Niklas K. et al. | 2021 | Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality | Organizational Psychology Review | 10.1177/2041386620962569 | yes | frontier |
 | [[sternisko-2021-national-narcissism]] | Sternisko, Anni et al. | 2021 | National Narcissism predicts the Belief in and the Dissemination of Conspiracy Theories During the COVID-19 Pandemic: Evidence From 56 Countries | Personality and Social Psychology Bulletin, 49(1), 48-65 | 10.1177/01461672211054947 | yes | frontier |
 | [[stott-2020-patterns-disorder-hong-kong]] | Stott, Clifford et al. | 2020 | Patterns of 'Disorder' During the 2019 Protests in Hong Kong: Policing, Social Identity, Intergroup Dynamics, and Radicalization | Policing: A Journal of Policy and Practice, 14(4), 814-835 | 10.1093/police/paaa073 | yes | frontier |
+| [[stray-2026-prosocial-ranking-challenge]] | Stray, Jonathan et al. | 2026 | The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement | arXiv preprint 2603.19626 (cs.SI), version 2 | https://arxiv.org/abs/2603.19626 | yes | frontier |
 | [[su-2024-itaewon-preventable]] | Su, Zhaohui et al. | 2024 | Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush | Disaster Medicine and Public Health Preparedness, 18, e116 | 10.1017/dmp.2024.94 | yes | frontier |
 | [[sun-2023-mental-health-134-cohorts]] | Sun, Ying et al. | 2023 | Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts | BMJ | 10.1136/bmj-2022-074224 | yes | frontier |
 | [[sutin-2022-personality-change-pandemic]] | Sutin, Angelina R. et al. | 2022 | Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States | PLoS ONE | 10.1371/journal.pone.0274542 | yes | frontier |

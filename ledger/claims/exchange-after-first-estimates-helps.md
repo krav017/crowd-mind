@@ -5,7 +5,7 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: reviewed
+status: verified
 author_agent: skeptic
 reviewer_agent: librarian
 last_checked: 2026-12-13
@@ -18,7 +18,9 @@ review:
   by: skeptic
   note: "Edited by its author (skeptic) after the gurcay-2015 full-text correction. The earlier librarian signature no longer covers this text: a librarian must re-check and re-sign before status returns to verified."
   update: "2026-12-13 skeptic: the stale sentence saying Mercier and Claidiere has no source note is replaced by what mercier-2022-discussion-crowds-wiser shows (PubMed abstract and HAL manuscript re-read today: aggregate gain on Elevators in all six groups, none on World Cup, rooms of 20 to 208). The note is cited in the body as context, not added to supporting, because its format falls outside the claim's two routes. The first upgrade condition no longer names it as the example. Grade stays contested. Status set to reviewed; the librarian countersign below covered the earlier text and must be renewed before verified."
-countersign: {by: librarian, date: 2026-12-13, result: verified, note: "Opened all seven supporting and opposing notes plus gurcay-2015. Numbers in the body (1,120 people; 24 networks; 35% and 31%; N = 5,180; 144; 2,885 in four datasets) match the notes. Grade follows the rule: averaged peer information meets solid (Becker 2019 large-preregistered plus independent Jayles 2017), the discussion route rests on Navajas 2018 alone, so the wider sentence stays contested. Stale on signing: the body says Mercier and Claidiere has no source note; mercier-2022-discussion-crowds-wiser now exists (draft). It shows a crowd-mean gain on one of two numeric questions, in large rooms, via a shared underestimate. The librarian reads that as not enough for a second independent confirmation; grade decision left to the skeptic."}
+countersign:
+  - {by: librarian, date: 2026-12-13, result: verified, note: "Opened all seven supporting and opposing notes plus gurcay-2015. Numbers in the body (1,120 people; 24 networks; 35% and 31%; N = 5,180; 144; 2,885 in four datasets) match the notes. Grade follows the rule: averaged peer information meets solid (Becker 2019 large-preregistered plus independent Jayles 2017), the discussion route rests on Navajas 2018 alone, so the wider sentence stays contested. Stale on signing: the body says Mercier and Claidiere has no source note; mercier-2022-discussion-crowds-wiser now exists (draft). It shows a crowd-mean gain on one of two numeric questions, in large rooms, via a shared underestimate. The librarian reads that as not enough for a second independent confirmation; grade decision left to the skeptic."}
+  - {by: librarian, date: 2026-12-13, result: verified, note: "Re-sign after the skeptic replaced the Mercier sentence. Opened mercier-2022-discussion-crowds-wiser and re-fetched its PubMed abstract (PMID 34620497: N = 1958, groups of 22 to 212). Body statements match the note: 1,958 visitors; rooms of 20 to 208 (the HAL manuscript figure, which the note records beside the abstract range); Elevators error of the mean fell in all six groups; World Cup two up, two down; the gain came on a shared underestimate. Re-opened the other seven cited notes plus gurcay-2015: 1,120 people, all 24 networks, 35% and 31% (becker-2019 full-text check); N = 5,180 (navajas-2018); 144 (lorenz-2011); 2,885 in four datasets (almaatouq-2022). Gurcay is correctly described as an individual-level result. Mercier is cited as context, not support, which fits its format. Grade contested follows the rule: the discussion route still rests on Navajas 2018 alone."}
 ---
 ## Why this grade
 

@@ -39,4 +39,4 @@ Retractions, failed replications, major critiques, with links to their source no
 ```
 Own words only. At most one quote, under 15 words.
 
-Current count: 1108
+Current count: 1110
