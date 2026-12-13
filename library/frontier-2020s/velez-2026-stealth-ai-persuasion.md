@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at export.arxiv.org (v1, 26 Nov 2026, three authors) and full-text PDF arxiv.org/pdf/2611.36730v1. Abstract numbers (3,160; 0.034 and 0.36 SD; 1 and 21 points) and full-text numbers (one third exposed after five weeks, 60% by end, 40% never; 4 US dollars per week with ten conversations, 10 dollars endline; Table A3 0.034 SE 0.018, CI -0.000 to 0.069, N = 2,566; 0.358 SE 0.027, N = 1,406; OSF registration; voter files of California, Florida, South Dakota; sample more Democratic and engaged) all match. evidence_type large-preregistered is fair for a preregistered randomized field trial of 3,160. No close wording."
 ---
 ## Thesis
 A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use.

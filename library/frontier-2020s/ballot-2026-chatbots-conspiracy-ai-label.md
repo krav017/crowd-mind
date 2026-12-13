@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Scientific Reports 16, 25692, published 17 Aug 2026, four authors) and OpenAlex abstract: 554 participants, 7.88 points d = 0.63 (AI label), 13.76 points d = 0.87 (human label), mediated by perceived neutrality. All match. Not retracted."
 ---
 ## Thesis
 Debating a COVID-19 conspiracy theory with a language model lowers belief in it. The effect is larger when people think the partner is human, so the machine label is not what makes it work.

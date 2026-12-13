@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Scientific Reports 14, 4692, six authors) and OpenAlex abstract: four studies, seven sub-studies, N = 1,788, matched beat unmatched across domains and profile types from a short prompt, no effect sizes. All match. Critique search: a PNAS exchange on measuring personalized persuasion exists (Teeny and Matz letter; Hackenburg and Margetts reply, 10.1073/pnas.2418817121); it concerns the Hackenburg 2024 study, not a failure of this one. Librarian may add it under Replication and critique."
 ---
 ## Thesis
 A chatbot given a one-line description of a target trait writes messages that persuade people with that trait better than generic messages. That makes psychological targeting cheap to scale.

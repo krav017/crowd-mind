@@ -14,10 +14,15 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Nature Human Behaviour 10(10), 1884-1897, eleven authors, published 25 Aug 2026; reference 16 is Ruggeri et al. 2024, 10.1038/s41586-023-06840-9) and the Nature article page (type Perspective; abstract read). Thesis and findings match the abstract; the note correctly says a direct critique of Ruggeri 2024 is not verified. evidence_type critique is fair for an argument piece with no data."
 ---
 ## Thesis
 During COVID-19, behavioural and social scientists mostly asked how to get people to follow public health advice. That framing treated worry and compliance as the rational response. The authors argue that people facing uncertain, unevenly spread risks and competing values could reasonably have reached different judgements, and that the field should study that variety.

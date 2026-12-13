@@ -2,14 +2,14 @@
 id: hypothesis-ai-persuasion-attention-cap
 type: note
 title: "Hypothesis: voluntary attention cuts the effect of AI persuasion by more than half"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: minor
   date: 2026-12-13
-  reasons:
+  earlier_fail_reasons:
     - "A close test now exists and the file does not know it. Velez, Nikolovski and Kalla 2026 (arXiv 2611.36730, abstract opened at arXiv 2026-12-13): preregistered eight-week field experiment, 3,160 people, a chatbot that argued against users' prior view only when the topic arose. Covert persuasion moved attitudes 0.034 SD; one overt chat moved them 0.36 SD. That is about a tenth, in the direction this hypothesis predicts. The hypothesis must be re-scoped to what Velez did not test: a labelled, optional message, and uptake that depends on prior stance. The 'less than half' threshold should be re-argued against the Velez ratio."
     - "The first plausibility bullet ('every persuasion result comes from participants paid to read or chat') is true of the card's sources but now needs Velez as the field contrast; Velez participants were also paid to keep chatting, which the re-scope must state."
     - "Related new evidence for the Label-effects rival: Rauchfleisch and Jungherr 2026 (arXiv 2608.11794, abstract opened at arXiv): an AI-identity disclosure left the shift unchanged (12.6 vs 13.1 points on 100); disclosing persuasive intent halved it (6.3). Needs a note before it can be cited."
@@ -18,6 +18,13 @@ review:
     - "Fixed in place: the Label-effects rival now notes the independent human-label result recorded in the boissin note."
     - "Design is otherwise sound: intention-to-treat comparison, a control arm, a stated refutation rule. No manipulation recipe; the test message is labelled and fact-checked. No close wording."
     - "2026-12-13 theorist rewrite: re-scoped around Velez 2026 to a labelled, optional, unpaid message with stance-dependent uptake; new section states what Velez tested and did not, including that its participants were paid to keep chatting; the one-half threshold re-argued against the Velez tenth (uptake model); confirm and refute are now exact complements on a ratio upper bound and a stance gap in opening; added an unlabelled optional arm and an identity-only label, citing Rauchfleisch 2026; Ballot 2026 now cited in the label rival; searched list added."
+  recheck:
+    - "Re-review after the theorist rewrite, full check on the new text. Earlier fail reasons: (1) re-scoped to a labelled, optional, unpaid message with stance-dependent uptake, with a section on what Velez tested and did not: fixed. (2) The plausibility bullet now states Velez participants were paid to keep chatting: fixed. (3) Rauchfleisch 2026 has a verified note and is cited in the design and the label rival: fixed."
+    - "Re-fetched 2026-12-13: Velez 2026 abstract (export.arxiv.org) and full-text PDF page 5 and Table A3; Rauchfleisch 2026 abstract (export.arxiv.org); Ballot 2026 and Chen 2026 abstracts (OpenAlex). Numbers in the file match: 3,160, 0.034, 0.36, a third after five weeks, 4 US dollars per week with ten conversations, 12.6, 13.1, 6.3. Boissin note opened: no label difference. Eady 1% and 70%, Coppock 59 experiments and about 34,000 people trace to their notes."
+    - "Threshold argument checked. Intention-to-treat shift equals uptake times the shift among openers when non-openers do not move, so the ratio equals uptake times (openers' shift over forced shift): correct. The pay rival biases toward refutation: correct."
+    - "Fixed in place: the argument used only Velez's one-third exposure figure; the same paper reports 60% by week eight after added prompts, which would put the ratio above one half. Both figures now stated, with the point that neither is an opening rate and that the prediction rests on one optional item drawing less uptake than eight weeks of paid, nudged use. 'Paid daily use' corrected to paid use (pay was weekly). 'It is lower still' for openers who lean the message's way softened to 'may be lower' (less room to move is an assumption). The one-tenth bullet now conditions on uptake well above one tenth, without which a tenth is what uptake alone gives. 'High uptake' under What would count against it now says why it counts (ratio above one half if openers move as forced readers do)."
+    - "Confirms (upper bound of ratio below 0.5 and lower opening rate among opponents) and Refutes (either fails, inconclusive counts against) are exact complements. Searched list present. Chen 2026 named in the search only, not as support. Note for the theorist: the Velez full text reports exposure by assigned direction (page 5: 65% of the pro-UBI arm, 56% of the anti-UBI arm) and, in a footnote, stealth effects by prior stance; these are not uptake of a chosen message and do not test clause (b)."
+    - "No manipulation recipe; test message labelled, accurate, debriefed. No close wording."
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 
@@ -27,7 +34,7 @@ When an accurate AI-written persuasive message is labelled as AI-written and off
 
 ## What is already tested, and what is left
 
-A close test exists. [[velez-2026-stealth-ai-persuasion]] (preprint, preregistered) ran an eight-week field experiment with 3,160 registered voters on a chatbot platform built by the team. A chatbot told to argue against each user's prior view on universal basic income, whenever a natural opening came up, moved attitudes 0.034 standard deviations, with an interval that touches zero. One overt persuasive chat moved them 0.36. The covert effect is about a tenth of the overt one. That is the direction this hypothesis predicts. Exposure was the bottleneck: after five weeks only about a third of treated users had met the topic.
+A close test exists. [[velez-2026-stealth-ai-persuasion]] (preprint, preregistered) ran an eight-week field experiment with 3,160 registered voters on a chatbot platform built by the team. A chatbot told to argue against each user's prior view on universal basic income, whenever a natural opening came up, moved attitudes 0.034 standard deviations, with an interval that touches zero. One overt persuasive chat moved them 0.36. The covert effect is about a tenth of the overt one. That is the direction this hypothesis predicts. Exposure was the bottleneck: after five weeks only about a third of treated users had met the topic, and 60% by week eight after the team added prompts to raise it.
 
 Velez did not test three things this hypothesis needs.
 
@@ -38,8 +45,8 @@ Velez did not test three things this hypothesis needs.
 ## Why the threshold is one half, not one tenth
 
 - The hypothesis puts the whole cut on uptake. If the content is identical across arms, the average shift among all people offered the message is roughly the share who open it times the shift among those who open it.
-- The only uptake figure for AI persuasion in the library is Velez's: about a third after five weeks of paid daily use. An unpaid, single, optional item has no reason to do better. With uptake near a third, and openers responding as forced readers do, the ratio is near one third. If openers already lean the message's way, as the hypothesis expects, it is lower still. A ratio under one half is what uptake alone predicts.
-- The Velez tenth is not the right benchmark. It combines two cuts: fewer people met the topic, and those who did got scattered covert remarks rather than one focused chat. In the test below the message is the same in every arm, so only uptake and selection differ. A ratio near one tenth here would mean that choosing to read lowers the effect among readers as well. That would be a stronger finding than this hypothesis claims, and it would still confirm it.
+- The only exposure figure for AI persuasion in the library is Velez's: about a third of treated users after the first five weeks of paid use, and 60% by week eight after the team added economics news items and conversation starters. Neither is an opening rate for an offered item; it is the nearest figure. With uptake near a third, and openers responding as forced readers do, the ratio is near one third. At 60% uptake it would be above one half. If openers already lean the message's way, as the hypothesis expects, they may have less room to move, and the ratio may be lower still. The prediction of under one half therefore rests on one unpaid, optional item drawing less uptake than eight weeks of paid, nudged use.
+- The Velez tenth is not the right benchmark. It combines two cuts: fewer people met the topic, and those who did got scattered covert remarks rather than one focused chat. In the test below the message is the same in every arm, so only uptake and selection differ. With uptake well above one tenth, a ratio near one tenth here would mean that choosing to read lowers the effect among readers as well. That would be a stronger finding than this hypothesis claims, and it would still confirm it.
 - Setting the threshold at one half makes the hypothesis easy to refute: uptake above about one half, with openers moved as much as forced readers, refutes it.
 
 ## Why it is plausible
@@ -54,7 +61,7 @@ Velez did not test three things this hypothesis needs.
 ## What would count against it
 
 - An optional arm whose average shift is half the forced arm's shift or more.
-- High uptake: more than half of those offered open and read the message without pay.
+- High uptake: more than half of those offered open and read the message without pay. If openers are moved as much as forced readers, that puts the ratio above one half.
 - Opponents opening the message as often as supporters, or more often.
 
 ## Proposed test

@@ -2,14 +2,17 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
+  verdict: pass
   date: 2026-12-13
   notes:
     - "2026-12-13 theorist update: exchange-after-first-estimates-helps moved from the What is solid list to Working positions with the label `contested`, after the ledger downgrade, and one sentence added: averaged peer estimates have strong support, small-group discussion rests on one study. No other change. Status reset to draft for skeptic re-sign."
+  recheck:
+    - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The item moved from What is solid to Working positions with the label contested and one accurate sentence. The What is solid list now names exactly the 8 claims the ledger grades solid (grep of ledger/claims for grade: solid). Validator: no label warning for this file; every other grade label checked by the validator matches its target."
 ---
 # Identity: who this expert is, values, standards
 

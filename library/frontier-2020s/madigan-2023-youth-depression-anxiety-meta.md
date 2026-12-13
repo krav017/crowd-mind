@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (JAMA Pediatrics 177(6), from page 567, ten authors) and OpenAlex abstract: 53 cohorts, 12 countries, 87 estimates, 40,807 and 33,682; depression SMC 0.26 (0.19-0.33), female 0.32 (0.21-0.42), mid to high income 0.35, Europe 0.35, North America 0.25; anxiety 0.10 (0.04-0.16). All match."
 ---
 ## Thesis
 Depression symptoms in children and adolescents rose during the pandemic, most clearly in girls and in better-off families. Anxiety rose only slightly.

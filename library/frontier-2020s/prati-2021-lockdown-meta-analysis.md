@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Psychological Medicine 51(2), 201-211) and OpenAlex abstract: 25 studies, 72,004 participants, 58 effect sizes; g = 0.17 (s.e. 0.05, CI 0.06-0.24); positive functioning g = -0.12 not significant; anxiety and depression small and significant, loneliness and others not; no significant moderator. All match."
 ---
 ## Thesis
 Lockdowns had a small effect on mental health symptoms on average, with wide variation. Most people were resilient.

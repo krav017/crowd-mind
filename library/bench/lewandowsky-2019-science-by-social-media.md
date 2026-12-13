@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Memory and Cognition 47(8), 1445-1456) and OpenAlex abstract: crossed post and comment stance; rejecting comments lowered perceived reader consensus; consensus partly shaped beliefs; no numbers. Correction 10.3758/s13421-019-00965-x confirmed at Crossref (update-to this DOI) and its text at Europe PMC (PMID 31372845): figure intervals and lines omitted in production. All match."
 ---
 ## Thesis
 Comments under a blog post change what readers think other readers believe, and that perceived consensus in turn shapes readers' own views on climate science.

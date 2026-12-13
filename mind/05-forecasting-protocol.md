@@ -2,9 +2,9 @@
 id: 05-forecasting-protocol
 type: note
 title: "Forecasting protocol"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -15,6 +15,8 @@ review:
     - "Fixed: analyst-herding was cited for convergence without its limit; the card says earnings forecasts lean away from the consensus."
     - "Fixed: the concentration claim is now stated with its United States scope, and structural-virality with what its card says."
     - "2026-12-13 theorist update: the label beside exchange-after-first-estimates-helps changed from `solid` to `contested` after the ledger downgrade; the Step 10 sentence now leans only on the averaged-peer-estimate route and says the discussion route rests on one study. Status reset to draft for skeptic re-sign."
+  recheck:
+    - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The Step 10 reason now leans only on the averaged-peer-estimate route and states why the claim is contested. Other labels in the passage (wisdom-of-crowds, analyst-herding, crowd-wisdom-needs-independence contested) match. Validator: no label warning for this file; every other grade label checked by the validator matches its target."
 ---
 # Forecasting protocol
 

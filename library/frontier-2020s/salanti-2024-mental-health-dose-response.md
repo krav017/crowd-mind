@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (BMJ Mental Health 27(1), e301018, 19 authors) and OpenAlex abstract: to 30 Aug 2021, 114 crowd reviewers, 41 studies, 7 conditions, mean OR 1.23 to 2.08, unexplained heterogeneity, rise in the first two months with stringency, infections and deaths, low to very low confidence. All match."
 ---
 ## Thesis
 Distress, depression and anxiety rose in the first two months of the pandemic, more where measures were stricter and cases and deaths higher. Responses varied so much between populations that the average hides most of the story.

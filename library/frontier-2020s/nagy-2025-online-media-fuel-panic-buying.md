@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Journal of Marketing Theory and Practice 34(3), 439-460, six authors, online 6 Jan 2025) and OpenAlex abstract: hourly VAR, Granger tests and impulse responses; forums and Twitter/X over news portals at onset; keyword volume predicts buying; fixed prices; company transaction data. All match. The note states that Granger lead is not cause."
 ---
 ## Thesis
 During a Hungarian fuel shortage under capped prices, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.

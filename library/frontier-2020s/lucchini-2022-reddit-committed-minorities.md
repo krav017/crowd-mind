@@ -13,8 +13,8 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: 
-status: verified
+independence_group: reddit-gamestop-shared-authors
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+librarian_change: "2026-12-13: independence_group set to reddit-gamestop-shared-authors because of shared authors with desiderio-2025; status lowered from verified to reviewed until the skeptic re-checks the change."
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.
@@ -37,7 +38,7 @@ Observational study joining Reddit discussion data with market data for GameStop
 The abstract gives no counts or effect sizes; none are recorded here.
 
 ## Replication and critique
-No retraction (OpenAlex). This is one event studied after the fact. Timing order does not prove cause: rising prices and rising commitment may both follow an outside trigger, such as public short-interest data. The commitment measure is the authors' own construction from post content. Forum posts are not trades, so the study cannot say who bought. The authors of a Finance Research Letters paper on brokerage accounts during the frenzy (Hasso and colleagues, 2022) examined actual participants; its abstract could not be opened, so it is not summarised here. [[bradley-2024-wallstreetbets-research]] shows the forum's content changed after the event. [[pedersen-2022-game-on]] gives the matching theory.
+No retraction (OpenAlex). This is one event studied after the fact. Timing order does not prove cause: rising prices and rising commitment may both follow an outside trigger, such as public short-interest data. The commitment measure is the authors' own construction from post content. Forum posts are not trades, so the study cannot say who bought. The authors of a Finance Research Letters paper on brokerage accounts during the frenzy (Hasso and colleagues, 2022) examined actual participants; its abstract could not be opened, so it is not summarised here. [[bradley-2024-wallstreetbets-research]] shows the forum's content changed after the event. [[pedersen-2022-game-on]] gives the matching theory. Authorship overlap: Aiello and Alessandretti are also authors of [[desiderio-2025-gamestop-collective-action]], so the two are not independent. This paper shares no author with [[mancini-2022-gamestop-consensus]], but the group label is shared by all three because the overlap chains through Desiderio 2025; that is the cautious choice when counting independent sources.
 
 ## What it changes in the map
 It links meme stocks to collective-action mechanisms: a committed core, network centrality and growing identity. That makes a meme stock closer to a movement than to a classic information cascade. One case; hold loosely.

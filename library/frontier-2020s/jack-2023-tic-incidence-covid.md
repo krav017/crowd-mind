@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at OpenAlex (abstract) and Crossref (eClinicalMedicine 57, 101857, five authors). 3,867,709 people, 14,734,062 person-years, 11,245 first records; girls 12-18 2.5, 10.3, 13.1 with rate ratios 4.2 and 5.3; boys 12-18, girls 4-11 and boys 4-11 rates all match. Minor: the Thesis says rates rose in every group; boys 4-11 dipped in 2020 (13.4 to 13.2) before rising in 2021, as the Key findings show. The authors' own interpretation says all groups increased, so left as is."
 ---
 ## Thesis
 New tic diagnoses in English primary care rose in every age and sex group during the pandemic. The rise was far larger in girls aged 12 to 18 than in anyone else.

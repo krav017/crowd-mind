@@ -46,14 +46,15 @@ All numbers from Table 1 and the results text of the full PDF. Times are minutes
 | 4 staff + directive PA | 1:15 | 1:30 | 6:45 |
 | 5 directive PA naming the fire | 1:30 | 1:00 | 5:45 (two late family groups at 7:00 and 10:15) |
 
-- Bell only: the two waiting crowds (66 and 45 people) moved only when the fire brigade arrived and told them to leave. Of 25 to 29 interviewees, most heard the bell; 76% thought it was not a real emergency.
+- Bell only: the two waiting crowds (66 and 45 people) moved only when the fire brigade arrived and told them to leave. The paper says 29 evacuees were interviewed and that 19 (76%) thought it was not a real emergency. Those two figures do not agree: 19 of 29 is 66%, and 76% would need about 25 respondents. In the same sentence 26 (93%) heard the bell, yet 26 of 29 is 90%. The paper does not say which denominator it used. Both versions are recorded here; neither is chosen.
+- The same mismatch recurs in other drills, which suggests percentages were taken over those who answered each item, not over all interviewees: drill 2, 22 (76%) of 31 heard the PA (22 of 31 is 71%); drill 5, 13 (57%) of 22 judged it a real emergency (13 of 22 is 59%). Drills 3 and 4 match their stated totals.
 - The short non-directive PA moved the concourse crowd fast but left 48 people waiting at the blocked escalator for 7:40. They did not know where to go.
 - Staff in drill 2 were fast but sent platform passengers up to the concourse, the most dangerous area in this scenario. The staff also knew a drill was coming, which the authors say likely sped them up.
-- The PA that named the fire and its place produced no screaming or rushing. In drill 5, 57% of interviewees judged it a real emergency, the only drill with a majority.
+- The PA that named the fire and its place produced no screaming or rushing. In drill 5, 13 interviewees (printed as 57%; see the denominator note above) judged it a real emergency, the only drill where the paper reports a majority.
 
 ## Replication and critique
 - No retraction flag on OpenAlex. An OpenAlex search of citing works for comment, reply, replication, critique and failed (2026-12-13) found no critique.
-- Limits, from the full text: one station, one run per condition, no statistical test. Conditions differ in more than one feature (staff, PA content, PA timing: the control-room PA in drills 3 and 5 began more than a minute after the bell by design). Fire officers on the escalators may have lowered the sense of threat.
+- Limits, from the full text: one station, one run per condition, no statistical test. Interview percentages do not always match the stated number interviewed (results section, drills 1, 2 and 5), so treat them as approximate. Conditions differ in more than one feature (staff, PA content, PA timing: the control-room PA in drills 3 and 5 began more than a minute after the bell by design). Fire officers on the escalators may have lowered the sense of threat.
 - Consistent with later video coding: [[van-der-wal-2021-incident-videos]] (different team, different method). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
 - Fits [[drury-2013-disaster-myths]]: the fear that truthful warnings cause panic was not borne out here.
 

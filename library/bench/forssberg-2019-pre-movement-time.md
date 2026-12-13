@@ -23,15 +23,29 @@ last_checked: 2026-12-13
 The delay before people start to leave a building after an alarm is often the largest part of evacuation time. It is not one number: it follows a skewed distribution, with most people reacting within a short window and a long tail of people who linger.
 
 ## Method
-Re-analysis of video from forty earlier unannounced evacuation drills in six kinds of premises: offices, cinemas, restaurants, department stores, night clubs and a university (Table 3 of the full text lists the source drills). For each visible person the authors coded recognition time (alarm to first sign of understanding), response time (preparing to leave) and total pre-movement time, then fitted statistical distributions. Alarm types were bells, sirens and voice alarms; in two drills night-club staff either assisted or did not. Record and abstract read on OpenAlex; Crossref record at https://api.crossref.org/works/10.1007/s10694-019-00881-1 has no abstract. Full text read in the open PDF at https://link.springer.com/content/pdf/10.1007/s10694-019-00881-1.pdf.
+Re-analysis of video from forty earlier unannounced evacuation drills in six kinds of premises: offices, cinemas, restaurants, department stores, night clubs and a university (Table 3 of the full text lists the source drills). For each visible person the authors coded recognition time (alarm to first sign of understanding), response time (preparing to leave) and total pre-movement time, then fitted statistical distributions. Alarm types were bells, sirens and voice alarms; in two drills night-club staff either assisted or did not. Record and abstract read on OpenAlex; Crossref record at https://api.crossref.org/works/10.1007/s10694-019-00881-1 has no abstract. Full text read in the open PDF at https://link.springer.com/content/pdf/10.1007/s10694-019-00881-1.pdf (re-opened 2026-12-13 for the standard deviations and fitted parameters in Tables 4 to 6).
 
 ## Key findings
 From the abstract: 2,486 pre-movement times in total; cinema data are the most reliable (1,954 data points from 30 drills); most occupancies fit a lognormal or loglogistic curve with a fast rise and a slow tail.
 
-From Table 6 of the full text (mean total pre-movement time, seconds):
-- Cinema: voice alarm 44.0 (891 people), bell 32.5 (880), siren 30.0 (89).
-- Department store 35.9 (229); restaurant or café 52.5 (27); office 64.4 (45); school 74.9 (72).
-- Night club with active staff 46.6 (62) versus passive staff 65.4 (84). These are one drill each, and alarm type also differed (voice versus siren).
+From Table 6 of the full text, total pre-movement time in seconds: mean, standard deviation (SD), range, number of people, and the fitted distribution with its parameters as printed.
+
+| occupancy | n | mean | SD | min-max | fitted distribution |
+|---|---|---|---|---|---|
+| office | 45 | 64.4 | 45.6 | 12-201 | loglogistic, c = 0, b = 52.5, a = 3.0 |
+| cinema, voice alarm | 891 | 44.0 | 18.0 | 17-138 | loglogistic, c = 0, b = 40.5, a = 5.8 |
+| cinema, siren | 89 | 30.0 | 28.1 | 14-179 | lognormal, mu = 25.0, sigma = 6.2 |
+| cinema, alarm bell | 880 | 32.5 | 17.2 | 11-224 | loglogistic, c = 0, b = 29.5, a = 5.0 |
+| department store | 229 | 35.9 | 17.7 | 5-111 | lognormal, mu = 35.9, sigma = 18.3 |
+| restaurant or cafe | 27 | 52.5 | 15.7 | 20-86 | Weibull, a = 3.8, b = 58.1 |
+| school | 72 | 74.9 | 42.3 | 13-170 | gamma, a = 3.0, b = 24.5 |
+| night club, active staff | 62 | 46.6 | 18.7 | 11-87 | Weibull, a = 2.7, b = 52.5 |
+| night club, passive staff | 84 | 65.4 | 64.0 | 5-417 | loglogistic, c = 0, b = 50.6, a = 2.3 |
+
+- The lognormal parameters are printed in seconds. For the department store, mu equals the sample mean (35.9) and sigma is near the SD, which suggests they describe the times themselves, not their logarithms. The table does not say which scale is meant. Check before using them in a simulation.
+- Tables 4 and 5 give the same statistics for recognition time and response time separately. Figures 7 to 9 give fitted parameters for the cinema voice-alarm data: recognition loglogistic (c = 0, b = 25.6, a = 5.3), response gamma (a = 3.5, b = 4.2), total loglogistic (c = 0, b = 40.5, a = 5.8).
+- The two night-club rows are one drill each, and alarm type also differed (voice versus siren).
+- Abstract and Table 6 differ on the mix: the abstract says most occupancies fit a lognormal or loglogistic curve; Table 6 also uses Weibull for the restaurant and active-staff night club, and gamma for the school.
 
 From the discussion: people watched others and sometimes sat back down when no one else moved; restaurant guests were slow to leave food they had paid for.
 

@@ -2,14 +2,17 @@
 id: 04-rival-explanations
 type: note
 title: "Rival explanations"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
+  verdict: pass
   date: 2026-12-13
   notes:
     - "2026-12-13 theorist update: exchange-after-first-estimates-helps taken out of the list of solid influence results and labelled `contested` after the ledger downgrade, with one clause on why (averaged peer estimates well supported, discussion one study). No other change. Status reset to draft for skeptic re-sign."
+  recheck:
+    - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The influence paragraph now names asch-minority-yields-to-wrong-majority and lab-cascades-form-but-subjects-under-follow as the solid lab results (both solid, verified) and labels the exchange claim contested with an accurate reason. Validator: no label warning for this file; every other grade label checked by the validator matches its target."
 ---
 # Rival explanations
 

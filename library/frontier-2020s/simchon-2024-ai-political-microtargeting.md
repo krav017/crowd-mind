@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (PNAS Nexus 3(2), pgae035, three authors) and OpenAlex abstract: studies 1a and 1b tailored ads beat non-tailored, studies 2a and 2b automatic generation and validation feasible, no numbers. All match. Critique search found a same-group follow-up, Carrella, Simchon, Edwards and Lewandowsky 2025 (10.1038/s44271-025-00188-8): targeting advantage in three studies (N = 666, 432, 669) persisted despite warnings. Same lab group, so not independent confirmation; librarian may add it."
 ---
 ## Thesis
 Political ads matched to a reader's personality persuade better than unmatched ads, and a language model can write and check such ads at scale with no human in the loop. The authors call the combination a possible manipulation machine.

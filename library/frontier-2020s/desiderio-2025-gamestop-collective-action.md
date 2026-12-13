@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: cimini-reddit-gamestop
-status: verified
+independence_group: reddit-gamestop-shared-authors
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+librarian_change: "2026-12-13: removed the claim that lucchini-2022 is an independent comparison; it shares Aiello and Alessandretti; status lowered from verified to reviewed until the skeptic re-checks the change."
 ---
 ## Thesis
 Reddit discussion led GameStop trading volume for a few weeks before the January 2021 peak. That lead faded once the forum became widely visible through Twitter.
@@ -34,7 +35,7 @@ The authors apply high-resolution statistical time-series tools to Reddit activi
 - The abstract gives no sample sizes or effect sizes, so none are given here.
 
 ## Replication and critique
-No retraction flag at OpenAlex. Lead and lag in time series do not prove that Reddit caused the trading. Posted positions are self-selected and may be untrue. The paper keeps the short squeeze label that [[sec-2021-gamestop-staff-report]] disputes as the main driver. It shares authors with [[mancini-2022-gamestop-consensus]], so the two count as one group. [[lucchini-2022-reddit-committed-minorities]] is the independent comparison.
+No retraction flag at OpenAlex. Lead and lag in time series do not prove that Reddit caused the trading. Posted positions are self-selected and may be untrue. The paper keeps the short squeeze label that [[sec-2021-gamestop-staff-report]] disputes as the main driver. It shares authors with [[mancini-2022-gamestop-consensus]] (Desiderio and Cimini) and with [[lucchini-2022-reddit-committed-minorities]] (Aiello and Alessandretti). It is independent of neither, so the three notes carry one independence group. Only Mancini 2022 and Lucchini 2022 share no author. An unrelated team's study of the same forum is [[bradley-2024-wallstreetbets-research]], which tests post content against returns rather than timing.
 
 ## What it changes in the map
 It answers who moved first: the forum led, and the wider public followed after the story spread. A forum's predictive lead ends when the crowd outside it joins.

@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Fiscal Studies 42(2), 249-264, three authors) and OpenAlex abstract: UK scanner data, storable-goods spike in the days before lockdown, all groups up with the largest spike for wealthier households, extra demand mainly from more households buying, small rise per trip, unit limits unlikely to prevent stock-outs. All match."
 ---
 ## Thesis
 The UK pre-lockdown buying spike came mostly from many more households buying storable goods, not from a few households buying huge amounts. Per-transaction limits therefore do little to prevent empty shelves.

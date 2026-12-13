@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at export.arxiv.org (v1, 12 Aug 2026, two authors). Preregistered, 1,500 UK adults, 60 issues, three disclosure arms, 12.6, 13.1 and 6.3 points, lower acceptability and stronger penalties: all match the abstract. No close wording."
 ---
 ## Thesis
 Telling people they are talking to an AI does not blunt its persuasion. Telling them what the AI is trying to do does.

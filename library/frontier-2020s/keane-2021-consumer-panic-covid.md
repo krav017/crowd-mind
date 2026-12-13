@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record re-opened 2026-12-13 at Crossref (Journal of Econometrics 220(1), 86-105, two authors) and abstract at Europe PMC (PMID 32863535): Google-search panic index, 54 countries, 1 Jan to 30 Apr 2020, panic mostly in March with wide variation; movement restrictions caused short-run panic largely gone in a week to ten days; early ones more; stimulus smaller; travel restrictions none. All match. Note: the week-to-ten-days figure is the model's estimate for restriction-induced panic, which the note states correctly."
 ---
 ## Thesis
 Panic buying in early 2020 tracked both the spread of the virus and government announcements. Announced limits on internal movement set off short bursts of panic that faded within about a week to ten days.

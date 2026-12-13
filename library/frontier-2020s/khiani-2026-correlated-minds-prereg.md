@@ -38,9 +38,17 @@ No results on the model side are in the record. The registration states the AI c
 - Human headroom at three quarters ahead: 0.126 (unemployment) and 0.086 (CPI) on 7-forecaster panels.
 
 ## Replication and critique
-- Single author; no peer review; no results posted as of 2026-12-13 (the registration lists no attached papers or data). The OSF API record shows a modification date a few days before the creation date, a metadata oddity of no clear meaning.
+- Single author; no peer review; no results posted as of 2026-12-13 (see the post-freeze check above). The author's own addendum records 24 deviations and a mismatch between the attached plan file and the registered plan; the deviations were posted before the first registered look at outcomes, by the author's account. The OSF API record shows a modification date a few days before the creation date, a metadata oddity of no clear meaning.
 - The human values were computed before registration, so the human-versus-machine comparison is only partly prospective, as the author states.
 - Measures the premise of [[kim-2025-correlated-llm-errors]] on real forecasting questions. If results appear they will bear on [[schoenegger-2024-silicon-crowd]].
+
+Results check after the freeze (2026-12-13, two days after the registered 11 December 2026 data freeze):
+- OSF registration (https://api.osf.io/v2/registrations/x6kqg/): not withdrawn; has_data, has_papers, has_analytic_code and has_supplements all false; no linked resources, children or linking projects; one registered response, approved 1 September 2026.
+- Source project osf.io/965dz (https://api.osf.io/v2/nodes/965dz/logs/): last activity 3 October 2026. That day an addendum file, OSF-ADDENDUM-1.md, was added, PREREGISTRATION.md was updated, and wiki pages were edited. Nothing since.
+- The addendum (opened at https://osf.io/download/r4pbc/) lists 24 dated deviations recorded by 30 September 2026. It says none changes a hypothesis, the model roster, the primary outcome or the multiple-testing correction. It discloses that the PREREGISTRATION.md file inside the OSF registration is an earlier 23 August freeze, differing from the registered 29 August plan in seven date lines; the registration form text carries the 29 August dates. It also records that one model was dropped from 23 October because no host still served it.
+- Zenodo concept record 10.5281/zenodo.22220262 (versions listed at https://zenodo.org/api/records/22220263/versions): three versions, the last on 3 October 2026, labelled as a week-5 prediction. No results version.
+- OpenAlex and Crossref searches for the title and author found no results paper.
+- Conclusion: no results posted as of 2026-12-13. Recheck in early 2027.
 
 ## What it changes in the map
 Nothing yet. It shows the planned test already exists, so a new test of the same claim must say what it adds. Recheck for results after the December 2026 freeze.

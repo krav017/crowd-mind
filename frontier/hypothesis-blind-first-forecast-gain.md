@@ -2,9 +2,9 @@
 id: hypothesis-blind-first-forecast-gain
 type: note
 title: "Hypothesis: blind first forecasts improve the consensus outside earnings"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -16,6 +16,8 @@ review:
     - "Absence check: the searched sources and the related but indirect results are now listed in the file. No direct test on an open forecasting platform outside earnings was found, so the hypothesis stands as scoped."
     - "Falsifiable, with a concrete refuting result. No trading advice, no manipulation recipe, no close wording found."
     - "2026-12-13 theorist update: grade beside exchange-after-first-estimates-helps changed from solid to contested after the ledger downgrade; the sentence now says the averaged-peer-estimate route has strong support and the discussion route rests on one study. Status reset to draft for skeptic re-sign."
+  recheck:
+    - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The changed Current grade sentence matches that split and correctly adds that neither route covers exposure before the first answer. Parent crowd-wisdom-needs-independence is contested and its note says the harm side rests on two studies, neither a replication: matches. Validator: no label warning for this file; every other grade label checked by the validator matches its target."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].

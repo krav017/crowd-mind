@@ -1,0 +1,46 @@
+---
+id: prime-ministers-office-2021-step-4
+type: source-note
+title: "Prime Minister confirms move to Step 4"
+authors: ["Prime Minister's Office, 10 Downing Street"]
+year: 2021
+venue: "GOV.UK press release, 12 July 2021"
+doi_or_url: https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4
+verified: true
+verified_via: https://www.gov.uk/api/content/government/news/prime-minister-confirms-move-to-step-4
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The UK government confirmed that England would move to Step 4 of its roadmap out of lockdown on Monday 19 July 2021, ending most COVID-19 restrictions and moving to guidance based on personal responsibility.
+
+## Method
+Official press release. Opened through the GOV.UK content API (URL above), which returns the page at https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4. The record gives document type press release, organisation Prime Minister's Office, 10 Downing Street, person Boris Johnson, first published 12 July 2021 at 17:47 UK time, with no later update.
+
+## Key findings
+From the page body:
+- Step 4 goes ahead as planned on Monday 19 July 2021. The page says most covid restrictions will end on that date. It is a statement of plan, published a week ahead.
+- The government's four tests for easing were judged met.
+- Step 4 had been delayed by four weeks so more adults could be vaccinated.
+- After Step 4: no instruction to work from home, school bubbles end from 19 July, and face coverings are expected and recommended in crowded indoor spaces rather than required by law.
+- Self-isolation stays a legal duty for positive cases and contacts. From 16 August, under-18s and double-vaccinated adults who are contacts are exempt.
+- Figures given for England as of 12 July 2021: 28,421 new positive cases, 461 hospital admissions with covid, 2,352 patients in hospital. ONS estimate: 1 in 160 people infected.
+
+## Replication and critique
+- A government announcement, not an analysis. It states what would happen; it does not record that it did. That the regulations lapsed on 19 July 2021 should be confirmed on legislation.gov.uk if a forecast or test depends on the exact day.
+- England only. Scotland, Wales and Northern Ireland followed their own timetables.
+- The vaccine and infection figures are the government's own and are not checked here.
+
+## What it changes in the map
+Fixes the date most English restrictions were planned to end, for use as an event date in tests of behaviour that may track restrictions.
+
+## Cards that depend on it
+None yet. Used for the test date in frontier file hypothesis-tic-wave-recedes-with-restrictions.
