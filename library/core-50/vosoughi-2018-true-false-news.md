@@ -13,11 +13,16 @@ unverified_reason:
 access: paywalled
 tier: G
 evidence_type: primary-study
-independence_group: 
+independence_group: twitter-factchecked-cascades-2006-2017
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  fixes:
+    - "skeptic 2026-12-13: independence_group was empty; set to twitter-factchecked-cascades-2006-2017 to match prollochs-2021-emotions-rumors, which reanalyses the same cascade set (PMC8608927, Data collection, reference 17). Status, grade-relevant text and verification unchanged."
 ---
 ## Thesis
 On Twitter, fact-checked false stories travelled further, faster, deeper and more broadly than fact-checked true stories. The authors attribute the gap to human sharing choices, not to automated accounts.

@@ -28,6 +28,7 @@ review:
   fixes:
     - "Five runs of 7 or more words shared with the full text and abstract (outcome list; 'not statistically distinguishable' sentence; use-time, social-trust and 0.6-points-per-year figures) reworded. The remaining shared run is the arm names."
     - "independence_group was empty; set to stanford-feed-reranking."
+    - "skeptic 2026-12-13 (second pass): author overlap with the two Beknazar-Yuzbashev notes added to the Independence bullet. Checked at the arXiv record for 2603.19626: Beknazar-Yuzbashev, Rutherford and Stalinski are among the 44 authors; Crossref and OpenAlex author lists for the 2025 and 2026 papers confirm the overlap. independence_group left at stanford-feed-reranking, since this paper's method descends from Piccardi; the overlap is stated in text."
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -63,7 +64,7 @@ From the arXiv abstract, cross-checked in the full text:
 - Preprint, not yet peer reviewed in a journal as of 2026-12-13. No retraction, reply or critique found among 15 citing works in OpenAlex.
 - Effects are small. The pooled estimate mixes five different rankers, and individual arms are less certain.
 - Endline response was 3,739 of 9,386, so many outcome estimates rest on a subset. Desktop-only users on Chrome, recruited through panels, more Democratic than the US public.
-- Independence: Michael Bernstein and Martin Saveski are authors here and on [[piccardi-2025-feed-reranking]], and the extension extends that study's method. The two are not independent tests of feed reranking. Guess, Tucker and Wojcieszak are also authors of the Meta 2020 election studies, such as [[guess-2023-feed-algorithms]]; the data differ.
+- Independence: Michael Bernstein and Martin Saveski are authors here and on [[piccardi-2025-feed-reranking]], and the extension extends that study's method. The two are not independent tests of feed reranking. Guess, Tucker and Wojcieszak are also authors of the Meta 2020 election studies, such as [[guess-2023-feed-algorithms]]; the data differ. George Beknazar-Yuzbashev, Kylan Rutherford and Mateusz Stalinski are also authors here. Beknazar-Yuzbashev and Stalinski are authors of [[beknazar-yuzbashev-2025-toxic-content-engagement]], and all three of [[beknazar-yuzbashev-2026-toxicity-mental-health]]; both are desktop browser-extension field experiments that hide toxic content. Where those notes are counted beside this one on toxicity or ranking, they share authors and method and are not fully independent.
 - There is no time-ordered arm. The toxic-downranking arm is bundled with bridging upranking, so demotion of hostile posts alone was not tested.
 
 ## What it changes in the map
