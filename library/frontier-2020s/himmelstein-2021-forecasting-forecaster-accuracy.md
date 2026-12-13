@@ -25,6 +25,8 @@ review:
     - "record re-fetched at Crossref and OpenAlex; numbers re-read in the publisher PDF"
     - "between-period correlation ranges confirmed against Tables 2 and 8 of the PDF (Season 1: 0.29 to 0.41; Season 2: 0.49 to 0.66)"
     - "number fixed: the Season 2 split is 199 of 398 questions in the text, not 94; same-score Season 1 correlations added"
+  redteam:
+    - "2026-12-13 Phase 5 red-team, from scratch: pass. Crossref and OpenAlex re-fetched; title, three authors, JDM 16(2) 323-362, March 2021 and DOI match; is_retracted false; no Crossref update-to; CC BY-NC-ND confirms access open. Publisher PDF (verified_via) re-opened: IARPA HFC, SAGE team; Season 1 March to November 2018, core sample 326 of 559 active volunteers, 188 questions, halves of 94; Season 2 April to November 2019, 547 MTurk forecasters, 398 questions, first half 199 in the text and 94 in the Table 8 caption; Table 2 between-period values 0.29 to 0.41 with same-score 0.36, 0.40, 0.36; Table 8 0.49 to 0.66; out-of-sample test set 64 questions and 202 forecasters. All match. Second author appears on Good Judgment Project papers in the reference list. OpenAlex citing works (34) searched for comment, reply, replication, reanalysis, correction, retraction: none. No 7-word run shared with the abstract or PDF beyond a numeric phrase. frontier/review.md line 252 (0.29 to 0.66) matches. No change."
 ---
 ## Thesis
 Forecasting skill is a stable trait that can be measured. Early on, tests of intelligence help to spot good forecasters. Once a track record exists, past accuracy is the better guide to future accuracy.

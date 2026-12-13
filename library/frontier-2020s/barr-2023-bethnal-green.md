@@ -27,12 +27,14 @@ review:
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
   fixes:
     - "Critique: 'for an official inquiry' was not on an opened page; removed."
+  redteam:
+    - "2026-12-13 Phase 5 red-team, from scratch: minor. Crossref and OpenAlex re-fetched; title, five authors, BJSP 63(1) 52-69, online 30 June 2023, print January 2024, DOI match; is_retracted false; no Crossref update-to; CC BY confirms access open. Full text opened (St Andrews repository PDF, CC BY version listed by OpenAlex). Fixes: date and toll now traced to the paper itself (3 March 1943, 173 dead), so the Wikipedia check is no longer needed; provenance restored from the Methods: all 85 declassified transcripts from 79 witnesses given to the official Dunne inquiry, 11-17 March 1943, held at The National Archives (HO 205/379), witnesses including officials as well as survivors; coding by one person added to the limits; the authors' own legal-context caveat added. frontier/review.md line 240 cited this note for survivors mostly describing helping; the paper reports norm-guided flight and protecting the vulnerable as themes, not helping as the most frequent account, so the line was narrowed. OpenAlex citing works (31) searched for comment, reply, replication, reanalysis, correction, retraction: none. No 7-word run shared with the abstract; a 6-word clause on the death toll was reworded anyway."
 ---
 ## Thesis
 The 1943 Bethnal Green shelter crush is the case most often offered as a true panic stampede. The witness record does not support that reading. People hurried in an orderly, expected way toward a real threat, and density plus an unseen blockage did the rest.
 
 ## Method
-Analysis of 85 witness statements from the disaster, in which 173 people died. The authors test the standard account, that the crowd overreacted to the sound of rockets, against the statements, and build a model of crush disasters that includes psychology. Abstract read on OpenAlex. Published online June 2023; the issue is dated 2024.
+Analysis of all 85 declassified witness transcripts (79 witnesses) from the official Dunne inquiry, taken on 11-17 March 1943 and held at The National Archives. The crush on 3 March 1943 killed 173 people. Witnesses included wardens, police, engineers and officials as well as survivors. The authors test the standard account, that the crowd overreacted to the sound of rockets, against the statements, and build a model of crush disasters that includes psychology. Abstract read on OpenAlex; full text opened in the CC BY version at the St Andrews repository. One person coded the transcripts, with checks in team meetings. Published online June 2023; the issue is dated 2024.
 
 ## Key findings
 - Perceptions of danger matched a situation of real threat.
@@ -41,7 +43,7 @@ Analysis of 85 witness statements from the disaster, in which 173 people died. T
 - The crush arose from density, limited information about the obstruction ahead, and normal entry behaviour.
 
 ## Replication and critique
-No retraction on the record. This is archival work on the strongest counter-example to the density account, and it goes against the panic reading. Limits: one event, statements taken in wartime, and authors from the Sussex group whose model the paper extends. It concedes a point the simple density story omits: the crowd was moving in response to a threat, and people at the back could not know what was happening at the front. That matches the eyewitness pattern in [[sieben-2023-love-parade-eyewitnesses]].
+No retraction on the record. This is archival work on the strongest counter-example to the density account, and it goes against the panic reading. Limits: one event; statements taken in wartime for a legal inquiry, so witnesses may have been thinking about blame, as the authors note; one coder; and authors from the Sussex group whose model the paper extends. It concedes a point the simple density story omits: the crowd was moving in response to a threat, and people at the back could not know what was happening at the front. That matches the eyewitness pattern in [[sieben-2023-love-parade-eyewitnesses]].
 
 ## What it changes in the map
 Removes the best-known historical exception. Sharpens the claim: the lethal step is density plus missing information, even when a threat started the movement.

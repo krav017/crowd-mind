@@ -34,7 +34,7 @@ A comparative trend study. The authors measure affective polarization, the gap b
 - The United States had the largest increase in affective polarization in the baseline estimates.
 - Five countries had a smaller increase.
 - Six countries had a decrease.
-- Section 4 of the author version: the trends in internet penetration and in the share getting news online show no positive rank correlation with the trend in affective polarization.
+- Section 4 of the author version: the trends in internet penetration and in the share getting news online show no positive rank correlation with the way each country's polarization moved.
 - In the same section, the trends in elite polarization and in the non-white population share do go with the polarization trend; the authors warn that cross-country data cannot settle causes.
 
 ## Replication and critique
