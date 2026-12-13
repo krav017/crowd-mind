@@ -1,0 +1,42 @@
+---
+id: bikhchandani-1992-informational-cascades
+type: source-note
+title: "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades"
+authors: ["Bikhchandani, Sushil", "Hirshleifer, David", "Welch, Ivo"]
+year: 1992
+venue: "Journal of Political Economy, 100(5), 992-1026"
+doi_or_url: 10.1086/261849
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1086/261849
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: D
+evidence_type: theory
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+The model shows that people who decide in sequence, each with a private signal and a view of earlier choices, can rationally stop using their own information. Once the visible choices of predecessors outweigh any single private signal, copying is optimal. From then on actions carry no new information, so the whole group can lock onto the same choice, right or wrong. The authors argue this explains both local conformity and why mass behaviour is fragile.
+
+## Method
+A formal Bayesian model of sequential choice. No experiment or field data. Each actor sees a noisy private signal and the actions, not the signals, of those ahead. The abstract was read at the OpenAlex URL above; Crossref (https://api.crossref.org/works?query.bibliographic=Bikhchandani+Hirshleifer+Welch+theory+of+fads+fashion+custom+cultural+change+informational+cascades) confirms volume and pages. OpenAlex lists an open-access copy. The skeptic opened that copy (http://www.dklevine.com/archive/refs41193.pdf) and confirmed that the paper treats incorrect cascades and the public release of information; the published abstract is only two sentences and covers neither.
+
+## Key findings
+- A cascade starts when following the predecessor is optimal whatever one's own signal says.
+- Cascades can form on the wrong option, because they rest on the few signals revealed before copying began.
+- Because so little information sits under a cascade, small shocks such as new public information can overturn it. Conformity is brittle.
+- This yields fads: fast convergence, then fast reversal.
+- No numbers recorded from the paper. These are results of a model, not observations of real crowds.
+
+## Replication and critique
+No retraction is flagged. Laboratory tests support the basic effect and qualify the rationality assumption. Anderson and Holt (1997, American Economic Review; abstract opened via an OpenAlex title search, no DOI shown in that record) had subjects guess in turn which of two urns their private draws came from. When the first guesses agreed, later subjects usually followed them, as the model says a rational player should. Weizsäcker (2010, American Economic Review, doi 10.1257/aer.100.5.2340; abstract opened via OpenAlex search) pooled 13 social-learning experiments. In the cases where copying others against one's own signal paid better, most players still did not copy. On average they went against their signal only when the odds that it was wrong exceeded 2 to 1. So real people overweight private information, and cascades are shorter and less complete than the model predicts. Çelen and Kariv (2004, doi 10.1257/0002828041464461) separate true cascades from mere herding by eliciting beliefs. Banerjee's 1992 herding model is an independent parallel derivation; it was not opened in this batch.
+
+## What it changes in the map
+It gives the informational route to herding, distinct from the payoff route in [[granovetter-1978-threshold]] and the reputational route in [[kuran-1995-private-truths]]. It predicts that uniform behaviour can be shallow and easy to reverse. Grade the mechanism as supported in the lab; grade its use as an explanation of specific market or fashion episodes as contested.
+
+## Cards that depend on it
+Informational cascade. Herding in markets. Fragility of fads. Social proof with real versus empty information. Observational learning. Cascade breakers and public information release.

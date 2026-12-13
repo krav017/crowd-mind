@@ -1,0 +1,48 @@
+---
+id: bond-1996-culture-conformity
+type: source-note
+title: "Culture and conformity: A meta-analysis of studies using Asch's (1952b, 1956) line judgment task"
+authors: ["Bond, Rod", "Smith, Peter B."]
+year: 1996
+venue: "Psychological Bulletin, 119(1), 111-137"
+doi_or_url: 10.1037/0033-2909.119.1.111
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1037/0033-2909.119.1.111
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: C
+evidence_type: meta-analysis
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Conformity in the Asch line task is not a fixed human constant. Its size depends on when and where the study was run. It is larger in collectivist cultures and has shrunk in the United States since the 1950s.
+
+## Method
+Meta-analysis. The authors collected studies that used an Asch-type line judgment task with a wrong majority. The abstract (read via OpenAlex) reports 133 studies from 17 countries. Country-level individualism-collectivism scores came from three separate value surveys. The authors tested whether effect size varied with study date within the US and with culture scores across countries. Title, authors, year and pages were also confirmed at https://api.crossref.org/works/10.1037/0033-2909.119.1.111.
+
+## Key findings
+- The Asch effect appears across the pooled studies, so the original result is not a one-off.
+- In US studies, conformity declined from the 1950s onward.
+- All three culture measures were significantly related to conformity. Collectivist countries tended to conform more than individualist ones.
+- The authors conclude that work on social influence must treat culture as a core variable.
+- Pooled effect sizes and moderator coefficients are in the full text, which was not opened. They are not verified here.
+
+## Replication and critique
+- No retraction (OpenAlex is_retracted: false).
+- Culture scores are country averages. The analysis cannot say that collectivist individuals conform more, only that studies from such countries show larger effects.
+- Samples are mostly students, and study procedures differ between countries, so culture is confounded with method.
+- Single studies swing far from the pooled pattern in both directions. Perrin and Spencer (1981, 10.1111/j.2044-8309.1981.tb00533.x; abstract read on OpenAlex) found compliance on 1 of 396 critical trials among British students.
+- The time trend is correlational. Later direct replications still find sizeable conformity: Franzen and Mader (2023, 10.1371/journal.pone.0294325) report a 33% error rate in a Swiss sample.
+- A later systematic review of conformity research since 2004 (Capuano and Chekroun, 2024, 10.5334/irsp.874; abstract read on OpenAlex) confirms conformity across contexts and calls for new meta-analyses and replications.
+- Bond followed up on majority size with a meta-analysis of 125 Asch-type studies (2005, 10.1177/1368430205056464; abstract read at https://api.openalex.org/works/doi:10.1177/1368430205056464). The link between group size and conformity differed between public and private answers, so no single curve fits.
+
+## What it changes in the map
+This is the meta-analytic key for the Asch effect. With [[asch-1956-minority-of-one]] and a modern replication it can support a solid grade for the bare claim that unanimous majorities shift public answers. It also sets the boundary: expect smaller effects in individualist settings and in later decades.
+
+## Cards that depend on it
+Normative conformity (public compliance). Cultural moderators of conformity. Historical drift in conformity levels. Unanimity and the lone dissenter.

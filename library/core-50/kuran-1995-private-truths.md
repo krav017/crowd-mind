@@ -1,0 +1,43 @@
+---
+id: kuran-1995-private-truths
+type: source-note
+title: "Private Truths, Public Lies: The Social Consequences of Preference Falsification"
+authors: ["Kuran, Timur"]
+year: 1995
+venue: "Harvard University Press"
+doi_or_url: https://openlibrary.org/works/OL3527602W
+verified: true
+verified_via: https://openlibrary.org/search.json?q=private+truths+public+lies+kuran&fields=key,title,subtitle,author_name,first_publish_year,publisher,isbn&limit=3
+verified_on: 2026-12-13
+unverified_reason:
+access: book
+tier: C
+evidence_type: book
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+The book argues that people often state preferences in public that differ from what they hold in private, because open dissent carries social costs. Kuran calls this preference falsification. Because everyone sees only the public statements, a society can look solidly behind a policy, regime or norm that most members privately dislike. The same mechanism makes sudden reversals possible: once a few people defect, others learn they are not alone and the public picture flips fast.
+
+## Method
+A book-length theory with historical illustrations. It combines a formal threshold-style model of public expression, in which each person's willingness to speak depends on how many others already have, with case material. The record was confirmed in Open Library (Harvard University Press, first published 1995). The full subtitle was read in Crossref records of four journal reviews of the book. The orienting summary was read at https://en.wikipedia.org/wiki/Preference_falsification. The book itself was not opened.
+
+## Key findings
+- These are the book's arguments as reported in secondary sources, not tested results.
+- Public opinion (what people say) and private opinion (what they think) are separate distributions and can drift far apart.
+- Falsification stabilises unpopular arrangements and hides how fragile they are.
+- It also distorts public knowledge, because withheld views stop circulating as arguments.
+- Revolutions are hard to predict in advance yet look inevitable afterwards.
+- No numbers recorded; the argument is qualitative and model-based.
+
+## Replication and critique
+No retraction. This is a theory, so the question is measurement. Jiang and Yang (2016, Comparative Political Studies, doi 10.1177/0010414015626450; abstract opened via OpenAlex search) used a political purge in Shanghai that coincided with a national survey. Expressed support rose after the purge while a measure of actual support fell, which they read as direct evidence of falsification. Against the strong version, Shen and Truex (2020, British Journal of Political Science, doi 10.1017/S0007123419000735; abstract opened at https://api.openalex.org/works/doi:10.1017/s0007123419000735) built a self-censorship index from item nonresponse. In many authoritarian systems citizens skipped regime questions no more than citizens of democracies did. That casts doubt on the idea that people under autocracy are widely faking support. A standing objection is that the theory is hard to falsify: hidden preferences are invoked after a surprise, rarely measured before it.
+
+## What it changes in the map
+It separates the visible crowd from the latent crowd. Forecasts built on public statements need a discount where dissent is costly. Grade the existence of preference falsification as supported in specific settings; grade its prevalence as contested.
+
+## Cards that depend on it
+Preference falsification. Pluralistic ignorance. Revolutionary cascades and unanticipated regime collapse. Spiral of silence. Shy-voter effects in polling. Built on the threshold logic of [[granovetter-1978-threshold]].

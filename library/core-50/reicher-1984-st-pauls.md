@@ -1,0 +1,42 @@
+---
+id: reicher-1984-st-pauls
+type: source-note
+title: "The St. Pauls' riot: An explanation of the limits of crowd action in terms of a social identity model"
+authors: ["Reicher, S. D."]
+year: 1984
+venue: "European Journal of Social Psychology, 14(1), 1-21"
+doi_or_url: 10.1002/ejsp.2420140102
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1002/ejsp.2420140102
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: B
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+A riot has limits, and the limits have a social pattern. Who joins, what gets attacked and where the action stops all follow from how the crowd defines itself. Theories that treat rioters as isolated individuals who have lost control cannot explain those limits. A social identity account can.
+
+## Method
+A detailed case study of one event: the disturbances in the St Pauls district of Bristol in April 1980. The abstract describes close attention to two things: the boundary of participation and the boundary of crowd action. It does not report sample sizes or the list of data sources, so those are not verified here.
+
+## Key findings
+- Participation was bounded. Not everyone present took part, and the boundary was socially meaningful.
+- Action was bounded. What the crowd did and did not do followed a pattern, not random spread.
+- The author reads both limits as the mark of a shared identity that told members what conduct fitted the group.
+- The paper's closing claim: crowd conduct is smarter and more inventive than the older theories assumed, and the field deserves more study.
+- No effect sizes exist. This is a qualitative field study of a single riot.
+
+## Replication and critique
+OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102). A single case cannot be replicated in the strict sense. The pattern was re-examined in later riots by overlapping author teams: Stott, Drury and Reicher on Tottenham and Hackney in 2011 (DOI 10.1093/bjc/azw036) and Stott and colleagues on Haringey (DOI 10.1002/ejsp.2376). The Tottenham and Hackney abstract argues that identity-based crowd dynamics were critically important. The Haringey abstract reports targets shifting from police to looting and says the result both confirms and extends the model, so the 1984 account did not cover target change. The evidence is one author's qualitative reading of one event, and the abstract gives no data sources. I found no failed replication or formal rebuttal in OpenAlex searches run on 2026-12-13, which is not proof that none exists. Independent confirmation by other labs is thin, so claims resting on this paper alone stay contested. See also [[postmes-1998-deindividuation]] for quantitative evidence on the same question, and [[reicher-2011-mad-mobs]].
+
+## What it changes in the map
+It proposes replacing "the mob loses its mind" with "the crowd follows an identity". It is the founding field study for the social identity model of crowd behaviour and the starting point for the later elaborated model.
+
+## Cards that depend on it
+Social identity model of crowd behaviour. Crowd norms and target selectivity. Elaborated social identity model. Riot dynamics. Critique of Le Bon and of deindividuation.

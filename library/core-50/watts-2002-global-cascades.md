@@ -1,0 +1,42 @@
+---
+id: watts-2002-global-cascades
+type: source-note
+title: "A simple model of global cascades on random networks"
+authors: ["Watts, Duncan J."]
+year: 2002
+venue: "Proceedings of the National Academy of Sciences, 99(9), 5766-5771"
+doi_or_url: 10.1073/pnas.082090499
+verified: true
+verified_via: https://api.crossref.org/works/10.1073/pnas.082090499
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: D
+evidence_type: theory
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Very large cascades can start from a tiny shock, and they are rare. Watts explains both facts with one model. People sit on a sparse random network. Each person switches when a large enough share of their own neighbours has switched. Whether a small seed goes global depends on the structure of the network around it.
+
+## Method
+A formal model with analysis and simulation. It puts the threshold rule of [[granovetter-1978-threshold]] onto a random graph, so each agent sees only its neighbours. The abstract was read at https://api.openalex.org/works/doi:10.1073/pnas.082090499. There is no empirical data.
+
+## Key findings
+- Global cascades are possible only in a window of network connectivity.
+- At the sparse edge, spread is limited by missing links. Cascade sizes follow a power law, as in percolation.
+- At the dense edge, spread is limited by the stability of each node, because one active neighbour is too small a share to tip anyone. Cascade sizes become bimodal: almost nothing, or almost everything. This regime is harder to foresee.
+- Highly connected nodes are much better triggers than average nodes in the sparse regime, when the number of neighbours is very unequal. They lose that advantage in the dense regime.
+- More varied thresholds make the system more fragile. A more varied degree distribution makes it more robust.
+
+## Replication and critique
+OpenAlex flags no retraction. The model is a theory result, so the test is whether it survives changed assumptions. Gleeson and Cahalane (2007, Physical Review E, doi 10.1103/physreve.75.056103; abstract opened via OpenAlex search) solved the average cascade size analytically and showed that the conditions for global cascades depend sensitively on seed size. Watts and Dodds (2007, Journal of Consumer Research, doi 10.1086/518527; abstract opened) used the same family of simulations and found that large cascades are mostly driven by a critical mass of easily influenced people, not by a few influentials. The main limits are the random-graph assumption, which removes clustering, and fixed thresholds that nobody observes directly. [[centola-2018-how-behavior-spreads]] argues that clustering matters a great deal for threshold spread.
+
+## What it changes in the map
+It moves tipping from a well-mixed crowd to a network. It gives a mechanism for "same shock, different outcome". It warns that in dense systems a cascade is close to all-or-nothing and that hindsight stories about the trigger are weak.
+
+## Cards that depend on it
+Global cascades on networks. Cascade window. Threshold model of collective action. Influentials hypothesis. Unpredictability of rare large events. Vulnerable early adopters.

@@ -1,0 +1,42 @@
+---
+id: richerson-2004-not-by-genes-alone
+type: source-note
+title: "Not By Genes Alone: How Culture Transformed Human Evolution"
+authors: ["Richerson, Peter J.", "Boyd, Robert"]
+year: 2004
+venue: "University of Chicago Press"
+doi_or_url: 10.7208/chicago/9780226712130.001.0001
+verified: true
+verified_via: https://api.crossref.org/works/10.7208/chicago/9780226712130.001.0001
+verified_on: 2026-12-13
+unverified_reason:
+access: book
+tier: E
+evidence_type: book
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Culture is part of human biology. It is neither a free-floating layer above individuals nor a mere servant of the genes. Humans evolved a psychology built to acquire, store and transmit complex culture, and that psychology explains both the species' ecological reach and its unusual social systems. Genes and culture evolve together and each alters the other's path.
+
+## Method
+A book-length theoretical synthesis by two founders of cultural evolution theory. It draws on anthropology, political science, sociology and economics, and argues through worked examples such as kayaks, corporations, knots and very large ceremonial yams. The jacket description was read at https://openlibrary.org/works/OL20545660W.json. The Crossref record lists the authors as Richerson then Boyd and gives 2004 as the issue year; Open Library editions show print dates from December 2004 to 2006, and the book is often cited as 2005.
+
+## Key findings
+These are the authors' theoretical positions as the jacket describes them, not measured results.
+- Culture is essential to human adaptation, on a par with walking upright.
+- Cultural change follows population-level, Darwinian dynamics: variants spread or fade depending on who copies whom.
+- Human behaviour cannot be explained by genes alone or by culture alone; the interaction is the unit to study.
+- The book reports no single headline statistic; no numbers are given here.
+
+## Replication and critique
+A book of theory cannot be replicated or retracted in the usual sense. No retraction notice was found in Crossref. Crossref search returned published reviews, among them Gifford (2008, Journal of Bioeconomics, DOI 10.1007/s10818-008-9031-z) and Sokol (2007, Lide mesta, DOI 10.14712/12128112.3774); their texts were not read, so their verdicts are not reported. A related empirical dispute concerns demographic models of cultural complexity in this tradition: Vaesen and colleagues (2016, DOI 10.1073/pnas.1520288113, abstract read via OpenAlex) say such models fit the archaeological record poorly; Henrich, Boyd and co-authors replied in the same journal (2016, DOI 10.1073/pnas.1610005113, record confirmed in Crossref, text not read). Specific critiques of the book's group-selection arguments are not verified here.
+
+## What it changes in the map
+It supplies the formal vocabulary for social transmission: biased copying, cultural variants, selection among groups with different norms. Crowd behaviour becomes one fast, visible case of the same copying rules that build traditions over centuries.
+
+## Cards that depend on it
+Planned cards on conformist bias, prestige bias, gene-culture coevolution, cultural group selection and norm spread. Companion source: [[henrich-2016-secret-of-our-success]].
