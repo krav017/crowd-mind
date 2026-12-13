@@ -6,9 +6,10 @@ domain: movements
 event_date: 2018-11-17
 mechanisms: [networked-protest, agenda-setting, riot-escalation, policing-legitimacy]
 sources: [boyer-2020-origins-gilets-jaunes, collectif-2019-gilets-jaunes-survey, baisnee-2021-violence-gilets-jaunes-framing, assemblee-nationale-2021-maintien-ordre, enikolopov-2020-social-media-protest, bennett-2012-connective-action, stott-1998-how-conflict-escalates]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,41 +26,68 @@ review:
     - "The inspectorate 'opened 406 files and closed 206' is now 'took on 406; by its head's account 206 were closed'. The report gives the 206 as testimony and is not consistent on what the 406 covers."
     - "Added the 2,000 injured police and gendarmes as hearing testimony, read in the opened report and now in the note; the list of gaps no longer says officer injuries are absent."
     - "Lesson 3 linked [[homophily]] for a sampling point. That card is about who connects to whom, not about survey samples. Link replaced by the survey note."
+  notes:
+    - "2026-12-13 converted to case procedure 2 by analyst: re-fetched the Boyer, Collectif and Baisnee abstracts on OpenAlex and re-opened the full HTML text of Assembly report 3786 at the verified_via URL; the HTML carries no usable page numbers, so the report is cited by its own section numbers (preface, introduction, I.A.1.c, I.B.2, I.B.2.a, I.C.1.a and footnote 53, III.A.1.a, III.B.1.a, III.B.2.a, annex hearing of 17 December 2020). Every Timeline bullet and Who-moved-first claim now carries a locator and every number names its report. Added from the report: the 52,000 count is the Interior Minister's, from the ministry's monitoring centre (footnote 53); the 2,000 injured officers figure is the same minister's hearing testimony of 17 December 2020, not an unnamed witness; the 406 files are given three ways (all national movements since 2018 with 301 sent on, I.B.2.a; Gilets jaunes since 17 November 2018 with 311 returned, III.A.1.a; 206 closed per the IGPN head, III.B.2.a), now all three named; 3,213 of the 11,203 custody cases in Paris (III.B.1.a); the former Paris police prefect's testimony that no Gilets jaunes contact declared himself (I.A.1.c); 46 hearings September to December 2020 (introduction). Absence claims narrowed to what was read, with searched lists. Added Strongest counter-account: the commission report, which reads violence as driven by violent groups and images that mislead about police conduct. Rival 2 gains the report's own selection testimony (I.A.1.c)."
 ---
 ## Timeline
 
-- Before the study period. Roads move to an 80 km/h speed limit. The date and the roads covered are not in the library; the measure is placed before 17 November only because the study uses it to explain where protest started ([[boyer-2020-origins-gilets-jaunes]]).
-- 17 November 2018. First Saturday of action. Protest is local in form, with roundabout blockades, and national in coverage from day one ([[boyer-2020-origins-gilets-jaunes]]).
-- November 2018 to March 2019. Researchers survey participants on site ([[collectif-2019-gilets-jaunes-survey]]).
-- 17 November 2018 to 12 July 2019. 11,203 people are held in custody. The figure is second-hand, from Amnesty International France ([[assemblee-nationale-2021-maintien-ordre]]).
-- 2018-2019 in total. About 52,000 demonstrations, by the official count in the same report.
-- 20 January 2021. A National Assembly commission of inquiry tables its report.
+The HTML text of [[assemblee-nationale-2021-maintien-ordre]] (the commission report) has no usable page numbers. It is cited by its own section numbers, for example "section I.B.2.a", and by "preface", "introduction" and "annex" for the chair's foreword, the rapporteur's opening and the hearing records.
 
-A witness told the commission that 2,000 police and gendarmes were injured; this is testimony, not an audited count ([[assemblee-nationale-2021-maintien-ordre]]).
+- Before 17 November 2018. Roads move to an 80 km/h speed limit. The Boyer abstract names this change as one of two mobility variables that explain where protest started; it gives no date for the change and no list of roads ([[boyer-2020-origins-gilets-jaunes]], abstract).
+- 17 November 2018. First Saturday of action. Protest is local in form, with roundabout blockades, and national in coverage from day one ([[boyer-2020-origins-gilets-jaunes]], abstract).
+- From 17 November 2018. The police inspectorate takes on Gilets jaunes files. The report gives the count three ways. Section I.B.2.a gives 406 referrals since 2018 for all large national movements, Gilets jaunes and May Day included, of which 301 went to the judicial authority. Section III.A.1.a gives 406 Gilets jaunes files since 17 November 2018, of which 311 were returned to the judicial authority. In section III.B.2.a the inspectorate's head says 206 of the 406 were closed ([[assemblee-nationale-2021-maintien-ordre]], sections I.B.2.a, III.A.1.a, III.B.2.a).
+- November 2018 to March 2019. Researchers survey participants face to face on site ([[collectif-2019-gilets-jaunes-survey]], abstract).
+- November 2018 to June 2019. A field team observes the Saturday marches in Toulouse and studies how journalists cover them ([[baisnee-2021-violence-gilets-jaunes-framing]], abstract).
+- 17 November 2018 to 12 July 2019. The report cites a September 2020 Amnesty International France report for 11,203 people held in custody, 3,213 of them in Paris. The figure is second-hand ([[assemblee-nationale-2021-maintien-ordre]], section III.B.1.a).
+- 2018-2019 in total. About 52,000 Gilets jaunes demonstrations. Per the report's footnote 53, this is the Interior Minister's figure, counting every event logged each day by the ministry's monitoring centre ([[assemblee-nationale-2021-maintien-ordre]], section I.C.1.a, footnote 53).
+- January 2018 to June 2020. Per the report, the gendarmerie recorded 67 complaints of unjustified or excessive force; 23 concerned the Gilets jaunes ([[assemblee-nationale-2021-maintien-ordre]], section I.B.2.a).
+- September to December 2020. The commission holds 46 hearings, per the rapporteur's introduction ([[assemblee-nationale-2021-maintien-ordre]], introduction).
+- 17 December 2020. The Interior Minister tells the commission that the forces handled 52,000 demonstrations and that 2,000 police and gendarmes were injured. This is hearing testimony, not an audited count ([[assemblee-nationale-2021-maintien-ordre]], annex, hearing of 17 December 2020).
+- 20 January 2021. The report is registered at the National Assembly ([[assemblee-nationale-2021-maintien-ordre]], title page).
 
-Not established in the library: turnout on any Saturday, deaths, any count of injured protesters, the fuel-tax trigger, the online petition, the government's concessions and their dates, and when the movement ended.
+The sources read do not give turnout on any Saturday, deaths, the fuel-tax trigger, the online petition, the government's concessions and their dates, or when the movement ended. The report says no precise statistics exist on injured demonstrators (section I.B.2). (searched: [[boyer-2020-origins-gilets-jaunes]], abstract; [[collectif-2019-gilets-jaunes-survey]], abstract; [[baisnee-2021-violence-gilets-jaunes-framing]], abstract; [[assemblee-nationale-2021-maintien-ordre]], preface, introduction, sections I.A to I.C and III.A.1 to III.B.2 read, and a keyword search of the full text for fuel, tax, petition and death)
 
 ## Who moved first
 
-The first movers were places, not named leaders. Mobility explains where protest started. Two variables stand out: the 80 km/h limit and the commuting distance between home and work ([[boyer-2020-origins-gilets-jaunes]]). The opened abstract gives no sign or size. That car-dependent areas moved first is the natural reading, not a verified figure. The people on site were mixed: parts of the working and middle classes, first-time protesters beside experienced activists, with profiles that changed by site and by date of joining ([[collectif-2019-gilets-jaunes-survey]]). No experienced, identified organizers came forward to arrange marches with the authorities ([[assemblee-nationale-2021-maintien-ordre]]). A Facebook group and a nearby roundabout cost little to use. Who created the first groups is not established in the library.
+- The first movers were places, not named leaders. Mobility explains where protest started; the two variables named are the 80 km/h limit and the commuting distance between home and work ([[boyer-2020-origins-gilets-jaunes]], abstract). The abstract gives no sign or size. That car-dependent areas moved first is the natural reading, not a verified figure.
+- Online and street action rose together. Facebook mobilization and roundabout blockades are strongly correlated across areas ([[boyer-2020-origins-gilets-jaunes]], abstract). The abstract does not say which came first in any area.
+- The people on site were mixed: parts of the working and middle classes, first-time protesters beside experienced activists, with profiles that changed by site and by the moment a person joined ([[collectif-2019-gilets-jaunes-survey]], abstract).
+- Nobody stepped forward to negotiate. The chair's foreword names the lack of experienced, identified contacts in the Gilets jaunes as one of two factors that complicated policing ([[assemblee-nationale-2021-maintien-ordre]], preface). The former Paris police prefect told the commission that no Gilets jaunes contact declared himself to the prefecture despite attempts ([[assemblee-nationale-2021-maintien-ordre]], section I.A.1.c). The movement refused to name spokespeople ([[baisnee-2021-violence-gilets-jaunes-framing]], abstract).
+- Who created the first Facebook groups, and in what order the first sites moved, is not in the sources read (searched: [[boyer-2020-origins-gilets-jaunes]], abstract; [[collectif-2019-gilets-jaunes-survey]], abstract; [[baisnee-2021-violence-gilets-jaunes-framing]], abstract; [[assemblee-nationale-2021-maintien-ordre]], preface, sections I.A to I.C, keyword search of the full text for Facebook).
 
 ## Mechanisms that fired
 
-**[[networked-protest]]** (`contested`). The card claims fast gathering without formal organizations, then little capacity to decide or negotiate. Evidence here: Facebook mobilization and roundabout blockades are strongly correlated across areas ([[boyer-2020-origins-gilets-jaunes]]). This is the personalized sharing of [[bennett-2012-connective-action]]. The card needs an existing grievance; the mobility variables point to one, car dependence, as a reading. If the second half of the card held, nobody should have been able to negotiate. That was seen: the state found no organizers to deal with, and the movement refused to name spokespeople ([[baisnee-2021-violence-gilets-jaunes-framing]]). Limit: the result is a correlation between places. The card's one causal estimate comes from Russia in 2011 ([[enikolopov-2020-social-media-protest]]), and its instrument is fragile.
+**[[networked-protest]]** (`contested`). The card claims fast gathering without formal organizations, then little capacity to decide or negotiate. Evidence here: Facebook mobilization and roundabout blockades are strongly correlated across areas ([[boyer-2020-origins-gilets-jaunes]], abstract). This is the personalized sharing of [[bennett-2012-connective-action]]. The card needs an existing grievance; the mobility variables point to one, car dependence, as a reading. If the second half of the card held, nobody should have been able to negotiate. That was seen: the state found no contacts to deal with ([[assemblee-nationale-2021-maintien-ordre]], preface; section I.A.1.c), and the movement refused to name spokespeople ([[baisnee-2021-violence-gilets-jaunes-framing]], abstract). Limit: the Boyer result is a correlation between places. The card's one causal estimate comes from Russia in 2011 ([[enikolopov-2020-social-media-protest]]), and its instrument is fragile.
 
-**[[agenda-setting]]** (`contested`). The card says coverage sets what the public attends to, not what it thinks. Evidence here: coverage centred on protester violence against property, police and journalists. Hardship and police force against demonstrators dropped out of view. The authors trace this to newsroom routine: reporters lean on official sources and spokespeople, and this movement offered none ([[baisnee-2021-violence-gilets-jaunes-framing]]). If the card operated, public attention to violence should rise after the coverage, without a matching shift in opinion of the movement. The library holds no polling series, so this trace is untested.
+**[[agenda-setting]]** (`contested`). The card says coverage sets what the public attends to, not what it thinks. Evidence here: in Toulouse, coverage centred on protester violence against property, police and sometimes journalists. Social hardship and police force against demonstrators dropped out of view. The authors offer newsroom routine as a hypothesis: reporters lean on official sources and spokespeople, and this movement offered none ([[baisnee-2021-violence-gilets-jaunes-framing]], abstract). If the card operated, public attention to violence should rise after the coverage, without a matching shift in opinion of the movement. The case's sources hold no polling series, so this trace is untested.
 
-**[[riot-escalation]]** (`contested`). The card says force applied to a whole mixed crowd unites it against police. The crowd was mixed at the start, which the card requires ([[collectif-2019-gilets-jaunes-survey]]). Force was used and contested: the police inspectorate took on 406 judicial files tied to these protests and, by its head's account, 206 were closed, and 23 of 67 gendarmerie force complaints concerned them ([[assemblee-nationale-2021-maintien-ordre]]). If the card operated, force against whole crowds should come before collective violence, and early opponents of violence should join later, as in the football case of [[stott-1998-how-conflict-escalates]]. Neither order is established in the library. The mechanism is a candidate, not a finding. The card covers one event; this was about 52,000.
+**[[riot-escalation]]** (`contested`). The card says force applied to a whole mixed crowd unites it against police. The crowd was mixed at the start, which the card requires ([[collectif-2019-gilets-jaunes-survey]], abstract). Force was used and contested: the inspectorate took on 406 Gilets jaunes files, of which its head says 206 were closed, and 23 of 67 gendarmerie force complaints concerned the movement ([[assemblee-nationale-2021-maintien-ordre]], sections III.A.1.a, III.B.2.a, I.B.2.a). If the card operated, force against whole crowds should come before collective violence, and early opponents of violence should join later, as in the football case of [[stott-1998-how-conflict-escalates]]. The sources read give neither order (searched: [[assemblee-nationale-2021-maintien-ordre]], sections I.A to I.C, III.A.1 to III.B.2; [[baisnee-2021-violence-gilets-jaunes-framing]], abstract; [[collectif-2019-gilets-jaunes-survey]], abstract). The mechanism is a candidate, not a finding. The card covers one event; by the Interior Minister's count this was about 52,000.
 
-**[[policing-legitimacy]]** (`contested`). The card says people cooperate with police they judge fair, and that the perception link is better supported than any effect of police conduct. Evidence here is indirect. Thousands were held in custody, and the state itself reports that no precise statistics exist on injured demonstrators ([[assemblee-nationale-2021-maintien-ordre]]). Without a count, fairness is hard to show. If the card operated, participants' rating of police fairness should fall over the weeks. No such measure is in the library.
+**[[policing-legitimacy]]** (`contested`). The card says people cooperate with police they judge fair, and that the perception link is better supported than any effect of police conduct. Evidence here is indirect. Per Amnesty International France as cited by the report, 11,203 people were held in custody, and the report states that no precise statistics exist on injured demonstrators ([[assemblee-nationale-2021-maintien-ordre]], sections III.B.1.a, I.B.2). Without a count, fairness is hard to show. If the card operated, participants' rating of police fairness should fall over the weeks. The survey abstract reports no such measure (searched: [[collectif-2019-gilets-jaunes-survey]], abstract; [[assemblee-nationale-2021-maintien-ordre]], sections I.B.2 and III.A.1).
+
+## Strongest counter-account
+
+The commission of inquiry's report is the strongest official account ([[assemblee-nationale-2021-maintien-ordre]]). It reads the period differently from this case.
+
+Where it disagrees:
+- Source of violence. The chair's foreword names violent groups, rioters and black blocs who come to create violence as a main factor that complicated policing ([[assemblee-nationale-2021-maintien-ordre]], preface). Section I.A.2.b reports witnesses who saw violent individuals at marches become more common, more organized and more visible. This puts the cause in a violent minority, not in police-crowd interaction, which is the riot-escalation reading.
+- Police violence. The chair refuses the term police violence as a systemic label, while asking that every unlawful act of force be investigated and prosecuted ([[assemblee-nationale-2021-maintien-ordre]], preface).
+- Images. Where Baisnée and colleagues say coverage hid police force, section I.A.3 says phone video and social media make violence more visible and that images out of context can mislead viewers about police conduct ([[assemblee-nationale-2021-maintien-ordre]], section I.A.3). The two accounts agree that the media shaped the picture and disagree on which way.
+
+Where it agrees:
+- No identified organizers came forward, and the state could not plan marches with them ([[assemblee-nationale-2021-maintien-ordre]], preface; section I.A.1.c).
+- Most demonstrations pass without violence; section I.A.2.b says heavy coverage can suggest the opposite ([[assemblee-nationale-2021-maintien-ordre]], section I.A.2.b).
+- No precise count of injured demonstrators exists, and the large number of complaints shows real tension ([[assemblee-nationale-2021-maintien-ordre]], section I.B.2).
+
+Limit of the counter-account: its figures come from the agencies under review, the custody count is second-hand, and the officer injury figure is the Interior Minister's testimony.
 
 ## Rival explanations
 
-1. **Independent people responding to the same signal.** The speed-limit change was one national signal, and commuting distances were already there. Each could decide alone to stand on the nearest roundabout. Facebook groups would then record the wave, not cause it. A spatial correlation cannot separate the two ([[boyer-2020-origins-gilets-jaunes]]). Verdict: alive, and strong for the first Saturday.
-2. **Selection, not influence.** An on-site survey reaches people who were present and willing to talk. The authors list survey method problems as one of their three topics ([[collectif-2019-gilets-jaunes-survey]]). People ready to fight may have chosen certain marches, and police may have used heavy tactics where they expected trouble. Verdict: alive, untested.
-3. **The popular account: a violent mob.** Protesters did use violence; no source denies it. But the image was selected by coverage routines, and police force got less attention ([[baisnee-2021-violence-gilets-jaunes-framing]]). Verdict: weakened as a description of the whole movement.
-4. **The official account: new protest forms strained lawful policing.** The commission's chair refuses police violence as a systemic label. Its figures come from the agencies under review ([[assemblee-nationale-2021-maintien-ordre]]). Verdict: alive, not independently checked.
-5. **Measurement artefact.** "About 52,000 demonstrations" counts events, not people. It says nothing about turnout.
+1. **Independent people responding to the same signal.** The speed-limit change was one national signal, and commuting distances were already there. Each person could decide alone to stand on the nearest roundabout. Facebook groups would then record the wave, not cause it. A spatial correlation cannot separate the two ([[boyer-2020-origins-gilets-jaunes]], abstract). Verdict: alive, and strong for the first Saturday.
+2. **Selection, not influence.** An on-site survey reaches people who were present and willing to talk. The authors list survey method problems as one of their three topics ([[collectif-2019-gilets-jaunes-survey]], abstract). The commission heard the same kind of story from the other side: the head of a Toulouse traders' federation said that over the weeks those with real demands left and the most radical stayed ([[assemblee-nationale-2021-maintien-ordre]], section I.A.1.c). That is narrowing, not radicalization. It is one witness, not a count. Police may also have used heavy tactics where they expected trouble. Verdict: alive, untested.
+3. **The popular account: a violent mob.** Protesters did use violence; no source in the case denies it. But the image was selected by coverage routines, and police force got less attention ([[baisnee-2021-violence-gilets-jaunes-framing]], abstract). Verdict: weakened as a description of the whole movement.
+4. **The official account: new protest forms and violent groups strained lawful policing.** Set out above under Strongest counter-account. Verdict: alive, not independently checked.
+5. **Measurement artefact.** "About 52,000 demonstrations" counts logged events, per footnote 53 of the report, not people. It says nothing about turnout.
 
 ## What was foreseeable
 
@@ -69,9 +97,9 @@ The first movers were places, not named leaders. Mobility explains where protest
 ## What stayed unpredictable
 
 - The date and the spark. Commuting distances were old; the protest was not.
-- The duration. Nothing in the library predicted months of Saturdays.
+- The duration. Nothing in the case's sources predicted months of Saturdays.
 - Where and when marches turned violent.
-- The outcome. The library holds no source on what the movement won.
+- The outcome. The sources read say nothing on what the movement won (searched: [[boyer-2020-origins-gilets-jaunes]], abstract; [[collectif-2019-gilets-jaunes-survey]], abstract; [[baisnee-2021-violence-gilets-jaunes-framing]], abstract; [[assemblee-nationale-2021-maintien-ordre]], preface and sections I.A to I.C).
 
 ## Lessons
 
@@ -80,13 +108,14 @@ The first movers were places, not named leaders. Mobility explains where protest
 3. Any statement about who the protesters were needs a date and a place. A single portrait is a sampling artefact ([[collectif-2019-gilets-jaunes-survey]]).
 4. Do not assign escalation to police or to protesters without the order of events ([[riot-escalation]]; [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`).
 5. When the state has no count of injured demonstrators, neither side's account of force can be checked ([[policing-legitimacy]]).
+6. Name who made each official number. Here the event count and the officer injury count both come from the Interior Minister.
 
 ## Sources
 
-- [[boyer-2020-origins-gilets-jaunes]]: start date, Facebook-roundabout correlation, mobility correlates; area-level only.
-- [[collectif-2019-gilets-jaunes-survey]]: on-site profile of participants; no sample size or percentages verified.
-- [[baisnee-2021-violence-gilets-jaunes-framing]]: how coverage selected violence; one city, qualitative.
-- [[assemblee-nationale-2021-maintien-ordre]]: official counts; a political document.
+- [[boyer-2020-origins-gilets-jaunes]]: start date, Facebook-roundabout correlation, mobility correlates; area-level only; abstract read.
+- [[collectif-2019-gilets-jaunes-survey]]: on-site profile of participants; no sample size or percentages verified; abstract read.
+- [[baisnee-2021-violence-gilets-jaunes-framing]]: how coverage selected violence; one city, qualitative; abstract read.
+- [[assemblee-nationale-2021-maintien-ordre]]: official counts and the strongest counter-account; a political document; HTML text read by section.
 - [[enikolopov-2020-social-media-protest]]: causal estimate from Russia; not about France.
 - [[bennett-2012-connective-action]]: theory of connective action; no data.
 - [[stott-1998-how-conflict-escalates]]: police-crowd escalation; mechanism only.
