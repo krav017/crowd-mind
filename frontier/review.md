@@ -295,8 +295,8 @@ Every open hypothesis file in `frontier/`. Status is the file's review status on
 
 | hypothesis | one line | decisive test | status |
 |---|---|---|---|
-| [[hypothesis-ai-persuasion-attention-cap]] | A labelled, optional AI message moves those offered it by under half the forced-reading shift | Four-arm panel experiment: forced, optional labelled, optional unlabelled, control | verified |
-| [[hypothesis-ai-persuasion-edge-fades]] | The AI edge over trained human persuaders is gone by week 4 of weekly chats | Two arms, same persuader for four weeks; arm-by-week interaction | verified |
+| [[hypothesis-ai-persuasion-attention-cap]] | A labelled, optional AI message moves those offered it by under half the forced-reading shift | Four-arm panel experiment: forced, optional labelled, optional unlabelled, control | draft (reopened after red-team) |
+| [[hypothesis-ai-persuasion-edge-fades]] | The AI edge over trained human persuaders is gone by week 4 of weekly chats | Two arms, same persuader for four weeks; arm-by-week interaction | draft (reopened after red-team) |
 | [[hypothesis-blind-first-forecast-gain]] | Hiding others' forecasts until a first entry lowers consensus error outside earnings | Platform questions randomized to blind-first or open display | draft (reopened after red-team) |
 | [[hypothesis-exchange-helps-mean-hurts-vote]] | Exchange lowers mean error but raises wrong votes where the first majority is wrong | Outside-lab replication of the Becker design with preset thresholds | draft (reopened after red-team) |
 | [[hypothesis-fact-check-selection-spread-gap]] | At 7 days, the false-over-true reshare edge is larger in fact-checker-chosen posts than in blind-labelled posts drawn at posting time, and under 10% within author in the drawn posts | Blind labels on about 28,000 posts from a random author panel over 6 months, against all professionally checked posts | verified |
@@ -316,7 +316,7 @@ Every open hypothesis file in `frontier/`. Status is the file's review status on
 | [[hypothesis-staff-guidance-cuts-delay]] | Staff on the floor start people moving sooner than the same script over a speaker | Cluster-randomized drills: alarm, recorded announcement, staff | draft (reopened after red-team) |
 | [[hypothesis-stockpiling-follows-announcements]] | Two thirds of 2020 excess buying of storable goods fell in the 10 days after announcements; shelf coverage added little | Event study on scanner data, 100 or more regions, travel restrictions as placebo | verified |
 | [[hypothesis-superspreader-supply-substitution]] | On desktop X, heavy consumers replace at least a quarter of hidden top-originator exposure from other low-credibility accounts in weeks 7 and 8, partly through new follows or search | Extension hides the top 1,000 originators for 8 weeks against an equal random-hide arm, about 2,190 enrolled | verified |
-| [[hypothesis-synthetic-majority-perception]] | Undisclosed AI personas at 25% raise the perceived majority 10 points, private views under half that | Consented, debriefed experiment in 120 closed forums | verified |
+| [[hypothesis-synthetic-majority-perception]] | Undisclosed AI personas at 25% raise the perceived majority 10 points, private views under half that | Consented, debriefed experiment in 120 closed forums | draft (reopened after red-team) |
 | [[hypothesis-tic-wave-recedes-with-restrictions]] | Tics in English girls aged 12 to 18 peaked within a year after July 2021 and halved by 2024 while video views held | Interrupted time series in the primary-care database, young boys as control | verified |
 | [[hypothesis-warning-to-stop-interval]] | Minutes from first distress signal to stopped inflow predict deaths better than attendance | Blind case-control coding of 20 fatal incidents and 20 near misses | draft (reopened after red-team) |
 
