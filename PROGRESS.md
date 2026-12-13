@@ -4,7 +4,7 @@
 
 ## Next action
 
-Phase 1: librarian verifies every core-50, bench and frontier seed source and writes its source note; theorist drafts `mind/` version 1. Then run the phase 1 gate.
+Phase 1: finish the skeptic check on the last four source batches (A, F, G2, N2), then close the phase 1 gate. Phase 2 runs in parallel: 66 claims in 14 groups (librarian sources, skeptic grades, librarian countersigns); the orchestrator writes `ledger/changelog.md` from the reported grade changes. Any claim file with `status: draft` still needs its countersign.
 
 ## Gates
 
@@ -23,7 +23,25 @@ Phase 1: librarian verifies every core-50, bench and frontier seed source and wr
 ## Counts
 
 <!-- STATS:START -->
-No content yet.
+| type | total | draft | reviewed | verified | target |
+|---|---|---|---|---|---|
+| model-card | 0 | 0 | 0 | 0 | 80 |
+| source-note (core-50 + bench) | 76 | 0 | 0 | 76 | 66 |
+| source-note (frontier-2020s) | 9 | 0 | 0 | 9 | 60 |
+| claim | 0 | 0 | 0 | 0 | 60 |
+| case | 0 | 0 | 0 | 0 | 40 |
+| playbook | 12 | 12 | 0 | 0 | 12 |
+| simulation | 0 | 0 | 0 | 0 | 3 |
+| exam question | 0 | 0 | 0 | 0 | 100 |
+| synthesis | 0 | 0 | 0 | 0 | 1 |
+
+source-note (core-50 + bench): 76 with the source itself confirmed (`verified: true`).
+
+source-note (frontier-2020s): 9 with the source itself confirmed (`verified: true`).
+
+Cards per branch: 1: 0, 2: 0, 3: 0, 4: 0, 5: 0, 6: 0, 7: 0, 8: 0
+Claim grades: none
+Forecasts: 0 logged, 0 resolved
 <!-- STATS:END -->
 
 ## Blockers
@@ -33,3 +51,4 @@ None. (A first push was rejected for missing GitHub access; fixed by the owner t
 ## Session log
 
 - 2026-12-13: Phase 0. Tree, READMEs, `CLAUDE.md`, five agents, five commands, templates, three tools. Validator clean.
+- 2026-12-13: Phase 1. 85 seed source notes written, 56 skeptic-signed; `mind/` v1 (9 files, 12 playbooks) drafted; Le Bon and Mackay open texts added. Phase 2 started.
