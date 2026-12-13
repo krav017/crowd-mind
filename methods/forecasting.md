@@ -15,6 +15,8 @@ review:
   notes:
     - "worked Brier example recomputed: 0.04 + 0.09 + 0.81 = 0.94, mean 0.3133"
     - "section 9 compared with tools/score_forecasts.py: seven columns, ten bins and the 0.25 baseline match the code"
+  fixes:
+    - "2026-12-13 skeptic recheck (file owned by the modeler, author_agent unchanged): section 7 said exchange-after-first-estimates-helps is graded solid. The ledger claim is contested. Label corrected to contested, and the sentence now states the claim's split: averaged peer estimates keep strong support (Becker 2019 preregistered with internal replication, plus Jayles 2017), while small-group discussion rests on Navajas 2018 alone. Mechanical fix; no other grade in the file changed (script check of every grade label against its card or claim)."
 ---
 # Forecasting: probability forecasts for crowd events
 
@@ -116,7 +118,7 @@ Miscalibration can run the other way. The Mandel analysts were mostly underconfi
 
 **Aggregation.** Pooling several forecasts cancels part of the personal error. See [[wisdom-of-crowds]], graded contested.
 
-- Collect a private first number from each forecaster before any discussion. [[exchange-after-first-estimates-helps]] is graded solid for numeric questions with a true answer.
+- Collect a private first number from each forecaster before any discussion. [[exchange-after-first-estimates-helps]] is graded contested for numeric questions with a true answer. Exchange of averaged peer estimates after a private first answer has strong support. Small-group discussion rests on one study.
 - Shared errors do not cancel. If everyone read the same headline, the average inherits its bias.
 - Visible earlier answers can lock in an error. In [[frey-2021-sequential-wisdom]], majorities were wrong more often when people chose in sequence with earlier choices visible.
 - Weighting helps when a track record exists. In [[himmelstein-2021-forecasting-forecaster-accuracy]], measured skill improved weighted crowd aggregates.
