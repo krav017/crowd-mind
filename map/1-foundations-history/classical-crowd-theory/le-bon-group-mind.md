@@ -17,6 +17,8 @@ review:
     - "re-fetched abstracts of postmes-1998 and reicher-1984; 60 studies and the bounded-action reading match"
     - "counter-evidence is fair: the card states that the critics disagree, that the Reicher and Postmes lines are not independent, and that a minority defence of Le Bon exists"
     - "no fixes needed"
+    - "red-team re-audit 2026-12-13, verdict minor: all seven notes opened; abstracts of postmes-1998 and reicher-1984 re-fetched at OpenAlex; the Allport Bastille passage and the group fallacy heading read in the Internet Archive text. One wording fix: the Reicher abstract speaks of limits of crowd action, not targets"
+    - "second red-team pass 2026-12-13: the five mechanism steps and the jury, voter and parliament chapters checked against the Project Gutenberg text; abstracts of drury-2026 (OpenAlex) and dezecache-2015 (PubMed) re-fetched; an unsourced sentence about press accounts removed from the real example"
 last_checked: 2026-12-13
 glossary:
   group mind: "Le Bon's supposed single collective mind that replaces the minds of crowd members."
@@ -48,7 +50,7 @@ This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. No step was
 ## Best counter-evidence
 - [[allport-1924-social-psychology]]: rejected the crowd mind as a "group fallacy" within 30 years. Only individuals have minds. This is argument, not crowd data.
 - [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Recorded behaviour is purposive and varied. See [[mcphail-critique]].
-- [[reicher-1984-st-pauls]]: a field study of one riot. Participation and targets both had socially patterned limits. A mindless crowd would not show them. One qualitative case, by a proponent of the rival theory.
+- [[reicher-1984-st-pauls]]: a field study of one riot. Participation and crowd action both had socially patterned limits. A mindless crowd would not show them. One qualitative case, by a proponent of the rival theory.
 - [[postmes-1998-deindividuation]]: a meta-analysis of 60 studies. Anonymity and group immersion did not produce general norm-breaking. People followed the local norm more closely. Its authors co-wrote the rival model with Reicher, so it is not an independent line from the riot study.
 - [[dezecache-2015-contagion-limits]]: an opinion article arguing that the contagion model of emotion has limits.
 - [[drury-2026-psychology-crowd-behavior]]: a current review that explains crowd conduct by shared identity. Written by an advocate of that view.
@@ -61,7 +63,7 @@ This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. No step was
 - Observer bias: Le Bon wrote to advise elites who feared crowds. A hostile observer sees unity and madness where a count of acts shows variety.
 
 ## Real example
-The St Pauls riot, Bristol, April 1980. Press accounts could describe a mob out of control. [[reicher-1984-st-pauls]] found bounded participation and patterned action: the crowd did some things and left others undone. Le Bon's model predicts indiscriminate spread. The study reads the limits as the mark of a shared identity. That reading is one author's, and the ledger holds the positive account as contested. The negative finding, that the action had limits, is what counts against Le Bon.
+The St Pauls riot, Bristol, April 1980. [[reicher-1984-st-pauls]] found bounded participation and patterned action: the crowd did some things and left others undone. Le Bon's model predicts indiscriminate spread. The study reads the limits as the mark of a shared identity. That reading is one author's, and the ledger holds the positive account as contested. The negative finding, that the action had limits, is what counts against Le Bon.
 
 ## How to use it
 Use it as a detector of bad analysis, not as a tool.

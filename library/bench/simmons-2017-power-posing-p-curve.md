@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+    - "red-team 2026-12-13: two findings reworded away from a ten-word run shared with the abstract; no change of content"
 ---
 ## Thesis
 The studies offered in defence of power posing look exactly as they would if the true effect were zero and only significant results were reported.
@@ -33,8 +34,8 @@ A p-curve analysis, abstract read via OpenAlex. P-curve examines the spread of s
 ## Key findings
 - The original experiment had 42 participants.
 - The p-value distribution of the 33 studies could not be told apart from the pattern expected with an average effect of zero plus selective reporting.
-- The authors conclude the evidence is too weak to justify a search for moderators.
-- They also say it is too weak to justify advising people to power pose.
+- The authors conclude that hunting for moderators is premature on evidence this thin.
+- They also say it does not support advising people to power pose.
 - They leave open that better-powered work could find something.
 
 ## Replication and critique

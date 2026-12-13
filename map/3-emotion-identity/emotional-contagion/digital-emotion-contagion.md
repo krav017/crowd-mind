@@ -14,6 +14,14 @@ glossary:
   digital emotion contagion: People who see emotion expressed on digital media come to express more similar emotion themselves.
   expression versus experience: The gap between the emotional words a person posts and what the person feels.
   mediated contagion: Transfer in which a ranking system chooses which expressions each user sees.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: abstracts of Kramer 2014, Ferrara 2015, Kross 2019 and Coviello 2014 re-fetched on OpenAlex; numbers match"
+    - "689,003 is not in the Kramer abstract. Confirmed in the significance statement at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4066473&retmode=xml"
+    - "Community management line stated an untested effect as fact; marked as an extrapolation."
+    - "The only randomized test narrowed to the only randomized test in the library; no opened source supports the universal. Rosenbusch 2019, Panger 2015 (OpenAlex) and Goldenberg 2020 (PubMed) abstracts also re-fetched; they match."
 ---
 ## Claim
 Seeing emotional posts in a feed shifts the emotional tone of what a user posts next by a small amount; whether it shifts what the user feels is not shown.
@@ -34,7 +42,7 @@ Step 4 is observed. Its cause is open: changed mood, re-judged events ([[emotion
 - Nothing here shows real-time synchrony or intensity like a physical gathering. See [[parasocial-crowds-synchronize-like-physical-ones]], graded hypothesis.
 
 ## Evidence
-- The only randomized test. Facebook lowered the share of positive or negative posts in the News Feeds of 689,003 users. With fewer positive posts, users wrote fewer positive and more negative words, and the reverse. No effect size is verified. The sample size is from the paper's significance statement as recorded in [[goldenberg-2020-digital-emotion-contagion]]. [[kramer-2014-facebook-emotional-contagion]]
+- The only randomized test in the library. Facebook lowered the share of positive or negative posts in the News Feeds of 689,003 users. With fewer positive posts, users wrote fewer positive and more negative words, and the reverse. No effect size is verified. The sample size is from the paper's significance statement as recorded in [[goldenberg-2020-digital-emotion-contagion]]. [[kramer-2014-facebook-emotional-contagion]]
 - A natural experiment. Rain in a user's city changed the tone of that user's status updates, and also of friends' updates in dry cities. About one to two further people were affected for each person affected directly. It shares an author and a data source, Facebook's internal data, with the experiment: one group. [[coviello-2014-detecting-emotional-contagion]]
 - Twitter, observational, one week in September 2014. Negative posts followed exposure to 4.34% more negative content than baseline. Positive posts followed 4.50% more positive content. [[ferrara-2015-measuring-emotional-contagion]]
 - YouTube, observational, 2,083 vlogs from 110 vloggers. The emotion in a given video predicted emotion in its comments. So did the channel's usual tone, read as homophily. [[rosenbusch-2019-emotion-transfer-youtube]]
@@ -59,7 +67,7 @@ The Facebook News Feed experiment, published in 2014. The platform changed the f
 
 ## How to use it
 - Marketing: the tone of a brand's posts raises the probability of replies in a matching tone. That is a change in conversation, not proof of changed feelings or sales. Use real content only.
-- Community management: early replies set a thread's tone. Honest, calm first responses make calm follow-ups more likely.
+- Community management: if later posts drift toward the tone of earlier ones, honest, calm first responses should make calm follow-ups somewhat more likely. This is an extrapolation from feed studies, not a tested result.
 - Trading: text-based mood indexes count emotional words. Word counts are a poor proxy for feeling, and shared news moves both posts and prices. See [[sentiment-measures]]. This is a caution about a measure, not a signal.
 
 ## How it fails or backfires

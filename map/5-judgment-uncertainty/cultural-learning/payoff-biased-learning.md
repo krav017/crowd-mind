@@ -22,6 +22,7 @@ review:
     - "Abstracts of McElreath 2008 (Crossref, OpenAlex), Molleman 2014 (PubMed) and Schlag 1998 (RePEc) re-fetched. The only number, 237, traces to the Deffner abstract."
     - "Fix: one boundary bullet credited payoff copying with a finding that Morgan 2012 and Atkisson 2012 report for social learning in general. Sentence corrected."
     - "Fix: 'virtual' removed from the real example; the opened abstract does not say it."
+    - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) Mechanism step 6 gave an order, payoffs first and frequency second, that the McElreath abstract does not state. Order removed. (2) A boundary bullet asserted that learners fall back on counts or prestige with no source. Marked as an inference. Abstracts of McElreath 2008, Molleman 2014, Schlag 1998, Atkisson 2012, Morgan 2012 and Deffner 2020 re-fetched; the real example matches the Atkisson abstract. Two more fixes in the same pass. (3) 'laboratory' removed from the Molleman bullet; the abstract says only that the work is experimental. (4) The Watson 2021 small-effect result, recorded in the Schlag note and re-opened on OpenAlex, was missing from the counter-evidence; added."
     - "Not in the library yet: Watson et al. 2021 (DOI 10.3390/g12040089) supports payoff bias but calls the effect small, and Mesoudi 2011 (DOI 10.1016/j.evolhumbehav.2010.12.001) says by its title that payoff copying is underused. Request to librarian for source notes."
     - "Request to skeptic and librarian: a ledger claim specific to payoff-biased learning. No buy or sell instruction; return chasing is described as a mechanism only."
 ---
@@ -34,10 +35,10 @@ Some people choose what to copy by the results they see others get, and when man
 3. The learner compares. If the other did better, the learner may switch.
 4. In the formal rule, the chance of switching grows in step with the payoff gap. The learner never copies a worse performer [[schlag-1998-why-imitate]].
 5. Across a population, options that pay more gain users each round. The aggregate moves approximately like the replicator dynamic, the way fitter types spread under selection [[schlag-1998-why-imitate]].
-6. In practice people often layer rules: payoffs first, how common an option is second [[mcelreath-2008-payoff-frequency-strategies]].
+6. In practice people often layer rules, using both the average payoffs they observe and how common an option is [[mcelreath-2008-payoff-frequency-strategies]]. The opened abstract does not say which comes first.
 
 ## Boundary conditions
-- Payoffs must be visible and comparable. Hidden or delayed results switch the rule off, and learners fall back on counts or prestige. See [[conformist-transmission]] and [[prestige-bias]].
+- Payoffs must be visible and comparable. With hidden or delayed results the rule has nothing to work on. Learners then have only other cues, such as counts or prestige. This follows from the rule's definition; no source in the library tests it. See [[conformist-transmission]] and [[prestige-bias]].
 - Observed payoffs must reflect the option, not luck. With noisy payoffs and few observations, the rule chases lucky outcomes.
 - Not universal. A recognisable group of people disregards payoffs and watches only behaviour, and keeps that style across contexts [[molleman-2014-learning-strategy-differences]].
 - Social information in general is used more when the learner's own results are poor and when learning alone is costly [[morgan-2012-social-learning]], [[atkisson-2012-prestige-arrowheads]]. Neither abstract isolates payoff copying on this point.
@@ -45,7 +46,7 @@ Some people choose what to copy by the results they see others get, and when man
 ## Evidence
 - [[schlag-1998-why-imitate]]: mathematical theory from economics. Among limited-memory rules that improve expected payoffs under any payoff distribution, proportional imitation of better performers is the best. These are proofs, not measurements.
 - [[mcelreath-2008-payoff-frequency-strategies]]: an evolutionary model plus a group experiment in which social information came from the participants' own choices. Most participants appeared to use a layered strategy drawing on average observed payoffs and on frequencies.
-- [[molleman-2014-learning-strategy-differences]]: laboratory experiments from an independent lab. Payoff-based learners attended to peers' success. Decision-based learners did not.
+- [[molleman-2014-learning-strategy-differences]]: experiments from an independent lab. Payoff-based learners attended to peers' success. Decision-based learners did not.
 - [[morgan-2012-social-learning]]: use of social information depended on how well the subject and the demonstrators had performed, in the adaptive direction.
 - [[deffner-2020-dynamic-social-learning]]: preregistered, 237 participants. After a change, people gave more weight to experienced group members. Experience is a proxy for success, so this is indirect support.
 
@@ -55,6 +56,7 @@ McElreath and Molleman are independent labs, but each is a single primary study.
 - [[molleman-2014-learning-strategy-differences]]: some people ignored payoff information that was available to them. Payoff copying is a strategy of some, not a human constant.
 - [[atkisson-2012-prestige-arrowheads]]: participants used a prestige cue as much as a success cue although the success cue was the more useful one in that task. People underuse payoff information.
 - [[mcelreath-2008-payoff-frequency-strategies]]: pure payoff copying was not the modal strategy; most mixed in frequency information.
+- Size. An online social dilemma experiment (Watson and colleagues 2021) found payoff bias but called the effect small next to people's general tendency to cooperate. It has no source note yet; it is recorded in the replication section of [[schlag-1998-why-imitate]].
 
 ## Rival explanations
 - Independent people responding to the same signal. Each person learns from their own trials that an option pays. All converge without watching anyone.

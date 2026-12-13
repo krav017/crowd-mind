@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: 'unrepresentative laboratory samples' changed to match the abstract, which speaks of educated laboratory samples"
 ---
 ## Thesis
 Loss aversion is real but not constant. It shrinks with knowledge and experience and grows with age, which fits the view that people construct preferences on the spot when they know little.
@@ -30,7 +35,7 @@ Five samples with a combined N of 17,720, per the abstract. The studies measured
 - More domain knowledge and more experience went with lower loss aversion.
 - Car buyers who knew more about one attribute, such as fuel economy, were less loss averse for that attribute only.
 - Older consumers were more loss averse across measures and studies.
-- The authors reject the claims that loss aversion is a fallacy or is fully explained by status quo bias, risk aversion or unrepresentative laboratory samples.
+- The authors reject the claims that loss aversion is a fallacy or is fully explained by status quo bias, risk aversion or the educated samples common in laboratory studies.
 
 ## Replication and critique
 No retraction (OpenAlex). The paper is a direct answer to [[gal-2018-loss-of-loss-aversion]]. It was challenged in turn by [[zeif-2022-loss-aversion-small-losses]], which replicated the results in the original task but found no loss aversion for small amounts after removing asymmetries in the size and order of gains and losses. So the measured coefficient depends on how the task is laid out. The moderator results are correlational.

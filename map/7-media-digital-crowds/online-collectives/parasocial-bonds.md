@@ -21,6 +21,8 @@ review:
     - "Grade contested confirmed. One meta-analysis of mostly cross-sectional surveys, a measurement critique that undercuts the main scale, and open direction of cause. The 1956 essay is framed as history."
     - "Abstracts of Tukachinsky 2020 and Dibble 2016 re-fetched; k = 120, N = 383 and every stated finding match. 62,114 and 144 match their verified notes."
     - "Fix: step 4 stated reduced scrutiny as fact; softened, since no cited source tests it."
+    - "Red-team re-audit 2026-12-13: abstracts of Tukachinsky 2020, Dibble 2016, Wolf 2025, Garcia 2019 and Mueller-Vahl 2022 re-fetched on OpenAlex. Fix: the boundary line called the pooled studies mostly cross-sectional surveys; the abstract does not state the design mix, so the line now says only what was read."
+    - "Red-team re-audit 2026-12-13, second fix: the real example said the patients' movements and phrases matched the creator's and that patients shared no school or town. The abstract says the behaviours were similar or identical, names the creator as index case, and says spread is not restricted to places. Reworded to that."
     - "The card does not out-grade the ledger hypothesis parasocial-crowds-synchronize-like-physical-ones and says so."
 ---
 ## Claim
@@ -36,7 +38,7 @@ Audience members form one-sided bonds with media figures by the same routes that
 7. The figure can then start a shared reaction: a purchase, a mood, a copied behaviour.
 
 ## Boundary conditions
-- The pooled evidence is mostly cross-sectional surveys. It shows correlation.
+- The pooled evidence is reported as correlations. The abstract does not give the mix of study designs, so the share of cross-sectional surveys is not verified.
 - Many studies used a scale that captures liking, not the felt exchange.
 - The bond is with one figure. It does not by itself tie viewers to each other.
 - Watching the same screen in silence did not create bonding in the one direct test.
@@ -64,7 +66,7 @@ Audience members form one-sided bonds with media figures by the same routes that
 - Compensation for loneliness. This popular rival is not supported by the pooled evidence.
 
 ## Real example
-In Germany, clinicians at a Tourette clinic saw teenagers with tic-like movements and phrases that matched those of one very popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). The patients did not share a school or town. Their common link was the figure. The case shows the hub-and-audience shape of a parasocial crowd. It is disputed as proof of cause; see [[social-media-induced-illness]].
+In Germany, clinicians reported teenagers with similar or identical Tourette-like behaviours and traced the outbreak to one very popular YouTube creator as the index case ([[mueller-vahl-2022-social-media-illness]]). The spread was not tied to one school or town. The authors name the creator as the common link. The case shows the hub-and-audience shape of a parasocial crowd. It is disputed as proof of cause; see [[social-media-induced-illness]].
 
 ## How to use it
 - Marketing: a figure with a long-standing audience can carry a message further than reach numbers suggest. The link is correlational. Disclose paid ties and use real claims. A faked intimacy or a hidden sponsorship is out of scope.

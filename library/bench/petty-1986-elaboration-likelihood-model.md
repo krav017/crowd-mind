@@ -24,17 +24,18 @@ review:
   checks:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, and pages match; no retraction flag. Neither record carries a volume or an abstract, as the note says."
     - "Companion chapter doi 10.1007/978-1-4612-4964-1_1 and the unimodel doi 10.1207/s15327965pl100201 (Kruglanski and Thompson 1999) both resolve at Crossref. evidence_type theory is honest. No numbers in the note."
+    - "Red-team pass 2026-12-13: Crossref and OpenAlex re-fetched, metadata match. The two route bullets match the Semantic Scholar machine summary. Crossref and OpenAlex carry no abstract for the companion chapter and the publisher page was not reachable, so the bullet that described its content was removed as untraced."
+    - "Second red-team pass 2026-12-13: Crossref, OpenAlex and the Semantic Scholar record re-fetched; metadata match, machine summary supports the two Key findings bullets. Minor fix: the Method now states that the route definitions in the Thesis were not read in the chapter."
 ---
 ## Thesis
 Persuasion runs along two routes. On the central route people weigh the arguments. On the peripheral route they rely on simple cues. Which route dominates depends on how likely the person is to think the message through, called elaboration likelihood.
 
 ## Method
-A long theory chapter, pages 123 to 205, that organises the authors' earlier experiments into one model. The record was confirmed at Crossref and OpenAlex. Neither record gives a volume number, so none is stated. No abstract is deposited. A machine summary on Semantic Scholar was read, as was the abstract of the companion book chapter from the same year (doi 10.1007/978-1-4612-4964-1_1). The full text was not read.
+A long theory chapter, pages 123 to 205, that organises the authors' earlier experiments into one model. The record was confirmed at Crossref and OpenAlex. Neither record gives a volume number, so none is stated. No abstract is deposited. A machine summary on Semantic Scholar was read. A companion book chapter from the same year exists (doi 10.1007/978-1-4612-4964-1_1, confirmed at Crossref); its abstract could not be re-opened at the red-team pass, so nothing is attributed to it. The full text was not read. The description of the two routes in the Thesis is the standard statement of the model, consistent with the abstract of [[carpenter-2014-elm-argument-quality-meta]]; it was not read in the chapter itself. That the chapter draws on the authors' earlier experiments is likewise not from an opened page.
 
 ## Key findings
 - The chapter sets out two basic routes to persuasion.
 - It reviews many variables that raise or lower elaboration likelihood and so select the route.
-- The companion chapter asks whether message substance or speaker appearance decides effectiveness, and whether changes last and guide behaviour.
 - No effect sizes are recorded: none were read.
 
 ## Replication and critique

@@ -26,6 +26,8 @@ review:
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "12 companies, 1980-2002 and almost 10% a year confirmed in the OpenAlex abstract"
     - "removed an unverified statement of the Froot and Dabora 1999 result (record confirmed, abstract not opened)"
+  redteam:
+    - "red-team 2026-12-13: record re-fetched at OpenAlex and Crossref; 12 companies, 1980-2002 and almost 10% confirmed; two bullets reworded because they still ran verbatim with the abstract"
 ---
 ## Thesis
 Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.
@@ -36,9 +38,9 @@ The authors study 12 dual-listed companies from 1980 to 2002. They test simple t
 ## Key findings
 - Simple rules yield abnormal returns of up to almost 10% a year after the adjustments.
 - Arbitrageurs cannot know when prices will converge.
-- Deviations from parity are very volatile.
+- The gap between the twin prices swings a lot.
 - The trade's returns swing widely for reasons specific to each pair, and big losses are frequent.
-- The authors conclude these features are likely to impede arbitrage.
+- The authors conclude these features probably hold arbitrageurs back.
 
 ## Replication and critique
 - No retraction (OpenAlex record).

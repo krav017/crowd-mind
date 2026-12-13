@@ -22,6 +22,7 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
+    - "red-team 2026-12-13: reworded three passages that tracked the abstract"
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "removed an untraceable statement that many pooled studies were label-only designs; the abstract does not give that share"
 ---
@@ -29,16 +30,16 @@ review:
 Across experiments that compare an AI source with a human source, the two persuade about equally.
 
 ## Method
-A meta-analysis of 121 randomized experiments, total N = 53,977. Each study compared AI and human agency on persuasion outcomes: perceptions, attitudes, intentions and behaviours. The AI agents covered many roles, such as virtual assistants, robot journalists and AI doctors. Abstract read at Crossref.
+A meta-analysis of 121 randomized experiments, total N = 53,977. Each study compared AI and human agency on persuasion outcomes: perceptions, attitudes, intentions and behaviours. The AI agents filled many roles; the abstract names assistants, journalists and doctors as examples. Abstract read at Crossref.
 
 ## Key findings
-- Overall, AI agents were as persuasive as humans.
-- AI was less effective than humans at shaping behavioural intentions.
+- Pooled over all outcomes, AI and human sources persuaded equally.
+- On behavioural intentions alone, humans did better than AI.
 - No significant difference for perceptions, attitudes or actual behaviour.
 - Results varied by the AI's role, direction of communication, setting and demographics.
 
 ## Replication and critique
-No correction listed at Crossref (checked 2026-12-13). The scope is the main limit. The paper went online in August 2023, so its studies mostly predate current large language models. The abstract describes AI agents in roles such as virtual assistants, robot journalists and AI doctors. A comparison of that kind tests who the source is said to be, not the writing ability of a language model. How many of the 121 experiments used a label-only design was not read. The paper is therefore weak evidence about what GPT-4-class systems can do. The later meta-analysis restricted to language models, [[holbling-2025-llm-persuasion-meta-analysis]], reaches the same parity conclusion from 7 studies.
+No correction listed at Crossref (checked 2026-12-13). The scope is the main limit. The paper went online in August 2023, so its studies mostly predate current large language models. A comparison of agents in such roles tests who the source is said to be, not the writing ability of a language model. How many of the 121 experiments used a label-only design was not read. The paper is therefore weak evidence about what GPT-4-class systems can do. The later meta-analysis restricted to language models, [[holbling-2025-llm-persuasion-meta-analysis]], reaches the same parity conclusion from 7 studies.
 
 ## What it changes in the map
 It sets the base rate: people do not discount a message much for coming from a machine. That removes one expected brake on AI persuasion.

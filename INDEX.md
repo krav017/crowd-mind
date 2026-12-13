@@ -1322,15 +1322,22 @@ Map of every note, by branch and by type. Links are file slugs.
 ### Frontier (0)
 
 
-### Methods (0)
+### Methods (6)
 
+- [[computational-social-science]] · Computational social science: reading studies built on platform data
+- [[evidence-literacy]] · Evidence literacy: how to judge a crowd-psychology study
+- [[fieldwork]] · Fieldwork: how crowds are studied on the ground
+- [[forecasting]] · Forecasting: probability forecasts for crowd events
+- [[networks]] · Networks: the concepts, the measures and the usual errors
+- [[simulation]] · Simulation: what agent-based models can and cannot show
 
 ### Simulations (0)
 
 
-### Forecasts (1)
+### Forecasts (2)
 
-- [[calibration]] · Calibration
+- [[calibration]] · Forecast calibration report
+- [[reasoning-2026-12]] · Reasoning for the December 2026 seed forecasts
 
 ### Applications (0)
 

@@ -23,6 +23,7 @@ review:
     - "Abstracts of Amsalem 2020, Chong 2007, Tversky 1981, Kalla 2018 and Coppock 2020 re-fetched on OpenAlex. 138 experiments, 40 plus 9 field experiments, 59 experiments, 49 advertisements and 34,000 people all match. 4,098 participants, 19 countries and 94% trace to the verified prospect theory note."
     - "Fix 1: the evidence-gap bullet was out of date after the Tversky note gained the reappraisal. Replaced with a heterogeneity bullet that cites it (d = 0.52 read in the opened abstract)."
     - "Fix 2: one sentence added to the grade line saying the meta-analysis probably pools the Chong and Druckman experiments."
+    - "Red-team re-audit 2026-12-13, verdict fail, fixed in place; grade solid kept. (1) The grade line said three independent teams agree on the bounded claim. They do not: the 1981 paper tests neither limit and the behaviour limit rests on one meta-analysis. Rewritten to say which leg has which support. (2) The Coppock study is 59 survey experiments, not field experiments; the bullet label and this block had called both field results. Relabelled. (3) Two statements about timing (largest effects and most outcomes measured minutes after exposure) trace to no opened page. Replaced with what is known. (4) The Ruggeri 2020 result ran nine words in step with its abstract. Reworded. (5) The real example gives disease-problem details that are not in the opened 1981 abstract; they were confirmed on the Wikipedia page for the framing effect, opened 2026-12-13. Abstracts of Amsalem 2020, Chong 2007, Tversky 1981, Steiger 2018, Ruggeri 2020 (PubMed), Kalla 2018 and Coppock 2020 re-fetched; all numbers match. Three more fixes in the same pass. (6) The Kalla result was stated without its scope; it covers United States general elections only, now said. (7) The Coppock bullet now names the one campaign it tested. (8) 'A counter-frame cancels most of the effect' went beyond both sources, which say small and altered but not eliminated; reworded."
     - "Weakest leg: negligible effects on behaviour rest on the one meta-analysis; the Kalla and Coppock field results bound persuasion in general and are not framing tests. The publication-bias question for the meta-analysis stays open. A ledger claim for framing should be written."
 ---
 ## Claim
@@ -43,7 +44,7 @@ Emphasis framing:
 4. A rival frame makes a second consideration equally available. The audience then compares them, and the stronger argument wins.
 
 ## Boundary conditions
-- Largest in one-shot studies with a single frame and an answer given minutes later.
+- Tested mostly with a single frame and one exposure. How long the shift lasts is not established by any opened abstract.
 - Small when opposing frames are both present, which is the normal state of a public debate.
 - Negligible for behaviour, as opposed to stated attitudes and emotions.
 - Quality of the frame matters more than repetition.
@@ -51,17 +52,17 @@ Emphasis framing:
 
 ## Evidence
 - Founding experiments. Tversky and Kahneman gave respondents choice problems in two wordings with identical outcomes. Preferences shifted in a predictable direction and reversed for money and for lives lost ([[tversky-1981-framing-decisions]]). Sample sizes and percentages: not verified.
-- Underlying theory and replication. Prospect theory explains the shifts by reference dependence, and it reports that people answer the same choice differently when it is presented differently ([[kahneman-1979-prospect-theory]]). That note records a 2020 rerun of the original prospect theory items with 4,098 participants in 19 countries; results replicated for 94% of items, with some attenuation. That is not a direct rerun of the 1981 framing problems.
+- Underlying theory and replication. Prospect theory explains the shifts by reference dependence, and it reports that people answer the same choice differently when it is presented differently ([[kahneman-1979-prospect-theory]]). That note records a 2020 rerun of the original prospect theory items with 4,098 participants in 19 countries; 94% of the items replicated, though effects were somewhat weaker. That is not a direct rerun of the 1981 framing problems.
 - Meta-analysis of emphasis framing. A pooling of 138 political framing experiments found medium effects on attitudes and emotions, negligible effects on behaviour, and small effects in designs with competing frames ([[amsalem-2020-framing-meta-analysis]]). Numeric effect sizes: not verified.
 - Competition. Experiments on urban growth and on an extremist group's right to rally found that frame quality counts for more than repetition, and that competition changes a frame's influence without removing it ([[chong-2007-framing-competitive-democracies]]).
-- Field bound. Real campaign contact moved candidate choice by about zero on average in a meta-analysis of 40 field experiments plus 9 new ones ([[kalla-2018-minimal-persuasive-effects]]). Across 59 experiments with 49 real advertisements and about 34,000 people, effects were small and did not vary much by message content ([[coppock-2020-political-advertising]]).
-- Grade. Three independent author teams, one of them a meta-analysis, agree on the bounded claim. The meta-analysis probably pools the competition experiments, so those two are not fully separate tests. That meets the rule for solid. The grade covers the claim as worded. "Framing controls public opinion" is not supported. No ledger claim exists yet.
+- Persuasion bound. These two studies test persuasion in general, not framing. In United States general elections, real campaign contact moved candidate choice by about zero on average in a meta-analysis of 40 field experiments plus 9 new ones ([[kalla-2018-minimal-persuasive-effects]]). That result does not cover other kinds of contest. Across 59 survey experiments with 49 real advertisements from the 2016 United States presidential campaign and about 34,000 people, effects were small and did not vary much by message content ([[coppock-2020-political-advertising]]).
+- Grade. The first part of the claim, that description shifts stated preferences and attitudes, has three independent author teams behind it, one of them a meta-analysis, plus the bias-corrected reappraisal recorded in the Tversky note. That meets the rule for solid. The two limits are less secure. The competition limit rests on the Chong and Druckman experiments and on the meta-analysis, which probably pools them. The behaviour limit rests on the meta-analysis alone. The 1981 paper tests neither limit. The grade covers the claim as worded. "Framing controls public opinion" is not supported. No ledger claim exists yet.
 
 ## Best counter-evidence
 - Behaviour. The same meta-analysis that supports the card finds negligible effects on what people do.
 - Publication bias. Meta-analytic averages can be inflated. Whether the meta-analysis corrected for it was not read.
 - Circularity. Frame strength is set by pretest ratings, so "strong frames persuade" risks circularity.
-- Timing. Most outcomes are measured minutes after exposure.
+- Timing. The opened abstracts do not report how long framing effects last. The source note says most outcomes are measured soon after exposure, but that is the librarian's reading, not a figure from an opened page.
 - Heterogeneity. A bias-corrected reappraisal of risky-choice framing found a reliable effect (d = 0.52) whose size varies with the version of the task, so there is no single framing effect. See the replication section of [[tversky-1981-framing-decisions]].
 
 ## Rival explanations
@@ -81,7 +82,7 @@ The 1981 paper posed a public health problem about a disease outbreak. One versi
 - Ethics: frame true information only. A frame that hides a material fact is deception.
 
 ## How it fails or backfires
-- A counter-frame arrives and cancels most of the effect.
+- A counter-frame arrives and the effect shrinks to small. It does not vanish.
 - Repeating a weak frame adds little.
 - Stated attitudes move and behaviour does not, so survey wins do not become sales or votes.
 

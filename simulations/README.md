@@ -10,4 +10,4 @@ Run all tests: `python3 -m pytest simulations -q`
 
 Per simulation folder: `README.md`, `<model>.py`, `test_<model>.py`.
 
-Current count: 0
+Current count: 7

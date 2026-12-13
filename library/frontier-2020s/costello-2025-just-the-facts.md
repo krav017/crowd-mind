@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+    - "red-team 2026-12-13: added that the expression of concern on the 2024 paper was later rescinded"
 ---
 ## Thesis
 The follow-up asks why AI debunking works. The answer offered: the model supplies relevant, well-reasoned counterevidence. Rapport, storytelling and empathy add little.
@@ -37,7 +38,7 @@ A preprint, not peer reviewed in the record opened. The Crossref abstract for ve
 - A single tailored message also worked, so back-and-forth dialogue is not essential.
 
 ## Replication and critique
-Same lab as [[costello-2024-ai-conspiracy-dialogues]], so it is not independent. The sample size and design description changed between versions; cite the version. The original paper received an expression of concern and then an erratum in 2026 (see that note). No independent replication of the mechanism test was found in OpenAlex searches on 2026-12-13.
+Same lab as [[costello-2024-ai-conspiracy-dialogues]], so it is not independent. The sample size and design description changed between versions; cite the version. The original paper received an editorial expression of concern in June 2026, which Crossref now titles as rescinded, and an erratum in October 2026 (see that note; Crossref records 10.1126/science.aej2383 and 10.1126/science.aem1178 opened). No independent replication of the mechanism test was found in OpenAlex searches on 2026-12-13.
 
 ## What it changes in the map
 It supports an information account of belief change over a relationship account. It also implies a human with the same evidence at hand could do as well, which the authors state as a suggestion, not a result.

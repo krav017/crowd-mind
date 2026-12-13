@@ -23,16 +23,17 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
+    - "red-team 2026-12-13: removed 'field and archival' and two thesis sentences that the opened abstract does not support; one finding reworded"
 ---
 ## Thesis
-A crowd is not one actor. Gatherings, demonstrations and riots share the same life cycle: people assemble, do things together and apart, then disperse. What separates the three event types is the form and content of behaviour in the middle phase. That behaviour can be described and counted.
+Gatherings, demonstrations and riots share the same life cycle: people assemble, do things together and apart, then disperse. What separates the three event types is the form and content of behaviour in the middle phase. The title treats that behaviour as individual and collective acts inside a gathering, not as the act of one crowd; the abstract does not argue this point further.
 
 ## Method
-Narrative review of about 15 years of field and archival research on behaviour inside gatherings. Abstract read on OpenAlex. Full text not read.
+Narrative review of about 15 years of research on behaviour inside gatherings. The abstract does not say what kinds of studies were covered. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - The review starts from elementary forms of collective behaviour that recur in every kind of gathering.
-- It then covers more complex forms seen in political, religious and sport demonstrations.
+- It then covers more complex forms seen in demonstrations of three kinds: political, religious and sporting.
 - Riots are set apart by violence against people, property and property rights, done by individuals and by sets of people acting together.
 - The authors list recurring patterns across the three event types and name open research problems.
 - No numbers in the abstract.

@@ -11,18 +11,23 @@ reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13, minor: the file said three economists' notes had failed review; they are verified now and are linked. Added what Mackay's text asserts about Dutch commerce."
 ---
 ## Why this grade
 
 The claim has no traceable evidence, and the one archival study in the library contradicts it.
 
-[[mackay-1841-delusions]] is the source of the story. Mackay was a journalist who compiled earlier printed accounts. His tulip chapter leans on a second-hand source and gives no data on Dutch trade, output or bankruptcies. It is listed as supporting only because the claim comes from it.
+[[mackay-1841-delusions]] is the source of the story. Mackay was a journalist who compiled earlier printed accounts. His tulip chapter leans on a second-hand source. It asserts that Dutch commerce took a heavy blow and needed many years to recover (read in the public-domain text in `library/open-texts/`). It gives no data on Dutch trade, output or bankruptcies. It is listed as supporting only because the claim comes from it.
 
 [[goldgar-2007-tulipmania]] is archival history. Its publisher abstract says the archives do not bear out the stock tales of people of every rank staking all they owned. It says the peak and the collapse were far less dramatic than the legend, and it ties the episode to Dutch worries about a changing society. A review by an economic historian, recorded in that note, adds that the bubble stayed inside a fairly small circle and that the pamphlets voiced fears about trust, credit and honour. The same review speaks of limited damage.
 
-No modern source in the library defends national ruin. [[mcclure-2017-tulipmania-timing]] still calls the episode a bubble and dates the boom to mid November 1636 and the collapse to the first week of February 1637. It says nothing about wider economic damage. Three more notes by economists failed review for wording on 2026-12-13 and are not cited. They argue over whether prices formed a bubble. By the librarian's account none of them addresses the wider economy either.
+No modern source in the library defends national ruin. [[mcclure-2017-tulipmania-timing]] still calls the episode a bubble and dates the boom to mid November 1636 and the collapse to the first week of February 1637. It says nothing about wider economic damage. Three more notes by economists argue over whether prices formed a bubble: [[garber-1989-tulipmania]], [[garber-2000-famous-first-bubbles]] and [[thompson-2007-tulipmania-artifact]]. The two Garber notes are one line of evidence. None of the three records a claim of damage to the wider economy, and none defends ruin.
 
-Limits, stated fairly. The refutation rests on one book, read through its abstract and a review, not opened. The reviewer accepts the main case but has reservations: he thinks the book plays down the seriousness of the bubble and its collapse, and he sees the trade spreading beyond the inner circle through forward contracts. He still calls the damage limited. Review opened at https://api.openalex.org/works/doi:10.1111/j.1468-0289.2008.00436_15.x. These reservations are not yet in the library note. Archives record contracts and court cases. Informal tavern trades leave fewer traces. No source in the library measures Dutch output or trade around 1637. Prices did rise and crash, and some buyers lost money. What the library holds on the general mania tradition was not checked for what it says about tulips.
+Limits, stated fairly. The refutation rests on one book, read through its abstract and a review, not opened. The reviewer accepts the main case but has reservations: he thinks the book plays down the seriousness of the bubble and its collapse, and he sees the trade spreading beyond the inner circle through forward contracts. He still calls the damage limited. Review opened at https://api.openalex.org/works/doi:10.1111/j.1468-0289.2008.00436_15.x. These reservations are not yet in the library note. Archives record contracts and court cases. Informal tavern trades leave fewer traces. No source in the library measures Dutch output or trade around 1637. Prices did rise and crash, and some buyers lost money. The library's note on the general mania tradition, [[aliber-2023-manias-panics-crashes]], does not mention tulips; the book itself was not checked.
 
 What is dead is "ruined the economy". "There was a tulip bubble" is a separate, live claim.
 

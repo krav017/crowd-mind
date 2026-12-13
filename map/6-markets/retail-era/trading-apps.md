@@ -26,6 +26,8 @@ review:
     - "Evidence: 'Three notes share one research team' corrected to four (Barber 2002, 2008, 2022, 2024)."
     - "How to use it: the sentence claiming disclosure 'reaches the users most affected' was untested; replaced with a statement that it is untested."
     - "Evidence: one sentence added on the independent 401(k) study now summarised in the Barber 2002 note."
+    - "Red-team re-audit 2026-12-13, verdict minor. Abstracts of Barber 2002, Kalda 2021, Chapkovski 2025, Barber 2022, Welch 2022 and Choi 2000 re-fetched; 1,607, 2%, 3%, 605, 56% and -4.7% match. The Eaton abstract could be opened only in part. Fixed: the Real example said an outage removes the interface; it removes the users too, so the caveat was added."
+    - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of all eight sources and Choi 2000 re-fetched (OpenAlex; Eaton 2022 in full on EconPapers); 1,607, 2%, 3%, 605, 56%, -4.7% and the outage signs match. Fixed: the boundary line on apps that display movers was stated as a measured result; no cited source compares apps, so it is now marked as an expectation."
 ---
 ## Claim
 Trading apps that make orders effortless and show users what is moving raise trading and risk-taking, and they point many inexperienced users at the same few stocks at the same time.
@@ -41,7 +43,7 @@ Trading apps that make orders effortless and show users what is moving raise tra
 
 ## Boundary conditions
 - Strongest for new investors with low financial literacy.
-- Strongest on apps that display movers and popularity. A plain order screen removes steps 2 and 5.
+- Expected to be strongest on apps that display movers and popularity, since a plain order screen lacks steps 2 and 5. No source here compares apps with and without such lists.
 - Applies to extreme, crowded buying days. It does not describe the average holding of app users.
 - The effect of the phone and the effect of game design are separate. Evidence for each differs.
 
@@ -67,7 +69,7 @@ The supporting studies also disagree. Kalda and colleagues report that nudges do
 - Period effect. The app boom coincided with a bull market, which raises retail trading on its own.
 
 ## Real example
-Robinhood platform outages, studied in two papers. During outages, trading fell most in high-attention stocks. Order flow in the stocks its users favoured became more balanced, and those stocks became more liquid and less volatile. The outage removes the interface and leaves the news in place, which is why it is the nearest thing to a causal test.
+Robinhood platform outages, studied in two papers. During outages, trading fell most in high-attention stocks. Order flow in the stocks its users favoured became more balanced, and those stocks became more liquid and less volatile. The outage leaves the news in place, which is why it is the nearest thing to a causal test. It removes the users along with the screen, so it cannot by itself separate app design from who the users are.
 
 ## How to use it
 - Trading: treat a name at the top of an app's popularity list as a crowded-attention flag. It raises the probability of short-lived price pressure and thin liquidity. It says nothing certain about direction.

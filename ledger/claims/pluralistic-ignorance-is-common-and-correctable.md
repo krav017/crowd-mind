@@ -9,6 +9,12 @@ status: verified
 author_agent: skeptic
 reviewer_agent: librarian
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13, minor: the Geiger 2025 sentence said all 3,653 adults were given consensus information; reworded to match the abstract and added its one small positive effect"
+    - "red-team 2026-12-13, minor: the body listed the unnoted null correction test but not the unnoted positive one from the Andre team; the positive test is now stated, with its lack of independence (abstract re-fetched on OpenAlex)"
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 ---
@@ -18,11 +24,13 @@ The claim has two halves. The first is well supported. The second is not.
 
 Misperception is common. [[prentice-1993-pluralistic-ignorance]] found it in four campus surveys. [[sparkman-2022-false-social-reality]] found it in a representative United States sample of 6,119 adults: true support for climate policies was 66 to 80%, and the average guess was 37 to 43%. [[andre-2024-climate-action-support]], a different team, found the same direction in 125 countries with nearly 130,000 respondents. [[bursztyn-2022-misperceptions-about-others]] pooled 434 elicited perceptions and calls misperception widespread. On its own, this half would grade solid. One caution applies: guesses about percentages drift toward the middle, so part of each gap may be a response artefact.
 
-Correction changing behaviour is the weak half. The best case is [[bursztyn-2020-misperceived-norms]]: Saudi men told the true level of peer support helped their wives look for work, and the wives applied for more jobs months later. It is one study with no independent replication in a new sample. [[schroeder-1998-exposing-pluralistic-ignorance]] is one early positive trial from the lab that proposed the idea.
+Correction changing behaviour is the weak half. The best case is [[bursztyn-2020-misperceived-norms]]: Saudi men told the true level of peer support were more willing to sign their wives up for job search, and months later the wives were more likely to have applied and interviewed for a job outside the home. It is one study with no independent replication in a new sample. [[schroeder-1998-exposing-pluralistic-ignorance]] is one early positive trial from the lab that proposed the idea.
 
 The strongest counter-evidence is [[foxcroft-2015-social-norms-alcohol]], a Cochrane review of 70 randomised trials with 44,958 participants. At four months or more, norm feedback moved drinking by standardised mean differences of -0.06 to -0.21. The authors judge that too small to matter. [[bursztyn-2022-misperceptions-about-others]] adds that corrections shift beliefs reliably, but behaviour often shifts only right after treatment.
 
-One recent test has no note yet. Geiger and colleagues (2025, Psychological Science, abstract opened at https://api.openalex.org/works/doi:10.1177/09567976251335585) gave true consensus information to 3,653 adults in 11 countries. It was largely ineffective for climate action.
+One recent test has no note yet. Geiger and colleagues (2025, Psychological Science, abstract opened at https://api.openalex.org/works/doi:10.1177/09567976251335585) tested true consensus information in a sample of 3,653 adults in 11 countries. It was largely ineffective for climate action, apart from a slight rise in willingness to voice a pro-climate opinion.
+
+One positive test also has no note yet, so it adds no weight to the grade. Andre and colleagues (Review of Economics and Statistics, abstract opened at https://api.openalex.org/works/doi:10.1162/rest_a_01468) report that correcting norm misperceptions in a United States experiment raised willingness to act and support for climate policies. It comes from the same team as [[andre-2024-climate-action-support]], and the abstract gives no follow-up period.
 
 ## What would change the grade
 

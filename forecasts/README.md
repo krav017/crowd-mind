@@ -8,4 +8,4 @@
 
 One CSV row per forecast. Statements must be binary, dated and checkable from public records.
 
-Current count: 2
+Current count: 3

@@ -24,6 +24,7 @@ review:
   checks:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag. Crossref issue date is 2014-12-05."
     - "Abstract opened via OpenAlex: k = 134, generally consistent interaction, smaller pre-post effects, induction strength unrelated to effect size all match. The publication-bias and independence remarks are the librarian's inferences and are marked as such."
+    - "Red-team pass 2026-12-13: record and abstract re-fetched at OpenAlex and Crossref; all checks hold. One Key findings bullet sat too close to the abstract's wording and was rewritten. Print issue is dated October 2015 at Crossref; the note already discloses the 2014 online date."
 ---
 ## Thesis
 Dual-process models predict that strong arguments beat weak ones, and that the gap widens when the audience processes centrally. The pooled record is broadly in line with that prediction.
@@ -32,7 +33,7 @@ Dual-process models predict that strong arguments beat weak ones, and that the g
 A series of meta-analyses covering 134 cases (k = 134) that crossed argument quality with a manipulation of processing type. Moderators were explored. Record and abstract were read via OpenAlex. OpenAlex and Crossref date the article to 2014; it sits in volume 41, issue 4. The abstract reports no pooled effect size.
 
 ## Key findings
-- The data were generally consistent with the predicted interaction between argument quality and processing type.
+- On the whole the pooled results fit the prediction: the gap between strong and weak arguments was wider under central processing.
 - Effects were smaller in pre-post designs than in post-test-only designs.
 - How strong the inductions were, by the studies' own checks, did not track the size of their effects.
 - No pooled effect size is recorded here, because none appears in the abstract.

@@ -23,6 +23,8 @@ review:
     - "grade contested stands: founding sources are an essay and a model; no replication or meta-analysis; ledger claims are contested"
     - "fix: added the weekly opposite-sign result of barber-2009, which the card had left out"
     - "fix: added the Elton, Gruber and Busse 1998 critique of the closed-end fund proxy, via the lee-1991 note"
+    - "red-team 2026-12-13: all eight notes opened; all eight abstracts re-fetched at OpenAlex; 4.4 points, -14.8%, 6.6%, 10 basis points and the Black quote match. Minor fix: the card gave no counter to mechanism step 7; added the survival objection recorded in the delong-1990 note (Kogan and colleagues 2006 abstract re-opened at OpenAlex)"
+    - "red-team re-audit 2026-12-13, verdict minor: all eight notes opened; abstracts of all eight sources and of Elton 1998 re-fetched at OpenAlex; every number traces. Fixed the Tetlock line (the abstract ties heavy volume to unusually high or low pessimism, not to pessimism alone) and changed unrelated funds to different funds (the abstract says various funds)"
 ---
 ## Claim
 Traders who act on beliefs that are not information move prices, and because nobody can predict how their beliefs will shift, they create a risk that keeps informed traders from fully correcting the error.
@@ -46,7 +48,7 @@ Traders who act on beliefs that are not information move prices, and because nob
 - [[black-1986-noise]]: an essay with no data and no formal model. It argues that noise makes trading possible and makes prices somewhat wrong. Black's summary of the testing problem: "We are forced to act largely in the dark."
 - [[delong-1990-noise-trader-risk]]: the formal model. One risky asset, noise traders with random wrong beliefs, informed traders with short horizons. Prices can sit far from value even when fundamentals are certain. Model outcomes, not measurements.
 - [[lee-1991-closed-end-fund-puzzle]]: the first data test. Three predictions hold: fund discounts move together, new funds start when discounts are small, and discounts narrow when small stocks do well. The paper shares an author with the model, so it is not an independent test.
-- [[tetlock-2007-media-sentiment]]: pessimistic news goes with a price drop that reverses and with heavy trading.
+- [[tetlock-2007-media-sentiment]]: high pessimism in one newspaper column predicts a market price drop that then reverses. Unusually high or unusually low pessimism predicts heavy trading. One column, the whole market, effects over days.
 - [[barber-2009-retail-trades-move-markets]]: stocks heavily bought by individuals trailed stocks heavily sold by 4.4 percentage points over the next year.
 - [[barber-2024-resolving-paradox]]: among stocks with heavy retail trading, a long-short strategy on retail order imbalance earned -14.8% a year. Same lab as the 2009 paper.
 
@@ -57,6 +59,7 @@ Grade: contested. The founding sources are an essay and a model. The data tests 
 - [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades.
 - [[barber-2024-resolving-paradox]] cuts both ways. In stocks without heavy retail trading the same strategy earned 6.6% a year. Retail flow is noise in some stocks and signal in others.
 - [[barber-2009-retail-trades-move-markets]] cuts both ways too. Over one week the sign flips: stocks heavily bought earn strong returns the next week.
+- Mechanism step 7 is a model result with no data test in the library. [[delong-1990-noise-trader-risk]] records the older objection that mistaken traders lose money and drop out. A later model, described in that note, separates the two questions: such traders can still move prices after losing almost all their wealth.
 - A direct challenge to the closed-end fund test exists (Chen, Kan and Miller 1993). Its argument could not be read, so it is not summarised. A second critique, recorded in [[lee-1991-closed-end-fund-puzzle]], found no evidence that changes in the discount are an important factor in stock returns.
 
 ## Rival explanations
@@ -65,7 +68,7 @@ Grade: contested. The founding sources are an essay and a model. The data tests 
 - Unmeasured risk. Tests of mispricing assume a model of fair value. If the model omits a risk, a fair price looks like noise.
 
 ## Real example
-Closed-end funds in the United States, as studied in [[lee-1991-closed-end-fund-puzzle]]. A fund's holdings are public, so its asset value is known. The shares still trade at a discount that rises and falls. Discounts on unrelated funds moved together. They narrowed when small stocks did well. Individuals held both. The authors read the discount as the mood of those holders.
+Closed-end funds in the United States, as studied in [[lee-1991-closed-end-fund-puzzle]]. A fund's holdings are public, so its asset value is known. The shares still trade at a discount that rises and falls. Discounts on different funds moved together. They narrowed when small stocks did well. Individuals held both. The authors read the discount as the mood of those holders.
 
 ## How to use it
 - Trading analysis: ask who holds the asset and whether their errors are likely to be correlated. Expect larger and longer gaps where individuals dominate and attention is high.

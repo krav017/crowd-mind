@@ -22,10 +22,12 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
+    - "red-team 2026-12-13: added that the original author disputed the replication, flagged as not verified"
     - "none; record re-fetched and abstract compared with the note"
+    - "red-team 2026-12-13 (second pass): Thesis said the effect may come from expectations and not from the words; the abstract says both contribute. Thesis softened and the authors' reading added to Key findings"
 ---
 ## Thesis
-The famous finding that elderly-related words make people walk slowly may come from the experimenter's expectations, not from the words.
+The famous finding that elderly-related words make people walk slowly may depend on the experimenter's expectations and not on the words alone.
 
 ## Method
 Two experiments that reran the elderly-priming walking study from [[bargh-1996-automaticity-social-behavior]]. Abstract read via OpenAlex. Experiment 1 used automated timing in place of a person with a stopwatch, and a larger sample than the original. Experiment 2 manipulated what the experimenters believed: half were told primed participants would walk slower, half were told the opposite. The abstract gives no sample sizes.
@@ -33,11 +35,12 @@ Two experiments that reran the elderly-priming walking study from [[bargh-1996-a
 ## Key findings
 - Experiment 1 found no priming effect on walking speed.
 - Experiment 2 found slower walking only when experimenters believed participants would slow down.
+- The authors read this as showing that the primes and the experimenters' expectations both play a part. They do not claim that expectations explain everything.
 - Debriefing suggested that participants had some awareness of the primes.
 - The authors conclude that the effect, where it appears, works through different routes than automatic stereotype activation.
 
 ## Replication and critique
-This is the best-known failed direct replication in the priming debate. It was followed by Kahneman's 2012 open letter to priming researchers, reported in [[yong-2012-kahneman-priming-letter]]. Later large projects point the same way: [[odonnell-2018-professor-priming-rrr]] and [[klein-2014-many-labs]]. OpenAlex does not flag a retraction. Limit: this is one lab, and experimenter belief was manipulated in one experiment only.
+This is the best-known failed direct replication in the priming debate. It was followed by Kahneman's 2012 open letter to priming researchers, reported in [[yong-2012-kahneman-priming-letter]]. Later large projects point the same way: [[odonnell-2018-professor-priming-rrr]] and [[klein-2014-many-labs]]. OpenAlex does not flag a retraction. The original first author publicly disputed this replication in 2012; that reply was not opened for this note, so it is not verified and its content is not summarised here. Limit: this is one lab, and experimenter belief was manipulated in one experiment only.
 
 ## What it changes in the map
 It supplies a rival explanation for behavioural priming results: experimenter expectancy and participant awareness. It moves the walking-speed claim from textbook fact to failed replication.

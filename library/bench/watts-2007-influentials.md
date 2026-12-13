@@ -22,16 +22,17 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
+    - "red-team 2026-12-13: reworded two phrases that tracked the abstract"
     - "added two field experiments the note missed (Hinz et al. 2011; Beaman et al. 2021), abstracts read on OpenAlex"
 ---
 ## Thesis
 Large cascades usually do not depend on a few highly connected influentials. They depend on whether enough easily influenced people are connected to each other.
 
 ## Method
-Computer simulation, no field data. The authors define the influentials hypothesis as the idea that a minority who influence an exceptional number of peers drive public opinion. They then run a series of interpersonal influence models on simulated networks and compare cascades started by influentials with cascades started by ordinary people. Related cascade models in the library: [[granovetter-1978-threshold]] and [[watts-2002-global-cascades]]. Abstract read on OpenAlex.
+Computer simulation, no field data. The authors define the influentials hypothesis as the idea that public opinion is shaped by a small set of people, each of whom sways unusually many others. They then run a series of interpersonal influence models on simulated networks and compare cascades started by influentials with cascades started by ordinary people. Related cascade models in the library: [[granovetter-1978-threshold]] and [[watts-2002-global-cascades]]. Abstract read on OpenAlex.
 
 ## Key findings
-- Under most conditions tested, large cascades were driven by a critical mass of easily influenced individuals, not by influentials.
+- Under most conditions tested, big cascades depended on having enough susceptible people, not on influentials starting them.
 - The authors do not rule out that influentials matter in some settings.
 - Their conclusion is that the hypothesis needs sharper specification and real testing.
 - The abstract reports no numbers.

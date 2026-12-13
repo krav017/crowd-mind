@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+    - "red-team 2026-12-13: two findings reworded away from the abstract's phrasing; no change of content"
 ---
 ## Thesis
 Attachment to one's own group and hostility to other groups are separate things. Most discrimination comes from giving one's own side better treatment, not from wanting to hurt outsiders.
@@ -31,8 +32,8 @@ Attachment to one's own group and hostility to other groups are separate things.
 A narrative review of cross-cultural research and laboratory experiments, plus theory on why people form and protect in-groups. It is not a quantitative synthesis. Record and abstract were read via OpenAlex; volume 55, issue 3, pages 429 to 444 via Crossref.
 
 ## Key findings
-- In-group identification is independent of negative attitudes toward out-groups.
-- Much bias and discrimination is driven by preferential treatment of in-group members.
+- How strongly people identify with their own group does not predict how badly they think of other groups.
+- A large part of bias and discrimination comes from favouring one's own side, not from direct hostility to outsiders.
 - The usual assumption that in-group love and out-group hate rise together is not supported.
 - To explain prejudice, start with the functions the in-group serves for its members.
 - No numbers are reported in the abstract.

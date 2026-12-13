@@ -20,11 +20,13 @@ review:
     - "fix: 'they judged closer to the target' removed from the real example; the opened abstract does not describe the forwarding rule"
     - "fix: 'funding and counterparty networks are also short-path' softened; no source in the library measures financial networks"
     - "caution: tight clustering in human networks rests here on one human network (film actors) in watts-1998; the solid grade does not cover clustering, navigability or reachability"
+    - "red-team 2026-12-13 (minor, fixed in place): abstracts of travers-1969 and dodds-2003 (OpenAlex), watts-1998 (PubMed) and backstrom-2011 (arXiv) reopened and every number matches. Fixes: the attrition-bias inference was cited to travers-1969, whose abstract does not make it, now marked as an inference backed by the dodds-2003 correction; the grade line now says clustering in human networks is not covered by solid; the sales line no longer says a path exists to almost any buyer, which the card itself grades as not solid"
+    - "red-team 2 2026-12-13 (minor, fixed in place): all six notes opened; abstracts of travers-1969, dodds-2003 and centola-2007 (OpenAlex), watts-1998 (PubMed) and backstrom-2011 (arXiv) re-fetched and every number matches; no retraction flags. Fixes: the Claim stated tight clustering and paths between almost any two people as fact, which the card's own grade line says are not solid, so it now states typical short paths only; two unsourced lines in How it fails (one distant contact is seldom enough; poorly connected people sit far from the core) are now tied to the model or reduced to what an average can show"
     - "caution: the Kleinfeld 2002 critique has a confirmed record (doi 10.1007/bf02717530) but no abstract and no note; no ledger claim on six degrees exists"
 glossary: {small-world network: "a network with tight local clusters and short paths between almost any two nodes", path length: "the smallest number of ties that links two nodes", long-range tie: "a tie between nodes that would otherwise be many steps apart", navigability: "whether people can find a short path using only local knowledge", attrition: "chains that stop because someone does not pass the message on"}
 ---
 ## Claim
-Large human networks combine tight local clusters with short paths between almost any two people, so distance is small even when most ties are local; finding those short paths is a separate and much less reliable matter.
+In the large human networks measured so far, the typical path between two people is only a few steps long; the model explains this by a few long-range ties added to tight local clusters, and finding those short paths is a separate and much less reliable matter.
 
 ## Mechanism
 1. Start with a network where everyone is tied only to near neighbours. Clustering is high. Paths between distant people are long.
@@ -47,10 +49,10 @@ Large human networks combine tight local clusters with short paths between almos
 - [[dodds-2003-global-social-search]]: conceptual replication by e-mail. More than 60,000 participants, 18 targets, 13 countries. After correcting for attrition, the median chain was five to seven steps.
 - [[backstrom-2011-four-degrees]]: full Facebook graph, about 721 million users and 69 billion friendship links. Average distance was 4.74 links. This measures paths that exist, not paths people found.
 - [[easley-2010-networks-crowds-markets]]: textbook. Used here only to state the model, not as evidence.
-- Grade. Three independent teams, three methods, one of them a replication at large scale. The 1998 and 2003 papers share an author and count as one team. Short paths meet the rule for solid. The grade covers the short-path claim only. Navigability and "everyone is reachable" are not solid.
+- Grade. Three independent teams, three methods, one of them a replication at large scale. The 1998 and 2003 papers share an author and count as one team. Short paths meet the rule for solid. The grade covers the short-path claim only. Tight clustering in human networks rests here on one human network, film actors, and is not solid. Navigability and "everyone is reachable" are not solid.
 
 ## Best counter-evidence
-- Most chains fail. In 1969 about one in five arrived. Long chains break more often, so completed chains understate true distance ([[travers-1969-small-world-experiment]]).
+- Most chains fail. In 1969 about one in five arrived ([[travers-1969-small-world-experiment]]). If long chains break more often, completed chains understate true distance. That is an inference, not a statement in the 1969 abstract; the 2003 study corrected for attrition for this reason ([[dodds-2003-global-social-search]]).
 - The e-mail study found that small changes in willingness to forward produced large changes in whether a target was reached. Success depended on incentives ([[dodds-2003-global-social-search]]).
 - The two chain studies disagree on hubs. In 1969, 48 per cent of completed chains passed through three people. In 2003, success did not depend on highly connected people.
 - An archival critique of the original experiment exists (Kleinfeld 2002). It could not be read, so it has no source note and is not cited as support. No ledger claim on "six degrees" exists yet.
@@ -67,13 +69,13 @@ In the e-mail experiment, volunteers around the world were each given one of 18 
 ## How to use it
 - Forecasting spread: for anything that passes on one contact, assume a local outbreak can reach distant groups in a few steps. Geographic or social distance gives little protection.
 - Marketing: reach is rarely limited by path length. It is limited by whether each person passes the item on. Work on the reason to forward, and make the reason real.
-- Sales: a path to almost any buyer exists within a few introductions. Each step needs a motive. Professional ties carried successful chains.
+- Sales: a short chain of introductions to a given buyer probably exists, but it is not guaranteed and most attempted chains break. Each step needs a motive. Professional ties carried successful chains.
 - Trading: funding and counterparty networks may also be short-path; no source in the library measures this. If they are, a shock at one node can reach distant ones in few steps. This describes exposure, not timing. See [[liquidity-cascades]].
 
 ## How it fails or backfires
 - Planning on "six degrees" as if every chain completes. Most do not.
-- Assuming shortcuts speed up costly behaviour. One distant contact is seldom enough.
-- Treating average distance as each person's distance. Poorly connected people sit far from the core.
+- Assuming shortcuts speed up costly behaviour. A model predicts that one distant contact is not enough ([[centola-2007-complex-contagions]]); no field data here test it.
+- Treating average distance as each person's distance. An average says nothing about the people farthest from the core.
 
 ## Diagnostic questions
 1. Does this item spread on one contact, or does it need several?

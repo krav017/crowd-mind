@@ -22,6 +22,8 @@ review:
     - "Abstracts of Adena 2015, Yanagizawa-Drott 2014, Peisakhin 2018 and Kalla 2018 re-fetched on OpenAlex. 51,000 perpetrators, about 10%, spillovers larger than direct effects, 40 plus 9 experiments and a zero average all match."
     - "Bernays and Ellul are framed as history with no measured effects. Straus 2007 and the signal-availability weakness are stated fairly. Four rival explanations."
     - "No fix needed. No buy or sell instruction; the marketing line requires real proof and a named sponsor."
+    - "Red-team re-audit 2026-12-13, verdict minor. Abstracts of Adena 2015, Yanagizawa-Drott 2014, Peisakhin 2018, Kalla 2018 and Straus 2007 re-fetched on OpenAlex; numbers and directions match. Fixed: the boundary line stated channel monopoly and enforcer backing as measured moderators; no cited source compares them, so they are now marked as proposed. Open point for the librarian: the Ellul note summarises the book from a Wikipedia article, not from the text."
+    - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of Adena 2015, Peisakhin 2018, Yanagizawa-Drott 2014, Straus 2007, Kalla 2018 and Mercier 2017 re-fetched on OpenAlex; 51,000, 10%, 40 plus 9 and the directions match. Fixed: mechanism step 7 asserted an untested counterfactual, now marked untested; the Real example said both Rwanda studies agree radio was secondary, which only Straus states, so it is now the card's reading of the two; 'local authorities and militias' as campaign runners was not in either abstract and was cut to 'state-sponsored violence'."
 ---
 ## Claim
 Propaganda amplifies and coordinates people who already lean its way, and it rarely converts those who lean against it.
@@ -33,10 +35,10 @@ Propaganda amplifies and coordinates people who already lean its way, and it rar
 4. Receivers who already lean that way accept it. They grow more confident and more willing to act.
 5. Receivers who lean the other way discount it, and some move further away.
 6. The broadcast is public. Listeners learn that others heard it too, so it also tells them what is permitted and what the neighbours are likely to do.
-7. Local organisation turns that signal into action: party cells, militias, officials. Without it, the message stays talk.
+7. Local organisation turns that signal into action: party cells, militias, officials. The sources here do not test a broadcast without such organisation.
 
 ## Boundary conditions
-- Effects are larger where prior leanings fit the message, where the sponsor holds a near monopoly on the channel, and where the state or local enforcers back the message.
+- Effects are larger where prior leanings fit the message. Two further conditions are proposed and not tested in these sources: a near monopoly on the channel, and backing from the state or local enforcers.
 - Effects are near zero on choices with strong prior cues, such as candidate choice in United States general elections.
 - Mixed audiences polarize: one side moves toward the message, the other away.
 - Outward conformity is not proof of belief. See [[preference-falsification]].
@@ -61,7 +63,7 @@ Propaganda amplifies and coordinates people who already lean its way, and it rar
 - Coercion. Local authorities order participation.
 
 ## Real example
-In Rwanda in 1994 the station RTLM urged violence against the Tutsi minority. The two best studies disagree on emphasis and agree on the bound: radio was a secondary, conditional factor inside a campaign run by the state, local authorities and militias ([[straus-2007-hate-radio]], [[yanagizawa-drott-2014-propaganda-rwanda]]).
+In Rwanda in 1994 the station RTLM urged violence against the Tutsi minority. The two best studies disagree on emphasis. One rejects radio as a primary cause and finds conditional effects. The other attributes roughly 10% of the violence to the station. Read together, they bound radio as a secondary, conditional factor inside state-sponsored violence ([[straus-2007-hate-radio]], [[yanagizawa-drott-2014-propaganda-rwanda]]).
 
 ## How to use it
 - Analysis: when a regime floods a channel, forecast reinforcement of its base and polarization of mixed audiences. Not conversion of opponents.

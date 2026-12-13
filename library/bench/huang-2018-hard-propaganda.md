@@ -25,6 +25,7 @@ review:
     - "Re-fetched https://api.openalex.org/works/doi:10.1086/696863 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Backfire on regime opinion, lower protest willingness and the short-run and long-run reading are in the abstract. No sample or effect size is given, and the note gives none."
     - "Searched OpenAlex for replications and critiques: found the Lutscher and Donnay extensions (Venezuela 2024, United States 2025); no failed replication or retraction."
   fixes:
+    - "red-team 2026-12-13: reworded one clause that tracked the Huang 2015 abstract"
     - "Replaced \"no independent replication was found\" with the Venezuelan extension by a different team (abstract opened)."
     - "Huang 2015 line: abstract opened; description added."
 ---
@@ -44,7 +45,7 @@ An original survey experiment. Participants were shown messages taken from a pro
 - No retraction; OpenAlex marks the record as not retracted.
 - This is one survey experiment in one country, with stated intentions as the outcome.
 - A different team has extended the test. Lutscher and Donnay (2024, Journal of Peace Research, DOI 10.1177/00223433231220269, abstract read on OpenAlex, no library note yet) ran a preregistered choice experiment in Venezuela. Respondents rated hard propaganda images as stronger and reported lower willingness to join protests, but also more motivation to challenge the regime. The authors read this as support outside China. It is a conceptual extension with a different design, not a direct replication.
-- A companion paper by the same author, Propaganda as Signaling (2015, Comparative Politics, DOI 10.5129/001041515816103220), is in Crossref and OpenAlex. Its abstract, read on OpenAlex, reports that Chinese college students with more exposure to state political education were not more satisfied with the government but were more likely to see the regime as strong and were less willing to dissent. Same author, so not independent.
+- A companion paper by the same author, Propaganda as Signaling (2015, Comparative Politics, DOI 10.5129/001041515816103220), is in Crossref and OpenAlex. Its abstract, read on OpenAlex, reports that college students in China who had received more ideological and political education were not more satisfied with the government but were more likely to see the regime as strong and were less willing to dissent. Same author, so not independent.
 - The backfire here concerns regime approval. It is separate from the dead claim that factual corrections backfire; see [[nyhan-2021-backfire-durability]].
 
 ## What it changes in the map

@@ -21,6 +21,9 @@ review:
     - "Opened all eight source notes; all verified: true. Re-fetched the Open Library record for Arendt and the abstracts of Satyanath 2017, McAdam 1986, Pfundmair 2022 and Wolfowicz 2021: 229 towns, 15 percent, the stable-government exception, 720 and 241, 127 studies and 1,302 effect sizes match. Ernst (19 studies, 0.27) matches its verified note."
     - "Grade contested stands, not dead: the main counter-study is disputed in print (Hoffman and Guinnane 2025; reply by the authors 2022), McAdam is a different kind of movement, and exclusion experiments give some support. Not solid on either side: no replication or meta-analysis tests atomization. No ledger claim covers it; mass-formation-psychosis (dead) is cited only as a warning."
     - "Arendt framed as history; the Desmet reuse is flagged dead. Three rivals, ten sections, five diagnostic questions. \"Never exploit loneliness\" keeps the use section inside the ethics rule. No trade instructions."
+  red_team:
+    - "2026-12-13, verdict minor, fixed in place. Opened all eight source notes; re-fetched the abstracts of Satyanath 2017, McAdam 1986 and Hoffman and Guinnane 2025 on OpenAlex. All numbers match. Fixes: Claim and Boundary conditions no longer state the disputed recruitment evidence as settled, and the Claim no longer rests on the unverified product-of-rule reading; \"accepted applicants\" and \"1920s to 1933\" were not on any opened page and are removed; the critique sentence is reworded away from the abstract and now says the abstract does not name the paper and that the reply (2022) predates the 2025 publication; the trading and marketing lines are marked as untested analogy."
+    - "2026-12-13, second red-team pass, verdict minor, fixed in place. Opened all eight source notes; re-fetched the Open Library description and the encyclopedia article for Arendt and the OpenAlex abstracts of Satyanath 2017, Hoffman and Guinnane 2025, McAdam 1986, Pfundmair 2022, Wolfowicz 2021 and Ernst 2022. All numbers match; no retraction flags. Fixes: Mechanism step 4 said the movement offers a complete world, which is on no opened page, now reduced to what the article supports; Boundary conditions stated the exclusion effect as settled although the review calls its evidence initial, now worded as initial evidence."
   fixes:
     - "Mechanism step 1: \"war, inflation and unemployment\" was not on any opened page; removed."
     - "Mechanism step 6: marked the \"product of rule\" half as not verified."
@@ -28,7 +31,7 @@ review:
     - "Real example: removed \"sports and singing societies\"; not in the abstract."
 ---
 ## Claim
-Arendt argued in 1951 that totalitarian movements recruit from isolated people left over when class ties collapse; recruitment data point the other way, toward well-connected joiners, so the thesis survives mainly as a lens on what total rule does to people after it takes power.
+Arendt argued in 1951 that totalitarian movements recruit from isolated people left over when class ties collapse; the recruitment data available, themselves disputed, point the other way, toward well-connected joiners, so the recruitment half of the thesis is held loosely and the rest is an untested lens.
 
 ## Mechanism
 The steps are Arendt's argument in [[arendt-1951-origins-totalitarianism]], as catalogue and encyclopedia descriptions report them. The book was not opened and it measures nothing.
@@ -36,16 +39,16 @@ The steps are Arendt's argument in [[arendt-1951-origins-totalitarianism]], as c
 1. Classes, and the parties that spoke for them, break up. The descriptions opened do not list the causes she gives.
 2. The people left over form a mass. They share no interest group and no settled loyalties.
 3. Isolated people are lonely. Loneliness makes total loyalty attractive.
-4. A movement offers a complete world and demands the whole person.
+4. A movement demands the whole person. The encyclopedia article says such regimes aim to control every part of life; nothing more specific was opened.
 5. Propaganda is aimed at the world outside the movement. Terror is the core of rule once power is held.
 6. In power, the regime destroys the remaining ties between people. Isolation becomes a product of rule as well as a precondition. The opened descriptions state only the precondition half; the product half is a common reading and is not verified here.
 
 Arendt wrote in the shadow of fascism. [[borch-2012-politics-of-crowds]] shows that theories of crowds and masses have tracked the fears of their period.
 
 ## Boundary conditions
-- As an account of who joins before a movement takes power, it fails the available tests.
+- As an account of who joins before a movement takes power, it does badly on the available tests. Those tests are few and one is disputed.
 - As an account of rule, step 6, it is not tested by any source here. It stays a plausible lens.
-- At the level of individual psychology, brief exclusion does raise radical intentions in experiments.
+- At the level of individual psychology, experiments give initial evidence that brief exclusion raises radical intentions.
 - Both can hold: exclusion raises appetite, and networks supply the route.
 
 ## Evidence
@@ -54,8 +57,8 @@ Arendt wrote in the shadow of fascism. [[borch-2012-politics-of-crowds]] shows t
 No replication, meta-analysis or large preregistered study backs atomization as the cause of totalitarian recruitment.
 
 ## Best counter-evidence
-- [[satyanath-2017-bowling-for-fascism]]: new data on associations in 229 towns and cities in interwar Germany. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. Clubs carried the movement. The effect was absent in federal states with more stable governments. The result is a correlation across towns, and a 2025 paper argues that econometric and historical errors undermine it. The authors have replied. The dispute is open.
-- [[mcadam-1986-high-risk-activism]]: 720 participants in Freedom Summer had more organizational memberships and stronger ties to other volunteers than 241 accepted applicants who withdrew. One democratic movement, so transfer is uncertain.
+- [[satyanath-2017-bowling-for-fascism]]: new data on associations in 229 towns and cities in interwar Germany. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. Clubs carried the movement. The effect was absent in federal states with more stable governments. The result is a correlation across towns. A 2025 paper by two economic historians says mistakes in the statistics and in the handling of historical sources undercut two prominent studies of the Nazi rise. Its abstract does not name them; the title of a 2022 reply by two of the authors, which answers an earlier version and was not opened, ties the critique to this one. The dispute is open.
+- [[mcadam-1986-high-risk-activism]]: 720 participants in Freedom Summer had more organizational memberships and stronger ties to other volunteers than 241 applicants who did not go. One democratic movement, so transfer is uncertain.
 - [[wolfowicz-2021-radicalization-risk-factors]]: meta-analysis of 127 studies and 1,302 effect sizes. Risk is spread over more than 100 factors, and attitudinal and experiential factors are too small for interventions on them to cut risk much. The abstract gives no estimate for isolation, so it bears on a one-cause account only indirectly.
 - [[ernst-2022-loneliness-meta-analysis]]: pandemic lockdowns were a large natural rise in isolation. Across 19 longitudinal studies loneliness rose by a standardized mean difference of 0.27, a small amount. The ledger grades [[lasting-isolation-residue]] `hypothesis`.
 
@@ -67,11 +70,11 @@ The counter-evidence is itself disputed and partly from a different kind of move
 - Reverse order. Isolation is produced by terror and informers after the takeover. It is a result, not a cause.
 
 ## Real example
-Germany, 1920s to 1933. On Arendt's account the Nazi Party should have grown fastest where people were most cut off. [[satyanath-2017-bowling-for-fascism]] counted clubs and associations in 229 towns and cities. Party entry was faster where associational life was denser, and party membership in turn predicted votes. The finding is contested in print, so the fair reading is narrow: the best available town-level data do not show that isolation fed the party.
+Interwar Germany. On Arendt's account the Nazi Party should have grown fastest where people were most cut off. [[satyanath-2017-bowling-for-fascism]] counted clubs and associations in 229 towns and cities. Party entry was faster where associational life was denser, and party membership in turn predicted votes. The finding is contested in print, so the fair reading is narrow: the best available town-level data do not show that isolation fed the party.
 
 ## How to use it
-- Trading: "lonely retail crowd" stories about a mania are usually wrong about structure. Coordinated buying needs dense ties, such as forums and group chats. Look for the network. Mechanism only. See [[retail-herding]].
-- Marketing: isolated individuals are hard and costly to reach. Adoption runs through existing groups. See [[clustering-and-weak-ties]].
+- Trading: treat "lonely retail crowd" stories about a mania with doubt. By analogy with the recruitment data, coordinated buying is more likely to run through dense ties, such as forums and group chats. No source here tests this in markets. Look for the network. Mechanism only. See [[retail-herding]].
+- Marketing: by the same analogy, expect adoption to run through existing groups more than through isolated individuals. Not tested by the sources here. See [[clustering-and-weak-ties]].
 - Sales: a referral inside a real association carries trust. Offer real membership and real contact, and never exploit loneliness.
 - Detection: beware the modern reuse of the idea. [[desmet-2022-psychology-totalitarianism]] claims isolated, anxious populations fall into a hypnosis-like state. The ledger grades [[mass-formation-psychosis]] `dead`.
 

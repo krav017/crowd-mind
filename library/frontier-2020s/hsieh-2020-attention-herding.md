@@ -23,6 +23,8 @@ review:
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on EconPapers. Market, years and sample are correctly left unstated. The guess about a non-US market is labelled as an inference."
+  fixes:
+    - "red-team 2026-12-13: the note asserted which herding measure the paper uses; the abstract does not say, so the statement is now marked not verified"
 ---
 ## Thesis
 The more retail investors search for a company online, the more they herd in its stock. Attention and herding are linked directly, not only through returns.
@@ -40,8 +42,8 @@ The authors use the Google Search Volume Index as a measure of information deman
 
 ## Replication and critique
 - No retraction (Crossref record).
-- It joins the search measure of [[da-2011-in-search-of-attention]] to the herding measures used for institutions in [[lakonishok-1992-institutional-trading]]. A different team, and by the mention of price limits a market outside the main United States exchanges.
-- The herding statistic may carry the bias described in [[frey-2014-measuring-fund-herding]].
+- It uses the kind of search measure introduced in [[da-2011-in-search-of-attention]]. The abstract does not name the herding statistic. Not verified: whether it is the measure built for institutions in [[lakonishok-1992-institutional-trading]]. A different team, and by the mention of price limits probably a market outside the main United States exchanges. That is an inference.
+- If the statistic is of that type, it may carry the bias described in [[frey-2014-measuring-fund-herding]].
 - Search volume and herding can both follow the same news.
 - The paper does not test later returns. It adds nothing on whether attention herds lose money.
 

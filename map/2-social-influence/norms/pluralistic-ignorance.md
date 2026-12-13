@@ -18,6 +18,8 @@ review:
     - "Fixed: the early drinking trial came from the lab that revived the idea, not the lab that proposed it. The card itself dates the idea to Allport."
     - "Fixed: the percentage-drift point was stated as fact with no source. It is now marked as untested in the library."
     - "Abstracts of Sparkman 2022, Bursztyn and Yang, and Foxcroft 2015 re-fetched; numbers match."
+    - "Red-team re-audit 2026-12-13, verdict minor. All eight abstracts re-fetched on OpenAlex, plus Geiger 2025; numbers match. Fixed: added the 11-country null result for consensus correction, which the Sparkman and Andre notes log and the card omitted; 'most countries' and 'private choice' were not on an opened page and were removed; the trading line and the normalising line were unsourced and are now hedged."
+    - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of Prentice 1993, Sparkman 2022, Andre 2024, Bursztyn and Yang 2022, Bursztyn 2020, Schroeder 1998, Foxcroft 2015 and Geiger 2025 re-fetched on OpenAlex; 6,119, 66 to 80%, 37 to 43%, 125, 69%, 434, 70, 44,958, the SMD range, 11 and 3,653 match. Fixed: 'fades within weeks' gave a time span no opened page states, replaced with the review's own finding; the one-off-choice boundary rested on one study and now says so."
 glossary:
   pluralistic ignorance: Many group members privately hold one view while each wrongly believes most others hold a different view.
   second-order belief: A belief about what other people believe.
@@ -38,13 +40,13 @@ Members of a group often misjudge what the others privately think, so a norm can
 - It needs private views that are hard to observe and public behaviour that is easy to observe.
 - Misperceptions are much larger for beliefs about out-groups.
 - The first half (misperception is common) is far better supported than the second half (correction changes behaviour).
-- Correction has worked best for a one-off, private choice. It has worked poorly for a repeated habit such as drinking.
+- In the sources here, the one clear success of correction was a one-off choice, in a single study. Correction has worked poorly for a repeated habit such as drinking.
 
 ## Evidence
 - History: the concept dates from Floyd Allport and his students Katz and Schanck. A historical review argues the error belongs to the social setting, not to defective individuals. [[ogorman-1986-discovery-pluralistic-ignorance]]
 - Campus surveys: in four studies at one university, students rated themselves as less comfortable with campus drinking than the average student, and than their own friends. Over a semester men moved toward the misread norm. [[prentice-1993-pluralistic-ignorance]]
 - United States, representative sample, N = 6,119: true support for climate policies was 66 to 80%. The average estimate was 37 to 43%. [[sparkman-2022-false-social-reality]]
-- 125 countries, nearly 130,000 respondents: 69% said they would give 1% of income to fight climate change. People in most countries guessed too low on their fellow citizens. [[andre-2024-climate-action-support]]
+- 125 countries, nearly 130,000 respondents: 69% said they would give 1% of income to fight climate change. Across countries, people guessed too low on their fellow citizens. [[andre-2024-climate-action-support]]
 - Review with pooled data, 434 elicited perceptions: misperceptions are widespread and lean to one side. Information treatments shift the targeted belief. [[bursztyn-2022-misperceptions-about-others]]
 - Correction, best case: Saudi men told the true level of peer support were more willing to sign their wives up for a job-search service. Months later the wives were more likely to have applied and interviewed. No effect sizes verified. [[bursztyn-2020-misperceived-norms]]
 - Correction, early trial: students in a session that explained pluralistic ignorance reported less drinking four to six months later than students in a comparison session. [[schroeder-1998-exposing-pluralistic-ignorance]]
@@ -54,6 +56,7 @@ Grade: contested, matching the ledger claim [[pluralistic-ignorance-is-common-an
 ## Best counter-evidence
 - Cochrane review, 70 randomised trials, 44,958 students: correcting drinking norms moved outcomes by standardised mean differences of -0.06 to -0.21 at four months or more. The authors judge the benefit too small to matter. [[foxcroft-2015-social-norms-alcohol]]
 - The pooled review reports that behaviour change after correction often appears only right after treatment. [[bursztyn-2022-misperceptions-about-others]]
+- A direct test in the climate domain failed. In 11 countries with 3,653 adults, people underestimated pro-climate views, and telling them the true consensus was largely ineffective for climate action. The study has no note of its own; it is logged in [[sparkman-2022-false-social-reality]].
 - The Saudi result is one study with no independent replication in a new sample. The early drinking trial came from the lab that revived the idea and had no untreated control.
 - Measurement: guesses about percentages may drift toward the middle. No library source tests this here. Part of any gap from a true value near 75% may be a response artefact.
 
@@ -68,11 +71,11 @@ In the Saudi field experiment, most young married men privately approved of wome
 
 ## How to use it
 - Marketing and campaigns: measure private views first. If a silent majority exists, publish the real figure from a credible source. Never invent one. Fabricated consensus is [[synthetic-consensus]] and is out of scope.
-- Trading: a visible consensus can hide private doubt among participants who fear standing out. This raises the chance of a sharp repricing once doubt becomes public. It gives no timing. See [[reputational-herding]].
+- Trading: a visible consensus can hide private doubt among participants who fear standing out. This may raise the chance of a sharp repricing once doubt becomes public. No source here tests that, and it gives no timing. See [[reputational-herding]].
 
 ## How it fails or backfires
-- Beliefs move and behaviour does not, or behaviour fades within weeks.
-- The true figure is worse than the audience assumed. Publishing it normalises the unwanted behaviour.
+- Beliefs move and behaviour does not, or the behaviour change shows only right after treatment.
+- The true figure is worse than the audience assumed. Publishing it can normalise the unwanted behaviour. See [[descriptive-and-injunctive-norms]].
 - People do not believe the figure, or do not believe others will act on it.
 
 ## Diagnostic questions

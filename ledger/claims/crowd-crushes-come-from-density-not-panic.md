@@ -4,7 +4,7 @@ type: claim
 claim: Crowd disasters come from density and design failures, not from stampeding panic
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
-opposing: [helbing-2000-escape-panic]
+opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush]
 status: verified
 author_agent: skeptic
 reviewer_agent: librarian
@@ -12,6 +12,12 @@ last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "No supporting source is a replication, meta-analysis or large preregistered study, so the solid rule is not met. The evidence is case studies of a few events, one structured review and one archival report. The absolute 'not panic' wording is also stronger than the eyewitness study supports."}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13, minor: the text still said the Seoul study was not in the library although its note exists; reworded, and the note added to the opposing list because it names panic as a primary cause"
+    - "red-team 2026-12-13, minor: 'no opened source shows panic as the main cause' tightened, since the Seoul abstract does name panic among the primary causes"
 ---
 ## Why this grade
 
@@ -33,14 +39,13 @@ Against, or limiting:
 - [[helbing-2012-love-parade]] keeps mass panic as a possible type of disaster.
 - The review warns that the case base is a few high-profile events.
 - [[haghani-2019-panic-irrationality-herding]] cuts both ways. While panic has no agreed definition, the statement that panic is rare cannot be checked either.
+- [[liang-2024-seoul-crowd-crush]] studies the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. The study rests on mobile device data and simulation. Abstract re-opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
 
-Not in the library: Liang and colleagues, 2024, PLoS ONE, on the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. The study rests on mobile device data and simulation. Opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
-
-Why not solid: every supporting note is a case study, a review or a report. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source shows panic as the main cause of a documented crush.
+Why not solid: every supporting note is a case study, a review or a report. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source measures panic as the main cause of a documented crush. The one source that names panic as a primary cause, the Seoul study, infers it from calls to the police.
 
 [[feliciani-2023-crowd-accident-trends]] gives base rates. It does not test the claim.
 
-Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three press-based databases from other teams now have notes: [[hsieh-2009-human-stampedes-epidemiology]] with 215 events, [[vanumu-2020-human-stampedes-overview]] with 137 and [[yang-2024-crowd-disaster-database]] with 293. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. [[liang-2024-seoul-crowd-crush]] now has a note. Its panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
+Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three press-based databases from other teams now have notes: [[hsieh-2009-human-stampedes-epidemiology]] with 215 events, [[vanumu-2020-human-stampedes-overview]] with 137 and [[yang-2024-crowd-disaster-database]] with 293. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. In [[liang-2024-seoul-crowd-crush]] the panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
 
 Narrow version graded solid: [[dense-crowds-move-collectively-without-intent]]
 

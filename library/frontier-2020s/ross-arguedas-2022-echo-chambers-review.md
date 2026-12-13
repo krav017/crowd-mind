@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: Terren and Borge 2021 systematic review"
+    - "red-team 2026-12-13: FAIL on wording, fixed in place. Three Key findings bullets tracked the executive summary closely, one with an unquoted run of eight words, on top of the one allowed quote. Bullets rewritten in own words. Numbers (six to eight percent, 19 January 2022) confirmed on the institute page"
 ---
 ## Thesis
 Social science evidence shows online echo chambers are much rarer than public debate assumes. Algorithmic selection tends to widen news diets slightly. The link between media use and polarisation is mixed.
@@ -33,9 +34,9 @@ Narrative literature review published as an institute report on 19 January 2022.
 
 ## Key findings
 - Studies in the United Kingdom estimate that 6 to 8% of the public are in politically partisan online news echo chambers.
-- In the United Kingdom and several other countries, including the United States, most people have fairly diverse media diets; only a few percent use partisan sources alone.
-- Search and social media generally lead to slightly more diverse news use, the opposite of the filter bubble idea.
-- Self-selection by a small, highly partisan minority does produce echo chambers.
+- In the United Kingdom, the United States and several other countries, the typical person draws news from a mix of outlets. The share relying on partisan outlets alone is small, often a few percent.
+- Algorithmic selection by search engines and social platforms tends to widen the range of news people see, by a small margin. The filter bubble idea predicts the reverse.
+- Echo chambers that do exist come mostly from choice: a small group of strong partisans opts in.
 - Evidence on polarisation is mixed and thin outside the United States.
 
 ## Replication and critique

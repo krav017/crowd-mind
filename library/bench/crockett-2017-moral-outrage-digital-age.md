@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+    - "Red-team pass 2026-12-13: FAIL on wording, fixed in place. Two Key findings bullets reproduced the publisher standfirst almost word for word without quotation marks. Both were rewritten. Record re-fetched at Crossref, OpenAlex and the PubMed esummary for PMID 31024117; standfirst re-read in the meta description of https://www.nature.com/articles/s41562-017-0213-3; metadata match, no update notice."
 ---
 ## Thesis
 Digital media may change how moral outrage is expressed and what it does socially. The piece poses that question and sketches an answer; it reports no new data.
@@ -31,8 +32,8 @@ Digital media may change how moral outrage is expressed and what it does sociall
 A three-page comment article by a single author. PubMed (PMID 31024117) and Crossref list no abstract. The only text read was the standfirst on the publisher page (https://www.nature.com/articles/s41562-017-0213-3). The full article is paywalled and was not opened. This note therefore records the question the piece asks and its status as theory, and does not attribute detailed arguments to it.
 
 ## Key findings
-- The standfirst calls moral outrage an ancient emotion that is now widespread on digital media and social networks.
-- It asks how the new technologies might change the expression of outrage and its social consequences.
+- The standfirst starts from two premises: outrage at wrongdoing is very old, and a great deal of it now appears online.
+- It then poses an open question: do online platforms alter how people voice outrage, and what follows for society when they do.
 - No numbers were read and none are given.
 
 ## Replication and critique

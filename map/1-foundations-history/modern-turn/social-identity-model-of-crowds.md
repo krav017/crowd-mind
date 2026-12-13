@@ -13,17 +13,21 @@ last_checked: 2026-12-13
 glossary:
   physical crowd: "People who share a space without sharing an identity."
   psychological crowd: "People who define themselves as members of one category and act on its norms."
-  limits of crowd action: "The pattern of who joins and what is and is not attacked; the model's main evidence."
+  limits of crowd action: "The pattern of who joins and what the crowd does and does not do; the model's main evidence."
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+    - "red-team re-audit 2026-12-13, verdict minor: all eight notes opened; all eight abstracts re-fetched at OpenAlex; 280, 182, 1,235, 403, 123,707 and 414 trace. Three wording fixes: the Reicher abstract speaks of limits of crowd action, not targets; the Newburn abstract does not name the identity models; the Waddington abstract does not list the levels the card gave"
+    - "second red-team pass 2026-12-13: mechanism labelled as the model's proposal, because steps 4 and 5 were not read on an opened page and no cited study measures them; glossary entry for limits of crowd action aligned with the Reicher abstract"
 ---
 ## Claim
 People in a crowd shift from personal to shared social identity, and that identity sets who joins, what the crowd does and where it stops.
 
 ## Mechanism
+These steps are the model as its authors propose it. Steps 4 and 5 were not read on an opened page, and no cited study measures them.
+
 1. People gather. At first they may be a physical crowd only.
 2. A shared category becomes salient, often through contrast with an out-group such as police or rival fans.
 3. Members define themselves by that category. See [[self-categorization-theory]].
@@ -42,7 +46,7 @@ The model replaces loss of self with change of self. It answers [[le-bon-group-m
 
 ## Evidence
 Conduct inside a crowd:
-- [[reicher-1984-st-pauls]]: case study of the disturbances in St Pauls, Bristol, in April 1980. Participation and targets were both bounded in a socially meaningful way. One author, one event, qualitative. Data sources are not verified.
+- [[reicher-1984-st-pauls]]: case study of the disturbances in St Pauls, Bristol, in April 1980. Participation and crowd action were both bounded in a socially meaningful way. One author, one event, qualitative. Data sources are not verified.
 - [[templeton-2018-walking-together]]: 280 tracked trajectories. An identity-primed group walked slower, further and closer together than ordinary pedestrians. One study, two conditions, no random assignment, no effect sizes in the abstract.
 
 Who joins:
@@ -56,7 +60,7 @@ The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested
 ## Best counter-evidence
 - [[adang-2015-project-x-haren]]: in one Dutch riot, groups formed on the spot, which fits the model. But arrested suspects were not a cross-section. A minority fitted a profile over-represented in collective violence.
 - [[tiratelli-2021-riot-patterns]]: an independent catalogue of 414 British riots from 1800 to 1939. It finds feedback between action and identity. It also concludes that identity explains less than commonly assumed, and that its weight changes by period.
-- [[newburn-2021-urban-riot]]: riot research over-focuses on causes. The identity models say little on endings and aftermath.
+- [[newburn-2021-urban-riot]]: riot research over-focuses on causes and neglects how riots spread, end and what follows. The review does not single out the identity models in its abstract; applying the point to them is this card's reading.
 - No replication, preregistered test or independent meta-analysis of conduct inside crowds exists in the library.
 - Retrospective accounts may present targets as selective to justify what was done.
 
@@ -65,7 +69,7 @@ The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested
 - Independent people responding to the same signal: a police action or a provocation gives many people the same reason to act at the same moment.
 - Selection, not influence: people who already hold the same grievance and norms are the ones who come out. The crowd's limits then reflect who attended.
 - Predisposition: a violence-prone minority does most of the damage.
-- Multi-level accounts: [[waddington-2008-madness-mob]] places structural, political, cultural and situational levels beside the interaction itself.
+- Multi-level accounts: [[waddington-2008-madness-mob]] argues for a multivariate analysis of riots, loosely based on the Flashpoints Model of Public Disorder, in place of any single psychological cause.
 - Thresholds: people join when enough others have. See [[threshold-models]].
 
 ## Real example

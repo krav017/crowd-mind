@@ -4,7 +4,7 @@ type: model-card
 title: "Bernays: engineering consent"
 branch: 1
 grade: dead
-sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday]
+sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday, dellavigna-2007-fox-news, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio]
 related: [lippmann-pseudo-environment, ellul-total-propaganda, le-bon-group-mind, propaganda, source-credibility, social-proof, cialdini-principles, epistemic-vigilance, agenda-setting, synthetic-consensus, what-died-and-why]
 status: verified
 author_agent: theorist
@@ -25,6 +25,16 @@ review:
     - "Boundary conditions: \"for unknown products or candidates\" overstated the Shapiro note, which says new products may differ; reworded to the two situations Kalla reports."
     - "Rival explanations: \"which shows\" softened to \"which suggests\"."
     - "Real example: removed \"New York\", \"during a parade\" and \"for a tobacco client\"; none is in the Murphree abstract or note."
+  red_team:
+    date: 2026-12-13
+    finding: fail, fixed in place
+    reasons:
+      - "Boundary conditions said the claim fails wherever it has been measured. Verified notes in the library contradict that universal: Fox News entry, Rwandan hate radio and Nazi radio show non-zero effects of sustained broadcast exposure."
+      - "Best counter-evidence left out those studies, which the ledger claim mass-persuasion-is-easy names as its strongest counter-evidence."
+    fixes:
+      - "Reworded the universal to the two best-measured settings. Added one counter-evidence bullet and four verified sources. Numbers (0.4 to 0.7 points, about 10%) confirmed in the abstracts re-fetched on OpenAlex. Grade dead unchanged: the added effects are small or conditional on prior leanings."
+      - "Abstracts of Bernays 1947, Murphree 2015 and Shapiro 2021 re-fetched; card numbers match."
+      - "Softened three unsourced assertions: customs were already changing; Shapiro shows how selection inflates effects (the abstract only reports effects below the earlier literature); budgets are set by the legend."
 ---
 ## Claim
 Bernays claimed that a small group of specialists can reliably arrange what a mass public wants by working through trusted leaders and staged events; as stated this is `dead`, because measured effects of mass persuasion are small and his proof cases rest on his own telling.
@@ -43,7 +53,8 @@ The book calls the people who do this an "invisible government". It borrows its 
 
 ## Boundary conditions
 - The tactics exist and are used. That part is not in doubt.
-- The claimed result, reliable control of mass wants, fails wherever it has been measured: United States general elections and established consumer brands.
+- The claimed result, reliable control of mass wants, fails in the two best-measured settings: United States general elections and established consumer brands.
+- Sustained broadcast exposure is a different setting. Observational studies there find effects that are not zero. See Best counter-evidence.
 - Effects appeared in two uncommon situations: contact long before election day, which decays, and an unusually unpopular candidate position with heavy targeting. New products may differ from established brands; that is untested here.
 - Reach is not persuasion. A count of channels says nothing about minds changed.
 
@@ -61,12 +72,13 @@ Three independent teams agree. The ledger grades [[mass-persuasion-is-easy]] `de
 ## Best counter-evidence
 - The staging part of his flagship case is real. [[murphree-2015-torches-of-freedom]] confirms the 1929 march was planned as described.
 - Zero on average is not zero everywhere. [[kalla-2018-minimal-persuasive-effects]] found persuasion in two uncommon situations: an unusually unpopular candidate position with heavy targeting, and contact long before election day.
+- Sustained broadcast media have moved votes and violence in observational studies. [[dellavigna-2007-fox-news]] found a Republican gain of 0.4 to 0.7 percentage points in towns that carried Fox News. [[yanagizawa-drott-2014-propaganda-rwanda]] attributes about 10% of the violence in the Rwandan genocide to one radio station; [[straus-2007-hate-radio]] disputes radio as a primary cause. [[adena-2015-radio-nazis]] found Nazi radio worked where anti-Semitism was already high and pushed the other way where it was low. These effects are real. They are small or depend on prior leanings, so they do not show reliable control. The ledger claim lists them as its strongest counter-evidence.
 - The experiments mostly test single exposures or short campaigns in settings with strong prior loyalties. Slow change of customs over decades, which is what Bernays claimed to do, is poorly covered.
 - Norm messages do move behaviour a little. The ledger grades [[social-proof-messaging-effects]] `contested`.
 
 ## Rival explanations
-- Independent people responding to the same signal. Customs Bernays claimed to change were often already changing. Adopters were answering the same shifts in wages, law and fashion, and the campaign rode the trend.
-- Selection, not influence. A consultant takes clients whose products already have a tailwind, then reports the wins. [[shapiro-2021-tv-advertising]] shows how selecting successful cases inflates published advertising effects.
+- Independent people responding to the same signal. The customs Bernays claimed to change may already have been changing. Adopters would then be answering the same shifts in wages, law and fashion, with the campaign riding the trend. No opened source measures this.
+- Selection, not influence. A consultant takes clients whose products already have a tailwind, then reports the wins. [[shapiro-2021-tv-advertising]] estimated the whole distribution across 288 brands and found effects well below those in the earlier published literature, which fits selective reporting of successes.
 - Self-promotion. The reputation for power is itself the product. Firms keep buying advertising with negative marginal returns, which suggests that belief in persuasion outruns its effect.
 
 ## Real example
@@ -80,7 +92,7 @@ The "Torches of Freedom" march, 1929. Women smoked in public as a staged protest
 
 ## How it fails or backfires
 - A discovered hidden sponsor destroys the trust the technique depends on.
-- Budgets are set by the legend, not by measured return.
+- Budgets can follow the legend, not measured return.
 - Critics repeat the legend too and understate resistance. See [[epistemic-vigilance]].
 
 ## Diagnostic questions

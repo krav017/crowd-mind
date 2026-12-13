@@ -4,7 +4,7 @@ type: model-card
 title: Affective polarization
 branch: 7
 grade: contested
-sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, rathje-2021-outgroup-animosity]
+sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
 status: verified
 author_agent: theorist
@@ -27,6 +27,8 @@ review:
     - "Independence line: added the Lelkes overlap (Iyengar 2012 and Holliday 2025) and the Gentzkow overlap (Boxell papers and Allcott 2024)."
     - "Real example: 'paid' was not traceable to the abstract; replaced with 'randomly assigned'."
     - "How it fails: 'larger or longer' changed to 'substantially larger or longer' to match the abstract."
+    - "Red-team re-audit 2026-12-13, verdict minor. All eight abstracts re-fetched on OpenAlex, plus Hall 2025 and Kingzette 2021; numbers match. Fixed: mechanism step 3 tracked the Iyengar abstract and stated a correlational finding as fact, reworded; Piccardi effect changed from 'roughly 2' to 'a little more than 2' points to match the Science abstract; the Markets line was unsourced and in tension with Broockman 2022, now hedged and cited."
+    - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of all eight sources plus Allcott 2020, Hall 2025 and Kingzette 2021 re-fetched on OpenAlex; every number matches. Fixed: the Markets line stated a null on economic perceptions that the Broockman abstract does not report separately, now worded to what the abstract says; the platform counter-evidence left out the 2018 deactivation study that found lower polarization, now added with its note in sources; the Real example conclusion narrowed to the largest test."
 ---
 ## Claim
 Partisans can grow to dislike the other camp without moving apart on policy, and this dislike has risen in the United States but not in every rich democracy.
@@ -34,7 +36,7 @@ Partisans can grow to dislike the other camp without moving apart on policy, and
 ## Mechanism
 1. Party becomes a social identity, not only a set of policy views ([[social-identity-theory]]).
 2. Identity splits the world into us and them ([[ingroup-and-outgroup]]). Warmth goes to the in-group. Distrust goes to the out-group.
-3. Campaigns and partisan media attack the other side. Exposure to those attacks reinforces a biased picture of opponents.
+3. Campaigns and partisan media attack the other side. People who see more of those attacks may come to hold a more lopsided picture of the other camp.
 4. Posts about the enemy earn more shares than posts about one's own side. Posters learn this, and ranking systems can pick it up ([[engagement-ranking]], [[moral-outrage]]).
 5. People picture the other side as its loudest elites, not as ordinary voters.
 6. The gap in feeling widens. Policy distance does not have to change.
@@ -49,13 +51,13 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 ## Evidence
 - Founding study. Pooled US surveys over time show Democrats and Republicans increasingly dislike each other. The link between that feeling and policy attitudes is inconsistent ([[iyengar-2012-affect-not-ideology]]). Size of the trend: not verified.
 - Independent trend check. A second team measured twelve OECD countries over about forty years. The United States had the largest increase. Five countries rose less. Six fell ([[boxell-2024-cross-country-affective-polarization]]).
-- Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by roughly 2 points on a 100-point thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
+- Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by a little more than 2 points on a 100-point thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
 - Hostile content travels. In 2,730,215 posts from news media and members of Congress, posts about the out-group were shared about twice as often as posts about the in-group ([[rathje-2021-outgroup-animosity]]). Observational; elite accounts only.
 - It is hard to lower. A meta-analysis of 77 treatments from 25 studies found an average drop of 5.4 points on a 101-point scale, decaying within two weeks ([[holliday-2025-depolarization-hard]]). One longitudinal experiment logged in that note disagrees: three brief treatments over a week had effects lasting at least a month.
 
 ## Best counter-evidence
 - Consequences. Five survey experiments with 12,341 participants moved affective polarization a lot and found no change in many feared outcomes, such as excusing norm violations or opposing compromise ([[broockman-2022-affective-polarization-norms]]). The manipulations were brief. Correlational survey work logged in that note points the other way: polarized partisans backed or opposed constitutional protections depending on which party held power.
-- Platforms as cause. A randomized deactivation of Facebook (19,857 users) and Instagram (15,585 users) for 6 weeks before the 2020 US election found effects on affective polarization near zero ([[allcott-2024-deactivation-2020-election]]). US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
+- Platforms as cause. A randomized deactivation of Facebook (19,857 users) and Instagram (15,585 users) for 6 weeks before the 2020 US election found effects on affective polarization near zero ([[allcott-2024-deactivation-2020-election]]). An earlier, smaller study by an overlapping team points the other way: four weeks off Facebook before the 2018 midterm election lowered political polarization ([[allcott-2020-welfare-effects-social-media]]). The larger study did not repeat that drop. US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
 - Independence. Holliday and Broockman share an author (Westwood). Holliday and Iyengar share an author (Lelkes). The two Boxell papers share a team, and Gentzkow is also an author of the deactivation study.
 - The ledger has no claim for the rise itself. The nearest claims, [[algorithms-drive-polarization]] and [[moral-outgroup-content-spreads-further]], are contested. So is this card: the US rise has two independent sources, but neither is a replication or meta-analysis of the trend, and causes and consequences are both in dispute.
 
@@ -65,13 +67,13 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 - Measurement artifact. If respondents think of politicians when rating a party, the rise is partly rising dislike of elites.
 
 ## Real example
-The 2020 US election. Researchers working with Meta randomly assigned samples of users to leave Facebook or Instagram for 6 weeks before the vote. Affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by about 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; platform use as a whole showed no short-run effect.
+The 2020 US election. Researchers working with Meta randomly assigned samples of users to leave Facebook or Instagram for 6 weeks before the vote. Affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by a little more than 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; platform use as a whole showed no short-run effect in the largest test.
 
 ## How to use it
 - Analysis: say which polarization you mean. Dislike and policy distance are separate measures with separate trends.
 - Marketing and sales: a brand that takes a party-coded stance should expect the reaction to follow identity, not product quality. Test with real customer data before assuming a boycott or a rally.
 - Messaging: out-group attack earns reach. That describes a risk, not a method; see [[pile-ons]] and [[demagoguery]].
-- Markets: partisan feeling colours survey answers about the economy. Treat party-split sentiment readings as partly expressive. No trading instruction follows.
+- Markets: party-split readings of economic sentiment may be partly expressive. No source here measures that. Misperceiving the economy is one of the feared outcomes the experiments set out to test, and they found no evidence of change in many political outcomes ([[broockman-2022-affective-polarization-norms]]). The abstract does not report the economy result separately. No trading instruction follows.
 
 ## How it fails or backfires
 - Treating dislike as the cause of every democratic problem. Lowering it in experiments did not restore support for norms.

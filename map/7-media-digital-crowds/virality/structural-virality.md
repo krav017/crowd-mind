@@ -22,6 +22,7 @@ review:
   fixes:
     - "counter-evidence: unsourced dating of the datasets and an absolute 'no independent team' statement narrowed to what the library shows"
     - "rival explanations: reshare-attribution artefact reworded as a possibility, since no source note documents it"
+    - "red-team re-audit 2026-12-13, verdict minor: one sentence on the Martin 2016 result ran eight words in step with the abstract and was reworded. Abstracts of goel-2012, goel-2016, juul-2021, martin-2016, cheng-2014, weng-2013, bakshy-2011 and vosoughi-2018 re-fetched; every number and finding matches. Four ledger grades cited in the card confirmed contested. Also: the recommendation-feed boundary had no source and now says so."
     - "numbers checked against opened abstracts of goel-2012, goel-2016, juul-2021 and the bakshy-2011 and vosoughi-2018 notes"
 ---
 ## Claim
@@ -38,7 +39,7 @@ Most large online events grow through a few big broadcasts and not through long 
 ## Boundary conditions
 - It holds on follower-graph platforms with very unequal audiences.
 - It is measured on public resharing. Private messaging and offline talk are unseen, so some chains are missed.
-- Recommendation feeds that show posts to non-followers blur the line between broadcast and chain ([[engagement-ranking]]).
+- Recommendation feeds that show posts to non-followers blur the line between broadcast and chain ([[engagement-ranking]]). This is reasoning from the definition; no source in the library tests it.
 - Shape depends on size. Comparisons of shape across groups need size matching.
 - Rarity is not absence. Large multi-generation reshare cascades do form ([[cheng-2014-cascades-predicted]]).
 
@@ -53,7 +54,7 @@ The first three sources share authors and count as one line of evidence. The lib
 
 ## Best counter-evidence
 - Shape is confounded with size. A reanalysis matched cascades on size and found the reported depth, breadth and speed gaps between false and true news almost disappeared ([[juul-2021-cascade-size-matching]]). Shape statistics can mislead when sizes differ. The same reanalysis found that differences between videos, images, news and petitions survived matching, so shape still carries some information.
-- Before posting, the best models explained less than half of the variance in cascade size ([[martin-2016-limits-prediction]]). Knowing the shape model does not tell you which item wins.
+- Before posting, even the best models left more than half of the spread in cascade sizes unexplained ([[martin-2016-limits-prediction]]). Knowing the shape model does not tell you which item wins.
 - The largest dataset is from one platform, Twitter. The library holds no independent repeat of the billion-event analysis on another platform. [[martin-2016-limits-prediction]] shares authors with the Goel and Watts line.
 
 ## Rival explanations

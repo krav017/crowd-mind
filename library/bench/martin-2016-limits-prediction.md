@@ -2,9 +2,9 @@
 id: martin-2016-limits-prediction
 type: source-note
 title: "Exploring Limits to Prediction in Complex Social Systems"
-authors: ["Martin, Travis", "Hofman, Jake M.", "Sharma, Amit Kumar", "Anderson, Ashton", "Watts, Duncan J."]
+authors: ["Martin, Travis", "Hofman, Jake M.", "Sharma, Amit", "Anderson, Ashton", "Watts, Duncan J."]
 year: 2016
-venue: "Proceedings of the International World Wide Web Conference (WWW 2016), 683-694"
+venue: "Proceedings of the 25th International Conference on World Wide Web (WWW 2016), 683-694"
 doi_or_url: 10.1145/2872427.2883001
 verified: true
 verified_via: https://api.openalex.org/works?search=Exploring%20limits%20to%20prediction%20in%20complex%20social%20systems&per-page=2
@@ -25,6 +25,7 @@ review:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "one finding reworded away from the abstract's phrasing"
     - "added that the paper shares authors with the Goel and Watts line"
+    - "red-team 2026-12-13: author corrected to 'Sharma, Amit' and venue to the proceedings title, both as printed in the Crossref record (https://api.crossref.org/works/10.1145/2872427.2883001)"
 ---
 ## Thesis
 Prediction error for success has two sources: too little data or weak models, and randomness built into social spreading. The second source puts a ceiling on how well cascade size can be forecast before it starts.

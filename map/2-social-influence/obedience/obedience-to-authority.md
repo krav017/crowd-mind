@@ -20,6 +20,7 @@ review:
   fixes:
     - "softened two universal statements about full-voltage replication that no opened source supports"
     - "added the limit on the Caspar agency measure recorded in its source note"
+    - "red-team 2026-12-13: abstracts of Burger, Dolinski, Haslam (Nick), Packer and Perry re-fetched on OpenAlex; all numbers match. One loose sentence fixed: only the Dolinski abstract says ethics prevent a full replication; Burger's says the cut-off protects participants"
 ---
 ## Claim
 Many ordinary adults will carry out a harmful instruction from a legitimate-looking authority in a structured setting, but the rate depends heavily on the situation and the classic explanation, automatic obedience in an agentic state, is not established.
@@ -56,7 +57,7 @@ Grade: contested. The behaviour has one original and two independent partial rep
 - [[perry-2019-credibility-incredulity]]: archival reanalysis. In 18 of 23 variations, participants who fully believed the shocks were real gave lower shocks than doubters. Some counted obedience was people playing along. Limit: belief was reported afterwards, so the direction of cause is open.
 - [[packer-2008-systematic-disobedience]]: in all eight studies examined, refusal was most likely at 150 volts, where the learner first asks to be released. Refusal did not track the learner's rising pain. That looks like a judgment, not a reflex.
 - The pooled rate is below one half. The famous 65% describes one condition.
-- No full-voltage replication under current ethics rules is in the library. The two modern replications say ethics bar it.
+- No full-voltage replication under current ethics rules is in the library. The Dolinski abstract says ethical considerations prevent one. Burger stopped at 150 volts to protect participants.
 
 ## Rival explanations
 - **Engaged followership.** People continue because they identify with the scientific cause, not because they are ordered. See [[engaged-followership]].

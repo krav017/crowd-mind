@@ -2,7 +2,7 @@
 id: broido-2019-scale-free-rare
 type: source-note
 title: "Scale-free networks are rare"
-authors: ["Broido, Anna D.", "Clauset, Aaron J."]
+authors: ["Broido, Anna D.", "Clauset, Aaron"]
 year: 2019
 venue: "Nature Communications, 10, 1017"
 doi_or_url: 10.1038/s41467-019-08746-5
@@ -24,6 +24,8 @@ review:
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1038/s41467-019-08746-5; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "added two published responses that the note lacked: Holme 2019 and Voitalov et al. 2019, records and abstracts opened on OpenAlex"
+  redteam:
+    - "red-team 2026-12-13: record re-fetched at OpenAlex and Crossref; second author corrected to the Crossref form (no middle initial); Holme and Voitalov records re-opened and match"
 ---
 ## Thesis
 The belief that most real networks have power-law degree distributions does not survive a strict statistical test. Strongly scale-free structure is the exception.

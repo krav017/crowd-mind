@@ -25,6 +25,8 @@ review:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "Feigenbaum 2001 abstract confirmed at OpenAlex"
+  redteam:
+    - "red-team 2026-12-13: record and abstract re-fetched at OpenAlex; one bullet reworded because six words ran verbatim with the abstract"
 ---
 ## Thesis
 Physicists report that prices oscillate in a log-periodic pattern before a crash. A Bayesian test on the best-known case gives that claim weak support.
@@ -36,7 +38,7 @@ The authors apply Bayesian model comparison to the Johansen-Ledoit-Sornette mode
 - Ignoring crash probabilities, the null model without log-periodicity has the higher marginal likelihood.
 - Including crash probabilities, the log-periodic model wins, but only if information from standard classical methods is set aside.
 - If the model is true, the parameter values that curve fitting produces are improbable under the posterior.
-- The data hold negligible information about the oscillation parameters, including the frequency that the literature stresses.
+- The data say almost nothing about how the oscillation is shaped, including the frequency that the literature stresses.
 
 ## Replication and critique
 - No retraction (OpenAlex record).

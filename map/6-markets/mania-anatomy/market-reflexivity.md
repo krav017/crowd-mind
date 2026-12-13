@@ -23,6 +23,7 @@ review:
     - Abstracts of Hommes (2013) and Bond, Edmans and Goldstein (2012) re-fetched. Both say what the card claims.
     - Fixed an attribution. The 21 to 32 person experiment is Bao et al. (2019), which a 2013 review cannot report. Numbers confirmed in that paper's abstract.
     - Grade contested stands. The boom-bust claim rests on one laboratory group, one model and one field episode.
+    - "Red-team 2026-12-13, verdict minor. Abstracts of Hommes 2013, Bond 2012, Brunnermeier 2004, De Long 1990 and Notturno 2013 (OpenAlex), Heemeijer 2009 and Bao 2019 (Semantic Scholar) re-fetched; all statements and the 21 to 32 and six of seven figures match. Fix: accepted in academic finance rested on one review abstract; reworded."
 ---
 ## Claim
 Market prices do not only reflect fundamentals but also change them, so a biased belief can confirm itself for a time and then reverse.
@@ -52,7 +53,7 @@ This card applies the general [[reflexivity]] loop to prices. Steps 1 to 4 are t
 - [[delong-1990-positive-feedback-trading]]: a model, not data. Rational speculators can profit by buying ahead of trend-followers, which destabilises prices.
 - [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the technology bubble and cut positions before the falls. One episode.
 
-Grade: contested. The two-way link is accepted in academic finance. The boom-bust claim rests on one laboratory group, one model and one field episode. The library holds no independent replication and no meta-analysis. No ledger claim covers reflexivity itself; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
+Grade: contested. The two-way link has mainstream support: a review in academic finance treats feedback from prices to real decisions as established theory with some empirical backing ([[bond-2012-real-effects-financial-markets]]). Only its abstract was read. The boom-bust claim rests on one laboratory group, one model and one field episode. The library holds no independent replication and no meta-analysis. No ledger claim covers reflexivity itself; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
 
 ## Best counter-evidence
 - [[fama-2014-two-pillars]]: no reliable evidence that large price declines can be predicted.

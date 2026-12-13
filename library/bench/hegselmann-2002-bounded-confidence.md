@@ -23,12 +23,14 @@ review:
   date: 2026-12-13
   notes:
     - "Journal page re-fetched (200); metadata and abstract match. Bernardo 2023 survey abstract opened and matches."
+  fixes:
+    - "red-team 2026-12-13: reworded a model list that tracked the abstract"
 ---
 ## Thesis
 The paper asks when a group that keeps exchanging opinions ends in consensus, in two camps, or in many fragments. Its answer centres on a model where each agent listens only to opinions near its own.
 
 ## Method
-Mathematical analysis plus computer simulation, no human data. The authors place several models of continuous opinion change in one framework: the classical consensus model, the Friedkin and Johnsen variant, a time-dependent version, and a nonlinear version with bounded confidence. They give analytical results for each, then explore the bounded-confidence version at length by simulation. Record and abstract read on the journal page. Parameter values were not in the abstract.
+Mathematical analysis plus computer simulation, no human data. The authors place several models of continuous opinion change in one framework: the classical consensus model, the Friedkin and Johnsen variant, a variant whose weights change over time, and the nonlinear bounded-confidence model. They give analytical results for each, then explore the bounded-confidence version at length by simulation. Record and abstract read on the journal page. Parameter values were not in the abstract.
 
 ## Key findings
 - One framework covers the linear consensus models and the nonlinear bounded-confidence model.

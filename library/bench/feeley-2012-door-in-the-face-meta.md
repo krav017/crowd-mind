@@ -25,6 +25,8 @@ review:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag."
     - "Abstract opened via OpenAlex: k = 78, r = .126 verbal; k = 39, r = .052 behavioural, not significant; moderators and social responsibility account match."
     - "Follow-up doi 10.1080/03637751.2025.2594987 resolves at Crossref to Feeley, 50-year review of the door-in-the-face strategy, dated 2025-12-16."
+  redteam:
+    - "red-team 2026-12-13: record and abstract re-fetched at OpenAlex, numbers match; the 2025 follow-up abstract was opened and its behavioural result (r = .08, 53 comparisons, significant) added as a caveat the note lacked"
 ---
 ## Thesis
 Across 35 years of studies, asking for something large before the real request raises the number of people who say yes, but not reliably the number who then act.
@@ -41,7 +43,7 @@ A random-effects meta-analysis of door-in-the-face studies. Verbal compliance an
 - The authors argue that social responsibility theory fits the moderators best, not reciprocal concessions.
 
 ## Replication and critique
-No retraction is flagged. The later direct replication [[genschow-2021-door-in-the-face-replication]] reproduced the classic verbal effect and read its control condition as support for reciprocity, so the mechanism is still disputed. Crossref lists a 2025 follow-up review by Feeley in the same journal (doi 10.1080/03637751.2025.2594987); it was not opened. Whether this meta-analysis corrected for publication bias was not verified.
+No retraction is flagged. The later direct replication [[genschow-2021-door-in-the-face-replication]] reproduced the classic verbal effect and read its control condition as support for reciprocity, so the mechanism is still disputed. A 2025 follow-up meta-analysis by Feeley in the same journal (doi 10.1080/03637751.2025.2594987; abstract opened at https://api.openalex.org/works/doi:10.1080/03637751.2025.2594987, no note yet) updates the picture: 89 verbal comparisons give r = .14 and 53 behavioural comparisons give r = .08, and it reports the behavioural effect as significant and growing over time. So the 2012 null for behaviour should not be read as final. The follow-up is by the same first author and is not independent. Whether this meta-analysis corrected for publication bias was not verified.
 
 ## What it changes in the map
 It is the strongest check on a signature Cialdini technique. The effect is real but small, sits mostly in what people say, shrinks when the ask is hard, and may not run on reciprocity. Cards should state the verbal versus behavioural gap in numbers.

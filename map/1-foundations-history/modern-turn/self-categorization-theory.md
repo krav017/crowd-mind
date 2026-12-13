@@ -19,10 +19,11 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
+    - "Red-team re-audit 2026-12-13: abstracts of Abrams 1990, Barreto 2017, Steffens 2021, Huang and Li 2016 and Stott 2018 re-fetched on OpenAlex; all numbers match. Fixes: the claim said influence flows only from the in-group, but the Abrams abstract reports out-group influence rising in private, so only became mainly and the private-response result was added to Evidence and Best counter-evidence; the month August and the word retrospective were not in the Stott abstract and were removed; reicher-1995-side-model was in sources but uncited in the body and is now cited."
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
 ---
 ## Claim
-When a shared category becomes salient, people define themselves as interchangeable members of it and take its norms as their own, so influence flows only from those seen as in-group.
+When a shared category becomes salient, people define themselves as interchangeable members of it and take its norms as their own, so influence flows mainly from those seen as in-group.
 
 ## Mechanism
 1. Levels. The self can be defined at several levels, from unique person to member of a group.
@@ -42,10 +43,10 @@ When a shared category becomes salient, people define themselves as interchangea
 
 ## Evidence
 - [[turner-1987-rediscovering-social-group]]: the founding book. It was not read; no numbers are verified from it.
-- [[abrams-1990-knowing-what-to-think]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. Sample sizes are not verified. No preregistered replication was found.
+- [[abrams-1990-knowing-what-to-think]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. When responses were private, in-group influence fell and out-group influence rose. Sample sizes are not verified. No preregistered replication was found.
 - [[barreto-2017-prototypical-leaders]]: meta-analysis of 35 studies, N = 6,678. Leader prototypicality and leader evaluation correlate at r = .49. Correlational studies give r = .60, experiments r = .35.
 - [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect, stronger among followers who identify more with the group.
-- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity.
+- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity. The authors read this as in line with the anonymity model in [[reicher-1995-side-model]], a theory paper with no numbers.
 
 The meta-analyses test derived predictions, not depersonalization itself. Both leadership pools have authors who built the theory. The ledger grades [[identity-leadership]] and [[crowds-follow-shared-identity-and-norms]] as contested. No ledger claim covers self-categorization directly.
 
@@ -54,6 +55,7 @@ The meta-analyses test derived predictions, not depersonalization itself. Both l
 - The gap between r = .60 in surveys and r = .35 in experiments suggests reverse causation: liked leaders come to be seen as typical.
 - [[huang-2016-anonymity-conformity-meta]] found no clear effect for two of three kinds of anonymity, and the overall effect is small.
 - [[hornsey-2008-historical-review]] discusses limitations of the approach. Its abstract does not list them, so none is credited to it here.
+- In [[abrams-1990-knowing-what-to-think]], in-group influence dropped when people answered in private and out-group influence rose. Part of the in-group effect may be public compliance, not norms taken as one's own, and influence did not stop fully at the group boundary.
 - Salience is often identified after the fact. Then any outcome can be assigned to whichever identity fits.
 
 ## Rival explanations
@@ -63,7 +65,7 @@ The meta-analyses test derived predictions, not depersonalization itself. Both l
 - Bounded reciprocity: people follow in-group norms because they expect repayment and fear exclusion, not because the self is redefined.
 
 ## Real example
-Haringey, London, August 2011. Interviewees described a shared anti-police identity that let people from rival postcodes act together. A higher-level category replaced the local ones for the duration of the event. The account rests on 41 retrospective interviews analysed by proponents of the approach. See [[stott-2018-normative-dimensions-riot]].
+Haringey, London, 2011. Interviewees described a shared anti-police identity that let people from rival postcodes act together. A higher-level category replaced the local ones for the duration of the event. The account rests on 41 interview accounts, gathered shortly after the events and analysed by proponents of the approach. See [[stott-2018-normative-dimensions-riot]].
 
 ## How to use it
 - Analysis: ask which identity is switched on, and what its norm is, before predicting conduct.

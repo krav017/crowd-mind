@@ -13,7 +13,7 @@ last_checked: 2026-12-13
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."
-  hard propaganda: "Crude, heavy-handed state messaging that few believe but all must sit through."
+  hard propaganda: "Crude, heavy-handed messaging that an authoritarian state imposes on society."
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Boundary conditions: the near-zero sentence was broader than the cited evidence; tied to the United States studies."
     - "Best counter-evidence: \"not replicated\" corrected after finding the Lutscher and Donnay 2024 extension."
     - "Real example: \"no clear shift\" changed to \"mixed\", the abstract's word."
+    - "Red-team re-audit 2026-12-13, verdict minor: abstracts of Voigtlander 2015, Cantoni 2017, Huang 2018, Yanagizawa-Drott 2014, Adena 2015 and Kalla 2018 re-fetched on OpenAlex; all numbers match. Ellul's steps re-checked against the Wikipedia article text. Two loose phrases fixed: the glossary said few believe hard propaganda, which no source states; the real example said students were compared just before and just after the change, a design detail not in the abstract."
 ---
 ## Claim
 Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
@@ -72,7 +73,7 @@ These are single primary studies. None is a replication or meta-analysis, and no
 - Coordination, not persuasion. A broadcast tells already-willing people that others will act. The Rwanda spillover result points this way.
 
 ## Real example
-China's high-school textbook reform, 2004 to 2010. The government rewrote the curriculum, and provinces adopted it in different years. [[cantoni-2017-curriculum-ideology]] compared students just before and just after the change. Students taught from the new books held more favourable views of China's governance and were more sceptical of free markets. Evidence on their behaviour was mixed. The case fits Ellul's slow integration channel and shows the gap between stated attitude and action.
+China's high-school textbook reform, 2004 to 2010. The government rewrote the curriculum, and provinces adopted it in different years. [[cantoni-2017-curriculum-ideology]] compared students taught from the old books with students taught from the new ones. Students taught from the new books held more favourable views of China's governance and were more sceptical of free markets. Evidence on their behaviour was mixed. The case fits Ellul's slow integration channel and shows the gap between stated attitude and action.
 
 ## How to use it
 - Trading: in markets with state-directed media, unanimous official messaging is a signal of state intent and capacity. It is weak evidence of what holders privately believe. Mechanism only.

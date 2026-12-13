@@ -25,26 +25,26 @@
 | [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 5 | 0 | verified | 2026-12-13 |
 | [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 2 | 2 | verified | 2026-12-13 |
 | [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 4 | 3 | verified | 2026-12-13 |
-| [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 7 | 2 | verified | 2026-12-13 |
-| [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 4 | 3 | verified | 2026-12-13 |
-| [[crowd-crushes-come-from-density-not-panic]] | Crowd disasters come from density and design failures, not from stampeding panic | contested | 10 | 1 | verified | 2026-12-13 |
+| [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 8 | 3 | verified | 2026-12-13 |
+| [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 4 | 4 | verified | 2026-12-13 |
+| [[crowd-crushes-come-from-density-not-panic]] | Crowd disasters come from density and design failures, not from stampeding panic | contested | 10 | 2 | verified | 2026-12-13 |
 | [[crowd-wisdom-needs-independence]] | Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge | contested | 3 | 4 | verified | 2026-12-13 |
 | [[crowds-follow-shared-identity-and-norms]] | Crowds act on shared identity and group norms, not mindlessness | contested | 5 | 2 | verified | 2026-12-13 |
 | [[echo-chambers-enclose-most-users]] | Most people online live in ideological echo chambers | contested | 4 | 7 | verified | 2026-12-13 |
 | [[emotional-contagion-through-feeds]] | Emotions spread from person to person through social media feeds | contested | 4 | 2 | verified | 2026-12-13 |
-| [[fake-news-exposure-is-concentrated]] | Exposure to and sharing of fake news is concentrated in a small share of users | contested | 6 | 1 | verified | 2026-12-13 |
+| [[fake-news-exposure-is-concentrated]] | Exposure to and sharing of fake news is concentrated in a small share of users | contested | 8 | 1 | verified | 2026-12-13 |
 | [[false-news-spreads-faster-than-true]] | False news spreads farther and faster than true news | contested | 1 | 4 | verified | 2026-12-13 |
 | [[forecasting-skill-is-real-and-trainable]] | Some people forecast world events with consistent, trainable accuracy | contested | 6 | 1 | verified | 2026-12-13 |
 | [[group-polarization-in-deliberation]] | Like-minded groups move to more extreme positions after discussion | contested | 3 | 3 | verified | 2026-12-13 |
 | [[groupthink-causes-fiascos]] | Cohesive groups fall into groupthink and this causes policy fiascos | contested | 2 | 5 | verified | 2026-12-13 |
 | [[identity-leadership]] | Leaders gain influence by being seen as prototypical of the group and advancing its interests | contested | 4 | 0 | verified | 2026-12-13 |
 | [[indiscriminate-policing-escalates-crowd-conflict]] | Policing that treats a whole crowd as dangerous escalates conflict | contested | 6 | 2 | verified | 2026-12-13 |
-| [[influencers-start-cascades]] | A few special influencers start most cascades | contested | 2 | 4 | verified | 2026-12-13 |
+| [[influencers-start-cascades]] | A few special influencers start most cascades | contested | 3 | 5 | verified | 2026-12-13 |
 | [[institutional-herding-is-modest]] | Institutional investors herd, but the measured effect is modest | contested | 2 | 2 | verified | 2026-12-13 |
 | [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 6 | 1 | verified | 2026-12-13 |
 | [[limits-to-arbitrage-let-mispricing-persist]] | Noise-trader risk and limits to arbitrage let mispricing persist | contested | 7 | 1 | verified | 2026-12-13 |
 | [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 5 | 4 | verified | 2026-12-13 |
-| [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 1 | verified | 2026-12-13 |
+| [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 3 | verified | 2026-12-13 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 4 | 2 | verified | 2026-12-13 |
 | [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 6 | 2 | verified | 2026-12-13 |
 | [[network-contagion-of-obesity-and-happiness]] | Obesity and happiness spread through friendship networks | contested | 3 | 5 | verified | 2026-12-13 |

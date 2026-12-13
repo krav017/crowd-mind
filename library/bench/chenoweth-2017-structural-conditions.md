@@ -13,7 +13,7 @@ unverified_reason:
 access: paywalled
 tier: bench
 evidence_type: primary-study
-independence_group: chenoweth-navco
+independence_group: navco
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -24,18 +24,21 @@ review:
   notes:
     - "Record and abstract re-fetched on Crossref and OpenAlex. Authors, title, JCR 61(2), 298-324 match. Crossref: online 2016-07-09, print 2017-02; OpenAlex lists 2016. Not retracted; no update notice."
     - "Opportunity model best in and out of sample, some power for grievance and resource models, mixed 2011-2012 forecasts, agency over structure: all match the abstract. No scores or sample sizes in the abstract and none in the note. evidence_type primary-study is honest."
+  fixes:
+    - "red-team 2026-12-13: reworded Method sentences that tracked the abstract"
+    - "red-team 2026-12-13 (second pass): independence_group changed from chenoweth-navco to navco, the label the six other notes from this author group carry, so the independence count treats them as one group"
 ---
 ## Thesis
 Four families of structural theory claim to explain when mass nonviolent uprisings begin: grievance, modernization, resource mobilization and political opportunity. The paper asks which of them actually predicts onsets, in data the models have not seen.
 
 ## Method
-The authors build a short list of country-level correlates for each theory. Each model is scored by out-of-sample area under the curve and logarithmic score. A trimmed model combining the strongest variables is then used to forecast major nonviolent uprisings in 2011 and 2012. Abstract read on Crossref. Full text not read. Crossref gives online publication in 2016 and the print issue in February 2017.
+The authors build a short list of country-level correlates for each theory. Each model is scored on held-out cases with two measures: area under the curve and the log score. A trimmed model built from the best variables then gives forecasts for 2011 and 2012. Abstract read on Crossref. Full text not read. Crossref gives online publication in 2016 and the print issue in February 2017.
 
 ## Key findings
 - The political opportunity model performed best, both in sample and out of sample.
 - Grievance and resource mobilization models also had some explanatory power.
 - In the 2011 and 2012 forecast, every model gave mixed results.
-- The authors conclude that agency deserves more weight than structure in explaining these episodes.
+- The authors conclude that agency deserves more weight than structure.
 - Scores and sample sizes: not verified, the abstract gives none.
 
 ## Replication and critique

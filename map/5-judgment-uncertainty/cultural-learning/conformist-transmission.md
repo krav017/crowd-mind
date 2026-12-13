@@ -22,6 +22,8 @@ review:
     - "Abstracts of Deffner 2020 (Crossref, OpenAlex) and Toyokawa 2019 (PubMed) re-fetched. 237, 699, preregistered, and the 2-option group-size limit all trace to verified notes."
     - "Fix: the real example said participants chose repeatedly among options with uncertain rewards. That design detail is not in the opened abstract. Replaced with what the abstract states."
     - "Counter-evidence is fair. Not in the library yet: Watson et al. 2021 (DOI 10.3390/g12040089) found no conformity in a social dilemma game. Request to librarian for a source note; the theorist should then add it."
+    - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) The independence sentence said four studies share authors with one school; the opened records show two separate author clusters. Reworded. (2) The Watson 2021 null result, already in two cited notes, was missing from the counter-evidence. Added after re-opening its abstract on OpenAlex. Abstracts of Deffner, Toyokawa, Muthukrishna, Efferson, Morgan, Eriksson and Acerbi re-fetched; all other statements match."
+    - "Red-team re-audit 2026-12-13, same verdict, two more fixes. (3) Two Morgan 2012 statements gave a direction and a conformity reading that the opened abstract does not state; reworded to social information use in general. (4) The 2019 counting critique recorded in the Henrich note was missing from the counter-evidence; added. Grade contested unchanged."
     - "No text close to a source abstract on a 5-word overlap check. No buy or sell instruction. Fake counts named only as out of scope."
 ---
 ## Claim
@@ -38,22 +40,24 @@ Some learners adopt the most common behaviour around them with a probability hig
 ## Boundary conditions
 - The strict definition matters. Following a majority is not enough. The copying must exceed the majority's share [[efferson-2008-conformists-mavericks]].
 - Stronger with more options, higher stakes and more faithful transmission. Group size raised it only with 2 options [[muthukrishna-2016-conformist-transmission]].
-- Stronger when the task is hard and the learner is unsure [[morgan-2012-social-learning]], [[toyokawa-2019-wisdom-madness-crowds]].
+- Stronger when the task is hard [[toyokawa-2019-wisdom-madness-crowds]]. Task difficulty and the learner's confidence also changed how much people used social information of any kind [[morgan-2012-social-learning]]; that abstract does not isolate conformist copying.
 - Stronger for newcomers. People leaned on it more after moving to a new place than after the world changed for everyone [[deffner-2020-dynamic-social-learning]].
 - Not universal. A share of people ignore frequency information altogether [[efferson-2008-conformists-mavericks]].
 
 ## Evidence
 - [[efferson-2008-conformists-mavericks]]: laboratory experiment, two technologies with random payoffs. A subset of social learners behaved as the conformity model predicts. The rest did not respond to frequencies. No proportions are in the abstract.
 - [[muthukrishna-2016-conformist-transmission]]: laboratory experiments varying options, stakes, fidelity and group size. Conformist strength moved in the predicted directions. The authors call the bias ubiquitous.
-- [[morgan-2012-social-learning]]: copying rose with the number of demonstrators and their agreement, in the direction that pays.
+- [[morgan-2012-social-learning]]: use of social information depended on the number of demonstrators and on their agreement, in the direction that pays. The abstract reports social information use in general, not copying above the majority's share.
 - [[deffner-2020-dynamic-social-learning]]: preregistered, 237 participants. Individual-level model estimates showed conformity toward the behaviour typical of the group.
 - [[toyokawa-2019-wisdom-madness-crowds]]: online experiment, 699 participants. Harder tasks drew more conformity; copying rose with group size.
 
-None of these is a replication, a meta-analysis or a large preregistered study. Efferson, Muthukrishna, Morgan and Deffner share authors with one school. Toyokawa is the most independent, and still shares one author with Morgan. No effect sizes are verified. The ledger claim [[conformist-and-prestige-biased-learning]] is graded contested; this card matches it.
+None of these is a replication, a meta-analysis or a large preregistered study. The five studies form two author clusters, not five independent teams. Efferson and Deffner share an author (McElreath). Muthukrishna shares an author with Morgan (Morgan), and Toyokawa shares one with Morgan (Laland). No effect sizes are verified. The ledger claim [[conformist-and-prestige-biased-learning]] is graded contested; this card matches it.
 
 ## Best counter-evidence
 - [[eriksson-2007-conformist-critique]]: two models drop assumptions such as every person knowing all variants. Random copying then beats conforming unless cultural change is very slow. The paper's review found no strong evidence or theory for a general conformist bias.
 - [[acerbi-2016-conformity-signatures]]: the S-shaped curve used as the fingerprint of conformity appears in simulations where no agent has a conformist bias.
+- An empirical null. In an online social dilemma experiment, contributions fitted payoff-biased copying better than conformity (Watson and colleagues 2021, recorded in the replication section of [[deffner-2020-dynamic-social-learning]]; no source note yet). The effect may not carry over to cooperation tasks.
+- Measurement. A 2019 model shows the majority can be counted by people or by instances of a behaviour, and the two counts can disagree. It is recorded in the replication section of [[henrich-1998-conformist-transmission]]. A test must say which count it used.
 - The founding paper was confirmed by record only. Its model details were not read, so the card cites it for definition and origin.
 
 ## Rival explanations

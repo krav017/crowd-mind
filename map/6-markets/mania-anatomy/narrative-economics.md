@@ -22,6 +22,7 @@ review:
     - Abstracts of Andre et al. (2026) and Bybee, Kelly and Su (2023) re-fetched. Sample sizes and findings match.
     - Grade contested stands. Each supporting link rests on one primary study without independent replication, and the contagion claim is untested.
     - No fixes needed.
+    - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) The Shiller 2015 bullet stated the price-story loop without the caveat in the source note that the book was not opened. Caveat added. (2) The real example described an experimental design (giving people a narrative) that the opened abstract does not state. Reworded to what the abstract says. Abstracts of Andre 2026, Bybee 2023, Roos 2024, Shiller 2017, Goel 2016 and Vosoughi 2018 re-fetched; all other statements match. Ledger grades cited in the card confirmed."
 ---
 ## Claim
 Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.
@@ -44,7 +45,7 @@ Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no dire
 
 ## Evidence
 - [[shiller-2019-narrative-economics]]: the founding book, grown from a 2017 presidential address. Argument by historical cases, with epidemic models as the frame. No effect sizes. Shiller concedes that narratives are hard to study scientifically.
-- [[shiller-2015-irrational-exuberance]]: the earlier price-story-price loop, with new-era stories as the amplifier. The loop is not tested directly.
+- [[shiller-2015-irrational-exuberance]]: the earlier price-story-price loop, with new-era stories as the amplifier. The book text was not opened; this is the note's summary, not Shiller's own wording. The loop is not tested directly.
 - [[andre-2026-narratives-macroeconomy]]: surveys of more than 10,000 United States households and 100 experts during the recent inflation surge. Open answers were coded as causal graphs. Experiments show that narratives shape inflation expectations and how people read new information. Effect sizes not verified. Outcomes are stated expectations, not spending or prices.
 - [[bybee-2023-narrative-asset-pricing]]: topics extracted from Wall Street Journal text, used as risk factors. They beat standard characteristic-based factor models out of sample. Size of the gain not verified.
 
@@ -63,7 +64,7 @@ Grade: contested. The evidence supports two weaker links: a story, once held, mo
 - Broadcast, not contagion. A few large outlets push one frame to everyone at once (see [[agenda-setting]]).
 
 ## Real example
-The United States inflation surge of the early 2020s, as studied in [[andre-2026-narratives-macroeconomy]]. Households explained inflation in their own words. Households stressed supply-side causes more than demand-side causes and often gave politically charged explanations. In experiments, giving people a narrative changed what they expected inflation to do. This documents step 4. It does not show the stories spreading by contagion or moving prices.
+The United States inflation surge of the early 2020s, as studied in [[andre-2026-narratives-macroeconomy]]. Households explained inflation in their own words. Households stressed supply-side causes more than demand-side causes and often gave politically charged explanations. A series of experiments showed that narratives shape how households form inflation expectations. This documents step 4. It does not show the stories spreading by contagion or moving prices.
 
 ## How to use it
 - Trading analysis: list the stories now used to justify a price. For each, write the causal claim and the action it implies. Then ask what observable fact would contradict it. Story prevalence is context, not a signal with a known probability.

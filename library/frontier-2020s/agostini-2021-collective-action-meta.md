@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
+    - "red-team 2026-12-13: three findings reworded because they tracked the abstract's wording too closely; no change of content"
 ---
 ## Thesis
 Four motivations drive collective action: identity, injustice, efficacy and morality. Identity and morality sit at the centre. The authors name this the dual chamber model and ask how far it holds across cultures.
@@ -31,11 +32,11 @@ Four motivations drive collective action: identity, injustice, efficacy and mora
 Meta-analysis of 1,235 effects from 403 samples, total N = 123,707. It includes meta-analytic structural equation models and moderator tests on cultural dimensions and values. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
-- All four motivations had unique, positive, medium-sized effects on collective action.
+- Each of the four motivations added its own positive effect on collective action, of medium size.
 - The motivations correlated positively with each other, most of all morality with identity.
 - The strongest specific motivators were emotional injustice, politicized identification and moral conviction.
-- The four motivations also applied to advantaged group members acting in solidarity with disadvantaged groups.
-- Only the identity motivation was constrained by cultural factors such as collectivism and hierarchy.
+- The same four motivations held for members of better-off groups who act on behalf of worse-off groups.
+- Culture limited one motivation alone: identity. Its effect varied with dimensions such as collectivism and hierarchy.
 
 ## Replication and critique
 No retraction on the OpenAlex record. The paper sets out to repeat the conclusions of [[vanzomeren-2008-simca]] on a larger and wider base, and it does. One author is shared, so the two syntheses are not independent labs, though the pooled primary studies come from many groups. The finding that identity effects vary with culture is the main caution: the identity route is the least universal of the four. As with the 2008 synthesis, outcomes are mostly intentions and reported participation, not observed behaviour inside crowds.

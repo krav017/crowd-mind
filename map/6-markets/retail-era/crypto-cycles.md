@@ -24,6 +24,8 @@ review:
     - "Grade contested stands: two crypto studies, neither a replication; independent momentum tests disagree; related ledger claims are contested."
     - "No retraction flags. Four rivals, ten sections, usable diagnostics. Inflated adoption counts are named as fabricated social proof. No buy or sell instruction; no timing claim."
   fixes:
+    - "Red-team re-audit 2026-12-13: abstracts of Liu and Tsyvinski 2021, Kogan 2024, Griffin and Shams 2020, Da 2011 and Grobys and Sapkota 2019 re-fetched on OpenAlex; all statements match. Fix: the Detection line stated a disputed inference as fact; softened."
+    - "Red-team re-audit 2026-12-13, second fix: the card called the momentum result disputed without saying that the null result uses a cross-coin test and the supporting study a time-series test; caveat added from the source note."
     - "Best counter-evidence: added the independent null result on cross-coin momentum (Grobys and Sapkota 2019) and the aggregate Tether tests (Wei 2018), both opened by the skeptic and now in the source notes. The card had stated momentum without its main challenge."
 ---
 ## Claim
@@ -58,7 +60,7 @@ The two crypto-specific studies have different teams and data. Neither is a repl
 ## Best counter-evidence
 [[griffin-2020-bitcoin-untethered]] traced blockchain flows in the 2017 boom. Purchases with the stablecoin Tether came after price falls and were followed by sizable rises in Bitcoin. The flow traced to one entity. Buying clustered just below round-number prices. The authors conclude that supply-side support fits better than demand from cash investors. If so, part of that boom was pushed by one actor. The finding is itself disputed. Entity labels rest on clustering rules, and a large real customer buying dips could leave a similar trace. One aggregate time-series study summarised in that note found that Tether issuance did not move later Bitcoin returns.
 
-The momentum result is disputed too. A study of 143 coins over 2014 to 2018, summarised in [[liu-2021-risks-returns-cryptocurrency]], found no significant momentum payoffs when coins are ranked against each other.
+The momentum result is disputed too. A study of 143 coins over 2014 to 2018, summarised in [[liu-2021-risks-returns-cryptocurrency]], found no significant momentum payoffs when coins are ranked against each other. That test differs from the one in the supporting study, which compares each coin with its own past. The two results do not contradict each other directly, but they show the momentum finding is not general.
 
 On the story step, [[shiller-2019-narrative-economics]] concedes that narratives are hard to study scientifically. A story may spread because the price moved.
 
@@ -73,7 +75,7 @@ The 2017 Bitcoin boom. Prices rose steeply through the year. The Griffin and Sha
 
 ## How to use it
 - Trading: retail flow amplifies crypto moves, where in stocks it often damps them. That raises the probability of long trends and sharp reversals. It gives no timing.
-- Detection: dip-timed buying from one source and clustering just below round numbers are marks of managed prices.
+- Detection: dip-timed buying from one source and clustering just below round numbers are the patterns one study read as price support. That reading is disputed, so treat them as flags to check, not proof.
 - Marketing: adoption counts are the proof this audience responds to. Report real, auditable user numbers. Inflated counts are fabricated social proof.
 - No instruction to buy or sell follows from this card.
 

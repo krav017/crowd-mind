@@ -4,7 +4,7 @@ type: source-note
 title: "Does Enclave Deliberation Polarize Opinions?"
 authors: ["Grönlund, Kimmo", "Herne, Kaisa", "Setälä, Maija"]
 year: 2015
-venue: "Political Behavior"
+venue: "Political Behavior, 37(4), 995-1020"
 doi_or_url: 10.1007/s11109-015-9304-x
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1007/s11109-015-9304-x
@@ -24,6 +24,8 @@ review:
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
     - "added to Replication and critique: Strandberg, Himmelroos and Gronlund 2017 (abstract opened at OpenAlex), the direct test of rules versus free discussion"
+    - "red-team 2 2026-12-13: the 2017 follow-up was called 'from the same university'; the three 2015 authors sit at three universities (OpenAlex). Reworded to the shared author and marked as not independent"
+    - "red-team 2026-12-13: volume, issue and pages added to venue; one sentence with an unclear pronoun reworded"
 ---
 ## Thesis
 Like-minded discussion does not have to polarize. With deliberative norms and procedures in place, people in a like-minded group can move toward moderation.
@@ -38,7 +40,7 @@ A population-based experiment with a pre-test and post-test. A survey identified
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction found. This is one experiment on one issue. The abstract does not name the country or report what happened in the permissive like-minded groups. It does not refute group polarization in unstructured talk. A follow-up from the same university, Strandberg, Himmelroos and Grönlund (2017, doi 10.1177/0192512117692136, abstract opened via OpenAlex), tested this directly: like-minded groups polarized under free discussion and did not under deliberative norms. No source note exists for it yet. It shows a boundary: deliberative norms and procedures can cancel it. It directly contradicts the general reading of [[schkade-2010-deliberation-extremism]] and [[sunstein-2009-going-to-extremes]] that like-minded deliberation produces extremism.
+No retraction found. This is one experiment on one issue. The abstract does not name the country or report what happened in the permissive like-minded groups. It does not refute group polarization in unstructured talk. A follow-up that shares the author Kimmo Grönlund, Strandberg, Himmelroos and Grönlund (2017, doi 10.1177/0192512117692136, abstract opened via OpenAlex), tested this directly on a different issue, attitudes toward a linguistic minority: like-minded groups polarized under free discussion and did not under deliberative norms. It is not an independent replication. No source note exists for it yet. Together the two studies mark a boundary: deliberative norms and procedures can cancel group polarization. It directly contradicts the general reading of [[schkade-2010-deliberation-extremism]] and [[sunstein-2009-going-to-extremes]] that like-minded deliberation produces extremism.
 
 ## What it changes in the map
 The best independent opposing evidence for the group polarization claim. The claim holds for free discussion among the like-minded. It fails under structured deliberation.

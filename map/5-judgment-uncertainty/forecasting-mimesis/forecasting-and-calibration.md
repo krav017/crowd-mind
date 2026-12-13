@@ -20,6 +20,8 @@ review:
     - "Moore: 'does not reverse with task difficulty' softened to what the abstract states"
     - "Mechanism steps 4 and 6 softened: no cited source measures them"
     - "grade contested kept: equal to the ledger claim forecasting-skill-is-real-and-trainable"
+    - "red-team re-audit 2026-12-13, verdict minor: all eight notes opened; seven abstracts re-fetched (OpenAlex, Europe PMC for Katsagounos); every number traces. Three fixes: the question-difficulty limit is no longer attributed to the unread 1950 Brier text; Canadian removed as a stated fact about the Mandel reports (not in the abstract, inferred from affiliations); Mechanism step 5 marked as untested advice"
+    - "second red-team pass 2026-12-13: step 3 said scores split into two parts with no source, now worded as the two properties measured in mandel-2014; added the full-text limits of the outside replication (195 engaged experts, 14 questions, 2 forecasters in the top 2% band, no significance test) from the verified katsagounos note"
 glossary:
   calibration: "The match between stated probabilities and observed frequencies: events given 70% should happen about 70% of the time."
   resolution: "The ability to give different probabilities to events that happen and events that do not; also called discrimination."
@@ -33,21 +35,21 @@ Forecast accuracy can be measured with a scoring rule, some people score well ye
 ## Mechanism
 1. A forecaster states a probability and a date for a checkable event.
 2. When the event resolves, a scoring rule compares the probability with the outcome. The Brier score squares the gap, so a confident miss costs far more than a cautious one.
-3. Scores over many questions split into two parts. Calibration asks whether stated odds match observed frequencies. Resolution asks whether the forecaster separates events that happen from events that do not.
+3. Scores over many questions are read for two properties, the two measured in [[mandel-2014-strategic-intelligence-forecasts]]. Calibration asks whether stated odds match observed frequencies. Resolution asks whether the forecaster separates events that happen from events that do not.
 4. Feedback from scores gives a forecaster the means to see and correct overprecision. No source here measures how much it helps.
-5. Good practice starts from a base rate or a simple trend, adjusts for the specific case, and updates in small steps.
+5. Common advice is to start from a base rate or a simple trend, adjust for the specific case, and update in small steps. No source here tests that advice directly.
 6. Pooling several independent forecasts cancels part of the personal error; see [[wisdom-of-crowds]].
 
 ## Boundary conditions
 - Holds for questions with a clear outcome and a resolution date, scored over many questions.
-- A mean Brier score depends on how hard the questions were. Scores from different question sets cannot be compared directly ([[brier-1950-verification-probability-forecasts]]).
+- A mean Brier score depends on how hard the questions were. Scores from different question sets cannot be compared directly. This follows from the formula and is the standard account of the score that began with [[brier-1950-verification-probability-forecasts]]; the 1950 text was not opened.
 - The evidence covers geopolitical and societal questions over months to about a year.
 - Fails on vague forecasts and on one-off judgments with no feedback.
 
 ## Evidence
 - [[mellers-2015-superforecasters]]: in tournaments sponsored by the United States intelligence community, the top forecasters were selected each year. They kept high accuracy 2 years in a row across hundreds of questions. Sample size not verified.
-- [[katsagounos-2021-superforecasting-reality-check]]: an outside team started with 314 experts and identified consistently accurate forecasters within 9 months. A conceptual replication; no accuracy scores in the abstract.
-- [[mandel-2014-strategic-intelligence-forecasts]]: 1,514 forecasts taken from real Canadian intelligence reports. Discrimination and calibration were both very good. The main error was underconfidence.
+- [[katsagounos-2021-superforecasting-reality-check]]: an outside team started with 314 experts and identified consistently accurate forecasters within 9 months. A conceptual replication; no accuracy scores in the abstract. The full text, as recorded in the source note, is thinner than the headline: 195 experts stayed engaged, there were 14 questions, 2 forecasters were confirmed in the top 2% band and 38 in the top 25% band, and no significance test of persistence was found.
+- [[mandel-2014-strategic-intelligence-forecasts]]: 1,514 forecasts taken from real strategic intelligence reports. The abstract does not name the country; both authors worked at Canadian government bodies. Discrimination and calibration were both very good. The main error was underconfidence.
 - [[chang-2016-forecasting-training]]: a module under one hour improved Brier scores by 6 to 11% over control across 4 years. Same project as the Mellers paper, so not independent.
 - [[grossmann-2023-societal-change-forecasts]]: two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly forecasts for one year. On average the teams were no more accurate than simple statistical benchmarks or the pooled forecasts of 802 lay people.
 - [[moore-2008-trouble-with-overconfidence]]: theory with experiments. Overprecision is the most persistent form of overconfidence. The abstract reports reversals with task type only for the other two forms.
