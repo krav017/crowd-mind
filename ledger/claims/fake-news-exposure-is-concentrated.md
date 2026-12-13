@@ -26,6 +26,9 @@ Why not solid. The rule asks for a replication, a meta-analysis or a large prere
 The counter-evidence comes from the same paper. It reports that 26.2% of Americans visited an untrustworthy site at least once in 2020, and 44.3% in 2016. Being exposed once is common. That is why it is also listed as opposing. Supersharers reached 5.2% of registered voters on the platform, so a small supply can meet a large audience.
 
 Other limits. All data are from the United States. Fake news is defined by lists of sources, not by checking stories. [[budak-2024-misinformation-harms]] is a review by authors of the underlying studies and adds no independent weight. A published reply to it exists and has no source note (Ecker and colleagues, 2024, Nature, record opened at https://api.openalex.org/works/doi:10.1038/d41586-024-01587-3, text not read).
+New search, 2026-12-13. The missing outside studies now have notes. [[bergeron-boutin-2026-untrustworthy-sources-meta]], a preregistered whole-platform study, reports that 23% of Facebook users and 11% of Instagram users accounted for 80% of exposure in 2020. [[deverna-2024-superspreaders-low-credibility]], a third team, confirms top-heavy sharing on Twitter. [[nelson-2018-small-disloyal-fake-news-audience]] was opened as an abstract and gives no user-share figure. The full text of [[guess-2020-untrustworthy-websites]] gives 62% of visits from 20% of people. The parent stays contested: "a small share of users" does not fit Facebook, where the share is about a fifth, and one-time exposure remains common. The data are still all from the United States.
+
+Narrow version graded solid: [[untrustworthy-source-volume-is-concentrated]]
 
 ## What would change the grade
 

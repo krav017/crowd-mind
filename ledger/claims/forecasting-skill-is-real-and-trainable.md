@@ -24,6 +24,9 @@ Half two: the skill is trainable. [[chang-2016-forecasting-training]] reports th
 So half one is close to solid and half two is disputed. The claim as stated joins them. The lower grade stands.
 
 [[tetlock-2005-expert-political-judgment]] carries no weight here. Only its record was opened.
+New search, 2026-12-13. Half one gained an outside study with numbers. [[himmelstein-2021-forecasting-forecaster-accuracy]] followed forecasters in a later tournament: accuracy in the first half of the questions correlated with accuracy in the second half at 0.29 to 0.41 in one season and 0.49 to 0.66 in the next. The Katsagounos full text was read: 195 engaged experts, 14 questions, 2 forecasters confirmed in the top 2% band and 38 in the top 25% band. Half two gained nothing. No outside randomized training trial on resolved world-event questions was found, and no reply to the 2024 reanalysis. The parent stays contested because it still joins the two halves.
+
+Narrow version graded solid: [[forecasting-accuracy-differences-persist]]
 
 ## What would change the grade
 

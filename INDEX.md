@@ -313,12 +313,12 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tell-herding-from-common-information]] · Tell herding from common information
 - [[write-a-forecast]] · Write a forecast
 
-### Claims (77)
+### Claims (80)
 
 - [[ai-dialogue-reduces-conspiracy-belief]] · Conversations with a large language model durably reduce conspiracy beliefs · `contested`
 - [[algorithms-drive-polarization]] · Feed algorithms drive political polarization · `contested`
 - [[analysts-herd-for-career-reasons]] · Security analysts herd toward consensus for career reasons · `contested`
-- [[anomaly-returns-persist-where-arbitrage-is-costly]] · Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short · `solid`
+- [[anomaly-returns-persist-where-arbitrage-is-costly]] · Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short · `contested`
 - [[anonymity-makes-crowds-antisocial]] · Anonymity in a crowd makes people antisocial · `contested`
 - [[asch-minority-yields-to-wrong-majority]] · In Asch-type line tasks a minority of answers yield to a wrong majority, most answers stay independent, and the rate varies by era and population · `solid`
 - [[automatic-obedience]] · People obey authority automatically · `contested`
@@ -341,6 +341,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[exchange-after-first-estimates-helps]] · On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average · `solid`
 - [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `contested`
 - [[false-news-spreads-faster-than-true]] · False news spreads farther and faster than true news · `contested`
+- [[forecasting-accuracy-differences-persist]] · Some people forecast geopolitical questions more accurately than others, and those who score better on earlier questions tend to score better on later ones · `solid`
 - [[forecasting-skill-is-real-and-trainable]] · Some people forecast world events with consistent, trainable accuracy · `contested`
 - [[group-polarization-in-deliberation]] · Like-minded groups move to more extreme positions after discussion · `contested`
 - [[groupthink-causes-fiascos]] · Cohesive groups fall into groupthink and this causes policy fiascos · `contested`
@@ -389,7 +390,9 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[troll-farms-shift-opinion]] · Foreign troll farms and bot networks measurably shifted voters' opinions · `contested`
 - [[trust-migration-from-institutions-to-in-groups]] · Trust is migrating from institutions to in-groups and peers · `hypothesis`
 - [[tulip-mania-as-economic-catastrophe]] · Tulip mania ruined the Dutch economy · `dead`
-- [[us-elite-outparty-posts-draw-more-engagement]] · Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises · `solid`
+- [[unstructured-like-minded-talk-polarizes]] · Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules · `solid`
+- [[untrustworthy-source-volume-is-concentrated]] · In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter · `solid`
+- [[us-elite-outparty-posts-draw-more-engagement]] · Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises · `contested`
 - [[war-of-the-worlds-mass-panic]] · The 1938 War of the Worlds broadcast caused nationwide mass panic · `dead`
 - [[weak-ties-carry-novel-opportunities]] · Weak ties deliver more novel information and job opportunities than strong ties · `contested`
 

@@ -28,6 +28,7 @@ The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized e
 Solid needs a replication, a meta-analysis or a large preregistered study. None is in the library.
 
 One relevant study has no source note. Park, Blumenstock and Macy (2018, Science) found long-range ties nearly as strong as close ones in 11 large networks (abstract opened at https://api.openalex.org/works/doi:10.1126/science.aau9735).
+New search, 2026-12-13. No replication of the LinkedIn experiment, no meta-analysis and no large preregistered study was found, so no narrow version reaches solid. Three notes were added, all read as abstracts. [[park-2018-long-range-ties]] finds long-range ties nearly as strong as embedded ones in 11 networks. [[jahani-2023-long-ties-prosperity]] finds that stronger long ties go with better economic outcomes on Facebook; it is correlational. Both say the useful property is bridging, not weakness. [[greenberg-2016-weak-ties-mba-job-search]] is mixed: network offers paid 16 to 17% less than offers from formal search, but offers through weak ties were accepted more often. The per-tie reading weakens further. The grade stays contested.
 
 ## What would change the grade
 

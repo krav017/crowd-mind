@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: the replication label is conceptual, not direct"
+    - "2026-12-13: sample, question counts and confirmed-forecaster counts added from the full text (PMC7333631); replication type kept as conceptual"
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.

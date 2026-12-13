@@ -23,6 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "2026-12-13: concentration figure, diet share and sample size added from the full text (PMC7239673)"
 ---
 ## Thesis
 Visits to dubious news websites in 2016 were a small part of the average person's information diet. A subset of Americans with strong tastes for congenial content did most of the visiting.
