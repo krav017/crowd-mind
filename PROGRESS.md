@@ -4,22 +4,20 @@
 
 ## Next action
 
-Do these in order. Each list below is exact as of the last commit.
+Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
 
-**1. Phase 4, finish the reopen (gate 4 is open).** The first red-team failed 2 of 8 sampled cases (25%, limit 10%). The stricter from-scratch re-audit then failed 4 of the first 4 further cases it checked (all fixed in place). So the first-pass case reviews are not reliable and every case needs the strict audit.
-- Strict audit done, fixed in place (12): `facebook-emotional-contagion-2014`, `qanon-2017-2021`, `us-housing-bubble-2008`, `freedom-summer-1964`, `tea-party-2009`, `astroworld-2021`, `london-bombings-2005`, `world-trade-center-evacuation-2001`, `covid-infodemic-2020`, `ice-bucket-challenge-2014`, `ira-troll-farm-2016`, `justine-sacco-2013`.
-- Strict audit still owed (28): every other file in `cases/`. They carry `status: verified` from the first pass only; treat that as provisional. `tiktok-tics-2021` was mid-audit when the run was stopped and holds partial edits: audit it first. `kony-2012`, `meta-election-studies-2020` and `war-of-the-worlds-1938` were also mid-audit (no edits saved).
-- The audit brief to reuse is the `AUDIT` prompt in DECISIONS.md (entry "strict case audit brief").
-- Then the librarian applies the source-note corrections listed in DECISIONS.md (entry "librarian requests from case audits") plus any new ones.
-- Then a second red-team on a new seeded sample of 8 from all 40 (`random.seed(20261214)` over the sorted case list). Gate 4 closes only on 0 fails.
+**1. Phase 4 (gate 4 open).** Case procedure version 2 is in force (`cases/README.md`; validator checks it on `procedure: 2` cases).
+- Converted and strictly audited under procedure 2, verified (18): tiktok-tics-2021, kony-2012, meta-election-studies-2020, war-of-the-worlds-1938, bitcoin-bubble-2017, crypto-cycle-2021, dot-com-bubble-2000, flash-crash-2010, gamestop-2021, silicon-valley-bank-run-2023, south-sea-bubble-1720, tulip-mania-1637, wall-street-crash-1929, hillsborough-1989, itaewon-crush-2022, mina-hajj-crush-2015, love-parade-2010, the-who-cincinnati-1979.
+- In progress (chunk 3, 10 cases): london-riots-2011, st-pauls-riot-1980, black-lives-matter-2020, capitol-january-6-2021, gezi-park-2013, tahrir-square-2011, gilets-jaunes-2018, hong-kong-protests-2019, leipzig-monday-demonstrations-1989, occupy-wall-street-2011.
+- Still owed (chunk 4, the 12 cases strictly audited in the first session; re-check against the version 2 rules only): facebook-emotional-contagion-2014, qanon-2017-2021, us-housing-bubble-2008, freedom-summer-1964, tea-party-2009, astroworld-2021, london-bombings-2005, world-trade-center-evacuation-2001, covid-infodemic-2020, ice-bucket-challenge-2014, ira-troll-farm-2016, justine-sacco-2013. Pass the DECISIONS.md "librarian requests from case audits" items with this chunk.
+- Then: seeded red-team of 8 (`random.seed(20261214)` over the sorted case list); gate closes on 0 fails; on a fail, fix and redraw with a new seed. Then set `CASE_V2_REQUIRED = True` in `tools/validate.py`.
+- Non-blocking librarian requests from the case conversions (page locators for report notes, extra official accounts) are collected per chunk; to be listed in HANDOFF.md.
 
-**2. Phase 5, finish the frontier (gate 5 is open).** All 8 theme files `frontier/frontier-*.md` and 24 `frontier/hypothesis-*.md` files are written. Skeptic-verified: the themes `feeds-and-polarization` and `misinformation-and-correction` with their 6 hypothesis files (8 files; in that review 4 of 8 had unsupported content removed or downgraded). Still `status: draft` and owed a full skeptic review: the other 6 theme files and 18 hypothesis files (`grep -L "status: verified" frontier/*.md`); two of these were mid-review when stopped, so re-review from scratch. Then: theorist writes `frontier/review.md` (shown, suspected, unknown; hypothesis table) from the verified theme files only; skeptic red-teams it. It does not exist yet.
+**2. Phase 5 (gate 5 open).** 29 of 32 frontier files verified; 7 first-pass fails, all rewritten; last 3 (forum-fame, stockpiling, tic-wave) in skeptic re-review. `frontier/review.md` being written by the theorist. Then red-team: review.md always, plus a seeded 20% of the 32 frontier files, plus 10 frontier-2020s notes cited in review.md; gate closes at 10% or fewer fails, all fixed. About 30 new or edited library notes still need a skeptic signature (list in the next commit's PROGRESS update).
 
-**3. Phase 7, finish reviews (gate 7 is open).** Written: three field manuals and five exam files (100 questions, `### Q1` to `### Q100`). Skeptic-verified: `applications/marketing/crowd-patterns-in-marketing.md` only. Owed a full skeptic review (every row, every question): `applications/trading/crowd-patterns-in-markets.md`, `applications/sales/crowd-patterns-in-sales.md`, and all five `exams/exam-*.md`. Recheck manual rows that cite cases after gate 4 closes.
+**3. Phase 7 (gate 7 open).** Owed: full skeptic review of applications/trading and applications/sales manuals and the five exam files; every manual row must trace to verified cards and cases; every exam answer must cite cards with grades. Known stale labels: applications/trading/crowd-patterns-in-markets.md (exchange-after-first-estimates-helps is now contested), methods/forecasting.md ~119, exams/exam-predict-and-forecast.md ~87. Then red-team 20%; gate at 10% or fewer fails.
 
-**4. Phase 8.** `synthesis/unified-model.md` (about ten pages), skeptic attack, final `mind/` pass, rebuild indexes, full-repo red-team, README stats block check.
-
-Known small debts: `tools/stats.py` counts `simulations/forecast_scoring` as a fourth simulation and reports simulations with no status; a ledger claim on "consistent minorities change private attitudes" is still missing (would be `contested`).
+**4. Handoff.** HANDOFF.md, then stop. Phase 8 is not to be started in this session.
 
 ## Gates
 
