@@ -30,7 +30,7 @@ Among users randomly given a time-ordered feed, the extra engagement that out-pa
 - The edge is not fixed. In-group solidarity led after party crises ([[marks-2025-ingroup-solidarity-crises]]), and a Spanish study found the reverse pattern at community level ([[martin-gutierrez-2024-in-party-love]]).
 - Cards: [[engagement-ranking]] (contested) supplies the amplifier; [[moral-outrage]] (contested) says outrage grows where an audience rewards it; [[ingroup-and-outgroup]] (solid) says bias is mostly help for one's own side, not harm to the other.
 
-No source in the library separates user choice from what the feed shows. The ledger files [[us-elite-outparty-posts-draw-more-engagement]] and [[moral-outgroup-content-spreads-further]] both name this as an open test.
+No source in the library measures engagement with attack and praise posts under a time-ordered feed against an engagement-ranked one. [[milli-2025-engagement-divisive-content]] compares what ranking selects with what users say they prefer, not with what they engage with (searched 2026-12-13: library/ for chronological and time-ordered feeds; hits guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, milli-2025, piccardi-2025-feed-reranking, thorp-2024-context-matters and bagchi-2024-algorithms-curb-misinformation, none splitting engagement by post type across feed arms). The ledger files [[us-elite-outparty-posts-draw-more-engagement]] and [[moral-outgroup-content-spreads-further]] both name this as an open test.
 
 ## What would count against it
 
@@ -44,8 +44,8 @@ No source in the library separates user choice from what the feed shows. The led
 - **Duration:** 8 weeks.
 - **Data:** every post shown, scored as out-party attack, in-party praise or other by a classifier validated against human coders. Every like, reply and share by participants.
 - **Measures:** (1) impressions per post type; (2) engagement per impression per post type; (3) share of all attack-post engagement produced by the most active 10% of participants.
-- **Confirms:** the attack edge in total engagement is less than half as large in the time-ordered arm, and most attack engagement comes from a small share of users.
-- **Refutes:** the attack edge in total engagement in the time-ordered arm is half or more of the edge in the ranked arm. The vocal-minority part is refuted if attack engagement is broadly spread. An equal per-impression edge across arms shows a user preference that ranking only scales.
+- **Confirms:** both hold. (a) The ranked arm shows a positive attack edge in total engagement (attack minus praise), and the edge in the time-ordered arm is less than half of it. (b) The most active 10% of participants produce more than half of all attack-post engagement (measure 3).
+- **Refutes:** every other result: (a) fails, including a ranked-arm edge of zero or below, or (b) fails. Reported, not decisive: an equal per-impression edge across arms shows a user preference that ranking only scales.
 - **Feasibility:** the tools exist in [[milli-2025-engagement-divisive-content]] and [[piccardi-2025-feed-reranking]].
 
 ## Rival explanations
@@ -57,4 +57,4 @@ No source in the library separates user choice from what the feed shows. The led
 
 ## Current grade
 
-`hypothesis`. The observed edge itself is graded in [[us-elite-outparty-posts-draw-more-engagement]] (contested). Its cause is ungraded. The wider claim [[identity-first-sorting-by-feeds]] is a separate ledger hypothesis about sorting of people, not engagement per post.
+`hypothesis`. Searched for a direct test on 2026-12-13 at OpenAlex (chronological feed with out-group animosity and engagement; engagement-based ranking with out-party hostility). Closest, with no note: Gauthier and colleagues 2026 (doi 10.1038/s41586-026-10098-2, abstract read at OpenAlex) put active US users of X at random on a time-ordered or a ranked feed for seven weeks in 2023; the ranked feed raised engagement, but the abstract does not split engagement by attack and praise posts. Whether the full paper does was not checked; if it does, it is a direct test and this file must be re-scoped. The observed edge itself is graded in [[us-elite-outparty-posts-draw-more-engagement]] (contested). Its cause is ungraded. The wider claim [[identity-first-sorting-by-feeds]] is a separate ledger hypothesis about sorting of people, not engagement per post.

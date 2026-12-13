@@ -14,13 +14,25 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex abstract re-fetched: 94,411 titles, 137 studies, 134 cohorts, 11 April 2022, SMDs 0.11, 0.05, 0.12 with their intervals, women 0.20 to 0.22, three two-timepoint studies, 77% high income. All match; Crossref confirms volume 380, e074224."
+        - "Correction record https://api.crossref.org/works/10.1136/bmj.r2427 re-fetched: BMJ 391:r2427, 19 November 2025, update-to correction of this DOI. Notice text retried at bmj.com by web fetch: HTTP 403. Signed because the note says plainly that the correction was not read and that its numbers are those of the 2023 version."
+      fixes:
+        - "Thesis said the crisis does not appear in 'the best longitudinal data'; the abstract warns of high risk of bias and heterogeneity. Narrowed to 'these cohort data'."
 ---
 ## Thesis
-Across cohorts measured before and during the pandemic, mental health in the general population barely moved. The widely reported mental health crisis does not appear in the best longitudinal data.
+Across cohorts measured before and during the pandemic, mental health in the general population barely moved. The widely reported mental health crisis does not appear in these cohort data, though the authors warn of high risk of bias in many studies.
 
 ## Method
 A systematic review and meta-analysis in volume 380, article e074224. It includes 137 studies from 134 cohorts, found among 94,411 titles screened up to 11 April 2022. Eligible studies compared 2018 to 2019 with 2020 or later in largely the same people. Random-effects models pooled changes in general mental health, anxiety and depression. Abstract read on OpenAlex. Only the first ten authors of a longer list are recorded here.

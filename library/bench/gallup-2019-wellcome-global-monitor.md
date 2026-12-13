@@ -14,10 +14,21 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Wellcome report page and full PDF (cms.wellcome.org) opened. CC-BY statement, the suggested citation Gallup (2019), the April-December 2018 fieldwork, June 2019 publication, 140,000+ interviews in 140+ countries, people aged 15 and over, face-to-face interviews: all confirmed."
+        - "Every number checked against the PDF summary of key findings (p.6-7) or the report page: 72%, 18/54/14/13%, a third versus one in ten, 73% doctor or nurse, 79% safe and 84% effective, 72% Northern America, 59% Western Europe, 50% Eastern Europe, one in three in France disagree, 32% in Central Africa. All match."
+        - "evidence_type report and the not-peer-reviewed caveat are right."
 ---
 ## Thesis
 Most people worldwide trust scientists at least moderately, but high trust is uncommon and varies sharply by region. Trust in science goes with trust in national institutions.

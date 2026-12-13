@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hk-onsite-survey-team
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -27,6 +27,12 @@ review:
     - "The sentence on the official study was checked against IPCC Chapter 16, para 16.17, which says the protests were driven by a message of hatred against police repeated on the internet."
   fixes:
     - "Two statements went past the abstract: 'not by leaders' in the Thesis, and 'threat and emotion, more than opportunity or resources, drove mass turnout'. The abstract says the movement lacked opportunities and organizational resources and that threats and emotions are analysed. Both reworded."
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited sentences re-checked against the OpenAlex abstract: the abstract makes no leaderless claim and does not rank threat and emotion against opportunity or resources; the note now says both. Metadata unchanged."
 ---
 ## Thesis
 The 2019-2020 Hong Kong protests drew huge and lasting participation without visible political openings or strong organizations. The authors call this total mobilization from below and explain it by reactivated networks, threat and emotional ties.

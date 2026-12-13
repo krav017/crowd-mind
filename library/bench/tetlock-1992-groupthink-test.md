@@ -14,7 +14,7 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,6 +24,12 @@ review:
   fixes:
     - "record re-fetched and abstract compared with the note"
     - "red-team 2026-12-13: OpenAlex and Crossref re-fetched, five authors, pages and 10 episodes confirmed; one finding repeated the abstract's phrase and was rewritten"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group tetlock-forecasting. Crossref author list re-fetched: Tetlock first of five. The group name is broad (this is a groupthink study, not a tournament) but the shared author makes the grouping conservative and correct for grading."
 ---
 ## Thesis
 Janis sorted his historical cases correctly into good and bad decision processes, but his causal story is wrong in part. Cohesion and stress do not predict groupthink symptoms; faulty procedures do.

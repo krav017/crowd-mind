@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: enikolopov-petrova
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,6 +24,12 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "2023 corrigendum record confirmed at OpenAlex; its text could not be opened, so its effect on the estimates stays unknown"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited channel bullet re-checked against the OpenAlex abstract: the coordination-cost reading is presented there as a suggestion from additional results, as the note says. 4.6% and 19% re-confirmed. Corrigendum record 10.3982/ecta20824 re-fetched on OpenAlex (erratum, 2023); its text remains unread, as the note says."
 ---
 ## Thesis
 Wider use of the social network VK caused more protest in Russian cities in 2011. The channel was cheaper coordination, not exposure to criticism of the government.

@@ -14,10 +14,19 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex abstract re-fetched (typed editorial, gold open access) and Crossref (journal article, Methods in Psychology, article 100286, December 2026, five authors, no abstract). The paradigm critique, the high-stakes health example, the stage-specific versus system efficacy distinction and the outline of methods all match the abstract. The note says plainly that the full text was not opened."
 ---
 ## Thesis
 Most misinformation research shows people short claims or headlines chosen by researchers and asks whether they are true. That design supports strong conclusions about one stage, judging a short claim, but says little about whether people are protected in real, high-stakes decisions.

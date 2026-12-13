@@ -14,10 +14,21 @@ access: open
 tier: bench
 evidence_type: dataset
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex record and abstract re-fetched: title, five authors, Fire Technology 55(6) 2491-2513, 2019, not retracted. 2,486 data points, 1,954 cinema points from 30 drills and the lognormal/loglogistic summary match the abstract."
+        - "Springer PDF blocked by a bot check to curl; Table 6, Table 3 and the article text opened through the Springer article page by web fetch. All nine Table 6 rows (n, mean, SD, range, distribution and parameters) match. Figures 7-9 parameters match. Table 3 confirms one drill per night club, voice alarm with staff assisting versus siren without, and school as the sixth occupancy."
+        - "Author-stated limits (non-independence, people leaving camera view, outliers kept, recognition/response boundary a judgement) and the discussion points (watching others, sitting back down, restaurant guests and paid-for food) confirmed in the article text. Wording is the librarian's own."
 ---
 ## Thesis
 The delay before people start to leave a building after an alarm is often the largest part of evacuation time. It is not one number: it follows a skewed distribution, with most people reacting within a short window and a long tail of people who linger.

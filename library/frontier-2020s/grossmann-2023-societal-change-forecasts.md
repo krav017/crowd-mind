@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -25,6 +25,12 @@ review:
     - "record and abstract re-fetched on OpenAlex by DOI; 86 and 120 teams, 359 and 546 forecasts, 802 lay people and 140 authors all match"
     - "domain list reworded because it followed the abstract's wording too closely"
     - "evidence_type kept: the forecasts were preregistered and the collaboration is large; the abstract does not say the analysis plan was preregistered"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited reproduction paragraph checked against the I4R report and response PDFs (Zenodo record 24893775, opened 2026-12-13): about 20 hours against 12, file-structure problems, two dat_long.csv versions, broad preregistration match, 101 of 726 (13.9%), response dated 6 December 2025 with the package-update and heuristic-forecast points. All match. Abstract re-fetched: 86/359, 120/546, 802 lay people unchanged."
 ---
 ## Thesis
 Social scientists, as a group, do not forecast change in society better than simple statistical rules or lay people do. Being an expert in the field is not enough. What helps is narrow domain expertise, simple models and the use of past data.

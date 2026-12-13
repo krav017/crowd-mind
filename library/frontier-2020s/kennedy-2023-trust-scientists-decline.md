@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -23,6 +23,12 @@ review:
   date: 2026-12-13
   fixes:
     - "thesis no longer claims a general early-pandemic rise; the page shows that rise only for Democrats"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Report page re-fetched 2026-12-13: 8,842 adults, 25 September to 1 October 2023, address-based panel; 73%, 14 points, 39% to 23%, 27% from 12%, 57% and 16 points; party section 38% from 14% with most of the shift in the first two years, Democrats 86%, 37% from 55% in November 2020, Republicans 47% versus 70% in 2019, Democrats 69% and 8 points; lower confidence in business leaders, religious leaders, journalists and elected officials. All match."
 ---
 ## Thesis
 Trust in scientists in the United States is lower than before the pandemic, among both Democrats and Republicans. Scientists still rank above most other groups.

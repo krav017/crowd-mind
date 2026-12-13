@@ -14,13 +14,26 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Crossref and OpenAlex re-fetched: five authors, Science Advances 10(45) eadp1528, 8 November 2024, not retracted. 12 models, 31 questions, 925 humans, the no-information benchmark, acquiescence bias, GPT-4 and Claude 2 gaining 17 to 28%, and the human-model average all match the abstract."
+        - "independence_group tetlock-forecasting confirmed: Tetlock is on the Crossref author list."
+      fixes:
+        - "Thesis said single models do worse; the abstract attributes that to past research, not to this study. Reworded."
+        - "Map section called it the 'first' peer-reviewed evidence; no opened page supports priority. 'First' removed."
 ---
 ## Thesis
-Averaging the probability forecasts of several language models gives a "crowd" that forecasts about as well as a large human crowd. Single models do worse.
+Averaging the probability forecasts of several language models gives a "crowd" that forecasts about as well as a large human crowd. Earlier work, as the abstract summarises it, found single models trail human crowds.
 
 ## Method
 Study 1: an ensemble of 12 language models gave probabilities on 31 binary questions from a three-month forecasting tournament. Their aggregate was compared with the aggregate of 925 human forecasters on the same questions, and with a no-information benchmark. Study 2: two models (GPT-4 and Claude 2) forecast before and after seeing the median human forecast. Abstract read on Crossref and on OpenAlex (https://api.openalex.org/works/doi:10.1126/sciadv.adp1528). Published 8 November 2024.
@@ -39,7 +52,7 @@ All from the abstract.
 - Tetlock is also an author of the Good Judgment Project papers ([[mellers-2015-superforecasters]]).
 
 ## What it changes in the map
-First peer-reviewed evidence that an ensemble of models can reach crowd-level accuracy on real tournament questions. It is also the main counter-case for the claim that model ensembles share errors so much that averaging is useless.
+Peer-reviewed evidence that an ensemble of models can reach crowd-level accuracy on real tournament questions. It is also the main counter-case for the claim that model ensembles share errors so much that averaging is useless.
 
 ## Cards that depend on it
 Wisdom of crowds. Forecasting and calibration. Frontier file hypothesis-model-ensembles-share-errors.

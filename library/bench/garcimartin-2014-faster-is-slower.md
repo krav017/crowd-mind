@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: navarra-pedestrian-lab
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -25,6 +25,12 @@ review:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (OpenAlex)"
     - "softened one sentence that overstated the 2019 counter-result"
     - "added to Replication and critique: the same group's 2015 follow-up, pastor-2015-faster-is-slower (abstract opened on OpenAlex)"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group navarra-pedestrian-lab. Crossref author list re-fetched: Garcimartin, Zuriguel, Pastor, Martin-Gomez, Parisi. Shared authors with pastor-2015 confirmed."
 ---
 ## Thesis
 The faster-is-slower effect predicted by simulation is real in people. When a group pushes harder to get through a door, the door clogs more and the group gets out more slowly.

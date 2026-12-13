@@ -14,10 +14,21 @@ access: open
 tier: G
 evidence_type: review
 independence_group: van-bavel-covid-claims
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex abstract re-fetched: 747 articles, 72 reviewers, 18 of 19 and 16 of 18 (89%), the support pattern, 463 papers with data, 418 with human participants, mean 16,848 and median 1,699, online 13 December 2023. All match."
+        - "Edited paragraph checked: Crossref reference list of 10.1038/s41562-026-02506-4 (issued 25 August 2026) cites this paper as reference 16. The note limits the claim to what was read."
+        - "independence_group van-bavel-covid-claims matches van-bavel-2020-covid-response; overlapping authorship is stated in the note."
 ---
 ## Thesis
 The 2020 advice in [[van-bavel-2020-covid-response]] can be scored. The authors check each of its 19 policy claims against research done during the pandemic and report how much evidence exists and which way it points.

@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: navarra-pedestrian-lab
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -28,6 +28,12 @@ review:
   fixes:
     - "Critique: the note said the finding is in line with the earlier turbulence reports. The full text disputes the turbulence label, so the sentence is corrected."
     - "Method: added the crowd size, the years measured and the Duisburg density from the full text."
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited paragraph checked against the echeverria-huarte-2026 full text: reference 9 is this paper, cited as showing similar numbers and sizes of clockwise and counterclockwise regions in a very dense crowd. OpenAlex re-fetched: Zuriguel is an author of both, so the 'not independent labs' statement and the navarra-pedestrian-lab group are right."
 ---
 ## Thesis
 A confined crowd of thousands, once dense enough, starts to swing in large slow orbits on its own. No one leads it and no one intends it. The motion follows from mechanics.

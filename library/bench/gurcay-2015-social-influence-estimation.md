@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -23,6 +23,13 @@ review:
   date: 2026-12-13
   checks:
     - "Crossref and OpenAlex re-fetched: metadata and dates match; no retraction flag. All findings are in the abstract; no numbers used. Group-level versus individual-level gain remains unchecked, as the note says."
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited full-text section checked against the author-hosted PDF (2014 online version), opened 2026-12-13: Penn undergraduates; 16 questions from a pilot of 54; 92 to 96 per condition; II, GI and GG; chats of 8 to 10 for 90 seconds; accuracy as absolute percentage error; within-person gains on 75% of questions in both chat conditions and none in II (one-tailed Wilcoxon); Table 3 between-person comparison; Table 8 round-2 aggregate worse than the best round-1 individual on all questions; GG defined by the group median only as a pay rule. All match."
+        - "Crossref authors Gurcay, Mellers, Baron. Note for the librarian: Mellers and Baron are also authors of mellers-2014-forecasting-tournament, so the two papers share a lab. independence_group is left empty; see the report."
 ---
 ## Thesis
 Discussion after a private first estimate makes estimates better, not worse. The known group problems, herding and free riding, did not cancel the gain.

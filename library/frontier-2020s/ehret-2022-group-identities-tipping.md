@@ -14,7 +14,7 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: efferson-vogt-lab
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,6 +24,12 @@ review:
   checks:
     - "Crossref re-fetched and PubMed abstract (PMID 36138223) opened: metadata match; no retraction flag in OpenAlex. Every finding is in the abstract; no numbers used; the one quote is three words."
     - "red-team 2026-12-13: PubMed abstract and OpenAlex record re-fetched, all confirmed; the thesis opened with a second near-quote of the abstract beside the one allowed quote and was reworded"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edited design section checked against CESifo Working Paper 9737 (PDF from ifo.de, opened 2026-12-13): groups of 12 via Prolific, all-Republican or all-Democrat, not told; 10 random members' prior choices; about half targeted with a payoff favouring the alternative, others told payoffs changed; 25 more periods; 908 participants in 77 groups reduced to 805 in 68 (35 neutral, 33 identity); sessions 28 October to 16 December 2020; osf.io/6adbx; all Republican groups on the Trump image, all Democrat groups on the Biden image. All match. PubMed abstract re-fetched; findings match."
 ---
 ## Thesis
 Tipping can move a group fast, but it cannot be counted on. When a choice is tied to group identity, even by a label that changes no payoff, a norm that should tip stays stuck.

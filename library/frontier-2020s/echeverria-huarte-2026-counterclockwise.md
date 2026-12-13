@@ -14,10 +14,23 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: navarra-pedestrian-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Crossref (no abstract) and OpenAlex (abstract) re-fetched: seven authors, Nature Communications 17, 4869, 10 June 2026, CC BY-NC-ND 4.0. Full text opened in the Nature PDF."
+        - "Checked in the full text: five campaigns in Spain and Japan; M around 0.2 in arena trials including left-dominant walkers; solo walkers, one-sample Wilcoxon n = 156 (z = -5.63); no significant difference by handedness, footedness, eye dominance, sex or eye patch (49 patched); resampled virtual groups peak near 0.25 and narrow with size; the 168-person survey in Spain; the authors' limits (emergencies, dense crowds, signage; children, teenagers and young adults); reference 9 is Gu et al. 2025 with Zuriguel as author, cited as showing similar numbers of clockwise and counterclockwise regions."
+        - "independence_group navarra-pedestrian-lab is right: Garcimartin and Zuriguel are authors, as on garcimartin-2014, pastor-2015 and gu-2025."
+      fixes:
+        - "Survey bullet: the paper's 'nearly 40%' are respondents whose own inclination and both expectations pointed clockwise, not simply people who said they would circle clockwise. Reworded."
 ---
 ## Thesis
 When people wander freely in a space, the crowd tends to circle counterclockwise. The cause is a bias inside each walker, not interaction between walkers or a social norm.
@@ -31,7 +44,7 @@ From the full text.
 - People walking alone showed the same bias: median individual polarization above zero (Wilcoxon test, n = 156, P < 0.001).
 - No significant difference by handedness, footedness, eye dominance or sex.
 - Resampling solo walkers into virtual groups reproduced the group-level distributions (peak near 0.25, narrowing with group size).
-- The survey found no clear norm favouring counterclockwise motion: nearly 40% said they would themselves circle clockwise, against roughly 20% who expected counterclockwise motion.
+- The survey found no clear norm favouring counterclockwise motion: nearly 40% expected others to circle clockwise, thought they should, and would do so themselves, against roughly 20% who expected to move counterclockwise.
 
 ## Replication and critique
 - Five campaigns in two countries are an internal replication by one consortium. No outside replication or comment found on OpenAlex (2026-12-13).

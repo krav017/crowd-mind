@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: navarra-pedestrian-lab
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -29,6 +29,12 @@ review:
   fixes:
     - "Method: added the number of volunteers and the door width from the preprint."
     - "Critique: the 2018 study was listed as not read; its abstract is on OpenAlex and limits the universality claim, so its result is now stated."
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group navarra-pedestrian-lab. Crossref author list re-fetched: Pastor, Garcimartin, ..., Zuriguel. Shared authors with garcimartin-2014 confirmed."
 ---
 ## Thesis
 A prediction that came from simulation holds in real systems: past some point, pushing harder to get through a narrow exit makes the whole group slower.

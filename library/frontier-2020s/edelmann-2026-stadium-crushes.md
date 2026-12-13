@@ -14,13 +14,24 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex abstract re-fetched; Crossref confirms title, single author, Scientific Reports, published 5 December 2026, CC BY-NC-ND, no volume yet. 67 incidents, 1,470 deaths, 88% under 20,000 US dollars GDP per capita, 1950-1990 facilities, football before 2000 and multi-purpose above half, inflow control most frequent, p > 0.20 and p > 0.15, N = 67, 67 and 44: all match."
+      fixes:
+        - "Thesis and map section said operational failures 'matter more'. The abstract reports operational factors as significant in some model specifications only. Both sentences narrowed to what the abstract says."
 ---
 ## Thesis
-Fatal stadium crushes cluster in poorer countries, but national wealth and stadium age do not predict how deadly a crush is. Operational failures, such as blocked exits, matter more.
+Fatal stadium crushes cluster in poorer countries, but national wealth and stadium age do not predict how deadly a crush is. Operational factors, such as conflict and blocked escape routes, were significant in some model specifications but not in all.
 
 ## Method
 Retrospective statistical analysis of fatal stadium crushes from 1979 to 2025, drawn from a database the abstract calls TBDCA. Incidents were coded by facility age, national GDP per capita, event type and incident category (for example inflow control, exit blockage, conflict). Severity was modelled with robust quantile regression under several denominators and subsets. Abstract read on OpenAlex; the Crossref record (https://api.crossref.org/works/10.1038/s41598-026-78422-4) has no abstract and no volume yet.
@@ -42,7 +53,7 @@ From the abstract.
 - It does not code the time from first warning to stopping inflow, so it does not test that interval.
 
 ## What it changes in the map
-Supports the view that crush deaths turn on operations (exits, inflow, conflict) more than on wealth or old buildings, with low power.
+Consistent with the view that crush severity turns on operations (exits, inflow, conflict) more than on wealth or old buildings, but the operational effects held only in some models and power is low.
 
 ## Cards that depend on it
 Crowd crushes from density. Crowd safety engineering. Frontier file hypothesis-warning-to-stop-interval.

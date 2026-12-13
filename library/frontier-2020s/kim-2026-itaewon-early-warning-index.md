@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OpenAlex abstract re-fetched: five authors, Developments in the Built Environment 28, 101052, gold open access. 1:1 corridor, 9.48 plus or minus 0.59 agents per square metre, 22:17 against 22:15, the Individual Control Index, 25 simulations, fourth of five, AUC 0.92 and 0.74, three-quarters of cells, and the approaches finding all match."
+      fixes:
+        - "Replication and critique said the paper 'agrees with' the event record that danger built for hours. The abstract says nothing about hours; that point comes from liang-2024 alone. Reworded to 'complements'."
 ---
 ## Thesis
 Density tells you that a crowd is dangerous, not where or when people lose control. Density and pressure alarms work in open approaches but lose their value inside a narrow corridor, so warning should happen before the crowd enters it.
@@ -36,7 +47,7 @@ From the abstract.
 ## Replication and critique
 - Simulation of one event, calibrated to it; the warning comparison is not tested on real sensor data. No comment or retraction found on OpenAlex (2026-12-13).
 - The authors' own index did not win overall, which they report plainly.
-- Agrees with the event record in [[liang-2024-seoul-crowd-crush]] that danger built for hours before the crush. Bears on the warning claims around [[gu-2025-collective-oscillations]]: a signal read inside the jam may come too late.
+- Complements the event record in [[liang-2024-seoul-crowd-crush]], which shows danger building for hours before the crush; this paper's abstract does not address timing beyond peak loading. Bears on the warning claims around [[gu-2025-collective-oscillations]]: a signal read inside the jam may come too late.
 
 ## What it changes in the map
 Location matters for early warning. Sensors and alarms belong at the approaches and inflow points, not only at the pinch point.

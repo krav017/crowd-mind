@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,6 +24,12 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "Red-team re-audit 2026-12-13: OpenAlex and Europe PMC records re-fetched; metadata, the top 2% figure and all findings match the abstract. Minor fix: 'randomly assigned' is not in the abstract and the open copy could not be fetched, so the Method now says only what the opened pages support. Hauenstein 2024 abstract re-fetched; the critique is stated fairly."
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group tetlock-forecasting. Crossref author list re-fetched: 13 authors ending with Tetlock. Shared author confirmed."
 ---
 ## Thesis
 Forecast accuracy on world events can be raised by three behavioural steps: train people in probability, put them in teams, and group the best performers together.

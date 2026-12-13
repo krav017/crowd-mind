@@ -14,13 +14,24 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "arXiv API re-fetched (HTTPS): four authors, posted 9 June 2025, comment 'Accepted to ICML 2025'. OpenAlex lists ICML 2025. 350+ models, two leaderboards plus resume screening, 60% agreement when both err, shared architecture and provider, LLM-as-judge and hiring: all match the abstract."
+      fixes:
+        - "Thesis said the most accurate models share errors 'most'. The abstract says larger, more accurate models have highly correlated errors, without ranking them as the most correlated. Reworded."
 ---
 ## Thesis
-Language models from different makers are less different than assumed. When two models are wrong, they are often wrong in the same way, and the most accurate models share errors most.
+Language models from different makers are less different than assumed. When two models are wrong, they are often wrong in the same way, and larger, more accurate models share errors heavily even across makers.
 
 ## Method
 Large-scale comparison of more than 350 language models, using two public leaderboards and a resume-screening task. The authors measured how often pairs of models agree when both err, and what predicts that agreement (shared architecture, shared provider, accuracy). They then traced the effect on two uses: models judging other models, and hiring. Abstract read on the arXiv API record above, first posted 9 June 2025. OpenAlex lists it under ICML 2025 (DOI 10.48550/arxiv.2506.07962).

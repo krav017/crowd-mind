@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -23,6 +23,12 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group tetlock-forecasting. Crossref author list re-fetched: Chang, Chen, Mellers, Tetlock. Shared author confirmed."
 ---
 ## Thesis
 A short debiasing tutorial makes geopolitical forecasts measurably more accurate, and the gain repeats year after year.

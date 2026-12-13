@@ -14,10 +14,19 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "arXiv API re-fetched (HTTPS): three authors, posted 10 December 2026, no journal reference. Mean-display convergence, median path dependence set by the copier share, 399 tasks, fast convergence with accuracy loss, and the exclusion fix all match the abstract. evidence_type theory accepted: the main results are proofs; the empirical test is stated as median-only."
 ---
 ## Thesis
 Whether showing people earlier answers harms a crowd depends on which summary they see. Showing the running mean is safe; showing the running median can lock the crowd onto a poor answer when many people copy it.

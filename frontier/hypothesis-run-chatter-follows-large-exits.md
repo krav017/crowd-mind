@@ -26,7 +26,7 @@ In runs on stablecoins and crypto lending protocols since 2020, net outflows fro
 - In the Terra collapse, big and expert holders acted first on bad news, and their exits set the run going ([[liu-2026-terra-luna-run]]).
 - In the March 2023 bank runs, large institutional depositors drove the outflows rather than many small depositors ([[cipriani-2024-tracing-bank-runs]]). This is about who moved the money, not who moved first.
 - After the 2022 crypto shocks, large holders sold while small app users bought ([[cornelli-2023-crypto-shocks-retail-losses]]).
-- The one study that ties Twitter to run severity is correlational, measures mostly stock prices, and finds that negative tone adds nothing ([[cookson-2026-social-media-bank-run]]).
+- The one study that ties Twitter to run severity is correlational, measures mostly stock prices, and finds that negative tone adds nothing ([[cookson-2026-social-media-bank-run]]). Its hour-by-hour result points the other way on order: heavy Twitter attention in the previous four hours predicted bank stock losses, so chatter led a market outcome there, though stock prices are not deposit or wallet flows.
 - Card logic: [[panic-myth]] (contested) says blind flight is uncommon in physical emergencies; the financial analogue, untested here, is that early movers act on information rather than on fear. [[informational-cascades]] (contested) says later movers copy visible early action. On an open ledger the early action is visible to all.
 
 ## What would count against it
@@ -42,7 +42,8 @@ In runs on stablecoins and crypto lending protocols since 2020, net outflows fro
 - **Data:** public ledger records for token redemptions and protocol withdrawals; time-stamped public posts naming the token.
 - **Measures:** hourly net outflow from the top 1% of wallets by balance at the start of the event window; hourly post count. Onset is the first hour each series exceeds a preset multiple of its 30-day baseline.
 - **Confirms:** large-wallet onset comes first in at least two thirds of events, and the result holds when exchange wallets are removed.
-- **Refutes:** post onset comes first in half or more of events.
+- **Refutes:** every other result: large-wallet onset comes first in fewer than two thirds of events, or the share falls below two thirds once exchange wallets are removed. An event counts for large wallets only if their onset hour is earlier than the post onset hour; ties, and events in which either series never reaches onset, count against.
+- **Precondition:** if fewer than 15 events meet the event rule, no test has been run and the grade stays `hypothesis`.
 - **Feasibility:** ledger data are open. Freezes at centralised lenders keep balances off-chain and drop out under the event rule. Post archives are the constraint. One analyst can finish within a year.
 
 ## Rival explanations
@@ -53,4 +54,4 @@ In runs on stablecoins and crypto lending protocols since 2020, net outflows fro
 
 ## Current grade
 
-`hypothesis`. No ledger claim grades it. Searched for a direct test on 2026-12-13: OpenAlex (stablecoin run, Terra and Twitter, USDC depeg and social media) and web searches. None compares the onset of large-wallet outflows with the onset of posts. Related but indirect, neither with a note: a fund-flow study of USDT and USDC transfers found large-transfer anomalies more frequent before depegs, with no social-media series (arXiv 2612.14298); a working paper found Reddit sentiment on UST fully negative two days before the May 2022 collapse, with no wallet series and 2,683 posts in all (Solanki and Siddi, doi 10.2139/ssrn.6878555). The result would not transfer to banks without a separate test, because bank deposit flows are confidential.
+`hypothesis`. No ledger claim grades it. Searched for a direct test on 2026-12-13: OpenAlex (stablecoin run, Terra and Twitter, USDC depeg and social media) and web searches. None compares the onset of large-wallet outflows with the onset of posts. Related but indirect, neither with a note: a fund-flow study of USDT and USDC transfers found large-transfer anomalies more frequent before depegs, with no social-media series (arXiv 2612.14298); a working paper found Reddit sentiment on UST fully negative two days before the May 2022 collapse, with no wallet series and 2,683 posts in all (Solanki and Siddi, doi 10.2139/ssrn.6878555). A 2025 dissertation on Terra (doi 10.31390/gradschool_dissertations.6886, abstract read at OpenAlex) reports capital outflows and more negative sentiment after its arbitrage mechanism broke on 7 May 2022, with no test of order between large wallets and posts. The result would not transfer to banks without a separate test, because bank deposit flows are confidential.

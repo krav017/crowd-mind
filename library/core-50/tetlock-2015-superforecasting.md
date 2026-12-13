@@ -14,10 +14,19 @@ access: book
 tier: E
 evidence_type: book
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group tetlock-forecasting. Open Library search re-fetched: Tetlock and Gardner, first published 2015, work OL18233878W. Shared author with the tournament papers confirmed."
 ---
 ## Thesis
 Most people, experts included, forecast poorly. A small set of ordinary volunteers forecast world events with consistent accuracy, and their habits can be described and partly taught. Good forecasting is a skill built on method, not on status or secret data.

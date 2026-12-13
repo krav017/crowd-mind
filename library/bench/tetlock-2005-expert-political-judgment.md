@@ -14,7 +14,7 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,6 +24,12 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: passes as a bibliographic record only, not usable as evidence"
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Edit checked: independence_group tetlock-forecasting. Sole author Tetlock per the Open Library record already in the note. Still a bibliographic record only, as the note says."
 ---
 ## Thesis
 A book-length study of how well political experts predict events, and of which thinking styles predict better. It is the usual source for the view that expert forecasts are often poor and that style of reasoning matters more than credentials.

@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "OSF API registration re-fetched: OSF Preregistration template, created and registered 29 August 2026, date_modified 24 August 2026, not withdrawn, has_data/papers/code/supplements all false; one schema response, approved. OpenAlex: preprint dated 24 August 2026."
+        - "Registered text checked: nine models in six families, 36 pairs, three within-family, one secondary model; temperature 0; questions resolving 3 to 120 days and by 11 December 2026; about 23,625 observations on about 400 questions; headroom as primary with the MSE-ratio estimator as primary for the systemic-risk claim; the SPF 2000-2026 benchmark analysed before registration; 0.9961, 0.126 and 0.086 all match."
+        - "Addendum (osf.io/download/r4pbc) opened: 24 deviations by 30 September 2026, none changing hypotheses, roster, primary outcome or correction; the 23 August versus 29 August file mismatch in seven date lines; one model unasked from 23 October. Project logs: last activity 3 October 2026. Zenodo versions: three, last 3 October 2026 (week-5 prediction). No results posted."
 ---
 ## Thesis
 Banks and funds rely on a few vendors' language models. If those models make the same errors, a panel of them is worth far fewer than its head count. The study plans to measure this, and to compare it with human professional forecasters.

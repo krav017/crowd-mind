@@ -14,10 +14,20 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: tetlock-forecasting
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "arXiv API re-fetched (HTTPS): seven authors, first posted 30 September 2024, version dated 28 February 2025. OpenAlex lists ICLR 2025. 1,000 questions, the N = 200 subset, expert, public and model forecasts, p < 0.001 and the leaderboard all match the abstract."
+        - "independence_group tetlock-forecasting confirmed: Tetlock is on the arXiv author list."
 ---
 ## Thesis
 To judge machine forecasters fairly, ask only about events that have not yet happened. On such questions, skilled human forecasters still beat the best language model.

@@ -14,10 +14,19 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Crossref and OpenAlex re-fetched: two authors, Management Science 72(7) 5723-5743, online 17 October 2025, issue July 2026. OpenAlex lists an open SSRN copy (10.2139/ssrn.4433822). The 2007 switch, lower unanimity, mediation by information diversity, talking-time equality, member-to-member questions, language changes and fewer postmarket safety events all match the abstract."
 ---
 ## Thesis
 How an expert committee votes changes how it talks. When members vote at the same time instead of one after another, they draw out more varied information from each other, and their recommendations are better.

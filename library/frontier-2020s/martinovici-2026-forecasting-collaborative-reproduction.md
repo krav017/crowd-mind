@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5"
+      checks:
+        - "Zenodo API re-fetched: concept DOI 24893774 resolves to record 24893775, three creators, CC BY 4.0, report, response and zip. OSF file list re-fetched: the report MD5 (981117b4...) is identical on Zenodo and OSF; a separate first-version PDF exists. OpenAlex lists the OSF DOI under Brodeur and Fiala."
+        - "Report PDF read: 12-hour plan, about 20 hours spent, commit 32cfd57, incomplete README, duplicate files, two dat_long.csv files (26,960 versus 27,032 rows), several weeks estimate, broad match with preregistration and the recruitment question, 101 of 726 sets with zero variance (13.91%), Robustness 1 and 2 not completed, and the personal-data warning all confirmed."
+        - "Response PDF read: dated 6 December 2025; clean-machine reproduction, the rstanarm 2.32 change, cosmetic plot differences, the added setup script and the heuristic-forecast defence all confirmed."
 ---
 ## Thesis
 A team working with the Institute for Replication could not reproduce the results of [[grossmann-2023-societal-change-forecasts]] from the authors' public code and data. The original authors reply that the results do reproduce when the instructions are followed.
