@@ -16,7 +16,7 @@
 | [[love-parade-2010]] | Love Parade crush, Duisburg, 2010 | 2010-07-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[festival-crowds]] | verified |
 | [[london-riots-2011]] | England riots, August 2011 | 2011-08-06 | [[riot-escalation]], [[elaborated-social-identity-model]], [[social-identity-model-of-crowds]], [[feedback-loops]], [[threshold-models]], [[mcphail-critique]] | verified |
 | [[mina-hajj-crush-2015]] | Mina crush during the Hajj, 2015 | 2015-09-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[pilgrimage-crowds]], [[framing-effects]] | verified |
-| [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | draft |
+| [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | verified |
 | [[itaewon-crush-2022]] | Itaewon Halloween crush, Seoul, 2022 | 2022-10-29 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[bystander-intervention]], [[framing-effects]] | verified |
 
 ## markets (10)
@@ -46,7 +46,7 @@
 | [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | draft |
 | [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | draft |
 | [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | verified |
-| [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | draft |
+| [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | verified |
 | [[tiktok-tics-2021]] | Tic-like behaviours and social media, 2020-2021 | 2021 | [[social-media-induced-illness]], [[parasocial-bonds]], [[prestige-bias]], [[engagement-ranking]], [[homophily]] | verified |
 
 ## movements (10)
@@ -55,7 +55,7 @@
 |---|---|---|---|---|
 | [[freedom-summer-1964]] | Mississippi Freedom Summer, 1964 | 1964 | [[resource-mobilization]], [[collective-action-framing]], [[simple-versus-complex-contagion]], [[clustering-and-weak-ties]] | draft |
 | [[leipzig-monday-demonstrations-1989]] | Leipzig Monday demonstrations, 1989 | 1989 | [[preference-falsification]], [[informational-cascades]], [[threshold-models]], [[critical-mass]], [[clustering-and-weak-ties]], [[political-opportunity]] | verified |
-| [[tea-party-2009]] | Tea Party rallies, United States, 2009-2010 | 2009-04-15 | [[resource-mobilization]], [[collective-action-framing]], [[agenda-setting]], [[critical-mass]] | draft |
+| [[tea-party-2009]] | Tea Party rallies, United States, 2009-2010 | 2009-04-15 | [[resource-mobilization]], [[collective-action-framing]], [[agenda-setting]], [[critical-mass]] | verified |
 | [[tahrir-square-2011]] | Egyptian uprising, Tahrir Square, 2011 | 2011-01-25 | [[threshold-models]], [[preference-falsification]], [[networked-protest]], [[riot-escalation]], [[political-opportunity]] | verified |
 | [[occupy-wall-street-2011]] | Occupy Wall Street, 2011 | 2011-09-17 | [[networked-protest]], [[homophily]], [[resource-mobilization]], [[collective-action-framing]] | verified |
 | [[gezi-park-2013]] | Gezi Park protests, Turkey, 2013 | 2013-05-27 | [[elaborated-social-identity-model]], [[policing-legitimacy]], [[networked-protest]], [[homophily]] | verified |
