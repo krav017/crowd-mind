@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hk-onsite-survey-team
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -43,10 +43,10 @@ All from the abstract opened on OpenAlex.
 - The abstract gives no numbers.
 
 ## Replication and critique
-OpenAlex shows no retraction. On-site surveys reach people who turn up and agree to answer, so they describe participants, not the wider public. The official study [[ipcc-2020-thematic-study-public-order-events]] reads the same events as violence spread by online hatred. [[urman-2021-telegram-hong-kong]] uses separate Telegram data and also finds no single leader, which gives the leaderless claim a second, independent source. The interview-based [[stott-2020-patterns-disorder-hong-kong]] agrees that conflict with police built solidarity.
+OpenAlex shows no retraction. On-site surveys reach people who turn up and agree to answer, so they describe participants, not the wider public. The official study [[ipcc-2020-thematic-study-public-order-events]] reads the same events as violence spread by online hatred. [[urman-2021-telegram-hong-kong]] uses separate Telegram data and finds no single leader. This paper's abstract makes no leaderless finding (re-read on OpenAlex 2026-12-13), so it does not support that claim; the leaderless point rests on Urman alone here. The interview-based [[stott-2020-patterns-disorder-hong-kong]] agrees that conflict with police built solidarity.
 
 ## What it changes in the map
 It is the fullest peer-reviewed account of who mobilized and how. It makes prior dormant networks, not spontaneous eruption, the starting point.
 
 ## Cards that depend on it
-Abeyance networks. Threat-driven mobilization. Leaderless movements. Solidarity through shared conflict.
+Abeyance networks. Threat-driven mobilization. Solidarity through shared conflict. Not a source for leaderless movements.

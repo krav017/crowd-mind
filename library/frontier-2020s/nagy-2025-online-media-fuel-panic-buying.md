@@ -1,0 +1,41 @@
+---
+id: nagy-2025-online-media-fuel-panic-buying
+type: source-note
+title: "Online media and fuel panic buying: unraveling causality under fixed prices in Hungary"
+authors: ["Nagy, Ákos András", "Csóka, László", "Gyimesi, András", "Kehl, Dániel", "Németh, Péter", "Szűcs, Krisztián"]
+year: 2025
+venue: "Journal of Marketing Theory and Practice, 34(3), 439-460"
+doi_or_url: 10.1080/10696679.2025.2449923
+verified: true
+verified_via: https://api.crossref.org/works/10.1080/10696679.2025.2449923
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+During a Hungarian fuel shortage under capped prices, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.
+
+## Method
+Time-series study at hourly resolution. Social-listening counts of fuel-related online media impressions, split by platform type, are joined with transaction data from a company. A vector autoregression with Granger causality tests and impulse responses estimates which series leads which. Published online 6 January 2025 (Crossref). The abstract was read in OpenAlex (https://api.openalex.org/works/doi:10.1080/10696679.2025.2449923); Crossref carries none. Full text not read; the study period and sample counts are not given here.
+
+## Key findings
+All from the abstract.
+- Social media (forums and Twitter/X) had a larger influence on the start of panic buying than online news portals.
+- The volume of content with specific keywords helped predict panic buying.
+- The abstract gives no effect sizes.
+
+## Replication and critique
+No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Granger causality shows that one series leads another, not that it causes it; a common shock could drive both. One country, one shortage, one company's transactions. The fixed price removes price as a signal, which makes the setting clean but unusual. Fits the announcement-driven bursts in [[keane-2021-consumer-panic-covid]].
+
+## What it changes in the map
+It gives a channel ranking for one panic: peer platforms first, news second. It also supports early warning from keyword volume.
+
+## Cards that depend on it
+Panic buying. Social media contagion. Early-warning indicators.

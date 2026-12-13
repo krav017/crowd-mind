@@ -13,8 +13,8 @@ unverified_reason:
 access: book
 tier: bench
 evidence_type: book
-independence_group: 
-status: verified
+independence_group: tetlock-forecasting
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13

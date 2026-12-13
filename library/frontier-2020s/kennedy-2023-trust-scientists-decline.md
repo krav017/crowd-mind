@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -36,6 +36,9 @@ A survey of 8,842 adults in the United States, run from 25 September to 1 Octobe
 - The share with a great deal of confidence fell from 39% in 2020 to 23%.
 - 27% had not too much or no confidence, up from 12% in April 2020.
 - 57% said science has had a mostly positive effect on society, down 16 points from before the pandemic.
+- By party (report page, section on Republicans and Democrats, read 2026-12-13): 38% of Republicans and Republican-leaning independents had not too much or no confidence in scientists, up from 14% in April 2020. The page says most of that shift happened in the first two years of the pandemic.
+- 86% of Democrats and Democratic leaners still had at least a fair amount of confidence. Their share with a great deal of confidence was 37%, down from a high of 55% in November 2020.
+- 47% of Republicans said science has had a mostly positive effect on society, against 70% in 2019. For Democrats the share was 69%, 8 points below 2019.
 - Business leaders, religious leaders, journalists and elected officials all ranked lower than scientists.
 
 ## Replication and critique

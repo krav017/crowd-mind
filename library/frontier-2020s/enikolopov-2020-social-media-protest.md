@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: enikolopov-petrova
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -36,6 +36,7 @@ Instrumental variable design across Russian cities. The instrument is the home c
 - VK penetration also raised pro-government support. No sign of more polarisation.
 - Cities where users were split between VK and Facebook had fewer protests.
 - The effect shows threshold behaviour.
+- On the channel, the abstract is explicit (re-read on OpenAlex 2026-12-13): the authors' further results suggest VK raised protest by lowering the cost of coordination, not by spreading information critical of the government. The abstract presents this as a suggestion from additional results, not a separately identified estimate.
 
 ## Replication and critique
 No retraction. The authors published an online corrigendum in 2023 (doi 10.3982/ecta20824, record opened on OpenAlex; its text was not read, so what it changes is not verified). The estimate rests on one instrument, one country and one protest wave. [[zhuravskaya-2020-political-effects-internet]] is a review by the same authors and is not independent. Independent designs that agree: [[manacorda-2020-liberation-technology]] and [[qin-2024-social-media-china]]. [[hassanpour-2014-media-disruption]] finds that cutting connectivity spread protest.

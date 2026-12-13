@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -34,7 +34,7 @@ A systematic review and meta-analysis in volume 380, article e074224. It include
 - 77% of studies came from high-income countries.
 
 ## Replication and critique
-- Not retracted. Crossref lists a correction dated 19 November 2025 (DOI 10.1136/bmj.r2427). Its content was not read. Not verified.
+- Not retracted. Correction: the Crossref record https://api.crossref.org/works/10.1136/bmj.r2427 was opened on 2026-12-13. It is a BMJ correction notice, BMJ 391:r2427, dated 19 November 2025, with the same title as the article and an update-to link of type correction pointing at 10.1136/bmj-2022-074224. The record has no abstract and no authors. The notice text could not be read: bmj.com returned 403 to both curl and a web fetch, the PMC copy (PMC9992728) returned a bot check, and Europe PMC and PubMed do not index the notice. What the correction changes is therefore not verified. Until someone reads it, treat the numbers above as those of the original 2023 version.
 - The authors report high risk of bias in many studies and substantial heterogeneity.
 - Most data come from 2020. Later years are thin.
 - Loneliness itself did rise slightly: [[ernst-2022-loneliness-meta-analysis]].

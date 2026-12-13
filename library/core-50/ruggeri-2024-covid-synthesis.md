@@ -14,7 +14,7 @@ access: open
 tier: G
 evidence_type: review
 independence_group: van-bavel-covid-claims
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -37,6 +37,8 @@ All figures are from the abstract opened via Crossref and OpenAlex.
 
 ## Replication and critique
 No retraction or correction appears in Crossref or OpenAlex (checked 2026-12-13). I found no published failed re-analysis in an OpenAlex search on that date. Limits to hold in mind: many authors of the original 2020 paper are authors here, so the review is not independent of the claims it grades. Several claims are broad enough that correlational support was easy to find. Strong support for the polarization claim is an association, not a tested intervention. The original caution paper by IJzerman and colleagues (10.1038/s41562-020-00990-w) remains the main dissent on using such evidence for policy.
+
+Added 2026-12-13: [[graso-2026-behavioural-science-pandemic-response]] (Nature Human Behaviour Perspective, August 2026) argues that pandemic behavioural science treated concern and compliance as the rational default and so studied people too narrowly. Its Crossref reference list cites this paper (reference 16). Only the abstract was read; the abstract does not name this paper, and how the body uses the citation was not read. Treat it as a field-level critique that applies to this synthesis, not as a verified point-by-point critique of it.
 
 ## What it changes in the map
 It gives a rare scorecard for crowd-level advice issued before the event. Norms, trusted sources and group identity held up. Message framing tweaks mostly did not. The map should rate norm and leader effects above wording effects when designing interventions.

@@ -1,0 +1,41 @@
+---
+id: simchon-2024-ai-political-microtargeting
+type: source-note
+title: "The persuasive effects of political microtargeting in the age of generative artificial intelligence"
+authors: ["Simchon, Almog", "Edwards, Matthew", "Lewandowsky, Stephan"]
+year: 2024
+venue: "PNAS Nexus, 3(2), pgae035"
+doi_or_url: 10.1093/pnasnexus/pgae035
+verified: true
+verified_via: https://api.crossref.org/works/10.1093/pnasnexus/pgae035
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: lewandowsky-bristol
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Political ads matched to a reader's personality persuade better than unmatched ads, and a language model can write and check such ads at scale with no human in the loop. The authors call the combination a possible manipulation machine.
+
+## Method
+Four studies. Studies 1a and 1b compared personality-tailored with non-tailored political ads. Studies 2a and 2b tested whether a generative model could produce and validate tailored ads automatically. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1093/pnasnexus/pgae035). Crossref lists a PsyArXiv preprint (10.31234/osf.io/62kxq). Full text not read; sample sizes and effect sizes are not given here.
+
+## Key findings
+From the abstract:
+- Ads tailored to personality were more effective than non-tailored ads (studies 1a and 1b).
+- Automatic generation and validation of tailored ads at scale was feasible (studies 2a and 2b).
+- No numbers are in the abstract.
+
+## Replication and critique
+No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Independent of [[matz-2024-generative-ai-personalized-persuasion]], which finds a similar matching gain. Against it: [[hackenburg-2024-llm-microtargeting]] found little extra gain from microtargeting with model-written messages. The outcome is rated persuasiveness of single ads in a study, not votes. Lewandowsky also co-authored [[lewandowsky-2019-science-by-social-media]]; the two share a lab group.
+
+## What it changes in the map
+It supports the claim that AI makes personality targeting cheap. It does not show that it changes behaviour at the ballot box.
+
+## Cards that depend on it
+AI microtargeting. Personalized persuasion. Detection of automated influence campaigns.

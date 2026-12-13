@@ -14,7 +14,7 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: efferson-vogt-lab
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -29,7 +29,15 @@ review:
 Tipping can move a group fast, but it cannot be counted on. When a choice is tied to group identity, even by a label that changes no payoff, a norm that should tip stays stuck.
 
 ## Method
-Coordination experiment run around the 2020 US federal elections. Participants were paid to coordinate. After a group had settled on a norm, an intervention created pressure to move to a new one. The control arm labelled the choices neutrally. The identity arm labelled them with partisan political images. Payoffs were the same in both arms. Abstract opened at PubMed (PMID 36138223); authors and pages cross-checked at https://api.crossref.org/works/10.1038/s41562-022-01440-5. Sample size, group size, the form of the intervention and preregistration status are not in the abstract, so none are given here.
+Coordination experiment run around the 2020 US federal elections. Participants were paid to coordinate. After a group had settled on a norm, an intervention created pressure to move to a new one. The control arm labelled the choices neutrally. The identity arm labelled them with partisan political images. Payoffs were the same in both arms. Abstract opened at PubMed (PMID 36138223); authors and pages cross-checked at https://api.crossref.org/works/10.1038/s41562-022-01440-5. Sample size, group size, the form of the intervention and preregistration status are not in the journal abstract. They were read in the working-paper version: CESifo Working Paper No. 9737 (2022), titled "Group Identities Make Fragile Tipping Points", same five authors. Record confirmed on EconStor (https://www.econstor.eu/handle/10419/260867, opened by web fetch on 2026-12-13); full-text PDF read from https://www.ifo.de/DocDL/cesifo1_wp9737.pdf. The working paper may differ in detail from the published article, which was not read.
+
+Design details from the working paper (Experimental Design section, page 5, and Methods, page 21):
+- Groups of 12, recruited on Prolific and screened by a pre-survey so that each group was all Republicans or all Democrats. Participants were not told their group shared a party. Dropouts left groups of 10 to 12.
+- Players were anonymous, could not talk, and were randomly paired each period in a two-player coordination game. Each period they saw the previous choices of 10 random group members.
+- The intervention targeted payoffs: about half of each group, chosen at random at the start, got a new payoff table from the intervention on that rewarded the alternative choice whatever the partner did. The rest kept their payoffs but were told that others' payoffs had changed. Play went on for 25 more periods.
+- 68 groups in the analysis, 35 neutral and 33 identity, with 805 players, after removing 9 of 77 groups (908 players) that, because of dropouts, had no post-intervention period (Methods, Analyses; Supplementary Section 5.4). Sessions ran from 28 October to 16 December 2020 (Supplementary Section 5.3).
+- Preregistered on OSF (osf.io/6adbx), per the working paper's Methods and Supplementary Section 5.8.
+- In identity sessions every Republican group settled on the Trump label and every Democrat group on the Biden label before the intervention.
 
 ## Key findings
 - Control groups formed norms slowly before the intervention and moved to the new norm rapidly after it.
@@ -38,7 +46,7 @@ Coordination experiment run around the 2020 US federal elections. Participants w
 - No effect sizes are in the abstract.
 
 ## Replication and critique
-No retraction in OpenAlex. No replication or critique found. The trigger for change was an intervention on the group, not a planted committed minority, so it is not a test of a critical share. It comes from the lab behind [[efferson-2019-harmful-traditions]] and is independent of [[centola-2018-tipping-points]]. It agrees with [[andreoni-2021-social-tipping]] that tipping is real in neutral coordination settings and fails when deviation is costly, here in identity terms.
+No retraction in OpenAlex. No replication or critique found. The trigger for change was a payoff change for about half of each group, not a planted committed minority, so it is not a test of a critical share. Groups were politically uniform, so the identity labels marked the group's own side; mixed-party groups were not tested. It comes from the lab behind [[efferson-2019-harmful-traditions]] and is independent of [[centola-2018-tipping-points]]. It agrees with [[andreoni-2021-social-tipping]] that tipping is real in neutral coordination settings and fails when deviation is costly, here in identity terms.
 
 ## What it changes in the map
 It adds an identity boundary to every tipping claim. A share that flips a neutral convention may flip nothing when the choice marks a side.

@@ -1,0 +1,44 @@
+---
+id: gallup-2019-wellcome-global-monitor
+type: source-note
+title: "Wellcome Global Monitor 2018: How does the world feel about science and health?"
+authors: ["Gallup"]
+year: 2019
+venue: "Wellcome Trust (report commissioned by Wellcome, fieldwork by Gallup)"
+doi_or_url: https://wellcome.org/insights/reports/wellcome-global-monitor-2018
+verified: true
+verified_via: https://wellcome.org/insights/reports/wellcome-global-monitor-2018
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Most people worldwide trust scientists at least moderately, but high trust is uncommon and varies sharply by region. Trust in science goes with trust in national institutions.
+
+## Method
+First wave of the Wellcome Global Monitor. Nationally representative surveys of people aged 15 and over in more than 140 countries, over 140,000 interviews in more than 140 languages, many face to face. Fieldwork April to December 2018; findings published June 2019. The report asks to be cited as Gallup (2019), Wellcome Global Monitor, First Wave Findings, and is released under a CC-BY licence (images excepted). Read: the Wellcome report page (which shows a later web publication date of 18 September 2020) and the full report PDF at https://cms.wellcome.org/sites/default/files/wellcome-global-monitor-2018.pdf (foreword, page 5 timeline, summary of key findings). The title above is the report's page title; the PDF's own pages carry the running head Wellcome Global Monitor 2019.
+
+## Key findings
+From the summary of key findings in the PDF and the report page:
+- 72% of people worldwide trust scientists (report page).
+- By the report's trust index: 18% high trust, 54% medium, 14% low, 13% don't know.
+- High trust ranges from about a third in Australia and New Zealand, Northern Europe and Central Asia to about one in ten in Central and South America.
+- Science education and confidence in national institutions such as government, military and courts are the strongest positive correlates of trust in scientists, though most of the variation is unexplained.
+- 73% would trust a doctor or nurse over other sources of health advice.
+- 79% agree vaccines are safe and 84% that they are effective. Agreement on safety is 72% in Northern America, 59% in Western Europe, 50% in Eastern Europe, and about a third of people in France disagree.
+
+## Replication and critique
+A survey report, not peer reviewed. Cross-sectional, one wave, 2018, before COVID-19. Question wording on trust and on what counts as a scientist does not travel evenly; the report itself found that in Central Africa 32% did not recognise any offered definition of science or scientists. A later 68-country survey with a different design, [[cologna-2025-trust-scientists-68-countries]], also finds majority trust in scientists. US trend data: [[kennedy-2023-trust-scientists-decline]].
+
+## What it changes in the map
+It is the pre-pandemic world baseline for trust in science. Any claim of post-2020 decline outside the US needs comparison against it.
+
+## Cards that depend on it
+Trust in science. Institutional trust. Vaccine confidence.

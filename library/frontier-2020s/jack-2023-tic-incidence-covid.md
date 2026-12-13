@@ -1,0 +1,43 @@
+---
+id: jack-2023-tic-incidence-covid
+type: source-note
+title: "Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study"
+authors: ["Jack, Ruth H.", "Joseph, Rebecca M.", "Coupland, Carol A. C.", "Hall, Charlotte L.", "Hollis, Chris"]
+year: 2023
+venue: "eClinicalMedicine, 57, 101857"
+doi_or_url: 10.1016/j.eclinm.2023.101857
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1016/j.eclinm.2023.101857
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+New tic diagnoses in English primary care rose in every age and sex group during the pandemic. The rise was far larger in girls aged 12 to 18 than in anyone else.
+
+## Method
+Population-based cohort from the UK Clinical Practice Research Datalink (CPRD) Aurum, covering England. People aged 4-11 and 12-18, 1 January 2015 to 31 December 2021. First recorded motor or vocal tic. Years 2015-2019 pooled as baseline; 2020 and 2021 reported separately. Incidence rates per 10,000 person-years and negative binomial incidence rate ratios. Abstract read in OpenAlex; metadata cross-checked at https://api.crossref.org/works/10.1016/j.eclinm.2023.101857. Full text not read.
+
+## Key findings
+All from the abstract.
+- 3,867,709 children and young people, 14,734,062 person-years, 11,245 first tic records.
+- Girls 12-18, incidence per 10,000 person-years: 2.5 (95% CI 2.3-2.7) in 2015-2019, 10.3 (9.5-11.3) in 2020, 13.1 (12.1-14.1) in 2021.
+- Their rate ratios against baseline: 4.2 (3.6-4.8) in 2020 and 5.3 (4.7-6.0) in 2021, the highest of any group.
+- Boys 12-18: 4.6, 4.7, 6.2. Girls 4-11: 4.9, 5.7, 7.6. Boys 4-11 stayed highest in absolute terms: 13.4, 13.2, 15.1.
+- Among people with tics, the share with mental health conditions such as anxiety rose during the pandemic.
+
+## Replication and critique
+No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Coded primary-care records do not separate classic tic disorders from functional tic-like behaviour, and coding practice may have shifted. The design shows timing, not cause: pandemic stress, social media and changed help-seeking all fit. The authors call for research on social and contextual drivers. It gives population rates that complement clinic series such as [[pringsheim-2021-functional-tic-like-behaviors]] and [[martino-2022-functional-tic-registry]]; [[conelea-2022-call-for-caution]] warns against labelling these presentations mass sociogenic illness.
+
+## What it changes in the map
+It is the population denominator the tic-outbreak story lacked. It confirms a sharp, sex- and age-specific rise in recorded tics in England.
+
+## Cards that depend on it
+Mass psychogenic illness. Social media contagion of symptoms. Adolescent girls as a high-risk group.

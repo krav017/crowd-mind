@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: tetlock-llm-forecasting
+independence_group: tetlock-forecasting
 status: draft
 author_agent: librarian
 reviewer_agent:

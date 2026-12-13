@@ -13,8 +13,8 @@ unverified_reason:
 access: open
 tier: bench
 evidence_type: primary-study
-independence_group: good-judgment-project
-status: verified
+independence_group: tetlock-forecasting
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13

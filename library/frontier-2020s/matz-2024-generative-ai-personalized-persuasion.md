@@ -1,0 +1,42 @@
+---
+id: matz-2024-generative-ai-personalized-persuasion
+type: source-note
+title: "The potential of generative AI for personalized persuasion at scale"
+authors: ["Matz, S. C.", "Teeny, J. D.", "Vaid, S. S.", "Peters, H.", "Harari, G. M.", "Cerf, M."]
+year: 2024
+venue: "Scientific Reports, 14, article 4692"
+doi_or_url: 10.1038/s41598-024-53755-0
+verified: true
+verified_via: https://api.crossref.org/works/10.1038/s41598-024-53755-0
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+A chatbot given a one-line description of a target trait writes messages that persuade people with that trait better than generic messages. That makes psychological targeting cheap to scale.
+
+## Method
+Four studies with seven sub-studies, total N = 1,788. ChatGPT wrote messages matched or not matched to a recipient's psychological profile. Profiles covered personality traits, political ideology and moral foundations. Domains covered consumer products and political appeals such as climate action. The model got only a short prompt that named or described the target dimension. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1038/s41598-024-53755-0). Full text not read, so effect sizes per study are not given here.
+
+## Key findings
+From the abstract:
+- Matched messages were significantly more persuasive than unmatched ones.
+- This held across product and political domains and across the three kinds of profile.
+- A single short prompt was enough to produce the matched versions.
+- No effect sizes are in the abstract.
+
+## Replication and critique
+No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Independent of [[simchon-2024-ai-political-microtargeting]], which reaches a similar result with another team. Both test single static messages in online samples with stated or inferred profiles, not real ad delivery. Against it: [[hackenburg-2024-llm-microtargeting]] also tested static model-written messages and found no significant gain from microtargeting on political attributes, and [[hackenburg-2025-levers-political-persuasion]] found personalization a weak lever in dialogue. Matz matched on psychological traits, Hackenburg mostly on demographic and political attributes, which may explain part of the gap. The conflict is unresolved.
+
+## What it changes in the map
+It is one of two independent results showing a matching gain from model-written messages. It keeps the question of AI microtargeting open rather than closed.
+
+## Cards that depend on it
+Personalized persuasion. AI microtargeting. Message-person fit.

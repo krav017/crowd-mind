@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: 
+independence_group: navarra-pedestrian-lab
 status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
