@@ -27,6 +27,7 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 
 - **The average psychological shock was small.** Three independent meta-analyses agree. Loneliness rose by a standardized mean difference of 0.27 across 19 longitudinal studies ([[ernst-2022-loneliness-meta-analysis]]). General mental health moved by 0.11 across 134 cohorts, with an interval touching zero ([[sun-2023-mental-health-134-cohorts]]). Lockdowns raised symptoms by g = 0.17 across 25 studies with 72,004 people, with no significant change in loneliness ([[prati-2021-lockdown-meta-analysis]]). The symptom figure is firmer than the loneliness figure. Most data are from 2020 and rich countries.
 - **Panic buying was concentrated in March 2020, around the first lockdowns.** Two teams with different data agree on timing: a daily panic-search index for 54 countries ([[keane-2021-consumer-panic-covid]]) and UK household scanner data ([[oconnell-2021-pandemic-panic-buying-uk]]). Neither gives the spike's size or length.
+- **A wave of functional tic-like behaviour in teenage girls was real.** Separate clinics saw it from late 2019 ([[hull-2021-tics-tiktok]], [[mueller-vahl-2022-social-media-illness]]); a registry counted 294 patients, 87% female ([[martino-2022-functional-tic-registry]]); an independent team showed it differs from ordinary early tics ([[arbuckle-2022-functional-tic-vs-provisional]]). In English primary care, first-recorded tics in girls aged 12 to 18 ran at 2.5 per 10,000 person-years in 2015 to 2019 and 13.1 in 2021 ([[jack-2023-tic-incidence-covid]]). The cause is not shown; see sections 3 and 7.
 
 **Suspected**
 
@@ -85,7 +86,7 @@ Coverage is thin. No theme file has a section on short-form video, and no Shown 
 
 **Suspected**
 
-- **Tic-like behaviour spread through short-video content.** The wave is shown (section 7); its cause is not. One study analysed the most-viewed TikTok tic videos, not patients ([[olvera-2021-tiktok-tics]]). Almost 60% of 294 registry patients reported seeing tic content; no study compares exposure with unaffected teenagers ([[martino-2022-functional-tic-registry]]). In 30 followed patients, change in daily social media time did not predict outcome ([[hartung-2025-msmi-tic-followup]]). Ledger: [[mass-social-media-induced-illness]] (contested). Card: [[social-media-induced-illness]] (contested).
+- **Tic-like behaviour spread through short-video content.** The wave is shown (section 1); its cause is not. One study analysed the most-viewed TikTok tic videos, not patients ([[olvera-2021-tiktok-tics]]). Almost 60% of 294 registry patients reported seeing tic content; no study compares exposure with unaffected teenagers ([[martino-2022-functional-tic-registry]]). In 30 followed patients, change in daily social media time did not predict outcome ([[hartung-2025-msmi-tic-followup]]). Ledger: [[mass-social-media-induced-illness]] (contested). Card: [[social-media-induced-illness]] (contested).
 
 **Unknown**
 
@@ -165,11 +166,11 @@ Searched: the Unknown list of [[frontier-generative-ai-and-synthetic-crowds]].
 - **Several coordinated sources beat one repeated source for cheap sharing.** A bot field experiment ([[monsted-2017-twitter-bots]]) and a coupon experiment on about 4 million people ([[lee-2025-complex-contagion-field-experiment]]). Neither measures opinion. Card: [[simple-versus-complex-contagion]] (contested).
 - **Bots lack reach.** Verified accounts were more central than bots in two events ([[gonzalez-bailon-2021-bots-less-central]]).
 - **Troll engagement leads polls.** One aggregate time series; events may drive both ([[ruck-2019-ira-twitter-polls]]).
-- **Supply is not the limit; attention is.** A commentary with no new data ([[simon-2023-misinformation-reloaded]]), consistent with the Velez field test in section 5.
+- **Supply is not the limit.** A commentary with no new data ([[simon-2023-misinformation-reloaded]]); the Velez field test in section 5 points the same way.
 
 **Unknown**
 
-- Whether fake accounts or AI voices change what people think the majority believes. No note tests it. The nearest experiment used human comments, not presented as fake: comments rejecting a blog post lowered perceived consensus, which partly shaped readers' own views ([[lewandowsky-2019-science-by-social-media]]). A forecast of AI swarms is not a measurement ([[schroeder-2026-ai-swarms]]). Card: [[synthetic-consensus]] (hypothesis). See [[hypothesis-synthetic-majority-perception]].
+- Whether fake accounts or AI voices change what people think the majority believes. No note tests it. The nearest experiment used human comments, not presented as fake, which shifted perceived consensus and, partly through it, readers' views ([[lewandowsky-2019-science-by-social-media]]). An AI-swarm forecast is not a measurement ([[schroeder-2026-ai-swarms]]). Card: [[synthetic-consensus]] (hypothesis). See [[hypothesis-synthetic-majority-perception]].
 - How a crowd estimate changes when some inputs are machine-written (searched: [[frontier-collective-intelligence-and-forecasting]], Unknown).
 - Detection accuracy of bot classifiers, human judges or watermarks; deepfakes and cloned voice. The library has no note on any of them.
 - Troll or bot exposure beyond Twitter and outside the United States.
@@ -184,8 +185,8 @@ Coverage is thin. No theme file tests a one-sided bond, and no Shown item concer
 
 **Suspected**
 
-- **Single creators may have seeded the tic clusters.** The wave of functional tic-like behaviour in teenage girls is shown: separate clinics ([[hull-2021-tics-tiktok]], [[mueller-vahl-2022-social-media-illness]]), a registry of 294 patients, 87% female ([[martino-2022-functional-tic-registry]]), and English primary-care rates for girls aged 12 to 18 of 2.5 per 10,000 person-years in 2015 to 2019 against 13.1 in 2021 ([[jack-2023-tic-incidence-covid]]). The bond is not shown. In the first US series, all six patients reported exposure to one specific personality ([[hull-2021-tics-tiktok]]). The German report traces its outbreak to one popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). One figure per cluster fits a bond better than general exposure to tic content. No record measured a bond in any patient, so the [[tiktok-tics-2021]] case calls this trace inferred. Card: [[parasocial-bonds]] (contested).
-- **Companion chatbots relieve loneliness briefly; heavier use goes with worse outcomes.** One paper finds short relief; a four-week preprint trial with 981 people found heavier use went with worse outcomes ([[de-freitas-2025-ai-companions-loneliness]], [[fang-2025-chatbot-psychosocial-rct]]). Card: [[companion-bots]] (contested).
+- **Single creators may have seeded the tic clusters.** The tic wave is shown (section 1); a bond is not. In the first US series, all six patients reported exposure to one specific personality ([[hull-2021-tics-tiktok]]). The German report traces its outbreak to one popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). One figure per cluster fits a bond better than general exposure to tic content. No record measured a bond in any patient; the [[tiktok-tics-2021]] case calls this trace inferred. Card: [[parasocial-bonds]] (contested).
+- **Companion chatbots relieve loneliness briefly; heavier use goes with worse outcomes.** One paper and a four-week preprint trial with 981 people ([[de-freitas-2025-ai-companions-loneliness]], [[fang-2025-chatbot-psychosocial-rct]]). Card: [[companion-bots]] (contested).
 
 **Unknown**
 
@@ -205,7 +206,6 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 **Suspected**
 
 - **Trust in scientists fell in the United States.** 73% confident in a survey of 8,842 adults, 14 points below early in the pandemic ([[kennedy-2023-trust-scientists-decline]]). One country; the early-2020 reference may be a crisis peak. Card: [[source-credibility]] (contested).
-- **Readers lean toward doubt, not credulity.** Covered in section 12 ([[pfander-2025-news-judgements-meta]]). It bears on trust in sources in general, not on migration.
 
 **Unknown**
 
@@ -216,10 +216,10 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 **Shown**
 
-- **In very dense crowds, groups of hundreds move together with no emergency.** Mina 2006 ([[helbing-2007-crowd-disasters]]), Duisburg footage ([[ma-2013-crowd-quakes]]), and a festival crowd of more than 5,000 measured in four years, with motion found in Duisburg at 8 plus or minus 1 people per square metre ([[gu-2025-collective-oscillations]]). Ledger: [[dense-crowds-move-collectively-without-intent]] (solid).
+- **In very dense crowds, groups of hundreds move together with no emergency.** Three labs on video: Mina 2006 ([[helbing-2007-crowd-disasters]]), Duisburg ([[ma-2013-crowd-quakes]]), and a festival crowd of more than 5,000, with the motion found in Duisburg at 8 plus or minus 1 people per square metre ([[gu-2025-collective-oscillations]]). Ledger: [[dense-crowds-move-collectively-without-intent]] (solid).
 - **In recent disasters, warnings came before deaths and control came late.** Seoul 2022: police calls reported crushing risk from 18:34 to 22:11 ([[liang-2024-seoul-crowd-crush]]). Houston 2021: a mass casualty event by 21:38, show until about 22:10 ([[house-oversight-2021-astroworld-letter]]). A documented pattern, not a tested cause.
 - **Survivors mostly describe helping, not mass panic.** Three independent teams using witness accounts ([[sieben-2023-love-parade-eyewitnesses]], [[dezecache-2021-mass-shooting]], [[barr-2023-bethnal-green]], [[bartolucci-2021-costa-concordia]]). Card: [[panic-myth]] (contested).
-- **Reported crowd accidents are counted by four press-based databases from separate teams**; in some of them deaths cluster at religious gatherings and in poorer countries, and part of any rise is better reporting ([[hsieh-2009-human-stampedes-epidemiology]], [[vanumu-2020-human-stampedes-overview]], [[yang-2024-crowd-disaster-database]], [[feliciani-2023-crowd-accident-trends]]).
+- **Crowd accidents are now counted.** Four press-based databases from separate teams; in some, deaths cluster at religious gatherings and in poorer countries, and part of any rise is better reporting ([[hsieh-2009-human-stampedes-epidemiology]], [[vanumu-2020-human-stampedes-overview]], [[yang-2024-crowd-disaster-database]], [[feliciani-2023-crowd-accident-trends]]).
 
 **Suspected**: panic as a cause at Seoul, inferred from police calls ([[liang-2024-seoul-crowd-crush]]); staff guidance beating alarms ([[van-der-wal-2021-incident-videos]]); responders who expect panic deciding worse ([[alkalai-tavori-2026-disaster-myths-responders]]); harder pushing slowing exit, found in one lab ([[garcimartin-2014-faster-is-slower]]) and not in another ([[haghani-2019-push-shove]]). Ledger: [[crowd-crushes-come-from-density-not-panic]] (contested).
 
@@ -257,7 +257,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 - **Volume is concentrated in a minority of users.** Three US teams: 1% of matched voters received 80% of exposures on Twitter in 2016 ([[grinberg-2019-fake-news-twitter]]); 23% of Facebook users carried 80% of exposure in 2020 ([[bergeron-boutin-2026-untrustworthy-sources-meta]]); 0.25% of posters originated 73 to 78% of retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]]). Ledger: [[untrustworthy-source-volume-is-concentrated]] (solid); the broader wording is [[fake-news-exposure-is-concentrated]] (contested).
 - **Average exposure is low.** Fake news was 0.15% of the US daily media diet ([[allen-2020-fake-news-ecosystem]]); untrustworthy outlets took 2.3% of web traffic in four countries, 2017 to 2021 ([[altay-2022-quantifying-infodemic]]).
-- **Contact is still common.** 26.2% of US adults visited an untrustworthy site at least once in 2020, down from 44.3% in 2016 ([[moore-2023-untrustworthy-websites-2020]]).
+- **Contact is still common.** In a replication with 1,151 US adults, 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016 ([[moore-2023-untrustworthy-websites-2020]]).
 - **Cutting feed exposure did not move beliefs.** See section 2.
 - **Readers tell true from false and err toward doubt.** True news rated more accurate than false, d = 1.12, across 194,438 people ([[pfander-2025-news-judgements-meta]]). All false items were already fact-checked.
 - **Corrections work, and backfire is not the rule** ([[chan-2017-debunking-meta]], [[walter-2019-continued-influence-meta]]). Ledger: [[backfire-effect]] (dead). Card: [[debunking]] (solid).
