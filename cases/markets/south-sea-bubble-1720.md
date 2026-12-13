@@ -6,9 +6,10 @@ domain: markets
 event_date: 1720
 mechanisms: [market-reflexivity, noise-traders, limits-to-arbitrage, minsky-kindleberger-anatomy, lippmann-pseudo-environment]
 sources: [house-of-commons-1721-committee-of-secrecy, temin-2004-riding-south-sea-bubble, dale-2005-south-sea-irrational, hoppit-2002-myths-south-sea-bubble, garber-2000-famous-first-bubbles, sornette-2003-stock-markets-crash, mackay-1841-delusions]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -21,70 +22,93 @@ review:
     - "changed 'controlled the Bill' to 'lobbied for the Bill'"
     - "replaced an unsourced statement about the bank's exit timing with the abstract's own conclusion"
     - "softened an inference about what outsiders could know"
+  notes:
+    - "2026-12-13 converted to case procedure 2 by analyst: re-opened the Internet Archive OCR text of the 1721 report (djvu text and djvu XML, leaves 2-9) and fixed page locators: the orders of the House are the unpaginated opening section; Report No. 1 runs from printed p. 1 (leaf 4) to p. 6 (leaf 9). Re-fetched the OpenAlex abstracts of Temin and Voth, Dale and colleagues, Hoppit and Garber 2000, and the Shea 2007 rebuttal; opened the Project Gutenberg text of Mackay (contents and preface). Every Timeline bullet and Who-moved-first claim now carries a locator. Added from the report, p. 2: the House agreed to the proposals and ordered the Bill on 2 February 1719 old style, and the Bill had Royal Assent on 7 April 1720; the company then held only 25,000 to 30,000 pounds of its own stock. Added one bullet of witness price statements from pp. 4-6, each named to its witness. Who moved first now names the directors and the cashier given power to dispose of the stock (p. 2), the ministers named in testimony (p. 4) and the one denial (p. 4). Eight absence claims narrowed with searched lists. Added Strongest counter-account: the committee's own report as the official account, with Garber 2000 and the Shea rebuttal (recorded in the Dale note) as the scholarly rival."
 ---
 ## Timeline
 
-The library holds one primary record, the opening of the first parliamentary report, and four modern studies read as abstracts. It holds no price series.
+The library holds one primary record, the 1721 report of the Commons Committee of Secrecy, and four modern studies read as abstracts. For the report, the orders of the House and printed pp. 1-6 of Report No. 1 were opened in the Internet Archive OCR text; later reports and the annexed lists were not. The report dates the year from 25 March (old style); years below are given in new style unless marked.
 
-- 4 February to 12 April 1720 (new style). The company's cash book records sales of 574,500 pounds of stock for 1,259,325 pounds, at 150 to 325 per cent, with no buyer named and no money paid ([[house-of-commons-1721-committee-of-secrecy]]).
-- 1720. Parliament passes the Act for the company's debt-conversion scheme. The unpaid stock had been placed to help the Bill pass ([[house-of-commons-1721-committee-of-secrecy]]).
-- During 1720. A London bank trades South Sea stock, keeps daily records and profits ([[temin-2004-riding-south-sea-bubble]]). The gap between the stock and its subscription receipts widens ([[dale-2005-south-sea-irrational]]).
-- January 1721. The House of Commons elects a committee of 13 by ballot to examine the directors. It finds false entries, erasures, torn leaves and missing books ([[house-of-commons-1721-committee-of-secrecy]]).
-- 1841. A popular history retells the episode as a delusion ([[mackay-1841-delusions]]).
-- 2002. A historian argues that much of the standard story is later myth ([[hoppit-2002-myths-south-sea-bubble]]).
+- 2 February 1720 (1719 in the report's old style). The House of Commons agrees to accept the South Sea Company's proposals on the public debts and orders a Bill ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+- 4 February to 12 April 1720. The company's cash book records sales of 574,500 pounds of stock for 1,259,325 pounds, with no buyer named in any entry over those dates, per the report ([[house-of-commons-1721-committee-of-secrecy]], p. 1). The report gives the booked prices as 150 to 325 per cent, with no money, deposit or security paid ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+- Same period. Per the report, the company then held no more than 25,000 or 30,000 pounds of stock in its own right, so it could not have delivered what it booked as sold. The committee finds the sales were entered for concealed persons to win support for the company's proposals and to help the Bill pass ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+- February to April 1720. Witnesses quoted in the report put the market price at about 150 per cent at the first approach for the stock (Fellowes, p. 5), between 170 and 180 per cent in February (Gibbon, p. 4), and about 250 per cent at a later point while the Bill was pending (Blunt, p. 6) ([[house-of-commons-1721-committee-of-secrecy]], pp. 4-6). These are recollections given in 1721, not a price series.
+- 7 April 1720. The Bill, passed by both Houses, receives the Royal Assent, per the report ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+- During 1720. A London bank, Hoare's, trades South Sea stock, its daily trades survive, and riding the bubble is profitable for it ([[temin-2004-riding-south-sea-bubble]], abstract). The valuation gap between the stock and its subscription receipts widens over the episode ([[dale-2005-south-sea-irrational]], abstract).
+- January 1721 (January 1720 in the report's old style). The House of Commons orders a committee of 13, chosen by ballot, to inquire into the execution of the Act, and later names it a Committee of Secrecy ([[house-of-commons-1721-committee-of-secrecy]], opening section). Its first report finds false and fictitious entries, blanks, erasures, torn-out leaves, and books destroyed or hidden ([[house-of-commons-1721-committee-of-secrecy]], p. 1).
+- 1841. Mackay's popular history first appears; in the 1852 text its preface calls the episode the "South-Sea madness" ([[mackay-1841-delusions]], record; [[mackay-1841-delusions]], preface).
+- 2002. A historian argues that much of the standard story is myth built long after 1720 ([[hoppit-2002-myths-south-sea-bubble]], abstract).
 
-Not established in the library: the starting, peak and trough prices and their dates, the dates of the money subscriptions, the Bubble Act, the cashier's later movements, penalties, investor counts and total losses.
+The pages and abstracts read for this case do not give a price series, the peak and trough prices and their dates, the dates of the money subscriptions, the Bubble Act, the cashier's later movements, penalties, investor counts or total losses (searched: [[house-of-commons-1721-committee-of-secrecy]], opening section and pp. 1-6 of Report No. 1; [[temin-2004-riding-south-sea-bubble]], abstract; [[dale-2005-south-sea-irrational]], abstract; [[hoppit-2002-myths-south-sea-bubble]], abstract; [[garber-2000-famous-first-bubbles]], abstract; [[sornette-2003-stock-markets-crash]], abstract (publisher); [[mackay-1841-delusions]], contents and preface).
 
 ## Who moved first
 
-Insiders. The cashier and a small group of directors booked stock to office-holders before the scheme was law. The terms were a free option: a rise was paid out from company cash, and a fall cost the holder nothing ([[house-of-commons-1721-committee-of-secrecy]]). Witnesses named ministers as beneficiaries, and some denied it. They kept the books and lobbied for the Bill. The report says little about ordinary investors, so the first outside buyers are not known.
+Insiders. Per the report, the late sub-governor and deputy governor, the directors Blunt, Gibbon, Chester and Holditch, who handled the Bill, and the cashier Robert Knight had the power to dispose of the booked stock ([[house-of-commons-1721-committee-of-secrecy]], p. 2). They booked it before the Bill passed and before any subscription could raise the company's capital ([[house-of-commons-1721-committee-of-secrecy]], p. 2). The terms were a free option: a rise was paid out to the holder from company cash, and a fall would have cost the holder nothing ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+
+Office-holders came next as recipients. Witnesses named the Chancellor of the Exchequer John Aislabie, James Craggs, Charles Stanhope and the Earl of Sunderland as holders or intended holders of stock ([[house-of-commons-1721-committee-of-secrecy]], p. 4). James Craggs the elder, examined, said he never applied for any of the company's stock ([[house-of-commons-1721-committee-of-secrecy]], p. 4). Witnesses also said Secretary Craggs proposed stock at 150 per cent for the Duchess of Kendal, her two nieces and the Countess of Platen while the Bill was pending ([[house-of-commons-1721-committee-of-secrecy]], p. 5).
+
+Ordinary investors. Pages 1-6 of Report No. 1 deal with insiders and office-holders and do not name outside buyers, and the four abstracts read do not identify the first outside buyers either (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1; [[temin-2004-riding-south-sea-bubble]], abstract; [[dale-2005-south-sea-irrational]], abstract; [[hoppit-2002-myths-south-sea-bubble]], abstract; [[garber-2000-famous-first-bubbles]], abstract). So the order among outsiders is not known here.
 
 ## Mechanisms that fired
 
-**[[market-reflexivity]]** (`contested`). The card's step 5 says informed traders may buy ahead of a trend. The bank's ledgers show that: it judged a bubble was under way and bought anyway ([[temin-2004-riding-south-sea-bubble]]). The option holders had the same interest in a higher price. The card also needs a channel from price to fundamentals. [[garber-2000-famous-first-bubbles]] counts the scheme's engineering as part of the real basis for prices, but no opened page sets out the terms. Trace: one confirmed for step 5, none for the price-to-fundamentals link.
+**[[market-reflexivity]]** (`contested`). The card's step 5 says informed traders may buy ahead of a trend. The bank's ledgers show that: per the abstract, it judged a bubble was under way and bought anyway ([[temin-2004-riding-south-sea-bubble]], abstract). The option holders had the same interest in a higher price. The card also needs a channel from price to fundamentals. Garber counts the schemes' financial engineering as part of their market fundamentals ([[garber-2000-famous-first-bubbles]], abstract), but the abstract does not set out the terms, and the book text was not opened (searched: [[garber-2000-famous-first-bubbles]], abstract). Trace: one confirmed for step 5, none for the price-to-fundamentals link.
 
-**[[noise-traders]]** (`contested`). The card says correlated, mistaken demand moves prices and deters correction. Two sources point that way. The bank study concludes that predictable investor sentiment kept informed money from attacking. The price study reads a widening gap between two South Sea securities as biased judgment and a wagering habit ([[dale-2005-south-sea-irrational]]). If the card operated, the two securities should be true substitutes priced apart. That is disputed: a rebuttal recorded in the same note argues the receipts carried a legal default option and were not substitutes. Neither side has won.
+**[[noise-traders]]** (`contested`). The card says correlated, mistaken demand moves prices and deters correction. Two sources point that way. The bank study concludes that predictable investor sentiment can prevent attacks on a bubble ([[temin-2004-riding-south-sea-bubble]], abstract). The price study reads a widening gap between two South Sea securities as biased judgment and a habit of treating markets as wagering markets ([[dale-2005-south-sea-irrational]], abstract). If the card operated, the two securities should be true substitutes priced apart. That is disputed: a rebuttal recorded in the Dale note (Shea 2007, Economic History Review 60(4), 742-765, abstract re-opened at OpenAlex for this case) argues the subscription contracts carried a default option set in law and were not substitutes. Neither side has won.
 
-**[[limits-to-arbitrage]]** (`contested`). The classic limits are shorting costs and agency problems. The card predicts that specialists bet small or stay out. Here the test partly fails. The bank was not held back by either limit, and it did not stay out: it rode ([[temin-2004-riding-south-sea-bubble]]). What survives is the card's step 3: nobody knew the date of convergence. The authors add that informed traders may attack only when an event coordinates them. One bank, no second ledger.
+**[[limits-to-arbitrage]]** (`contested`). The classic limits are shorting costs and agency problems. The card predicts that specialists bet small or stay out. Here the test partly fails. Per the abstract, the bank was not constrained by short-sale restrictions or agency problems, and it did not stay out: it rode ([[temin-2004-riding-south-sea-bubble]], abstract). What survives is the card's step 3: nobody knew the date of convergence. The authors add that informed traders may attack only when an event coordinates them. One bank, no second ledger.
 
-**[[minsky-kindleberger-anatomy]]** (`contested`). Displacement fits: a new scheme, backed by an Act. The later stages cannot be checked. No source in the library measures credit, forced sales or the fall.
+**[[minsky-kindleberger-anatomy]]** (`contested`). Displacement fits: a new scheme, backed by an Act that received the Royal Assent on 7 April 1720 per the report ([[house-of-commons-1721-committee-of-secrecy]], p. 2). The later stages cannot be checked here. The pages and abstracts read do not measure credit, forced sales or the size of the fall (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1; [[temin-2004-riding-south-sea-bubble]], abstract; [[dale-2005-south-sea-irrational]], abstract; [[garber-2000-famous-first-bubbles]], abstract).
 
-**[[lippmann-pseudo-environment]]** (`contested`). Later readers know 1720 through reports. The historian's verdict is that "the Bubble has itself been bubbled" ([[hoppit-2002-myths-south-sea-bubble]]). The card predicts drift between the picture and the record. The specific myths are not listed in the library, because only the abstract was read.
+**[[lippmann-pseudo-environment]]** (`contested`). Later readers know 1720 through reports. The historian's verdict is that "the Bubble has itself been bubbled" ([[hoppit-2002-myths-south-sea-bubble]], abstract). The card predicts drift between the picture and the record. The abstract does not list the specific myths, and the paywalled text was not opened (searched: [[hoppit-2002-myths-south-sea-bubble]], abstract).
+
+## Strongest counter-account
+
+The official account is the committee's own report. It is already this case's main source, so it is used here for its reading, not its facts. Its framing is that the first matter before it was "a Scene of Iniquity and Corruption" ([[house-of-commons-1721-committee-of-secrecy]], p. 1).
+
+Where it disagrees with this case:
+- It explains 1720 as fraud and bribery by named insiders to buy the passage of an Act ([[house-of-commons-1721-committee-of-secrecy]], p. 2). The case gives weight to market mechanisms (riding, sentiment, limits to arbitrage). The report treats the public as people whose property insiders disposed of unlawfully, not as a crowd that erred ([[house-of-commons-1721-committee-of-secrecy]], p. 1).
+- It needs no crowd mechanism. Concealed, unpaid stock with a one-way payoff is enough to explain why insiders and office-holders wanted the price up ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
+
+Where it agrees:
+- Insiders moved first, before the Act, with a free option on the price ([[house-of-commons-1721-committee-of-secrecy]], p. 2). The case's rival 3 (incentives) is the report's own reading.
+- It is silent on why outsiders paid high prices: pp. 1-6 of Report No. 1 do not examine outside buyers (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1). That gap is where the case's market mechanisms do their work.
+
+The strongest scholarly rival runs the other way. Garber casts the South Sea episode, financial manipulation included, as market fundamentals ([[garber-2000-famous-first-bubbles]], abstract). The Shea rebuttal recorded in the Dale note says the receipts were correctly priced options, which removes the main evidence for noise traders. Garber agrees with the case that the scheme was engineered; he disagrees that the prices need a crowd error to explain them.
 
 ## Rival explanations
 
-1. **Popular account: a nation lost its judgment** ([[mackay-1841-delusions]]). It predicts buying without reasons across all ranks. The one ledger studied shows a buyer with reasons. No source checks the popular chapter line by line. Weakened, not dead.
-2. **Official account: corruption at the top.** Documented, and it does not need a crowd. It explains why the Act passed and why insiders wanted a rise. It does not explain why outsiders paid. The report was written amid public anger.
+1. **Popular account: a nation lost its judgment** ([[mackay-1841-delusions]], preface). It predicts buying without reasons across all ranks. The one ledger studied shows a buyer with reasons ([[temin-2004-riding-south-sea-bubble]], abstract). The library note on Mackay records that no source in its batch checks his South Sea chapter line by line (searched: [[mackay-1841-delusions]], notes (library note); [[hoppit-2002-myths-south-sea-bubble]], abstract). Weakened, not dead.
+2. **Official account: corruption at the top.** Documented, and it does not need a crowd ([[house-of-commons-1721-committee-of-secrecy]], p. 2). It explains why the Act passed and why insiders wanted a rise. It does not explain why outsiders paid. The report was written amid public anger.
 3. **Incentives.** A holder who gains from a rise and loses nothing from a fall will back the rise. A bank that profits from riding will ride. Both acted on payoffs, not mood. Alive and strong.
-4. **Independent people responding to the same signal.** An Act of Parliament is one public signal that every investor received. Buying after it needs no imitation. No timing data exist to separate this from copying. Alive.
-5. **Correct pricing of options.** If the receipts were options, the price gap was not an error. Alive.
+4. **Independent people responding to the same signal.** An Act of Parliament is one public signal that every investor received. Buying after it needs no imitation. The pages and abstracts read give no trade-timing data across investors to separate this from copying; the bank's daily trades are one investor (searched: [[temin-2004-riding-south-sea-bubble]], abstract; [[dale-2005-south-sea-irrational]], abstract; [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1). Alive.
+5. **Correct pricing of options.** If the receipts were options, the price gap was not an error (Shea 2007, as recorded in the Dale note). Alive.
 6. **Selection, not influence.** The evidence on informed riding is one bank whose records survived and whose trades paid. Losing riders may be missing. The inquiry selected for guilt.
 
 ## What was foreseeable
 
-- That a bubble was in progress. One informed investor appears to have seen it during 1720 ([[temin-2004-riding-south-sea-bubble]]).
-- Nothing in the library shows that outsiders knew of the unpaid stock before 1721. The buyers' names were left blank in the cash book, which suggests the placement was hidden.
+- That a bubble was in progress. One informed investor appears to have seen it during 1720 ([[temin-2004-riding-south-sea-bubble]], abstract).
+- The pages and abstracts read give no sign that outsiders knew of the unpaid stock before 1721 (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1; [[temin-2004-riding-south-sea-bubble]], abstract; [[hoppit-2002-myths-south-sea-bubble]], abstract). The buyers' names were left blank in the cash book, and, per a director's evidence, the sub-governor and the cashier told the company's treasury committee the buyers' names were not proper to be widely known ([[house-of-commons-1721-committee-of-secrecy]], pp. 1-2), which suggests the placement was hidden.
 
 ## What stayed unpredictable
 
-- The date of the turn. Seeing a bubble does not give its end date. The bank study says informed traders may attack only when some event coordinates them. Ledger claim [[bubbles-are-identifiable-in-advance]] is `contested`.
+- The date of the turn. Seeing a bubble does not give its end date. The bank study says informed traders may attack only when some event coordinates them ([[temin-2004-riding-south-sea-bubble]], abstract). Ledger claim [[bubbles-are-identifiable-in-advance]] is `contested`.
 - Which event would coordinate sellers.
-- The size of the fall and of the losses. The library holds no figure for either, so claims of national ruin stay unsupported here.
+- The size of the fall and of the losses. The pages and abstracts read give no figure for either, so claims of national ruin stay unsupported here (searched: [[house-of-commons-1721-committee-of-secrecy]], pp. 1-6 of Report No. 1; [[temin-2004-riding-south-sea-bubble]], abstract; [[dale-2005-south-sea-irrational]], abstract; [[hoppit-2002-myths-south-sea-bubble]], abstract; [[garber-2000-famous-first-bubbles]], abstract).
 
 ## Lessons
 
 1. Knowing a price is too high does not bring selling. Informed money can ride. See [[market-reflexivity]] and [[limits-to-arbitrage-let-mispricing-persist]] (`contested`).
-2. Ask who holds a one-way bet on the price. Free options at the top are an incentive, not a mood ([[house-of-commons-1721-committee-of-secrecy]]).
+2. Ask who holds a one-way bet on the price. Free options at the top are an incentive, not a mood ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
 3. Before calling two prices inconsistent, check that the two claims are the same. This is the first diagnostic question on [[limits-to-arbitrage]].
 4. Treat the famous version of a crash as a report. See [[lippmann-pseudo-environment]] and [[audit-a-pop-science-claim]].
 5. Stage models describe risk, not dates. See [[minsky-kindleberger-anatomy]] and [[detect-a-late-stage-mania]].
 
 ## Sources
 
-- [[house-of-commons-1721-committee-of-secrecy]]: opening of Report No. 1; the committee, the falsified books, the unpaid stock and its terms.
+- [[house-of-commons-1721-committee-of-secrecy]]: orders of the House (opening section) and Report No. 1, pp. 1-6, in the Internet Archive OCR text; the committee, the falsified books, the unpaid stock and its terms, the Bill's dates, the named recipients and one denial.
 - [[temin-2004-riding-south-sea-bubble]]: abstract only; one informed bank rode the boom at a profit.
-- [[dale-2005-south-sea-irrational]]: abstract only; the widening price gap, and the rebuttal that disputes it.
+- [[dale-2005-south-sea-irrational]]: abstract only; the widening price gap. The library note records the Shea rebuttal that disputes it.
 - [[hoppit-2002-myths-south-sea-bubble]]: abstract only; the popular story is largely later myth.
-- [[garber-2000-famous-first-bubbles]]: abstract only; the fundamentals reading, engineering included.
-- [[sornette-2003-stock-markets-crash]]: lists 1720 among crashes blamed on imitation; carries no weight here.
-- [[mackay-1841-delusions]]: the popular account itself, not support.
+- [[garber-2000-famous-first-bubbles]]: abstract only; the fundamentals reading, financial manipulation included.
+- [[sornette-2003-stock-markets-crash]]: publisher abstract lists 1720 among crashes blamed on imitation; carries no weight here.
+- [[mackay-1841-delusions]]: the popular account itself, not support; contents and preface of the 1852 Gutenberg text opened.

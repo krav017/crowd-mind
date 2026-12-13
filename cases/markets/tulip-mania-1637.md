@@ -6,9 +6,10 @@ domain: markets
 event_date: 1637
 mechanisms: [informational-cascades, feedback-loops, minsky-kindleberger-anatomy, mcphail-critique, lippmann-pseudo-environment]
 sources: [garber-1989-tulipmania, garber-2000-famous-first-bubbles, goldgar-2007-tulipmania, thompson-2007-tulipmania-artifact, mcclure-2017-tulipmania-timing, french-2006-dutch-monetary-tulipmania, mackay-1841-delusions, sornette-2003-stock-markets-crash]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -20,51 +21,70 @@ review:
     - "removed an unsourced sentence on the traders' cash, credit and bulb knowledge"
     - "changed 'Growers knew this pattern' to what the Garber note supports"
     - "narrowed lesson 3 from a general law to this case and its one study"
+  notes:
+    - "2026-12-13 converted to case procedure 2 by analyst: re-fetched the OpenAlex abstracts of Garber 1989, Garber 2000, McClure and Thomas, French (opening text in the abstract field) and the Goldgar publisher abstract (W4252842391); re-opened the Thompson abstract on IDEAS; opened the full text of Jonker's 2008 review of Goldgar in the OpenAlex abstract field (Economic History Review 61(3), 744-745) and the contents and Tulipomania chapter of the Gutenberg Mackay text. Every Timeline bullet and Who-moved-first claim now carries a locator. Cut two claims that the Goldgar note takes from Wikipedia, not from an opened page: that the trade was run mainly by well-off merchants and craftsmen, and the count of fewer than half a dozen people in financial trouble; the small-circle and pamphlet points are now attributed to Jonker's review, and the limited drama of the peak and fall to the Goldgar publisher abstract. The Witte Croonen figures are now named as French citing Garber 1989, p. 556. Thompson's mechanism now says futures converted to options, per his abstract. Seven absence claims narrowed with searched lists. Added Strongest counter-account: no 1637 ruling is in the library, so Garber 1989 is the strongest scholarly rival, with Thompson as the more radical rival and Jonker's dissent on the size of the circle."
 ---
 ## Timeline
 
-The library holds no 1637 document. Every date below comes from modern papers, most of them read as abstracts.
+The library holds no 1637 document. Every date below comes from modern papers, read as abstracts or an abstract-length opening. Garber 2000 is one line of evidence with Garber 1989.
 
-- 1634 to 1637. The span usually given for the episode ([[garber-2000-famous-first-bubbles]]). Rare bulb varieties sell dear and then cheapen, which is normal for the bulb trade ([[garber-1989-tulipmania]]).
-- Mid November 1636. The price boom begins, at planting time ([[mcclure-2017-tulipmania-timing]]).
-- January 1637. The common bulb Witte Croonen rises 26 times in price ([[french-2006-dutch-monetary-tulipmania]], second-hand from Garber).
-- First week of February 1637. Prices collapse at sprouting time, starting in Haarlem ([[mcclure-2017-tulipmania-timing]]). A week after its peak Witte Croonen stands at one-twentieth of that price ([[french-2006-dutch-monetary-tulipmania]], second-hand from Garber).
-- Date not established. Contracts that bound the buyer to pay are changed into contracts that give only a right to buy ([[thompson-2007-tulipmania-artifact]]).
-- 1841. A journalist's book makes the episode the standard proof of crowd madness ([[mackay-1841-delusions]]).
+- 1634 to 1637. The span Garber gives for the episode ([[garber-2000-famous-first-bubbles]], abstract). Per Garber 1989, high but rapidly falling prices for rare bulbs are a typical pattern of the bulb trade, and most of the episode fits it ([[garber-1989-tulipmania]], abstract).
+- Mid November 1636. Per McClure and Thomas, the price boom begins, at the time of planting ([[mcclure-2017-tulipmania-timing]], abstract).
+- January 1637. French, citing Garber (1989, p. 556), says the common bulb Witte Croonen rose twenty-six times in price that month ([[french-2006-dutch-monetary-tulipmania]], abstract). Garber's own abstract says only that common-bulb prices rose fast and crashed in the last month ([[garber-1989-tulipmania]], abstract).
+- First week of February 1637. Per McClure and Thomas, prices collapse at sprouting time, starting in Haarlem ([[mcclure-2017-tulipmania-timing]], abstract). French, citing Garber (1989, p. 556), says Witte Croonen stood at one-twentieth of its peak price a week after the peak ([[french-2006-dutch-monetary-tulipmania]], abstract).
+- Date not given in the abstract read. Per Thompson, ordinary futures contracts were in effect converted into option contracts, so quoted prices became exercise prices that no buyer had to pay (searched: [[thompson-2007-tulipmania-artifact]], abstract).
+- 1841. Mackay's book first appears ([[mackay-1841-delusions]], record). In the 1852 text its chapter "The Tulipomania" tells the episode as a mania that ends in great depreciation, and cites Beckmann's history, a second-hand account ([[mackay-1841-delusions]], chapter "The Tulipomania").
 
-Not established in the library: contract counts, the number of traders, peak prices for named rare bulbs, the failed Haarlem auction and its date, and every official ruling of 1637.
+The abstracts and pages read for this case do not give contract counts, the number of traders, peak prices for named rare bulbs, the failed Haarlem auction and its date, or any official ruling of 1637 (searched: [[garber-1989-tulipmania]], abstract; [[garber-2000-famous-first-bubbles]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher); [[thompson-2007-tulipmania-artifact]], abstract; [[mcclure-2017-tulipmania-timing]], abstract; [[french-2006-dutch-monetary-tulipmania]], abstract; [[sornette-2003-stock-markets-crash]], abstract (publisher); [[mackay-1841-delusions]], Tulipomania chapter).
 
 ## Who moved first
 
-No opened page names the first buyers. The trade was run mainly by well-off merchants and skilled craftsmen ([[goldgar-2007-tulipmania]], read second-hand, not in the book). A reviewer of that book says the bubble stayed inside a fairly small circle. On the way down, Haarlem moved first, where sprouts showed early ([[mcclure-2017-tulipmania-timing]]).
+On the way up, the abstracts read do not name the first buyers (searched: [[garber-1989-tulipmania]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher); [[thompson-2007-tulipmania-artifact]], abstract; [[mcclure-2017-tulipmania-timing]], abstract; [[french-2006-dutch-monetary-tulipmania]], abstract). Goldgar's publisher abstract says the popular picture of merchants, nobles and artisans staking all they had is not borne out by her archival work ([[goldgar-2007-tulipmania]], abstract (publisher)). Jonker's review of her book, opened for this case (Economic History Review 61(3), pp. 744-745), reports her finding that the bubble stayed inside a fairly small circle of connected traders and connoisseurs. That review is not yet a library note.
+
+On the way down, Haarlem moved first, where warmth and ground favoured early, visible sprouting ([[mcclure-2017-tulipmania-timing]], abstract).
 
 ## Mechanisms that fired
 
-**[[informational-cascades]]** (`contested`). From planting to sprouting nobody could see how many bulbs existed or how they grew ([[mcclure-2017-tulipmania-timing]]). Traders saw other traders' prices and not the evidence behind them. The card predicts that one public fact breaks such a run. The collapse came when sprouts became visible, and first where they showed first. Limits: the fit rests on two dates. The card's own boundary says a moving price removes the gain from copying, and bulbs had prices. No source observes one trader copying another.
+**[[informational-cascades]]** (`contested`). Per McClure and Thomas, from planting to sprouting nobody could see how many bulbs existed or how they grew ([[mcclure-2017-tulipmania-timing]], abstract). Traders saw other traders' prices and not the evidence behind them. The card predicts that one public fact breaks such a run. The collapse came when sprouts became visible, and first where they showed first. Limits: the fit rests on two dates. The card's own boundary says a moving price removes the gain from copying, and bulbs had prices. The abstracts read do not observe one trader copying another (searched: [[mcclure-2017-tulipmania-timing]], abstract; [[garber-1989-tulipmania]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher)).
 
-**[[feedback-loops]]** (`contested`). A 26-fold rise in one month in a common bulb has no supply-and-demand account, as the fundamentals camp itself concedes ([[french-2006-dutch-monetary-tulipmania]]). A positive loop, where a rise draws more buyers, would produce that shape. It would also produce the fast reversal once a brake engaged. The shape is seen. The loop itself is not: no order data exist in the library. [[sornette-2003-stock-markets-crash]] names this case as imitation feedback, but the book's history was not checked.
+**[[feedback-loops]]** (`contested`). A twenty-six-fold rise in one month in a common bulb, the figure French takes from Garber 1989 p. 556, has no supply-and-demand account; French reports Garber's own concession, in his 2000 book, that he has no fundamentals explanation for it ([[french-2006-dutch-monetary-tulipmania]], abstract). A positive loop, where a rise draws more buyers, would produce that shape. It would also produce the fast reversal once a brake engaged. The shape is reported. The loop itself is not observed: the abstracts read give no order or trade data (searched: [[garber-1989-tulipmania]], abstract; [[french-2006-dutch-monetary-tulipmania]], abstract; [[mcclure-2017-tulipmania-timing]], abstract). [[sornette-2003-stock-markets-crash]] names the tulip episode among its cases of imitation feedback (publisher abstract), but the book's history was not checked.
 
-**[[minsky-kindleberger-anatomy]]** (`contested`). The card calls this the textbook mania and uses it to show the model's limits. Boom and crash are on record. The stage that needs credit is not: no source measures credit in the tulip trade. The monetary argument in [[french-2006-dutch-monetary-tulipmania]] was not read. If the full sequence had run, forced sales and wide insolvency should follow. The archival work finds fewer than half a dozen people in trouble, a count read second-hand ([[goldgar-2007-tulipmania]]). Verdict: the first stages fit, the panic stage does not.
+**[[minsky-kindleberger-anatomy]]** (`contested`). The card calls this the textbook mania and uses it to show the model's limits. Boom and crash are reported. The stage that needs credit is not: the abstracts read do not measure credit in the tulip trade, and the monetary evidence in the body of French's article was not opened (searched: [[french-2006-dutch-monetary-tulipmania]], abstract; [[garber-1989-tulipmania]], abstract; [[mcclure-2017-tulipmania-timing]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher)). If the full sequence had run, forced sales and wide insolvency should follow. Goldgar's publisher abstract says neither the height of the bubble nor its bursting was anywhere near as dramatic as the legend ([[goldgar-2007-tulipmania]], abstract (publisher)), and Jonker's review speaks of limited damage. Verdict: the first stages fit, the panic stage is not supported by what was read.
 
-**[[mcphail-critique]]** (`contested`). The card says to count behaviour before explaining it. The stock tales are frantic same-day resale, people of every rank staking everything, and trade in phantom bulbs. The archives bear out none of them ([[goldgar-2007-tulipmania]]). Counted, the crowd is a small set of connected traders.
+**[[mcphail-critique]]** (`contested`). The card says to count behaviour before explaining it. The stock tales are frantic same-day resale, people of every rank staking everything, and trade in bulbs that never existed. Goldgar's publisher abstract says none of these stories is true ([[goldgar-2007-tulipmania]], abstract (publisher)). Counted, per Jonker's review, the crowd is a small set of connected traders.
 
-**[[lippmann-pseudo-environment]]** (`contested`). Later readers could not see 1637. They got it through reports. The legend grew from satirical pamphlets and was fixed by a compiler who used a second-hand account and no data ([[mackay-1841-delusions]]). The card predicts that pictures of remote events drift from the record. Here the drift is documented.
+**[[lippmann-pseudo-environment]]** (`contested`). Later readers could not see 1637. They got it through reports. Per Jonker's review, the legend grew from pamphlets that lampooned the event, later mistaken for true accounts. Mackay's chapter cites Beckmann's second-hand history ([[mackay-1841-delusions]], chapter "The Tulipomania"). The card predicts that pictures of remote events drift from the record. Here the drift is documented in the scholarship read.
+
+## Strongest counter-account
+
+No official 1637 ruling or court record is in the library (searched: [[goldgar-2007-tulipmania]], abstract (publisher); [[thompson-2007-tulipmania-artifact]], abstract; [[garber-1989-tulipmania]], abstract). The strongest scholarly rival is Garber's price study in the Journal of Political Economy ([[garber-1989-tulipmania]], abstract), with Thompson as the more radical rival ([[thompson-2007-tulipmania-artifact]], abstract).
+
+Where Garber disagrees with this case:
+- He says most of the episode was not obvious madness: rare-bulb prices that start high and fall fast are a typical pattern of the trade ([[garber-1989-tulipmania]], abstract). On that reading the crowd mechanisms above are not needed for most of 1634-1637.
+- He holds that no one had seriously tested market fundamentals before him ([[garber-1989-tulipmania]], abstract), which treats the mania label itself as the error.
+
+Where Garber agrees:
+- The last month, when common-bulb prices rose fast and crashed, remains a potential bubble ([[garber-1989-tulipmania]], abstract). That month is exactly where this case places its mechanisms.
+
+Thompson goes further. He says there was nothing maniacal about prices, the futures market was price-efficient and driven by fundamentals, and the extreme quotes were option exercise prices after a legal conversion of contracts ([[thompson-2007-tulipmania-artifact]], abstract). He disagrees with this case that there was a bubble to explain. He agrees that the extreme prices did not bind real buyers to pay them.
+
+A third dissent cuts against the case's small-circle count. Jonker's review argues that futures and options techniques were widely known and that some contracts spread outside Goldgar's circle of initiates. It is not yet a library note.
 
 ## Rival explanations
 
-1. **Popular account: a whole nation went mad and was ruined.** It predicts wide insolvency and a damaged economy. Neither is found. Ledger claim [[tulip-mania-as-economic-catastrophe]] is `dead`.
-2. **Fundamentals.** Scarce new varieties start dear and cheapen fast in any century ([[garber-1989-tulipmania]], [[garber-2000-famous-first-bubbles]]; one line of evidence). Alive for rare bulbs. It leaves the last month in common bulbs unexplained.
-3. **Measurement artefact.** The quoted prices were option strike prices that no one had to pay ([[thompson-2007-tulipmania-artifact]]). If so, there was no bubble to explain. One author, no independent test. Alive.
+1. **Popular account: a whole nation went mad and was ruined.** It predicts wide insolvency and a damaged economy. The sources read do not report either, and the archival work says the bursting was far less dramatic than the legend (searched: [[goldgar-2007-tulipmania]], abstract (publisher); [[garber-1989-tulipmania]], abstract; [[mcclure-2017-tulipmania-timing]], abstract). Ledger claim [[tulip-mania-as-economic-catastrophe]] is `dead`.
+2. **Fundamentals.** Scarce new varieties start dear and cheapen fast in any century ([[garber-1989-tulipmania]], abstract; [[garber-2000-famous-first-bubbles]], abstract; one line of evidence). Alive for rare bulbs. It leaves the last month in common bulbs unexplained.
+3. **Measurement artefact.** The quoted prices were option exercise prices that no one had to pay ([[thompson-2007-tulipmania-artifact]], abstract). If so, there was no bubble to explain. One author; the library note on Thompson records no independent test. Alive.
 4. **Independent people responding to the same signal.** Every trader faced the same planting calendar and, in February, the same sprouts. That explains the timing of the collapse with no copying at all. Alive, and hard to separate from the cascade reading.
 5. **Incentives.** If buyers could walk away, bidding high cost little. That is a payoff story, not a mood story. Alive only if rival 3 holds.
-6. **Selection, not influence.** The traders were merchants and craftsmen who already knew each other. Shared trade and shared taste can explain why the same people bought. Archives also select: tavern deals leave few traces.
-7. **Easy money** ([[french-2006-dutch-monetary-tulipmania]]). The evidence was not read. Open.
+6. **Selection, not influence.** Per Jonker's review, the traders were a circle of connoisseurs and merchants with close ties. Shared trade and shared taste can explain why the same people bought. Archives also select: tavern deals leave few traces.
+7. **Easy money** ([[french-2006-dutch-monetary-tulipmania]], abstract). The title points to Dutch monetary conditions; the evidence in the body was not opened. Open.
 
 ## What was foreseeable
 
-- Rare varieties lose value as they multiply. The pattern is routine in the bulb trade ([[garber-1989-tulipmania]]). Whether growers in the 1630s expected it is not on record in the library.
-- Bulbs in the ground are invisible until they sprout, and sprouting has a season ([[mcclure-2017-tulipmania-timing]]). A trader could know when the blind period would end.
-- Both sources were written centuries later. The library holds no record of what traders said they expected.
+- Rare varieties lose value as they multiply. Garber calls this a typical pattern of the bulb industry ([[garber-1989-tulipmania]], abstract). Whether growers in the 1630s expected it is not reported in the abstracts read (searched: [[garber-1989-tulipmania]], abstract; [[garber-2000-famous-first-bubbles]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher)).
+- Bulbs in the ground are invisible until they sprout, and sprouting has a season ([[mcclure-2017-tulipmania-timing]], abstract). A trader could know when the blind period would end.
+- Both sources were written centuries later. The library holds no record of what traders said they expected (searched: [[garber-1989-tulipmania]], abstract; [[mcclure-2017-tulipmania-timing]], abstract; [[goldgar-2007-tulipmania]], abstract (publisher); [[thompson-2007-tulipmania-artifact]], abstract).
 
 ## What stayed unpredictable
 
@@ -75,8 +95,8 @@ No opened page names the first buyers. The trade was run mainly by well-off merc
 ## Lessons
 
 1. Count the crowd before naming its state of mind. See [[mcphail-critique]] and [[audit-a-pop-science-claim]].
-2. Check what a quoted price obliged the buyer to do. A price nobody must pay is a weak measure of belief ([[thompson-2007-tulipmania-artifact]]).
-3. On one study's reading, this boom was built while supply was hidden and ended when supply became visible ([[mcclure-2017-tulipmania-timing]]). Ask when the hidden quantity will show. See [[informational-cascades]]; the fragility half of [[rational-herding-and-fragile-cascades]] is `contested`.
+2. Check what a quoted price obliged the buyer to do. A price nobody must pay is a weak measure of belief ([[thompson-2007-tulipmania-artifact]], abstract).
+3. On one study's reading, this boom was built while supply was hidden and ended when supply became visible ([[mcclure-2017-tulipmania-timing]], abstract). Ask when the hidden quantity will show. See [[informational-cascades]]; the fragility half of [[rational-herding-and-fragile-cascades]] is `contested`.
 4. A boom and a crash do not imply wide ruin. See [[minsky-kindleberger-anatomy]] and [[tulip-mania-as-economic-catastrophe]].
 5. Use [[tell-herding-from-common-information]] before calling a shared move a herd.
 
@@ -84,9 +104,10 @@ No opened page names the first buyers. The trade was run mainly by well-off merc
 
 - [[garber-1989-tulipmania]]: abstract only; rare-bulb prices fit the normal trade, the last month stays open.
 - [[garber-2000-famous-first-bubbles]]: abstract only; same author and argument, gives the 1634-1637 span.
-- [[goldgar-2007-tulipmania]]: publisher abstract and a review; archives contradict the stock tales; trader profile read second-hand.
+- [[goldgar-2007-tulipmania]]: publisher abstract only; archives contradict the stock tales and the drama of peak and fall. The book was not opened.
 - [[thompson-2007-tulipmania-artifact]]: abstract only; the options-contract account.
 - [[mcclure-2017-tulipmania-timing]]: abstract only; the dates of boom and collapse, and Haarlem.
-- [[french-2006-dutch-monetary-tulipmania]]: opening only; the Witte Croonen figures, second-hand.
-- [[mackay-1841-delusions]]: the popular account itself, not support.
-- [[sornette-2003-stock-markets-crash]]: names the case as imitation feedback; history unchecked.
+- [[french-2006-dutch-monetary-tulipmania]]: opening text in the OpenAlex abstract field only; the Witte Croonen figures, second-hand from Garber 1989, p. 556.
+- [[mackay-1841-delusions]]: the popular account itself, not support; contents and Tulipomania chapter opening of the 1852 Gutenberg text.
+- [[sornette-2003-stock-markets-crash]]: publisher abstract names the case among imitation-feedback crashes; history unchecked.
+- Not a library note: Jonker, review of Goldgar, Economic History Review 61(3), 744-745, 2008, DOI 10.1111/j.1468-0289.2008.00436_15.x; full review text read in the OpenAlex abstract field. Requested from the librarian.
