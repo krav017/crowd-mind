@@ -25,6 +25,7 @@ domain: physical | markets | digital | movements
 event_date: <YYYY or YYYY-MM-DD>
 mechanisms: [<card slugs>]
 sources: [<library slugs, verified only>]
+procedure: 2
 status: draft | reviewed | verified
 author_agent: analyst
 reviewer_agent:
@@ -34,12 +35,26 @@ last_checked: <YYYY-MM-DD>
 ## Who moved first
 ## Mechanisms that fired
 Each mechanism as a [[card-slug]] link with the evidence that it operated.
+## Strongest counter-account
 ## Rival explanations
 ## What was foreseeable
 ## What stayed unpredictable
 ## Lessons
 ## Sources
 ```
+
+## Case procedure, version 2 (mandatory)
+
+The full text is in `cases/README.md`. Version 1 cases failed a strict audit at 6 of 12, mostly on attribution. Every case you write or revise follows these rules and carries `procedure: 2`.
+
+1. Every Timeline bullet cites a library source with the exact place read: `([[source-slug]], abstract)`, `([[slug]], p. 12)`, `([[slug]], section 3.2)`, `([[slug]], para 14)`, `([[slug]], table 2)`. Several sources: `([[a]], abstract; [[b]], p. 3)`.
+2. Every claim in `## Who moved first` about who acted and in what order carries a located citation in the same form.
+3. Every clock time, number and quote names the report it came from in the same sentence. Where two reports differ, give both and name each.
+4. Every absence claim ("no source shows", "no evidence of", "not established") ends with `(searched: [[a]], full text; [[b]], abstract)`. If not every relevant source was read, narrow the claim to what was read.
+5. A `## Strongest counter-account` section names the strongest official or primary account that disagrees with your reading (inquiry, court, regulator, participants' own account, or the strongest scholarly rival), cites it at a location, and states where it disagrees and where it agrees.
+6. A locator is a claim that the place was opened. Abstract-only sources are cited as `abstract`, and the claim must fit the abstract. Book records whose text was not opened are cited as `record` and support bibliographic facts only.
+
+Run `python3 tools/validate.py` on your work: it checks rules 1, 2, 4 and 5 mechanically.
 
 ## Rules that never bend
 

@@ -196,6 +196,7 @@ domain: physical | markets | digital | movements
 event_date: <YYYY or YYYY-MM-DD>
 mechanisms: [<card slugs>]
 sources: [<library slugs, verified only>]
+procedure: 2
 status: draft | reviewed | verified
 author_agent: analyst
 reviewer_agent:
@@ -205,12 +206,15 @@ last_checked: <YYYY-MM-DD>
 ## Who moved first
 ## Mechanisms that fired
 Each mechanism as a [[card-slug]] link with the evidence that it operated.
+## Strongest counter-account
 ## Rival explanations
 ## What was foreseeable
 ## What stayed unpredictable
 ## Lessons
 ## Sources
 ```
+
+Cases follow **case procedure version 2** in `cases/README.md`: located citations (`([[slug]], p. 12)`) on every Timeline bullet and who-moved-first claim, every number and time attributed to its report, absence claims ending in `(searched: ...)`, and a strongest counter-account. The skeptic checks every timeline entry against its location, not a sample.
 
 ### Playbook (`mind/playbooks/<slug>.md`)
 

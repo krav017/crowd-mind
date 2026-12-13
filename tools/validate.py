@@ -11,6 +11,9 @@ Fails (exit 1) on:
     or with no replication / meta-analysis / large preregistered study among them
   - a note marked `reviewed` or `verified` without a different reviewer
   - a case mechanism that is not an existing model card
+  - a `procedure: 2` case that breaks case procedure version 2 (cases/README.md):
+    a Timeline bullet or who-moved-first citation without a locator, an absence
+    claim without `(searched: ...)`, or no located `## Strongest counter-account`
 
 Usage: python3 tools/validate.py [--quiet]
 Other tools import the helpers below (load_notes, Note, ROOT).
@@ -107,6 +110,64 @@ SCHEMAS = {
 # Fields that may be empty (lists, or reviewer before review).
 MAY_BE_EMPTY = {"reviewer_agent", "related", "opposing", "supporting", "sources",
                 "mechanisms", "verified_via", "grade_history", "venue"}
+
+# Case procedure version 2. Until every case is audited under it, a verified case
+# without `procedure: 2` is a warning; set True when gate 4 closes to make it an error.
+CASE_V2_REQUIRED = False
+LOCATOR_WORDS = (
+    r"abstract|summary|executive summary|p\.|pp\.|page|pages|section|sections|sec\.|§|"
+    r"paras?\.?|paragraphs?|chapters?|ch\.|tables?|figs?\.|figures?|appendix|annex|part|"
+    r"exhibit|box|chart|footnotes?|notes?|n\.|items?|entry|entries|findings?|conclusions?|"
+    r"recommendations?|results|discussion|methods|introduction|preface|opening section|"
+    r"record|timeline|minutes?|transcript|press release|title|day|lines?|slide|row|column"
+)
+LOCATED_CITE_RE = re.compile(r"\[\[([a-z0-9-]+)\]\],\s*(?:" + LOCATOR_WORDS + r")(?![a-z])", re.I)
+ABSENCE_RE = re.compile(
+    r"\b(no evidence|no sources?\b|no record|no study|no studies|no report\b|no document|"
+    r"not established|not documented|not found|none of the sources|nothing in the (library|sources))",
+    re.I,
+)
+
+
+def case_v2_errors(n: "Note", sources: dict) -> list[str]:
+    """Mechanical checks of case procedure version 2."""
+    out: list[str] = []
+    rel = n.rel
+
+    def unlocated(text: str) -> list[str]:
+        located = {m.start() for m in LOCATED_CITE_RE.finditer(text)}
+        bad = []
+        for m in re.finditer(r"\[\[([a-z0-9-]+)\]\]", text):
+            if m.group(1) in sources and m.start() not in located:
+                bad.append(m.group(1))
+        return bad
+
+    timeline = n.section("Timeline")
+    for line in timeline.splitlines():
+        s = line.strip()
+        if not s.startswith(("- ", "* ")):
+            continue
+        cites = [c for c in re.findall(r"\[\[([a-z0-9-]+)\]\]", s) if c in sources]
+        if not cites:
+            out.append(f"{rel}: Timeline bullet cites no library source: {s[:70]!r}")
+        for c in unlocated(s):
+            out.append(f"{rel}: Timeline citation [[{c}]] has no locator (p., section, abstract...)")
+    first = n.section("Who moved first")
+    if not any(c in sources for c in re.findall(r"\[\[([a-z0-9-]+)\]\]", first)):
+        out.append(f"{rel}: `## Who moved first` cites no library source")
+    for c in unlocated(first):
+        out.append(f"{rel}: Who-moved-first citation [[{c}]] has no locator")
+    counter = n.section("Strongest counter-account")
+    if not counter:
+        out.append(f"{rel}: missing or empty `## Strongest counter-account`")
+    elif not any(m.group(1) in sources for m in LOCATED_CITE_RE.finditer(counter)):
+        out.append(f"{rel}: `## Strongest counter-account` has no located library citation")
+    body = re.sub(r"^##\s+Sources\b.*\Z", "", n.body, flags=re.S | re.M)
+    for line in body.splitlines():
+        if ABSENCE_RE.search(line) and "searched:" not in line.lower():
+            out.append(f"{rel}: absence claim without `(searched: ...)`: {line.strip()[:70]!r}")
+    return out
+
 
 FM_RE = re.compile(r"\A---\n(.*?)\n---\n?(.*)\Z", re.S)
 LINK_RE = re.compile(r"\[\[([^\]\|#]+)(?:#[^\]\|]*)?(?:\|[^\]]*)?\]\]")
@@ -387,6 +448,15 @@ def validate() -> tuple[list[str], list[str]]:
                 for m in mech:
                     if m not in body_links:
                         E(f"{rel}: mechanism `{m}` is not linked in the body")
+            if str(meta.get("procedure", "")) == "2":
+                v2 = case_v2_errors(n, sources)
+                if status in ("reviewed", "verified"):
+                    errors.extend(v2)
+                else:
+                    warnings.extend(v2)
+            elif status == "verified":
+                msg = f"{rel}: verified case not yet audited under case procedure version 2"
+                (errors if CASE_V2_REQUIRED else warnings).append(msg)
 
     return errors, warnings
 
