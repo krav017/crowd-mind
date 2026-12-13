@@ -13,11 +13,15 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: large-preregistered
-independence_group: 
+independence_group: stanford-feed-reranking
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  date: 2026-12-13
+  fixes:
+    - "independence_group set to stanford-feed-reranking (phase 5 reopen): stray-2026-prosocial-ranking-challenge shares Bernstein and Saveski and extends this study's extension method, so the two are one group. Metadata only; no text changed."
 ---
 ## Thesis
 What a feed ranks high changes how people feel about the other party. Pushing hostile political posts down cools feelings toward opponents. Pushing them up heats those feelings. The effect can be tested without the platform's help.

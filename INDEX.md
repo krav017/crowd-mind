@@ -1571,7 +1571,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: finfluencer audiences grow with bullish tone, not with past accuracy
 - [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such
 - [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: readers discriminate much worse on claims not yet fact-checked
-- [[hypothesis-hostile-content-dose]] · Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling
+- [[hypothesis-hostile-content-dose]] · Hypothesis: demoting hostile out-party posts alone warms out-party feeling in proportion to dose over 26 weeks
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
 - [[hypothesis-identity-tags-block-tipping]] · Hypothesis: a committed minority that tips a neutral convention fails when the choice carries a partisan label
 - [[hypothesis-model-ensembles-share-errors]] · Hypothesis: at matched skill, a panel of language models gains less from pooling than an equal panel of people

@@ -14,7 +14,7 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -33,12 +33,22 @@ review:
   librarian_update:
     - date: 2026-12-13
       change: "independence_group set to tetlock-forecasting; reasoning added under Replication and critique. Status set to reviewed until the skeptic re-checks the new text."
+  signoff_2:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "phase 5 reopen, skeptic re-check of the librarian update"
+      checks:
+        - "Crossref re-fetched for 10.1002/bdm.1843 (Gürçay, Mellers, Baron; JBDM 28(3) 250-261; online 3 November 2014, print July 2015; no updated-by) and 10.1177/0956797614524255 (13 authors including Mellers, Baron, Gurcay and Tetlock). The shared-lab statement holds: all three authors are on mellers-2014-forecasting-tournament. independence_group tetlock-forecasting is correct."
+        - "OpenAlex abstract re-read (is_retracted false). Author PDF re-opened: Penn undergraduates, 16 of 54 pilot questions, groups of 8-10, 90-second chats, 92 to 96 per condition, II/GI/GG pay rules, 75% of questions improved within person in both chat conditions and none in II (one-tailed Wilcoxon), Table 8 group estimate worse than best round-1 individual on all questions. All match."
+        - "No claim in the ledger counts this note as independent of the Mellers or Tetlock papers; exchange-after-first-estimates-helps does not count it as support."
+      fixes:
+        - "The example questions in Method repeated a 9-word run from the abstract; reworded."
 ---
 ## Thesis
 Discussion after a private first estimate makes estimates better, not worse. The known group problems, herding and free riding, did not cancel the gain.
 
 ## Method
-Experiment. Participants first estimated uncertain quantities alone, for example the share of US deaths due to heart attacks or the height of the tallest building. In some conditions they then interacted with others online. Afterwards everyone gave a second private estimate. The authors compared accuracy, consensus and confidence, and fitted a simple model of how discussion moves estimates. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1002/bdm.1843. Online release was November 2014; the issue is July 2015. Full text read on 2026-12-13 in the author-hosted copy at https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---the-power-of-social-influence-on-estimation-accuracy.pdf (the 2014 online version). From it: University of Pennsylvania undergraduates; 16 questions chosen from a pilot of 54; three conditions of 92 to 96 people each: independent work paid for individual accuracy (II), online chat in groups of 8 to 10 paid for individual accuracy (GI), and the same chat paid for the accuracy of the group median (GG). Each chat lasted 90 seconds per question.
+Experiment. Participants first estimated uncertain quantities alone, for example what fraction of deaths in the United States heart attacks cause, or how tall the world's tallest building is. In some conditions they then interacted with others online. Afterwards everyone gave a second private estimate. The authors compared accuracy, consensus and confidence, and fitted a simple model of how discussion moves estimates. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1002/bdm.1843. Online release was November 2014; the issue is July 2015. Full text read on 2026-12-13 in the author-hosted copy at https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---the-power-of-social-influence-on-estimation-accuracy.pdf (the 2014 online version). From it: University of Pennsylvania undergraduates; 16 questions chosen from a pilot of 54; three conditions of 92 to 96 people each: independent work paid for individual accuracy (II), online chat in groups of 8 to 10 paid for individual accuracy (GI), and the same chat paid for the accuracy of the group median (GG). Each chat lasted 90 seconds per question.
 
 ## Key findings
 - Social interaction improved accuracy relative to independent estimates.

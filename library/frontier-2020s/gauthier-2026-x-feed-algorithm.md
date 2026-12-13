@@ -14,16 +14,25 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at Crossref (authors, Nature 652(8109) 416-423, 18 February 2026, CC BY-NC-ND 4.0, no updated-by) and OpenAlex (is_retracted false); abstract matches the Thesis."
+    - "Full text re-opened at nature.com. Every design fact and number checked at its place: 13,265 contacted, 6,043 pre-survey, 4,965 main sample; 76% and 24% starting feeds; 7 weeks and 1 day (s.d. 3 days); 85.38% and 89.15% compliance, 784 extension users; AEARCTR-0011464; engagement 0.14 s.d. (CI 0.03 to 0.25) on and -0.06 (P = 0.081) off; 0.11, 0.08 and 0.12 s.d. policy, Trump-investigation and pro-Kremlin effects; combined index 0.12 (CI 0.04 to 0.21); precisely estimated nulls on partisanship and affective polarization with exact figures in Supplementary Table 2.16; 2.5, 15.5 (58.1%) and 5.9 points feed content; 3.7 (P = 0.025) and 2.3 (P = 0.061) points following; owner preferences and mid-study algorithm changes as stated limits. All match."
+    - "No correction or matters-arising reply found. Independent of the Meta 2020 group (no shared author) and of piccardi-2025."
+  fixes:
+    - "One 8-word run matched the full text (switching the algorithm on and switching it off). Reworded in Method."
 ---
 ## Thesis
 Turning on X's ranked feed moved users' views on current political issues to the right within seven weeks. Turning it off did not move them back. Neither switch changed affective polarization or party identity. The authors trace the one-way effect to the accounts people began to follow while on the ranked feed.
 
 ## Method
-Field experiment run without the platform's cooperation, in summer 2023. Active US users of X were recruited from the YouGov panel and paid to stay on a randomly assigned feed: the ranked "For you" tab or the time-ordered "Following" tab. Because some started on each feed, the design tests both switching the algorithm on and switching it off. Surveys before and after measured political attitudes; a Chrome extension and public account data measured feed content and following.
+Field experiment run without the platform's cooperation, in summer 2023. Active US users of X were recruited from the YouGov panel and paid to stay on a randomly assigned feed: the ranked "For you" tab or the time-ordered "Following" tab. Because some started on each feed, the design tests two moves: turning the ranked feed on for people used to the time-ordered one, and turning it off for people used to ranking. Surveys before and after measured political attitudes; a Chrome extension and public account data measured feed content and following.
 
 Sources opened on 2026-12-13. Record: Crossref (above): authors, Nature volume 652, issue 8109, pages 416-423, published 18 February 2026, licence CC BY-NC-ND 4.0. Abstract: OpenAlex, https://api.openalex.org/works/doi:10.1038/s41586-026-10098-2 (is_retracted false). Full text: the open-access article page, https://www.nature.com/articles/s41586-026-10098-2.
 

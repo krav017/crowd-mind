@@ -13,11 +13,21 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: large-preregistered
-independence_group:
-status: draft
+independence_group: stanford-feed-reranking
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Record re-fetched at the arXiv API (2603.19626v2, first posted 2026-03-20, revised 2026-08-18, 44 authors, no journal reference). Abstract matches: 9,386 users, five rankers, three platforms, six months, -0.03 s.d. index, 1.5-degree thermometer gap, -0.37, -0.2 and +0.32 min/day, rise in negative experiences, nulls listed."
+    - "Full text re-opened (arxiv.org/html/2603.19626v2). Checked at their places: Table 1 arm sizes 2,729, 1,312, 1,400, 1,391 and 1,433; 17,095 installs; top 30-50 items; 95 news sources; preregistration on 29 August 2024 with later arms added by amendment; midline 29 October to 5 November (5,700) and endline 10 to 20 January (3,739); no differential attrition (Table S19); sample 65% white, 53% female, 43% college, 62% Democrats or leaners; 0.027 s.d.; social trust +1.7 on 100 points; 2.1 points cited for Piccardi and 0.6 points per year; small drop in positive experiences. Table S1 confirms only Uprank Bridging, Downrank Toxic (-0.042) and Add News (-0.044) were significant on their own."
+    - "Independence: confirmed. Bernstein and Saveski are authors here and on piccardi-2025-feed-reranking, and the extension builds on that method. The note says the two are not independent. independence_group set to stanford-feed-reranking on both notes so the tools can see it. Preprint, not peer reviewed: evidence_type large-preregistered is kept for its design, but it cannot count as the independent leg for any claim that rests on piccardi-2025."
+  fixes:
+    - "Five runs of 7 or more words shared with the full text and abstract (outcome list; 'not statistically distinguishable' sentence; use-time, social-trust and 0.6-points-per-year figures) reworded. The remaining shared run is the arm names."
+    - "independence_group was empty; set to stanford-feed-reranking."
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -43,11 +53,11 @@ Design facts from the full text:
 From the arXiv abstract, cross-checked in the full text:
 - Pooled across arms, the preregistered affective polarization index fell by 0.03 s.d. (abstract; the text gives 0.027 s.d.), significant at p < 0.05. The index combines feeling thermometers and comfort with out-party friends.
 - That includes a 1.5-point drop on the 0-100 scale in the gap between in-party and out-party thermometer ratings. In the text, treated users warmed toward the other side and cooled toward their own.
-- Active use time fell on Facebook (0.37 min/day) and Reddit (0.2 min/day) and rose on X (0.32 min/day, p < 0.01).
+- Daily active use fell by 0.37 minutes on Facebook and by 0.2 minutes on Reddit, and rose by 0.32 minutes on X (p < 0.01).
 - Reports of negative experiences rose (abstract); the text describes a small drop in an index of positive experiences.
-- No effects on well-being, news knowledge, out-group empathy, or perceptions of and support for partisan violence. The text reports a rise in generalized social trust (1.7 points on a 100-point scale).
-- By arm: only Uprank Bridging, Downrank Toxic and Add News reduced polarization significantly on their own. Uprank Bridging alone did not. The text says those two bridging arms were not statistically distinguishable from each other.
-- Authors' benchmark: the 1.5-point change is close to the 2.1 points they cite for [[piccardi-2025-feed-reranking]], and they compare it with a rise of about 0.6 points per year in US affective polarization.
+- No detectable change in well-being, out-group empathy, news knowledge, or views on and backing for partisan violence. The text reports that trust in people in general rose by 1.7 points on a 0-100 scale.
+- By arm: only Uprank Bridging, Downrank Toxic and Add News reduced polarization significantly on their own. Uprank Bridging alone did not. The text adds that the two bridging arms could not be told apart statistically.
+- Authors' benchmark: the 1.5-point change is close to the 2.1 points they cite for [[piccardi-2025-feed-reranking]], and they set it against US affective polarization growing by roughly 0.6 points a year.
 
 ## Replication and critique
 - Preprint, not yet peer reviewed in a journal as of 2026-12-13. No retraction, reply or critique found among 15 citing works in OpenAlex.
