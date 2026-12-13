@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention]
 related: [market-reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, attention-driven-trading, retail-herding, noise-traders, limits-to-arbitrage, trading-apps, finfluencers, meme-stocks, diffusion-of-innovations, sentiment-measures, collective-euphoria]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   time-series momentum: The tendency of an asset's own past return to predict its next return with the same sign.
@@ -16,6 +16,15 @@ glossary:
   stablecoin: A token designed to hold a fixed value against a currency, used to trade other tokens.
   momentum trader: A trader who buys after price rises and sells after price falls.
   contrarian trader: A trader who buys after price falls and sells after price rises.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all seven source notes; all verified: true after this batch. Re-fetched the abstracts of Liu and Tsyvinski 2021, Kogan 2024 and Griffin and Shams 2020 on OpenAlex: every statement matches; none gives magnitudes and the card records none. The Da 2011, Greenwood 2019, Aliber and Shiller statements match their verified notes."
+    - "Grade contested stands: two crypto studies, neither a replication; independent momentum tests disagree; related ledger claims are contested."
+    - "No retraction flags. Four rivals, ten sections, usable diagnostics. Inflated adoption counts are named as fabricated social proof. No buy or sell instruction; no timing claim."
+  fixes:
+    - "Best counter-evidence: added the independent null result on cross-coin momentum (Grobys and Sapkota 2019) and the aggregate Tether tests (Wei 2018), both opened by the skeptic and now in the source notes. The card had stated momentum without its main challenge."
 ---
 ## Claim
 Cryptocurrency prices move in strong boom and bust cycles because retail traders treat a rising price as proof of future adoption, so attention, adoption and past returns feed each other until new buyers run out.
@@ -47,7 +56,9 @@ Cryptocurrency prices move in strong boom and bust cycles because retail traders
 The two crypto-specific studies have different teams and data. Neither is a replication, a meta-analysis or a large preregistered study. The ledger grades [[bubbles-are-identifiable-in-advance]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
 
 ## Best counter-evidence
-[[griffin-2020-bitcoin-untethered]] traced blockchain flows in the 2017 boom. Purchases with the stablecoin Tether came after price falls and were followed by sizable rises in Bitcoin. The flow traced to one entity. Buying clustered just below round-number prices. The authors conclude that supply-side support fits better than demand from cash investors. If so, part of that boom was pushed by one actor. The finding is itself disputed. Entity labels rest on clustering rules, and a large real customer buying dips could leave a similar trace.
+[[griffin-2020-bitcoin-untethered]] traced blockchain flows in the 2017 boom. Purchases with the stablecoin Tether came after price falls and were followed by sizable rises in Bitcoin. The flow traced to one entity. Buying clustered just below round-number prices. The authors conclude that supply-side support fits better than demand from cash investors. If so, part of that boom was pushed by one actor. The finding is itself disputed. Entity labels rest on clustering rules, and a large real customer buying dips could leave a similar trace. One aggregate time-series study summarised in that note found that Tether issuance did not move later Bitcoin returns.
+
+The momentum result is disputed too. A study of 143 coins over 2014 to 2018, summarised in [[liu-2021-risks-returns-cryptocurrency]], found no significant momentum payoffs when coins are ranked against each other.
 
 On the story step, [[shiller-2019-narrative-economics]] concedes that narratives are hard to study scientifically. A story may spread because the price moved.
 

@@ -6,9 +6,9 @@ branch: 8
 grade: contested
 sources: [snow-1986-frame-alignment, benford-2000-framing-processes, benford-1997-insiders-critique, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, vanzomeren-2008-simca, bos-2020-populist-identity-framing, mcadam-1986-high-risk-activism]
 related: [framing-effects, resource-mobilization, political-opportunity, networked-protest, moral-outrage, social-identity-theory, ingroup-and-outgroup, demagoguery, narrative-economics, agenda-setting]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   collective action frame: A shared reading of a situation that names a wrong, a culprit and a remedy, and calls for joint action.
@@ -17,6 +17,15 @@ glossary:
   frame amplification: Sharpening a value or belief the audience already holds.
   frame extension: Widening a movement's message to cover concerns the audience has.
   frame transformation: Replacing the audience's old reading of a situation with a new one.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true and status verified after this batch. Re-fetched the abstracts of Snow et al. 1986, Benford and Snow 2000, Benford 1997, Amsalem and Zoizner 2020, McAdam 1986 and Bos et al. 2020. Numbers match: 182 effects, 15 countries and N = 7,286, 138 experiments, 720 and 241 applicants."
+    - "Grade contested stands. The three framing papers are one research group. The independent meta-analysis covers issue frames and finds negligible effects on behaviour. No direct test of alignment as a cause of joining. No ledger claim covers the model."
+    - "No retraction flags. Counter-evidence is stated fairly and carries real weight. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. The marketing line allows only provable claims; the blame-frame risk is flagged."
+  fixes:
+    - "Best counter-evidence and Real example: 'did not separate' and 'did not predict' overstated McAdam's abstract, which says the groups differed primarily on structural factors; softened in both places."
 ---
 ## Claim
 
@@ -54,7 +63,7 @@ The three framing papers share authors and count as one source. The independent 
 
 - [[amsalem-2020-framing-meta-analysis]]: effects on behaviour were negligible, and effects under competing frames were small. The framing claim is about participation, which is behaviour.
 - [[chong-2007-framing-competitive-democracies]]: under competition, the quality of a frame matters more than its repetition. Loud framing alone does little.
-- [[mcadam-1986-high-risk-activism]]: agreement with the cause did not separate Freedom Summer volunteers from accepted applicants who withdrew. Ties and memberships did.
+- [[mcadam-1986-high-risk-activism]]: agreement with the cause was not what mainly separated Freedom Summer volunteers from accepted applicants who withdrew. Ties, memberships and past activism were.
 - [[benford-1997-insiders-critique]]: a founder lists seven flaws, among them few systematic tests, lists of frames in place of tests, and a focus on leaders. This is self-criticism, not an outside audit.
 
 ## Rival explanations
@@ -66,7 +75,7 @@ The three framing papers share authors and count as one source. The independent 
 
 ## Real example
 
-Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Applicants shared the movement's reading of the situation. That shared frame brought them to apply. It did not predict who went. Among accepted applicants, 720 went and 241 withdrew, and the difference lay in memberships and ties. The case fits the modest version of the model: alignment is a filter for entry, not the engine of turnout.
+Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Applicants shared the movement's reading of the situation. That shared frame disposed them to apply. It was not the main predictor of who went. Among accepted applicants, 720 went and 241 withdrew, and the difference lay mainly in memberships, past activism and ties. The case fits the modest version of the model: alignment is a filter for entry, not the engine of turnout.
 
 ## How to use it
 

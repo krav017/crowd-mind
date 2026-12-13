@@ -6,14 +6,24 @@ branch: 8
 grade: contested
 sources: [bennett-2012-connective-action, tufekci-2017-twitter-tear-gas, boulianne-2020-twenty-years-digital-media, boulianne-2015-social-media-participation, enikolopov-2020-social-media-protest, larson-2019-networks-protest, gonzalez-bailon-2011-protest-recruitment, hassanpour-2014-media-disruption]
 related: [resource-mobilization, political-opportunity, collective-action-framing, threshold-models, critical-mass, simple-versus-complex-contagion, clustering-and-weak-ties, homophily, informational-cascades, structural-virality, riot-escalation, meme-stocks]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   connective action: Protest organized by people sharing personalized content across media networks, with little formal organization.
   tactical freeze: The inability of a leaderless movement to change tactics or negotiate once the state adapts.
   capacity signal: What a protest's size tells opponents about the organizing strength behind it.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true and status verified after this batch. Re-fetched the abstracts of Bennett and Segerberg 2012, both Boulianne syntheses and Enikolopov et al. 2020. Numbers match: 10% VK penetration, 4.6% and 19%; 20 years, 50 countries, more than 300,000 respondents; 36 studies, more than 80% positive, half significant."
+    - "Grade contested stands and equals the ledger claim social-media-lowers-protest-coordination-costs. The causal evidence is one instrument in one country; the meta-analyses share an author and measure survey-reported participation; the fragility half rests on one qualitative book whose detailed points the source note marks as not traced."
+    - "The 2023 corrigendum to Enikolopov et al. (DOI 10.3982/ecta20824) was re-checked on Crossref and OpenAlex: no abstract, text not read. The card says so. No retraction flags. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. No price view."
+    - "Ledger follow-up, not done in this pass: the claim's sentence that no meta-analysis exists should be narrowed to no meta-analysis of protest turnout, now that the Boulianne notes are verified."
+  fixes:
+    - "How it fails: 'use them to identify participants' is not in the Tufekci note; replaced with what the note records and flagged as untraced."
 ---
 ## Claim
 
@@ -76,7 +86,7 @@ Russia, 2011. A wave of protests crossed Russian cities. Cities with more VK use
 
 - Crowd size is misread as strength, by the movement and by observers.
 - Tactical freeze: no one can negotiate or change course.
-- Authorities flood channels with noise or use them to identify participants.
+- Authorities flood channels with noise or harass activists until they censor themselves. This is argued in [[tufekci-2017-twitter-tear-gas]] and was not traced to an opened page.
 - A shutdown meant to stop protest can scatter it into many local gatherings.
 
 ## Diagnostic questions

@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - Record and abstract re-fetched on OpenAlex and Crossref. The 40% and 7% figures are in the abstract.
+    - Fixed the description of Goetzmann, Manninen and Tyler (2026). Their abstract reports replicating the industry run-up findings out of sample, not a weakening.
 ---
 ## Thesis
 Financial crises can be forecast in probability terms. When credit and asset prices have both grown fast, a crisis in the next few years becomes far more likely. The authors read this as support for the Kindleberger-Minsky boom-bust credit cycle.
@@ -36,7 +42,7 @@ The paper uses historical data on financial crises around the world after the Se
 - No retraction (OpenAlex and Crossref records).
 - It extends [[schularick-2012-credit-booms-gone-bust]], which used credit alone on a longer sample.
 - Even in the red zone, most three-year windows end without a crisis. [[gorton-2020-good-booms-bad-booms]] stresses that many booms are benign.
-- Same author group as [[greenwood-2019-bubbles-for-fama]]. Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903) found that the related equity run-up result weakened out of sample. No independent out-of-sample test of this paper was opened.
+- Same author group as [[greenwood-2019-bubbles-for-fama]]. Goetzmann, Manninen and Tyler (2026, NBER working paper, DOI 10.3386/w34903) extended the related industry run-up analysis through 2024 and repeated it on 1871 to 1938 data. Their abstract says booms do not reliably predict crashes but do predict higher volatility. That bears on equity run-ups, not on the credit result here. No independent out-of-sample test of this paper was opened.
 - [[fama-2014-two-pillars]] holds that price declines are not predictable.
 
 ## What it changes in the map

@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "evidence_type review is honest; the note says it is narrative and from inside the tradition. No numbers. Goodwin and Jasper 1999 (DOI 10.1023/a:1021684610881) re-checked on Crossref and OpenAlex: Sociological Forum 14(1), 27-54, no abstract on either record, so it stays a plain-text mention."
 ---
 ## Thesis
 The political context in which a movement appears shapes how it develops and what it can win. That core idea is sound and useful. The theory built on it is loose: scholars define opportunity in many ways and disagree on how it works.

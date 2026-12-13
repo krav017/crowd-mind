@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  fixes:
+    - "Replaced the unopened mentions of Wei 2018 and Lyons and Viswanath-Natraj with their results from abstracts I opened; Lyons year kept as 2023 (print, volume 131, per Crossref)."
 ---
 ## Thesis
 Part of the 2017 Bitcoin boom was pushed, not pulled. Purchases made with the stablecoin Tether propped up prices, and the pattern fits unbacked issuance better than fresh investor demand.
@@ -34,7 +41,7 @@ Forensic study of blockchain records. The authors use algorithms to trace flows 
 The abstract gives no magnitudes; none are recorded here.
 
 ## Replication and critique
-No retraction (OpenAlex). The conclusion is contested. Entity attribution on a blockchain rests on clustering heuristics, and timing patterns cannot fully rule out a large customer buying dips with real money. Two related papers bear on it: Wei (Economics Letters, 2018) on Tether grants and Bitcoin, and Lyons and Viswanath-Natraj (Journal of International Money and Finance, 2023) on what stabilises stablecoins. Both records were seen on Crossref; their abstracts were not opened, so their results and direction are not stated here. They need their own notes. The paper covers one boom only.
+No retraction (OpenAlex). The conclusion is contested. Entity attribution on a blockchain rests on clustering heuristics, and timing patterns cannot fully rule out a large customer buying dips with real money. Skeptic addition: two papers by other teams point against a simple issuance-drives-price story. Wei (Economics Letters, 2018, DOI 10.1016/j.econlet.2018.07.001; abstract of the SSRN version, DOI 10.2139/ssrn.3175876, opened on Crossref) ran a vector autoregression and found that Tether issuance did not move later Bitcoin returns, though it did move trading volume. Lyons and Viswanath-Natraj (Journal of International Money and Finance 131, 2023, online December 2022, DOI 10.1016/j.jimonfin.2022.102777; abstract opened on OpenAlex, working-paper abstract on Crossref) study the peg itself and read Tether flows as arbitrage between the issuer and investors, with issuance playing a limited role. The methods differ: these use aggregate time series, Griffin and Shams trace individual flows. Neither paper has a note yet. The paper covers one boom only.
 
 ## What it changes in the map
 It is the strongest rival to a pure crowd-psychology account of crypto cycles. Before reading a rally as herding, check for concentrated supply-side support. It also supplies markers of manipulation that can be detected: dip-timed flows and round-number clustering. Descriptive; not advice.

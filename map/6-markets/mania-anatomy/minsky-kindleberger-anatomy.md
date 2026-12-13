@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [minsky-1986-stabilizing-unstable-economy, aliber-2023-manias-panics-crashes, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, goetzmann-2015-bubble-investing, garber-2000-famous-first-bubbles, fama-2014-two-pillars]
 related: [market-reflexivity, narrative-economics, collective-euphoria, collective-fear, feedback-loops, informational-cascades, limits-to-arbitrage, noise-traders, forced-selling, liquidity-cascades, crypto-cycles, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   displacement: An outside event, such as a new technology or a policy change, that opens a new profit opportunity and starts a boom.
@@ -17,6 +17,13 @@ glossary:
   Ponzi finance: Borrowing where nothing can be paid unless the asset price keeps rising.
   revulsion: The final stage of a mania, when holders refuse the asset and lenders refuse to lend against it.
   lender of last resort: A central bank that lends freely in a panic to stop the rush for cash.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - Abstracts of Schularick and Taylor (2012) and Greenwood et al. (2022) re-fetched. 14 countries, 1870 to 2008, 40% and 7% all match. The 10% figure is in the verified Goetzmann note.
+    - Grade contested stands. Two independent panels support one link only, neither is a replication, meta-analysis or preregistered study, and the stage sequence rests on case histories. Matches the ledger claim bubbles-are-identifiable-in-advance.
+    - Softened one sentence in Boundary conditions that claimed the sequence has never been tested anywhere. The library cannot support a universal negative.
 ---
 ## Claim
 Manias follow a recurring sequence in which a new opportunity and easy credit feed a boom, euphoria makes balance sheets fragile, and a loss of confidence turns the boom into a panic.
@@ -35,7 +42,7 @@ The stages come from Kindleberger's history. Step 3 is Minsky's addition: stabil
 - Needs credit. A price boom paid for with cash can fall without a banking crisis.
 - Holds as a statement about risk, not about dates. No source in the library gives a timing rule.
 - Fails as a universal law. Many credit booms end quietly, and most price booms do not crash.
-- The stage labels are applied after the event. The sequence itself has never been tested.
+- The stage labels are applied after the event. No source in the library tests the sequence itself.
 
 ## Evidence
 - [[minsky-1986-stabilizing-unstable-economy]]: theory and policy argument from balance sheets. No formal test.

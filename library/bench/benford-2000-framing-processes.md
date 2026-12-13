@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: snow-frame-alignment
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "evidence_type review is honest: narrative, by the founders, no pooled effects. No numbers. Shares independence_group snow-frame-alignment with three other notes; they count as one source."
 ---
 ## Thesis
 Framing now stands beside resource mobilization and political opportunity as one of the three central processes used to explain how social movements form and develop. The review takes stock of what the framing literature can and cannot explain.

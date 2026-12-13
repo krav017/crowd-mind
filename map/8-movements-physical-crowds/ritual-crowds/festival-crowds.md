@@ -6,15 +6,24 @@ branch: 8
 grade: contested
 sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade]
 related: [collective-effervescence, collective-euphoria, shared-fate, social-identity-model-of-crowds, emotional-contagion-mimicry, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, sport-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   transformative experience: A self-reported sense of having been deeply changed by an event.
   moral regard: The range of people a person feels moral concern for.
   perceived emotional synchrony: The felt sense of sharing one emotion with everyone present.
   expectancy effect: A result produced by what participants or experimenters expect, not by the treatment.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all are verified: true and the three new ones passed review today. Re-fetched the abstracts of Yudkin 2022, Neville and Reicher 2011, Drury 2015, Pizarro 2022 and Helbing 2012: 1,217, 1,866 and 710; 5 years; N = 48 and 20 interviews; 50 studies and 182,738 participants; 24 July 2010 and the domino effect all match."
+    - "Grade contested stands. The festival-specific evidence is correlational, self-selected and self-reported, the one behaviour-like measure was flat, and the ledger claim collective-effervescence-bonds-ritual-crowds is contested. Durkheim is framed as history."
+    - "No retraction flags on OpenAlex. Counter-evidence fair. Four rival explanations, ten sections, usable diagnostic questions. Marketing guidance requires real testimonials. No text close to source wording."
+  fixes:
+    - "Real example: removed 'free electronic', the tunnel and ramp, and 'density rose'; none is in the Helbing note or abstract. Replaced with the video finding the abstract states."
 ---
 ## Claim
 People at music and arts festivals who sense a shared identity with the crowd report closeness to strangers, intense positive emotion and a wider circle of concern, but cause, duration and behavioural change are not established.
@@ -57,7 +66,7 @@ People at music and arts festivals who sense a shared identity with the crowd re
 - Substances and time away from work. Each can lift mood without any crowd process.
 
 ## Real example
-The Love Parade in Duisburg on 24 July 2010 was a free electronic music festival. Visitors entered and left through a shared tunnel and ramp. Density rose until people stumbled and piled up in a domino effect. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
+The Love Parade in Duisburg on 24 July 2010 was a music festival. Videos show that people stumbled and piled up in a domino effect, which the authors trace to crowd turbulence. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
 
 ## How to use it
 - Marketing: the documented product is felt connection among people who share an identity. Design for a common theme and shared moments. Promise only what attendees report.

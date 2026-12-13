@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-fetched: QJE 124(3), 1133-1170, three authors, not retracted. Lottery design and every listed finding match. No numbers claimed."
+    - "No replication with a second lottery and no retraction or published refutation found on OpenAlex. One natural experiment: supports contested at best."
 ---
 ## Thesis
 Going on the Hajj changes what pilgrims believe and do. It binds them to global Islamic practice and makes them more tolerant, including toward non-Muslims.

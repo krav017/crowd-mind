@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. A review, typed as a review. No numbers to trace."
 ---
 ## Thesis
 Secondary-market prices are not a sideshow. Managers, lenders and regulators learn from prices and act on them, so prices change the cash flows they are meant to reflect. This feedback effect is the mainstream-finance version of reflexivity.

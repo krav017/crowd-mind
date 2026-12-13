@@ -6,9 +6,9 @@ branch: 6
 grade: contested
 sources: [soros-1987-alchemy-finance, hommes-2013-reflexivity-expectations-feedback, heemeijer-2009-expectations-feedback, bond-2012-real-effects-financial-markets, delong-1990-positive-feedback-trading, brunnermeier-2004-hedge-funds-bubble, notturno-2013-soros-popper, fama-2014-two-pillars]
 related: [reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, noise-traders, limits-to-arbitrage, informational-cascades, threshold-models, positioning-and-crowding, forced-selling, meme-stocks]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   expectations feedback: A market where the realised price depends on what participants forecast the price to be.
@@ -16,6 +16,13 @@ glossary:
   negative feedback: A loop in which a higher expected price produces a lower realised price, as when it raises supply.
   almost self-fulfilling equilibrium: A state where wrong beliefs are nearly confirmed by the prices they produce.
   feedback effect: The influence of market prices on the real decisions of managers, lenders and regulators.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - Abstracts of Hommes (2013) and Bond, Edmans and Goldstein (2012) re-fetched. Both say what the card claims.
+    - Fixed an attribution. The 21 to 32 person experiment is Bao et al. (2019), which a 2013 review cannot report. Numbers confirmed in that paper's abstract.
+    - Grade contested stands. The boom-bust claim rests on one laboratory group, one model and one field episode.
 ---
 ## Claim
 Market prices do not only reflect fundamentals but also change them, so a biased belief can confirm itself for a time and then reverse.
@@ -40,7 +47,7 @@ This card applies the general [[reflexivity]] loop to prices. Steps 1 to 4 are t
 ## Evidence
 - [[soros-1987-alchemy-finance]]: the founding statement. A practitioner's book with cases and a trading diary. No formal model, no statistics.
 - [[heemeijer-2009-expectations-feedback]]: laboratory markets where the price is computed from participants' forecasts. Positive feedback made large fluctuations likely. Negative feedback did not. Effect sizes not verified.
-- [[hommes-2013-reflexivity-expectations-feedback]]: a review that restates reflexivity as expectations feedback. It reports a later experiment from the same laboratory with markets of 21 to 32 people, where large bubbles formed in six of seven markets.
+- [[hommes-2013-reflexivity-expectations-feedback]]: a review that restates reflexivity as expectations feedback. Its source note records a later experiment from the same laboratory (Bao and colleagues, 2019) with markets of 21 to 32 people, where large bubbles formed in six of seven markets.
 - [[bond-2012-real-effects-financial-markets]]: a mainstream review. Prices feed back into real decisions because decision makers learn from them. This supports the two-way link, through rational learning and not bias.
 - [[delong-1990-positive-feedback-trading]]: a model, not data. Rational speculators can profit by buying ahead of trend-followers, which destabilises prices.
 - [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the technology bubble and cut positions before the falls. One episode.

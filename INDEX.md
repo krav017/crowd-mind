@@ -186,9 +186,9 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **mania-anatomy**
 
-- [[market-reflexivity]] · Reflexivity in markets · `contested` · draft
-- [[minsky-kindleberger-anatomy]] · Minsky-Kindleberger anatomy of a mania · `contested` · draft
-- [[narrative-economics]] · Narrative economics · `contested` · draft
+- [[market-reflexivity]] · Reflexivity in markets · `contested` · verified
+- [[minsky-kindleberger-anatomy]] · Minsky-Kindleberger anatomy of a mania · `contested` · verified
+- [[narrative-economics]] · Narrative economics · `contested` · verified
 
 **microstructure**
 
@@ -199,10 +199,10 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **retail-era**
 
-- [[crypto-cycles]] · Crypto cycles · `contested` · draft
-- [[finfluencers]] · Finfluencers · `contested` · draft
-- [[meme-stocks]] · Meme stocks · `contested` · draft
-- [[trading-apps]] · Trading apps and gamification · `contested` · draft
+- [[crypto-cycles]] · Crypto cycles · `contested` · verified
+- [[finfluencers]] · Finfluencers · `contested` · verified
+- [[meme-stocks]] · Meme stocks · `contested` · verified
+- [[trading-apps]] · Trading apps and gamification · `contested` · verified
 
 **sentiment**
 
@@ -268,10 +268,10 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **mobilization**
 
-- [[collective-action-framing]] · Collective action frames · `contested` · draft
-- [[networked-protest]] · Networked protest · `contested` · draft
-- [[political-opportunity]] · Political opportunity · `contested` · draft
-- [[resource-mobilization]] · Resource mobilization · `contested` · draft
+- [[collective-action-framing]] · Collective action frames · `contested` · verified
+- [[networked-protest]] · Networked protest · `contested` · verified
+- [[political-opportunity]] · Political opportunity · `contested` · verified
+- [[resource-mobilization]] · Resource mobilization · `contested` · verified
 
 **riots**
 
@@ -280,9 +280,9 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ritual-crowds**
 
-- [[festival-crowds]] · Festival crowds · `contested` · draft
-- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · draft
-- [[sport-crowds]] · Sport crowds · `contested` · draft
+- [[festival-crowds]] · Festival crowds · `contested` · verified
+- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · verified
+- [[sport-crowds]] · Sport crowds · `contested` · verified
 
 ## By type
 

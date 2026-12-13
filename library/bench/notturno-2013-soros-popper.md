@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Soros (2013) lead essay DOI confirmed on Crossref. Conceptual paper, typed as a critique."
 ---
 ## Thesis
 Soros is right that fallibility and reflexivity matter and that mainstream economics has neglected them. He is wrong about what follows. Reflexivity is not unique to social science and does not call for a separate scientific method.

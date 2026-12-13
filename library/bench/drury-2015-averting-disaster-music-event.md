@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-social-identity-crowds
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-fetched: EJSP 45(4), 533-547, three authors, not retracted. N = 48 survey and N = 20 interviews match."
+    - "Flag for librarian: this note's independence_group is sussex-social-identity-crowds while novelli-2013-crowdedness-identification, named in the text as the same lab, carries reicher-crowd-identity. Treat both groups as one voice when grading."
 ---
 ## Thesis
 At a dangerously overcrowded music event, the crowd was part of the safety system. People who identified with the crowd expected help, trusted others and felt safe, and the crowd organised itself.

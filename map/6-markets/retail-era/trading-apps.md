@@ -6,15 +6,26 @@ branch: 6
 grade: contested
 sources: [barber-2002-online-investors, kalda-2021-smartphone-investing, chapkovski-2025-gamified-risk-taking, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, welch-2022-robinhood-crowd, barber-2008-all-that-glitters, barber-2024-resolving-paradox]
 related: [attention-driven-trading, retail-herding, meme-stocks, finfluencers, crypto-cycles, noise-traders, attention-economy, engagement-ranking, heuristics-and-biases, dual-process-thinking, feedback-loops, liquidity-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   gamification: Game-style features, such as badges, prompts and animations, added to a product that is not a game.
   digital nudge: A screen element built to push the user toward one action without removing other options.
   lottery-type asset: An asset with a low price, high volatility and a small chance of a very large gain.
   brokerage outage: A period when one broker's platform is down and its clients cannot trade.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all verified: true after this batch. Re-fetched the abstracts of Barber and Odean 2002, Kalda 2021 and Chapkovski 2025 on OpenAlex: 1,607 investors, 2% and 3% a year, 605 participants and 56% match. The -4.7% figure is in the verified note barber-2022-attention-induced-trading."
+    - "Grade contested stands: no replication, meta-analysis or large preregistered study; four of eight sources are one team; ledger claim retail-attention-herds-predict-poor-returns is contested."
+    - "No retraction flags. Welch 2022 and the Kalda versus Chapkovski disagreement are stated fairly. Four rivals, ten sections, usable diagnostics, no buy or sell instruction, no text close to a source."
+  fixes:
+    - "Evidence: 'Three notes share one research team' corrected to four (Barber 2002, 2008, 2022, 2024)."
+    - "How to use it: the sentence claiming disclosure 'reaches the users most affected' was untested; replaced with a statement that it is untested."
+    - "Evidence: one sentence added on the independent 401(k) study now summarised in the Barber 2002 note."
 ---
 ## Claim
 Trading apps that make orders effortless and show users what is moving raise trading and risk-taking, and they point many inexperienced users at the same few stocks at the same time.
@@ -35,14 +46,14 @@ Trading apps that make orders effortless and show users what is moving raise tra
 - The effect of the phone and the effect of game design are separate. Evidence for each differs.
 
 ## Evidence
-- [[barber-2002-online-investors]]: the founding result. 1,607 clients of a United States broker moved from phone to online orders in the 1990s. Before the switch they beat the market by more than 2% a year. After it they traded more and trailed by more than 3% a year.
+- [[barber-2002-online-investors]]: the founding result. 1,607 clients of a United States broker moved from phone to online orders in the 1990s. Before the switch they beat the market by more than 2% a year. After it they traded more and trailed by more than 3% a year. An independent study of 401(k) plans, summarised in that note, confirms the rise in trading but did not measure returns.
 - [[kalda-2021-smartphone-investing]]: records from two German banks. The same investor in the same month buys riskier, more lottery-like and hotter assets on a phone. The shift does not fade. Working paper.
 - [[chapkovski-2025-gamified-risk-taking]]: randomized experiment, 605 participants, virtual asset. Badges and prompts raised risk-taking. One standard deviation more financial literacy cut the effect by 56%.
 - [[barber-2022-attention-induced-trading]]: Robinhood users trade on attention more than other retail investors. Each day's most-bought stocks had an average abnormal return of -4.7% over the next 20 days.
 - [[eaton-2022-brokerage-outages]]: Robinhood outages improved market quality in stocks with high retail interest. Outages at traditional brokers had the opposite sign.
 - [[barber-2008-all-that-glitters]] and [[barber-2024-resolving-paradox]]: the attention mechanism, and the split between crowded and ordinary retail buying.
 
-No replication, meta-analysis or large preregistered study exists in the library. Three notes share one research team. Two share one holdings dataset. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested. This card is graded contested.
+No replication, meta-analysis or large preregistered study exists in the library. Four notes share one research team. Two share one holdings dataset. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested. This card is graded contested.
 
 ## Best counter-evidence
 [[welch-2022-robinhood-crowd]] used the same Robinhood holdings from mid-2018 to mid-2020. The pooled portfolio of users had good timing and good risk-adjusted performance. Users added to holdings in the March 2020 fall. Their main tilt was toward large, heavily traded stocks. So app users as a group were not a self-harming herd in that window. The harm shows only in the most crowded buys.
@@ -61,7 +72,7 @@ Robinhood platform outages, studied in two papers. During outages, trading fell 
 ## How to use it
 - Trading: treat a name at the top of an app's popularity list as a crowded-attention flag. It raises the probability of short-lived price pressure and thin liquidity. It says nothing certain about direction.
 - Marketing and product: displayed lists steer choice. Showing real popularity data concentrates demand on the listed items.
-- Sales and education: financial literacy is the measured buffer. Plain risk disclosure at the moment of the order reaches the users most affected.
+- Sales and education: financial literacy is the measured buffer. Whether teaching or disclosure at the moment of the order reduces the effect has not been tested in these sources.
 - This card describes mechanisms. It gives no instruction to buy or sell.
 
 ## How it fails or backfires

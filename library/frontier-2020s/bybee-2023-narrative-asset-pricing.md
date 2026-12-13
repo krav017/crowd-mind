@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Dataverse DOI confirmed on DataCite. No effect sizes claimed."
 ---
 ## Thesis
 The themes that fill business news can be measured and used as risk factors for stock returns. News narratives carry information about priced risk that standard firm characteristics miss.

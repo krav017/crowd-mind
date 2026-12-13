@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: snow-frame-alignment
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and first page (464; no last page on either record) match. Not retracted; no Crossref update notice."
+    - "Four processes and the fieldwork base match the abstract. evidence_type theory is honest: the cases illustrate. Critiques linked: the insider critique and the framing meta-analysis."
+  fixes:
+    - "Key findings, second bullet tracked the abstract's sentence too closely; reworded. The one short quote is now in that bullet."
 ---
 ## Thesis
 People join and stay in a movement only when their own way of reading a situation lines up with the movement's reading. The authors call this frame alignment. It links the psychology of participants to the organizational focus of resource mobilization theory.
@@ -27,12 +35,12 @@ A conceptual paper that extends Goffman's 1974 frame analysis. The empirical bas
 
 ## Key findings
 - Four alignment processes are named: frame bridging, frame amplification, frame extension and frame transformation.
-- The central premise is that some form of alignment is a necessary condition for participation, whatever its kind or intensity.
+- The paper's starting assumption: nobody takes part, at any level of commitment, without some form of alignment. The abstract calls it a "necessary condition".
 - Alignment is treated as something worked out in interaction and kept up over time, not achieved once.
 - No effect sizes: this is theory built from fieldwork.
 
 ## Replication and critique
-No retraction on the OpenAlex record. One of the four authors later listed the weaknesses of the research this paper started, in [[benford-1997-insiders-critique]]: few systematic empirical studies, description in place of testing, and a tilt toward movement elites. The "necessary condition" premise is not something illustrative cases can establish. Experimental evidence on framing in general, pooled in [[amsalem-2020-framing-meta-analysis]], finds medium effects on attitudes and negligible effects on behaviour. That gap matters here, since the paper's claim is about participation. See also [[chong-2007-framing-competitive-democracies]].
+No retraction on the OpenAlex record. One of the four authors later listed the weaknesses of the research this paper started, in [[benford-1997-insiders-critique]]: few systematic empirical studies, description in place of testing, and a tilt toward movement elites. That premise is not something illustrative cases can establish. Experimental evidence on framing in general, pooled in [[amsalem-2020-framing-meta-analysis]], finds medium effects on attitudes and negligible effects on behaviour. That gap matters here, since the paper's claim is about participation. See also [[chong-2007-framing-competitive-democracies]].
 
 ## What it changes in the map
 Founding source for the collective action frames card. It gives the vocabulary for how organizers connect a cause to what an audience already believes.

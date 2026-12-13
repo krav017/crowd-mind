@@ -6,15 +6,25 @@ branch: 8
 grade: contested
 sources: [cialdini-1976-basking-reflected-glory, sigelman-1986-birg-replication, kwon-2022-team-identification-meta-analysis, leitner-2022-ghost-games-home-advantage, card-2011-family-violence-football, ivandic-2024-football-alcohol-domestic-abuse, newson-2018-football-warriors, stott-2008-tackling-hooliganism]
 related: [social-identity-theory, identity-fusion, fandoms, collective-effervescence, elaborated-social-identity-model, policing-legitimacy, riot-escalation, normative-conformity, loss-aversion-model, crowd-crush, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   basking in reflected glory: Showing off a tie to a winning group that one did nothing to help win.
   team identification: How far a fan treats the team as part of the self.
   ghost game: A professional match played in an empty stadium during the COVID-19 restrictions.
   home advantage: The tendency of the home side to win more often than the visiting side.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes plus the two cited only in the body (edmans-2007-sports-sentiment, hillsborough-independent-panel-2012-report); all are verified: true and the three new ones passed review today. Re-fetched the abstracts of Card and Dahl 2011, Ivandic 2024, Leitner 2022 and Kwon 2022: 10% after upset losses, eight years of Greater Manchester calls, 26 studies, 0.39 over 13 studies and 0.42 over 9 studies all match. 465 fans matches the Newson note."
+    - "Grade contested stands. Each link rests on one study, one lab or one narrative review; the only replication on file (Sigelman) is a failed conceptual one; Card and Dahl is directly challenged by Ivandic; the ledger claims collective-effervescence-bonds-ritual-crowds and indiscriminate-policing-escalates-crowd-conflict are contested."
+    - "No retraction flags on OpenAlex. Counter-evidence is stated fairly, including the conflict of interest at Euro 2004. Five rival explanations, ten sections, usable diagnostic questions. The market line describes a mechanism and gives no instruction. No text close to source wording."
+  fixes:
+    - "Real example: removed 'under the same rules' and 'same teams'; no opened page supports them."
+    - "Boundary conditions: 'Disorder needs' softened to 'is more likely with'; the cited studies are correlational."
 ---
 ## Claim
 A sport crowd is a recurring ritual crowd in which fans treat the team's result as their own, and that shared identity shapes display, spending, the match and behaviour after it, though each link rests on thin or disputed evidence.
@@ -32,7 +42,7 @@ A sport crowd is a recurring ritual crowd in which fans treat the team's result 
 - Display after wins is shown in sport. It is not shown elsewhere.
 - Effects scale with how strongly the fan identifies. Casual viewers show less.
 - The crowd's effect on results varies by country.
-- Disorder needs a rival, a sense of standing threat, or policing that treats all fans as dangerous.
+- Disorder is more likely with a rival, a sense of standing threat, or policing that treats all fans as dangerous.
 
 ## Evidence
 - [[cialdini-1976-basking-reflected-glory]]: three field studies of university students. More students wore school clothing after a win. They said "we" more about wins. No effect sizes were read.
@@ -57,7 +67,7 @@ A sport crowd is a recurring ritual crowd in which fans treat the team's result 
 - Predisposition. A violent minority brings its intent along.
 
 ## Real example
-In 2020 professional football resumed in empty stadiums. The same teams played in the same grounds under the same rules, without supporters. A review of 26 studies found that the home side's edge weakened and referee bias toward the home team fell. See [[leitner-2022-ghost-games-home-advantage]]. Its note records later work showing the drop varied by country.
+In 2020 professional football resumed in empty stadiums. The same leagues played in the same grounds, without supporters. A review of 26 studies found that the home side's edge weakened and referee bias toward the home team fell. See [[leitner-2022-ghost-games-home-advantage]]. Its note records later work showing the drop varied by country.
 
 ## How to use it
 - Marketing: stronger team identification goes with higher intention to attend and to buy licensed goods. Measure identification before forecasting demand. Treat intentions as an upper bound on sales.

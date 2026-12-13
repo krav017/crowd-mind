@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Abstract re-fetched on EconPapers (the verified_via URL): 28%, 2.6%, 16%, 56%, -2.3% and 1.2% all match. DOI, title and four authors confirmed on Crossref. OpenAlex holds no abstract and no journal version. Working-paper status is stated in the note; treat as unreviewed evidence."
 ---
 ## Thesis
 Most financial influencers give advice that loses money, and the worst ones have the largest audiences. Popularity selects against skill.

@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "evidence_type theory is honest: the abstract describes concepts and propositions, no data. No numbers in the note. Main critique (Piven and Cloward 1991) is linked. Wording is not close to the abstract."
 ---
 ## Thesis
 Grievances are common and fairly constant, so they cannot explain when movements rise and fall. What varies is the supply of resources and the organizations that collect and spend them. Movements should be studied like an industry of competing organizations, not as an outburst of frustrated individuals.

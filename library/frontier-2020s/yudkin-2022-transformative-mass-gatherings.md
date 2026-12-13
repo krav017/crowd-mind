@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-fetched: Nature Communications 13(1), 2600, six authors, not retracted. n = 600, 1,217, 1,866, 710; 6 field and 22 online studies; 5 years: all match."
+    - "Fix: reworded the generosity finding, which sat close to the abstract's phrasing."
+    - "Correlational field surveys with self-selected attendance; primary-study is honest. Preregistration not claimed."
 ---
 ## Thesis
 Secular multi-day festivals often leave people feeling changed. That feeling goes with a wider circle of moral concern, and the link is still visible six months later.
@@ -29,7 +36,7 @@ Field surveys at secular multi-day mass gatherings in the United States and Unit
 - Self-reported transformative experiences were common and increased with time on site.
 - They were marked by feeling connected to everyone and seeing others differently.
 - Moral regard widened with each day on site, partly mediated by transformative experience and connectedness.
-- Generosity was high at every site but did not change over time.
+- Generosity was high at every site and stayed flat across days on site.
 - Afterwards and at six months, transformative experience still predicted generosity directly and moral expansion indirectly.
 
 ## Replication and critique

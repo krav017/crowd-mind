@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. A survey, typed as a review. Five characteristics is in the abstract."
 ---
 ## Thesis
 Narrative economics lacks a foundation. Research that counts narratives has grown fast, yet the field has no theory and no agreed definition of an economic narrative. Much of what is measured is topics, not narratives.

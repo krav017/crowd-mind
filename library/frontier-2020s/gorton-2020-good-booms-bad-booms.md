@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Every finding is in the abstract. No numbers to trace."
 ---
 ## Thesis
 Credit booms are common, and only some end in a crisis. What separates a bad boom from a good one is the path of productivity, not the presence of a boom. This is a rational, information-based account that needs no mania.

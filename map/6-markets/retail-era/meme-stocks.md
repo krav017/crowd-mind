@@ -4,17 +4,26 @@ type: model-card
 title: Meme stocks
 branch: 6
 grade: contested
-sources: [pedersen-2022-game-on, lucchini-2022-reddit-committed-minorities, bradley-2024-wallstreetbets-research, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, cookson-2023-echo-chambers, welch-2022-robinhood-crowd, aliber-2023-manias-panics-crashes]
+sources: [pedersen-2022-game-on, lucchini-2022-reddit-committed-minorities, bradley-2024-wallstreetbets-research, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, cookson-2023-echo-chambers, welch-2022-robinhood-crowd, aliber-2023-manias-panics-crashes, bakshy-2011-everyones-influencer]
 related: [short-squeezes, committed-minorities, retail-herding, attention-driven-trading, trading-apps, finfluencers, social-identity-theory, shared-fate, echo-chambers, limits-to-arbitrage, minsky-kindleberger-anatomy, informational-cascades, positioning-and-crowding, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   meme stock: A stock whose price and volume are driven for a time by coordinated attention in online communities.
   due diligence post: A forum post that presents research and a recommendation on one stock.
   fanatic investor: In Pedersen's model, an investor with a fixed view who does not update on others' views.
   naive investor: In Pedersen's model, an investor who forms beliefs by averaging the views of the people followed.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all source notes; all verified: true after this batch. Re-fetched the abstracts of Lucchini 2022, Bradley 2024 and Pedersen 2022 on OpenAlex: timing order, network centrality, growing identity, the loss of predictive power after the squeeze and the model outputs all match. Five-times figure matches the Cookson abstract; -4.7% is in a verified note."
+    - "Grade contested stands: one theory paper, one single-event observational study, one archival study; none is a replication; the three related ledger claims are contested."
+    - "No retraction flags. Counter-evidence and four rivals are fair, including that posts are not trades. Ten sections, usable diagnostics. Fabricated grassroots support is named as fraud and out of scope. No buy or sell instruction."
+  fixes:
+    - "How it fails: the claim about single influencers had no citation; linked to bakshy-2011-everyones-influencer (verified) and added it to sources."
 ---
 ## Claim
 A meme stock is a price surge produced when a committed core in an online community holds a fixed view, the network spreads that view to many small buyers, and a shared identity keeps them holding against the price signal.
@@ -66,7 +75,7 @@ GameStop, January 2021. Commitment on Reddit's Wallstreetbets rose first. The pr
 ## How it fails or backfires
 - The forum's fame destroys its information. The signal that drew people in stops working once they arrive.
 - Identity keeps late buyers holding through the fall. The loyal lose most.
-- Picking the next meme stock from one loud account fails. Single influencers are unreliable triggers.
+- Picking the next meme stock from one loud account fails. Single influencers are unreliable triggers ([[bakshy-2011-everyones-influencer]], a result from outside finance).
 
 ## Diagnostic questions
 1. Did posting commitment rise before the price, or after it?

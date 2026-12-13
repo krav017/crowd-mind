@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched: Management Review Quarterly 73(2), 605-633, four authors, typed review, not retracted. 26 primary studies and the two routes match the abstract."
+    - "Hill and Van Yperen 2021 (1,000,000 randomised samples, points decline significant only in Germany) and Wang and Qin 2023 (28 articles, varies by country) abstracts opened; both described accurately."
+    - "Narrative systematic review, not a meta-analysis: it cannot serve as the pooled source a solid grade needs."
 ---
 ## Thesis
 Empty stadiums during the pandemic were the first worldwide test of what a sport crowd does to a match. Taking the crowd away weakened the home side's edge.

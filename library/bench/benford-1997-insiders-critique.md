@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: snow-frame-alignment
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "Seven shortcomings match the abstract's list. evidence_type critique is honest; the note says it is self-criticism, not an outside audit. 138 experiments in the cross-reference matches the verified Amsalem note."
+  fixes:
+    - "Key findings list repeated the abstract's seven terms in the abstract's order and wording; restated in plain words."
 ---
 ## Thesis
 After a decade of growth, research on movement framing had never been assessed critically. One of its founders does so. He holds that the perspective has added real value and that its body of work has serious, fixable flaws.
@@ -27,13 +35,13 @@ A critical review of the framing literature, with proposed remedies illustrated 
 
 ## Key findings
 The abstract lists seven shortcomings of the literature:
-- neglect of systematic empirical studies;
-- descriptive bias, meaning lists of frames in place of tests;
-- static tendencies, treating frames as fixed things;
-- reification;
-- reductionism;
-- elite bias, a focus on what leaders say;
-- monolithic tendencies, treating a movement's framing as one voice.
+- too few systematic empirical studies;
+- description in place of testing: lists of frames;
+- frames treated as fixed, not as changing;
+- frames treated as things that act by themselves (reification);
+- complex processes reduced to one level of explanation;
+- a focus on what leaders say (elite bias);
+- a movement's framing treated as one voice.
 The author says the special section's papers help join structural and cultural approaches. No numbers: this is a critique.
 
 ## Replication and critique

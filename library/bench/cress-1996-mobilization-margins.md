@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: snow-frame-alignment
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and first page (1089; no last page on either record) match. Not retracted; no Crossref update notice."
+    - "15 organizations, eight U.S. cities, three configurations, benefactor support without moderated tactics: all match the abstract. evidence_type primary-study is honest. The small-N and single-team limits are stated. No replication or critique found on OpenAlex."
 ---
 ## Thesis
 Resource mobilization theory assumed for twenty years that resources decide the fate of movement organizations, yet few studies had checked. This study checks it on organizations of very poor people, where resources are scarcest.

@@ -6,15 +6,22 @@ branch: 6
 grade: contested
 sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news]
 related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, attention-driven-trading, virality-drivers, structural-virality, simple-versus-complex-contagion, framing-effects, agenda-setting, collective-action-framing, finfluencers, meme-stocks, crypto-cycles, misinformation-spread]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
   topic: A cluster of words that appear together in text. It shows what is discussed, not what people conclude.
   new-era story: A story that says old valuation rules no longer apply because the world has changed.
   reverse causality: The case where prices move first and the story spreads because of the price move.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - Abstracts of Andre et al. (2026) and Bybee, Kelly and Su (2023) re-fetched. Sample sizes and findings match.
+    - Grade contested stands. Each supporting link rests on one primary study without independent replication, and the contagion claim is untested.
+    - No fixes needed.
 ---
 ## Claim
 Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.

@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "43 cities, six months in 1968, 120 incidents, curvilinear fit for incidence and intensity: all match the abstract. No effect size in the abstract and none in the note. Critiques linked: Meyer 2004 and Chenoweth and Ulfelder 2017. Goodwin and Jasper 1999 has no note yet."
 ---
 ## Thesis
 How open a city's political system is to its residents shapes how much they protest. Protest is not most common where government is fully closed or fully open. It peaks where the system mixes open and closed features.

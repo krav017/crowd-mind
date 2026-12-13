@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-fetched: Contemporary Social Science 6(3), 377-396, two authors, not retracted. Three studies, two interview sets and one festival questionnaire, match. No numbers claimed."
+    - "Same network as the Magh Mela and Sussex papers; the note says so. Not independent of them for grading."
 ---
 ## Thesis
 The joy of a crowd comes from sensing that the people around you share your identity. That sense changes how strangers treat each other, and the changed relations produce the emotion. It is the opposite of the classic claim that crowd emotion comes from losing identity.

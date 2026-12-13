@@ -4,15 +4,26 @@ type: model-card
 title: Political opportunity
 branch: 8
 grade: contested
-sources: [eisinger-1973-conditions-protest, chenoweth-2017-structural-conditions, meyer-2004-protest-opportunities, mccarthy-1977-resource-mobilization, chenoweth-2011-why-civil-resistance-works, kuran-1991-now-out-of-never]
+sources: [eisinger-1973-conditions-protest, chenoweth-2017-structural-conditions, meyer-2004-protest-opportunities, chenoweth-2011-why-civil-resistance-works, kuran-1991-now-out-of-never]
 related: [resource-mobilization, collective-action-framing, networked-protest, preference-falsification, threshold-models, informational-cascades, policing-legitimacy, riot-escalation, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   political opportunity structure: The features of a political system that make protest more or less likely to be tolerated and to succeed.
   inverted-U relation: A pattern in which protest is highest at middle levels of openness and lower at both extremes.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened the cited source notes; each is verified: true and status verified. Re-fetched the abstracts of Eisinger 1973, Chenoweth and Ulfelder 2017 and Meyer 2004. Numbers match: 43 cities, 120 incidents, six months in 1968, campaigns from 1900 to 2006."
+    - "Grade contested stands. One 1973 city comparison and one forecasting study, neither replicated; the insider review reports mixed tests. No ledger claim covers the model."
+    - "No retraction flags. Counter-evidence is stated fairly, including the mixed 2011-2012 forecasts and concept stretching. Five rival explanations, ten sections, usable diagnostic questions. No text close to source wording. No price view."
+    - "Open item for the librarian: Goodwin and Jasper 1999 (Sociological Forum 14(1), 27-54), the main outside critique, still has no note; the card makes the stretching point without it."
+  fixes:
+    - "Removed mccarthy-1977-resource-mobilization from sources: the body never cites it."
+    - "How it fails: 'concessions end mobilization faster than repression' was a comparative claim with no source; softened."
 ---
 ## Claim
 
@@ -74,7 +85,7 @@ Eastern Europe, 1989. Regimes that had looked invincible faced open mass opposit
 - Hindsight labelling: calling any pre-protest condition an opening.
 - Misread signals: organizers see an opening that is not there and meet repression.
 - Country-year proxies hide local conditions.
-- Concessions can end mobilization faster than repression does.
+- Concessions can end mobilization as surely as repression can.
 
 ## Diagnostic questions
 

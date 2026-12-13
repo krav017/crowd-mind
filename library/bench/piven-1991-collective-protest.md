@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Article record re-fetched on OpenAlex and Crossref: IJPCS 4(4), 435-458, 1991; no abstract on either record. The 1995 reprint chapter (DOI 10.1007/978-1-349-23747-0_8, pages 137-167) was re-fetched and its abstract supports the Thesis and the first two findings. Not retracted."
+    - "The note states plainly that the summary rests on the reprint abstract and that the rest of the essay is not verified. One quoted word. evidence_type critique is honest."
 ---
 ## Thesis
 Resource mobilization writers were right to reject the old picture of protest as a mindless eruption. They then overcorrected. By stressing how much protest resembles ordinary organized life, they play down what makes it different: it breaks rules. In the authors' word, they "normalize" protest.

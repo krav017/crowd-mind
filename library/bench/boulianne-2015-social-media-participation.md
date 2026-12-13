@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: boulianne-meta
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
+    - "36 studies, more than 80% positive, half significant, weaker in panel data, minimal impact on campaign participation: all match the abstract. evidence_type meta-analysis follows the abstract's label; the note says it counts signs and significance. Same author as the 2020 synthesis: one source for grading."
 ---
 ## Thesis
 After the Arab Spring and the Obama campaigns, many assumed social media transform political participation. The pooled research shows a positive relationship, but not clear proof that it is causal or large.

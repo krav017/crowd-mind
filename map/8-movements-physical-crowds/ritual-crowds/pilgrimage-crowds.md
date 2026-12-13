@@ -6,15 +6,25 @@ branch: 8
 grade: contested
 sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms]
 related: [collective-effervescence, social-identity-theory, self-categorization-theory, ingroup-and-outgroup, shared-fate, identity-fusion, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, festival-crowds, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   pilgrimage crowd: A mass gathering of people who travel to a sacred site for a shared rite.
   communitas: Victor Turner's term for a spontaneous unity among pilgrims that suspends rank and status.
   visa lottery design: A natural experiment that compares applicants who won a random draw with those who lost.
   reported safety: How safe a person says they feel, as distinct from measured physical risk.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all are verified: true and the three new ones passed review today. Re-fetched the abstracts of Clingingsmith 2009, Tewari 2012 and Alnabulsi 2014: the lottery design and findings, 416 pilgrims and 127 controls one month before and after, and 1,194 pilgrims in 2012 all match. 12 January 2006 matches the Helbing 2007 note."
+    - "Grade contested stands. One natural experiment without a second lottery, one field project counted once, one cross-sectional survey from a connected lab; the ledger claim collective-effervescence-bonds-ritual-crowds is contested. Durkheim and Turner are framed as history."
+    - "No retraction flags on OpenAlex. Counter-evidence fair, and the card admits the Eade and Sallnow book was not opened. Five rival explanations, ten sections, usable diagnostic questions. No text close to source wording."
+  fixes:
+    - "How to use it: the forecasting line said not to expect tolerance toward groups never met; the Hajj abstract reports more belief in harmony across religions, so the line was unfair to the cited source. Reworded to low confidence on one study."
+    - "Real example: removed 'on a riverbank' and changed 'comparable villagers' to 'people who did not attend'; neither detail is in an opened page."
 ---
 ## Claim
 Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious identity, reported well-being and goodwill toward fellow pilgrims, but the best evidence is one natural experiment and one field project, and the same crowds hold rival groups and fatal densities.
@@ -59,13 +69,13 @@ Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious ide
 - Expectancy. Pilgrims expect to return changed and say so.
 
 ## Real example
-The Magh Mela in north India is a month-long Hindu gathering on a riverbank. Conditions are crowded and hard. Researchers measured pilgrims and comparable villagers before and after one festival. Pilgrims came back reporting better well-being and stronger Hindu identity. The comparison group did not.
+The Magh Mela in north India is a month-long Hindu gathering. Conditions are crowded and hard. Researchers measured pilgrims and people who did not attend, before and after one festival. Pilgrims came back reporting better well-being and stronger Hindu identity. The comparison group did not.
 
 ## How to use it
 - Crowd management: reported safety depends on identification and on seeing others as supportive. Communicate to pilgrims as one group. Still set limits by measured density and flow. See [[crowd-safety-engineering]].
 - Public health: count well-being gains next to disease and crush risks.
 - Marketing: effortful shared journeys with a real common purpose go with attachment. Do not stage unity that is not there.
-- Forecasting: expect stronger practice after return, not tolerance toward groups never met.
+- Forecasting: expect stronger practice after return. Gains in tolerance rest on one lottery study, so forecast them with low confidence.
 
 ## How it fails or backfires
 - Felt safety can delay the response to real danger. See [[crowd-crush]] and [[crowd-density-and-flow]].

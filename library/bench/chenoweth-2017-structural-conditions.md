@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: chenoweth-navco
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on Crossref and OpenAlex. Authors, title, JCR 61(2), 298-324 match. Crossref: online 2016-07-09, print 2017-02; OpenAlex lists 2016. Not retracted; no update notice."
+    - "Opportunity model best in and out of sample, some power for grievance and resource models, mixed 2011-2012 forecasts, agency over structure: all match the abstract. No scores or sample sizes in the abstract and none in the note. evidence_type primary-study is honest."
 ---
 ## Thesis
 Four families of structural theory claim to explain when mass nonviolent uprisings begin: grievance, modernization, resource mobilization and political opportunity. The paper asks which of them actually predicts onsets, in data the models have not seen.

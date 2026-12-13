@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex abstract and Crossref record re-fetched: Journal of Public Economics 230, article 105031, print date February 2024, four authors, not retracted. Eight years, two-hour fall, peak about ten hours after, early games, alcohol, null for unexpected results: all match."
+    - "Kirby 2013 abstract opened; the note's description of it is accurate."
+    - "One police force area; primary-study is the honest type."
 ---
 ## Thesis
 Football matches shift when domestic abuse happens during the day. Where they add to the total, the route is drinking, not the shock of the result.

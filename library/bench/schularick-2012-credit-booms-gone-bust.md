@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - Record and abstract re-fetched on OpenAlex and Crossref. 14 countries and 1870 to 2008 are in the abstract.
+    - Added the crisis-dating critique (Bordo and Meissner 2016; Baron, Verner and Xiong 2020), both opened via OpenAlex.
+    - Removed "advanced economies" and "historians'", which the abstract does not state.
 ---
 ## Thesis
 Financial crises are not random accidents. They tend to follow periods of fast credit growth, as Minsky and Kindleberger argued. Policymakers who watch money and ignore credit miss the main warning sign.
@@ -35,7 +42,8 @@ The authors built a new long-run dataset of money, credit and macroeconomic indi
 - No retraction (OpenAlex record).
 - [[greenwood-2022-predictable-financial-crises]] confirms and sharpens the result with post-war data: credit growth plus asset-price growth gives a much higher crisis probability than either calm baseline.
 - [[gorton-2020-good-booms-bad-booms]] is the main qualifier: many credit booms end without a crisis, so credit growth alone gives false alarms.
-- The sample covers 14 advanced economies. Crises are rare events, and crisis dates rest on historians' judgment.
+- Crisis dating is disputed. The abstract of Bordo and Meissner (2016, NBER working paper, DOI 10.3386/w22059, opened via OpenAlex) says the leading crisis data sets differ. Baron, Verner and Xiong (2020, DOI 10.1093/qje/qjaa034, abstract opened via OpenAlex) built a separate chronology from bank equity falls in 46 countries from 1870 to 2016 and report that panics tend to follow large bank equity losses. On that reading the panic is a result of earlier losses, not their cause.
+- The sample covers 14 countries; the abstract does not describe them further. Crises are rare events, and crisis dates rest on judgment.
 
 ## What it changes in the map
 It gives the Minsky-Kindleberger sequence a testable core: credit expansion comes before the crash. It turns a narrative of displacement, boom and panic into a measurable lead indicator. It says nothing about timing within the boom.

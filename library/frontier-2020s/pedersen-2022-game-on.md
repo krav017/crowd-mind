@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
 ---
 ## Thesis
 Prices can be driven by who listens to whom. A formal model puts a social network inside an asset market and derives bubbles, volume bursts, momentum and reversal from it.

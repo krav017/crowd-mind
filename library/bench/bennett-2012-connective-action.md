@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice. OpenAlex marks it open access."
+    - "evidence_type theory is honest: a typology from cases. No numbers. Main limit (Tufekci 2017) and the Boulianne syntheses are linked. Wording is not close to the abstract."
 ---
 ## Thesis
 Large protests of the early 2010s, such as the Arab Spring, the indignados in Spain and Occupy Wall Street, do not all run on the classic logic of collective action. Some run on a second logic, which the authors call connective action: people share personalized content across media networks, and the communication itself does the organizing.

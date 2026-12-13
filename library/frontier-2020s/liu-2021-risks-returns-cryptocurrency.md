@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: liu-tsyvinski-crypto
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  fixes:
+    - "Replaced the unopened Grobys and Sapkota mention with its result from the abstract I opened (no significant momentum payoffs, 143 coins, 2014-2018) and added the Grobys and Shahzad 2025 critique."
 ---
 ## Thesis
 Cryptocurrency returns follow their own drivers. Momentum and investor attention inside the crypto market predict returns; production costs do not.
@@ -34,7 +41,7 @@ Empirical asset-pricing study of cryptocurrency returns. The authors build netwo
 The abstract reports no coefficients or sample dates; none are recorded here.
 
 ## Replication and critique
-No retraction (OpenAlex). The sample is short and covers a market that rose enormously, so predictors fitted to it may not survive later cycles. Predictability on paper ignores trading costs and exchange failures. Independent checks on crypto momentum exist: a 2019 Economics Letters paper by Grobys and Sapkota tested momentum across coins (record seen on Crossref, abstract not opened, so its result is not stated here). The same authors with Wu extended the work to cross-sectional factors in The Journal of Finance in 2022 (record seen on Crossref). [[griffin-2020-bitcoin-untethered]] offers a rival driver: price support by stablecoin issuance. [[kogan-2024-cryptos-different]] supplies the retail behavior that could produce momentum.
+No retraction (OpenAlex). The sample is short and covers a market that rose enormously, so predictors fitted to it may not survive later cycles. Predictability on paper ignores trading costs and exchange failures. Skeptic addition: independent checks on crypto momentum do not agree with it. Grobys and Sapkota (Economics Letters 180, 2019, DOI 10.1016/j.econlet.2019.03.028; abstract opened at https://api.openalex.org/works/doi:10.1016/j.econlet.2019.03.028) took 143 cryptocurrencies over 2014 to 2018 and found no significant momentum payoffs. Their test ranks coins against each other; the momentum here is each coin against its own past, so the two results are not a direct contradiction. Grobys and Shahzad (International Journal of Finance and Economics, 2025, DOI 10.1002/ijfe.70036; abstract opened via an OpenAlex title search) argue that the variance of crypto momentum strategies is so heavy-tailed that the measured premium may not be realisable. Neither paper has a note yet. The same authors with Wu extended the work to cross-sectional factors in The Journal of Finance in 2022 (record seen on Crossref). [[griffin-2020-bitcoin-untethered]] offers a rival driver: price support by stablecoin issuance. [[kogan-2024-cryptos-different]] supplies the retail behavior that could produce momentum.
 
 ## What it changes in the map
 It is the founding empirical statement of the crypto feedback loop: adoption, attention and past returns feed future returns. That is the engine a cycle card needs. It states regularities in past data. It is not a trading rule.

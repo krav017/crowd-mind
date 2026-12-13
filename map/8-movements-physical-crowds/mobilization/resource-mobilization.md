@@ -6,14 +6,23 @@ branch: 8
 grade: contested
 sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass]
 related: [political-opportunity, collective-action-framing, networked-protest, critical-mass, threshold-models, social-identity-theory, hoffer-true-believer, arendt-mass-atomization, riot-escalation, moral-outrage]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   social movement organization: A formal group that collects and spends money, labour and contacts in pursuit of a movement's goal.
   social movement industry: All the organizations that pursue the same broad goal and compete for the same supporters.
   benefactor: An outside organization that gives a movement group money, space or staff.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true and status verified after this batch. Re-fetched the abstracts of McCarthy and Zald 1977, Cress and Snow 1996, McAdam 1986 and Chenoweth and Ulfelder 2017. Numbers match: 15 organizations in 8 cities, 720 and 241 applicants, 182 and 1,235 effects."
+    - "Grade contested stands. The founding source is theory, the field test is one small-N study, and the two meta-analyses share an author and measure efficacy beliefs, not organizational resources. No ledger claim covers the model. The 1977 essay is framed as a founding essay with no data."
+    - "No retraction flags on OpenAlex or Crossref. Counter-evidence (Chenoweth and Ulfelder, the injustice effect, Piven and Cloward) is stated fairly. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. The markets line gives no price view."
+  fixes:
+    - "Real example: 'did not separate' overstated McAdam's abstract, which says participants were distinguished primarily by structural factors; softened."
 ---
 ## Claim
 
@@ -63,7 +72,7 @@ No replication, meta-analysis or preregistered test of the organizational claim 
 
 ## Real example
 
-Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Agreement with the cause led people to apply. It did not separate those who went from those who withdrew. Those who went had more memberships, more past activism and more ties to other volunteers. Networks and organizations turned sympathy into bodies on the ground.
+Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Agreement with the cause disposed people to apply. It was not what mainly separated those who went from those who withdrew. Those who went had more memberships, more past activism and more ties to other volunteers. Networks and organizations turned sympathy into bodies on the ground.
 
 ## How to use it
 
