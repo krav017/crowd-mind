@@ -38,7 +38,7 @@ In confined standing crowds at venues other than Pamplona, slow collective oscil
 - Oscillation shows up often in crowds that end without incident. False alarms would make it unusable.
 - Injuries occur in dense crowds with no measurable oscillation beforehand.
 - The first known case already cuts against it: the Pamplona crowd oscillated in four years with no incident ([[gu-2025-collective-oscillations]]). Pamplona is excluded from the hypothesis because it is the source of the detector, not because it fits.
-- A 2026 simulation of the Itaewon corridor found that density and pressure warnings lose value inside the narrow section, where most cells are already dangerous at incident loading (doi 10.1016/j.dibe.2026.101052, abstract read on OpenAlex; no source note). If oscillation behaves the same way, warning must come from the approaches, not the bottleneck.
+- A 2026 simulation of the Itaewon corridor found that density and pressure warnings lose value inside the narrow section, where about three-quarters of corridor cells are already dangerous at incident loading ([[kim-2026-itaewon-early-warning-index]], section Key findings). It is an after-the-fact simulation of one event and did not test oscillation onset. If oscillation behaves the same way, warning must come from the approaches, not the bottleneck.
 
 ## Proposed test
 
