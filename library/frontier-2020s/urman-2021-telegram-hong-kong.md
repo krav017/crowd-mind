@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex and Crossref. Title, three authors, year, PLoS ONE 16(10), e0256675 match. OpenAlex: not retracted, open access. Crossref lists no correction or retraction."
+    - "Cohesive network, content on future actions and on-site information, a different dominant actor each month, 2014 leaders less prominent than local communities, and the cooldown after the National Security Law in July 2020 are all in the abstract. The note adds honest limits (public channels only, leaders could act off-platform) and marks them as its own. No numbers. evidence_type primary-study is right. Wording is not close to the abstract."
 ---
 ## Thesis
 Telegram was a working tool of the 2019 Hong Kong protests. Its channel network spread protest information efficiently and had no fixed centre.

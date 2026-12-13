@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Report page re-fetched by the skeptic (HTTP 200); it lists 16 chapters and four volumes. Chapter 1, Chapter 4 and Chapter 16 PDFs downloaded from that page and read as text."
+    - "Every number was found: 1.03 million and 240 000 for 9 June (para 4.18); suspension on 15 June (4.27); two million and 338 000 for 16 June (4.28); withdrawal announced 4 September (4.104); 7 613 arrests to end February 2020 (4.15, 16.26); over 590 officers injured, 19 live rounds in 12 instances (4.279, 16.24); 542 reportable and 1 099 notifiable complaints to 29 February 2020 (4.15, 16.37); 52 recommendations (16.32). No investigatory powers and no powers of compulsion are in paras 1.17 and 1.18, as is the thanks to the expert panel. The conclusion's wording on room for improvement and on online criticism is in 16.4."
+    - "The note keeps the withdrawal of the expert panel as not verified. Correct: no opened page supports it. evidence_type report is right. Wording is the note's own."
+    - "Request to librarian: Chapter 4 also records the death of a protester on 15 June (4.27), that the 16 June march was called in his memory, and that the five demands, including one on the police shooting of 12 June, first appeared in writing on 16 June (4.28). The Hong Kong case needs these."
 ---
 ## Thesis
 Hong Kong's police watchdog reviews the 2019 protests and the police response. It concludes that police acted from a need to enforce the law against escalating violence, that their handling left room for improvement, and that much online criticism of them had little factual basis.

@@ -14,10 +14,17 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex and Crossref. Title, six authors, year, journal, volume 14, issue 4, pages 814-835 match. OpenAlex: not retracted, not open access, so paywalled is right. Crossref carries no update notice."
+    - "The agitator claim and its rejection, three phases, spread after dispersal tactics, police inaction and illegitimacy, primary interviews plus secondary surveys, and identity change and empowerment are all in the abstract. No numbers. Wording is not close to the abstract."
+    - "The Purbrick commentary was confirmed on Crossref: DOI 10.1093/police/paaa074, same volume and issue, pages 836-839. Its content is unread, as the note says. The independence_group flag is right: this paper cannot count as independent confirmation of the 1996 and 1998 case studies."
 ---
 ## Thesis
 Powerful actors said paramilitary policing was needed because agitators were stirring up the Hong Kong protests. The authors reject that. They argue the protests radicalized through the interaction between crowds and police.

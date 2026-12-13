@@ -14,13 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hk-onsite-survey-team
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched by the skeptic on OpenAlex and Crossref. Title, four authors, year, journal, volume 251, pages 629-659 match. OpenAlex: not retracted, open access. Crossref carries no update notice."
+    - "Dormant networks after 2014, activation by threat, emotional ties amplified by digital communication, bursts of mobilization and the four examined features are in the abstract. No numbers. evidence_type primary-study is right. Wording is not close to the abstract."
+    - "The sentence on the official study was checked against IPCC Chapter 16, para 16.17, which says the protests were driven by a message of hatred against police repeated on the internet."
+  fixes:
+    - "Two statements went past the abstract: 'not by leaders' in the Thesis, and 'threat and emotion, more than opportunity or resources, drove mass turnout'. The abstract says the movement lacked opportunities and organizational resources and that threats and emotions are analysed. Both reworded."
 ---
 ## Thesis
-The 2019-2020 Hong Kong protests drew huge and lasting participation without visible political openings or strong organizations. The authors call this total mobilization from below and explain it by networks and emotions, not by leaders.
+The 2019-2020 Hong Kong protests drew huge and lasting participation without visible political openings or strong organizations. The authors call this total mobilization from below and explain it by reactivated networks, threat and emotional ties.
 
 ## Method
 The authors combine their own on-site protest surveys with online datasets. They describe four features of the movement: its scale, its mobilizing structure, its use of alternative spaces, and its group solidarity. Survey counts and sample sizes are not in the abstract and are not verified here.
@@ -30,7 +39,7 @@ All from the abstract opened on OpenAlex.
 - Civil society networks that went quiet after the 2014 Umbrella Movement were reactivated by a threat: the extradition bill and a sense of institutional decay.
 - Emotional bonds formed in clashes and in mutual help, and digital communication amplified them.
 - Mobilization came in bursts. The authors tie these to network building done earlier in a hostile setting, meeting a critical moment.
-- Threat and emotion, more than opportunity or resources, drove mass turnout.
+- The movement lacked visible political opportunities and organizational resources, yet turnout was massive. The authors analyse threat and emotion as the drivers. The abstract does not rank the factors.
 - The abstract gives no numbers.
 
 ## Replication and critique

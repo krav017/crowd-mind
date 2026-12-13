@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched by the skeptic on Crossref and OpenAlex. Title, author list, year, journal, volume 69, issue 5, pages 869-892 match. OpenAlex: not retracted, open access. Crossref carries no update notice. One author appears as Soulié on Crossref and Soulié-Caraguel on OpenAlex; the Crossref form is kept."
+    - "Survey dates (November 2018 to March 2019), class fractions, first-timers beside experienced activists and variation by place and time are in the abstract. No numbers in the note. evidence_type primary-study is right. Wording is not close to the abstract."
+  fixes:
+    - "Replication and critique said the authors treat sampling as the main weakness and described an early press picture of a far-right or apolitical crowd. Neither is in the opened abstract. The first is now marked as the reviewer's point; the second is removed."
 ---
 ## Thesis
 The people on the roundabouts and in the Saturday marches were not one type. The movement drew on parts of the working and middle classes and mixed political beginners with seasoned activists. Who you met depended on where and when you looked.
@@ -33,7 +41,7 @@ All from the abstract opened on Crossref.
 - The abstract gives no percentages.
 
 ## Replication and critique
-OpenAlex shows no retraction. The authors themselves treat sampling as the main weakness: there is no list of participants to sample from, and interviewers reach those willing to talk. The finding that profiles vary by place and time cuts against any single portrait of the movement, including the early press picture of a uniform far-right or apolitical crowd. The area-level study [[boyer-2020-origins-gilets-jaunes]] is independent and uses different data.
+OpenAlex shows no retraction. The abstract names the method difficulties of questionnaire surveys in social movements as one of its three topics; which difficulties is not in the abstract. Reviewer's point, not the authors': there is no list of participants to sample from, and interviewers reach those willing to talk. The finding that profiles vary by place and time cuts against any single portrait of the movement. The area-level study [[boyer-2020-origins-gilets-jaunes]] is independent and uses different data.
 
 ## What it changes in the map
 It is the main on-site evidence on who took part. It warns the analyst that a claim about the composition of the Gilets jaunes needs a date and a place attached.

@@ -59,7 +59,7 @@
 | [[tahrir-square-2011]] | Egyptian uprising, Tahrir Square, 2011 | 2011-01-25 | [[threshold-models]], [[preference-falsification]], [[networked-protest]], [[riot-escalation]], [[political-opportunity]] | verified |
 | [[occupy-wall-street-2011]] | Occupy Wall Street, 2011 | 2011-09-17 | [[networked-protest]], [[homophily]], [[resource-mobilization]], [[collective-action-framing]] | verified |
 | [[gezi-park-2013]] | Gezi Park protests, Turkey, 2013 | 2013-05-27 | [[elaborated-social-identity-model]], [[policing-legitimacy]], [[networked-protest]], [[homophily]] | verified |
-| [[gilets-jaunes-2018]] | Gilets jaunes, France, 2018-2019 | 2018-11-17 | [[networked-protest]], [[agenda-setting]], [[riot-escalation]], [[policing-legitimacy]] | draft |
-| [[hong-kong-protests-2019]] | Hong Kong protests, 2019 | 2019-06-09 | [[networked-protest]], [[elaborated-social-identity-model]], [[policing-legitimacy]], [[shared-fate]], [[resource-mobilization]] | draft |
+| [[gilets-jaunes-2018]] | Gilets jaunes, France, 2018-2019 | 2018-11-17 | [[networked-protest]], [[agenda-setting]], [[riot-escalation]], [[policing-legitimacy]] | verified |
+| [[hong-kong-protests-2019]] | Hong Kong protests, 2019 | 2019-06-09 | [[networked-protest]], [[elaborated-social-identity-model]], [[policing-legitimacy]], [[shared-fate]], [[resource-mobilization]] | verified |
 | [[black-lives-matter-2020]] | Black Lives Matter protests, summer 2020 | 2020-05-26 | [[collective-action-framing]], [[elaborated-social-identity-model]], [[riot-escalation]], [[policing-legitimacy]] | verified |
 | [[capitol-january-6-2021]] | US Capitol attack, 6 January 2021 | 2021-01-06 | [[identity-leadership-model]], [[engaged-followership]], [[demagoguery]], [[collective-action-framing]], [[conspiracy-belief]] | verified |

@@ -12,12 +12,20 @@ verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: frontier
-evidence_type: critique
+evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and trilingual abstract re-fetched by the skeptic on OpenAlex and Crossref. Title, four authors, year, journal, volume 10, issue 1, pages 28-43 match. OpenAlex: not retracted, open access. Crossref carries no update notice."
+    - "Toulouse, November 2018 to June 2019, the three kinds of material, the violence frame, the two omitted topics and the routine-based hypothesis are all in the abstract. The note says correctly that the authors call it a hypothesis and that the abstract counts protest violence among the facts. No numbers. Wording is not close to the English abstract."
+  fixes:
+    - "evidence_type changed from critique to primary-study: this is a field study with observation, interviews and a coverage corpus, not a critique of another study."
 ---
 ## Thesis
 The popular image of the Gilets jaunes as a violent mob is partly a product of how news is made. Coverage treated the Saturday marches as crime-and-incident stories. That framing stripped the movement of its politics.
