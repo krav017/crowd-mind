@@ -5,9 +5,9 @@ claim: Noise-trader risk and limits to arbitrage let mispricing persist
 grade: contested
 supporting: [delong-1990-noise-trader-risk, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, mitchell-2002-limited-arbitrage, dejong-2009-dual-listed-arbitrage, lamont-2003-carve-outs, brunnermeier-2004-hedge-funds-bubble]
 opposing: [battalio-2006-options-bubble]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -26,13 +26,13 @@ Theory:
 Data, from independent teams:
 
 - [[mitchell-2002-limited-arbitrage]]: 82 cases where a parent was worth less than its stake in a subsidiary. In 30 percent the link was cut before the gap closed.
-- [[dejong-2009-dual-listed-arbitrage]]: 12 dual-listed companies, 1980 to 2002. Gaps were volatile, and large losses were frequent.
+- [[dejong-2009-dual-listed-arbitrage]]: 12 dual-listed companies, 1980 to 2002. Simple rules earned up to almost 10% a year on paper. Gaps were volatile, and large losses were frequent.
 - [[lamont-2003-carve-outs]]: technology carve-outs from 1998 to 2000 where the parts were priced above the whole.
 - [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks during the bubble and did not correct prices.
 
 Against:
 
-- [[battalio-2006-options-bubble]] found that internet stocks could be shorted cheaply through options and that option-implied prices matched stock prices. That removes the short-sale channel for that episode. It leaves risk and capital limits standing.
+- [[battalio-2006-options-bubble]] found that internet stocks could be shorted cheaply through options and that option-implied prices matched stock prices. That removes the short-sale channel for that episode and conflicts with the shorting costs inferred in the carve-out study. It leaves risk and capital limits standing. It also leaves open the reading that those prices were not wrong.
 
 Limits. The data studies show that known gaps persist because closing them is risky. They do not show that noise traders opened the gaps. That half of the claim rests on the model. The samples are small and selected: 82 cases, 12 companies, one bubble.
 

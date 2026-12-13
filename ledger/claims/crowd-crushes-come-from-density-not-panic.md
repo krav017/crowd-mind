@@ -5,9 +5,9 @@ claim: Crowd disasters come from density and design failures, not from stampedin
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
 opposing: [helbing-2000-escape-panic]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -24,7 +24,7 @@ Support from independent teams:
 - [[hillsborough-independent-panel-2012-report]] traced the 96 deaths to overcrowded pens and failed crowd management. It found no evidence that alcohol played a part.
 - [[johnson-1987-who-concert]] found no trampling rush in Cincinnati in 1979.
 - [[de-almeida-2019-human-stampedes]] reviewed 64 publications. It reports a shift from panic to systemic failure as the named cause.
-- [[fahy-2012-panic-fire]], [[mawson-2005-mass-panic]], [[haghani-2019-panic-irrationality-herding]] and [[drury-2018-emergency-identity]] find panic rare or undefined in emergencies.
+- [[fahy-2012-panic-fire]], [[mawson-2005-mass-panic]], [[haghani-2019-panic-irrationality-herding]] and [[drury-2018-emergency-identity]] find panic rare or undefined in emergencies. All four are reviews of emergencies in general, not studies of crushes.
 
 Against, or limiting:
 
@@ -32,8 +32,9 @@ Against, or limiting:
 - The Duisburg witnesses also described people reaching exits at the expense of others. Behaviour added to danger once density was extreme.
 - [[helbing-2012-love-parade]] keeps mass panic as a possible type of disaster.
 - The review warns that the case base is a few high-profile events.
+- [[haghani-2019-panic-irrationality-herding]] cuts both ways. While panic has no agreed definition, the statement that panic is rare cannot be checked either.
 
-Not in the library: Liang and colleagues, 2024, PLoS ONE, on the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. Opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
+Not in the library: Liang and colleagues, 2024, PLoS ONE, on the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. The study rests on mobile device data and simulation. Opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
 
 Why not solid: every supporting note is a case study, a review or a report. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source shows panic as the main cause of a documented crush.
 

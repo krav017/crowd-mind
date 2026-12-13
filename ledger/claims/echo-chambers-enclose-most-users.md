@@ -5,9 +5,9 @@ claim: Most people online live in ideological echo chambers
 grade: contested
 supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news]
 opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}

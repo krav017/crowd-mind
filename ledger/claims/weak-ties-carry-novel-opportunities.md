@@ -5,9 +5,9 @@ claim: Weak ties deliver more novel information and job opportunities than stron
 grade: contested
 supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion]
 opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -23,7 +23,7 @@ Tie for tie, strong ties win. The same Bakshy experiment found each strong tie m
 
 The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized experiments on more than 20 million LinkedIn members. Weaker ties raised job moves up to a point, then returns fell. Moderately weak ties did best by one measure. In less digital industries, strong ties did better. It is one platform and one algorithm, and no preregistration is stated in its abstract.
 
-[[granovetter-1973-weak-ties]] is theory. [[kim-2023-weak-ties-review]] questions whether weak ties are bridges at all.
+[[granovetter-1973-weak-ties]] is theory. [[kim-2023-weak-ties-review]] is a narrative review that raises two challenges: whether weak ties really are bridges, and whether they pass information well enough for bridging to pay. It finds limits and remaining promise, not a refutation.
 
 Solid needs a replication, a meta-analysis or a large preregistered study. None is in the library.
 

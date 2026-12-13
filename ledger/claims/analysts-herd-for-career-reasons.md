@@ -5,9 +5,9 @@ claim: Security analysts herd toward consensus for career reasons
 grade: contested
 supporting: [hong-2000-analysts-career-concerns, clement-2005-analyst-herding, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, scharfstein-1990-herd-behavior-investment]
 opposing: [bernhardt-2006-who-herds, chen-2006-analysts-weighting]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -34,9 +34,9 @@ Experience and accuracy also mark ability. Both papers fit an ability reading as
 Against:
 
 - [[bernhardt-2006-who-herds]] built a test that allows for shared information. In earnings forecasts it found the opposite bias: analysts overshoot the consensus in the direction of their private information. The skeptic read this in the 2002 working paper abstract, not the journal text.
-- [[chen-2006-analysts-weighting]], a different team, found analysts overweight private information on average.
+- [[chen-2006-analysts-weighting]], a different team, found analysts overweight private information on average. The pattern is one-sided: when the forecast is less favourable than the consensus they overweight less and may underweight. The authors read the pattern as driven by incentives more than by bias. So this source cuts against average herding, not against an incentive story.
 
-One more strain: Jegadeesh and Kim find analysts at larger brokerages herd more. Clement and Tse find them bolder. A career story does not predict both.
+One more strain: Jegadeesh and Kim find analysts at larger brokerages herd more in recommendations. Clement and Tse find them bolder in earnings forecasts. The tasks differ, but a single career story does not predict both.
 
 Why not solid: no replication or meta-analysis, and the two tasks point in opposite directions. Why not dead: herding in recommendations is supported twice, and the tenure pattern is real.
 

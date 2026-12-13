@@ -5,9 +5,9 @@ claim: False news spreads farther and faster than true news
 grade: contested
 supporting: [vosoughi-2018-true-false-news]
 opposing: [juul-2021-cascade-size-matching, cinelli-2020-covid-infodemic, drolsbach-2023-community-fact-checked, altay-2023-misinformation-on-misinformation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -26,7 +26,7 @@ Third limit: other platforms. [[cinelli-2020-covid-infodemic]] compared reliable
 
 [[altay-2023-misinformation-on-misinformation]] argues the result depends on how misinformation is defined. It is an argument, not new data.
 
-One relevant study has no source note. Zhao, Zhao, Sano and Levy (2020, EPJ Data Science) report that fake and real news spread in distinct ways on Weibo and on Twitter in Japan (abstract opened at https://api.openalex.org/works/doi:10.1140/epjds/s13688-020-00224-z). Whether that survives matching on cascade size was not checked.
+One relevant study has no source note. Zhao and colleagues (2020, EPJ Data Science) report that fake and real news spread in distinct ways on Weibo and on Twitter in Japan (abstract opened at https://api.openalex.org/works/doi:10.1140/epjds/s13688-020-00224-z). Whether that survives matching on cascade size was not checked.
 
 ## What would change the grade
 

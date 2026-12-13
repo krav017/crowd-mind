@@ -5,9 +5,9 @@ claim: Synchronized ritual gatherings raise bonding and wellbeing among particip
 grade: contested
 supporting: [paez-2015-perceived-emotional-synchrony, pizarro-2022-collective-effervescence-meta, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, rennung-2016-synchrony-prosociality-meta]
 opposing: []
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -19,7 +19,7 @@ The association is consistent. Cause in real crowds is not shown, and the labora
 Field evidence:
 
 - [[tewari-2012-mass-gatherings-wellbeing]] followed 416 pilgrims and 127 controls at a month-long Hindu festival. Pilgrims reported a rise in well-being relative to controls. [[khan-2016-collective-participation-identity]] is the same project and found stronger identification one month later. Attendance was self-selected. All measures are self-report.
-- [[paez-2015-perceived-emotional-synchrony]] links felt emotional unison at marches and demonstrations to identity and positive affect.
+- [[paez-2015-perceived-emotional-synchrony]] links felt emotional unison at marches and demonstrations to identity and positive affect. Four studies: two correlational, one semi-longitudinal, one experimental. Synchrony is self-reported.
 - [[pizarro-2022-collective-effervescence-meta]] pools 50 studies with 182,738 participants. Effervescence correlates with group identity, r = 0.52 in demonstrations. The team overlaps with the 2015 paper. The pooled figures are correlations between self-reports.
 
 Experimental evidence:

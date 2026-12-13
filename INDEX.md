@@ -73,7 +73,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[echo-chambers-enclose-most-users]] · Most people online live in ideological echo chambers · `contested`
 - [[ego-depletion]] · Self-control is a limited resource that is depleted by use · `dead`
 - [[emotional-contagion-through-feeds]] · Emotions spread from person to person through social media feeds · `contested`
-- [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `solid`
+- [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `contested`
 - [[false-news-spreads-faster-than-true]] · False news spreads farther and faster than true news · `contested`
 - [[forecasting-skill-is-real-and-trainable]] · Some people forecast world events with consistent, trainable accuracy · `contested`
 - [[group-polarization-in-deliberation]] · Like-minded groups move to more extreme positions after discussion · `contested`
