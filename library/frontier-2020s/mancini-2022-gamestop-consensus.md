@@ -14,11 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
 librarian_change: "2026-12-13: independence wording corrected; lucchini-2022 is independent of this paper only, not of desiderio-2025; status lowered from verified to reviewed until the skeptic re-checks the change."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-check of the independence wording. Crossref record re-opened: authors Mancini, Desiderio, Di Clemente, Cimini; Sci Rep 12, 13780. verified_via OpenAlex search re-run and returns this record. Abstract re-read at OpenAlex: all findings and the no-validation caveat match. Shares Desiderio and Cimini with desiderio-2025 and no author with lucchini-2022; the shared independence group is the cautious choice and is explained."
 ---
 ## Thesis
 Talk about GameStop on the r/wallstreetbets forum grew in volume and positive tone well before the price jump of mid-January 2021. The authors propose that rising engagement can push a forum from mixed opinions to consensus.

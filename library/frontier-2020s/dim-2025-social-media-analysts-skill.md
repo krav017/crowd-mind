@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref record re-opened (JFQA 60(7), 3081-3115, single author, online 3 January 2025, CC BY 4.0); abstract at Crossref and OpenAlex matches 56%, 44%, 13%, 61 and 6 bps; open Cambridge PDF section II.A re-read: 280,514 articles, 7.3 million comments, about 11,000 analysts and 300,000 users, about 7,200 stocks, 2005 to 2019, 43% and about 75% tagged, no deletion of accounts, editorial check. All match; is_retracted false."
 ---
 ## Thesis
 Amateur stock writers on social media are not all noise. Just over half have real skill, a small top group earns sizable short-run returns, and skill goes with specialising in a firm or an industry.

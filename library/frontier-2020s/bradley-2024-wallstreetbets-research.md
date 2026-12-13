@@ -14,16 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
   librarian_change: "2026-12-13: Table IA.6 new-versus-existing contributor test added from the October 2023 working paper and appendix; status lowered from verified to reviewed until the skeptic re-checks the added text."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-check of the librarian's 2026-12-13 addition. Internet appendix (russelljame.com, April 2023 file) re-opened: 93.5% of post-squeeze reports from contributors with no earlier report; Table IA.6 Net DD x Post Existing Contributor 4.99% (t = 0.94) with GME and AMC, 0.13% (t = 0.08) without, Ret [1,21]; Net DD x Post t = -2.64 and -2.35; appendix text blames the small sample. Working paper of October 2023 footnote 22 re-read; matches. Crossref record (RFS 37(5), 1409-1459) re-opened. Wording is the note's own."
 ---
 ## Thesis
 The forum was not always a mob. Research posts on Wallstreetbets predicted returns before the GameStop squeeze and stopped doing so after it.

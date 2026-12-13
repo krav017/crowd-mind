@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref record re-opened (FMPM 40(2), 273-306, three authors, online 18 September 2025, print June 2026). arXiv abstract page 2403.17095 re-opened (submitted 25 March 2024, links SSRN 10.2139/ssrn.4703056): weaker predictive power in 2016-2021, no large-cap weekly prediction, long-short no longer profitable, QMP agrees in 2010-2015 and disagrees after. All match. evidence_type replication fits."
 ---
 ## Thesis
 The finding that retail order imbalance predicts next-week stock returns is fragile. It weakens in a later sample and depends on how retail trades are identified and signed.

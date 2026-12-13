@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-opened at the verified_via URL; every listed date and wording matches the chart, 8 March 2021 is marked planned on the chart, source line reads Institute for Government analysis, creation date 18 February 2021. Report page re-opened: links the timeline, dated 18 February 2021, authors Haddon, Sasse and Tetlow. Limits (think-tank chart, UK and England mixed) stated."
 ---
 ## Thesis
 A one-page dated chart of UK government lockdown announcements, legal measures and easings from March 2020 to March 2021, compiled by the Institute for Government, an independent think tank.

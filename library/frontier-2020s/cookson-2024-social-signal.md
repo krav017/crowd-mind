@@ -14,10 +14,15 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref record re-opened (JFE 158, 103870, August 2024, four authors, preprint link). Working paper of 10 May 2023 re-opened in full at runi.ac.il and the published-layout copy at the GitHub URL: section 4.2.2, Tables 8 and 9, Appendix A12 and A16, footnotes 7 and 22; 12.5, 11.1 and 10.3 bps, 6,200, 13,000, 4,300, 17,000, 8,040, 8,180 and -0.096 at the 10% level all match. IDEAS abstract statements match. The footnote-7 conflict is stated fairly. Wording is the note's own."
 ---
 ## Thesis
 Attention to a stock looks much the same on Twitter, StockTwits and Seeking Alpha, but sentiment does not. The platforms differ because their users and their design differ. After the January 2021 GameStop episode, the next-day return signal in social media sentiment vanished, and on StockTwits the loss sat in users who had joined since January 2020.

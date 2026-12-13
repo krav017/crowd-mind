@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref record re-opened: title, three authors, 2026, SSRN; abstract read in the record. Every finding matches the abstract; no numbers claimed beyond it, and the note says so. Survivorship caveat fair."
 ---
 ## Thesis
 On a financial forum, staying longer does not make users better contributors. On Seeking Alpha, users who engage more write more negative, more confrontational and less informative comments, and the return signal in comment sentiment comes from the newer users.

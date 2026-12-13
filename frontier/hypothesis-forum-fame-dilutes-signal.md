@@ -2,11 +2,11 @@
 id: hypothesis-forum-fame-dilutes-signal
 type: note
 title: "Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: fail
   date: 2026-12-13
   reasons:
@@ -18,6 +18,17 @@ review:
     - "Opened all cited notes and cards: bradley-2024, desiderio-2025, chen-2014, wisdom-of-crowds, attention-driven-trading, meme-stocks and retail-attention-herds-predict-poor-returns; grades beside links match (all contested). Abstracts re-fetched at OpenAlex for bradley-2024, desiderio-2025 and chen-2014; the summaries match."
     - "Librarian requests: source notes for doi 10.1016/j.jfineco.2024.103870 and doi 10.2139/ssrn.6804820; add the Internet Appendix Table IA.6 result to the bradley-2024 note."
     - "2026-12-13 theorist rewrite: added What is already tested with the direct StockTwits test (cookson-2024: loss sits in users who joined from January 2020 on, established users unchanged; formal difference significant only at the 10% level), the inconclusive Wallstreetbets test (bradley-2024 Table IA.6: point estimates favour existing contributors, not reliable; 93.5% of post-squeeze reports from new contributors), the Seeking Alpha counter-evidence (jin-2026: signal carried by newer users, falls with engagement) and dim-2025 as context; removed the false 'untested alternative' statement; re-scoped to other forums, research posts and a 21-day horizon, with the surge cohort rather than newness as the claimed cause; test redesigned (discovery samples excluded, cohort cut-offs fixed from the surge date, no-surge control forums for the Seeking Alpha pattern, 5% level, power precondition); confirm and refute are exact complements; searched list added."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-review of the 2026-12-13 rewrite. All four earlier fail reasons fixed: the direct StockTwits test is reported and the claim re-scoped to other forums, research posts and 21-day returns, with the surge cohort rather than newness as the cause; the false 'untested alternative' bullet is gone and the inconclusive Wallstreetbets test is reported; Jin 2026 is stated as counter-evidence and addressed by the no-surge control condition (c); the test is redesigned with discovery samples excluded and cohort cut-offs fixed from the surge start."
+    - "Cookson record re-opened at Crossref (JFE 158, 103870, August 2024, four authors, preprint 10.2139/ssrn.4241505). Working paper of 10 May 2023 re-opened in full text at runi.ac.il: section 4.2.2 gives 11 months either side with January 2021 left out, 12.5 and 11.1 bps, 10.3 bps for users who joined after 1 January 2020 (Table 8 columns 3 and 4), 6,200 to nearly 13,000, 4,300 to over 17,000, 8,040 to 8,180, triple interaction -0.096 significant only at 10% (Table A12); footnote 7 calls the difference significant. Published version (journal layout copy) re-opened: section 4.2.2, Table 9, Appendix Table A16 at the 10% level, footnote 22. All match the file."
+    - "Bradley internet appendix (russelljame.com, April 2023 file) re-opened: 93.5%; Table IA.6 Net DD x Post Existing Contributor 4.99% (t = 0.94) with GME and AMC, 0.13% (t = 0.08) without, Ret [1,21]; Net DD x Post t = -2.64 and -2.35. Working paper of October 2023 footnote 22 re-read. All match."
+    - "Jin 2026 abstract re-read at Crossref; Dim 2025 abstract at Crossref and OpenAlex and section II.A in the open Cambridge PDF (56%, 44%, 13%, 61 and 6 bps, 2005 to 2019). All match. desiderio-2025 and chen-2014 statements match their notes."
+    - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; K undefined counts as (b) failing. Exact complements for every run that meets the precondition. Power precondition fixed before return data are opened; below it no test is run and the grade stays hypothesis."
+    - "Searched list checked: the three OpenAlex finds and the Akimitsu-Hounyo lead re-opened at OpenAlex (titles, authors, years match); none is used as support. Library grep confirms only cookson-2024, bradley-2024 and jin-2026 split signal by tenure. Grades beside card and claim links match (all contested). No trading advice; wording is the file's own."
+    - "Not blocking, for the theorist: condition (c) needs control forums; if none can be matched, H cannot be computed and the run would count as a refutation under the rule. Consider adding the control-forum count to the precondition."
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 

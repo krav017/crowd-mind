@@ -14,11 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: pass
   date: 2026-12-13
   notes:
@@ -26,6 +26,11 @@ review:
     - "staff report, not peer reviewed: stated in the note; evidence_type primary-study kept because it reports original data"
     - "no untraced numbers"
 librarian_change: "2026-12-13: narrowed the depositor finding to the abstract wording (large rather than small depositors drove the runs); status lowered from verified to reviewed until the skeptic re-checks."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-check of the narrowed depositor wording. OpenAlex abstract and Crossref record re-opened (Staff Reports, May 2024, three authors). 'Driven by large (institutional) depositors, rather than many small (retail) depositors' matches the note; twenty-two banks and the other findings match; no untraced numbers."
 ---
 ## Thesis
 The March 2023 bank runs were wider than the two failures suggest and narrower than stock prices suggest. Large institutional depositors drove them.

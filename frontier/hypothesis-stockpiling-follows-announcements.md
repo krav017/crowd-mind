@@ -2,11 +2,11 @@
 id: hypothesis-stockpiling-follows-announcements
 type: note
 title: "Hypothesis: stockpiling spikes followed official announcements, not the sight of other people buying"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: fail
   date: 2026-12-13
   checked:
@@ -24,6 +24,15 @@ review:
   notes:
     - "2026-12-13 theorist rewrite: added What is already tested (Keane 2021, O'Connell 2021, Nagy 2025 as strongest counter-evidence, Bentall 2021 as context); re-scoped to the share of purchase excess in storable goods inside 10-day windows after internal movement restrictions or advance guidance, window length taken from Keane; one decision rule (S >= 0.67 and delta R-squared < 0.10 confirms, everything else refutes); stated that shortage coverage is a proxy for seeing others buy and what it misses; travel restrictions added as a placebo; searched list added. UK dates from the Institute for Government lockdown timeline, opened 2026-12-13."
     - "2026-12-13 theorist update: UK dates (16 March 2020 guidance, 23 March 2020 lockdown announced, 26 March 2020 in force) now cite the source note institute-for-government-2021-lockdown-timeline instead of an uncited page; the 26 March in-force date added; no change to the hypothesis, test or rules."
+review:
+  verdict: minor
+  date: 2026-12-13
+  notes:
+    - "Re-review of the 2026-12-13 rewrite, verdict minor. All five earlier fail reasons fixed: What is already tested reports Keane, O'Connell and Nagy; the hypothesis is re-scoped to the share of storable-goods excess inside 10-day windows and to the added weight of shortage coverage; Nagy is stated as the strongest counter-evidence with its limits; a searched list is present; one decision rule decides every outcome; the proxy is named and what it misses (own shop, street queues, friends and family, private messages) is stated, with proxy failure listed as a rival."
+    - "Abstracts re-opened: Keane at Europe PMC (PMID 32863535: 54 countries, 1 January to 30 April 2020, internal movement restrictions at home or abroad, panic fading in a week to ten days, early ones more, travel restrictions none); O'Connell, Nagy and Bentall at OpenAlex. Every statement in the file matches. Institute for Government timeline PDF re-opened (16, 23 and 26 March 2020 as written; creation date 18 February 2021). The three searched-list finds (Hall 2021, Lwin 2023, Ntontis 2022) re-opened at OpenAlex and match their descriptions; none is used as support."
+    - "Fixed in place (wording): Bentall context said 'several anxiety and trait measures'; the abstract lists depression and death anxiety as distress, plus authoritarianism and paranoia, so now 'several distress and trait measures'. Confirms said S of 0.67 or more while the Hypothesis says at least two thirds; a share between 0.667 and 0.67 fell in neither reading. Both rules now say two thirds, so the hypothesis and the rule agree."
+    - "Grades beside links match (threshold-models, informational-cascades, panic-myth and mass-panic-in-disasters-is-rare all contested). Library grep for panic buying, stockpiling and over-purchasing confirms the five notes listed, plus the dates-only timeline note."
+    - "Not blocking, for the theorist: the sample floor (100 regions, two countries) is a design target, not a stated precondition; say what happens if fewer regions are available."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

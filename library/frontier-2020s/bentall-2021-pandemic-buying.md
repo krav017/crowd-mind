@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref record re-opened (PLOS ONE 16(1), e0246339, 27 January 2021, 17 authors as listed). Abstract re-read at OpenAlex: UK N = 2,025 and Ireland N = 1,041, 52 and 31 days after first cases, about three quarters minimal over-purchasing, more in Ireland and urban areas, one latent factor, predictors as listed, 36% and 34% of variance. All match; is_retracted false."
 ---
 ## Thesis
 Over-buying in a crisis follows from cues that signal future scarcity and from traits that make people notice those cues. Most people did not over-buy; those who did fit a model drawn from animal foraging.

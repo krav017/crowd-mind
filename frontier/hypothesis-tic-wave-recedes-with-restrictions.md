@@ -2,11 +2,11 @@
 id: hypothesis-tic-wave-recedes-with-restrictions
 type: note
 title: "Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: fail
   date: 2026-12-13
   checked:
@@ -24,6 +24,15 @@ review:
   notes:
     - "2026-12-13 theorist rewrite: added Jack 2023 population rates and faced the continued 2021 rise against dated English reopenings (Institute for Government timeline and gov.uk Step 4 page, both opened 2026-12-13); test date fixed as the end of most restrictions (19 July 2021) with a 0-to-12-month peak window; primary outcome moved to primary-care first records in girls 12-18 with boys 4-11 as control, specialist referrals now a reported second outcome; confirm and refute are exact complements; data precondition stated; searched list added."
     - "2026-12-13 theorist update: English dates now cite source notes instead of uncited pages: 23 March 2020, 26 March 2020, 1 June 2020, 6 January 2021 and 8 March 2021 cite institute-for-government-2021-lockdown-timeline, with 8 March 2021 worded as a planned date; 19 July 2021 cites prime-ministers-office-2021-step-4 everywhere it appears and is worded as the planned end of most restrictions, confirmed a week ahead on 12 July 2021; the test keeps 19 July 2021 as a date fixed in advance. No change to the hypothesis, windows or decision rules."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-review of the 2026-12-13 rewrite. All three earlier fail reasons fixed: Jack 2023 population rates are reported and the continued 2021 rise is faced against dated English reopenings; the test date is fixed at 19 July 2021 with a 0-to-12-month peak window, so a peak before the date or after 19 July 2022 refutes; primary-care first records are the primary outcome, with boys 4-11 as control and specialist referrals as a reported second outcome."
+    - "Jack abstract re-opened at OpenAlex: 3,867,709 people; girls 12-18 2.5, 10.3, 13.1 per 10,000 person-years; rate ratios 4.2 and 5.3; boys 4-11 13.4, 13.2, 15.1; rising share with anxiety. All match. Step 4 press release re-opened through the GOV.UK content API (first published 12 July 2021 17:47; 'majority of covid restrictions will end on 19 July'). Institute for Government PDF re-opened: 23 March, 26 March and 1 June 2020, 6 January 2021, 8 March 2021 marked planned. Every date in the file carries one of the two notes, and both 19 July 2021 and 8 March 2021 are worded as planned."
+    - "Decision rule: Confirms needs (a), (b) and (c); Refutes is every other result; precondition on content-view data stated. Exact complements. Hartung (diagnosis helped some; change in social media time did not predict outcome), Martino (ten centres, almost 60% of 294, 66% anxiety) and Bartholomew (slow motor type) match their notes."
+    - "Consistent with cases/digital/tiktok-tics-2021.md: same reading of the registry exposure share ('did not report'), of the Pringsheim title (timing, not cause), of Hartung's social-media-time result and of the Bartholomew motor type. The case's absence claims are limited to its ten records; Jack is not among them, so no conflict."
+    - "Searched list: library grep confirms 11 relevant tic notes; Cavanna 2024 re-opened at OpenAlex, review of clinical features with no trend data, not used as support. Grades beside links match (all contested). Wording is the file's own."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

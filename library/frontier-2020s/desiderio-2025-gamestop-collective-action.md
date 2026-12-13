@@ -14,11 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
 librarian_change: "2026-12-13: removed the claim that lucchini-2022 is an independent comparison; it shares Aiello and Alessandretti; status lowered from verified to reviewed until the skeptic re-checks the change."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-check of the independence wording. Crossref record re-opened: authors Desiderio, Aiello, Cimini, Alessandretti; npj Complexity 2, 5, February 2025. verified_via OpenAlex search re-run and returns this record. Abstract re-read: anticipation of volume, abrupt onset a few weeks before, waning with Twitter visibility, positions tracking market cap, GameStop then AMC, Nokia and BlackBerry. All match. Author overlap with both other notes correct."
 ---
 ## Thesis
 Reddit discussion led GameStop trading volume for a few weeks before the January 2021 peak. That lead faded once the forum became widely visible through Twitter.

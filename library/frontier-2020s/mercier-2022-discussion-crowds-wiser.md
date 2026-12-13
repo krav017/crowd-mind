@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PubMed efetch re-opened (PMID 34620497; N = 1958, groups 22 to 212, mean 59; Cognition 222, May 2022, online 5 October 2021); Crossref record matches. HAL manuscript re-read: 11 cities, 2017, 33 groups of 20 to 208 (mean 58), 2 of 13 then all 13 groups with correct majorities, Elevators all six groups lower error (binomial p = 0.03), World Cup two up and two down, all but one of 10 factual groups moved more toward the truth (Table S3), ethical problems in ESM only, OSF doi 10.17605/OSF.IO/CFWV2. All match. The note's reading (partial aggregate gain, large rooms not small groups) is fair."
 ---
 ## Thesis
 Open discussion in large groups does not destroy the wisdom of crowds on questions with a right answer. It improved individual answers on every problem type with a right answer, and it improved or left unchanged the answer reached by aggregating the group.

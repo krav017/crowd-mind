@@ -14,16 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: reviewed
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
+previous_review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
 librarian_change: "2026-12-13: independence_group set to reddit-gamestop-shared-authors because of shared authors with desiderio-2025; status lowered from verified to reviewed until the skeptic re-checks the change."
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Re-check of the independence_group change. Crossref record re-opened: six authors including Aiello and Alessandretti, RSOS 9(4), 211488. Abstract re-read at OpenAlex; findings match; is_retracted false. Shared authors with desiderio-2025 confirmed; group label justified."
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.
