@@ -2,10 +2,14 @@
 id: 04-rival-explanations
 type: note
 title: "Rival explanations"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+review:
+  date: 2026-12-13
+  notes:
+    - "2026-12-13 theorist update: exchange-after-first-estimates-helps taken out of the list of solid influence results and labelled `contested` after the ledger downgrade, with one clause on why (averaged peer estimates well supported, discussion one study). No other change. Status reset to draft for skeptic re-sign."
 ---
 # Rival explanations
 
@@ -101,4 +105,4 @@ Where popularity is visible, early luck is amplified: [[cumulative-advantage]], 
 
 ## When the influence story wins
 
-Accept influence as the main explanation when four things hold: exposure came before adoption; those exposed adopted more than similar people who were not; the pattern holds on a second measure; and no shared signal or rule accounts for it. Even then, state the card's grade and the confidence. The few `solid` influence results in the ledger are narrow and mostly from the lab: [[asch-minority-yields-to-wrong-majority]], [[lab-cascades-form-but-subjects-under-follow]] and [[exchange-after-first-estimates-helps]] (all `solid`). A field case does not inherit their grade. Common traps are listed in [[07-failure-modes]].
+Accept influence as the main explanation when four things hold: exposure came before adoption; those exposed adopted more than similar people who were not; the pattern holds on a second measure; and no shared signal or rule accounts for it. Even then, state the card's grade and the confidence. The few `solid` influence results in the ledger are narrow and mostly from the lab: [[asch-minority-yields-to-wrong-majority]] and [[lab-cascades-form-but-subjects-under-follow]] (both `solid`). [[exchange-after-first-estimates-helps]] (`contested`) is close: seeing averaged peer estimates has strong lab support, but its small-group discussion route rests on one study. A field case does not inherit their grade. Common traps are listed in [[07-failure-modes]].

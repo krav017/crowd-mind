@@ -2,9 +2,9 @@
 id: write-a-forecast
 type: playbook
 title: "Write a forecast"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -14,6 +14,7 @@ review:
     - "Every figure in the worked example was read in reasoning-2026-12 and row F-0004 of forecasts/log.csv: counts 5, 8, 14, 13, 10; 3 of 5; 3 of 8; 0.38 to 0.60; 0.45; update thresholds 6 and 3 with 0.70 and 0.25; dates. Log columns match the file header."
     - "Fixed: the persistence claim now says geopolitical questions, and the exchange claim now carries its numeric-question scope, as the ledger claims do. Fixed: the worked example set the probability under step 8; it is step 7."
     - "Market forecasts are described as probabilities, never instructions to buy or sell. Six sections present with content; steps are concrete and ordered. No buy or sell instruction."
+    - "2026-12-13 theorist update: step 7 label for exchange-after-first-estimates-helps changed from `solid` to `contested` after the ledger downgrade, and the sentence now leans only on the averaged-peer-estimate route. The 2026-12-13 pass note above that lists this claim as solid is superseded. Status reset to draft for skeptic re-sign."
 ---
 # Write a forecast
 
@@ -40,7 +41,7 @@ Market forecasts describe probabilities of events. They are never instructions t
 4. **Try a second reference class.** If two classes disagree, start between them with wide uncertainty.
 5. **Adjust inside.** Name the mechanism you believe is operating, link its card and read its grade from the file. Most cards are `contested`. A `contested` mechanism earns a small adjustment. A `hypothesis` earns almost none.
 6. **Argue the other side.** Write the strongest reasons the forecast fails. Include the two standard rivals from [[04-rival-explanations]]: independent people responding to the same signal, and selection instead of influence.
-7. **Set the probability alone, then compare.** Write your number before you see anyone else's. The ledger claim [[exchange-after-first-estimates-helps]] is `solid` for numeric questions with a true answer: exchange after a private first answer usually lowers the error of the average. Applying it to probability forecasts is an extension, not a graded result. Without the private step, forecasters converge. See [[informational-cascades]] and [[wisdom-of-crowds]], both `contested`.
+7. **Set the probability alone, then compare.** Write your number before you see anyone else's. The ledger claim [[exchange-after-first-estimates-helps]] is `contested` for numeric questions with a true answer. Its strong part: seeing averaged peer estimates after a private first answer usually lowers the error of the average. Its weak part: small-group discussion rests on one study. Applying it to probability forecasts is an extension, not a graded result. Without the private step, forecasters converge. See [[informational-cascades]] and [[wisdom-of-crowds]], both `contested`.
 8. **Avoid empty hedging.** Per the card, drifting toward the middle protects a score and tells the reader nothing.
 9. **Write the update rule.** List the observable events that would move the number, and in which direction.
 10. **Log it.** Add one row to the log before the outcome can be known. Never edit a logged probability. Add a new dated row.

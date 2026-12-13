@@ -2,9 +2,9 @@
 id: 05-forecasting-protocol
 type: note
 title: "Forecasting protocol"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -14,6 +14,7 @@ review:
     - "Fixed: the persistence claim now says geopolitical questions, as the ledger claim does."
     - "Fixed: analyst-herding was cited for convergence without its limit; the card says earnings forecasts lean away from the consensus."
     - "Fixed: the concentration claim is now stated with its United States scope, and structural-virality with what its card says."
+    - "2026-12-13 theorist update: the label beside exchange-after-first-estimates-helps changed from `solid` to `contested` after the ledger downgrade; the Step 10 sentence now leans only on the averaged-peer-estimate route and says the discussion route rests on one study. Status reset to draft for skeptic re-sign."
 ---
 # Forecasting protocol
 
@@ -54,7 +55,7 @@ Do the steps in this order. Do not skip step 4 to reach step 6.
 9. **Write the update triggers.** List two or three observable events that would move the number, and in which direction.
 10. **Log it** before the outcome can be known. Write your number before reading anyone else's.
 
-Step 10 has a reason. Exchange after a private first answer usually helps on numeric questions: [[exchange-after-first-estimates-helps]] (`solid`). Forecasters who see each other's numbers first tend to converge, per [[forecasting-and-calibration]] and [[wisdom-of-crowds]] (`contested`). [[analyst-herding]] (`contested`) shows the limit: analysts pull stock recommendations toward the consensus, but in earnings forecasts the average analyst leans away from it. A tight cluster of forecasts is not evidence by itself. Whether independence is strictly needed is open: [[crowd-wisdom-needs-independence]] (`contested`).
+Step 10 has a reason. On numeric questions, seeing averaged peer estimates after a private first answer usually lowers the error of the average. The ledger claim [[exchange-after-first-estimates-helps]] is `contested` because it also covers small-group discussion, which rests on one study. Forecasters who see each other's numbers first tend to converge, per [[forecasting-and-calibration]] and [[wisdom-of-crowds]] (`contested`). [[analyst-herding]] (`contested`) shows the limit: analysts pull stock recommendations toward the consensus, but in earnings forecasts the average analyst leans away from it. A tight cluster of forecasts is not evidence by itself. Whether independence is strictly needed is open: [[crowd-wisdom-needs-independence]] (`contested`).
 
 ## Scoring
 

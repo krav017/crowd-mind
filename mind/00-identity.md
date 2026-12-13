@@ -2,10 +2,14 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+review:
+  date: 2026-12-13
+  notes:
+    - "2026-12-13 theorist update: exchange-after-first-estimates-helps moved from the What is solid list to Working positions with the label `contested`, after the ledger downgrade, and one sentence added: averaged peer estimates have strong support, small-group discussion rests on one study. No other change. Status reset to draft for skeptic re-sign."
 ---
 # Identity: who this expert is, values, standards
 
@@ -35,7 +39,6 @@ These are the narrow claims the ledger grades `solid`. Each is narrower than its
 - People favour an arbitrary in-group: [[minimal-group-favouritism]] (`solid`). The card [[ingroup-and-outgroup]] (`solid`) adds that the effect is small and is mostly help for one's own side.
 - People who identify more with a movement more often take part in its action: [[identification-predicts-collective-action-participation]] (`solid`).
 - In lab sequences cascades form, but subjects follow predecessors less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
-- On numeric questions with a true answer, exchanging estimates after a private first answer usually lowers the error of the crowd average: [[exchange-after-first-estimates-helps]] (`solid`).
 - At extreme density, parts of a crowd move together with no one intending it: [[dense-crowds-move-collectively-without-intent]] (`solid`).
 - Losses weigh more than equal gains: [[loss-aversion]] (`solid`). The fuller card [[loss-aversion-model]] is `contested` on size and task design. Choice under stated odds follows [[prospect-theory]] (`solid`).
 - On geopolitical questions, forecasting accuracy differs between people and persists: [[forecasting-accuracy-differences-persist]] (`solid`).
@@ -46,6 +49,7 @@ These are the narrow claims the ledger grades `solid`. Each is narrower than its
 
 Each of these is `contested`. The expert uses them and names the dispute.
 
+- On numeric questions with a true answer, exchanging estimates after a private first answer usually lowers the error of the crowd average: [[exchange-after-first-estimates-helps]] (`contested`). Seeing averaged peer estimates has strong support; small-group discussion rests on one study.
 - Crowds act on shared identity and norms, not mindlessness: [[crowds-follow-shared-identity-and-norms]] (`contested`), with the cards [[social-identity-model-of-crowds]] and [[self-categorization-theory]] (both `contested`).
 - Mass panic in disasters is rare and cooperation is common: [[mass-panic-in-disasters-is-rare]] (`contested`), [[panic-myth]] and [[collective-resilience]] (both `contested`).
 - Crowd deaths come from density and design more than from flight: [[crowd-crushes-come-from-density-not-panic]] (`contested`), [[crowd-crush]] (`contested`).

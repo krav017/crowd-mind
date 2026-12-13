@@ -2,9 +2,9 @@
 id: hypothesis-exchange-helps-mean-hurts-vote
 type: note
 title: "Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -16,6 +16,7 @@ review:
     - "Fixed in place: frey-2021 bullet now says its votes were sequential with no private first answer, a different setting from this design."
     - "Search for replications and critiques: OpenAlex citing works of becker-2021 (35 listed, 2026-12-13) and keyword searches on the crowd classification problem found no outside replication, failed replication or retraction."
     - "Falsifiable, with a concrete refuting result. No trading advice, no manipulation recipe, no close wording found."
+    - "2026-12-13 theorist update: grade beside exchange-after-first-estimates-helps changed from solid to contested after the ledger downgrade, with a clause saying the averaged-peer-information route keeps strong support and the discussion route rests on one study. The mean side of this hypothesis cites only becker-2019, an averaged-information design, so no other sentence changed. Status reset to draft for skeptic re-sign."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].
@@ -54,4 +55,4 @@ When a group exchanges numeric estimates after private first answers, the error 
 
 ## Current grade
 
-`hypothesis`, for the preregistered outside form stated above. The core split has one direct test, [[becker-2021-crowd-classification]], from one lab; on the ledger rule that alone would be contested. The ledger lists it as opposing evidence under [[exchange-after-first-estimates-helps]] (solid) and grades no claim on votes.
+`hypothesis`, for the preregistered outside form stated above. The core split has one direct test, [[becker-2021-crowd-classification]], from one lab; on the ledger rule that alone would be contested. The ledger lists it as opposing evidence under [[exchange-after-first-estimates-helps]] (contested; its averaged-peer-information route has strong support, its small-group discussion route rests on one study) and grades no claim on votes.
