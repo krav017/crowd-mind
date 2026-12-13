@@ -2,7 +2,7 @@
 id: hypothesis-synthetic-majority-perception
 type: note
 title: "Hypothesis: planted AI voices shift the perceived majority more than private opinion"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,7 +24,7 @@ In a discussion group, raising the share of undisclosed AI personas that back on
 
 ## Why it is plausible
 
-- [[synthetic-consensus]] (hypothesis) proposes the chain and has no direct test (searched 2026-12-13: OpenAlex and web, for bots, AI personas or AI comments and perceived majority or opinion climate). The nearest experiment used human-written blog comments: comments that rejected a post lowered perceived reader consensus, and that perception partly shaped belief (Lewandowsky and colleagues 2019, Memory & Cognition, 10.3758/s13421-019-00948-y, abstract opened at OpenAlex, no note). That result also warns that private views may follow the perceived majority. The supply steps have support: machine letters drew replies at nearly the human rate ([[kreps-2023-ai-constituent-letters]]).
+- [[synthetic-consensus]] (hypothesis) proposes the chain and has no direct test (searched 2026-12-13: OpenAlex and web, for bots, AI personas or AI comments and perceived majority or opinion climate). The nearest experiment used human-written blog comments: comments that rejected a post lowered perceived reader consensus, and that perception partly shaped belief ([[lewandowsky-2019-science-by-social-media]], section Key findings). That result also warns that private views may follow the perceived majority. The supply steps have support: machine letters drew replies at nearly the human rate ([[kreps-2023-ai-constituent-letters]]).
 - People count voices: [[social-proof]] (contested), [[informational-conformity]] (contested).
 - Estimates of majority opinion are easy to get wrong. In a survey of 6,119 United States adults, 80 to 90% underestimated support for climate policies ([[sparkman-2022-false-social-reality]]). See [[pluralistic-ignorance]] (contested).
 - Private views are harder to move. Field persuasion effects are small; the ledger grades [[mass-persuasion-is-easy]] as dead.

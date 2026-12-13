@@ -2,7 +2,7 @@
 id: hypothesis-ai-persuasion-edge-fades
 type: note
 title: "Hypothesis: the AI edge over trained human persuaders disappears over repeated contact"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -24,7 +24,7 @@ When the same person talks by text with the same persuader once a week for four 
 
 ## Why it is plausible
 
-- The one study in the library that compares AI and human persuaders over repeated contact saw it. The model's advantage over paid humans waned across interactions, while human persuasiveness held ([[liu-2025-llm-incentivized-humans]], preprint, quiz answers).
+- The one study in the library that compares AI and human persuaders over repeated contact saw it. The model's advantage over incentivized humans waned across interactions, while human persuasiveness held ([[liu-2025-llm-incentivized-humans]], preprint, quiz answers).
 - The edge is volume and speed. Coached experts tied the AI once it was held to human typing speed and message length ([[hackenburg-2026-ai-out-persuades-experts]], preprint). A stock of facts runs out; a listener hears the best ones first.
 - Models gain by information density ([[hackenburg-2025-levers-political-persuasion]]). [[ai-persuasion]] (contested) lists durability as not verified.
 - Listeners adapt. [[epistemic-vigilance]] (contested) predicts that people learn to discount a source that pushes every time.
@@ -57,4 +57,4 @@ When the same person talks by text with the same persuader once a week for four 
 
 `hypothesis`. The broad claim [[llms-persuade-as-well-as-humans]] is `contested` in the ledger; it does not grade change over repeated contact.
 
-No direct test found (searched 2026-12-13: OpenAlex and web, for repeated or multi-session AI persuasion against human persuaders). The nearest studies have no human arm: a four-session weekly dataset of AI conversations with 770 Italian adults (Talk2AI, arXiv 2604.04354) and an eight-week field experiment with a covertly persuasive chatbot (Velez, Nikolovski and Kalla 2026, arXiv 2611.36730). Neither has a note. A planned multi-wave study that compares repeated with one-shot chatbot contact is listed by the CAISI research programme at CIFAR (project page opened 2026-12-13); it reports no results and names no human persuader arm.
+No direct test found (searched 2026-12-13: OpenAlex and web, for repeated or multi-session AI persuasion against human persuaders). The nearest studies have no human arm: a four-session weekly dataset of AI conversations with 770 Italian adults (Talk2AI, arXiv 2604.04354) and an eight-week field experiment with a covertly persuasive chatbot ([[velez-2026-stealth-ai-persuasion]], preprint). Talk2AI has no note. A planned multi-wave study that compares repeated with one-shot chatbot contact is listed by the CAISI research programme at CIFAR (project page opened 2026-12-13); it reports no results and names no human persuader arm.
