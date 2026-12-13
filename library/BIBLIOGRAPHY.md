@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1065 sources, 1065 verified.
+1080 sources, 1080 verified.
 
 ## core-50 (60)
 
@@ -69,7 +69,7 @@
 | [[van-bavel-2020-covid-response]] | Van Bavel, Jay J. et al. | 2020 | Using social and behavioural science to support COVID-19 pandemic response | Nature Human Behaviour, 4(5), 460-471 | 10.1038/s41562-020-0884-z | yes | G |
 | [[vosoughi-2018-true-false-news]] | Vosoughi, Soroush et al. | 2018 | The spread of true and false news online | Science | 10.1126/science.aap9559 | yes | G |
 
-## bench (670)
+## bench (672)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -296,6 +296,7 @@
 | [[flache-2017-models-social-influence]] | Flache, Andreas et al. | 2017 | Models of Social Influence: Towards the Next Frontiers | Journal of Artificial Societies and Social Simulation, 20(4) | 10.18564/jasss.3521 | yes | bench |
 | [[flaxman-2016-filter-bubbles]] | Flaxman, Seth et al. | 2016 | Filter Bubbles, Echo Chambers, and Online News Consumption | Public Opinion Quarterly, 80(S1), 298-320 | 10.1093/poq/nfw006 | yes | bench |
 | [[flick-2015-informed-consent-facebook]] | Flick, Catherine | 2015 | Informed consent and the Facebook emotional manipulation study | Research Ethics, 12(1), 14-28 | 10.1177/1747016115599568 | yes | bench |
+| [[forssberg-2019-pre-movement-time]] | Forssberg, Martin et al. | 2019 | The Variation of Pre-movement Time in Building Evacuation | Fire Technology, 55(6), 2491-2513 | 10.1007/s10694-019-00881-1 | yes | bench |
 | [[fowler-2008-spread-happiness]] | Fowler, James H. and Christakis, Nicholas A. | 2008 | Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study | BMJ, 337, a2338 | 10.1136/bmj.a2338 | yes | bench |
 | [[foxcroft-2015-social-norms-alcohol]] | Foxcroft, David R. et al. | 2015 | Social norms information for alcohol misuse in university and college students | Cochrane Database of Systematic Reviews | 10.1002/14651858.cd006748.pub4 | yes | bench |
 | [[french-2006-dutch-monetary-tulipmania]] | French, Doug | 2006 | The Dutch Monetary Environment During Tulipmania | The Quarterly Journal of Austrian Economics, 9(1), 3-14 | 10.1007/s12113-006-1000-6 | yes | bench |
@@ -580,6 +581,7 @@
 | [[prentice-1993-pluralistic-ignorance]] | Prentice, Deborah A. and Miller, Dale T. | 1993 | Pluralistic ignorance and alcohol use on campus: Some consequences of misperceiving the social norm | Journal of Personality and Social Psychology | 10.1037/0022-3514.64.2.243 | yes | bench |
 | [[pressgrove-2017-what-is-contagious]] | Pressgrove, Geah et al. | 2017 | What is Contagious? Exploring why content goes viral on Twitter: A case study of the ALS Ice Bucket Challenge | International Journal of Nonprofit and Voluntary Sector Marketing, 23(1), e1586 | 10.1002/nvsm.1586 | yes | bench |
 | [[pretorius-2013-love-parade-modelling]] | Pretorius, Maria et al. | 2013 | Large crowd modelling: an analysis of the Duisburg Love Parade disaster | Fire and Materials, 39(4), 301-322 | 10.1002/fam.2214 | yes | bench |
+| [[proulx-1991-underground-evacuation-messages]] | Proulx, Guylène and Sime, Jonathan D. | 1991 | To Prevent 'Panic' In An Underground Emergency: Why Not Tell People The Truth? | Fire Safety Science 3, 843-852 (International Association for Fire Safety Science) | 10.3801/iafss.fss.3-843 | yes | bench |
 | [[paez-2015-perceived-emotional-synchrony]] | Páez, Darío et al. | 2015 | Psychosocial effects of perceived emotional synchrony in collective gatherings | Journal of Personality and Social Psychology | 10.1037/pspi0000014 | yes | bench |
 | [[pastor-2006-nasdaq-bubble]] | Pástor, Ľuboš and Veronesi, Pietro | 2006 | Was there a Nasdaq bubble in the late 1990s? | Journal of Financial Economics, 81(1), 61-100 | 10.1016/j.jfineco.2005.05.009 | yes | bench |
 | [[quarantelli-1954-panic]] | Quarantelli, E. L. | 1954 | The Nature and Conditions of Panic | American Journal of Sociology, 60(3), 267-275 | 10.1086/221536 | yes | bench |
@@ -744,7 +746,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (335)
+## frontier-2020s (348)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -789,6 +791,7 @@
 | [[benedetti-2021-digital-tulips]] | Benedetti, Hugo and Kostovetsky, Leonard | 2021 | Digital Tulips? Returns to investors in initial coin offerings | Journal of Corporate Finance, 66, 101786 | 10.1016/j.jcorpfin.2020.101786 | yes | frontier |
 | [[bergeron-boutin-2026-untrustworthy-sources-meta]] | Bergeron-Boutin, Olivier et al. | 2026 | Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects | Science Advances, 12(31), eadz6502 | 10.1126/sciadv.adz6502 | yes | frontier |
 | [[bernardini-2021-terrorist-acts-videos]] | Bernardini, Gabriele and Quagliarini, Enrico | 2021 | Terrorist acts and pedestrians’ behaviours: First insights on European contexts for evacuation modelling | Safety Science, 143, 105405 | 10.1016/j.ssci.2021.105405 | yes | frontier |
+| [[bhargavan-2026-cctv-early-warning]] | Bhargavan, Aswana and Verma, Ashish | 2026 | A CCTV based early warning framework for crowd safety in high density religious events | Safety Science, 205, 107438 (issue January 2027) | 10.1016/j.ssci.2026.107438 | yes | frontier |
 | [[bikhchandani-2024-cascades-social-learning]] | Bikhchandani, Sushil et al. | 2024 | Information Cascades and Social Learning | Journal of Economic Literature, 62(3), 1040-1093 | 10.1257/jel.20241472 | yes | frontier |
 | [[birney-2022-toxic-science]] | Birney, Megan E. et al. | 2022 | Engaged followership and toxic science: Exploring the effect of prototypicality on willingness to follow harmful experimental instructions | British Journal of Social Psychology, 62(2), 866-882 | 10.1111/bjso.12603 | yes | frontier |
 | [[blair-2020-sensitivity-bias]] | Blair, Graeme et al. | 2020 | When to Worry about Sensitivity Bias: A Social Reference Theory and Evidence from 30 Years of List Experiments | American Political Science Review | 10.1017/s0003055420000374 | yes | frontier |
@@ -860,6 +863,7 @@
 | [[desiderio-2025-gamestop-collective-action]] | Desiderio, Antonio et al. | 2025 | The dynamics of the Reddit collective action leading to the GameStop short squeeze | npj Complexity, 2(1), 5 | 10.1038/s44260-025-00029-z | yes | frontier |
 | [[desmet-2022-psychology-totalitarianism]] | Desmet, Mattias | 2022 | The Psychology of Totalitarianism | Chelsea Green Publishing | https://openlibrary.org/works/OL27299886W | yes | frontier |
 | [[dezecache-2021-mass-shooting]] | Dezecache, Guillaume et al. | 2021 | Nature and determinants of social actions during a mass shooting | PLOS ONE, 16(12), e0260392 | 10.1371/journal.pone.0260392 | yes | frontier |
+| [[douven-2026-llm-crowds]] | Douven, Igor | 2026 | Wisdom of LLM Crowds: Aggregation and Contamination in Language Model Ensembles | ACM Transactions on Social Computing, 9(3), 1-18 | 10.1145/3839337 | yes | frontier |
 | [[drolsbach-2023-community-fact-checked]] | Drolsbach, Chiara and Pröllochs, Nicolas | 2023 | Diffusion of Community Fact-Checked Misinformation on Twitter | Proceedings of the ACM on Human-Computer Interaction, 7(CSCW2), 1-22 | 10.1145/3610058 | yes | frontier |
 | [[drury-2020-covid-emergencies]] | Drury, John et al. | 2020 | COVID-19 in context: Why do people die in emergencies? It's probably not because of collective psychology | British Journal of Social Psychology, 59(3), 686-693 | 10.1111/bjso.12393 | yes | frontier |
 | [[drury-2020-riot-diffusion]] | Drury, John et al. | 2020 | A social identity model of riot diffusion: From injustice to empowerment in the 2011 London riots | European Journal of Social Psychology, 50(3), 646-661 | 10.1002/ejsp.2650 | yes | frontier |
@@ -867,7 +871,9 @@
 | [[durkee-2020-status-allocation]] | Durkee, Patrick K. et al. | 2020 | Psychological foundations of human status allocation | Proceedings of the National Academy of Sciences, 117(35), 21235-21241 | 10.1073/pnas.2006148117 | yes | frontier |
 | [[eady-2023-ira-exposure-2016]] | Eady, Gregory et al. | 2023 | Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior | Nature Communications, 14(1), 62 | 10.1038/s41467-022-35576-9 | yes | frontier |
 | [[eaton-2022-brokerage-outages]] | Eaton, Gregory W. et al. | 2022 | Retail trader sophistication and stock market quality: Evidence from brokerage outages | Journal of Financial Economics, 146(2), 502-528 | 10.1016/j.jfineco.2022.08.002 | yes | frontier |
+| [[echeverria-huarte-2026-counterclockwise]] | Echeverría-Huarte, Iñaki et al. | 2026 | Individual locomotor bias drives counterclockwise motion in pedestrian crowds | Nature Communications, 17, 4869 | 10.1038/s41467-026-73713-w | yes | frontier |
 | [[eckles-2024-long-ties]] | Eckles, Dean et al. | 2024 | Long ties accelerate noisy threshold-based contagions | Nature Human Behaviour, 8(6), 1057-1064 | 10.1038/s41562-024-01865-0 | yes | frontier |
+| [[edelmann-2026-stadium-crushes]] | Edelmann, Dóra | 2026 | Global spatiotemporal analysis identifies patterns of fatal crowd crush disasters in stadiums from 1979 to 2025 | Scientific Reports (published 5 December 2026) | 10.1038/s41598-026-78422-4 | yes | frontier |
 | [[efendic-2022-affect-heuristic-replication]] | Efendić, Emir et al. | 2022 | Risky Therefore Not Beneficial: Replication and Extension of Finucane et al.'s (2000) Affect Heuristic Experiment | Social Psychological and Personality Science, 13(7), 1173-1184 | 10.1177/19485506211056761 | yes | frontier |
 | [[ehret-2022-group-identities-tipping]] | Ehret, Sonke et al. | 2022 | Group identities can undermine social tipping after intervention | Nature Human Behaviour, 6(12), 1669-1679 | 10.1038/s41562-022-01440-5 | yes | frontier |
 | [[enders-2021-who-supports-qanon]] | Enders, Adam M. et al. | 2021 | Who Supports QAnon? A Case Study in Political Extremism | The Journal of Politics, 84(3), 1844-1849 | 10.1086/717850 | yes | frontier |
@@ -934,16 +940,21 @@
 | [[kakhbod-2023-finfluencers]] | Kakhbod, Ali et al. | 2023 | Finfluencers | Swiss Finance Institute Research Paper No. 23-30 (SSRN working paper) | 10.2139/ssrn.4428232 | yes | frontier |
 | [[kalda-2021-smartphone-investing]] | Kalda, Ankit et al. | 2021 | Smart(Phone) Investing? A within Investor-time Analysis of New Technologies and Trading Behavior | NBER Working Paper 28363 | 10.3386/w28363 | yes | frontier |
 | [[kalla-2020-exclusionary-attitudes]] | Kalla, Joshua L. and Broockman, David E. | 2020 | Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments | American Political Science Review | 10.1017/s0003055419000923 | yes | frontier |
+| [[karger-2025-forecastbench]] | Karger, Ezra et al. | 2025 | ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities | International Conference on Learning Representations 2025 (per OpenAlex); arXiv 2409.19839 | https://arxiv.org/abs/2409.19839 | yes | frontier |
 | [[kasper-2025-ingroup-outgroup-sharing]] | Kasper, Jakob and Gilovich, Thomas | 2025 | Do people prefer to share political information that boosts their ingroup or derogates the outgroup? | Journal of Experimental Psychology: General, 154(5), 1221-1235 | 10.1037/xge0001683 | yes | frontier |
 | [[katsagounos-2021-superforecasting-reality-check]] | Katsagounos, Ilias et al. | 2021 | Superforecasting reality check: Evidence from a small pool of experts and expedited identification | European Journal of Operational Research, 289(1), 107-117 | 10.1016/j.ejor.2020.06.042 | yes | frontier |
 | [[kennedy-2023-trust-scientists-decline]] | Kennedy, Brian and Tyson, Alec | 2023 | Americans' Trust in Scientists, Positive Views of Science Continue to Decline | Pew Research Center | https://www.pewresearch.org/science/2023/11/14/americans-trust-in-scientists-positive-views-of-science-continue-to-decline/ | yes | frontier |
+| [[khiani-2026-correlated-minds-prereg]] | Khiani, Rajan | 2026 | Correlated Minds: State-Dependent Error Correlation Across Large Language Models in Financial Forecasting, Benchmarked Against Human Professional Forecasters | OSF Registries (OSF Preregistration), registered 29 August 2026 | 10.17605/osf.io/x6kqg | yes | frontier |
+| [[kim-2025-correlated-llm-errors]] | Kim, Elliot et al. | 2025 | Correlated Errors in Large Language Models | arXiv 2506.07962; accepted to ICML 2025 (arXiv comment) | https://arxiv.org/abs/2506.07962 | yes | frontier |
 | [[kim-2023-do-analysts-herd]] | Kim, Jin Yeub et al. | 2023 | Do Financial Analysts Herd? | Global Economic Review, 52(3), 202-219 | 10.1080/1226508x.2023.2230984 | yes | frontier |
 | [[kim-2023-weak-ties-review]] | Kim, Minjae and Fernandez, Roberto M. | 2023 | What Makes Weak Ties Strong? | Annual Review of Sociology, 49(1), 177-193 | 10.1146/annurev-soc-030921-034152 | yes | frontier |
+| [[kim-2026-itaewon-early-warning-index]] | Kim, Seong-Wook et al. | 2026 | A behavioral early-warning index for crowd-crush risk in confined pedestrian corridors: A simulation study of the 2022 Itaewon disaster | Developments in the Built Environment, 28, 101052 | 10.1016/j.dibe.2026.101052 | yes | frontier |
 | [[kishi-2020-acled-summer-demonstrations]] | Kishi, Roudabeh and Jones, Sam | 2020 | Demonstrations and Political Violence in America: New Data for Summer 2020 | Armed Conflict Location and Event Data Project (ACLED), US Crisis Monitor report | https://acleddata.com/2020/09/03/demonstrations-political-violence-in-america-new-data-for-summer-2020/ | yes | frontier |
 | [[klein-2024-fusion-outgroup-trust]] | Klein, Jack W. et al. | 2024 | Identity fusion is associated with outgroup trust and social exploration: Evidence for the fusion-secure base hypothesis | British Journal of Social Psychology, 63(3), 1184-1206 | 10.1111/bjso.12724 | yes | frontier |
 | [[kleinberg-2023-inconsistent-preferences-engagement]] | Kleinberg, Jon et al. | 2023 | The Challenge of Understanding What Users Want: Inconsistent Preferences and Engagement Optimization | Management Science (articles in advance, 7 November 2023) | 10.1287/mnsc.2022.03683 | yes | frontier |
 | [[klinger-2023-campaigns-uglier]] | Klinger, Ulrike et al. | 2023 | Are Campaigns Getting Uglier, and Who Is to Blame? Negativity, Dramatization and Populism on Facebook in the 2014 and 2019 EP Election Campaigns | Political Communication, 40(3), 263-282 | 10.1080/10584609.2022.2133198 | yes | frontier |
 | [[kogan-2024-cryptos-different]] | Kogan, Shimon et al. | 2024 | Are cryptos different? Evidence from retail trading | Journal of Financial Economics, 159, 103897 | 10.1016/j.jfineco.2024.103897 | yes | frontier |
+| [[kontalexi-2026-mean-vs-median]] | Kontalexi, Marina et al. | 2026 | Social influence and collective wisdom in sequential estimation | arXiv 2612.17048 (preprint) | https://arxiv.org/abs/2612.17048 | yes | frontier |
 | [[kreps-2023-ai-constituent-letters]] | Kreps, Sarah and Kriner, Douglas L. | 2023 | The potential impact of emerging technologies on democratic representation: Evidence from a field experiment | New Media & Society, 26(12), 6918-6937 | 10.1177/14614448231160526 | yes | frontier |
 | [[kruglanski-2022-significance-quest-theory]] | Kruglanski, Arie W. et al. | 2022 | Significance-Quest Theory | Perspectives on Psychological Science, 17(4), 1050-1071 | 10.1177/17456916211034825 | yes | frontier |
 | [[kwon-2022-team-identification-meta-analysis]] | Kwon, Hyungil et al. | 2022 | Relationship Between Team Identification and Consumption Behaviors: Using a Meta-Analysis | Frontiers in Psychology, 13, 869275 | 10.3389/fpsyg.2022.869275 | yes | frontier |
@@ -971,9 +982,11 @@
 | [[maier-2022-nudging-publication-bias]] | Maier, Maximilian et al. | 2022 | No evidence for nudging after adjusting for publication bias | Proceedings of the National Academy of Sciences, 119(31), e2200300119 | 10.1073/pnas.2200300119 | yes | frontier |
 | [[manacorda-2020-liberation-technology]] | Manacorda, Marco and Tesei, Andrea | 2020 | Liberation Technology: Mobile Phones and Political Mobilization in Africa | Econometrica, 88(2), 533-567 | 10.3982/ecta14392 | yes | frontier |
 | [[mancini-2022-gamestop-consensus]] | Mancini, Anna et al. | 2022 | Self-induced consensus of Reddit users to characterise the GameStop short squeeze | Scientific Reports, 12(1), 13780 | 10.1038/s41598-022-17925-2 | yes | frontier |
+| [[markou-2025-fda-voting-protocols]] | Markou, Panos and Chan, Tian Heong | 2025 | Incentivizing Information Exchange Within Groups: The Role of Voting Protocols in U.S. Food and Drug Administration Advisory Committees | Management Science, 72(7), 5723-5743 (issue July 2026; online 2025) | 10.1287/mnsc.2023.03649 | yes | frontier |
 | [[marks-2025-ingroup-solidarity-crises]] | Marks, Malia et al. | 2025 | Ingroup solidarity drives social media engagement after political crises | Proceedings of the National Academy of Sciences, 122(35), e2512765122 | 10.1073/pnas.2512765122 | yes | frontier |
 | [[martin-gutierrez-2024-in-party-love]] | Martin-Gutierrez, Samuel et al. | 2024 | In-party love spreads more efficiently than out-party hate in online communities | Scientific Reports, 14(1), 15700 | 10.1038/s41598-024-65688-9 | yes | frontier |
 | [[martino-2022-functional-tic-registry]] | Martino, Davide et al. | 2022 | The spectrum of functional tic-like behaviours: Data from an international registry | European Journal of Neurology, 30(2), 334-343 | 10.1111/ene.15611 | yes | frontier |
+| [[martinovici-2026-forecasting-collaborative-reproduction]] | Martinovici, Ana et al. | 2026 | Reproducibility Report for: The Forecasting Collaborative. Insights into the accuracy of social scientists' forecasts of societal change | Zenodo (Institute for Replication report); same report and author response on OSF, doi 10.17605/osf.io/mepbv | 10.5281/zenodo.24893774 | yes | frontier |
 | [[marwick-2021-networked-harassment]] | Marwick, Alice E. | 2021 | Morally Motivated Networked Harassment as Normative Reinforcement | Social Media + Society, 7(2) | 10.1177/20563051211021378 | yes | frontier |
 | [[mccabe-2024-deplatforming-january-6]] | McCabe, Stefan D. et al. | 2024 | Post-January 6th deplatforming reduced the reach of misinformation on Twitter | Nature, 630(8015), 132-140 | 10.1038/s41586-024-07524-8 | yes | frontier |
 | [[mehrvarz-2021-mina-trauma-management]] | Mehrvarz, S. H. et al. | 2021 | Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede | Iranian Red Crescent Medical Journal | 10.32592/ircmj.2021.23.3.92 | yes | frontier |
@@ -1024,6 +1037,7 @@
 | [[ruggeri-2020-prospect-theory-replication]] | Ruggeri, Kai et al. | 2020 | Replicating patterns of prospect theory for decision under risk | Nature Human Behaviour, 4(6), 622-633 | 10.1038/s41562-020-0886-x | yes | frontier |
 | [[salvi-2025-conversational-persuasiveness-gpt4]] | Salvi, Francesco et al. | 2025 | On the conversational persuasiveness of GPT-4 | Nature Human Behaviour, 9(8), 1645-1653 | 10.1038/s41562-025-02194-6 | yes | frontier |
 | [[schley-2026-anchoring-meta-analysis]] | Schley, Dan R. and Weingarten, Evan | 2026 | Fifty Years of Anchoring Effects: A Theoretical Reintegration and Meta-Analysis | Management Science, articles in advance, published online 19 May 2026 | 10.1287/mnsc.2023.03238 | yes | frontier |
+| [[schoenegger-2024-silicon-crowd]] | Schoenegger, Philipp et al. | 2024 | Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy | Science Advances, 10(45), eadp1528 | 10.1126/sciadv.adp1528 | yes | frontier |
 | [[schultz-2024-short-squeezes]] | Schultz, Paul | 2024 | Short Squeezes and Their Consequences | Journal of Financial and Quantitative Analysis, 59(1), 68-96 | 10.1017/s0022109022001533 | yes | frontier |
 | [[shapiro-2021-tv-advertising]] | Shapiro, Bradley T. et al. | 2021 | TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands | Econometrica | 10.3982/ecta17674 | yes | frontier |
 | [[shen-2021-self-censorship]] | Shen, Xiaoxiao and Truex, Rory | 2021 | In Search of Self-Censorship | British Journal of Political Science | 10.1017/s0007123419000735 | yes | frontier |
@@ -1042,6 +1056,7 @@
 | [[swire-thompson-2020-backfire-review]] | Swire-Thompson, Briony et al. | 2020 | Searching for the backfire effect: Measurement and design considerations | Journal of Applied Research in Memory and Cognition, 9(3), 286-299 | 10.1016/j.jarmac.2020.06.006 | yes | frontier |
 | [[szaszi-2022-no-large-consistent-nudge-effects]] | Szaszi, Barnabas et al. | 2022 | No reason to expect large and consistent effects of nudge interventions | Proceedings of the National Academy of Sciences, 119(31), e2200732119 | 10.1073/pnas.2200732119 | yes | frontier |
 | [[tang-2026-short-form-video]] | Tang, Di et al. | 2026 | Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis | Journal of Medical Internet Research, 28, e82503 | 10.2196/82503 | yes | frontier |
+| [[tay-2026-short-format-claims]] | Tay, Li Qian et al. | 2026 | Addressing the methodological limits of the short-format claims paradigm in psychological research on misinformation | Methods in Psychology, 100286 | 10.1016/j.metip.2026.100286 | yes | frontier |
 | [[terren-2021-echo-chambers-systematic-review]] | Terren, Ludovic and Borge-Bravo, Rosa | 2021 | Echo Chambers on Social Media: A Systematic Review of the Literature | Review of Communication Research, 9 | 10.12840/issn.2255-4165.028 | yes | frontier |
 | [[texas-task-force-2022-concert-safety]] | Texas Task Force on Concert Safety | 2022 | Report from the Texas Task Force on Concert Safety | Office of the Governor of Texas, Texas Music Office, presented 19 April 2022 | https://gov.texas.gov/uploads/files/press/2022_Report_Texas_Task_Force_on_Concert_Safety.pdf | yes | frontier |
 | [[grossmann-2023-societal-change-forecasts]] | The Forecasting Collaborative et al. | 2023 | Insights into the accuracy of social scientists' forecasts of societal change | Nature Human Behaviour, 7(4), 484-501 | 10.1038/s41562-022-01517-1 | yes | frontier |
