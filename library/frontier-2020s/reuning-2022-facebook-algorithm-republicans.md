@@ -29,7 +29,7 @@ Design, from the abstract. A research note that tracks engagement on the Faceboo
 
 ## Key findings
 All from the abstract.
-- From near the end of 2018, local Republican pages drew much more interaction per post than local Democratic pages.
+- From late 2018, local Republican pages drew much more interaction per post than local Democratic pages.
 - The rise showed up on Facebook only, and across more than a thousand local parties.
 - The changepoint model dates the break to about when Facebook's 2018 algorithm change was reported.
 - In the first half of 2019, total shares of local Republican posts were about double those of local Democratic posts, although the Democratic pages posted more often.

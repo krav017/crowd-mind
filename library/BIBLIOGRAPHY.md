@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1126 sources, 1126 verified.
+1132 sources, 1132 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (391)
+## frontier-2020s (397)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -764,8 +764,10 @@
 | [[allcott-2024-deactivation-2020-election]] | Allcott, Hunt et al. | 2024 | The effects of Facebook and Instagram on the 2020 election: A deactivation experiment | Proceedings of the National Academy of Sciences, 121(21), e2321584121 | 10.1073/pnas.2321584121 | yes | frontier |
 | [[allen-2021-volkswagen-short-squeeze]] | Allen, Franklin et al. | 2021 | Market efficiency and limits to arbitrage: Evidence from the Volkswagen short squeeze | Journal of Financial Economics, 142(1), 166-194 | 10.1016/j.jfineco.2021.05.015 | yes | frontier |
 | [[allen-2020-fake-news-ecosystem]] | Allen, Jennifer et al. | 2020 | Evaluating the fake news problem at the scale of the information ecosystem | Science Advances, 6(14), eaay3539 | 10.1126/sciadv.aay3539 | yes | frontier |
+| [[allen-2024-vaccine-skeptical-facebook]] | Allen, Jennifer et al. | 2024 | Quantifying the impact of misinformation and vaccine-skeptical content on Facebook | Science, 384(6699), eadk3451 | 10.1126/science.adk3451 | yes | frontier |
 | [[almaatouq-2020-adaptive-networks]] | Almaatouq, Abdullah et al. | 2020 | Adaptive social networks promote the wisdom of crowds | Proceedings of the National Academy of Sciences, 117(21), 11379-11386 | 10.1073/pnas.1917687117 | yes | frontier |
 | [[almaatouq-2022-initial-estimates]] | Almaatouq, Abdullah et al. | 2022 | The distribution of initial estimates moderates the effect of social influence on the wisdom of the crowd | Scientific Reports, 12(1), 16546 | 10.1038/s41598-022-20551-7 | yes | frontier |
+| [[alsharawy-2025-tiktok-influencers]] | Alsharawy, Abdelaziz et al. | 2025 | What Is the Effect of Political Influencers on TikTok? Early Results From a Field Experiment With Young Adults | Political Studies Review, 24(1), 113-125, SAGE (online first 15 March 2025) | 10.1177/14789299251323741 | yes | frontier |
 | [[altay-2022-quantifying-infodemic]] | Altay, Sacha et al. | 2022 | Quantifying the "infodemic": People turned to trustworthy news outlets during the 2020 coronavirus pandemic | Journal of Quantitative Description: Digital Media, 2 | 10.51685/jqd.2022.020 | yes | frontier |
 | [[altay-2023-misinformation-on-misinformation]] | Altay, Sacha et al. | 2023 | Misinformation on Misinformation: Conceptual and Methodological Challenges | Social Media + Society, 9(1) | 10.1177/20563051221150412 | yes | frontier |
 | [[amsalem-2020-framing-meta-analysis]] | Amsalem, Eran and Zoizner, Alon | 2020 | Real, but Limited: A Meta-Analytic Assessment of Framing Effects in the Political Domain | British Journal of Political Science, 52(1), 221-237 (online 2020, issue dated 2022) | 10.1017/s0007123420000253 | yes | frontier |
@@ -949,6 +951,7 @@
 | [[huszar-2022-algorithmic-amplification-politics]] | Huszár, Ferenc et al. | 2022 | Algorithmic amplification of politics on Twitter | Proceedings of the National Academy of Sciences, 119(1), e2025334119 | 10.1073/pnas.2025334119 | yes | frontier |
 | [[holbling-2025-llm-persuasion-meta-analysis]] | Hölbling, Lukas et al. | 2025 | A meta-analysis of the persuasive power of large language models | Scientific Reports, 15(1), 43818 | 10.1038/s41598-025-30783-y | yes | frontier |
 | [[iacopini-2022-critical-mass-groups]] | Iacopini, Iacopo et al. | 2022 | Group interactions modulate critical mass dynamics in social convention | Communications Physics, 5, 64 | 10.1038/s42005-022-00845-y | yes | frontier |
+| [[ibrahim-2026-tiktok-partisan-skew]] | Ibrahim, Hazem et al. | 2026 | Systematic partisan content skews in TikTok during the 2024 US elections | Nature, 654(8120), 1004-1011 | 10.1038/s41586-026-10447-1 | yes | frontier |
 | [[iida-2026-rescue-breathing-non-cardiac-arrest]] | Iida, Yukino et al. | 2026 | Rescue-breathing versus chest compression-only bystander cardiopulmonary resuscitation in non-cardiac out-of-hospital cardiac arrest: a nationwide retrospective cohort study | Resuscitation, 228, article 111332 | 10.1016/j.resuscitation.2026.111332 | yes | frontier |
 | [[ipcc-2020-thematic-study-public-order-events]] | Independent Police Complaints Council (Hong Kong) | 2020 | A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019 | Independent Police Complaints Council, Hong Kong SAR, four volumes | https://www.ipcc.gov.hk/en/public_communications/ipcc_thematic_study_report.html | yes | frontier |
 | [[institute-for-government-2021-lockdown-timeline]] | Institute for Government | 2021 | Timeline of UK coronavirus lockdowns, March 2020 to March 2021 | Institute for Government (chart released with the report Lifting lockdown in 2021, 18 February 2021) | https://www.instituteforgovernment.org.uk/sites/default/files/timeline-lockdown-web.pdf | yes | frontier |
@@ -1023,6 +1026,7 @@
 | [[mertens-2021-effectiveness-of-nudging]] | Mertens, Stephanie et al. | 2021 | The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains | Proceedings of the National Academy of Sciences, 119(1), e2107346118 | 10.1073/pnas.2107346118 | yes | frontier |
 | [[meyer-2024-street-epistemologist-chatbot]] | Meyer, Marco et al. | 2024 | Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs | Harvard Kennedy School Misinformation Review | 10.37016/mr-2020-164 | yes | frontier |
 | [[milli-2025-engagement-divisive-content]] | Milli, Smitha et al. | 2025 | Engagement, user satisfaction, and the amplification of divisive content on social media | PNAS Nexus | 10.1093/pnasnexus/pgaf062 | yes | frontier |
+| [[mitts-2022-anti-vaccine-removal]] | Mitts, Tamar et al. | 2022 | Removal of Anti-Vaccine Content Impacts Social Media Discourse | Proceedings of the 14th ACM Web Science Conference 2022 (WebSci '22), pp. 319-326, ACM | 10.1145/3501247.3531548 | yes | frontier |
 | [[mlakar-2026-consistent-minorities-tipping]] | Mlakar, Žan et al. | 2026 | Consistently refusing to go along both helps and hinders minorities to induce social tipping | Scientific Reports, 16(1), 10322 | 10.1038/s41598-026-39481-9 | yes | frontier |
 | [[modirrousta-galian-2023-gamified-inoculation]] | Modirrousta-Galian, Ariana and Higham, Philip A. | 2023 | Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis | Journal of Experimental Psychology: General | 10.1037/xge0001395 | yes | frontier |
 | [[moore-2023-untrustworthy-websites-2020]] | Moore, Ryan C. et al. | 2023 | Exposure to untrustworthy websites in the 2020 US election | Nature Human Behaviour, 7(7), 1096-1105 | 10.1038/s41562-023-01564-2 | yes | frontier |
@@ -1058,6 +1062,7 @@
 | [[prati-2021-lockdown-meta-analysis]] | Prati, Gabriele and Mancini, Anthony D. | 2021 | The psychological impact of COVID-19 pandemic lockdowns: a review and meta-analysis of longitudinal studies and natural experiments | Psychological Medicine, 51(2), 201-211 | 10.1017/S0033291721000015 | yes | frontier |
 | [[pressman-2022-protests-under-trump]] | Pressman, Jeremy et al. | 2022 | Protests under Trump, 2017-2021 | Mobilization: An International Quarterly, 27(1), 13-26 | 10.17813/1086-671x-27-1-13 | yes | frontier |
 | [[pringsheim-2021-functional-tic-like-behaviors]] | Pringsheim, Tamara et al. | 2021 | Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic | Movement Disorders, 36(12), 2707-2713 | 10.1002/mds.28778 | yes | frontier |
+| [[prollochs-2021-emotions-rumors]] | Pröllochs, Nicolas et al. | 2021 | Emotions explain differences in the diffusion of true vs. false social media rumors | Scientific Reports, 11, article 22721 | 10.1038/s41598-021-01813-2 | yes | frontier |
 | [[qin-2024-social-media-china]] | Qin, Bei et al. | 2024 | Social Media and Collective Action in China | Econometrica, 92(6), 1993-2026 | 10.3982/ecta20146 | yes | frontier |
 | [[radhakrishnan-2022-pediatric-ed-mental-health]] | Radhakrishnan, Lakshmi et al. | 2022 | Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022 | MMWR Morbidity and Mortality Weekly Report, 71(8), 319-324 | 10.15585/mmwr.mm7108e2 | yes | frontier |
 | [[rajkumar-2022-weak-ties-causal]] | Rajkumar, Karthik et al. | 2022 | A causal test of the strength of weak ties | Science, 377(6612), 1304-1310 | 10.1126/science.abl4476 | yes | frontier |
@@ -1068,6 +1073,7 @@
 | [[rebechi-2024-loneliness-five-countries]] | Rebechi, Alessio et al. | 2024 | Loneliness during the COVID-19 pandemic: Evidence from five European countries | Economics & Human Biology | 10.1016/j.ehb.2024.101427 | yes | frontier |
 | [[reintgen-kamphuisen-2026-dynamic-norms-meta]] | Reintgen Kamphuisen, Fernanda M. et al. | 2026 | Unpacking dynamic norms: Identifying key elements of dynamic norms and a meta-analysis of their effects on pro-environmental behaviour | Journal of Environmental Psychology, 114, 103060 | 10.1016/j.jenvp.2026.103060 | yes | frontier |
 | [[reny-2021-floyd-protests-opinion]] | Reny, Tyler T. and Newman, Benjamin J. | 2021 | The Opinion-Mobilizing Effect of Social Protest against Police Violence: Evidence from the 2020 George Floyd Protests | American Political Science Review, 115(4), 1499-1507 | 10.1017/s0003055421000460 | yes | frontier |
+| [[reuning-2022-facebook-algorithm-republicans]] | Reuning, Kevin et al. | 2022 | Facebook algorithm changes may have amplified local republican parties | Research & Politics, 9(2), article 20531680221103809, SAGE | 10.1177/20531680221103809 | yes | frontier |
 | [[rhodes-2020-changing-norms]] | Rhodes, Nancy et al. | 2020 | Changing Norms: A Meta-Analytic Integration of Research on Social Norms Appeals | Human Communication Research, 46(2-3), 161-191 | 10.1093/hcr/hqz023 | yes | frontier |
 | [[robertson-2023-negativity-news]] | Robertson, Claire et al. | 2023 | Negativity drives online news consumption | Nature Human Behaviour, 7(5), 812-822 | 10.1038/s41562-023-01538-4 | yes | frontier |
 | [[romano-2021-national-parochialism]] | Romano, Angelo et al. | 2021 | National parochialism is ubiquitous across 42 nations around the world | Nature Communications | 10.1038/s41467-021-24787-1 | yes | frontier |

@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (391)
+### Sources: frontier-2020s (397)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1190,8 +1190,10 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[allcott-2024-deactivation-2020-election]] · The effects of Facebook and Instagram on the 2020 election: A deactivation experiment
 - [[allen-2020-fake-news-ecosystem]] · Evaluating the fake news problem at the scale of the information ecosystem
 - [[allen-2021-volkswagen-short-squeeze]] · Market efficiency and limits to arbitrage: Evidence from the Volkswagen short squeeze
+- [[allen-2024-vaccine-skeptical-facebook]] · Quantifying the impact of misinformation and vaccine-skeptical content on Facebook
 - [[almaatouq-2020-adaptive-networks]] · Adaptive social networks promote the wisdom of crowds
 - [[almaatouq-2022-initial-estimates]] · The distribution of initial estimates moderates the effect of social influence on the wisdom of the crowd
+- [[alsharawy-2025-tiktok-influencers]] · What Is the Effect of Political Influencers on TikTok? Early Results From a Field Experiment With Young Adults
 - [[altay-2022-quantifying-infodemic]] · Quantifying the "infodemic": People turned to trustworthy news outlets during the 2020 coronavirus pandemic
 - [[altay-2023-misinformation-on-misinformation]] · Misinformation on Misinformation: Conceptual and Methodological Challenges
 - [[amsalem-2020-framing-meta-analysis]] · Real, but Limited: A Meta-Analytic Assessment of Framing Effects in the Political Domain
@@ -1380,6 +1382,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hull-2021-tics-tiktok]] · Tics and TikTok: Functional Tics Spread Through Social Media
 - [[huszar-2022-algorithmic-amplification-politics]] · Algorithmic amplification of politics on Twitter
 - [[iacopini-2022-critical-mass-groups]] · Group interactions modulate critical mass dynamics in social convention
+- [[ibrahim-2026-tiktok-partisan-skew]] · Systematic partisan content skews in TikTok during the 2024 US elections
 - [[iida-2026-rescue-breathing-non-cardiac-arrest]] · Rescue-breathing versus chest compression-only bystander cardiopulmonary resuscitation in non-cardiac out-of-hospital cardiac arrest: a nationwide retrospective cohort study
 - [[institute-for-government-2021-lockdown-timeline]] · Timeline of UK coronavirus lockdowns, March 2020 to March 2021
 - [[ipcc-2020-thematic-study-public-order-events]] · A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019
@@ -1457,6 +1460,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
 - [[meyer-2024-street-epistemologist-chatbot]] · Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs
 - [[milli-2025-engagement-divisive-content]] · Engagement, user satisfaction, and the amplification of divisive content on social media
+- [[mitts-2022-anti-vaccine-removal]] · Removal of Anti-Vaccine Content Impacts Social Media Discourse
 - [[mlakar-2026-consistent-minorities-tipping]] · Consistently refusing to go along both helps and hinders minorities to induce social tipping
 - [[modirrousta-galian-2023-gamified-inoculation]] · Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis
 - [[moore-2023-untrustworthy-websites-2020]] · Exposure to untrustworthy websites in the 2020 US election
@@ -1491,6 +1495,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[pressman-2022-protests-under-trump]] · Protests under Trump, 2017-2021
 - [[prime-ministers-office-2021-step-4]] · Prime Minister confirms move to Step 4
 - [[pringsheim-2021-functional-tic-like-behaviors]] · Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic
+- [[prollochs-2021-emotions-rumors]] · Emotions explain differences in the diffusion of true vs. false social media rumors
 - [[prri-2021-qanon-american-politics]] · Understanding QAnon's Connection to American Politics, Religion, and Media Consumption
 - [[prri-2022-persistence-of-qanon]] · The Persistence of QAnon in the Post-Trump Era: An Analysis of Who Believes the Conspiracies
 - [[qin-2024-social-media-china]] · Social Media and Collective Action in China
@@ -1503,6 +1508,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[rebechi-2024-loneliness-five-countries]] · Loneliness during the COVID-19 pandemic: Evidence from five European countries
 - [[reintgen-kamphuisen-2026-dynamic-norms-meta]] · Unpacking dynamic norms: Identifying key elements of dynamic norms and a meta-analysis of their effects on pro-environmental behaviour
 - [[reny-2021-floyd-protests-opinion]] · The Opinion-Mobilizing Effect of Social Protest against Police Violence: Evidence from the 2020 George Floyd Protests
+- [[reuning-2022-facebook-algorithm-republicans]] · Facebook algorithm changes may have amplified local republican parties
 - [[rhodes-2020-changing-norms]] · Changing Norms: A Meta-Analytic Integration of Research on Social Norms Appeals
 - [[robertson-2023-negativity-news]] · Negativity drives online news consumption
 - [[romano-2021-national-parochialism]] · National parochialism is ubiquitous across 42 nations around the world

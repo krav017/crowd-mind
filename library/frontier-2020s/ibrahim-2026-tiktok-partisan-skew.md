@@ -1,0 +1,47 @@
+---
+id: ibrahim-2026-tiktok-partisan-skew
+type: source-note
+title: "Systematic partisan content skews in TikTok during the 2024 US elections"
+authors: ["Ibrahim, Hazem", "Jang, HyunSeok Daniel", "Aldahoul, Nouar", "Kaufman, Aaron R.", "Rahwan, Talal", "Zaki, Yasir"]
+year: 2026
+venue: "Nature, 654(8120), 1004-1011"
+doi_or_url: 10.1038/s41586-026-10447-1
+verified: true
+verified_via: https://api.crossref.org/works/10.1038/s41586-026-10447-1
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+On TikTok's For You feed during the 2024 US campaign, bot accounts trained on Republican videos were fed more same-side content than bots trained on Democratic videos, and the Democratic bots were fed more opposing content, mostly attacks on Democrats. Engagement metrics that the authors could observe do not explain the gap.
+
+## Method
+Record opened at Crossref (https://api.crossref.org/works/10.1038/s41586-026-10447-1): six authors, Nature volume 654 issue 8120, pages 1004-1011, published 6 May 2026, no update or retraction notice. OpenAlex (https://api.openalex.org/works/doi:10.1038/s41586-026-10447-1, W7160402440) agrees, is_retracted false, open access. Abstract read on both. Full text read in PubMed Central, PMC13293873, fetched through NCBI efetch (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13293873) on 2026-12-13.
+
+Design (full text, section Experimental setup). A sock-puppet audit. Each week from 30 April to 4 November 2024 the team opened 21 new TikTok accounts in seven conditions: Democratic, Republican or no seeding, crossed with a location in New York, Texas or Georgia (unseeded accounts in Georgia only). A run lasted one week: one day in which the bot watched up to 400 party-aligned seed videos, then six days of watching up to 1,200 For You recommendations. Videos were coded for political content and stance by majority vote of three large language models, using English transcripts. The study was preregistered on AsPredicted before analysis.
+
+## Key findings
+- Scale (Experimental setup): 323 successful runs over 27 weeks; 284,093 recommended videos watched (176,252 unique). 40,264 videos had transcripts, which covered 22.8% of the unique videos and 26.2% of all recommendations (section Measuring political content).
+- Asymmetry (abstract and Discussion): Republican-seeded bots received about 11.5% more same-side content than their Democratic-seeded counterparts; Democratic-seeded bots got about 7.5% more cross-partisan content, mostly anti-Democratic. The Results section (Political recommendation rates, text after Fig. 2) states the co-partisan gap as about 11.8% rather than 11.5%; the paper uses both figures.
+- Drift (Political recommendation rates): both seeded groups received more same-side content as the campaign went on, and the rise was larger for Republican bots in all three states.
+- Engagement checks (Political recommendation rates; Supplementary Note 3 not opened): 48 counterfactual models built only on observable likes, comments, plays and follower counts predicted a smaller Republican skew than observed.
+- Tone (Discussion): videos attacking the other side were recommended more often than videos supporting one's own side.
+- The abstract places the asymmetry mainly in high-reach Republican channels and in certain topics: immigration, crime and foreign policy on the Democratic side, abortion on the Republican side.
+
+## Replication and critique
+OpenAlex is_retracted false; Crossref lists no correction. No formal comment or failed replication was found (OpenAlex search of citing works, queries "comment", "critique" and "audit", 2026-12-13). Related audits found there, not opened: an arXiv preprint on differential visibility of political content on TikTok (arXiv 2607.17356) and an ICWSM 2026 paper on personalisation in TikTok comment sections.
+
+Limits stated by the authors (section Limitations). Bots are not people and cannot reproduce private engagement signals. Coding relies on English transcripts and LLM stance labels, missing visual cues and non-English content. Each bot is a new account aged 22 to 24, so results describe the first week of a user's life on the app, not long-term feeds. Seed sources differed: eight of the 12 Democratic seed accounts belonged to office holders, while Republican seeds leaned to independent creators, which could itself drive the gap. The design cannot separate platform rules from patterns learned from real user behaviour. TikTok stepped up bot detection after 11 November, ending collection. The study measures exposure, not attitudes or votes.
+
+## What it changes in the map
+It is the strongest test in the library of a recommendation-only feed, where self-selection is small. It shows that such a feed can deliver unequal partisan exposure to accounts given matched training. It does not show any effect on beliefs or behaviour. It fills part of the short-video gap noted in [[frontier-feeds-and-polarization]] and contrasts with the Facebook and Instagram experiments where user choice dominated, such as [[guess-2023-feed-algorithms]].
+
+## Cards that depend on it
+None yet. Candidates: [[engagement-ranking]], [[echo-chambers]].
