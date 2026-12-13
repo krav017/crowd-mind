@@ -1,0 +1,51 @@
+---
+id: prri-2021-qanon-american-politics
+type: source-note
+title: "Understanding QAnon's Connection to American Politics, Religion, and Media Consumption"
+authors: ["PRRI Staff"]
+year: 2021
+venue: "PRRI (Public Religion Research Institute), survey report, 27 May 2021"
+doi_or_url: https://www.prri.org/research/qanon-conspiracy-american-politics-report/
+verified: true
+verified_via: https://www.prri.org/research/qanon-conspiracy-american-politics-report/
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: report
+independence_group: prri-qanon-surveys
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+A survey report, not an argument. It measures agreement with three specific QAnon claims among US adults in March 2021, and links agreement to party, religion and the TV news source a person trusts most.
+
+## Method
+Read on the opened report page (section "Survey Methodology and Citations"). PRRI and IFYC ran the survey online from 8 to 30 March 2021. The sample was 5,149 adults from Ipsos's KnowledgePanel, a panel recruited by address-based sampling, plus 476 adults from opt-in panels added to boost small states. The opt-in cases were calibrated to the probability sample, and the whole sample was weighted to the US population. The page gives a margin of error of plus or minus 1.5 percentage points at 95% confidence, with a design effect of 1.4.
+
+The three items, paraphrased: (1) a group of Satan-worshipping paedophiles who run a global child sex-trafficking ring controls US government, media and finance; (2) a coming storm will sweep away the elites in power and restore the rightful leaders; (3) things are so far off track that true patriots may have to use violence to save the country. Answers ran from completely agree to completely disagree.
+
+## Key findings
+All figures read on the opened report page, section "Three Components of the QAnon Conspiracy Movement" unless noted.
+- Item 1 (the core QAnon claim): 15% agree, 82% disagree. Republicans 23%, independents 14%, Democrats 8%.
+- Item 2 (the storm): 20% agree, 77% disagree. Republicans 28%, independents 18%, Democrats 14%.
+- Item 3 (violence): 15% agree, 85% disagree. Republicans 28%, independents 13%, Democrats 7%.
+- Composite, section "A Profile of QAnon Believers": 14% are classed as QAnon believers (completely or mostly agreed with the statements), 46% as doubters (mostly disagreed) and 40% as rejecters (completely disagreed with all three). Believers: Republicans 23%, independents 12%, Democrats 7%.
+- Education: adults without a college degree were three times as likely to be believers as college graduates, 18% against 6%.
+- Media: 48% of those who most trust far-right TV news such as OANN or Newsmax are believers, against 20% of those who most trust Fox News and 5% of those who most trust MSNBC or the broadcast networks.
+- Section "The Association Between QAnon Beliefs and Other Conspiracy Theories": 73% of believers say the 2020 election was stolen, against 29% of all Americans and 7% of rejecters.
+
+## Replication and critique
+A pollster's report, not a peer-reviewed study. Three cautions.
+- Agree-disagree items invite acquiescence. PRRI's own follow-up report ([[prri-2022-persistence-of-qanon]], end note 3) names this risk and argues the extreme wording limits it. Clifford, Kim and Sullivan (2019, Public Opinion Quarterly 83(4), 690-722, DOI 10.1093/poq/nfz049; abstract read at https://api.openalex.org/works/doi:10.1093/poq/nfz049) report across three studies that agree-disagree and true-false formats inflate estimates of conspiracy belief compared with an explicit choice between a conspiratorial and a conventional explanation. That paper has no note in the library yet.
+- The items paraphrase QAnon tenets without naming QAnon. Agreement with a tenet is not the same as identifying with the movement or following Q.
+- The violence item is not QAnon-specific; it measures support for political violence in general.
+Independent comparisons: the NPR/Ipsos poll of December 2020 found 17% calling a similar statement true ([[ipsos-2020-npr-misinformation-poll]]); Pew measured awareness and evaluation, not belief ([[pew-2020-qanon-five-facts]]). The Enders polls measured favourability toward the QAnon label and found it low and flat ([[enders-2021-who-supports-qanon]]). The PRRI data were collected on Ipsos's KnowledgePanel, a different panel from the opt-in sample used by the NPR/Ipsos poll. No retraction found (searched: PRRI page; its 2022 follow-up).
+
+## What it changes in the map
+It gives the library its first prevalence figures for specific QAnon beliefs, not for the label. About one adult in seven agreed with the core claim in March 2021, after 6 January. That is higher than the share who view QAnon favourably in the Enders series, which fits the gap between agreeing with a tenet and backing a named movement. It bears on the [[conspiracy-belief]] card's point that visibility is not prevalence.
+
+## Cards that depend on it
+None yet. Intended for the [[qanon-2017-2021]] case: independent prevalence of specific QAnon beliefs, March 2021.

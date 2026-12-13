@@ -40,13 +40,13 @@
 |---|---|---|---|---|
 | [[war-of-the-worlds-1938]] | War of the Worlds broadcast, 1938: the panic that mostly was not | 1938-10-30 | [[panic-myth]], [[collective-fear]], [[epistemic-vigilance]], [[source-credibility]], [[agenda-setting]], [[lippmann-pseudo-environment]] | verified |
 | [[kony-2012]] | Kony 2012 campaign, 2012: a fast broadcast on top of a slow organization | 2012-03-05 | [[resource-mobilization]], [[network-degree-and-hubs]], [[structural-virality]], [[collective-action-framing]], [[networked-protest]], [[attention-economy]], [[agenda-setting]] | verified |
-| [[justine-sacco-2013]] | The Justine Sacco pile-on, 2013 | 2013 | [[pile-ons]], [[moral-outrage]], [[status-seeking]], [[network-degree-and-hubs]], [[structural-virality]], [[agenda-setting]] | verified |
+| [[justine-sacco-2013]] | The Justine Sacco pile-on, 2013 | 2013 | [[pile-ons]], [[moral-outrage]], [[status-seeking]], [[network-degree-and-hubs]], [[structural-virality]], [[agenda-setting]], [[informational-cascades]] | draft |
 | [[facebook-emotional-contagion-2014]] | Facebook emotional contagion experiment, published 2014 | 2014 | [[digital-emotion-contagion]], [[engagement-ranking]], [[moral-outrage]], [[framing-effects]] | draft |
-| [[ice-bucket-challenge-2014]] | ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast | 2014 | [[normative-conformity]], [[status-seeking]], [[prestige-bias]], [[network-degree-and-hubs]], [[virality-drivers]], [[attention-economy]] | verified |
-| [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | verified |
+| [[ice-bucket-challenge-2014]] | ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast | 2014 | [[normative-conformity]], [[status-seeking]], [[prestige-bias]], [[network-degree-and-hubs]], [[virality-drivers]], [[attention-economy]] | draft |
+| [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | draft |
 | [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | draft |
 | [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | verified |
-| [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | verified |
+| [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | draft |
 | [[tiktok-tics-2021]] | Tic-like behaviours and social media, 2020-2021 | 2021 | [[social-media-induced-illness]], [[parasocial-bonds]], [[prestige-bias]], [[engagement-ranking]], [[homophily]] | verified |
 
 ## movements (10)
