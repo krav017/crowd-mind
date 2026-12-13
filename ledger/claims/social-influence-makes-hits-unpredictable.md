@@ -1,0 +1,44 @@
+---
+id: social-influence-makes-hits-unpredictable
+type: claim
+claim: Visible popularity makes cultural hits more unequal and less predictable
+grade: contested
+supporting: [salganik-2006-music-lab, salganik-2008-leading-herd-astray, macy-2019-opinion-cascades, epstein-2021-local-trends, muchnik-2013-social-influence-bias, van-de-rijt-2014-success-breeds-success]
+opposing: [van-de-rijt-2019-self-correcting]
+status: verified
+author_agent: skeptic
+reviewer_agent: librarian
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
+  - {date: 2026-12-13, grade: contested, reason: "Second-key review. The only source typed as a replication, Epstein 2021, counted 549 voters in 16 worlds and stopped short of its preregistered 1,000. That meets the downgrade condition this file set. The other independent multiple-worlds study uses political opinions, not cultural products, and the self-correction critique stands unanswered."}
+---
+## Why this grade
+
+The seed grade does not survive the second-key review. The inequality half is well supported. The unpredictability half is not yet replicated at scale for cultural products.
+
+[[salganik-2006-music-lab]] ran parallel worlds with 14,341 participants. Showing download counts raised both inequality and unpredictability. [[salganik-2008-leading-herd-astray]] is the same lab and does not count as independent.
+
+Two independent labs reused the design. [[macy-2019-opinion-cascades]] used political opinions with n = 4581. Influence worlds diverged, and the same position was owned by opposite parties in different worlds. That is a conceptual replication in another domain, not a test on cultural products. [[epstein-2021-local-trends]] is the only source typed as a replication. It reports the Music Lab pattern with images. Its full text shows 549 voters and 2,370 votes in 16 worlds, four per condition. The authors preregistered 1,000 participants, stopped early and call some analyses underpowered. This file named a small Epstein sample as a reason to downgrade. The condition is met.
+
+Field experiments with random assignment back the causal step. [[muchnik-2013-social-influence-bias]] treated more than 100,000 items on a news site. One positive first vote raised final ratings by 25% on average. [[van-de-rijt-2014-success-breeds-success]] gave arbitrary early success in four live systems and saw later success rise each time. Both show that an early signal moves later choices. Neither measures unpredictability across parallel worlds.
+
+Independence is not the problem. Beyond the Music Lab there are four further first authors and labs, on different platforms and content types. The problem is the rule for solid: it needs one replication, meta-analysis or large preregistered study, and the one replication here is small. No failed replication of the multiple-worlds result turned up in OpenAlex searches on 2026-12-13.
+
+Counter-evidence and limits:
+- [[van-de-rijt-2019-self-correcting]] is the strongest counter-evidence. In reanalysed experiments and a new one run to convergence, the better option won. Unpredictability is strong when options are close in quality or choices are few. It is weak when one option is clearly better.
+- Quality bounds luck. In the 2008 study the best songs recovered.
+- Negative pushes were corrected in Muchnik 2013.
+- Larger seeded advantages gave little extra gain in van de Rijt 2014. Its authors read that as a more modest role for cumulative advantage than earlier work assumed.
+- No source is a large preregistered study.
+
+## What would change the grade
+
+Up to solid:
+- A large preregistered multiple-worlds replication with cultural products that finds more inequality and more divergence between worlds under influence.
+- Or a meta-analysis of multiple-worlds experiments.
+- Or split the claim. "A visible early popularity signal raises later popularity" rests on Salganik, Muchnik and van de Rijt 2014 and would grade higher than the unpredictability half.
+
+Down to dead: not plausible for the inequality half. The unpredictability half would fall if a large preregistered replication found no extra divergence between worlds, or if field data showed that seeded early advantages wash out even for products of similar quality.
+
+The claim should be narrowed, not downgraded further, if self-correction is shown to hold only where a clear quality ranking exists.

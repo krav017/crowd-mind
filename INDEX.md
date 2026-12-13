@@ -51,8 +51,78 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tell-herding-from-common-information]] · Tell herding from common information
 - [[write-a-forecast]] · Write a forecast
 
-### Claims (0)
+### Claims (70)
 
+- [[ai-dialogue-reduces-conspiracy-belief]] · Conversations with a large language model durably reduce conspiracy beliefs · `contested`
+- [[algorithms-drive-polarization]] · Feed algorithms drive political polarization · `contested`
+- [[analysts-herd-for-career-reasons]] · Security analysts herd toward consensus for career reasons · `contested`
+- [[anonymity-makes-crowds-antisocial]] · Anonymity in a crowd makes people antisocial · `contested`
+- [[automatic-obedience]] · People obey authority automatically · `contested`
+- [[backfire-effect]] · Correcting a false belief makes people believe it more strongly · `dead`
+- [[behavioural-priming]] · Subtle primes such as age-related words change complex social behaviour · `dead`
+- [[bubbles-are-identifiable-in-advance]] · Asset bubbles can be identified before they burst · `contested`
+- [[bystander-apathy]] · Bystanders in groups do not help · `contested`
+- [[collective-effervescence-bonds-ritual-crowds]] · Synchronized ritual gatherings raise bonding and wellbeing among participants · `contested`
+- [[committed-minorities-flip-conventions]] · A committed minority near a quarter of a group can flip an established convention · `contested`
+- [[complex-contagion]] · Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better · `contested`
+- [[conformist-and-prestige-biased-learning]] · People copy the majority and the prestigious more than chance or payoff alone would predict · `contested`
+- [[conformity-under-ambiguity-and-unanimity]] · People conform under ambiguity and under unanimous pressure · `contested`
+- [[crowd-crushes-come-from-density-not-panic]] · Crowd disasters come from density and design failures, not from stampeding panic · `contested`
+- [[crowd-wisdom-needs-independence]] · Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge · `contested`
+- [[crowds-follow-shared-identity-and-norms]] · Crowds act on shared identity and group norms, not mindlessness · `contested`
+- [[echo-chambers-enclose-most-users]] · Most people online live in ideological echo chambers · `contested`
+- [[ego-depletion]] · Self-control is a limited resource that is depleted by use · `dead`
+- [[emotional-contagion-through-feeds]] · Emotions spread from person to person through social media feeds · `contested`
+- [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `solid`
+- [[false-news-spreads-faster-than-true]] · False news spreads farther and faster than true news · `contested`
+- [[forecasting-skill-is-real-and-trainable]] · Some people forecast world events with consistent, trainable accuracy · `contested`
+- [[group-polarization-in-deliberation]] · Like-minded groups move to more extreme positions after discussion · `contested`
+- [[groupthink-causes-fiascos]] · Cohesive groups fall into groupthink and this causes policy fiascos · `contested`
+- [[identity-first-sorting-by-feeds]] · Recommendation feeds sort people by identity first and information second · `hypothesis`
+- [[identity-leadership]] · Leaders gain influence by being seen as prototypical of the group and advancing its interests · `contested`
+- [[indiscriminate-policing-escalates-crowd-conflict]] · Policing that treats a whole crowd as dangerous escalates conflict · `contested`
+- [[influencers-start-cascades]] · A few special influencers start most cascades · `contested`
+- [[institutional-herding-is-modest]] · Institutional investors herd, but the measured effect is modest · `contested`
+- [[investor-sentiment-predicts-returns]] · High investor sentiment predicts low subsequent returns for hard-to-value stocks · `contested`
+- [[lasting-isolation-residue]] · Lockdown isolation left a lasting residue in the social behaviour of some cohorts · `hypothesis`
+- [[limits-to-arbitrage-let-mispricing-persist]] · Noise-trader risk and limits to arbitrage let mispricing persist · `contested`
+- [[llms-persuade-as-well-as-humans]] · Large language models persuade at least as well as humans · `contested`
+- [[loss-aversion]] · Losses weigh more than equal gains · `solid`
+- [[mass-formation-psychosis]] · Populations fall into a mass formation psychosis · `dead`
+- [[mass-panic-in-disasters-is-rare]] · Mass panic in disasters is rare; cooperation is the common response · `contested`
+- [[mass-persuasion-is-easy]] · Mass audiences are easily persuaded by propaganda and advertising · `dead`
+- [[mass-social-media-induced-illness]] · Tic-like behaviours spread through social media as a new form of mass sociogenic illness · `contested`
+- [[minimal-group-favouritism]] · People favour their in-group even when groups are arbitrary · `solid`
+- [[moral-outgroup-content-spreads-further]] · Moral-emotional and outgroup-hostile content spreads further online · `contested`
+- [[network-contagion-of-obesity-and-happiness]] · Obesity and happiness spread through friendship networks · `contested`
+- [[nonviolent-campaigns-succeed-more-often]] · Nonviolent resistance campaigns succeed about twice as often as violent ones · `contested`
+- [[nudges-reliably-change-behaviour]] · Nudges reliably change behaviour · `contested`
+- [[outrage-is-socially-reinforced-online]] · Likes and shares teach users to express more moral outrage over time · `contested`
+- [[parasocial-crowds-synchronize-like-physical-ones]] · Parasocial online crowds synchronize emotion and action like physical crowds · `hypothesis`
+- [[pluralistic-ignorance-is-common-and-correctable]] · People often misjudge what their peers privately think, and correcting the misperception changes behaviour · `contested`
+- [[power-posing]] · Expansive postures raise testosterone, lower cortisol and increase risk taking · `dead`
+- [[prebunking-durability]] · Prebunking protects crowds from misinformation durably · `contested`
+- [[preference-falsification-and-sudden-cascades]] · Hidden private preferences make regimes look stable until a sudden cascade · `contested`
+- [[rational-herding-and-fragile-cascades]] · Rational people can herd on thin information, and the resulting cascades are fragile · `contested`
+- [[retail-attention-herds-predict-poor-returns]] · Stocks bought in retail attention herds earn poor subsequent returns · `contested`
+- [[short-form-video-shortens-attention]] · Short-form video shortens attention · `hypothesis`
+- [[shorter-attention-wave-half-life]] · Collective attention waves have a shorter half-life than a decade ago · `hypothesis`
+- [[social-influence-makes-hits-unpredictable]] · Visible popularity makes cultural hits more unequal and less predictable · `contested`
+- [[social-media-harms-teen-mental-health]] · Social media harms adolescent mental health at population scale · `contested`
+- [[social-media-lowers-protest-coordination-costs]] · Social media penetration increases protest participation · `contested`
+- [[social-proof-messaging-effects]] · Social-proof messages reliably shift behaviour · `contested`
+- [[spiral-of-silence]] · People who think they hold a minority view fall silent, which makes the view look rarer · `contested`
+- [[stanford-prison-experiment-roles-create-cruelty]] · The Stanford Prison Experiment proves that roles alone create cruelty · `dead`
+- [[subliminal-advertising-controls-buyers]] · Subliminal advertising controls what people buy · `dead`
+- [[the-3-5-percent-rule]] · Any campaign that mobilizes 3.5% of the population in protest wins · `dead`
+- [[the-38-genovese-witnesses]] · Thirty-eight witnesses watched Kitty Genovese die and did nothing · `dead`
+- [[the-8-second-attention-span]] · Human attention span has shrunk to 8 seconds, shorter than a goldfish · `dead`
+- [[the-group-mind]] · A crowd has a primitive group mind that replaces individual minds · `dead`
+- [[troll-farms-shift-opinion]] · Foreign troll farms and bot networks measurably shifted voters' opinions · `contested`
+- [[trust-migration-from-institutions-to-in-groups]] · Trust is migrating from institutions to in-groups and peers · `hypothesis`
+- [[tulip-mania-as-economic-catastrophe]] · Tulip mania ruined the Dutch economy · `dead`
+- [[war-of-the-worlds-mass-panic]] · The 1938 War of the Worlds broadcast caused nationwide mass panic · `dead`
+- [[weak-ties-carry-novel-opportunities]] · Weak ties deliver more novel information and job opportunities than strong ties · `contested`
 
 ### Cases (0)
 
@@ -120,36 +190,451 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (16)
+### Sources: bench (292)
 
+- [[acerbi-2016-conformity-signatures]] · Conformity cannot be identified based on population-level signatures
+- [[adang-2015-project-x-haren]] · Contextual and Individual Factors Determining Escalation of Collective Violence: Case Study of the Project X Riot in Haren, the Netherlands
+- [[adena-2015-radio-nazis]] · Radio and the Rise of the Nazis in Prewar Germany
+- [[aguirre-2011-station-fire]] · Normative Collective Behavior in The Station Building Fire
+- [[allcott-2011-social-norms-energy]] · Social norms and energy conservation
+- [[allcott-2014-short-long-run]] · The Short-Run and Long-Run Effects of Behavioral Interventions: Experimental Evidence from Energy Conservation
+- [[allcott-2015-site-selection-bias]] · Site Selection Bias in Program Evaluation
+- [[allport-1924-social-psychology]] · Social Psychology
+- [[anderson-1997-cascades-laboratory]] · Information Cascades in the Laboratory
+- [[aral-2009-influence-homophily]] · Distinguishing influence-based contagion from homophily-driven diffusion in dynamic networks
+- [[aral-2011-diversity-bandwidth]] · The Diversity-Bandwidth Trade-off
+- [[aral-2012-influential-susceptible]] · Identifying Influential and Susceptible Members of Social Networks
 - [[aronson-2018-social-animal]] · The Social Animal (12th edition)
+- [[bail-2018-opposing-views-polarization]] · Exposure to opposing views on social media can increase political polarization
+- [[baker-2007-investor-sentiment-stock-market]] · Investor Sentiment in the Stock Market
+- [[baker-2012-global-local-sentiment]] · Global, local, and contagious investor sentiment
+- [[bakshy-2011-everyones-influencer]] · Everyone's an Influencer: Quantifying Influence on Twitter
+- [[bakshy-2012-social-networks-diffusion]] · The role of social networks in information diffusion
+- [[bakshy-2015-ideologically-diverse-news]] · Exposure to ideologically diverse news and opinion on Facebook
+- [[balliet-2014-ingroup-favoritism-meta]] · Ingroup favoritism in cooperation: A meta-analysis
+- [[banas-2010-inoculation-meta]] · A Meta-Analysis of Research on Inoculation Theory
+- [[banerjee-1992-herd-behavior]] · A Simple Model of Herd Behavior
+- [[banerjee-2013-diffusion-microfinance]] · The Diffusion of Microfinance
+- [[banuazizi-1975-methodological-analysis]] · Interpersonal dynamics in a simulated prison: A methodological analysis
+- [[barber-2008-all-that-glitters]] · All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors
+- [[barber-2009-retail-trades-move-markets]] · Do Retail Trades Move Markets?
+- [[bargh-1996-automaticity-social-behavior]] · Automaticity of social behavior: Direct effects of trait construct and stereotype activation on action
+- [[barreto-2017-prototypical-leaders]] · Evaluation of and support for group prototypical leaders: a meta-analysis of twenty years of empirical research
+- [[bartholomew-2012-mpi-social-network]] · Mass psychogenic illness and the social network: is it changing the pattern of outbreaks?
+- [[battalio-2006-options-bubble]] · Options and the Bubble
+- [[baumeister-1998-ego-depletion]] · Ego depletion: Is the active self a limited resource?
+- [[becker-2017-network-dynamics-wisdom]] · Network dynamics of social influence in the wisdom of crowds
 - [[berger-2012-viral-content]] · What Makes Online Content Viral?
+- [[bergquist-2019-social-norms-field-meta]] · A meta-analysis of field-experiments using social norms to promote pro-environmental behaviors
+- [[bernhardt-2006-who-herds]] · Who herds?
+- [[bikhchandani-2000-herd-behavior-financial-markets]] · Herd Behavior in Financial Markets
+- [[blass-1999-milgram-paradigm]] · The Milgram Paradigm After 35 Years: Some Things We Now Know About Obedience to Authority
+- [[bohner-2014-towel-reuse-revisited]] · A Room with a Viewpoint Revisited: Descriptive Norms and Hotel Guests' Towel Reuse Behavior
+- [[boxell-2017-internet-use-polarization]] · Greater Internet use is not associated with faster growth in political polarization among US demographic groups
+- [[bradbury-2016-attention-span-lectures]] · Attention span during lectures: 8 seconds, 10 minutes, or more?
+- [[bree-2013-lppl-testing]] · Testing for financial crashes using the Log Periodic Power Law model
+- [[brewer-1999-ingroup-love]] · The Psychology of Prejudice: Ingroup Love and Outgroup Hate?
+- [[broockman-2016-reducing-transphobia]] · Durably reducing transphobia: A field experiment on door-to-door canvassing
+- [[brunnermeier-2004-hedge-funds-bubble]] · Hedge Funds and the Technology Bubble
+- [[burger-2009-replicating-milgram]] · Replicating Milgram: Would people still obey today?
+- [[campbell-2010-getting-it-wrong]] · Getting It Wrong: Ten of the Greatest Misreported Stories in American Journalism
+- [[candia-2019-decay-collective-memory]] · The universal decay of collective memory and attention
+- [[cantril-1940-invasion-from-mars]] · The Invasion from Mars: A Study in the Psychology of Panic
+- [[carnahan-2007-self-selection]] · Revisiting the Stanford Prison Experiment: Could Participant Self-Selection Have Led to the Cruelty?
+- [[carney-2010-power-posing]] · Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance
+- [[carney-2016-power-poses-position]] · My position on "Power Poses"
+- [[carter-2015-depletion-meta-analysis]] · A series of meta-analytic tests of the depletion effect: Self-control does not seem to rely on a limited resource
+- [[centola-2007-complex-contagions]] · Complex Contagions and the Weakness of Long Ties
+- [[centola-2010-online-network-experiment]] · The Spread of Behavior in an Online Social Network Experiment
+- [[centola-2018-tipping-points]] · Experimental evidence for tipping points in social convention
+- [[cha-2010-million-follower-fallacy]] · Measuring User Influence in Twitter: The Million Follower Fallacy
+- [[chang-2006-bayesian-log-periodic]] · A Bayesian analysis of log-periodic precursors to financial crashes
+- [[chang-2016-forecasting-training]] · Developing expert political judgment: The impact of training and practice on judgmental accuracy in geopolitical forecasting tournaments
+- [[chen-2006-analysts-weighting]] · Analysts' Weighting of Private and Public Information
+- [[chenoweth-2011-why-civil-resistance-works]] · Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict
+- [[chenoweth-2015-violent-flanks]] · Do Contemporaneous Armed Challenges Affect the Outcomes of Mass Nonviolent Campaigns?
+- [[chenoweth-2019-physics-dissent]] · The physics of dissent and the effects of movement momentum
+- [[christakis-2007-spread-obesity]] · The Spread of Obesity in a Large Social Network over 32 Years
+- [[christakis-2013-social-contagion-theory]] · Social contagion theory: examining dynamic social networks and human behavior
+- [[clement-2005-analyst-herding]] · Financial Analyst Characteristics and Herding Behavior in Forecasting
+- [[cohen-cole-2008-implausible-network-effects]] · Detecting implausible social network effects in acne, height, and headaches: longitudinal analysis
+- [[cohen-cole-2008-obesity-contagious]] · Is obesity contagious? Social networks vs. environmental factors in the obesity epidemic
+- [[coviello-2014-detecting-emotional-contagion]] · Detecting Emotional Contagion in Massive Social Networks
+- [[crockett-2017-moral-outrage-digital-age]] · Moral outrage in the digital age
+- [[cuddy-2018-postural-feedback-p-curve]] · P-Curving a More Comprehensive Body of Research on Postural Feedback Reveals Clear Evidential Value for Power-Posing Effects: Reply to Simmons and Simonsohn (2017)
+- [[da-2011-in-search-of-attention]] · In Search of Attention
+- [[darley-1968-bystander-intervention]] · Bystander intervention in emergencies: Diffusion of responsibility
+- [[dasgupta-2011-trade-persistence]] · Institutional Trade Persistence and Long-Term Equity Returns
+- [[de-almeida-2019-human-stampedes]] · Human Stampedes: An Updated Review of Current Literature
+- [[dejong-2009-dual-listed-arbitrage]] · The Risk and Return of Arbitrage in Dual-Listed Companies
+- [[dellavigna-2007-fox-news]] · The Fox News Effect: Media Bias and Voting
+- [[diener-1976-halloween-deindividuation]] · Effects of deindividuation variables on stealing among Halloween trick-or-treaters
+- [[dolinski-2017-electric-shock-2015]] · Would You Deliver an Electric Shock in 2015? Obedience in the Experimental Paradigm Developed by Stanley Milgram in the 50 Years Following the Original Studies
+- [[doyen-2012-behavioral-priming]] · Behavioral Priming: It's All in the Mind, but Whose Mind?
+- [[dubois-2018-echo-chamber-overstated]] · The echo chamber is overstated: the moderating effect of political interest and diverse media
+- [[durkheim-1912-elementary-forms]] · Les formes élémentaires de la vie religieuse (The Elementary Forms of the Religious Life)
+- [[eady-2019-political-bubbles]] · How Many People Live in Political Bubbles on Social Media? Evidence From Linked Survey and Twitter Data
+- [[efferson-2008-conformists-mavericks]] · Conformists and mavericks: the empirics of frequency-dependent cultural transmission
 - [[ellul-1965-propaganda]] · Propaganda: The Formation of Men's Attitudes
+- [[eriksson-2007-conformist-critique]] · Critical points in current theory of conformist social learning
+- [[esser-1998-groupthink-review]] · Alive and Well after 25 Years: A Review of Groupthink Research
+- [[fahy-2012-panic-fire]] · Panic or not in fire: Clarifying the misconception
+- [[fama-2014-two-pillars]] · Two Pillars of Asset Pricing
+- [[farrell-2011-social-influence-letter]] · Social influence benefits the wisdom of individuals in the crowd
+- [[ferrara-2015-measuring-emotional-contagion]] · Measuring Emotional Contagion in Social Media
+- [[ferrara-2016-rise-social-bots]] · The rise of social bots
+- [[fischer-2011-bystander-meta-analysis]] · The bystander-effect: A meta-analytic review on bystander intervention in dangerous and non-dangerous emergencies
+- [[flaxman-2016-filter-bubbles]] · Filter Bubbles, Echo Chambers, and Online News Consumption
+- [[fowler-2008-spread-happiness]] · Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study
+- [[foxcroft-2015-social-norms-alcohol]] · Social norms information for alcohol misuse in university and college students
+- [[friend-1990-asch-misinterpretation]] · A puzzling misinterpretation of the Asch 'conformity' study
+- [[frye-2017-putin-popularity]] · Is Putin's popularity real?
+- [[fuller-1998-organizational-tonypandy]] · Organizational Tonypandy: Lessons from a Quarter Century of the Groupthink Phenomenon
+- [[gal-2018-loss-of-loss-aversion]] · The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?
+- [[galton-1907-vox-populi]] · Vox Populi
+- [[garber-1989-tulipmania]] · Tulipmania
+- [[garber-2000-famous-first-bubbles]] · Famous First Bubbles: The Fundamentals of Early Manias
+- [[garcia-2019-collective-emotions-paris]] · Collective Emotions and Social Resilience in the Digital Traces After a Terrorist Attack
+- [[gausby-2015-microsoft-attention-spans]] · Attention spans (Consumer Insights, Microsoft Canada, Spring 2015)
+- [[gee-2017-paradox-weak-ties]] · The paradox of weak ties in 55 countries
+- [[gee-2017-strong-ties-job-finding]] · Social Networks and Labor Markets: How Strong Ties Relate to Job Finding on Facebook's Social Network
 - [[girard-1961-deceit-desire-novel]] · Deceit, Desire, and the Novel: Self and Other in Literary Structure
+- [[glynn-1997-spiral-silence-meta]] · Perceived Support for One's Opinions and Willingness to Speak Out: A Meta-Analysis of Survey Studies on the "Spiral of Silence"
+- [[goel-2016-structural-virality]] · The Structural Virality of Online Diffusion
+- [[goeree-2007-self-correcting-cascades]] · Self-Correcting Information Cascades
+- [[goetzmann-2015-bubble-investing]] · Bubble Investing: Learning from History
 - [[goldenberg-2020-digital-emotion-contagion]] · Digital Emotion Contagion
 - [[goldgar-2007-tulipmania]] · Tulipmania: Money, Honor, and Knowledge in the Dutch Golden Age
+- [[goldstein-2008-room-viewpoint]] · A Room with a Viewpoint: Using Social Norms to Motivate Environmental Conservation in Hotels
+- [[gonzalez-bailon-2011-protest-recruitment]] · The Dynamics of Protest Recruitment through an Online Network
+- [[gorringe-2012-facilitating-ineffective-protest]] · Facilitating Ineffective Protest? The Policing of the 2009 Edinburgh NATO Protests
+- [[granovetter-1973-weak-ties]] · The Strength of Weak Ties
+- [[greenwald-1991-subliminal-audiotapes]] · Double-Blind Tests of Subliminal Self-Help Audiotapes
+- [[greenwood-2019-bubbles-for-fama]] · Bubbles for Fama
+- [[griggs-2015-genovese-textbooks]] · The Kitty Genovese Story in Introductory Psychology Textbooks: Fifty Years Later
+- [[grinberg-2019-fake-news-twitter]] · Fake news on Twitter during the 2016 U.S. presidential election
+- [[gromb-2010-limits-of-arbitrage]] · Limits of Arbitrage
+- [[gronau-2017-power-pose-felt-power]] · A Bayesian model-averaged meta-analysis of the power pose effect with informed and default priors: the case of felt power
+- [[gronlund-2015-enclave-deliberation]] · Does Enclave Deliberation Polarize Opinions?
+- [[guess-2019-fake-news-facebook]] · Less than you think: Prevalence and predictors of fake news dissemination on Facebook
+- [[guilbeault-2018-complex-contagions-review]] · Complex Contagions: A Decade in Review
+- [[hagger-2010-ego-depletion-meta-analysis]] · Ego depletion and the strength model of self-control: A meta-analysis
+- [[hagger-2016-ego-depletion-rrr]] · A Multilab Preregistered Replication of the Ego-Depletion Effect
+- [[haghani-2019-panic-irrationality-herding]] · Panic, Irrationality, and Herding: Three Ambiguous Terms in Crowd Dynamics Research
+- [[hampton-2014-social-media-spiral]] · Social Media and the 'Spiral of Silence'
+- [[haney-1973-simulated-prison]] · Interpersonal Dynamics in a Simulated Prison
+- [[haslam-2014-nothing-by-mere-authority]] · Nothing by Mere Authority: Evidence that in an Experimental Analogue of the Milgram Paradigm Participants are Motivated not by Orders but by Appeals to Science
+- [[haslam-2019-rethinking-cruelty]] · Rethinking the nature of cruelty: The role of identity leadership in the Stanford Prison Experiment
+- [[hassanpour-2014-media-disruption]] · Media Disruption and Revolutionary Unrest: Evidence From Mubarak's Quasi-Experiment
 - [[hatfield-1994-emotional-contagion]] · Emotional Contagion
+- [[hayes-2011-war-worlds-reinterpretation]] · Exchange and interconnection in US network radio: A reinterpretation of the 1938 War of the Worlds broadcast
 - [[helbing-2000-escape-panic]] · Simulating dynamical features of escape panic
+- [[helbing-2007-crowd-disasters]] · Dynamics of Crowd Disasters: An Empirical Study
+- [[helbing-2012-love-parade]] · Crowd Disasters as Systemic Failures: Analysis of the Love Parade Disaster
+- [[henrich-2001-evolution-of-prestige]] · The evolution of prestige: freely conferred deference as a mechanism for enhancing the benefits of cultural transmission
+- [[hillsborough-independent-panel-2012-report]] · The Report of the Hillsborough Independent Panel
+- [[hong-2000-analysts-career-concerns]] · Security Analysts' Career Concerns and Herding of Earnings Forecasts
+- [[huang-2015-sentiment-aligned]] · Investor Sentiment Aligned: A Powerful Predictor of Stock Returns
+- [[huang-2016-anonymity-conformity-meta]] · The Effect of Anonymity on Conformity to Group Norms in Online Contexts: A Meta-Analysis
+- [[hung-2001-cascades-replication]] · Information Cascades: Replication and an Extension to Majority Rule and Conformity-Rewarding Institutions
+- [[isenberg-1986-group-polarization-meta]] · Group polarization: A critical review and meta-analysis
+- [[jachimowicz-2019-default-effects-meta-analysis]] · When and why defaults influence decisions: a meta-analysis of default effects
 - [[janis-1982-groupthink]] · Groupthink: Psychological Studies of Policy Decisions and Fiascoes
+- [[jayles-2017-social-information]] · How social information can improve estimation accuracy in human groups
+- [[jegadeesh-2010-do-analysts-herd]] · Do Analysts Herd? An Analysis of Recommendations and Market Reactions
+- [[jiang-2016-lying-or-believing]] · Lying or Believing? Measuring Preference Falsification From a Political Purge in China
+- [[jimenez-2019-prestige-bias-review]] · Prestige-biased social learning: current evidence and outstanding questions
+- [[johnson-1979-valence-of-cues]] · Deindividuation and valence of cues: Effects on prosocial and antisocial behavior
+- [[johnson-1987-who-concert]] · Panic at "The Who Concert Stampede": An Empirical Assessment
+- [[kadivar-2018-unarmed-collective-violence]] · Sticks, Stones, and Molotov Cocktails: Unarmed Collective Violence and Democratization
+- [[kahneman-2017-priming-comment]] · Comment by Daniel Kahneman on "Reconstruction of a Train Wreck: How Priming Research Went off the Rails"
+- [[kalla-2018-minimal-persuasive-effects]] · The Minimal Persuasive Effects of Campaign Contact in General Elections: Evidence from 49 Field Experiments
+- [[karremans-2006-beyond-vicary]] · Beyond Vicary's fantasies: The impact of subliminal priming and brand choice
+- [[kassin-2017-killing-kitty-genovese]] · The Killing of Kitty Genovese: What Else Does This Case Tell Us?
+- [[katz-1955-personal-influence]] · Personal Influence: The Part Played by People in the Flow of Mass Communications
+- [[kelley-2013-how-wise-are-crowds]] · How Wise Are Crowds? Insights from Retail Orders and Stock Returns
+- [[khan-2016-collective-participation-identity]] · How Collective Participation Impacts Social Identity: A Longitudinal Study from India
+- [[klein-2014-many-labs]] · Investigating Variation in Replicability: A "Many Labs" Replication Project
+- [[kramer-2014-facebook-emotional-contagion]] · Experimental evidence of massive-scale emotional contagion through social networks
+- [[kubler-2004-limited-depth-reasoning]] · Limited Depth of Reasoning and Failure of Cascade Formation in the Laboratory
+- [[kuran-1991-now-out-of-never]] · Now out of Never: The Element of Surprise in the East European Revolution of 1989
+- [[lakonishok-1992-institutional-trading]] · The impact of institutional trading on stock prices
+- [[lamont-2003-carve-outs]] · Can the Market Add and Subtract? Mispricing in Tech Stock Carve-outs
+- [[lane-2016-discrimination-laboratory]] · Discrimination in the laboratory: A meta-analysis of economics experiments
+- [[larson-2019-networks-protest]] · Social Networks and Protest Participation: Evidence from 130 Million Twitter Users
+- [[latane-1981-group-size-helping]] · Ten years of research on group size and helping
+- [[lehoucq-2016-does-nonviolence-work]] · Does Nonviolence Work?
 - [[letexier-2019-debunking-spe]] · Debunking the Stanford Prison Experiment
+- [[levine-2008-responsive-bystander]] · The responsive bystander: How social group membership and group size can encourage as well as inhibit bystander intervention
+- [[liebst-2019-cctv-bystander]] · Social relations and presence of others predict bystander intervention: Evidence from violent incidents captured on CCTV
+- [[lohmann-1994-informational-cascades]] · The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989-91
+- [[lorenz-spreen-2019-accelerating-attention]] · Accelerating dynamics of collective attention
+- [[lurigio-2015-genovese-half-truths]] · Crime Narratives, Dramatizations, and the Legacy of the Kitty Genovese Murder: A Half Century of Half Truths
+- [[luskin-2002-considered-opinions]] · Considered Opinions: Deliberative Polling in Britain
+- [[lyons-2011-evidence-poor-medicine]] · The Spread of Evidence-Poor Medicine via Flawed Social-Network Analysis
+- [[macy-2019-opinion-cascades]] · Opinion cascades and the unpredictability of partisan polarization
+- [[maguire-2015-protest-policing]] · New Directions in Protest Policing
+- [[mandel-2014-strategic-intelligence-forecasts]] · Accuracy of forecasts in strategic intelligence
+- [[manning-2007-kitty-genovese]] · The Kitty Genovese murder and the social psychology of helping: The parable of the 38 witnesses
+- [[mark-2008-cost-interrupted-work]] · The cost of interrupted work: more speed and stress
+- [[matthes-2018-spiral-silence-meta]] · The "Spiral of Silence" Revisited: A Meta-Analysis on the Relationship Between Perceptions of Opinion Support and Political Opinion Expression
+- [[mawson-2005-mass-panic]] · Understanding Mass Panic and Other Collective Responses to Threat and Disaster
+- [[maybin-2017-attention-span-myth]] · Busting the attention span myth
+- [[mcclure-2017-tulipmania-timing]] · Explaining the timing of tulipmania's boom and bust: historical context, sequestered capital and market signals
+- [[mellers-2014-forecasting-tournament]] · Psychological Strategies for Winning a Geopolitical Forecasting Tournament
+- [[mellers-2015-superforecasters]] · Identifying and Cultivating Superforecasters as a Method of Improving Probabilistic Predictions
+- [[mercier-2017-how-gullible]] · How Gullible are We? A Review of the Evidence from Psychology and Social Science
 - [[mercier-2020-not-born-yesterday]] · Not Born Yesterday: The Science of Who We Trust and What We Believe
 - [[minsky-1986-stabilizing-unstable-economy]] · Stabilizing an Unstable Economy
+- [[mitchell-2002-limited-arbitrage]] · Limited Arbitrage in Equity Markets
+- [[mogan-2017-synchrony-meta]] · To Be in Synchrony or Not? A Meta-Analysis of Synchrony's Effects on Behavior, Perception, Cognition and Affect
+- [[monsted-2017-twitter-bots]] · Evidence of complex contagion of information in social media: An experiment using Twitter bots
+- [[moore-1982-subliminal-advertising]] · Subliminal Advertising: What You See Is What You Get
+- [[morgan-2012-social-learning]] · The evolutionary basis of human social learning
+- [[mori-2010-asch-without-confederates]] · No need to fake it: Reproduction of the Asch experiment without confederates
+- [[muchnik-2013-social-influence-bias]] · Social Influence Bias: A Randomized Experiment
+- [[mullen-1992-ingroup-bias-meta]] · Ingroup bias as a function of salience, relevance, and status: An integration
+- [[mullen-1994-cohesiveness-decision-quality]] · Group Cohesiveness and Quality of Decision Making: An Integration of Tests of the Groupthink Hypothesis
+- [[muthukrishna-2016-conformist-transmission]] · The when and who of social learning and conformist transmission
+- [[myers-1976-group-polarization]] · The group polarization phenomenon
+- [[nassauer-2019-situational-breakdowns]] · Situational Breakdowns: Understanding Protest Violence and Other Surprising Outcomes
+- [[navajas-2018-debates]] · Aggregated knowledge from a small number of debates outperforms the wisdom of large crowds
 - [[noelle-neumann-1984-spiral-of-silence]] · The Spiral of Silence: Public Opinion - Our Social Skin
+- [[nyhan-2010-when-corrections-fail]] · When Corrections Fail: The Persistence of Political Misperceptions
+- [[odonnell-2018-professor-priming-rrr]] · Registered Replication Report: Dijksterhuis and van Knippenberg (1998)
+- [[orben-2019-adolescent-wellbeing-digital-technology]] · The association between adolescent well-being and digital technology use
+- [[packer-2008-systematic-disobedience]] · Identifying Systematic Disobedience in Milgram's Obedience Experiments: A Meta-Analytic Review
+- [[paez-2015-perceived-emotional-synchrony]] · Psychosocial effects of perceived emotional synchrony in collective gatherings
+- [[panger-2015-reassessing-facebook-experiment]] · Reassessing the Facebook experiment: critical thinking about the validity of Big Data research
+- [[park-1990-groupthink-review]] · A Review of Research on Groupthink
+- [[park-2000-groupthink-empirical]] · A comprehensive empirical investigation of the relationships among variables of the groupthink model
+- [[perrin-1981-asch-child-of-time]] · Independence or conformity in the Asch experiment as a reflection of cultural and situational factors
+- [[perry-2019-credibility-incredulity]] · Credibility and Incredulity in Milgram's Obedience Experiments: A Reanalysis of an Unpublished Test
+- [[phillips-2011-explosive-behavior]] · Explosive Behavior in the 1990s Nasdaq: When Did Exuberance Escalate Asset Values?
+- [[pinckney-2016-nonviolent-discipline]] · Making or Breaking Nonviolent Discipline in Civil Resistance Movements
+- [[pooley-2013-invasion-misremembered]] · Checking Up on The Invasion from Mars: Hadley Cantril, Paul F. Lazarsfeld, and the Making of a Misremembered Classic
+- [[pooley-2013-panic-myth]] · The Myth of the War of the Worlds Panic
+- [[pratkanis-1992-cargo-cult-subliminal]] · The Cargo-Cult Science of Subliminal Persuasion
+- [[prentice-1993-pluralistic-ignorance]] · Pluralistic ignorance and alcohol use on campus: Some consequences of misperceiving the social norm
+- [[quarantelli-1954-panic]] · The Nature and Conditions of Panic
+- [[ranehill-2015-power-posing-robustness]] · Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women
+- [[reicher-1995-side-model]] · A Social Identity Model of Deindividuation Phenomena
+- [[reicher-1996-battle-westminster]] · 'The Battle of Westminster': developing the social identity model of crowd behaviour in order to explain the initiation and development of collective conflict
+- [[reicher-2001-crowd-dynamics]] · The Psychology of Crowd Dynamics
+- [[reicher-2004-integrated-approach]] · An Integrated Approach to Crowd Psychology and Public Order Policing
+- [[reicher-2006-bbc-prison-study]] · Rethinking the psychology of tyranny: The BBC prison study
+- [[reicher-2007-knowledge-based-policing]] · Knowledge-Based Public Order Policing: Principles and Practice
+- [[reicher-2012-working-toward-experimenter]] · Working Toward the Experimenter: Reconceptualizing Obedience Within the Milgram Paradigm as Identification-Based Followership
+- [[rennung-2016-synchrony-prosociality-meta]] · Prosocial Consequences of Interpersonal Synchrony: A Meta-Analysis
+- [[romero-2011-hashtag-diffusion]] · Differences in the mechanics of information diffusion across topics: idioms, political hashtags, and complex contagion on Twitter
+- [[rosenbusch-2019-emotion-transfer-youtube]] · Multilevel Emotion Transfer on YouTube: Disentangling the Effects of Emotional Contagion and Homophily on Video Audiences
+- [[rosenthal-1964-thirty-eight-witnesses]] · Thirty-Eight Witnesses
+- [[ruck-2019-ira-twitter-polls]] · Internet Research Agency Twitter activity predicted 2016 U.S. election polls
+- [[salganik-2008-leading-herd-astray]] · Leading the Herd Astray: An Experimental Study of Self-fulfilling Prophecies in an Artificial Cultural Market
 - [[scharfstein-1990-herd-behavior-investment]] · Herd Behavior and Investment
+- [[scheibehenne-2016-towel-reuse-synthesis]] · Bayesian Evidence Synthesis Can Reconcile Seemingly Inconsistent Results: The Case of Hotel Towel Reuse
+- [[schkade-2010-deliberation-extremism]] · When Deliberation Produces Extremism
+- [[schroeder-1998-exposing-pluralistic-ignorance]] · Exposing Pluralistic Ignorance to Reduce Alcohol Use Among College Students
+- [[schultz-2007-power-social-norms]] · The Constructive, Destructive, and Reconstructive Power of Social Norms
+- [[schweingruber-2005-crowd-myths]] · The Madding Crowd Goes to School: Myths about Crowds in Introductory Sociology Textbooks
+- [[shalizi-2011-homophily-contagion]] · Homophily and Contagion Are Generically Confounded in Observational Social Network Studies
+- [[shanks-2013-priming-intelligent-behavior]] · Priming Intelligent Behavior: An Elusive Phenomenon
+- [[shleifer-1997-limits-of-arbitrage]] · The Limits of Arbitrage
+- [[sias-2004-institutional-herding]] · Institutional Herding
+- [[sibley-2016-information-content-sentiment]] · The information content of the sentiment index
+- [[simmons-2017-power-posing-p-curve]] · Power Posing: P-Curving the Evidence
+- [[smarandescu-2015-limits-subliminal-persuasion]] · Drink Coca-Cola, eat popcorn, and choose Powerade: testing the limits of subliminal persuasion
+- [[socolow-2008-hyped-panic]] · The Hyped Panic Over 'War of the Worlds'
 - [[sornette-2003-stock-markets-crash]] · Why Stock Markets Crash: Critical Events in Complex Financial Systems
+- [[spears-2016-deindividuation]] · Deindividuation
+- [[stambaugh-2012-short-of-it]] · The short of it: Investor sentiment and anomalies
+- [[state-2015-equal-sign]] · The Diffusion of Support in an Online Social Movement: Evidence from the Adoption of Equal-Sign Profile Pictures
+- [[stephan-2008-why-civil-resistance-works]] · Why Civil Resistance Works: The Strategic Logic of Nonviolent Conflict
+- [[stott-1998-how-conflict-escalates]] · How Conflict Escalates: The Inter-Group Dynamics of Collective Football Crowd 'Violence'
+- [[stott-2008-tackling-hooliganism]] · Tackling Football Hooliganism: A Quantitative Study of Public Order, Policing and Crowd Psychology
+- [[straus-2007-hate-radio]] · What Is the Relationship between Hate Radio and Violence? Rethinking Rwanda's "Radio Machete"
+- [[tajfel-1971-social-categorization]] · Social categorization and intergroup behaviour
+- [[tetlock-1992-groupthink-test]] · Assessing political group dynamics: A test of the groupthink model
+- [[tetlock-2005-expert-political-judgment]] · Expert Political Judgment: How Good Is It? How Can We Know?
+- [[tewari-2012-mass-gatherings-wellbeing]] · Participation in Mass Gatherings Can Benefit Well-Being: Longitudinal and Control Data from a North Indian Hindu Pilgrimage Event
+- [[thompson-2007-tulipmania-artifact]] · The tulipmania: Fact or artifact?
+- [[trappey-1996-subliminal-meta-analysis]] · A meta-analysis of consumer choice and subliminal advertising
 - [[tufekci-2017-twitter-tear-gas]] · Twitter and Tear Gas: The Power and Fragility of Networked Protest
+- [[turner-1998-groupthink-25-years]] · Twenty-Five Years of Groupthink Theory and Research: Lessons from the Evaluation of a Theory
+- [[ugander-2012-structural-diversity]] · Structural diversity in social contagion
+- [[van-de-rijt-2014-success-breeds-success]] · Field experiments of success-breeds-success dynamics
+- [[van-de-rijt-2019-self-correcting]] · Self-Correcting Dynamics in Social Influence Processes
+- [[van-dick-2018-identity-leadership-global]] · Identity leadership going global: Validation of the Identity Leadership Inventory across 20 countries
+- [[van-knippenberg-2011-embodying]] · Embodying who we are: Leader group prototypicality and leadership effectiveness
+- [[vanderweele-2011-sensitivity-contagion]] · Sensitivity Analysis for Contagion Effects in Social Networks
+- [[verma-2014-expression-of-concern-kramer]] · Editorial Expression of Concern: Experimental evidence of massive-scale emotional contagion through social networks
+- [[watts-2007-influentials]] · Influentials, Networks, and Public Opinion Formation
+- [[weingarten-2016-primed-concepts-action]] · From primed concepts to action: A meta-analysis of the behavioral effects of incidentally presented words
+- [[weizsacker-2010-follow-others]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations
+- [[welch-2000-herding-security-analysts]] · Herding among security analysts
+- [[weng-2013-virality-community]] · Virality Prediction and Community Structure in Social Networks
+- [[wermers-1999-mutual-fund-herding]] · Mutual Fund Herding and the Impact on Stock Prices
+- [[wood-2019-elusive-backfire-effect]] · The Elusive Backfire Effect: Mass Attitudes' Steadfast Factual Adherence
+- [[wu-2007-novelty-collective-attention]] · Novelty and collective attention
+- [[xie-2011-committed-minorities]] · Social consensus through the influence of committed minorities
+- [[xygalatas-2013-extreme-rituals]] · Extreme Rituals Promote Prosociality
+- [[yamagishi-2008-shared-group-membership]] · Does Shared Group Membership Promote Altruism? Fear, Greed, and Reputation
+- [[yanagizawa-drott-2014-propaganda-rwanda]] · Propaganda and Conflict: Evidence from the Rwandan Genocide
+- [[yechiam-2019-acceptable-losses]] · Acceptable losses: the debatable origins of loss aversion
+- [[yong-2012-kahneman-priming-letter]] · Nobel laureate challenges psychologists to clean up their act
+- [[ziegelmeyer-2010-fragility-cascades]] · Fragility of information cascades: an experimental study using elicited beliefs
+- [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (9)
+### Sources: frontier-2020s (148)
 
+- [[allcott-2020-welfare-effects-social-media]] · The Welfare Effects of Social Media
+- [[allcott-2024-deactivation-2020-election]] · The effects of Facebook and Instagram on the 2020 election: A deactivation experiment
+- [[allen-2020-fake-news-ecosystem]] · Evaluating the fake news problem at the scale of the information ecosystem
+- [[altay-2022-quantifying-infodemic]] · Quantifying the "infodemic": People turned to trustworthy news outlets during the 2020 coronavirus pandemic
+- [[altay-2023-misinformation-on-misinformation]] · Misinformation on Misinformation: Conceptual and Methodological Challenges
+- [[andre-2024-climate-action-support]] · Globally representative evidence on the actual and perceived support for climate action
+- [[andreoni-2021-social-tipping]] · Predicting social tipping and norm change in controlled experiments
+- [[andrzejewski-2024-flynn-effect-attention]] · Is there a Flynn effect for attention? Cross-temporal meta-analytical evidence for better test performance (1990-2021)
+- [[anisin-2020-debunking-nonviolent-myths]] · Debunking the Myths Behind Nonviolent Civil Resistance
+- [[bai-2025-llm-messages-policy]] · LLM-generated messages can persuade humans on policy issues
+- [[bail-2020-ira-twitter-attitudes]] · Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017
+- [[barber-2024-resolving-paradox]] · Resolving a Paradox: Retail Trades Positively Predict Returns but Are Not Profitable
+- [[baribi-bartov-2024-supersharers]] · Supersharers of fake news on Twitter
+- [[barton-2025-context-switching-prospective-memory]] · Context-switching in short-form videos: What is the impact on prospective memory?
+- [[blair-2020-sensitivity-bias]] · When to Worry about Sensitivity Bias: A Social Reference Theory and Evidence from 30 Years of List Experiments
+- [[boehmer-2021-tracking-retail]] · Tracking Retail Investor Activity
+- [[boissin-2025-ai-perceived-human]] · Dialogues with large language models reduce conspiracy beliefs even when the AI is perceived as human
+- [[boxell-2024-cross-country-affective-polarization]] · Cross-Country Trends in Affective Polarization
+- [[brady-2021-social-learning-outrage]] · How social learning amplifies moral outrage expression in online social networks
+- [[brady-2022-declining-confidence-institutions]] · Fifty Years of Declining Confidence & Increasing Polarization in Trust in American Institutions
+- [[brady-2023-algorithm-mediated-social-learning]] · Algorithm-mediated social learning in online social networks
+- [[brady-2023-overperception-outrage]] · Overperception of moral outrage in online social networks inflates beliefs about intergroup hostility
+- [[brady-2025-moral-contagion-replication]] · Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis
+- [[braghieri-2022-social-media-mental-health]] · Social Media and Mental Health
+- [[brand-2020-prestige-online]] · The emergence and adaptive use of prestige in an online social learning task
+- [[brown-2024-loss-aversion-meta-analysis]] · Meta-analysis of Empirical Estimates of Loss Aversion
+- [[budak-2024-misinformation-harms]] · Misunderstanding the harms of online misinformation
+- [[buecker-2021-loneliness-covid-review]] · Loneliness and Social Isolation During the COVID-19 Pandemic: A Systematic Review Enriched With Empirical Evidence From a Large-Scale Diary Study
+- [[bursztyn-2020-misperceived-norms]] · Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia
+- [[bursztyn-2022-misperceptions-about-others]] · Misperceptions About Others
+- [[burton-2021-reconsidering-moral-contagion]] · Reconsidering evidence of moral contagion in online social networks
+- [[candia-2026-moral-saturation]] · Saturation of moral language predicts lower content engagement on social media
+- [[capewell-2024-decay-without-posttest]] · Misinformation interventions decay rapidly without an immediate posttest
+- [[chen-2023-youtube-subscriptions]] · Subscriptions and external links help drive resentful users to alternative and extremist YouTube channels
+- [[chenoweth-2020-future-nonviolent-resistance]] · The Future of Nonviolent Resistance
+- [[chenoweth-2020-three-point-five-rule]] · Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule
+- [[chenoweth-2023-role-of-violence]] · The Role of Violence in Nonviolent Resistance
+- [[chiossi-2023-short-form-videos-prospective-memory]] · Short-Form Videos Degrade Our Capacity to Retain Intentions: Effect of Context Switching On Prospective Memory
+- [[cinelli-2020-covid-infodemic]] · The COVID-19 social media infodemic
+- [[cinelli-2021-echo-chamber-effect]] · The echo chamber effect on social media
+- [[cologna-2025-trust-scientists-68-countries]] · Trust in scientists and their role in society across 68 countries
+- [[conelea-2022-call-for-caution]] · A call for caution: 'stop that' sentiments threaten tic research, healthcare and advocacy
+- [[coppock-2020-political-advertising]] · The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments
+- [[costello-2025-just-the-facts]] · Just the facts: How dialogues with AI reduce conspiracy beliefs
+- [[costello-2026-llm-bunking-conspiracies]] · Large language models can effectively convince people to believe conspiracies
+- [[costello-2026-unfolding-conspiracies]] · Reducing belief in conspiracy theories as they unfold using large language models
+- [[dang-2021-ego-depletion-multilab]] · A Multilab Replication of the Ego Depletion Effect
+- [[dellavigna-2022-rcts-to-scale]] · RCTs to Scale: Comprehensive Evidence From Two Nudge Units
+- [[desmet-2022-psychology-totalitarianism]] · The Psychology of Totalitarianism
+- [[dezecache-2021-mass-shooting]] · Nature and determinants of social actions during a mass shooting
+- [[drolsbach-2023-community-fact-checked]] · Diffusion of Community Fact-Checked Misinformation on Twitter
 - [[drury-2020-covid-emergencies]] · COVID-19 in context: Why do people die in emergencies? It's probably not because of collective psychology
+- [[drury-2026-psychology-crowd-behavior]] · The Psychology of Crowd Behavior
+- [[eady-2023-ira-exposure-2016]] · Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior
+- [[eckles-2024-long-ties]] · Long ties accelerate noisy threshold-based contagions
+- [[enikolopov-2020-social-media-protest]] · Social Media and Protest Participation: Evidence From Russia
+- [[epstein-2021-local-trends]] · Social Influence Leads to the Formation of Diverse Local Trends
+- [[ernst-2022-loneliness-meta-analysis]] · Loneliness before and during the COVID-19 pandemic: A systematic review with meta-analysis
+- [[feliciani-2023-crowd-accident-trends]] · Trends in Crowd Accidents Based on an Analysis of Press Reports
 - [[ferguson-2025-social-media-experiments]] · Do social media experiments prove a link with mental health: A methodological and meta-analytic review
+- [[fichera-2022-mass-formation-fact-check]] · FACT FOCUS: Unfounded theory used to dismiss COVID measures
+- [[fishkin-2021-america-one-room]] · Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on "America in One Room"
+- [[franzen-2023-asch-replication]] · The power of social influence: A replication and extension of the Asch experiment
+- [[frey-2021-sequential-wisdom]] · Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making
+- [[gallup-2026-confidence-institutions]] · Confidence in Institutions (Gallup Historical Trends)
+- [[gonzalez-bailon-2021-bots-less-central]] · Bots are less central than verified accounts during contentious political events
+- [[gric-2023-sentiment-meta-analysis]] · Does sentiment affect stock returns? A meta-analysis across survey-based measures
+- [[guess-2020-counter-attitudinal-backlash]] · Does Counter-Attitudinal Information Cause Backlash? Results from Three Large Survey Experiments
+- [[guess-2020-untrustworthy-websites]] · Exposure to untrustworthy websites in the 2016 US election
+- [[guess-2021-online-media-diets]] · (Almost) Everything in Moderation: New Evidence on Americans' Online Media Diets
+- [[hackenburg-2024-llm-microtargeting]] · Evaluating the persuasive influence of political microtargeting with large language models
+- [[hackenburg-2025-levers-political-persuasion]] · The levers of political persuasion with conversational artificial intelligence
+- [[hackenburg-2025-scaling-diminishing-returns]] · Scaling language model size yields diminishing returns for single-message political persuasion
 - [[haidt-2026-social-media-harm]] · Social media is harming adolescents at a scale large enough to cause changes at the population level
+- [[hauenstein-2024-teams-training]] · Rethinking the Role of Teams and Training in Geopolitical Forecasting: The Effect of Uncontrolled Method Variance on Statistical Conclusions
+- [[holbling-2025-llm-persuasion-meta-analysis]] · A meta-analysis of the persuasive power of large language models
+- [[huang-2023-ai-persuasion-meta-analysis]] · Is artificial intelligence more persuasive than humans? A meta-analysis
+- [[hull-2021-tics-tiktok]] · Tics and TikTok: Functional Tics Spread Through Social Media
+- [[huszar-2022-algorithmic-amplification-politics]] · Algorithmic amplification of politics on Twitter
+- [[iacopini-2022-critical-mass-groups]] · Group interactions modulate critical mass dynamics in social convention
+- [[juul-2021-cascade-size-matching]] · Comparing information diffusion mechanisms by matching on cascade size
+- [[kalla-2020-exclusionary-attitudes]] · Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments
+- [[katsagounos-2021-superforecasting-reality-check]] · Superforecasting reality check: Evidence from a small pool of experts and expedited identification
+- [[kennedy-2023-trust-scientists-decline]] · Americans' Trust in Scientists, Positive Views of Science Continue to Decline
+- [[kim-2023-weak-ties-review]] · What Makes Weak Ties Strong?
+- [[lemahieu-2025-social-media-abstinence]] · The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis
+- [[levy-2021-social-media-news-polarization]] · Social Media, News Consumption, and Polarization: Evidence from a Field Experiment
+- [[lindstrom-2021-reward-learning-social-media]] · A computational reward learning account of social media engagement
+- [[liu-2025-llm-incentivized-humans]] · When Large Language Models are More Persuasive Than Incentivized Humans, and Why
+- [[lorenz-spreen-2022-digital-media-democracy]] · A systematic review of worldwide causal and correlational evidence on digital media and democracy
+- [[lu-2023-inoculation-meta]] · Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis
+- [[maertens-2021-long-term-inoculation]] · Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments
+- [[maertens-2025-booster-shots]] · Psychological booster shots targeting memory increase long-term resistance against misinformation
 - [[maier-2022-nudging-publication-bias]] · No evidence for nudging after adjusting for publication bias
+- [[manacorda-2020-liberation-technology]] · Liberation Technology: Mobile Phones and Political Mobilization in Africa
+- [[martino-2022-functional-tic-registry]] · The spectrum of functional tic-like behaviours: Data from an international registry
+- [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
+- [[meyer-2024-street-epistemologist-chatbot]] · Using an AI-powered "street epistemologist" chatbot and reflection tasks to diminish conspiracy theory beliefs
+- [[milli-2025-engagement-divisive-content]] · Engagement, user satisfaction, and the amplification of divisive content on social media
+- [[modirrousta-galian-2023-gamified-inoculation]] · Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis
+- [[moore-2023-untrustworthy-websites-2020]] · Exposure to untrustworthy websites in the 2020 US election
+- [[mrkva-2020-moderating-loss-aversion]] · Moderating Loss Aversion: Loss Aversion Has Moderators, But Reports of its Death are Greatly Exaggerated
 - [[mueller-vahl-2022-social-media-illness]] · Stop that! It's not Tourette's but a new type of mass sociogenic illness
 - [[nguyen-2025-short-form-video]] · Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use
+- [[nyhan-2021-backfire-durability]] · Why the backfire effect does not explain the durability of political misperceptions
 - [[odgers-2024-great-rewiring]] · The great rewiring: is social media really behind an epidemic of teenage mental illness?
+- [[olvera-2021-tiktok-tics]] · TikTok Tics: A Pandemic Within a Pandemic
+- [[onken-2021-criticisms-civil-resistance]] · Learning from Criticisms of Civil Resistance
+- [[orben-2020-social-deprivation-adolescence]] · The effects of social deprivation on adolescent development and mental health
+- [[orben-2022-windows-developmental-sensitivity]] · Windows of developmental sensitivity to social media
+- [[pew-2025-public-trust-government]] · Public Trust in Government: 1958-2025
+- [[philpot-2020-cctv-intervention]] · Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts
 - [[piccardi-2025-feed-reranking]] · Reranking partisan animosity in algorithmic social media feeds alters affective polarization
+- [[pizarro-2022-collective-effervescence-meta]] · Emotional Processes, Collective Behavior, and Social Movements: A Meta-Analytic Review of Collective Effervescence Outcomes during Collective Gatherings and Demonstrations
+- [[pringsheim-2021-functional-tic-like-behaviors]] · Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic
+- [[qin-2024-social-media-china]] · Social Media and Collective Action in China
+- [[rajkumar-2022-weak-ties-causal]] · A causal test of the strength of weak ties
+- [[rathje-2021-outgroup-animosity]] · Out-group animosity drives engagement on social media
+- [[rebechi-2024-loneliness-five-countries]] · Loneliness during the COVID-19 pandemic: Evidence from five European countries
+- [[rhodes-2020-changing-norms]] · Changing Norms: A Meta-Analytic Integration of Research on Social Norms Appeals
+- [[romano-2021-national-parochialism]] · National parochialism is ubiquitous across 42 nations around the world
+- [[roozenbeek-2022-inoculation-videos]] · Psychological inoculation improves resilience against misinformation on social media
+- [[ross-arguedas-2022-echo-chambers-review]] · Echo chambers, filter bubbles, and polarisation: a literature review
+- [[ruggeri-2020-prospect-theory-replication]] · Replicating patterns of prospect theory for decision under risk
+- [[salvi-2025-conversational-persuasiveness-gpt4]] · On the conversational persuasiveness of GPT-4
+- [[shapiro-2021-tv-advertising]] · TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands
+- [[shen-2021-self-censorship]] · In Search of Self-Censorship
+- [[sieben-2023-love-parade-eyewitnesses]] · Inside a Life-Threatening Crowd: Analysis of the Love Parade Disaster from the Perspective of Eyewitnesses
+- [[simchon-2026-inoculation-sdt-meta]] · A signal detection theory meta-analysis of psychological inoculation against misinformation
+- [[sparkman-2022-false-social-reality]] · Americans experience a false social reality by underestimating popular climate policy support by nearly half
+- [[steffens-2021-leader-prototypicality]] · Advancing the social identity theory of leadership: A meta-analytic review of leader group prototypicality
+- [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
+- [[sutin-2022-personality-change-pandemic]] · Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States
+- [[swire-thompson-2020-backfire-review]] · Searching for the backfire effect: Measurement and design considerations
+- [[szaszi-2022-no-large-consistent-nudge-effects]] · No reason to expect large and consistent effects of nudge interventions
 - [[tang-2026-short-form-video]] · Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis
+- [[thrul-2025-reanalysis-abstinence-length]] · Social media reduction or abstinence interventions are providing mental health benefits: Reanalysis of a published meta-analysis
+- [[tiratelli-2021-riot-patterns]] · Crowds, Police and Provocations: Temporal Patterns of Rioting in Britain, 1800-1939
+- [[valgardsson-2025-crisis-political-trust]] · A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019
+- [[valkenburg-2022-umbrella-review]] · Social media use and its impact on adolescent mental health: An umbrella review of the evidence
+- [[vohs-2021-ego-depletion-multisite]] · A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect
+- [[welch-2022-robinhood-crowd]] · The Wisdom of the Robinhood Crowd
+- [[wolf-2025-online-experience-sharing]] · Online experience sharing without explicit social interaction does not foster social bonding
+- [[yan-2024-short-video-attention-eeg]] · Mobile phone short video use negatively impacts attention functions: an EEG study
+- [[yu-2024-partisanship-social-media]] · Partisanship on Social Media: In-Party Love Among American Politicians, Greater Engagement with Out-Party Hate Among Ordinary Users
+- [[zeif-2022-loss-aversion-small-losses]] · Loss aversion (simply) does not materialize for smaller losses
+- [[zhuravskaya-2020-political-effects-internet]] · Political Effects of the Internet and Social Media
+- [[zimbardo-2020-dehumanizing-environments]] · Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019)
 
 ### Frontier (0)
 

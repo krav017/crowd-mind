@@ -1,0 +1,46 @@
+---
+id: levine-2008-responsive-bystander
+type: source-note
+title: "The responsive bystander: How social group membership and group size can encourage as well as inhibit bystander intervention"
+authors: ["Levine, Mark", "Crowther, Simon"]
+year: 2008
+venue: "Journal of Personality and Social Psychology, 95(6), 1429-1439"
+doi_or_url: 10.1037/a0012634
+verified: true
+verified_via: https://api.crossref.org/works/10.1037/a0012634
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+---
+## Thesis
+More bystanders do not always mean less help. When bystanders share a group identity with each other or with the victim, larger numbers can increase helping.
+
+## Method
+Four experiments crossing group size with social categorization. Study 1 used a street violence scenario with bystanders who were strangers or friends. Study 2 made gender identity salient. Study 3 used physical co-presence. Study 4 used a measure of real-life helping. The abstract gives no sample sizes. Abstract read on OpenAlex.
+
+## Key findings
+- Among strangers, a larger group inhibited intervention. Among friends, a larger group encouraged it.
+- With gender identity salient, group size encouraged helping when bystanders and victim shared a category.
+- More women present produced more help for a female victim; more men present did not.
+- More out-group bystanders reduced intervention by women and increased it by men.
+- Context-specific norms could push in either direction.
+- The authors conclude the bystander effect is not a generic result of group size.
+
+## Replication and critique
+No retraction listed. The first studies rely on scenarios, which measure intention, not action; only later studies involve presence and real helping. No direct preregistered replication was found in this search. The moderator analysis in [[fischer-2011-bystander-meta-analysis]] points the same way: the effect weakens when bystanders are not strangers. Field video agrees that social ties predict intervention more strongly than bystander numbers ([[liebst-2019-cctv-bystander]]). For the social identity background see [[tajfel-1979-intergroup-conflict]]; for helping among strangers in emergencies see [[drury-2018-emergency-identity]].
+
+## What it changes in the map
+It names the main boundary condition. The classic effect belongs to crowds of strangers. Shared identity turns numbers into a resource for the victim.
+
+## Cards that depend on it
+Bystander effect. Shared identity and helping. Diffusion of responsibility.

@@ -1,0 +1,41 @@
+---
+id: barber-2009-retail-trades-move-markets
+type: source-note
+title: "Do Retail Trades Move Markets?"
+authors: ["Barber, Brad M.", "Odean, Terrance", "Zhu, Ning"]
+year: 2009
+venue: "The Review of Financial Studies, 22(1), 151-186"
+doi_or_url: 10.1093/rfs/hhn035
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1093/rfs/hhn035
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: barber-odean-lab
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Individual investors herd, and their combined buying and selling predicts returns. The direction depends on the horizon: up over the next week, down over the next year.
+
+## Method
+Empirical study of transaction data in which each trade is classed as initiated by the buyer or the seller. Small trades serve as a proxy for retail trades, checked against data from retail brokers. The authors relate the buy-sell imbalance of small trades to later stock returns at weekly and annual horizons. Record and abstract opened via OpenAlex; Crossref gives online publication in April 2008 and print in January 2009. Sample period and size are not in the abstract.
+
+## Key findings
+- Small-trade order imbalance tracks the imbalance measured from retail broker data.
+- Individual investors herd.
+- Measured annually, stocks heavily bought by individuals underperformed stocks heavily sold by 4.4 percentage points over the following year.
+- Measured weekly, the sign flips: stocks heavily bought earned strong returns the next week and stocks heavily sold earned poor returns.
+
+## Replication and critique
+No retraction (OpenAlex). The paper holds both sides of the claim in one dataset. Later work with other data found positive short-horizon prediction and no reversal: [[kelley-2013-how-wise-are-crowds]] at monthly horizons and [[boehmer-2021-tracking-retail]] at one week. [[barber-2024-resolving-paradox]] reconciles the two by showing losses concentrate in attention-grabbing stocks. Same research team as [[barber-2008-all-that-glitters]] and [[barber-2022-attention-induced-trading]], so not an independent confirmation of them.
+
+## What it changes in the map
+The claim needs a horizon. Retail herds are followed by price pressure in the same direction for about a week and by underperformance over about a year. Describes a statistical pattern, not a trading rule.
+
+## Cards that depend on it
+Retail herding. Price pressure and reversal. Horizon dependence. Noise trading.

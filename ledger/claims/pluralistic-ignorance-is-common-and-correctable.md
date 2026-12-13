@@ -1,0 +1,33 @@
+---
+id: pluralistic-ignorance-is-common-and-correctable
+type: claim
+claim: People often misjudge what their peers privately think, and correcting the misperception changes behaviour
+grade: contested
+supporting: [prentice-1993-pluralistic-ignorance, sparkman-2022-false-social-reality, andre-2024-climate-action-support, bursztyn-2022-misperceptions-about-others, bursztyn-2020-misperceived-norms, schroeder-1998-exposing-pluralistic-ignorance]
+opposing: [foxcroft-2015-social-norms-alcohol, bursztyn-2022-misperceptions-about-others]
+status: verified
+author_agent: skeptic
+reviewer_agent: librarian
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+---
+## Why this grade
+
+The claim has two halves. The first is well supported. The second is not.
+
+Misperception is common. [[prentice-1993-pluralistic-ignorance]] found it in four campus surveys. [[sparkman-2022-false-social-reality]] found it in a representative United States sample of 6,119 adults: true support for climate policies was 66 to 80%, and the average guess was 37 to 43%. [[andre-2024-climate-action-support]], a different team, found the same direction in 125 countries with nearly 130,000 respondents. [[bursztyn-2022-misperceptions-about-others]] pooled 434 elicited perceptions and calls misperception widespread. On its own, this half would grade solid. One caution applies: guesses about percentages drift toward the middle, so part of each gap may be a response artefact.
+
+Correction changing behaviour is the weak half. The best case is [[bursztyn-2020-misperceived-norms]]: Saudi men told the true level of peer support helped their wives look for work, and the wives applied for more jobs months later. It is one study with no independent replication in a new sample. [[schroeder-1998-exposing-pluralistic-ignorance]] is one early positive trial from the lab that proposed the idea.
+
+The strongest counter-evidence is [[foxcroft-2015-social-norms-alcohol]], a Cochrane review of 70 randomised trials with 44,958 participants. At four months or more, norm feedback moved drinking by standardised mean differences of -0.06 to -0.21. The authors judge that too small to matter. [[bursztyn-2022-misperceptions-about-others]] adds that corrections shift beliefs reliably, but behaviour often shifts only right after treatment.
+
+One recent test has no note yet. Geiger and colleagues (2025, Psychological Science, abstract opened at https://api.openalex.org/works/doi:10.1177/09567976251335585) gave true consensus information to 3,653 adults in 11 countries. It was largely ineffective for climate action.
+
+## What would change the grade
+
+Up to solid:
+- Split the claim. "People often misjudge what their peers privately think" would grade solid today on Sparkman, Andre and the Bursztyn and Yang review.
+- For the full claim: an independent replication of the Saudi result in a new sample, plus a meta-analysis or large preregistered trial showing behaviour change that lasts at least three months after a norm correction, outside student drinking.
+
+Down to dead for the correction half: verified notes on two or more large preregistered correction trials with null behavioural effects in different domains. The Geiger 2025 study, once it has a note, is the first candidate.

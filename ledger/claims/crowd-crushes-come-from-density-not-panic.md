@@ -1,0 +1,48 @@
+---
+id: crowd-crushes-come-from-density-not-panic
+type: claim
+claim: Crowd disasters come from density and design failures, not from stampeding panic
+grade: contested
+supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
+opposing: [helbing-2000-escape-panic]
+status: draft
+author_agent: skeptic
+reviewer_agent:
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
+  - {date: 2026-12-13, grade: contested, reason: "No supporting source is a replication, meta-analysis or large preregistered study, so the solid rule is not met. The evidence is case studies of a few events, one structured review and one archival report. The absolute 'not panic' wording is also stronger than the eyewitness study supports."}
+---
+## Why this grade
+
+The evidence points one way. It does not meet the rule for solid.
+
+Support from independent teams:
+
+- [[helbing-2007-crowd-disasters]] reads the 2006 Mina disaster from video. Flow turned from smooth to stop-and-go to turbulent, and the turbulence knocked people down. [[helbing-2012-love-parade]] finds the same in Duisburg in 2010. These two share a first author and count once.
+- [[sieben-2023-love-parade-eyewitnesses]] analysed 136 police witness statements from Duisburg. Witnesses reported fear and rejected the idea of mass panic. Helping was the most mentioned behaviour.
+- [[hillsborough-independent-panel-2012-report]] traced the 96 deaths to overcrowded pens and failed crowd management. It found no evidence that alcohol played a part.
+- [[johnson-1987-who-concert]] found no trampling rush in Cincinnati in 1979.
+- [[de-almeida-2019-human-stampedes]] reviewed 64 publications. It reports a shift from panic to systemic failure as the named cause.
+- [[fahy-2012-panic-fire]], [[mawson-2005-mass-panic]], [[haghani-2019-panic-irrationality-herding]] and [[drury-2018-emergency-identity]] find panic rare or undefined in emergencies.
+
+Against, or limiting:
+
+- [[helbing-2000-escape-panic]] frames exit crushes as escape panic, with people pushing harder toward the door. It is simulation only, and the jamming it shows is physical.
+- The Duisburg witnesses also described people reaching exits at the expense of others. Behaviour added to danger once density was extreme.
+- [[helbing-2012-love-parade]] keeps mass panic as a possible type of disaster.
+- The review warns that the case base is a few high-profile events.
+
+Not in the library: Liang and colleagues, 2024, PLoS ONE, on the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. Opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
+
+Why not solid: every supporting note is a case study, a review or a report. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source shows panic as the main cause of a documented crush.
+
+[[feliciani-2023-crowd-accident-trends]] gives base rates. It does not test the claim.
+
+## What would change the grade
+
+Up to solid: a systematic coding of many crowd disasters, by a team outside the groups cited here, that rates density, venue design and crowd behaviour from primary records and finds design and density dominant. A pooled analysis of that kind would meet the rule. The repository could also decide that convergent case evidence from independent teams is enough; that is a rule change for the orchestrator, not a grading call.
+
+Down: video or sensor evidence from several disasters showing that flight behaviour began at safe densities and caused the deaths.
+
+Fruin 1993 on causes and prevention has no note. It could not be found on OpenAlex in this search.

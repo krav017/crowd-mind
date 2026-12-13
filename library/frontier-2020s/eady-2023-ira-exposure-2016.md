@@ -1,0 +1,46 @@
+---
+id: eady-2023-ira-exposure-2016
+type: source-note
+title: "Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior"
+authors: ["Eady, Gregory", "Paskhalis, Tom", "Zilinsky, Jan", "Bonneau, Richard", "Nagler, Jonathan", "Tucker, Joshua A."]
+year: 2023
+venue: "Nature Communications, 14(1), 62"
+doi_or_url: 10.1038/s41467-022-35576-9
+verified: true
+verified_via: https://api.crossref.org/works/10.1038/s41467-022-35576-9
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: nyu-csmap
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.
+
+## Method
+Longitudinal survey data from US respondents, linked to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract and is not given here.
+
+## Key findings
+- Exposure was heavily concentrated: 1% of users accounted for 70% of exposures.
+- Exposure was concentrated among strong Republican identifiers.
+- Content from domestic news media and politicians far outweighed the Russian content in feeds.
+- No evidence of a meaningful relationship between exposure and change in attitudes, polarization or voting behaviour.
+
+## Replication and critique
+No correction listed at Crossref (update filter checked 2026-12-13); OpenAlex shows no retraction. Limits: one platform (Twitter, not Facebook or Instagram, where the campaign also ran); a survey sample that cannot detect very small effects or effects on a tiny subgroup; no measure of indirect routes such as news coverage of the leaks or agenda effects on journalists. The finding matches [[bail-2020-ira-twitter-attitudes]] from a different team and period. It conflicts with the aggregate correlation in [[ruck-2019-ira-twitter-polls]].
+
+## What it changes in the map
+It is the most direct test of the popular claim for 2016 and it comes out null. The exposure pattern, few people, already decided, is the reusable lesson.
+
+## Cards that depend on it
+Troll farms and opinion change. Concentration of exposure. Domestic versus foreign information sources.

@@ -1,0 +1,45 @@
+---
+id: gronau-2017-power-pose-felt-power
+type: source-note
+title: "A Bayesian model-averaged meta-analysis of the power pose effect with informed and default priors: the case of felt power"
+authors: ["Gronau, Quentin F.", "Van Erp, Sara", "Heck, Daniel W.", "Cesario, Joseph", "Jonas, Kai J.", "Wagenmakers, Eric-Jan"]
+year: 2017
+venue: "Comprehensive Results in Social Psychology, 2(1), 123-138"
+doi_or_url: 10.1080/23743603.2017.1326760
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1080/23743603.2017.1326760
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: meta-analysis
+independence_group: crsp-power-pose-special-issue
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "none; record re-fetched and abstract compared with the note"
+---
+## Thesis
+Across preregistered studies, expansive poses do make people report feeling more powerful. The evidence is weaker among people who have not heard of power posing.
+
+## Method
+A Bayesian meta-analysis of six preregistered studies from one journal special issue, abstract read via OpenAlex. Using only preregistered studies removes publication bias as a worry. The outcome was self-reported felt power only. The model averaged over fixed-effect and random-effects versions, with default and informed priors. The abstract gives no pooled effect size or participant count.
+
+## Key findings
+- Very strong evidence for an effect of posing on felt power.
+- Only moderate evidence when the sample is limited to participants unfamiliar with the effect.
+- The paper does not analyse hormones or behaviour.
+
+## Replication and critique
+The special issue's closing editorial (Jonas and 27 co-authors, 2017, DOI 10.1080/23743603.2017.1342447, Crossref record opened) includes the first original author, Carney. Its abstract is a stub, so its summary of the hormone and behaviour results is not recorded here. The felt-power result fits the defence in [[cuddy-2018-postural-feedback-p-curve]]. It does not rescue the claims tested and rejected in [[ranehill-2015-power-posing-robustness]] and [[simmons-2017-power-posing-p-curve]]. The drop to moderate evidence among naive participants leaves room for a demand effect: people who know the idea may report what they think they should feel. OpenAlex does not flag a retraction.
+
+## What it changes in the map
+It marks the surviving part of power posing: a self-report shift, possibly inflated by expectation. The map should separate this from the dead hormone and risk claims.
+
+## Cards that depend on it
+Planned ledger claim on power posing.

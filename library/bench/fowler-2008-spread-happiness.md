@@ -1,0 +1,45 @@
+---
+id: fowler-2008-spread-happiness
+type: source-note
+title: "Dynamic spread of happiness in a large social network: longitudinal analysis over 20 years in the Framingham Heart Study"
+authors: ["Fowler, James H.", "Christakis, Nicholas A."]
+year: 2008
+venue: "BMJ, 337, a2338"
+doi_or_url: 10.1136/bmj.a2338
+verified: true
+verified_via: https://api.crossref.org/works/10.1136/bmj.a2338
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: framingham-christakis-fowler
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+---
+## Thesis
+Happiness clusters in social networks and, the authors argue, passes from person to person through close ties that are also close in space.
+
+## Method
+Longitudinal network analysis of the Framingham Heart Study. The abstract reports 4739 people followed from 1983 to 2003. Happiness was measured with a four-item scale. Models related a person's happiness to the earlier happiness of friends, spouses, siblings, neighbours and coworkers. Observational, same cohort and same modelling approach as [[christakis-2007-spread-obesity]]. Abstract read on OpenAlex.
+
+## Key findings
+- Happy and unhappy people formed visible clusters, with association out to three degrees of separation.
+- People with many happy contacts, and people central in the network, were more likely to become happy later.
+- A friend living within a mile who became happy raised the probability of being happy by 25% (95% CI 1% to 57%).
+- Coresident spouses: 8% (0.2% to 16%). Siblings within a mile: 14% (1% to 28%). Next-door neighbours: 34% (7% to 70%).
+- Coworkers showed no effect. The association faded with time and distance.
+
+## Replication and critique
+No retraction is listed. Every interval above has a lower bound near zero, so the estimates are fragile. The same BMJ issue carried [[cohen-cole-2008-implausible-network-effects]], which used the method to find network effects in acne and height. [[lyons-2011-evidence-poor-medicine]] names the happiness paper among those whose conclusions do not follow from the statistics. [[vanderweele-2011-sensitivity-contagion]] judged the happiness result less robust to hidden confounding than the obesity result. [[shalizi-2011-homophily-contagion]] applies in full. Experimental work on emotion spread online ([[kramer-2014-facebook-emotional-contagion]]) finds a shift in the emotional wording of posts, which is not the same as felt happiness. This note and the obesity note share one dataset and one team; they are not independent confirmations of each other.
+
+## What it changes in the map
+Happiness contagion in offline friendship networks is a single-cohort observational claim. Treat clustering as established and causal spread as contested.
+
+## Cards that depend on it
+Emotional contagion in networks. Homophily versus influence. Three degrees of influence.

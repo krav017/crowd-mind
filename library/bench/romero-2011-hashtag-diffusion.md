@@ -1,0 +1,42 @@
+---
+id: romero-2011-hashtag-diffusion
+type: source-note
+title: "Differences in the mechanics of information diffusion across topics: idioms, political hashtags, and complex contagion on Twitter"
+authors: ["Romero, Daniel M.", "Meeder, Brendan", "Kleinberg, Jon"]
+year: 2011
+venue: "Proceedings of the 20th International Conference on World Wide Web (WWW 2011), 695-704"
+doi_or_url: 10.1145/1963405.1963503
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1145/1963405.1963503
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Different kinds of content spread by different mechanics. For politically controversial hashtags, each repeated exposure keeps adding to the chance of adoption. For idioms and neologisms, exposures after the first add little.
+
+## Method
+Observational study of hashtag adoption on Twitter. The authors built a network from interactions among users and measured, for widely used hashtags grouped by topic, how the probability of first use changes with the number of exposures. They separate two quantities: stickiness, the overall chance of adoption, and persistence, how much later exposures still matter. They also examined the subgraphs of early adopters and built simulation models. Record and abstract opened via OpenAlex. Sample sizes are not in the abstract.
+
+## Key findings
+- Topics differ in persistence, not only in stickiness.
+- Political hashtags were especially persistent.
+- Twitter idioms and neologisms were especially non-persistent.
+- The authors describe this as the first large-scale validation of the complex contagion principle.
+- Early-adopter network structure also differed by topic.
+
+## Replication and critique
+No retraction (OpenAlex). Independent of the lab behind [[centola-2010-online-network-experiment]]. The design is observational, so exposure counts are confounded with homophily and with outside news; [[monsted-2017-twitter-bots]] later addressed this with an experiment. The finding cuts both ways for the claim: reinforcement matters for contentious content, and does not for casual content. [[weng-2013-virality-community]] reaches a compatible split between memes.
+
+## What it changes in the map
+Sets the boundary condition by content type. Controversial or identity-laden items behave as complex contagions; low-stakes items behave close to simple ones.
+
+## Cards that depend on it
+Complex contagion. Content type as a moderator. Hashtag diffusion. Political messaging online.

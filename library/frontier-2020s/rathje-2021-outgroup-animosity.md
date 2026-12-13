@@ -1,0 +1,46 @@
+---
+id: rathje-2021-outgroup-animosity
+type: source-note
+title: "Out-group animosity drives engagement on social media"
+authors: ["Rathje, Steve", "Van Bavel, Jay J.", "van der Linden, Sander"]
+year: 2021
+venue: "Proceedings of the National Academy of Sciences"
+doi_or_url: 10.1073/pnas.2024292118
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1073/pnas.2024292118
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Posts about the political enemy travel further than posts about one's own side. The authors argue that this gives platforms and posters a perverse reason to produce hostile content.
+
+## Method
+Observational analysis of 2,730,215 posts on Facebook and Twitter from news media accounts and members of the United States Congress. Published in volume 118, issue 26, article e2024292118. Word lists flag in-group, out-group, negative and moral-emotional language. Models predict shares, retweets and reactions. Abstract read on OpenAlex.
+
+## Key findings
+- Posts about the out-group were shared about twice as often as posts about the in-group.
+- Each extra out-group term raised the odds of a share by 67%.
+- Out-group language was about 4.8 times as strong a predictor as negative affect words and about 6.7 times as strong as moral-emotional words.
+- Out-group language predicted angry reactions. In-group language predicted love reactions.
+- The pattern held across party and platform, and was stronger for politicians than for media accounts.
+
+## Replication and critique
+- No retraction on the OpenAlex record.
+- A later preregistered study of 62,118 posts by 484 partisan accounts found that out-group hostility usually dominates, but in-group solidarity led engagement after the July 2024 crises of each party (Marks et al. 2025, DOI 10.1073/pnas.2512765122, abstract read on OpenAlex). The effect has a boundary.
+- The sample is elite accounts in one country. Ordinary users were not studied.
+- Engagement is correlational here. The study does not separate what users choose from what ranking shows them. That step is in [[milli-2025-engagement-divisive-content]].
+- It extends [[brady-2017-moral-contagion]].
+
+## What it changes in the map
+It shows that the strongest known predictor of sharing is a group-identity marker, not information quality. That is the engagement signal an identity-first feed would learn from.
+
+## Cards that depend on it
+Out-group animosity; moral contagion; engagement incentives; identity-first sorting.

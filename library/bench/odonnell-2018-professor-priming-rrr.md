@@ -1,0 +1,45 @@
+---
+id: odonnell-2018-professor-priming-rrr
+type: source-note
+title: "Registered Replication Report: Dijksterhuis and van Knippenberg (1998)"
+authors: ["O'Donnell, Michael", "Nelson, Leif D.", "and 122 further authors listed in Crossref"]
+year: 2018
+venue: "Perspectives on Psychological Science, 13(2), 268-294"
+doi_or_url: 10.1177/1745691618755704
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1177/1745691618755704
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: large-preregistered
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "none; record re-fetched and abstract compared with the note"
+---
+## Thesis
+Priming people with the category professor does not raise their trivia scores compared with priming the category soccer hooligan. A coordinated multi-lab test found no difference.
+
+## Method
+A Registered Replication Report: many labs ran one protocol fixed in advance. Abstract read via OpenAlex; Crossref lists 124 authors. Forty laboratories collected data and 23 met every inclusion criterion. The main analysis pooled those 23 direct replications, total N = 4,493. A supplementary analysis used all 40 labs, N = 6,454. The outcome was performance on a 30-item general knowledge test.
+
+## Key findings
+- The original 1998 paper had reported that professor-primed participants scored 13% better.
+- The pooled difference between priming conditions here was 0.14%, which is no overall effect.
+- Gender did not moderate the result, contrary to a pattern seen in unpublished pilot replications by the original authors.
+
+## Replication and critique
+This confirms the earlier single-lab failure in [[shanks-2013-priming-intelligent-behavior]] at much larger scale and with a protocol based on the original authors' own procedure. Together with [[doyen-2012-behavioral-priming]] it removes the two most cited demonstrations of social priming. OpenAlex does not flag a retraction. Limit: it tests one paradigm; it cannot rule out every priming effect, and [[weingarten-2016-primed-concepts-action]] still reports a small average effect in the wider literature.
+
+## What it changes in the map
+This is the large preregistered study the priming claim needs for grading. It supports grading the popular claim as dead for intelligence primes.
+
+## Cards that depend on it
+Planned ledger claim on behavioural priming.

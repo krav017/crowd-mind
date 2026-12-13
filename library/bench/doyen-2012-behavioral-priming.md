@@ -1,0 +1,46 @@
+---
+id: doyen-2012-behavioral-priming
+type: source-note
+title: "Behavioral Priming: It's All in the Mind, but Whose Mind?"
+authors: ["Doyen, Stéphane", "Klein, Olivier", "Pichon, Cora-Lise", "Cleeremans, Axel"]
+year: 2012
+venue: "PLoS ONE, 7(1), e29081"
+doi_or_url: 10.1371/journal.pone.0029081
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1371/journal.pone.0029081
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: replication
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "none; record re-fetched and abstract compared with the note"
+---
+## Thesis
+The famous finding that elderly-related words make people walk slowly may come from the experimenter's expectations, not from the words.
+
+## Method
+Two experiments that reran the elderly-priming walking study from [[bargh-1996-automaticity-social-behavior]]. Abstract read via OpenAlex. Experiment 1 used automated timing in place of a person with a stopwatch, and a larger sample than the original. Experiment 2 manipulated what the experimenters believed: half were told primed participants would walk slower, half were told the opposite. The abstract gives no sample sizes.
+
+## Key findings
+- Experiment 1 found no priming effect on walking speed.
+- Experiment 2 found slower walking only when experimenters believed participants would slow down.
+- Debriefing suggested that participants had some awareness of the primes.
+- The authors conclude that the effect, where it appears, works through different routes than automatic stereotype activation.
+
+## Replication and critique
+This is the best-known failed direct replication in the priming debate. It was followed by Kahneman's 2012 open letter to priming researchers, reported in [[yong-2012-kahneman-priming-letter]]. Later large projects point the same way: [[odonnell-2018-professor-priming-rrr]] and [[klein-2014-many-labs]]. OpenAlex does not flag a retraction. Limit: this is one lab, and experimenter belief was manipulated in one experiment only.
+
+## What it changes in the map
+It supplies a rival explanation for behavioural priming results: experimenter expectancy and participant awareness. It moves the walking-speed claim from textbook fact to failed replication.
+
+## Cards that depend on it
+Planned ledger claim on behavioural priming. Planned methods note on experimenter effects and blinding.

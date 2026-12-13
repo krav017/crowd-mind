@@ -1,0 +1,46 @@
+---
+id: navajas-2018-debates
+type: source-note
+title: "Aggregated knowledge from a small number of debates outperforms the wisdom of large crowds"
+authors: ["Navajas, Joaquin", "Niella, Tamara", "Garbulsky, Gerry", "Bahrami, Bahador", "Sigman, Mariano"]
+year: 2018
+venue: "Nature Human Behaviour, 2(2), 126-132"
+doi_or_url: 10.1038/s41562-017-0273-4
+verified: true
+verified_via: https://www.nature.com/articles/s41562-017-0273-4
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "wording moved further from the abstract: second key finding"
+    - "added a later independent study of discussion and crowd accuracy (Mercier and Claidiere 2021), abstract opened on PubMed"
+---
+## Thesis
+Deliberation inside small groups, followed by averaging across groups that stay independent of each other, beats averaging the independent guesses of a much larger crowd.
+
+## Method
+Experiment with a live audience of N = 5,180. People answered general-knowledge estimation questions alone, then discussed in groups of five and agreed a consensus answer, then gave revised individual answers. The authors compared the accuracy of averaged consensus answers with averaged initial individual answers. Record confirmed in Crossref and OpenAlex; abstract read on the publisher page.
+
+## Key findings
+- Averaging group consensus answers was substantially more accurate than averaging the initial independent answers.
+- The average of only four group answers beat the average of the thousands of first individual answers.
+- The benefit arose with social influence inside groups and independence between groups.
+
+## Replication and critique
+No retraction (OpenAlex). The result opposes the simple claim that any social influence costs accuracy, and agrees with [[becker-2017-network-dynamics-wisdom]] and [[jayles-2017-social-information]]. It does not abolish the independence condition; it moves it up one level, from individuals to groups. The study used one event and one audience, and questions with known numeric answers. No direct replication was found in this search. A later study by a different team points the same way: Mercier and Claidiere (2021, Cognition, doi 10.1016/j.cognition.2021.104912; abstract read on PubMed, PMID 34620497, no note yet) had N = 1,958 people discuss in large groups of 22 to 212. For factual problems, discussion improved individual answers and either improved the aggregated answer or left it unchanged. Compare [[sunstein-2009-going-to-extremes]], where discussion among like-minded people pushes groups to extremes on matters of opinion; the difference between factual estimation and attitudes may explain the gap.
+
+## What it changes in the map
+Design rule for crowds: let small groups argue, keep the groups apart, then average. Independence is needed between units of aggregation, not necessarily between every pair of people.
+
+## Cards that depend on it
+Wisdom of crowds. Deliberation. Modular crowd design. Forecasting team structure.

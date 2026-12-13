@@ -1,0 +1,47 @@
+---
+id: sun-2023-mental-health-134-cohorts
+type: source-note
+title: "Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts"
+authors: ["Sun, Ying", "Wu, Yin", "Fan, Suiqiong", "Dal Santo, Tiffany", "Li, Letong", "Jiang, Xiaowen", "Li, Kexin", "Wang, Yutong", "Tasleem, Amina", "Krishnan, Ankur"]
+year: 2023
+venue: "BMJ"
+doi_or_url: 10.1136/bmj-2022-074224
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1136/bmj-2022-074224
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: meta-analysis
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Across cohorts measured before and during the pandemic, mental health in the general population barely moved. The widely reported mental health crisis does not appear in the best longitudinal data.
+
+## Method
+A systematic review and meta-analysis in volume 380, article e074224. It includes 137 studies from 134 cohorts, found among 94,411 titles screened up to 11 April 2022. Eligible studies compared 2018 to 2019 with 2020 or later in largely the same people. Random-effects models pooled changes in general mental health, anxiety and depression. Abstract read on OpenAlex. Only the first ten authors of a longer list are recorded here.
+
+## Key findings
+- General population, general mental health: standardized mean difference 0.11, 95% interval -0.00 to 0.22. No clear change.
+- Anxiety: 0.05, interval -0.04 to 0.13. No change.
+- Depression: 0.12, interval 0.01 to 0.24. Minimal worsening.
+- Women: all three outcomes worsened by small amounts, 0.20 to 0.22.
+- In three studies with two pandemic time points, symptoms were unchanged or rose and then returned to earlier levels.
+- 77% of studies came from high-income countries.
+
+## Replication and critique
+- Not retracted. Crossref lists a correction dated 19 November 2025 (DOI 10.1136/bmj.r2427). Its content was not read. Not verified.
+- The authors report high risk of bias in many studies and substantial heterogeneity.
+- Most data come from 2020. Later years are thin.
+- Loneliness itself did rise slightly: [[ernst-2022-loneliness-meta-analysis]].
+- The outcomes are symptoms, not social behaviour such as time spent with others.
+
+## What it changes in the map
+It is the main opposing source for the residue claim. The average person shows resilience and return to baseline. A residue claim can survive only in the narrow form: specific cohorts, and social behaviour not symptoms. The result for women shows that subgroup effects exist.
+
+## Cards that depend on it
+Isolation residue; resilience after shocks; pandemic social effects; mental health crisis narrative.

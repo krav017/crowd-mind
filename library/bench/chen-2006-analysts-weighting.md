@@ -1,0 +1,51 @@
+---
+id: chen-2006-analysts-weighting
+type: source-note
+title: "Analysts' Weighting of Private and Public Information"
+authors: ["Chen, Qi", "Jiang, Wei"]
+year: 2006
+venue: "Review of Financial Studies, 19(1), 319-355"
+doi_or_url: 10.1093/rfs/hhj007
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1093/rfs/hhj007
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+On average, analysts put too much weight on their own private information when forecasting earnings, not too little. That is the opposite of herding. The pattern follows incentives more than psychological bias.
+
+## Method
+The authors compare the weight analysts place on private information with the weight that would make forecasts most accurate. They use a regression method and a probability-based method. They then test how the misweighting varies with the direction of the forecast and with the costs and benefits of deviating. Record note: Crossref dates online publication to October 2005; volume 19, issue 1 is the 2006 volume. Only the abstract was read.
+
+## Key findings
+- Analysts overweight private information on average.
+- Overweighting is stronger when the forecast is more favourable than the consensus.
+- When the forecast is less favourable than the consensus, analysts overweight less and may underweight.
+- The departure from efficient weighting grows when its benefits are high or its costs are low.
+- The authors conclude incentives matter more than behavioural bias.
+- No sample size or weight estimate was read on an opened page. Not verified.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- It points the same way as [[bernhardt-2006-who-herds]]: in earnings forecasts the average bias is away from consensus.
+- It does not refute herding in recommendations, as found by [[welch-2000-herding-security-analysts]] and [[jegadeesh-2010-do-analysts-herd]].
+- The asymmetry matters. Underweighting on the unfavourable side is a form of holding back bad news. So herding-like behaviour appears in one direction only.
+
+## What it changes in the map
+It is the strongest opened opposing source for the analyst herding claim. It keeps the incentive logic of the claim and reverses the predicted behaviour: incentives can reward standing out as well as blending in.
+
+## Cards that depend on it
+Analyst herding; anti-herding; incentives of analysts; optimism in forecasts.

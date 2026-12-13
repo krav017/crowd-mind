@@ -1,0 +1,46 @@
+---
+id: costello-2025-just-the-facts
+type: source-note
+title: "Just the facts: How dialogues with AI reduce conspiracy beliefs"
+authors: ["Costello, Thomas H.", "Pennycook, Gordon", "Rand, David G."]
+year: 2025
+venue: "PsyArXiv (preprint, version 4)"
+doi_or_url: 10.31234/osf.io/h7n8u_v4
+verified: true
+verified_via: https://api.crossref.org/works/10.31234/osf.io/h7n8u_v4
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: pennycook-rand-ai-dialogues
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+The follow-up asks why AI debunking works. The answer offered: the model supplies relevant, well-reasoned counterevidence. Rapport, storytelling and empathy add little.
+
+## Method
+A preprint, not peer reviewed in the record opened. The Crossref abstract for version 4 (dated November 2026) describes two experiments with US adults recruited online, total N = 2,193. Possible causes were removed one at a time: disclosure of the persuasive goal, a debate framing, an instruction to inform instead of persuade, half-length replies, a different belief measure, and a single tailored message in place of a dialogue. One arm told the model to persuade without facts or arguments. The OpenAlex record holds an earlier version describing one experiment with eight arms and N = 1,297. OpenAlex dates the work 2025.
+
+## Key findings
+- The debunking effect survived every manipulation except one.
+- Removing factual evidence and argument substantially reduced the effect (the earlier version called it a null).
+- Content analysis and participants' own accounts tied larger belief drops to factual argument.
+- A single tailored message also worked, so back-and-forth dialogue is not essential.
+
+## Replication and critique
+Same lab as [[costello-2024-ai-conspiracy-dialogues]], so it is not independent. The sample size and design description changed between versions; cite the version. The original paper received an expression of concern and then an erratum in 2026 (see that note). No independent replication of the mechanism test was found in OpenAlex searches on 2026-12-13.
+
+## What it changes in the map
+It supports an information account of belief change over a relationship account. It also implies a human with the same evidence at hand could do as well, which the authors state as a suggestion, not a result.
+
+## Cards that depend on it
+AI dialogue and belief correction. Evidence quality as persuasion lever. Message versus conversation format.

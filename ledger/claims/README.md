@@ -25,4 +25,4 @@ grade_history:
 ## What would change the grade
 ```
 
-Current count: 0
+Current count: 70

@@ -1,0 +1,46 @@
+---
+id: chenoweth-2023-role-of-violence
+type: source-note
+title: "The Role of Violence in Nonviolent Resistance"
+authors: ["Chenoweth, Erica"]
+year: 2023
+venue: "Annual Review of Political Science, 26, 55-77"
+doi_or_url: 10.1146/annurev-polisci-051421-124128
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1146/annurev-polisci-051421-124128
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: review
+independence_group: navco
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
+    - "added to Replication and critique: Dworschak 2023 replication (abstract opened at OpenAlex)"
+---
+## Thesis
+Movements that rely mainly on protests, strikes and boycotts often contain some violence. Organised armed violence seems to lower their chances. Unarmed violence, such as rioting, has unclear effects.
+
+## Method
+A narrative review of two decades of studies on violent flanks and movement outcomes, by the lead author of the original success-rate finding. It also covers the direction of cause between violence and outcomes. Abstract read on OpenAlex. No pooled estimate is reported there.
+
+## Key findings
+- The balance of evidence: organised armed action alongside a nonviolent movement reduces its odds of success.
+- Unarmed collective violence: findings point both ways.
+- Studies differ in unit of analysis, scope, intensity of violence and how media frame it. The review asks for more precision on each.
+
+## Replication and critique
+No retraction on the record. This is a review by an interested party, so it should not be counted as independent support for [[stephan-2008-why-civil-resistance-works]]. It does concede ground to critics such as [[kadivar-2018-unarmed-collective-violence]] and [[anisin-2020-debunking-nonviolent-myths]] on unarmed violence. It is not a meta-analysis. On the underlying success-rate finding: Dworschak 2023 (Comparative Politics 55(4), 639-651, doi 10.5129/001041523x16745900727169; abstract opened on OpenAlex, no note in the library yet) reproduces the original result and finds it highly sensitive to variable selection, undercoverage of cases, bootstrapping and omitted variables.
+
+## What it changes in the map
+The most recent statement of the state of the debate. It narrows the defensible claim: armed flanks hurt; rioting is an open question. Read with [[chenoweth-2020-future-nonviolent-resistance]] on falling success rates.
+
+## Cards that depend on it
+Radical flank effects. Nonviolent versus violent campaign success. Coding choices in event data.

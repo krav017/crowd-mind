@@ -1,0 +1,46 @@
+---
+id: guess-2019-fake-news-facebook
+type: source-note
+title: "Less than you think: Prevalence and predictors of fake news dissemination on Facebook"
+authors: ["Guess, Andrew M.", "Nagler, Jonathan", "Tucker, Joshua A."]
+year: 2019
+venue: "Science Advances, 5(1), eaau4586"
+doi_or_url: 10.1126/sciadv.aau4586
+verified: true
+verified_via: https://api.openalex.org/works?search=Less%20than%20you%20think%3A%20Prevalence%20and%20predictors%20of%20fake%20news%20dissemination%20on%20Facebook&per-page=1
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+Sharing fake news on Facebook during the 2016 campaign was uncommon. Age predicted it more strongly than anything else measured.
+
+## Method
+An original survey linked to respondents' Facebook profile data, which recorded what they shared during the 2016 United States presidential campaign. Fake news was defined by a list of domains. Record and abstract opened on OpenAlex. The sample size is not in the abstract.
+
+## Key findings
+- Sharing articles from fake news domains was a relatively rare activity.
+- Conservatives shared more such articles than liberals or moderates; in 2016 these domains were mostly pro-Trump.
+- Users over 65 shared nearly seven times as many fake news articles as the youngest age group, after controls for partisanship and ideology.
+- The abstract gives no overall share of users who shared.
+
+## Replication and critique
+No retraction (OpenAlex). This is independent of the Twitter panel in [[grinberg-2019-fake-news-twitter]]: different team, platform and method, same conclusion. The age pattern reappears among Twitter supersharers in [[baribi-bartov-2024-supersharers]]. Limits: a survey sample, one election, sharing only and not exposure, and a domain list that fixes what counts as fake.
+
+## What it changes in the map
+It confirms that sharing, not only exposure, is rare and skewed, and it names age as the main risk factor.
+
+## Cards that depend on it
+Exposure concentration. Who shares misinformation, see also [[brady-2017-moral-contagion]].

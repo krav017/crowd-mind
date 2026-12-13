@@ -1,0 +1,46 @@
+---
+id: gonzalez-bailon-2021-bots-less-central
+type: source-note
+title: "Bots are less central than verified accounts during contentious political events"
+authors: ["González-Bailón, Sandra", "De Domenico, Manlio"]
+year: 2021
+venue: "Proceedings of the National Academy of Sciences, 118(11), e2013443118"
+doi_or_url: 10.1073/pnas.2013443118
+verified: true
+verified_via: https://api.crossref.org/works/10.1073/pnas.2013443118
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+During mass political mobilizations, bots are not the central voices. Verified accounts, including news outlets, are far more visible.
+
+## Method
+Observational network study of two contentious political events in two countries and periods. The authors combined millions of posts from a microblogging platform with web-tracking data. Network analysis, language processing and machine learning were used to map how content spread, what it said and who sent it. Visibility of bots was compared with ordinary human accounts, verified accounts and mainstream news outlets. Abstracts read at Crossref and OpenAlex.
+
+## Key findings
+- Verified accounts were significantly more visible and central than unverified bots.
+- Bots did attract more attention than ordinary human accounts.
+- Social media and the wider web differ a lot in which news sources dominate.
+- The authors say the results cast doubt on the impact of bot activity on coverage of these events.
+
+## Replication and critique
+No correction listed at Crossref (update filter checked 2026-12-13). The study measures visibility, not persuasion, so it bounds reach and says nothing direct about opinion change. Bot labels come from a classifier and carry error. Two events on one platform are a narrow base. The second finding cuts the other way: bots outdrew average humans. The result fits the null effects in [[eady-2023-ira-exposure-2016]] and tempers the alarm in [[ferrara-2016-rise-social-bots]].
+
+## What it changes in the map
+It shifts attention from bots to elites. In a contentious event, look first at verified accounts and media when asking who shaped the flow.
+
+## Cards that depend on it
+Social bots. Elite versus peripheral influence in cascades. Presence versus influence.

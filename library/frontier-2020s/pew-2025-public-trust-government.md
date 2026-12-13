@@ -1,0 +1,49 @@
+---
+id: pew-2025-public-trust-government
+type: source-note
+title: "Public Trust in Government: 1958-2025"
+authors: ["Pew Research Center"]
+year: 2025
+venue: "Pew Research Center"
+doi_or_url: https://www.pewresearch.org/politics/2024/06/24/public-trust-in-government-1958-2024/
+verified: true
+verified_via: https://www.pewresearch.org/politics/2024/06/24/public-trust-in-government-1958-2024/
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: dataset
+independence_group: us-confidence-surveys
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+A data series, not an argument. It tracks the share of Americans who say they trust the government in Washington to do what is right always or most of the time, from 1958 to 2025.
+
+## Method
+A compilation of individual polls from the National Election Studies, Gallup, ABC and Washington Post, CBS and New York Times, CNN and Pew itself. From 1976 the trend line is a moving average of three surveys. The page was opened on 2026-12-13. Its address still carries the 2024 date, but the title and data run to September 2025.
+
+## Key findings
+As read on the page:
+- 1958: 73% trusted the federal government, when the question was first asked.
+- 1964: 77%.
+- By 1980 about a quarter did.
+- Trust reached a three-decade high shortly after the attacks of 11 September 2001, then fell again.
+- Since 2007 the share has never been above 30%.
+- September 2025: 17%, down from 22% the year before.
+
+## Replication and critique
+- A research-centre page, not peer reviewed.
+- It mixes polls from several houses with slightly different methods.
+- Trust swings with which party holds the presidency. Partisans trust more when their side governs.
+- It overlaps in sources with [[gallup-2026-confidence-institutions]], so the two are one evidence family.
+- The question covers one institution in one country. Globally, trust in implementing institutions has not fallen: [[valgardsson-2025-crisis-political-trust]].
+- Academic synthesis: [[brady-2022-declining-confidence-institutions]].
+
+## What it changes in the map
+It shows that most of the fall in trust in the United States government happened between 1964 and 1980. That matters for the trust-migration claim. The decline is real but old. It is not a product of social media, and the series cannot show a move toward peers.
+
+## Cards that depend on it
+Institutional trust; trust migration; legitimacy; rally-round-the-flag effect.

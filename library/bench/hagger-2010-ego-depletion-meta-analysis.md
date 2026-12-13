@@ -1,0 +1,48 @@
+---
+id: hagger-2010-ego-depletion-meta-analysis
+type: source-note
+title: "Ego depletion and the strength model of self-control: A meta-analysis"
+authors: ["Hagger, Martin S.", "Wood, Chantelle", "Stiff, Chris", "Chatzisarantis, Nikos L. D."]
+year: 2010
+venue: "Psychological Bulletin, 136(4), 495-525"
+doi_or_url: 10.1037/a0019486
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1037/a0019486
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: meta-analysis
+independence_group: hagger-ego-depletion
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "added pooled d = 0.62 with its traceable source, and the Carter and McCullough 2014 bias reanalysis"
+---
+## Thesis
+Pooling the published experiments, self-control exertion reliably weakens later self-control. The authors saw this as early support for the strength model.
+
+## Method
+A meta-analysis of 83 studies, abstract read via OpenAlex. It tested the depletion effect on task performance, related outcomes such as effort and fatigue, rival explanations, and moderators. The abstract does not give the pooled effect size, so it is not recorded here.
+
+## Key findings
+- A significant pooled effect of depletion on self-control task performance.
+- Significant effects on effort, perceived difficulty, negative mood, subjective fatigue and blood glucose.
+- Little variation across types of task or across labs.
+- Moderators included length of the depleting task and the gap between tasks.
+- Incentives, self-control training and glucose improved performance in depleted people.
+- The authors note that motivation and fatigue remain rival explanations.
+
+## Replication and critique
+The pooled estimate was d = 0.62, a medium effect; that figure is not in this paper's abstract and is taken from the abstract of Carter and McCullough (2014, Frontiers in Psychology, DOI 10.3389/fpsyg.2014.00823, opened at https://api.openalex.org/works/doi:10.3389/fpsyg.2014.00823), who reanalysed the same data, found very strong signs of publication bias and a corrected effect no different from zero. This analysis pooled published studies without strong correction for selective publication. [[carter-2015-depletion-meta-analysis]] reanalysed the literature with bias-sensitive methods and found very little evidence of a real effect. The same first author then led a preregistered 23-lab replication that found d = 0.04: [[hagger-2016-ego-depletion-rrr]]. So the lead author of the supporting meta-analysis also produced one of the strongest opposing results. OpenAlex does not flag a retraction.
+
+## What it changes in the map
+It is the main supporting source for ego depletion and a case study in how a meta-analysis of a biased literature can mislead. Pair it with the preregistered tests whenever it is cited.
+
+## Cards that depend on it
+Planned ledger claim on ego depletion. Planned methods note on publication bias in meta-analysis.

@@ -1,0 +1,48 @@
+---
+id: mercier-2017-how-gullible
+type: source-note
+title: "How Gullible are We? A Review of the Evidence from Psychology and Social Science"
+authors: ["Mercier, Hugo"]
+year: 2017
+venue: "Review of General Psychology"
+doi_or_url: 10.1037/gpr0000111
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1037/gpr0000111
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: review
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "reworded two findings that tracked the abstract"
+---
+## Thesis
+A long tradition says humans readily accept harmful messages. Mercier argues the opposite. A species that depends on communication should be vigilant, and the evidence shows it is. Mass communication changes minds far less than is commonly believed.
+
+## Method
+A narrative review. The first part covers experiments on how people evaluate messages: plausibility checks against prior beliefs, trust calibrated to a source's competence and goodwill, and scrutiny of arguments. The second part reviews field evidence from domains usually cited as proof of gullibility: religion, demagoguery, propaganda, political campaigns, advertising, mistaken medical beliefs and rumours. It pools no effect sizes.
+
+## Key findings
+- People check messages against what they already believe.
+- Trust tracks perceived competence and benevolence of the source.
+- Religious proselytising, propaganda and advertising usually do little to change what people think.
+- The more a belief would cost to act on, the harder it is to get people to adopt it.
+- Where false messages are accepted, the usual cause is fit with existing beliefs, not blind deference.
+- No numbers on the opened page.
+
+## Replication and critique
+OpenAlex lists no retraction. The book [[mercier-2020-not-born-yesterday]] expands this article, so the two count as one source. Independent quantitative support comes from [[kalla-2018-minimal-persuasive-effects]], [[coppock-2020-political-advertising]] and [[shapiro-2021-tv-advertising]]. The counter-evidence is that media exposure has shifted votes and violence in some settings: [[dellavigna-2007-fox-news]], [[yanagizawa-drott-2014-propaganda-rwanda]], [[adena-2015-radio-nazis]]. Those effects are modest in size and depend on prior leanings, which fits the review's last point. A narrative review can select its cases, so treat it as argument and take sizes from the experiments.
+
+## What it changes in the map
+It states the modern position against the hypodermic picture in [[lebon-1895-crowd]] and [[bernays-1928-propaganda]]: influence is conditional on trust and prior belief.
+
+## Cards that depend on it
+Open vigilance. Limits of mass persuasion. Gullibility myth. Propaganda effects.

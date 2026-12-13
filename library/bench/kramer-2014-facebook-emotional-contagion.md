@@ -1,0 +1,50 @@
+---
+id: kramer-2014-facebook-emotional-contagion
+type: source-note
+title: "Experimental evidence of massive-scale emotional contagion through social networks"
+authors: ["Kramer, Adam D. I.", "Guillory, Jamie E.", "Hancock, Jeffrey T."]
+year: 2014
+venue: "Proceedings of the National Academy of Sciences"
+doi_or_url: 10.1073/pnas.1320040111
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1073/pnas.1320040111
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: facebook-emotion-2014
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "added the Panger 2016 design critique to Replication and critique"
+---
+## Thesis
+Emotion can pass between people through text in a feed, with no face-to-face contact and no nonverbal cues. The authors present this as experimental proof of emotional contagion at network scale.
+
+## Method
+A field experiment on Facebook, in volume 111, issue 24, pages 8788 to 8790. The platform lowered the share of positive or of negative posts shown in users' News Feeds. The outcome was the emotional wording of the users' own later posts. Abstract read on OpenAlex. The sample size is not in the abstract; the existing note [[goldenberg-2020-digital-emotion-contagion]] records 689,003 users from the significance statement.
+
+## Key findings
+- Fewer positive posts in the feed led to fewer positive and more negative posts by the user.
+- Fewer negative posts led to the opposite pattern.
+- The authors conclude that in-person contact is not required for contagion.
+- The abstract reports no effect size. Not verified.
+
+## Replication and critique
+- Not retracted. The journal published an Editorial Expression of Concern about consent (DOI 10.1073/pnas.1412469111), as recorded in [[goldenberg-2020-digital-emotion-contagion]].
+- The outcome is word counts in posts. It does not measure felt emotion.
+- A published critique argues that the design was too weak to settle whether Facebook use affects well-being (Panger 2016, DOI 10.1080/1369118X.2015.1093525, abstract read on OpenAlex by the skeptic). It has no note in the library.
+- An observational Twitter study found a pattern in the same direction: [[ferrara-2015-measuring-emotional-contagion]].
+- The review [[goldenberg-2020-digital-emotion-contagion]] treats measurement of real emotional transfer online as unsettled.
+
+## What it changes in the map
+It is the only large randomized test showing that feed content shifts users' expressed emotion. It supports contagion of expression online. It says nothing about synchrony in real time, joint action, or how the online effect compares with a physical crowd.
+
+## Cards that depend on it
+Digital emotion contagion; algorithmic amplification; parasocial crowds; research ethics on platforms.

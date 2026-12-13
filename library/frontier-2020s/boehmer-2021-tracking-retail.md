@@ -1,0 +1,46 @@
+---
+id: boehmer-2021-tracking-retail
+type: source-note
+title: "Tracking Retail Investor Activity"
+authors: ["Boehmer, Ekkehart", "Jones, Charles M.", "Zhang, Xiaoyan", "Zhang, Xinran"]
+year: 2021
+venue: "The Journal of Finance, 76(5), 2249-2305"
+doi_or_url: 10.1111/jofi.13033
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/jofi.13033
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "the Barber, Huang, Jorion, Odean and Schwarz 2024 validation study was opened and its error rates recorded"
+---
+## Thesis
+Retail buying and selling can be identified from public US trade data, and stocks that retail investors buy on balance outperform those they sell over the next week.
+
+## Method
+The authors propose a simple way to flag marketable retail purchases and sales in recent, publicly available US equity transactions data. They then test whether the resulting retail order imbalance predicts stock returns and decompose the predictive power into candidate sources. Record and abstract opened via OpenAlex. Sample period is not in the abstract.
+
+## Key findings
+- Stocks with net retail buying outperformed stocks with net retail selling by about 10 basis points over the following week.
+- Less than half of that predictive power comes from persistence in order flow.
+- The remainder is not explained by contrarian trading, used as a proxy for liquidity provision, or by public news sentiment.
+- The authors call the evidence that retail orders hold private firm-level information suggestive only.
+
+## Replication and critique
+No retraction (OpenAlex). Opposes the broad claim at the one-week horizon and agrees with the weekly result in [[barber-2009-retail-trades-move-markets]] and with [[kelley-2013-how-wise-are-crowds]]. The effect is small. [[barber-2024-resolving-paradox]] studies retail order imbalance and reports that the sign turns strongly negative among stocks with heavy retail trading. A 2024 Journal of Finance paper by Barber, Huang, Jorion, Odean and Schwarz (doi 10.1111/jofi.13334, record seen in an OpenAlex search) tested this identification method with 85,000 of the authors' own retail trades placed from December 2021 to June 2022 (abstract opened at https://api.openalex.org/works/doi:10.1111/jofi.13334, no note yet). The method flagged 35% of those trades as retail, gave the wrong buy or sell sign to 28% of the flagged trades, and produced uninformative imbalance measures for 30% of stocks. Results built on this method carry that measurement error.
+
+## What it changes in the map
+Short-horizon retail imbalance has a small positive relation to returns on average. The poor-return claim must be limited to attention-driven concentration and to longer horizons. Describes evidence; not advice.
+
+## Cards that depend on it
+Retail herding. Measuring retail order flow. Horizon dependence.

@@ -1,0 +1,47 @@
+---
+id: mogan-2017-synchrony-meta
+type: source-note
+title: "To Be in Synchrony or Not? A Meta-Analysis of Synchrony's Effects on Behavior, Perception, Cognition and Affect"
+authors: ["Mogan, Reneeta", "Fischer, Ronald", "Bulbulia, Joseph A."]
+year: 2017
+venue: "Journal of Experimental Social Psychology, 72, 13-20"
+doi_or_url: 10.1016/j.jesp.2017.03.009
+verified: true
+verified_via: https://api.crossref.org/works/10.1016/j.jesp.2017.03.009
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: meta-analysis
+independence_group: fischer-bulbulia-ritual
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
+    - "added to Replication and critique: Atwood, Schachner and Mehr 2022 expectancy critique (abstract opened at OpenAlex)"
+    - "record-only note: abstract still unobtainable (Semantic Scholar and Europe PMC tried again); must not be cited as support"
+---
+## Thesis
+A meta-analysis of experiments in which people move or vocalise in time with others. It asks what synchrony does to four kinds of outcome: behaviour, perception, cognition and affect.
+
+## Method
+Meta-analysis, as stated in the title. The record was confirmed on Crossref and OpenAlex. The publisher withholds the abstract from Crossref, OpenAlex, Semantic Scholar and CORE, and the publisher page blocked access. No abstract or full text was read.
+
+## Key findings
+- Record confirmed: volume 72, pages 13 to 20, published online April 2017.
+- Number of studies, pooled effect sizes and moderators: not verified.
+- Do not cite this note for a number or a direction until someone reads the paper.
+
+## Replication and critique
+No retraction on the OpenAlex record. An independent meta-analysis of the same literature is [[rennung-2016-synchrony-prosociality-meta]], whose abstract was read. That one reports a medium effect and an experimenter effect, which is a warning for this literature as a whole. Most synchrony experiments use small groups in laboratories, not crowds. Atwood, Schachner and Mehr 2022 (Open Mind 6, 1-11, doi 10.1162/opmi_a_00067; abstract opened on OpenAlex, no note in the library yet) argue that experimenter and participant expectancy may explain the synchrony effect. They report that most published studies do not control for experimenter bias and that several independent replications with added controls did not find the original effects.
+
+## What it changes in the map
+Potentially the pooled estimate the claim needs. At present it only confirms that such an estimate exists.
+
+## Cards that depend on it
+Collective effervescence. Behavioural synchrony. Small-group bonding.

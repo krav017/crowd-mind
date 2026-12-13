@@ -1,0 +1,40 @@
+---
+id: bystander-apathy
+type: claim
+claim: Bystanders in groups do not help
+grade: contested
+supporting: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander]
+opposing: [philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese]
+status: verified
+author_agent: skeptic
+reviewer_agent: librarian
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "noted that the three opposing sources share one author, so their independence is limited"
+---
+## Why this grade
+
+The claim mixes two statements. One is well supported. The other is close to refuted.
+
+Statement 1: each added bystander lowers each person's chance of helping. [[darley-1968-bystander-intervention]] found slower reporting of a staged seizure when people believed others had also heard it. [[latane-1981-group-size-helping]] reviewed ten years of follow-ups and found the effect consistent. Those two share authors. The independent check is [[fischer-2011-bystander-meta-analysis]]: 105 effect sizes, more than 7,700 participants, overall g = -0.35 in a fixed-effects model. [[liebst-2019-cctv-bystander]] coded 764 bystanders in 81 violent incidents on camera in Copenhagen. It found the same individual-level effect in real violence.
+
+Statement 2: so victims in groups get no help. The evidence runs against this. [[philpot-2020-cctv-intervention]] coded 219 public conflicts in three countries. At least one bystander stepped in for 9 of 10. More bystanders went with a higher chance that someone helped. [[levine-2008-responsive-bystander]] found that group size raised helping among friends and people who shared a category with the victim. The meta-analysis also limits the claim. The effect was weaker in dangerous situations, with a perpetrator present, and among non-strangers. [[manning-2007-kitty-genovese]] found no support for the story of 38 passive witnesses that started the field. The original authors rejected apathy as the cause.
+
+The two statements fit together. Each person's chance can fall while the chance that someone helps rises.
+
+Not solid: the claim as stated is statement 2. Not dead: the field evidence against it comes from one team, covers only public conflicts on urban cameras, and has no independent replication. One researcher, Mark Levine, is an author of all three opposing sources, so they are not three independent lines. The inhibition effect behind the claim is real.
+
+## What would change the grade
+
+Down to dead:
+- A second team repeats the camera study on new footage, or on medical emergencies, and again finds help in most events.
+- A meta-analysis of field studies that reports the share of events in which nobody helps and finds it small.
+
+Up: not for the claim as stated. Split it instead. A narrow claim, that added strangers lower each person's chance of helping in ambiguous, low-danger situations, would meet the rule for solid with the meta-analysis and the independent field study.
+
+A change of direction would need field data showing that nobody helps in most group emergencies of some defined type.

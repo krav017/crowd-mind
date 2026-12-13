@@ -1,0 +1,48 @@
+---
+id: ross-arguedas-2022-echo-chambers-review
+type: source-note
+title: "Echo chambers, filter bubbles, and polarisation: a literature review"
+authors: ["Ross Arguedas, Amy", "Robertson, Craig T.", "Fletcher, Richard", "Nielsen, Rasmus Kleis"]
+year: 2022
+venue: "Reuters Institute for the Study of Journalism, University of Oxford"
+doi_or_url: 10.60625/risj-etxj-7k60
+verified: true
+verified_via: https://reutersinstitute.politics.ox.ac.uk/echo-chambers-filter-bubbles-and-polarisation-literature-review
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: review
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "added to Replication and critique: Terren and Borge 2021 systematic review"
+---
+## Thesis
+Social science evidence shows online echo chambers are much rarer than public debate assumes. Algorithmic selection tends to widen news diets slightly. The link between media use and polarisation is mixed.
+
+## Method
+Narrative literature review published as an institute report on 19 January 2022. It covers work on the existence, causes and effects of echo chambers, and on science discussion online. It is not a meta-analysis and is not a journal article. The executive summary was read on the institute's page.
+
+## Key findings
+- Studies in the United Kingdom estimate that 6 to 8% of the public are in politically partisan online news echo chambers.
+- In the United Kingdom and several other countries, including the United States, most people have fairly diverse media diets; only a few percent use partisan sources alone.
+- Search and social media generally lead to slightly more diverse news use, the opposite of the filter bubble idea.
+- Self-selection by a small, highly partisan minority does produce echo chambers.
+- Evidence on polarisation is mixed and thin outside the United States.
+
+## Replication and critique
+Not a peer-reviewed article, and no retraction concept applies. Its conclusions match survey work such as [[dubois-2018-echo-chamber-overstated]] and browsing studies such as [[flaxman-2016-filter-bubbles]]; its reference list was not checked. Its focus is news use. Network studies that measure who interacts with whom reach a starker result, see [[cinelli-2021-echo-chamber-effect]]. The gap between the two is mostly definitional: news diet versus interaction network. Added by the skeptic: a peer-reviewed systematic review exists and has no source note yet. Terren and Borge (2021, Review of Communication Research 9, doi 10.12840/issn.2255-4165.028, abstract opened at https://api.openalex.org/works/doi:10.12840/issn.2255-4165.028) reviewed 55 studies. Every study that found clear echo chambers used digital trace data. Every study that found none used self-reports. The method chosen predicts the answer.
+
+## What it changes in the map
+It is the main opposing synthesis for the claim that most people live in echo chambers. In one phrase from its summary, they are "much less widespread than is commonly assumed".
+
+## Cards that depend on it
+Echo chambers and selective exposure, see also [[nyhan-2023-like-minded-sources]].

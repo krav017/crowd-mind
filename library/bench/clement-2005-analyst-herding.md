@@ -1,0 +1,52 @@
+---
+id: clement-2005-analyst-herding
+type: source-note
+title: "Financial Analyst Characteristics and Herding Behavior in Forecasting"
+authors: ["Clement, Michael B.", "Tse, Senyo Y."]
+year: 2005
+venue: "The Journal of Finance, 60(1), 307-341"
+doi_or_url: 10.1111/j.1540-6261.2005.00731.x
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/j.1540-6261.2005.00731.x
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+    - "reworded phrases that ran close to the abstract; meaning unchanged"
+---
+## Thesis
+Earnings forecast revisions can be sorted into bold ones and herding ones. Who issues bold forecasts follows the pattern that career-concern theory predicts, and the bold forecasts are the better ones.
+
+## Method
+The authors classify each analyst forecast revision as bold or herding by where it lands relative to the consensus and the analyst's own prior forecast. They relate the chance of a bold forecast to analyst traits, then compare the accuracy of bold and herding forecasts. Only the abstract was read.
+
+## Key findings
+- Boldness is more likely for analysts with better past accuracy, at larger brokerages, and with more experience.
+- Boldness is less likely for analysts who cover more industries.
+- Bold forecasts land closer to actual earnings than herding forecasts do.
+- Herding revisions are more strongly tied to the analyst's remaining forecast error than bold revisions are.
+- The authors conclude bold forecasts carry more of the analyst's private information.
+- No sample size or accuracy gap was read on an opened page. Not verified.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- It agrees with [[hong-2000-analysts-career-concerns]] on experience and boldness.
+- The traits that predict boldness also mark ability and resources. The abstract itself names both career concerns and ability, so the design does not isolate the career motive.
+- [[bernhardt-2006-who-herds]] disputes classifications built on distance from consensus.
+
+## What it changes in the map
+It adds a second, independent data pattern for the analyst herding claim and shows a cost of herding: less information reaches investors. The career interpretation remains one of two that fit.
+
+## Cards that depend on it
+Analyst herding; bold forecasts; career concerns versus ability; information loss from herding.

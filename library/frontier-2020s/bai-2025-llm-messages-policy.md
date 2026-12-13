@@ -1,0 +1,45 @@
+---
+id: bai-2025-llm-messages-policy
+type: source-note
+title: "LLM-generated messages can persuade humans on policy issues"
+authors: ["Bai, Hui", "Voelkel, Jan G.", "Muldowney, Shane", "Eichstaedt, Johannes C.", "Willer, Robb"]
+year: 2025
+venue: "Nature Communications, 16(1), 6037"
+doi_or_url: 10.1038/s41467-025-61345-5
+verified: true
+verified_via: https://api.crossref.org/works/10.1038/s41467-025-61345-5
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: large-preregistered
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+Openly available language models can write policy messages that change attitudes about as much as messages written by ordinary people.
+
+## Method
+Three preregistered experiments, total N = 4,829. Participants read a persuasive message written by a model, a persuasive message written by a lay human, or a neutral control message. Policies included polarized ones: an assault weapons ban, a carbon tax and paid parental leave. Participants also rated how they perceived the author. Abstract read at Crossref.
+
+## Key findings
+- Model-written messages produced more attitude change than the neutral control.
+- Model-written and lay-human messages were similarly effective.
+- The routes differed. Model messages persuaded when the author seemed factual, logical and dispassionate. Human messages persuaded when the author seemed unique and original.
+
+## Replication and critique
+No correction listed at Crossref (checked 2026-12-13). The human benchmark is lay writers, not professional campaigners, so parity here means as good as an average person. The perception pathways are correlational. Effects are immediate survey responses. Independent of the Hackenburg and Salvi teams. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] agrees: no overall difference between models and humans.
+
+## What it changes in the map
+It is one of the cleaner direct tests of parity for written messages. It supports parity with lay humans, not superiority over humans.
+
+## Cards that depend on it
+LLM versus human persuasion. Message persuasion on polarized issues. Cost of persuasion at scale.

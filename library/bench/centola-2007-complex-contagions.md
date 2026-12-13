@@ -1,0 +1,41 @@
+---
+id: centola-2007-complex-contagions
+type: source-note
+title: "Complex Contagions and the Weakness of Long Ties"
+authors: ["Centola, Damon", "Macy, Michael"]
+year: 2007
+venue: "American Journal of Sociology, 113(3), 702-734"
+doi_or_url: 10.1086/521848
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1086/521848
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: theory
+independence_group: centola-lab
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Weak, long ties move information fast, but that advantage does not carry over to contagions that need confirmation from more than one source. For those, long ties can slow or block spread.
+
+## Method
+Formal model and computer simulation. The authors take small-world networks and raise the adoption threshold above one contact, then compare diffusion as ties are rewired from local to long-range. No human data. Record and abstract opened via OpenAlex.
+
+## Key findings
+- As adoption thresholds rise, long ties can impede diffusion.
+- What matters for a complex contagion is the width of the bridge between groups, meaning how many ties cross it, and not only its length.
+- Wide bridges are typical of spatial networks, which the authors offer as one reason social movements tend to spread from place to place.
+- The abstract names high-risk social movements, avant-garde fashions and unproven technologies as examples.
+
+## Replication and critique
+No retraction (OpenAlex). The model was tested experimentally in [[centola-2010-online-network-experiment]] and reviewed after ten years in [[guilbeault-2018-complex-contagions-review]]. The main theoretical challenge is [[eckles-2024-long-ties]]: if people adopt below threshold with even a small probability, random rewiring speeds spread again. The result therefore depends on thresholds being strict. The paper builds on [[granovetter-1978-threshold]] and on the cascade model in [[watts-2002-global-cascades]].
+
+## What it changes in the map
+Source of the terms complex contagion and wide bridge. Use it for the mechanism, not as evidence that real behaviours follow strict thresholds.
+
+## Cards that depend on it
+Complex contagion. Threshold models. Wide bridges. Strength of weak ties and its limits. Spatial diffusion of movements.

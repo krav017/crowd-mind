@@ -1,0 +1,54 @@
+---
+id: dejong-2009-dual-listed-arbitrage
+type: source-note
+title: "The Risk and Return of Arbitrage in Dual-Listed Companies"
+authors: ["De Jong, Abe", "Rosenthal, Leonard", "Van Dijk, Mathijs A."]
+year: 2009
+venue: "Review of Finance, 13(3), 495-520"
+doi_or_url: 10.1093/rof/rfn031
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1093/rof/rfn031
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+    - "reworded phrases that ran close to the abstract; meaning unchanged"
+    - "12 companies, 1980-2002 and almost 10% a year confirmed in the OpenAlex abstract"
+    - "removed an unverified statement of the Froot and Dabora 1999 result (record confirmed, abstract not opened)"
+---
+## Thesis
+Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.
+
+## Method
+The authors study 12 dual-listed companies from 1980 to 2002. They test simple trading rules that exploit departures from the theoretical price parity. Returns are measured net of market risk, trading costs and the margin a trader must post. Record note: OpenAlex lists the source under the journal's former name, European Finance Review; Crossref gives Review of Finance. Only the abstract was read.
+
+## Key findings
+- Simple rules yield abnormal returns of up to almost 10% a year after the adjustments.
+- Arbitrageurs cannot know when prices will converge.
+- Deviations from parity are very volatile.
+- The trade's returns swing widely for reasons specific to each pair, and big losses are frequent.
+- The authors conclude these features are likely to impede arbitrage.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- It extends the twin-share evidence of Froot and Dabora (1999, Journal of Financial Economics, DOI 10.1016/s0304-405x(99)00020-3). The skeptic confirmed that record at OpenAlex but could not open its abstract, so its result is not restated here. That paper has no note yet. This is an extension to more companies by a different team, not a formal replication.
+- It agrees with [[mitchell-2002-limited-arbitrage]] from a separate setting and separate authors.
+- Tax and ownership differences between the twins could explain part of a gap. The abstract does not say how much.
+- Twelve companies is a small sample.
+
+## What it changes in the map
+It gives independent confirmation that a known mispricing can last for years because betting against it is risky. It matches the mechanism in [[delong-1990-noise-trader-risk]]: the gap can widen before it closes.
+
+## Cards that depend on it
+Limits to arbitrage; dual-listed companies; law of one price violations; convergence risk.

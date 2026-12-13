@@ -1,0 +1,42 @@
+---
+id: weak-ties-carry-novel-opportunities
+type: claim
+claim: Weak ties deliver more novel information and job opportunities than strong ties
+grade: contested
+supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion]
+opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review]
+status: draft
+author_agent: skeptic
+reviewer_agent:
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
+  - {date: 2026-12-13, grade: contested, reason: "No replication, meta-analysis or large preregistered study is in the library. The claim holds for weak ties as a group and fails tie for tie: two Facebook studies and one field experiment find a single strong tie worth more than a single weak tie. The one causal test finds an inverted U and an industry limit."}
+---
+## Why this grade
+
+The sentence hides two claims. One is about weak ties as a group. The other is about one weak tie against one strong tie. The evidence splits on exactly that line.
+
+As a group, weak ties win. [[bakshy-2012-social-networks-diffusion]], a field experiment on 253 million Facebook users, found that weak ties carried most of the novel links people shared. [[gee-2017-strong-ties-job-finding]] found most job matches ran through weak ties. The reason is count. People have far more weak ties than strong ones.
+
+Tie for tie, strong ties win. The same Bakshy experiment found each strong tie more influential. Both Gee studies found a single strong tie more valuable, and [[gee-2017-paradox-weak-ties]] found that in all 55 countries studied. The two Gee papers share a team and a platform, so they count once. [[aral-2011-diversity-bandwidth]] gives the mechanism: little flows over a weak bridge.
+
+The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized experiments on more than 20 million LinkedIn members. Weaker ties raised job moves up to a point, then returns fell. Moderately weak ties did best by one measure. In less digital industries, strong ties did better. It is one platform and one algorithm, and no preregistration is stated in its abstract.
+
+[[granovetter-1973-weak-ties]] is theory. [[kim-2023-weak-ties-review]] questions whether weak ties are bridges at all.
+
+Solid needs a replication, a meta-analysis or a large preregistered study. None is in the library.
+
+One relevant study has no source note. Park, Blumenstock and Macy (2018, Science) found long-range ties nearly as strong as close ones in 11 large networks (abstract opened at https://api.openalex.org/works/doi:10.1126/science.aau9735).
+
+## What would change the grade
+
+Up to solid, for the narrow claim "weak ties as a group carry most novel information and job leads":
+- An independent replication of the LinkedIn result on another platform or in registry data, with random or quasi-random variation in tie strength.
+- A meta-analysis of job-finding studies that reports aggregate and per-tie effects separately.
+
+The per-tie reading would move toward dead if:
+- A second causal study again finds a strong tie beats a weak tie one for one.
+- New work confirms that bridging ties are often strong, as Park and colleagues report.
+
+The grade would stay contested if a replication finds the inverted U but with a different peak. The shape would then be real and the popular sentence still too simple.

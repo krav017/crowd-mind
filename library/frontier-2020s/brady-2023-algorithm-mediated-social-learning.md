@@ -1,0 +1,45 @@
+---
+id: brady-2023-algorithm-mediated-social-learning
+type: source-note
+title: "Algorithm-mediated social learning in online social networks"
+authors: ["Brady, William J.", "Jackson, Joshua Conrad", "Lindström, Björn", "Crockett, Molly J."]
+year: 2023
+venue: "Trends in Cognitive Sciences"
+doi_or_url: 10.1016/j.tics.2023.06.008
+verified: true
+verified_via: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:%2210.1016/j.tics.2023.06.008%22&resultType=core&format=json
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: theory
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+People learn from others with built-in biases toward prestigious, in-group, moral and emotional information. The authors shorten this to PRIME information. Their claim is that engagement algorithms exploit these biases, so PRIME content gets amplified beyond its usefulness.
+
+## Method
+A review and framework paper in volume 27, issue 10, pages 947 to 960. It reports no new data. It joins work on social learning with work on ranking systems and proposes the idea of functional misalignment: biases that helped learning in small groups mislead in an algorithmic feed. Abstract read on Europe PMC (PMID 37543440).
+
+## Key findings
+- Algorithms sustain attention by feeding existing social-learning biases.
+- Human and algorithm reinforce each other, which amplifies PRIME information.
+- Predicted results are false beliefs about what others think, more conflict and more misinformation.
+- Proposed remedies are bounded diversification of feeds and transparency about amplification.
+- No effect sizes are given in the abstract. Not verified.
+
+## Replication and critique
+- No retraction on the OpenAlex record.
+- It is a theory paper. The loop it describes is an argument, not a measured effect.
+- Supporting audit: [[milli-2025-engagement-divisive-content]]. Supporting engagement data: [[rathje-2021-outgroup-animosity]] and [[brady-2017-moral-contagion]].
+- Opposing field evidence: the Meta 2020 experiments found little attitude change when ranking or like-minded content was reduced, see [[guess-2023-feed-algorithms]] and [[nyhan-2023-like-minded-sources]].
+
+## What it changes in the map
+It gives the identity-first hypothesis a mechanism: in-group cues are one of four signals that ranking rewards before accuracy. It also names the testable link, misperception of group norms. Use it as theory, never as proof.
+
+## Cards that depend on it
+Algorithmic amplification; social learning biases; pluralistic ignorance online; identity-first sorting.

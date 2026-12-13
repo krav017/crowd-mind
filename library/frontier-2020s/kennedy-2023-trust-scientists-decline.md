@@ -1,0 +1,52 @@
+---
+id: kennedy-2023-trust-scientists-decline
+type: source-note
+title: "Americans' Trust in Scientists, Positive Views of Science Continue to Decline"
+authors: ["Kennedy, Brian", "Tyson, Alec"]
+year: 2023
+venue: "Pew Research Center"
+doi_or_url: https://www.pewresearch.org/science/2023/11/14/americans-trust-in-scientists-positive-views-of-science-continue-to-decline/
+verified: true
+verified_via: https://www.pewresearch.org/science/2023/11/14/americans-trust-in-scientists-positive-views-of-science-continue-to-decline/
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: report
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "thesis no longer claims a general early-pandemic rise; the page shows that rise only for Democrats"
+---
+## Thesis
+Trust in scientists in the United States is lower than before the pandemic, among both Democrats and Republicans. Scientists still rank above most other groups.
+
+## Method
+A survey of 8,842 adults in the United States, run from 25 September to 1 October 2023 on Pew's American Trends Panel. The panel is recruited by random sampling of home addresses and weighted to the adult population. Results are compared with earlier waves of the same panel. Report page read on 2026-12-13.
+
+## Key findings
+- 73% had a great deal or a fair amount of confidence in scientists to act in the public's interest.
+- That is 14 points lower than early in the pandemic.
+- The share with a great deal of confidence fell from 39% in 2020 to 23%.
+- 27% had not too much or no confidence, up from 12% in April 2020.
+- 57% said science has had a mostly positive effect on society, down 16 points from before the pandemic.
+- Business leaders, religious leaders, journalists and elected officials all ranked lower than scientists.
+
+## Replication and critique
+- A research-centre report, not peer reviewed. The brief dated it 2022 or 2023; the page is dated 14 November 2023 and names two authors.
+- The page points to a newer 2024 report, which was not opened. Not verified.
+- The comparison point of April 2020 may be a crisis peak. The page reports an early rise only for Democrats' strongest confidence. Part of the fall may be a return from that peak.
+- A 68-country survey finds majority trust in scientists: [[cologna-2025-trust-scientists-68-countries]]. That is a level, this is a trend.
+- One country only.
+
+## What it changes in the map
+It shows that even the most trusted institution lost ground after 2020 in the United States. It supports a post-2020 decline. It gives no data on trust in peers, so it cannot confirm migration.
+
+## Cards that depend on it
+Trust in science; institutional trust; trust migration; expert authority.

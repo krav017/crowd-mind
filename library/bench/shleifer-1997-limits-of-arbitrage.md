@@ -1,0 +1,52 @@
+---
+id: shleifer-1997-limits-of-arbitrage
+type: source-note
+title: "The Limits of Arbitrage"
+authors: ["Shleifer, Andrei", "Vishny, Robert W."]
+year: 1997
+venue: "The Journal of Finance, 52(1), 35-55"
+doi_or_url: 10.1111/j.1540-6261.1997.tb03807.x
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/j.1540-6261.1997.tb03807.x
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: theory
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+    - "reworded phrases that ran close to the abstract; meaning unchanged"
+---
+## Thesis
+Textbook arbitrage needs no capital and carries no risk. Real arbitrage needs capital, is risky, and is run by a few specialists with other people's money. So arbitrage can fail exactly when prices are furthest from value.
+
+## Method
+A theoretical model with no new data. The abstract says arbitrageurs work with other people's capital. The step usually credited to this paper, that outside investors withdraw money after losses, was not read on an opened page. Only the abstract was read.
+
+## Key findings
+- Nearly every real arbitrage trade ties up capital and carries risk.
+- Professional arbitrage is done by a small number of specialised investors using outside capital.
+- When prices move furthest from fundamental value, arbitrage can stop working.
+- The model indicates where market anomalies are likely to appear and why arbitrage does not remove them.
+- It is a model. The paper reports no effect sizes.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- It adds an agency channel to the noise-trader risk of [[delong-1990-noise-trader-risk]]. One author is common to both papers.
+- Empirical tests: [[mitchell-2002-limited-arbitrage]] and [[dejong-2009-dual-listed-arbitrage]] find arbitrage positions that are risky and slow to converge. [[brunnermeier-2004-hedge-funds-bubble]] finds skilled funds riding a bubble.
+- [[gromb-2010-limits-of-arbitrage]] surveys the theory that followed.
+- [[battalio-2006-options-bubble]] disputes one flagship example, short-sale limits in internet stocks.
+
+## What it changes in the map
+It explains why smart money does not quickly correct a crowd-driven price. The arbitrageur's capital is limited and belongs to others, so the trade is weakest when the gap is widest. Mispricing can therefore persist.
+
+## Cards that depend on it
+Limits to arbitrage; performance-based arbitrage; persistence of mispricing; forced selling.

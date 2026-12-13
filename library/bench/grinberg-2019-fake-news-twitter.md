@@ -1,0 +1,47 @@
+---
+id: grinberg-2019-fake-news-twitter
+type: source-note
+title: "Fake news on Twitter during the 2016 U.S. presidential election"
+authors: ["Grinberg, Nir", "Joseph, Kenneth A.", "Friedland, Lisa", "Swire-Thompson, Briony", "Lazer, David M. J."]
+year: 2019
+venue: "Science, 363(6425), 374-378"
+doi_or_url: 10.1126/science.aau2706
+verified: true
+verified_via: https://api.openalex.org/works?search=Fake%20news%20on%20Twitter%20during%20the%202016%20U.S.%20presidential%20election&per-page=1
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: lazer-twitter-voter-panel
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+---
+## Thesis
+Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.
+
+## Method
+Observational study of Twitter accounts matched to registered United States voters during the 2016 election. The authors measured exposure to and sharing of content from fake news sources. Record and abstract opened on OpenAlex. The panel size is not in the abstract.
+
+## Key findings
+- 1% of individuals accounted for 80% of exposures to fake news sources.
+- 0.1% of individuals accounted for nearly 80% of fake news sources shared.
+- The people most engaged with fake news sources were conservative-leaning, older and heavy consumers of political news.
+- A cluster of fake news sources shared an audience on the extreme right.
+- Across the political spectrum, most political news exposure still came from mainstream media.
+
+## Replication and critique
+No retraction (OpenAlex). The concentration result was repeated for the 2020 election by an overlapping team in [[baribi-bartov-2024-supersharers]]. Independent teams using other data reach the same conclusion: Facebook sharing in [[guess-2019-fake-news-facebook]], web browsing in [[guess-2020-untrustworthy-websites]] and its 2020 repeat [[moore-2023-untrustworthy-websites-2020]]. Limits: one platform, one election, registered voters only, and fake news defined by source, not by story.
+
+## What it changes in the map
+It is the anchor source for concentrated exposure. It supplies the two verified percentages most often quoted.
+
+## Cards that depend on it
+Exposure concentration. Heavy-tailed participation online, see also [[vosoughi-2018-true-false-news]].

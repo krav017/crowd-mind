@@ -1,0 +1,47 @@
+---
+id: reicher-2012-working-toward-experimenter
+type: source-note
+title: "Working Toward the Experimenter: Reconceptualizing Obedience Within the Milgram Paradigm as Identification-Based Followership"
+authors: ["Reicher, Stephen D.", "Haslam, S. Alexander", "Smith, Joanne R."]
+year: 2012
+venue: "Perspectives on Psychological Science, 7(4), 315-324"
+doi_or_url: 10.1177/1745691612448482
+verified: true
+verified_via: https://api.crossref.org/works/10.1177/1745691612448482
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: theory
+independence_group: haslam-reicher
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "added the Meta-Milgram synthesis (2014) that the note missed, abstract read on OpenAlex"
+---
+## Thesis
+Milgram's participants were followers, not order-takers. They went on to the extent that they identified with the experimenter and the scientific cause, and stopped when they identified with the learner.
+
+## Method
+A theoretical reinterpretation supported by reanalysis across Milgram's experimental variations. The authors relate the share of participants who went to 450 volts in each variation to how far that variation encouraged identification with the experimenter or with the learner. They draw on historical work about how agents of tyranny behave. Crossref gives only the short title; the subtitle is from the OpenAlex record. Abstract read on OpenAlex.
+
+## Key findings
+- Willingness to give the 450-volt shock changed sharply across variations.
+- The change was predictable from the conditions that shape identification with the experimenter and the scientific community, or with the learner and the wider community.
+- The authors reject the reading that participants hand over responsibility and passively obey.
+- They recast the studies as showing the power of identity-based leadership to produce active, committed followers.
+- The abstract gives no correlation or sample figures.
+
+## Replication and critique
+No retraction listed. Milgram's variations were not designed to manipulate identification, so the test is after the fact. The paper is by the proponents of the theory; treat it with [[haslam-2012-contesting-conformity]] and [[haslam-2014-nothing-by-mere-authority]] as one group. The prod experiment in the latter is the group's own experimental follow-up. Support from outside the group is indirect: [[packer-2008-systematic-disobedience]] shows refusals follow the learner's appeal, and [[burger-2009-replicating-milgram]] shows the behaviour persists. [[perry-2019-credibility-incredulity]] is a competing account that needs no identification at all. No independent preregistered test of the identification account was found in this search. A synthesis from a different team bears on the variation itself: Haslam (Nick), Loughnan and Perry (2014, PLoS ONE, doi 10.1371/journal.pone.0093927; abstract read at https://api.openalex.org/works/doi:10.1371/journal.pone.0093927) pooled 21 of Milgram's conditions (N = 740). The overall rate of going to the maximum was 43.6%, and eight coded features of the set-up predicted it. No source note yet.
+
+## What it changes in the map
+It states the main rival to the agentic state. It explains the variation across conditions, which the automatic obedience story cannot.
+
+## Cards that depend on it
+Engaged followership. Obedience to authority. Identity leadership.

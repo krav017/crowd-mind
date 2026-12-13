@@ -1,0 +1,47 @@
+---
+id: katsagounos-2021-superforecasting-reality-check
+type: source-note
+title: "Superforecasting reality check: Evidence from a small pool of experts and expedited identification"
+authors: ["Katsagounos, Ilias", "Thomakos, Dimitrios D.", "Litsiou, Konstantia", "Nikolopoulos, Konstantinos I."]
+year: 2021
+venue: "European Journal of Operational Research, 289(1), 107-117"
+doi_or_url: 10.1016/j.ejor.2020.06.042
+verified: true
+verified_via: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ejor.2020.06.042%22&format=json&resultType=core
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: replication
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+    - "added to Replication and critique: the replication label is conceptual, not direct"
+---
+## Thesis
+The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.
+
+## Method
+A forecasting experiment run by a team outside the original project. The abstract reports a starting pool of 314 experts and an identification phase of 9 months. Some participants received about 20 minutes of extra training. Record opened on OpenAlex, which dates online publication to July 2020; abstract read on Europe PMC.
+
+## Key findings
+- Consistently accurate forecasters could be identified in a small pool and in a short period.
+- A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.
+- The abstract gives no accuracy scores.
+- The abstract describes the original project as having more than 5,000 participants and 260 superforecasters.
+
+## Replication and critique
+No retraction (OpenAlex). This is the only independent test of the superforecasting hypothesis found in this search. Limits: one study, a small pool, 9 months, and no accuracy numbers in the abstract. It was not checked whether the questions and scoring match the original tournament in [[mellers-2015-superforecasters]]. The training result is weaker than the identification result and faces the critique in [[hauenstein-2024-teams-training]]. Added by the skeptic: the replication label is kept because an outside team ran a new test of the same hypothesis. It is a conceptual replication in a different setting, not a direct one, and the abstract shows no accuracy scores. A search of works citing [[hauenstein-2024-teams-training]] on OpenAlex found no reply that bears on this study.
+
+## What it changes in the map
+It lets the claim rest on more than one lab. The existence of consistent forecasters now has an outside confirmation; trainability has only a preliminary one.
+
+## Cards that depend on it
+Forecasting skill and calibration, see [[tetlock-2015-superforecasting]].

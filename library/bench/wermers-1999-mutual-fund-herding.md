@@ -1,0 +1,52 @@
+---
+id: wermers-1999-mutual-fund-herding
+type: source-note
+title: "Mutual Fund Herding and the Impact on Stock Prices"
+authors: ["Wermers, Russ"]
+year: 1999
+venue: "The Journal of Finance, 54(2), 581-622"
+doi_or_url: 10.1111/0022-1082.00118
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1111/0022-1082.00118
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
+    - "reworded phrases that ran close to the abstract; meaning unchanged"
+    - "4 percent over six months and 1975-1994 confirmed in the OpenAlex abstract"
+---
+## Thesis
+Mutual funds herd little in the average stock. They herd much more in small stocks and among growth-oriented funds. Where they herd, prices move in the same direction afterwards and do not snap back within six months.
+
+## Method
+The study covers mutual fund trades over 20 years, 1975 to 1994. It measures whether funds trade a stock on the same side more than chance predicts, then tracks the later returns of stocks bought by herds and stocks sold by herds. Only the abstract was read.
+
+## Key findings
+- Little herding in the average stock.
+- Much higher herding in small stocks and in trades by growth-oriented funds.
+- Stocks that herds buy beat stocks that herds sell by 4 percent over the next six months.
+- The gap is larger among small stocks.
+- The author reads this as herding that speeds up price adjustment.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- It confirms the low average found for pension funds in [[lakonishok-1992-institutional-trading]] with a different investor type and a longer sample. The two share a measure, so they share its blind spots.
+- [[dasgupta-2011-trade-persistence]] finds the opposite sign at long horizons: stocks bought persistently over several quarters later underperform. Short-run continuation and long-run reversal can both be true.
+- A six-month window cannot rule out later reversal.
+
+## What it changes in the map
+Herding by funds is uneven. It concentrates where information is scarce. The short-run evidence fits information-driven trading better than a stampede.
+
+## Cards that depend on it
+Institutional herding; mutual funds; small stocks; price impact of herding; stabilising versus destabilising herds.

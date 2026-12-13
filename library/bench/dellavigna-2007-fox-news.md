@@ -1,0 +1,46 @@
+---
+id: dellavigna-2007-fox-news
+type: source-note
+title: "The Fox News Effect: Media Bias and Voting"
+authors: ["DellaVigna, Stefano", "Kaplan, Ethan"]
+year: 2007
+venue: "The Quarterly Journal of Economics"
+doi_or_url: 10.1162/qjec.122.3.1187
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1162/qjec.122.3.1187
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "reworded a finding that tracked the abstract"
+---
+## Thesis
+A slanted news channel can shift votes. Towns where Fox News entered the cable line-up by 2000 moved toward the Republican candidate compared with towns where it had not.
+
+## Method
+An observational natural experiment. Between October 1996 and November 2000 Fox News was added to cable systems in 20% of United States towns. The authors argue that, given controls, which towns got it was largely idiosyncratic. They compare changes in presidential vote share from 1996 to 2000 across 9,256 towns, and also examine turnout and Senate votes.
+
+## Key findings
+- Republicans gained 0.4 to 0.7 percentage points in towns that carried Fox News.
+- Fox News also affected turnout and the Republican Senate vote share.
+- The implied persuasion rate is between 3% and 28% of viewers. The figure depends on how the audience is measured.
+- The authors leave open whether the effect is temporary learning or lasting persuasion.
+
+## Replication and critique
+OpenAlex lists no retraction. A different team using a different instrument, cable channel position, also found an effect: Martin and Yurukoglu (2017, DOI 10.1257/aer.20160812, abstract read on OpenAlex) estimate a 0.3 point gain in Republican vote share among viewers induced to watch 2.5 more minutes a week. So the direction is independently confirmed. Limits: the design is not randomised and rests on entry being as good as random. The 3 to 28% range is wide. The town-level effect is under one percentage point. Field experiments on campaign contact find average effects of zero, see [[kalla-2018-minimal-persuasive-effects]].
+
+## What it changes in the map
+It is opposing evidence to a blanket "media cannot persuade". Sustained exposure to a slanted source over years moves vote share by a fraction of a point. That is real, and decisive only in close races. It is not easy mass persuasion.
+
+## Cards that depend on it
+Media persuasion effects. Limits of mass persuasion. Partisan media. Small effects in close contests.
