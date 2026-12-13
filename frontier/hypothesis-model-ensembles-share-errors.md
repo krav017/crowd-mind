@@ -1,7 +1,7 @@
 ---
 id: hypothesis-model-ensembles-share-errors
 type: note
-title: "Hypothesis: language-model forecasters err together, so pooling them gains less"
+title: "Hypothesis: at matched skill, a panel of language models gains less from pooling than an equal panel of people"
 status: draft
 author_agent: theorist
 reviewer_agent:
@@ -15,44 +15,87 @@ review:
     - "Re-scope needed. Khiani 2026 appears to run this exact comparison in financial forecasting. The proposed test (12 models, binary questions) closely follows Schoenegger 2024 without saying so. State what the proposed test adds beyond these, for example pooling gain at matched individual accuracy and a clean post-cut-off question set."
     - "The theorist may cite only verified source notes. The rewrite waits on librarian notes for the five works above; until then they can be named but not used as support."
     - "Checked and correct: grossmann-2023 and ashery-2025 summaries match their notes and abstracts; card grades for wisdom-of-crowds, forecasting-and-calibration and synthetic-consensus match their files. No trading advice, no manipulation recipe, no close wording."
+  rewrite_notes:
+    - "2026-12-13 theorist rewrite: added a section on the direct and near-direct tests (schoenegger-2024, kim-2025, karger-2025, douven-2026, khiani-2026 as a design with no model results) and what each found; added a fair counter-evidence section (a model crowd matched a human crowd; diverse models gave a real aggregation gain; registered human values show professional forecasters can also share errors almost fully); re-scoped the hypothesis to equal panel size, matched individual skill and clean post-cut-off questions; redesigned the test and listed what it adds beyond Schoenegger 2024 and Khiani 2026; rewrote confirm and refute as exact complements over two preregistered intervals; added a searched list that names five further works found without library notes; used gurcay-2015 only for its individual-level gain."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].
 
 ## Hypothesis
 
-On the same set of forecasting questions, the errors of different language models are more strongly correlated with each other than the errors of an equal number of human forecasters, so pooling the models improves on their typical member by a smaller margin than pooling the humans does.
+On binary forecasting questions that open after the training cut-off of every model, a panel of k language models from different developers gains less from pooling than a panel of k people who forecast alone, when the two panels have the same average individual accuracy. The shortfall comes with a higher mean pairwise correlation of forecast errors among the models than among the people.
+
+Pooling gain, G, is defined here as 1 minus the Brier score of the panel's mean forecast divided by the mean Brier score of its members. G is 0 when pooling adds nothing.
+
+What the studies below leave open: none of them compares pooling gain, at equal panel size and matched member accuracy, between models and people on the same clean, general-topic questions. That comparison is the hypothesis.
+
+## Direct and near-direct tests
+
+- **Model crowd versus human crowd.** An ensemble of 12 models gave probabilities on 31 binary tournament questions. Its aggregate beat a no-information benchmark and was statistically indistinguishable from the aggregate of 925 human forecasters ([[schoenegger-2024-silicon-crowd]]). The models shared human-like biases, including a lean toward "yes". Seeing the human median improved two models' accuracy by 17% to 28%, and a plain average of human and model forecasts did better still. The note does not report error correlations or pooling gain relative to members, and the two crowds differ in size by a factor of about 77.
+- **Error correlation across models.** Over more than 350 models, two models that both erred on one leaderboard gave the same wrong answer 60% of the time. Shared architecture and shared developer raised the overlap, and the larger, more accurate models had highly correlated errors even across developers ([[kim-2025-correlated-llm-errors]]). The tasks were benchmarks and resume screening, not forecasts of future events, and there was no human comparison.
+- **Best model versus experts.** On 200 questions about events with no known answer, expert forecasters beat the top-scoring model (p < 0.001) ([[karger-2025-forecastbench]]). This compares single models with experts, not pools with pools.
+- **Aggregating models on clean questions.** Fifteen models forecast 254 prediction-market questions. A learned, weighted mix beat every single model and every simple rule, and the network's mapping relied on a signal of disagreement between models. Contamination was pervasive: the gap between large cloud models and small local models fell from 35.8% to 8.9% on questions that resolved after every cut-off. Models stayed less accurate than the market ([[douven-2026-llm-crowds]]). There was no panel of human forecasters.
+- **A registered test of the premise in finance.** A preregistration plans to measure error correlation across nine models from six vendors on financial and macro questions, against individual forecasts from the Survey of Professional Forecasters ([[khiani-2026-correlated-minds-prereg]]). Data collection was set to freeze on 11 December 2026. The record holds no model results, so it supports nothing here. Its design choice of a model-free co-primary measure, the ratio of mean individual squared error to the squared error of the panel mean, is close to G and is adopted below.
+
+## Strongest counter-evidence
+
+- **A model crowd matched a human crowd** ([[schoenegger-2024-silicon-crowd]]). If shared errors crippled model pooling, 12 models should struggle to match 925 people. This is the main case against a strong form of the claim. It does not settle the re-scoped form: a panel of individually strong members can match a larger crowd while gaining little from pooling. "Indistinguishable" on 31 questions is also a failure to find a difference, not proof of equality.
+- **Diverse models carry usable disagreement** ([[douven-2026-llm-crowds]]). The pooling gain among models was real, and disagreement itself carried signal. Model errors are correlated, but not so tightly that pooling fails.
+- **People can share errors almost fully too.** The preregistration reports human values computed before registration: a mean pairwise error correlation of 0.9961 among professional forecasters of unemployment at the nowcast horizon ([[khiani-2026-correlated-minds-prereg]]). These are single-author, not peer reviewed, and on macro data, but they show the human baseline is not automatically diverse. Models may beat it on diversity in some domains.
+- **On the other side**, the premise has direct support: errors are strongly correlated across models, most of all among the best ones ([[kim-2025-correlated-llm-errors]]). That is benchmark evidence, so whether it carries over to forecasts of future events is part of what the test checks.
 
 ## Why it is plausible
 
-- [[wisdom-of-crowds]] (contested): pooling cancels errors that point in different directions. A bias that all members share passes into the aggregate.
+- [[wisdom-of-crowds]] (contested): pooling cancels errors that point in different directions. A bias all members share passes into the aggregate. The ledger claim [[crowd-wisdom-needs-independence]] is `contested`.
+- An identity for squared error makes the link exact. For any question, the mean member Brier score minus the Brier score of the mean forecast equals the average squared distance of members from their mean. Pooling gain is therefore forecast spread. Members whose errors move together spread less and gain less.
 - Populations of language-model agents showed a group lean toward some options that single agents did not show ([[ashery-2025-llm-conventions]]). One study, a coordination game, no forecasts.
-- A pool of 802 lay people matched expert teams on societal trends ([[grossmann-2023-societal-change-forecasts]]). Human pooling is a real benchmark to beat.
-- No source note in the library scores a language model on resolved forecasting questions. This file rests on card logic, not on a direct result.
+- The pooled forecasts of 802 lay people matched expert teams on societal trends ([[grossmann-2023-societal-change-forecasts]]; a 2026 reproduction attempt is disputed, per the note). Human pooling is a real benchmark.
+- A gain in members is not a gain in the pool. After discussion, individual estimates improved, but the tables read do not test the group median against an independent crowd's median ([[gurcay-2015-social-influence-estimation]]). G must be measured at the pool, as defined above.
 
 ## What would count against it
 
-- Error correlations among models equal to or lower than those among humans.
-- A pooled model forecast that improves on its typical member by as much as the human pool does.
-- A pattern that holds only for models from one developer.
+- At matched member accuracy, model panels gain as much from pooling as human panels, or more.
+- Error correlation among models is no higher than among matched human panels.
+- Higher model correlation appears only within one developer's models (a secondary analysis below).
 
 ## Proposed test
 
-- **Design:** preregistered forecasting comparison.
-- **Data:** 300 binary questions that open after the latest training cut-off of every model and resolve within 6 months. Topics: politics, economics, science, sport.
-- **Sample:** 12 models from at least 6 developers, each asked once per question with the same prompt and no web search. Humans: a pool of at least 300 paid forecasters answering alone, from which random sets of 12 are drawn 1,000 times.
-- **Measure:** mean pairwise correlation of signed errors across questions. Pooling gain: Brier score of the median forecast divided by the mean Brier score of members.
-- **Confirms:** higher error correlation among models than among human sets, and a pooling gain closer to 1 for models.
-- **Refutes:** equal or lower correlation among models, or an equal or larger pooling gain.
+- **Design:** preregistered, prospective forecasting comparison. All forecasts are blind: no model or person sees any other forecast before submitting. Exposure moves forecasts, as the human-median arm of [[schoenegger-2024-silicon-crowd]] showed, and seeing earlier answers can reduce independence in groups ([[markou-2025-fda-voting-protocols]]; [[kontalexi-2026-mean-vs-median]]).
+- **Questions:** at least 300 binary questions, all opening after the latest training cut-off of every model and resolving within 6 months. Generated by a fixed rule in the style of [[karger-2025-forecastbench]], across politics, economics, science and sport. The final count is set from a 50-question pilot so that the 95% interval on the primary difference is no wider than the smallest difference of interest, which is fixed in the preregistration.
+- **Models:** 12 models from at least 6 developers, with at least 3 pairs from the same developer. Same prompt, no web search, one query per question at temperature 0. A repeat query on 30 questions measures within-model noise.
+- **People:** at least 300 paid forecasters answering alone, recruited through two channels (a forecasting platform and a general online panel). From them, 1,000 random sets of 12 are drawn.
+- **Primary measure:** D = G of human sets at matched accuracy minus G of the model panel. Matched accuracy: across the 1,000 human sets, fit G against mean member Brier score with a preregistered linear model, and read the fitted value at the model panel's mean member Brier score.
+- **Mechanism measure:** R = mean pairwise correlation of signed errors among the 12 models minus the same quantity for human sets, read at matched accuracy by the same fit.
+- **Intervals:** 95% bootstrap intervals over questions, with 2,000 resamples, recomputing every step inside each resample.
+- **Confirms:** the lower bound of the interval on D is above 0, and the lower bound of the interval on R is above 0.
+- **Refutes:** the lower bound of the interval on D is at or below 0, or the lower bound of the interval on R is at or below 0. This is the exact complement of the confirm rule. It covers equal gains, larger model gains, and a result too imprecise to separate them; the pilot-based question count is there to make the last case unlikely.
+- **Secondary, no verdict:** the median as the pooling rule; R split into same-developer and cross-developer model pairs; the human-plus-model mixed panel.
+- **What it adds beyond Schoenegger 2024:** equal panel size (12 against 12, not 12 against 925); pooling gain relative to members, not absolute accuracy; matching on member accuracy; error correlation measured in both populations on the same questions; questions opened after every cut-off, with no search, to remove the contamination shown by [[douven-2026-llm-crowds]]; about ten times as many questions; and the developer structure that [[kim-2025-correlated-llm-errors]] found matters.
+- **What it adds beyond Khiani 2026:** general topics rather than finance and macro; volunteer and lay forecasters rather than professional economists; a human side collected prospectively under the same rules as the models.
 - **Feasibility:** fits within a year; no platform partner needed.
 
 ## Rival explanations
 
-- **Independent members responding to the same signal.** Models and people both draw on the same public record. Correlated model errors may reflect shared sources, not shared design. Compare models with different training data cut-offs.
-- **Selection, not influence.** Paid volunteers are a selected, varied group. The 12 models are picked from a market that copies successful designs. Vary the model set and the human recruitment channel.
-- **Hedging.** Models that answer near 50% have small, similar errors. Correlation then reflects caution. Check calibration and the spread of stated probabilities, as in [[forecasting-and-calibration]] (contested).
-- **Skill gap.** Room for pooling gain depends on how good single members are. Compare at matched individual Brier scores.
+- **Independent members responding to the same signal.** When an outcome turns on a shock no one could foresee, every forecaster errs the same way, person or model. Both populations answer the same questions, so shared shocks hit both; the test compares their correlation on those shared questions. The near-total correlation among professional forecasters in the preregistration shows how large this common part can be.
+- **Selection, not influence.** The 12 models come from a market that copies successful designs and training data. Paid volunteers are a selected group too. The two recruitment channels and the same-developer split test each side.
+- **Hedging and shared lean.** Models that answer near 50%, or that share a lean toward "yes", have small, similar errors ([[schoenegger-2024-silicon-crowd]]). Then low spread reflects caution, not shared knowledge. Report the spread of stated probabilities and calibration, as in [[forecasting-and-calibration]] (contested).
+- **Skill gap.** Room for pooling gain depends on how good single members are. The matched fit handles this; if the model panel's member accuracy lies outside the range of the human sets, the fit extrapolates, and the preregistration must say so in advance.
+- **Contamination.** Models that have seen outcomes look accurate and agree with each other for the wrong reason ([[douven-2026-llm-crowds]]). Post-cut-off questions and no search remove this.
+
+## Searched for a direct test
+
+OpenAlex, 2026-12-13, by the skeptic: wisdom of the silicon crowd; correlated errors in large language models; LLM ensemble forecasting against human crowds; ForecastBench. These found the five works cited above.
+
+OpenAlex, 2026-12-13, by the theorist: language model ensemble forecasting error correlation human forecasters; LLM forecasting aggregation diversity human crowd; algorithmic monoculture forecasting large language models. Abstracts opened on OpenAlex for five further works. None has a library note, so none is cited as support:
+
+- Jeddi, Segovia-Martín and Servan-Schreiber 2026 (doi 10.1098/rstb.2024.0456): 16 models on 580 resolved ForecastBench questions; more accurate models correlated more with human aggregates than independent errors would predict. It measures model-to-human correlation, not model-to-model against human-to-human.
+- Aitchison and colleagues 2026 (arXiv 2606.29661): on Metaculus benchmark questions, many frontier models make highly correlated forecasts, and the best ensembles combine accurate but less correlated models. No human panel in the abstract.
+- Schneider and Schramm 2025 (arXiv 2512.22625): deliberation helped diverse models a little and did nothing for three copies of one model.
+- Chetlapalli and colleagues 2026 (arXiv 2608.24001): a small crowd of behaviourally diverse models beat voting over 25 models.
+- Abels and Lenaerts 2025 (doi 10.24963/ijcai.2025/37): averaging models can amplify shared bias; hybrid human-model crowds did better.
+
+No study found compares pooling gain between equal-size model and human panels at matched member accuracy on clean, general-topic questions.
 
 ## Current grade
 
-`hypothesis`. No ledger claim grades it. The neighbouring card [[synthetic-consensus]] is a hypothesis about faked majorities, not about forecast accuracy.
+`hypothesis`, for the re-scoped comparison above. The premise that model errors are correlated has direct support on benchmarks ([[kim-2025-correlated-llm-errors]]) and, per abstracts not yet in the library, on forecasting questions. The consequence for pooling gain against people is untested in this form, and [[schoenegger-2024-silicon-crowd]] counts against a strong version. No ledger claim grades it. The neighbouring card [[synthetic-consensus]] (hypothesis) is about faked majorities, not about forecast accuracy.
