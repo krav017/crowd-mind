@@ -113,7 +113,7 @@ MAY_BE_EMPTY = {"reviewer_agent", "related", "opposing", "supporting", "sources"
 
 # Case procedure version 2. Until every case is audited under it, a verified case
 # without `procedure: 2` is a warning; set True when gate 4 closes to make it an error.
-CASE_V2_REQUIRED = False
+CASE_V2_REQUIRED = True
 LOCATOR_WORDS = (
     r"abstract|summary|executive summary|p\.|pp\.|page|pages|section|sections|sec\.|§|"
     r"paras?\.?|paragraphs?|chapters?|ch\.|tables?|figs?\.|figures?|appendix|annex|part|"
