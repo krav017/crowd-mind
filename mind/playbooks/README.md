@@ -24,4 +24,4 @@ last_checked: <YYYY-MM-DD>
 ## Worked example
 ```
 
-Current count: 0
+Current count: 12
