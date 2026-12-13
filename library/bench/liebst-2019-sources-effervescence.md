@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "red-team 2026-12-13: third finding softened; the abstract names implications for Durkheim scholarship and festival studies but does not state support for Durkheim or a design use"
 ---
 ## Thesis
 Collective effervescence is cited often and measured rarely. Where it is measured, it turns out to be tied to place: it clusters in space and goes with being inside a dense crowd.
@@ -28,7 +33,7 @@ Survey answers from visitors to a large music festival, joined to geospatial rec
 ## Key findings
 - Reported effervescence is strongly clustered by location within the festival.
 - The clearest correlate is the morphological fact of being in a crowd of people.
-- The author reads this as support for Durkheim's emphasis on physical assembly, and as a tool for festival design.
+- The author discusses what the result means for Durkheim scholarship and for festival-event studies. The abstract does not say which way those implications run.
 
 ## Replication and critique
 No retraction on the record. The design is cross-sectional and observational at one festival. People choose where to stand, so excited people may seek out the dense spots; the study cannot separate that from density causing the feeling. The abstract gives no sample size or effect size, so none is recorded here. The author is a sociologist outside the Páez and Rimé group behind [[paez-2015-perceived-emotional-synchrony]], which makes this an independent measurement. It is not a replication of their scale. Skeptic check: abstract re-opened on OpenAlex on 2026-12-13; no direct replication at a second festival was found.

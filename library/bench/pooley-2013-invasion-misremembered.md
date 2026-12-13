@@ -4,7 +4,7 @@ type: source-note
 title: "Checking Up on The Invasion from Mars: Hadley Cantril, Paul F. Lazarsfeld, and the Making of a Misremembered Classic"
 authors: ["Pooley, Jefferson D.", "Socolow, Michael J."]
 year: 2013
-venue: "International Journal of Communication, 7, article 29"
+venue: "International Journal of Communication, 7, 1920-1948"
 doi_or_url: https://ijoc.org/index.php/ijoc/article/view/2117
 verified: true
 verified_via: https://ijoc.org/index.php/ijoc/article/view/2117
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (journal page, abstract)"
     - "published 2013-08-30 per the journal page; no numbers in the note"
+    - "red-team 2026-12-13: venue corrected from 'article 29' to pages 1920-1948, read on the first page of the open PDF at https://ijoc.org/index.php/ijoc/article/download/2117/980; 29 is the page count, not an article number"
 ---
 ## Thesis
 The 1940 panic study is remembered wrongly. It is usually cast as a "powerful media" book that later Columbia research overturned. The archives show it belongs to the same research effort that set out to complicate claims of media impact.
