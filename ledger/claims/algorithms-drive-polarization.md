@@ -3,14 +3,15 @@ id: algorithms-drive-polarization
 type: claim
 claim: "Feed algorithms drive political polarization"
 grade: contested
-supporting: [piccardi-2025-feed-reranking, levy-2021-social-media-news-polarization, milli-2025-engagement-divisive-content, allcott-2020-welfare-effects-social-media, lorenz-spreen-2022-digital-media-democracy]
-opposing: [guess-2023-feed-algorithms, guess-2023-reshares, nyhan-2023-like-minded-sources, allcott-2024-deactivation-2020-election, boxell-2017-internet-use-polarization, boxell-2024-cross-country-affective-polarization, bail-2018-opposing-views-polarization, bail-2021-social-media-prism, huszar-2022-algorithmic-amplification-politics]
+supporting: [piccardi-2025-feed-reranking, stray-2026-prosocial-ranking-challenge, levy-2021-social-media-news-polarization, milli-2025-engagement-divisive-content, allcott-2020-welfare-effects-social-media, lorenz-spreen-2022-digital-media-democracy]
+opposing: [guess-2023-feed-algorithms, guess-2023-reshares, nyhan-2023-like-minded-sources, allcott-2024-deactivation-2020-election, gauthier-2026-x-feed-algorithm, boxell-2017-internet-use-polarization, boxell-2024-cross-country-affective-polarization, bail-2018-opposing-views-polarization, bail-2021-social-media-prism, huszar-2022-algorithmic-amplification-politics]
 status: verified
 author_agent: skeptic
 reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+  - {date: 2026-12-13, grade: contested, reason: "re-checked after the Gauthier 2026 note was added: affective-polarization null on X goes to opposing; its one-way issue shift is a move toward conservative positions, not a measured widening between parties; the Prosocial Ranking Challenge goes to supporting but shares a group with Piccardi 2025, so support is still one line of evidence; grade unchanged"}
 review:
   verdict: fail-fixed
   date: 2026-12-13
@@ -19,6 +20,7 @@ review:
     - "red-team 2026-12-13, fail: the two errata and the classifier and ranking-change critique of the Meta 2020 studies, recorded in the source notes, were not stated"
   fixes:
     - "Gauthier abstract re-opened on OpenAlex and summarised; wrong sentence corrected; limits of the Meta group added; grade unchanged at contested"
+    - "skeptic 2026-12-13: Gauthier note now exists (gauthier-2026-x-feed-algorithm); stale 'needed in the library' line replaced; Gauthier moved to the opposing list; the Prosocial Ranking Challenge preprint added to supporting, counted in the same group as Piccardi; the 'up for the broad claim' condition reworded so that a one-way issue shift does not count as polarization; grade unchanged at contested; librarian countersign requested for the edited text"
 ---
 ## Why this grade
 Direct tests of ranking disagree.
@@ -31,15 +33,17 @@ Platform-level evidence is weaker still. [[allcott-2020-welfare-effects-social-m
 
 Trend data limit the claim. US polarization grew most in the groups that use the internet least ([[boxell-2017-internet-use-polarization]]). Six of twelve OECD countries saw affective polarization fall ([[boxell-2024-cross-country-affective-polarization]]). [[bail-2018-opposing-views-polarization]] and [[bail-2021-social-media-prism]] undercut the echo-chamber mechanism. [[huszar-2022-algorithmic-amplification-politics]] found amplified reach for the mainstream right, not for the extremes, and measured no attitudes.
 
-A second team tested the feed on X. Gauthier and colleagues (2026, Nature, doi 10.1038/s41586-026-10098-2, no note yet, abstract opened at https://api.openalex.org/works/doi:10.1038/s41586-026-10098-2) randomly assigned active US users to an algorithmic or a chronological feed for 7 weeks in 2023. Neither switch significantly changed affective polarization or partisanship. That is an independent null on the outcome most often meant by polarization. The same study found that switching the algorithm on moved opinions toward conservative positions and that the algorithm promoted conservative content. So ranking changed attitudes in one direction without widening the measured gap in feeling. The result cuts both ways and is recorded on neither list until it has a note.
+A second team tested the feed on X. [[gauthier-2026-x-feed-algorithm]] randomly assigned 4,965 active US users to an algorithmic or a chronological feed for about 7 weeks in 2023. Neither switch significantly changed affective polarization or partisanship. That is an independent null on the outcome most often meant by polarization. The same study found that switching the algorithm on moved opinions toward conservative positions and that the algorithm promoted conservative content. So ranking changed attitudes in one direction without widening the measured gap in feeling. The note now exists. The study is listed as opposing, because the claim as usually meant is about the gap between sides, and the gap in feeling did not move. Its issue result is a shift toward conservative positions among those switched onto the ranked feed; the note does not report whether the gap in issue positions between parties widened.
+
+A months-long reranking test now exists too. [[stray-2026-prosocial-ranking-challenge]], a preprint, assigned 9,386 desktop users on three platforms to the platform feed or one of five researcher-built rankers from September 2024 to February 2025. Pooled over rankers, affective polarization fell by 0.03 s.d. It compares bridging-oriented rankers with the platforms' own feeds, so it bears on the claim in the same direction as Piccardi. It shares authors and method with [[piccardi-2025-feed-reranking]], so the two count as one line of evidence. It is listed as supporting but adds no independent support.
 
 Limits of the main opposing group. Science published two errata for [[guess-2023-feed-algorithms]]; their text was not opened, so what they change is not verified. A 2025 PNAS letter recorded in that note objects that the studies relied on Meta's own classifiers and that Meta made emergency ranking changes during the study window. The control feed may therefore not be the usual algorithm.
 
-Not `solid`: one preregistered study supports a small short-run effect on feelings, and larger direct tests are null. Not `dead`: the nulls on affective polarization come from two teams, the Meta 2020 project and the X experiment, on three platforms, each lasting at most three months, and the X experiment did find opinion change. Two deactivation trials outside the library (Asimovic and colleagues 2021 and 2023, abstracts opened at https://api.openalex.org/works/doi:10.1073/pnas.2022819118 and https://api.openalex.org/works/doi:10.1177/20531680231205157) found a worsening of out-group regard in Bosnia and no effect in Cyprus.
+Not `solid`: one line of evidence, the Piccardi study and the Challenge preprint from overlapping authors, supports a small effect on feelings, and larger direct tests of platform ranking are null. Not `dead`: the nulls on affective polarization come from two teams, the Meta 2020 project and the X experiment, on three platforms, each lasting at most three months, and the X experiment did find opinion change. Two deactivation trials outside the library (Asimovic and colleagues 2021 and 2023, abstracts opened at https://api.openalex.org/works/doi:10.1073/pnas.2022819118 and https://api.openalex.org/works/doi:10.1177/20531680231205157) found a worsening of out-group regard in Bosnia and no effect in Cyprus.
 
 ## What would change the grade
 - Up to `solid` for a narrow version ("ranking hostile content higher raises out-party hostility"): an independent preregistered replication of the reranking result on a second platform, lasting at least 3 months, with an effect that persists after the treatment ends.
-- Up for the broad claim: a ranking experiment that moves issue positions or vote choice, not only feelings, or a country-level natural experiment where the timing of an algorithm change predicts a change in polarization.
+- Up for the broad claim: a ranking experiment that widens the gap in issue positions or vote choice between sides, not only feelings, or a country-level natural experiment where the timing of an algorithm change predicts a change in polarization. A one-way shift, as in [[gauthier-2026-x-feed-algorithm]], does not meet this.
 - Down to `dead`: one more independent, long-run ranking experiment outside Meta with a precise null on affective polarization, added to the X experiment above, plus a failed replication of [[piccardi-2025-feed-reranking]].
-- Needed in the library: a source note for Gauthier and colleagues (2026).
+- Not enough to move it: the Prosocial Ranking Challenge runs for months but does not meet the replication condition above, because it is not independent of the Piccardi study and bundles demotion of toxic posts with promotion of bridging posts.
 - Independent reanalysis of the Meta 2020 data that overturns the nulls would remove the main opposing group.
