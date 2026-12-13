@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched: title, authors, volume 24(2), pages 86-99, online date 11 May 2013 and every finding match the abstract."
+    - "Removed 'collected about two decades after the event': the collection date is not in the abstract. Replaced with the publication gap, which is traceable."
 ---
 ## Thesis
 Hillsborough survivors often say "panic", yet what they describe is not mass panic. The word is common speech for fear and a way to assign blame, not a report of selfish, uncontrolled behaviour.
@@ -33,7 +39,7 @@ A qualitative study of four survivors' accounts of the 1989 disaster. The author
 - The authors conclude that the term is so embedded that people use it even when they reject what it implies.
 
 ## Replication and critique
-OpenAlex flags no retraction. Four accounts are a very small sample, collected about two decades after the event, so memory and the public campaign may shape them. The study cannot say how most of the crowd behaved. Its reading agrees with [[johnson-1987-who-concert]] and with the archival record in [[hillsborough-independent-panel-2012-report]]. The same authors' wider survivor work is in [[drury-2009-everyone-for-themselves]].
+OpenAlex flags no retraction. Four accounts are a very small sample. The abstract does not say when they were collected; the article appeared 24 years after the event, so memory and the public campaign may shape them. The study cannot say how most of the crowd behaved. Its reading agrees with [[johnson-1987-who-concert]] and with the archival record in [[hillsborough-independent-panel-2012-report]]. The same authors' wider survivor work is in [[drury-2009-everyone-for-themselves]].
 
 ## What it changes in the map
 It warns analysts not to count the word "panic" in witness statements as evidence of panic. Code behaviour, not vocabulary.

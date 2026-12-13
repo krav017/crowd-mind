@@ -8,4 +8,4 @@ Viral events, pile-ons, misinformation waves, platform experiments, online illne
 
 The case template in [cases/README.md](../README.md).
 
-Current count: 0
+Current count: 10

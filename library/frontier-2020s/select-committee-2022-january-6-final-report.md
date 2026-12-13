@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from govinfo.gov (845 pages, dated 22 December 2022): House Resolution 503, nine hearings, more than 70 witnesses, more than 30 Fifth Amendment invocations, 17 findings, the 2:24 p.m. tweet and surge, findings 13 and 14 on intelligence, and the hundreds of participant statements all found in the executive summary"
+    - "no change to the text"
 ---
 ## Thesis
 The attack was the last step of a multi-part plan to overturn the 2020 presidential election. The committee names Donald Trump as its central cause and says others followed him.

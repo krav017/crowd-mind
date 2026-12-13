@@ -14,13 +14,20 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-fetched: HC 1087, 11 May 2006, times, sites, 56 dead including bombers, per-site deaths 8, 7, 27, 14 and injuries 171, 163, over 340, over 110 all traced."
+    - "Mechanical fix: removed the 2010 to 2011 inquest dates and the public-inquiry campaign sentence; neither is in the opened PDF. The inquiry point is now attributed to the London Assembly review, paragraph 1.12."
+    - "Mechanical fix: the report does list response lesson areas (21 July entry), so the thesis no longer says it ignores the response."
 ---
 ## Thesis
-This is the UK government's narrative of the 7 July 2005 attacks. It fixes the timeline and casualty counts and then describes the four bombers and how they prepared. It does not assess the emergency response or passenger behaviour.
+This is the UK government's narrative of the 7 July 2005 attacks. It fixes the timeline and casualty counts and then describes the four bombers and how they prepared. It lists areas of lessons for the response in a few lines. It does not assess passenger behaviour.
 
 ## Method
 A narrative written by officials from police, intelligence and forensic material, including CCTV and witness accounts. It was laid before the House of Commons on 11 May 2006.
@@ -35,7 +42,7 @@ All numbers below were read in the opened PDF (paragraphs 2 and 3).
 - The report credits survivors and other ordinary people with courage and resilience.
 
 ## Replication and critique
-The report says its picture was still incomplete. Survivors and bereaved families pressed for a public inquiry, which this is not. The coroner's inquests of 2010 to 2011 examined the events in far more detail; that report is not yet in the library. Behaviour inside the trains is covered by [[london-assembly-2006-7-july-review]] and [[drury-2009-london-bombings]].
+The report says its picture was still incomplete. It is a narrative, not a public inquiry. The London Assembly review records that some of the people it heard from wanted one. Later coroner's inquests are not in the library, and their dates and findings are not verified here. Behaviour inside the trains is covered by [[london-assembly-2006-7-july-review]] and [[drury-2009-london-bombings]].
 
 ## What it changes in the map
 It supplies the fixed frame for the case: four sites, two time points, casualty counts per site.

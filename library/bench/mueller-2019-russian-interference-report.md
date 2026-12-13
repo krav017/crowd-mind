@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from the Department of Justice address (HTTP 200) and converted to text. Every figure in Key findings found in the executive summary or Section II: as early as 2014; early to mid-2016; 470 accounts and 80,000 posts, January 2015 to August 2017; 126 million; at least 29 million; over 3,500 advertisements for about 100,000 US dollars; 3,814 accounts and about 1.4 million notified; dozens of rallies, earliest November 2015."
+    - "No change to the text. Wording is not close to the source."
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.

@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Metadata match. Not retracted. Bronze open access."
+    - "evidence_type critique accepted for an interpretive essay with no data; it must not be counted as an empirical test."
+    - "Fix: added the abstract's election claim, which the note had left out, so the untested part of the verdict is visible. The Reich 2017 Socius paper exists (Crossref DOI 10.1177/2378023117700651); its text was not read."
+    - "The line that a camp is both tactic and organization is the librarian's inference, not Gitlin's wording; it stays in the map section only."
 ---
 ## Thesis
 Occupy Wall Street stalled between a moment and a movement. It shifted American political debate but did not build a lasting structure able to win reforms.
@@ -31,6 +39,7 @@ An interpretive essay by a sociologist and historian of American movements, comp
 - An outer movement of unions and membership groups supplied most of the people at the large demonstrations.
 - The core distrusted those organizations as hierarchical and likely to co-opt it. That poor fit blocked a durable alliance.
 - Once authorities cleared the camps, the core could no longer turn online communication into the energy that face-to-face contact gave.
+- The abstract also claims a sizable effect on the presidential election, with no figure.
 - Numbers: none in the abstract.
 
 ## Replication and critique

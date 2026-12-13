@@ -14,10 +14,16 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Skeptic re-opened CFTC release 8638-22 dated 13 December 2022. Traced: Southern District of New York; at least May 2019 through 11 November 2022; one person controlling the exchange and Alameda; custody and segregation representations; commingling; the negative-balance flag and effectively unlimited credit line, undisclosed; over 8 billion dollars of customer deposits; indictment and SEC charges the same day."
+    - "The note labels everything as allegation and records no trial outcome. Any case citing it must keep the word 'alleged'. The defendant is a public figure named in the release title; no private individual is profiled."
 ---
 ## Thesis
 The regulator alleges that the FTX exchange failed because customer assets were taken and used by its sister trading firm, not because of a market panic alone.

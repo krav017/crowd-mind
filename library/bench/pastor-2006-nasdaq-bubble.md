@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex journal record re-opened (no abstract there); NBER page for working paper 10581 re-opened: June 2004, abstract matches the four findings and the two-word quote. The NBER page lists the published version as Journal of Financial Economics 2006, 81(1), 61-100."
+    - "The abstract read is the working paper's. The journal text was not opened. OpenAlex marks the work open access; the access field says paywalled. Left as is: the journal copy was not tested."
 ---
 ## Thesis
 The Nasdaq valuations of the late 1990s do not prove a bubble. A firm is worth more when investors are very unsure about its average future profitability, and that uncertainty was unusually high for young technology firms.

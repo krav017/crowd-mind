@@ -14,10 +14,20 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "HUDOC judgment text re-fetched. Paragraphs 15 to 22 read: September 2011 plan, 27 May 2013 and about fifty occupiers, 31 May 2013 clearance, 28 May to 25 September, 3,611,208, 5,513, 189, 4,329, 697, four civilians and two police officers, the Government and Commissioner accounts. Judgment 10 December 2019, final 11 May 2020. Violations of Articles 5(1), 5(4) and 18 confirmed in the operative part."
+    - "European Commission 2013 Turkey progress report re-opened (copy on ab.gov.tr): overall peaceful, six dead including one policeman, over 3,500 in custody."
+    - "Request to librarian: paragraph 15 also records demonstrations in 2012 and platforms, Taksim Solidarity among them, set up to coordinate the protests. This is not in Key findings and bears on who moved first."
+  fixes:
+    - "What it changes in the map overstated the holding ('no evidence of central direction', 'police, not organisers, scaled the crowd'). The court ruled on one applicant only. Reworded."
+    - "Added the six-to-one vote on Article 18 and the composition of the Commission's death figure; both read on the opened pages."
 ---
 ## Thesis
 The court found no reasonable suspicion that Osman Kavala had organised or funded the Gezi events by violent means. His detention pursued the hidden aim of silencing a human-rights defender.
@@ -35,12 +45,12 @@ Court judgment dated 10 December 2019, final on 11 May 2020. Numbers below were 
 - Violations found: Articles 5(1), 5(4) and 18.
 
 ## Replication and critique
-- One judge dissented in part.
+- One judge dissented in part; the Article 18 finding was by six votes to one.
 - The participant total is a government estimate, not an independent count.
-- The European Commission's 2013 Turkey progress report (SWD(2013) 417) describes the protests as peaceful overall and reports six deaths and over 3,500 people taken into custody. The PDF was opened; no note exists.
+- The European Commission's 2013 Turkey progress report (SWD(2013) 417) describes the protests as peaceful overall and reports six deaths, one of them a policeman, and over 3,500 people taken into custody. The total matches the judgment's six; the number of police dead differs (one against two). The PDF was opened; no note exists.
 
 ## What it changes in the map
-The first mover was a group of about fifty. Police force, not organisers, scaled the crowd. A court found no evidence of central direction.
+The first mover in the park was a group of about fifty. On the Commissioner's account, police force was the trigger for the spread. The court found no reasonable suspicion against the one applicant before it; it did not rule on how the protests as a whole were organised.
 
 ## Cards that depend on it
 Repression backfire; conspiracy framing of protest; trigger events; small first movers.

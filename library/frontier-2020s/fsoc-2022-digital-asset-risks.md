@@ -14,10 +14,16 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Skeptic re-downloaded the Treasury PDF and extracted the text. Traced: about 200 billion dollars in April 2020; nearly 3 trillion in November 2021, about 1 percent of global financial assets; about 900 billion by July 2022; TerraUSD third largest, over 18 billion; Luna 41 billion in early April 2022; Anchor over 17 billion by one data source; 9 May fall below peg, then nearly zero; Tether low of 0.94 dollars on 11 May, 83 to 74 billion by 18 May; Celsius and Voyager froze withdrawals and filed for bankruptcy."
+    - "The report itself marks these as reported, second-hand figures and says the proximate cause of the Terra collapse is uncertain; the note carries both caveats. evidence_type report is right."
 ---
 ## Thesis
 Crypto markets in 2022 were too small and too weakly linked to banks to threaten the wider system, but inside the sector the same old weaknesses were present: runs, leverage and tight interconnection.

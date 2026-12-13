@@ -14,10 +14,15 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: uscinski-enders-polls
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.1086/717850: title, nine authors, volume 84, issue 3, pages 1844-1849, online 2021-11-01, not retracted; every finding traced to the abstract; no number beyond the abstract is given; wording compared with the abstract, no close run found"
 ---
 ## Thesis
 The common description of QAnon as a growing far-right mass movement is weakly supported. Poll support was small and flat from 2018 to 2020, and it tracks conspiratorial and antisocial dispositions more than left-right ideology.

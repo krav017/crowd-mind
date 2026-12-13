@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: iran-hajj-medical-team
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Abstract re-fetched on OpenAlex. 2,431, 427, 464, 1,633, 567, 403, 362 (89.8%), 41 (10.2%), 13 and 12 are in the abstract. The 29% is derived: 164 of 567."
+    - "Editorial doi 10.5812/traumamon.43253 opened on OpenAlex: 24 September and 465 Iranian dead confirmed."
+    - "Not in the note: both abstracts place the deaths in a blocked street; the editorial says it led to the Jamaraat. Request to librarian to add."
+    - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 ---
 ## Thesis
 Survivors of the Mina crush who reached the Iranian medical team mostly suffered dehydration, heat exhaustion and bruising. Cooling and fluids were enough for nine in ten.

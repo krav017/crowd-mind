@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched; metadata and abstract match. The note contains no numbers and correctly marks results as not verified. No retraction flag."
 ---
 ## Thesis
 Kony 2012 put moral pressure on viewers who were also critical of it. The study asks whether being critical of the video or its makers reduced a viewer's felt duty to act for distant victims.

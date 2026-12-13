@@ -14,20 +14,28 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "govinfo record re-fetched: title, SuDoc number, issue date, 20 May 2009, ten members, 700 witnesses, 19 hearing days and 126 dissent pages all match"
+    - "report PDF opened (pages 1-60): six adopting and four dissenting commissioners, the six conclusions and the GSE finding match"
+    - "fix: derivatives and rating agencies were described with one phrase; reworded to match the report's two separate conclusions; source of the vote stated in Method"
+    - "no dollar figures in the note; none added"
 ---
 ## Thesis
 The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.
 
 ## Method
-A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings. The report was issued on 25 February 2011.
+A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings. The report was issued on 25 February 2011. The vote, the dissenters' names and the list of conclusions come from the front matter of the report PDF (https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf).
 
 ## Key findings
 - The majority lists its conclusions as: the crisis was avoidable; regulation and supervision failed widely; governance and risk management failed at systemically important firms; excess borrowing and opacity made the system fragile; government was unprepared; accountability and ethics broke down.
-- Falling lending standards and the securitization pipeline spread the damage. Over-the-counter derivatives and credit rating agencies were essential contributors.
+- Falling lending standards and the securitization pipeline spread the damage. The majority says over-the-counter derivatives contributed significantly, and that the failures of credit rating agencies were essential to the crisis.
 - Fannie Mae and Freddie Mac contributed but were not a primary cause, in the majority's view.
 - Dollar figures in the report: the text layer of the PDF dropped digits when extracted. Not verified.
 

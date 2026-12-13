@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Article re-fetched on nature.com. All money, participant and date figures traced to it."
+    - "Added two traced details the note had omitted: spread ran through established fundraising networks, and the donation rates in the 1,500-video analysis."
 ---
 ## Thesis
 Three years on, the money raised by the challenge paid for real research results. The fundraising surge itself did not last.
@@ -27,13 +33,13 @@ A journalist's feature in a sponsored but editorially independent Nature supplem
 
 ## Key findings
 All figures are from the opened article, which mostly relays charity and interview sources.
-- The stunt existed before it was tied to ALS. In mid-July 2014 golfer Chris Kennedy did it for ALS. It then reached Pete Frates in Boston, whose network made it global. Pat Quinn linked the two networks.
+- The stunt existed before it was tied to ALS. In mid-July 2014 golfer Chris Kennedy did it for ALS. It then travelled through established fundraising networks to Pete Frates in Boston, who had a large social media following and whose supporters made it global. The article says the stunt's exact origins are debated. Pat Quinn linked the two networks.
 - Over 17 million people posted videos. More than 28 million people gave an estimated $220 million worldwide.
 - The ALS Association received $115 million, against $2.8 million in the same period of 2013.
 - Its research grants rose from $6 million to about $19 million a year. It had spent $71.5 million of the money by 2017.
 - Funded work found the NEK1 gene link, reported to explain 3% of cases.
 - By September 2014 donations were near earlier levels.
-- A private analysis of 1,500 videos found 26% never named the disease.
+- A private analysis of 1,500 videos found 26% never named the disease. Of those, 5% gave to ALS; of those who did name it, 25% gave. The article does not describe the sampling.
 
 ## Replication and critique
 Journalism, not an audit. No official regulator or inquiry report on the campaign was found. The article lists the main criticisms: shallow participation, money drawn from deadlier diseases, wasted water. Its claim that giving faded within weeks matches [[fazio-2023-ice-bucket-prosocial]].

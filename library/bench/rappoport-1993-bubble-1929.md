@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: white-1929
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Findings match the abstract. Shared author with White 1990 is declared in independence_group."
 ---
 ## Thesis
 Lenders to stock brokers in 1929 priced their loans as if they expected share prices to fall. That pricing reveals a bubble component in stock prices, even though standard statistical tests find none.

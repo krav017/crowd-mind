@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "re-fetched OpenAlex and Crossref; metadata match; not retracted"
+    - "the 26-fold rise and one-twentieth fall are on the OpenAlex record, attributed to Garber 1989 p. 556"
+    - "reworded one finding that sat close to the source's sentence"
 ---
 ## Thesis
 Explanations of the tulip episode based on bulb fundamentals leave the price path of common bulbs unexplained. The title points to Dutch monetary conditions as the missing cause.
@@ -27,7 +34,7 @@ An essay in economic history from the Austrian school. It reviews the modern deb
 
 ## Key findings
 From the opening text on OpenAlex:
-- Garber's supply-and-demand account fits rare bulbs, which were slow to reproduce and in high demand.
+- French grants that Garber's supply-and-demand account can cover rare bulbs: scarce stock and strong demand.
 - It does not fit the common bulb Witte Croonen. French, citing Garber (1989, p. 556), says its price rose twenty-six times in January 1637 and then fell to one-twentieth of the peak a week later.
 - French notes that Garber himself, in his 2000 book, concedes he has no fundamentals explanation for the common-bulb spike.
 

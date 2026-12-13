@@ -2,28 +2,64 @@
 
 # Cases
 
-4 case autopsies.
+40 case autopsies.
 
-## physical (4)
-
-| id | case | date | mechanisms | status |
-|---|---|---|---|---|
-| [[st-pauls-riot-1980]] | St Pauls riot, Bristol, 1980 | 1980-04-02 | [[social-identity-model-of-crowds]], [[riot-escalation]], [[policing-legitimacy]], [[mcphail-critique]], [[clustering-and-weak-ties]] | draft |
-| [[love-parade-2010]] | Love Parade crush, Duisburg, 2010 | 2010-07-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[festival-crowds]] | draft |
-| [[london-riots-2011]] | England riots, August 2011 | 2011-08-06 | [[riot-escalation]], [[elaborated-social-identity-model]], [[social-identity-model-of-crowds]], [[feedback-loops]], [[threshold-models]], [[mcphail-critique]] | draft |
-| [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | draft |
-
-## markets (0)
+## physical (10)
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
+| [[the-who-cincinnati-1979]] | The Who concert crush, Cincinnati, 1979 | 1979-12-03 | [[crowd-crush]], [[crowd-density-and-flow]], [[panic-myth]], [[collective-resilience]], [[crowd-safety-engineering]] | verified |
+| [[st-pauls-riot-1980]] | St Pauls riot, Bristol, 1980 | 1980-04-02 | [[social-identity-model-of-crowds]], [[riot-escalation]], [[policing-legitimacy]], [[mcphail-critique]], [[clustering-and-weak-ties]] | verified |
+| [[hillsborough-1989]] | Hillsborough stadium disaster, 1989 | 1989 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[sport-crowds]] | verified |
+| [[world-trade-center-evacuation-2001]] | World Trade Center evacuation, 11 September 2001 | 2001-09-11 | [[panic-myth]], [[informational-conformity]], [[source-credibility]], [[collective-resilience]], [[collective-fear]] | verified |
+| [[london-bombings-2005]] | London bombings, 7 July 2005: survivor behaviour | 2005-07-07 | [[panic-myth]], [[collective-resilience]], [[shared-fate]], [[bystander-intervention]], [[collective-fear]] | verified |
+| [[love-parade-2010]] | Love Parade crush, Duisburg, 2010 | 2010-07-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[festival-crowds]] | verified |
+| [[london-riots-2011]] | England riots, August 2011 | 2011-08-06 | [[riot-escalation]], [[elaborated-social-identity-model]], [[social-identity-model-of-crowds]], [[feedback-loops]], [[threshold-models]], [[mcphail-critique]] | verified |
+| [[mina-hajj-crush-2015]] | Mina crush during the Hajj, 2015 | 2015-09-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[pilgrimage-crowds]], [[framing-effects]] | verified |
+| [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | verified |
+| [[itaewon-crush-2022]] | Itaewon Halloween crush, Seoul, 2022 | 2022-10-29 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[bystander-intervention]], [[framing-effects]] | verified |
 
-## digital (0)
+## markets (10)
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
+| [[tulip-mania-1637]] | Tulip mania, Dutch Republic, 1636-1637 | 1637 | [[informational-cascades]], [[feedback-loops]], [[minsky-kindleberger-anatomy]], [[mcphail-critique]], [[lippmann-pseudo-environment]] | verified |
+| [[south-sea-bubble-1720]] | South Sea Bubble, 1720 | 1720 | [[market-reflexivity]], [[noise-traders]], [[limits-to-arbitrage]], [[minsky-kindleberger-anatomy]], [[lippmann-pseudo-environment]] | verified |
+| [[wall-street-crash-1929]] | Wall Street crash, 1929 | 1929-10-29 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[forced-selling]], [[liquidity-cascades]] | verified |
+| [[dot-com-bubble-2000]] | Dot-com bubble, 1995-2000 | 2000 | [[limits-to-arbitrage]], [[market-reflexivity]], [[institutional-herding]], [[positioning-and-crowding]], [[noise-traders]] | verified |
+| [[us-housing-bubble-2008]] | US housing bubble and the 2008 crisis | 2008 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[narrative-economics]], [[liquidity-cascades]] | verified |
+| [[flash-crash-2010]] | Flash Crash, 6 May 2010 | 2010-05-06 | [[liquidity-cascades]], [[feedback-loops]], [[limits-to-arbitrage]] | verified |
+| [[bitcoin-bubble-2017]] | Bitcoin and ICO boom, 2017 | 2017-12-17 | [[crypto-cycles]], [[attention-driven-trading]], [[limits-to-arbitrage]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]] | verified |
+| [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | verified |
+| [[crypto-cycle-2021]] | Crypto cycle, 2020-2022, including Terra-Luna and FTX | 2022 | [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[informational-cascades]], [[liquidity-cascades]], [[minsky-kindleberger-anatomy]] | verified |
+| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | verified |
 
-## movements (0)
+## digital (10)
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
+| [[war-of-the-worlds-1938]] | War of the Worlds broadcast, 1938: the panic that mostly was not | 1938-10-30 | [[panic-myth]], [[collective-fear]], [[epistemic-vigilance]], [[source-credibility]], [[agenda-setting]], [[lippmann-pseudo-environment]] | verified |
+| [[kony-2012]] | Kony 2012 campaign, 2012: a fast broadcast on top of a slow organization | 2012-03-05 | [[resource-mobilization]], [[network-degree-and-hubs]], [[structural-virality]], [[collective-action-framing]], [[networked-protest]], [[attention-economy]], [[agenda-setting]] | verified |
+| [[justine-sacco-2013]] | The Justine Sacco pile-on, 2013 | 2013 | [[pile-ons]], [[moral-outrage]], [[status-seeking]], [[network-degree-and-hubs]], [[structural-virality]], [[agenda-setting]] | verified |
+| [[facebook-emotional-contagion-2014]] | Facebook emotional contagion experiment, published 2014 | 2014 | [[digital-emotion-contagion]], [[engagement-ranking]], [[moral-outrage]], [[framing-effects]] | verified |
+| [[ice-bucket-challenge-2014]] | ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast | 2014 | [[normative-conformity]], [[status-seeking]], [[prestige-bias]], [[network-degree-and-hubs]], [[virality-drivers]], [[attention-economy]] | verified |
+| [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | verified |
+| [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | verified |
+| [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | verified |
+| [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | verified |
+| [[tiktok-tics-2021]] | Tic-like behaviours and social media, 2020-2021 | 2021 | [[social-media-induced-illness]], [[parasocial-bonds]], [[prestige-bias]], [[engagement-ranking]], [[homophily]] | verified |
+
+## movements (10)
+
+| id | case | date | mechanisms | status |
+|---|---|---|---|---|
+| [[freedom-summer-1964]] | Mississippi Freedom Summer, 1964 | 1964 | [[resource-mobilization]], [[collective-action-framing]], [[simple-versus-complex-contagion]], [[clustering-and-weak-ties]] | verified |
+| [[leipzig-monday-demonstrations-1989]] | Leipzig Monday demonstrations, 1989 | 1989 | [[preference-falsification]], [[informational-cascades]], [[threshold-models]], [[critical-mass]], [[clustering-and-weak-ties]], [[political-opportunity]] | verified |
+| [[tea-party-2009]] | Tea Party rallies, United States, 2009-2010 | 2009-04-15 | [[resource-mobilization]], [[collective-action-framing]], [[agenda-setting]], [[critical-mass]] | verified |
+| [[tahrir-square-2011]] | Egyptian uprising, Tahrir Square, 2011 | 2011-01-25 | [[threshold-models]], [[preference-falsification]], [[networked-protest]], [[riot-escalation]], [[political-opportunity]] | verified |
+| [[occupy-wall-street-2011]] | Occupy Wall Street, 2011 | 2011-09-17 | [[networked-protest]], [[homophily]], [[resource-mobilization]], [[collective-action-framing]] | verified |
+| [[gezi-park-2013]] | Gezi Park protests, Turkey, 2013 | 2013-05-27 | [[elaborated-social-identity-model]], [[policing-legitimacy]], [[networked-protest]], [[homophily]] | verified |
+| [[gilets-jaunes-2018]] | Gilets jaunes, France, 2018-2019 | 2018-11-17 | [[networked-protest]], [[agenda-setting]], [[riot-escalation]], [[policing-legitimacy]] | draft |
+| [[hong-kong-protests-2019]] | Hong Kong protests, 2019 | 2019-06-09 | [[networked-protest]], [[elaborated-social-identity-model]], [[policing-legitimacy]], [[shared-fate]], [[resource-mobilization]] | draft |
+| [[black-lives-matter-2020]] | Black Lives Matter protests, summer 2020 | 2020-05-26 | [[collective-action-framing]], [[elaborated-social-identity-model]], [[riot-escalation]], [[policing-legitimacy]] | verified |
+| [[capitol-january-6-2021]] | US Capitol attack, 6 January 2021 | 2021-01-06 | [[identity-leadership-model]], [[engaged-followership]], [[demagoguery]], [[collective-action-framing]], [[conspiracy-belief]] | verified |

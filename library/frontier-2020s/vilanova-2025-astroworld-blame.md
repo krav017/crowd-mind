@@ -14,10 +14,15 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: single author, volume 43, issue 1, pages 36-54, online 21 July 2025 match. Abstract gives 10 deaths, 50,000 attendees, thousands injured and 11 publications. No update or retraction on Crossref."
 ---
 ## Thesis
 News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.

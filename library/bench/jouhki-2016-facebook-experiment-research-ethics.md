@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "publisher PDF and Crossref record re-fetched by the skeptic; volume 4, issue 4, pages 75-85, published 10 October 2016; every number in the note (689,003, one week in January 2012, June 2014, over three million posts, over 122 million words, one fewer emotional word per thousand, two sentences, five co-authors plus 27 other ethicists) read in the PDF"
 ---
 ## Thesis
 The outcry over the Facebook experiment had two linked roots: research seen as manipulation, and a disputed meaning of informed consent. Ethics rules written before social media do not fit big data research.

@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex record and the journal repository page re-fetched by the skeptic; volume 13, issue 2, first page 273 read in the repository metadata; one week in January 2012, about 700,000 users, 2006 launch and 1.44 billion read in the abstract"
+    - "the one quote is three words and stays within the limit; the argument is normative and is cited only as a counter-view"
 ---
 ## Thesis
 Most criticism of the Facebook experiment points the wrong way. Testing a practice is less suspect than imposing it untested on everyone. The author names the opposite intuition the A/B illusion.

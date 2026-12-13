@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex and Crossref re-fetched: Human Relations 38(2), 167-189, 1985. The five errors and the outsider versus participant contrast match the abstract. Not retracted."
+    - "Companion paper DOI confirmed in Crossref (Potter and Reicher 1987)."
 ---
 ## Thesis
 Classic crowd psychology is popular partly because it sees the crowd the way outsiders do. The theory and the outsider share the same blind spots. People who were in the crowd describe the same event in different terms.

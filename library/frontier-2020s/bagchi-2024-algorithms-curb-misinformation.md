@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "arXiv record 2409.18393 re-fetched: six authors, posted 2024-09-27, journal reference Science eLetter 26 Sep 2024, Zenodo DOI as stated. All Key findings lines are in the abstract."
+    - "The note states that data and effect sizes were not opened. No numbers to remove. Cite as a critique, not as a tested result."
 ---
 ## Thesis
 The Meta 2020 feed experiment compared a chronological feed with a default algorithm that was not the normal one. Emergency changes made after the election lowered misinformation in the control group. Readers may therefore draw the wrong lesson about the everyday algorithm.

@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "OpenAlex record and abstract re-fetched: three authors, 2011, Perspectives on Politics, not retracted. Every finding in the note is in the abstract; no numbers are given and none are claimed."
+    - "The strangers-met-at-rallies point was traced in the Madestam manuscript, which quotes the 2011 book. Book DOI resolves on Crossref."
+    - "Abstract-level only, one state; the note says so. Wording is not close to the abstract."
 ---
 ## Thesis
 The Tea Party was neither a pure grass-roots revolt nor a pure elite fabrication. It joined three forces: local activists, money from Republican business elites and promotion by conservative media. Together they gave conservatives a fresh label after the 2008 defeat.

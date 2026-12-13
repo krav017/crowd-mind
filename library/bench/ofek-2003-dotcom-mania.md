@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. The minus 33 percent figure is in the abstract. Opposing evidence (Battalio 2006) is linked."
 ---
 ## Thesis
 Internet stock prices rose and stayed high because optimists set the price while pessimists could not sell short. Prices fell when a wave of lockup expirations let insiders sell and loosened that constraint.

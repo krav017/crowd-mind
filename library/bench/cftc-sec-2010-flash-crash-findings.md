@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Replaced 'in 14 seconds' with the clock times 2:45:13 to 2:45:27 p.m. as printed in the report. All other figures re-read in the executive summary of the PDF."
 ---
 ## Thesis
 On 6 May 2010 one large automated sell program in E-mini S&P 500 futures met a market already short of buyers. Two liquidity crises followed, first in the futures contract and then in individual stocks.
@@ -29,7 +34,7 @@ Staff of both agencies used order and trade data, order book reconstructions and
 - By 2:30 p.m. the Dow was down about 2.5% and buy-side depth in the E-mini had fallen 55% since morning.
 - At 2:32 p.m. a mutual fund complex began selling 75,000 E-mini contracts, about $4.1 billion, through an algorithm targeting 9% of the prior minute's volume, ignoring price and time.
 - From 2:41 to 2:45:27 p.m. the E-mini fell more than 5% and SPY more than 6%.
-- High-frequency traders passed contracts among themselves: over 27,000 contracts in 14 seconds, with about 200 bought net.
+- High-frequency traders passed contracts among themselves: over 27,000 contracts between 2:45:13 and 2:45:27 p.m., with about 200 bought net.
 - At 2:45:28 p.m. a five-second exchange pause stopped the fall.
 - Between 2:40 and 3:00 p.m. over 20,000 trades in more than 300 securities printed 60% or more away from their 2:40 prices. They were cancelled.
 - Indices closed about 3% down.

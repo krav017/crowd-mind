@@ -14,10 +14,17 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "abstract and metadata re-fetched at https://api.openalex.org/works/doi:10.1017/s0003055421000460: APSR 115(4), 1499-1507, not retracted; design and findings match the note"
+    - "corrigendum PDF re-opened on cambridge.org (APSR 116(3), 1161-1164): 6,100 per week and about 870 per day found; excluded interviews and no substantive change found"
+    - "search of works citing the paper found no failed replication of the United States result; one 2023 study applies the design to Black Londoners and has no note in the library"
 ---
 ## Thesis
 The 2020 George Floyd protests did not move American opinion as one block. They shifted the views of people already low in racial prejudice and politically liberal, and left conservatives and high-prejudice respondents almost where they were.

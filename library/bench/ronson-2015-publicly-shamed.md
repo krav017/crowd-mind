@@ -14,10 +14,18 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Open Library work record and editions list re-fetched: Riverhead (US) and Picador (UK) editions dated 2015; author key resolves to the work."
+    - "The three-years-of-interviews statement is in the publisher description. No numbers taken. Book text not opened, and the note says so."
+    - "Both claims attributed to Laidlaw were found in Laidlaw's opened text. Marked as the target's own account."
+    - "evidence_type book is right. Cite for testimony only, never for measured counts."
 ---
 ## Thesis
 Public shaming has returned through social media as a form of social control. Ordinary users, each adding one small message, can together destroy a stranger's working life over a minor offence.
@@ -27,7 +35,7 @@ Narrative journalism. According to the publisher description read at Open Librar
 
 ## Key findings
 - The book is the main first-hand source for the target's own account of the 2013 episode. Academic papers on the case, including [[laidlaw-2017-online-shaming-privacy]], take their timeline and figures from it or from the author's 2015 New York Times Magazine article.
-- Laidlaw cites the book for the claim that the tweet was meant to mock an insulated American outlook, and for the lasting weight of search results on the target.
+- Laidlaw cites the book for the target's later explanation that the tweet was meant to mock an insulated American outlook, and for the lasting weight of search results on her. Both are the target's own account, reported twice over.
 - No numbers are recorded here, because none were read in the book itself.
 
 ## Replication and critique

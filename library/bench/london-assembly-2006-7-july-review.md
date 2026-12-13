@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Volume 1 PDF re-fetched: ISBN, 52 murdered, 700 injured, 8.50 to 9.15 am confusion, power surge and derailment, half hour, two police officers, 4,000 and 946 all traced (paragraphs 2.1 to 2.9, 4.4 to 4.7, 5.18, 5.19)."
+    - "Mechanical fix: removed 'no powers to compel evidence'; not found in the opened text. Replaced with the stated limit in paragraph 1.12."
+    - "Skeptic addition: the report itself uses the word panicking for fear of fire, and a driver gave instructions in the first Piccadilly carriage. Both cut against a clean reading and are now stated."
 ---
 ## Thesis
 London's emergency plans served the responding services better than the people caught in the attacks. The committee asks for plans rebuilt around individuals, with communication as the central weakness.
@@ -35,7 +42,7 @@ Numbers were read in the opened volume 1 PDF.
 - The foreword says passengers "helped and supported each other".
 
 ## Replication and critique
-The committee states its limits: hindsight, a remit centred on communications, and no powers to compel evidence. Testimony is self-selected and was given months later. The same testimony also records fear of fire in the carriage, so it does not show an absence of distress. Its picture of mutual help matches [[drury-2009-london-bombings]], which drew on different survivor accounts.
+The committee states its limits: hindsight, a focus on communications, and that it is no substitute for a statutory public inquiry. Testimony is self-selected and was given months later. The same testimony also records fear of fire in the carriage, and the report's own text says people were panicking about a possible fire (paragraph 4.7), so it does not show an absence of distress. Skeptic addition: contact was not absent everywhere. In the first Piccadilly Line carriage a survivor says the driver told passengers to walk down the track; the half hour without contact applies to passengers outside that carriage. Its picture of mutual help matches [[drury-2009-london-bombings]], which drew on different survivor accounts.
 
 ## What it changes in the map
 It is the official record that the first responders in the tunnels were passengers, and that the main failure was information, not crowd disorder.

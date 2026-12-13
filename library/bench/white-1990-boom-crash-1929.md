@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: white-1929
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-opened: author, journal, volume, pages match. Not retracted. The note claims nothing beyond the abstract and carries no numbers."
 ---
 ## Thesis
 Most of the causes that historians list for the 1929 boom and crash mattered little. The real question is whether fundamentals or a bubble lifted prices. The descriptive evidence points to a bubble.

@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Figshare record 23389646 re-fetched: Radical Statistics 106, 4-21; peer reviewed: No; deposited 30 October 2012."
+    - "Claims match the abstract; grade of evidence correctly stated as a non-peer-reviewed critique."
 ---
 ## Thesis
 Two popular accounts of the August 2011 riots rested on misused numbers. One said rioters were career criminals or gang members. The other said the destruction was indiscriminate. The authors argue both repeat discredited crowd theories.

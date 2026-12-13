@@ -14,10 +14,16 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Skeptic re-opened the San Francisco Fed page: Economic Letter 2018-12, 7 May 2018, four authors match. Traced on the page: under 1,150 dollars until 22 February 2017; about 10 months of rise; peak 19,511 dollars on 17 December 2017; CME futures 17 December; CBOE 10 December with thin trading; about six times the daily volume; about 12,000 against 200,000 bitcoins; the post-peak fall larger than two earlier 2017 reversals, which recovered in about a month."
+    - "evidence_type report is right: descriptive letter, no formal test, and the note says so. The two later formal tests are named as unopened. Wording is the note's own."
 ---
 ## Thesis
 The 2017 peak was not a random change of mood. Bitcoin could be bought but not easily sold short, so only optimists set the price. Futures gave pessimists a way in, and the price turned.

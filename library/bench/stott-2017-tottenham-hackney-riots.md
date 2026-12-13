@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex and Crossref re-fetched: BJC 57(4), 964-981, online 8 April 2016, print July 2017. Abstract matches; no numbers claimed. Not retracted."
+    - "Counted as one line of evidence with the other network papers."
 ---
 ## Thesis
 Criminology explained the 2011 English riots mostly by ideology or by social structure: consumerism, deprivation, exclusion. The authors say that is not enough. What happened between the crowd and the police on the street, and how the crowd came to define itself, decided the outcome.

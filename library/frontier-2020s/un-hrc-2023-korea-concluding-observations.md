@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "PDF re-fetched from the UN Digital Library and read. Paragraphs 27 and 28: date, 159 deaths, hundreds injured, the four recommendations. Meeting dates and the 24 November 2023 issue date are on page 1."
+    - "Wording compared with the PDF: own words, no quote."
 ---
 ## Thesis
 A United Nations treaty body found that South Korea had not shown adequate prevention of, or response to, the Itaewon crush, and had not run a full independent investigation by late 2023.

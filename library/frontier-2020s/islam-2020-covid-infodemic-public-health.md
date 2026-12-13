@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.4269/ajtmh.20-0812 (volume 103, issue 4, pages 1621-1629, twelve authors, not retracted): 2,311, 25, 87, the topic shares, 2,276 and 1,856 found"
+    - "full text re-opened through the PMC open-access API for PMC7543839: about 800 deaths, 5,876 hospitalised, 60 blinded and 30 deaths in Turkey found in one passage; the note's caution on attribution is kept"
 ---
 ## Thesis
 Rumours, stigma and conspiracy theories about COVID-19 circulated worldwide in early 2020, most of the checked claims were false, and some caused physical harm.

@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched for both DOIs; metadata and abstract match. No effect sizes claimed. The note correctly limits itself to the abstract and flags the unread identification strategy."
 ---
 ## Thesis
 Exposure to the Ice Bucket Challenge raised giving, volunteering and trust in the United Kingdom, but almost all of the rise was gone within a year.

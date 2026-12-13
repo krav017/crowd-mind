@@ -6,10 +6,18 @@ domain: physical
 event_date: 1980-04-02
 mechanisms: [social-identity-model-of-crowds, riot-escalation, policing-legitimacy, mcphail-critique, clustering-and-weak-ties]
 sources: [house-of-commons-1980-bristol-disturbance, reicher-1984-st-pauls, reicher-1985-psychological-theory-intergroup, ball-2012-violent-urban-disturbance, peplow-2018-public-inquiries-bristol-riot, waddington-2008-madness-mob, newburn-2021-urban-riot]
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Hansard page and the Peplow abstract re-opened; timeline, crowd size, injuries, arrests and the inquiry request traced."
+    - "Mechanical fix: removed two statements that officers were few at the start. No verified note gives officer numbers."
+    - "All five mechanism cards exist, are verified and are graded contested; the case says so and marks each fit as partial or inferred."
+    - "Limit: the event rests on one police-sourced timeline and on abstracts from one research network. The case states both."
 ---
 ## Timeline
 
@@ -28,7 +36,7 @@ Not established in the library: the name of the club, clock times, the length of
 
 ## Who moved first
 
-The police moved first. The raid was their choice of time and place. The first crowd act on record is stone-throwing at the officers carrying out the search. Who threw first, and how many threw at all, is not recorded. The police also made the second decisive move: withdrawal. The crowd could act because officers were few at the start and then absent.
+The police moved first. The raid was their choice of time and place. The first crowd act on record is stone-throwing at the officers carrying out the search. Who threw first, and how many threw at all, is not recorded. The police also made the second decisive move: withdrawal. The crowd could act once officers were absent. Officer numbers are not in the library.
 
 ## Mechanisms that fired
 
@@ -55,7 +63,7 @@ Independence warning: the 1984 study, the 1985 paper and the thesis come from on
 ## What was foreseeable
 
 - Strained relations between police and part of the community. The archival history describes failed complaint channels before April 1980 ([[peplow-2018-public-inquiries-bristol-riot]]). The source is retrospective.
-- A raid on a community venue in the evening, with few officers, risked a hostile gathering. No source shows that police assessed this risk beforehand.
+- A raid on a community venue in the evening risked a hostile gathering. No source shows that police assessed this risk beforehand.
 
 ## What stayed unpredictable
 

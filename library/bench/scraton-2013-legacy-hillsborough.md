@@ -14,16 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched: metadata and all six findings match the abstract."
+    - "Replaced 'criminologist', which no opened record states, with the affiliation shown on OpenAlex. Panel membership confirmed in the panel report PDF (appendix on the panel's membership and research)."
 ---
 ## Thesis
 The official story of Hillsborough was shaped by institutions protecting themselves. Survivors and families told a different story from the start, and full disclosure of documents later proved them right.
 
 ## Method
-A critical essay by a criminologist who researched the disaster for two decades and served on the 2012 panel. It draws on interviews with bereaved families and survivors and contrasts their accounts with the official one. The abstract was read on OpenAlex; the full text was not.
+A critical essay by an academic (OpenAlex lists a School of Law affiliation) who researched the disaster for two decades. The 2012 panel report names him as a panel member and as lead of its research. It draws on interviews with bereaved families and survivors and contrasts their accounts with the official one. The abstract was read on OpenAlex; the full text was not.
 
 ## Key findings
 From the abstract:

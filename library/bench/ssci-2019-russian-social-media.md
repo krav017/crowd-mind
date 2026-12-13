@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from the committee address (HTTP 200) and converted to text. Cover reads 116th Congress, 1st Session. Findings section confirms: over 66 percent race-related term; about 100,000 US dollars on advertisements over two years; about 1.25 million US dollars a month; over 61,500 Facebook posts, 116,000 Instagram posts, 10.4 million tweets; post-election rises of 238, 59 and 52 percent."
+    - "The Senate Report 116-290 numbering was not re-opened by the skeptic; it is not used by any case."
 ---
 ## Thesis
 A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.

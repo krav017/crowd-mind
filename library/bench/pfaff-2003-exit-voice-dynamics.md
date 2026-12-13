@@ -14,13 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1086/378342 on 2026-12-13: title, both authors, year, AJS 109(2), 401-444 match; not retracted."
+    - "Hirschman basis, county-level data for 1989-90, the controls and the inverted U are in the abstract. No numbers claimed."
+  fixes:
+    - "Thesis stated two causal steps (exit signals weakness; mass exit removes ties) as the paper's claim. The abstract gives only social embeddedness and the inverted U. The steps are now marked as an unverified reading."
+    - "2006 book confirmed in Crossref search; 'extends the analysis' removed because the book was not opened."
 ---
 ## Thesis
-Flight from a repressive state first feeds protest and then starves it. Some emigration signals regime weakness and stirs those who stay. Too much emigration removes the people and the social ties that protest needs.
+Flight from a repressive state first goes with more protest and then with less. The abstract says the theory rests on social embeddedness. It does not spell out the steps. One possible reading is that some exit signals regime weakness while mass exit removes the ties protest needs. That reading is not in the abstract and is not verified.
 
 ## Method
 The authors rework Hirschman's exit and voice theory to include social embeddedness. Per the abstract, they use a data set on migration and protest in the East German revolution of 1989-90 and analyse variation across counties. Controls include political loyalty, movement organisation and social and economic conditions. Only the abstract was read; the number of counties is not verified.
@@ -31,7 +40,7 @@ The authors rework Hirschman's exit and voice theory to include social embeddedn
 - No coefficients or turning points appear in the abstract.
 
 ## Replication and critique
-OpenAlex lists no retraction. The unit is the county, so the result says nothing directly about individuals. Emigration and protest may both follow from a third local factor, such as nearness to the border. The abstract speaks of the whole country, not Leipzig alone. Crossref shows Pfaff's 2006 book extends the analysis; it was not opened. The paper challenges accounts that explain the Leipzig marches by information alone, as in [[lohmann-1994-informational-cascades]], because it makes the exit wave of 1989 a cause. Survey evidence is in [[opp-1993-dissident-groups-networks]].
+OpenAlex lists no retraction. The unit is the county, so the result says nothing directly about individuals. Emigration and protest may both follow from a third local factor, such as nearness to the border. The abstract speaks of the whole country, not Leipzig alone. Crossref lists a 2006 book by Pfaff under a near-identical title (DOI 10.1215/9780822387923); it was not opened. The paper challenges accounts that explain the Leipzig marches by information alone, as in [[lohmann-1994-informational-cascades]], because it makes the exit wave of 1989 a cause. Survey evidence is in [[opp-1993-dissident-groups-networks]].
 
 ## What it changes in the map
 It adds exit as a variable in protest forecasts. An analyst should ask how many are leaving and whether those leaving are the connected ones.

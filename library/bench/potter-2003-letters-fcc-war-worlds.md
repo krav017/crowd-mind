@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "National Archives page re-fetched by the skeptic; author, issue (Fall 2003, vol. 35 no. 3) and every number in the note (92 stations, four announcements, more than 600 to the FCC, roughly 40 percent supportive, 1,770 and 1,086, 1,450 and 91 percent, 875 calls, three hours, 135 and 100) read on the page"
+    - "the page also carries Cantril's interview reasons for belief (it did not sound like a play; prestige of the speakers); not yet in the note, request to the librarian"
 ---
 ## Thesis
 The listener mail held in the regulator's own files shows a split public. Many writers demanded punishment. A large minority praised the play and warned against censorship.

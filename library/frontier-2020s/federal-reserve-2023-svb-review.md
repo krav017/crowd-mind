@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "report PDF re-fetched and text extracted: 94 percent, $21 billion, $1.8 billion after-tax, $2.25 billion, over $40 billion on 9 March, over $100 billion expected on 10 March, closure by the California regulator on 10 March, Wachovia $10 billion over 8 days and Washington Mutual $19 billion over 16 days all found in the text"
+    - "the one quote is three words and is in the report"
+    - "self-assessment limit is stated"
 ---
 ## Thesis
 The Federal Reserve's own review finds that Silicon Valley Bank failed because its board and managers did not manage interest-rate and liquidity risk, and because supervisors saw the weaknesses too late and acted too slowly.

@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Crossref and OpenAlex records and the NIST PDF re-fetched: 3 December 1979, eleven deaths, six months, over one hundred recommendations, 8 July 1980, the 1935 egress criteria, 4 May 1981 and the four suggested practices all found in the opened text. No change needed."
 ---
 ## Thesis
 Deaths at the doors of a Cincinnati arena exposed a gap: building rules covered getting people out, and almost nothing covered getting large crowds in. Designers and venue managers needed shared guidance.

@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "record and abstract re-fetched on OpenAlex: authors, volume, issue, pages match; every finding is in the abstract; not retracted"
+    - "the three follow-up DOIs resolve on Crossref with the stated authors"
+    - "no untraced numbers; wording is the note's own"
 ---
 ## Thesis
 The US mortgage crisis was not mainly a story of poor and subprime borrowers. Borrowing rose at every income level and credit score, and better-off, higher-score borrowers took a sharply larger share of the defaults.

@@ -14,10 +14,16 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: authors, volume 29, issue 4, pages 516-532 match. Abstract supports each finding. No numbers in the note. No update or retraction on Crossref."
+    - "A model-application case study without new data. Weak support for any causal statement."
 ---
 ## Thesis
 Astroworld is a case of crisis mismanagement. A four-step emergency management model (reduction, readiness, response, recovery) could have reduced or even prevented the harm.

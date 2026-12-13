@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "journal record re-fetched at https://api.crossref.org/works/10.1016/j.leaqua.2022.101622 (volume 34, issue 2, April 2023, article 101622) and at OpenAlex (twelve authors, not retracted, green open access through the preprint); preprint abstract re-read on Crossref and matches the note"
+    - "the 'fight' and 'stop the steal' words are two short quoted fragments from the abstract, under 15 words together"
+    - "the linked Ntontis speech analysis re-checked on OpenAlex (BJSP 63(1), 3-19): overlapping authors, correctly marked not independent; no critique or failed test of the model was found among citing works"
 ---
 ## Thesis
 The Capitol assault was co-produced by a leader and followers who shared a group identity. Neither "Trump ordered it" nor "the crowd acted alone" fits. The leader framed what the group should achieve; followers chose how.

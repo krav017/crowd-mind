@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "re-fetched OpenAlex and Crossref; metadata and abstract match; not retracted"
+    - "re-fetched Shea 2007 (60(4), 742-765) and the authors' reply (60(4), 766-772); both records match the note"
 ---
 ## Thesis
 Investors in 1720 mispriced South Sea securities in ways that rational accounts cannot explain. The authors read this as biased judgment and a habit of treating the stock market like a betting market.

@@ -6,10 +6,19 @@ domain: physical
 event_date: 2011-08-06
 mechanisms: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, feedback-loops, threshold-models, mcphail-critique]
 sources: [home-office-2011-disorder-overview, stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, ball-2012-representing-riots, reicher-2011-mad-mobs, newburn-2021-urban-riot]
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Home Office PDF and Ministry of Justice bulletin re-opened; all dates, counts and percentages traced."
+    - "Mechanical fix: 5,175 crimes is the total for 20 forces, not 19; 4,105 arrests is the 19-force figure. Corrected in the timeline and in the unpredictable section."
+    - "Mechanical fix: added missing citations for the 41 interviews, the empowerment loop and the 24-hour repeat finding."
+    - "All six mechanism cards exist, are verified and are graded contested; the case says so. Five of eight sources share one research network; the case states this."
+    - "Limit: the first hours in Tottenham rest on an abstract only; the case marks the trigger sequence as not established."
 ---
 ## Timeline
 
@@ -19,7 +28,7 @@ Dates and counts come from the Home Office statistical overview, a snapshot from
 - In the borough of Haringey, which contains Tottenham, action moves from collective attacks on police targets to looting ([[stott-2018-normative-dimensions-riot]]).
 - Monday 8 August. Recorded crime peaks in London.
 - Tuesday 9 August. Recorded crime peaks outside London.
-- Early September 2011. Nineteen police forces have recorded 5,175 crimes and 4,105 arrests linked to the disorder. The Metropolitan Police recorded 3,461 crimes.
+- Early September 2011. The 20 police forces with some disorder have recorded 5,175 linked crimes. Data from 19 forces cover 4,105 arrests. The Metropolitan Police recorded 3,461 crimes.
 - 10 August 2012. A Ministry of Justice bulletin counts 3,103 defendants at magistrates' courts.
 
 Not established in the library: the date and circumstances of the shooting, the hour-by-hour sequence in Tottenham, police numbers, deaths, damage cost and the role of messaging services.
@@ -32,11 +41,11 @@ The first collective act on record is a peaceful protest. The library does not e
 
 **[[riot-escalation]]** (`contested`). The card says a riot grows from the exchange between crowd and police, and that targets widen once police seem unable to respond. In Haringey the targets did widen from police to shops, and interviewees linked each act to police failing to respond ([[stott-2018-normative-dimensions-riot]]). If the card held in full, the crowd would be mixed at the start and force would fall on everyone alike. The peaceful start fits. Indiscriminate force is not established in the library.
 
-**[[elaborated-social-identity-model]]** (`contested`). The model says interaction with police creates a wider "us". In 41 participant interviews, people described a shared anti-police identity that let them set aside local postcode rivalries. Two case studies argue that Tottenham and Hackney cannot be read from prior grievances alone ([[stott-2017-tottenham-hackney-riots]]). The interviews are retrospective and the analysts wrote the model.
+**[[elaborated-social-identity-model]]** (`contested`). The model says interaction with police creates a wider "us". In 41 participant interviews, people described a shared anti-police identity that let them set aside local postcode rivalries ([[stott-2018-normative-dimensions-riot]]). Two case studies argue that Tottenham and Hackney cannot be read from prior grievances alone ([[stott-2017-tottenham-hackney-riots]]). The interviews are retrospective and the analysts wrote the model.
 
 **[[social-identity-model-of-crowds]]** (`contested`). The model predicts bounded targets. Half of recorded crimes were acquisitive, 36% were criminal damage and 7% were violent; 51% were against commercial premises ([[home-office-2011-disorder-overview]]). An independent study of London police data found target choice far from random ([[baudains-2013-target-choice-london-riots]]). But that study explains the pattern best with ordinary crime geography: rioters offended near home, near transport hubs, and seldom across the Thames. Pattern is shown. Identity as its cause is not.
 
-**[[feedback-loops]]** (`contested`). A positive loop needs a visible outcome that raises the next round. Two traces fit. Participants described empowerment that built on itself: one successful act made the next possible. Areas that saw rioting in the previous 24 hours were more likely to be chosen again. The brake is not identified in the library; how the riots ended is thinly covered ([[newburn-2021-urban-riot]]).
+**[[feedback-loops]]** (`contested`). A positive loop needs a visible outcome that raises the next round. Two traces fit. Participants described empowerment that built on itself: one successful act made the next possible ([[stott-2018-normative-dimensions-riot]]). Areas that saw rioting in the previous 24 hours were more likely to be chosen again ([[baudains-2013-target-choice-london-riots]]). The brake is not identified in the library; how the riots ended is thinly covered ([[newburn-2021-urban-riot]]).
 
 **[[threshold-models]]** (`contested`). Some interviewees joined after seeing that others had rioted and that police were vulnerable ([[drury-2020-riot-diffusion]]). If thresholds operated, participation should rise in steps after earlier participation. Crime peaked two days after the start in London and a day later elsewhere, which is compatible. No threshold was measured before the event, and the card warns that a distribution can be drawn after any event to fit it.
 
@@ -61,7 +70,7 @@ Independence warning: five of the eight sources come from one research network. 
 
 - That this protest would turn. The trigger sequence is not established in the library.
 - Which areas would follow. Many deprived areas stayed quiet. The diffusion model explains the order of places only after the fact.
-- The scale: 5,175 recorded crimes across 19 forces.
+- The scale: 5,175 recorded crimes across 20 forces.
 - When and why it stopped.
 
 ## Lessons

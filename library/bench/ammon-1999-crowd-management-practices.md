@@ -14,13 +14,19 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched: metadata, 77 injured, 11 lawsuits, 11 deaths and the word stampede match the abstract."
+    - "Thesis rewritten: 'still a matter of local habit' is not in the abstract and the results were not read."
 ---
 ## Thesis
-Two decades after the Cincinnati deaths, crowd management at North American stadiums was still a matter of local habit. A survey can show what venues actually do.
+Debate on crowd management had gone quiet after the Who concert deaths and returned after a 1993 stadium surge. The authors surveyed North American stadiums to record what techniques were in use.
 
 ## Method
 A survey of stadiums across North America. It recorded size, year built, crowd management techniques, staff training, who held responsibility, experience of crowd surges, alcohol controls and liability history. The abstract was read on OpenAlex. It gives no number of stadiums and no results, and the full text was not read.

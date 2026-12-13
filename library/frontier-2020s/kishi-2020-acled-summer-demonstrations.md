@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "page re-fetched at acleddata.com: authors, 3 September 2020 date, the Princeton partnership and every figure found (25 May, 26 May to 22 August, over 7,750, more than 2,440, 50 states and DC, more than 93%, fewer than 220, more than 10,600, about 5%, more than 9% against 3%, over 360, 43)"
+    - "reworded one sentence: the note said the 93% share agrees with Pressman 2022, but the Pressman abstract gives no share; it agrees in direction only"
 ---
 ## Thesis
 The Black Lives Matter demonstrations of summer 2020 were very large, spread across the whole country, and mostly free of violence by demonstrators. The public picture of widespread rioting did not match the event data.
@@ -34,7 +40,7 @@ Event dataset built by ACLED with the Bridging Divides Initiative at Princeton. 
 - Over 360 counter-protests were logged; 43 turned violent.
 
 ## Replication and critique
-Not peer reviewed. Coding depends on press reports, and "violent" is a per-event label that ignores scale: one severe riot counts the same as one scuffle. So 93% peaceful events can coexist with heavy damage in a few cities. The share agrees with [[pressman-2022-protests-under-trump]], an independent count.
+Not peer reviewed. Coding depends on press reports, and "violent" is a per-event label that ignores scale: one severe riot counts the same as one scuffle. So 93% peaceful events can coexist with heavy damage in a few cities. An independent project, [[pressman-2022-protests-under-trump]], reports the same direction for 2017 to 2021 (most protests without arrests or injuries); its abstract gives no percentage to compare.
 
 ## What it changes in the map
 It is the numeric base for the autopsy and the main source contesting the "summer of riots" account. It also shows police intervention was aimed at this movement more often than at others.

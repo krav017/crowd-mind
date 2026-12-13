@@ -6,10 +6,19 @@ domain: physical
 event_date: 2021-11-05
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, lippmann-pseudo-environment]
 sources: [texas-task-force-2022-concert-safety, house-oversight-2021-astroworld-letter, murray-2024-astroworld-crisis-management, vilanova-2025-astroworld-blame, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends]
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Task force PDF and the committee page re-opened: date, site, breach, clock times, 50,000, ten deaths, half hour, no occupancy load and five findings traced. The 32 minutes is 21:38 to 22:10."
+    - "All five mechanism cards exist, are verified and are graded contested; the case says so and calls the crush a best reading, not a demonstrated one."
+    - "Mechanical fix: the barricade point is a relayed attendee statement, not a congressional finding. Wording corrected."
+    - "Mechanical fix: added the state report's remark on artists and safety to rival 1, so the popular account gets its best evidence."
+    - "No named private individual. Gaps (density, cause of death, legal outcome) are listed, not filled."
 ---
 ## Timeline
 
@@ -32,7 +41,7 @@ The earliest recorded movers were the people who breached the perimeter, hours b
 
 ## Mechanisms that fired
 
-**[[crowd-crush]]** (`contested`). The card needs confinement, uncontrolled inflow and density past the point of self-control. Confinement is reported: Congress cited barricades that made escape hard. Extra inflow is reported: the perimeter breach. The third element is not measured. If the card operated, footage should show waves before falls and a pile in one place. No source in the library analysed footage. The mechanism is the best available reading, not a demonstrated one.
+**[[crowd-crush]]** (`contested`). The card needs confinement, uncontrolled inflow and density past the point of self-control. Confinement is reported, second-hand: the congressional release relays attendee statements that barricade placement made escape hard. Extra inflow is reported: the perimeter breach. The third element is not measured. If the card operated, footage should show waves before falls and a pile in one place. No source in the library analysed footage. The mechanism is the best available reading, not a demonstrated one.
 
 **[[crowd-density-and-flow]]** (`contested`). The card asks who measured capacity. The task force states that no occupancy load had been issued. So no planned density existed to compare against. If the card held, injuries should begin soon after the crowd converged on one point. First injury reports came about 20 minutes into the headline set, which is compatible. Compatible is all it is.
 
@@ -44,11 +53,11 @@ The earliest recorded movers were the people who breached the perimeter, hours b
 
 ## Rival explanations
 
-1. **A wild audience or a reckless performer.** The popular account. No source in the library measures crowd conduct, and the media study argues the focus came partly from prior frames. Verdict: unsupported, not refuted. The evidence to test it is missing.
+1. **A wild audience or a reckless performer.** The popular account. No source in the library measures crowd conduct, and the media study argues the focus came partly from prior frames. In favour of the account: the state report says some artists have a record of urging audiences to ignore safety rules. It names no artist and gives no evidence about this night. Verdict: unsupported, not refuted. The evidence to test it is missing.
 2. **Selection, not influence.** The breach added unticketed people. Perhaps a self-selected, risk-taking group caused the density at the front. Test: where the entrants went and when. No data. Verdict: alive, untested.
 3. **Independent people responding to the same signal.** One headline act on one stage draws everyone forward at once. No copying between people is needed. Verdict: alive and probably a large part of the convergence. It fits the crush account; it replaces only stories of contagious frenzy.
 4. **Operational failure alone.** Slow show-stop turned injuries into deaths. Test: time of fatal injuries against the 21:38 log entry. Not in the library. Verdict: alive. Design and response failures are not separable on present evidence.
-5. **Chance.** Larger crowds do not carry higher risk per person in a 120-year press database ([[feliciani-2023-crowd-accident-trends]]). Size alone does not explain this event.
+5. **Sheer size.** Larger crowds do not carry higher risk per person in a 120-year press database ([[feliciani-2023-crowd-accident-trends]]). Size alone does not explain this event.
 
 ## What was foreseeable
 

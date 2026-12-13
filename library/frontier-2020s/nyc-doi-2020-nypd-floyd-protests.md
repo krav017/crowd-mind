@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from nyc.gov (115 pages): 31 May directive, Executive Order 58, 28 May to 20 June scope, the five findings, Mott Haven and the missing Corporation Counsel analysis all found in the executive summary"
+    - "added 'often': the report says tactics often failed to tell lawful protesters from unlawful actors, not always"
 ---
 ## Thesis
 New York's 2020 protests were largely peaceful, yet the police response made confrontations worse. The department had no strategy built for mass protest against policing itself and fell back on disorder-control tactics.
@@ -27,7 +33,7 @@ Official inquiry ordered by the Mayor on 31 May 2020 and later set out in Execut
 
 ## Key findings
 - Police leaders said the size, number and intensity of protests surprised them. Early deployments were too small.
-- Encirclement ("kettling"), mass arrests, batons and pepper spray were applied without separating lawful protesters from lawbreakers.
+- Encirclement ("kettling"), mass arrests, batons and pepper spray were often applied without separating lawful protesters from lawbreakers.
 - Shows of force raised tension instead of lowering it.
 - The curfew was enforced unevenly.
 - At Mott Haven, mass arrests for curfew breach, with no evidence of actual violence, were disproportionate.

@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Metadata match; online December 2018, print July 2020. Not retracted. OpenAlex marks it bronze open access."
+    - "The 2014 Comparative Politics paper named in the critique exists (Crossref DOI 10.5129/001041514812522770); its text was not read."
+    - "Single case study: supports a narrow launch claim only. No numbers. Wording is not close to the abstract."
 ---
 ## Thesis
 Facebook and Twitter mattered in Egypt for one specific outcome: getting a large first protest onto the streets on 25 January 2011. The authors call this first-mover mobilization. That first protest then told hesitant sympathizers that a revolution might be possible.

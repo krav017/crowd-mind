@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "HRW chapter page re-fetched by the skeptic. 25 January start, 28 January marches in three cities, 846 deaths (health ministry), 2-3 February attack with at least eight gunshot deaths, 11 February resignation, more than 12,000 military referrals and the 3 August trial date were all read on the page."
+    - "evidence_type report is honest: NGO monitoring, not an inquiry. No correction found. Wording is not close to the page."
 ---
 ## Thesis
 The 2011 uprising removed Mubarak but did not improve human rights protection in Egypt. The military council that replaced him kept the emergency machinery and used force and military courts against civilians.

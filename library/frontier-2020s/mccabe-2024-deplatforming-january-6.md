@@ -14,10 +14,16 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "abstract re-fetched on PubMed (PMID 38840016): 70,000 accounts, panel of more than 500,000 users, the admitted confound and the voluntary exits all found; metadata re-checked at https://api.openalex.org/works/doi:10.1038/s41586-024-07524-8 (Nature 630(8015), 132-140, not retracted)"
+    - "the Buntain abstract re-opened at https://api.openalex.org/works/doi:10.51685/jqd.2023.004: Gab engagement up and more toxic, Parler down, as stated"
 ---
 ## Thesis
 Twitter's mass removal of accounts after the 6 January 2021 attack on the United States Capitol cut the circulation of misinformation on the platform, both from the removed accounts and from those who followed them.

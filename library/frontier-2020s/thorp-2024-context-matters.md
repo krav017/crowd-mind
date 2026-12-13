@@ -14,13 +14,20 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Record re-fetched at Crossref and OpenAlex: Science 385(6716), 1393, two authors, editorial, not retracted. Crossref dates it 2024-09-27, OpenAlex 2024-09-26."
+    - "Fixed: the Thesis followed the abstract's closing sentence too closely; rewritten."
+    - "Fixed: 'framed the null results as context-bound, not general' went beyond the passage that was read. Only the title supports it."
 ---
 ## Thesis
-The journal that published the Meta 2020 election papers returned to them a year later. Its editors say the studies show that research on social media is complicated and needs more attention.
+The journal that published the Meta 2020 election papers returned to them a year later. Its editors say the studies show how hard this kind of research is and call for more of it.
 
 ## Method
 A one-page editorial in Science, published 27 September 2024. Crossref confirmed volume 385, issue 6716, page 1393. Only the opening passage served as the abstract at OpenAlex was read. The publisher page blocks scripts, so the rest of the editorial, including any statement on corrections, is not verified here.
@@ -36,7 +43,7 @@ A one-page editorial in Science, published 27 September 2024. Crossref confirmed
 No retraction (OpenAlex flag is false). This is an editorial, not evidence. Its date is one day after the eLetter by [[bagchi-2024-algorithms-curb-misinformation]], which argued that emergency ranking changes altered the control condition. The passage read does not name that letter, so the link is by timing only. The papers discussed are [[guess-2023-feed-algorithms]], [[guess-2023-reshares]] and [[gonzalez-bailon-2023-ideological-segregation]]. A later objection about company control of measures is in [[freiling-2025-industry-control-reply]].
 
 ## What it changes in the map
-It marks the point where the publishing journal itself framed the null results as context-bound, not general.
+The publishing journal returned to the papers one year on, under a title that stresses context. The passage read does not itself say the null results are context-bound, so do not cite it for that.
 
 ## Cards that depend on it
 Algorithmic amplification and polarisation. External validity of platform experiments.

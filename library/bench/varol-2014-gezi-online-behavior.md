@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "OpenAlex record and abstract re-fetched: five authors, 2014, WebSci, open on arXiv, not retracted. 'Over 2.3 million tweets' and '25 days' are in the abstract."
+    - "Barbera 2015 Crossref record re-opened; it exists as cited. The note is clear that the study is descriptive. Wording is not close to the abstract."
 ---
 ## Thesis
 Twitter talk about Gezi followed events on the ground closely. Over the protest, influence in the conversation spread from a few accounts to many.

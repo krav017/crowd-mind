@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Abstract re-fetched on OpenAlex; Crossref record opened: volume 28, issue 1, e12657, published online 2024-10-20. N = 185 and 154 and the 10-day window are in the abstract."
+    - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 ---
 ## Thesis
 After the Itaewon crush, people who believe the world is generally just were more likely to blame the victims. Fatalistic thinking carried part of that link.

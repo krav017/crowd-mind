@@ -14,10 +14,17 @@ access: paywalled
 tier: frontier
 evidence_type: dataset
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "abstract and metadata re-fetched at https://api.openalex.org/works/doi:10.17813/1086-671x-27-1-13: five authors, Mobilization 27(1), 13-26, 2022, not retracted; all five observations match the note; no numbers in the note"
+    - "two overstatements reworded: the abstract gives no share and no 2020-only base rate, so the note now says agreement with ACLED is in direction only"
+    - "search of works citing the paper found no comment, critique or failed replication"
 ---
 ## Thesis
 Protest in the United States stayed at a high level through the whole Trump presidency, and the great majority of events were nonviolent. The 2020 antiracism protests were among the most widely spread protests ever reported in the country.
@@ -34,10 +41,10 @@ Descriptive paper from the Crowd Counting Consortium. The team collected and agg
 - Event counts and participant totals are not in the abstract: not verified.
 
 ## Replication and critique
-No retraction (OpenAlex record). The data rest on news and social media reports, so small events and unreported violence can be missed, and "no arrests or injuries" is a proxy for peacefulness. An independent project reaches a similar share with different coding: [[kishi-2020-acled-summer-demonstrations]]. Agreement between the two is the main support for the "mostly peaceful" claim.
+No retraction (OpenAlex record). The data rest on news and social media reports, so small events and unreported violence can be missed, and "no arrests or injuries" is a proxy for peacefulness. An independent project with different coding points the same way for summer 2020: [[kishi-2020-acled-summer-demonstrations]]. This abstract gives no percentage, so the two agree in direction, not on a measured share. That agreement is the main support for the "mostly peaceful" claim.
 
 ## What it changes in the map
-It gives the peer-reviewed base rate for violence at 2020 protests and links the summer wave to the counter-mobilisation that ended at the Capitol.
+It gives a peer-reviewed statement that most protests from 2017 to 2021 had no arrests or injuries (no figure for 2020 alone was read) and links the summer wave to the counter-mobilisation that ended at the Capitol.
 
 ## Cards that depend on it
 Protest diffusion; nonviolent discipline; counter-mobilisation; the black-lives-matter-2020 and capitol-january-6-2021 case autopsies.

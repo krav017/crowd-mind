@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Report page re-fetched: dated 23 February 2011. 41% and 86% (exit polls), 86% and 27% (August 2010), 88% against 56%, 87% against 61%, 42%, 11% and 46% all read on the page."
+    - "evidence_type report is right. The note states that polls cover sympathisers, not attendees. Wording is the librarian's own."
 ---
 ## Thesis
 Tea Party supporters were not only fiscal conservatives. They also held conservative views on social issues and drew heavily on white evangelical Protestants, although the movement was not the same thing as the religious right.

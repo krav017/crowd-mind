@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "re-fetched OpenAlex and Crossref; metadata and abstract match; not retracted"
+    - "re-fetched the Shea 2007 Oxford Economic Papers record; the summary matches its abstract"
+    - "no numbers in the note; nothing to trace"
 ---
 ## Thesis
 A well-informed investor can know that a bubble is under way and still buy, because riding it pays. Bubbles can persist even when smart money is free to bet against them.

@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: helbing-crowd-physics
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: authors, volume 17, issue 167, article 20200116 match. Abstract supports each finding. No update or retraction on Crossref."
+    - "Shares a co-author with helbing-2012-love-parade: not independent of it."
 ---
 ## Thesis
 A calibrated computer model can replay the Duisburg crush and test which crowd management choices would have reduced harm.

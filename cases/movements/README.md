@@ -8,4 +8,4 @@ Protest waves, revolutions, mass movements, campaigns.
 
 The case template in [cases/README.md](../README.md).
 
-Current count: 0
+Current count: 10

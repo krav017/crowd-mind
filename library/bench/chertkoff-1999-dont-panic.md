@@ -14,13 +14,19 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Open Library and OpenAlex records re-fetched: authors, Praeger, Westport, 1999, 145 pages, ISBN and the contents list match."
+    - "Thesis rewritten: the chapters were not read, so the earlier thesis stated an argument no opened page supports. The 'only entry case' line is now marked as an inference from chapter titles."
 ---
 ## Thesis
-Whether a crowd gets through a doorway safely depends on conditions that can be studied and designed for. Comparing emergencies that ended in mass death with ones that ended well shows which conditions matter.
+Not read. Judging from the contents list only, the book compares emergencies that ended in mass death with ones that ended well, and draws prescriptions from the contrast. The authors' actual argument is not verified.
 
 ## Method
 A short book by two psychologists, 145 pages, ISBN 9780275962685. Open Library gave the publication record. The contents list was read on OpenAlex (https://api.openalex.org/works/W573524067). The chapters themselves were not read, so the authors' conclusions are not reported here.
@@ -31,7 +37,7 @@ Structure only, from the contents list.
 - Five case histories of failure: the Iroquois Theatre fire, the Cocoanut Grove fire, the Hartford circus fire, the Beverly Hills Supper Club fire, and the Who concert.
 - Two case histories of success: a Trans World Airlines jet crash and the World Trade Center bombing.
 - A chapter drawing conclusions across cases, then prescriptions.
-- The Who concert is the only entry case; the rest are exits.
+- Judging by the chapter titles, the Who concert is the only entry case; the others are fires, a crash and a bombing. This is an inference from titles.
 
 ## Replication and critique
 No retraction or published rebuttal was found. The chapter title keeps the word stampede, the label that [[johnson-1987-who-concert]] tested against interviews and rejected. Case comparison with seven hand-picked events cannot give base rates. The Beverly Hills fire has its own behavioural literature; see [[aguirre-2011-station-fire]] for a comparable fire study and [[quarantelli-1954-panic]] for the older panic argument.

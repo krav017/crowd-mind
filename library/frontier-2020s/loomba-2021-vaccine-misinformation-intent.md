@@ -14,10 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "abstract re-fetched on PubMed (PMID 33547453): 6.2 points (3.9 to 8.5), 6.4 points (4.0 to 8.8), September 2020 and both errata found; the intervals are 95th percentile intervals; metadata re-checked at https://api.openalex.org/works/doi:10.1038/s41562-021-01056-1 (volume 5, issue 3, pages 337-348, not retracted)"
 ---
 ## Thesis
 Seeing recent online misinformation about COVID-19 vaccines lowers stated willingness to be vaccinated, compared with seeing factual information.

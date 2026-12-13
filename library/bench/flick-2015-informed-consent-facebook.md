@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched by the skeptic; title, author, volume 12, issue 1, pages 14-28, online date 11 August 2015 and the abstract confirmed"
+    - "one bullet said more than the abstract: 'terms of service do not meet consent' is not in the abstract; reworded and the second-hand route through Jouhki marked. The publisher PDF and the repository copy both returned 403, so the full text was not read"
 ---
 ## Thesis
 The Facebook emotion study lacked adequate ethical oversight and did not obtain informed consent from the people in it.
@@ -27,7 +33,7 @@ A peer-reviewed ethics analysis, published online on 11 August 2015 and printed 
 
 ## Key findings
 - The study was run by Facebook together with Cornell University, and oversight fell between the two.
-- Informed consent is central to internet research ethics, and agreeing to terms of service does not meet it.
+- Informed consent is central to internet research ethics, and the study neglected to obtain it. The abstract does not mention terms of service. [[jouhki-2016-facebook-experiment-research-ethics]] reports that Flick doubts users read or fully understand the data use policy; that point is second-hand.
 - For platform research, the author proposes replacing the medical model of consent with a weaker but real standard, a waiver of normative expectations.
 - That shift would require the company to change its standard practice.
 - The paper offers practical steps for consent and for closing the gap between university and industry review, pointing to Responsible Research and Innovation frameworks in Europe.

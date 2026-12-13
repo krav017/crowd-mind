@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: four authors, F1000Research 11:1566, version 2 dated 2023-04-17, peer reports attached. Not retracted."
+    - "89 children, median 3.6 months, 1 of 89, over half, six features above 90% at a 50% prior all found in the abstract."
+    - "Limits are stated: the functional side is pooled from published reports and the prior is assumed. No independent replication found."
 ---
 ## Thesis
 Some authors doubted that the new wave of sudden tic-like illness in teenagers differs from ordinary early tic disorder. This study tests that doubt and rejects it: the two look very different at the same stage of illness.

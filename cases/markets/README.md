@@ -8,4 +8,4 @@ Manias, panics and squeezes. Must include South Sea 1720, 1929, dot-com 2000, ho
 
 The case template in [cases/README.md](../README.md).
 
-Current count: 0
+Current count: 10

@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: columbia-wtc-evacuation-study
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched: four authors, Fire and Materials 36(5-6), 481-500, online 2011-02-10, 1444 evacuees, 87% in under two hours and the three factor levels match the abstract. Not retracted."
+    - "Qualitative-phase paper (10.1017/S1049023X0000460X) and the Sherman regression paper (10.1016/j.firesaf.2011.07.001) confirmed on OpenAlex and Crossref."
+    - "The abstract gives no effect sizes or directions; the note states none."
 ---
 ## Thesis
 The evacuation of the two towers largely worked, but individual exit times varied widely and building engineering alone does not explain the spread. Personal, organizational and structural factors each sped people up or slowed them down.

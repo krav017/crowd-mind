@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex, Crossref and PubMed records re-fetched. R0 1.43 (1.23-1.65), serial interval 2.1 days (median 1), OR 1.63 (1.06-2.50), 8 index cases, 99 participants, five generations all traced to the abstract."
+    - "Added the publication date and an unverified flag about the issue type."
 ---
 ## Thesis
 The nomination chain of the Ice Bucket Challenge can be measured like an infection. Among famous participants it spread at a moderate rate, and richer people passed it on more.
@@ -33,7 +39,7 @@ All from the opened abstract.
 - The authors place the spread rate in the range of the 2009 pandemic influenza.
 
 ## Replication and critique
-No replication found in OpenAlex searches on 2026-12-13; no retraction flag. The cohort is 99 celebrities picked from eight seeds, so it says nothing about ordinary users. The abstract does not report how many people each participant nominated. Net worth may stand in for follower count. Donations were not measured. For lasting effects see [[fazio-2023-ice-bucket-prosocial]].
+No replication found in OpenAlex searches on 2026-12-13; no retraction flag. PubMed lists no comment or erratum. The paper is dated 16 December 2014; whether it ran in the journal's light-hearted Christmas section was not verified. The cohort is 99 celebrities picked from eight seeds, so it says nothing about ordinary users. The abstract does not report how many people each participant nominated. Net worth may stand in for follower count. Donations were not measured. For lasting effects see [[fazio-2023-ice-bucket-prosocial]].
 
 ## What it changes in the map
 It gives a rare measured reproduction number for a named-nomination cascade. A value just above 1 fits a fast rise and a fast burnout.

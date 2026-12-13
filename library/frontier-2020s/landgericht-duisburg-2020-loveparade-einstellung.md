@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: loveparade-court-record
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Court PDF re-fetched and read in full: date, chamber, section 153, ten causes, third cordon, 16:31 fence opening, almost 10 years and 183 trial days all traced."
+    - "Mechanical fix: removed the sentence on a Legal Tribune Online commentary. The reviewer could not open that page, and it is not a library source."
 ---
 ## Thesis
 The Duisburg regional court ended the Love Parade criminal trial without a verdict. It said many causes acted together and that the personal guilt of the last three defendants was small.
@@ -34,7 +40,7 @@ All items below were read in the press statement.
 - The defendants had faced almost 10 years of proceedings and 183 trial days.
 
 ## Replication and critique
-This is a press summary, not the full reasoned order. No one was convicted, so the causes were never tested in a judgment. A guest commentary by two criminal-law scholars in Legal Tribune Online (27 July 2020, opened) calls the claim that the case could not be resolved a legend. The causes match [[gerlach-2021-loveparade-ursachen]] and [[helbing-2012-love-parade]].
+This is a press summary, not the full reasoned order. No one was convicted, so the causes were never tested in a judgment. The causes match [[gerlach-2021-loveparade-ursachen]] and [[helbing-2012-love-parade]].
 
 ## What it changes in the map
 An official body names planning, site and coordination failures. Panic and visitor misconduct are absent from its list.

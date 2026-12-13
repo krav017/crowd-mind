@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Repository page and OpenAlex record W2904943091 re-fetched. Five authors, title, 2018 report type and 2019 posting date confirmed. Every Key findings line is in the abstract."
+    - "Fixed: 'a stated aim' overstated the abstract, which gives the authors' reading of the design, not an IRA statement."
 ---
 ## Thesis
 The Internet Research Agency (IRA) ran a multi-year, multi-platform campaign to polarise US voters. Unpaid posts carried further than advertisements, and the campaign grew after 2016 instead of stopping.
@@ -37,7 +43,7 @@ A descriptive report by researchers at Oxford and Graphika. It analyses the acco
 No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. Individual-level tests found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. The committee's own volume is [[ssci-2019-russian-social-media]].
 
 ## What it changes in the map
-It supplies the descriptive base: platforms, order of entry, target groups. It shows that voter suppression messaging, not only persuasion, was a stated aim.
+It supplies the descriptive base: platforms, order of entry, target groups. It shows that, on the authors' reading, the campaign was designed to suppress votes as well as to persuade.
 
 ## Cards that depend on it
 Troll farms and opinion change. Identity-targeted messaging. Reach versus persuasion.

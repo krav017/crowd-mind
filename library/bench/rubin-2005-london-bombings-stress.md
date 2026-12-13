@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: kings-college-london-bombings-survey
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched: authors, BMJ 331(7517) 606, dates 18 to 20 July, 1010 respondents, 10%, 31%, 32%, all five odds ratios and 12 (1%) match the abstract. Not retracted."
+    - "Follow-up record (10.1192/bjp.bp.106.029785) re-fetched: 574 respondents, 11%, 19% match."
+    - "Single cross-sectional survey with 10% completion; correctly not used for a solid grade."
 ---
 ## Thesis
 The bombings raised stress and changed travel plans for a large minority of Londoners. They did not create mass demand for professional psychological help.

@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Record re-fetched at Crossref and OpenAlex: PNAS 122(47), e2522924122, 2025-11-17, two authors, type letter, not retracted. Each Key findings line is in the text served by OpenAlex."
+    - "One-sided by the note's own statement. The opposing letter and the team's response are still unread."
 ---
 ## Thesis
 The Meta 2020 election papers depended on the company for how key variables were defined and measured. That dependence weakens peer review and replication, and it raises a conflict of interest that the academic authors understate.

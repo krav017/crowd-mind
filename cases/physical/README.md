@@ -8,4 +8,4 @@ Riots, crushes, emergencies, ritual crowds. Must include St Pauls 1980, Hillsbor
 
 The case template in [cases/README.md](../README.md).
 
-Current count: 4
+Current count: 10

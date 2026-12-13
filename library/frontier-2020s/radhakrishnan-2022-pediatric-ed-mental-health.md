@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: 24 authors, MMWR 71(8), 319-324, 2022 match. Not retracted; no update notice."
+    - "24%, 31%, two, four and five of nine conditions all found in the abstract. Size of the tic rise is not in the abstract and is not given."
+    - "Fixed: wording made clear that every comparison is against 2019."
+    - "Abstract only; visit codes cannot separate functional from primary tics. The note says so."
 ---
 ## Thesis
 Emergency visits by US children for mental health conditions shifted during the pandemic, and the shift differed by age and sex. Teenage girls stand out, and tic disorders are one of the conditions that rose among them.
@@ -28,7 +36,7 @@ An official surveillance report from the US Centers for Disease Control and Prev
 ## Key findings
 - Weekly mental health visits for ages 0-17 fell during 2020.
 - Among girls aged 12-17, weekly visits rose against 2019 for two of nine conditions in 2020: eating disorders and tic disorders.
-- In 2021 four of nine rose for this group, tic disorders included. In January 2022 five of nine rose, tic disorders again included.
+- In 2021 four of nine were above 2019 for this group, tic disorders included. In January 2022 five of nine were above 2019, tic disorders again included. Each period is compared with 2019, not with the year before.
 - Background figure cited in the abstract: during March-October 2020 the share of emergency visits that were mental health related rose 24% for ages 5-11 and 31% for ages 12-17, against 2019.
 The size of the tic increase is not in the abstract and is not verified here.
 

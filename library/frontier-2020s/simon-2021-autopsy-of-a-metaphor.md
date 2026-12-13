@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.1177/14614448211031908 (volume 25, issue 8, pages 2219-2240, online 2021-07-20, not retracted); all findings traced to the abstract; wording compared, no close run found"
+    - "the 2002 coinage re-checked in the abstract at https://api.openalex.org/works/doi:10.4337/9781035301447.vol2.00053"
 ---
 ## Thesis
 "Infodemic" is a misleading metaphor. Information does not spread like a virus, and the word helped create the impression of a phenomenon whose evidence base was thin.

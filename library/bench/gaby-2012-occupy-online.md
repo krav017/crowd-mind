@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Metadata match; pages 367-374. Not retracted."
+    - "1,500 pages and more than 400,000 users are in the abstract. The note states the limit fairly: page engagement is not attendance."
+    - "Wording is not close to the abstract."
 ---
 ## Thesis
 Occupy grew fast on Facebook because users made and shared their own content inside dense networks of people already sympathetic to the cause. Ordinary formats did the recruiting.

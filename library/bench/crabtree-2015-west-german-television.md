@@ -14,10 +14,19 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: kern-west-german-tv
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1177/0022343314554245 on 2026-12-13: title, three authors, year, JPR 52(3), 269-284 match; open access; not retracted; Crossref shows no update notice."
+    - "Reception gap, protest event data, Cox models, the null result and the wider doubt about communication technology are in the abstract. The one quote is under 15 words."
+    - "Re-opened the Kern abstract at https://api.openalex.org/works/doi:10.1177/0010414009357189: matched counties, a college student survey, no effect on speed or depth of diffusion. Shared-author group is declared."
+  fixes:
+    - "'student survey' made exact: the abstract says college students."
 ---
 ## Thesis
 West German television did not coordinate the 1989 protests in East Germany. The common belief that it did lacks support in the protest data.
@@ -32,7 +41,7 @@ A natural experiment. West German broadcasts reached most of East Germany but no
 - They extend the doubt to strong claims about communication technology and revolt in general.
 
 ## Replication and critique
-OpenAlex lists no retraction. An earlier paper by Kern, in Comparative Political Studies 44(9), 1179-1205, used matching on counties and a student survey and also found no television effect; its abstract was opened at https://api.openalex.org/works/doi:10.1177/0010414009357189. The two papers share an author and the same signal map, so they are one evidence group. A null result does not prove zero effect. Word of mouth could have carried broadcast news into areas without reception. The test is about when protest started in an area, not about turnout in Leipzig itself. It bears on [[lohmann-1994-informational-cascades]], which needs turnout information to travel.
+OpenAlex lists no retraction. An earlier paper by Kern, in Comparative Political Studies 44(9), 1179-1205, used matching on counties and a survey of college students and also found no television effect; its abstract was opened at https://api.openalex.org/works/doi:10.1177/0010414009357189. The two papers share an author and the same signal map, so they are one evidence group. A null result does not prove zero effect. Word of mouth could have carried broadcast news into areas without reception. The test is about when protest started in an area, not about turnout in Leipzig itself. It bears on [[lohmann-1994-informational-cascades]], which needs turnout information to travel.
 
 ## What it changes in the map
 It weakens the media channel in cascade stories about 1989. Information about crowd size must have moved by other routes.

@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex and Crossref records re-fetched: volume 29(1), pages 129-155, online 3 June 2017, print March 2018. Not retracted."
+    - "Every finding traces to the abstract; wording is the note's own. Book-chapter DOI confirmed in Crossref."
 ---
 ## Thesis
 The aftermath of St Pauls matters as much as the night itself. Parts of the local community asked for a public inquiry. The author reads that demand as political action by a marginalised group whose other channels of complaint had failed. Government granted one only after the larger violence in Brixton the next year.

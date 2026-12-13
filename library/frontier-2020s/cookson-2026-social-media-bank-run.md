@@ -14,16 +14,24 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "abstract re-fetched on IDEAS/RePEc: 4.3 percentage points, four hours, first quarter of 2023 and the null result for sentiment match"
+    - "Crossref confirms volume 176, article 104218, February 2026, five authors; OpenAlex lists 2025 for online-first"
+    - "fix: stray punctuation in Method"
+    - "single correlational study with no replication: contested at best"
 ---
 ## Thesis
 Twitter made the March 2023 bank runs worse. Banks that were already much discussed on Twitter lost more market value and more deposits, and the effect was strongest where classic run risk was already high.
 
 ## Method
-An observational study of US banks around the Silicon Valley Bank run, using comprehensive Twitter data. It relates each bank's Twitter exposure before the run to stock losses and to deposit outflows in the first quarter of 2023,. The abstract was read on IDEAS/RePEc.
+An observational study of US banks around the Silicon Valley Bank run, using comprehensive Twitter data. It relates each bank's Twitter exposure before the run to stock losses and to deposit outflows in the first quarter of 2023. The abstract was read on IDEAS/RePEc.
 
 ## Key findings
 - Banks with high prior Twitter exposure lost 4.3 percentage points more stock market value in the run period.

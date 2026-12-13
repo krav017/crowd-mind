@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-fetched by the skeptic and converted to text. Lead authors, clinics, eight-month study, September 2011 to July 2012 coverage, 17 September assembly, 15 November eviction at the owner's request, more than 700 Brooklyn Bridge arrests on 1 October, more than 7,000 arrests in 10 months and the 130-incident appendix were all read in it."
+    - "Fix: the sourcing of the national arrest count was described as press tallies; replaced with what the PDF shows."
+    - "evidence_type report is honest and the advocacy stance is stated. Wording is not close to the report."
 ---
 ## Thesis
 United States authorities, and New York City in particular, policed Occupy Wall Street in ways that broke international law on assembly and expression.
@@ -34,7 +41,7 @@ All figures were read in that PDF.
 - An appendix lists 130 alleged incidents of police force in New York City.
 
 ## Replication and critique
-No correction found. The incidents are allegations and the authors say they warrant official investigation; they are not adjudicated. The authors advocate for protest rights; the police account gets less space. The national arrest count rests on press tallies, not on court records.
+No correction found. The incidents are allegations and the authors say they warrant official investigation; they are not adjudicated. The authors advocate for protest rights; the police account gets less space. The executive summary gives the national arrest count without a footnote. Elsewhere the report points to a running tally kept by an activist website, not to court records. The Brooklyn Bridge figure is cited to a newspaper report.
 
 ## What it changes in the map
 Gives a dated timeline for the New York camp and evidence that eviction, not loss of interest alone, ended the camp phase. Pairs with [[gitlin-2013-occupys-predicament]] on what happened next.

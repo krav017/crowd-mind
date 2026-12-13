@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Metadata match; online December 2013, print January 2014. Not retracted."
+    - "Fix: the critique named footage, photographs and testimony as the evidence base; the abstract does not list it. Reworded and marked not verified."
+    - "Shared author with kadivar-2018-unarmed-collective-violence confirmed: the two are not independent. Findings paraphrase the abstract in own words."
 ---
 ## Thesis
 The warm scenes between protesters and soldiers in Tahrir Square were not proof that the army had sided with the people. They were a tactic. Protesters fraternized to make emotional claims on troops whose loyalty to the regime was assumed.
@@ -33,7 +40,7 @@ A qualitative, interactionist study of protester and soldier encounters in and a
 - Numbers: none in the abstract.
 
 ## Replication and critique
-No retraction or correction on the OpenAlex or Crossref record. The account rests on one author's reading of footage, photographs and testimony from one city. No independent test of the fraternization mechanism was found. It is consistent with [[kadivar-2018-unarmed-collective-violence]], which also rejects a purely peaceful picture of the uprising and shares an author with this paper, so the two do not count as independent.
+No retraction or correction on the OpenAlex or Crossref record. The account is one author's qualitative reading of events in and around one square. The abstract does not list the evidence base: not verified. No independent test of the fraternization mechanism was found. It is consistent with [[kadivar-2018-unarmed-collective-violence]], which also rejects a purely peaceful picture of the uprising and shares an author with this paper, so the two do not count as independent.
 
 ## What it changes in the map
 Contests two parts of the popular account: that the eighteen days were wholly non-violent, and that the army spontaneously took the people's side. Crowd behaviour toward security forces can be strategic emotion work.

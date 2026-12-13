@@ -396,12 +396,48 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[war-of-the-worlds-mass-panic]] · The 1938 War of the Worlds broadcast caused nationwide mass panic · `dead`
 - [[weak-ties-carry-novel-opportunities]] · Weak ties deliver more novel information and job opportunities than strong ties · `contested`
 
-### Cases (4)
+### Cases (40)
 
+- [[covid-infodemic-2020]] · COVID-19 infodemic, 2020
+- [[facebook-emotional-contagion-2014]] · Facebook emotional contagion experiment, published 2014
+- [[ice-bucket-challenge-2014]] · ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast
+- [[ira-troll-farm-2016]] · Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion
+- [[justine-sacco-2013]] · The Justine Sacco pile-on, 2013
+- [[kony-2012]] · Kony 2012 campaign, 2012: a fast broadcast on top of a slow organization
+- [[meta-election-studies-2020]] · Meta 2020 US election experiments: feeds changed what users saw, not what they thought
+- [[qanon-2017-2021]] · QAnon, 2017-2021
+- [[tiktok-tics-2021]] · Tic-like behaviours and social media, 2020-2021
+- [[war-of-the-worlds-1938]] · War of the Worlds broadcast, 1938: the panic that mostly was not
+- [[bitcoin-bubble-2017]] · Bitcoin and ICO boom, 2017
+- [[crypto-cycle-2021]] · Crypto cycle, 2020-2022, including Terra-Luna and FTX
+- [[dot-com-bubble-2000]] · Dot-com bubble, 1995-2000
+- [[flash-crash-2010]] · Flash Crash, 6 May 2010
+- [[gamestop-2021]] · GameStop short squeeze, January 2021
+- [[silicon-valley-bank-run-2023]] · Silicon Valley Bank run, March 2023
+- [[south-sea-bubble-1720]] · South Sea Bubble, 1720
+- [[tulip-mania-1637]] · Tulip mania, Dutch Republic, 1636-1637
+- [[us-housing-bubble-2008]] · US housing bubble and the 2008 crisis
+- [[wall-street-crash-1929]] · Wall Street crash, 1929
+- [[black-lives-matter-2020]] · Black Lives Matter protests, summer 2020
+- [[capitol-january-6-2021]] · US Capitol attack, 6 January 2021
+- [[freedom-summer-1964]] · Mississippi Freedom Summer, 1964
+- [[gezi-park-2013]] · Gezi Park protests, Turkey, 2013
+- [[gilets-jaunes-2018]] · Gilets jaunes, France, 2018-2019
+- [[hong-kong-protests-2019]] · Hong Kong protests, 2019
+- [[leipzig-monday-demonstrations-1989]] · Leipzig Monday demonstrations, 1989
+- [[occupy-wall-street-2011]] · Occupy Wall Street, 2011
+- [[tahrir-square-2011]] · Egyptian uprising, Tahrir Square, 2011
+- [[tea-party-2009]] · Tea Party rallies, United States, 2009-2010
 - [[astroworld-2021]] · Astroworld festival crush, Houston, 2021
+- [[hillsborough-1989]] · Hillsborough stadium disaster, 1989
+- [[itaewon-crush-2022]] · Itaewon Halloween crush, Seoul, 2022
+- [[london-bombings-2005]] · London bombings, 7 July 2005: survivor behaviour
 - [[london-riots-2011]] · England riots, August 2011
 - [[love-parade-2010]] · Love Parade crush, Duisburg, 2010
+- [[mina-hajj-crush-2015]] · Mina crush during the Hajj, 2015
 - [[st-pauls-riot-1980]] · St Pauls riot, Bristol, 1980
+- [[the-who-cincinnati-1979]] · The Who concert crush, Cincinnati, 1979
+- [[world-trade-center-evacuation-2001]] · World Trade Center evacuation, 11 September 2001
 
 ### Sources: core-50 (60)
 

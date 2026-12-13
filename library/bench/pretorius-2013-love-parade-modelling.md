@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: authors, volume 39, issue 4, pages 301-322 match; online 5 December 2013, print issue June 2015. Abstract supports each finding. No update or retraction on Crossref."
 ---
 ## Thesis
 An evacuation model built for buildings can represent the main features of the Duisburg crush and point to its causal factors, if its assumptions are set with care.

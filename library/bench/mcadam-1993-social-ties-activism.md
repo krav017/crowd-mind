@@ -14,10 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: mcadam-freedom-summer-applicants
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1086/230319 on 2026-12-13: title, both authors, year, AJS 99(3), 640-667 match; not retracted."
+    - "The three faults, the fuller model and the Freedom Summer test are in the abstract. The note reports no numbers and says results were not read. Shared-dataset warning is stated. Wording is not close to the abstract."
 ---
 ## Thesis
 Saying that social ties recruit people into movements is too loose. A person sits in many relationships at once, and these can pull in opposite directions. The paper sets out a tighter model of recruitment and tests it on the 1964 Mississippi Freedom Summer project.

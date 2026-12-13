@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "OpenAlex record and abstract re-fetched: two authors, 2012, PS, not retracted. Every finding is in the abstract; no numbers claimed."
+    - "Parker and Barreto and Tope, Pickett and Chiricos records re-opened on Crossref; both exist as cited. The note correctly leaves the role of race unsettled."
+    - "Wording is not close to the abstract."
 ---
 ## Thesis
 The public story about Tea Party supporters is partly right and partly wrong. They were white, male, conservative and anti-tax, as reported. They were not simply libertarians, and racial hostility was not the main driver of their opposition to welfare.

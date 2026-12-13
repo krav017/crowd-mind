@@ -14,16 +14,23 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from rules.senate.gov: 10:30 a.m. estimate of 25,000 to 30,000, 12:53 p.m. first breach, 1:10 p.m. end of speech, 2:13 p.m. recess two minutes after the breach, 5:20 p.m. Guard arrival, 8:00 p.m. secure, four of seven platoons, seven deaths including three officers, two hearings, more than 50 officer statements all found"
+    - "page count corrected from 115 to 128 (pdfinfo on the fetched file)"
+    - "thesis narrowed: the report says the FBI and DHS issued no threat assessment or bulletin; the Capitol Police did issue its own assessments"
 ---
 ## Thesis
-The Capitol was breached because warnings were not turned into plans. Intelligence agencies issued no threat assessment, the Capitol Police did not share what they knew, and National Guard help was slowed by unclear authority.
+The Capitol was breached because warnings were not turned into plans. Neither the FBI nor the Department of Homeland Security issued a threat assessment or bulletin warning of violence, the Capitol Police did not share what they knew, and National Guard help was slowed by unclear authority.
 
 ## Method
-Joint bipartisan Senate investigation announced two days after the attack. Two public hearings (23 February and 3 March 2021), thousands of documents, and written statements from more than 50 Capitol Police officers. The 115-page PDF was opened on rules.senate.gov; times below were read in its "Events of January 6" section.
+Joint bipartisan Senate investigation announced two days after the attack. Two public hearings (23 February and 3 March 2021), thousands of documents, and written statements from more than 50 Capitol Police officers. The 128-page PDF was opened on rules.senate.gov; times below were read in its "Events of January 6" section.
 
 ## Key findings
 - By 10:30 a.m. police estimated 25,000 to 30,000 people at the Ellipse.

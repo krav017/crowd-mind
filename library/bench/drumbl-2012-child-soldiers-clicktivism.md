@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record re-fetched; metadata matches. Every figure traced to the returned text. Percentages are the author's unsourced estimates and the note says so. No retraction flag."
 ---
 ## Thesis
 Kony 2012 spread a simplified picture of child soldiering that fits existing myths. Policy built on that picture soothes audiences and achieves little. Attention won by simplification also fades fast.

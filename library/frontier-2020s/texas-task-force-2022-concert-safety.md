@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-fetched (9 pages) and read in full: 5 November 2021, parking area at NRG stadium, Scoremore and Live Nation, breach, self-initiated fire response, half hour, ten deaths, no occupancy load, 10 November 2021, five meetings and five findings all traced."
+    - "Mechanical fix: added the report's remark on artists who urge audiences to ignore safety. It bears on the popular account and was missing."
+    - "The line on Harris County's reaction stays marked not verified and must not be cited."
 ---
 ## Thesis
 The state task force formed after Astroworld holds that the deaths followed from gaps in command, permitting, training and planning, and that these gaps can be closed.
@@ -33,6 +40,7 @@ All facts below were read in the report.
 - Ten attendees died, one of them a ten-year-old boy.
 - According to officials cited in the report, no permits were obtained. No occupancy load had been issued. The county held permitting power while city services answered emergency calls.
 - Five findings: unified on-site command with agreed show-stop triggers, consistent permitting, training, risk-based planning, and a central resource guide.
+- Under planning, the report says some artists have a record of urging audiences to ignore safety rules, and that promoters should research the artist. It names no artist.
 
 ## Replication and critique
 The report gives no crowd density, no minute-by-minute timeline and no attendance figure. The permit statement is attributed to unnamed officials. Press headlines seen while searching say Harris County officials rejected the report; those articles were not opened: not verified. The Houston Police investigation report of July 2023 could not be opened on an official page.

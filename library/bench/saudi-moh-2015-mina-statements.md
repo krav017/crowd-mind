@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Both ministry pages re-fetched (news-2015-09-24-007 and News-2015-09-24-009). Date, 9 am emergency, 700 dead, over 860 injured, over 500 staff, more than 100 teams, the stated possible cause and the promised probe are all on the pages."
+    - "Wording compared with the pages: own words, no quote."
 ---
 ## Thesis
 The Saudi health ministry's first statements on the Mina crush give early casualty estimates and an early official cause: pilgrims may have broken the movement plan. A probe was ordered and its results were promised to the public.

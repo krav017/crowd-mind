@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex and Crossref. Title, authors, volume, issue, pages match. Not retracted; no Crossref update notice."
+    - "Fix: a critique sentence said respondents were reached in central Cairo; the abstract does not say where they were recruited. Reworded and marked not verified."
+    - "No numbers in the note. Wording is not close to the abstract."
 ---
 ## Thesis
 Social media, and Facebook above all, gave Egyptians information the regime could not easily control. That information shaped individual choices about joining the Tahrir Square protests, how to get there and whether the protest could win.
@@ -32,7 +39,7 @@ A survey of people who took part in the Tahrir Square protests, analysed with co
 - Effect sizes: not verified, the abstract gives none.
 
 ## Replication and critique
-No retraction or correction on the OpenAlex or Crossref record. The design surveys participants only, so it cannot say what moved people who stayed home, and recall is after the fact. Respondents reached in central Cairo are likely more connected than the average Egyptian. [[hassanpour-2014-media-disruption]] argues the opposite direction for the blackout days: protest spread after connections were cut. [[tufekci-2017-twitter-tear-gas]] is the same author's later, more cautious account.
+No retraction or correction on the OpenAlex or Crossref record. The design surveys participants only, so it cannot say what moved people who stayed home, and recall is after the fact. Tahrir participants are likely more connected than the average Egyptian. Where and how respondents were recruited is not verified. [[hassanpour-2014-media-disruption]] argues the opposite direction for the blackout days: protest spread after connections were cut. [[tufekci-2017-twitter-tear-gas]] is the same author's later, more cautious account.
 
 ## What it changes in the map
 The main survey evidence for the claim that online networks helped fill the square on day one. It supports a narrow claim about early attendance, not the "Facebook revolution" story as a whole.

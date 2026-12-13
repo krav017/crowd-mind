@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "record and abstract re-fetched on OpenAlex: authors, volume, issue, pages, 2004 to 2006 and mid-level managers match; not retracted"
+    - "fix: a claim about the 'tone' of the FCIC report was not traceable; replaced with the conclusion the report actually lists"
+    - "no untraced numbers; single study, contested at best"
 ---
 ## Thesis
 People who built mortgage securities did not behave as if they knew a housing bubble was under way. Their own home purchases in 2004 to 2006 show no sign of foresight.
@@ -35,7 +42,7 @@ An observational study of the personal home transactions of mid-level managers i
 
 ## Replication and critique
 - No retraction on the OpenAlex or Crossref records.
-- It contests the popular account, and the tone of [[fcic-2011-financial-crisis-inquiry-report]], that Wall Street knowingly sold products it expected to fail.
+- It contests the popular account that Wall Street knowingly sold products it expected to fail. The majority in [[fcic-2011-financial-crisis-inquiry-report]] stresses a breakdown in accountability and ethics, an incentives-based reading.
 - Limits: mid-level managers are not the senior executives who set strategy. A personal home purchase is one noisy signal of belief. A single study, so hold it as contested.
 - It fits the demand-side reading in [[adelino-2016-middle-class-mortgage-crisis]].
 

@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: loveparade-court-record
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-fetched (124 pages) and searched: 21 deaths, at least 652 injured, 107,000 to 118,000 entrants by 17:10, 290,000 expected by 17:00, 32 planned and at most 16 operating lanes, 16:02 to 16:55, 16:31, 16:45 to 16:50 and 16:45 to 16:49 all traced."
+    - "The no-cordon conclusion is in the simulation summary (page 116) and holds only if no other act of the day is changed. Same record as the court statement: one independence group."
 ---
 ## Thesis
 The court-appointed expert concludes that uncoordinated flow control, in a site unfit for the event concept, caused the deaths. The police cordon alone does not explain them.

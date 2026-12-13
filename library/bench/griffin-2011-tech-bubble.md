@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Every finding, including the five-fold rise and March 2000, is in the abstract."
 ---
 ## Thesis
 Institutions, not small investors, were the main buyers of technology stocks on the way up. When prices turned in March 2000, institutions sold broadly and individuals bought more.

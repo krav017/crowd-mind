@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Abstract re-fetched on OpenAlex; Crossref record opened. Title, journal, volume, issue and pages match. 24 reports and the impossible date range are in the abstract."
+    - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 ---
 ## Thesis
 Iranian and Saudi news reports described the same crush with different language patterns. Those patterns can steer how readers assign power and blame.

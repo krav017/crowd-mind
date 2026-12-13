@@ -14,10 +14,19 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched the PDF at https://www.justice.gov/crt/case-document/file/1041791/dl on 2026-12-13 (342 pages, text extracted). Title, issuing bodies, Emmett Till Act basis and the no-further-federal-inquiry conclusion match."
+    - "Traced on the opened pages: approval several weeks before; 16 June beating and arson at Mount Zion Methodist Church; arrest at about 3 p.m. and release at about 10:30 p.m. on 21 June; car recovered 23 June; bodies found 4 August after an informant's tip; eight federal convictions in 1967; one state conviction in 2005; no state charges in the 1960s; section heading '2010 through 2016'."
+    - "Evidence type report is honest. Wording is not close to the source. The undated publication is flagged in the note."
+  fixes:
+    - "COFO line: 'ran' changed to 'planned', as the report says. The report spells the name 'Congress of Federated Organizations'; the note's 'Council' did not trace to the page and is now flagged."
 ---
 ## Thesis
 The federal government reviewed the 1964 killing of three civil rights workers in Neshoba County, Mississippi, under the Emmett Till Act. It concluded that no further federal inquiry was warranted and handed its findings to the state.
@@ -27,7 +36,7 @@ An official cold-case review. Investigators re-read the 1967 federal and 2005 st
 
 ## Key findings
 All read in the factual summary and section III.
-- The Council of Federated Organizations (COFO) ran the summer voter registration drive.
+- A Mississippi civil rights organization, abbreviated COFO in the report, planned the summer voter registration drive. The report prints the full name as "Congress of Federated Organizations"; the usual form, Council, was not confirmed on another opened page.
 - The state Klan leader approved the killing of Schwerner several weeks before it happened.
 - On 16 June 1964 Klansmen beat parishioners at Mount Zion Methodist Church and burned it.
 - On 21 June a deputy sheriff, himself a Klansman, arrested the three men at about 3 p.m. and released them at about 10:30 p.m. Klansmen chased them, shot them and buried them in an earthen dam.

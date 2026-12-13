@@ -14,10 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched: metadata, the four cases, 'about 250' deaths and the Mexico City and Bastia mentions match the abstract. No change needed."
 ---
 ## Thesis
 British stadium disasters were not isolated accidents. They were symptoms of one long management crisis in the football industry: stadiums and crowds were run badly for decades.

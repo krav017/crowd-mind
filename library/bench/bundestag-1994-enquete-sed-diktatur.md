@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched the PDF at https://dserver.bundestag.de/btd/12/078/1207820.pdf on 2026-12-13: Drucksache 12/7820, dated 31.05.94, decisions of 12 March and 20 May 1992 on the title page."
+    - "Traced in the German text: prayers prepared by the circle around Pastor Wonneberger in the Nikolaikirche; marches since autumn 1988, sporadic and small; accredited Western journalists; hundreds of thousands in autumn 1989 despite fear of a Chinese-style crackdown; September arrests in Leipzig with eleven prison terms of up to six months and over one hundred fines; few open challengers and a basic loyalty in most groups until autumn 1989."
+    - "Notes are in the note's own English wording. The political character of the source is stated."
 ---
 ## Thesis
 The German parliament's inquiry into the East German dictatorship treats the autumn of 1989 as a successful democratic revolution. It names the Leipzig Monday demonstrations as the most visible form of opposition in that phase.

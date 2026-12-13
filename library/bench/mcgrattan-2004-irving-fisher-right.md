@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Findings match the abstract; no numbers."
+    - "The Method sentence listing the inputs (corporate capital, tangible and intangible, tax rates) follows the abstract's order of terms. It is a list of technical terms and was let stand. Librarian: vary it at the next edit."
 ---
 ## Thesis
 The popular account says stocks were far too expensive in 1929. This paper says the opposite. Measured against the value of corporate capital, stocks were underpriced even at the peak, as Irving Fisher claimed just before the crash.

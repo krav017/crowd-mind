@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "record and abstract re-fetched on OpenAlex: authors, volume, issue, pages, 1996 baseline, 2007 and 2002 to 2005 match; not retracted"
+    - "2017 reply (10.1093/rfs/hhw104) confirmed on Crossref"
+    - "no untraced numbers; wording is the note's own"
+    - "single observational study, challenged by Adelino 2016: must not support a solid grade alone"
 ---
 ## Thesis
 The US mortgage default wave of 2007 grew out of a surge in the supply of credit to neighbourhoods with many subprime borrowers. Lending rose there while incomes fell behind, and the surge tracked the growth of subprime securitization.

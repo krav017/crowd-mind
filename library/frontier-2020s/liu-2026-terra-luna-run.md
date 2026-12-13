@@ -14,10 +14,19 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Skeptic re-fetched OpenAlex and Crossref for DOI 10.1016/j.jfineco.2026.104359: title, three authors, Journal of Financial Economics 184, article 104359, print October 2026; is_retracted false. NBER w31160, April 2023, confirmed on Crossref. Every finding is in the abstract; the abstract has no magnitudes and the note records none."
+    - "Briola and co-authors: arXiv 2207.13914 abstract and Crossref record (Finance Research Letters 51, January 2023) re-opened; 61 coins and the absence-of-herding result match. It has no note and is context, not support."
+  fixes:
+    - "Reworded three findings that sat close to the abstract's phrasing."
+    - "Corrected the replication-package line: the deposit is linked to the journal DOI on Crossref, not the working-paper DOI, and was not opened."
 ---
 ## Thesis
 The May 2022 collapse of the Terra blockchain was a run, produced by three forces acting together: subsidised money creation, transactions that everyone could watch in real time, and holdings concentrated in a few large investors.
@@ -26,13 +35,13 @@ The May 2022 collapse of the Terra blockchain was a run, produced by three force
 Forensic study of granular blockchain records for the Terra system, including deposit flows into its Anchor savings protocol. Record and abstract opened on OpenAlex. The paper first circulated in April 2023 as NBER Working Paper 31160 (DOI 10.3386/w31160, seen on Crossref). The abstract reports no sample sizes or magnitudes.
 
 ## Key findings
-- Growth of the stablecoin was driven by heavily subsidised deposit rates. Depositors came for the rate and used little else.
+- The stablecoin grew on deposit rates propped up by large subsidies. Depositors came for the rate and used few other services.
 - Public ledgers let investors see the fundamentals weaken and see each other leave.
-- Larger, more sophisticated investors reacted sooner to bad signals and acted as catalysts.
-- The authors conclude that transparency did not level the field; with concentration it made the system more fragile.
+- Big and expert holders were quicker to act on bad news, and their exits set the run going.
+- The authors conclude that an open ledger did not make small and large holders equal; combined with concentrated holdings it made the system more fragile.
 
 ## Replication and critique
-OpenAlex marks the paper as not retracted. A replication package with data and code is deposited under the working-paper DOI, so the exhibits can be rerun. An earlier study by another team, Briola and co-authors (Finance Research Letters 51, 2023, DOI 10.1016/j.frl.2022.103358; arXiv 2207.13914 abstract opened), reviews the trigger events and reports no herding across 61 large cryptocurrencies during the fall. It has no note yet. Wallet labels rest on the authors' own address tagging.
+OpenAlex marks the paper as not retracted. Crossref links a Mendeley Data deposit (data.mendeley.com/datasets/j5d8n7hzdy/4) to the journal article. The deposit was not opened, so its contents are not verified. An earlier study by another team, Briola and co-authors (Finance Research Letters 51, 2023, DOI 10.1016/j.frl.2022.103358; arXiv 2207.13914 abstract opened), reviews the trigger events and reports no herding across 61 large cryptocurrencies during the fall. It has no note yet. Wallet labels rest on the authors' own address tagging.
 
 ## What it changes in the map
 It contests the popular story of a single outside attack on the peg. The abstract's account is internal: weak fundamentals plus visible exits. It also reverses a common claim about transparency. When exits are observable, fast large holders move first and small holders are left behind, as in [[cornelli-2023-crypto-shocks-retail-losses]].

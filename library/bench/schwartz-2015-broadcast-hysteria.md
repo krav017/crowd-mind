@@ -4,7 +4,7 @@ type: source-note
 title: "Broadcast Hysteria: Orson Welles's War of the Worlds and the Art of Fake News"
 authors: ["Schwartz, A. Brad"]
 year: 2015
-venue: "Hill and Wang (Farrar, Straus and Giroux), New York"
+venue: "Farrar, Straus and Giroux (2015); Hill and Wang edition 2016"
 doi_or_url: https://openlibrary.org/works/OL20005616W
 verified: true
 verified_via: https://openlibrary.org/works/OL20005616W.json
@@ -14,16 +14,23 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Open Library work and editions records re-fetched by the skeptic; ISBN 9780809031610, 337 pages and the description confirmed"
+    - "venue corrected: the opened 2015 record names Farrar, Straus and Giroux; the 2016 Hill and Wang edition sits on a separate record (https://openlibrary.org/search.json?q=broadcast+hysteria+schwartz), and its format is not stated there, so 'paperback' was removed"
+    - "limit kept visible: description only, book not read; supports direction, not a rate of fright"
 ---
 ## Thesis
 Few listeners thought a real attack was under way. The lasting event was the scandal afterwards: a national argument about the power of radio, which the author treats as a second kind of panic.
 
 ## Method
-A trade history book. The Open Library record lists the 2015 Farrar, Straus and Giroux edition (ISBN 9780809031610, 337 pages) and a 2016 Hill and Wang paperback. The publisher description says the author is the first to study the hundreds of letters sent to Orson Welles himself in the days after the broadcast. The book was not read. Everything below comes from the description on the Open Library record. The number of letters analysed is not given there: not verified.
+A trade history book. The Open Library record lists the 2015 Farrar, Straus and Giroux edition (ISBN 9780809031610, 337 pages) . A separate Open Library record, found through its search API, lists a 2016 Hill and Wang edition (ISBN 9780809031641). The publisher description says the author is the first to study the hundreds of letters sent to Orson Welles himself in the days after the broadcast. The book was not read. Everything below comes from the description on the Open Library record. The number of letters analysed is not given there: not verified.
 
 ## Key findings
 - The description dates the broadcast to the evening of 30 October 1938.

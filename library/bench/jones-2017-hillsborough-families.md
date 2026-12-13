@@ -14,10 +14,15 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "GOV.UK content record and the report PDF re-fetched by the skeptic: commission date, publication date, 122 pages, ISBN, 25 points of learning, inquest dates, the 3.15 pm ruling, the majority verdict and the unanimous answer on supporter behaviour all found on the opened pages. The figure of 97 was found on the GOV.UK page for the December 2023 government response. No change needed."
 ---
 ## Thesis
 For decades the bereaved Hillsborough families met institutions that closed ranks, withheld records and defended themselves with public money. The report asks the state to change how it treats families after any public tragedy.

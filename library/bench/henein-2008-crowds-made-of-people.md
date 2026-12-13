@@ -14,16 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched: dissertation, Carleton University, 2008; the three findings match the abstract."
+    - "Added one sentence: the abstract ties the Riverfront reconstruction to the third demonstration but reports no result specific to it."
 ---
 ## Thesis
 Crowd simulations that model only physics miss what people know, intend and tell each other. Putting simple human behaviours inside a microscopic movement model reproduces how crushes build.
 
 ## Method
-A doctoral thesis in computer simulation. It extends an existing agent-based crowd model with three behaviours: voluntary pushing with a force and injury measure, spreading of spatial information, and communication from the front of a crowd to the back. The third demonstration includes a reconstruction of the 1979 crush at Riverfront Coliseum. The abstract was read on OpenAlex; Crossref lists the work as a Carleton University dissertation. The full text was not read.
+A doctoral thesis in computer simulation. It extends an existing agent-based crowd model with three behaviours: voluntary pushing with a force and injury measure, spreading of spatial information, and communication from the front of a crowd to the back. The third demonstration includes a reconstruction of the 1979 crush at Riverfront Coliseum. The abstract does not say what the reconstruction itself found. The abstract was read on OpenAlex; Crossref lists the work as a Carleton University dissertation. The full text was not read.
 
 ## Key findings
 From the abstract; no numbers are given there.

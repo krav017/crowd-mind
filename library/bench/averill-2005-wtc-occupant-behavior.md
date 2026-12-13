@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: nist-wtc-investigation
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "PDF re-fetched and Crossref record checked (eight authors, 2005). Traced in the executive summary: 803, over 225, over 700, roughly 400 per tower, 8,900, 8,540, 17,400, 2,146 to 2,163, both collapse times, floor 91, medians 3 and 5 minutes, 16 minutes, over 90 percent, milling."
+    - "Mechanical fix: aids named most often include photoluminescent stair markings; added."
+    - "Skeptic addition: many WTC 2 survivors cited the 9:00 a.m. announcement as a constraint. This is counter-evidence to 'the message lost' and is now in the note."
+    - "The thesis line 'delay, not flight' is the librarian's reading; the report documents delay and does not rank it against flight."
 ---
 ## Thesis
 Most occupants below the impact floors got out of the towers. Delay, not flight, was the behavioural problem.
@@ -29,10 +37,11 @@ The federal investigation's evacuation study. Sources: 803 telephone interviews 
 Numbers were read in the abstract and executive summary of the opened PDF (a scan; digits checked against context).
 - About 8,900 people were in WTC 1 and 8,540 in WTC 2 at 8:46:30 a.m. Of roughly 17,400 occupants, 2,146 to 2,163 died.
 - WTC 2 fell at 9:58:59 a.m., WTC 1 at 10:28:22 a.m.
-- Nobody above floor 91 of WTC 1 escaped. Median time to start leaving WTC 1 was 3 minutes below floor 77 and 5 minutes on floors 77 to 91.
+- Nobody above floor 91 of WTC 1 escaped. Median time to start leaving WTC 1 was 3 minutes from the ground floor to floor 76 and 5 minutes on floors 77 to 91.
 - Over 90% of WTC 2 survivors began leaving in the 16 minutes before their tower was hit, despite an announcement near 9:00 a.m. telling people to return to their offices.
 - Delay was predicted by floor, by environmental cues and by seeking more information, which the report calls milling.
-- Help from co-workers and responders was the aid named most often.
+- Help from co-workers and responders, and glow-in-the-dark stair markings, were the aids named most often.
+- Many WTC 2 survivors named building announcements as an obstacle, mainly the 9:00 a.m. one. Skeptic addition from the executive summary: the announcement did slow some people.
 
 ## Replication and critique
 The interviews were held years after the event and only survivors could answer. The 9/11 Commission's times and death counts differ slightly: see [[national-commission-2004-911-report]]. An independent survey reached similar factors: [[gershon-2012-wtc-evacuation-study]].

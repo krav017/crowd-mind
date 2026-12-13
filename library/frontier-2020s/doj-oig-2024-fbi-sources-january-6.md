@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "PDF re-fetched from oig.justice.gov (88 pages): no undercover employees, 26 sources, 3 tasked, 4 inside the Capitol, 13 more in the restricted area, 5 known to headquarters or the Washington office, no canvass, inauguration-only collection product, over 1,500 charged, review announced 15 January 2021 and paused in spring 2022 all found"
+    - "no change to the text; the report's wording is that none of the 17 'has been prosecuted to date'"
 ---
 ## Thesis
 The FBI did not plant agents in the crowd or direct sources to provoke the attack. It did miss a basic step: it never asked its field offices to canvass sources about threats to the 6 January certification.

@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hannover-tourette-clinic
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Crossref and OpenAlex re-fetched: six authors, Movement Disorders Clinical Practice 13(3), 737-747 match. Not retracted. Crossref dates it 2025-10-08."
+    - "Every number (30, 22.5, 18, 26.3, 11-51, 19, 7, 4, 26, 15, 13, 11, 36.7%) found in the abstract."
+    - "Fixed: removed 'self-selected', which the abstract does not state."
+    - "Same clinic as the paper that coined the label; independence_group is set. Not independent support."
 ---
 ## Thesis
 Tic-like behaviours that began after exposure to social media content mostly fade. The outlook is good, and it depends more on the person's age, sex and mental health than on later screen time.
@@ -34,7 +42,7 @@ A follow-up of 30 patients from the Hannover group that first described the outb
 - 11 (36.7%) said that simply learning the correct diagnosis helped.
 
 ## Replication and critique
-No correction at Crossref. The sample is small, self-selected and self-reported, and comes from the same clinic as [[mueller-vahl-2022-social-media-illness]], so it is not independent support for that paper's framing. The null result for social media time weakens a simple dose model of exposure. The critique in [[conelea-2022-call-for-caution]] of the outbreak framing still applies.
+No correction at Crossref. The sample is small and self-reported, with no control group, and comes from the same clinic as [[mueller-vahl-2022-social-media-illness]], so it is not independent support for that paper's framing. The null result for social media time weakens a simple dose model of exposure. The critique in [[conelea-2022-call-for-caution]] of the outbreak framing still applies.
 
 ## What it changes in the map
 Outbreaks of this kind decay. Forecasts should expect remission or improvement in most cases within about two years.

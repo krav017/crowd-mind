@@ -14,10 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "OpenAlex and Crossref records re-fetched by the skeptic; title, author, volume 28, issue 2, pages 149-166 and the abstract confirmed; no numbers in the note"
+    - "removed an unsupported claim: the abstract does not say that fake bulletins borrowed the authority of real news; the note now says so"
+    - "limit kept visible: abstract only; do not cite for the scale of the reaction or for a specific belief mechanism"
 ---
 ## Thesis
 The broadcast worked because Welles understood radio as a medium and pushed its conventions to the limit. The paper also reviews how newspapers and scholars answered the programme.
@@ -32,10 +39,10 @@ A peer-reviewed essay in media history, in volume 28, issue 2, pages 149 to 166.
 - The abstract gives no numbers. Audience size and counts of frightened listeners: not verified from this source.
 
 ## Replication and critique
-No retraction or correction is recorded at Crossref or OpenAlex. As an essay it cannot be replicated. Its account of why the play convinced some listeners fits the later network analysis in [[hayes-2011-war-worlds-reinterpretation]]. It predates the sharper archival critiques, [[socolow-2008-hyped-panic]] and [[pooley-2013-invasion-misremembered]], so it should not be cited for the scale of the reaction. Because only the abstract was read, how far the paper itself doubts the panic is not verified.
+No retraction or correction is recorded at Crossref or OpenAlex. As an essay it cannot be replicated. A later reading of the broadcast as networked radio is [[hayes-2011-war-worlds-reinterpretation]]. It predates the sharper archival critiques, [[socolow-2008-hyped-panic]] and [[pooley-2013-invasion-misremembered]], so it should not be cited for the scale of the reaction. Because only the abstract was read, how far the paper itself doubts the panic is not verified.
 
 ## What it changes in the map
-It supplies the format explanation: fake news bulletins borrowed the authority of real ones. That is a mechanism for belief, separate from any claim about flight.
+It points to craft, the handling of the radio form, as the reason the play worked. The abstract does not say how. The idea that fake bulletins borrowed the authority of real ones is not stated in the abstract: not verified from this source.
 
 ## Cards that depend on it
 Mass panic myth. Source credibility and format cues. Media effects, strong versus limited.

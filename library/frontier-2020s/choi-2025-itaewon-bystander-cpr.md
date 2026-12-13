@@ -14,13 +14,21 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Abstract re-fetched on PubMed (PMID 39709174). All counts and percentages are in the abstract."
+    - "Thesis reworded. The abstract says ambulance crews pronounced 90 victims dead; it does not say at the scene. It does not say compression-only resuscitation suits asphyxia poorly; it says a crush can lead to respiratory arrest and asks for an optimised protocol."
+    - "Fixed: the registry holds 119 cardiac arrests, one of whom survived, not 119 of the dead."
+    - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 ---
 ## Thesis
-In the Itaewon crush, most people in cardiac arrest were declared dead at the scene. Bystanders gave chest compressions almost always without rescue breaths, which suits cardiac arrest poorly when the cause is asphyxia.
+In the Itaewon crush, most people in cardiac arrest were pronounced dead by ambulance crews. Bystanders gave chest compressions almost always without rescue breaths. The authors say a crush can cause respiratory arrest and ask for a resuscitation protocol made for that case.
 
 ## Method
 Observational study by Seoul National University emergency physicians. Two data sets: arrests logged in the national out-of-hospital cardiac arrest registry, and video clips of resuscitation found on Instagram and YouTube by keyword search. Abstract read on PubMed (PMID 39709174); record checked on Crossref.
@@ -35,7 +43,7 @@ Observational study by Seoul National University emergency physicians. Two data 
 - In 26 video clips, 228 bystander attempts were seen; 217 (95.2%) were compression-only.
 
 ## Replication and critique
-No retraction on the record. No independent replication found; the registry covers 119 of the dead, fewer than the 159 in [[un-hrc-2023-korea-concluding-observations]]. The video sample is whatever was posted and survived on two platforms, so counts are not a census, and one victim may appear in several clips. The authors' reading of why most were declared dead is hedged in the abstract. The data fit [[liang-2024-seoul-crowd-crush]]: extreme compression, then a long delay before help.
+No retraction on the record. No independent replication found; the registry covers 119 cardiac arrests, one of whom survived, fewer than the 159 deaths in [[un-hrc-2023-korea-concluding-observations]]. The video sample is whatever was posted and survived on two platforms, so counts are not a census, and one victim may appear in several clips. The authors' reading of why most were declared dead is hedged in the abstract. The data fit [[liang-2024-seoul-crowd-crush]]: extreme compression, then a long delay before help.
 
 ## What it changes in the map
 Hard numbers on who acted first: bystanders, not services. It shows helping behaviour inside a crush and the cost of a late response.

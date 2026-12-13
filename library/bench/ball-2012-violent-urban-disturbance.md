@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "OpenAlex W75748252 re-fetched: dissertation, 2012, UWE repository. Findings match the abstract; no numbers claimed."
+    - "Abstract-only reading and non-independence from the social identity network are stated."
 ---
 ## Thesis
 The popular account of the 1980-81 English riots says they were copycat events driven by national media. This thesis rejects that. It argues the disturbances were linked through local communication and collective choice, which the author calls contagion.

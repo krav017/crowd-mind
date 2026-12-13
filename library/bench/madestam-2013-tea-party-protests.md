@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "OpenAlex record re-fetched: title, four authors, 2013, QJE, not retracted. Accepted manuscript re-opened on Harvard DASH: Santelli and February 2009, 15 April 2009, 440,000 to 810,000, more than 500 rallies, 542 rallies, three attendance sources, 51% and 58%, 1.55 points, 12 votes, placebo tests all traced."
+    - "Mellon 2024 Crossref record re-opened; it is a general critique of weather instruments and the note does not claim more. OpenAlex search found no retraction or direct re-analysis."
+    - "Wording is the librarian's own. evidence_type primary-study is right."
 ---
 ## Thesis
 Protest size has a causal effect on politics. Bigger Tea Party rallies on Tax Day 2009 built stronger local groups, moved opinion and added Republican votes in 2010. Protests change views, not only reveal them.

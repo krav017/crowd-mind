@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.2307/2657361 on 2026-12-13: title, author, year, ASR 62(5), first page 800 match; not retracted."
+    - "Period, four outcomes, white counter-strategies and the central but complex role of local movements are in the abstract. No numbers. The note says plainly that the abstract does not name Freedom Summer."
+  fixes:
+    - "2001 article confirmed in Crossref search; DOI added."
 ---
 ## Thesis
 Local movement organisation, not a single season of protest, explains later Black political gains in Mississippi. Movements matter long after their peak, and opponents' counter-moves shape how much they matter.
@@ -33,7 +41,7 @@ Per the abstract, a study of Mississippi from the mobilisation of the early 1960
 - No numbers appear in the abstract.
 
 ## Replication and critique
-OpenAlex lists no retraction. This note uses the paper as a check on the popular account of 1964, in which northern student volunteers and one summer turned the state. That contrast is this note's reading; the abstract does not mention Freedom Summer by name. The design is observational, so places with strong movements may have differed in other ways. Crossref lists a 2001 follow-up by the same author on the War on Poverty; it was not opened. The volunteer-centred data are in [[mcadam-1986-high-risk-activism]].
+OpenAlex lists no retraction. This note uses the paper as a check on the popular account of 1964, in which northern student volunteers and one summer turned the state. That contrast is this note's reading; the abstract does not mention Freedom Summer by name. The design is observational, so places with strong movements may have differed in other ways. Crossref lists a 2001 article by the same author on the Mississippi movement and the War on Poverty (DOI 10.2307/2657394); it was not opened. The volunteer-centred data are in [[mcadam-1986-high-risk-activism]].
 
 ## What it changes in the map
 It shifts attention from the visible event to the durable local network. It also adds the opponent as an actor whose moves must be modelled.

@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "OpenAlex record and abstract re-fetched: single author, 2018, Journal of Balkan and Near Eastern Studies, open repository copy listed, not retracted. Every finding is in the abstract; no numbers claimed."
+    - "The opposition-leaning label for Cumhuriyet is the librarian's caveat, not the abstract's; it is stated as a caveat. Wording is not close to the abstract."
 ---
 ## Thesis
 A protest campaign rises and falls through the exchange of moves between protesters and government. The timing and type of tactics on each side set the path. Gezi escalated fast, then lost force and ended without major concessions.

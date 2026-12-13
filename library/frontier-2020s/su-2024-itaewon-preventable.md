@@ -14,10 +14,17 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Abstract re-fetched on PubMed (PMID 39297211) and OpenAlex. 159 deaths, the unheeded calls, the January 2024 date and the dispute over wording are in the abstract. Author affiliations on PubMed confirm none is in Korea."
+    - "Wording compared with the abstract: own words; the quoted word accident is one word."
+    - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 ---
 ## Thesis
 The Itaewon crush was an avoidable disaster produced by official complacency and weak prevention systems. Calling it an accident hides that.

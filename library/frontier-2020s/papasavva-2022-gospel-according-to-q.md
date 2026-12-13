@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.1609/icwsm.v16i1.19330 (volume 16, pages 735-746, not retracted); full text re-opened at https://arxiv.org/pdf/2101.08750 and 30,320, 4,961, 4,949, 1.4 million, 546 thousand, 28 October 2017, December 2018, August 2019, November 2019, six tripcode changes in nine months and the five most used tripcodes all found there"
+    - "flag strengthened: the December 2018 date for the move to 8chan conflicts with the paper's own statement that a tripcode was active on 8chan from August 2018"
 ---
 ## Thesis
 QAnon can be studied from its source texts, the drops signed Q. The archive of drops is inconsistent across curating sites, and the writing style suggests more than one author.
@@ -33,7 +39,7 @@ Measurement study. The authors collected 30,320 drops (4,961 unique) from six ag
 - On Reddit, drops first spread inside a few communities. Bans cut the volume but did not remove the material.
 
 ## Replication and critique
-No retraction (OpenAlex). Stylometry on short, cryptic posts is weak evidence of authorship; the paper claims plural authorship, not identities. The December 2018 date for the move to 8chan was not cross-checked here; confirm it against a second source. Companion work from the same lab covers Voat (10.1145/3442381.3450036).
+No retraction (OpenAlex). Stylometry on short, cryptic posts is weak evidence of authorship; the paper claims plural authorship, not identities. The December 2018 date for the move to 8chan was not cross-checked here, and it sits badly with the paper's own account of a tripcode active on 8chan from August 2018; treat the date as doubtful until a second source confirms it. Companion work from the same lab covers Voat (10.1145/3442381.3450036).
 
 ## What it changes in the map
 It fixes the start date and the platform path, and shows the single-insider story fails on the texts themselves.

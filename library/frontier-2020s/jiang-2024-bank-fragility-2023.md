@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "journal abstract re-fetched on IDEAS/RePEc: 10% and about $2 trillion match; Crossref confirms volume 159, article 103899, 2024, four authors"
+    - "NBER w31048 abstract re-fetched on OpenAlex: the 10%, 10%, 1%, 190 banks and $300 billion figures match and are labelled as working-paper figures"
+    - "Drechsler et al. (10.1111/jofi.70034) abstract re-opened; the summary matches"
 ---
 ## Thesis
 Rising interest rates cut the market value of US bank assets. A bank with large losses, thin capital and many uninsured depositors can then suffer a self-fulfilling run even when its assets are fully liquid.
