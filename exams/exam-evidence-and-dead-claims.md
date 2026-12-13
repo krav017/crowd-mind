@@ -23,7 +23,7 @@ review:
     - "Q99: 'training rests on one project' omitted the parent claim's one outside item. Added the 20-minute session its authors call preliminary."
     - "Q100: the first statement is a case verdict, not a ledger grade; labelled so. 'Fought for the stairs' was stronger than the claim, which says witnesses described people reaching exits at others' expense; reworded to that."
   blocked_on: []
-  note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified."
+  note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified. theorist fix 2026-12-13: Q95 anchored to dual-process-thinking"
 ---
 ## Purpose
 
@@ -179,7 +179,7 @@ A meta-analysis of 83 published studies finds a medium ego depletion effect, d =
 
 **Model answer**
 
-The multi-lab project carries more weight. In the design hierarchy of [[evidence-literacy]], a preregistered multi-lab replication ranks first. A meta-analysis without bias correction ranks lower, because it inherits the bias of the published record. Bias-sensitive tests on the pooled studies found very little evidence of a real effect. A second project with 36 labs and 3,531 participants found d = 0.06. So [[ego-depletion]] is `dead` as popularly stated. A failed replication does not always mean zero. A third preregistered project with 12 labs found d = 0.10. A small dip after a tiring task fits fatigue or boredom. It does not show a resource that runs down. A narrower claim about a very small drop could be graded separately.
+The multi-lab project carries more weight. In the design hierarchy of [[evidence-literacy]], a preregistered multi-lab replication ranks first. A meta-analysis without bias correction ranks lower, because it inherits the bias of the published record. Bias-sensitive tests on the pooled studies found very little evidence of a real effect. A second project with 36 labs and 3,531 participants found d = 0.06. So [[ego-depletion]] is `dead` as popularly stated. The same ranking decided a test recorded on the card [[dual-process-thinking]] (`contested`). A 2012 study reported more cooperation under time pressure. A preregistered report pooled 21 labs that reran it. The planned difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data, and the authors read the results as consistent with no causal effect. The effect came back only when people who missed the time limit were dropped, which the authors read as selection bias. The card's `contested` grade is for dual-process theory as a whole; the point it carries here is that the 21-lab test outranks the single published result. A failed replication does not always mean zero. A third preregistered ego depletion project with 12 labs found d = 0.10. A small dip after a tiring task fits fatigue or boredom. It does not show a resource that runs down. A narrower claim about a very small drop could be graded separately.
 
 Common wrong answer: "Eighty-three studies outweigh one study."
 
