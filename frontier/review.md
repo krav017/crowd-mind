@@ -15,8 +15,8 @@ This file is built only from the eight verified theme files ([[frontier-pandemic
 
 Three bins:
 
-- **Shown**: replicated, or large preregistered evidence, from independent teams. Where an item rests on one large study or one collaboration, it says so.
-- **Suspected**: one study, one lab or one evidence group, or indirect evidence.
+- **Shown**: replicated evidence, or large preregistered evidence, from at least two independent teams. A meta-analysis that pools many independent studies counts; where an item rests on one such synthesis, it says so.
+- **Suspected**: one study, one lab or one evidence group, including one large preregistered study or one collaboration, or indirect evidence.
 - **Unknown**: the library holds no test. Each Unknown names what was searched.
 
 A grade in parentheses after a card or ledger link is that file's current grade. A Shown item can sit under a `contested` card, because the item is narrower than the card.
@@ -42,22 +42,24 @@ A grade in parentheses after a card or ledger link is that file's current grade.
 **Unknown**
 
 - Whether isolation left a lasting mark. No pooled data after 2022, and no source measures social behaviour itself (searched: [[frontier-pandemic-collective-behaviour]], Unknown, and [[lasting-isolation-residue]]).
-- Whether announcements or the sight of others buying set off panic buying. No study sets announcement windows against shortage coverage on purchase data. See [[hypothesis-stockpiling-follows-announcements]].
-- Whether adherence decayed, and whether shared identity caused it. No note reports a causal test.
+- Whether announcements or the sight of others buying set off panic buying. No study in the library sets announcement windows against shortage coverage on purchase data. See [[hypothesis-stockpiling-follows-announcements]].
+- Whether adherence decayed with time, and whether shared identity caused adherence. No note reports a causal test of either.
 - Vaccination uptake as behaviour. The library holds intent only.
+
+Searched for the last three: the Unknown list of [[frontier-pandemic-collective-behaviour]], and a library search for uptake, fatigue and decay.
 
 ## 2. Algorithmic feeds
 
 **Shown**
 
 - **Ranking changes what people see.** Three teams at two companies agree. A newest-first Meta feed for 3 months cut time on the platform and raised political and untrustworthy content ([[guess-2023-feed-algorithms]]). In Twitter's experiment with nearly 2 million accounts, ranking gave the mainstream right more reach in six of seven countries ([[huszar-2022-algorithmic-amplification-politics]]). An outside audit found ranking pushed up hostile out-group posts that users did not prefer ([[milli-2025-engagement-divisive-content]]). All three concern exposure, not attitudes. Card: [[engagement-ranking]] (contested).
-- **Changing one person's Meta feed for weeks to months did not move polarization or beliefs.** A one-third cut in like-minded content for 23,377 users ([[nyhan-2023-like-minded-sources]]), six weeks of deactivation ([[allcott-2024-deactivation-2020-election]]), removing reshares ([[guess-2023-reshares]]) and a cut of about 70% in untrustworthy sources ([[bergeron-boutin-2026-untrustworthy-sources-meta]]) all left attitudes in place. One collaboration, one company, one election: one independent source, kept here because the studies are large and preregistered. Limits: emergency ranking changes in the window ([[bagchi-2024-algorithms-curb-misinformation]]) and classifiers outsiders cannot audit ([[freiling-2025-industry-control-reply]]). Ledger: [[algorithms-drive-polarization]] (contested).
 - **Most people are not sealed in; a small partisan minority is.** US browsing data show overlapping news diets ([[guess-2021-online-media-diets]], [[flaxman-2016-filter-bubbles]]); inside platforms, like-minded clusters dominate ([[cinelli-2021-echo-chamber-effect]], [[gonzalez-bailon-2023-ideological-segregation]]). Across 55 studies, trace data find chambers and self-reports do not ([[terren-2021-echo-chambers-systematic-review]]). Ledger: [[echo-chambers-enclose-most-users]] (contested).
-- **In two US panels of real YouTube users, 2016 to 2020, extremist viewing followed prior taste more than recommendations.** More than 300,000 people ([[hosseinmardi-2021-radical-content-youtube]]) and 1,181 tracked people ([[chen-2023-youtube-subscriptions]]). Audits with automated accounts point the other way and have no notes.
+- **In two US panels of real YouTube users, 2016 to 2020, extremist viewing followed prior taste more than recommendations.** More than 300,000 people ([[hosseinmardi-2021-radical-content-youtube]]) and 1,181 tracked people ([[chen-2023-youtube-subscriptions]]). The second panel covers only the period after the 2019 recommender change. Audits point the other way, and a review of 23 studies recorded in the second note found 14 that implicated the recommender, many of them using automated accounts. Neither the audits nor the review has a note.
 - **US politicians' posts about the other party are shared more than posts about their own.** Two independent teams ([[rathje-2021-outgroup-animosity]], [[yu-2024-partisanship-social-media]]). An association, limited to US elites. Ledger: [[us-elite-outparty-posts-draw-more-engagement]] (contested).
 
 **Suspected**
 
+- **Changing one person's Meta feed for weeks to months did not move polarization or beliefs.** A one-third cut in like-minded content for 23,377 users ([[nyhan-2023-like-minded-sources]]), six weeks of deactivation ([[allcott-2024-deactivation-2020-election]]), removing reshares ([[guess-2023-reshares]]) and a cut of about 70% in untrustworthy sources ([[bergeron-boutin-2026-untrustworthy-sources-meta]]) all left attitudes in place. The studies are large and preregistered, but they are one collaboration, one company and one election: one independent source, so the item sits here. Limits: emergency ranking changes in the window ([[bagchi-2024-algorithms-curb-misinformation]]) and classifiers outsiders cannot audit ([[freiling-2025-industry-control-reply]]). Ledger: [[algorithms-drive-polarization]] (contested).
 - **Reranking hostile content moves feelings a little.** One preregistered 10-day experiment with 1,256 X users: about 2 points on a 100-point scale, both directions ([[piccardi-2025-feed-reranking]]). No replication, no test of persistence.
 - **Leaving the platform lowers polarization.** Found in 2018 ([[allcott-2020-welfare-effects-social-media]]), not repeated in the larger 2020 study.
 - **Cross-cutting exposure helps or backfires, by content type.** News lowered hostility ([[levy-2021-social-media-news-polarization]]); following opposing elites hardened Republicans ([[bail-2018-opposing-views-polarization]]).
@@ -93,7 +95,7 @@ Coverage is thin. No theme file has a section on short-form video, and no Shown 
 - Whether short-form video shortens attention. No theme file tests it. The ledger frames it: [[short-form-video-shortens-attention]] (hypothesis) records correlations and short after-effects, and no test of a lasting causal effect. A related claim, [[shorter-attention-wave-half-life]] (hypothesis), rests on one team with data ending by 2018. Card: [[attention-economy]] (contested).
 - Whether a recommendation-only short-video feed polarizes. No note tests it (searched: [[frontier-feeds-and-polarization]], Unknown).
 - Exposure to false content and to troll or bot accounts on video platforms. Not measured (searched: [[frontier-misinformation-and-correction]] and [[frontier-generative-ai-and-synthetic-crowds]], Unknown).
-- Whether tic content views fell as the wave receded. See [[hypothesis-tic-wave-recedes-with-restrictions]], in review.
+- Whether tic content views fell as the wave receded. See [[hypothesis-tic-wave-recedes-with-restrictions]].
 
 ## 4. Meme-stock and crypto herding
 
@@ -101,20 +103,20 @@ Mechanisms and probabilities only. Nothing here is an instruction to buy or sell
 
 **Shown**
 
-- **Retail investors are not one crowd.** Three teams, three designs. A strategy on US retail order imbalance earned -14.8% a year in heavily retail-traded stocks and 6.6% in the rest ([[barber-2024-resolving-paradox]]). In Chinese account data, small accounts predicted returns with the wrong sign and large accounts with the right one ([[jones-2025-retail-trading-china]]). Broker outages showed Robinhood users and traditional clients moving market quality in opposite directions ([[eaton-2022-brokerage-outages]]). Card: [[retail-herding]] (contested).
+- **Retail investors are not one crowd.** Three teams, three designs. A strategy on US retail order imbalance earned -14.8% a year in heavily retail-traded stocks and 6.6% in the rest ([[barber-2024-resolving-paradox]]). In Chinese account data, small accounts predicted returns with the wrong sign and large accounts with the right one ([[jones-2025-retail-trading-china]]). Broker outages showed Robinhood users and traditional clients moving market quality in opposite directions ([[eaton-2022-brokerage-outages]]). Limits: no source gives the share of investors in each group, and the US order-imbalance measure is sensitive to period and trade-signing method ([[ardia-2025-revisiting-retail-order-imbalance]]). Card: [[retail-herding]] (contested).
 - **The GameStop buying halt of 28 January 2021 came from clearing collateral, not hedge fund orders.** Two staff inquiries, one partisan ([[sec-2021-gamestop-staff-report]], [[house-financial-services-2022-game-stopped]]). Cards: [[short-squeezes]] (contested), [[forced-selling]] (contested).
-- **Forum activity rose before the price did.** Two teams with no shared author found Reddit commitment and comments rising before the January 2021 surge ([[lucchini-2022-reddit-committed-minorities]], [[mancini-2022-gamestop-consensus]]). Timing in one episode; posts are not trades. Card: [[meme-stocks]] (contested).
 - **In the 2022 to 2023 runs, large holders moved first or drove the outflows.** Large institutional depositors drove the March 2023 bank runs ([[cipriani-2024-tracing-bank-runs]]). Big, expert holders reacted first in the Terra run of May 2022 ([[liu-2026-terra-luna-run]]). Large crypto holders sold after the 2022 shocks while small users bought ([[cornelli-2023-crypto-shocks-retail-losses]]).
 - **Funding structure set run risk in 2023.** Uninsured leverage marked the fragile banks ([[jiang-2024-bank-fragility-2023]]). Silicon Valley Bank had about 94% uninsured deposits and lost over $40 billion in one day ([[federal-reserve-2023-svb-review]]).
 
 **Suspected**
 
+- **Forum activity rose before the price did.** Two teams with no shared author found Reddit commitment and comments rising before the January 2021 surge ([[lucchini-2022-reddit-committed-minorities]], [[mancini-2022-gamestop-consensus]]). The library files both notes in one evidence group, linked through a third paper that shares authors with each, and both read the same forum in the same episode. Timing in one episode; posts are not trades. Card: [[meme-stocks]] (contested).
 - **Twitter amplified the 2023 runs.** One correlational study, mostly stock-price outcomes ([[cookson-2026-social-media-bank-run]]).
 - **Crowded app buys lose.** Each day's most-bought Robinhood stocks returned -4.7% abnormal over 20 days ([[barber-2022-attention-induced-trading]]); the pooled Robinhood portfolio did well on overlapping data ([[welch-2022-robinhood-crowd]]). Ledger: [[retail-attention-herds-predict-poor-returns]] (contested).
 - **Phones and game design raise risk-taking.** Direction agrees, cause does not ([[kalda-2021-smartphone-investing]], [[chapkovski-2025-gamified-risk-taking]]).
-- **Popularity selects against skill among finfluencers.** One working paper ([[kakhbod-2023-finfluencers]]); a peer-reviewed study with no source note yet finds a different skill split. Ledger: [[influencers-start-cascades]] (contested).
+- **Popularity selects against skill among finfluencers.** One working paper ([[kakhbod-2023-finfluencers]]); a peer-reviewed study of non-professional analysts finds a different skill split, without measuring followers ([[dim-2025-social-media-analysts-skill]]). Ledger: [[influencers-start-cascades]] (contested).
 - **Investors build echo chambers.** Selective following on StockTwits is shown; harm from exposure is not ([[cookson-2023-echo-chambers]]).
-- **Fame degraded the forum.** Wallstreetbets research posts predicted returns before the squeeze, not after ([[bradley-2024-wallstreetbets-research]]). Whether newcomers carry the loss: [[hypothesis-forum-fame-dilutes-signal]], in review.
+- **Fame degraded the forum.** Wallstreetbets research posts predicted returns before the squeeze, not after ([[bradley-2024-wallstreetbets-research]]). On StockTwits the post-squeeze loss of signal sat in users who joined after January 2020 ([[cookson-2024-social-signal]]). Whether a surge cohort carries the loss on other forums: [[hypothesis-forum-fame-dilutes-signal]].
 - **Crypto traders chase price.** The same eToro traders were contrarian in stocks and trend-following in crypto ([[kogan-2024-cryptos-different]]). Card: [[crypto-cycles]] (contested).
 - **A committed core caused the meme surge.** A model ([[pedersen-2022-game-on]]), seen in data only as timing.
 
@@ -123,7 +125,7 @@ Mechanisms and probabilities only. Nothing here is an instruction to buy or sell
 Searched: the Unknown list of [[frontier-retail-investors-and-social-finance]].
 
 - Who bought. No source links forum accounts to brokerage accounts.
-- Whether following an influencer causes a trade or a loss. No random assignment exists. See [[hypothesis-finfluencer-audience-ignores-accuracy]].
+- Whether following an influencer causes a trade or a loss. No random assignment exists in the library. See [[hypothesis-finfluencer-audience-ignores-accuracy]].
 - The path from a post to a withdrawal, and whether 2023 run speed came from mobile banking, social media or depositor concentration.
 - Whether on-chain chatter leads or follows large exits. See [[hypothesis-run-chatter-follows-large-exits]].
 - Meme-stock or bank-run episodes after March 2023, and machine-written finance content.
@@ -133,7 +135,7 @@ Searched: the Unknown list of [[frontier-retail-investors-and-social-finance]].
 **Shown**
 
 - **Per conversation, models move stated attitudes about as much as people do.** Pooling 7 head-to-head studies with 17,422 people gave g = 0.02, not significant, with high heterogeneity ([[holbling-2025-llm-persuasion-meta-analysis]]). Model and lay messages were equal in 4,829 people ([[bai-2025-llm-messages-policy]]) and across 121 older experiments ([[huang-2023-ai-persuasion-meta-analysis]]). The model sometimes wins, as against untrained debaters ([[salvi-2025-conversational-persuasiveness-gpt4]]). Every study makes the conversation happen, with paid participants. Ledger: [[llms-persuade-as-well-as-humans]] (contested). Card: [[ai-persuasion]] (contested).
-- **Models can push people toward false claims, not only true ones.** Four papers with overlapping teams agree; [[goldstein-2024-ai-generated-propaganda]] is fully independent. A model told to argue for a conspiracy raised belief ([[costello-2026-llm-bunking-conspiracies]], preprint). Deceptive persuasion lowered quiz accuracy ([[liu-2025-llm-incentivized-humans]], preprint). In a study of 76,977 people, the methods that raised persuasiveness also lowered the factual accuracy of the model's claims ([[hackenburg-2025-levers-political-persuasion]]). Limits: debunking produced more large changes, and an accuracy-only instruction cut the power to mislead.
+- **Models can push people toward false or propaganda claims, not only true ones.** Four papers agree; three have overlapping teams, and [[goldstein-2024-ai-generated-propaganda]], where model-written articles raised agreement with propaganda theses, is fully independent. A model told to argue for a conspiracy raised belief ([[costello-2026-llm-bunking-conspiracies]], preprint). Deceptive persuasion lowered quiz accuracy ([[liu-2025-llm-incentivized-humans]], preprint). In a study of 76,977 people, the methods that raised persuasiveness also lowered the factual accuracy of the model's claims ([[hackenburg-2025-levers-political-persuasion]]). Limits: debunking produced more large changes, and an accuracy-only instruction cut the power to mislead.
 
 **Suspected**
 
@@ -170,10 +172,12 @@ Searched: the Unknown list of [[frontier-generative-ai-and-synthetic-crowds]].
 
 **Unknown**
 
+Searched: the Unknown lists of [[frontier-generative-ai-and-synthetic-crowds]] and [[frontier-collective-intelligence-and-forecasting]], and a library search for deepfake, cloned voice, watermark and bot detection.
+
 - Whether fake accounts or AI voices change what people think the majority believes. No note tests it. The nearest experiment used human comments, not presented as fake, which shifted perceived consensus and, partly through it, readers' views ([[lewandowsky-2019-science-by-social-media]]). An AI-swarm forecast is not a measurement ([[schroeder-2026-ai-swarms]]). Card: [[synthetic-consensus]] (hypothesis). See [[hypothesis-synthetic-majority-perception]].
-- How a crowd estimate changes when some inputs are machine-written (searched: [[frontier-collective-intelligence-and-forecasting]], Unknown).
+- How a crowd estimate changes when some inputs are machine-written.
 - Detection accuracy of bot classifiers, human judges or watermarks; deepfakes and cloned voice. No note covers them.
-- Troll or bot exposure beyond Twitter and outside the United States.
+- Measured individual exposure to troll or bot accounts beyond Twitter and outside the United States. The library holds only a platform estimate of Facebook reach ([[mueller-2019-russian-interference-report]]).
 
 ## 7. Parasocial crowds
 
@@ -185,7 +189,7 @@ Coverage is thin. No theme file tests a one-sided bond, and no Shown item concer
 
 **Suspected**
 
-- **Single creators may have seeded the tic clusters.** The tic wave is shown (section 1); a bond is not. In the first US series, all six patients reported exposure to one specific personality ([[hull-2021-tics-tiktok]]). The German report traces its outbreak to one popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). One figure per cluster fits a bond better than general exposure to tic content. No record measured a bond in any patient; the [[tiktok-tics-2021]] case calls this trace inferred. Card: [[parasocial-bonds]] (contested).
+- **Single creators may have seeded the tic clusters.** The tic wave is shown (section 1); a bond is not. In the first US series, all six patients reported exposure to one specific personality ([[hull-2021-tics-tiktok]]). The German report traces its outbreak to one popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). The [[tiktok-tics-2021]] case reads one figure per cluster as fitting a bond better than general exposure to tic content. None of the ten records the case read measured a bond in any patient, and the case calls this trace inferred. Card: [[parasocial-bonds]] (contested).
 - **Companion chatbots relieve loneliness briefly; heavier use goes with worse outcomes.** One paper and a four-week preprint trial with 981 people ([[de-freitas-2025-ai-companions-loneliness]], [[fang-2025-chatbot-psychosocial-rct]]). Card: [[companion-bots]] (contested).
 
 **Unknown**
@@ -197,14 +201,15 @@ Coverage is thin. No theme file tests a one-sided bond, and no Shown item concer
 
 ## 8. Trust migration, from institutions to in-groups
 
-Coverage is thin. The theme files hold one level and one trend, both about scientists.
+Coverage is thin. The theme files hold one level and one trend, both about scientists, and no Shown item concerns trust migration.
 
 **Shown**
 
-- **Most people in most countries trust scientists.** One large preregistered survey: 71,922 respondents in 68 countries ([[cologna-2025-trust-scientists-68-countries]]). It is a single cross-section: a level, not a trend.
+- None.
 
 **Suspected**
 
+- **Most people in most countries trust scientists.** One large preregistered survey: 71,922 respondents in 68 countries ([[cologna-2025-trust-scientists-68-countries]]). It is one study and a single cross-section: a level, not a trend.
 - **Trust in scientists fell in the United States.** 73% confident in a survey of 8,842 adults, 14 points below early in the pandemic ([[kennedy-2023-trust-scientists-decline]]). One country; the early-2020 reference may be a crisis peak. Card: [[source-credibility]] (contested).
 
 **Unknown**
@@ -216,7 +221,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 **Shown**
 
-- **In very dense crowds, groups of hundreds move together with no emergency.** Three labs on video: Mina 2006 ([[helbing-2007-crowd-disasters]]), Duisburg ([[ma-2013-crowd-quakes]]), and a festival crowd of more than 5,000, with the motion found in Duisburg at 8 plus or minus 1 people per square metre ([[gu-2025-collective-oscillations]]). Ledger: [[dense-crowds-move-collectively-without-intent]] (solid).
+- **In very dense crowds, groups of hundreds move together with no emergency.** Three labs on video: Mina 2006 ([[helbing-2007-crowd-disasters]]), Duisburg ([[ma-2013-crowd-quakes]]), and a festival crowd of more than 5,000, with the motion found in Duisburg at 8 plus or minus 1 people per square metre ([[gu-2025-collective-oscillations]]). Limit: the measurement without any emergency is one team at one festival. Ledger: [[dense-crowds-move-collectively-without-intent]] (solid).
 - **In recent disasters, warnings came before deaths and control came late.** Seoul 2022: police calls reported crushing risk from 18:34 to 22:11 ([[liang-2024-seoul-crowd-crush]]). Houston 2021: a mass casualty event by 21:38, show until about 22:10 ([[house-oversight-2021-astroworld-letter]]). A documented pattern, not a tested cause.
 - **Survivors mostly describe helping, not mass panic.** Three independent teams using witness accounts ([[sieben-2023-love-parade-eyewitnesses]], [[dezecache-2021-mass-shooting]], [[barr-2023-bethnal-green]], [[bartolucci-2021-costa-concordia]]). Card: [[panic-myth]] (contested).
 - **Crowd accidents are now counted.** Four press-based databases from separate teams; in some, deaths cluster at religious gatherings and in poorer countries, and part of any rise is better reporting ([[hsieh-2009-human-stampedes-epidemiology]], [[vanumu-2020-human-stampedes-overview]], [[yang-2024-crowd-disaster-database]], [[feliciani-2023-crowd-accident-trends]]).
@@ -235,7 +240,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 **Suspected**: seeing others before the first answer hurts the aggregate ([[frey-2021-sequential-wisdom]], [[da-2020-harnessing-wisdom-crowds]]; ledger [[crowd-wisdom-needs-independence]] (contested)); exchange improves means and worsens votes ([[becker-2021-crowd-classification]]); expert teams did not beat simple benchmarks on societal trends ([[grossmann-2023-societal-change-forecasts]]); same-party talk polarizes, mixed or structured talk does not ([[hobolt-2023-partisan-echo-chambers]], [[fishkin-2021-america-one-room]]; ledger [[unstructured-like-minded-talk-polarizes]] (contested)); short training helps, disputed on reanalysis ([[hauenstein-2024-teams-training]]; ledger [[forecasting-skill-is-real-and-trainable]] (contested)).
 
-**Unknown** (searched: [[frontier-collective-intelligence-and-forecasting]], Unknown): prediction markets after 2020; whether pooling language models gains what pooling people gains, with mixed notes ([[schoenegger-2024-silicon-crowd]], [[karger-2025-forecastbench]], [[kim-2025-correlated-llm-errors]], [[douven-2026-llm-crowds]]); human-AI hybrid crowds; horizons beyond about one year.
+**Unknown** (searched: [[frontier-collective-intelligence-and-forecasting]], Unknown): prediction markets after 2020; whether pooling language models gains what pooling people gains, with mixed notes ([[schoenegger-2024-silicon-crowd]], [[karger-2025-forecastbench]], [[kim-2025-correlated-llm-errors]], [[douven-2026-llm-crowds]]); human-AI hybrid crowds beyond one note in which a plain average of human and model forecasts beat two models' own forecasts ([[schoenegger-2024-silicon-crowd]]); horizons beyond about one year.
 
 ## 11. Movements and mobilization (brief)
 
@@ -249,7 +254,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 **Suspected**: forceful, undifferentiated policing escalates ([[nyc-doi-2020-nypd-floyd-protests]]; ledger [[indiscriminate-policing-escalates-crowd-conflict]] (contested)); the nonviolent advantage is smaller than first reported ([[anisin-2020-debunking-nonviolent-myths]]; ledger [[nonviolent-campaigns-succeed-more-often]] (contested)); Hong Kong 2019 ran without a single leading actor online ([[urman-2021-telegram-hong-kong]]); protest moves the already sympathetic ([[reny-2021-floyd-protests-opinion]]).
 
-**Unknown** (searched: [[frontier-movements-and-mobilization]], Unknown): acts rather than intentions in radicalization; which online channel does the work ([[hypothesis-protest-news-not-calls]]); whether police force raised next-week turnout ([[hypothesis-police-force-next-week-turnout]]); what the 2020 protests changed in policy; the tipping share for a real, identity-loaded norm ([[hypothesis-identity-tags-block-tipping]]).
+**Unknown** (searched: [[frontier-movements-and-mobilization]], Unknown, Suspected and Open hypotheses): acts rather than intentions in radicalization; which online channel does the work ([[hypothesis-protest-news-not-calls]]); whether police force raised next-week turnout ([[hypothesis-police-force-next-week-turnout]]); what the 2020 protests changed in policy; the tipping share for a real, identity-loaded norm ([[hypothesis-identity-tags-block-tipping]]).
 
 ## 12. Misinformation and correction (brief)
 
@@ -258,18 +263,17 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 - **Volume is concentrated in a minority of users.** Three US teams: 1% of matched voters received 80% of exposures on Twitter in 2016 ([[grinberg-2019-fake-news-twitter]]); 23% of Facebook users carried 80% of exposure in 2020 ([[bergeron-boutin-2026-untrustworthy-sources-meta]]); 0.25% of posters originated 73 to 78% of retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]]). Ledger: [[untrustworthy-source-volume-is-concentrated]] (solid); the broader wording is [[fake-news-exposure-is-concentrated]] (contested).
 - **Average exposure is low.** Fake news was 0.15% of the US daily media diet ([[allen-2020-fake-news-ecosystem]]); untrustworthy outlets took 2.3% of web traffic in four countries, 2017 to 2021 ([[altay-2022-quantifying-infodemic]]).
 - **Contact is still common.** In a replication with 1,151 US adults, 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016 ([[moore-2023-untrustworthy-websites-2020]]).
-- **Cutting feed exposure did not move beliefs.** See section 2.
-- **Readers tell true from false and err toward doubt.** True news rated more accurate than false, d = 1.12, across 194,438 people ([[pfander-2025-news-judgements-meta]]). All false items were already fact-checked.
-- **Corrections work, and backfire is not the rule** ([[chan-2017-debunking-meta]], [[walter-2019-continued-influence-meta]]). Ledger: [[backfire-effect]] (dead). Card: [[debunking]] (solid).
-- **Prebunking works at once and fades** ([[roozenbeek-2022-inoculation-videos]], [[lu-2023-inoculation-meta]], [[banas-2010-inoculation-meta]]). Ledger: [[prebunking-durability]] (contested).
+- **Readers tell true from false and err toward doubt.** One preregistered synthesis of 67 experimental articles: true news rated more accurate than false, d = 1.12, across 194,438 people ([[pfander-2025-news-judgements-meta]]). All false items were already fact-checked, and ratings came from surveys, not feeds.
+- **Corrections work, and backfire is not the rule.** Two independent meta-analyses, both pre-2020, agree that corrections help and a residue remains; they disagree on its size ([[chan-2017-debunking-meta]], [[walter-2019-continued-influence-meta]]). Most pooled studies are lab tasks with belief measured minutes after the correction. Ledger: [[backfire-effect]] (dead). Card: [[debunking]] (solid).
+- **Prebunking works at once and fades** ([[roozenbeek-2022-inoculation-videos]], [[lu-2023-inoculation-meta]], [[banas-2010-inoculation-meta]]). The video outcome is recognising a manipulation technique, not belief in real false stories; the meta-analysis numbers are provisional after a critique; the decay evidence comes from the older literature on attitudes. Ledger: [[prebunking-durability]] (contested).
 
-**Suspected**: false news travels farther ([[vosoughi-2018-true-false-news]], against [[juul-2021-cascade-size-matching]]; ledger [[false-news-spreads-faster-than-true]] (contested)); removing superspreaders cuts circulation ([[mccabe-2024-deplatforming-january-6]]); vaccine misinformation lowers stated intent by 6.2 to 6.4 percentage points ([[loomba-2021-vaccine-misinformation-intent]]); the "infodemic" was overstated, an argument without new data ([[simon-2021-autopsy-of-a-metaphor]]).
+**Suspected**: cutting feed exposure did not move beliefs, in one collaboration on one platform (see section 2); false news travels farther ([[vosoughi-2018-true-false-news]], against [[juul-2021-cascade-size-matching]]; ledger [[false-news-spreads-faster-than-true]] (contested)); removing superspreaders cuts circulation ([[mccabe-2024-deplatforming-january-6]]); vaccine misinformation lowered stated intent by 6.2 to 6.4 percentage points among people who would definitely accept a vaccine, relative to factual information ([[loomba-2021-vaccine-misinformation-intent]]); the "infodemic" was overstated, an argument without new data ([[simon-2021-autopsy-of-a-metaphor]]).
 
-**Unknown** (searched: [[frontier-misinformation-and-correction]], Unknown): accuracy prompts; the effect of a displayed community note; whether removed supply is replaced ([[hypothesis-superspreader-supply-substitution]]); exposure on closed messaging apps and outside the US and Western Europe; discernment for claims not yet checked ([[hypothesis-fresh-falsehood-discernment-gap]]); whether the false-news reach gap comes from which posts get checked ([[hypothesis-fact-check-selection-spread-gap]]).
+**Unknown** (searched: [[frontier-misinformation-and-correction]], Unknown and Open hypotheses): accuracy prompts; the effect of a displayed community note; whether removed supply is replaced ([[hypothesis-superspreader-supply-substitution]]); exposure on closed messaging apps and outside the US and Western Europe; discernment for claims not yet checked ([[hypothesis-fresh-falsehood-discernment-gap]]); whether the false-news reach gap comes from which posts get checked ([[hypothesis-fact-check-selection-spread-gap]]).
 
 ## Hypothesis table
 
-Every open hypothesis file in `frontier/`. "In review" means the file is still a draft awaiting the skeptic.
+Every open hypothesis file in `frontier/`. Status is the file's review status on 2026-12-13; all 24 are verified.
 
 | hypothesis | one line | decisive test | status |
 |---|---|---|---|
@@ -279,7 +283,7 @@ Every open hypothesis file in `frontier/`. "In review" means the file is still a
 | [[hypothesis-exchange-helps-mean-hurts-vote]] | Exchange lowers mean error but raises wrong votes where the first majority is wrong | Outside-lab replication of the Becker design with preset thresholds | verified |
 | [[hypothesis-fact-check-selection-spread-gap]] | Among randomly drawn posts, false ones get no more reshares at equal follower counts | Blind accuracy labels on about 5,000 random posts, against checked samples | verified |
 | [[hypothesis-finfluencer-audience-ignores-accuracy]] | Follower growth tracks bullish tone, not past accuracy | Panel of 2,000 or more stock-call accounts on a new platform | verified |
-| [[hypothesis-forum-fame-dilutes-signal]] | After a membership surge, newcomer posts lose signal; veteran posts keep it | Event study of 8 or more forums that doubled within 30 days | in review |
+| [[hypothesis-forum-fame-dilutes-signal]] | On forums other than StockTwits, posts by the surge cohort lose signal, established authors keep at least half, and the gap exceeds that on forums with no surge | Event study of 8 or more forums that doubled within 30 days, with matched no-surge forums as controls | verified |
 | [[hypothesis-fresh-falsehood-discernment-gap]] | Discernment on claims under 72 hours old is under half that on checked claims | Rolling within-person survey; truth fixed by coders at 60 days | verified |
 | [[hypothesis-hostile-content-dose]] | Cutting hostile out-party posts for 3 months lowers hostility more than a time-ordered feed | Three-arm browser-extension experiment, 12 weeks plus follow-up | verified |
 | [[hypothesis-hostility-edge-from-ranking]] | The engagement edge of out-party attacks falls by more than half under a time-ordered feed | Users randomized to time-ordered or ranked feeds for 8 weeks | verified |
@@ -292,16 +296,16 @@ Every open hypothesis file in `frontier/`. "In review" means the file is still a
 | [[hypothesis-run-chatter-follows-large-exits]] | In on-chain runs, large-wallet outflows start before the social-media spike | Hourly lead-lag study of 15 or more de-peg or freeze events | verified |
 | [[hypothesis-science-trust-fall-is-partisan]] | Trust in scientists fell over 5 points where pandemic measures split parties, 3 or less where not | Matched surveys before 2020 and in 2025 to 2027, 25 or more countries | verified |
 | [[hypothesis-staff-guidance-cuts-delay]] | Staff on the floor start people moving sooner than the same script over a speaker | Cluster-randomized drills: alarm, recorded announcement, staff | verified |
-| [[hypothesis-stockpiling-follows-announcements]] | Two thirds of 2020 excess buying fell in the 10 days after announcements; shelf coverage added little | Event study on scanner data, 100 or more regions, travel restrictions as placebo | in review |
+| [[hypothesis-stockpiling-follows-announcements]] | Two thirds of 2020 excess buying of storable goods fell in the 10 days after announcements; shelf coverage added little | Event study on scanner data, 100 or more regions, travel restrictions as placebo | verified |
 | [[hypothesis-superspreader-supply-substitution]] | Heavy consumers replace half or more of hidden low-credibility exposure within 8 weeks | Extension hides top accounts for 8 weeks, with a random-account arm | verified |
 | [[hypothesis-synthetic-majority-perception]] | Undisclosed AI personas at 25% raise the perceived majority 10 points, private views under half that | Consented, debriefed experiment in 120 closed forums | verified |
-| [[hypothesis-tic-wave-recedes-with-restrictions]] | Tics in English girls aged 12 to 18 peaked within a year after July 2021 and halved by 2024 while video views held | Interrupted time series in the primary-care database, young boys as control | in review |
+| [[hypothesis-tic-wave-recedes-with-restrictions]] | Tics in English girls aged 12 to 18 peaked within a year after July 2021 and halved by 2024 while video views held | Interrupted time series in the primary-care database, young boys as control | verified |
 | [[hypothesis-warning-to-stop-interval]] | Minutes from first distress signal to stopped inflow predict deaths better than attendance | Blind case-control coding of 20 fatal incidents and 20 near misses | verified |
 
 ## What changed in the map
 
 1. **In dense crowds, physics comes before psychology.** Dense crowds move as one with no intent or emergency ([[dense-crowds-move-collectively-without-intent]], solid). That crushes come from density rather than panic is less settled ([[crowd-crushes-come-from-density-not-panic]], contested). No post-2020 source read supports a group mind ([[le-bon-group-mind]], dead).
-2. **Feeds change exposure far more than attitudes.** Ranking moves what people see; feed changes for single users over weeks to months did not move polarization. The question is now which content, at what dose, for how long ([[algorithms-drive-polarization]], contested; [[echo-chambers-enclose-most-users]], contested).
+2. **Feeds change exposure far more than attitudes.** Ranking moves what people see; in one large collaboration on Meta, feed changes for single users over weeks to months did not move polarization. The question is now which content, at what dose, for how long ([[algorithms-drive-polarization]], contested; [[echo-chambers-enclose-most-users]], contested).
 3. **Misinformation is a narrow supply to a narrow heavy audience, read by a sceptical majority.** ([[untrustworthy-source-volume-is-concentrated]], solid.) Correction does not usually backfire ([[backfire-effect]], dead); the live problem is fading ([[prebunking-durability]], contested).
 4. **Cheap persuasion is still small persuasion.** Models persuade about as well as people per conversation ([[llms-persuade-as-well-as-humans]], contested), and the best direct tests of a troll operation are nulls ([[troll-farms-shift-opinion]], contested). Effect in use is power per conversation times how often such conversations occur ([[mass-persuasion-is-easy]], dead).
 5. **"Retail" is not one herd, and the fastest runs were not retail.** Small and large investors trade with opposite signs; large holders drove the 2022 and 2023 runs, and in Terra the big, expert holders moved first ([[retail-attention-herds-predict-poor-returns]], contested).

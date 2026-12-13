@@ -6,9 +6,10 @@ domain: movements
 event_date: 1989
 mechanisms: [preference-falsification, informational-cascades, threshold-models, critical-mass, clustering-and-weak-ties, political-opportunity]
 sources: [bundestag-1994-enquete-sed-diktatur, lohmann-1994-informational-cascades, kuran-1991-now-out-of-never, opp-1993-dissident-groups-networks, pfaff-2003-exit-voice-dynamics, crabtree-2015-west-german-television]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -18,6 +19,7 @@ review:
     - "All six mechanism cards exist, are verified and are graded contested; the case labels each so. Two are reported against the evidence where it cuts that way: the survey's repression result against preference-falsification, and the punished September march against political-opportunity step 6."
     - "Rivals are real and fairly stated. The popular television account is tested against Crabtree et al. with the limits of a null. The official dissident account is tested against the survey. External causes are named and marked as unsourced."
     - "No single-Monday turnout, including 9 October, is given. Hindsight is marked: thresholds inferred, models fitted afterwards. No private individual is named. No text tracks a source. All six sources are verified: true and passed review."
+    - "2026-12-13 converted to case procedure 2 by analyst: re-downloaded the Bundestag PDF (Drucksache 12/7820) and read pp. 91 and 207-210 in German; PDF page numbers match the printed ones (the table of contents puts section VI.b.4 at p. 207, where it starts). Re-fetched the OpenAlex abstracts of Lohmann, Kuran, Opp and Gern, Pfaff and Kim, and Crabtree and colleagues; none retracted. Every Timeline bullet and Who-moved-first claim now carries a page or abstract locator. Added from the report: over eighty arrests in Leipzig in January 1989 and over one thousand at the 40th-anniversary demonstrations (p. 91); the regime's tactic of separating emigration applicants from groups, the May 1989 election-count monitoring and the party's public backing of the Tiananmen massacre read as a warning (p. 207); the August 1989 flight wave, the Hungarian border opening on 11 September 1989 and the first public appearance of four new groups (p. 208); the contact group of 4 October and the inquiry's reason why force was not used (p. 209); the fall of the Wall on 9 November 1989 (p. 210). Who moved first split into four located claims. Crabtree narrowed to the abstract's wording (probability of protest events, not onset). External-causes rival now sourced to the inquiry. Two absence claims narrowed with searched lists. Added Strongest counter-account: the inquiry's own causal reading (refugee policy of allied states, the Hungarian border, regime paralysis), with Pfaff and Kim as the scholarly rival; lesson 5 added."
   fixes:
     - "Timeline: '42 mass demonstrations' was placed after autumn 1989 as a continuation. The abstract counts 42 over 1989-91 as a whole; reworded."
     - "Pfaff: the case stated as fact that emigration signalled weakness and that heavy exit removes ties. Neither is in the abstract. Both are now marked as inference, in the mechanisms and in lesson 4. The source note was corrected the same way."
@@ -26,54 +28,85 @@ review:
 ---
 ## Timeline
 
-The thing to explain: a small weekly march in one East German city grew within about a year to hundreds of thousands, under a regime that punished marchers. The chronology comes from one parliamentary inquiry ([[bundestag-1994-enquete-sed-diktatur]]).
+The thing to explain: a small weekly march in one East German city grew within about a year to hundreds of thousands, under a regime that punished marchers. Most dates come from one parliamentary inquiry, the Bundestag report of 1994; its pp. 91 and 207-210 were read in German. Its PDF page numbers match the printed page numbers. The other five sources were read as abstracts.
 
-- Autumn 1988. Marches begin after Monday peace prayers in the Nikolaikirche in Leipzig. A circle around a local pastor prepares the prayers. The marches are occasional and small.
-- 1988-89. Western reporters accredited in East Germany cover them.
-- 1989-90. An emigration wave runs alongside the protests ([[pfaff-2003-exit-voice-dynamics]]). Its dates and size are not in the library.
-- September 1989. After a march following the prayer, many people are arrested. Eleven receive prison terms of up to six months. Over one hundred are fined.
-- Autumn 1989. Hundreds of thousands join, despite fear of a crackdown on the Chinese model.
-- 1989-91. One study counts 42 mass Monday demonstrations in Leipzig, in five cycles, over these years. Turnout later dwindles; the study reads this as the marches losing their informational role ([[lohmann-1994-informational-cascades]]).
+- Autumn 1988. Marches begin after Monday peace prayers in the Nikolaikirche in Leipzig. A circle around a local pastor prepares the prayers. At first the marches are occasional and small ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- 1988-89. Western journalists accredited in East Germany report on the marches, so they are also seen in West Germany ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- January 1989. Per the inquiry, police in Leipzig arrest more than eighty people at a demonstration on the 70th anniversary of Rosa Luxemburg's murder ([[bundestag-1994-enquete-sed-diktatur]], p. 91).
+- Late 1980s, undated in the passage. Per the inquiry, the regime turns to social pressure rather than mass arrests, and in Leipzig uses it to keep people who had applied to emigrate apart from the opposition groups ([[bundestag-1994-enquete-sed-diktatur]], p. 207).
+- 7 May 1989. Local elections. Opposition groups in several cities watch the vote count and compare it with the official result. Per the inquiry, this is the first time electoral fraud is documented, not only alleged ([[bundestag-1994-enquete-sed-diktatur]], p. 207).
+- June 1989. The ruling party openly backs the Tiananmen massacre, including through a Volkskammer declaration of 8 June, per the inquiry. The report reads this as a deliberate warning that the population understood as one ([[bundestag-1994-enquete-sed-diktatur]], p. 207).
+- August 1989. A wave of flight targets the West German permanent mission in East Germany and the West German embassies in Budapest, Prague and Warsaw, per the inquiry ([[bundestag-1994-enquete-sed-diktatur]], p. 208). One study relates emigration to protest across counties for 1989-90 ([[pfaff-2003-exit-voice-dynamics]], abstract).
+- 11 September 1989. Hungary opens its border with Austria. Per the inquiry, it had suspended its travel agreement with East Germany after talks in Bonn on 25 August 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 208).
+- August and September 1989. Four new opposition groups appear in public for the first time. The inquiry says the founding call of one of them, New Forum, gathered about two hundred thousand signatures ([[bundestag-1994-enquete-sed-diktatur]], p. 208).
+- September 1989. After a march following the peace prayer in Leipzig, many people are arrested. The inquiry gives eleven prison terms of up to six months and more than one hundred fines ([[bundestag-1994-enquete-sed-diktatur]], p. 91).
+- 7 October 1989, the state's 40th anniversary. Per the inquiry, police act brutally at the anniversary demonstrations and arrest more than one thousand people; the passage does not say in which cities ([[bundestag-1994-enquete-sed-diktatur]], p. 91; [[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- Autumn 1989. Per the inquiry, hundreds of thousands join the Monday demonstrations despite a well-founded fear of a crackdown on the Chinese model ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- 9 November 1989. The Berlin Wall falls. The inquiry calls the process irreversible from this date. In the November marches the chant shifts from "We are the people" to "We are one people" ([[bundestag-1994-enquete-sed-diktatur]], p. 210).
+- 1989-91. Lohmann counts 42 mass Monday demonstrations in Leipzig, in five cycles, over these years. Per her abstract, turnout later died away slowly as the marches lost their informational role ([[lohmann-1994-informational-cascades]], abstract).
 
-Not established in the library: turnout for any single Monday, including 9 October 1989; security-force numbers; why force was not used; any appeal by local figures; and the dates of the leadership change and the border opening.
+Not in the pages and abstracts read: turnout for any single Monday, including 9 October 1989; the size of the security forces in Leipzig; the date on which the leadership was changed (searched: [[bundestag-1994-enquete-sed-diktatur]], pp. 91 and 207-210; [[lohmann-1994-informational-cascades]], abstract; [[opp-1993-dissident-groups-networks]], abstract; [[pfaff-2003-exit-voice-dynamics]], abstract; [[crabtree-2015-west-german-television]], abstract; [[kuran-1991-now-out-of-never]], abstract).
 
 ## Who moved first
 
-The church circle moved first. The prayers it prepared in the church gave the marches a fixed place and day; that this is why it could move is an inference. Most opposition groups kept a basic loyalty to the state until autumn 1989, and open challengers of the party's monopoly were few. A survey of Leipzig residents reports that opposition groups did not lead the mass phase and that their members had weak incentives to march ([[opp-1993-dissident-groups-networks]]). So the first movers set the time and place. They did not direct what followed.
+- **The church circle set the time and place.** The Monday marches followed peace prayers that a circle around a local pastor prepared in the Nikolaikirche, from autumn 1988 ([[bundestag-1994-enquete-sed-diktatur]], p. 209). That this fixed day and place is why the march could recur is an inference.
+- **Organised opposition went public later and stayed small.** The inquiry says few people openly challenged the party's monopoly at that time, and most groups kept a basic loyalty to the state until autumn 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 209). Four new groups first appeared in public in August and September 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 208). The opposition's joint contact group first met on 4 October 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- **Exit came before the mass marches.** By the inquiry's dates, the flight wave of August 1989 and the Hungarian border opening of 11 September 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 208) came before the hundreds of thousands of autumn 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- **The groups did not lead the mass phase.** A survey of Leipzig residents reports that opposition groups could not shape the population's incentives, and that their own members had weak incentives to march ([[opp-1993-dissident-groups-networks]], abstract).
+
+So the first movers set the time and place. They did not direct what followed.
 
 ## Mechanisms that fired
 
-**[[preference-falsification]]** (`contested`). The card says costly dissent hides private views, so a regime looks stable until a few defections trigger a fast reversal. The cost was real: prison terms and fines in September 1989. The 1989 revolutions surprised dissidents too ([[kuran-1991-now-out-of-never]]). If it operated, fear of repression should hold people back until others march. The Leipzig survey found that expected repression made no difference to participation. That conflicts with the fear version. The survey was taken a year later, after the outcome, so the conflict is unresolved.
+**[[preference-falsification]]** (`contested`). The card says costly dissent hides private views, so a regime looks stable until a few defections trigger a fast reversal. The cost was real and public: the party backed the Tiananmen massacre in June 1989, and the inquiry says people read this as a warning ([[bundestag-1994-enquete-sed-diktatur]], p. 207). Prison terms and fines followed in September 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 91). The 1989 revolutions surprised dissidents too ([[kuran-1991-now-out-of-never]], abstract). If the card operated, fear of repression should hold people back until others march. The Leipzig survey found that expected repression made no difference to participation ([[opp-1993-dissident-groups-networks]], abstract). That conflicts with the fear version. Per its abstract, the survey was taken in autumn 1990, after the outcome, so the conflict is unresolved.
 
-**[[informational-cascades]]** (`contested`). Lohmann reads each march as public information about how bad the regime was. Turnout showed what many privately knew. If it operated, turnout should fall once nothing new is revealed. It did fall. This is the author's own reading of one turnout series, fitted after the fact, not an independent test. The card's condition of sequential choice with visible actions fits a weekly march.
+**[[informational-cascades]]** (`contested`). Lohmann reads each march as public information about how bad the regime was ([[lohmann-1994-informational-cascades]], abstract). Turnout showed what many privately knew. If the card operated, turnout should fall once nothing new is revealed. It did fall. This is the author's own reading of one turnout series, fitted after the fact, not an independent test. The card's condition of sequential choice with visible actions fits a weekly march. The documented election fraud of May 1989 is one piece of hidden information that became public before the mass marches ([[bundestag-1994-enquete-sed-diktatur]], p. 207).
 
-**[[threshold-models]]** (`contested`). The act was binary and visible, and it repeated weekly, so each Monday's size was the input to the next. Growth from few people to hundreds of thousands fits a threshold chain. No threshold was measured beforehand. The card's diagnostic 4 marks this as inference.
+**[[threshold-models]]** (`contested`). The act was binary and visible, and it repeated weekly, so each Monday's size was the input to the next. Growth from a few people to hundreds of thousands, as the inquiry describes it ([[bundestag-1994-enquete-sed-diktatur]], p. 209), fits a threshold chain. No threshold was measured beforehand. The card's diagnostic 4 marks this as inference.
 
-**[[critical-mass]]** (`contested`). A small core paid the start-up cost for about a year at low turnout. The card says a core must pass a critical size before wider circles join. The size is unknown here, and the card warns that results do not carry over cleanly to contests where the other side can use force.
+**[[critical-mass]]** (`contested`). A small core paid the start-up cost for about a year at low turnout ([[bundestag-1994-enquete-sed-diktatur]], p. 209). The card says a core must pass a critical size before wider circles join. The size is unknown here, and the card warns that results do not carry over cleanly to contests where the other side can use force.
 
-**[[clustering-and-weak-ties]]** (`contested`). The survey places incentives to march inside networks of friends, the main setting for mobilization. Friend networks, not organizations, carried the incentives. The survey is self-report, so it does not show whether weak or strong ties did the work. County data add a limit: protest rises with emigration up to a point and falls beyond it, an inverted U ([[pfaff-2003-exit-voice-dynamics]]). That heavy exit removes the ties protest needs is one reading; the abstract does not state it.
+**[[clustering-and-weak-ties]]** (`contested`). The survey places incentives to march inside networks of friends, the main setting for mobilization ([[opp-1993-dissident-groups-networks]], abstract). Friend networks, not organizations, carried the incentives. The survey is self-report, so it does not show whether weak or strong ties did the work. The regime itself targeted ties: per the inquiry, it tried to keep emigration applicants apart from opposition groups in Leipzig ([[bundestag-1994-enquete-sed-diktatur]], p. 207). County data add a limit: protest rises with emigration up to a point and falls beyond it, an inverted U ([[pfaff-2003-exit-voice-dynamics]], abstract). That heavy exit removes the ties protest needs is one reading; the abstract does not state it.
 
-**[[political-opportunity]]** (`contested`). The card says signals of regime weakness raise protest. County protest rose with emigration up to a point ([[pfaff-2003-exit-voice-dynamics]]), which fits exit acting as such a signal. The abstract does not say that it did, so this link is inference. The card also says unpunished protest lowers perceived cost. Here the September march was punished and turnout still grew, so that step is not supported.
+**[[political-opportunity]]** (`contested`). The card says signals of regime weakness raise protest. The inquiry calls the mass flight a clear signal, to the whole world, of how deep the state crisis was ([[bundestag-1994-enquete-sed-diktatur]], p. 208). County protest rose with emigration up to a point ([[pfaff-2003-exit-voice-dynamics]], abstract), which fits exit acting as such a signal; the abstract does not say that it did. The card also says unpunished protest lowers perceived cost. Here the September march was punished ([[bundestag-1994-enquete-sed-diktatur]], p. 91) and turnout still grew, so that step is not supported.
+
+## Strongest counter-account
+
+The official account is the Bundestag inquiry. It is this case's main source for dates, so here it is used for its reading of causes.
+
+Where it disagrees with this case:
+- **The trigger was outside Leipzig.** The inquiry says the collapse began when the allied states stopped sending refugees back, so the regime lost its main threat ([[bundestag-1994-enquete-sed-diktatur]], p. 91). It credits Hungary's decision and the border opening of 11 September 1989, and quotes an expert paper saying the embassy flights helped set the timetable for the end of the state ([[bundestag-1994-enquete-sed-diktatur]], p. 208). This case puts the weight on mechanisms inside the crowd: cascades, thresholds, friend networks.
+- **Force was withheld because the regime was paralysed.** The inquiry says the feared Chinese-style crackdown did not come less because the security apparatus saw reason and more because the party leadership was stunned and losing power ([[bundestag-1994-enquete-sed-diktatur]], p. 209). A cascade reading implies that the size of the crowd raised the cost of force. The inquiry does not give crowd size as the reason.
+- **The marches belong to the opposition's story.** The inquiry presents the Monday marches as the most visible form of opposition in this phase ([[bundestag-1994-enquete-sed-diktatur]], p. 209). This case, following the survey ([[opp-1993-dissident-groups-networks]], abstract), says the groups did not lead the mass phase.
+
+Where it agrees:
+- A small, regular church ritual from autumn 1988 came first ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- People marched despite real fear of force ([[bundestag-1994-enquete-sed-diktatur]], p. 207; [[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- Open challengers were few and most groups stayed loyal until autumn 1989 ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- The course and pace of events could not be foreseen ([[bundestag-1994-enquete-sed-diktatur]], p. 209), and many effects cannot yet be judged clearly ([[bundestag-1994-enquete-sed-diktatur]], p. 207). This matches Kuran's surprise argument.
+
+The strongest scholarly rival is the exit account of Pfaff and Kim. It makes emigration a cause of protest, with an inverted U across counties ([[pfaff-2003-exit-voice-dynamics]], abstract), and so sits closer to the inquiry than to a purely informational reading.
 
 ## Rival explanations
 
-1. **Independent people responding to the same signal.** Residents each saw the exit wave and the regime's weakness and went to a known place at a known hour. The survey's "spontaneous coordination" finding supports this: a fixed weekly time and place did the coordinating, with no leader. A turnout series cannot separate this from influence. Verdict: alive and strong.
-2. **Selection, not influence.** Friends who marched together may have shared discontent before either moved. The survey finds discontent, weighted by a sense of influence, was the one strong incentive. Verdict: alive.
-3. **Western television coordinated it.** This is the popular account. A study using gaps in broadcast reception found no effect of West German television on when protest began ([[crabtree-2015-west-german-television]]). A null is not zero, word of mouth may have carried the news, and the test is about onset by area, not Leipzig turnout. Verdict: unsupported.
-4. **Dissidents organized a revolution.** The official account stresses opposition circles. The survey disputes it for the mass phase. Verdict: true for the start, doubtful for the growth.
-5. **External causes.** Soviet restraint and the opened border in Hungary are named as rivals in the Lohmann note. The library holds no source on either.
+1. **Independent people responding to the same signal.** Residents each saw the exit wave and the regime's weakness and went to a known place at a known hour. The survey's "spontaneous coordination model" supports this: people met at particular times and places with few incentives needed ([[opp-1993-dissident-groups-networks]], abstract). The inquiry's account of exit as a public signal fits the same reading ([[bundestag-1994-enquete-sed-diktatur]], p. 208). A turnout series cannot separate this from influence. Verdict: alive and strong.
+2. **Selection, not influence.** Friends who marched together may have shared discontent before either moved. The survey finds discontent, weighted by a sense of influence, was the one strong incentive ([[opp-1993-dissident-groups-networks]], abstract). Verdict: alive.
+3. **Western television coordinated it.** This is the popular account, and the inquiry notes that accredited Western journalists covered the marches ([[bundestag-1994-enquete-sed-diktatur]], p. 209). A study using gaps in broadcast reception found that access to West German television did not change the probability of protest events ([[crabtree-2015-west-german-television]], abstract). A null is not zero, word of mouth may have carried the news, and the test is about protest events across areas, not Leipzig turnout. Verdict: unsupported.
+4. **Dissidents organized a revolution.** The inquiry presents the marches as opposition behaviour ([[bundestag-1994-enquete-sed-diktatur]], p. 209). The survey disputes it for the mass phase ([[opp-1993-dissident-groups-networks]], abstract). Verdict: true for the start, doubtful for the growth.
+5. **External causes.** Hungary's border opening and the allied states' refusal to return refugees are the inquiry's own lead causes ([[bundestag-1994-enquete-sed-diktatur]], p. 91; [[bundestag-1994-enquete-sed-diktatur]], p. 208). On Soviet restraint, the inquiry says only that the Soviet Union could no longer act to stop the state's decay ([[bundestag-1994-enquete-sed-diktatur]], p. 209). Verdict: alive; a turnout series cannot rule it out.
 
 ## What was foreseeable
 
-- The focal point. A regular prayer and march existed from autumn 1988 and was covered by Western reporters ([[bundestag-1994-enquete-sed-diktatur]]).
-- The cost. Arrests and sentences came in September 1989, before the largest marches. How widely they were known at the time is not in the library.
+- The focal point. A regular prayer and march existed from autumn 1988 and was covered by Western reporters ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
+- The cost. The party's backing of Tiananmen in June 1989 was public and read as a warning ([[bundestag-1994-enquete-sed-diktatur]], p. 207). Arrests and sentences came in September 1989, before the largest marches ([[bundestag-1994-enquete-sed-diktatur]], p. 91). How widely the sentences were known at the time is not stated in the pages read (searched: [[bundestag-1994-enquete-sed-diktatur]], pp. 91 and 207-210; [[opp-1993-dissident-groups-networks]], abstract).
+- The exit wave. The August flight and the 11 September border opening were public before the autumn peak ([[bundestag-1994-enquete-sed-diktatur]], p. 208).
 - That discontent existed. How wide it was could not be read from public behaviour.
 
 ## What stayed unpredictable
 
-- The timing and scale. Kuran's point is that hidden preferences made the outcome unforeseeable even to opponents. This claim is hard to falsify.
+- The timing and scale. Kuran's point is that hidden preferences made the outcome unforeseeable even to opponents ([[kuran-1991-now-out-of-never]], abstract). The inquiry agrees that the course and pace could not be foreseen ([[bundestag-1994-enquete-sed-diktatur]], p. 209). This claim is hard to falsify.
 - Whether force would be used. People marched fearing it.
-- The turning point of the exit effect. The abstract gives no value.
+- The turning point of the exit effect. The Pfaff and Kim abstract gives no value.
 - The best-fitting models were all built after the outcome was known.
 
 ## Lessons
@@ -82,12 +115,13 @@ The church circle moved first. The prayers it prepared in the church gave the ma
 2. Look for the fixed time and place. A weekly ritual lets strangers coordinate without leaders. No card covers this yet.
 3. Ask whether a march reveals information or unmasks fear. The two predict different things. See [[informational-cascades]] and [[preference-falsification]].
 4. Count who is leaving. In the county data protest rose with exit up to a point and fell beyond it. Why is not verified. See [[clustering-and-weak-ties]].
+5. Check the outside trigger before crediting the crowd. The official account puts the start of the collapse in other governments' choices about refugees. See [[political-opportunity]].
 
 ## Sources
 
-- [[bundestag-1994-enquete-sed-diktatur]]: the official chronology, the church origin and the September 1989 sentences.
-- [[lohmann-1994-informational-cascades]]: 42 demonstrations in five cycles read as an informational cascade.
-- [[kuran-1991-now-out-of-never]]: hidden preferences and the surprise of 1989; theory, no new data.
-- [[opp-1993-dissident-groups-networks]]: the Leipzig survey; friends, not groups; repression irrelevant.
-- [[pfaff-2003-exit-voice-dynamics]]: county data on emigration and protest; inverted U.
-- [[crabtree-2015-west-german-television]]: no effect of West German television on protest onset.
+- [[bundestag-1994-enquete-sed-diktatur]]: the official chronology, pp. 91 and 207-210: the church origin, the 1989 arrests and sentences, the exit wave and the Hungarian border, the inquiry's own causal reading.
+- [[lohmann-1994-informational-cascades]]: 42 demonstrations in five cycles read as an informational cascade; abstract.
+- [[kuran-1991-now-out-of-never]]: hidden preferences and the surprise of 1989; theory, no new data; abstract.
+- [[opp-1993-dissident-groups-networks]]: the Leipzig survey; friends, not groups; repression irrelevant; abstract.
+- [[pfaff-2003-exit-voice-dynamics]]: county data on emigration and protest; inverted U; abstract.
+- [[crabtree-2015-west-german-television]]: no effect of West German television on the probability of protest events; abstract.
