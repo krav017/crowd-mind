@@ -1179,7 +1179,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (371)
+### Sources: frontier-2020s (382)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1203,6 +1203,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[arbuckle-2022-functional-tic-vs-provisional]] · Functional tic-like presentations differ strikingly from Provisional Tic Disorder
 - [[ardia-2025-revisiting-retail-order-imbalance]] · Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions
 - [[ashery-2025-llm-conventions]] · Emergent social conventions and collective bias in LLM populations
+- [[aslett-2023-online-search-misinformation]] · Online searches to evaluate misinformation can increase its perceived veracity
 - [[assemblee-nationale-2021-maintien-ordre]] · Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786)
 - [[atwood-2022-expectancy-synchrony]] · Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research
 - [[bagchi-2024-algorithms-curb-misinformation]] · Social media algorithms can curb misinformation, but do they?
@@ -1220,6 +1221,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[barton-2025-context-switching-prospective-memory]] · Context-switching in short-form videos: What is the impact on prospective memory?
 - [[beaman-2021-network-targeting]] · Can Network Theory-Based Targeting Increase Technology Adoption?
 - [[becker-2021-crowd-classification]] · The Crowd Classification Problem: Social Dynamics of Binary-Choice Accuracy
+- [[beknazar-yuzbashev-2025-toxic-content-engagement]] · Toxic Content and User Engagement on Social Media: Evidence from a Field Experiment
+- [[beknazar-yuzbashev-2026-toxicity-mental-health]] · Social Media Toxicity and Mental Health
 - [[benedetti-2021-digital-tulips]] · Digital Tulips? Returns to investors in initial coin offerings
 - [[bentall-2021-pandemic-buying]] · Pandemic buying: Testing a psychological model of over-purchasing and panic buying using data from the United Kingdom and the Republic of Ireland during the early phase of the COVID-19 pandemic
 - [[bergeron-boutin-2026-untrustworthy-sources-meta]] · Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects
@@ -1332,9 +1335,11 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[frey-2021-sequential-wisdom]] · Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making
 - [[fsoc-2022-digital-asset-risks]] · Report on Digital Asset Financial Stability Risks and Regulation
 - [[gallup-2026-confidence-institutions]] · Confidence in Institutions (Gallup Historical Trends)
+- [[garz-2023-facebook-news-supply]] · Algorithmic selection and supply of political news on Facebook
 - [[gauthier-2026-x-feed-algorithm]] · The political effects of X's feed algorithm
 - [[genschow-2021-door-in-the-face-replication]] · Does social psychology persist over half a century? A direct replication of Cialdini et al.'s (1975) classic door-in-the-face technique
 - [[gerlach-2021-loveparade-ursachen]] · Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010
+- [[godel-2021-crowdsourced-fact-checking]] · Moderating with the Mob: Evaluating the Efficacy of Real-Time Crowdsourced Fact-Checking
 - [[goldstein-2024-ai-generated-propaganda]] · How persuasive is AI-generated propaganda?
 - [[gonzalez-bailon-2021-bots-less-central]] · Bots are less central than verified accounts during contentious political events
 - [[gorton-2020-good-booms-bad-booms]] · Good Booms, Bad Booms
@@ -1343,6 +1348,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[gric-2023-sentiment-meta-analysis]] · Does sentiment affect stock returns? A meta-analysis across survey-based measures
 - [[griffin-2020-bitcoin-untethered]] · Is Bitcoin Really Untethered?
 - [[grossmann-2023-societal-change-forecasts]] · Insights into the accuracy of social scientists' forecasts of societal change
+- [[gruning-2026-nextdoor-filtering]] · Filtering Offensive Content Changes Its Visibility but Not User Behavior: Two Randomized Controlled Trials with 200,000 Users on Nextdoor
 - [[gu-2025-collective-oscillations]] · Emergence of collective oscillations in massive human crowds
 - [[guess-2020-counter-attitudinal-backlash]] · Does Counter-Attitudinal Information Cause Backlash? Results from Three Large Survey Experiments
 - [[guess-2020-untrustworthy-websites]] · Exposure to untrustworthy websites in the 2016 US election
@@ -1417,11 +1423,13 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[linvill-2020-troll-factories]] · Troll Factories: Manufacturing Specialized Disinformation on Twitter
 - [[liu-2021-risks-returns-cryptocurrency]] · Risks and Returns of Cryptocurrency
 - [[liu-2025-llm-incentivized-humans]] · When Large Language Models are More Persuasive Than Incentivized Humans, and Why
+- [[liu-2025-youtube-filter-bubble]] · Short-term exposure to filter-bubble recommendation systems has limited polarization effects: Naturalistic experiments on YouTube
 - [[liu-2026-terra-luna-run]] · Anatomy of a run: The Terra Luna crash
 - [[loomba-2021-vaccine-misinformation-intent]] · Measuring the impact of COVID-19 vaccine misinformation on vaccination intent in the UK and USA
 - [[lorenz-spreen-2022-digital-media-democracy]] · A systematic review of worldwide causal and correlational evidence on digital media and democracy
 - [[lu-2023-inoculation-meta]] · Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis
 - [[lucchini-2022-reddit-committed-minorities]] · From Reddit to Wall Street: the role of committed minorities in financial collective action
+- [[ludwig-2023-news-recommender-polarization]] · Divided by the Algorithm? The (Limited) Effects of Content- and Sentiment-Based News Recommendation on Affective, Ideological, and Perceived Polarization
 - [[luskin-2022-deliberative-distortions]] · Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions
 - [[macy-2020-predictability-paradox]] · Threshold Models of Collective Behavior II: The Predictability Paradox and Spontaneous Instigation
 - [[madigan-2023-youth-depression-anxiety-meta]] · Changes in Depression and Anxiety Among Children and Adolescents From Before to During the COVID-19 Pandemic: A Systematic Review and Meta-analysis
@@ -1446,6 +1454,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mlakar-2026-consistent-minorities-tipping]] · Consistently refusing to go along both helps and hinders minorities to induce social tipping
 - [[modirrousta-galian-2023-gamified-inoculation]] · Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis
 - [[moore-2023-untrustworthy-websites-2020]] · Exposure to untrustworthy websites in the 2020 US election
+- [[mosleh-2024-low-quality-news-impressions]] · Low-quality news posts receive higher engagement but not more impressions on Twitter
+- [[mosleh-2025-news-quality-seven-platforms]] · Divergent patterns of engagement with partisan and low-quality news across seven social media platforms
 - [[mrkva-2020-moderating-loss-aversion]] · Moderating Loss Aversion: Loss Aversion Has Moderators, But Reports of its Death are Greatly Exaggerated
 - [[mueller-vahl-2022-social-media-illness]] · Stop that! It's not Tourette's but a new type of mass sociogenic illness
 - [[muravyev-2025-anomalies-short-sale-costs]] · Anomalies and Their Short-Sale Costs
@@ -1478,6 +1488,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[radhakrishnan-2022-pediatric-ed-mental-health]] · Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022
 - [[rajkumar-2022-weak-ties-causal]] · A causal test of the strength of weak ties
 - [[rathje-2021-outgroup-animosity]] · Out-group animosity drives engagement on social media
+- [[rathje-2025-unfollowing-hyperpartisan-influencers]] · Unfollowing hyperpartisan social media influencers durably reduces out-party animosity
 - [[rauchfleisch-2026-persuasive-intent-disclosure]] · Toward Meaningful Transparency for AI Chatbots: Disclosing Persuasive Intent Reduces Persuasion
 - [[rebasso-2026-moral-content-selection]] · Rethinking Assumptions About Moral Content Selection: Moral-Emotional Content May Be Less Appealing Than Assumed
 - [[rebechi-2024-loneliness-five-countries]] · Loneliness during the COVID-19 pandemic: Evidence from five European countries

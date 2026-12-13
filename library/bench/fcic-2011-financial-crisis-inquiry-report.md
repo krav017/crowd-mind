@@ -31,7 +31,14 @@ review:
 The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.
 
 ## Method
-A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings. The report was issued on 25 February 2011. The vote, the dissenters' names and the list of conclusions come from the front matter of the report PDF (https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf).
+A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings.
+
+Dates, kept apart because they mean different things:
+- Submitted: January 2011. The title page of the report PDF (PDF page 4, the unnumbered title leaf) says the Commission submitted the report under Public Law 111-21 in January 2011. It gives the month only, no day.
+- Issued: 25 February 2011. This is the govinfo issue date. The govinfo record lists "Date Issued" as February 25, 2011 (record field `origDateIssued`: 2011-02-25).
+- The same date appears on PDF page 2 of the printed edition, which says the printing includes the errata posted on the FCIC website as of 25 February 2011. So the govinfo date matches the corrected printing, not the submission.
+
+The vote, the dissenters' names and the list of conclusions come from the front matter of the report PDF (https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf).
 
 ## Key findings
 - The majority lists its conclusions as: the crisis was avoidable; regulation and supervision failed widely; governance and risk management failed at systemically important firms; excess borrowing and opacity made the system fragile; government was unprepared; accountability and ethics broke down.

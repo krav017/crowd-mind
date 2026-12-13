@@ -1,0 +1,51 @@
+---
+id: liu-2025-youtube-filter-bubble
+type: source-note
+title: "Short-term exposure to filter-bubble recommendation systems has limited polarization effects: Naturalistic experiments on YouTube"
+authors: ["Liu, Naijia", "Hu, Xinlan Emily", "Savas, Yasemin", "Baum, Matthew A.", "Berinsky, Adam J.", "Chaney, Allison J. B.", "Lucas, Christopher", "Mariman, Rei", "de Benedictis-Kessner, Justin", "Guess, Andrew M.", "Knox, Dean", "Stewart, Brandon M."]
+year: 2025
+venue: "Proceedings of the National Academy of Sciences, 122(8), e2318127122"
+doi_or_url: 10.1073/pnas.2318127122
+verified: true
+verified_via: https://api.crossref.org/works/10.1073/pnas.2318127122
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Slanting real YouTube recommendations toward one side changes which videos people pick, but in the short term it barely moves their policy views. The authors argue that the burden of proof now sits with claims that recommendation algorithms polarize.
+
+## Method
+Four randomized experiments on a purpose-built video site that looks like YouTube and serves real YouTube videos and real YouTube recommendations. Topics: gun control (Study 1) and the minimum wage (Studies 2 to 4). In Studies 1 to 3, people watched a seed video and then chose up to four more from sets of four recommendations. The set was either balanced (two matching the previous video's side, two opposing) or slanted (three matching, one opposing). Ideologues saw a seed from their own side; moderates got a randomly assigned liberal or conservative seed. Attitudes were surveyed about a week before and right after the session. Study 4 tested the rabbit-hole version: a fixed sequence of videos that either stayed at the same extremity or grew more extreme, in one survey wave, with no choice.
+
+Samples (Materials and Methods, Additional Recruitment): Study 1, 2,583 people on MTurk via CloudResearch; Study 2, 2,442 on MTurk; Study 3, 2,826 from YouGov; Study 4, 1,032 on MTurk. All in the United States. Studies started June 2021, April 2022 and May 2024. Analyses control for pretreatment attitudes and demographics "per our preanalysis plan" (Results), with corrections for multiple testing.
+
+Sources opened on 2026-12-13. Record: Crossref (above): 12 authors, PNAS 122(8), e2318127122, 18 February 2025, CC BY, no update notice. Abstract: OpenAlex, https://api.openalex.org/works/doi:10.1073/pnas.2318127122 (is_retracted false). Full text: PMC11874454, read through https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11874454.
+
+## Key findings
+- Nearly 9,000 participants in total, about 130,000 altered recommendations and 31,000 user actions on the site (abstract).
+- Slanted recommendations changed choices. Averaged over Studies 1 to 3, liberals on the slanted feed picked a 6 percentage point higher share of liberal videos, and conservatives a 12 point lower share, than those on the balanced feed (Results, section 3.1).
+- Policy attitudes barely moved. Among ideologues, the only significant effect was in Study 3 for conservatives: 0.03 on the index, which runs from 0 to 1. The upper 95% bound for conservatives in Study 1 was 0.04 units (Results, section 3.1).
+- Studies 1 to 3 had the power to detect effects of 0.02 to 0.04 on the 0 to 1 attitude index, after multiple-testing correction (Results, introduction).
+- Moderates: slant changed choices and, in two cases, time on the platform (plus 7.3 minutes in one arm of Study 3, minus 4.9 in one arm of Study 1, against an average of 23 minutes). One attitude effect, 0.05 units, in Study 3 (Results, section 3.2).
+- The randomly assigned seed video did move moderates slightly under the slanted feed, which the authors use to show the design could detect a persuasion effect (Results, section 3.3).
+- Rabbit hole: increasing extremity had no effect on ideologues or moderates beyond the seed effect (Results, section 3.4).
+- Affective polarization and media trust: nearly all effects indistinguishable from zero (Results, sections 3.1 and 3.2; full results in SI section 10, not opened).
+
+## Replication and critique
+No retraction (OpenAlex flag false; no Crossref update). Among 64 citing works in OpenAlex, none has a title marking it as a comment, reply or reanalysis (searched 2026-12-13).
+
+Limits stated by the authors (Discussion; Materials and Methods): one session, so months of exposure are not tested; two issues only, chosen partly to avoid ethically risky topics; online panel samples that skew liberal; a small, highly susceptible subgroup could be missed; YouTube may have changed since earlier critiques; supply of videos is held fixed. The authors themselves say that effects smaller than these may be impossible to detect in academic experiments of this kind. Andrew Guess is an author here and on the Meta 2020 election studies such as [[guess-2023-feed-algorithms]]; the data and platform differ, so this counts as separate evidence with one shared author.
+
+## What it changes in the map
+It is the cleanest test of the filter-bubble and rabbit-hole stories on a video platform: a real recommender, real videos, real choice, and large samples. Recommendations move behaviour (what is watched) but not, over one session, opinions. It sits with the Meta and X nulls on attitudes and against the narrow reranking effects in [[piccardi-2025-feed-reranking]]; the designs differ, because this study slants by side, not by hostility.
+
+## Cards that depend on it
+[[engagement-ranking]], [[echo-chambers]], [[affective-polarization]].

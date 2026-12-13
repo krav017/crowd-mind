@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1105 sources, 1105 verified.
+1116 sources, 1116 verified.
 
 ## core-50 (60)
 
@@ -748,7 +748,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (371)
+## frontier-2020s (382)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -777,6 +777,7 @@
 | [[arbuckle-2022-functional-tic-vs-provisional]] | Arbuckle, Amanda L. et al. | 2022 | Functional tic-like presentations differ strikingly from Provisional Tic Disorder | F1000Research, 11, 1566 (version 2, 2023) | 10.12688/f1000research.129252.2 | yes | frontier |
 | [[ardia-2025-revisiting-retail-order-imbalance]] | Ardia, David et al. | 2025 | Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions | Financial Markets and Portfolio Management, 40(2), 273-306 | 10.1007/s11408-025-00487-4 | yes | frontier |
 | [[ashery-2025-llm-conventions]] | Ashery, Ariel Flint et al. | 2025 | Emergent social conventions and collective bias in LLM populations | Science Advances, 11(20), eadu9368 | 10.1126/sciadv.adu9368 | yes | frontier |
+| [[aslett-2023-online-search-misinformation]] | Aslett, Kevin et al. | 2023 | Online searches to evaluate misinformation can increase its perceived veracity | Nature, 625(7995), 548-556 | 10.1038/s41586-023-06883-y | yes | frontier |
 | [[assemblee-nationale-2021-maintien-ordre]] | Assemblée nationale et al. | 2021 | Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786) | Assemblée nationale, 15e législature, rapport n° 3786 | https://www.assemblee-nationale.fr/dyn/15/rapports/ceordre/l15b3786_rapport-enquete | yes | frontier |
 | [[atwood-2022-expectancy-synchrony]] | Atwood, Stephanie et al. | 2022 | Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research | Open Mind, 6, 1-11 | 10.1162/opmi_a_00067 | yes | frontier |
 | [[bagchi-2024-algorithms-curb-misinformation]] | Bagchi, Chhandak et al. | 2024 | Social media algorithms can curb misinformation, but do they? | arXiv preprint 2409.18393; Science eLetter, 26 September 2024 | https://arxiv.org/abs/2409.18393 | yes | frontier |
@@ -794,6 +795,8 @@
 | [[barton-2025-context-switching-prospective-memory]] | Barton, Nicholas and Smyth, Michael B. | 2025 | Context-switching in short-form videos: What is the impact on prospective memory? | Memory, 33(7), 788-801 | 10.1080/09658211.2025.2521076 | yes | frontier |
 | [[beaman-2021-network-targeting]] | Beaman, Lori et al. | 2021 | Can Network Theory-Based Targeting Increase Technology Adoption? | American Economic Review, 111(6), 1918-1943 | 10.1257/aer.20200295 | yes | frontier |
 | [[becker-2021-crowd-classification]] | Becker, Joshua Aaron et al. | 2021 | The Crowd Classification Problem: Social Dynamics of Binary-Choice Accuracy | Management Science, 68(5), 3949-3965 | 10.1287/mnsc.2021.4127 | yes | frontier |
+| [[beknazar-yuzbashev-2025-toxic-content-engagement]] | Beknazar-Yuzbashev, George et al. | 2025 | Toxic Content and User Engagement on Social Media: Evidence from a Field Experiment | SSRN working paper; also Warwick Economics Research Papers No. 1543 (January 2025) | 10.2139/ssrn.5130929 | yes | frontier |
+| [[beknazar-yuzbashev-2026-toxicity-mental-health]] | Beknazar-Yuzbashev, George et al. | 2026 | Social Media Toxicity and Mental Health | CESifo Working Papers, No. 12855 | 10.65864/d815h2wtjp | yes | frontier |
 | [[benedetti-2021-digital-tulips]] | Benedetti, Hugo and Kostovetsky, Leonard | 2021 | Digital Tulips? Returns to investors in initial coin offerings | Journal of Corporate Finance, 66, 101786 | 10.1016/j.jcorpfin.2020.101786 | yes | frontier |
 | [[bentall-2021-pandemic-buying]] | Bentall, Richard P. et al. | 2021 | Pandemic buying: Testing a psychological model of over-purchasing and panic buying using data from the United Kingdom and the Republic of Ireland during the early phase of the COVID-19 pandemic | PLOS ONE, 16(1), e0246339 | 10.1371/journal.pone.0246339 | yes | frontier |
 | [[bergeron-boutin-2026-untrustworthy-sources-meta]] | Bergeron-Boutin, Olivier et al. | 2026 | Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects | Science Advances, 12(31), eadz6502 | 10.1126/sciadv.adz6502 | yes | frontier |
@@ -904,9 +907,11 @@
 | [[freiling-2025-industry-control-reply]] | Freiling, Isabelle and Scheufele, Dietram A. | 2025 | Reply to González-Bailón and Lazer: Industry control and conflicts of interest in social media research | Proceedings of the National Academy of Sciences, 122(47), e2522924122 | 10.1073/pnas.2522924122 | yes | frontier |
 | [[frey-2021-sequential-wisdom]] | Frey, Vincenz and van de Rijt, Arnout | 2021 | Social Influence Undermines the Wisdom of the Crowd in Sequential Decision Making | Management Science, 67(7), 4273-4286 | 10.1287/mnsc.2020.3713 | yes | frontier |
 | [[gallup-2026-confidence-institutions]] | Gallup | 2026 | Confidence in Institutions (Gallup Historical Trends) | Gallup | https://news.gallup.com/poll/1597/confidence-institutions.aspx | yes | frontier |
+| [[garz-2023-facebook-news-supply]] | Garz, Marcel and Szucs, Ferenc | 2023 | Algorithmic selection and supply of political news on Facebook | Information Economics and Policy, 62, 101020 | 10.1016/j.infoecopol.2023.101020 | yes | frontier |
 | [[gauthier-2026-x-feed-algorithm]] | Gauthier, Germain et al. | 2026 | The political effects of X's feed algorithm | Nature, 652(8109), 416-423 | 10.1038/s41586-026-10098-2 | yes | frontier |
 | [[genschow-2021-door-in-the-face-replication]] | Genschow, Oliver et al. | 2021 | Does social psychology persist over half a century? A direct replication of Cialdini et al.'s (1975) classic door-in-the-face technique | Journal of Personality and Social Psychology, 120(2), e1-e7 | 10.1037/pspa0000261 | yes | frontier |
 | [[gerlach-2021-loveparade-ursachen]] | Gerlach, Jürgen | 2021 | Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010 | Bergische Universität Wuppertal, first revised edition, May 2021 | https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Loveparade_2010/Loveparade_Aufarbeitung_Gerlach.pdf | yes | frontier |
+| [[godel-2021-crowdsourced-fact-checking]] | Godel, William et al. | 2021 | Moderating with the Mob: Evaluating the Efficacy of Real-Time Crowdsourced Fact-Checking | Journal of Online Trust and Safety, 1(1) | 10.54501/jots.v1i1.15 | yes | frontier |
 | [[goldstein-2024-ai-generated-propaganda]] | Goldstein, Josh A. et al. | 2024 | How persuasive is AI-generated propaganda? | PNAS Nexus, 3(2), pgae034 | 10.1093/pnasnexus/pgae034 | yes | frontier |
 | [[gonzalez-bailon-2021-bots-less-central]] | González-Bailón, Sandra and De Domenico, Manlio | 2021 | Bots are less central than verified accounts during contentious political events | Proceedings of the National Academy of Sciences, 118(11), e2013443118 | 10.1073/pnas.2013443118 | yes | frontier |
 | [[gorton-2020-good-booms-bad-booms]] | Gorton, Gary and Ordoñez, Guillermo | 2020 | Good Booms, Bad Booms | Journal of the European Economic Association, 18(2), 618-665 | 10.1093/jeea/jvy058 | yes | frontier |
@@ -914,6 +919,7 @@
 | [[greenwood-2022-predictable-financial-crises]] | Greenwood, Robin et al. | 2022 | Predictable Financial Crises | The Journal of Finance, 77(2), 863-921 | 10.1111/jofi.13105 | yes | frontier |
 | [[gric-2023-sentiment-meta-analysis]] | Gric, Zuzana et al. | 2023 | Does sentiment affect stock returns? A meta-analysis across survey-based measures | International Review of Financial Analysis, 89, 102773 | 10.1016/j.irfa.2023.102773 | yes | frontier |
 | [[griffin-2020-bitcoin-untethered]] | Griffin, John M. and Shams, Amin | 2020 | Is Bitcoin Really Untethered? | The Journal of Finance, 75(4), 1913-1964 | 10.1111/jofi.12903 | yes | frontier |
+| [[gruning-2026-nextdoor-filtering]] | Grüning, David J. and Katsaros, Matthew | 2026 | Filtering Offensive Content Changes Its Visibility but Not User Behavior: Two Randomized Controlled Trials with 200,000 Users on Nextdoor | arXiv preprint 2607.21853 (version 2) | https://arxiv.org/abs/2607.21853 | yes | frontier |
 | [[gu-2025-collective-oscillations]] | Gu, François et al. | 2025 | Emergence of collective oscillations in massive human crowds | Nature, 638(8049), 112-119 | 10.1038/s41586-024-08514-6 | yes | frontier |
 | [[guess-2020-untrustworthy-websites]] | Guess, Andrew M. et al. | 2020 | Exposure to untrustworthy websites in the 2016 US election | Nature Human Behaviour, 4(5), 472-480 | 10.1038/s41562-020-0833-x | yes | frontier |
 | [[guess-2021-online-media-diets]] | Guess, Andrew M. | 2021 | (Almost) Everything in Moderation: New Evidence on Americans' Online Media Diets | American Journal of Political Science, 65(4), 1007-1022 | 10.1111/ajps.12589 | yes | frontier |
@@ -985,11 +991,13 @@
 | [[linvill-2020-troll-factories]] | Linvill, Darren L. and Warren, Patrick L. | 2020 | Troll Factories: Manufacturing Specialized Disinformation on Twitter | Political Communication, 37(4), 447-467 | 10.1080/10584609.2020.1718257 | yes | frontier |
 | [[liu-2025-llm-incentivized-humans]] | Liu, Jiacheng et al. | 2025 | When Large Language Models are More Persuasive Than Incentivized Humans, and Why | arXiv preprint 2505.09662 (version 4) | https://arxiv.org/abs/2505.09662 | yes | frontier |
 | [[liu-2026-terra-luna-run]] | Liu, Jiageng et al. | 2026 | Anatomy of a run: The Terra Luna crash | Journal of Financial Economics, 184, 104359 | 10.1016/j.jfineco.2026.104359 | yes | frontier |
+| [[liu-2025-youtube-filter-bubble]] | Liu, Naijia et al. | 2025 | Short-term exposure to filter-bubble recommendation systems has limited polarization effects: Naturalistic experiments on YouTube | Proceedings of the National Academy of Sciences, 122(8), e2318127122 | 10.1073/pnas.2318127122 | yes | frontier |
 | [[liu-2021-risks-returns-cryptocurrency]] | Liu, Yukun and Tsyvinski, Aleh | 2021 | Risks and Returns of Cryptocurrency | The Review of Financial Studies, 34(6), 2689-2727 | 10.1093/rfs/hhaa113 | yes | frontier |
 | [[loomba-2021-vaccine-misinformation-intent]] | Loomba, Sahil et al. | 2021 | Measuring the impact of COVID-19 vaccine misinformation on vaccination intent in the UK and USA | Nature Human Behaviour, 5(3), 337-348 | 10.1038/s41562-021-01056-1 | yes | frontier |
 | [[lorenz-spreen-2022-digital-media-democracy]] | Lorenz-Spreen, Philipp et al. | 2022 | A systematic review of worldwide causal and correlational evidence on digital media and democracy | Nature Human Behaviour, 7(1), 74-101 | 10.1038/s41562-022-01460-1 | yes | frontier |
 | [[lu-2023-inoculation-meta]] | Lu, Chang et al. | 2023 | Psychological Inoculation for Credibility Assessment, Sharing Intention, and Discernment of Misinformation: Systematic Review and Meta-Analysis | Journal of Medical Internet Research | 10.2196/49255 | yes | frontier |
 | [[lucchini-2022-reddit-committed-minorities]] | Lucchini, Lorenzo et al. | 2022 | From Reddit to Wall Street: the role of committed minorities in financial collective action | Royal Society Open Science, 9(4), 211488 | 10.1098/rsos.211488 | yes | frontier |
+| [[ludwig-2023-news-recommender-polarization]] | Ludwig, Katharina et al. | 2023 | Divided by the Algorithm? The (Limited) Effects of Content- and Sentiment-Based News Recommendation on Affective, Ideological, and Perceived Polarization | Social Science Computer Review, 41(6), 2188-2210 | 10.1177/08944393221149290 | yes | frontier |
 | [[luskin-2022-deliberative-distortions]] | Luskin, Robert C. et al. | 2022 | Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions | British Journal of Political Science, 52(3), 1205-1225 | 10.1017/s0007123421000168 | yes | frontier |
 | [[macy-2020-predictability-paradox]] | Macy, Michael W. and Evtushenko, Anna | 2020 | Threshold Models of Collective Behavior II: The Predictability Paradox and Spontaneous Instigation | Sociological Science, 7, 628-648 | 10.15195/v7.a26 | yes | frontier |
 | [[madigan-2023-youth-depression-anxiety-meta]] | Madigan, Sheri et al. | 2023 | Changes in Depression and Anxiety Among Children and Adolescents From Before to During the COVID-19 Pandemic: A Systematic Review and Meta-analysis | JAMA Pediatrics, 177(6), 567-581 | 10.1001/jamapediatrics.2023.0846 | yes | frontier |
@@ -1014,6 +1022,8 @@
 | [[mlakar-2026-consistent-minorities-tipping]] | Mlakar, Žan et al. | 2026 | Consistently refusing to go along both helps and hinders minorities to induce social tipping | Scientific Reports, 16(1), 10322 | 10.1038/s41598-026-39481-9 | yes | frontier |
 | [[modirrousta-galian-2023-gamified-inoculation]] | Modirrousta-Galian, Ariana and Higham, Philip A. | 2023 | Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis | Journal of Experimental Psychology: General | 10.1037/xge0001395 | yes | frontier |
 | [[moore-2023-untrustworthy-websites-2020]] | Moore, Ryan C. et al. | 2023 | Exposure to untrustworthy websites in the 2020 US election | Nature Human Behaviour, 7(7), 1096-1105 | 10.1038/s41562-023-01564-2 | yes | frontier |
+| [[mosleh-2024-low-quality-news-impressions]] | Mosleh, Mohsen et al. | 2024 | Low-quality news posts receive higher engagement but not more impressions on Twitter | PsyArXiv preprint (withdrawn 12 August 2024) | 10.31234/osf.io/g2ewb | yes | frontier |
+| [[mosleh-2025-news-quality-seven-platforms]] | Mosleh, Mohsen et al. | 2025 | Divergent patterns of engagement with partisan and low-quality news across seven social media platforms | Proceedings of the National Academy of Sciences, 122(44), e2425739122 | 10.1073/pnas.2425739122 | yes | frontier |
 | [[mrkva-2020-moderating-loss-aversion]] | Mrkva, Kellen et al. | 2020 | Moderating Loss Aversion: Loss Aversion Has Moderators, But Reports of its Death are Greatly Exaggerated | Journal of Consumer Psychology, 30(3), 407-428 | 10.1002/jcpy.1156 | yes | frontier |
 | [[muravyev-2025-anomalies-short-sale-costs]] | Muravyev, Dmitriy et al. | 2025 | Anomalies and Their Short-Sale Costs | The Journal of Finance, 80(6), 3639-3694 | 10.1111/jofi.13501 | yes | frontier |
 | [[murray-2024-astroworld-crisis-management]] | Murray, Margaret Anne and Marvin, April | 2024 | The Astroworld tragedy as an argument for proactive crisis management | Corporate Communications: An International Journal, 29(4), 516-532 | 10.1108/ccij-03-2023-0043 | yes | frontier |
@@ -1044,6 +1054,7 @@
 | [[radhakrishnan-2022-pediatric-ed-mental-health]] | Radhakrishnan, Lakshmi et al. | 2022 | Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022 | MMWR Morbidity and Mortality Weekly Report, 71(8), 319-324 | 10.15585/mmwr.mm7108e2 | yes | frontier |
 | [[rajkumar-2022-weak-ties-causal]] | Rajkumar, Karthik et al. | 2022 | A causal test of the strength of weak ties | Science, 377(6612), 1304-1310 | 10.1126/science.abl4476 | yes | frontier |
 | [[rathje-2021-outgroup-animosity]] | Rathje, Steve et al. | 2021 | Out-group animosity drives engagement on social media | Proceedings of the National Academy of Sciences | 10.1073/pnas.2024292118 | yes | frontier |
+| [[rathje-2025-unfollowing-hyperpartisan-influencers]] | Rathje, Steve et al. | 2025 | Unfollowing hyperpartisan social media influencers durably reduces out-party animosity | PsyArXiv preprint, version 2 | 10.31234/osf.io/acbwg_v2 | yes | frontier |
 | [[rauchfleisch-2026-persuasive-intent-disclosure]] | Rauchfleisch, Adrian and Jungherr, Andreas | 2026 | Toward Meaningful Transparency for AI Chatbots: Disclosing Persuasive Intent Reduces Persuasion | arXiv preprint 2608.11794 (cs.CY) | https://arxiv.org/abs/2608.11794 | yes | frontier |
 | [[rebasso-2026-moral-content-selection]] | Rebasso, Isabella and Krupnikov, Yanna | 2026 | Rethinking Assumptions About Moral Content Selection: Moral-Emotional Content May Be Less Appealing Than Assumed | Political Communication, advance online publication, 1-21 | 10.1080/10584609.2026.2715701 | yes | frontier |
 | [[rebechi-2024-loneliness-five-countries]] | Rebechi, Alessio et al. | 2024 | Loneliness during the COVID-19 pandemic: Evidence from five European countries | Economics & Human Biology | 10.1016/j.ehb.2024.101427 | yes | frontier |
