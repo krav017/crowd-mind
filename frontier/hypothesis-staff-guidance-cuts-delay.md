@@ -2,23 +2,37 @@
 id: hypothesis-staff-guidance-cuts-delay
 type: note
 title: "Hypothesis: staff giving directive guidance in person shorten evacuation delay more than the same directive announcement"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: pass
   date: 2026-12-13
-  reasons:
-    - "A direct test already exists and the file does not mention it. Proulx and Sime 1991 (doi 10.3801/iafss.fss.3-843; abstract read on the IAFSS page, publications.iafss.org/publications/fss/3/843, 2026-12-13) ran five evacuations of one metro station with different messages: alarm only; alarm with two staff; alarm with minimal non-directive announcements; alarm with two staff and directive announcements; alarm with improved directive announcements. It measured time to start moving and time to clear. The abstract reports that the two runs with directive announcements were fast and safe. It does not report the alarm-plus-staff run among them."
-    - "That result bears on the core contrast. The active ingredient may be directive information, not staff on the floor. The file treats 'any human voice' as an optional third arm. Re-scope the hypothesis so that staff guidance is compared with a directive announcement as well as with an alarm alone, or state why staff should add to directive announcements, and make the third arm required."
-    - "The prior test cannot be cited until the librarian adds a source note. Request filed. The forty unannounced experiments in Forssberg and colleagues 2019 (doi 10.1007/s10694-019-00881-1, abstract read on OpenAlex) give pre-movement times under different alarm systems and may supply baseline values for the power calculation; also needs a note."
-    - "The test needs a power statement: 40 clusters across 8 buildings, with the smallest start-time difference of interest fixed in advance, so that a null is informative."
-  fixed_in_place:
+  earlier_fail:
+    date: 2026-12-13
+    reasons:
+      - "Proulx and Sime 1991 field test not mentioned."
+      - "Core contrast not separated from directive content; third arm optional."
+      - "Prior test and Forssberg 2019 needed library notes."
+      - "No power statement."
+  earlier_fail_fixed:
+    - "Reason 1 fixed: section Direct test so far cites proulx-1991-underground-evacuation-messages with all five drills."
+    - "Reason 2 fixed: hypothesis re-scoped to staff versus the same directive script by PA; three arms required; equal script and onset in B and C."
+    - "Reason 3 fixed: proulx-1991 and forssberg-2019 notes exist with verified: true."
+    - "Reason 4 fixed: smallest difference fixed at 20% (about 13 s at the 64.4 s office mean); formula plus pilot for sigma, since the note gives no variance."
+  checks:
+    - "Proulx 1991 re-fetched: IAFSS abstract (publications.iafss.org/publications/fss/3/843) and open PDF (Table 1 and results text). Every time in the five drill bullets matches: 8:15/9:00; 2:15/3:00; 1:15 and 48 people at 7:40; 1:15/1:30, clear 6:45; 1:30/1:00, clear 5:45. Staff foreknowledge, staff sending people to the concourse, PA onset over 1 min in drills 3 and 5, and fire officers lowering threat all on the page. OpenAlex and Crossref hold no abstract."
+    - "Notes opened and matched: forssberg-2019 (44.0 s n 891 v 32.5 s n 880; 46.6 s n 62 v 65.4 s n 84; office 64.4 s), van-der-wal-2021 (126 videos, 107 incidents, 35% delayed), averill-2005, drury-2020."
+    - "Arithmetic: 18.8/65.4 is 29%; 0.2 x 64.4 is 12.9 s; ln(0.8) is -0.223; n per arm = 2 x (1.96 + 0.842)^2 x sigma^2 / 0.223^2 = 315 sigma^2; 16 zones need sigma at most 0.225. Correct as stated (normal approximation; a t correction adds about one zone)."
+    - "Confirm (upper start bound below 1 and clearance point at or below 1) and refute (upper bound at or above 1 or clearance point above 1) are exact complements by De Morgan. Falsifiable."
+    - "Grades beside links match files: panic-myth, bystander-intervention, collective-resilience, source-credibility and mass-panic-in-disasters-is-rare all contested."
+    - "Searched lists present. Samochine 2005 and Miyano 2026 re-fetched on OpenAlex; summaries match; not used as support."
+  first_review_fixed_in_place:
     - "The WTC bullet was offered as support. The announcement survivors named as an obstacle told people to return to their offices. That shows building messages can delay people when wrong. Now stated as cutting both ways."
     - "source-credibility card logic: the card says nothing about staff. Reworded as the card's general claim plus a stated guess."
     - "collective-resilience card logic: reworded to what the card says (shared threat, coordination without leaders, a call for full and fast information)."
-  checked:
+  first_review_checked:
     - "van-der-wal-2021 abstract re-fetched at OpenAlex: staff guidance most effective for faster responses; alarms with more delayed responses than other strategies; 126 videos. Matches. Full-text counts (107 incidents, 35% delayed response) trace to the note. averill-2005 and drury-2020 notes opened; statements match."
     - "Search, OpenAlex, 2026-12-13: evacuation drill staff guidance pre-movement time; unannounced evacuation drill randomized communication; voice alarm versus bell pre-movement time; staff instructions start time field experiment; warden pre-evacuation time. Found the 1991 field test above, a 2025 virtual-reality study of fire wardens and exit choice (doi 10.1007/s10694-025-01746-6, exit choice only, not start time) and no randomised multi-building test."
   rewrite_notes:

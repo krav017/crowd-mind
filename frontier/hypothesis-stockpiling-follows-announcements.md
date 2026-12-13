@@ -21,12 +21,26 @@ review:
     - "The nearest ledger claim was said to concern only flight from physical danger; its supporting list includes the COVID-19 paper by Drury. Reworded to 'disasters, mostly flight from physical danger'."
   librarian_requests:
     - "Add source notes for doi 10.1016/j.jeconom.2020.07.045 (Keane and Neal 2021), doi 10.1111/1475-5890.12271 (O'Connell, de Paula and Smith 2021) and doi 10.1080/10696679.2025.2449923 (Nagy and colleagues 2025). Optional: doi 10.1371/journal.pone.0246339 (Bentall and colleagues 2021, UK and Ireland surveys of over-purchasing)."
+  notes:
+    - "2026-12-13 theorist rewrite: added What is already tested (Keane 2021, O'Connell 2021, Nagy 2025 as strongest counter-evidence, Bentall 2021 as context); re-scoped to the share of purchase excess in storable goods inside 10-day windows after internal movement restrictions or advance guidance, window length taken from Keane; one decision rule (S >= 0.67 and delta R-squared < 0.10 confirms, everything else refutes); stated that shortage coverage is a proxy for seeing others buy and what it misses; travel restrictions added as a placebo; searched list added. UK dates from the Institute for Government lockdown timeline, opened 2026-12-13."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 
 ## Hypothesis
 
-In the 2020 grocery spikes, more than two thirds of the excess purchases in a region occurred within seven days after a restriction announcement that applied to that region, and local media coverage of empty shelves adds less than one tenth to the explained variance once announcements are counted.
+In the March to April 2020 grocery spikes, at least two thirds of the excess purchases of storable goods in a region fell within the 10 days that start on the day an internal movement restriction, or official advance guidance about one, was announced for that region; and local coverage of empty shelves in the three preceding days raises the explained share of daily excess (R-squared) by less than 0.10 once announcements are in the model.
+
+The title's "sight of other people buying" is measured here by a proxy: dated coverage of empty shelves in local news and public social posts. The proxy misses what people saw in their own shop, queues in their street, what friends and family told them, and private messages. A confirmation would show that public shortage coverage added little; it would not rule out face-to-face imitation.
+
+## What is already tested
+
+Three studies bear on this directly. None measures the share of purchase excess inside announcement windows across regions with staggered timing, which is what remains open.
+
+- **Search data, 54 countries.** [[keane-2021-consumer-panic-covid]] built a daily panic index from Google searches, 1 January to 30 April 2020. Announced internal movement restrictions, at home or abroad, caused substantial short-run panic that largely faded within a week to ten days. Early restrictions caused more panic than later ones. Travel restrictions did not appear to cause panic. Limits: the outcome is search interest, not purchases, and the abstract gives no effect sizes. This study supports the hypothesis on timing and narrows its trigger to internal movement restrictions. The 10-day window above is taken from its fade time.
+- **Purchase data, United Kingdom.** [[oconnell-2021-pandemic-panic-buying-uk]] used household scanner data. Demand for storable products rose sharply in the days before lockdown. Most of the extra demand came from more households than usual choosing to buy, not from larger baskets. Every socio-economic group bought more, wealthier households most. One country, one wave, no percentages in the abstract. The spike before lockdown matters for the design. The United Kingdom lockdown was announced on 23 March 2020, but the Prime Minister had told everyone to stop non-essential contact on 16 March (Institute for Government timeline of UK lockdowns, March 2020 to March 2021, opened 2026-12-13). Whether the spike follows the hypothesis depends on counting that advance guidance as an announcement. The hypothesis counts it, and the announcement list must be frozen before sales data are opened.
+- **Strongest counter-evidence: hourly fuel data, Hungary.** [[nagy-2025-online-media-fuel-panic-buying]] joined hourly fuel transactions from one company with counts of online media impressions during a shortage under fixed prices. Forums and Twitter did more to start panic buying than online news portals, and keyword volume helped predict buying. Peer chatter is the channel most likely to carry reports of other people buying and of empty pumps. Limits: Granger tests show which series leads, not cause; a common shock could drive both; one good, one country, one company. The comparison is social media against news portals, not against official announcements, so it does not test the hypothesis head on. It is still the closest test of the media channel, and it points against it.
+
+Context: [[bentall-2021-pandemic-buying]] found in UK and Irish surveys that about three quarters of people reported minimal over-purchasing, and that over-purchasing rose with income, children at home and several anxiety and trait measures. That fits many households shifting a little, as O'Connell found, and says nothing about timing.
 
 ## Why it is plausible
 
@@ -34,35 +48,39 @@ Two readings exist. [[fletcher-2024-understanding-mass-panic]] treats panic buyi
 
 The other reading comes from [[panic-myth]] (contested) and [[drury-2020-covid-emergencies]]: public over-reaction explains little, and blaming it hides system causes. A household told to stay home for weeks needs more food at home. Each household can reach that conclusion alone. [[haghani-2019-panic-irrationality-herding]] adds that "panic" has no agreed definition, so the label settles nothing.
 
-The library holds no purchase data on this. The question is open.
+The partial tests lean to the second reading on timing: panic searches rose after internal movement announcements and faded within about ten days, and UK buying spread across many households in the days before lockdown. Neither separates an announcement from the shortage reports that followed it. Nagy's fuel case leans the other way on channel.
 
 ## What would count against it
 
-- Spikes begin before any announcement in the region and follow shelf-shortage coverage.
-- Spikes occur in goods that restrictions do not make more useful at home, at the same size as in staple goods.
+- Excess purchases that begin before any internal movement announcement or advance guidance in the region, and follow shortage coverage.
+- Shortage coverage that leads purchases within announcement windows, as social media led fuel buying in [[nagy-2025-online-media-fuel-panic-buying]].
+- Spikes in goods that restrictions do not make more useful at home, at the same size as in storable staples.
 
 ## Proposed test
 
-Design: event study on archived 2020 data, using the staggered timing of regional announcements.
-
-Data: weekly retail scanner sales by region and product category for 2019 and 2020 from a commercial panel; dated regional restriction announcements; a dated count of local news items and social posts showing empty shelves.
-
-Sample: at least 100 regions in two or more countries, 20 product categories.
-
-Measure: excess sales against the same week of 2019. Share of excess that falls in the seven days after an announcement. Added explained variance from shortage coverage in the preceding three days.
-
-Confirms: more than two thirds of excess sales fall in the announcement windows, shortage coverage adds under 10% of explained variance, and spikes are concentrated in staples.
-
-Refutes: under half of excess sales fall in announcement windows, or shortage coverage explains more than announcements do.
-
-Feasible within a year: all data already exist.
+- **Design:** event study on archived 2020 data, using the staggered timing of regional announcements.
+- **Data:** daily retail scanner sales by region and product category for 2019 and 2020 from a commercial panel. A dated list of regional internal movement restrictions and official advance guidance, compiled from government sources and frozen before sales data are opened. Travel restrictions are listed separately as a placebo, since [[keane-2021-consumer-panic-covid]] found they did not cause panic. A dated daily count of local news items and public social posts showing empty shelves, coded by two coders. Stock-out records where available.
+- **Sample:** at least 100 regions in two or more countries, 20 product categories.
+- **Measure:** excess sales against the same day of week in the matched 2019 week. Share S of total excess in storable goods, 1 March to 30 April 2020, that falls in the 10-day announcement windows. Increase in R-squared, call it delta, when shortage coverage in the preceding three days is added to a model of daily excess that already contains the announcement windows.
+- **Confirms:** S is 0.67 or more, and delta is below 0.10.
+- **Refutes:** every other result, that is, S below 0.67, or delta of 0.10 or more. One rule decides every outcome.
+- **Reported, not decisive:** S for travel-restriction windows, which should be near what chance placement predicts; the within-window shape of excess, to look for a second surge after shortage coverage; S by household income group.
+- **Feasible within a year:** all data already exist.
 
 ## Rival explanations
 
-- Independent people responding to the same signal. This is the hypothesis. Its rival is imitation.
-- Imitation with a common trigger: the announcement starts the buying and copying then amplifies it. A second surge after shortage coverage, inside the window, would show this. Report the within-window shape.
-- Selection, not influence: scanner panels over-represent large chains, where stock runs out later. Shortage coverage may come from small shops outside the panel.
-- Supply: sales are capped by stock. Flat sales can mean empty shelves, not calm buyers. Use stock-out records where available.
+- **Independent people responding to the same signal.** This is the hypothesis. Its rival is imitation.
+- **Imitation with a common trigger.** The announcement starts the buying and copying then amplifies it. A second surge after shortage coverage, inside the window, would show this. The within-window shape is reported for that reason.
+- **Selection, not influence.** Scanner panels over-represent large chains, where stock runs out later. Shortage coverage may come from small shops outside the panel. Household scanner panels, as in [[oconnell-2021-pandemic-panic-buying-uk]], reduce this bias.
+- **Supply.** Sales are capped by stock. Flat sales can mean empty shelves, not calm buyers. Stock-out records are used where they exist.
+- **Proxy failure.** If people copied what they saw in their own shop and that never reached news or public posts, the coverage measure misses the imitation channel and delta understates it.
+
+## Searched
+
+Searched 2026-12-13 for tests of announcement timing against peer or media signals in 2020 buying.
+
+- Library grep for panic buying, stockpiling and over-purchasing. Found five notes: [[keane-2021-consumer-panic-covid]], [[oconnell-2021-pandemic-panic-buying-uk]], [[nagy-2025-online-media-fuel-panic-buying]], [[bentall-2021-pandemic-buying]] and [[fletcher-2024-understanding-mass-panic]]. None computes the share of excess purchases inside announcement windows.
+- OpenAlex: "panic buying lockdown announcement scanner data event study", "panic buying empty shelves media coverage social contagion", "stockpiling COVID-19 regional announcements retail sales difference-in-differences", all 2020 onward. Relevant finds with abstracts opened at OpenAlex and no note, so not cited as support: Hall and colleagues 2021, Economies, doi 10.3390/economies9020046 (Christchurch transaction data, spending rose sharply in anticipation of lockdowns); Lwin and colleagues 2023, Computers in Human Behavior Reports, doi 10.1016/j.chbr.2023.100361 (Singapore daily supermarket sales correlated with online discourse for staples and canned food, not for appliances); Ntontis and colleagues 2022, PLOS ONE, doi 10.1371/journal.pone.0264618 (23 interviews; some people said they bought more in response to others stockpiling). None tests staggered regional windows against shortage coverage.
 
 ## Current grade
 

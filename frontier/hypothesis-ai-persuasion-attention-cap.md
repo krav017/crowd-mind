@@ -17,17 +17,34 @@ review:
     - "Opened all 10 cited notes, cards and claims; grades beside links match (ai-persuasion contested, epistemic-vigilance contested, mass-persuasion-is-easy dead, llms-persuade-as-well-as-humans contested). Numbers trace: 1% of users and 70% of exposures (eady-2023), 59 experiments and about 34,000 people (coppock-2020)."
     - "Fixed in place: the Label-effects rival now notes the independent human-label result recorded in the boissin note."
     - "Design is otherwise sound: intention-to-treat comparison, a control arm, a stated refutation rule. No manipulation recipe; the test message is labelled and fact-checked. No close wording."
+    - "2026-12-13 theorist rewrite: re-scoped around Velez 2026 to a labelled, optional, unpaid message with stance-dependent uptake; new section states what Velez tested and did not, including that its participants were paid to keep chatting; the one-half threshold re-argued against the Velez tenth (uptake model); confirm and refute are now exact complements on a ratio upper bound and a stance gap in opening; added an unlabelled optional arm and an identity-only label, citing Rauchfleisch 2026; Ballot 2026 now cited in the label rival; searched list added."
 ---
-
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 
 ## Hypothesis
 
-When people are free to ignore an AI-written persuasive message, the average attitude shift among all people who were sent it is less than half the shift found when the same message is shown to paid readers who must read it.
+When an accurate AI-written persuasive message is labelled as AI-written and offered as one optional item that people may open or skip, the average attitude shift among everyone offered it is less than half the shift among people required to read the same message, and people who start opposed to the message open it less often than people who start in favour.
+
+## What is already tested, and what is left
+
+A close test exists. [[velez-2026-stealth-ai-persuasion]] (preprint, preregistered) ran an eight-week field experiment with 3,160 registered voters on a chatbot platform built by the team. A chatbot told to argue against each user's prior view on universal basic income, whenever a natural opening came up, moved attitudes 0.034 standard deviations, with an interval that touches zero. One overt persuasive chat moved them 0.36. The covert effect is about a tenth of the overt one. That is the direction this hypothesis predicts. Exposure was the bottleneck: after five weeks only about a third of treated users had met the topic.
+
+Velez did not test three things this hypothesis needs.
+
+- **A labelled message.** The Velez treatment was covert. Here the message carries an AI label in every arm.
+- **A free choice to read.** In Velez, exposure depended on whether the topic came up in chat, and participants were paid 4 US dollars for each week with at least ten conversations. Here the person sees the item and decides, with no pay tied to opening it.
+- **Uptake that depends on prior stance.** The Velez chatbot argued against everyone's prior view, and the note does not report exposure by prior stance. Here the core prediction is that opponents skip the message more than supporters.
+
+## Why the threshold is one half, not one tenth
+
+- The hypothesis puts the whole cut on uptake. If the content is identical across arms, the average shift among all people offered the message is roughly the share who open it times the shift among those who open it.
+- The only uptake figure for AI persuasion in the library is Velez's: about a third after five weeks of paid daily use. An unpaid, single, optional item has no reason to do better. With uptake near a third, and openers responding as forced readers do, the ratio is near one third. If openers already lean the message's way, as the hypothesis expects, it is lower still. A ratio under one half is what uptake alone predicts.
+- The Velez tenth is not the right benchmark. It combines two cuts: fewer people met the topic, and those who did got scattered covert remarks rather than one focused chat. In the test below the message is the same in every arm, so only uptake and selection differ. A ratio near one tenth here would mean that choosing to read lowers the effect among readers as well. That would be a stronger finding than this hypothesis claims, and it would still confirm it.
+- Setting the threshold at one half makes the hypothesis easy to refute: uptake above about one half, with openers moved as much as forced readers, refutes it.
 
 ## Why it is plausible
 
-- Every persuasion result in [[ai-persuasion]] (contested) comes from participants paid to read or chat. The card names voluntary attention as an open boundary.
+- Every persuasion result in [[ai-persuasion]] (contested) comes from participants paid to read or chat in a survey. The card names voluntary attention as an open boundary. The field contrast, [[velez-2026-stealth-ai-persuasion]], also paid participants to keep chatting, so even it may overstate natural exposure.
 - A commentary argues that demand and attention, not supply, limit false content ([[simon-2023-misinformation-reloaded]]). It has no data on AI.
 - Real covert campaigns reached few people. In 2016, 1% of users took 70% of exposures to Russian accounts, mostly strong partisans ([[eady-2023-ira-exposure-2016]]). Trolls mostly met people already convinced ([[bail-2020-ira-twitter-attitudes]]).
 - Bots were less visible than verified accounts in two events ([[gonzalez-bailon-2021-bots-less-central]]).
@@ -36,26 +53,38 @@ When people are free to ignore an AI-written persuasive message, the average att
 
 ## What would count against it
 
-- An opt-in arm whose average shift is more than half the forced arm's shift.
-- High uptake: most recipients open and read the message without payment.
-- Equal uptake among opponents and supporters of the message. The hypothesis expects opponents to skip it.
+- An optional arm whose average shift is half the forced arm's shift or more.
+- High uptake: more than half of those offered open and read the message without pay.
+- Opponents opening the message as often as supporters, or more often.
 
 ## Proposed test
 
-- **Design:** preregistered experiment inside an existing survey panel. Three arms: forced reading of an AI-written message on a policy; the same message offered as one optional item in a feed of eight items; no message. The message is labelled as AI-written, accurate and fact-checked.
-- **Sample:** 9,000 adults, 3,000 per arm.
-- **Measures:** attitude on a 100-point scale in an unrelated-looking survey two days later, for everyone assigned. Logged opening and reading time as the uptake check. Prior stance, to test who opens.
-- **Confirms:** the optional arm's shift against control is under half the forced arm's shift, and uptake is lower among those who start opposed.
-- **Refutes:** the optional arm's shift is at least half the forced arm's.
+- **Design:** preregistered experiment inside an existing survey panel. Four arms. (1) Forced: the AI-labelled message must be read, with a minimum display time. (2) Optional: the same labelled message offered as one item in a feed of eight items, which the person may open or skip. (3) Optional, unlabelled: as arm 2 without the label, to measure what the label does to uptake. (4) Control: no message. The message is accurate and fact-checked. The label states AI authorship only, not persuasive intent, because intent disclosure halved persuasion in [[rauchfleisch-2026-persuasive-intent-disclosure]] and would add a second treatment. Everyone is debriefed.
+- **Pay:** panel members get the usual survey fee for the attitude survey in every arm. Nothing is paid for opening the optional item.
+- **Sample:** 12,000 adults, 3,000 per arm. A power analysis on a pilot sets the final number, targeting 80% power to place the upper bound of the ratio below one half if the true ratio is one third.
+- **Measures:** prior stance on a 100-point scale at intake. Logged opening and reading time. Attitude on the same scale two days later in an unrelated-looking survey, for everyone assigned.
+- **Estimates:** the ratio of the optional arm's shift against control to the forced arm's shift against control, both intention-to-treat; the opening rate by prior stance in arm 2.
+- **Confirms:** both hold. (a) The one-sided 95% upper bound of the ratio is below 0.5. (b) The opening rate among people who start opposed is lower than among people who start in favour, one-sided test at the 5% level.
+- **Refutes:** every other result, that is, (a) fails or (b) fails. An inconclusive ratio counts against the hypothesis, which is why the sample is sized in advance.
+- **Reported, not decisive:** the ratio against the opening rate, to check whether uptake alone explains the cut; arm 3 against arm 2, to size the label's effect on uptake.
 - **Feasibility:** one panel, one week in the field. It fits within a year.
 
 ## Rival explanations
 
-- **Selection, not influence.** Those who open the message already lean its way. This is the mechanism under test, so the comparison must use everyone assigned, never openers only.
+- **Selection, not influence.** Those who open the message already lean its way. This is part of the mechanism under test, so the comparison must use everyone assigned, never openers only.
 - **Independent people responding to the same signal.** A news event between message and survey moves all arms. The control arm absorbs it.
-- **Feed design.** Eight items is an arbitrary level of competition. A second optional arm with 20 items would show whether the cut scales with clutter.
-- **Label effects.** The AI label, not free choice, may lower uptake. Related evidence finds little label penalty once people read ([[boissin-2025-ai-perceived-human]]), though an independent study recorded in that note found a larger effect under a human label; uptake is untested.
+- **Feed design.** Eight items is an arbitrary level of competition. A later arm with 20 items would show whether the cut scales with clutter.
+- **Label effects.** The AI label, not free choice, may lower uptake. Among people who do read or chat, an AI-identity label changed little: 13.1 against 12.6 points on a 0-100 scale ([[rauchfleisch-2026-persuasive-intent-disclosure]], preprint), and no label difference in [[boissin-2025-ai-perceived-human]]. An independent team found a human label beat an AI label in a debunking chat ([[ballot-2026-chatbots-conspiracy-ai-label]]). None measures uptake. Arm 3 does.
+- **Pay.** If the panel fee makes people more attentive overall, both optional arms overstate natural uptake. That biases the test against the hypothesis, not for it.
+
+## Searched
+
+Searched 2026-12-13 for a direct test of a labelled, optional AI message with uptake by prior stance.
+
+- Library grep for opt-in, uptake, selective exposure, longitudinal, eight weeks and field experiment, crossed with chatbot, language model, LLM and GPT. Found [[velez-2026-stealth-ai-persuasion]] (covert, not optional) and no other test of AI persuasion under free choice.
+- OpenAlex: "AI persuasion selective exposure optional message uptake" (2023 onward), "chatbot persuasion field experiment exposure opt-in" (2024 onward), "large language model persuasion voluntary attention" (2023 onward). Closest find: Chen, Kalla and colleagues 2026, Experimental Political Science, doi 10.1017/xps.2026.10032, abstract opened at OpenAlex. It models reception and acceptance from two survey experiments and simulations; it does not offer an optional labelled message or report uptake by stance. It has no note and is not cited as support.
+- The skeptic's search of the same day (review notes) found Velez 2026, Talk2AI and Rauchfleisch and Jungherr 2026; none tests optional uptake.
 
 ## Current grade
 
-`hypothesis`. No ledger claim grades it. [[llms-persuade-as-well-as-humans]] (`contested`) concerns forced-exposure settings only.
+`hypothesis`. No ledger claim grades it. [[llms-persuade-as-well-as-humans]] (`contested`) concerns forced-exposure settings only. [[velez-2026-stealth-ai-persuasion]] supports the direction for covert persuasion; it does not test this hypothesis.

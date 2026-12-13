@@ -21,45 +21,68 @@ review:
     - "For consistency with the case and the registry abstract: 'about 40% reported no exposure' became 'did not report exposure'; Pringsheim is said to place the wave in the pandemic by its title, which states timing, not cause; Hartung now reads that change in daily social media time did not predict outcome, as the abstract says."
   librarian_requests:
     - "Add a source note for doi 10.1016/j.eclinm.2023.101857 (Jack, Joseph, Coupland, Hall, Hollis and colleagues 2023)."
+  notes:
+    - "2026-12-13 theorist rewrite: added Jack 2023 population rates and faced the continued 2021 rise against dated English reopenings (Institute for Government timeline and gov.uk Step 4 page, both opened 2026-12-13); test date fixed as the end of most restrictions (19 July 2021) with a 0-to-12-month peak window; primary outcome moved to primary-care first records in girls 12-18 with boys 4-11 as control, specialist referrals now a reported second outcome; confirm and refute are exact complements; data precondition stated; searched list added."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 
 ## Hypothesis
 
-In specialist tic clinics, new referrals for functional tic-like behaviour in 2024 to 2026 are less than half their 2021 level, while views of tic-tagged video content in the same countries are not lower than in 2021.
+In English primary care, the monthly rate of first-recorded tics in girls aged 12 to 18 peaked between 19 July 2021, when most restrictions in England ended, and 19 July 2022; the rate in 2024 is less than half the 2021 rate; and views of tic-tagged video content in the United Kingdom in 2024 are not lower than in 2021.
+
+Test date and lag window, fixed in advance. The test date is the end of most restrictions, not the first return to school, for the reason given below. The lag window is 0 to 12 months after the test date. The window allows for the delay between onset and a first primary-care record, and for slow fading: the motor type of outbreak builds over weeks under long-running stress and fades slowly ([[bartholomew-2012-mpi-social-network]]). A peak before the test date, or more than 12 months after it, refutes the hypothesis.
+
+## What the population data already show
+
+[[jack-2023-tic-incidence-covid]] used English primary-care records for 3,867,709 children and young people, 2015 to 2021. In girls aged 12 to 18, first-recorded tic incidence per 10,000 person-years was 2.5 in 2015 to 2019, 10.3 in 2020 and 13.1 in 2021. That group had the highest rate ratios against baseline: 4.2 in 2020 and 5.3 in 2021. Boys aged 4 to 11, the classic tic group, stayed highest in absolute terms with a smaller rise (13.4, 13.2, 15.1). Coded primary-care records do not separate classic tics from functional tic-like behaviour, and coding may have shifted.
+
+The rise continued into 2021. The mechanism must face that, against dated reopenings in England:
+
+- First lockdown announced 23 March 2020; phased reopening of schools from 1 June 2020; third national lockdown from 6 January 2021; return to school for primary and secondary pupils planned for 8 March 2021 (Institute for Government timeline of UK lockdowns, March 2020 to March 2021, published February 2021, opened 2026-12-13).
+- Most restrictions ended on 19 July 2021 (gov.uk, "Prime Minister confirms move to Step 4", opened 2026-12-13).
+
+What this rules out: a simple trigger at the first return to school. Schools began to reopen in June 2020, yet the annual rate in 2021 was higher than in 2020. So the test date is the end of most restrictions. What it does not rule out: more than half of 2021 fell under the third lockdown or the staged roadmap, and annual rates cannot show in which month 2021 peaked. A peak in late 2021 fits both the Jack figures and this hypothesis. A peak in the first half of 2021, under restrictions, would refute it.
 
 ## Why it is plausible
 
-[[social-media-induced-illness]] (contested) joins two things: a real wave and a claimed channel. The wave is documented by independent clinics ([[hull-2021-tics-tiktok]], [[martino-2022-functional-tic-registry]]). The channel is not. About 40% of registry patients did not report exposure to tic content, and 66% had an anxiety disorder. [[pringsheim-2021-functional-tic-like-behaviors]] places the wave in the pandemic in its title; the title states timing, not cause. [[hartung-2025-msmi-tic-followup]] found that change in daily social media time did not predict outcome, which weakens a simple dose model.
+[[social-media-induced-illness]] (contested) joins two things: a real wave and a claimed channel. The wave is documented by independent clinics ([[hull-2021-tics-tiktok]], [[martino-2022-functional-tic-registry]]) and, at population level in England, by [[jack-2023-tic-incidence-covid]]. The channel is not. In the registry, almost 60% of 294 patients reported exposure to tic content; the other 40% or so did not report it, and whether they never saw such content is not stated. 66% had an anxiety disorder. Jack also found that, among people with tics, the share with mental health conditions such as anxiety rose during the pandemic. [[pringsheim-2021-functional-tic-like-behaviors]] places the wave in the pandemic in its title; the title states timing, not cause. [[hartung-2025-msmi-tic-followup]] found that change in daily social media time did not predict outcome, which weakens a simple dose model; that measure is total social media time, not time on tic content.
 
-If exposure alone drove the wave, cases should track content. If stress and isolation were necessary, cases should fall once school and peer contact returned, whatever stayed online. [[collective-fear]] (contested) and [[need-to-belong]] (contested) describe the stress side. [[parasocial-bonds]] (contested) describes the exposure side.
+If exposure alone drove the wave, cases should track content. If prolonged restriction, with its stress and isolation, was necessary, cases should fall within months of the end of restrictions, whatever stayed online. [[collective-fear]] (contested) and [[need-to-belong]] (contested) describe the stress side. [[parasocial-bonds]] (contested) describes the exposure side.
 
 ## What would count against it
 
-- Referrals stay at or above half the 2021 level through 2026.
-- Referrals fall, but tic-content views fall by a similar share over the same months.
-- Referral timing across countries follows the local rise of tic content and not the local end of restrictions.
+- A monthly peak before 19 July 2021, during restrictions, or after 19 July 2022.
+- A 2024 rate in girls aged 12 to 18 at or above half the 2021 rate.
+- Tic-content views in 2024 lower than in 2021, so that content and cases fell together.
 
 ## Proposed test
 
-Design: retrospective interrupted time series across countries. No new patients are needed.
-
-Data: monthly counts of first referrals for functional tic-like behaviour, 2018 to 2026, from the ten centres behind [[martino-2022-functional-tic-registry]], with primary tic disorder referrals as a control series. Emergency visit series of the kind in [[radhakrishnan-2022-pediatric-ed-mental-health]] as a second outcome. Monthly view counts for tic-tagged videos by country from platform research access or archived trend data. Dates of school closure and reopening by country.
-
-Measure: ratio of mean monthly functional referrals in 2024 to 2026 to the 2021 mean; the same ratio for content views; lag between school reopening and the fall in referrals, by country.
-
-Confirms: referral ratio below 0.5, content ratio at or above 1.0, and falls that line up with reopening dates in at least seven of ten centres.
-
-Refutes: referral ratio at or above 0.5, or content and referrals falling together.
-
-Feasible within a year: the audit method already ran once.
+- **Design:** retrospective interrupted time series. No new patients are needed.
+- **Primary data:** monthly first-recorded tics by age and sex, January 2015 to December 2025, from the same primary-care database as [[jack-2023-tic-incidence-covid]], re-extracted with the same code lists. Monthly view counts for tic-tagged videos in the United Kingdom from platform research access or archived trend data.
+- **Control series:** boys aged 4 to 11, where classic tics dominate. The hypothesis expects girls aged 12 to 18 to fall much further.
+- **Second outcome, reported:** monthly first referrals for functional tic-like behaviour from the ten centres behind [[martino-2022-functional-tic-registry]], with primary tic referrals as a control. Referral counts depend on referral habits, so they do not decide the test.
+- **Measures:** month of peak in the three-month moving average for girls aged 12 to 18; ratio of the 2024 rate to the 2021 rate in the re-extraction (Jack reports 13.1 per 10,000 person-years for 2021); ratio of 2024 to 2021 content views.
+- **Confirms:** all three hold. (a) The peak month falls between 19 July 2021 and 19 July 2022. (b) The 2024 rate ratio is below 0.5. (c) The content-view ratio is 1.0 or more.
+- **Refutes:** every other result, that is, (a), (b) or (c) fails.
+- **Precondition:** if content-view data cannot be obtained, the test is not run as a test of this hypothesis; the decline alone is reported and the grade stays `hypothesis`.
+- **Reported, not decisive:** the same three measures in other countries with national primary-care data, each with its own end-of-restrictions date and the same 0-to-12-month window. If cases follow the end of restrictions across countries with different dates, exposure-only accounts lose ground.
+- **Feasible within a year:** the database and the code lists already exist.
 
 ## Rival explanations
 
-- Independent people responding to the same signal: pandemic stress hit all teenagers at once. This is the hypothesis itself, so the test must also separate it from exposure by using cross-country timing.
-- Selection, not influence: clinics that published on the wave attracted referrals, then referral habits changed. The control series of primary tic referrals guards against this.
-- Clinician learning: after 2022, doctors diagnosed and reassured early, so fewer cases reached specialists. [[hartung-2025-msmi-tic-followup]] reports that learning the diagnosis helped some patients.
-- Novelty: the content stayed but lost its pull. Views would then be flat while engagement per view fell.
+- **Independent people responding to the same signal.** Pandemic stress hit all teenagers at once. This is the hypothesis itself, so the test must separate it from exposure; the content-view condition and the cross-country timing do that.
+- **Selection, not influence.** Clinics that published on the wave attracted referrals, then referral habits changed. Using primary-care first records as the main outcome guards against most of this; the boys aged 4 to 11 series guards against general shifts in coding.
+- **Clinician learning.** After 2022, doctors may have diagnosed and reassured early, or coded the presentation differently. That would lower recorded tics without fewer cases. [[hartung-2025-msmi-tic-followup]] reports that knowing the correct diagnosis helped some patients. A shift from tic codes to functional disorder codes in the same months would flag this.
+- **Novelty.** The content stayed but lost its pull. Views would then be flat while engagement per view fell.
+- **Help-seeking.** If people avoided health services in 2020, a rise in 2021 can partly be delayed recording of 2020 onsets, which would put the true peak earlier than the recorded one.
+
+## Searched
+
+Searched 2026-12-13 for a population or clinic series of functional tics after 2022.
+
+- Library grep for tic-like, Tourette, functional tic and tics. Found 11 notes: [[jack-2023-tic-incidence-covid]] (data end in December 2021), the clinic series, registry, emergency-visit, critique and follow-up notes on the 2020 to 2022 wave, and [[bartholomew-2012-mpi-social-network]]. None reports population rates after 2021.
+- OpenAlex: "functional tic-like behaviour incidence 2022 2023 decline" (2023 onward), "tic incidence primary care 2022 post-pandemic adolescents girls" (mid-2023 onward), "functional tics referrals trend after pandemic school reopening" (mid-2022 onward). Found Jack 2023 and a 2024 systematic review by Cavanna and colleagues (Healthcare, doi 10.3390/healthcare12111106, abstract opened at OpenAlex) on telling functional from neurodevelopmental tics; it reports no trend data. No note; not cited as support.
+- The skeptic's search of the same day (review block) found no study of a fall in new cases after restrictions ended; two 2026 reviews report no population trend after 2022 in their abstracts.
 
 ## Current grade
 

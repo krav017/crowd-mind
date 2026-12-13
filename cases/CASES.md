@@ -10,29 +10,29 @@
 |---|---|---|---|---|
 | [[the-who-cincinnati-1979]] | The Who concert crush, Cincinnati, 1979 | 1979-12-03 | [[crowd-crush]], [[crowd-density-and-flow]], [[panic-myth]], [[collective-resilience]], [[crowd-safety-engineering]] | verified |
 | [[st-pauls-riot-1980]] | St Pauls riot, Bristol, 1980 | 1980-04-02 | [[social-identity-model-of-crowds]], [[riot-escalation]], [[policing-legitimacy]], [[mcphail-critique]], [[clustering-and-weak-ties]] | verified |
-| [[hillsborough-1989]] | Hillsborough stadium disaster, 1989 | 1989 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[sport-crowds]] | verified |
+| [[hillsborough-1989]] | Hillsborough stadium disaster, 1989 | 1989-04-15 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[sport-crowds]] | draft |
 | [[world-trade-center-evacuation-2001]] | World Trade Center evacuation, 11 September 2001 | 2001-09-11 | [[panic-myth]], [[informational-conformity]], [[source-credibility]], [[collective-resilience]], [[collective-fear]] | verified |
 | [[london-bombings-2005]] | London bombings, 7 July 2005: survivor behaviour | 2005-07-07 | [[panic-myth]], [[collective-resilience]], [[shared-fate]], [[bystander-intervention]], [[collective-fear]] | verified |
 | [[love-parade-2010]] | Love Parade crush, Duisburg, 2010 | 2010-07-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[festival-crowds]] | verified |
 | [[london-riots-2011]] | England riots, August 2011 | 2011-08-06 | [[riot-escalation]], [[elaborated-social-identity-model]], [[social-identity-model-of-crowds]], [[feedback-loops]], [[threshold-models]], [[mcphail-critique]] | verified |
-| [[mina-hajj-crush-2015]] | Mina crush during the Hajj, 2015 | 2015-09-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[pilgrimage-crowds]], [[framing-effects]] | verified |
+| [[mina-hajj-crush-2015]] | Mina crush during the Hajj, 2015 | 2015-09-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[pilgrimage-crowds]], [[framing-effects]] | draft |
 | [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | verified |
-| [[itaewon-crush-2022]] | Itaewon Halloween crush, Seoul, 2022 | 2022-10-29 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[bystander-intervention]], [[framing-effects]] | verified |
+| [[itaewon-crush-2022]] | Itaewon Halloween crush, Seoul, 2022 | 2022-10-29 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[bystander-intervention]], [[framing-effects]] | draft |
 
 ## markets (10)
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
-| [[tulip-mania-1637]] | Tulip mania, Dutch Republic, 1636-1637 | 1637 | [[informational-cascades]], [[feedback-loops]], [[minsky-kindleberger-anatomy]], [[mcphail-critique]], [[lippmann-pseudo-environment]] | verified |
-| [[south-sea-bubble-1720]] | South Sea Bubble, 1720 | 1720 | [[market-reflexivity]], [[noise-traders]], [[limits-to-arbitrage]], [[minsky-kindleberger-anatomy]], [[lippmann-pseudo-environment]] | verified |
-| [[wall-street-crash-1929]] | Wall Street crash, 1929 | 1929-10-29 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[forced-selling]], [[liquidity-cascades]] | verified |
+| [[tulip-mania-1637]] | Tulip mania, Dutch Republic, 1636-1637 | 1637 | [[informational-cascades]], [[feedback-loops]], [[minsky-kindleberger-anatomy]], [[mcphail-critique]], [[lippmann-pseudo-environment]] | draft |
+| [[south-sea-bubble-1720]] | South Sea Bubble, 1720 | 1720 | [[market-reflexivity]], [[noise-traders]], [[limits-to-arbitrage]], [[minsky-kindleberger-anatomy]], [[lippmann-pseudo-environment]] | draft |
+| [[wall-street-crash-1929]] | Wall Street crash, 1929 | 1929-10-29 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[forced-selling]], [[liquidity-cascades]] | draft |
 | [[dot-com-bubble-2000]] | Dot-com bubble, 1995-2000 | 2000 | [[limits-to-arbitrage]], [[market-reflexivity]], [[institutional-herding]], [[positioning-and-crowding]], [[noise-traders]] | verified |
 | [[us-housing-bubble-2008]] | US housing bubble and the 2008 crisis | 2008 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[narrative-economics]], [[liquidity-cascades]] | verified |
 | [[flash-crash-2010]] | Flash Crash, 6 May 2010 | 2010-05-06 | [[liquidity-cascades]], [[feedback-loops]], [[limits-to-arbitrage]] | verified |
 | [[bitcoin-bubble-2017]] | Bitcoin and ICO boom, 2017 | 2017-12-17 | [[crypto-cycles]], [[attention-driven-trading]], [[limits-to-arbitrage]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]] | verified |
-| [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | verified |
+| [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | draft |
 | [[crypto-cycle-2021]] | Crypto cycle, 2020-2022, including Terra-Luna and FTX | 2022 | [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[informational-cascades]], [[liquidity-cascades]], [[minsky-kindleberger-anatomy]] | verified |
-| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | verified |
+| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | draft |
 
 ## digital (10)
 

@@ -5,13 +5,17 @@ claim: Crowd averages are accurate only when individual errors are independent; 
 grade: contested
 supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom]
 opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter]
-status: verified
+status: reviewed
 author_agent: skeptic
 reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The word 'only' is contradicted by three independent experimental teams that found social influence improved crowd accuracy. The second half is supported under sequential or centralised influence. Lorenz 2011 has no replication."}
+review:
+  date: 2026-12-13
+  by: skeptic
+  note: "Mechanical update by the author: the grade beside the link to exchange-after-first-estimates-helps changed from solid to contested after that claim's downgrade, and one sentence narrowed to match. This claim's own grade is unchanged. A librarian must re-sign before status returns to verified."
 ---
 ## Why this grade
 
@@ -27,9 +31,9 @@ So "only when errors are independent" is contradicted by experiments from three 
 
 Boundary: all these tasks have known numeric or factual answers. Opinion questions may behave differently.
 
-New search, 2026-12-13. The benefit side now meets the solid rule as a separate, narrow claim. [[becker-2019-wisdom-partisan-crowds]] is preregistered, has 1,120 people and repeats its own design; the error of the group mean fell 35% and 31%. Unrelated labs agree. The harm side does not meet the rule. [[da-2020-harnessing-wisdom-crowds]] adds a randomized field experiment in which forecasts made without sight of others gave a more accurate consensus. With [[frey-2021-sequential-wisdom]] that makes two unrelated teams for "exposure before the first answer hurts the aggregate". Neither is a replication, a meta-analysis or a large preregistered study, so that half stays contested. The rewording suggested below should not include "centralised influence lowers accuracy". [[almaatouq-2020-adaptive-networks]] found that networks which rewire toward accurate members had 18% lower group error than fixed ones. [[almaatouq-2022-initial-estimates]] found that the effect of network shape depends on how first estimates are distributed. The claim as worded still fails on "only". The grade stays contested.
+New search, 2026-12-13. The benefit side, for averaged peer information, meets the solid rule; the separate narrow claim also covers small-group discussion and is contested (see below). [[becker-2019-wisdom-partisan-crowds]] is preregistered, has 1,120 people and repeats its own design; the error of the group mean fell 35% and 31%. Unrelated labs agree. The harm side does not meet the rule. [[da-2020-harnessing-wisdom-crowds]] adds a randomized field experiment in which forecasts made without sight of others gave a more accurate consensus. With [[frey-2021-sequential-wisdom]] that makes two unrelated teams for "exposure before the first answer hurts the aggregate". Neither is a replication, a meta-analysis or a large preregistered study, so that half stays contested. The rewording suggested below should not include "centralised influence lowers accuracy". [[almaatouq-2020-adaptive-networks]] found that networks which rewire toward accurate members had 18% lower group error than fixed ones. [[almaatouq-2022-initial-estimates]] found that the effect of network shape depends on how first estimates are distributed. The claim as worded still fails on "only". The grade stays contested.
 
-Narrow version graded solid: [[exchange-after-first-estimates-helps]]
+Narrow version: [[exchange-after-first-estimates-helps]], `contested` since its 2026-12-13 re-check (the discussion route rests on one study).
 
 ## What would change the grade
 

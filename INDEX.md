@@ -338,7 +338,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[echo-chambers-enclose-most-users]] · Most people online live in ideological echo chambers · `contested`
 - [[ego-depletion]] · Self-control is a limited resource that is depleted by use · `dead`
 - [[emotional-contagion-through-feeds]] · Emotions spread from person to person through social media feeds · `contested`
-- [[exchange-after-first-estimates-helps]] · On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average · `solid`
+- [[exchange-after-first-estimates-helps]] · On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average · `contested`
 - [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `contested`
 - [[false-news-spreads-faster-than-true]] · False news spreads farther and faster than true news · `contested`
 - [[forecasting-accuracy-differences-persist]] · Some people forecast geopolitical questions more accurately than others, and those who score better on earlier questions tend to score better on later ones · `solid`
@@ -502,7 +502,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (672)
+### Sources: bench (674)
 
 - [[abeliuk-2017-taming-unpredictability]] · Taming the Unpredictability of Cultural Markets with Social Influence
 - [[abrams-1990-knowing-what-to-think]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
@@ -743,6 +743,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[fuller-1998-organizational-tonypandy]] · Organizational Tonypandy: Lessons from a Quarter Century of the Groupthink Phenomenon
 - [[gaby-2012-occupy-online]] · Occupy Online: How Cute Old Men and Malcolm X Recruited 400,000 US Users to OWS on Facebook
 - [[gal-2018-loss-of-loss-aversion]] · The Loss of Loss Aversion: Will It Loom Larger Than Its Gain?
+- [[gallup-2019-wellcome-global-monitor]] · Wellcome Global Monitor 2018: How does the world feel about science and health?
 - [[galton-1907-vox-populi]] · Vox Populi
 - [[garber-1989-tulipmania]] · Tulipmania
 - [[garber-2000-famous-first-bubbles]] · Famous First Bubbles: The Fundamentals of Early Manias
@@ -901,6 +902,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[letexier-2019-debunking-spe]] · Debunking the Stanford Prison Experiment
 - [[leung-2014-systematic-trading-omxh]] · Systematic Trading Behavior and the Cross-Section of Stock Returns on the OMXH
 - [[levine-2008-responsive-bystander]] · The responsive bystander: How social group membership and group size can encourage as well as inhibit bystander intervention
+- [[lewandowsky-2019-science-by-social-media]] · Science by social media: Attitudes towards climate change are mediated by perceived social consensus
 - [[liebst-2019-cctv-bystander]] · Social relations and presence of others predict bystander intervention: Evidence from violent incidents captured on CCTV
 - [[liebst-2019-sources-effervescence]] · Exploring the Sources of Collective Effervescence: A Multilevel Study
 - [[lohmann-1994-informational-cascades]] · The Dynamics of Informational Cascades: The Monday Demonstrations in Leipzig, East Germany, 1989-91
@@ -1177,7 +1179,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (348)
+### Sources: frontier-2020s (362)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1207,6 +1209,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[bail-2020-ira-twitter-attitudes]] · Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017
 - [[bailey-2022-weight-of-advice-meta]] · A meta-analysis of the weight of advice in decision-making
 - [[baisnee-2021-violence-gilets-jaunes-framing]] · La « violence » des Gilets jaunes : quand la fait-diversification fait diversion
+- [[ballot-2026-chatbots-conspiracy-ai-label]] · Chatbots reduce health-related conspiracy beliefs not because of but despite being perceived as AI
 - [[barber-2024-resolving-paradox]] · Resolving a Paradox: Retail Trades Positively Predict Returns but Are Not Profitable
 - [[baribi-bartov-2024-supersharers]] · Supersharers of fake news on Twitter
 - [[barr-2023-bethnal-green]] · Beyond ‘stampedes’: Towards a new psychology of crowd crush disasters
@@ -1217,6 +1220,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[beaman-2021-network-targeting]] · Can Network Theory-Based Targeting Increase Technology Adoption?
 - [[becker-2021-crowd-classification]] · The Crowd Classification Problem: Social Dynamics of Binary-Choice Accuracy
 - [[benedetti-2021-digital-tulips]] · Digital Tulips? Returns to investors in initial coin offerings
+- [[bentall-2021-pandemic-buying]] · Pandemic buying: Testing a psychological model of over-purchasing and panic buying using data from the United Kingdom and the Republic of Ireland during the early phase of the COVID-19 pandemic
 - [[bergeron-boutin-2026-untrustworthy-sources-meta]] · Untrustworthy sources on Facebook and Instagram in 2020: Concentrated exposure but no attitudinal effects
 - [[bernardini-2021-terrorist-acts-videos]] · Terrorist acts and pedestrians’ behaviours: First insights on European contexts for evacuation modelling
 - [[bhargavan-2026-cctv-early-warning]] · A CCTV based early warning framework for crowd safety in high density religious events
@@ -1330,6 +1334,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[goldstein-2024-ai-generated-propaganda]] · How persuasive is AI-generated propaganda?
 - [[gonzalez-bailon-2021-bots-less-central]] · Bots are less central than verified accounts during contentious political events
 - [[gorton-2020-good-booms-bad-booms]] · Good Booms, Bad Booms
+- [[graso-2026-behavioural-science-pandemic-response]] · Refining the role of behavioural and social sciences in pandemic response post-COVID-19
 - [[greenwood-2022-predictable-financial-crises]] · Predictable Financial Crises
 - [[gric-2023-sentiment-meta-analysis]] · Does sentiment affect stock returns? A meta-analysis across survey-based measures
 - [[griffin-2020-bitcoin-untethered]] · Is Bitcoin Really Untethered?
@@ -1365,6 +1370,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ipcc-2020-thematic-study-public-order-events]] · A Thematic Study by the IPCC: The Public Order Events arising from the Fugitive Offenders Bill since June 2019
 - [[islam-2020-covid-infodemic-public-health]] · COVID-19-Related Infodemic and Its Impact on Public Health: A Global Social Media Analysis
 - [[ivandic-2024-football-alcohol-domestic-abuse]] · Football, alcohol, and domestic abuse
+- [[jack-2023-tic-incidence-covid]] · Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study
 - [[jacobs-2020-anomalies-across-globe]] · Anomalies across the globe: Once public, no longer existent?
 - [[jahani-2023-long-ties-prosperity]] · Long ties, disruptive life events, and economic prosperity
 - [[jiang-2024-bank-fragility-2023]] · Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs?
@@ -1376,6 +1382,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[karger-2025-forecastbench]] · ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities
 - [[kasper-2025-ingroup-outgroup-sharing]] · Do people prefer to share political information that boosts their ingroup or derogates the outgroup?
 - [[katsagounos-2021-superforecasting-reality-check]] · Superforecasting reality check: Evidence from a small pool of experts and expedited identification
+- [[keane-2021-consumer-panic-covid]] · Consumer panic in the COVID-19 pandemic
 - [[kennedy-2023-trust-scientists-decline]] · Americans' Trust in Scientists, Positive Views of Science Continue to Decline
 - [[khiani-2026-correlated-minds-prereg]] · Correlated Minds: State-Dependent Error Correlation Across Large Language Models in Financial Forecasting, Benchmarked Against Human Professional Forecasters
 - [[kim-2023-do-analysts-herd]] · Do Financial Analysts Herd?
@@ -1411,6 +1418,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[lucchini-2022-reddit-committed-minorities]] · From Reddit to Wall Street: the role of committed minorities in financial collective action
 - [[luskin-2022-deliberative-distortions]] · Deliberative Distortions? Homogenization, Polarization, and Domination in Small Group Discussions
 - [[macy-2020-predictability-paradox]] · Threshold Models of Collective Behavior II: The Predictability Paradox and Spontaneous Instigation
+- [[madigan-2023-youth-depression-anxiety-meta]] · Changes in Depression and Anxiety Among Children and Adolescents From Before to During the COVID-19 Pandemic: A Systematic Review and Meta-analysis
 - [[maertens-2021-long-term-inoculation]] · Long-term effectiveness of inoculation against misinformation: Three longitudinal experiments
 - [[maertens-2025-booster-shots]] · Psychological booster shots targeting memory increase long-term resistance against misinformation
 - [[maier-2022-nudging-publication-bias]] · No evidence for nudging after adjusting for publication bias
@@ -1422,6 +1430,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[martino-2022-functional-tic-registry]] · The spectrum of functional tic-like behaviours: Data from an international registry
 - [[martinovici-2026-forecasting-collaborative-reproduction]] · Reproducibility Report for: The Forecasting Collaborative. Insights into the accuracy of social scientists' forecasts of societal change
 - [[marwick-2021-networked-harassment]] · Morally Motivated Networked Harassment as Normative Reinforcement
+- [[matz-2024-generative-ai-personalized-persuasion]] · The potential of generative AI for personalized persuasion at scale
 - [[mccabe-2024-deplatforming-january-6]] · Post-January 6th deplatforming reduced the reach of misinformation on Twitter
 - [[mehrvarz-2021-mina-trauma-management]] · Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede
 - [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
@@ -1434,11 +1443,13 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mueller-vahl-2022-social-media-illness]] · Stop that! It's not Tourette's but a new type of mass sociogenic illness
 - [[muravyev-2025-anomalies-short-sale-costs]] · Anomalies and Their Short-Sale Costs
 - [[murray-2024-astroworld-crisis-management]] · The Astroworld tragedy as an argument for proactive crisis management
+- [[nagy-2025-online-media-fuel-panic-buying]] · Online media and fuel panic buying: unraveling causality under fixed prices in Hungary
 - [[newburn-2021-urban-riot]] · The Causes and Consequences of Urban Riot and Unrest
 - [[nguyen-2025-short-form-video]] · Feeds, feelings, and focus: A systematic review and meta-analysis examining the cognitive and mental health correlates of short-form video use
 - [[ntontis-2020-emergent-groups]] · Endurance or decline of emergent groups following a flood disaster: Implications for community resilience
 - [[nyc-doi-2020-nypd-floyd-protests]] · Investigation into NYPD Response to the George Floyd Protests
 - [[nyhan-2021-backfire-durability]] · Why the backfire effect does not explain the durability of political misperceptions
+- [[oconnell-2021-pandemic-panic-buying-uk]] · Preparing for a pandemic: spending dynamics and panic buying during the COVID-19 first wave
 - [[odgers-2024-great-rewiring]] · The great rewiring: is social media really behind an epidemic of teenage mental illness?
 - [[olvera-2021-tiktok-tics]] · TikTok Tics: A Pandemic Within a Pandemic
 - [[onken-2021-criticisms-civil-resistance]] · Learning from Criticisms of Civil Resistance
@@ -1452,12 +1463,14 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[philpot-2020-cctv-intervention]] · Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts
 - [[piccardi-2025-feed-reranking]] · Reranking partisan animosity in algorithmic social media feeds alters affective polarization
 - [[pizarro-2022-collective-effervescence-meta]] · Emotional Processes, Collective Behavior, and Social Movements: A Meta-Analytic Review of Collective Effervescence Outcomes during Collective Gatherings and Demonstrations
+- [[prati-2021-lockdown-meta-analysis]] · The psychological impact of COVID-19 pandemic lockdowns: a review and meta-analysis of longitudinal studies and natural experiments
 - [[pressman-2022-protests-under-trump]] · Protests under Trump, 2017-2021
 - [[pringsheim-2021-functional-tic-like-behaviors]] · Rapid Onset Functional Tic-Like Behaviors in Young Females During the COVID-19 Pandemic
 - [[qin-2024-social-media-china]] · Social Media and Collective Action in China
 - [[radhakrishnan-2022-pediatric-ed-mental-health]] · Pediatric Emergency Department Visits Associated with Mental Health Conditions Before and During the COVID-19 Pandemic - United States, January 2019-January 2022
 - [[rajkumar-2022-weak-ties-causal]] · A causal test of the strength of weak ties
 - [[rathje-2021-outgroup-animosity]] · Out-group animosity drives engagement on social media
+- [[rauchfleisch-2026-persuasive-intent-disclosure]] · Toward Meaningful Transparency for AI Chatbots: Disclosing Persuasive Intent Reduces Persuasion
 - [[rebasso-2026-moral-content-selection]] · Rethinking Assumptions About Moral Content Selection: Moral-Emotional Content May Be Less Appealing Than Assumed
 - [[rebechi-2024-loneliness-five-countries]] · Loneliness during the COVID-19 pandemic: Evidence from five European countries
 - [[reintgen-kamphuisen-2026-dynamic-norms-meta]] · Unpacking dynamic norms: Identifying key elements of dynamic norms and a meta-analysis of their effects on pro-environmental behaviour
@@ -1469,6 +1482,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[roozenbeek-2022-inoculation-videos]] · Psychological inoculation improves resilience against misinformation on social media
 - [[ross-arguedas-2022-echo-chambers-review]] · Echo chambers, filter bubbles, and polarisation: a literature review
 - [[ruggeri-2020-prospect-theory-replication]] · Replicating patterns of prospect theory for decision under risk
+- [[salanti-2024-mental-health-dose-response]] · Changes in the prevalence of mental health problems during the first year of the pandemic: a systematic review and dose-response meta-analysis
 - [[salvi-2025-conversational-persuasiveness-gpt4]] · On the conversational persuasiveness of GPT-4
 - [[schley-2026-anchoring-meta-analysis]] · Fifty Years of Anchoring Effects: A Theoretical Reintegration and Meta-Analysis
 - [[schoenegger-2024-silicon-crowd]] · Wisdom of the silicon crowd: LLM ensemble prediction capabilities rival human crowd accuracy
@@ -1478,6 +1492,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[shapiro-2021-tv-advertising]] · TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands
 - [[shen-2021-self-censorship]] · In Search of Self-Censorship
 - [[sieben-2023-love-parade-eyewitnesses]] · Inside a Life-Threatening Crowd: Analysis of the Love Parade Disaster from the Perspective of Eyewitnesses
+- [[simchon-2024-ai-political-microtargeting]] · The persuasive effects of political microtargeting in the age of generative artificial intelligence
 - [[simchon-2026-inoculation-sdt-meta]] · A signal detection theory meta-analysis of psychological inoculation against misinformation
 - [[simon-2021-autopsy-of-a-metaphor]] · Autopsy of a metaphor: The origins, use and blind spots of the 'infodemic'
 - [[simon-2023-misinformation-reloaded]] · Misinformation reloaded? Fears about the impact of generative AI on misinformation are overblown
@@ -1509,6 +1524,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[van-der-wal-2021-incident-videos]] · Evacuation behaviors and emergency communications: An analysis of real-world incident videos
 - [[vanumu-2020-human-stampedes-overview]] · Human stampedes at mass gatherings: An overview
 - [[varmann-2023-fusion-meta]] · How identity fusion predicts extreme pro-group orientations: A meta-analysis
+- [[velez-2026-stealth-ai-persuasion]] · Eight weeks of stealth AI persuasion has little effect on political views: A field experiment
 - [[vilanova-2025-astroworld-blame]] · Blaming Blackness: Travis Scott, the Astroworld concert tragedy, and news media's racialized search for responsibility
 - [[vohs-2021-ego-depletion-multisite]] · A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect
 - [[walasek-2024-loss-aversion-meta]] · A meta-analysis of loss aversion in risky contexts
@@ -1549,14 +1565,14 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-hostile-content-dose]] · Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
 - [[hypothesis-identity-tags-block-tipping]] · Hypothesis: a committed minority that tips a neutral convention fails when the choice carries a partisan label
-- [[hypothesis-model-ensembles-share-errors]] · Hypothesis: language-model forecasters err together, so pooling them gains less
+- [[hypothesis-model-ensembles-share-errors]] · Hypothesis: at matched skill, a panel of language models gains less from pooling than an equal panel of people
 - [[hypothesis-network-level-feed-effects]] · Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users
 - [[hypothesis-oscillation-onset-warning]] · Hypothesis: slow collective oscillation appears before injuries and gives usable warning
 - [[hypothesis-police-force-next-week-turnout]] · Hypothesis: forceful police intervention raised local protest in the following week of summer 2020
 - [[hypothesis-protest-news-not-calls]] · Hypothesis: news of protest elsewhere, not calls to act, carries online diffusion
 - [[hypothesis-run-chatter-follows-large-exits]] · Hypothesis: in on-chain runs, large exits lead the social-media spike
 - [[hypothesis-science-trust-fall-is-partisan]] · Hypothesis: trust in scientists fell after 2020 only where the pandemic response split along party lines
-- [[hypothesis-staff-guidance-cuts-delay]] · Hypothesis: live staff guidance shortens evacuation delay compared with an alarm alone
+- [[hypothesis-staff-guidance-cuts-delay]] · Hypothesis: staff giving directive guidance in person shorten evacuation delay more than the same directive announcement
 - [[hypothesis-stockpiling-follows-announcements]] · Hypothesis: stockpiling spikes followed official announcements, not the sight of other people buying
 - [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers replace removed superspreader supply
 - [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI voices shift the perceived majority more than private opinion

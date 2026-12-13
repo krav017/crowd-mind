@@ -2,19 +2,37 @@
 id: hypothesis-model-ensembles-share-errors
 type: note
 title: "Hypothesis: at matched skill, a panel of language models gains less from pooling than an equal panel of people"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: minor
   date: 2026-12-13
-  reasons:
-    - "Not checked as untested. OpenAlex searches on 2026-12-13 (wisdom of the silicon crowd; correlated errors in large language models; LLM ensemble forecasting against human crowds; ForecastBench) found direct and near-direct work the file does not mention. Schoenegger and colleagues 2024 (doi 10.1126/sciadv.adp1528): a 12-model ensemble on 31 binary questions was statistically indistinguishable from a 925-person tournament crowd, and the models showed a shared acquiescence bias. Kim and colleagues 2025 (arXiv 2506.07962): over 350 models, substantial error correlation, 60% agreement when both models err on one leaderboard; benchmarks, not forecasts, and no human comparison. Khiani 2026 (OSF, doi 10.17605/osf.io/x6kqg): a study measuring error correlation across nine models from six vendors against the Survey of Professional Forecasters; the record states the design and no result. Douven 2026 (doi 10.1145/3839337): 15 models on 254 prediction-market questions; learned aggregation beat every single model; training cut-off contamination was a major confound. Karger and colleagues 2025 (arXiv 2409.19839): expert forecasters beat the best single model."
-    - "The sentence 'This file rests on card logic, not on a direct result' is no longer true of the literature. Kim 2025 supports the premise; Schoenegger 2024 may count against the consequence. The counter-evidence is not stated."
-    - "Re-scope needed. Khiani 2026 appears to run this exact comparison in financial forecasting. The proposed test (12 models, binary questions) closely follows Schoenegger 2024 without saying so. State what the proposed test adds beyond these, for example pooling gain at matched individual accuracy and a clean post-cut-off question set."
-    - "The theorist may cite only verified source notes. The rewrite waits on librarian notes for the five works above; until then they can be named but not used as support."
-    - "Checked and correct: grossmann-2023 and ashery-2025 summaries match their notes and abstracts; card grades for wisdom-of-crowds, forecasting-and-calibration and synthetic-consensus match their files. No trading advice, no manipulation recipe, no close wording."
+  earlier_fail:
+    date: 2026-12-13
+    reasons:
+      - "Not checked as untested: five direct or near-direct works not mentioned."
+      - "Counter-evidence not stated; card-logic-only framing no longer true."
+      - "Re-scope needed against Khiani 2026 and Schoenegger 2024."
+      - "Five works needed verified library notes before use."
+  earlier_fail_fixed:
+    - "Reason 1 fixed: a section on direct and near-direct tests names all five works with library notes (schoenegger-2024, kim-2025, karger-2025, douven-2026, khiani-2026); each summary matches its note."
+    - "Reason 2 fixed: a counter-evidence section states Schoenegger 2024 as the main case against, Douven 2026 diversity gain, and Kim 2025 for the premise."
+    - "Reason 3 fixed: hypothesis re-scoped to equal panel size, matched member accuracy and post-cut-off questions; the test says what it adds beyond Schoenegger 2024 and Khiani 2026."
+    - "Reason 4 fixed: all five notes exist with verified: true. Khiani 2026 is cited for design and registered human values only; the file says it holds no model results."
+  checks:
+    - "Abstracts re-fetched 2026-12-13: schoenegger-2024 (api.openalex.org/works/doi:10.1126/sciadv.adp1528: 12 models, 31 questions, 925 people, indistinguishable, acquiescence bias, 17 to 28%); kim-2025 (export.arxiv.org/api/query?id_list=2506.07962: over 350 models, 60% agreement when both err, larger models correlated across providers); douven-2026 (OpenAlex and Crossref doi 10.1145/3839337: 15 models, 254 questions, 35.8% to 8.9%, models trail market). All numbers in the file match."
+    - "khiani-2026 OSF record re-fetched (api.osf.io/v2/registrations/x6kqg/): freeze 11 Dec 2026 and rho_bar 0.9961 for unemployment nowcast confirmed in the registration responses."
+    - "Notes opened and matched: karger-2025 (200 questions, p < 0.001), ashery-2025, grossmann-2023 (802 lay people; reproduction dispute stated), gurcay-2015 (used for individual gain only), markou-2025, kontalexi-2026."
+    - "Grades beside links match files: wisdom-of-crowds contested, forecasting-and-calibration contested, synthetic-consensus hypothesis, crowd-wisdom-needs-independence contested."
+    - "Pooling identity checked: mean member Brier minus Brier of the mean forecast equals mean squared spread of members around the mean, exactly. 925/12 is about 77; 300/31 is about 10."
+    - "Confirm (lower bounds of D and R both above 0) and refute (either lower bound at or below 0) are exact complements. Falsifiable."
+    - "Searched lists present. Five named works without notes (Jeddi 2026, Aitchison 2026, Schneider 2025, Chetlapalli 2026, Abels 2025) re-fetched on OpenAlex; titles, authors and summaries match; none used as support."
+  fixed_in_place:
+    - "Khiani human values: show changed to suggest (twice), with not peer reviewed added in Rival explanations."
+    - "Schneider and Schramm 2025: narrowed to the shared-information scenario, per abstract (202 Metaculus questions)."
+    - "Current grade: removed the use of un-noted abstracts as support for the premise."
   rewrite_notes:
     - "2026-12-13 theorist rewrite: added a section on the direct and near-direct tests (schoenegger-2024, kim-2025, karger-2025, douven-2026, khiani-2026 as a design with no model results) and what each found; added a fair counter-evidence section (a model crowd matched a human crowd; diverse models gave a real aggregation gain; registered human values show professional forecasters can also share errors almost fully); re-scoped the hypothesis to equal panel size, matched individual skill and clean post-cut-off questions; redesigned the test and listed what it adds beyond Schoenegger 2024 and Khiani 2026; rewrote confirm and refute as exact complements over two preregistered intervals; added a searched list that names five further works found without library notes; used gurcay-2015 only for its individual-level gain."
 ---
@@ -41,7 +59,7 @@ What the studies below leave open: none of them compares pooling gain, at equal 
 
 - **A model crowd matched a human crowd** ([[schoenegger-2024-silicon-crowd]]). If shared errors crippled model pooling, 12 models should struggle to match 925 people. This is the main case against a strong form of the claim. It does not settle the re-scoped form: a panel of individually strong members can match a larger crowd while gaining little from pooling. "Indistinguishable" on 31 questions is also a failure to find a difference, not proof of equality.
 - **Diverse models carry usable disagreement** ([[douven-2026-llm-crowds]]). The pooling gain among models was real, and disagreement itself carried signal. Model errors are correlated, but not so tightly that pooling fails.
-- **People can share errors almost fully too.** The preregistration reports human values computed before registration: a mean pairwise error correlation of 0.9961 among professional forecasters of unemployment at the nowcast horizon ([[khiani-2026-correlated-minds-prereg]]). These are single-author, not peer reviewed, and on macro data, but they show the human baseline is not automatically diverse. Models may beat it on diversity in some domains.
+- **People can share errors almost fully too.** The preregistration reports human values computed before registration: a mean pairwise error correlation of 0.9961 among professional forecasters of unemployment at the nowcast horizon ([[khiani-2026-correlated-minds-prereg]]). These are single-author, not peer reviewed, and on macro data, but they suggest the human baseline is not automatically diverse. Models may beat it on diversity in some domains.
 - **On the other side**, the premise has direct support: errors are strongly correlated across models, most of all among the best ones ([[kim-2025-correlated-llm-errors]]). That is benchmark evidence, so whether it carries over to forecasts of future events is part of what the test checks.
 
 ## Why it is plausible
@@ -76,7 +94,7 @@ What the studies below leave open: none of them compares pooling gain, at equal 
 
 ## Rival explanations
 
-- **Independent members responding to the same signal.** When an outcome turns on a shock no one could foresee, every forecaster errs the same way, person or model. Both populations answer the same questions, so shared shocks hit both; the test compares their correlation on those shared questions. The near-total correlation among professional forecasters in the preregistration shows how large this common part can be.
+- **Independent members responding to the same signal.** When an outcome turns on a shock no one could foresee, every forecaster errs the same way, person or model. Both populations answer the same questions, so shared shocks hit both; the test compares their correlation on those shared questions. The near-total correlation among professional forecasters registered in the preregistration (not peer reviewed) suggests how large this common part can be.
 - **Selection, not influence.** The 12 models come from a market that copies successful designs and training data. Paid volunteers are a selected group too. The two recruitment channels and the same-developer split test each side.
 - **Hedging and shared lean.** Models that answer near 50%, or that share a lean toward "yes", have small, similar errors ([[schoenegger-2024-silicon-crowd]]). Then low spread reflects caution, not shared knowledge. Report the spread of stated probabilities and calibration, as in [[forecasting-and-calibration]] (contested).
 - **Skill gap.** Room for pooling gain depends on how good single members are. The matched fit handles this; if the model panel's member accuracy lies outside the range of the human sets, the fit extrapolates, and the preregistration must say so in advance.
@@ -90,7 +108,7 @@ OpenAlex, 2026-12-13, by the theorist: language model ensemble forecasting error
 
 - Jeddi, Segovia-Martín and Servan-Schreiber 2026 (doi 10.1098/rstb.2024.0456): 16 models on 580 resolved ForecastBench questions; more accurate models correlated more with human aggregates than independent errors would predict. It measures model-to-human correlation, not model-to-model against human-to-human.
 - Aitchison and colleagues 2026 (arXiv 2606.29661): on Metaculus benchmark questions, many frontier models make highly correlated forecasts, and the best ensembles combine accurate but less correlated models. No human panel in the abstract.
-- Schneider and Schramm 2025 (arXiv 2512.22625): deliberation helped diverse models a little and did nothing for three copies of one model.
+- Schneider and Schramm 2025 (arXiv 2512.22625): on 202 Metaculus questions, deliberation helped diverse models a little when they shared information, and did nothing for three copies of one model.
 - Chetlapalli and colleagues 2026 (arXiv 2608.24001): a small crowd of behaviourally diverse models beat voting over 25 models.
 - Abels and Lenaerts 2025 (doi 10.24963/ijcai.2025/37): averaging models can amplify shared bias; hybrid human-model crowds did better.
 
@@ -98,4 +116,4 @@ No study found compares pooling gain between equal-size model and human panels a
 
 ## Current grade
 
-`hypothesis`, for the re-scoped comparison above. The premise that model errors are correlated has direct support on benchmarks ([[kim-2025-correlated-llm-errors]]) and, per abstracts not yet in the library, on forecasting questions. The consequence for pooling gain against people is untested in this form, and [[schoenegger-2024-silicon-crowd]] counts against a strong version. No ledger claim grades it. The neighbouring card [[synthetic-consensus]] (hypothesis) is about faked majorities, not about forecast accuracy.
+`hypothesis`, for the re-scoped comparison above. The premise that model errors are correlated has direct support on benchmarks ([[kim-2025-correlated-llm-errors]]). Abstracts in the searched list report correlated model forecasts on forecasting questions too, but they have no library notes and are not used as support. The consequence for pooling gain against people is untested in this form, and [[schoenegger-2024-silicon-crowd]] counts against a strong version. No ledger claim grades it. The neighbouring card [[synthetic-consensus]] (hypothesis) is about faked majorities, not about forecast accuracy.

@@ -458,6 +458,18 @@ def validate() -> tuple[list[str], list[str]]:
                 msg = f"{rel}: verified case not yet audited under case procedure version 2"
                 (errors if CASE_V2_REQUIRED else warnings).append(msg)
 
+    # A grade written right after a link to a graded note must match that note's grade.
+    graded = {s: n.meta.get("grade") for s, n in by_slug.items() if n.meta.get("grade") in GRADES}
+    label_re = re.compile(r"\[\[([a-z0-9-]+)\]\]\)?\s*[\(`,:]?\s*`?(solid|contested|dead|hypothesis)\b")
+    skip = {"INDEX.md", "LEDGER.md", "GLOSSARY.md", "CASES.md", "BIBLIOGRAPHY.md", "changelog.md"}
+    for n in notes:
+        if n.rel.startswith((".claude/", "library/")) or n.path.name in skip:
+            continue
+        for m in label_re.finditer(FENCE_RE.sub("", n.body)):
+            s, g = m.groups()
+            if s in graded and graded[s] != g:
+                warnings.append(f"{n.rel}: [[{s}]] labelled `{g}` but its grade is `{graded[s]}`")
+
     return errors, warnings
 
 

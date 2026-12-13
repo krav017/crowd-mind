@@ -16,12 +16,24 @@ review:
     - "Fixed in place: two Unknown bullets on language models stated a world-level gap. OpenAlex search on 2026-12-13 found outside studies: Schoenegger 2024 (doi 10.1126/sciadv.adp1528), Karger 2025 ForecastBench (arXiv 2409.19839), Kim 2025 correlated errors (arXiv 2506.07962). The bullets now say the library has no note on them; they are not cited as support."
     - "Searches for critiques, failed replications and retractions (OpenAlex citing works for becker-2021, da-2020, grossmann-2023, almaatouq-2020, pfander-2025; 2026-12-13) found no failed replication or retraction. A 2026 methodological critique of the short-headline paradigm (doi 10.1016/j.metip.2026.100286) bears on pfander-2025; it has no note."
     - "No trading advice, no manipulation recipe, no close wording found."
+  recheck:
+    date: 2026-12-13
+    verdict: minor
+    fixes:
+      - "gurcay-2015 narrowed in Shown item 1: the full-text correction in its note shows the tested gain is in individuals (second estimates beat first), not in the group average. Item 1 still rests on becker-2019 (group mean error down in all 24 networks), jayles-2017 and navajas-2018, whose notes state a group-level gain."
+      - "Shown item 1 heading narrowed to averaged peer information, which meets the bin (preregistered study with internal replication plus an unrelated lab). Discussion now marked as one study. Ledger grade beside the link changed from solid to contested, following the 2026-12-13 downgrade of exchange-after-first-estimates-helps."
+      - "grossmann-2023 Suspected item: two unread reports replaced by one report archived twice, now read and noted ([[martinovici-2026-forecasting-collaborative-reproduction]], verified: true): could not rerun; authors dispute; no third-party check."
+      - "Unknown, language models: absence line replaced by one sentence each for schoenegger-2024, karger-2025, kim-2025 and douven-2026, each checked against its note and, for schoenegger, kim and douven, the re-fetched abstract."
+      - "Unknown, prediction markets: douven-2026 added as a benchmark use, not a test of a market."
+      - "Unknown, hybrid crowds: schoenegger-2024 human-plus-model average added; the earlier absence claim was too wide."
+      - "What changed: model-crowd sentence updated. Open hypotheses: model-ensembles line updated to the re-scoped hypothesis."
+      - "The 2026-12-13 pass note that said the library has no note on these studies is superseded by this recheck."
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 
 ## Shown
 
-**Exchange after a private first estimate lowers the error of the crowd average.** [[becker-2019-wisdom-partisan-crowds]] is preregistered; its first experiment had 1,120 people in groups of 35, counting evenly connected networks and no-exchange controls. The error of the group mean fell in all 24 networks, by 35% on average; a second experiment found 31%. Unrelated labs agree: [[jayles-2017-social-information]], [[gurcay-2015-social-influence-estimation]] (its abstract does not say the gain is in the group average), and [[navajas-2018-debates]] (N = 5,180), where the average of four group answers beat thousands of first answers. Limits: numeric questions with a true answer, and no outside replication of the exact design. Ledger: [[exchange-after-first-estimates-helps]] (solid).
+**Seeing peers' averaged answers after a private first estimate lowers the error of the crowd average.** [[becker-2019-wisdom-partisan-crowds]] is preregistered; its first experiment had 1,120 people in groups of 35, counting evenly connected networks and no-exchange controls. The error of the group mean fell in all 24 networks, by 35% on average; a second experiment found 31%. An unrelated lab agrees: [[jayles-2017-social-information]]. Small-group discussion points the same way in one study, [[navajas-2018-debates]] (N = 5,180), where the average of four group answers beat thousands of first answers; no second independent study of discussion has a note. A third lab, [[gurcay-2015-social-influence-estimation]], shows a gain in individuals only: after online discussion, second estimates beat first estimates, but its tables do not test the group median against an independent crowd. Limits: numeric questions with a true answer, and no outside replication of the exact design. Ledger: [[exchange-after-first-estimates-helps]] (contested, because its sentence also covers discussion).
 
 **Accuracy differences between forecasters persist.** [[himmelstein-2021-forecasting-forecaster-accuracy]] used a later tournament with new forecasters. First-half accuracy correlated with second-half accuracy at 0.29 to 0.41 among 326 volunteers and 0.49 to 0.66 among 547 paid forecasters. [[katsagounos-2021-superforecasting-reality-check]], an outside conceptual replication with 195 engaged experts and 14 questions, confirmed 38 forecasters in the top 25% band and only 2 in the top 2% band. [[mellers-2015-superforecasters]] is the original project. The later tournament had the same funder, and one Himmelstein author worked on the original project. The stability is moderate; rankings move. Ledger: [[forecasting-accuracy-differences-persist]] (solid).
 
@@ -29,7 +41,7 @@ Scope: crowd estimates, deliberation, forecasting tournaments, prediction market
 
 ## Suspected
 
-- **Expert teams did not beat simple benchmarks on societal trends.** [[grossmann-2023-societal-change-forecasts]] ran two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly series for one year. On average the teams did no better than a historical mean, a random walk, a linear trend, or the pooled forecasts of 802 lay people. Domain expertise, simple models and prior data helped. One paper; the horizon included the pandemic. Two 2026 reproduction reports exist, and their conclusions were not read.
+- **Expert teams did not beat simple benchmarks on societal trends.** [[grossmann-2023-societal-change-forecasts]] ran two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly series for one year. On average the teams did no better than a historical mean, a random walk, a linear trend, or the pooled forecasts of 802 lay people. Domain expertise, simple models and prior data helped. One paper; the horizon included the pandemic. A 2026 computational reproduction could not rerun the analysis from the public code; the authors reply that it reruns when the instructions are followed. The dispute is open and does not test the finding itself ([[martinovici-2026-forecasting-collaborative-reproduction]]).
 - **Seeing others before the first answer hurts the aggregate.** Two unrelated teams agree. [[frey-2021-sequential-wisdom]]: visible earlier votes made majorities wrong more often, and on hard tasks a wrong majority stayed wrong. [[da-2020-harnessing-wisdom-crowds]]: randomized blind forecasts on an earnings platform gave a more accurate consensus. Neither is a replication or preregistered, and both lack sample sizes in their notes, so the ledger holds [[crowd-wisdom-needs-independence]] at contested.
 - **Exchange improves averages and worsens votes.** One lab, one new dataset plus three reanalysed ([[becker-2021-crowd-classification]]). Influence grew the first majority whether it was right or wrong.
 - **Influence that follows proven accuracy helps.** One paper, 719 and 702 participants: networks free to rewire had 18% lower group error than fixed ones, 40% after adapting ([[almaatouq-2020-adaptive-networks]]). The task gave fast, exact feedback.
@@ -41,9 +53,14 @@ Scope: crowd estimates, deliberation, forecasting tournaments, prediction market
 
 ## Unknown
 
-- Prediction markets after 2020. The library holds no source note that tests one.
-- Whether language models forecast as well as human crowds, and whether pooling several models gains what pooling people gains. Outside studies exist (a 2024 test of a model ensemble against a tournament crowd, a 2025 forecasting benchmark, a 2025 study of error correlation across models), but the library holds no source note for them, so none is cited here.
-- Human-AI hybrid crowds. [[himmelstein-2021-forecasting-forecaster-accuracy]] draws on a hybrid competition, but its note reports no human-machine comparison. Outside studies that mix human and model forecasts exist and have no source note.
+- Prediction markets after 2020. The library holds no source note that tests one; [[douven-2026-llm-crowds]] uses market prices only as a benchmark, and the market beat the models.
+- Whether language models forecast as well as human crowds, and whether pooling several models gains what pooling people gains. Four notes now bear on it, with mixed results:
+  - [[schoenegger-2024-silicon-crowd]]: the average of 12 models on 31 tournament questions could not be told apart from the average of 925 people.
+  - [[karger-2025-forecastbench]]: on 200 questions about events still open, expert forecasters beat the best single model.
+  - [[kim-2025-correlated-llm-errors]]: across more than 350 models on benchmarks, not forecasts, errors were strongly shared, most of all among the best models.
+  - [[douven-2026-llm-crowds]]: a learned mix of 15 models beat every single model on 254 market questions, but much of the big models' edge came from having seen the answers, and the market stayed more accurate.
+  - No note compares pooling gain between equal model and human panels; see [[hypothesis-model-ensembles-share-errors]].
+- Human-AI hybrid crowds. [[himmelstein-2021-forecasting-forecaster-accuracy]] draws on a hybrid competition, but its note reports no human-machine comparison. In [[schoenegger-2024-silicon-crowd]], a plain average of human and model forecasts was more accurate than two models' own forecasts, even after those models saw the human median; no other note tests a mixed crowd.
 - Whether the blind-first rule holds outside earnings forecasts and two-option quizzes.
 - Whether the skill that persists is judgment or strategic responding to the scoring rule ([[hauenstein-2024-teams-training]]).
 - Horizons beyond about one year, and questions of opinion.
@@ -60,11 +77,11 @@ Scope: crowd estimates, deliberation, forecasting tournaments, prediction market
 - Expert teams were scored against simple benchmarks and lay pools, and did not win.
 - [[group-polarization]] gained a boundary: mixed membership and deliberative rules can cancel it.
 - People under-use others' estimates, which sets a ceiling on [[informational-conformity]] and fits [[epistemic-vigilance]].
-- Machines entered as possible crowd members. [[committed-minorities]] now cites one study of language-model agents with no humans in it. Forecast accuracy of model crowds has no source note in the library yet.
+- Machines entered as possible crowd members. [[committed-minorities]] now cites one study of language-model agents with no humans in it. Model crowds now have forecasting notes, with mixed results (see Unknown).
 - Forecaster herding stays disputed: [[analyst-herding]] has a new incentive test in [[kim-2023-do-analysts-herd]] that opposes older results.
 
 ## Open hypotheses
 
 - [[hypothesis-blind-first-forecast-gain]]: hiding others' forecasts until the first entry lowers consensus error outside earnings.
 - [[hypothesis-exchange-helps-mean-hurts-vote]]: in the same groups, exchange lowers mean error and lowers majority accuracy where the first majority is wrong.
-- [[hypothesis-model-ensembles-share-errors]]: language-model forecasters err together more than people do, so pooling them gains less.
+- [[hypothesis-model-ensembles-share-errors]]: at matched member accuracy, a panel of language models gains less from pooling than an equal panel of people, because model errors move together more.
