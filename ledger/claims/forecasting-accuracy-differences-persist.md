@@ -5,9 +5,9 @@ claim: "Some people forecast geopolitical questions more accurately than others,
 grade: solid
 supporting: [mellers-2015-superforecasters, himmelstein-2021-forecasting-forecaster-accuracy, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts]
 opposing: [hauenstein-2024-teams-training]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-13
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from forecasting-skill-is-real-and-trainable: persistence of accuracy differences is reported in two separate tournaments by different first authors and teams, plus an outside conceptual replication; training is excluded"}

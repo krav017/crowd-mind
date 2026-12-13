@@ -14,9 +14,15 @@ access: open
 tier: bench
 evidence_type: large-preregistered
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; 21 replications, -0.37, 8.6, 65.9%, 7.5%, 10.37 and 15.31 match; 56 authors as on Crossref"
+    - "fix: added the Rand 2016 meta-analysis as the strongest evidence against the null reading; abstract opened by the skeptic"
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -32,7 +38,7 @@ Registered Replication Report. It combines 21 separate preregistered replication
 - The authors read the two results together as selection bias: who complies differs between conditions, and time pressure itself has no causal effect.
 
 ## Replication and critique
-No retraction (Crossref has no update record; OpenAlex `is_retracted` false). The abstract notes that earlier tests were mixed, with some finding the pattern and others finding nothing. The original authors' reply and later meta-analyses of intuition and cooperation were not opened and are not described here. The result concerns one manipulation, time pressure, in one game.
+No retraction (Crossref has no update record; OpenAlex `is_retracted` false). The abstract notes that earlier tests were mixed, with some finding the pattern and others finding nothing. The original author's own meta-analysis points the other way: Rand (2016, Psychological Science, doi 10.1177/0956797616654455, abstract read on Crossref by the skeptic, no note yet) pooled 67 studies, total N = 17,647, and reports 17.3% more pure cooperation when intuition was promoted, with no difference for strategic cooperation. It predates this report and is by the author of the original study, so it is not independent. The original authors' reply to this report was not opened. The result concerns one manipulation, time pressure, in one game.
 
 ## What it changes in the map
 This is the large preregistered study for the dual-process card. It does not test the theory in [[evans-2013-dual-process-theories]] as a whole. It shows that one flagship behavioural prediction of the fast-slow view failed under strict test, and that time-pressure designs suffer from non-compliance. A card should not claim that rushed crowds are more cooperative or that slowing people down changes their choices in a known direction. It adds weight to the caution in [[melnikoff-2018-mythical-number-two]].

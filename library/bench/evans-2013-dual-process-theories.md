@@ -14,9 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; subtitle confirmed on OpenAlex; De Neys abstract re-opened on Crossref and matches"
+    - "fix: the last sentence of 'What it changes' named one defining feature; the abstract names two"
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -36,7 +42,7 @@ A theoretical review. The authors sort published criticisms into five lines of a
 No retraction (Crossref has no update record; OpenAlex `is_retracted` false). The strongest later attack is [[melnikoff-2018-mythical-number-two]], which says the attribute clusters do not hold together. De Neys (2023, Behavioral and Brain Sciences, doi 10.1017/S0140525X2200142X, abstract read on Crossref) argues that fast processes can produce the answers assigned to slow reasoning and that the switch mechanism is poorly specified; no note exists yet. A preregistered test of one behavioural prediction of the fast-slow view failed, see [[bouwmeester-2017-rrr-time-pressure-cooperation]].
 
 ## What it changes in the map
-This is the careful academic statement behind the popular account in [[kahneman-2011-thinking-fast-slow]]. A card should use "Type 1 and Type 2 processes", not two systems located in the brain, and should define them by working memory demand only.
+This is the careful academic statement behind the popular account in [[kahneman-2011-thinking-fast-slow]]. A card should use "Type 1 and Type 2 processes", not two systems located in the brain, and should define them by working memory demand and hypothetical thinking only.
 
 ## Cards that depend on it
 Dual-process thinking. Heuristics and biases. Affect heuristic.

@@ -14,9 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "record re-fetched on Crossref and PubMed (PMID 29571664); metadata, the four listed comments and the summary match the opened abstract; one quote of four words; no retraction flag"
+    - "evidence_type critique is honest: opinion article, no new data"
 last_checked: 2026-12-13
 ---
 ## Thesis

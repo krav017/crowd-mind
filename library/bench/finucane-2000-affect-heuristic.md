@@ -14,9 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+    - "no numbers recorded; the time-pressure caveat is fair"
 last_checked: 2026-12-13
 ---
 ## Thesis

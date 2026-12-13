@@ -14,9 +14,15 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; 2,601, 1,280 and the interval 0.765 to 0.884 match"
+    - "fix: opened the Röseler and Schütz preprint that the note had left unread and stated its result; it disputes the incentive moderator"
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -31,7 +37,7 @@ Meta-analysis of the anchoring literature. The abstract reports 2,601 effect siz
 - Effects are reduced or null for incidental anchors (numeric priming), anchors from a different dimension, random numbers, incentivised judgments, debiasing interventions, and anchors that give no directional information.
 
 ## Replication and critique
-No retraction or correction (Crossref has no update record; OpenAlex `is_retracted` false). The paper is recent and no published critique was found. An earlier SSRN version exists (doi 10.2139/ssrn.5114456). A rival meta-analysis preprint on PsyArXiv (doi 10.31234/osf.io/wf2tn) appeared in an OpenAlex search but was not opened, so its results are not stated. The moderator results agree with the caution in [[gigerenzer-1996-narrow-norms]]: the effect depends on conditions, and incidental anchoring is the weak part.
+No retraction or correction (Crossref has no update record; OpenAlex `is_retracted` false). The paper is recent and no published critique was found. An earlier SSRN version exists (doi 10.2139/ssrn.5114456). A second meta-analysis exists only as a preprint and is not peer reviewed: Röseler and Schütz (2022, PsyArXiv, doi 10.31234/osf.io/wf2tn, abstract read on Crossref by the skeptic). It pools 393 effects from open datasets, total N = 17,708, and gives g = 0.689, interval 0.589 to 0.789. It agrees that anchors presented as random had no effect. It disagrees on incentives: it found that incentives did not change the size of the effect. So the incentive moderator is disputed. The moderator results agree with the caution in [[gigerenzer-1996-narrow-norms]]: the effect depends on conditions, and incidental anchoring is the weak part.
 
 ## What it changes in the map
 This is the best modern pooled evidence for one of the three heuristics in [[tversky-1974-heuristics-biases]]. It supports "anchoring exists and is large when the anchor is a direct comparison". It does not support the claim that any stray number shifts judgment. It says nothing about representativeness or availability.

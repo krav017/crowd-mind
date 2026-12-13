@@ -14,9 +14,15 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; r = -.74 and its interval match; online 14 December 2021, print 2022"
+    - "fix: the note said raising perceived risk moves more; the abstract says only that risk judgments are more responsive than benefit judgments"
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -37,7 +43,7 @@ Two well-powered replication studies of the information-manipulation experiment 
 No retraction (Crossref has no update record; OpenAlex `is_retracted` false). This is an independent team: none of the original authors is on the paper. The authors themselves word the result carefully, saying the pattern is consistent with an affective explanation. The design does not measure emotion directly, so the objection in [[sjoberg-2006-meaning-of-affect]] stays open. No critique of the replication was found.
 
 ## What it changes in the map
-It moves the risk-benefit trade-off from a single famous study to a replicated effect. It does not by itself establish the mechanism. A card can state the behavioural pattern with confidence and should hold the "feeling causes it" account more loosely. The asymmetry matters for use: raising perceived risk is the lever that moves more.
+It moves the risk-benefit trade-off from a single famous study to a replicated effect. It does not by itself establish the mechanism. A card can state the behavioural pattern with confidence and should hold the "feeling causes it" account more loosely. The asymmetry matters for use: risk judgments respond more to information than benefit judgments do. The abstract does not compare raising risk with lowering it.
 
 ## Cards that depend on it
 Affect heuristic. Risk perception. Technology acceptance and backlash.
