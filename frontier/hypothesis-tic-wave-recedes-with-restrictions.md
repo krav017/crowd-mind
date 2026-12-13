@@ -23,14 +23,15 @@ review:
     - "Add a source note for doi 10.1016/j.eclinm.2023.101857 (Jack, Joseph, Coupland, Hall, Hollis and colleagues 2023)."
   notes:
     - "2026-12-13 theorist rewrite: added Jack 2023 population rates and faced the continued 2021 rise against dated English reopenings (Institute for Government timeline and gov.uk Step 4 page, both opened 2026-12-13); test date fixed as the end of most restrictions (19 July 2021) with a 0-to-12-month peak window; primary outcome moved to primary-care first records in girls 12-18 with boys 4-11 as control, specialist referrals now a reported second outcome; confirm and refute are exact complements; data precondition stated; searched list added."
+    - "2026-12-13 theorist update: English dates now cite source notes instead of uncited pages: 23 March 2020, 26 March 2020, 1 June 2020, 6 January 2021 and 8 March 2021 cite institute-for-government-2021-lockdown-timeline, with 8 March 2021 worded as a planned date; 19 July 2021 cites prime-ministers-office-2021-step-4 everywhere it appears and is worded as the planned end of most restrictions, confirmed a week ahead on 12 July 2021; the test keeps 19 July 2021 as a date fixed in advance. No change to the hypothesis, windows or decision rules."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 
 ## Hypothesis
 
-In English primary care, the monthly rate of first-recorded tics in girls aged 12 to 18 peaked between 19 July 2021, when most restrictions in England ended, and 19 July 2022; the rate in 2024 is less than half the 2021 rate; and views of tic-tagged video content in the United Kingdom in 2024 are not lower than in 2021.
+In English primary care, the monthly rate of first-recorded tics in girls aged 12 to 18 peaked between 19 July 2021, the date on which most restrictions in England were planned to end ([[prime-ministers-office-2021-step-4]]), and 19 July 2022; the rate in 2024 is less than half the 2021 rate; and views of tic-tagged video content in the United Kingdom in 2024 are not lower than in 2021.
 
-Test date and lag window, fixed in advance. The test date is the end of most restrictions, not the first return to school, for the reason given below. The lag window is 0 to 12 months after the test date. The window allows for the delay between onset and a first primary-care record, and for slow fading: the motor type of outbreak builds over weeks under long-running stress and fades slowly ([[bartholomew-2012-mpi-social-network]]). A peak before the test date, or more than 12 months after it, refutes the hypothesis.
+Test date and lag window, fixed in advance. The test date is 19 July 2021, the planned end of most restrictions in England, not the first return to school, for the reason given below. The government confirmed that date in a press release of 12 July 2021, a week ahead ([[prime-ministers-office-2021-step-4]]). The release states a plan; that the rules lapsed on that day has not been checked against the legislation. The test keeps 19 July 2021 whatever the legal record shows, because the date is fixed here in advance. The lag window is 0 to 12 months after the test date. The window allows for the delay between onset and a first primary-care record, and for slow fading: the motor type of outbreak builds over weeks under long-running stress and fades slowly ([[bartholomew-2012-mpi-social-network]]). A peak before the test date, or more than 12 months after it, refutes the hypothesis.
 
 ## What the population data already show
 
@@ -38,10 +39,10 @@ Test date and lag window, fixed in advance. The test date is the end of most res
 
 The rise continued into 2021. The mechanism must face that, against dated reopenings in England:
 
-- First lockdown announced 23 March 2020; phased reopening of schools from 1 June 2020; third national lockdown from 6 January 2021; return to school for primary and secondary pupils planned for 8 March 2021 (Institute for Government timeline of UK lockdowns, March 2020 to March 2021, published February 2021, opened 2026-12-13).
-- Most restrictions ended on 19 July 2021 (gov.uk, "Prime Minister confirms move to Step 4", opened 2026-12-13).
+- First UK lockdown announced 23 March 2020, in force in law from 26 March 2020; phased reopening of schools in England from 1 June 2020; third national lockdown in England from 6 January 2021; return to school for primary and secondary pupils in England planned for 8 March 2021 ([[institute-for-government-2021-lockdown-timeline]]). The timeline was drawn in February 2021, so 8 March 2021 is a planned date; whether schools returned that day is not confirmed by this source.
+- On 12 July 2021 the government confirmed that most restrictions in England would end on 19 July 2021 ([[prime-ministers-office-2021-step-4]]). That is a planned date stated a week ahead, not a record that they ended.
 
-What this rules out: a simple trigger at the first return to school. Schools began to reopen in June 2020, yet the annual rate in 2021 was higher than in 2020. So the test date is the end of most restrictions. What it does not rule out: more than half of 2021 fell under the third lockdown or the staged roadmap, and annual rates cannot show in which month 2021 peaked. A peak in late 2021 fits both the Jack figures and this hypothesis. A peak in the first half of 2021, under restrictions, would refute it.
+What this rules out: a simple trigger at the first return to school. A phased reopening of schools began on 1 June 2020 ([[institute-for-government-2021-lockdown-timeline]]), yet the annual rate in 2021 was higher than in 2020. So the test date is the planned end of most restrictions, 19 July 2021 ([[prime-ministers-office-2021-step-4]]). What it does not rule out: more than half of 2021 fell under the third lockdown or the staged roadmap, and annual rates cannot show in which month 2021 peaked. A peak in late 2021 fits both the Jack figures and this hypothesis. A peak in the first half of 2021, under restrictions, would refute it.
 
 ## Why it is plausible
 
@@ -51,7 +52,7 @@ If exposure alone drove the wave, cases should track content. If prolonged restr
 
 ## What would count against it
 
-- A monthly peak before 19 July 2021, during restrictions, or after 19 July 2022.
+- A monthly peak before 19 July 2021, the planned end of most restrictions ([[prime-ministers-office-2021-step-4]]), or after 19 July 2022.
 - A 2024 rate in girls aged 12 to 18 at or above half the 2021 rate.
 - Tic-content views in 2024 lower than in 2021, so that content and cases fell together.
 
@@ -62,7 +63,7 @@ If exposure alone drove the wave, cases should track content. If prolonged restr
 - **Control series:** boys aged 4 to 11, where classic tics dominate. The hypothesis expects girls aged 12 to 18 to fall much further.
 - **Second outcome, reported:** monthly first referrals for functional tic-like behaviour from the ten centres behind [[martino-2022-functional-tic-registry]], with primary tic referrals as a control. Referral counts depend on referral habits, so they do not decide the test.
 - **Measures:** month of peak in the three-month moving average for girls aged 12 to 18; ratio of the 2024 rate to the 2021 rate in the re-extraction (Jack reports 13.1 per 10,000 person-years for 2021); ratio of 2024 to 2021 content views.
-- **Confirms:** all three hold. (a) The peak month falls between 19 July 2021 and 19 July 2022. (b) The 2024 rate ratio is below 0.5. (c) The content-view ratio is 1.0 or more.
+- **Confirms:** all three hold. (a) The peak month falls between 19 July 2021, the planned end of most restrictions ([[prime-ministers-office-2021-step-4]]), and 19 July 2022. (b) The 2024 rate ratio is below 0.5. (c) The content-view ratio is 1.0 or more.
 - **Refutes:** every other result, that is, (a), (b) or (c) fails.
 - **Precondition:** if content-view data cannot be obtained, the test is not run as a test of this hypothesis; the decline alone is reported and the grade stays `hypothesis`.
 - **Reported, not decisive:** the same three measures in other countries with national primary-care data, each with its own end-of-restrictions date and the same 0-to-12-month window. If cases follow the end of restrictions across countries with different dates, exposure-only accounts lose ground.
