@@ -8,4 +8,4 @@ Full texts that are public domain or openly licensed, and nothing else. Each tex
 
 Plain text or Markdown of the work, plus `<slug>.LICENSE.md`.
 
-Current count: 0
+Current count: 4

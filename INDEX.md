@@ -80,4 +80,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 - [[changelog]] · Ledger changelog
 
-### Open texts (0)
+### Open texts (2)
+
+- [[le-bon-1895-the-crowd.LICENSE]] · Licence: The Crowd: A Study of the Popular Mind (English translation)
+- [[mackay-1841-extraordinary-popular-delusions.LICENSE]] · Licence: Memoirs of Extraordinary Popular Delusions and the Madness of Crowds
