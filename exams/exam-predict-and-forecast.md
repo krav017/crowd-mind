@@ -1,0 +1,196 @@
+---
+id: exam-predict-and-forecast
+type: note
+title: "Exam: predict and forecast"
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Purpose
+
+Twenty PREDICT questions, Q41 to Q60. They test base rates, reference classes, thresholds and tipping, calibrated probabilities, what to measure, how a forecast is scored and what would change it. Q41 to Q46 use the three simulations in `simulations/`. Q47 and Q48 use [[forecasting]] and [[05-forecasting-protocol]]. Q49 to Q60 use verified cases and ledger claims. Grades are given beside every card and claim.
+
+How to read the ranges. Simulation figures are copied from the README of the named simulation. Counts come from the linked card, claim, case or note. Every probability range is a judgment built from those inputs. Where no counted base rate exists, the answer says so and widens the range. Market questions describe probabilities and never tell a reader to buy or sell.
+
+## Questions
+
+### Q41
+
+A survey finds two crowds of 100 people with almost the same average willingness to riot. In crowd A the thresholds run 0, 1, 2 and so on up to 99. Crowd B is the same, except that the person with threshold 1 has threshold 2. Use `simulations/threshold` to predict each outcome. Then say how sure you would be about a real crowd with the same survey result.
+
+**Model answer**
+
+Run the classic demo. Crowd A ends with 100 of 100 acting. Crowd B ends with 1 of 100. The mean thresholds are 49.50 and 49.51. This is [[threshold-models]] (`contested`): the spread of thresholds decides the outcome, not the average. Inside the model the forecast is certain. For a real crowd it is not. The card's counter-evidence says a little random behaviour bridges gaps in the sequence, and nobody has shown that street crowds carry stable thresholds. [[agent-based-models]] (`contested`) adds that a simulation shows rules are sufficient, not that they operated. A survey of average attitude supports only a wide range: 10% to 50% that one instigator's act spreads through most of the crowd. No counted base rate exists. Measure the low end of the distribution, not the mean.
+Common wrong answer: "Equal average attitude means equal outcomes."
+
+### Q42
+
+In the threshold simulation, thresholds are normal with a mean of 0.25. Your best estimate of the standard deviation is 0.12, and it could as easily be 0.13. Give the chance that most of the group ends up acting, first for a city of 10,000 and then for a workplace of 100. Say what you would measure next.
+
+**Model answer**
+
+The sweep in the README puts the jump at a standard deviation of 0.1222. With 10,000 agents and seeds 1 to 20, 0 of 20 runs passed 50% at 0.12 and 20 of 20 did at 0.13. So the city forecast is a bet on which side of the edge the true spread lies. With the two values equally likely, say 40% to 60%. With 100 agents the edge blurs: 5 of 20 runs tipped at 0.12 and 9 of 20 at 0.13. Say 25% to 45%. Both ranges hold inside the model only. [[threshold-models]] and [[critical-mass]] are `contested`, and the critical size moves with payoffs. Next, measure the spread of thresholds and count the people who would act first. See [[simulation]] for the limits of the method.
+Common wrong answer: "The average person needs a quarter of the crowd, so the act cannot spread."
+
+### Q43
+
+Forty buyers choose between two suppliers, one after another. Each has a private signal that is right 55% of the time, and each sees the earlier choices but not the earlier signals. The last 36 all chose supplier A. Use `simulations/cascade` to say how likely it is that A is the better supplier. Then adjust for real people.
+
+**Model answer**
+
+[[informational-cascades]] (`contested`): once one action leads by two revealed signals, later choices carry no news. In the documented run with seed 1, 59.2% of cascades sat on the correct action and 40.8% on the wrong one. The README puts the public belief inside a cascade at 60%. So the model answer is about 60%, not near certainty. Real people differ. [[lab-cascades-form-but-subjects-under-follow]] is `solid`: subjects lean on their own signal more than would pay. The under-follow variant leaves the last agent right 65.0% of the time. A fair range is 58% to 68%. It falls toward 50% if the first buyers shared one source. Check for a price that moves with the choices, because the card says priced markets showed little herding.
+Common wrong answer: "36 of 40 agree, so A is almost surely better." A long line of copiers adds no evidence.
+
+### Q44
+
+A herd has formed on the wrong option, and you believe it is an informational cascade. An auditor is about to publish one credible fact. Give the probability that the herd ends on the right option. Use the cascade simulation and the laboratory record, and say which of the two you weight more.
+
+**Model answer**
+
+The simulation is optimistic. With private signals right 55% of the time, a public signal of precision 0.70 flipped 69.3% of wrong cascades. The README warns that this straight flip is specific to that setting: with signals at 0.6, only 55.3% ended correct. The laboratory is less kind. The [[informational-cascades]] card (`contested`) records that better-informed subjects broke only one third of cascades, and 15% after five or more matching guesses. The fragility half of [[rational-herding-and-fragile-cascades]] is `contested`. Weight the human data over the model: 15% to 45% for a long herd, higher for a short one. If the herd ignores the fact, suspect another mechanism such as [[reputational-herding]] (`contested`). [[tell-herding-from-common-information]] gives the checks. Resolve on a dated count of who switched.
+Common wrong answer: "Cascades are fragile, so one fact will break it."
+
+### Q45
+
+A firm wants staff to adopt a costly safety routine. It can seed adopters inside one tight team, or scatter them across a workforce with random ties. In `simulations/contagion`, complex contagion needs two adopting contacts. Forecast which arm spreads further in the model and then in a real trial. Give a probability for the real trial.
+
+**Model answer**
+
+In the model the answer is stark. With two contacts required and fully random ties, 0 of 20 runs spread and mean adoption was 1.1%. On the clustered ring, 20 of 20 runs reached everyone. The real trial is close to a coin flip. [[simple-versus-complex-contagion]] is `contested`, and its network half rests mainly on one lab. The ledger claim [[complex-contagion]] is `contested` too. The reinforcement half has support from several teams. The clustering half has no replication, and for one costly repeated behaviour the friend-count effect vanished once variety of sources was controlled. Give 45% to 60% that the clustered arm wins. [[seed-adoption-of-a-costly-behaviour]] says to run both arms and log the forecast first. Score on adoption beyond the seeds at a fixed date.
+Common wrong answer: Quoting the simulation's 20 of 20 as the real-world probability.
+
+### Q46
+
+You may take one measurement before the trial in Q45 starts. The contagion simulation has a `--below` flag: the chance of adopting with fewer adopting contacts than the threshold. Which quantity would you measure in a pilot? Say how each result would move your probability, and name the evidence behind your choice.
+
+**Model answer**
+
+Measure how often a person adopts after a single exposure. The simulation sets that chance to 0 by default, and the clustering result depends on it. The [[simple-versus-complex-contagion]] card (`contested`) states the boundary: if people sometimes adopt after one exposure, even rarely, shortcuts speed spread again. The ledger claim [[complex-contagion]] (`contested`) names this measurement as one route to a higher grade. A rate near zero supports clustered seeding. Move the Q45 range up, to 60% to 75%. A clear positive rate supports scattered seeding. Move it down, to 30% to 45%. Both moves are modest because one pilot is one sample. [[agent-based-models]] (`contested`) says a rule earns trust when it is measured, not assumed. Also count the separate groups behind each adopter's contacts. The card says variety of sources can matter more than their number.
+Common wrong answer: "Measure average enthusiasm for the routine." The mean does not set the spread.
+
+### Q47
+
+A forecaster logs three forecasts at 0.80, 0.30 and 0.90. The outcomes are 1, 0 and 0. Compute her mean Brier score and compare it with the score for always saying 0.5. What should she conclude about her skill? What range of probabilities suits crowd questions with small reference classes?
+
+**Model answer**
+
+The three scores are 0.04, 0.09 and 0.81. The mean is 0.3133. That is worse than 0.25, the score for always saying 0.5 ([[forecasting]]). One confident miss did almost all the damage, because the penalty is squared. She should conclude little about her skill. [[05-forecasting-protocol]] says luck dominates a single outcome and the method is judged on the whole log. The lesson concerns overprecision. [[forecasting-and-calibration]] is `contested`: stable differences between forecasters are `solid` ([[forecasting-accuracy-differences-persist]]), but trained skill is `contested` ([[forecasting-skill-is-real-and-trainable]]). For crowd questions with few past cases, the repository's seed forecasts sit mostly between 0.30 and 0.70, for that stated reason ([[reasoning-2026-12]]). Leave that band only with a counted base rate. Do not retreat to 0.5 either. Hedging removes information.
+Common wrong answer: "She is a bad forecaster." Three rows cannot show that.
+
+### Q48
+
+Five analysts each write a private probability for the same crowd event: 0.45, 0.55, 0.60, 0.70 and 0.80. They then talk for an hour. All five now say 0.80 and feel sure. Which number do you log, and what range do you report? Justify the choice with the evidence on pooled judgment.
+
+**Model answer**
+
+Log the plain mean of the private numbers: 0.62. Report the range 0.45 to 0.80, the spread before the talk. [[wisdom-of-crowds]] (`contested`) says pooling cancels personal errors that point in different directions. It also says agreement raises confidence whether or not accuracy rises. In the one experiment behind that point, 144 participants converged and grew more confident with no gain in accuracy. [[exchange-after-first-estimates-helps]] is `solid` for numeric questions, so the talk may carry real information. But the group did not average. It moved to its highest member, which looks like one voice dominating, a failure condition on the card. [[crowd-wisdom-needs-independence]] stays `contested`. Do not extremize: [[forecasting]] grades that step a hypothesis. Score both 0.62 and 0.80 on resolution and keep the comparison.
+Common wrong answer: "They all agree at 0.80, so 0.80 is the best estimate."
+
+### Q49
+
+A commentator says a protest campaign has put 4% of the population on the street and so must win, citing the 3.5% rule. Counts of the largest march differ widely between sources. Give the probability that the campaign achieves its main goal, and name your reference classes. Use Hong Kong in 2019 to show the measurement problem.
+
+**Model answer**
+
+The rule is `dead` ([[the-3-5-percent-rule]]). Its author records two campaigns above the line that failed and calls it a tendency. [[critical-mass]] (`contested`) says no fixed share holds, and that coordination results do not carry over to contests where the other side can use force. Use two reference classes. Broad: nonviolent campaigns, where one recount gives 48% success ([[nonviolent-campaigns-succeed-more-often]], `contested`). Narrow: recent campaigns, where the original author reports that success fell in the 2010s. Large size is a reason to move up a little. Say 35% to 60%, not certainty. The input is weak as well. In [[hong-kong-protests-2019]] two counts for one march differ by a factor of about six, so the 4% may be far lower. Resolve on a named concession by a set date.
+Common wrong answer: "Above 3.5% always wins."
+
+### Q50
+
+It is September 1989. In Leipzig a small weekly march has just been punished with prison terms and fines, and public loyalty to the regime still looks firm. Forecast the chance that the marches reach mass scale within a year. Say what public behaviour can and cannot tell you, and name your update triggers.
+
+**Model answer**
+
+Public calm is weak evidence. [[preference-falsification]] (`contested`) says costly dissent hides private views, so a regime can look stable until a few defections trigger a reversal. The card limits itself: a meta-analysis finds the hidden gap is typically under 10 percentage points. The ledger adds that the link to sudden collapse is inferred after the fact ([[preference-falsification-and-sudden-cascades]], `contested`). The library holds no counted base rate of such breakouts. Write "base rate not verified" and stay wide: 5% to 25%. [[leipzig-monday-demonstrations-1989]] lists what was foreseeable: a fixed place and day, real costs, and discontent of unknown width. Timing and scale were not. Update up if turnout grows week on week after punishment. Update down if it shrinks. Emigration is ambiguous: county protest rose with it up to a point, then fell.
+Common wrong answer: "Nobody protests, so the regime is safe." Its mirror, "collapse was obvious", is hindsight.
+
+### Q51
+
+It is late November 2017. Bitcoin has risen for ten months, no derivatives market exists yet and short selling is hard. Forecast the chance that the price gives back most of the rise within a year. Say which features raise the risk, which cannot be forecast, and how the call would be scored.
+
+**Model answer**
+
+Start with the base rate. In the ledger, a study of world markets found about 10% of doublings were given back, while a United States industry study found that a sharp run-up predicts a substantially higher chance of a crash ([[bubbles-are-identifiable-in-advance]], `contested`). The classes disagree, so start between them. Adjust up modestly: sceptics could not easily short ([[limits-to-arbitrage]], `contested`). [[minsky-kindleberger-anatomy]] (`contested`) describes the sequence, but says most price booms do not crash and gives no timing rule. A fair range is 20% to 45%. [[bitcoin-bubble-2017]] marks raised risk as foreseeable and the date of the peak as not. [[detect-a-late-stage-mania]] lists the checks. Score a binary statement with a price level, a source and a date. This is a probability, not an instruction to buy or sell.
+Common wrong answer: "It is a bubble, so it bursts next month." A stage is not a clock.
+
+### Q52
+
+At the end of 2022 a bank has about 94% of its deposits uninsured, and rising rates have cut the value of bank assets. Forecast the chance of a run on this bank within six months. Say what makes the bank fragile, why fragility is not a date, and what you would watch.
+
+**Model answer**
+
+The exposure was knowable. The date was not ([[silicon-valley-bank-run-2023]]). [[reflexivity]] (`contested`) explains the fragility: belief that a bank is unsafe causes withdrawals, and withdrawals make it unsafe. A bank with losses, thin capital and uninsured funding can therefore be run on. But the case records that 22 banks were run on in March 2023 while many equally weak banks were not, and the fragility ranking was published afterwards. Fundamentals pick the pool, not the victim. Give one fragile bank 5% to 20% over six months, the upper end for the unusual funding. Watch for a public signal that all large depositors see at once, such as a loss announcement. That is the common-signal rival, strong here; see [[tell-herding-from-common-information]]. [[threshold-models]] (`contested`) fits, but no threshold was measured beforehand. Resolve on a regulator's closure notice.
+Common wrong answer: "A weak balance sheet makes a run certain."
+
+### Q53
+
+After January 2021 an analyst asks how likely another squeeze is in one stock whose short interest is very high. Use the GameStop case and the base-rate evidence. Give a probability range for a squeeze in the next quarter, say what to measure, and say how the forecast must be worded so it can be scored.
+
+**Model answer**
+
+Start from the base rate, not the famous case. [[short-squeezes]] (`contested`) says the one base-rate study in the library finds recall-driven squeezes very unlikely outside the hardest-to-borrow stocks, and that short interest alone says little. [[gamestop-2021]] agrees: most heavily shorted stocks are never squeezed, and no source gives a rule that picks the stock, the date or the size. For one named stock give 3% to 15% for the quarter. Go toward the top only if lendable shares are scarce and the shorts cannot wait. The card warns that the base rate depends on the definition, so fix it first: a stated price rise over stated days, from a named data source. Measure borrow conditions and free float, not forum volume alone. [[meme-stocks]] (`contested`) covers the retail side. This is a probability, not a trading instruction.
+Common wrong answer: "Short interest above the float guarantees a squeeze."
+
+### Q54
+
+A charity plans a cheap, public challenge in which people film a stunt and name friends to follow. It asks for the chance of matching the Ice Bucket Challenge. Give a probability before launch. Say what you would measure in the first week, and how far that should move the number.
+
+**Model answer**
+
+Before launch stay low: 1% to 5% for comparable scale. The library holds no count of challenges that failed, so the base rate is not verified. The direction is firm. [[cumulative-advantage]] (`contested`) says an early lead can be luck, and [[social-influence-makes-hits-unpredictable]] is `contested`. [[ice-bucket-challenge-2014]] records that the stunt existed earlier without taking off, and that with a reproduction number near 1.4 small early differences decide between fizzle and flood. Only the form was foreseeable: quick passing-on and a spike that fades. After launch, measure early growth and whether a very large account posts ([[structural-virality]], `contested`). [[forecasting]] notes that early growth is informative once a cascade is running. Strong first-week growth could justify 15% to 30%. [[explain-a-viral-event]] lists the checks.
+Common wrong answer: "Copy the design and the result follows."
+
+### Q55
+
+A campaign video passes tens of millions of views in a week and calls for a street action six weeks later. The organisers expect a large turnout. Forecast the chance that the street action is large in most target cities. Use the Kony 2012 case, and say what to measure in place of views.
+
+**Model answer**
+
+Views are a poor guide to turnout. In [[kony-2012]] reported views jumped on the day an account with 9.6 million followers posted. That fits [[structural-virality]] (`contested`): big events grow from a few large broadcasts, and reach is not influence. Watching is cheap and passes on one contact. A street action is costly and is said to need several sources ([[simple-versus-complex-contagion]], `contested`). [[collective-action-framing]] (`contested`) says frames move attention far more than behaviour. In the case the April action was sharply scaled back, and its turnout is not established. Give 5% to 20%. Move up only for measured commitment, such as local sign-ups and earlier offline events ([[resource-mobilization]], `contested`). Guard against hindsight: in mid-March the visible numbers pointed the other way. Resolve on counted turnout from a named source.
+Common wrong answer: "Tens of millions of views means a mass turnout."
+
+### Q56
+
+An emergency planner asks for the chance that passengers trapped in a bombed underground train will panic and trample each other, as opposed to helping. Give a range. Name the conditions that would raise it, and say why the evidence does not allow a tight number.
+
+**Model answer**
+
+Give 5% to 15% for mass panic as the main response. The ledger claim [[mass-panic-in-disasters-is-rare]] is `contested`. Many independent lines agree, but no source gives a frequency of panic and none is a meta-analysis. That is why the number cannot be tight. In [[london-bombings-2005]] a coded analysis of survivor accounts found selfish acts rare and mutual help more common, and passengers organised themselves for about half an hour. [[collective-resilience]] (`contested`) predicts that. Selection weakens it: the accounts come from survivors who chose to speak. Raise the number when time is very short and exits seem to be closing. One maritime study reports that selfish behaviour dominated on a ship that sank in 18 minutes. [[assess-a-claim-of-mass-panic]] lists the markers. Score on behaviour coded from records made at the time, under a definition fixed beforehand.
+Common wrong answer: "Panic never happens." That overstates a `contested` claim as much as "crowds always panic".
+
+### Q57
+
+A peaceful protest over a police shooting is planned for Saturday in a deprived district. A city official wants two forecasts: the chance of serious disorder that night, and which other districts would follow. Use the London 2011 case. Say which forecast is feasible and which is not.
+
+**Model answer**
+
+The first forecast is feasible but wide. [[london-riots-2011]] states that the library holds no base rate of such protests that stayed peaceful. Another case, [[black-lives-matter-2020]], notes that most United States protests from 2017 to 2021 had no arrests and no injuries. Start low: 5% to 20%. [[riot-escalation]] (`contested`) names what to watch: force applied to everyone alike unites a mixed crowd against the police. [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`, a known risk and not a forecast. Update up if police visibly cannot respond, because targets then widen. The second forecast is not feasible. The card covers escalation inside one event only. In the case many deprived areas stayed quiet, and the diffusion model explains the order of places only after the fact. Say so plainly.
+Common wrong answer: "Deprivation predicts where a riot spreads."
+
+### Q58
+
+A company wants all teams to switch to a new file-naming convention. A quarter of staff will use only the new one. A consultant says 25% is the tipping point, so success is assured. Give the probability of a full switch. Say how it changes if the old convention marks team identity.
+
+**Model answer**
+
+The 25% law does not exist. [[committed-minorities]] (`contested`) says the critical share depends on payoffs, group structure and who the minority are. The ledger claim [[committed-minorities-flip-conventions]] is `contested`: one famous experiment, with minimal stakes. Still, this case is close to that experiment's terms: pure coordination at low cost. One independent test with real money put minorities of 17%, 25% or 33% into 20 groups, and 16 flipped. A review found take-off thresholds from 10% to 43%. Give 50% to 75%. Lower it sharply if the old convention marks team identity: in one study a partisan label that changed no payoff stopped tipping. The minority must also interact with everyone. Measure the cost of switching and who the committed are. Log the forecast with [[write-a-forecast]], resolved on an audit date.
+Common wrong answer: "25% is the tipping point."
+
+### Q59
+
+A report reveals that a foreign troll operation posted millions of messages before an election. A journalist asks for the probability that it shifted vote intention by one percentage point or more. Give a range, the base rate behind it, and the kind of study that could resolve the question.
+
+**Model answer**
+
+Start from the persuasion base rate. [[mass-persuasion-is-easy]] is `dead`, and the [[propaganda]] card (`contested`) puts effects near zero on choices with strong prior cues. [[troll-farms-shift-opinion]] is `contested` and sits at the bottom of that grade. The best direct tests found no meaningful shift, and exposure was concentrated among strong partisans. [[ira-troll-farm-2016]] calls a null on vote choice the base-rate expectation. Volume is not effect: the case counts 10.4 million tweets. Give 2% to 10%. It is not zero. The case records that the effect on Facebook and Instagram is still unknown, and the two attitude studies are observational. A resolving study would link a survey panel to each person's measured exposure, with the threshold fixed in advance.
+Common wrong answer: "Millions of posts must have moved millions of votes."
+
+### Q60
+
+A platform plans to switch a sample of users from an engagement-ranked feed to a newest-first feed for three months before an election. Forecast the chance that the switch measurably lowers affective polarization in that sample. Use the 2020 Meta studies, and name one outcome you do expect to move.
+
+**Model answer**
+
+Expect exposure to change and attitudes to hold. [[meta-election-studies-2020]] lists both as foreseeable: strong exposure effects from ranking ([[engagement-ranking]], `contested`) and small attitude effects, since [[mass-persuasion-is-easy]] is `dead`. It also records a surprise: the newest-first feed raised exposure to untrustworthy sources. [[algorithms-drive-polarization]] is `contested`. Give 5% to 15% for a measurable drop in [[affective-polarization]] (`contested`). Keep it above zero for two reasons in the case. An individual-level treatment cannot test a network-level change, and three months cannot show slow effects. Predict with more confidence, 70% to 85%, that what users see shifts. Resolve on a preregistered outcome and threshold. Read a null as a null for this dose, not for years of use.
+Common wrong answer: "Remove the algorithm and polarization falls."

@@ -35,7 +35,7 @@ Every factual claim carries an evidence grade (`solid`, `contested`, `dead`, `hy
 ## Current stats
 
 <!-- STATS:START -->
-Phase 0 complete. No content yet.
+Build in progress as of 2026-12-13: phases 0 to 3 and 6 passed their gates; phases 4, 5 and 7 are open; phase 8 not started. Exact counts and open work are in [PROGRESS.md](PROGRESS.md).
 <!-- STATS:END -->
 
 Build status and next action: [PROGRESS.md](PROGRESS.md). Standing rules: [CLAUDE.md](CLAUDE.md). Judgment calls: [DECISIONS.md](DECISIONS.md).

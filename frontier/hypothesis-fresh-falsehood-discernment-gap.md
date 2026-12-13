@@ -2,10 +2,18 @@
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
 title: "Hypothesis: readers discriminate much worse on claims not yet fact-checked"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  notes:
+    - "Cited notes opened: pfander-2025, costello-2026-unfolding-conspiracies, dechene-2010. Abstract of pfander-2025 re-fetched on OpenAlex: 194,438 participants, d = 1.12, fact-checked false items only. All match."
+    - "The 'what would count against it' threshold (50%) disagreed with the refutation rule (75%). Aligned to the refutation rule and the gap named as inconclusive."
+    - "The reasons why fact-checked items may be easier are the author's; now labelled as untested."
+    - "The hypothesis is falsifiable and the within-subject test can refute it. Card and claim grades stated correctly. No close wording. Debrief covers the ethics of showing unresolved claims."
 ---
 Part of [[frontier-misinformation-and-correction]].
 
@@ -15,7 +23,7 @@ For false claims shown within 72 hours of first appearing, before any published 
 
 ## Why it is plausible
 
-The reassuring result is [[pfander-2025-news-judgements-meta]]: across 194,438 participants, true news was rated well above false news (d = 1.12). Its note names the limit. Every false item had been flagged by fact-checkers. Such items may be easier: they are older, and the correction may have reached the reader.
+The reassuring result is [[pfander-2025-news-judgements-meta]]: across 194,438 participants, true news was rated well above false news (d = 1.12). Its note names the limit. Every false item had been flagged by fact-checkers. Such items may be easier. Possible reasons, not tested in the note: they are older, and the correction may have reached the reader.
 
 [[epistemic-vigilance]] (contested) says people judge a claim by its source and by its fit with what they already know. In the first days after a shock event, reliable background knowledge does not exist yet. [[costello-2026-unfolding-conspiracies]] recruited people with conspiratorial views about crisis events in that window.
 
@@ -25,7 +33,7 @@ If discernment is weak only in the early window, the sceptical-majority picture 
 
 ## What would count against it
 
-- Discernment on fresh items is at least half as large as on fact-checked items for the same readers.
+- Discernment on fresh items is 75% or more of discernment on fact-checked items for the same readers. Between 50% and 75% the result is inconclusive.
 - Fresh and old items give the same discernment once item plausibility, rated by a separate sample, is held equal.
 
 ## Proposed test

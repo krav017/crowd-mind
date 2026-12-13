@@ -2,10 +2,18 @@
 id: hypothesis-network-level-feed-effects
 type: note
 title: "Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Full check run. Every cited note and card opened; numbers trace to notes (hobolt-2023: 724 people, about 5 points on a -100 to +100 scale). Both Meta notes do name individual-only treatment as a limit."
+    - "Fixed in place: brady-2021 was stated as a causal effect of feedback; the note says the Twitter studies are observational and from one group. Sentence downgraded."
+    - "Fixed in place: the proposed test could not refute the hypothesis as specified, because the single-member arm treats only 50 people. A design-gap line now says so and the one-year feasibility claim was removed. The hypothesis itself is falsifiable."
+    - "Request to the theorist: add a power calculation and resize the single-member arm."
 ---
 
 Part of [[frontier-feeds-and-polarization]].
@@ -16,10 +24,10 @@ A feed change applied to every member of a connected cluster shifts out-party ho
 
 ## Why it is plausible
 
-- Every null in the library comes from individual treatment. The reshare experiment removed reshares for the treated user only; friends kept sharing ([[guess-2023-reshares]]). Deactivated users still lived among active ones ([[allcott-2024-deactivation-2020-election]]). Both notes name this as a design limit.
+- Every null cited in the theme review comes from individual treatment. The reshare experiment removed reshares for the treated user only; friends kept sharing ([[guess-2023-reshares]]). Deactivated users still lived among active ones ([[allcott-2024-deactivation-2020-election]]). Both notes name this as a design limit.
 - Attitudes are held in groups. A person whose feed cools still hears the same talk from the same contacts. [[group-polarization]] (contested) and [[homophily]] (contested) both predict that the cluster, not the feed, anchors the view.
 - Talk among partisans does move attitudes. One 30-minute same-party discussion raised affective polarization by about 5 points on a scale from -100 to +100, relative to mixed groups ([[hobolt-2023-partisan-echo-chambers]]).
-- Social feedback shapes what people post ([[brady-2021-social-learning-outrage]]; see [[moral-outrage]], contested). If a whole cluster sees and rewards less hostile content, the norm can shift. This is a positive loop in the sense of [[feedback-loops]] (contested).
+- Social feedback goes with what people post next: in observational Twitter data, likes and shares on an outraged post were followed by more outrage ([[brady-2021-social-learning-outrage]]; see [[moral-outrage]], contested). All of that evidence comes from one group. If a whole cluster sees and rewards less hostile content, the norm can shift. This is a positive loop in the sense of [[feedback-loops]] (contested).
 
 ## What would count against it
 
@@ -36,7 +44,8 @@ A feed change applied to every member of a connected cluster shifts out-party ho
 - **Measures:** out-party feeling thermometer at weeks 0, 6 and 12. Share of members' own posts scored as hostile. Perceived group norm on hostility.
 - **Confirms:** per-person change in the whole-cluster arm is clearly larger than in the single-member arm, and members' own hostile posting falls.
 - **Refutes:** the two treated arms do not differ, with an interval tight enough to exclude an effect of the size seen in the 10-day study.
-- **Feasibility:** cluster recruitment is the hard step. One year is realistic for one platform.
+- **Design gap (skeptic):** with 50 clusters in the single-member arm, only 50 people are treated there. Nothing here shows that 50 people can give the tight interval the refuting result needs. As specified, a null would be uninformative. The single-member arm needs more clusters, set by a power calculation, before this test can refute the hypothesis.
+- **Feasibility:** cluster recruitment is the hard step. Whether one year is enough depends on the number of clusters the power calculation demands.
 
 ## Rival explanations
 

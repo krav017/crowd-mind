@@ -2,10 +2,18 @@
 id: hypothesis-hostility-edge-from-ranking
 type: note
 title: "Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Full check run. Every cited note, card and claim opened; numbers trace to notes; both ledger claims do name the chronological-feed test as open. milli-2025 abstract re-fetched at OpenAlex and matches."
+    - "Fixed in place: the Refutes line did not negate the hypothesis as stated (it tested the per-impression edge, not the total edge). It now does."
+    - "Fixed in place: the moral-outrage card was credited with a statement only the ingroup-and-outgroup card makes; kasper-2025 marked as stated intention; milli-2025 wording aligned with its abstract; the two-source overlap is shares, not all engagement."
+    - "Hypothesis is falsifiable with a numeric threshold. No trading advice, no manipulation recipe, no close wording found."
 ---
 
 Part of [[frontier-feeds-and-polarization]].
@@ -16,11 +24,11 @@ Among users randomly given a time-ordered feed, the extra engagement that out-pa
 
 ## Why it is plausible
 
-- The edge exists in engagement counts for US politicians ([[rathje-2021-outgroup-animosity]], [[yu-2024-partisanship-social-media]]).
-- Typical users do not report the matching preference. In three experiments with 609 US partisans, people chose to share posts favouring their own party ([[kasper-2025-ingroup-outgroup-sharing]]). Given a choice of what to view, participants did not pick moral-emotional content ([[rebasso-2026-moral-content-selection]]).
-- Ranking raises hostile posts above what users say they want ([[milli-2025-engagement-divisive-content]]). More views mean more total likes and shares, even at a constant rate per view.
+- The edge exists in share counts for US politicians ([[rathje-2021-outgroup-animosity]], [[yu-2024-partisanship-social-media]]).
+- Typical users do not report the matching preference. In three experiments with 609 US partisans, people said they would rather share posts favouring their own party ([[kasper-2025-ingroup-outgroup-sharing]]). Given a choice of what to view, participants did not pick moral-emotional content ([[rebasso-2026-moral-content-selection]]).
+- On Twitter, ranking raised hostile out-group posts, and users did not prefer the political tweets it selected ([[milli-2025-engagement-divisive-content]]). More views mean more total likes and shares, even at a constant rate per view.
 - The edge is not fixed. In-group solidarity led after party crises ([[marks-2025-ingroup-solidarity-crises]]), and a Spanish study found the reverse pattern at community level ([[martin-gutierrez-2024-in-party-love]]).
-- Cards: [[engagement-ranking]] (contested) supplies the amplifier; [[moral-outrage]] (contested) and [[ingroup-and-outgroup]] (solid) say most people favour their own side more than they attack the other.
+- Cards: [[engagement-ranking]] (contested) supplies the amplifier; [[moral-outrage]] (contested) says outrage grows where an audience rewards it; [[ingroup-and-outgroup]] (solid) says bias is mostly help for one's own side, not harm to the other.
 
 No source in the library separates user choice from what the feed shows. The ledger files [[us-elite-outparty-posts-draw-more-engagement]] and [[moral-outgroup-content-spreads-further]] both name this as an open test.
 
@@ -37,7 +45,7 @@ No source in the library separates user choice from what the feed shows. The led
 - **Data:** every post shown, scored as out-party attack, in-party praise or other by a classifier validated against human coders. Every like, reply and share by participants.
 - **Measures:** (1) impressions per post type; (2) engagement per impression per post type; (3) share of all attack-post engagement produced by the most active 10% of participants.
 - **Confirms:** the attack edge in total engagement is less than half as large in the time-ordered arm, and most attack engagement comes from a small share of users.
-- **Refutes:** the per-impression edge is equal across arms and broadly spread.
+- **Refutes:** the attack edge in total engagement in the time-ordered arm is half or more of the edge in the ranked arm. The vocal-minority part is refuted if attack engagement is broadly spread. An equal per-impression edge across arms shows a user preference that ranking only scales.
 - **Feasibility:** the tools exist in [[milli-2025-engagement-divisive-content]] and [[piccardi-2025-feed-reranking]].
 
 ## Rival explanations

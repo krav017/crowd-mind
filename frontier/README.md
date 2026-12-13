@@ -19,4 +19,4 @@ last_checked: <YYYY-MM-DD>
 ```
 Free-form body. Link every mechanism as `[[card-slug]]` and every source as `[[source-slug]]`.
 
-Current count: 16
+Current count: 32

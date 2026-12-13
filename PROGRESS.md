@@ -1,10 +1,25 @@
 # Progress
 
-**Phase: 3, map (in progress).** Gates 0, 1 and 2 passed and pushed on 2026-12-13.
+**Phases 4, 5 and 7 are open at once (session paused 2026-12-13).** Gates 0, 1, 2, 3 and 6 passed. Gate 4 failed its first red-team and is reopened. No workflow is running: the three in flight were stopped by the orchestrator at the owner's request to wrap up. Workflow run ids cannot be resumed from a new session; continue from the file states below.
 
 ## Next action
 
-**Gate 4 failed its first red-team and phase 4 is reopened.** 2 of 8 sampled cases failed (25%, limit 10%): `qanon-2017-2021` (wrong order of who moved first against the cited paper) and `world-trade-center-evacuation-2001` (a clock time credited to the wrong report, counter-evidence left out, an absence claim too wide). Both were fixed in place; 5 minor, 1 pass. In flight: (1) reopen workflow `wf_2bd543d9-bc0`: from-scratch re-audit of the other 32 cases, librarian corrections to source notes, then a second red-team on a new seeded sample of 8 (`random.seed(20261214)`). Gate 4 closes only if that second sample has 0 fails. (2) Phase 5 (`wf_9f160950-3ec`): eight `frontier/frontier-*.md` theme files, `frontier/hypothesis-*.md` files, `frontier/review.md`, then its red-team. (3) Phase 7 (`wf_47d70504-887`): three field manuals in `applications/`, five exam files of 20 questions in `exams/`, each skeptic-reviewed. Any file in these folders at `status: draft` needs its review or rewrite. After these: phase 8 (synthesis, skeptic attack, final `mind/` pass, full-repo red-team, README stats block).
+Do these in order. Each list below is exact as of the last commit.
+
+**1. Phase 4, finish the reopen (gate 4 is open).** The first red-team failed 2 of 8 sampled cases (25%, limit 10%). The stricter from-scratch re-audit then failed 4 of the first 4 further cases it checked (all fixed in place). So the first-pass case reviews are not reliable and every case needs the strict audit.
+- Strict audit done, fixed in place (12): `facebook-emotional-contagion-2014`, `qanon-2017-2021`, `us-housing-bubble-2008`, `freedom-summer-1964`, `tea-party-2009`, `astroworld-2021`, `london-bombings-2005`, `world-trade-center-evacuation-2001`, `covid-infodemic-2020`, `ice-bucket-challenge-2014`, `ira-troll-farm-2016`, `justine-sacco-2013`.
+- Strict audit still owed (28): every other file in `cases/`. They carry `status: verified` from the first pass only; treat that as provisional. `tiktok-tics-2021` was mid-audit when the run was stopped and holds partial edits: audit it first. `kony-2012`, `meta-election-studies-2020` and `war-of-the-worlds-1938` were also mid-audit (no edits saved).
+- The audit brief to reuse is the `AUDIT` prompt in DECISIONS.md (entry "strict case audit brief").
+- Then the librarian applies the source-note corrections listed in DECISIONS.md (entry "librarian requests from case audits") plus any new ones.
+- Then a second red-team on a new seeded sample of 8 from all 40 (`random.seed(20261214)` over the sorted case list). Gate 4 closes only on 0 fails.
+
+**2. Phase 5, finish the frontier (gate 5 is open).** All 8 theme files `frontier/frontier-*.md` and 24 `frontier/hypothesis-*.md` files are written. Skeptic-verified: the themes `feeds-and-polarization` and `misinformation-and-correction` with their 6 hypothesis files (8 files; in that review 4 of 8 had unsupported content removed or downgraded). Still `status: draft` and owed a full skeptic review: the other 6 theme files and 18 hypothesis files (`grep -L "status: verified" frontier/*.md`); two of these were mid-review when stopped, so re-review from scratch. Then: theorist writes `frontier/review.md` (shown, suspected, unknown; hypothesis table) from the verified theme files only; skeptic red-teams it. It does not exist yet.
+
+**3. Phase 7, finish reviews (gate 7 is open).** Written: three field manuals and five exam files (100 questions, `### Q1` to `### Q100`). Skeptic-verified: `applications/marketing/crowd-patterns-in-marketing.md` only. Owed a full skeptic review (every row, every question): `applications/trading/crowd-patterns-in-markets.md`, `applications/sales/crowd-patterns-in-sales.md`, and all five `exams/exam-*.md`. Recheck manual rows that cite cases after gate 4 closes.
+
+**4. Phase 8.** `synthesis/unified-model.md` (about ten pages), skeptic attack, final `mind/` pass, rebuild indexes, full-repo red-team, README stats block check.
+
+Known small debts: `tools/stats.py` counts `simulations/forecast_scoring` as a fourth simulation and reports simulations with no status; a ledger claim on "consistent minorities change private attitudes" is still missing (would be `contested`).
 
 ## Gates
 
@@ -14,10 +29,10 @@
 | 1 library | every seed source verified or marked unverifiable with reason; `mind/` v1 drafted | passed 2026-12-13: 85 of 85 seed notes confirmed and skeptic-signed |
 | 2 ledger | every seed claim graded with reasons; grade changes logged | passed 2026-12-13: 70 claims graded and countersigned, 19 grade changes logged |
 | 3 map | 80 verified cards, 8+ per branch, every leaf covered, glossary complete | passed 2026-12-13: 136 verified cards, 12+ per branch; red-team audited 225 files (27 cards, 16 claims, 182 sources), 10 failed (4.4%, under the 10% limit), all 10 fixed in place |
-| 4 cases | 40 verified cases, every mechanism linked | open |
-| 5 frontier | 60 verified frontier studies; review passes red-team | open |
+| 4 cases | 40 verified cases, every mechanism linked | reopened 2026-12-13: 40 cases written and first-pass verified; first red-team failed (2 of 8); strict re-audit done for 12 of 40 |
+| 5 frontier | 60 verified frontier studies; review passes red-team | open: 335 verified frontier notes; 8 of 32 frontier files verified; `review.md` not written |
 | 6 models and methods | tests pass; each simulation documents one result | passed 2026-12-13: 85 tests pass, three simulations each with a reviewed surprising result, six methods guides, scoring script, 12 forecasts logged |
-| 7 applications and exams | every application row traces to verified cards; 100 questions | open |
+| 7 applications and exams | every application row traces to verified cards; 100 questions | open: 3 manuals and 100 questions written; 1 of 8 files verified |
 | 8 synthesis | full red-team pass, validator clean, README stats accurate | open |
 
 ## Counts
@@ -26,18 +41,18 @@
 | type | total | draft | reviewed | verified | target |
 |---|---|---|---|---|---|
 | model-card | 136 | 0 | 0 | 136 | 80 |
-| source-note (core-50 + bench) | 679 | 45 | 0 | 634 | 66 |
-| source-note (frontier-2020s) | 293 | 16 | 0 | 277 | 60 |
+| source-note (core-50 + bench) | 730 | 0 | 0 | 730 | 66 |
+| source-note (frontier-2020s) | 335 | 0 | 0 | 335 | 60 |
 | claim | 80 | 0 | 0 | 80 | 60 |
-| case | 0 | 0 | 0 | 0 | 40 |
-| playbook | 12 | 12 | 0 | 0 | 12 |
+| case | 40 | 0 | 0 | 40 | 40 |
+| playbook | 12 | 0 | 0 | 12 | 12 |
 | simulation | 4 | 0 | 0 | 0 | 3 |
-| exam question | 0 | 0 | 0 | 0 | 100 |
+| exam question | 100 | 0 | 0 | 0 | 100 |
 | synthesis | 0 | 0 | 0 | 0 | 1 |
 
-source-note (core-50 + bench): 679 with the source itself confirmed (`verified: true`).
+source-note (core-50 + bench): 730 with the source itself confirmed (`verified: true`).
 
-source-note (frontier-2020s): 293 with the source itself confirmed (`verified: true`).
+source-note (frontier-2020s): 335 with the source itself confirmed (`verified: true`).
 
 Cards per branch: 1: 17, 2: 19, 3: 18, 4: 18, 5: 12, 6: 18, 7: 20, 8: 14
 Claim grades: contested: 51, dead: 14, hypothesis: 6, solid: 9
@@ -65,3 +80,4 @@ None. (A first push was rejected for missing GitHub access; fixed by the owner t
 - 2026-12-13: `mind/` v2 finished (workflow `wf_1ea56e96-d81`). The theorist rewrote 00-08 and the 12 playbooks with links to verified cards and claims; the skeptic checked every stated grade against the linked file (no mismatches), narrowed wording that ran wider than the ledger claim, and signed all 21 files `verified`. No grade changed.
 - 2026-12-13: Phase 4 writing finished (workflows `wf_99dee3d6-877`, `wf_7f9eff6b-eea`; 62 agents, 0 errors). 40 case autopsies written by the analyst and signed by the skeptic after in-place fixes; about 150 new source notes for the cases confirmed and skeptic-signed. One source note remains draft pending its check. Gate 4 red-team, phase 5 and phase 7 launched.
 - 2026-12-13: Gate 4 red-team (`wf_d2d87adb-b0c`), 8 cases sampled: 1 pass, 5 minor, 2 fail. Over the one-in-ten limit, so phase 4 reopened under the cross-checking protocol. All defects found were fixed in place the same run. `sec-2003-global-research-settlement` passed its skeptic check (SEC press release 2003-54 re-opened); every library note is now verified.
+- 2026-12-13: Session wrap-up at the owner's request. The orchestrator stopped three running workflows: phase 4 reopen (`wf_2bd543d9-bc0`, 2 of 16 audit batches done, 2 cut off), phase 5 (`wf_9f160950-3ec`, all 8 writers done, 2 of 8 reviews done, 2 cut off), phase 7 (`wf_47d70504-887`, all 8 writers done, 1 of 8 reviews done, 2 cut off). Work cut off: six in-flight skeptic reviews; their files are listed under Next action as still owed. Finding to carry forward: the strict audit failed 6 of the 12 cases it has checked (all fixed in place), so first-pass case verification was too lenient.

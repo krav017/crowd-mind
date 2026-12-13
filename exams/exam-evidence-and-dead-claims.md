@@ -1,0 +1,216 @@
+---
+id: exam-evidence-and-dead-claims
+type: note
+title: "Exam: evidence and dead claims"
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Purpose
+
+Twenty EVIDENCE questions, Q81 to Q100. They test four skills: grading a popular claim by the rule, spotting a dead claim, reading replications and study designs, and saying what would change a grade. Q81 to Q90 cover dead claims and their live neighbours. Q91 to Q93 and Q98 to Q100 cover claims that were split or downgraded. Q94 to Q97 use [[evidence-literacy]] and [[networks]]. Grades are given beside every card and claim.
+
+How to read the answers. Every grade is the one in `ledger/claims` or on the card on the date above. Every number comes from the linked claim, card or case. A grade attaches to the claim as worded, so most answers first split the claim. The grading rule is the one in [[audit-a-pop-science-claim]]: `solid` needs two verified independent sources, one of them a replication, a meta-analysis or a large preregistered study.
+
+## Questions
+
+### Q81
+
+A news anchor says of a riot: "The crowd became one mind and lost all reason." Grade this claim. Say what kind of evidence stands behind it, what later observers found, and why its death does not promote the rival account.
+
+**Model answer**
+
+Grade: `dead`. The ledger claim is [[the-group-mind]] (`dead`) and the card is [[le-bon-group-mind]] (`dead`). Le Bon argued from anecdotes and ran no observation, survey or experiment. Once people recorded what crowd members do, they found purpose and variety: see [[mcphail-critique]] (`contested`). In [[st-pauls-riot-1980]] the field study reports limits on who took part and on what the crowd did. A mindless mass would not show limits. State the weak point too. The group mind was never made testable, so no study refutes it directly. It died of missing evidence. The rival, [[social-identity-model-of-crowds]], is only `contested`, and so is the claim [[crowds-follow-shared-identity-and-norms]]. Much of that evidence comes from one research network.
+
+Common wrong answer: "The group mind is dead, so the identity account is solid."
+
+### Q82
+
+A safety trainer opens with this: "Thirty-eight neighbours watched Kitty Genovese die and did nothing. That is why groups never help." Two claims are packed into those sentences. Name each, grade each, and say why the grades differ.
+
+**Model answer**
+
+The story is [[the-38-genovese-witnesses]] (`dead`). Two independent authors worked from the case archive. They found no evidence for 38 witnesses, for watching, or for inaction. The source of the story is a journalist's book, not a study. The general claim is [[bystander-apathy]] (`contested`). One half holds: each added bystander lowers each person's chance of helping, and a meta-analysis supports that. The other half fails: in field video of 219 public conflicts, someone stepped in for 9 of 10. The card [[bystander-intervention]] (`contested`) joins the halves. [[london-bombings-2005]] fits its boundary: danger was clear and help was common. The playbook [[audit-a-pop-science-claim]] says to grade a story and its neighbouring effect separately.
+
+Common wrong answer: "The story is false, so the bystander effect is dead too."
+
+### Q83
+
+A manager tells new supervisors: "The Stanford Prison Experiment proves that roles alone create cruelty." Grade the claim. Name the two words that carry it and the evidence against each. Then give one finding that would lift the grade.
+
+**Model answer**
+
+Grade: `dead`, per [[stanford-prison-experiment-roles-create-cruelty]]. The words are "proves" and "alone". Against "proves": it is one study from one laboratory, never repeated with the same result. Against "alone": two teams read the archive separately. They found experimenters telling guards how to treat prisoners and urging them to act tough. Not all guards were brutal. If guards were led, the study cannot show what roles do unaided. Better live accounts are [[engaged-followership]] (`contested`) and [[obedience-to-authority]] (`contested`). Up to `contested` would need a preregistered role study with no guidance to guards in which abuse still appears, or an archive reading by a team with no stake that shows abuse before any briefing.
+
+Common wrong answer: "Dead means the abuse never happened and situations do not matter."
+
+### Q84
+
+A documentary states that the 1938 War of the Worlds broadcast sent the United States into mass panic. You have one hour to check it. Which records do you ask for, what do they show, and what part of the story survives?
+
+**Model answer**
+
+Follow [[assess-a-claim-of-mass-panic]]: ask for records made at the time, not memories. A ratings service phoned 5,000 households during the broadcast. About 2 percent were listening to the play. Six New York City hospitals had no case caused by it. No death was firmly tied to it. The famous estimate rests on a poll taken six weeks later, after heavy press coverage. So [[war-of-the-worlds-mass-panic]] is `dead`; see [[war-of-the-worlds-1938]]. What survives: some listeners were frightened. Scattered fright is not refuted. The card [[panic-myth]] (`contested`) explains why fear gets labelled panic. A live rival is independent people responding to the same signal: each listener heard the programme and phoned alone.
+
+Common wrong answer: "Nobody was frightened; the whole thing was invented."
+
+### Q85
+
+The ledger first graded "any campaign that mobilizes 3.5% of the population wins" as contested, then moved it to dead. The related claim that nonviolent campaigns succeed more often stayed contested. Explain both decisions from the grade histories.
+
+**Model answer**
+
+[[the-3-5-percent-rule]] is `dead` because it is worded as a universal law. The author who coined it documents two campaigns above the line that failed: Bahrain, with more than 6% at its peak, and Brunei, with about 4%. She calls the rule a tendency. Two counterexamples refute "any". No independent test of the threshold exists. [[nonviolent-campaigns-succeed-more-often]] is `contested`. It is not `solid`, because the two-to-one figure comes from one dataset and one team. It is not `dead`, because the raw gap over armed campaigns reappears in a critic's recount. The data are observational, and method is partly an outcome: regimes shape which tactics an opposition uses. That is selection, not influence.
+
+Common wrong answer: "Both come from the same dataset, so both must carry the same grade."
+
+### Q86
+
+A market newsletter warns: "Tulip mania ruined the Dutch economy, and this boom will do the same." Grade the historical claim. Separate it from the claim that a tulip bubble existed. State the main weakness in the refutation.
+
+**Model answer**
+
+[[tulip-mania-as-economic-catastrophe]] is `dead`. Its source is a journalist who compiled older accounts and gave no data on trade, output or bankruptcies. The one archival history in the library contradicts ruin: the trade stayed in a fairly small circle and the damage was limited. See [[tulip-mania-1637]]. "There was a tulip bubble" is a separate, live claim. Economists still argue over it. The card [[minsky-kindleberger-anatomy]] (`contested`) describes a boom and crash sequence. The case lesson is that a boom and a crash do not imply wide ruin. Weakness: the refutation rests on one book, read through its abstract and a review. Quantitative economic history showing a fall in Dutch trade or credit tied to tulip losses would reopen it.
+
+Common wrong answer: "The ruin story is dead, so prices never rose and crashed."
+
+### Q87
+
+A communications lead refuses to correct a false rumour. Her reason: "Corrections backfire and make people believe it more." Grade her claim and the opposite claim. Say what she should expect from a correction.
+
+**Model answer**
+
+[[backfire-effect]] is `dead` as a general rule. The origin study reported a narrow result on contested issues. Later tests did not find it: three survey experiments showed no backlash, and a test of 21 items found no item that backfired against a test-retest control. The original first author now writes that corrections typically improve accuracy. The card [[debunking]] is `solid` for direction only. A correction moves belief toward the facts. It does not fully erase the false claim, and the gain often fades. A correction that supplies a replacement cause leaves less residue. Fair limit: no meta-analysis of backfire was opened, so the rate is not known to be zero.
+
+Common wrong answer: "Corrections work, so one correction fixes the belief for good."
+
+### Q88
+
+Two slides appear in one deck. Slide A: "Human attention span has fallen to 8 seconds, below a goldfish." Slide B: "Short-form video shortens attention." The ledger grades one dead and one hypothesis. Say which is which and what separates those two grades.
+
+**Model answer**
+
+Slide A is [[the-8-second-attention-span]] (`dead`). The figure has no traceable source. It was followed back to a marketing report that did not measure it and cited a statistics website. The one large dataset points the other way for adults. Slide B is [[short-form-video-shortens-attention]] (`hypothesis`). A pooled correlation of r = -0.38 across 71 studies exists. A correlation cannot show direction: people with weak attention control may watch more. That is selection, not influence. No study tests a lasting causal effect. The difference: `dead` means the claim was traced and nothing was found, or it was refuted. `hypothesis` means plausible and untested, with a proposed test. Here that test is a preregistered randomized trial with a performance task.
+
+Common wrong answer: "Both are contested, because phones obviously hurt attention."
+
+### Q89
+
+"Mass formation psychosis" spread after 2020. No study has tested it and refuted it. A student says it should therefore be graded hypothesis. Explain why the ledger grades it dead instead, and what would move it to hypothesis.
+
+**Model answer**
+
+[[mass-formation-psychosis]] is `dead` because no evidence for it can be traced. Its source is a trade book. No experiment, survey or dataset behind it could be confirmed. Under the rules, a claim with no traceable evidence is `dead`. A `hypothesis` must be testable and come with a proposed test. The idea is also an old one renamed: anxious, isolated people fuse and follow a leader as if hypnotised. That is [[le-bon-group-mind]] (`dead`) and [[freud-leader-identification]] (`dead`). Stated fairly: experts agree that groups shape belief. The claim fails on "psychosis" and "hypnosis". It moves to `hypothesis` only with a measurable definition and a prediction that identity and ordinary conformity accounts do not make.
+
+Common wrong answer: "It is recent and untested, so it is a hypothesis."
+
+### Q90
+
+A pitch deck promises that hidden frames in video ads "control what viewers buy". Grade the claim. Name the strongest evidence on its side and say exactly how far that evidence goes.
+
+**Model answer**
+
+[[subliminal-advertising-controls-buyers]] is `dead`. The founding 1957 study was never published. Its author later said he had too little data to mean anything. A meta-analysis found r = 0.0585 for subliminal stimuli on consumer choice. The strongest evidence on the other side is narrow. A flashed brand name raised choice of that drink in the laboratory, only among thirsty participants. An independent team reproduced it, and with a 15 minute delay it vanished. That is a tilt on an existing want, at once, in a lab. It is not control. The wider claim [[mass-persuasion-is-easy]] is also `dead`, and the card [[bernays-engineering-consent]] is `dead`. That card adds a warning: a discovered hidden sponsor destroys the trust the technique depends on.
+
+Common wrong answer: "The thirst study replicated, so subliminal advertising works."
+
+### Q91
+
+The claim "mass panic in disasters is rare; cooperation is the common response" lists eight supporting sources from several schools. Its seed grade was solid. The skeptic moved it to contested. Give the reasons, and say what would restore solid.
+
+**Model answer**
+
+[[mass-panic-in-disasters-is-rare]] is `contested`. Count evidence types, not papers. The support is case studies, small interview samples and narrative reviews. None is a replication, a meta-analysis or a large preregistered study, so the rule for `solid` is not met. Panic also has no agreed definition, and a strict definition makes rarity close to true by construction. Survivor interviews can flatter the teller. Counter-evidence hits the cooperation half: a study of 18 maritime disasters with over 15,000 people found crew survived more often than passengers. The cards [[panic-myth]] and [[collective-resilience]] are both `contested`. Up to `solid`: a systematic review that codes observable behaviour across many incidents, with a definition of panic flight fixed in advance.
+
+Common wrong answer: "Many independent sources agree, so it is solid."
+
+### Q92
+
+A textbook says: "People conform under ambiguity and under unanimous pressure, as Asch showed." The ledger grades this contested. It also holds a narrower Asch claim graded solid. Explain the split and what each grade rests on.
+
+**Model answer**
+
+The narrow claim is [[asch-minority-yields-to-wrong-majority]] (`solid`): a minority of answers yield to a wrong majority, and the rate varies. It rests on the original, a meta-analysis of 133 studies from 17 countries, and a 2023 replication with N = 210 that found a 33% error rate. About two thirds of critical answers stayed independent. The parent, [[conformity-under-ambiguity-and-unanimity]], is `contested` because it names two conditions that are not confirmed. The ambiguity half rests on a note built from a secondary description. In one study with sincere majorities, unanimity made almost no difference. One replication saw compliance on 1 of 396 critical trials. The card [[normative-conformity]] is `contested`.
+
+Common wrong answer: "Asch showed that most people conform."
+
+### Q93
+
+A forum analyst writes: "Science says that once 25% of a group is committed, everyone else tips. The holders passed 25%, so the rest will follow." Grade the scientific claim. Give two findings that would raise the grade and one that would kill it.
+
+**Model answer**
+
+[[committed-minorities-flip-conventions]] is `contested`, and so is the card [[committed-minorities]]. One experiment from one lab showed the roughly 25% result, with minimal stakes and confederates who never gave way. One model gives about 10%. A review of take-off thresholds found a band of 10% to 43%. Where deviating first was costly, harmful norms persisted. In [[gamestop-2021]] no source measures the committed share, so the tipping reading is untested there. Up to `solid`: an independent preregistered replication that varies the committed share and finds tipping near 25%, and the same test with real costs for deviating. Down to `dead`: replications in which shares of 25% or more reliably fail to tip groups. This describes a mechanism. It is no guide to any trade.
+
+Common wrong answer: "25% is a law of social change."
+
+### Q94
+
+A health campaign cites a study that followed 12,067 people for 32 years. A friend becoming obese went with a 57% higher chance of becoming obese. The campaign concludes that obesity spreads between friends. Use the methods notes to say what the study shows and what it cannot show.
+
+**Model answer**
+
+[[network-contagion-of-obesity-and-happiness]] is `contested`. The clustering is real. The causal step is not established. [[evidence-literacy]] lists three explanations for friends who behave alike: influence, [[homophily]] (`contested`) and shared context. Observational network data cannot in general separate the first two. The same method found "spread" of height and acne. Read the interval, not the headline: it runs from 6 to 123, so its lower end is near zero. Large and long is not the same as causal. [[networks]] names what would separate the rivals: random assignment of exposure or of peers, or an outside shock that hits one person and not the friend. The critiques show the method cannot prove spread. They do not show spread is absent.
+
+Common wrong answer: "Thirty-two years and twelve thousand people make it causal."
+
+### Q95
+
+A meta-analysis of 83 published studies finds a medium ego depletion effect, d = 0.62. A preregistered project in 23 labs with 2,141 participants finds d = 0.04. Which result carries more weight, and why? What grade follows, and what small effect remains possible?
+
+**Model answer**
+
+The multi-lab project carries more weight. In the design hierarchy of [[evidence-literacy]], a preregistered multi-lab replication ranks first. A meta-analysis without bias correction ranks lower, because it inherits the bias of the published record. Bias-sensitive tests on the pooled studies found very little evidence of a real effect. A second project with 36 labs and 3,531 participants found d = 0.06. So [[ego-depletion]] is `dead` as popularly stated. A failed replication does not always mean zero. A third preregistered project with 12 labs found d = 0.10. A small dip after a tiring task fits fatigue or boredom. It does not show a resource that runs down. A narrower claim about a very small drop could be graded separately.
+
+Common wrong answer: "Eighty-three studies outweigh one study."
+
+### Q96
+
+A defender of behavioural priming says the failed replications came from careless teams. Give three checks from the methods notes for reading a failed replication, and apply them to priming and to power posing.
+
+**Model answer**
+
+[[evidence-literacy]] gives the checks. First, is the failure specific? In one multi-lab project, flag and currency primes failed while 10 other effects replicated in the same samples. That points at the effect, not at the replicators. Second, who ran the successes? For priming they came from teams that included an original author. Third, has an originator or populariser changed position? The populariser of priming conceded the evidence was weaker than he believed. The first author of the power-pose study withdrew her support and listed the flexible choices behind it. Both [[behavioural-priming]] and [[power-posing]] are `dead`. Boundaries: the priming grade does not cover semantic priming of word recognition. For power posing, hormones and risk are dead. Felt power is a separate claim.
+
+Common wrong answer: "A failed replication only shows the replicators got it wrong."
+
+### Q97
+
+A headline reads: "Facebook changed the moods of nearly 700,000 people." The study was a randomized experiment with a very large sample. Grade the claim that emotions spread through feeds. Explain why size and random assignment do not make it solid.
+
+**Model answer**
+
+[[emotional-contagion-through-feeds]] is `contested`, and so is the card [[digital-emotion-contagion]]. Two problems. First, the measure. Every study counts emotional words in posts. None measures felt emotion. A person may match the tone of a feed without feeling it. [[evidence-literacy]] files this under ecological validity. Second, the rule. Three independent groups agree on direction, but none is a replication, a meta-analysis or a large preregistered study. No direct replication of the experiment was found. See [[facebook-emotional-contagion-2014]]: random assignment removes homophily for the experiment, not for the observational studies. Up to `solid` for the narrow wording claim: a preregistered replication with consent. For feelings: the same design with experience sampling of mood.
+
+Common wrong answer: "A randomized study with a huge sample is solid."
+
+### Q98
+
+The ledger claim "losses weigh more than equal gains" is graded solid. The card on loss aversion is graded contested. A colleague plans a campaign on "losses hurt twice as much as gains". Explain how both grades can stand and what grade his sentence would get.
+
+**Model answer**
+
+A grade attaches to the claim as worded. [[loss-aversion]] (`solid`) covers direction only. Three separate teams with separate data support it, one with a meta-analysis, and every pooled interval opened sits above 1. The card [[loss-aversion-model]] (`contested`) says more: it covers the size and whether the asymmetry survives balanced task designs. Both are disputed. Two meta-analyses disagree, 1.955 against 1.31. One lab finds no loss aversion for small amounts. So "twice as much" would be graded `contested` today. The parent theory card [[prospect-theory]] is `solid` for choice patterns with stated odds. Critics accept that the choices replicate and dispute what they show. Plan on a direction, shrinking at small stakes and with knowledgeable people.
+
+Common wrong answer: "The ledger says solid, so use two as the planning number."
+
+### Q99
+
+A vendor sells a one-hour course: "Superforecasters are proven science, so our training will make your analysts accurate." Split the claim into its halves, grade each from the ledger, and say what evidence would support the vendor.
+
+**Model answer**
+
+The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project. A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions.
+
+Common wrong answer: "Superforecasters exist, so training creates them."
+
+### Q100
+
+An inquiry draft on the 2010 Love Parade says: "Visitors panicked and stampeded, and that caused the deaths." Three graded statements bear on this sentence. Name them, give each grade, and say which one you would rely on most.
+
+**Model answer**
+
+First, the popular label of mass panic as cause. In [[love-parade-2010]] it is tested against video, 136 police statements and the court's cause list, and judged dead as a cause for this event. Fear was an effect. Second, [[crowd-crushes-come-from-density-not-panic]] (`contested`), with the card [[crowd-crush]] (`contested`). Its support is case studies, reviews and reports, and "not panic" is too absolute: some people fought for the stairs at others' expense. Third, [[dense-crowds-move-collectively-without-intent]] (`solid`). Three labs measured involuntary collective motion on video. Rely on the third most. Its limit: the link from that motion to the deaths is inferred, not measured.
+
+Common wrong answer: "Panic is a myth, so behaviour never adds to the danger in a crush."

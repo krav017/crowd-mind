@@ -2,10 +2,26 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: fail
+  date: 2026-12-13
+  notes:
+    - "Every cited source note opened; all are verified. Abstracts re-fetched on OpenAlex for bergeron-boutin-2026 (10.1126/sciadv.adz6502), pfander-2025 (10.1038/s41562-024-02086-1), drolsbach-2023 (10.1145/3610058), juul-2021 and deverna-2024, and on PubMed for mccabe-2024 (PMID 38840016). Numbers match; none is flagged retracted."
+    - "All card and claim grades in the file match the files they name."
+    - "Removed: 'The assumption that seeing equals believing has no experimental support in the library.' The library holds a forced-exposure experiment that lowered stated intent (loomba-2021). Replaced with a narrower statement."
+    - "Downgraded: 'The special-route idea is gone' to 'lost its main support'; the evidence is one reanalysis of one dataset."
+    - "Downgraded: 'A few hundred Pages or accounts carry most views' to the two figures the notes give."
+    - "Corrected: simon-2021 and altay-2023 share no author. The link is a third paper co-written by one author of each."
+    - "Corrected: guess-2019 measured sharing, not exposure. Added the cite to guess-2020 as the design that moore-2023 repeats."
+    - "Corrected: the accuracy-prompt remark in the roozenbeek note is sourced (DOI given, abstract opened); it only lacks its own note."
+    - "Narrowed the Unknown item on platforms and years: the library holds YouTube spread data (cinelli-2020), data through 2021 (altay-2022) and a 40-country meta-analysis (pfander-2025)."
+    - "Shown item on discernment rests on one preregistered meta-analysis of 67 articles. Kept under Shown and labelled as one synthesis; a second independent source would remove the caveat."
+    - "Counter-evidence added from verified notes: truth effect, outcome limits of the inoculation videos, scope of the backlash study, correction history of costello-2024, one-sided record of the Meta critiques."
+    - "No close wording found. No trading advice. Manipulation is described for detection only."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 
@@ -15,15 +31,15 @@ Scope: spread of false and low-quality content since 2020, superspreaders, corre
 
 **Average exposure is low.** [[allen-2020-fake-news-ecosystem]]: fake news was 0.15% of the American daily media diet. [[altay-2022-quantifying-infodemic]], four countries, 2017 to 2021: untrustworthy outlets took 2.3% of web traffic and 14.0% of Facebook engagement. The Meta study gives a median of 1.1% of what Facebook users saw. All three define falsehood by source lists.
 
-**Contact is common even though volume is concentrated.** [[moore-2023-untrustworthy-websites-2020]], an independent replication with 1,151 adults: 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016. Older adults and conservatives were most exposed, as in [[guess-2019-fake-news-facebook]].
+**Contact is common even though volume is concentrated.** [[moore-2023-untrustworthy-websites-2020]], an independent replication with 1,151 adults of the 2016 browsing design in [[guess-2020-untrustworthy-websites]]: 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016. Older adults and conservatives were most exposed. The same groups shared the most fake news on Facebook in [[guess-2019-fake-news-facebook]], which measured sharing, not exposure.
 
-**Cutting feed exposure for three months did not move attitudes.** One large preregistered collaboration, one platform owner, one election. A cut of about 70% in exposure to untrustworthy sources gave null effects on beliefs and attitudes among 8,164 Facebook and 7,764 Instagram users, also in the most exposed fifth ([[bergeron-boutin-2026-untrustworthy-sources-meta]]). Removing reshares cut untrustworthy content and left attitudes unchanged ([[guess-2023-reshares]]). The limits are real: [[bagchi-2024-algorithms-curb-misinformation]] and [[freiling-2025-industry-control-reply]] note emergency ranking changes during the study window and measures outsiders cannot audit.
+**Cutting feed exposure for three months did not move attitudes.** One large preregistered collaboration, one platform owner, one election. A cut of about 70% in exposure to untrustworthy sources gave null effects on beliefs and attitudes among 8,164 Facebook and 7,764 Instagram users, also in the most exposed fifth ([[bergeron-boutin-2026-untrustworthy-sources-meta]]). Removing reshares cut untrustworthy content and left attitudes unchanged ([[guess-2023-reshares]]). The limits are real: [[bagchi-2024-algorithms-curb-misinformation]] and [[freiling-2025-industry-control-reply]] note emergency ranking changes during the study window and measures outsiders cannot audit. Each letter is one side of an exchange; the team's replies were not opened.
 
-**Readers tell true from false and err toward doubt.** [[pfander-2025-news-judgements-meta]], a preregistered meta-analysis of 194,438 participants in 40 countries: true news was rated more accurate than false (d = 1.12), and people rejected false news better than they accepted true news (d = 0.32). All false items were already fact-checked.
+**Readers tell true from false and err toward doubt.** One synthesis, not two sources: [[pfander-2025-news-judgements-meta]], a preregistered meta-analysis of 67 experimental articles with 194,438 participants in 40 countries. True news was rated more accurate than false (d = 1.12), and people rejected false news better than they accepted true news (d = 0.32). All false items were already fact-checked, and all ratings came from surveys, not feeds. Counter-evidence: repetition alone raises rated truth ([[dechene-2010-truth-effect-meta]]).
 
-**Corrections work and backfire is not the rule.** [[chan-2017-debunking-meta]] and [[walter-2019-continued-influence-meta]] are independent meta-analyses: corrections help, a residue remains, and its size is disputed. [[guess-2020-counter-attitudinal-backlash]] found no backlash in three experiments. Ledger: [[backfire-effect]] (dead).
+**Corrections work and backfire is not the rule.** [[chan-2017-debunking-meta]] and [[walter-2019-continued-influence-meta]] are independent meta-analyses: corrections help, a residue remains, and its size is disputed. [[guess-2020-counter-attitudinal-backlash]] found no backlash in three experiments on attitudes, a wider notion than belief after a factual correction. Ledger: [[backfire-effect]] (dead).
 
-**Prebunking works at once and fades.** Immediate gains: [[roozenbeek-2022-inoculation-videos]], seven preregistered studies including 22,632 YouTube users, and the outside meta-analysis [[lu-2023-inoculation-meta]], whose numbers are provisional after a critique. Decay: [[banas-2010-inoculation-meta]] after two weeks; [[capewell-2024-decay-without-posttest]] within 48 hours when no practice test is given. Ledger: [[prebunking-durability]] (contested).
+**Prebunking works at once and fades.** Immediate gains: [[roozenbeek-2022-inoculation-videos]], seven preregistered studies including 22,632 YouTube users, and the outside meta-analysis [[lu-2023-inoculation-meta]], whose numbers are provisional after a critique. The video outcome is recognition of a manipulation technique, not belief in real false stories. Decay: [[banas-2010-inoculation-meta]] after two weeks, in the older literature on attitudes; [[capewell-2024-decay-without-posttest]] within 48 hours when no practice test is given, from the developers' own group and not yet replicated outside it. Ledger: [[prebunking-durability]] (contested).
 
 ## Suspected
 
@@ -32,17 +48,17 @@ Scope: spread of false and low-quality content since 2020, superspreaders, corre
 - **Community fact-checkers pick different targets.** One study: they check accounts with many followers ([[drolsbach-2023-community-fact-checked]]). It measures selection, not the effect of a note.
 - **Vaccine misinformation lowers stated intent.** [[loomba-2021-vaccine-misinformation-intent]]: 6.2 points in the United Kingdom and 6.4 in the United States, after forced exposure, measured as intent. No replication in the library.
 - **COVID-19 rumours caused physical harm.** [[islam-2020-covid-infodemic-public-health]] reports about 800 methanol deaths from secondary reports. Attribution to the rumour is not shown.
-- **The "infodemic" was overstated.** [[simon-2021-autopsy-of-a-metaphor]] and [[altay-2023-misinformation-on-misinformation]] argue this; they share authors. [[who-2020-situation-report-13-infodemic]] defined the term as overload, not falsehood alone.
+- **The "infodemic" was overstated.** [[simon-2021-autopsy-of-a-metaphor]] and [[altay-2023-misinformation-on-misinformation]] argue this. Both are arguments, not new data, and one author of each co-wrote [[simon-2023-misinformation-reloaded]], so they are not independent. [[who-2020-situation-report-13-infodemic]] defined the term as overload, not falsehood alone.
 - **Inoculation games raise doubt of everything.** [[modirrousta-galian-2023-gamified-inoculation]] says yes; [[simchon-2026-inoculation-sdt-meta]], co-written by the developers, says no.
-- **AI dialogue reduces conspiracy belief.** One lab: [[costello-2024-ai-conspiracy-dialogues]], with mixed follow-up in [[costello-2026-unfolding-conspiracies]]. The same lab's preprint shows a model can raise belief as readily ([[costello-2026-llm-bunking-conspiracies]]). Ledger: [[ai-dialogue-reduces-conspiracy-belief]] (contested).
+- **AI dialogue reduces conspiracy belief.** One lab: [[costello-2024-ai-conspiracy-dialogues]], with mixed follow-up in [[costello-2026-unfolding-conspiracies]]. The 2024 paper drew an expression of concern in 2026, later rescinded, and an erratum; no outside lab has published a replication. The same lab's preprint shows a model can raise belief as readily ([[costello-2026-llm-bunking-conspiracies]]). Ledger: [[ai-dialogue-reduces-conspiracy-belief]] (contested).
 - **Conspiracy belief is not rising.** [[uscinski-2022-conspiracy-beliefs-over-time]], four survey studies, no direct replication.
 
 ## Unknown
 
-- Accuracy prompts. The library holds no source note on them. They appear only as an unsourced remark inside [[roozenbeek-2022-inoculation-videos]].
+- Accuracy prompts. The library holds no source note on them. They appear only inside the note [[roozenbeek-2022-inoculation-videos]], from a paper that has no note of its own.
 - The causal effect of a displayed community note on resharing or belief. No note in the library tests it.
 - Whether removed supply is replaced. No study follows the same heavy consumers across platforms after a removal.
-- Closed messaging apps, video platforms, any country outside the United States and Western Europe, any year after 2020. [[budak-2024-misinformation-harms]] names the geographic gap itself.
+- Exposure and concentration on closed messaging apps, on video platforms, in countries outside the United States and Western Europe, and in years after 2021. The measures in the library stop there. [[budak-2024-misinformation-harms]] names the geographic gap itself.
 - Behaviour. Almost every outcome is a rating, an intent or a share. Vaccination, voting and violence are not measured.
 - Exposure effects beyond three months, or of a cut applied to a whole network instead of one user.
 - Discernment for fresh claims that no fact-checker has yet rated.
@@ -51,9 +67,9 @@ Scope: spread of false and low-quality content since 2020, superspreaders, corre
 ## What changed since 2020
 
 - The classic picture was a flood that fools the many. The post-2020 picture in [[misinformation-spread]] is a narrow supply, a narrow heavy audience and a sceptical majority, which fits [[epistemic-vigilance]].
-- The special-route idea is gone. False cascades differ in size, not shape ([[structural-virality]]). Whether they are larger at all depends on which posts are sampled.
-- Supply is now measured at account level. A few hundred Pages or accounts carry most views. That moves the policy question from the average user to the tail, and from content to [[engagement-ranking]] and reshare design.
-- Exposure and attitude came apart. A large cut in exposure left beliefs where they were for three months. The assumption that seeing equals believing has no experimental support in the library.
+- The special-route idea lost its main support. In the one large dataset, false cascades differ in size and hardly in shape once size is matched ([[juul-2021-cascade-size-matching]], [[structural-virality]]). Whether they are larger at all depends on which posts are sampled.
+- Supply is now measured at account level. On Facebook, 235 Pages drew 74% of views of untrustworthy Pages; on Twitter, 1,000 accounts originated most retweeted low-credibility content. That moves the policy question from the average user to the tail, and from content to [[engagement-ranking]] and reshare design.
+- Exposure and attitude came apart in the field. A large cut in feed exposure left beliefs where they were for three months, in one collaboration on one platform. Forced exposure in a survey experiment still lowered stated vaccine intent ([[loomba-2021-vaccine-misinformation-intent]]). The library holds no field experiment in which added exposure changed beliefs.
 - [[debunking]] lost its feared side effect. The live problem is fading, not backfire.
 - [[prebunking]] moved from promise to dosage. The questions are how long, for which format, and whether a test is the real active ingredient.
 - Language models entered both sides: tailored correction in [[conspiracy-belief]] and cheap persuasion in [[ai-persuasion]]. Faked majorities remain untested ([[synthetic-consensus]]).

@@ -1513,24 +1513,40 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[zhuravskaya-2020-political-effects-internet]] · Political Effects of the Internet and Social Media
 - [[zimbardo-2020-dehumanizing-environments]] · Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019)
 
-### Frontier (16)
+### Frontier (32)
 
+- [[frontier-collective-intelligence-and-forecasting]] · Frontier review: collective intelligence and forecasting after 2020
+- [[frontier-crowd-safety-and-dynamics]] · Frontier review: crowd safety and crowd dynamics after 2020
 - [[frontier-feeds-and-polarization]] · Frontier review: feeds, ranking and polarization after 2020
 - [[frontier-generative-ai-and-synthetic-crowds]] · Frontier review: generative AI and synthetic crowds after 2020
 - [[frontier-misinformation-and-correction]] · Frontier review: misinformation and correction after 2020
+- [[frontier-movements-and-mobilization]] · Frontier review: movements and mobilization after 2020
+- [[frontier-pandemic-collective-behaviour]] · Frontier review: collective behaviour in the COVID-19 pandemic
 - [[frontier-retail-investors-and-social-finance]] · Frontier review: retail investors and social finance after 2020
 - [[hypothesis-ai-persuasion-attention-cap]] · Hypothesis: voluntary attention cuts the effect of AI persuasion by more than half
 - [[hypothesis-ai-persuasion-edge-fades]] · Hypothesis: the AI edge over trained human persuaders disappears over repeated contact
+- [[hypothesis-blind-first-forecast-gain]] · Hypothesis: blind first forecasts improve the consensus outside earnings
+- [[hypothesis-exchange-helps-mean-hurts-vote]] · Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority
 - [[hypothesis-fact-check-selection-spread-gap]] · Hypothesis: fact-check selection sets the sign of the false-versus-true reach gap
 - [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: finfluencer audiences grow with bullish tone, not with past accuracy
 - [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge lowers forum signal through newcomers, not veterans
 - [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: readers discriminate much worse on claims not yet fact-checked
 - [[hypothesis-hostile-content-dose]] · Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
+- [[hypothesis-identity-tags-block-tipping]] · Hypothesis: a committed minority that tips a neutral convention fails when the choice carries a partisan label
+- [[hypothesis-model-ensembles-share-errors]] · Hypothesis: language-model forecasters err together, so pooling them gains less
 - [[hypothesis-network-level-feed-effects]] · Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users
+- [[hypothesis-oscillation-onset-warning]] · Hypothesis: slow collective oscillation appears before injuries and gives usable warning
+- [[hypothesis-police-force-next-week-turnout]] · Hypothesis: forceful police intervention raised local protest in the following week of summer 2020
+- [[hypothesis-protest-news-not-calls]] · Hypothesis: news of protest elsewhere, not calls to act, carries online diffusion
 - [[hypothesis-run-chatter-follows-large-exits]] · Hypothesis: in on-chain runs, large exits lead the social-media spike
+- [[hypothesis-science-trust-fall-is-partisan]] · Hypothesis: trust in scientists fell after 2020 only where the pandemic response split along party lines
+- [[hypothesis-staff-guidance-cuts-delay]] · Hypothesis: live staff guidance shortens evacuation delay compared with an alarm alone
+- [[hypothesis-stockpiling-follows-announcements]] · Hypothesis: stockpiling spikes followed official announcements, not the sight of other people buying
 - [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers replace removed superspreader supply
 - [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI voices shift the perceived majority more than private opinion
+- [[hypothesis-tic-wave-recedes-with-restrictions]] · Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online
+- [[hypothesis-warning-to-stop-interval]] · Hypothesis: the delay between first distress signal and stopping inflow predicts deaths better than crowd size
 
 ### Methods (6)
 
@@ -1555,8 +1571,13 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[crowd-patterns-in-sales]] · Crowd patterns in sales: a field manual
 - [[crowd-patterns-in-markets]] · Crowd patterns in markets: a field manual
 
-### Exams (0)
+### Exams (5)
 
+- [[exam-evidence-and-dead-claims]] · Exam: evidence and dead claims
+- [[exam-explain-markets-and-digital]] · Exam: explain questions on markets and digital crowds (Q21-Q40)
+- [[exam-explain-physical-and-movements]] · Exam: explain physical crowds and movements
+- [[exam-intervene-ethically]] · Exam: intervene questions with real proof and refusals (Q61-Q80)
+- [[exam-predict-and-forecast]] · Exam: predict and forecast
 
 ### Synthesis (0)
 

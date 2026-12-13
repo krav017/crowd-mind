@@ -1,0 +1,49 @@
+---
+id: hypothesis-warning-to-stop-interval
+type: note
+title: "Hypothesis: the delay between first distress signal and stopping inflow predicts deaths better than crowd size"
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+---
+
+Part of [[frontier-crowd-safety-and-dynamics]].
+
+## Hypothesis
+
+Across crowd incidents with an official timeline, the number of minutes between the first logged distress signal and the moment inflow or the show was stopped predicts deaths more strongly than attendance does.
+
+## Why it is plausible
+
+- Seoul 2022: calls reporting crushing risk ran from 18:34 to 22:11 ([[liang-2024-seoul-crowd-crush]]). A commentary says they went unheeded for hours ([[su-2024-itaewon-preventable]]).
+- Houston 2021: medical staff answered injury reports about twenty minutes after 21:00, a mass casualty response was under way by 21:38, and the show ended at about 22:10 ([[house-oversight-2021-astroworld-letter]]). The state task force asks for agreed show-stop triggers ([[texas-task-force-2022-concert-safety]]).
+- Duisburg 2010: an entry stayed open from 16:02 to 16:55 despite an ordered closure. The court said coordinated closures on the day could still have prevented or softened the disaster ([[gerlach-2021-loveparade-ursachen]], [[landgericht-duisburg-2020-loveparade-einstellung]]).
+- Larger crowds did not carry higher risk per person in a 120-year database ([[feliciani-2023-crowd-accident-trends]]).
+- Card logic: [[crowd-safety-engineering]] (contested) names the power to close a gate upstream as a condition. [[crowd-crush]] (contested) needs inflow that nobody stops. [[panic-myth]] (contested) adds that managers who expect panic hold back action and information.
+
+## What would count against it
+
+- Events with long delays and no deaths are as common as events with long delays and many deaths.
+- Attendance or peak density predicts deaths as well as or better than the delay.
+- The delay cannot be coded reliably: two coders disagree on the first distress signal in most events.
+
+## Proposed test
+
+- **Design:** preregistered case-control study with blind double coding.
+- **Sample:** 40 incidents since 2000 that have an official report, court record or emergency log. Twenty with deaths, twenty near misses where the event was halted or injuries occurred without deaths. Start from the event lists in [[yang-2024-crowd-disaster-database]].
+- **Measures:** time of first logged distress signal (emergency call, medic dispatch, steward radio report); time of inflow stop or show-stop; attendance; site type; deaths and injuries.
+- **Analysis:** regression of deaths on delay and attendance, with venue confinement as a control.
+- **Confirms:** delay predicts deaths after controlling for attendance, and attendance adds little.
+- **Refutes:** no association, or an association that vanishes once confinement or attendance is controlled.
+- **Feasibility:** archival. Near-miss records are the scarce input. One year is enough for 40 events.
+
+## Rival explanations
+
+- **Independent people responding to the same signal.** A severe crush both generates early calls and kills many. Delay and deaths then share a cause, the severity of the compression, and stopping sooner would not have helped.
+- **Selection, not influence.** Only disasters get inquiries that reconstruct timelines. Well-run events with fast stops leave no record, and near misses with long delays go unreported.
+- **Reverse timing.** By the first call the lethal compression has already formed, so later action cannot change the toll.
+
+## Current grade
+
+`hypothesis`. No ledger claim grades it. The parent claim [[crowd-crushes-come-from-density-not-panic]] is `contested`.

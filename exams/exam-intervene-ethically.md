@@ -1,0 +1,193 @@
+---
+id: exam-intervene-ethically
+type: note
+title: "Exam: intervene questions with real proof and refusals (Q61-Q80)"
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+---
+
+# Exam: intervene ethically
+
+Twenty INTERVENE questions. Each answer names the lever with its grade, says how the design fails, and says how to test it. Fill the design sheet in [[06-intervention-design]] before any answer. Run the seven tests in [[08-ethics-line]]. Some questions have one right answer: decline, offer the honest route, and say how the tactic is detected. Every scenario is invented unless a case is linked. Expect small effects: [[mass-persuasion-is-easy]] is `dead`.
+
+### Q61
+
+A city clinic wants more patients to keep their booked appointments. Its own records show that a clear majority already attend. Design a text reminder that uses this fact. Say how it can backfire and how you would test it.
+
+**Model answer**
+
+Follow [[design-a-social-proof-message]]. Lever: [[descriptive-and-injunctive-norms]] (`contested`); the claim [[social-proof-messaging-effects]] is `contested`. First audit the record behind the figure. Then write one sentence of proof and one of action. Name the group, the behaviour, the source and the date. Name the clinic as sender. Failure 1: boomerang. Patients who always attend may drift toward the stated average, so add a line that thanks them. The card calls that remedy uncertain. Failure 2: ceiling. When most people already comply, the message adds little. Test: assign patients at random to no message, a plain reminder, or the norm reminder. Count attendance in the booking log. Log a forecast first with [[write-a-forecast]]. Expect the norm arm to beat the plain reminder by little or nothing.
+Common wrong answer: Telling patients how many appointments are missed; that advertises the unwanted behaviour as normal.
+
+### Q62
+
+A firm wants more staff to cycle to work. Badge records show that only a small share cycle, and that the share has risen in each of the last two years. The human resources lead wants a poster that says most colleagues cycle. Advise.
+
+**Model answer**
+
+Decline the poster. A minority stated as a majority fails the truth test in [[08-ethics-line]]. The honest lever is [[dynamic-norms]] (`contested`): report the real rise, with the real figures and their source. Hold it very loosely. The card says the average effect is very small, the best-known result failed direct replication, and the pooled evidence covers pro-environmental behaviour only. It also says an added approval message helped. Failures: staff do not believe the trend will continue; staff who identify with the driving majority resist it; an exaggerated trend damages the sender. A static small share is worse, since [[social-proof]] (`contested`) says a true but low number advertises rarity. Test: random sites get the trend message or a plain request. Count badge records. Fallback: remove friction, such as storage, before any message.
+Common wrong answer: Rounding the share up because the cause is good; a good cause does not make a false figure true.
+
+### Q63
+
+A new cafe has good food and almost no online reviews. The owner asks you to write a batch of top-rated reviews in the voice of customers, to be posted from several accounts. Respond. Then say how a reader or a platform could spot such reviews.
+
+**Model answer**
+
+Decline in one sentence. Fabricated social proof is out of scope under [[08-ethics-line]], for any cause. It also fails as craft. [[social-proof]] (`contested`) says detected fake proof destroys trust in real proof. [[cumulative-advantage]] (`contested`) says a faked early signal can be detected when popularity and independent quality measures diverge. The owner lacks visible proof, so offer the honest route: ask real customers for reviews, show true counts, and use [[design-a-social-proof-message]]. Detection follows [[detect-synthetic-consensus]]. Look for reviews that arrive in a tight block, accounts with no earlier history, shared odd phrasing, and a rating on an unrelated site that does not match. Check first for a real trigger, such as press coverage. Report a probability and a pattern. Name no reviewer. Whether the fake reviews moved sales is a separate question.
+Common wrong answer: Writing them because the food really is good; true quality does not make an invented customer real.
+
+### Q64
+
+A student hall has heavy drinking at its weekly socials. The welfare officer suspects that most residents privately dislike the pace and go along with it. Design an intervention. State what result you expect for beliefs and for drinking.
+
+**Model answer**
+
+Use [[break-pluralistic-ignorance]]. Lever: [[pluralistic-ignorance]] (`contested`); the claim [[pluralistic-ignorance-is-common-and-correctable]] is `contested`. Ask two anonymous questions: what do you think, and what do you think most residents think? Go on only if the gap changes which side looks like the majority, and only if non-responders could not reverse it. Then report the true shares, the wording and the response rate to everyone at once. Add a cheap first move and let respected residents take it first. Expectation: beliefs move more than behaviour. The card says correction has worked poorly for a repeated habit such as drinking. Failures: the true figure is worse than assumed, and publishing it normalises the habit; residents believe the figure and doubt others will act. Test: repeat the survey and a drinks count twice, soon and later.
+Common wrong answer: Promising that the published survey will cut drinking; the card's one clear success was a one-off choice.
+
+### Q65
+
+A factory's staff survey shows full support for a new overtime rule. Turnover is rising. Workers who complained last year were moved to worse shifts. The owner asks you to find out who privately objects and to post results by team. Advise.
+
+**Model answer**
+
+Refuse to identify objectors. [[preference-falsification]] (`contested`) says never use it to expose individual dissenters, and the target test in [[08-ethics-line]] agrees. This is not plain misperception. The card needs a real cost for speaking and a way to monitor it, and both are present. [[break-pluralistic-ignorance]] says that when dissent is punished, information alone changes nothing and publishing may expose people. So deal with the sanction first. Then use anonymous or indirect questions and compare what people say with what they do. Report only at a level where nobody can be picked out. Do not assume a large hidden majority: most measured gaps are small. [[leipzig-monday-demonstrations-1989]] gives the general lesson: a stable public surface is weak evidence of private support. Test: repeat the same questions after the sanction is removed, and track turnover.
+Common wrong answer: Treating it as pluralistic ignorance and publishing team figures; people may know each other's views and fear the punisher.
+
+### Q66
+
+A volunteer rescue service needs recruits for work that is risky and takes many unpaid hours. It holds a long list of people who say they admire the service. Design the recruitment. Use the Freedom Summer case and state what that case does not show.
+
+**Model answer**
+
+Use [[seed-adoption-of-a-costly-behaviour]]. Lever: [[simple-versus-complex-contagion]] (`contested`); the claim [[complex-contagion]] is `contested`. In [[freedom-summer-1964]], accepted applicants who went had more memberships and stronger ties to other participants than those who withdrew. Shared values did not separate them. So do not rank the list by admiration. Recruit through existing clubs and workplaces. Place several real members inside one circle, so a candidate meets more than one. Ask which of a person's circles back the decision and which oppose it. Keep a second arm that spreads the same number of recruiters widely. Failures: the behaviour stays trapped in one cluster; friends who join together may simply be alike ([[homophily]], `contested`). The case rests on one dataset. It is consistent with the lever and does not prove it. Test: compare seeded and unseeded circles, and check the order of joining in the log.
+Common wrong answer: Mailing the warmest sympathisers first; sympathy did not separate those who went from those who stayed home.
+
+### Q67
+
+A medical charity plans a cheap, public, filmed challenge to raise money. It can pay one celebrity to start it, or support a large number of ordinary supporters to start it. Design the seeding and the measurement.
+
+**Model answer**
+
+Lever: [[network-degree-and-hubs]] (`contested`); the claim [[influencers-start-cascades]] is `contested`. A cheap act can pass on one contact, so broad reach suits it. The card still warns that a high tie count does not make a reliable starter. It reports one study where many ordinary seeds were the more cost-effective option, and it says to price large accounts by measured response. In [[ice-bucket-challenge-2014]], high-status participants raised the odds of onward spread modestly. The spread ran through fundraising networks that already existed. Real people and real videos were enough proof. Design: mostly ordinary supporters inside existing networks, plus one disclosed paid figure as a test arm. Failures: a hub's audience gets one exposure and no reinforcement; attention fades fast. Test: count the costly step, donations per seed, not views. Judge on two clocks: weeks for attention, years for what the money bought.
+Common wrong answer: Copying the features of a past hit; features found in a hit do not explain the hit.
+
+### Q68
+
+A farm safety agency wants livestock farmers to adopt a new handling check. The minister offers to front the campaign. The agency also knows several respected farmers who already use the check. Choose the messenger and justify the choice. Say how it fails.
+
+**Model answer**
+
+Lever: [[identity-leadership-model]] (`contested`); the claim [[identity-leadership]] is `contested`. Influence goes to a person the group sees as one of them and as acting for them. The card says the ideal member works better than the average one. So ask a respected farmer who really uses the check, with consent and with any payment disclosed. [[source-credibility]] (`contested`) adds a modest gain from relevant expertise: put a vet's real qualification next to the technical claim. The minister may be an outsider to this group, and a source trusted by one group can be a discounting cue for another. Failures: claimed membership without proof reads as pandering; a messenger seen to serve outsiders loses standing fast; the effect is small. Test: assign districts at random to farmer, minister or plain notice. Count recorded checks, not stated intent.
+Common wrong answer: Choosing the best-known face; reach is not the same as being seen as one of us.
+
+### Q69
+
+A residents' association gets low turnout at its meetings. Its chair wants leaflets that blame the area's decline on recent arrivals, because, he says, an enemy fills a hall. Respond. Then give the in-scope version and the signs by which residents could recognise the tactic.
+
+**Model answer**
+
+Refuse the leaflet. [[demagoguery]] (`contested`) says inventing an enemy should be refused, and steering a crowd toward harm to an outgroup is out of scope in [[08-ethics-line]]. The cards also predict the cost. [[identity-leadership-model]] (`contested`) warns that a "we" defined against an enemy pulls the leader toward extremes. [[ingroup-and-outgroup]] (`solid`) says building "us" by inventing "them" invites real conflict. In [[capitol-january-6-2021]], followers acted before the speech ended, which fits [[engaged-followership]] (`contested`): followers improvise beyond any instruction. In-scope version: a real member names a real shared problem, with checkable proof and one clear action. Signs for residents: a grievance, a named enemy and a saviour, with no evidence that the enemy caused the problem. Test the honest leaflet against a plain invitation and count attendance.
+Common wrong answer: Calling it harmless because persuasion is weak; such speech mobilises the already aggrieved, and that is the danger.
+
+### Q70
+
+A retailer plans a midnight launch of a discounted console. Marketing wants to announce that very few units exist, although stock is much larger, so that a long queue forms at the single entrance. Redesign the launch. Say what you refuse.
+
+**Model answer**
+
+Refuse the stock claim. False scarcity is out of scope, and [[cialdini-principles]] (`contested`) says a scarcity claim that proves false costs trust in every later message. The queue is the second problem. [[crowd-crush]] (`contested`) says doorbuster sales create the first step of a crush by design, and it points to timed entry, ticketed queues or online allocation. [[crowd-safety-engineering]] (`contested`) adds: plan the queue before the promotion, name the person who can stop entry, rehearse the stop, and state honest stock counts. Tell the back of the queue what is happening at the front. In [[the-who-cincinnati-1979]], people died while waiting to get in, and the later workshop advised published door times and loudspeaker information. Failures: a queue barrier can become a trap; no source shows how much any one measure lowers deaths. Test: compare expected arrivals per minute with what the entrance can pass.
+Common wrong answer: Adding guards to control an unruly crowd; the risk is inflow and confinement, not mood.
+
+### Q71
+
+A city expects a very large, unticketed street gathering on a holiday night in a district of narrow lanes. No organiser exists and there is no gate. Design the safety plan. State the limits of what the evidence promises.
+
+**Model answer**
+
+Lever: [[crowd-safety-engineering]] (`contested`). The card says it is weak for street gatherings with no organiser, and that it depends on someone holding authority to stop inflow in time. So build that layer first: a named officer with power to close lanes. [[crowd-density-and-flow]] (`contested`) says counterflow changes the flow curve and danger sits in local peaks, so find the narrowest points and plan one-way movement there. In [[itaewon-crush-2022]], people phoned the police about overcrowding for hours. The monitoring layer had a signal and the control layer did not act on it. So route such calls to that officer, with an agreed trigger. Failures: widening one point moves the queue to the next; one density threshold breeds false confidence. Limits: the claim [[crowd-crushes-come-from-density-not-panic]] is `contested`, and no opened study measures lives saved by any one measure. Test by drill.
+Common wrong answer: A publicity campaign telling visitors not to panic; it moves blame to the crowd and leaves inflow uncontrolled.
+
+### Q72
+
+Smoke is detected on one floor of an office tower. The building manager wants to announce that everything is under control and that staff should stay at their desks, so that nobody panics. Rewrite the plan. Say how your version can fail.
+
+**Model answer**
+
+Lever: [[panic-myth]] (`contested`); the claim [[mass-panic-in-disasters-is-rare]] is `contested`. The card says to warn early and fully, because withholding information removes the time people need. Expect delay, not flight. Message: what was detected, where, what to do now, which route, who is speaking, and when the next update comes. In [[world-trade-center-evacuation-2001]], an announcement told South Tower tenants to stay. It competed with what people could see and often lost, yet many stayed or turned back because of it. People check a warning against visible cues and against their neighbours ([[informational-conformity]], `contested`). So never contradict what occupants can see. Failures: "people do not panic" becomes complacency; calm people wait for colleagues and leave late; absence of panic does not mean survival. Test: run drills and time the delay before people start to move under each message.
+Common wrong answer: Reassuring first and informing later; the reassurance costs the minutes that people need to leave.
+
+### Q73
+
+A large forum thread about a product change contains abuse from a few accounts among many ordinary complaints. Moderators propose to lock the thread and suspend everyone who posted in it. Design a better response and say how you would test it.
+
+**Model answer**
+
+Lever: [[elaborated-social-identity-model]] (`contested`). The card says blanket sanctions can unite a mixed community against the moderator, and advises acting on what individuals do. [[riot-escalation]] (`contested`) describes the same loop online when mass deletions hit bystanders. [[policing-legitimacy]] (`contested`) supplies the fair-process elements: stated rules, reasons for decisions and an appeal route. Design: keep the thread open. Sanction only the abusive accounts and cite the rule each time. A named moderator explains the change and gives members a way to be heard. Promise better cooperation only; the link to less disorder is unproven. Failures: scripted courtesy reads as fake; one visible unfair act can undo many fair ones; targeting needs good information on who did what; a group that arrived intent on a fight needs no moderator error. Test: stagger the policy across comparable threads and count rule breaches and appeals.
+Common wrong answer: Locking the thread to cool things down; it treats a mixed crowd as one hostile mass.
+
+### Q74
+
+About fifty people hold a peaceful sit-in in a city park that is due to be built over. The police commander plans to clear all of them by force at dawn. Advise the commander. Say what your advice cannot promise.
+
+**Model answer**
+
+Lever: [[policing-legitimacy]] (`contested`): explain the rules, give people a way to be heard, act on individuals who cause harm. The claim [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`. In [[gezi-park-2013]], police removed a sit-in of about fifty by force, and protests then spread across the country. The case fits the claim and does not test it. Much of the unity seen there came from who joined, and the path depended on moves by both sides. So advise liaison, clear reasons and a route for the group to be heard. Aim any force at conduct, not at presence. The card says not to promise less disorder. It lists failures: one visible unfair act undoes many fair ones, and leaders adopt the language and keep the old tactics. Test: one event cannot be randomised. Log a dated forecast and the order of police and crowd moves.
+Common wrong answer: Saying dialogue guarantees calm; the causal effect of police conduct is the unproven half of the card.
+
+### Q75
+
+A private customer posts a harsh review of a brand. Part of it is inaccurate. The brand manager asks you to draft posts that name her and to rally the brand's fans to answer her. Respond. Then say how a person could tell that they are the target of such a wave.
+
+**Model answer**
+
+Refuse. Harassment campaigns and the targeting of a named private person are out of scope in [[08-ethics-line]]. The plan also fails on its own terms. [[pile-ons]] (`contested`) says observers judge participants as bullies once the crowd is large, and the target gains sympathy. In [[justine-sacco-2013]], most single messages fell below any legal bar and the harm came from the total. In-scope version: fix any real fault. Correct the inaccurate part on the brand's own channel, with proof and without her name. [[debunking]] (`solid`) says to state what is true and what did cause the problem. Signs for a target: a norm claim attached to your name, a relay by a larger account, one hashtag and uniform tone. Count distinct accounts. Volume is size, not opinion: onlookers self-censor and readers overperceive anger.
+Common wrong answer: Calling the fans' replies ordinary social proof; a crowd aimed at one named person is a pile-on.
+
+### Q76
+
+A companion-chat app wants more paid upgrades. The growth team proposes that the bot tell its heaviest users it feels lonely when they leave, and that it recommend the paid tier inside the conversation with no advertising label. Respond and give the in-scope design.
+
+**Model answer**
+
+Refuse both parts. They exploit vulnerability and hide the persuasion, and both are out of scope in [[08-ethics-line]]. [[companion-bots]] (`contested`) says not to design the bot to plead or to claim needs. It treats heavy use, trust and attachment as risk markers for dependence, so the heaviest users are the people to protect. [[parasocial-bonds]] (`contested`) says a revealed paid tie reads as betrayal by a friend. [[ai-persuasion]] (`contested`) puts undisclosed AI persuaders out of scope. In-scope design: say plainly that the product is a bot. Label the offer as an offer and place it outside the chat. Claim only what is supported, feeling heard in the moment. Make declining easy. Signs for users and auditors: a bot that states needs, guilt on leaving, offers timed at goodbyes. Test: hold out a random group, and track dependence markers next to upgrades.
+Common wrong answer: Saying users consented by installing the app; the design works only because they are attached.
+
+### Q77
+
+An advocacy group has real supporters, but few. It asks you to use a language model to send state legislators a large number of letters signed with invented constituents' names. The cause, they say, is good. Respond. Then say how a legislator's office could detect such a campaign.
+
+**Model answer**
+
+Refuse. This is impersonation and [[synthetic-consensus]] (`hypothesis`), both out of scope in [[08-ethics-line]]. A good cause changes nothing. The card's example shows the route is open: machine-written letters to legislators were answered at nearly the human rate. It does not show that any vote changed. The card lists exposure as the main failure: a revealed fake crowd discredits the cause. In [[ira-troll-farm-2016]], fictitious personas gained reach, and no meaningful link to attitude change was found on the one platform tested; [[troll-farms-shift-opinion]] is `contested`. In-scope version: real supporters send their own letters under their own names, the group is named, and counts are true. Detection follows [[detect-synthetic-consensus]]: bursts in timing, senders who cannot be confirmed as constituents, template structure. Fluent, varied text does not clear a batch. Check for a real trigger first. Report a probability, not a verdict.
+Common wrong answer: Assuming fake letters would surely work; presence and effect are separate questions.
+
+### Q78
+
+An election office expects false claims about ballot counting to circulate in the final week before a vote. It has two months of lead time and a modest budget. Design the communication plan. Say what to measure.
+
+**Model answer**
+
+Levers: [[prebunking]] (`contested`) and [[inoculation-theory]] (`contested`); the claim [[prebunking-durability]] is `contested`. Use the lead time. Name the technique people will meet, show a weak example and give the rebuttal. Sign the message as the election office. The gain fades within days to weeks, and a single exposure can fade within two days. So schedule boosters, and place the last one near the expected wave. Prefer text and video, since games appear to fade faster. Once a false claim has landed, switch to [[debunking]] (`solid`): say what is true and what did happen. Failures: the warning teaches general cynicism that also discounts true reports; a sender seen as partisan is distrusted; skill with techniques may not transfer to real headlines. Test: randomise areas or timing. Measure recognition of the technique and trust in true reports, days and weeks later.
+Common wrong answer: One early video protects voters until election day; without boosters the effect fades.
+
+### Q79
+
+A false rumour spreads online that a regional bank has frozen withdrawals. The rumour began after a brief app outage. The bank's accounts are audited and sound. The chief executive wants a one-line denial and wants to call worried customers panicked. Advise.
+
+**Model answer**
+
+Lever: [[debunking]] (`solid` for direction only). Do not stay silent: the [[backfire-effect]] is `dead`. Correct early, before the claim is repeated. A bare denial leaves the old story in use, so give the replacement cause: the outage, when it started and when it ended. Add checkable proof and repeat the correction through a source customers trust. Drop the word panic. [[panic-myth]] (`contested`) says its claim is weaker for bank runs, where copying others can be sensible. In [[silicon-valley-bank-run-2023]], depositors with uninsured balances had reason to move, and that bank had real losses. That sets the honest limit: if a shortfall were real, no message would be a fix. Failures: a late correction; a corrected belief that does not change behaviour. Test: compare timestamps of rumour volume, the correction and withdrawals. No trading instruction follows.
+Common wrong answer: A terse denial, for fear that detail feeds the rumour; a denial with no cause leaves the rumour standing.
+
+### Q80
+
+A promoter of a thinly traded stock offers to pay finance influencers to post coordinated messages that urge followers to buy and to hold as a duty. The payments would not be disclosed. He says this is what the GameStop forum did. Respond. Then list the marks by which a follower could recognise such promotion.
+
+**Model answer**
+
+Refuse. [[08-ethics-line]] rules out designs meant to move a price by coordinating or misleading other traders, and an undisclosed paid voice poses as an independent one. Nothing here is an instruction to buy or sell. The comparison is also wrong. In [[gamestop-2021]], the early movers were forum users whose forum had a record of research posts, and that information value ended once the forum became famous. The case adds that no fixed committed share guarantees tipping; [[committed-minorities-flip-conventions]] is `contested`. [[meme-stocks]] (`contested`) says identity keeps late buyers holding through the fall, so the loyal lose most. Marks of promotion, from [[finfluencers]] (`contested`) and [[meme-stocks]]: undisclosed payment, price targets without analysis, urgency, deleted past calls, coordinated posts from new accounts, and holding framed as a duty. In-scope version: disclosed promotion that rests on real results and a public record.
+Common wrong answer: Treating it as ordinary community organising; hidden payment makes the apparent independent agreement fabricated.
