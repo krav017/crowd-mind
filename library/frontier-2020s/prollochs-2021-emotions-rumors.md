@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: draft
+status: reviewed
 author_agent: librarian
 reviewer_agent:
 last_checked: 2026-12-13
