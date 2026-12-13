@@ -19,6 +19,12 @@ review:
     - "five rivals fairly stated; the popular subprime account is tested against Adelino 2016; hindsight is separated (both base-rate papers postdate the event)"
     - "fix: 'keep buying homes' overstated the Cheng abstract; reworded. 'Insiders did not see it' narrowed to the sample"
     - "no dollar figures, no trading instruction, no private individuals, no text close to a source"
+  redteam:
+    - "red-team 2026-12-13: re-audited from scratch. Re-opened the govinfo record, the report PDF front matter and conclusions, and the OpenAlex abstracts of Mian 2009, Adelino 2016, Cheng 2014, Greenwood 2022, Schularick 2012 and Gorton 2020; none retracted. Verdict minor; fixed in place."
+    - "fix: the timeline dated the commission's report to 25 February 2011. The PDF title page says it was submitted in January 2011; 25 February 2011 is the govinfo issue date of the official edition. Both now stated."
+    - "fix: two foreseeability lines carried hindsight with no source ('the credit data existed before it'; the credit-income gap 'was measurable'). Both now say what the library holds."
+    - "fix: Gorton line reworded; the abstract says some booms end in crisis and others do not, and does not mention euphoria. 'Insiders with better information' was an assumption beyond the Cheng abstract; reworded. Shiller 2005 warning marked as resting on a tertiary summary (second edition date confirmed in Crossref chapter titles)."
+    - "confirmed: 14 countries and 1870-2008; 40% and 7%; 2002-2005; 2004-2006; 20 May 2009; 6 to 4; 19 hearing days and more than 700 witnesses; four cards exist, are linked and are contested; no trading instruction; no private individuals; no wording close to a source."
 ---
 ## Timeline
 
@@ -26,11 +32,11 @@ The library holds few dated facts for this event. The event studies were read as
 
 - 2002 to 2005. Mortgage credit grows fast in ZIP codes with many subprime borrowers, while their relative income growth falls ([[mian-2009-mortgage-credit-expansion]]).
 - 2004 to 2006. Mid-level managers in mortgage securitization show no caution in their own home transactions, and some groups raise their housing exposure ([[cheng-2014-wall-street-housing-bubble]]).
-- 2005. The second edition of [[shiller-2015-irrational-exuberance]] warns that the housing boom could end badly.
+- 2005. The second edition of [[shiller-2015-irrational-exuberance]] appears. The library records, from a tertiary summary, that it warns the housing boom could end badly. The book was not opened.
 - 2007. Mortgage defaults rise, most sharply in subprime ZIP codes.
 - 2007 to 2008. The financial crisis.
 - 20 May 2009. The law that creates the inquiry commission is signed.
-- 25 February 2011. The commission reports, by 6 votes to 4 ([[fcic-2011-financial-crisis-inquiry-report]]).
+- January 2011. The commission submits its report, adopted by 6 commissioners with 4 dissenting. The official edition is issued on 25 February 2011 ([[fcic-2011-financial-crisis-inquiry-report]]).
 
 Not established in the library: every dollar figure, the house-price peak and the size of the fall, default rates, and the dates of the failures and rescues of 2008. They are left out.
 
@@ -48,7 +54,7 @@ Who sold first, and which lenders tightened first, is not in any opened source.
 
 **[[market-reflexivity]]** (`contested`). The card needs a channel from price to the things that justify the price. A house is the collateral for its own mortgage, so a higher price supports a larger loan. If the loop ran, lenders and borrowers should both have trusted rising values. That is the reading the authors of the middle-class study give. If it ran, informed people should also have believed in the boom. The securitization managers did not sell or hold back. Not seen: no opened page links prices to loan volumes year by year.
 
-**[[narrative-economics]]** (`contested`). The card needs a story with a cause and an implied action. The implied story is "house prices rise, so buy". Evidence is indirect: borrowing rose in every band, and insiders with better information acted on the same belief. If a story spread person to person, belief should rise after exposure to it. No opened source measures that. The feedback account in Shiller's book is a summary whose wording was not checked against the text. Weakest of the four.
+**[[narrative-economics]]** (`contested`). The card needs a story with a cause and an implied action. The implied story is "house prices rise, so buy". Evidence is indirect: borrowing rose in every band, and the sampled securitization managers did not act as if they doubted the boom. If a story spread person to person, belief should rise after exposure to it. No opened source measures that. The feedback account in Shiller's book is a summary whose wording was not checked against the text. Weakest of the four.
 
 **[[liquidity-cascades]]** (`contested`). The card says a fall feeds on itself when leveraged holders lose funding. The official report says high borrowing and opacity made the system fragile, and that securitization and derivatives spread the damage. [[brunnermeier-2009-market-funding-liquidity]] supplies the model: losses raise margins, and higher margins force sales. Missing trace: no opened source shows margins tightening in 2007 or 2008.
 
@@ -58,14 +64,14 @@ Who sold first, and which lenders tightened first, is not in any opened source.
 2. **Popular account: reckless lending to poor borrowers.** The ZIP-code evidence supports a supply push into subprime areas. The individual-level evidence finds that prime and middle-income borrowers sharply raised their share of defaults. ZIP averages can hide who borrowed. Verdict: weakened, not dead. A 2017 reply exists; its abstract was not read.
 3. **Knowing insiders.** The claim is that Wall Street sold products it expected to fail. The home-purchase study finds no sign of foresight. Its sample is mid-level managers, not executives, and it is one study. Verdict: weakened.
 4. **Independent people responding to the same signal.** Every buyer and lender saw the same rising prices and the same available credit. Borrowing rising in all bands at once fits this as well as it fits a spreading story. Verdict: alive. No source separates the two. See [[tell-herding-from-common-information]].
-5. **Selection, not influence.** This boom is studied because it ended in a crisis. [[gorton-2020-good-booms-bad-booms]] finds that many credit booms end quietly, and that falling productivity, not euphoria, marks the bad ones. Verdict: alive.
+5. **Selection, not influence.** This boom is studied because it ended in a crisis. [[gorton-2020-good-booms-bad-booms]] finds that some credit booms end in a crisis and others do not, and that a faster fall in productivity growth marks the bad ones. Its model needs no euphoria; that contrast is the library's reading. Verdict: alive.
 
 ## What was foreseeable
 
 - Raised risk. Credit growth predicts financial crises in 14 countries from 1870 to 2008 ([[schularick-2012-credit-booms-gone-bust]]).
-- A rough probability. After three years of fast growth in both credit and asset prices, a crisis follows within three years about 40% of the time, against about 7% in normal times ([[greenwood-2022-predictable-financial-crises]]). No note checks that the United States met the paper's criteria. Both papers appeared after the event; the credit data existed before it.
-- The warning existed. Shiller's 2005 edition extended his argument to housing.
-- Credit and income moving apart in subprime areas was measurable from 2002 to 2005.
+- A rough probability. After three years of fast growth in both credit and asset prices, a crisis follows within three years about 40% of the time, against about 7% in normal times ([[greenwood-2022-predictable-financial-crises]]). No note checks that the United States met the paper's criteria. Both papers appeared after the event, so neither base rate was available to an observer during the boom. Whether the underlying credit series could have been read that way in real time is not in the library.
+- A warning existed. Shiller's 2005 edition extended his argument to housing, per the library's tertiary summary.
+- Credit and income moved apart in subprime areas from 2002 to 2005. The study that shows it appeared in 2009; whether the gap could be measured in real time is not in the library.
 
 ## What stayed unpredictable
 

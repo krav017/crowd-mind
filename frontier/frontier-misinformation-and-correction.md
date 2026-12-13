@@ -1,0 +1,65 @@
+---
+id: frontier-misinformation-and-correction
+type: note
+title: "Frontier review: misinformation and correction after 2020"
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+---
+Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
+
+## Shown
+
+**Volume is concentrated in a minority of users.** Ledger: [[untrustworthy-source-volume-is-concentrated]] (solid). Three teams, three datasets, all United States. [[grinberg-2019-fake-news-twitter]]: 1% of matched voters received 80% of exposures on Twitter in 2016. [[bergeron-boutin-2026-untrustworthy-sources-meta]], preregistered, all active adult users: 23% of Facebook users and 11% of Instagram users carried 80% of exposure in 2020. [[deverna-2024-superspreaders-low-credibility]]: the top 1,000 accounts, 0.25% of posters, originated 73 to 78% of retweeted low-credibility content. The skew differs by platform by more than a factor of ten. The broad wording, "a small share of users", stays contested: [[fake-news-exposure-is-concentrated]].
+
+**Average exposure is low.** [[allen-2020-fake-news-ecosystem]]: fake news was 0.15% of the American daily media diet. [[altay-2022-quantifying-infodemic]], four countries, 2017 to 2021: untrustworthy outlets took 2.3% of web traffic and 14.0% of Facebook engagement. The Meta study gives a median of 1.1% of what Facebook users saw. All three define falsehood by source lists.
+
+**Contact is common even though volume is concentrated.** [[moore-2023-untrustworthy-websites-2020]], an independent replication with 1,151 adults: 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016. Older adults and conservatives were most exposed, as in [[guess-2019-fake-news-facebook]].
+
+**Cutting feed exposure for three months did not move attitudes.** One large preregistered collaboration, one platform owner, one election. A cut of about 70% in exposure to untrustworthy sources gave null effects on beliefs and attitudes among 8,164 Facebook and 7,764 Instagram users, also in the most exposed fifth ([[bergeron-boutin-2026-untrustworthy-sources-meta]]). Removing reshares cut untrustworthy content and left attitudes unchanged ([[guess-2023-reshares]]). The limits are real: [[bagchi-2024-algorithms-curb-misinformation]] and [[freiling-2025-industry-control-reply]] note emergency ranking changes during the study window and measures outsiders cannot audit.
+
+**Readers tell true from false and err toward doubt.** [[pfander-2025-news-judgements-meta]], a preregistered meta-analysis of 194,438 participants in 40 countries: true news was rated more accurate than false (d = 1.12), and people rejected false news better than they accepted true news (d = 0.32). All false items were already fact-checked.
+
+**Corrections work and backfire is not the rule.** [[chan-2017-debunking-meta]] and [[walter-2019-continued-influence-meta]] are independent meta-analyses: corrections help, a residue remains, and its size is disputed. [[guess-2020-counter-attitudinal-backlash]] found no backlash in three experiments. Ledger: [[backfire-effect]] (dead).
+
+**Prebunking works at once and fades.** Immediate gains: [[roozenbeek-2022-inoculation-videos]], seven preregistered studies including 22,632 YouTube users, and the outside meta-analysis [[lu-2023-inoculation-meta]], whose numbers are provisional after a critique. Decay: [[banas-2010-inoculation-meta]] after two weeks; [[capewell-2024-decay-without-posttest]] within 48 hours when no practice test is given. Ledger: [[prebunking-durability]] (contested).
+
+## Suspected
+
+- **False news travels farther.** One study supports it ([[vosoughi-2018-true-false-news]]). [[juul-2021-cascade-size-matching]] removes the structural gap. [[drolsbach-2023-community-fact-checked]] finds misleading community-checked posts got 36.62% fewer retweets. [[cinelli-2020-covid-infodemic]] finds no difference by source reliability on five platforms. Ledger: [[false-news-spreads-faster-than-true]] (contested).
+- **Removing superspreaders cuts circulation.** [[deverna-2024-superspreaders-low-credibility]] simulates removal on a retweet network: the top 10 accounts carried about 34% of later low-credibility retweets. [[mccabe-2024-deplatforming-january-6]] observes a real removal of 70,000 accounts and a fall among their followers, but cannot size the effect, and activity may have moved elsewhere.
+- **Community fact-checkers pick different targets.** One study: they check accounts with many followers ([[drolsbach-2023-community-fact-checked]]). It measures selection, not the effect of a note.
+- **Vaccine misinformation lowers stated intent.** [[loomba-2021-vaccine-misinformation-intent]]: 6.2 points in the United Kingdom and 6.4 in the United States, after forced exposure, measured as intent. No replication in the library.
+- **COVID-19 rumours caused physical harm.** [[islam-2020-covid-infodemic-public-health]] reports about 800 methanol deaths from secondary reports. Attribution to the rumour is not shown.
+- **The "infodemic" was overstated.** [[simon-2021-autopsy-of-a-metaphor]] and [[altay-2023-misinformation-on-misinformation]] argue this; they share authors. [[who-2020-situation-report-13-infodemic]] defined the term as overload, not falsehood alone.
+- **Inoculation games raise doubt of everything.** [[modirrousta-galian-2023-gamified-inoculation]] says yes; [[simchon-2026-inoculation-sdt-meta]], co-written by the developers, says no.
+- **AI dialogue reduces conspiracy belief.** One lab: [[costello-2024-ai-conspiracy-dialogues]], with mixed follow-up in [[costello-2026-unfolding-conspiracies]]. The same lab's preprint shows a model can raise belief as readily ([[costello-2026-llm-bunking-conspiracies]]). Ledger: [[ai-dialogue-reduces-conspiracy-belief]] (contested).
+- **Conspiracy belief is not rising.** [[uscinski-2022-conspiracy-beliefs-over-time]], four survey studies, no direct replication.
+
+## Unknown
+
+- Accuracy prompts. The library holds no source note on them. They appear only as an unsourced remark inside [[roozenbeek-2022-inoculation-videos]].
+- The causal effect of a displayed community note on resharing or belief. No note in the library tests it.
+- Whether removed supply is replaced. No study follows the same heavy consumers across platforms after a removal.
+- Closed messaging apps, video platforms, any country outside the United States and Western Europe, any year after 2020. [[budak-2024-misinformation-harms]] names the geographic gap itself.
+- Behaviour. Almost every outcome is a rating, an intent or a share. Vaccination, voting and violence are not measured.
+- Exposure effects beyond three months, or of a cut applied to a whole network instead of one user.
+- Discernment for fresh claims that no fact-checker has yet rated.
+- Field reach of AI-written falsehood. [[goldstein-2024-ai-generated-propaganda]] shows cheap production only; [[simon-2023-misinformation-reloaded]] argues demand caps the effect.
+
+## What changed since 2020
+
+- The classic picture was a flood that fools the many. The post-2020 picture in [[misinformation-spread]] is a narrow supply, a narrow heavy audience and a sceptical majority, which fits [[epistemic-vigilance]].
+- The special-route idea is gone. False cascades differ in size, not shape ([[structural-virality]]). Whether they are larger at all depends on which posts are sampled.
+- Supply is now measured at account level. A few hundred Pages or accounts carry most views. That moves the policy question from the average user to the tail, and from content to [[engagement-ranking]] and reshare design.
+- Exposure and attitude came apart. A large cut in exposure left beliefs where they were for three months. The assumption that seeing equals believing has no experimental support in the library.
+- [[debunking]] lost its feared side effect. The live problem is fading, not backfire.
+- [[prebunking]] moved from promise to dosage. The questions are how long, for which format, and whether a test is the real active ingredient.
+- Language models entered both sides: tailored correction in [[conspiracy-belief]] and cheap persuasion in [[ai-persuasion]]. Faked majorities remain untested ([[synthetic-consensus]]).
+
+## Open hypotheses
+
+- [[hypothesis-superspreader-supply-substitution]]: heavy consumers replace removed supply within weeks.
+- [[hypothesis-fact-check-selection-spread-gap]]: the sign of the false-versus-true reach gap is set by which posts get checked.
+- [[hypothesis-fresh-falsehood-discernment-gap]]: readers discriminate much worse on claims not yet fact-checked.

@@ -7,24 +7,26 @@ year: 2003
 venue: "U.S. Securities and Exchange Commission, Press Release 2003-54, 28 April 2003"
 doi_or_url: https://www.sec.gov/news/press/2003-54.htm
 verified: true
-verified_via: https://www.sec.gov/news/press/2003-54.htm
+verified_via: https://www.sec.gov/newsroom/press-releases/2003-54-ten-nations-top-investment-firms-settle-enforcement-actions-involving-conflicts-interest-between
 verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: pass
   date: 2026-12-13
   reasons:
-    - "The skeptic could not re-open the release. www.sec.gov answered the scripted request with its 'Request Rate Threshold Exceeded' page on 2026-12-13, twice. No figure in this note was traced by a second agent."
-    - "This is not a finding against the content. Nothing read contradicts the note. Under the two-key rule an unread page cannot be signed."
-    - "To clear: re-open the release with access that follows SEC fair-access rules, or from a browser, and trace the date, the ten firms, 487.5, 387.5, 432.5 and 80 million dollars, the 1.4 billion total, the mid-1999 to mid-2001 conduct period, and the counts of three, eight and two firms."
+    - "Re-opened the release on www.sec.gov on 2026-12-13 with a declared user agent. The earlier fail was an access block, now cleared."
+    - "Traced on the page: release 2003-54, 28 April 2003, the ten firms, 487.5, 387.5, 432.5 and 80 million dollars, the rough 1.4 billion total, the mid-1999 to mid-2001 or later period, three firms on fraudulent research, eight on unsound or exaggerated reports, two on spinning, and the listed remedies."
+    - "Mechanical fix: verified_via now records the address the old link redirects to, which is the page actually read."
+    - "Wording is the note's own. No quote is used. The two linked notes are verified and are described correctly."
+    - "No card or case cites this note yet. The dot-com case does not list it as a source."
 ---
 ## Thesis
 Regulators found that investment banking interests had undue influence over stock research at ten large firms during the technology boom and its aftermath. Analysts faced conflicts of interest that the firms did not manage.

@@ -23,6 +23,13 @@ review:
     - "Who moved first: 'They could move because...' asserted influence that the case itself leaves open under rival 1; reworded as an association."
     - "Foreseeable: 'documented only from later trials' and 'Risk was known when people applied' had no source; both now state what the library holds."
     - "'The approval was secret' reworded; the report says only that the state Klan leader gave it."
+  redteam:
+    - "red-team 2026-12-13: re-audited from scratch. Re-opened the DOJ report PDF (342 pages, text extracted) and the OpenAlex abstracts of McAdam 1986, 1989, McAdam and Paulsen 1993 and Andrews 1997; none retracted. Verdict minor; fixed in place."
+    - "fix: the timeline said COFO planned the drive while the gap list said who planned the project was not established. Gap list corrected."
+    - "fix: 'COFO built the project and the application process' attributed the applications to COFO with no opened page behind it; reworded."
+    - "fix: 'disposed people to apply' misread the 1986 abstract, which says identification disposes toward participation; lesson 3 built on that reading and now states only what the applicant data can show."
+    - "fix: the clustering card does not say strong ties carry costly commitments; the case now restates the card's claim. Andrews line reworded to the abstract's 'central, though complex' role."
+    - "confirmed on the DOJ pages: approval several weeks before; 16 June church attack; about 3 p.m. arrest and about 10:30 p.m. release; chase, shooting, earthen dam; car 23 June; bodies 4 August after an informant; eight federal convictions in 1967; one state conviction in 2005; no state charges in the 1960s. Confirmed in abstracts: 720, 241, 1983-84, 212, 118. Four cards exist, are linked and are contested; ledger grades quoted correctly; no private individual profiled; no wording close to a source."
 ---
 ## Timeline
 
@@ -38,21 +45,21 @@ The thing to explain: among people accepted for a dangerous project, why did som
 - 1983-84. A follow-up survey reaches 212 volunteers and 118 no-shows ([[mcadam-1989-biographical-consequences]]).
 - 2005. The state convicts one man.
 
-Not established in the library: total volunteers and applicants, training dates, who planned the project, registration results, Freedom Schools, summer-wide counts of arrests and attacks, the 1964 convention challenge, and the three victims' roles in the project.
+Not established in the library: total volunteers and applicants, training dates, which groups made up COFO, who ran the application process, registration results, Freedom Schools, summer-wide counts of arrests and attacks, the 1964 convention challenge, and the three victims' roles in the project.
 
 ## Who moved first
 
-Two sets of actors moved before any volunteer did. COFO built the project and the application process. The Klan approved a killing weeks ahead and attacked a church five days before the murders. The volunteers moved third. An organization gave them a route, and those who went had more ties to others who were going. Whether those ties caused the going is the open question of this case. Who the first applicants were is not recorded in the library.
+Two sets of actors moved before any volunteer did. COFO planned the registration drive. Who ran the application process is not in the library. The Klan approved a killing weeks ahead and attacked a church five days before the murders. The volunteers moved third. An organization gave them a route, and those who went had more ties to others who were going. Whether those ties caused the going is the open question of this case. Who the first applicants were is not recorded in the library.
 
 ## Mechanisms that fired
 
 **[[resource-mobilization]]** (`contested`). The card's step 6 says recruitment runs through existing memberships and friendships. Those who went had more organizational memberships and more prior civil rights activity than those who withdrew ([[mcadam-1986-high-risk-activism]]). If the mechanism operated, the organizing body should exist before the volunteers arrive. It did.
 
-**[[collective-action-framing]]** (`contested`). Identification with the movement's values disposed people to apply. The abstract names structure, not values, as what mainly separated goers from withdrawals. This matches the card's modest version: a shared frame is necessary and not sufficient.
+**[[collective-action-framing]]** (`contested`). Identification with the movement's values disposed people toward taking part. The abstract names structure, not values, as what mainly separated goers from withdrawals. This matches the card's modest version: a shared frame is necessary and not sufficient.
 
 **[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants. The 1993 paper sharpens this: a tie recruits when it backs the decision, and competing ties can pull the other way ([[mcadam-1993-social-ties-activism]]). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only.
 
-**[[clustering-and-weak-ties]]** (`contested`). The card says weak ties carry cheap news and strong ties carry costly commitments. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants by any route, while follow-through should track strong ties. Only the second half is observed. How applicants first heard is not in the library.
+**[[clustering-and-weak-ties]]** (`contested`). The card says weak ties as a group carry most new information, while one strong tie is worth more than one weak tie. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants largely through weak ties, while follow-through should track strong ties. Only the second half is observed. How applicants first heard is not in the library.
 
 Evidence warning: the three McAdam papers share one dataset and one first author. They are one evidence group, not three.
 
@@ -61,7 +68,7 @@ Evidence warning: the three McAdam papers share one dataset and one first author
 1. **Selection, not influence.** This is the strongest rival. Every applicant had already chosen to apply, so the data speak to follow-through, not to first attraction. People with many movement ties may have been more committed before any tie acted on them. [[homophily]] (`contested`) warns that similar people cluster and then act alike with no influence. Verdict: alive, not ruled out.
 2. **Independent people responding to the same signal.** Each applicant saw the same events in the South and decided alone. This fits applying. It does not explain why goers and withdrawals, who had all seen the same signal, split along lines of ties and memberships. Verdict: weak for follow-through.
 3. **The frustrated misfit.** The popular mid-century account says movements recruit isolated, adrift people. [[hoffer-true-believer]] and [[arendt-mass-atomization]] (both `contested`) describe it. Here the joiners were the better connected. Verdict: fails in this case.
-4. **The volunteer-centred account.** The popular story credits northern students and one summer with changing the state. A study of Mississippi from the early 1960s to the early 1980s credits local movement organization with later gains in Black registration and office-holding, and gives white counter-strategies a large role ([[andrews-1997-movements-political-process]]). The abstract does not name Freedom Summer, so the contrast is a reading, not a finding. Verdict: the popular account is unproven in the library.
+4. **The volunteer-centred account.** The popular story credits northern students and one summer with changing the state. A study of Mississippi from the early 1960s to the early 1980s gives local movements a central, though complex, part in later changes in Black registration, candidacies and office-holding, and treats white counter-strategies as critical ([[andrews-1997-movements-political-process]]). The abstract does not name Freedom Summer, so the contrast is a reading, not a finding. Verdict: the popular account is unproven in the library.
 
 ## What was foreseeable
 
@@ -80,7 +87,7 @@ Evidence warning: the three McAdam papers share one dataset and one first author
 
 1. To forecast turnout for a risky act, count ties and memberships, not sympathy. See [[resource-mobilization]].
 2. Ask which of a person's circles back the decision and which oppose it. The ledger claim [[complex-contagion]] is `contested`; this case is consistent with it and does not prove it.
-3. Shared belief fills the applicant pool. It does not fill the buses. See [[collective-action-framing]]. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers intentions and self-reports, which is the applying stage here.
+3. Shared belief did not separate goers from withdrawals; structure did. See [[collective-action-framing]]. Every person in the data had applied, so the data cannot show what filled the applicant pool. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers mostly intentions and self-reports, which is nearer to applying than to going.
 4. Before reading ties as influence, rule out sorting. See [[homophily]].
 
 ## Sources

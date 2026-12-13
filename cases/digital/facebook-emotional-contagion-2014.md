@@ -18,6 +18,7 @@ review:
     - "all four mechanism cards opened: three contested and one solid, each described with its real grade; the framing link is marked as inference by the case itself"
     - "fixed: the case said Flick rejects terms of service as consent; her abstract does not say that, so the sentence now gives what the abstract says"
     - "limit: no direct replication and no standardised effect size in the library, as the case states"
+    - "Red-team re-audit 2026-12-13, verdict minor, fixed in place. All eleven source notes and four cards opened. Re-fetched: the Jouhki publisher PDF, the Schroepfer newsroom page, the notice on PubMed Central, its Crossref record (3 July 2014), and the OpenAlex abstracts of Kramer, Meyer, Flick, Ferrara, Kross and Panger. Every number, date and attribution traced; none of the records is marked retracted. Four small fixes. (1) Who moved first said the company moved two years before anyone outside knew; two of the three authors were at a university, so it now says before the paper made the test public. (2) The Coviello study was said to share data with the experiment; the note says only that both use Facebook's internal data, now worded so. (3) The framing card calls the effect on behaviour negligible, not small; label corrected. (4) The bullet saying the direction of the result was not foreseeable sat under What was foreseeable; moved to What stayed unpredictable."
 ---
 ## Timeline
 
@@ -35,17 +36,17 @@ Not established in the library: any regulator inquiry or finding, the paper's st
 
 ## Who moved first
 
-The company moved first, two years before anyone outside knew. It could move because it controlled the ranking system and its data policy was treated as consent. The university's review board judged the project outside its programme, since Facebook ran it for internal purposes. A private company was not bound by the United States Common Rule. In the second crowd, bloggers and reporters moved first; the library gives no names or days.
+The company moved first, more than two years before the paper made the test public. It could move because it controlled the ranking system and its data policy was treated as consent. The university's review board judged the project outside its programme, since Facebook ran it for internal purposes. A private company was not bound by the United States Common Rule. In the second crowd, bloggers and reporters moved first; the library gives no names or days.
 
 ## Mechanisms that fired
 
-**[[digital-emotion-contagion]]** (`contested`). The card says emotional posts in a feed shift the tone of a user's next posts by a small amount, and that a shift in feeling is not shown. That is this experiment's result. Fewer positive posts shown led to fewer positive and more negative words written, and the reverse. If the card holds, other platforms should show the same direction and a small size. Twitter data did: posts followed exposure to about 4 percent more same-tone content than baseline ([[ferrara-2015-measuring-emotional-contagion]]). A rain study on Facebook agrees, but it shares an author and data with the experiment ([[coviello-2014-detecting-emotional-contagion]]). If feelings moved, word counts should track self-reported mood. A later test found they did not ([[kross-2019-counting-emotion-words]]).
+**[[digital-emotion-contagion]]** (`contested`). The card says emotional posts in a feed shift the tone of a user's next posts by a small amount, and that a shift in feeling is not shown. That is this experiment's result. Fewer positive posts shown led to fewer positive and more negative words written, and the reverse. If the card holds, other platforms should show the same direction and a small size. Twitter data did: posts followed exposure to about 4 percent more same-tone content than baseline ([[ferrara-2015-measuring-emotional-contagion]]). A rain study on Facebook agrees, but it shares an author with the experiment and also rests on Facebook's internal data ([[coviello-2014-detecting-emotional-contagion]]). If feelings moved, word counts should track self-reported mood. A later test found they did not ([[kross-2019-counting-emotion-words]]).
 
 **[[engagement-ranking]]** (`contested`). The card says a ranking system, not the user, sets exposure, and that it is tuned by live tests. The experiment was such a test: it changed one input of the feed for one week. The review calls the platform a third party with its own incentives ([[goldenberg-2020-digital-emotion-contagion]]).
 
 **[[moral-outrage]]** (`contested`). The card says public moral anger is strongest when the victim is oneself or one's own. Every Facebook user could have been a subject, and none was asked. Criticism was fast. Some critics demanded investigations and retraction. The card also predicts audience reward for condemnation and a later swing of sympathy. Neither was measured. A statement by six ethicists, backed by 27 others, did push back against sweeping condemnation, as Jouhki reports.
 
-**[[framing-effects]]** (`solid` for stated attitudes, small for behaviour). The same act can be described as a product change or as an experiment on people. Meyer argues that the second description draws suspicion the first escapes. Jouhki finds one root of the outcry in research seen as manipulation. If framing operated, an untested feed change of equal size should draw less protest. No source tests that. This link is inference, not a measured trace.
+**[[framing-effects]]** (`solid` for stated attitudes; the card calls the effect on behaviour negligible). The same act can be described as a product change or as an experiment on people. Meyer argues that the second description draws suspicion the first escapes. Jouhki finds one root of the outcry in research seen as manipulation. If framing operated, an untested feed change of equal size should draw less protest. No source tests that. This link is inference, not a measured trace.
 
 ## Rival explanations
 
@@ -58,11 +59,11 @@ The company moved first, two years before anyone outside knew. It could move bec
 ## What was foreseeable
 
 - The consent gap. Company research sat outside university review and the Common Rule. The paper gave ethics two sentences.
-- The direction of the result was not foreseeable. Earlier small studies pointed two ways: positive posts harm by comparison, or negative posts harm by contagion (Meyer). The company says the first fear was its motive; that is a self-report.
 - That a significant result would appear. With 689,003 users, very small differences pass a significance test.
 
 ## What stayed unpredictable
 
+- The direction of the result. Earlier studies, mostly small and observational, pointed two ways: positive posts harm by comparison, or negative posts harm by contagion (Meyer). The company says the first fear was its motive; that is a self-report.
 - The size and timing of the reaction. The company says it was unprepared. The experiment had sat unnoticed for over two years.
 - That the dispute would stay normative. [[flick-2015-informed-consent-facebook]] holds that the study failed to obtain the informed consent it needed; Meyer argues a waiver fits minimal risk. Evidence cannot settle it.
 - Hindsight guard: calling the outcry inevitable ignores the many feed tests that drew no notice. The library holds no count of those.

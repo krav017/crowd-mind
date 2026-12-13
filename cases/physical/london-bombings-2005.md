@@ -21,12 +21,13 @@ review:
     - "Mechanical fix: 'no instruction could reach them' was too strong; the review records a driver directing passengers in the first Piccadilly carriage. Timeline and 'Who moved first' now say so, and the causal sentence is marked as inference."
     - "Mechanical fix: added that the review itself uses the word panicking for fear of fire, so the counter-evidence is stated; added missing source links on three timeline bullets."
     - "Five real rivals, selection rated as weakening every positive finding. No private individual named. One quote of five words."
+    - "2026-12-13 gate 4 red-team re-audit (skeptic): minor. Both official PDFs and the Drury, Rubin, follow-up and Sheppard abstracts re-opened; every number and date traced. Three mechanical fixes. (1) The review records the driver instructing one survivor, not passengers in general; 'told passengers' corrected in the timeline and in 'Who moved first'. (2) The review places the half hour for everyone outside the first carriage; 'for one carriage' corrected to 'for one train'. (3) The bystander card says danger weakens the effect and shared identity can reverse it; the case said danger reverses it. No retraction found for any cited study."
 ---
 ## Timeline
 
 - 7 July 2005, about 08.50. Three bombs explode almost together on Underground trains: between Liverpool Street and Aldgate, just outside Edgware Road, and between King's Cross and Russell Square ([[home-office-2006-london-bombings-account]]).
 - 08.50 to about 09.15. Control staff first suspect power surges and a derailment. Passengers sit in darkness and cannot reach drivers. Drivers cannot reach line control ([[london-assembly-2006-7-july-review]]).
-- On the Piccadilly Line train, testimony from carriages behind the first describes about half an hour with no official contact. Passengers take charge, calm others and try to force doors. Two police officers then lead them along the track. In the first carriage a survivor says the driver told passengers to walk down the track ([[london-assembly-2006-7-july-review]]).
+- On the Piccadilly Line train, testimony from carriages behind the first describes about half an hour with no official contact. Passengers take charge, calm others and try to force doors. Two police officers then lead them along the track. A survivor near the driver says the driver told him to walk down the track ([[london-assembly-2006-7-july-review]]).
 - 09.47. A fourth bomb explodes on the upper deck of a number 30 bus in Tavistock Square ([[home-office-2006-london-bombings-account]]).
 - Toll: 52 people murdered and more than 700 injured. The four bombers also died, 56 deaths in all ([[home-office-2006-london-bombings-account]]). An estimated 4,000 people were directly caught up. Hundreds left the scenes unrecorded ([[london-assembly-2006-7-july-review]]).
 - 18 to 20 July 2005. A telephone survey reaches 1010 London adults ([[rubin-2005-london-bombings-stress]]).
@@ -35,7 +36,7 @@ Not established in the library: rescue times per site, how many passengers gave 
 
 ## Who moved first
 
-Passengers moved first. In the carriages the review describes, no official instruction reached them for about half an hour, and they could not reach the drivers. The exception on record is the first Piccadilly carriage, where the driver gave directions. Why passengers could act is an inference, not a finding: the danger was plain and there was nobody to defer to.
+Passengers moved first. In the carriages the review describes, no official instruction reached them for about half an hour, and they could not reach the drivers. The exception on record is the front of the Piccadilly train, where the driver gave one survivor directions. Why passengers could act is an inference, not a finding: the danger was plain and there was nobody to defer to.
 
 ## Mechanisms that fired
 
@@ -45,7 +46,7 @@ Passengers moved first. In the carriages the review describes, no official instr
 
 **[[collective-resilience]]** (`contested`). The same study links unity to helping, including risks taken for strangers. The card predicts coordination without officials. The Piccadilly Line testimony fits: passengers organised themselves for about half an hour. The card also predicts decay once the threat ends. The library holds no follow-up of these survivors.
 
-**[[bystander-intervention]]** (`contested`). The card says added strangers lower each person's chance of helping only when the event is ambiguous and low in danger. Clear danger and a shared category reverse the effect. Here danger was unambiguous and help was reported as common. The case fits the card's boundary, not its headline. Nobody counted helpers against non-helpers.
+**[[bystander-intervention]]** (`contested`). The card says added strangers lower each person's chance of helping only when the event is ambiguous and low in danger. Clear danger weakens the effect, and a shared category can reverse it. Here danger was unambiguous and help was reported as common. The case fits the card's boundary, not its headline. Nobody counted helpers against non-helpers.
 
 **[[collective-fear]]** (`contested`). The card predicts avoidance and protective action in the wider population, not flight. In the survey, 31% reported substantial stress and 32% intended to travel less. Only 12 respondents (1%) felt they needed professional help. Stress was higher among people who had trouble reaching family or friends by mobile phone (odds ratio 1.7). The same note records a seven-month follow-up of 574 respondents: 11% with substantial stress, 19% travelling less. That follow-up has no source note of its own. Completion of the first survey was 10%.
 
@@ -68,7 +69,7 @@ Independence warning: both Drury papers share one team. The survey and the Shepp
 ## What stayed unpredictable
 
 - The time, the sites and the communications failure.
-- How long passengers would be alone. Half an hour is known only afterwards, for one carriage.
+- How long passengers would be alone. Half an hour is known only afterwards, for one train.
 - The size of the travel change. No source here measures actual journeys.
 
 ## Lessons

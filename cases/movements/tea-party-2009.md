@@ -22,23 +22,25 @@ review:
     - "Rival 3 said the common signal 'explains most of the national swing, which the study does not address'. No source supports the first half, and the study does give a national estimate. Replaced with a statement of the gap."
     - "'18 months' corrected to 'about 19 months' (15 April 2009 to 2 November 2010), two places."
     - "'From early on' removed from Who moved first: the Williamson abstract does not date the arrival of money or media."
+  red_team:
+    - "2026-12-13 gate 4 red-team re-audit by skeptic: minor. Re-opened the Madestam manuscript on Harvard DASH (bitstream PDF), the Pew report page and the OpenAlex abstracts of Williamson and Arceneaux; every number and date traced. Crossref and OpenAlex show no retraction; no re-analysis found among citing works. Two fixes. (1) The manuscript dates the small protests to February 2009 and does not date the broadcast; the timeline bullet, the gaps list and 'within the month' were reworded. (2) 'Williamson rejects both pure accounts' is not in the abstract, the only text opened; reworded as an inference from the three-force account."
 ---
 ## Timeline
 
 No official inquiry into the rallies exists in the library. Dates and counts come from one academic study and one polling report.
 
-- February 2009. A CNBC editor calls on air for a Chicago tea party. Small local protests follow ([[madestam-2013-tea-party-protests]]).
+- February 2009. Small local protests follow a CNBC editor's on-air call for a Chicago tea party ([[madestam-2013-tea-party-protests]]). The study dates the protests, not the broadcast.
 - 15 April 2009, Tax Day. First large national showing. The study's dataset holds 542 rallies. Attendance was roughly 440,000 to 810,000 people, depending on which of three counts is used.
 - 2009 to 2010. Local groups form. The movement gains attention while its favourability with the general public stays flat or falls ([[williamson-2011-tea-party-remaking]]).
 - 2010. The movement reshapes many Republican primaries and raises turnout. Its record in the November general election is mixed.
 - August 2010. 86% of registered voters have heard of the Tea Party and 27% agree with it ([[pew-2011-tea-party-religion]]).
 - 2 November 2010. Exit polls: supporters are 41% of the electorate, and 86% of them vote for Republican House candidates.
 
-Not established in the library: the exact date of the February broadcast, who organised the first February protests, any Washington march in September 2009, rally counts for 2010, funding amounts from any organisation, the number of local chapters, and seat changes in 2010.
+Not established in the library: the date of the broadcast, who organised the first February protests, any Washington march in September 2009, rally counts for 2010, funding amounts from any organisation, the number of local chapters, and seat changes in 2010.
 
 ## Who moved first
 
-A television commentator made the first recorded call. Small local groups acted on it within the month ([[madestam-2013-tea-party-protests]]). Who they were is not established in the library. Activists were mostly white, middle-class conservatives ([[williamson-2011-tea-party-remaking]]). Why these people could move first is not documented beyond that profile. Two further forces stood behind them: money from Republican business elites and promotion by conservative media. When each arrived is not dated in the library.
+A television commentator made the first recorded call. Small local protests followed in February 2009 ([[madestam-2013-tea-party-protests]]). Who they were is not established in the library. Activists were mostly white, middle-class conservatives ([[williamson-2011-tea-party-remaking]]). Why these people could move first is not documented beyond that profile. Two further forces stood behind them: money from Republican business elites and promotion by conservative media. When each arrived is not dated in the library.
 
 ## Mechanisms that fired
 
@@ -53,7 +55,7 @@ A television commentator made the first recorded call. Small local groups acted 
 ## Rival explanations
 
 1. **Spontaneous tax revolt.** The movement's own account. Counted against it: elite money and media promotion were present, and the base held social and authoritarian views beyond taxes. Verdict: weakened.
-2. **Astroturf.** The opposing popular account: a manufactured crowd. Counted against it: real local activists, and rain on one day changed outcomes about 19 months later, which a purely top-down operation would not show. Verdict: weakened. Williamson rejects both pure accounts.
+2. **Astroturf.** The opposing popular account: a manufactured crowd. Counted against it: real local activists, and rain on one day changed outcomes about 19 months later, which a purely top-down operation would not show. Verdict: weakened. Williamson's three-force account fits neither pure version; only the abstract was read, and it does not name the two accounts.
 3. **Independent people responding to the same signal.** The 2008 election result and federal spending reached every conservative at once. Each could have turned Republican in 2010 with no rally at all. The rain design is the direct test: the same national signal, different local rally sizes, different votes. Verdict: weakened as a full account, if the rain assumption holds. How much of the national swing it explains is not established in the library.
 4. **Selection, not influence.** Supporters were already conservative Republicans. Rallies may have gathered them, not made them ([[homophily]], `contested`). The surveys measure sympathisers, not attendees, and cannot separate the two. The rain design speaks against pure selection. Verdict: alive for the survey evidence.
 5. **Racial resentment as the main driver.** A survey experiment found resentment present but not primary ([[arceneaux-2012-tea-party-who-what-why]]). Other work gives race a larger role; the library holds only its records. Verdict: unsettled.
