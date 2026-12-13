@@ -6,9 +6,10 @@ domain: movements
 event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
 sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -18,6 +19,7 @@ review:
     - "All four mechanism cards exist, are verified and are graded contested; the case labels each so and ties each to the applicant comparison. homophily, hoffer-true-believer and arendt-mass-atomization are contested as stated; the two ledger grades quoted (contested, solid) match."
     - "Rivals are real: selection is called the strongest and left alive; the volunteer-centred popular account is tested against Andrews and the case admits the contrast is a reading. The one-dataset warning for the three McAdam papers is stated."
     - "Gaps (totals, training, registration results, victims' roles) are listed, not filled. No private individual is profiled; the three victims and the convicted are not named. No text tracks a source. All five sources are verified: true and passed review today."
+    - "2026-12-13 converted to case procedure 2 by analyst: downloaded the DOJ report PDF from justice.gov (49 PDF pages; printed page numbers match PDF pages) and read the contents page and pp. 3-12 (introduction, factual summary, 1964 federal investigation). Every Timeline bullet and Who-moved-first claim now carries a page or abstract locator. Re-fetched the OpenAlex abstracts of McAdam 1986, 1989, McAdam and Paulsen 1993 and Andrews 1997; none retracted. Fixed: the 1986 abstract calls the 241 'no shows'; 'accepted' comes from the 1989 abstract's description of its comparison group, and both are now named. Added from the DOJ pages: the Klan meeting and search for civil rights workers before the church attack and the hope it would draw the target back (p. 6); the COFO training program in Ohio and the return by 20 June (p. 6); the 6 p.m. recruitment of Meridian Klansmen (p. 7); burial on a farm dam and the car burned on 22 June (p. 8); COFO's missing-person report and the FBI questioning on 22 June (pp. 8-9); about 1,000 FBI interviews and local claims that the men vanished on purpose (p. 9); the late-July tip and 3 August warrant (p. 10); 22 people charged (p. 4, n. 3). Removed 'the three victims' roles' from the gap list: pp. 5-6 give them. Narrowed 'victims unpredictable': p. 5 says the main target was discussed and approved inside the Klan weeks ahead. Added Strongest counter-account: the DOJ report as the official account and McAdam and Paulsen 1993 as the scholarly rival from inside the program; asked the librarian for an independent rival. Seven absence claims narrowed with searched lists."
   fixes:
     - "COFO: the report prints 'Congress of Federated Organizations' and says it planned the drive. 'Council' and 'runs' did not trace to an opened page; reworded."
     - "Who moved first: 'They could move because...' asserted influence that the case itself leaves open under rival 1; reworded as an association."
@@ -33,67 +35,94 @@ review:
 ---
 ## Timeline
 
-The thing to explain: among people accepted for a dangerous project, why did some go and some stay home? Crime dates come from one federal cold-case report ([[us-doj-2016-neshoba-murders-report]]).
+The thing to explain: among people accepted for a dangerous project, why did some go and some stay home? Crime dates come from one federal cold-case report, [[us-doj-2016-neshoba-murders-report]], re-opened for this version at pp. 3-12 (introduction, factual summary and the 1964 investigation). The report says its summary rests mainly on the 1967 and 2005 trial records and two confessions (p. 5). The McAdam papers and the Andrews paper were read as abstracts.
 
-- Before the summer of 1964. People apply to a project that sends volunteers to Mississippi to register Black voters. A Mississippi civil rights organization, abbreviated COFO in the federal report, plans the drive. The surviving applications cover 720 people who went and 241 accepted applicants who withdrew ([[mcadam-1986-high-risk-activism]]).
-- Several weeks before 21 June. The state Klan leader approves the killing of one civil rights worker.
-- 16 June 1964. Klansmen beat parishioners at Mount Zion Methodist Church in Neshoba County and burn the church.
-- 21 June 1964. A deputy sheriff, himself a Klansman, arrests three civil rights workers at about 3 p.m. and releases them at about 10:30 p.m. Klansmen chase them, shoot them and bury them in an earthen dam.
-- 23 June 1964. Their burned car is found.
-- 4 August 1964. The FBI finds the bodies after an informant's tip.
-- 1967. Eight men are convicted in federal court. No state charges are brought in the 1960s.
-- 1983-84. A follow-up survey reaches 212 volunteers and 118 no-shows ([[mcadam-1989-biographical-consequences]]).
-- 2005. The state convicts one man.
+- Before the summer of 1964. A Mississippi civil rights organization, abbreviated COFO in the federal report, plans a drive to register Black voters, promoted as Freedom Summer ([[us-doj-2016-neshoba-murders-report]], p. 5). People apply to go. The 1986 abstract reports applications for 720 people who went to Mississippi and 241 "no shows" ([[mcadam-1986-high-risk-activism]], abstract); the 1989 abstract describes its own no-shows as people who applied, were accepted and did not take part ([[mcadam-1989-biographical-consequences]], abstract).
+- 1964, before June. A COFO organizer and a local COFO volunteer set up a community center in Meridian ([[us-doj-2016-neshoba-murders-report]], p. 5). Killing the organizer is a routine topic at Klan meetings, and several weeks before the murders the state Klan leader authorizes it ([[us-doj-2016-neshoba-murders-report]], p. 5).
+- 16 June 1964, evening. After a Klan meeting, armed Klansmen drive to Mount Zion Methodist Church in Neshoba County looking for white civil rights workers. None is there. They beat Black parishioners and later burn the church. Some Klansmen hope the attack will draw the organizer back ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- Mid-June to 20 June 1964. The organizer and the local volunteer are at a COFO training program in Ohio when they hear of the attack. With a new volunteer, a college student from New York, they drive back and reach Meridian by 20 June ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- 21 June 1964. The three visit the church's parishioners. At about 3 p.m., per the report, a Neshoba County deputy who is a Klan member stops them, recognizes the organizer, and jails them ([[us-doj-2016-neshoba-murders-report]], p. 6). At about 6 p.m., per the report, a local Klan leader asks Meridian Klansmen to come and attack the men on release ([[us-doj-2016-neshoba-murders-report]], p. 7). At about 10:30 p.m., per the report, the deputy releases them; Klansmen and the deputy chase them down, shoot them, and bury them in an earthen dam on a farm ([[us-doj-2016-neshoba-murders-report]], pp. 7-8).
+- Night of 21-22 June 1964. Between about 1:00 and 1:30 a.m. on 22 June, per the report, the killers leave the farm, and their victims' car is set on fire in a swamp ([[us-doj-2016-neshoba-murders-report]], p. 8). When the three fail to return as scheduled, a COFO representative reports them missing to a Justice Department attorney, who alerts the FBI; the report gives no hour for the call. The FBI questions the deputy on 22 June ([[us-doj-2016-neshoba-murders-report]], pp. 8-9).
+- 23 June 1964. The burned car is found. The FBI sends in large resources ([[us-doj-2016-neshoba-murders-report]], p. 9).
+- Summer and fall 1964. The FBI conducts about 1,000 interviews, per the report, and builds a network of informants inside the Klan. Local spokespeople claim the three vanished on purpose to draw attention ([[us-doj-2016-neshoba-murders-report]], p. 9).
+- Late July to 4 August 1964. An informant gives the location of the bodies; the FBI obtains a warrant on 3 August and finds the bodies on 4 August ([[us-doj-2016-neshoba-murders-report]], p. 10).
+- 1967. Eight men are convicted in federal court ([[us-doj-2016-neshoba-murders-report]], pp. 3-4). The report's note 3 says 22 people were charged in all ([[us-doj-2016-neshoba-murders-report]], p. 4). No state or local charges are brought in the 1960s ([[us-doj-2016-neshoba-murders-report]], p. 10).
+- 1983-84. A follow-up survey reaches 212 volunteers and 118 no-shows, per the 1989 abstract ([[mcadam-1989-biographical-consequences]], abstract).
+- 2005. The state convicts one man of manslaughter ([[us-doj-2016-neshoba-murders-report]], p. 4).
 
-Not established in the library: total volunteers and applicants, training dates, which groups made up COFO, who ran the application process, registration results, Freedom Schools, summer-wide counts of arrests and attacks, the 1964 convention challenge, and the three victims' roles in the project.
+The pages and abstracts read do not give total volunteers or applicants, training dates, which groups made up COFO, who ran the application process, registration results, the Freedom Schools, summer-wide counts of arrests and attacks, or the 1964 convention challenge (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III); [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[andrews-1997-movements-political-process]], abstract).
 
 ## Who moved first
 
-Two sets of actors moved before any volunteer did. COFO planned the registration drive. Who ran the application process is not in the library. The Klan approved a killing weeks ahead and attacked a church five days before the murders. The volunteers moved third. An organization gave them a route, and those who went had more ties to others who were going. Whether those ties caused the going is the open question of this case. Who the first applicants were is not recorded in the library.
+Three sets of actors moved before the volunteers reached the county.
+
+- COFO planned the registration drive ([[us-doj-2016-neshoba-murders-report]], p. 5). Two of its workers had set up a center in Meridian and had worked with the Mount Zion congregation before the attack ([[us-doj-2016-neshoba-murders-report]], pp. 5-6).
+- The Klan approved a killing several weeks ahead ([[us-doj-2016-neshoba-murders-report]], p. 5) and attacked the church on 16 June, five days before the murders ([[us-doj-2016-neshoba-murders-report]], p. 6). The FBI later learned from informants of plans, made before the murders, to watch the organizer and other COFO workers ([[us-doj-2016-neshoba-murders-report]], p. 11).
+- A sworn officer who was also a Klansman made the arrest that delivered the three to the Klan ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- The volunteers. Those who went had more organizational memberships, more prior civil rights activity, and stronger and wider ties to other participants than the no-shows ([[mcadam-1986-high-risk-activism]], abstract). Whether those ties caused the going is the open question of this case.
+- After the disappearance, COFO moved first: its report to a Justice Department attorney started the federal search ([[us-doj-2016-neshoba-murders-report]], pp. 8-9).
+
+Who ran the application process, and who the first applicants were, is not in the pages read (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III); [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract).
 
 ## Mechanisms that fired
 
-**[[resource-mobilization]]** (`contested`). The card's step 6 says recruitment runs through existing memberships and friendships. Those who went had more organizational memberships and more prior civil rights activity than those who withdrew ([[mcadam-1986-high-risk-activism]]). If the mechanism operated, the organizing body should exist before the volunteers arrive. It did.
+**[[resource-mobilization]]** (`contested`). The card's step 6 says recruitment runs through existing memberships and friendships. Those who went had more organizational memberships and more prior civil rights activity than those who did not ([[mcadam-1986-high-risk-activism]], abstract). If the mechanism operated, the organizing body should exist before the volunteers arrive. It did: COFO planned the drive and ran a training program in Ohio in June ([[us-doj-2016-neshoba-murders-report]], pp. 5-6).
 
-**[[collective-action-framing]]** (`contested`). Identification with the movement's values disposed people toward taking part. The abstract names structure, not values, as what mainly separated goers from withdrawals. This matches the card's modest version: a shared frame is necessary and not sufficient.
+**[[collective-action-framing]]** (`contested`). The 1986 model holds that strong identification with the movement's values disposes a person toward taking part. The abstract then names structural factors, not values, as what mainly separated goers from no-shows ([[mcadam-1986-high-risk-activism]], abstract). This matches the card's modest version: a shared frame is necessary and not sufficient.
 
-**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants. The 1993 paper sharpens this: a tie recruits when it backs the decision, and competing ties can pull the other way ([[mcadam-1993-social-ties-activism]]). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only.
+**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants ([[mcadam-1986-high-risk-activism]], abstract). The 1993 paper sharpens this: it asks which features of a tie matter and notes that a person's many ties can pull in opposite directions ([[mcadam-1993-social-ties-activism]], abstract). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only.
 
-**[[clustering-and-weak-ties]]** (`contested`). The card says weak ties as a group carry most new information, while one strong tie is worth more than one weak tie. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants largely through weak ties, while follow-through should track strong ties. Only the second half is observed. How applicants first heard is not in the library.
+**[[clustering-and-weak-ties]]** (`contested`). The card says weak ties as a group carry most new information, while one strong tie is worth more than one weak tie. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants largely through weak ties, while follow-through should track strong ties. Only the second half is observed. How applicants first heard of the project is not in the pages read (searched: [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract).
 
 Evidence warning: the three McAdam papers share one dataset and one first author. They are one evidence group, not three.
+
+## Strongest counter-account
+
+The official account is the Justice Department's cold-case report. It is built from the 1967 and 2005 trial records and two confessions ([[us-doj-2016-neshoba-murders-report]], p. 5). It says nothing about recruitment, so it neither supports nor contradicts the ties reading. It disagrees with this case's earlier reading of the violence.
+
+Where it disagrees:
+- The victim was not a matter of chance. The case had listed the victims of the killing as unpredictable. The report says killing the COFO organizer was a routine topic at Klan meetings, that the state leader approved it several weeks before ([[us-doj-2016-neshoba-murders-report]], p. 5), and that some Klansmen hoped the church attack would draw him back ([[us-doj-2016-neshoba-murders-report]], p. 6). For Klan insiders, the target was chosen. What stayed open was the day: the arrest came when a deputy stopped the car and recognized him ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- The decisive moves after the arrest belonged to a Klan network that included a sworn deputy, and to FBI informants, not to the movement ([[us-doj-2016-neshoba-murders-report]], pp. 6-10). Local officials obstructed the search and said the men had vanished on purpose ([[us-doj-2016-neshoba-murders-report]], p. 9).
+
+Where it agrees:
+- Violence came before the murders: the church attack on 16 June ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- COFO, an existing organization, planned the drive and trained volunteers ([[us-doj-2016-neshoba-murders-report]], pp. 5-6), which fits [[resource-mobilization]].
+
+The strongest scholarly rival in the library comes from inside the same research program. McAdam and Paulsen say earlier tie studies were imprecise: silent on why ties matter, vague about which features of a tie count, and blind to ties that pull against taking part ([[mcadam-1993-social-ties-activism]], abstract). That cuts against a plain count of ties and memberships, which lesson 1 below recommends. It agrees that ties carry recruitment. Its results were not read, and it shares a dataset with the 1986 paper. No independent critique of the Freedom Summer findings is in the library (searched: [[mcadam-1986-high-risk-activism]], abstract and library note; [[mcadam-1993-social-ties-activism]], abstract and library note; [[mcadam-1989-biographical-consequences]], abstract and library note; [[andrews-1997-movements-political-process]], abstract and library note); one has been requested.
 
 ## Rival explanations
 
 1. **Selection, not influence.** This is the strongest rival. Every applicant had already chosen to apply, so the data speak to follow-through, not to first attraction. People with many movement ties may have been more committed before any tie acted on them. [[homophily]] (`contested`) warns that similar people cluster and then act alike with no influence. Verdict: alive, not ruled out.
-2. **Independent people responding to the same signal.** Each applicant saw the same events in the South and decided alone. This fits applying. It does not explain why goers and withdrawals, who had all seen the same signal, split along lines of ties and memberships. Verdict: weak for follow-through.
+2. **Independent people responding to the same signal.** Each applicant saw the same events in the South and decided alone. This fits applying. It does not explain why goers and no-shows, who had all seen the same signal, split along lines of ties and memberships ([[mcadam-1986-high-risk-activism]], abstract). Verdict: weak for follow-through.
 3. **The frustrated misfit.** The popular mid-century account says movements recruit isolated, adrift people. [[hoffer-true-believer]] and [[arendt-mass-atomization]] (both `contested`) describe it. Here the joiners were the better connected. Verdict: fails in this case.
-4. **The volunteer-centred account.** The popular story credits northern students and one summer with changing the state. A study of Mississippi from the early 1960s to the early 1980s gives local movements a central, though complex, part in later changes in Black registration, candidacies and office-holding, and treats white counter-strategies as critical ([[andrews-1997-movements-political-process]]). The abstract does not name Freedom Summer, so the contrast is a reading, not a finding. Verdict: the popular account is unproven in the library.
+4. **The volunteer-centred account.** The popular story credits northern students and one summer with changing the state. A study of Mississippi from the early 1960s to the early 1980s gives local movements a central, though complex, part in later changes in Black registration, candidacies and office-holding, and treats white counter-strategies as critical ([[andrews-1997-movements-political-process]], abstract). The abstract does not name Freedom Summer, so the contrast is a reading, not a finding. Verdict: the popular account is unproven in the library.
 
 ## What was foreseeable
 
-- That violence was likely. The church attack came five days before the murders, and a deputy sheriff acted with the Klan ([[us-doj-2016-neshoba-murders-report]]). The second fact comes from a report written decades later on the basis of the investigation and trials; what was known of it before 21 June is not in the library.
-- That some accepted applicants would withdraw. The study classes the project as high-risk activism. What applicants knew of the risk when they applied is not in the library, so this is a weak inference.
-- Which applicants would go was partly knowable from the applications themselves: memberships, past activism and ties were on file before the summer ([[mcadam-1986-high-risk-activism]]). The analysis was done two decades later.
+- That violence was likely. The church attack came five days before the murders ([[us-doj-2016-neshoba-murders-report]], p. 6). That a deputy sheriff acted with the Klan comes from a report written decades later from trial records and confessions ([[us-doj-2016-neshoba-murders-report]], p. 5). What outsiders knew of it before 21 June is not in the pages read (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III)).
+- That the organizer was a target. Inside the Klan this was discussed and approved weeks ahead ([[us-doj-2016-neshoba-murders-report]], p. 5). Whether COFO or the FBI knew before 21 June is not in the pages read; the report says the FBI learned of the plans through informants after the disappearance (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III), with the informant account at p. 11).
+- That some accepted applicants would withdraw. The 1986 paper classes the project as high-risk/cost activism ([[mcadam-1986-high-risk-activism]], abstract). What applicants knew of the risk when they applied is not in the abstracts read (searched: [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract), so this is a weak inference.
+- Which applicants would go was partly knowable from the applications themselves: memberships, past activism and ties were on file before the summer ([[mcadam-1986-high-risk-activism]], abstract). The analysis was done two decades later.
 
 ## What stayed unpredictable
 
-- The date, place and victims of the killing. The approval was given inside the Klan.
-- That the bodies would be found. It took an informant's tip.
-- The long-run effects on volunteers. Lower incomes, fewer marriages and lasting activism were measured about twenty years later ([[mcadam-1989-biographical-consequences]]). Part of that gap may be selection.
-- The state's political path. Opponents' moves shaped it ([[andrews-1997-movements-political-process]]).
+- The day and place of the killing. The arrest that delivered the three came from a traffic stop on 21 June ([[us-doj-2016-neshoba-murders-report]], p. 6).
+- That the bodies would be found. Searches failed through the summer until an informant's tip in late July ([[us-doj-2016-neshoba-murders-report]], p. 10).
+- The long-run effects on volunteers. More political activity, fewer marriages and lower incomes were measured in 1983-84 ([[mcadam-1989-biographical-consequences]], abstract). Part of that gap may be selection.
+- The state's political path. Opponents' moves shaped it ([[andrews-1997-movements-political-process]], abstract).
 
 ## Lessons
 
-1. To forecast turnout for a risky act, count ties and memberships, not sympathy. See [[resource-mobilization]].
+1. To forecast turnout for a risky act, look at ties and memberships before sympathy, and ask what each tie pushes toward. See [[resource-mobilization]].
 2. Ask which of a person's circles back the decision and which oppose it. The ledger claim [[complex-contagion]] is `contested`; this case is consistent with it and does not prove it.
-3. Shared belief did not separate goers from withdrawals; structure did. See [[collective-action-framing]]. Every person in the data had applied, so the data cannot show what filled the applicant pool. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers mostly intentions and self-reports, which is nearer to applying than to going.
+3. Shared belief did not separate goers from no-shows; structure did. See [[collective-action-framing]]. Every person in the data had applied, so the data cannot show what filled the applicant pool. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers mostly intentions and self-reports, which is nearer to applying than to going.
 4. Before reading ties as influence, rule out sorting. See [[homophily]].
+5. Count the opponent as an actor with its own network. Here the violence came from a planned, organized network that included a sworn officer.
 
 ## Sources
 
-- [[mcadam-1986-high-risk-activism]]: the comparison of 720 goers and 241 withdrawals; ties, memberships and past activism.
-- [[mcadam-1993-social-ties-activism]]: the claim that supporting and competing ties must be told apart; abstract only, no results read.
-- [[mcadam-1989-biographical-consequences]]: the 1983-84 follow-up of 212 volunteers and 118 no-shows.
-- [[us-doj-2016-neshoba-murders-report]]: the dated record of the Neshoba attack, murders and convictions.
-- [[andrews-1997-movements-political-process]]: local organization and white counter-strategy as drivers of long-run outcomes.
+- [[mcadam-1986-high-risk-activism]]: the comparison of 720 goers and 241 no-shows; ties, memberships and past activism; abstract.
+- [[mcadam-1993-social-ties-activism]]: the claim that tie studies must specify which ties matter and allow for competing ties; abstract only, no results read.
+- [[mcadam-1989-biographical-consequences]]: the 1983-84 follow-up of 212 volunteers and 118 no-shows; abstract.
+- [[us-doj-2016-neshoba-murders-report]]: the dated record of the church attack, the murders, the search and the convictions; contents page (p. 2) and pp. 3-12 read.
+- [[andrews-1997-movements-political-process]]: local organization and white counter-strategy as drivers of long-run outcomes; abstract.

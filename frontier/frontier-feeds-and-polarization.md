@@ -67,7 +67,7 @@ Working rule: when someone says "the algorithm polarized them", ask which conten
 
 ## Open hypotheses
 
-- [[hypothesis-hostile-content-dose]]: the dose of hostile out-party content, not the presence of ranking, sets the effect on feelings.
-- [[hypothesis-network-level-feed-effects]]: treating whole clusters moves attitudes more than treating isolated users.
+- [[hypothesis-hostile-content-dose]]: demoting hostile out-party posts alone, with nothing promoted, warms out-party feeling at 26 weeks, more at full dose than at half dose.
+- [[hypothesis-network-level-feed-effects]]: demoting hostile posts for a whole cluster warms out-party feeling more per treated person than doing it for a few scattered members.
 - [[hypothesis-hostility-edge-from-ranking]]: the engagement edge of out-party attacks shrinks under a time-ordered feed.
 - Already in the ledger: [[identity-first-sorting-by-feeds]] (hypothesis).

@@ -6,9 +6,10 @@ domain: markets
 event_date: 2008
 mechanisms: [minsky-kindleberger-anatomy, market-reflexivity, narrative-economics, liquidity-cascades]
 sources: [fcic-2011-financial-crisis-inquiry-report, mian-2009-mortgage-credit-expansion, adelino-2016-middle-class-mortgage-crisis, cheng-2014-wall-street-housing-bubble, shiller-2015-irrational-exuberance, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, minsky-1986-stabilizing-unstable-economy, brunnermeier-2009-market-funding-liquidity]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -19,6 +20,7 @@ review:
     - "five rivals fairly stated; the popular subprime account is tested against Adelino 2016; hindsight is separated (both base-rate papers postdate the event)"
     - "fix: 'keep buying homes' overstated the Cheng abstract; reworded. 'Insiders did not see it' narrowed to the sample"
     - "no dollar figures, no trading instruction, no private individuals, no text close to a source"
+    - "2026-12-13 converted to case procedure 2 by analyst: re-opened the govinfo PDF of the commission report and read the preface (p. xi), the commissioners page (p. viii), the majority conclusions (pp. xvii-xxvii), the Hennessey, Holtz-Eakin and Thomas dissent (pp. 414-415, 417-419) and the opening of the Wallison dissent (pp. 444-448). Digits in the text layer are old-style figure glyphs (U+F643-F64C); mapped to 0-9 and checked against known figures (1978 to 2007, 45,000 triple-A ratings, Public Law 111-21) before any date was used. Added located dates from the report: homeownership peak in spring 2004 (p. xxvii), Countrywide's September 2004 internal warning (p. xxii), GSE ramp-up in 2005 and 2006 (p. xxvi), Bear Stearns funds in June 2007 and assurances in summer 2007 (p. xxi), the dissent's stage dates August 2007, September 2008 and early 2009 (p. 417), Bear Stearns in March 2008 (p. xxi; p. 445). Re-fetched all seven OpenAlex abstracts (Mian, Adelino, Cheng, Schularick, Greenwood, Gorton, Brunnermeier); none retracted. Every Timeline bullet and Who-moved-first claim now carries a locator; the Shiller warning is cited as record, resting on a tertiary summary. Who sold first narrowed: the Wallison dissent says investors fled the mortgage-security market after mid-2007 defaults (pp. 444-445). The backstop stage of the Minsky card is now sourced (p. xxi). Added Strongest counter-account: the majority conclusions, with both dissents. Rivals now cite the dissents: a global credit bubble (pp. 414-415), a common shock to firms (p. 419), government housing policy (p. 444). Eight absence claims narrowed with searched lists. One quote kept (p. xx, seven words). No dollar figures added."
   redteam:
     - "red-team 2026-12-13: re-audited from scratch. Re-opened the govinfo record, the report PDF front matter and conclusions, and the OpenAlex abstracts of Mian 2009, Adelino 2016, Cheng 2014, Greenwood 2022, Schularick 2012 and Gorton 2020; none retracted. Verdict minor; fixed in place."
     - "fix: the timeline dated the commission's report to 25 February 2011. The PDF title page says it was submitted in January 2011; 25 February 2011 is the govinfo issue date of the official edition. Both now stated."
@@ -28,75 +30,102 @@ review:
 ---
 ## Timeline
 
-The library holds few dated facts for this event. The event studies were read as abstracts.
+Dates of the crisis itself come from one official report, [[fcic-2011-financial-crisis-inquiry-report]], re-opened for this version: the preface (p. xi), the majority's conclusions (pp. xvii-xxvii), and the two dissents (pp. 414-415, 417-419 and 444-448). Page numbers are those printed in the report. The event studies were read as abstracts and give periods, not days.
 
-- 2002 to 2005. Mortgage credit grows fast in ZIP codes with many subprime borrowers, while their relative income growth falls ([[mian-2009-mortgage-credit-expansion]]).
-- 2004 to 2006. Mid-level managers in mortgage securitization show no caution in their own home transactions, and some groups raise their housing exposure ([[cheng-2014-wall-street-housing-bubble]]).
-- 2005. The second edition of [[shiller-2015-irrational-exuberance]] appears. The library records, from a tertiary summary, that it warns the housing boom could end badly. The book was not opened.
-- 2007. Mortgage defaults rise, most sharply in subprime ZIP codes.
-- 2007 to 2008. The financial crisis.
-- 20 May 2009. The law that creates the inquiry commission is signed.
-- January 2011. The commission submits its report, adopted by 6 commissioners with 4 dissenting. The official edition is issued on 25 February 2011 ([[fcic-2011-financial-crisis-inquiry-report]]).
+- Late 1990s to 2007. The housing boom. The Hennessey, Holtz-Eakin and Thomas dissent says the bubble began in the late 1990s and sped up in the 2000s, with fast regional boom-and-bust cycles in California, Nevada, Arizona and Florida ([[fcic-2011-financial-crisis-inquiry-report]], p. 418). The Wallison dissent dates it 1997 to 2007 ([[fcic-2011-financial-crisis-inquiry-report]], p. 444).
+- 2002 to 2005. Per the Mian and Sufi abstract, mortgage credit grows fast in ZIP codes with many subprime borrowers while their relative income growth falls; the abstract calls 2002 to 2005 the only period in eighteen years when income growth and credit growth moved in opposite directions ([[mian-2009-mortgage-credit-expansion]], abstract).
+- Spring 2004. Home ownership peaks and starts to decline, per the majority ([[fcic-2011-financial-crisis-inquiry-report]], p. xxvii).
+- September 2004. Per the majority, Countrywide executives see that many of their loans could have catastrophic consequences, and keep lending ([[fcic-2011-financial-crisis-inquiry-report]], p. xxii).
+- 2004 to 2006. Mid-level managers in mortgage securitization neither time the market nor act cautiously in their own home deals, and some groups raise their housing exposure, per the Cheng, Raina and Xiong abstract ([[cheng-2014-wall-street-housing-bubble]], abstract).
+- 2005. The second edition of Shiller's book appears. The library records, from a tertiary summary, that it warned the housing boom could end badly; the book was not opened ([[shiller-2015-irrational-exuberance]], record).
+- 2005 and 2006. Fannie Mae and Freddie Mac step up their purchases and guarantees of risky mortgages as the market peaks, per the majority ([[fcic-2011-financial-crisis-inquiry-report]], p. xxvi).
+- 2007. Defaults rise sharply, most of all in subprime ZIP codes, per the Mian and Sufi abstract ([[mian-2009-mortgage-credit-expansion]], abstract). The Wallison dissent dates the start of the deflation to mid-2007 ([[fcic-2011-financial-crisis-inquiry-report]], p. 444).
+- June 2007. Bear Stearns's hedge funds, heavily invested in mortgage securities, collapse; through the summer of 2007 the Fed chairman and the Treasury secretary say the subprime trouble will be contained, per the majority ([[fcic-2011-financial-crisis-inquiry-report]], p. xxi).
+- August 2007. The Hennessey, Holtz-Eakin and Thomas dissent dates the first signs of the financial crisis to August 2007, followed by a mild recession through August 2008 in which three large US institutions failed ([[fcic-2011-financial-crisis-inquiry-report]], p. 417).
+- March 2008. Bear Stearns collapses and is rescued, per the majority ([[fcic-2011-financial-crisis-inquiry-report]], p. xxi) and the Wallison dissent ([[fcic-2011-financial-crisis-inquiry-report]], p. 445).
+- August to September 2008. Per the majority, the Treasury grasps the state of Fannie Mae and Freddie Mac only in August 2008, weeks before the government takes them over; the government then lets Lehman Brothers fail and saves AIG ([[fcic-2011-financial-crisis-inquiry-report]], p. xxi). The Hennessey, Holtz-Eakin and Thomas dissent counts ten large institutions that failed, nearly failed or changed form in September 2008, and calls the result a global panic ([[fcic-2011-financial-crisis-inquiry-report]], pp. 417 and 419).
+- Early 2009. The shock and the panic end, per the same dissent ([[fcic-2011-financial-crisis-inquiry-report]], p. 417).
+- 20 May 2009. The law that creates the inquiry commission is signed, per the govinfo record; the preface gives May 2009 and Public Law 111-21 ([[fcic-2011-financial-crisis-inquiry-report]], record; [[fcic-2011-financial-crisis-inquiry-report]], p. xi).
+- January 2011. The commission submits its report, per the title page; six commissioners adopt it and four dissent, per the commissioners page. The official edition is issued on 25 February 2011, per the govinfo record ([[fcic-2011-financial-crisis-inquiry-report]], title page; [[fcic-2011-financial-crisis-inquiry-report]], p. viii; [[fcic-2011-financial-crisis-inquiry-report]], record).
 
-Not established in the library: every dollar figure, the house-price peak and the size of the fall, default rates, and the dates of the failures and rescues of 2008. They are left out.
+The pages and abstracts read give no national house-price peak date, no size of the price fall and no default rates; the report's dollar figures were left out by choice (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xi, xvii-xxvii, 414-415, 417-419 and 444-448; [[mian-2009-mortgage-credit-expansion]], abstract; [[adelino-2016-middle-class-mortgage-crisis]], abstract; [[cheng-2014-wall-street-housing-bubble]], abstract; [[schularick-2012-credit-booms-gone-bust]], abstract; [[greenwood-2022-predictable-financial-crises]], abstract; [[gorton-2020-good-booms-bad-booms]], abstract; [[brunnermeier-2009-market-funding-liquidity]], abstract).
 
 ## Who moved first
 
-- Lenders and securitizers. Credit to subprime areas expanded together with subprime securitization. They could move because they controlled the supply of loans and could sell the loans on.
-- Borrowers at every income level. Originations grew in all income and credit-score bands ([[adelino-2016-middle-class-mortgage-crisis]]). No single group led.
-- Critics. One prominent warning is on record from 2005.
-
-Who sold first, and which lenders tightened first, is not in any opened source.
+- Lenders and securitizers. Per the Mian and Sufi abstract, credit to subprime ZIP codes grew together with subprime securitization ([[mian-2009-mortgage-credit-expansion]], abstract). Per the majority, Countrywide executives saw the risk in September 2004 and did not stop ([[fcic-2011-financial-crisis-inquiry-report]], p. xxii). They could move because they controlled the supply of loans and could sell the loans on; the majority says each link in the chain expected to pass its risk to the next ([[fcic-2011-financial-crisis-inquiry-report]], p. xxiv).
+- Fannie Mae and Freddie Mac came later. The majority says they followed Wall Street and other lenders rather than leading them, and stepped up in 2005 and 2006 ([[fcic-2011-financial-crisis-inquiry-report]], p. xxvi). The Wallison dissent disagrees on their weight: it calls government housing policy, acting through them and other channels, the necessary cause ([[fcic-2011-financial-crisis-inquiry-report]], p. 444).
+- Borrowers at every income level. Originations grew in all income and credit-score bands, per the Adelino, Schoar and Severino abstract ([[adelino-2016-middle-class-mortgage-crisis]], abstract). The majority says too many households, as well as firms, borrowed to the limit ([[fcic-2011-financial-crisis-inquiry-report]], p. xx). Neither source puts one group first.
+- Critics. The majority lists warning signs that were ignored, among them an unsustainable rise in house prices ([[fcic-2011-financial-crisis-inquiry-report]], p. xvii). One public warning, Shiller's 2005 edition, is on record from a tertiary summary ([[shiller-2015-irrational-exuberance]], record).
+- First sellers. The Wallison dissent says investors fled the mortgage-security market once defaults appeared in mid-2007 ([[fcic-2011-financial-crisis-inquiry-report]], pp. 444-445). Which investors sold first, and which lenders tightened first, is not named in any page read (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xi, xvii-xxvii, 414-415, 417-419 and 444-448; [[mian-2009-mortgage-credit-expansion]], abstract; [[adelino-2016-middle-class-mortgage-crisis]], abstract; [[cheng-2014-wall-street-housing-bubble]], abstract; [[brunnermeier-2009-market-funding-liquidity]], abstract).
 
 ## Mechanisms that fired
 
-**[[minsky-kindleberger-anatomy]]** (`contested`). The card needs a credit-fed boom, fragile borrowers, a break and a backstop. Evidence here: credit grew faster than income in the areas that later defaulted most, and the official report names excess borrowing and opacity as sources of fragility. If the card operated, borrowers should have depended on rising prices, not income, to repay. Defaults rising when prices fell, across all income groups, fits that. Limits: the stage labels are applied afterwards, and the backstop stage is not sourced here. The borrower classes of [[minsky-1986-stabilizing-unstable-economy]] were not tested here.
+**[[minsky-kindleberger-anatomy]]** (`contested`). The card needs a credit-fed boom, fragile borrowers, a break and a backstop. Evidence here: credit grew faster than income in the areas that later defaulted most ([[mian-2009-mortgage-credit-expansion]], abstract); the majority names excessive borrowing, risky investments and opacity as the source of fragility ([[fcic-2011-financial-crisis-inquiry-report]], pp. xix-xx); the backstop came as the rescues of Bear Stearns and AIG and the takeover of Fannie Mae and Freddie Mac ([[fcic-2011-financial-crisis-inquiry-report]], p. xxi). If the card operated, borrowers should have depended on rising prices, not income, to repay. Defaults rising when prices fell, across all income groups, fits that ([[adelino-2016-middle-class-mortgage-crisis]], abstract). Limits: the stage labels are applied afterwards. The borrower classes of [[minsky-1986-stabilizing-unstable-economy]] were not tested here; the book was read only as a record.
 
-**[[market-reflexivity]]** (`contested`). The card needs a channel from price to the things that justify the price. A house is the collateral for its own mortgage, so a higher price supports a larger loan. If the loop ran, lenders and borrowers should both have trusted rising values. That is the reading the authors of the middle-class study give. If it ran, informed people should also have believed in the boom. The securitization managers did not sell or hold back. Not seen: no opened page links prices to loan volumes year by year.
+**[[market-reflexivity]]** (`contested`). The card needs a channel from price to the things that justify the price. A house is the collateral for its own mortgage, so a higher price supports a larger loan. If the loop ran, lenders and borrowers should both have trusted rising values. That is the reading the Adelino, Schoar and Severino abstract gives. The majority adds that each step of the securitization chain relied on the next step to keep demand going ([[fcic-2011-financial-crisis-inquiry-report]], p. xxiv). If the loop ran, informed people should also have believed in the boom; the sampled securitization managers did not sell or hold back ([[cheng-2014-wall-street-housing-bubble]], abstract). Not seen: the pages read do not link prices to loan volumes year by year (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii; [[mian-2009-mortgage-credit-expansion]], abstract; [[adelino-2016-middle-class-mortgage-crisis]], abstract).
 
-**[[narrative-economics]]** (`contested`). The card needs a story with a cause and an implied action. The implied story is "house prices rise, so buy". Evidence is indirect: borrowing rose in every band, and the sampled securitization managers did not act as if they doubted the boom. If a story spread person to person, belief should rise after exposure to it. No opened source measures that. The feedback account in Shiller's book is a summary whose wording was not checked against the text. Weakest of the four.
+**[[narrative-economics]]** (`contested`). The card needs a story with a cause and an implied action. The implied story is "house prices rise, so buy". Evidence is indirect: borrowing rose in every band, the sampled securitization managers did not act as if they doubted the boom, and the majority says financial firms, investors and regulators alike believed risk had been conquered ([[fcic-2011-financial-crisis-inquiry-report]], p. xxiv). The Hennessey, Holtz-Eakin and Thomas dissent names overly optimistic assumptions about house prices among its causes ([[fcic-2011-financial-crisis-inquiry-report]], p. 418). If a story spread person to person, belief should rise after exposure to it. The pages read do not measure that (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii, 414-415, 417-419 and 444-448; [[adelino-2016-middle-class-mortgage-crisis]], abstract; [[cheng-2014-wall-street-housing-bubble]], abstract; [[shiller-2015-irrational-exuberance]], record). The feedback account in Shiller's book is a summary whose wording was not checked against the text. Weakest of the four.
 
-**[[liquidity-cascades]]** (`contested`). The card says a fall feeds on itself when leveraged holders lose funding. The official report says high borrowing and opacity made the system fragile, and that securitization and derivatives spread the damage. [[brunnermeier-2009-market-funding-liquidity]] supplies the model: losses raise margins, and higher margins force sales. Missing trace: no opened source shows margins tightening in 2007 or 2008.
+**[[liquidity-cascades]]** (`contested`). The card says a fall feeds on itself when leveraged holders lose funding. The majority says firms funded themselves with overnight borrowing that had to be renewed daily ([[fcic-2011-financial-crisis-inquiry-report]], pp. xix-xx), and that derivatives amplified losses through the securitization chain ([[fcic-2011-financial-crisis-inquiry-report]], p. xxiv). The Hennessey, Holtz-Eakin and Thomas dissent says reliance on repo and commercial paper put firms on a hair trigger, and that failed solvency bets set off liquidity crises ([[fcic-2011-financial-crisis-inquiry-report]], pp. 418-419). The Wallison dissent describes write-downs cutting capital and, after Lehman, a halt to lending and hoarding of cash ([[fcic-2011-financial-crisis-inquiry-report]], p. 445). [[brunnermeier-2009-market-funding-liquidity]] supplies the model: losses raise margins, and higher margins force sales (abstract). Missing trace: the pages read give no series of margins or haircuts in 2007 or 2008 (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii, 414-415, 417-419 and 444-448; [[brunnermeier-2009-market-funding-liquidity]], abstract).
+
+## Strongest counter-account
+
+The official account is the majority report of the Financial Crisis Inquiry Commission, adopted 6 to 4 ([[fcic-2011-financial-crisis-inquiry-report]], p. viii). Its first conclusion is that the crisis was avoidable and was the result of human action and inaction ([[fcic-2011-financial-crisis-inquiry-report]], p. xvii).
+
+Where it disagrees with this case:
+- Cause. The case reads the boom as a shared belief in rising prices. The majority puts the cause in failed regulation and supervision, failed governance and risk management at large firms, and a breakdown in accountability and ethics ([[fcic-2011-financial-crisis-inquiry-report]], pp. xviii-xxii). It names the Federal Reserve's failure to set mortgage-lending standards as the prime example ([[fcic-2011-financial-crisis-inquiry-report]], p. xvii).
+- Insiders. The case leans on the Cheng, Raina and Xiong abstract: sampled insiders showed no foresight. The majority reports that Countrywide executives saw catastrophic risk in their loans in September 2004 and kept lending, and that major firms sold securities built from loans they knew often failed underwriting standards ([[fcic-2011-financial-crisis-inquiry-report]], p. xxii). That is knowing risk-taking at the top, not shared belief.
+- Foresight. The case says timing stayed unpredictable. The majority says warning signs were plentiful and ignored ([[fcic-2011-financial-crisis-inquiry-report]], p. xvii).
+
+Where it agrees:
+- Households as well as firms borrowed to the limit ([[fcic-2011-financial-crisis-inquiry-report]], p. xx). On leverage the majority adds that "too many of them were thinking alike" ([[fcic-2011-financial-crisis-inquiry-report]], p. xx).
+- Financial firms, investors and regulators alike believed risk had been conquered ([[fcic-2011-financial-crisis-inquiry-report]], p. xxiv).
+- It calls blaming greed and hubris simplistic, and points to the failure to allow for human weakness ([[fcic-2011-financial-crisis-inquiry-report]], pp. xxii-xxiii).
+
+The four dissenters split two ways, and both run against parts of the case.
+- Hennessey, Holtz-Eakin and Thomas say a credit bubble appeared in both the United States and Europe, and that several other countries had housing bubbles, some larger, with little American-style securitization ([[fcic-2011-financial-crisis-inquiry-report]], pp. 414-415). They read the failures of unconnected firms as a common shock: the same losing bet on housing ([[fcic-2011-financial-crisis-inquiry-report]], p. 419). That favours rival 4 below over imitation.
+- Wallison calls government housing policy the necessary cause. He puts subprime and other high-risk loans at 27 million, half of all US mortgages ([[fcic-2011-financial-crisis-inquiry-report]], p. 444). The majority judges the GSEs a contributor, not a primary cause, finds the Community Reinvestment Act was not a significant factor, and finds the federal housing goals only a marginal one ([[fcic-2011-financial-crisis-inquiry-report]], pp. xxvi-xxvii). Wallison agrees with the case on foresight: he calls the risk-management charge a hindsight narrative and says it is not clear that any expert the commission interviewed put real money behind a crisis call ([[fcic-2011-financial-crisis-inquiry-report]], p. 446).
 
 ## Rival explanations
 
-1. **Official account: an avoidable failure of regulation and risk management.** Six of ten commissioners signed it; four dissented. It needs no crowd belief. Verdict: alive; partly contested by the studies below.
-2. **Popular account: reckless lending to poor borrowers.** The ZIP-code evidence supports a supply push into subprime areas. The individual-level evidence finds that prime and middle-income borrowers sharply raised their share of defaults. ZIP averages can hide who borrowed. Verdict: weakened, not dead. A 2017 reply exists; its abstract was not read.
-3. **Knowing insiders.** The claim is that Wall Street sold products it expected to fail. The home-purchase study finds no sign of foresight. Its sample is mid-level managers, not executives, and it is one study. Verdict: weakened.
-4. **Independent people responding to the same signal.** Every buyer and lender saw the same rising prices and the same available credit. Borrowing rising in all bands at once fits this as well as it fits a spreading story. Verdict: alive. No source separates the two. See [[tell-herding-from-common-information]].
-5. **Selection, not influence.** This boom is studied because it ended in a crisis. [[gorton-2020-good-booms-bad-booms]] finds that some credit booms end in a crisis and others do not, and that a faster fall in productivity growth marks the bad ones. Its model needs no euphoria; that contrast is the library's reading. Verdict: alive.
+1. **Official account: an avoidable failure of regulation and risk management.** Six of ten commissioners signed it ([[fcic-2011-financial-crisis-inquiry-report]], p. viii). It needs no crowd belief. Verdict: alive; partly contested by the studies below and by both dissents.
+2. **Popular account: reckless lending to poor borrowers.** The ZIP-code evidence supports a supply push into subprime areas ([[mian-2009-mortgage-credit-expansion]], abstract). The individual-level evidence finds that prime and middle-income borrowers sharply raised their share of defaults ([[adelino-2016-middle-class-mortgage-crisis]], abstract). ZIP averages can hide who borrowed. Verdict: weakened, not dead. A 2017 reply by Mian and Sufi exists; its abstract was not read.
+3. **Knowing insiders.** The claim is that Wall Street sold products it expected to fail. The home-purchase study finds no sign of foresight among mid-level managers ([[cheng-2014-wall-street-housing-bubble]], abstract). The majority reports the opposite at Countrywide's top ([[fcic-2011-financial-crisis-inquiry-report]], p. xxii). The two sources sample different ranks. Verdict: open; weakened for the middle ranks, alive for some executives.
+4. **Independent people responding to the same signal.** Every buyer and lender saw the same rising prices and the same cheap credit. Borrowing rising in all bands at once fits this as well as it fits a spreading story. The Hennessey, Holtz-Eakin and Thomas dissent puts the common signal in global credit: falling spreads that lifted housing in several countries and other asset classes too ([[fcic-2011-financial-crisis-inquiry-report]], pp. 414-415 and 419). Verdict: alive. The pages read do not separate common signal from imitation (searched: [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii, 414-415, 417-419 and 444-448; [[adelino-2016-middle-class-mortgage-crisis]], abstract; [[cheng-2014-wall-street-housing-bubble]], abstract). See [[tell-herding-from-common-information]].
+5. **Selection, not influence.** This boom is studied because it ended in a crisis. [[gorton-2020-good-booms-bad-booms]] finds that some credit booms end in a crisis and others do not, and that a faster fall in productivity growth marks the bad ones (abstract). Its model needs no euphoria; that contrast is the library's reading. Verdict: alive.
+6. **Government housing policy.** The Wallison dissent's account ([[fcic-2011-financial-crisis-inquiry-report]], p. 444). The majority rejects its main links ([[fcic-2011-financial-crisis-inquiry-report]], pp. xxvi-xxvii). It does not explain the bubbles abroad that the other dissent points to (pp. 414-415). Verdict: contested.
 
 ## What was foreseeable
 
-- Raised risk. Credit growth predicts financial crises in 14 countries from 1870 to 2008 ([[schularick-2012-credit-booms-gone-bust]]).
-- A rough probability. After three years of fast growth in both credit and asset prices, a crisis follows within three years about 40% of the time, against about 7% in normal times ([[greenwood-2022-predictable-financial-crises]]). No note checks that the United States met the paper's criteria. Both papers appeared after the event, so neither base rate was available to an observer during the boom. Whether the underlying credit series could have been read that way in real time is not in the library.
-- A warning existed. Shiller's 2005 edition extended his argument to housing, per the library's tertiary summary.
-- Credit and income moved apart in subprime areas from 2002 to 2005. The study that shows it appeared in 2009; whether the gap could be measured in real time is not in the library.
+- Raised risk. Credit growth predicts financial crises in 14 countries from 1870 to 2008, per the Schularick and Taylor abstract ([[schularick-2012-credit-booms-gone-bust]], abstract).
+- A rough probability. Per the Greenwood, Hanson, Shleifer and Sørensen abstract, after three years of fast growth in both credit and asset prices a crisis follows within three years about 40% of the time, against about 7% in normal times ([[greenwood-2022-predictable-financial-crises]], abstract). No note checks that the United States met the paper's criteria. Both papers appeared after the event, so neither base rate was available to an observer during the boom.
+- Warnings existed. The majority lists red flags that were ignored ([[fcic-2011-financial-crisis-inquiry-report]], p. xvii). Shiller's 2005 edition extended his argument to housing, per the library's tertiary summary ([[shiller-2015-irrational-exuberance]], record). Against this, the Wallison dissent says it is not clear that any expert the commission interviewed put real money behind a crisis call ([[fcic-2011-financial-crisis-inquiry-report]], p. 446).
+- Credit and income moved apart in subprime areas from 2002 to 2005, per the Mian and Sufi abstract. The study appeared in 2009. Whether the gap could be measured in real time is not shown in the pages read (searched: [[mian-2009-mortgage-credit-expansion]], abstract; [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii).
 
 ## What stayed unpredictable
 
-- Timing. No source gives a timing rule. See [[bubbles-are-identifiable-in-advance]] (`contested`).
-- Whether this boom was a bad one. Even at 40%, most such windows end without a crisis.
-- The spread from housing to the whole financial system. The commission itself split on the causes after 19 days of hearings and more than 700 witnesses.
-- The sampled insiders showed no sign of seeing it. They were mid-level managers, in one study.
+- Timing. None of the sources read gives a timing rule (searched: [[schularick-2012-credit-booms-gone-bust]], abstract; [[greenwood-2022-predictable-financial-crises]], abstract; [[gorton-2020-good-booms-bad-booms]], abstract; [[fcic-2011-financial-crisis-inquiry-report]], pp. xvii-xxvii). See [[bubbles-are-identifiable-in-advance]] (`contested`).
+- Whether this boom was a bad one. Even at the 40% rate in the Greenwood abstract, most such windows end without a crisis.
+- The spread from housing to the whole financial system. The majority says senior officials did not see that a burst bubble could threaten the whole system, and were caught off guard from the spring of 2007 on ([[fcic-2011-financial-crisis-inquiry-report]], p. xxi). The commission itself split on the causes after 19 days of hearings and more than 700 witnesses, per the preface ([[fcic-2011-financial-crisis-inquiry-report]], p. xi).
+- The sampled mid-level insiders showed no sign of seeing it, in one study ([[cheng-2014-wall-street-housing-bubble]], abstract). Some executives did see risk, per the majority (p. xxii).
 
 ## Lessons
 
 1. Fast credit growth raises crisis risk; it does not date the crisis. Ties to [[minsky-kindleberger-anatomy]].
-2. A bubble can be believed from the inside by informed professionals. Incentives alone do not explain it. Ties to [[market-reflexivity]].
-3. Uniform behaviour across income groups does not prove imitation. Test the common-signal rival first. Ties to [[rational-herding-and-fragile-cascades]].
+2. A bubble can be believed from the inside by informed professionals, while some at the top see the risk and go on. Incentives alone do not explain it, and neither does belief alone. Ties to [[market-reflexivity]].
+3. Uniform behaviour across income groups, and across countries, does not prove imitation. Test the common-signal rival first. Ties to [[rational-herding-and-fragile-cascades]].
 4. A correct early warning has little use without timing. Ties to [[bubbles-are-identifiable-in-advance]].
-5. Leverage and opacity decide how far a fall spreads. Ties to [[liquidity-cascades]].
+5. Leverage, short-term funding and opacity decide how far a fall spreads. Ties to [[liquidity-cascades]].
 
 ## Sources
 
-- [[fcic-2011-financial-crisis-inquiry-report]]: the official account, the vote and the dissent. No dollar figures taken.
-- [[mian-2009-mortgage-credit-expansion]]: credit-supply evidence at ZIP-code level.
-- [[adelino-2016-middle-class-mortgage-crisis]]: borrowing and defaults across all income groups.
-- [[cheng-2014-wall-street-housing-bubble]]: insiders showed no foresight.
-- [[shiller-2015-irrational-exuberance]]: the 2005 warning and the feedback account.
-- [[schularick-2012-credit-booms-gone-bust]]: credit growth predicts crises.
-- [[greenwood-2022-predictable-financial-crises]]: the 40% and 7% base rates.
-- [[gorton-2020-good-booms-bad-booms]]: many booms are benign; a rival without euphoria.
-- [[minsky-1986-stabilizing-unstable-economy]]: the theory that calm breeds fragile finance.
-- [[brunnermeier-2009-market-funding-liquidity]]: the model of a funding spiral.
+- [[fcic-2011-financial-crisis-inquiry-report]]: the official account, the vote, both dissents and the crisis dates; pages xi, xvii-xxvii, 414-415, 417-419 and 444-448 read. No dollar figures taken.
+- [[mian-2009-mortgage-credit-expansion]]: credit-supply evidence at ZIP-code level; abstract.
+- [[adelino-2016-middle-class-mortgage-crisis]]: borrowing and defaults across all income groups; abstract.
+- [[cheng-2014-wall-street-housing-bubble]]: mid-level insiders showed no foresight; abstract.
+- [[shiller-2015-irrational-exuberance]]: the 2005 warning and the feedback account; record only.
+- [[schularick-2012-credit-booms-gone-bust]]: credit growth predicts crises; abstract.
+- [[greenwood-2022-predictable-financial-crises]]: the 40% and 7% base rates; abstract.
+- [[gorton-2020-good-booms-bad-booms]]: many booms are benign; a rival without euphoria; abstract.
+- [[minsky-1986-stabilizing-unstable-economy]]: the theory that calm breeds fragile finance; record only.
+- [[brunnermeier-2009-market-funding-liquidity]]: the model of a funding spiral; abstract.
