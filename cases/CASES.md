@@ -27,7 +27,7 @@
 | [[south-sea-bubble-1720]] | South Sea Bubble, 1720 | 1720 | [[market-reflexivity]], [[noise-traders]], [[limits-to-arbitrage]], [[minsky-kindleberger-anatomy]], [[lippmann-pseudo-environment]] | verified |
 | [[wall-street-crash-1929]] | Wall Street crash, 1929 | 1929-10-29 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[forced-selling]], [[liquidity-cascades]] | verified |
 | [[dot-com-bubble-2000]] | Dot-com bubble, 1995-2000 | 2000 | [[limits-to-arbitrage]], [[market-reflexivity]], [[institutional-herding]], [[positioning-and-crowding]], [[noise-traders]] | verified |
-| [[us-housing-bubble-2008]] | US housing bubble and the 2008 crisis | 2008 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[narrative-economics]], [[liquidity-cascades]] | draft |
+| [[us-housing-bubble-2008]] | US housing bubble and the 2008 crisis | 2008 | [[minsky-kindleberger-anatomy]], [[market-reflexivity]], [[narrative-economics]], [[liquidity-cascades]] | verified |
 | [[flash-crash-2010]] | Flash Crash, 6 May 2010 | 2010-05-06 | [[liquidity-cascades]], [[feedback-loops]], [[limits-to-arbitrage]] | verified |
 | [[bitcoin-bubble-2017]] | Bitcoin and ICO boom, 2017 | 2017-12-17 | [[crypto-cycles]], [[attention-driven-trading]], [[limits-to-arbitrage]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]] | verified |
 | [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | verified |
@@ -53,7 +53,7 @@
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
-| [[freedom-summer-1964]] | Mississippi Freedom Summer, 1964 | 1964 | [[resource-mobilization]], [[collective-action-framing]], [[simple-versus-complex-contagion]], [[clustering-and-weak-ties]] | draft |
+| [[freedom-summer-1964]] | Mississippi Freedom Summer, 1964 | 1964 | [[resource-mobilization]], [[collective-action-framing]], [[simple-versus-complex-contagion]], [[clustering-and-weak-ties]] | verified |
 | [[leipzig-monday-demonstrations-1989]] | Leipzig Monday demonstrations, 1989 | 1989 | [[preference-falsification]], [[informational-cascades]], [[threshold-models]], [[critical-mass]], [[clustering-and-weak-ties]], [[political-opportunity]] | verified |
 | [[tea-party-2009]] | Tea Party rallies, United States, 2009-2010 | 2009-04-15 | [[resource-mobilization]], [[collective-action-framing]], [[agenda-setting]], [[critical-mass]] | verified |
 | [[tahrir-square-2011]] | Egyptian uprising, Tahrir Square, 2011 | 2011-01-25 | [[threshold-models]], [[preference-falsification]], [[networked-protest]], [[riot-escalation]], [[political-opportunity]] | verified |
