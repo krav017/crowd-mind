@@ -87,7 +87,7 @@ Searched for the last three: the Unknown list of [[frontier-pandemic-collective-
 Searched: the Unknown list of [[frontier-feeds-and-polarization]].
 
 - Effects beyond 3 months.
-- Network-level effects: every experiment treats individuals whose contacts stay untreated. See [[hypothesis-network-level-feed-effects]].
+- Network-level effects: every feed experiment found, including the 2026 X and Prosocial Ranking Challenge studies, treats individuals whose contacts stay untreated. See [[hypothesis-network-level-feed-effects]].
 - The supply side: whether ranking changes what politicians and publishers write.
 - Who produces hostile engagement: ranking, a vocal few, or typical users. See [[hypothesis-hostility-edge-from-ranking]].
 - Attitude effects outside the United States, and behaviour (votes, violence).
@@ -300,11 +300,11 @@ Every open hypothesis file in `frontier/`. Status is the file's review status on
 | [[hypothesis-finfluencer-audience-ignores-accuracy]] | Follower growth tracks bullish tone, not past accuracy | Panel of 2,000 or more stock-call accounts on a new platform | verified |
 | [[hypothesis-forum-fame-dilutes-signal]] | On forums other than StockTwits, posts by the surge cohort lose signal, established authors keep at least half, and the gap exceeds that on forums with no surge | Event study of 8 or more forums that doubled within 30 days, with matched no-surge forums as controls | verified |
 | [[hypothesis-fresh-falsehood-discernment-gap]] | Discernment on claims under 72 hours old is under half that on checked claims | Rolling within-person survey; truth fixed by coders at 60 days | verified |
-| [[hypothesis-hostile-content-dose]] | Cutting hostile out-party posts for 3 months lowers hostility more than a time-ordered feed | Three-arm browser-extension experiment, 12 weeks plus follow-up | verified |
+| [[hypothesis-hostile-content-dose]] | Demoting hostile out-party posts alone warms out-party feeling at 26 weeks, more at full than at half dose | Three-arm browser-extension experiment: untouched, half-dose and full-dose demotion, 26 weeks, about 13,900 enrolled | draft (reopened after red-team) |
 | [[hypothesis-hostility-edge-from-ranking]] | The engagement edge of out-party attacks falls by more than half under a time-ordered feed | Users randomized to time-ordered or ranked feeds for 8 weeks | verified |
 | [[hypothesis-identity-tags-block-tipping]] | Partisan labels cut by more than half how often a committed minority tips a convention | 2 by 3 coordination experiment, 120 groups of 20 | verified |
 | [[hypothesis-model-ensembles-share-errors]] | Model panels gain less from pooling than matched human panels | Blind forecasts on 300 or more questions opening after every model's cut-off | verified |
-| [[hypothesis-network-level-feed-effects]] | Treating whole clusters shifts hostility more per person than treating scattered users | Cluster-randomized three-arm experiment, 150 clusters | verified |
+| [[hypothesis-network-level-feed-effects]] | Demoting hostile posts for a whole cluster warms out-party feeling more per treated person than for 2 scattered members | Cluster-randomized saturation experiment (none, 2 scattered, all treated), 487 clusters, 12 weeks | draft (reopened after red-team) |
 | [[hypothesis-oscillation-onset-warning]] | Slow oscillation starts minutes before the first injury and is absent in safe crowds | Blind detection on 10 incident and 20 incident-free recordings | verified |
 | [[hypothesis-police-force-next-week-turnout]] | Force against a 2020 demonstration raised protest in that city over the next 7 days | Matched event study on summer 2020 event data, with placebo | verified |
 | [[hypothesis-protest-news-not-calls]] | Reports of protest elsewhere, not calls to act, predict where protest appears next | Place-by-day panel of coded channel posts and events | verified |
