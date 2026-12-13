@@ -2,7 +2,7 @@
 id: exam-predict-and-forecast
 type: note
 title: "Exam: predict and forecast"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -10,7 +10,6 @@ review:
   verdict: minor
   date: 2026-12-13
   by: skeptic
-  status_held: "draft. The content verdict is minor, but three cited files are not verified, so the gate rule blocks status verified (see blocked_on)."
   checked: "All 20 questions, Q41 to Q60. 64 distinct links opened and their grade, status and procedure read. Every model answer cites at least one model card. Every link sits in a sentence with its exact current grade; one stale grade fixed (Q48). Simulation figures checked against the three simulation READMEs (threshold sweep and small-crowd counts, cascade seed-1 output and robustness notes, contagion sweep). Brier arithmetic recomputed (0.04, 0.09, 0.81; mean 0.3133; baseline 0.25). Mean of the five private numbers recomputed (0.62). Every other number traced to the card, claim, case or note named: 9.6 million followers (Kony, Pew para 15), 94% uninsured and 22 run banks (SVB), 10.4 million tweets (IRA), 1.4 reproduction number (Ice Bucket), factor of about six (Hong Kong), 48% recount and 2010s decline (3.5% and nonviolent claims), 10% of doublings (bubbles claim), 69.3%, 55.3%, one third and 15% (cascade README and card), 17/25/33%, 20 groups, 16 flipped and 10% to 43% (committed-minorities claim; Ye 2021 record re-fetched at OpenAlex, not retracted; Everall note), 18 minutes (Frey note). Probabilities are ranges with stated inputs; no trading instruction."
   fixes:
     - "Q48: stale grade. exchange-after-first-estimates-helps was labelled solid; it is contested (averaged peer estimates keep strong support, small-group discussion rests on one study). Relabelled with that reason."
@@ -22,12 +21,15 @@ review:
     - "Q56: the 18-minute ship result was given without its limit. Added that it measures survival, not acts, and that the 18-wreck study found no link between sinking time and norm strength (ledger claim and frey-2010 note)."
     - "Q60: the two 'reasons to keep above zero' (individual-level design, three-month dose) are limits that cap what the trial can show, not reasons for a drop. Reordered with case content: the 2020 result covers one feed version in one season and critics say the comparison feed may have been unusually cautious; the two limits now stated as caps."
     - "Q50, Q57: added resolution lines (named source, definition fixed before logging). Q58: Ye 2021 minorities were bots; 'bot' added."
-  blocked_on:
-    - "Q48 cites ledger claim exchange-after-first-estimates-helps, status reviewed; awaits the librarian's renewed countersign."
-    - "Q57 cites case london-riots-2011, status draft (procedure 2 conversion awaiting skeptic audit)."
-    - "Q57 cites case black-lives-matter-2020, status draft (procedure 2 conversion awaiting skeptic audit)."
-  procedure_note: "Cited verified cases not yet marked procedure 2: hong-kong-protests-2019 (Q49), leipzig-monday-demonstrations-1989 (Q50), ice-bucket-challenge-2014 (Q54), london-bombings-2005 (Q56), ira-troll-farm-2016 (Q59). Procedure 2: bitcoin-bubble-2017, silicon-valley-bank-run-2023, gamestop-2021, kony-2012, meta-election-studies-2020. Facts used from the five unmarked cases were checked at their lines and match; re-check those questions if the re-audit changes them."
-  to_verify: "When the three blocked files reach verified, re-read Q48 and Q57 against them; if unchanged, set status verified with no further review."
+  recheck:
+    date: 2026-12-13
+    by: skeptic
+    result: "to_verify followed. The three blocked files are now verified: exchange-after-first-estimates-helps (contested, librarian countersign), london-riots-2011 and black-lives-matter-2020 (procedure 2, status verified). Q48 re-read against the claim: contested, averaged peer estimates strong, small-group discussion on one study (Navajas 2018), Lorenz 2011 with 144 people; unchanged. Mean 0.62 recomputed. Q57 re-read against both cases: peaceful start, many deprived areas quiet, diffusion order explained after the fact, targets widen when police seem unable to respond, and 'vast majority of protests 2017 to 2021 with no arrests or injuries' (Pressman abstract, via the BLM case) all match. All 65 linked files now read status verified."
+    procedure_note_recheck: "The five cases in the earlier procedure_note (hong-kong-protests-2019, leipzig-monday-demonstrations-1989, ice-bucket-challenge-2014, london-bombings-2005, ira-troll-farm-2016) now carry procedure 2 and status verified. Their questions were re-read against the current text: Q49 factor of about six (IPCC para 4.28, 2 million against 338,000); Q50 prison terms and fines (p. 91), foreseeable list, inverted-U emigration result; Q54 earlier versions for other causes (Sohn para 10), 1.4 from celebrities only, fizzle or flood, two foreseeable items; Q56 coded accounts, about half an hour, selection rival (survivors who chose to speak); Q59 10.4 million tweets (Senate p. 7), Facebook and Instagram effect unmeasured, both attitude studies observational. All match except the two fixes below."
+    fixes:
+      - "Q57: 'the library holds no base rate' was wider than the case, which says the sources it read hold none (with a searched list). Narrowed."
+      - "Q59: the re-audited IRA case now calls a null on vote choice a reasonable prior in 2016 and says its firm base-rate status is hindsight. 'The base-rate expectation' narrowed to that wording."
+    verdict: "minor; status verified. No trading instruction, no manipulation recipe."
 ---
 ## Purpose
 
@@ -187,7 +189,7 @@ A peaceful protest over a police shooting is planned for Saturday in a deprived 
 
 **Model answer**
 
-The first forecast is feasible but wide. [[london-riots-2011]] states that the library holds no base rate of such protests that stayed peaceful. Another case, [[black-lives-matter-2020]], notes that most United States protests from 2017 to 2021 had no arrests and no injuries. Start low: 5% to 20%. [[riot-escalation]] (`contested`) names what to watch: force applied to everyone alike unites a mixed crowd against the police. [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`, a known risk and not a forecast. Update up if police visibly cannot respond, because targets then widen. The second forecast is not feasible. The card covers escalation inside one event only. In the case many deprived areas stayed quiet, and the diffusion model explains the order of places only after the fact. Say so plainly. Resolve the first forecast on a named police record for that night, with "serious disorder" defined before logging.
+The first forecast is feasible but wide. [[london-riots-2011]] states that the sources it read hold no base rate of such protests that stayed peaceful. Another case, [[black-lives-matter-2020]], notes that most United States protests from 2017 to 2021 had no arrests and no injuries. Start low: 5% to 20%. [[riot-escalation]] (`contested`) names what to watch: force applied to everyone alike unites a mixed crowd against the police. [[indiscriminate-policing-escalates-crowd-conflict]] is `contested`, a known risk and not a forecast. Update up if police visibly cannot respond, because targets then widen. The second forecast is not feasible. The card covers escalation inside one event only. In the case many deprived areas stayed quiet, and the diffusion model explains the order of places only after the fact. Say so plainly. Resolve the first forecast on a named police record for that night, with "serious disorder" defined before logging.
 Common wrong answer: "Deprivation predicts where a riot spreads."
 
 ### Q58
@@ -205,7 +207,7 @@ A report reveals that a foreign troll operation posted millions of messages befo
 
 **Model answer**
 
-Start from the persuasion base rate. [[mass-persuasion-is-easy]] is `dead`, and the [[propaganda]] card (`contested`) puts effects near zero on choices with strong prior cues. [[troll-farms-shift-opinion]] is `contested` and sits at the bottom of that grade. The best direct tests found no meaningful shift, and exposure was concentrated among strong partisans. [[ira-troll-farm-2016]] calls a null on vote choice the base-rate expectation. Volume is not effect: the case counts 10.4 million tweets. Give 2% to 10%. It is not zero. The case records that the effect on Facebook and Instagram is still unknown, and the two attitude studies are observational. A resolving study would link a survey panel to each person's measured exposure, with the threshold fixed in advance.
+Start from the persuasion base rate. [[mass-persuasion-is-easy]] is `dead`, and the [[propaganda]] card (`contested`) puts effects near zero on choices with strong prior cues. [[troll-farms-shift-opinion]] is `contested` and sits at the bottom of that grade. The best direct tests found no meaningful shift, and exposure was concentrated among strong partisans. [[ira-troll-farm-2016]] calls a null on vote choice a reasonable prior, and notes that its firm base-rate status came only with later studies. Volume is not effect: the case counts 10.4 million tweets. Give 2% to 10%. It is not zero. The case records that the effect on Facebook and Instagram is still unknown, and the two attitude studies are observational. A resolving study would link a survey panel to each person's measured exposure, with the threshold fixed in advance.
 Common wrong answer: "Millions of posts must have moved millions of votes."
 
 ### Q60

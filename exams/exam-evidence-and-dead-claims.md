@@ -4,8 +4,26 @@ type: note
 title: "Exam: evidence and dead claims"
 status: draft
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: fail
+  date: 2026-12-13
+  by: skeptic
+  checked: "All 20 questions, Q81 to Q100. 60 distinct links opened before fixes (63 after) and their grade, status and procedure read; all 63 now read status verified, and all 7 cited cases carry procedure 2 (london-bombings-2005 and facebook-emotional-contagion-2014 were under re-audit during this review; both were re-checked at their current text once back at verified). Every grade label matches its file. Every dead and contested claim checked against its ledger file and grade_history (3.5% rule contested then dead; mass panic, Asch parent, committed minorities, forecasting parent and crowd-crush causes seeded solid then contested). Numbers traced: 5,000 households, about 2 percent, six hospitals, six weeks (war-of-the-worlds claim); 219 conflicts and 9 of 10 (bystander-apathy); Bahrain over 6%, Brunei about 4% (3.5% claim); 48% recount (nonviolent claim); 21 items (backfire claim); r = -0.38, 71 studies (short-form claim); r = 0.0585, 15 minutes (subliminal claim); 18 wrecks, over 15,000 people (mass-panic claim); 133 studies, 17 countries, N = 210, 33%, two thirds, 1 of 396 (Asch claims); 25%, 10%, 10% to 43% (committed-minorities claim); 12,067, 32 years, 57%, 6 to 123 (obesity claim and evidence-literacy); d = 0.62, 83 studies, 23 labs, 2,141, d = 0.04, 36 labs, 3,531, d = 0.06, 12 labs, d = 0.10 (ego-depletion claim); 10 other effects (evidence-literacy section 4); 689,003 behind 'nearly 700,000' (Facebook case); 1.955 and 1.31 (loss-aversion claim); 136 statements (Love Parade case). No trading instruction (Q86 and Q93 describe mechanisms only)."
+  reasons:
+    - "Q95 cites no model card. Its only links are the ledger claim ego-depletion and the note evidence-literacy, and no card in map/ discusses ego depletion, so a card cannot be added mechanically. Theorist: anchor the design-hierarchy point to a card that carries it, for example dual-process-thinking (contested), which records a 21-lab preregistered replication that overturned a single published result, or state a repo rule that exempts methods-only questions."
+  fixes:
+    - "Q82: 'Two independent authors worked from the case archive' and both 'found no evidence for 38, watching or inaction' overstated Kassin, who calls the 38 alleged. Narrowed: Manning found no evidence for the three parts; Kassin, independently, calls the 38 alleged."
+    - "Q84: the rival 'each listener phoned alone' was wider than the case, which keeps it alive for the calls only, since some listeners tuned in after relatives called. Narrowed to the case verdict."
+    - "Q85: no model card cited. Added critical-mass (contested), which records the Bahrain and Brunei failures and warns against quoting 3.5% as a rule."
+    - "Q88: no model card cited. Added attention-economy (contested), which carries both ledger grades."
+    - "Q93: 'no source measures the committed share' in GameStop was wider than the case's searched list. Narrowed to the three abstracts the case read."
+    - "Q96: no model card cited. Added heuristics-and-biases (contested), which records that the popular priming chapter rests on studies its author later called underpowered."
+    - "Q99: 'training rests on one project' omitted the parent claim's one outside item. Added the 20-minute session its authors call preliminary."
+    - "Q100: the first statement is a case verdict, not a ledger grade; labelled so. 'Fought for the stairs' was stronger than the claim, which says witnesses described people reaching exits at others' expense; reworded to that."
+  blocked_on: []
+  note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified."
 ---
 ## Purpose
 
@@ -31,7 +49,7 @@ A safety trainer opens with this: "Thirty-eight neighbours watched Kitty Genoves
 
 **Model answer**
 
-The story is [[the-38-genovese-witnesses]] (`dead`). Two independent authors worked from the case archive. They found no evidence for 38 witnesses, for watching, or for inaction. The source of the story is a journalist's book, not a study. The general claim is [[bystander-apathy]] (`contested`). One half holds: each added bystander lowers each person's chance of helping, and a meta-analysis supports that. The other half fails: in field video of 219 public conflicts, someone stepped in for 9 of 10. The card [[bystander-intervention]] (`contested`) joins the halves. [[london-bombings-2005]] fits its boundary: danger was clear and help was common. The playbook [[audit-a-pop-science-claim]] says to grade a story and its neighbouring effect separately.
+The story is [[the-38-genovese-witnesses]] (`dead`). One author compared the story with the case archive and found no evidence for 38 witnesses, for watching, or for inaction. A second, independent author, working from archival records and new interviews, calls the 38 "alleged". The source of the story is a journalist's book, not a study. The general claim is [[bystander-apathy]] (`contested`). One half holds: each added bystander lowers each person's chance of helping, and a meta-analysis supports that. The other half fails: in field video of 219 public conflicts, someone stepped in for 9 of 10. The card [[bystander-intervention]] (`contested`) joins the halves. [[london-bombings-2005]] fits its boundary: danger was clear and help was common. The playbook [[audit-a-pop-science-claim]] says to grade a story and its neighbouring effect separately.
 
 Common wrong answer: "The story is false, so the bystander effect is dead too."
 
@@ -51,7 +69,7 @@ A documentary states that the 1938 War of the Worlds broadcast sent the United S
 
 **Model answer**
 
-Follow [[assess-a-claim-of-mass-panic]]: ask for records made at the time, not memories. A ratings service phoned 5,000 households during the broadcast. About 2 percent were listening to the play. Six New York City hospitals had no case caused by it. No death was firmly tied to it. The famous estimate rests on a poll taken six weeks later, after heavy press coverage. So [[war-of-the-worlds-mass-panic]] is `dead`; see [[war-of-the-worlds-1938]]. What survives: some listeners were frightened. Scattered fright is not refuted. The card [[panic-myth]] (`contested`) explains why fear gets labelled panic. A live rival is independent people responding to the same signal: each listener heard the programme and phoned alone.
+Follow [[assess-a-claim-of-mass-panic]]: ask for records made at the time, not memories. A ratings service phoned 5,000 households during the broadcast. About 2 percent were listening to the play. Six New York City hospitals had no case caused by it. No death was firmly tied to it. The famous estimate rests on a poll taken six weeks later, after heavy press coverage. So [[war-of-the-worlds-mass-panic]] is `dead`; see [[war-of-the-worlds-1938]]. What survives: some listeners were frightened. Scattered fright is not refuted. The card [[panic-myth]] (`contested`) explains why fear gets labelled panic. A live rival is independent people responding to the same signal: each listener heard the same programme and could call alone. The case keeps it alive for the calls only, because some listeners tuned in after relatives or neighbours called them.
 
 Common wrong answer: "Nobody was frightened; the whole thing was invented."
 
@@ -61,7 +79,7 @@ The ledger first graded "any campaign that mobilizes 3.5% of the population wins
 
 **Model answer**
 
-[[the-3-5-percent-rule]] is `dead` because it is worded as a universal law. The author who coined it documents two campaigns above the line that failed: Bahrain, with more than 6% at its peak, and Brunei, with about 4%. She calls the rule a tendency. Two counterexamples refute "any". No independent test of the threshold exists. [[nonviolent-campaigns-succeed-more-often]] is `contested`. It is not `solid`, because the two-to-one figure comes from one dataset and one team. It is not `dead`, because the raw gap over armed campaigns reappears in a critic's recount. The data are observational, and method is partly an outcome: regimes shape which tactics an opposition uses. That is selection, not influence.
+[[the-3-5-percent-rule]] is `dead` because it is worded as a universal law. The author who coined it documents two campaigns above the line that failed: Bahrain, with more than 6% at its peak, and Brunei, with about 4%. She calls the rule a tendency. Two counterexamples refute "any". No independent test of the threshold exists. The card [[critical-mass]] (`contested`) records the same two failures and warns against quoting 3.5% as a rule. [[nonviolent-campaigns-succeed-more-often]] is `contested`. It is not `solid`, because the two-to-one figure comes from one dataset and one team. It is not `dead`, because the raw gap over armed campaigns reappears in a critic's recount. The data are observational, and method is partly an outcome: regimes shape which tactics an opposition uses. That is selection, not influence.
 
 Common wrong answer: "Both come from the same dataset, so both must carry the same grade."
 
@@ -91,7 +109,7 @@ Two slides appear in one deck. Slide A: "Human attention span has fallen to 8 se
 
 **Model answer**
 
-Slide A is [[the-8-second-attention-span]] (`dead`). The figure has no traceable source. It was followed back to a marketing report that did not measure it and cited a statistics website. The one large dataset points the other way for adults. Slide B is [[short-form-video-shortens-attention]] (`hypothesis`). A pooled correlation of r = -0.38 across 71 studies exists. A correlation cannot show direction: people with weak attention control may watch more. That is selection, not influence. No study tests a lasting causal effect. The difference: `dead` means the claim was traced and nothing was found, or it was refuted. `hypothesis` means plausible and untested, with a proposed test. Here that test is a preregistered randomized trial with a performance task.
+Slide A is [[the-8-second-attention-span]] (`dead`). The figure has no traceable source. It was followed back to a marketing report that did not measure it and cited a statistics website. The one large dataset points the other way for adults. Slide B is [[short-form-video-shortens-attention]] (`hypothesis`). A pooled correlation of r = -0.38 across 71 studies exists. A correlation cannot show direction: people with weak attention control may watch more. That is selection, not influence. No study tests a lasting causal effect. The card [[attention-economy]] (`contested`) carries both grades. The difference: `dead` means the claim was traced and nothing was found, or it was refuted. `hypothesis` means plausible and untested, with a proposed test. Here that test is a preregistered randomized trial with a performance task.
 
 Common wrong answer: "Both are contested, because phones obviously hurt attention."
 
@@ -141,7 +159,7 @@ A forum analyst writes: "Science says that once 25% of a group is committed, eve
 
 **Model answer**
 
-[[committed-minorities-flip-conventions]] is `contested`, and so is the card [[committed-minorities]]. One experiment from one lab showed the roughly 25% result, with minimal stakes and confederates who never gave way. One model gives about 10%. A review of take-off thresholds found a band of 10% to 43%. Where deviating first was costly, harmful norms persisted. In [[gamestop-2021]] no source measures the committed share, so the tipping reading is untested there. Up to `solid`: an independent preregistered replication that varies the committed share and finds tipping near 25%, and the same test with real costs for deviating. Down to `dead`: replications in which shares of 25% or more reliably fail to tip groups. This describes a mechanism. It is no guide to any trade.
+[[committed-minorities-flip-conventions]] is `contested`, and so is the card [[committed-minorities]]. One experiment from one lab showed the roughly 25% result, with minimal stakes and confederates who never gave way. One model gives about 10%. A review of take-off thresholds found a band of 10% to 43%. Where deviating first was costly, harmful norms persisted. In [[gamestop-2021]] the three abstracts the case read do not measure the committed share, so the tipping reading is untested there. Up to `solid`: an independent preregistered replication that varies the committed share and finds tipping near 25%, and the same test with real costs for deviating. Down to `dead`: replications in which shares of 25% or more reliably fail to tip groups. This describes a mechanism. It is no guide to any trade.
 
 Common wrong answer: "25% is a law of social change."
 
@@ -171,7 +189,7 @@ A defender of behavioural priming says the failed replications came from careles
 
 **Model answer**
 
-[[evidence-literacy]] gives the checks. First, is the failure specific? In one multi-lab project, flag and currency primes failed while 10 other effects replicated in the same samples. That points at the effect, not at the replicators. Second, who ran the successes? For priming they came from teams that included an original author. Third, has an originator or populariser changed position? The populariser of priming conceded the evidence was weaker than he believed. The first author of the power-pose study withdrew her support and listed the flexible choices behind it. Both [[behavioural-priming]] and [[power-posing]] are `dead`. Boundaries: the priming grade does not cover semantic priming of word recognition. For power posing, hormones and risk are dead. Felt power is a separate claim.
+[[evidence-literacy]] gives the checks. First, is the failure specific? In one multi-lab project, flag and currency primes failed while 10 other effects replicated in the same samples. That points at the effect, not at the replicators. Second, who ran the successes? For priming they came from teams that included an original author. Third, has an originator or populariser changed position? The populariser of priming conceded the evidence was weaker than he believed; the card [[heuristics-and-biases]] (`contested`) records that his priming chapter rests on studies he later called underpowered. The first author of the power-pose study withdrew her support and listed the flexible choices behind it. Both [[behavioural-priming]] and [[power-posing]] are `dead`. Boundaries: the priming grade does not cover semantic priming of word recognition. For power posing, hormones and risk are dead. Felt power is a separate claim.
 
 Common wrong answer: "A failed replication only shows the replicators got it wrong."
 
@@ -201,7 +219,7 @@ A vendor sells a one-hour course: "Superforecasters are proven science, so our t
 
 **Model answer**
 
-The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project. A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions.
+The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project; the only outside evidence is a 20-minute session that its authors call preliminary. A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions.
 
 Common wrong answer: "Superforecasters exist, so training creates them."
 
@@ -211,6 +229,6 @@ An inquiry draft on the 2010 Love Parade says: "Visitors panicked and stampeded,
 
 **Model answer**
 
-First, the popular label of mass panic as cause. In [[love-parade-2010]] it is tested against video, 136 police statements and the court's cause list, and judged dead as a cause for this event. Fear was an effect. Second, [[crowd-crushes-come-from-density-not-panic]] (`contested`), with the card [[crowd-crush]] (`contested`). Its support is case studies, reviews and reports, and "not panic" is too absolute: some people fought for the stairs at others' expense. Third, [[dense-crowds-move-collectively-without-intent]] (`solid`). Three labs measured involuntary collective motion on video. Rely on the third most. Its limit: the link from that motion to the deaths is inferred, not measured.
+First, the popular label of mass panic as cause. In [[love-parade-2010]] it is tested against video, 136 police statements and the court's cause list. The case's verdict, not a ledger grade: dead as a cause for this event. Fear was an effect. Second, [[crowd-crushes-come-from-density-not-panic]] (`contested`), with the card [[crowd-crush]] (`contested`). Its support is case studies, reviews and reports, and "not panic" is too absolute: Duisburg witnesses described people reaching the exits at others' expense. Third, [[dense-crowds-move-collectively-without-intent]] (`solid`). Three labs measured involuntary collective motion on video. Rely on the third most. Its limit: the link from that motion to the deaths is inferred, not measured.
 
 Common wrong answer: "Panic is a myth, so behaviour never adds to the danger in a crush."
