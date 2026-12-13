@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Re-fetched https://api.openalex.org/works/doi:10.1038/s41598-017-18093-4: title, seven authors, year, journal, volume 8, article 107 match; open access; not retracted. Abstract supports every finding. The only quantity, about three weeks, is in the abstract."
+    - "evidence_type primary-study is honest: one model fitted to one riot wave. No published failed replication or formal critique found; the note already states the single-wave fit, the police-record data and the missing police-interaction term."
 ---
 ## Thesis
 The 2005 French riots spread like an epidemic. A contagion model with few parameters and one measure of neighbourhood deprivation reproduces where and when rioting occurred.
