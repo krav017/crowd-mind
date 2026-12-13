@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: graz-goal-contagion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched on OpenAlex by DOI; 48 effects, 4,751 participants, g = 0.30 [0.21, 0.40] and selection-model g = 0.15 [-0.02, 0.32] all match"
+    - "no change to the text"
 ---
 ## Thesis
 Goal contagion is the idea that seeing someone pursue a goal makes the observer infer that goal and then pursue it too. Pooled across experiments, the effect is small, and it may be about half as large as published once publication bias is taken into account.

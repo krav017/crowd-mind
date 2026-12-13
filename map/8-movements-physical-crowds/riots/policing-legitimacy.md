@@ -6,15 +6,25 @@ branch: 8
 grade: contested
 sources: [sunshine-2003-procedural-justice-legitimacy, mazerolle-2013-procedural-justice-review, nagin-2017-procedural-justice-compliance, stott-2008-tackling-hooliganism, reicher-2004-integrated-approach, reicher-2007-knowledge-based-policing, gorringe-2012-facilitating-ineffective-protest]
 related: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, obedience-to-authority, engaged-followership, source-credibility, descriptive-and-injunctive-norms, ingroup-and-outgroup, sport-crowds, crowd-safety-engineering]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   legitimacy: The belief that an authority has the right to give orders and deserves to be obeyed.
   procedural justice: Fair process in an encounter, meaning a chance to speak, neutral decisions, trustworthy motives and respect.
   self-policing: Crowd members restraining violent people in their own ranks.
   differentiated policing: Acting on the individuals who break the law while helping the lawful majority pursue its aims.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all seven source notes; each is verified: true, the three new ones after passing review today. Re-fetched the abstracts of Sunshine and Tyler 2003, Nagin and Telep 2017 and Stott et al. 2008 on OpenAlex, and confirmed the Mazerolle findings on the Campbell version of the same review: the card's statements match. The card carries no effect sizes or sample sizes."
+    - "Grade contested stands. The meta-analysis is independent of the Tyler group, but its pooled effect on legitimacy is not significant, a randomised replication attempt in Scotland found no gain, a panel study found no within-person effect, and the crowd extension rests on one network. The related ledger claim is contested. No ledger claim covers procedural justice directly."
+    - "No retraction flags. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. Market bullet names a mechanism only."
+  fixes:
+    - "Evidence: the meta-analysis pools interventions, so it supports the dialogue-to-cooperation link, not 'the perception links'; reworded."
+    - "Best counter-evidence: added that the Scottish trial also lowered trust in the stopping officers (abstract opened via CORE), and added the panel-study critique now recorded in the Sunshine note."
 ---
 ## Claim
 
@@ -45,13 +55,14 @@ Steps 1 to 4 are the process-based model of policing. Steps 5 to 7 are its crowd
 - [[stott-2008-tackling-hooliganism]]: structured observation and a fan survey at Euro 2004 in Portugal. Disorder among England fans was largely absent. The authors credit low-profile policing, a non-violent fan identity and the sidelining of fans who wanted violence. Observational, no random assignment, no numbers in the abstract.
 - [[reicher-2004-integrated-approach]] and [[reicher-2007-knowledge-based-policing]]: theory papers that state the crowd steps and the self-policing prediction. No new data.
 
-The survey and the meta-analysis come from different groups, which meets the letter of the solid rule for the perception links. The card is still graded contested, for three reasons. The meta-analysis did not find a significant effect on legitimacy, the variable in the title. The crowd extension has no independent test. The related ledger claim [[indiscriminate-policing-escalates-crowd-conflict]] is graded contested. No ledger claim yet covers procedural justice and legitimacy directly.
+The survey and the meta-analysis come from different groups, which meets the letter of the solid rule for the link from fair dialogue to satisfaction and cooperation. The card is still graded contested, for three reasons. The meta-analysis did not find a significant effect on legitimacy, the variable in the title. The crowd extension has no independent test. The related ledger claim [[indiscriminate-policing-escalates-crowd-conflict]] is graded contested. No ledger claim yet covers procedural justice and legitimacy directly.
 
 ## Best counter-evidence
 
 - [[nagin-2017-procedural-justice-compliance]]: a review by outside authors. Perceived fairness, perceived legitimacy and reported compliance go together. No body of evidence shows that changing what officers actually do then changes legitimacy and compliance.
 - [[gorringe-2012-facilitating-ineffective-protest]]: at the 2009 Edinburgh NATO protests, a force that opened with negotiators often returned to containment. Legitimacy-based policing is hard to sustain under pressure.
-- The note [[mazerolle-2013-procedural-justice-review]] records a Scottish randomised trial in which scripted fair treatment left legitimacy unchanged. That trial has no source note yet.
+- The note [[mazerolle-2013-procedural-justice-review]] records a Scottish randomised trial in which scripted fair treatment lowered trust in the stopping officers and left legitimacy unchanged. That trial has no source note yet.
+- The note [[sunshine-2003-procedural-justice-legitimacy]] records a panel study in which earlier perceived fairness rarely predicted later legitimacy within the same person. That study has no source note yet.
 
 ## Rival explanations
 

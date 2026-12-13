@@ -275,8 +275,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **riots**
 
-- [[policing-legitimacy]] · Policing legitimacy · `contested` · draft
-- [[riot-escalation]] · Riot escalation · `contested` · draft
+- [[policing-legitimacy]] · Policing legitimacy · `contested` · verified
+- [[riot-escalation]] · Riot escalation · `contested` · verified
 
 **ritual-crowds**
 

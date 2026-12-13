@@ -7,17 +7,24 @@ year: 2020
 venue: "Comprehensive Results in Social Psychology, 4(1), 78-108"
 doi_or_url: 10.1080/23743603.2020.1767502
 verified: true
-verified_via: https://api.openalex.org/works?per-page=3&search=goal%20contagion%20meta-analysis%20Brohmer
+verified_via: https://api.openalex.org/works/doi:10.1080/23743603.2020.1767502
 verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: graz-goal-contagion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched on OpenAlex by DOI; 840 students, three experiments and the null result match"
+    - "verified_via replaced with the DOI URL the skeptic opened, because the old search URL names a different paper"
+    - "Brohmer 2019 record and abstract opened; three studies and a near-zero pooled effect confirmed"
 ---
 ## Thesis
 The team set out to locate two moderators of goal contagion: how much effort the observed person shows, and how much the observer values the goal. They found neither the moderators nor the basic effect. Observers inferred the other person's goal but did not take it up.

@@ -6,10 +6,20 @@ branch: 5
 grade: contested
 sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "re-fetched abstracts: Mellers 2015, Chang 2016, Hauenstein 2024, Mandel 2014, Grossmann 2023, Moore 2008, Katsagounos 2021 (Europe PMC); all numbers trace"
+    - "Mellers: '2 further years' changed to '2 years in a row', the abstract's meaning"
+    - "Grossmann: 'preregistered tournaments' changed to 'tournaments with preregistered forecasts'"
+    - "Moore: 'does not reverse with task difficulty' softened to what the abstract states"
+    - "Mechanism steps 4 and 6 softened: no cited source measures them"
+    - "grade contested kept: equal to the ledger claim forecasting-skill-is-real-and-trainable"
 glossary:
   calibration: "The match between stated probabilities and observed frequencies: events given 70% should happen about 70% of the time."
   resolution: "The ability to give different probabilities to events that happen and events that do not; also called discrimination."
@@ -24,9 +34,9 @@ Forecast accuracy can be measured with a scoring rule, some people score well ye
 1. A forecaster states a probability and a date for a checkable event.
 2. When the event resolves, a scoring rule compares the probability with the outcome. The Brier score squares the gap, so a confident miss costs far more than a cautious one.
 3. Scores over many questions split into two parts. Calibration asks whether stated odds match observed frequencies. Resolution asks whether the forecaster separates events that happen from events that do not.
-4. Feedback from scores lets a forecaster correct the commonest error, overprecision.
+4. Feedback from scores gives a forecaster the means to see and correct overprecision. No source here measures how much it helps.
 5. Good practice starts from a base rate or a simple trend, adjusts for the specific case, and updates in small steps.
-6. Pooling several independent forecasts removes personal error; see [[wisdom-of-crowds]].
+6. Pooling several independent forecasts cancels part of the personal error; see [[wisdom-of-crowds]].
 
 ## Boundary conditions
 - Holds for questions with a clear outcome and a resolution date, scored over many questions.
@@ -35,12 +45,12 @@ Forecast accuracy can be measured with a scoring rule, some people score well ye
 - Fails on vague forecasts and on one-off judgments with no feedback.
 
 ## Evidence
-- [[mellers-2015-superforecasters]]: in tournaments sponsored by the United States intelligence community, the top forecasters were selected each year. They kept high accuracy for 2 further years across hundreds of questions. Sample size not verified.
+- [[mellers-2015-superforecasters]]: in tournaments sponsored by the United States intelligence community, the top forecasters were selected each year. They kept high accuracy 2 years in a row across hundreds of questions. Sample size not verified.
 - [[katsagounos-2021-superforecasting-reality-check]]: an outside team started with 314 experts and identified consistently accurate forecasters within 9 months. A conceptual replication; no accuracy scores in the abstract.
 - [[mandel-2014-strategic-intelligence-forecasts]]: 1,514 forecasts taken from real Canadian intelligence reports. Discrimination and calibration were both very good. The main error was underconfidence.
 - [[chang-2016-forecasting-training]]: a module under one hour improved Brier scores by 6 to 11% over control across 4 years. Same project as the Mellers paper, so not independent.
-- [[grossmann-2023-societal-change-forecasts]]: two preregistered tournaments, 86 and 120 teams of social scientists, monthly forecasts for one year. On average the teams were no more accurate than simple statistical benchmarks or the pooled forecasts of 802 lay people.
-- [[moore-2008-trouble-with-overconfidence]]: theory with experiments. Overprecision is the most persistent form of overconfidence and does not reverse with task difficulty.
+- [[grossmann-2023-societal-change-forecasts]]: two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly forecasts for one year. On average the teams were no more accurate than simple statistical benchmarks or the pooled forecasts of 802 lay people.
+- [[moore-2008-trouble-with-overconfidence]]: theory with experiments. Overprecision is the most persistent form of overconfidence. The abstract reports reversals with task type only for the other two forms.
 
 The ledger grades [[forecasting-skill-is-real-and-trainable]] as contested, and a card may not out-grade it. The persistent-skill half is close to solid. The trainable half is not.
 

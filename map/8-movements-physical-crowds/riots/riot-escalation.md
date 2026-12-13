@@ -6,14 +6,24 @@ branch: 8
 grade: contested
 sources: [stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, drury-2000-new-social-identities, stott-2018-normative-dimensions-riot, tiratelli-2021-riot-patterns, bonnasse-gahot-2018-french-riots-contagion, adang-2015-project-x-haren, nassauer-2019-situational-breakdowns]
 related: [policing-legitimacy, elaborated-social-identity-model, social-identity-model-of-crowds, le-bon-group-mind, mcphail-critique, threshold-models, simple-versus-complex-contagion, feedback-loops, moral-outrage, sport-crowds, networked-protest]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   indiscriminate policing: Police action that treats every person in a crowd as an equal threat, whatever each person is doing.
   empowerment loop: A cycle in which one successful collective act, met by a weak response, makes the next act seem possible.
   situational breakdown: The collapse of routine interaction between police and protesters that precedes violence in micro-situational accounts.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true, including bonnasse-gahot-2018-french-riots-contagion, which passed review today. Re-fetched the abstracts of Stott and Reicher 1998, Stott et al. 2018, Tiratelli 2021, Adang and van Ham 2015 and Bonnasse-Gahot et al. 2018 on OpenAlex: the card's statements and numbers (41 interview accounts, 414 riots, 1800 to 1939) match. None is flagged retracted."
+    - "Grade contested stands: the founding studies are single-event case studies from one network, no replication, meta-analysis or preregistered study exists, and the ledger claim indiscriminate-policing-escalates-crowd-conflict is contested."
+    - "Le Bon is framed as superseded history. Counter-evidence (Tiratelli's limits on triggers and identity, Haren arrest profile, Nassauer, looting, no randomised tactics) is stated fairly. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. Market bullet gives no price signal."
+  fixes:
+    - "Best counter-evidence: 'people with a violent profile were over-represented' overstated the Haren abstract, which says a minority of suspects matched that profile; reworded."
+    - "How it fails: the claim that low-profile policing signals weakness has no source; marked as an untested risk."
 ---
 ## Claim
 
@@ -50,7 +60,7 @@ No replication, meta-analysis or preregistered study exists in the library. The 
 ## Best counter-evidence
 
 - [[tiratelli-2021-riot-patterns]] concludes that triggers and identity each explain less than is usually assumed. Norms that license violence and the state's capacity for force also do work. Organised force often ended riots.
-- [[adang-2015-project-x-haren]] found that arrested suspects were not a cross-section of young people. People with a violent profile were over-represented. Who is in the crowd matters.
+- [[adang-2015-project-x-haren]] found that arrested suspects were not a cross-section of young people. A minority matched the personality profile of people who are over-represented in collective violence. Who is in the crowd matters.
 - [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That weakens the idea that police strategy is the main lever.
 - Looting is a hard case: personal gain is a plain motive, untested in the Haringey study.
 - No study randomised police tactics. The founding studies share one network.
@@ -76,7 +86,7 @@ At the 1990 World Cup in Italy, police treated England supporters as one dangero
 ## How it fails or backfires
 
 - Treating every riot as a police error ignores planned violence and excuses offenders.
-- Low-profile policing before a committed violent group can signal weakness.
+- Low-profile policing before a committed violent group may signal weakness. This is a plausible risk, not a tested finding.
 - Case studies are told after the outcome is known. Escalation stories are easy to build in hindsight.
 
 ## Diagnostic questions

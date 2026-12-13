@@ -14,10 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: pessiglione-mimetic-desire
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and abstract re-fetched on OpenAlex by DOI; metadata match; no numbers in the note"
+    - "Forgeot d'Arc 2016 record and abstract opened; same-lab description is correct"
+    - "added the 2017 outside stimulation study found among citing works"
 ---
 ## Thesis
 People want an object more after they see someone else reach for it. The paper names this "mimetic desire" and offers the first laboratory and brain-imaging test of the idea that [[girard-1961-deceit-desire-novel]] stated without data.
@@ -34,7 +41,7 @@ A laboratory experiment with functional brain imaging. Participants watched acti
 
 ## Replication and critique
 - No retraction flag in OpenAlex or Crossref.
-- The same lab found the behavioural effect again in adults with and without autism (Forgeot d'Arc et al. 2016, Molecular Autism, DOI 10.1186/s13229-016-0107-7). That is a same-lab check, not an independent replication. No independent direct replication was found.
+- The same lab found the behavioural effect again in adults with and without autism (Forgeot d'Arc et al. 2016, Molecular Autism, DOI 10.1186/s13229-016-0107-7). That is a same-lab check, not an independent replication. No independent direct replication was found. Added by the skeptic: one outside team used a similar object-rating task with brain stimulation (Ticini, Urgesi and Kotz 2017, Frontiers in Psychology, DOI 10.3389/fpsyg.2017.02101; abstract opened). It takes the rating effect as its starting point, reports an effect for tools only, and its authors call the finding preliminary. It is not a direct replication and has no source note yet.
 - The nearby goal-contagion literature is weak after bias correction: see [[brohmer-2021-goal-contagion-meta]] and the null result in [[corcoran-2020-goal-contagion-null]].
 - The study measures a rating shift in the lab. It does not test rivalry, envy or scapegoating, which are the larger parts of Girard's theory.
 

@@ -6,10 +6,18 @@ branch: 5
 grade: hypothesis
 sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab]
 related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "re-fetched abstracts: Lebreton 2012, Brohmer 2021, Corcoran 2020, Salganik 2006; all numbers trace"
+    - "claim and evidence: 'rests on one lab' corrected to 'no independent direct replication', after an outside study using the task was found"
+    - "real example: the per-world detail is not in the opened abstract; replaced with the abstract's unpredictability finding"
+    - "grade hypothesis kept: the lens as a whole is untested and a proposed test is given; no ledger claim exists to cap it"
 glossary:
   mimetic desire: "Girard's thesis that people want an object because a model wants it or seems to."
   mediator: "The model whose apparent desire points the subject at an object."
@@ -18,7 +26,7 @@ glossary:
   goal contagion: "Inferring another person's goal from their behaviour and then pursuing it oneself."
 ---
 ## Claim
-Girard's lens says people want things because a model wants them, and that close models turn copied wanting into rivalry; only a narrow laboratory core has been tested, and it rests on one lab.
+Girard's lens says people want things because a model wants them, and that close models turn copied wanting into rivalry; only a narrow laboratory core has been tested, and it has no independent direct replication.
 
 ## Mechanism
 This is a lens from literary criticism, not a measured model. Its steps are:
@@ -36,7 +44,7 @@ This is a lens from literary criticism, not a measured model. Its steps are:
 
 ## Evidence
 - [[girard-1961-deceit-desire-novel]]: interpretation of European novels. No data. History and vocabulary only.
-- [[lebreton-2012-mimetic-desires-brain]]: laboratory experiment with brain imaging. Objects shown as the goal of another agent's action were rated more desirable than other objects. Sample and effect size not verified. Replicated only by the same lab.
+- [[lebreton-2012-mimetic-desires-brain]]: laboratory experiment with brain imaging. Objects shown as the goal of another agent's action were rated more desirable than other objects. Sample and effect size not verified. The same lab found it again; no independent direct replication was found. One outside stimulation study built on the same rating task is described in the source note.
 - [[salganik-2006-music-lab]]: web experiment, 14,341 participants. Showing earlier download counts made success more unequal and less predictable. Visible wanting moved choice, with no single model and no rivalry.
 - [[henrich-2001-evolution-of-prestige]] and [[tarde-1890-laws-of-imitation]]: theory. Both say people copy successful or superior models. Neither is a test of Girard; see [[prestige-bias]] and [[tarde-imitation]].
 
@@ -56,7 +64,7 @@ Proposed test: a preregistered, multi-site direct replication of the object-rati
 - Status. An object many people chase signals rank. The desire is for rank; see [[status-seeking]].
 
 ## Real example
-The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, different songs rose to the top in different worlds, and the gap between hits and the rest widened. The authors report that the best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
+The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, success became less predictable and the gap between hits and the rest widened. The authors report that the best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
 
 ## How to use it
 - Use it to generate questions, not to explain. Ask who the model is, then look for evidence.
