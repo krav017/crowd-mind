@@ -26,6 +26,7 @@ review:
     - "report PDF opened (pages 1-60): six adopting and four dissenting commissioners, the six conclusions and the GSE finding match"
     - "fix: derivatives and rating agencies were described with one phrase; reworded to match the report's two separate conclusions; source of the vote stated in Method"
     - "no dollar figures in the note; none added"
+    - "skeptic 2026-12-13, second key on the librarian's dated list in Method: re-downloaded the govinfo PDF; PDF page 4 (title leaf) says the report was submitted by the commission pursuant to Public Law 111-21, January 2011, with no day; PDF page 2 says the printing includes the errata found on the FCIC website as of February 25, 2011; re-fetched the govinfo detail record (Date Issued February 25, 2011; dateIssued 25 Feb. 2011; origDateIssued 2011-02-25). The list states each date at the place given and keeps submission apart from issue. Status verified stands."
 ---
 ## Thesis
 The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.

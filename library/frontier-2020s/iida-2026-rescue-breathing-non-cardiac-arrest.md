@@ -10,14 +10,26 @@ verified: true
 verified_via: https://api.crossref.org/works/10.1016/j.resuscitation.2026.111332
 verified_on: 2026-12-13
 unverified_reason:
-access: paywalled
+access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  checks:
+    - "Crossref re-fetched: title, six authors, Resuscitation 228, article 111332, issue November 2026, no update-to. OpenAlex re-fetched: publication date 25 September 2026, is_retracted false, 0 citations, hybrid OA. Europe PMC search on the DOI: PMID 42790858, licence cc by, no PMC full text."
+    - "Abstract re-read on OpenAlex; every number checked: 154,137 patients; 20,124 (13.1%) and 134,013 (86.9%); adjusted RR 0.98 (0.98-0.99) and 0.99 (0.99-0.99); children, no clear difference in adults or elderly; strongest in children and drowning, modest in asphyxia; exclusions of cardiac, traumatic and not-started cases; 2012-2023 All-Japan Utstein Registry. All match."
+    - "Scope correction checked: the abstract does not mention mass gatherings or crushes. The note cites it as a nearest find only."
+    - "Full text not opened: the publisher PDF and full-text pages returned a Cloudflare bot check (403), not bypassed."
+    - "Critique search: OpenAlex 0 citing works; no retraction or correction. Close wording: shared 6-word runs with the abstract are numbers only."
+  fixes:
+    - "access paywalled to open: Crossref lists a CC BY 4.0 licence for the version of record from 23 September 2026, and Europe PMC gives licence cc by. The Method paragraph said Crossref gave only the publisher's user licence; corrected."
+    - "Key findings: 'The benefit was seen in children' became 'lower risks were seen in children', since the design is observational."
 ---
 ## Thesis
 When the heart stops for a reason other than heart disease, bystander CPR that includes rescue breaths goes with slightly better 30-day outcomes than chest compressions alone. The gap is largest in children and in drowning, and smaller in asphyxia.
@@ -27,13 +39,13 @@ Scope correction. The brief described this work as resuscitation at mass gatheri
 ## Method
 Retrospective cohort from the All-Japan Utstein Registry, 2012 to 2023. Included: out-of-hospital cardiac arrests of non-cardiac cause in which a bystander gave CPR with recorded chest compressions and known rescue-breathing status. Excluded: cardiac causes, traumatic causes, and cases where resuscitation was not started. Adjusted risk ratios came from modified Poisson regression, with prespecified subgroup and sensitivity analyses (abstract, Methods).
 
-Sources opened on 2026-12-13. Record: Crossref (above): Resuscitation volume 228, article 111332, issue dated November 2026, six authors as listed. Abstract: OpenAlex, https://api.openalex.org/works/doi:10.1016/j.resuscitation.2026.111332 (publication date 25 September 2026, is_retracted false). OpenAlex flags it as hybrid open access, but Crossref gives only the publisher's standard user licence; access is set to paywalled until a free copy is opened. The full text was not opened; all findings below are from the abstract.
+Sources opened on 2026-12-13. Record: Crossref (above): Resuscitation volume 228, article 111332, issue dated November 2026, six authors as listed. Abstract: OpenAlex, https://api.openalex.org/works/doi:10.1016/j.resuscitation.2026.111332 (publication date 25 September 2026, is_retracted false). OpenAlex flags it as hybrid open access, and Crossref lists a CC BY 4.0 licence for the version of record (from 23 September 2026), so access is set to open. The full text was not opened: the publisher pages returned a bot check. All findings below are from the abstract.
 
 ## Key findings
 From the abstract, Results:
 - 154,137 patients. 20,124 (13.1%) received CPR with rescue breaths; 134,013 (86.9%) received compression-only CPR.
 - Rescue breaths went with slightly lower 30-day mortality (adjusted risk ratio 0.98, 95% CI 0.98 to 0.99) and slightly lower risk of poor neurological outcome at 30 days (adjusted risk ratio 0.99, 95% CI 0.99 to 0.99).
-- The benefit was seen in children. No clear difference was seen in adults or older people.
+- Lower risks were seen in children. No clear difference was seen in adults or older people.
 - By cause, associations were strongest for drowning and modest for asphyxia.
 - The authors conclude that compression-only CPR stays important, but rescue breaths may still help, especially in children and in drowning or asphyxia.
 
