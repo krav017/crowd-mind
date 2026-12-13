@@ -19,3 +19,6 @@ Every judgment call, dated, newest last.
 | 2026-12-13 | Sources added for the ledger go to `library/frontier-2020s/` when published in 2020 or later, otherwise to `library/bench/`. | One rule for where a note lives. |
 | 2026-12-13 | Parallel agents never edit `ledger/changelog.md`; the orchestrator writes it from their reports. | Avoids lost updates. |
 | 2026-12-13 | `mind/` v1 names mechanisms in plain text without wikilinks. Links are added when cards exist (phase 3 gate rewrite). | A link to a missing card fails the validator. |
+| 2026-12-13 | The map is planned as 136 cards in 42 sub-branches, above the 80 minimum. | Every leaf in section 3 of the brief gets its own card. |
+| 2026-12-13 | Card slugs that would collide with a claim slug get a suffix: `spiral-of-silence-model`, `identity-leadership-model`, `loss-aversion-model`, `social-media-induced-illness`. | Slugs are unique across the repo. |
+| 2026-12-13 | Claims downgraded from solid keep the lower grade. Where the evidence supports a narrower statement under the solid rule, the narrow statement becomes a new claim linked to its parent. | The lower grade stands until new sources are added; a compound seed claim should not hide a solid core. |
