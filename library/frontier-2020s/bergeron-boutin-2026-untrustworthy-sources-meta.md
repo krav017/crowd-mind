@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -26,6 +26,8 @@ review:
   librarian_update:
     - date: 2026-12-13
       change: "Author list completed (30 names, Crossref and OpenAlex agree); independence check against grinberg-2019-fake-news-twitter added under Replication and critique; independence_group kept as meta-2020-election. Status set to reviewed until the skeptic re-checks the new text."
+    - date: 2026-12-13
+      change: "Key findings: added the web-tracking result (N = 1154 Facebook, N = 928 Instagram; no change in outside website visits or untrustworthy-domain visits), read in the PMC full text via NCBI efetch (PMC13418747), Results, with pointer to tables S86-S87 (supplement not opened). Status set to reviewed for skeptic re-sign."
   signoff:
     - verdict: minor
       date: 2026-12-13
@@ -51,6 +53,7 @@ Two parts, from the academic and Meta collaboration on the 2020 election. Part o
 - Supply was concentrated too: 235 Pages, the 0.5% of such Pages with the most views, drew 74% of views of such Pages.
 - Most exposure came from sources the user followed.
 - The treatment cut feed exposure by about 70%. Effects on the preregistered attitude and belief outcomes were null, also in the most exposed fifth of participants.
+- Web browsing did not compensate or shift. Among participants who agreed to web tracking (N = 1154 on Facebook, N = 928 on Instagram), the three-month cut of about 70% in feed exposure left total visits to outside websites and visits to untrustworthy domains unchanged. The authors add that Facebook referrals to such sites are rare to begin with, so the test has little room to move. Location: main text, Results, last paragraph of the experiment section, which points to tables S86 and S87 in supplement section S3.4; the supplement tables themselves were not opened.
 
 ## Replication and critique
 No retraction (OpenAlex). Published July 2026; no replication or critique was found yet. The study measures the concentration statistic directly on a whole platform population, in a preregistered project. Limits. Co-authors include the authors of [[guess-2020-untrustworthy-websites]], so it is a new dataset and a new first author, not a fully separate lab. The data belong to Meta and cannot be re-run by outsiders. The share is much less extreme than the 1% reported in [[grinberg-2019-fake-news-twitter]]: about a fifth of users carry four fifths of exposure, which is a skew, not a tiny fringe. Sources are defined by strikes under Meta's fact-checking programme, a different list from the web and Twitter studies. Experiment participants were more educated and more Democratic than users in general. The null result covers three months and feed exposure only.
