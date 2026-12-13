@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -42,7 +42,7 @@ Measurement of the motion of thousands of densely packed people at the San Ferm√
 - The authors propose a way to anticipate the onset.
 
 ## Replication and critique
-No retraction or correction on the Crossref record. Published in 2025; no independent re-measurement by another group was found in the OpenAlex citing list on 2026-12-13. The check on Love Parade footage is by the same team, so it is a robustness test, not an outside replication. One author is also on [[pastor-2015-faster-is-slower]]. The festival crowd was dense but not a disaster, which is a strength for the argument: the collective motion appears without any emergency or fear. On one point the paper agrees with [[helbing-2007-crowd-disasters]] and [[ma-2013-crowd-quakes]], from different labs with different methods: a very dense crowd moves collectively without anyone intending it. On another it disagrees. The full text says the Duisburg motion was periodic, not turbulent, and treats the turbulence label as a misdescription. Which description is right is open.
+No retraction or correction on the Crossref record. Published in 2025; no independent re-measurement by another group was found in the OpenAlex citing list on 2026-12-13. The check on Love Parade footage is by the same team, so it is a robustness test, not an outside replication. One author is also on [[pastor-2015-faster-is-slower]]. The festival crowd was dense but not a disaster, which is a strength for the argument: the collective motion appears without any emergency or fear. On one point the paper agrees with [[helbing-2007-crowd-disasters]] and [[ma-2013-crowd-quakes]], from different labs with different methods: a very dense crowd moves collectively without anyone intending it. On another it disagrees. The full text says the Duisburg motion was periodic, not turbulent, and treats the turbulence label as a misdescription. Which description is right is open. A 2026 paper from a team that includes Zuriguel, [[echeverria-huarte-2026-counterclockwise]], found that sparse roaming crowds circle counterclockwise because of a bias in each walker, not interaction. It is not a direct rival: it studies low density, and its full text cites this paper as showing no net preferred direction in a very dense crowd. Read together, the two separate a low-density individual bias from a high-density mechanical rotation; they are not independent labs.
 
 ## What it changes in the map
 Third lab and third setting showing that uncontrolled collective motion starts from density alone. Strong support for the physical half of the crush claim.

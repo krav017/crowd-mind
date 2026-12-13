@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -40,7 +40,7 @@ Two forecasting tournaments. Teams of social scientists received historical tren
 
 ## Replication and critique
 - No retraction flag in OpenAlex or Crossref.
-- OpenAlex lists two 2026 reproduction reports on this paper's analysis (Zenodo 10.5281/zenodo.24893774; OSF 10.17605/osf.io/mepbv, an Institute for Replication project with an author response). Both records were opened by the skeptic on OpenAlex and exist as described. Their conclusions are not in the records and are not recorded here.
+- Computational reproduction, 2026: one Institute for Replication report, archived twice (Zenodo 10.5281/zenodo.24893774 and OSF 10.17605/osf.io/mepbv; the two report PDFs have the same checksum). Read by the librarian on 2026-12-13 from https://zenodo.org/api/records/24893774 and https://api.osf.io/v2/nodes/mepbv/files/osfstorage/. The reproducers could not reproduce the results from the public repository after about 20 hours (planned budget 12), citing unclear file structure, two different versions of one data file and scripts that did not run through. They found the paper broadly matched its preregistration. A planned robustness test stopped because 101 of 726 team-domain-phase sets (13.9%) had constant forecasts. The authors' response (dated 6 December 2025) says every analysis reproduces when the README is followed, attributes one error to a package update, and says constant forecasts were deliberate forecasting rules. Outcome disputed; no third-party check found. Note: [[martinovici-2026-forecasting-collaborative-reproduction]].
 - Limit: forecasts were of monthly time series over one year that included the COVID-19 period. The result may not carry to other horizons or question types.
 - It does not contradict [[mellers-2015-superforecasters]]: that work selects the best individuals, this one scores the average expert team.
 

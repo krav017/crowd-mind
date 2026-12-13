@@ -10,11 +10,11 @@ verified: true
 verified_via: https://api.openalex.org/works/doi:10.1002/bdm.1843
 verified_on: 2026-12-13
 unverified_reason:
-access: paywalled
+access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: reviewed
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
@@ -28,18 +28,20 @@ review:
 Discussion after a private first estimate makes estimates better, not worse. The known group problems, herding and free riding, did not cancel the gain.
 
 ## Method
-Experiment. Participants first estimated uncertain quantities alone, for example the share of US deaths due to heart attacks or the height of the tallest building. In some conditions they then interacted with others online. Afterwards everyone gave a second private estimate. The authors compared accuracy, consensus and confidence, and fitted a simple model of how discussion moves estimates. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1002/bdm.1843. Online release was November 2014; the issue is July 2015. Sample size and effect sizes are not in the abstract, so none are given here.
+Experiment. Participants first estimated uncertain quantities alone, for example the share of US deaths due to heart attacks or the height of the tallest building. In some conditions they then interacted with others online. Afterwards everyone gave a second private estimate. The authors compared accuracy, consensus and confidence, and fitted a simple model of how discussion moves estimates. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1002/bdm.1843. Online release was November 2014; the issue is July 2015. Full text read on 2026-12-13 in the author-hosted copy at https://faculty.wharton.upenn.edu/wp-content/uploads/2015/07/2014---the-power-of-social-influence-on-estimation-accuracy.pdf (the 2014 online version). From it: University of Pennsylvania undergraduates; 16 questions chosen from a pilot of 54; three conditions of 92 to 96 people each: independent work paid for individual accuracy (II), online chat in groups of 8 to 10 paid for individual accuracy (GI), and the same chat paid for the accuracy of the group median (GG). Each chat lasted 90 seconds per question.
 
 ## Key findings
 - Social interaction improved accuracy relative to independent estimates.
 - Discussion also raised consensus.
-- No numbers are in the abstract.
+- Level of the gain (full text): the reported tests are on individuals. Accuracy was scored per person as absolute percentage error, and Tables 2 and 3 compare median individual scores. Within people, second estimates beat first estimates on 75% of questions in both chat conditions and on none in the independent condition (one-tailed Wilcoxon tests). Between people, second estimates after chat beat the independent condition.
+- The conclusion section describes the result as aggregate estimates of interacting groups beating aggregates of lone individuals, but no test of the group median against the independent-crowd median is reported in the tables read. The group median appears only as the pay rule in GG and in Table 8, where the round-2 group estimate was less accurate than the best round-1 individual on every question.
+- Paying for group accuracy (GG) versus individual accuracy (GI) made no consistent difference.
 
 ## Replication and critique
-No retraction in OpenAlex or Crossref. No direct replication found. The design matches the pattern in [[becker-2019-wisdom-partisan-crowds]] and [[jayles-2017-social-information]]: independent first answer, then exchange, then a private revision. It comes from a different lab and uses free discussion instead of numeric feedback. It conflicts with the usual reading of [[lorenz-2011-social-influence-wisdom]]. Whether the abstract's accuracy gain refers to individuals, to the group average, or to both was not checked in the full text, which is paywalled.
+No retraction in OpenAlex or Crossref. No direct replication found. The design matches the pattern in [[becker-2019-wisdom-partisan-crowds]] and [[jayles-2017-social-information]]: independent first answer, then exchange, then a private revision. It comes from a different lab and uses free discussion instead of numeric feedback. It conflicts with the usual reading of [[lorenz-2011-social-influence-wisdom]]; the authors note that Lorenz and colleagues used a log-ratio accuracy measure and different tests. Checked in the full text on 2026-12-13: the demonstrated gain is in individual accuracy, not in a tested group aggregate (see Key findings). It therefore shows that discussion makes members better, not that it makes the crowd's median better. Groups of 8 to 10 still did worse than their best member.
 
 ## What it changes in the map
-A third lab finds that exchange after an independent first estimate helps. The independence that matters is the independence of the first answer.
+A third lab finds that exchange after an independent first estimate helps individual estimates. The independence that matters is the independence of the first answer. Do not cite this paper for a gain in the crowd's aggregate; that was not tested in the tables read.
 
 ## Cards that depend on it
 Wisdom of crowds. Group discussion and deliberation. Delphi-style procedures.

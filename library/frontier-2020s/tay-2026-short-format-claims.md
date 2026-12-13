@@ -1,0 +1,44 @@
+---
+id: tay-2026-short-format-claims
+type: source-note
+title: "Addressing the methodological limits of the short-format claims paradigm in psychological research on misinformation"
+authors: ["Tay, Li Qian", "Platow, Michael J.", "Newman, Eryn J.", "Reynolds, Katherine J.", "Spears, Russell"]
+year: 2026
+venue: "Methods in Psychology, 100286"
+doi_or_url: 10.1016/j.metip.2026.100286
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1016/j.metip.2026.100286
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: critique
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Most misinformation research shows people short claims or headlines chosen by researchers and asks whether they are true. That design supports strong conclusions about one stage, judging a short claim, but says little about whether people are protected in real, high-stakes decisions.
+
+## Method
+Conceptual and methodological argument, no new data. The authors set out a multi-stage model of how misinformation is processed and separate two kinds of success: stage-specific efficacy (an intervention improves the outcome measured at one sampled stage) and system efficacy (it improves a real outcome in a setting and time frame where all stages operate together). Abstract read on OpenAlex; Crossref record (https://api.crossref.org/works/10.1016/j.metip.2026.100286) confirms title, authors and venue and has no abstract. OpenAlex types it as an editorial; Crossref as a journal article. Issue date December 2026.
+
+## Key findings
+From the abstract.
+- The headline-rating paradigm rests on assumptions that justify inferences about claim evaluation only.
+- It is weak evidence about behaviour when stakes are high, health decisions being the example given.
+- The stage-specific versus system efficacy distinction marks the limits of common experimental designs.
+- The authors outline methods for studying processing across stages.
+
+## Replication and critique
+- An argument, not a test, so it cannot be replicated as such. No reply found on OpenAlex (2026-12-13).
+- Applies to the evidence base of [[pfander-2025-news-judgements-meta]], which pools headline-rating studies, and to inoculation studies such as [[roozenbeek-2022-inoculation-videos]]. It does not show those results are wrong; it limits how far they generalise.
+- The full text was not opened, so whether the authors re-analyse any specific study is not known.
+
+## What it changes in the map
+Misinformation cards should label findings from headline ratings as claim-judgement effects and not as evidence of changed behaviour, unless a study measured behaviour.
+
+## Cards that depend on it
+Misinformation susceptibility. Inoculation and prebunking. Truth discernment.
