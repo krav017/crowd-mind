@@ -6,9 +6,18 @@ branch: 5
 grade: contested
 sources: [tversky-1974-heuristics-biases, schley-2026-anchoring-meta-analysis, gigerenzer-1996-narrow-norms, kahneman-2011-thinking-fast-slow, klein-2014-many-labs]
 related: [prospect-theory, loss-aversion-model, dual-process-thinking, affect-heuristic, wisdom-of-crowds, forecasting-and-calibration, informational-cascades, framing-effects, social-proof, attention-driven-trading, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: one of three heuristics has a meta-analysis, the founding source is a theory review, and no ledger claim is out-graded"
+    - "re-fetched abstracts of tversky-1974 and schley-2026 on Crossref; 2,601, 1,280 and 0.765 to 0.884 match; Chandrashekar 2021 re-opened, N = 1,032 matches"
+    - "counter-evidence is fair: Gigerenzer's two charges, the null for incidental anchors and the publication-bias finding are all stated; klein-2014 is correctly labelled background"
+    - "fix: added that a preprint meta-analysis (Röseler and Schütz 2022, opened by the skeptic) disputes the incentive moderator"
+    - "request to the ledger: open a claim for anchoring"
 last_checked: 2026-12-13
 glossary:
   heuristic: "A mental shortcut that replaces a hard judgment with an easier one."
@@ -29,7 +38,7 @@ People judge chances and quantities with a few shortcuts that usually work and t
 
 ## Boundary conditions
 - Anchoring is strong when the anchor is a direct comparison on the same dimension as the judgment.
-- It is reduced or null for incidental numbers, numbers from another dimension, random numbers, incentivised judgments, debiasing interventions, and anchors that carry no directional information ([[schley-2026-anchoring-meta-analysis]]).
+- It is reduced or null for incidental numbers, numbers from another dimension, random numbers, incentivised judgments, debiasing interventions, and anchors that carry no directional information ([[schley-2026-anchoring-meta-analysis]]). A 2022 preprint meta-analysis described in that note found that incentives made no difference, so that one moderator is disputed.
 - The label "bias" needs a norm. If the statistical norm does not fit the question as the person understood it, the answer may not be an error.
 - No pooled or replication source in this library covers representativeness or availability. Treat them as unconfirmed here.
 

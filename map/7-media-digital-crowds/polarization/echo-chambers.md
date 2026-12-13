@@ -6,15 +6,24 @@ branch: 7
 grade: contested
 sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles]
 related: [homophily, group-polarization, affective-polarization, engagement-ranking, attention-economy, clustering-and-weak-ties, bounded-confidence-models, misinformation-spread, spiral-of-silence-model, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 glossary:
   echo chamber: a setting where a person meets mostly like-minded voices, built mainly by the person's own choices
   filter bubble: a narrowed information stream said to be produced by personalization algorithms without the user's knowledge
   cross-cutting exposure: contact with content from the opposing political side
   digital trace data: logged records of online behaviour, as opposed to answers people give in surveys
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true and status verified after this batch. Re-fetched the abstracts of Nyhan 2023, Guess 2021 and Terren 2021: 23,377 users, a one-third cut, eight outcomes, 65% and 50% overlap, 55 studies all match."
+    - "Grade contested equals the ledger claim echo-chambers-enclose-most-users. Sunstein and Pariser are framed as history that argues and predicts without measuring."
+    - "No retraction flags on OpenAlex. The limits of the Meta experiment and of browsing studies are stated fairly. Three rival explanations, ten sections, usable diagnostic questions. No trading instruction."
+  fixes:
+    - "Evidence: the Terren sentence said no self-report study found echo chambers; the abstract says only that studies with no evidence all used self-reports. Reworded, and noted that Guess 2021 is trace data with mixed diets."
 ---
 ## Claim
 A small, highly partisan minority does sort itself into like-minded information clusters online, but the popular claim that most users are sealed in by algorithms, and polarized by it, is not supported.
@@ -40,7 +49,7 @@ What the evidence supports: steps 1 and 2 for an active minority. Step 3 is weak
 - Support inside platforms. An analysis of more than 100 million pieces of content on controversial topics found like-minded clusters dominating interactions on Facebook and Twitter ([[cinelli-2021-echo-chamber-effect]]).
 - Feeds lean one way. A description of all active adult US Facebook users in 2020 found that like-minded sources supplied the majority of what users saw ([[nyhan-2023-like-minded-sources]]).
 - Whole diets are mixed. Tracked browsing of Americans showed mostly moderate diets. Democrats' and Republicans' diets overlapped by nearly 65% in 2015 and roughly 50% in 2016. A small partisan group drove much of the traffic to slanted sites ([[guess-2021-online-media-diets]]). Browsing histories of 50,000 US news readers showed most reading was direct visits to mainstream outlets ([[flaxman-2016-filter-bubbles]]).
-- Reviews. A narrative review cites UK estimates that 6 to 8% of the public sit in partisan online news echo chambers, and finds search and social media slightly widen news diets ([[ross-arguedas-2022-echo-chambers-review]]). A systematic review of 55 studies found the method predicts the answer: clear echo chambers appeared only in digital trace studies, none in self-report studies ([[terren-2021-echo-chambers-systematic-review]]).
+- Reviews. A narrative review cites UK estimates that 6 to 8% of the public sit in partisan online news echo chambers, and finds search and social media slightly widen news diets ([[ross-arguedas-2022-echo-chambers-review]]). A systematic review of 55 studies found the method predicts the answer: every study with clear evidence of echo chambers used digital trace data, and every study with no evidence used self-reports ([[terren-2021-echo-chambers-systematic-review]]). The browsing study above is trace data and still found mixed diets, so the rule is not absolute.
 
 ## Best counter-evidence
 - Against the popular claim: a preregistered field experiment with 23,377 Facebook users cut like-minded content by about one third around the 2020 US election. Cross-cutting exposure rose. Eight outcomes, including affective polarization and ideological extremity, did not move ([[nyhan-2023-like-minded-sources]]).

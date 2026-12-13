@@ -6,9 +6,19 @@ branch: 5
 grade: contested
 sources: [finucane-2000-affect-heuristic, efendic-2022-affect-heuristic-replication, sjoberg-2006-meaning-of-affect, slovic-1987-perception-of-risk, gigerenzer-2004-dread-risk]
 related: [heuristics-and-biases, dual-process-thinking, prospect-theory, loss-aversion-model, collective-fear, collective-euphoria, emotional-contagion-appraisal, panic-myth, framing-effects, moral-outrage, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: the rating pattern is replicated by an independent team, but the claim includes a mechanism that the designs do not test, one cell failed, and no meta-analysis or ledger claim exists"
+    - "re-fetched abstracts of finucane-2000 (OpenAlex) and efendic-2022 (Crossref); r = -.74 with its interval, three technologies, the failed low-benefit cell and the mood result match; gigerenzer-2004 details match its verified note"
+    - "counter-evidence is fair: Sjoberg's severity account is stated as a rival and the replication authors' cautious wording is reported"
+    - "fix: the Slovic sentence claimed a result that the opened abstract does not state; relabelled as background"
+    - "fix: 'raising perceived risk moves more than lowering it' is not in the Efendic abstract; replaced with what it says"
+    - "request to the ledger: open a claim for the affect heuristic"
 last_checked: 2026-12-13
 glossary:
   affect: "A quick good-or-bad feeling attached to a thing; in this literature often no more than an evaluation."
@@ -35,7 +45,7 @@ People judge both the risk and the benefit of a thing partly from one overall go
 ## Evidence
 - [[finucane-2000-affect-heuristic]]: two experiments. Under time pressure the inverse relation between judged risk and judged benefit grew stronger. Information that changed how favourable an item felt, with nuclear power as the named example, changed both judgments.
 - [[efendic-2022-affect-heuristic-replication]]: two well-powered studies by an independent team, three technologies, open materials. A strong negative relation between risk and benefit judgments appeared again. The original effect is cited there as r = -.74, interval -0.92 to -0.30. One cell failed, as noted above.
-- [[slovic-1987-perception-of-risk]]: review of the survey tradition showing that public fear follows how people characterise a hazard, not expert death counts.
+- [[slovic-1987-perception-of-risk]]: review of the survey tradition in which people rate hazards on a set of qualities. The abstract states aims and gives no results, so it is background, not support.
 
 Two independent teams and one replication would meet the count for solid on the narrow rating pattern. The card is graded contested because its claim includes a mechanism, the replication is partial, the cause is disputed, no meta-analysis was found, and no ledger claim exists. When unsure, the lower grade stands.
 
@@ -58,7 +68,7 @@ After the attacks of 11 September 2001, air travel in the United States fell. Gi
 - Markets: an asset or sector with a warm story may be judged both high in return and low in risk. In finance the two usually rise together, so that pairing is a warning sign of a shared impression. It says nothing about direction or timing. See [[collective-euphoria]] and [[collective-fear]].
 
 ## How it fails or backfires
-- Raising perceived risk moves judgments more than lowering it. A scare is easier to start than to undo.
+- Risk judgments respond more to information than benefit judgments do. Whether a scare is easier to start than to undo is not tested in these sources.
 - Benefit messages alone may not reduce fear of a dreaded hazard.
 - Treating the public as emotion-driven and irrational is the reading Sjoberg warns against; it leads to messages that talk down and are rejected.
 

@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -28,7 +28,7 @@ A trade book by an activist and organizer, not a study. It argues from examples 
 ## Key findings
 - The description dates the shift to 2009, when Google began customizing search results for each user.
 - Filters predict what a person will click and serve more of it.
-- Predicted result: people get news that is pleasant, familiar and confirming.
+- Predicted result: each person is fed agreeable news that matches what they already believe.
 - Predicted cost: fewer chance encounters with new ideas and with the other side.
 - These are claims and forecasts. The book reports no measured effect size.
 

@@ -356,7 +356,7 @@ Every term, one line each, linked to its card.
 - **list experiment**: A survey design in which respondents report only how many listed items they agree with, hiding their answer on the sensitive item. [[preference-falsification]]
 - **long-range tie**: a tie between nodes that would otherwise be many steps apart [[small-world-networks]]
 - **loop gain**: how much extra change one unit of change produces on the next round [[feedback-loops]]
-- **Loss aversion**: On average a loss moves choices more than an equal gain, by a factor that pooled studies put between about 1.3 and 2, and that shrinks for small stakes and for knowledgeable people. [[loss-aversion-model]]
+- **Loss aversion**: On average a loss moves choices more than an equal gain, by a factor that pooled studies put between about 1.3 and 2, and that shrinks for small stakes and for knowledgeable people; whether the asymmetry survives balanced task designs is disputed. [[loss-aversion-model]]
 - **loss aversion coefficient**: The ratio of the weight of a loss to the weight of an equal gain; 1 means no asymmetry. [[loss-aversion-model]]
 - **lottery-type asset**: An asset with a low price, high volatility and a small chance of a very large gain. [[trading-apps]]
 - **mania**: The stage of a boom, in narrative crisis histories, when prices detach from what assets can earn. [[collective-euphoria]]

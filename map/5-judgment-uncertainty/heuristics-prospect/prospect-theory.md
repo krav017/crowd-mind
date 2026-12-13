@@ -6,9 +6,21 @@ branch: 5
 grade: solid
 sources: [kahneman-1979-prospect-theory, ruggeri-2020-prospect-theory-replication, wulff-2018-description-experience-meta, hertwig-2004-decisions-from-experience, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, card-2011-family-violence-football]
 related: [loss-aversion-model, heuristics-and-biases, affect-heuristic, dual-process-thinking, framing-effects, noise-traders, retail-herding, forced-selling, collective-fear, sport-crowds, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade solid confirmed for the described choice patterns only: kahneman-1979 plus the independent replication ruggeri-2020 (n = 4,098, 19 countries); no ledger claim is out-graded"
+    - "re-fetched abstracts of ruggeri-2020 (PubMed PMID 32424259) and card-2011 (OpenAlex); 94%, 12 of 13, four points and 10% match; wulff, hertwig, brown and walasek numbers match their abstracts"
+    - "counter-evidence is fair: the description-experience gap, the hypothetical items and the Manchester non-replication of the football result are stated"
+    - "fix: the solid grade is now said not to cover the loss-weighting step, because the loss-aversion-model card was downgraded to contested in this review"
+    - "fix: 'the mechanism behind' lottery and insurance demand softened to what the 1979 abstract says, one suggested reason"
+    - "fix: two unsourced comparative sentences softened (framing on behaviour; loss framing and experts)"
+    - "fix: added the 2025 preprint that did not replicate the reflection effect, already recorded in the Kahneman note"
+    - "caution: card-2011-family-violence-football is verified: true but its note is still status: draft"
 last_checked: 2026-12-13
 glossary:
   reference point: "The level, often the status quo or an expectation, from which outcomes are counted as gains or losses."
@@ -32,7 +44,7 @@ When risks are described with stated odds, people choose by gains and losses fro
 - The evidence is for described prospects: written outcomes and probabilities, mostly hypothetical stakes.
 - In decisions from experience the rare-event pattern reverses. People who sample outcomes themselves act as if rare events are less likely than they are, mostly because small samples often never contain the rare event ([[hertwig-2004-decisions-from-experience]], [[wulff-2018-description-experience-meta]]).
 - The theory does not say where the reference point comes from. That must be measured case by case.
-- The size of the gain-loss asymmetry is not fixed. Pooled estimates run from 1.31 to 1.955.
+- The size of the gain-loss asymmetry is not fixed. Pooled estimates run from 1.31 to 1.955, and one re-analysis puts balanced designs near 1.07. See [[loss-aversion-model]].
 
 ## Evidence
 - [[kahneman-1979-prospect-theory]]: the original theory, backed by hypothetical choice problems. No sample sizes in the record.
@@ -41,12 +53,13 @@ When risks are described with stated odds, people choose by gains and losses fro
 - [[brown-2024-loss-aversion-meta-analysis]]: 607 estimates from 150 articles, mean loss aversion coefficient 1.955, interval 1.820 to 2.102.
 - [[walasek-2024-loss-aversion-meta]]: pooled coefficient 1.31, interval 1.10 to 1.53, from refitted choice data.
 
-The grade is solid for the choice patterns under description: an original study, an independent multinational replication, and meta-analyses. The related ledger claim [[loss-aversion]] is also graded solid, for direction only.
+The grade is solid for the choice patterns under description: an original study, an independent multinational replication, and meta-analyses. The solid grade does not cover step 3 of the mechanism. The ledger claim [[loss-aversion]] is graded solid for direction only, and the card [[loss-aversion-model]] is graded contested.
 
 ## Best counter-evidence
 - The description-experience gap. Many real crowds learn risks by living through outcomes, not by reading odds. For them the theory's overweighting of rare events is the wrong prediction until the rare event occurs.
 - The replication used the same described, hypothetical items as the original. It confirms the answers, not their meaning in the field.
 - Critics accept that the choices replicate and dispute that they show losses weighing more than gains. See [[loss-aversion-model]].
+- A 2025 preprint described in the Kahneman note replicated most effects with territorial stakes but not the reflection effect. It is not peer reviewed.
 
 ## Rival explanations
 - Expected utility with ordinary risk aversion explains caution in gains. It does not explain risk seeking in losses.
@@ -59,14 +72,14 @@ Card and Dahl matched police reports to professional American football results (
 
 ## How to use it
 - First find the audience's reference point: the price they paid, the price they expected, what they had last year.
-- Marketing and sales: the same true fact can be stated as a gain obtained or a loss avoided. Framing must not change the facts. Framing effects on behaviour are smaller than on stated attitudes; see [[framing-effects]].
-- Small described chances draw attention beyond their size. This is the mechanism behind demand for both lottery-type bets and insurance.
+- Marketing and sales: the same true fact can be stated as a gain obtained or a loss avoided. Framing must not change the facts. Do not assume that a framing effect on stated attitudes carries over to behaviour; see [[framing-effects]].
+- Small described chances draw attention beyond their size. The 1979 authors suggest this as one reason for demand for both lottery-type bets and insurance.
 - Markets: holders below their purchase price sit in the loss zone, where the theory predicts more risk taking. This is a tendency in a population, not a forecast for any asset.
 
 ## How it fails or backfires
 - Guessing the reference point wrong reverses the prediction.
 - Applying described-risk results to experienced risk predicts fear where there is complacency.
-- Loss framing has less effect on expert audiences.
+- Loss framing may have less effect on knowledgeable audiences; see [[loss-aversion-model]].
 
 ## Diagnostic questions
 1. What is this crowd's reference point, and is it shared?

@@ -164,11 +164,11 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **heuristics-prospect**
 
-- [[affect-heuristic]] · Affect heuristic · `contested` · draft
-- [[dual-process-thinking]] · Dual-process thinking · `contested` · draft
-- [[heuristics-and-biases]] · Heuristics and biases · `contested` · draft
-- [[loss-aversion-model]] · Loss aversion · `solid` · draft
-- [[prospect-theory]] · Prospect theory · `solid` · draft
+- [[affect-heuristic]] · Affect heuristic · `contested` · verified
+- [[dual-process-thinking]] · Dual-process thinking · `contested` · verified
+- [[heuristics-and-biases]] · Heuristics and biases · `contested` · verified
+- [[loss-aversion-model]] · Loss aversion · `contested` · verified
+- [[prospect-theory]] · Prospect theory · `solid` · verified
 
 **vigilance-wisdom**
 
@@ -239,8 +239,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **polarization**
 
-- [[affective-polarization]] · Affective polarization · `contested` · draft
-- [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · draft
+- [[affective-polarization]] · Affective polarization · `contested` · verified
+- [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · verified
 
 **propaganda-agenda-framing**
 
@@ -390,7 +390,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[troll-farms-shift-opinion]] · Foreign troll farms and bot networks measurably shifted voters' opinions · `contested`
 - [[trust-migration-from-institutions-to-in-groups]] · Trust is migrating from institutions to in-groups and peers · `hypothesis`
 - [[tulip-mania-as-economic-catastrophe]] · Tulip mania ruined the Dutch economy · `dead`
-- [[unstructured-like-minded-talk-polarizes]] · Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules · `solid`
+- [[unstructured-like-minded-talk-polarizes]] · Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules · `contested`
 - [[untrustworthy-source-volume-is-concentrated]] · In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter · `solid`
 - [[us-elite-outparty-posts-draw-more-engagement]] · Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises · `contested`
 - [[war-of-the-worlds-mass-panic]] · The 1938 War of the Worlds broadcast caused nationwide mass panic · `dead`

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: westwood-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 ## Thesis
@@ -32,7 +32,7 @@ Five survey experiments with 12,341 participants in total. Each one moves affect
 - Effect sizes for single outcomes: not verified on an opened page.
 
 ## Replication and critique
-No retraction on the OpenAlex record. A megastudy by a different team, with 32,059 participants, reports a matching pattern: the treatments that best reduced animosity were not the ones that best reduced support for undemocratic practices (Voelkel and colleagues 2024, abstract opened at https://api.openalex.org/works?search=megastudy+partisan+animosity+antidemocratic+attitudes; DOI 10.1126/science.adh4764; no source note). Limits: the manipulations are brief and survey-based. Feeling built over years may act differently from feeling moved for minutes. A null on "many" outcomes is not a null on all, and behavior outside surveys was not measured. Shares an author with [[holliday-2025-depolarization-hard]].
+No retraction on the OpenAlex record. A megastudy by a different team, with 32,059 participants, reports a matching pattern: the treatments that best reduced animosity were not the ones that best reduced support for undemocratic practices (Voelkel and colleagues 2024, abstract opened at https://api.openalex.org/works?search=megastudy+partisan+animosity+antidemocratic+attitudes; DOI 10.1126/science.adh4764; no source note). Added by the skeptic: survey evidence points the other way. Kingzette and colleagues (2021, Public Opinion Quarterly 85(2), 663-677, DOI 10.1093/poq/nfab029, abstract opened at https://api.openalex.org/works/doi:10.1093/poq/nfab029; no source note) used nationally representative surveys from 2012 and 2019. Affectively polarized partisans opposed constitutional protections when their own party held the presidency and backed them when it did not. That design is correlational; this one is experimental. Limits: the manipulations are brief and survey-based. Feeling built over years may act differently from feeling moved for minutes. A null on "many" outcomes is not a null on all, and behavior outside surveys was not measured. Shares an author with [[holliday-2025-depolarization-hard]].
 
 ## What it changes in the map
 It cuts the causal arrow from hostility to democratic damage. A card may say affective polarization rose, as in [[iyengar-2012-affect-not-ideology]]. It may not assume that lowering it restores norms or accountability.

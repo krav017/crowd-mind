@@ -28,7 +28,7 @@ One paper with no source note bridges the two sides: Strandberg, Himmelroos and 
 Working reading: unstructured talk among the like-minded tends to polarize. Rules, facilitation and mixed membership can cancel or reverse it.
 New search, 2026-12-13. Two notes were added. [[hobolt-2023-partisan-echo-chambers]] is a preregistered experiment with 724 partisans in England: same-party discussion polarized policy views and feelings relative to mixed discussion. [[strandberg-2017-like-minded-deliberation-norms]] now has a note: free talk polarized like-minded groups and deliberative norms prevented it. The Isenberg pooled effect could still not be opened. The parent stays contested: as stated it has no condition, and the Finnish work shows that like-minded groups under deliberative rules do not move to the extreme.
 
-Narrow version graded solid: [[unstructured-like-minded-talk-polarizes]]
+Narrow version, graded solid by the skeptic and lowered to contested at second-key review: [[unstructured-like-minded-talk-polarizes]]
 
 ## What would change the grade
 

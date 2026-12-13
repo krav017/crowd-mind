@@ -6,9 +6,17 @@ branch: 5
 grade: contested
 sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation]
 related: [heuristics-and-biases, affect-heuristic, prospect-theory, elaboration-likelihood-model, epistemic-vigilance, misinformation-spread, attention-economy, emotional-contagion-appraisal, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed: a theoretical defence, a theoretical attack and one failed multi-lab test of a derived prediction; no replication or meta-analysis supports the theory as a whole; no ledger claim is out-graded"
+    - "re-fetched abstracts of evans-2013 and bouwmeester-2017 on Crossref and melnikoff-2018 on PubMed; 21 replications, -0.37, 8.6, 65.9%, 10.37 and 15.31 match"
+    - "fix: the flat sentence that time pressure had no causal effect now carries the authors' own wording, and the Rand 2016 meta-analysis (opened by the skeptic) is stated as the counter-weight"
+    - "request to the ledger: open a claim for dual-process theory"
 last_checked: 2026-12-13
 glossary:
   Type 1 process: "A process that runs on its own and needs little working memory."
@@ -43,7 +51,7 @@ No replication or meta-analysis in the library supports the theory as a whole. N
 
 ## Best counter-evidence
 - [[melnikoff-2018-mythical-number-two]] argues that the usual features (intentional, controllable, conscious, efficient) are separate dimensions that do not travel together. A process can be unintentional yet controllable. Sorting processes into two bins has never been tested directly. The authors call the typology a "convenient and seductive myth". This hits the popular trait-bundle form hard and the slim Evans and Stanovich form less.
-- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: 21 preregistered replications of a study that had reported more cooperation under time pressure. The planned intent-to-treat difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data. Time pressure had no causal effect on cooperation.
+- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: 21 preregistered replications of a study that had reported more cooperation under time pressure. The planned intent-to-treat difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data. The authors read the results as consistent with no causal effect of time pressure on cooperation. A 2016 meta-analysis by the original author, described in that note, had reported more pure cooperation when intuition was promoted; it predates the report and is not independent of the original study.
 - The same report shows a design problem: 65.9% of participants under time pressure missed the limit. Results among compliers alone reflect who complies.
 
 ## Rival explanations
