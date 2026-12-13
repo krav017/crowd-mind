@@ -2,10 +2,24 @@
 id: review
 type: note
 title: "The post-2020 crowd: shown, suspected, unknown"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  notes:
+    - "First skeptic review and Phase 5 red-team in one, from scratch. Checked 142 bin items (32 Shown, 59 Suspected, 51 Unknown after the moves below) in 12 sections, the 24 hypothesis-table rows against each file's Hypothesis and Proposed test sections, and all 266 wikilinks. Every item traced to its theme file, the tiktok-tics-2021 case or a ledger claim, and to the source notes it cites; no item carries a claim absent from those files."
+    - "Abstracts re-fetched on 2026-12-13: OpenAlex for 64 works (every source of every Shown item that has an OpenAlex abstract, plus the main numbers in Suspected items), arXiv for velez-2026, Europe PMC for loomba-2021 (PMID 33547453 record) and moore-2023 (PMID 37055575). All numbers in the file match an abstract or the note's recorded full-text reading. None of the 70 OpenAlex records is flagged retracted. The arXiv query for costello-2026-llm-bunking-conspiracies returned HTTP 429; its note was used."
+    - "Critique search, OpenAlex citing works (first 200 each) with comment, reply, critique, reanalysis, replication, retraction or correction in the title: pfander-2025, holbling-2025, becker-2019, eady-2023, cologna-2025, cipriani-2024, hosseinmardi-2021, gu-2025, chan-2017, goldstein-2024. No failed replication or retraction found; the chan-2017 citing list holds further correction meta-analyses and failed backfire replications, which fit the item."
+    - "Grade labels: 0 mismatches (validator and a script over every card and claim link). Close wording: no 7-word run shared with any of the fetched abstracts. No trading advice; no manipulation recipe."
+    - "Bin rule, fixed in place. The Shown definition allowed one study or one collaboration while Suspected named one evidence group; rewritten so Shown needs two independent teams or a meta-analysis of many independent studies, and one large study or collaboration is Suspected. Moved down: the Meta feed null (section 2; one collaboration, independence_group meta-2020-election) and its pointer in section 12; trust in scientists (section 8; one survey; Shown is now None); forum activity before the GameStop surge (section 4; lucchini-2022 and mancini-2022 share independence_group reddit-gamestop-shared-authors and one forum in one episode). Kept: corrections work (two meta-analyses by unrelated teams, Chan and colleagues 2017, Walter and Tukachinsky 2019; caveat added that both are pre-2020 lab tasks); single meta-analyses (pfander-2025, bailey-2022, agostini-2021) kept as pooled independent studies, with each now labelled as one synthesis (bailey-2022 also as private advice, agostini-2021 as mostly intentions)."
+    - "Factual fix: section 4 said the peer-reviewed skill study had no source note; dim-2025-social-media-analysts-skill exists and is verified. Linked."
+    - "Absence claims narrowed or given a search list: section 1 (announcement study 'in the library'; adherence item reworded so 'it' is not ambiguous; searched line added for three items); section 4 (no random assignment 'in the library'); section 6 (searched line added; troll exposure beyond Twitter narrowed, since mueller-2019 holds a Facebook reach estimate); section 7 (no bond measured in the ten records the case read, not in any record); section 3 (no exposure comparison 'in the library', as the pandemic theme file says); section 10 (human-AI hybrid crowds narrowed, schoenegger-2024 holds one mixed-crowd result); sections 11 and 12 (searched clauses now cover items taken from Suspected and Open hypotheses)."
+    - "Limits restored from the theme files: YouTube panels (review of 23 studies, 14 implicating the recommender; post-2019 window); retail groups (no group shares; ardia-2025 sensitivity); dense-crowd motion without emergency (one team, one festival); news discernment (surveys, fact-checked items); debunking (lab tasks, belief minutes later); prebunking (technique recognition, provisional meta-analysis, older decay evidence). Wording: section 5 heading now 'false or propaganda claims' because goldstein-2024 measures agreement with propaganda theses; Loomba effect given among people who would definitely accept a vaccine, relative to factual information; the fame item now reports the StockTwits cohort result (cookson-2024); What changed item 2 limited to one collaboration on Meta."
+    - "Hypothesis table: forum-fame, stockpiling and tic-wave rows set to verified, header updated; the forum-fame one-liner rewritten to the re-scoped claim (surge cohort, other forums, no-surge controls); stockpiling one-liner names storable goods; two 'in review' mentions in sections 3 and 4 removed. Eight required topics present, each with three bins."
+    - "Defects found: 33, all mechanical and fixed here. Bin 5 (definition and four moves), factual 1, absence or search list 10, missing limits or synthesis labels 8, wording 5, stale status or table 4 groups. None needed the theorist."
 ---
 ## What changed after 2020, and how to read this file
 
@@ -88,7 +102,7 @@ Coverage is thin. No theme file has a section on short-form video, and no Shown 
 
 **Suspected**
 
-- **Tic-like behaviour spread through short-video content.** The wave is shown (section 1); its cause is not. One study analysed the most-viewed TikTok tic videos, not patients ([[olvera-2021-tiktok-tics]]). Almost 60% of 294 registry patients reported seeing tic content; no study compares exposure with unaffected teenagers ([[martino-2022-functional-tic-registry]]). In 30 followed patients, change in daily social media time did not predict outcome ([[hartung-2025-msmi-tic-followup]]). Ledger: [[mass-social-media-induced-illness]] (contested). Card: [[social-media-induced-illness]] (contested).
+- **Tic-like behaviour spread through short-video content.** The wave is shown (section 1); its cause is not. One study analysed the most-viewed TikTok tic videos, not patients ([[olvera-2021-tiktok-tics]]). Almost 60% of 294 registry patients reported seeing tic content; no study in the library compares exposure with unaffected teenagers ([[martino-2022-functional-tic-registry]]). In 30 followed patients, change in daily social media time did not predict outcome ([[hartung-2025-msmi-tic-followup]]). Ledger: [[mass-social-media-induced-illness]] (contested). Card: [[social-media-induced-illness]] (contested).
 
 **Unknown**
 
@@ -236,7 +250,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 - **Seeing peers' averaged answers after a private first estimate lowers the error of the crowd mean.** By 35% on average in all 24 networks of one preregistered experiment ([[becker-2019-wisdom-partisan-crowds]]); an unrelated lab agrees ([[jayles-2017-social-information]]). Ledger: [[exchange-after-first-estimates-helps]] (contested), because its sentence also covers discussion.
 - **Accuracy differences between forecasters persist, moderately.** First-half and second-half accuracy correlated at 0.29 to 0.66 ([[himmelstein-2021-forecasting-forecaster-accuracy]]); an outside replication agrees ([[katsagounos-2021-superforecasting-reality-check]]). Ledger: [[forecasting-accuracy-differences-persist]] (solid).
-- **People discount advice.** They moved 32% to 48% of the way toward it across 129 datasets ([[bailey-2022-weight-of-advice-meta]]).
+- **People discount advice.** One meta-analysis of 129 datasets: people moved 32% to 48% of the way toward advice ([[bailey-2022-weight-of-advice-meta]]). The setting is private advice, not a crowd.
 
 **Suspected**: seeing others before the first answer hurts the aggregate ([[frey-2021-sequential-wisdom]], [[da-2020-harnessing-wisdom-crowds]]; ledger [[crowd-wisdom-needs-independence]] (contested)); exchange improves means and worsens votes ([[becker-2021-crowd-classification]]); expert teams did not beat simple benchmarks on societal trends ([[grossmann-2023-societal-change-forecasts]]); same-party talk polarizes, mixed or structured talk does not ([[hobolt-2023-partisan-echo-chambers]], [[fishkin-2021-america-one-room]]; ledger [[unstructured-like-minded-talk-polarizes]] (contested)); short training helps, disputed on reanalysis ([[hauenstein-2024-teams-training]]; ledger [[forecasting-skill-is-real-and-trainable]] (contested)).
 
@@ -248,7 +262,7 @@ Coverage is thin. The theme files hold one level and one trend, both about scien
 
 - **The 2020 Black Lives Matter demonstrations were mostly free of demonstrator violence.** Over 7,750 events, more than 93% with none ([[kishi-2020-acled-summer-demonstrations]]); a separate dataset agrees ([[pressman-2022-protests-under-trump]]). The label is per event and ignores scale.
 - **More communication technology went with more protest** in three natural experiments by separate teams, in Russia, Africa and China ([[enikolopov-2020-social-media-protest]], [[manacorda-2020-liberation-technology]], [[qin-2024-social-media-china]]). Ledger: [[social-media-lowers-protest-coordination-costs]] (contested).
-- **Identity, injustice, efficacy and morality each predict collective action.** 1,235 effects from 403 samples ([[agostini-2021-collective-action-meta]]). Ledger: [[identification-predicts-collective-action-participation]] (solid).
+- **Identity, injustice, efficacy and morality each predict collective action.** One meta-analysis, 1,235 effects from 403 samples; outcomes are mostly intentions and self-reports ([[agostini-2021-collective-action-meta]]). Ledger: [[identification-predicts-collective-action-participation]] (solid).
 - **No single factor marks the person who radicalizes** ([[wolfowicz-2021-radicalization-risk-factors]], [[da-silva-2023-significance-quest-meta]]). Mostly attitudes, not acts.
 - **Tipping thresholds vary with the setting.** Take-off clusters near a quarter of adopters but ranges from 10% to 43% ([[everall-2025-pareto-tipping]]); a partisan label blocked tipping ([[ehret-2022-group-identities-tipping]]). Ledger: [[committed-minorities-flip-conventions]] (contested).
 
