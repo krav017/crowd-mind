@@ -1,17 +1,17 @@
 # Progress
 
-**Phase: 1, library (in progress).** Phase 0 gate passed and pushed on 2026-12-13.
+**Phase: 2, ledger (in progress).** Phase 0 and phase 1 gates passed and pushed on 2026-12-13.
 
 ## Next action
 
-Phase 1: finish the skeptic check on the last four source batches (A, F, G2, N2), then close the phase 1 gate. Phase 2 runs in parallel: 66 claims in 14 groups (librarian sources, skeptic grades, librarian countersigns); the orchestrator writes `ledger/changelog.md` from the reported grade changes. Any claim file with `status: draft` still needs its countersign.
+Phase 2: 66 claims in 14 groups (librarian sources, skeptic grades, librarian countersigns). When the agents finish: write `ledger/changelog.md` from the reported grade changes, rebuild indexes, validate, close the gate. Any claim file with `status: draft` still needs its countersign. Then phase 3: 80 model cards.
 
 ## Gates
 
 | phase | gate | status |
 |---|---|---|
 | 0 scaffold | validator clean on complete skeleton | passed 2026-12-13, pushed |
-| 1 library | every seed source verified or marked unverifiable with reason; `mind/` v1 drafted | open |
+| 1 library | every seed source verified or marked unverifiable with reason; `mind/` v1 drafted | passed 2026-12-13: 85 of 85 seed notes confirmed and skeptic-signed |
 | 2 ledger | every seed claim graded with reasons; grade changes logged | open |
 | 3 map | 80 verified cards, 8+ per branch, every leaf covered, glossary complete | open |
 | 4 cases | 40 verified cases, every mechanism linked | open |
@@ -52,3 +52,4 @@ None. (A first push was rejected for missing GitHub access; fixed by the owner t
 
 - 2026-12-13: Phase 0. Tree, READMEs, `CLAUDE.md`, five agents, five commands, templates, three tools. Validator clean.
 - 2026-12-13: Phase 1. 85 seed source notes written, 56 skeptic-signed; `mind/` v1 (9 files, 12 playbooks) drafted; Le Bon and Mackay open texts added. Phase 2 started.
+- 2026-12-13: Phase 1 gate passed. All 85 seed source notes confirmed against a fetched record and signed by the skeptic. Known limit: the Canetti, Hoffer, Bernays and Reicher-Stott 2011 notes confirm the book record but summarise content without an opened full text; each note says so.

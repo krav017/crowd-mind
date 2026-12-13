@@ -14,3 +14,8 @@ Every judgment call, dated, newest last.
 | 2026-12-13 | Sources are verified through Crossref, OpenAlex, PubMed, arXiv, Open Library and publisher pages. `doi.org` returns 403 to scripts in this environment. | The API record is the same registry record. |
 | 2026-12-13 | Shared tool helpers live in `tools/validate.py`; other tools import from it. | The brief lists exactly three tools. |
 | 2026-12-13 | Claims are written by the skeptic and verified by the librarian. | Two-key rule: the skeptic cannot sign its own work. |
+| 2026-12-13 | The ledger holds 66 claims: the 40 seed claims plus 26 added from the literature (for example backfire effect, weak ties, echo chambers, limits to arbitrage, crowd crush causes). | The definition of done needs 60 graded claims; the seeds give 40. |
+| 2026-12-13 | "Behavioural priming, ego depletion, power posing" is split into three claims. | Each has its own replication record. |
+| 2026-12-13 | Sources added for the ledger go to `library/frontier-2020s/` when published in 2020 or later, otherwise to `library/bench/`. | One rule for where a note lives. |
+| 2026-12-13 | Parallel agents never edit `ledger/changelog.md`; the orchestrator writes it from their reports. | Avoids lost updates. |
+| 2026-12-13 | `mind/` v1 names mechanisms in plain text without wikilinks. Links are added when cards exist (phase 3 gate rewrite). | A link to a missing card fails the validator. |
