@@ -1,0 +1,83 @@
+---
+id: prebunking
+type: model-card
+title: Prebunking
+branch: 7
+grade: contested
+sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, simchon-2026-inoculation-sdt-meta, modirrousta-galian-2023-gamified-inoculation, capewell-2024-decay-without-posttest, maertens-2025-booster-shots]
+related: [inoculation-theory, debunking, misinformation-spread, conspiracy-belief, epistemic-vigilance, propaganda, source-credibility, ai-persuasion]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  prebunking: warning people about a false claim or a manipulation technique before they meet it
+  technique-based prebunk: a prebunk that teaches a manipulation move, such as scapegoating, instead of rebutting one claim
+  testing effect: the memory gain from being quizzed on a lesson, which here acts as a hidden reminder
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true and status verified. Re-fetched the abstracts of Roozenbeek 2022, Capewell 2024, Lu 2023 and Maertens 2025: 6,464 and 22,632, 503 and 673 with d = 0.416 and 0.010, 42 studies with 42,530 and d = 0.20, 11,759 and one month all match."
+    - "Grade contested stands and equals the ledger claim prebunking-durability. Most modern evidence is one research group; the outside meta-analysis has a published critique. McGuire 1961 is framed as history and not read at source."
+    - "No retraction flags on OpenAlex. Decay and response-bias critiques are stated fairly, with the reply and its conflict of interest. Five rival explanations, ten sections, usable diagnostic questions. The marketing line requires true examples and a named source."
+---
+## Claim
+Warning people about a manipulation technique before they meet it improves their ability to spot it right away, but the gain fades within days to weeks unless it is refreshed.
+
+## Mechanism
+1. Warn. Tell the audience that someone will try to mislead them.
+2. Show a weak dose. Present a mild example of the technique or claim.
+3. Rebut. Explain why the example misleads.
+4. Rehearse. A quiz or practice round right after the lesson fixes it in memory.
+5. Encounter. Later, the person meets the real thing and recognises the move.
+6. Forget. Memory of the lesson fades. Without a reminder, so does the protection.
+
+Prebunking is the applied, misinformation-era form of [[inoculation-theory]].
+
+## Boundary conditions
+- It needs lead time. It cannot be used after the false claim has landed. Then see [[debunking]].
+- Technique lessons protect against the techniques taught. Transfer to judging real true and false headlines is less clear.
+- Passive viewing at scale lacks the rehearsal step that the lasting effects depend on.
+- Games appear to fade faster than text and video.
+
+## Evidence
+- Origin. The idea comes from laboratory work in 1961 on which prior defence best protects a belief ([[mcguire-1961-belief-defense-immunity]]). Its design and results were not read at source. Cite it as history.
+- Classic pool. A meta-analysis of 54 cases found inoculation beat both supportive messages and no treatment. Resistance decayed after two weeks. Threat and involvement did not help, against the theory ([[banas-2010-inoculation-meta]]). Outcomes were attitudes, not news discernment.
+- Modern scale. Seven preregistered studies tested short technique videos: six randomised studies with 6,464 participants and a YouTube field study with 22,632. Viewers recognised the techniques better and made better sharing choices ([[roozenbeek-2022-inoculation-videos]]). The abstract reports immediate effects only.
+- Outside pool. A meta-analysis of 42 studies and 42,530 participants reports credibility discernment of d = 0.20 ([[lu-2023-inoculation-meta]]). A published critique says at least 11 studies should have been excluded from one analysis, so the numbers are provisional.
+- Boosters. Five preregistered experiments with 11,759 participants found text and video can stay effective for one month and that memory boosters strengthen fading effects ([[maertens-2025-booster-shots]]).
+- Grade. The immediate effect has two independent meta-analyses behind it. Durability does not. The ledger grades [[prebunking-durability]] as contested, and most modern evidence comes from one research group. The card is contested.
+
+## Best counter-evidence
+- Decay. Two preregistered studies with 503 and 673 participants compared people tested right after the lesson with people tested only at 48 hours. With the immediate test, the gain held: d = 0.416. Without it, the gain was absent: d = 0.010 ([[capewell-2024-decay-without-posttest]]).
+- Blanket doubt. A reanalysis of five studies with signal detection methods found two inoculation games did not improve discrimination. Players called more of everything false ([[modirrousta-galian-2023-gamified-inoculation]]).
+- The reply. A reanalysis of 33 experiments and 37,025 participants found better discrimination and no rise in response bias ([[simchon-2026-inoculation-sdt-meta]]). Two of its authors built the interventions. No neutral party has settled the dispute.
+
+## Rival explanations
+- Demand effects. Participants who just watched a lesson on manipulation guess what the researchers want and rate items to match.
+- Response bias, not skill. The lesson raises general suspicion. Ratings of false items fall, and so do ratings of true items.
+- Testing, not teaching. The practice quiz produces the lasting effect. The video or game alone does little.
+- Selection, not influence. People who choose to play a media literacy game or watch to the end are already more careful. This applies to opt-in field use, not to the randomised studies.
+- Independent people responding to the same signal. In the field, a news event that exposes a manipulation raises vigilance in treated and untreated people alike.
+
+## Real example
+Researchers ran five short prebunking videos as advertisements on YouTube. Each explained one technique, such as scapegoating or false dichotomies. The field study reached 22,632 participants, and viewers were better at recognising the technique afterwards ([[roozenbeek-2022-inoculation-videos]]). How long that lasted was not reported.
+
+## How to use it
+- Analysis: before a predictable wave of false claims, such as an election or a product launch, ask whether the audience was warned and whether the warning was refreshed. Forecast short protection without boosters.
+- Marketing and sales: tell customers in advance what misleading claims they are likely to hear and why those claims mislead. Use true examples and name yourself as the source. Repeat near the moment of exposure.
+- Trading: retail crowds meet the same promotion techniques again and again. A warned crowd may discount them for a short time. This describes a mechanism, not a signal to act on.
+
+## How it fails or backfires
+- A single exposure can fade within two days.
+- It can teach general cynicism, which also discounts true reports.
+- A partisan sponsor turns the warning into one more message to distrust. See [[source-credibility]].
+
+## Diagnostic questions
+1. Did the warning arrive before the false claim, and by how many days?
+2. Was there a practice step, or only passive viewing?
+3. Was the lesson repeated?
+4. Did the audience get better at telling true from false, or only more doubtful of everything?
+5. Is the outcome technique recognition, belief, or sharing?
+6. Who sponsored the prebunk, and does the audience trust that source?

@@ -1,0 +1,81 @@
+---
+id: preference-falsification
+type: model-card
+title: Preference falsification
+branch: 2
+grade: contested
+sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity]
+related: [pluralistic-ignorance, spiral-of-silence-model, threshold-models, informational-cascades, critical-mass, normative-conformity, reputational-herding, networked-protest, political-opportunity]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands and matches the ledger claim preference-falsification-and-sudden-cascades."
+    - "Abstracts of Jiang and Yang 2016 and Blair 2020 re-fetched on OpenAlex; claims and numbers match. No edits."
+glossary:
+  preference falsification: Stating a public preference that differs from the private one because honest expression is costly.
+  private preference: What a person would choose in a secret ballot.
+  public preference: What a person says or shows in front of others.
+  list experiment: A survey design in which respondents report only how many listed items they agree with, hiding their answer on the sensitive item.
+---
+## Claim
+Where open dissent is costly, people state public preferences that differ from their private ones, which can make an arrangement look stable until a few defections trigger a fast public reversal; how large the hidden gap usually is remains disputed.
+
+## Mechanism
+1. Each person has a private preference and chooses a public one.
+2. Honest expression carries a social cost, such as sanction or lost reputation.
+3. Each person has a threshold: the share of others who must dissent openly before they will too.
+4. With high costs, almost nobody dissents. Public opinion looks solid. Nobody, dissidents included, can see the private distribution.
+5. A shock lowers the cost or raises private discontent. A few low-threshold people defect.
+6. Each defection raises the visible share and pulls in the next threshold group. Public opinion flips quickly.
+7. After the flip, the event looks inevitable in hindsight, although nobody foresaw it.
+
+The threshold logic comes from [[granovetter-1978-threshold]]. See [[threshold-models]].
+
+## Boundary conditions
+- It needs a real cost for expression and a way to monitor who says what.
+- Concealment was higher under regimes with no electoral competition for the executive. [[shen-2021-self-censorship]]
+- Falsification was strongest after a visible sanction and among people with access to alternative information. [[jiang-2016-lying-or-believing]]
+
+## Evidence
+- Theory: a threshold model of public expression with a reading of the 1989 East European revolutions. It presents no new quantitative data. Article and book count as one source. [[kuran-1991-now-out-of-never]] [[kuran-1995-private-truths]]
+- Direct measurement: a national Chinese survey was in the field in 2006 when a political purge hit Shanghai. Among Shanghai respondents, expressed support rose sharply after the purge. An indirect measure of actual support fell by a similar amount. One event, one city. [[jiang-2016-lying-or-believing]]
+- A documented cascade: 42 Monday demonstrations in Leipzig between 1989 and 1991. Turnout dynamics fit a process in which protest size carries information. This supports the sudden shift but with a different mechanism. [[lohmann-1994-informational-cascades]]
+
+Grade: contested, matching the ledger claim [[preference-falsification-and-sudden-cascades]]. The supporting side has no replication or meta-analysis. No source measured hidden preferences first and then watched a cascade arrive.
+
+## Best counter-evidence
+- A meta-analysis of about 30 years of list experiments finds that sensitivity bias is typically under 10 percentage points and near zero in some domains. [[blair-2020-sensitivity-bias]]
+- List experiments in Russia in early 2015 put support for Putin at about 80%, within 10 percentage points of direct polls. [[frye-2017-putin-popularity]]
+- A cross-national index built from skipped questions finds that citizens of many authoritarian states do not avoid regime questions more than citizens of democracies. [[shen-2021-self-censorship]]
+- Limits of this side: list designs can deflate estimates, and a nonresponse index cannot see a false "yes". The base rate may understate the gap under acute threat.
+
+## Rival explanations
+- Information, not unmasking. In the Leipzig account, protests reveal facts about the regime and people update their beliefs. Preferences change. They were not fixed and hidden. See [[informational-cascades]].
+- Independent people responding to the same signal. An external shock, such as a patron state withdrawing its backing, lowers the cost for everyone at once. Each person acts on the shock, not on the sight of others.
+- Sincere support. Measured approval is mostly real, and the regime falls for other reasons: elite splits, fiscal crisis or loss of coercive capacity.
+- Selection, not influence. Early protesters are a self-selected set with low costs or strong grievances. Rising turnout may reflect new kinds of people becoming able to attend, not earlier marchers persuading them.
+
+## Real example
+East Germany, 1989. Hidden dislike of the regime made it look secure. Mass Monday demonstrations in Leipzig then grew, and the regime lost its viability. Leaders, participants and outside observers were surprised. Kuran reads this as hidden dislike becoming visible once fear dropped. Lohmann reads the same marches as signals that spread information about the regime. The turnout record cannot separate the two readings.
+
+## How to use it
+- Forecasting: discount public statements where dissent is costly. Start from the base rate of hidden opinion, usually single-digit percentage points, and raise it only on specific evidence such as a recent visible sanction.
+- Marketing and research: customers and employees understate complaints when the asker has power over them. Use anonymous or indirect questions. Compare what people say with what they do.
+- Trading: professionals may voice the consensus view while privately doubting it, because being wrong alone is costly. This can add to the chance of abrupt repricing. It does not say when. See [[reputational-herding]].
+- Ethics: never use this to expose individual dissenters.
+
+## How it fails or backfires
+- Over-reading: assuming a silent majority agrees with you. Most measured gaps are small.
+- Unfalsifiable use: every surprise is explained by hidden preferences, and every non-event by thresholds not yet reached.
+
+## Diagnostic questions
+1. What does honest expression cost here, and who can observe it?
+2. Do indirect or anonymous measures diverge from direct ones, and by how many percentage points?
+3. Did a recent visible sanction raise the cost of speaking?
+4. After a shift, are people changing beliefs because of new information, or voicing old ones?
+5. Is there a connected chain of low-threshold people, or a gap that would stop a cascade?

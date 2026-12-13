@@ -1,0 +1,84 @@
+---
+id: noise-traders
+type: model-card
+title: Noise traders
+branch: 6
+grade: contested
+sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox]
+related: [limits-to-arbitrage, sentiment-measures, retail-herding, attention-driven-trading, institutional-herding, market-reflexivity, feedback-loops, wisdom-of-crowds, meme-stocks, heuristics-and-biases]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  noise: Small events and beliefs that people trade on as if they were information about value.
+  noise trader: A trader whose demand comes from noise, not from information about value.
+  noise-trader risk: The risk that mistaken traders become more mistaken before prices return to value.
+  fundamental value: The worth of an asset given its expected future cash flows and risk.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "abstracts re-fetched at OpenAlex for lee-1991, barber-2009, barber-2024, kelley-2013, boehmer-2021, tetlock-2007 and black-1986; 4.4 points, -14.8%, 6.6% and 10 basis points are in the abstracts"
+    - "grade contested stands: founding sources are an essay and a model; no replication or meta-analysis; ledger claims are contested"
+    - "fix: added the weekly opposite-sign result of barber-2009, which the card had left out"
+    - "fix: added the Elton, Gruber and Busse 1998 critique of the closed-end fund proxy, via the lee-1991 note"
+---
+## Claim
+Traders who act on beliefs that are not information move prices, and because nobody can predict how their beliefs will shift, they create a risk that keeps informed traders from fully correcting the error.
+
+## Mechanism
+1. Some traders buy and sell on noise: tips, mood, stories, recent price moves. They believe it is information.
+2. Their errors are correlated. If errors were independent they would cancel (see [[wisdom-of-crowds]]). Shared mood makes them add up.
+3. The combined demand pushes the price away from fundamental value.
+4. An informed trader sees the gap and bets against it.
+5. The bet is risky. The noise traders may become more wrong next month. The informed trader has a short horizon and limited appetite for risk.
+6. So the informed trader bets small. The gap stays open (see [[limits-to-arbitrage]]).
+7. In the model, noise traders can even earn more than informed traders. They are paid for bearing the risk they create themselves.
+
+## Boundary conditions
+- Needs correlated errors. Uncorrelated noise supplies liquidity and little else.
+- Needs short horizons or limited capital on the informed side.
+- Holds best in assets held mostly by individuals: small stocks, closed-end funds, attention-grabbing names.
+- Fails as a label for a class of people. Pooled retail order flow predicts returns in the right direction at short horizons.
+
+## Evidence
+- [[black-1986-noise]]: an essay with no data and no formal model. It argues that noise makes trading possible and makes prices somewhat wrong. Black's summary of the testing problem: "We are forced to act largely in the dark."
+- [[delong-1990-noise-trader-risk]]: the formal model. One risky asset, noise traders with random wrong beliefs, informed traders with short horizons. Prices can sit far from value even when fundamentals are certain. Model outcomes, not measurements.
+- [[lee-1991-closed-end-fund-puzzle]]: the first data test. Three predictions hold: fund discounts move together, new funds start when discounts are small, and discounts narrow when small stocks do well. The paper shares an author with the model, so it is not an independent test.
+- [[tetlock-2007-media-sentiment]]: pessimistic news goes with a price drop that reverses and with heavy trading.
+- [[barber-2009-retail-trades-move-markets]]: stocks heavily bought by individuals trailed stocks heavily sold by 4.4 percentage points over the next year.
+- [[barber-2024-resolving-paradox]]: among stocks with heavy retail trading, a long-short strategy on retail order imbalance earned -14.8% a year. Same lab as the 2009 paper.
+
+Grade: contested. The founding sources are an essay and a model. The data tests are primary studies, several from connected teams. The library holds no replication or meta-analysis of the model. The ledger claims [[limits-to-arbitrage-let-mispricing-persist]] and [[investor-sentiment-predicts-returns]] are both graded contested.
+
+## Best counter-evidence
+- [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news. That is information, not noise.
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades.
+- [[barber-2024-resolving-paradox]] cuts both ways. In stocks without heavy retail trading the same strategy earned 6.6% a year. Retail flow is noise in some stocks and signal in others.
+- [[barber-2009-retail-trades-move-markets]] cuts both ways too. Over one week the sign flips: stocks heavily bought earn strong returns the next week.
+- A direct challenge to the closed-end fund test exists (Chen, Kan and Miller 1993). Its argument could not be read, so it is not summarised. A second critique, recorded in [[lee-1991-closed-end-fund-puzzle]], found no evidence that changes in the discount are an important factor in stock returns.
+
+## Rival explanations
+- Independent people responding to the same signal. Shared news or a shared price move lines up orders with no common mood and no imitation.
+- Selection, not influence. Individuals choose to hold small stocks and closed-end funds. The two then move together because of who owns them and what those owners face, such as taxes or cash needs. No error is needed.
+- Unmeasured risk. Tests of mispricing assume a model of fair value. If the model omits a risk, a fair price looks like noise.
+
+## Real example
+Closed-end funds in the United States, as studied in [[lee-1991-closed-end-fund-puzzle]]. A fund's holdings are public, so its asset value is known. The shares still trade at a discount that rises and falls. Discounts on unrelated funds moved together. They narrowed when small stocks did well. Individuals held both. The authors read the discount as the mood of those holders.
+
+## How to use it
+- Trading analysis: ask who holds the asset and whether their errors are likely to be correlated. Expect larger and longer gaps where individuals dominate and attention is high.
+- Marketing and sales: demand that rests on mood can reverse without any change in the product. Build on real proof, which survives a mood shift.
+
+## How it fails or backfires
+- Calling every trader you disagree with a noise trader. The label explains any price after the fact.
+- Assuming retail equals noise. The pooled evidence says otherwise.
+- Betting against noise with a short horizon. The model's own result is that noise can deepen first.
+
+## Diagnostic questions
+- Who holds this asset, and do they share one source of mood or attention?
+- Did the price move reverse, or was it followed by confirming news?
+- Is the order flow aggressive market orders or passive limit orders?
+- Is retail trading concentrated in this name or spread thinly?
+- What model of value makes this price "wrong", and what risk might it omit?

@@ -1,0 +1,76 @@
+---
+id: wisdom-of-crowds
+type: model-card
+title: "Wisdom of crowds and its conditions"
+branch: 5
+grade: contested
+sources: [galton-1907-vox-populi, surowiecki-2004-wisdom-of-crowds, simoiu-2019-wisdom-at-scale, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, farrell-2011-social-influence-letter, almaatouq-2022-initial-estimates, becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates]
+related: [informational-cascades, reputational-herding, informational-conformity, forecasting-and-calibration, epistemic-vigilance, group-polarization, groupthink, network-degree-and-hubs, cumulative-advantage, sentiment-measures, positioning-and-crowding, analyst-herding]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  wisdom of crowds: "The finding that a pooled estimate from many people is often closer to the truth than a typical single estimate."
+  aggregate: "The single number built from many answers, such as the median or the mean."
+  shared bias: "An error that most members make in the same direction, which averaging cannot remove."
+  centralised network: "A network in which a few well-connected people have most of the influence."
+---
+## Claim
+The pooled estimate of many people beats the typical individual on factual questions when errors differ in direction, and whether social influence then helps or harms depends on who influences whom and in what order.
+
+## Mechanism
+1. Each person's estimate is the truth plus a personal error.
+2. If errors point in different directions, they cancel when estimates are pooled. The median or mean lands near the truth.
+3. Errors that all members share do not cancel. The aggregate inherits them.
+4. Social influence changes the errors. It can pull people toward a better value, or copy one person's error into many answers.
+5. Evenly spread influence after an independent first guess tends to help. Influence from a few central voices, or from a visible running tally, tends to make errors correlated.
+6. Agreement then rises. Confidence rises with it, whether or not accuracy does.
+
+## Boundary conditions
+- Holds for questions with a factual or numeric answer. Opinion questions may behave differently; see [[group-polarization]].
+- The crowd is reliable over many questions, not on any single one.
+- The benchmark is the average member. Beating the best member or an expert is a stronger claim and is not shown here.
+- Fails when members share a bias, when early answers are public on hard questions, or when a few people dominate.
+- The commonly quoted list of conditions from [[surowiecki-2004-wisdom-of-crowds]] is not verified in the library. Treat that book as the history of the slogan, not as evidence.
+
+## Evidence
+- [[galton-1907-vox-populi]]: 787 separate entries in an ox-weighing contest. The median was 1,207 lb against a true 1,198 lb, 0.8% too high. One contest, so an illustration.
+- [[simoiu-2019-wisdom-at-scale]]: 1,000 questions in 50 domains, nearly 2,000 people, over 500,000 responses. The crowd beat the average individual overall. The advantage varied widely by question. Herding appeared in some social-influence conditions. Effect sizes not verified.
+- [[becker-2017-network-dynamics-wisdom]]: online network experiment. Group estimates improved after exchange in decentralised networks. Error tended to grow in centralised ones.
+- [[jayles-2017-social-information]]: laboratory experiments in France and Japan. Social information improved collective accuracy, partly by correcting a shared tendency to underestimate.
+- [[navajas-2018-debates]]: live audience, N = 5,180. The average of four discussed group answers beat the average of thousands of first individual answers.
+
+The grade is contested. No replication, meta-analysis or large preregistered study of the effect is in the library. The ledger grades [[crowd-wisdom-needs-independence]] as contested, and a card may not out-grade it.
+
+## Best counter-evidence
+- [[lorenz-2011-social-influence-wisdom]]: 144 participants, five rounds. Seeing others' estimates cut diversity and raised confidence. Collective error did not improve. No direct replication was found. [[farrell-2011-social-influence-letter]] replied that the same data show less diversity, not less accuracy.
+- [[frey-2021-sequential-wisdom]]: when people chose in sequence with earlier choices visible, majorities were wrong more often, even though each individual vote grew more accurate. On hard tasks a wrong majority stayed wrong.
+- The experiments disagree on the conditions, so the rule in step 5 is a reading of mixed results, not a tested law. [[almaatouq-2022-initial-estimates]], a reanalysis of four datasets with 2,885 participants, finds that network shape alone does not predict whether influence helps. The spread of first guesses matters too.
+
+## Rival explanations
+- Independent people responding to the same signal. When answers cluster, members may each have seen the same public fact. Clustering then reflects shared evidence, not copying. If the shared fact is wrong, the whole crowd is wrong with no influence at all.
+- Selection, not influence. Contest entrants choose to enter. Galton's crowd paid a fee and included butchers and farmers. The accuracy may come from who showed up, not from pooling ordinary judgments.
+- Statistical artefact. For some error measures an average cannot do worse than the average member. Part of the "wisdom" is arithmetic, not insight.
+
+## Real example
+The Plymouth ox contest of 1907. About 800 people paid sixpence to guess the dressed weight of an ox. Galton analysed 787 legible cards and took the middle guess. It missed by 9 lb. He noted the conditions himself: guesses were made separately, a fee discouraged jokes, and a prize rewarded effort. Source: [[galton-1907-vox-populi]].
+
+## How to use it
+- Forecasting teams: collect a private first estimate from each person before any discussion. Then let small groups argue, keep the groups apart, and average across groups. See [[forecasting-and-calibration]].
+- Trading: a consensus figure carries information only to the degree its inputs were formed apart. When forecasters watch each other, agreement measures copying; see [[analyst-herding]] and [[positioning-and-crowding]]. This describes the mechanism. It is not a signal to act on.
+- Marketing and sales research: survey customers one by one before a focus group. Report the spread, not only the average.
+
+## How it fails or backfires
+- A public running tally on a hard question can lock in an early error; see [[informational-cascades]].
+- Convergence looks like evidence. Observers trust a tight cluster more, although [[lorenz-2011-social-influence-wisdom]] found confidence rose without accuracy.
+- A dominant voice turns a crowd of many into a sample of one.
+- Averaging a shared bias gives a precise wrong number.
+
+## Diagnostic questions
+1. Did people give estimates before seeing anyone else's?
+2. Is there a factual answer, or is this a matter of opinion?
+3. Who had the most influence, and was it spread evenly or held by a few?
+4. Were answers given in sequence with earlier answers visible?
+5. Could most members share the same bias or the same single source?
+6. Is the crowd being judged on one question or on many?

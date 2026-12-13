@@ -27,6 +27,8 @@ So horizon and concentration decide the sign. Poor returns appear for the most c
 
 Solid needs a replication, a meta-analysis or a large preregistered study. None was found. This describes a mechanism. It is not a trading rule.
 
+New search, 2026-12-13. Four notes were added and passed review. [[hvidkjaer-2008-small-trades]] and [[han-2013-speculative-retail-trading]] are independent US teams that find low later returns for stocks retail traders favour. [[leung-2014-systematic-trading-omxh]] finds the same long-horizon sign in Finland with trader type observed, and the opposite sign in the first 1 to 3 months. [[jones-2025-retail-trading-china]] finds the sign depends on account size. All four are primary studies. The Finnish paper cites the 2008 study, but its full text could not be opened, so it is not counted as a replication. Nothing new tests the attention-spike version. No narrow version reaches solid, and the grade stays contested.
+
 ## What would change the grade
 
 Up to solid:

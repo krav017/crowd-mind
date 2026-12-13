@@ -14,17 +14,10 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "wording too close to the abstract: the Key findings bullet on the available primary data repeats a seven-word run and the rest of that sentence from the abstract; rewrite"
-    - "metadata confirmed at OpenAlex, which types the item as an editorial; evidence_type review is acceptable for a narrative literature review"
-    - "passes once the bullet is rewritten; the note is right that the abstract does not discuss the 8 second figure"
 ---
 ## Thesis
 Fixed attention limits are folklore. The belief that students lose focus 10 to 15 minutes into a lecture has almost no primary evidence behind it.

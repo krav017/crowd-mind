@@ -1,0 +1,87 @@
+---
+id: identity-fusion
+type: model-card
+title: Identity fusion
+branch: 3
+grade: contested
+sources: [swann-2009-identity-fusion, varmann-2023-fusion-meta, klein-2024-fusion-outgroup-trust]
+related: [social-identity-theory, self-categorization-theory, ingroup-and-outgroup, collective-narcissism, shared-fate, significance-quest, collective-effervescence, fandoms, engaged-followership, hoffer-true-believer, need-to-belong]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  identity fusion: A felt oneness with a group in which the personal self and the group self stay active together.
+  social identification: Seeing oneself as a member of a group and valuing that membership.
+  extreme pro-group orientation: Stated readiness for costly acts for a group, such as sacrifice, fighting or radical collective action.
+  secure base: A bond that makes a person feel safe enough to explore and to trust outsiders.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands. One founding paper, one meta-analysis that is partly in-house, one independent study on a different outcome. No ledger claim exists yet; the skeptic owes one."
+    - "Abstracts of Swann 2009 and Varmann 2023 re-fetched on OpenAlex. 90 studies, 55 reports, 106 effects, N = 36,880 and the ordering of outcomes match."
+    - "OpenAlex search for preregistered or registered replications of the 2009 experiments found none."
+    - "Fix: three unsourced statements in How to use and How it fails were softened and marked as untested."
+    - "For the theorist: Klein 2025 (DOI 10.1038/s44271-025-00303-9) makes the trust link depend on how the outgroup is seen. Cite it once it has a note."
+---
+## Claim
+Some people feel at one with a group so fully that personal self and group self act together, and these people report more readiness for costly action on the group's behalf, though whether fusion predicts this better than ordinary identification, and whether it predicts real behaviour, is not settled.
+
+## Mechanism
+1. A person comes to feel that "I" and "the group" overlap.
+2. Classic social identity theory expects the group self to push the personal self aside in group settings. See [[social-identity-theory]] and [[self-categorization-theory]]. The fusion account says both stay switched on in fused people. [[swann-2009-identity-fusion]]
+3. Personal agency is therefore spent on group goals.
+4. Activating either the personal or the social identity raises stated willingness to act for the group. [[swann-2009-identity-fusion]]
+5. Under threat to the group, this energy is expected to turn to defence. With no threat, the bond may work as a secure base and go with trust in outsiders. [[klein-2024-fusion-outgroup-trust]]
+
+Step 5 reconciles two findings. The sources do not show that threat was manipulated to test it.
+
+## Boundary conditions
+- Outcomes are mostly questionnaire answers about what a person would do, not action.
+- The link is strongest for extreme collective action, then for willingness to sacrifice, fight or die, and weakest for outgroup hostility. [[varmann-2023-fusion-meta]]
+- Results depend on the measure. The verbal fusion scale explains the most variance. [[varmann-2023-fusion-meta]]
+- The link varies widely between studies.
+- Fusion is not hostility.
+
+## Evidence
+- Founding paper: five preliminary studies and three experiments. Fused participants endorsed fighting or dying for the group more than non-fused participants. No sample or effect sizes in the abstract. [[swann-2009-identity-fusion]]
+- Meta-analysis: 90 studies from 55 reports, 106 effects, total N of 36,880. A strong positive link between fusion and extreme pro-group orientations, with very high heterogeneity. The link is significantly stronger than the one for social identification. The abstract gives no pooled coefficient. [[varmann-2023-fusion-meta]]
+- Independent lab: five correlational studies with groups such as country and football team. Fusion went with general trust, trust in outgroup members and social exploration, more than identification measures did. [[klein-2024-fusion-outgroup-trust]]
+
+Grade: contested. Two of the six meta-analysis authors belong to the founding line, so it is not fully independent. The one independent study tests a different outcome. No preregistered replication of the 2009 experiments is in the library. No ledger claim exists yet.
+
+## Best counter-evidence
+- The advantage of fusion over identification shows up mainly in published studies, not unpublished ones. The meta-analysts raise this publication-bias warning themselves. [[varmann-2023-fusion-meta]]
+- Stated willingness to die for a group costs nothing on a questionnaire.
+- Fusion also goes with trust in outsiders. Fusion as a road to violence is at best conditional. [[klein-2024-fusion-outgroup-trust]]
+- Cause could run from commitment to felt oneness.
+
+## Rival explanations
+- Strong identification under a new name. Fusion may be the top end of ordinary identification. The publication gap keeps this open.
+- Shared method. Oneness and sacrifice scales are both self-reports of devotion. Part of the link may be one question asked twice.
+- Selection, not influence. People already ready for costly action join demanding groups and then report oneness.
+- Independent people responding to the same signal. A real threat can raise felt closeness and stated readiness to defend in each member separately.
+- Personal ties. Readiness to sacrifice may be for specific friends, not for the group.
+
+## Real example
+The library holds no verified field case of fused people carrying out a sacrifice, so the example is a documented study, not an event. An independent team measured fusion with real groups, including a person's country and football team, across five studies. More fused people reported more trust in outsiders and more social exploration, not less. [[klein-2024-fusion-outgroup-trust]]
+
+## How to use it
+- Movements and communities: a small core that feels personally responsible for the group may do a large share of the costly work. This is an inference from the theory, with no source here. Do not assume the whole membership is fused.
+- Marketing and fandoms: fused fans may defend, recruit and forgive more than other fans. Untested here. See [[fandoms]]. They also take changes to the group personally. Building fusion to extract sacrifice from followers is out of scope.
+- Trading: holders who treat an asset as part of who they are may be slow to sell on bad news. This is an untested extension with no source here. See [[meme-stocks]] and [[crypto-cycles]].
+- Risk assessment: a high fusion score is a weak, noisy marker for stated readiness. It is not a prediction about any individual.
+
+## How it fails or backfires
+- Profiling. Labelling individuals as dangerous from a questionnaire score would produce many false alarms.
+- Betrayal. People who feel one with a group may react strongly when its leaders are seen to break faith. No source here tests this.
+- Threat framing. If step 5 is right, telling a fused group it is under attack turns a trusting bond into a defensive one.
+
+## Diagnostic questions
+1. Do members describe the group's wins and insults as their own, in the first person?
+2. Is there costly behaviour on record, or only stated willingness?
+3. Is the group under a perceived threat right now?
+4. Does the devotion attach to the group as a whole or to particular people in it?
+5. Were these people highly committed before they joined?
+6. Would a plain identification measure predict the same thing?

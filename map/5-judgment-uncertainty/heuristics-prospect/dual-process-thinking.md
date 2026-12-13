@@ -1,0 +1,73 @@
+---
+id: dual-process-thinking
+type: model-card
+title: "Dual-process thinking"
+branch: 5
+grade: contested
+sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation]
+related: [heuristics-and-biases, affect-heuristic, prospect-theory, elaboration-likelihood-model, epistemic-vigilance, misinformation-spread, attention-economy, emotional-contagion-appraisal, what-died-and-why]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  Type 1 process: "A process that runs on its own and needs little working memory."
+  Type 2 process: "A process that loads working memory and supports hypothetical thinking."
+  default-interventionist model: "The view that a fast default answer comes first and slower reasoning sometimes replaces it."
+  intent-to-treat analysis: "An analysis that keeps every participant in the group they were assigned to, whether or not they complied."
+---
+## Claim
+Judgment can be described as a fast default answer that slower, working-memory-heavy reasoning sometimes overrides; this is a useful description, not an established mechanism, and a flagship behavioural prediction drawn from it failed a preregistered multi-lab test.
+
+## Mechanism
+1. A cue triggers a Type 1 process. It runs without effort and delivers a default answer.
+2. The person may or may not engage Type 2 reasoning. Type 2 needs working memory and can simulate "what if" cases.
+3. If Type 2 engages and finds a conflict, it can replace the default. Often it accepts the default without checking.
+4. Load, hurry and distraction are assumed to reduce Type 2 intervention.
+5. Applied to crowds, the claim is that scrolling, noise and haste leave more people on the default answer at the same time.
+
+Only steps 1 to 3 belong to the defended academic form in [[evans-2013-dual-process-theories]]. Steps 4 and 5 are common extensions and are the weakest part.
+
+## Boundary conditions
+- The defensible form defines the two types by two features only: working memory load and hypothetical thinking.
+- It does not say that fast means emotional, biased, unconscious or wrong, or that slow means rational.
+- "System 1" and "System 2" in [[kahneman-2011-thinking-fast-slow]] are a narrative device. They are not places in the brain.
+- The model does not specify what triggers the switch to Type 2. Without that, it predicts little in advance.
+
+## Evidence
+- [[evans-2013-dual-process-theories]]: a theoretical review that sorts criticisms into five lines and answers each. It claims support from cognitive science for the two-type distinction. No new data; no numbers in the record.
+- [[kahneman-2011-thinking-fast-slow]]: the popular statement. A book, not opened in full; its priming chapter rests on studies the author later conceded were underpowered.
+- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: the only strong-design source here, and it is counter-evidence. See below.
+
+No replication or meta-analysis in the library supports the theory as a whole. No ledger claim exists for it. The grade is contested: a serious theoretical defence, a serious theoretical attack, and one failed prediction under strict test.
+
+## Best counter-evidence
+- [[melnikoff-2018-mythical-number-two]] argues that the usual features (intentional, controllable, conscious, efficient) are separate dimensions that do not travel together. A process can be unintentional yet controllable. Sorting processes into two bins has never been tested directly. The authors call the typology a "convenient and seductive myth". This hits the popular trait-bundle form hard and the slim Evans and Stanovich form less.
+- [[bouwmeester-2017-rrr-time-pressure-cooperation]]: 21 preregistered replications of a study that had reported more cooperation under time pressure. The planned intent-to-treat difference was -0.37 percentage points, against 8.6 points for the same calculation on the original data. Time pressure had no causal effect on cooperation.
+- The same report shows a design problem: 65.9% of participants under time pressure missed the limit. Results among compliers alone reflect who complies.
+
+## Rival explanations
+- One process, graded. Speed, effort and awareness vary along continua; two types are a labelling choice.
+- Motivation and stakes. People think harder when the outcome matters to them; see [[elaboration-likelihood-model]].
+- Selection, not influence. In time-pressure studies, those who answer fast differ from those who cannot. The replication report reads the original effect this way.
+- Independent people responding to the same signal. A crowd reacting at once to a headline may each be making a quick but reasonable inference from the same cue.
+
+## Real example
+A 2012 study reported that people forced to decide fast gave more to a shared pot than people forced to wait. In 2017 a Registered Replication Report pooled 21 labs that reran the key conditions with random assignment. The effect was absent in the planned analysis. It reappeared only when non-compliers were dropped, as in the original analysis, at 10.37 points against 15.31 originally. The authors read that pattern as selection bias.
+
+## How to use it
+- Use it as a checklist, not a law. Ask which feature you mean each time: speed, effort, awareness or control.
+- Marketing and sales: a message met under load is judged on fewer features. Put the true core fact where a hurried reader will see it. Do not use haste to hide terms.
+- Media analysis: fast feeds favour default reactions. That is a design description. It does not show that slowing people down changes what they believe in a known direction.
+- Markets: fast reaction to news is not evidence of error. Automated and expert responses are fast and informed.
+
+## How it fails or backfires
+- Interventions that add friction or a pause assume deliberation moves answers a known way. The replication evidence does not support that assumption for cooperation.
+- Trusting the slow answer by default ignores motivated reasoning, which is slow and effortful.
+
+## Diagnostic questions
+1. Which feature is doing the work in this explanation: speed, effort, awareness or control?
+2. Was working memory actually loaded, and how was that measured?
+3. Would more time change the answers, or do people lack the relevant knowledge?
+4. Did everyone comply with the time manipulation, and was the analysis intent-to-treat?
+5. Can the account predict the direction of the effect before the data arrive?

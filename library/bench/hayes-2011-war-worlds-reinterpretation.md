@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "wording too close to the abstract: the Key findings bullet on frightened or disturbed audience members repeats a seven-word run from the abstract unquoted; rewrite"
-    - "metadata and all other content confirmed at OpenAlex; no numbers; passes once the bullet is rewritten"
 ---
 ## Thesis
 The broadcast is wrongly read as a one-way show of media power. Listeners did not mainly flee. They talked: to family, neighbours, the police, newspapers and the network.

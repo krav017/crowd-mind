@@ -1,0 +1,49 @@
+---
+id: van-knippenberg-2013-charisma-critique
+type: source-note
+title: "A Critical Assessment of Charismatic-Transformational Leadership Research: Back to the Drawing Board?"
+authors: ["van Knippenberg, Daan", "Sitkin, Sim B."]
+year: 2013
+venue: "Academy of Management Annals, 7(1), 1-60"
+doi_or_url: 10.5465/19416520.2013.759433
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.5465/19416520.2013.759433
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: critique
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "re-fetched the OpenAlex abstract: metadata, the four problems, the recommendation and the citation count (1,753 on 2026-12-13) confirmed; Banks 2017 record exists, no abstract returned"
+last_checked: 2026-12-13
+---
+## Thesis
+Most leadership scholars hold that charismatic-transformational leadership is especially effective. The authors say the research behind that belief cannot support it, and that the concept should be given up.
+
+## Method
+A critical review of 60 pages. It examines the theories and the standard questionnaires used in this field. It reports no new data. The record opened is the OpenAlex entry with its abstract.
+
+## Key findings
+All four problems are from the abstract.
+- No clear definition. Theories list several dimensions but do not say how they combine, or why some are included and others left out.
+- No specified causal model. Theories do not state how each dimension acts on mediating processes and outcomes, or under which conditions.
+- Confounding. The concept is defined and measured partly by its effects, so cause and outcome overlap.
+- Invalid measures. The most used tools fail to reproduce the dimensions the theory names and fail to separate this leadership from other aspects of leadership.
+- Recommendation: abandon current approaches and the label, and study more clearly defined, distinct aspects of leadership.
+- The abstract gives no effect sizes.
+
+## Replication and critique
+OpenAlex lists the record as not retracted, with about 1,750 citations. The critique targets organisational survey research, not crowds and not psychoanalysis. Its link to Freud is indirect: charisma research is the main modern heir of the idea that followers are bound by the leader's personal pull. One author's alternative is the group-based account in [[van-knippenberg-2011-embodying]], so the critique is not neutral between theories. Pooled evidence for that alternative is in [[steffens-2021-leader-prototypicality]] and [[barreto-2017-prototypical-leaders]]. A meta-analysis of charismatic leadership by Banks et al. 2017 (DOI 10.1016/j.leaqua.2016.12.003) exists; its abstract could not be opened, so its results are not reported here.
+
+## What it changes in the map
+It is the strongest critique of leader-centred accounts of followership. For the card on [[freud-1921-group-psychology]], it shows that the modern attempt to measure the leader's personal hold has weak foundations, while identity-based accounts in [[haslam-2020-leadership]] have better measurement.
+
+## Cards that depend on it
+Freud: identification with the leader; identity leadership; charisma.

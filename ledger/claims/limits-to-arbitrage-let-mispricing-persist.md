@@ -38,6 +38,10 @@ Limits. The data studies show that known gaps persist because closing them is ri
 
 Why not solid: all four data studies are primary case collections. None is a replication, a meta-analysis or a large preregistered study. The dual-listed study extends earlier twin-share work, but that earlier paper's abstract could not be opened, so it is not counted as a replication.
 
+New search, 2026-12-13. Eight notes were added and passed review. Pooled evidence now exists for the cost half of the claim: [[mclean-2016-academic-research-predictability]], [[jacobs-2020-anomalies-across-globe]] and [[muravyev-2025-anomalies-short-sale-costs]]. [[du-2018-cip-deviations]] shows a lasting gap in currency markets with no retail crowd, which weakens the noise-trader half. [[froot-1999-location-of-trade]] now has a note; the 2009 dual-listed paper extends it and does not repeat its test. The causal test, [[chu-2020-causal-limits-arbitrage]], rests on a pilot whose results mostly fail correction for reuse ([[heath-2023-reusing-natural-experiments]]). Nothing found shows that noise traders open the gaps, so the claim as stated stays contested.
+
+Narrow version, lowered to contested at second-key review: [[anomaly-returns-persist-where-arbitrage-is-costly]]
+
 ## What would change the grade
 
 Up to solid: a verified note for the earlier twin-share study (Froot and Dabora 1999) showing that the 2009 paper repeats its test on new companies and finds the same result. Or a pooled study of arbitrage spreads across many settings.

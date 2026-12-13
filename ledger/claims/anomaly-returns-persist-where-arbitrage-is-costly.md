@@ -1,0 +1,60 @@
+---
+id: anomaly-returns-persist-where-arbitrage-is-costly
+type: claim
+claim: Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short
+grade: contested
+supporting: [mclean-2016-academic-research-predictability, jacobs-2020-anomalies-across-globe, muravyev-2025-anomalies-short-sale-costs, pontiff-1996-costly-arbitrage, chu-2020-causal-limits-arbitrage]
+opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble]
+status: verified
+author_agent: skeptic
+reviewer_agent: librarian
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: solid, reason: "narrow version split from limits-to-arbitrage-let-mispricing-persist: a 97-predictor out-of-sample re-test, an independent 39-market repeat that its authors call a meta-analysis, and a third team's 162-anomaly borrow-fee study agree; no failed replication of the narrow statement was found"}
+  - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than its sources. Persistence outside the United States rests on one study, which reports no reliable decline and gives no return figures. The 2025 fee study finds nothing left once borrow fees are paid, so 'do not vanish' holds only before costs. The costly-stock pattern has two independent primary findings and no repeat of either."}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "grade lowered from solid to contested; reasons in grade_history and in the body"
+  notes:
+    - "all seven cited notes opened; abstracts of McLean and Pontiff 2016 (OpenAlex) and Jacobs and Mueller 2020 (EconPapers) re-fetched, Muravyev 2025 also; every number in the body is in those abstracts or in a verified note"
+    - "a sentence limited to the US post-publication decline would meet the solid rule: two independent teams, both re-tests"
+---
+## Why this grade
+
+Parent claim: [[limits-to-arbitrage-let-mispricing-persist]]
+
+- [[mclean-2016-academic-research-predictability]] re-tested 97 published predictors. Returns fell 58% after publication, so part survived. They were higher in stocks with high idiosyncratic risk and low liquidity.
+- [[jacobs-2020-anomalies-across-globe]] repeated the design on 241 anomalies in 39 markets. Only the United States showed a reliable post-publication decline. The authors call it a meta-analysis. This is the replication leg.
+- [[muravyev-2025-anomalies-short-sale-costs]] covered 162 anomalies, all before short-sale costs unless stated. The average long-short return was 0.14% a month before borrow fees and -0.01% after. Without the 12% of stock-dates with high fees, no profit remained even before fees.
+
+Second-key review, 2026-12-13. The sentence has three parts, and only one passes the solid rule.
+
+- Shrinks after publication in the United States: passes. Two independent teams, both re-tests of published predictors, agree.
+- Persists in other markets: one study. Its abstract reports no reliable decline outside the United States and gives no return figures. No second team has repeated it.
+- What remains sits in costly stocks: two independent teams agree, one with risk and liquidity, one with borrow fees. Each finding is original. Neither repeats the other's test. The fee study also finds an average of -0.01% a month after fees, so anomaly returns survive only before costs.
+
+The joined sentence takes the grade of its weakest part: contested.
+
+[[pontiff-1996-costly-arbitrage]] shows the same logic in closed-end funds but shares an author with the 2016 paper.
+
+Limits and counter-evidence. The 39-market study infers arbitrage barriers; it does not measure them. The one causal test, [[chu-2020-causal-limits-arbitrage]], uses the Regulation SHO pilot. [[heath-2023-reusing-natural-experiments]] found that about one in ten significant results from that pilot survive multiple-testing correction, and does not say whether this one does. So "anomalies weaken when shorting gets easier" is left out of the claim. [[battalio-2006-options-bubble]] found cheap synthetic shorting for internet stocks in one episode. Rival reading: Hou, Xue and Zhang 2020 (doi 10.1093/rfs/hhy131, abstract opened, no note) report that 65% of 452 anomalies fail a standard test. That disputes how many anomalies are real, not where surviving returns sit.
+
+The claim does not show that noise traders create these returns, and it does not rule out unmeasured risk. It describes a mechanism, not a trading rule.
+
+## What would change the grade
+
+Up to solid:
+- A second team, on other data, finding that published anomalies keep their returns outside the United States.
+- A repeat of the borrow-fee result on another fee dataset or period, or a pooled study of where post-publication returns sit.
+- Or cut the sentence to the part that passes now: published anomaly returns shrink after publication in the United States and do not fall to zero before costs.
+
+Would weaken it further:
+- A pooled study that finds post-publication anomaly returns are no higher in illiquid, volatile or high-fee stocks than elsewhere.
+- A re-analysis showing the non-US persistence in the 39-market study comes from data quality or anomaly construction, not from persistence.
+- Evidence that the borrow-fee result fails on another fee dataset or period.
+
+Wider claim to solid ("anomalies weaken when arbitrage gets easier"): a causal test outside the Regulation SHO pilot, or a full-text check showing the 2020 pilot result survives the multiple-testing correction.
+
+The noise-trader half of the parent would need direct evidence that uninformed trading opens the gaps.

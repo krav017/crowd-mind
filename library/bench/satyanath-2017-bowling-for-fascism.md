@@ -1,0 +1,45 @@
+---
+id: satyanath-2017-bowling-for-fascism
+type: source-note
+title: "Bowling for Fascism: Social Capital and the Rise of the Nazi Party"
+authors: ["Satyanath, Shanker", "Voigtländer, Nico", "Voth, Hans-Joachim"]
+year: 2017
+venue: "Journal of Political Economy, 125(2), 478-526"
+doi_or_url: 10.1086/690949
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1086/690949
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: voigtlander-voth
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The Nazi Party did not grow among isolated people. It grew fastest where clubs and associations were thickest. Social networks carried the movement.
+
+## Method
+Observational study of towns. The authors collected new data on the density of associations in 229 towns and cities in interwar Germany and related it to the speed of entry into the Nazi Party. They also compared federal states with more and less stable governments. Only the abstract was read.
+
+## Key findings
+- Denser associational life went with faster party entry.
+- One standard deviation more association density went with at least 15 percent faster entry.
+- Party membership in turn predicted electoral success.
+- Context mattered. In states with more stable governments, association density did not predict faster entry.
+
+## Replication and critique
+- No retraction; OpenAlex marks the record as not retracted.
+- Hoffman and Guinnane (2025, Vierteljahrschrift für Sozial- und Wirtschaftsgeschichte, DOI 10.25162/vswg-2025-0011) examine two prominent papers that root the Nazi rise in deep history. Their abstract says econometric and historical errors undermine the claim that social capital fuelled it. The abstract does not name the papers.
+- Crossref lists a reply by Voigtländer and Voth (2022, SSRN, DOI 10.2139/ssrn.4316007) whose title names Weimar social capital. Its text was not opened. The dispute is open.
+- The result is a correlation across towns.
+- An earlier, qualitative version of the argument is Berman (1997, World Politics, DOI 10.1353/wp.1997.0008), which has no library note yet.
+
+## What it changes in the map
+It is the strongest quantitative counter-evidence to [[arendt-1951-origins-totalitarianism]] and to the misfit portrait in [[hoffer-1951-true-believer]]. Because it is contested, it supports a grade of contested for both sides, not a reversal.
+
+## Cards that depend on it
+Arendt mass atomization; Hoffer true believer.

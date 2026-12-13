@@ -1,0 +1,91 @@
+---
+id: social-media-induced-illness
+type: model-card
+title: Mass social-media-induced illness
+branch: 7
+grade: contested
+sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network]
+related: [parasocial-bonds, emotional-contagion-mimicry, prestige-bias, social-proof, simple-versus-complex-contagion, collective-fear, fandoms, engagement-ranking, panic-myth, homophily]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  mass sociogenic illness: real symptoms with no organic cause that spread through a group by social means
+  functional tic-like behaviour: sudden tic-like movements or sounds that fit a functional neurological disorder, not Tourette syndrome
+  index case: the first person whose symptoms the others resemble
+  motor type: the slow form of outbreak, with movement symptoms that build over weeks under lasting stress
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested confirmed and equal to the ledger claim mass-social-media-induced-illness. The wave is documented by several clinics; the causal claim has no comparison group."
+    - "Abstracts of Mueller-Vahl 2022 and Martino 2022 re-fetched. 294 patients, 87% female, 70% peak within 1 month, 66% anxiety, almost 60% exposure and the social-modelling conclusion all match. 14.2 years, 18.8 years, 29 tics per minute, 15 students, eight clinics in five countries match their verified notes."
+    - "Fix: the claim said 'from 2020'; the registry window opens in the last quarter of 2019."
+    - "Counter-evidence is stated fairly: no control group, about 40% unexposed, self-report after onset, author overlap, the Conelea letter and the follow-up null on screen time."
+---
+## Claim
+From late 2019, specialist clinics in several countries saw a real wave of functional tic-like behaviour in young people, and the proposal that it spread through social media content is plausible but not shown.
+
+## Mechanism
+The proposed chain. Steps 1 and 5 are documented. Steps 2 to 4 are inferred.
+
+1. A popular creator shows dramatic tic-like behaviour on video. The content is widely viewed.
+2. A young person under lasting stress, often with anxiety, watches it repeatedly. Ranking supplies more of the same ([[engagement-ranking]]).
+3. The viewer feels close to the creator ([[parasocial-bonds]]) and takes the behaviour as a template ([[prestige-bias]]).
+4. Distress finds expression through that template. The symptoms are involuntary and real. They are not faked.
+5. Symptoms start fast and are complex. They resemble the videos and differ from classic tics.
+
+Classic outbreaks shared a school or factory. Here the shared place is an audience.
+
+## Boundary conditions
+- The reported cases are mostly adolescent and young adult females seen at specialist tic centres between late 2019 and mid 2022.
+- The wave overlapped with the COVID-19 pandemic. Exposure and lockdown stress cannot be separated in these data.
+- Exposure is not necessary: a large minority of patients reported none.
+- Exposure is not sufficient: no source reports how many unaffected teenagers watched the same content.
+
+## Evidence
+- Precursor. An essay on the 2011 school outbreak in Le Roy, New York, asked whether social networks were changing such outbreaks. Fifteen students were diagnosed with conversion disorder. They shared a school ([[bartholomew-2012-mpi-social-network]]).
+- The label. Clinicians at a German Tourette clinic described teenagers whose movements and phrases matched one very popular YouTube creator. They named it mass social media-induced illness ([[mueller-vahl-2022-social-media-illness]]). Patient count: not verified.
+- Case series. Six girls, mean age of onset 14.2 years, with explosive onset. All six reported exposure to one social media personality before symptoms ([[hull-2021-tics-tiktok]]).
+- The content. An analysis of the most-viewed TikTok tic creators found a mean age of 18.8 years, mostly arm movements, and an average of 29 tics per minute. The pattern looked functional ([[olvera-2021-tiktok-tics]]). It studied videos, not patients.
+- Cross-country picture. Clinicians from eight clinics in five countries reported the same presentation in patients aged 12 to 25 ([[pringsheim-2021-functional-tic-like-behaviors]]).
+- Registry. Ten centres pooled 294 patients. 87% were female. Severity peaked within 1 month in 70%. Anxiety was present in 66%. Almost 60% reported exposure to tic-related content. The authors name social modelling as the main contributing factor ([[martino-2022-functional-tic-registry]]).
+
+## Best counter-evidence
+- No study has a comparison group. Without the viewing rate among unaffected teenagers, the exposure figure cannot become a risk.
+- About 40% of registry patients reported no exposure to tic content.
+- Exposure was self-reported after onset.
+- A letter from Tourette researchers, clinicians and people with tics accepts the wave and rejects the mass-illness label. It says the label went beyond the data and that the wording implies attention seeking ([[conelea-2022-call-for-caution]]).
+- The registry shares authors with the German report and the viewpoint.
+- A later follow-up from the German clinic, recorded in the note for [[mueller-vahl-2022-social-media-illness]], found that change in daily social media time did not predict outcome.
+- The ledger grades [[mass-social-media-induced-illness]] as contested. The wave is well documented. The cause is not.
+
+## Rival explanations
+- Independent people responding to the same signal. The pandemic put millions of teenagers under the same stress and isolation at once. Functional symptoms could rise everywhere with no transmission.
+- Selection, not influence. Young people who already have tics, anxiety or early symptoms search for tic content. Viewing follows symptoms. See [[homophily]].
+- Referral and labelling. News coverage may have sent more such patients to specialist centres. Part of the rise may be detection.
+- Recall bias. Patients asked about tic videos after onset may over-report them.
+
+## Real example
+In October 2011, girls at a high school in Le Roy, New York, developed tics and twitching. By January 2012 the state health department had diagnosed 15 students with conversion disorder, and the diagnosis was fought over in national media and on Twitter ([[bartholomew-2012-mpi-social-network]]). Nine years later, clinics reported a similar picture in patients who shared no school, only content ([[hull-2021-tics-tiktok]], [[mueller-vahl-2022-social-media-illness]]). Did the screen replace the school, or did the pandemic act on each patient separately?
+
+## How to use it
+- Analysis: use it as a template for any claim that a behaviour "spread online". Demand a comparison group and the timing of exposure against onset.
+- Forecasting: under the exposure account, cases track the supply of such content. Under the stress account, they track stressors.
+- Marketing and platforms: do not use symptom display to sell. Health communicators can place accurate clinical information beside such content.
+- Communication: say the symptoms are real and involuntary.
+- Trading: not relevant.
+
+## How it fails or backfires
+- The label stigmatises patients and people with Tourette syndrome, and can delay care.
+- Blaming one creator hides the anxiety and depression common in these patients.
+- Diagnosing people from edited videos is unreliable.
+
+## Diagnostic questions
+1. Did exposure come before the first symptom, and who recorded it?
+2. How common is the same exposure among unaffected peers?
+3. Do the symptoms copy one specific model in form and wording?
+4. What shared stressor hit this population at the same time?
+5. Do cases rise and fall with the content, or with the stressor?
+6. Are the reporting clinics and authors independent of each other?

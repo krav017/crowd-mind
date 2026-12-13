@@ -1,0 +1,82 @@
+---
+id: collective-fear
+type: model-card
+title: Collective fear
+branch: 3
+grade: contested
+sources: [slovic-1987-perception-of-risk, tannenbaum-2015-fear-appeals-meta, gigerenzer-2004-dread-risk, quarantelli-1954-panic, mawson-2005-mass-panic, drury-2018-emergency-identity, haghani-2019-panic-irrationality-herding, garcia-2019-collective-emotions-paris]
+related: [panic-myth, collective-resilience, shared-fate, affect-heuristic, emotional-contagion-appraisal, digital-emotion-contagion, crowd-crush, forced-selling, liquidity-cascades, inoculation-theory]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands; the related ledger claims are contested or dead and the one meta-analysis covers single messages to individuals."
+    - "Abstracts of Tannenbaum 2015, Slovic 1987, Gigerenzer 2004, Su 2009, Gaissmaier 2012 and Garcia 2019 re-fetched on OpenAlex; numbers match."
+    - "Fix: the Slovic abstract does not mention dread or rare catastrophic hazards; that sentence now cites the Gigerenzer abstract and is softened."
+    - "Fix: added the Kok et al. 2018 critique of fear appeals to the counter-evidence, as recorded in the Tannenbaum note."
+    - "Fix: the day of the Paris attacks is not in the source abstract; removed. Two uncited sentences softened."
+glossary:
+  dread risk: A rare hazard with very large consequences that people fear beyond its statistical toll.
+  fear appeal: A message that tries to change behaviour by raising fear of a threat.
+  efficacy statement: The part of a warning that tells people what they can do and that it will work.
+  panic flight: Fearful flight with loss of self-control that ignores other people.
+---
+## Claim
+When many people fear the same threat, the usual results are avoidance, protective action and seeking out familiar others, not wild flight, and the size of the fear follows how the hazard is perceived, not its death toll.
+
+## Mechanism
+1. A threat becomes known to many people at once, by direct experience or by media.
+2. Each person sizes it up by its qualities, not by expert counts of deaths. [[slovic-1987-perception-of-risk]] Rare hazards with very large consequences, called dread risks, are said to draw strong fear. [[gigerenzer-2004-dread-risk]]
+3. Fear pushes toward action. If a doable protective step is on offer, people tend to take it. [[tannenbaum-2015-fear-appeals-meta]]
+4. If no step is offered, people avoid the feared thing. The substitute can carry its own risk. [[gigerenzer-2004-dread-risk]]
+5. In immediate danger, people move toward familiar persons and places and often help each other. [[mawson-2005-mass-panic]]
+6. A threat that hits everyone can create a sense of common fate and a shared identity among strangers. [[drury-2018-emergency-identity]]
+7. Panic flight needs three things together: a belief that escape routes are closing, a sense that the group is powerless, and a feeling of being alone. [[quarantelli-1954-panic]]
+
+## Boundary conditions
+- The fear-appeal evidence is about single messages shown to individuals in short experiments. It does not test fear passing between people or lasting for months.
+- Cooperation is the reported norm in disasters, but very short time and closing exits raise competitive behaviour. See [[panic-myth]].
+- The word panic has no agreed definition, so any claim about its frequency is hard to test. [[haghani-2019-panic-irrationality-herding]]
+
+## Evidence
+- Meta-analysis of fear appeals: 127 articles, 248 independent samples, 27,372 participants. Average effect on attitudes, intentions and behaviour: d = 0.29. Effects were larger with an efficacy statement, with high stated severity and susceptibility, and for one-time behaviours. The authors found no condition where fear appeals backfired. [[tannenbaum-2015-fear-appeals-meta]]
+- Risk perception: a review of psychometric studies argues that public fear follows lay judgments of a hazard's character. No numbers verified. [[slovic-1987-perception-of-risk]]
+- Disaster behaviour: field data on panic cases and two narrative reviews agree that mutual aid is common and flight is the exception. None gives a frequency. [[quarantelli-1954-panic]] [[mawson-2005-mass-panic]] [[drury-2018-emergency-identity]]
+- Online: among 62,114 Twitter users after the Paris attacks of November 2015, a shared negative response appeared, and solidarity words stayed higher for months. [[garcia-2019-collective-emotions-paris]]
+
+Grade: contested. The one meta-analysis covers individual exposure to messages, not fear shared in a crowd. The disaster sources are case studies and narrative reviews. Related ledger claims: [[mass-panic-in-disasters-is-rare]] (contested), [[crowd-crushes-come-from-density-not-panic]] (contested), [[emotional-contagion-through-feeds]] (contested) and [[war-of-the-worlds-mass-panic]] (dead).
+
+## Best counter-evidence
+- The best-known case of fear causing mass harm is disputed. One analysis of United States road data suggested that deaths rose in the 3 months after 11 September 2001 as people drove instead of flying. The source note records a later re-analysis that found no significant national rise, and a reply from the original author. The size and cause remain open. [[gigerenzer-2004-dread-risk]]
+- The fear-appeal result is disputed. A published critique, recorded in the source note, argues that threat helps only when people feel able to act, that people low in efficacy react defensively, and that sound tests with behaviour as the outcome do not support fear appeals. That contradicts the no-backfire conclusion. [[tannenbaum-2015-fear-appeals-meta]]
+- A systematic review found that panic, irrationality and herding are used without agreed definitions. That weakens the panic assumption in crowd models. It equally weakens the statement that panic is rare. [[haghani-2019-panic-irrationality-herding]]
+- The ledger records large maritime datasets, without source notes, in which crew survived more often than passengers. That limits the cooperation story.
+
+## Rival explanations
+- Independent people responding to the same signal. After an attack, each person hears the same news and adjusts alone. A joint fall in air travel or a joint spike in fearful posts needs no transfer of fear between people.
+- Selection, not influence. People who post after a shock differ from those who stay silent. Survivors who give interviews differ from those who do not.
+- Attachment against identity. Cooperation may come from prior bonds, or from a new bond among strangers. Both predict helping. See [[collective-resilience]] and [[shared-fate]].
+
+## Real example
+The Paris attacks of November 2015. A study followed 62,114 Twitter users before and after. A shared negative emotional response appeared at once. Words linked to solidarity then rose and stayed raised for months, most among users who had joined the first wave strongly. The public record is one of shared distress followed by cohesion, not disorder. The measure is words, not feelings. [[garcia-2019-collective-emotions-paris]]
+
+## How to use it
+- Public messaging: state the threat plainly and pair it with one action people can take now. The pooled evidence says efficacy statements raise the effect.
+- Marketing and sales: a real risk plus a real remedy is legitimate. Invented threats and false scarcity are out of scope.
+- Trading: fear shows up as avoidance and a move toward the familiar, which may map onto flight to cash and to well-known assets; no source here tests that mapping. Forced mechanics often explain a sell-off better than mood. See [[forced-selling]] and [[liquidity-cascades]]. This is a description, not a signal.
+
+## How it fails or backfires
+- Fear without a doable action leaves avoidance as the only response.
+- Withholding information to "prevent panic" may delay protective action. No verified source here measures that delay.
+
+## Diagnostic questions
+1. What qualities of the hazard are driving the reaction: rarity, scale, novelty?
+2. Do people have a clear, doable protective step?
+3. Is the behaviour avoidance, helping, delay or flight? Name it without the word panic.
+4. Are exits or options seen as closing, and are people alone or with familiar others?
+5. Did everyone receive the same news at the same time?
+6. Is there a mechanical cause, such as rules or margin calls, that needs no fear?

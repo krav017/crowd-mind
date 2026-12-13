@@ -1,0 +1,84 @@
+---
+id: mcphail-critique
+type: model-card
+title: McPhail's critique of the madding crowd
+branch: 1
+grade: contested
+sources: [mcphail-1991-madding-crowd, mcphail-1983-gatherings, mcphail-1994-dark-side-purpose, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, templeton-2018-walking-together, reicher-1984-st-pauls]
+related: [le-bon-group-mind, what-died-and-why, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, panic-myth, riot-escalation, crowd-density-and-flow]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  gathering: "Two or more people in one place at one time; McPhail's neutral replacement for 'the crowd'."
+  perception control theory: "McPhail's account of the purposive actor: people act to bring what they perceive into line with goals they hold."
+  illusion of unanimity: "Reading a gathering as one actor when only some people do any given thing at any given moment."
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+    - "removed 'moved as a unit' from the Templeton result; the abstract reports slower, further and closer walking only"
+---
+## Claim
+Classic crowd theories explained a uniform, irrational mass that careful observation does not find: people in gatherings act with purpose, in varied and shifting combinations, so behaviour must be described and counted before it is explained.
+
+## Mechanism
+Negative half: the mindless crowd is a myth. Positive half: individual purpose explains coordination. They rest on different evidence.
+
+1. Change the unit. Replace "the crowd" with the gathering and the separate acts inside it.
+2. Describe the life cycle. People assemble, do things together and apart, then disperse. Demonstrations and riots differ from ordinary gatherings in the middle phase only.
+3. Count. For each act, record what share of people did it and for how long. Uniform action turns out to be partial and brief.
+4. Explain last. McPhail's own explanation is individual purpose: each person adjusts action to bring what they perceive into line with a goal.
+5. Extend to violence. Riot violence is also goal-directed. Strain and frustration do not sort rioters from non-rioters.
+
+## Boundary conditions
+- The negative half holds widely. It is a method rule as much as a finding.
+- The positive half is weak where strangers act as one unit without prior ties or instruction. An individual control loop does not say why purposes are shared.
+- The approach describes better than it predicts. It gives no rule for which gathering turns violent.
+
+## Evidence
+- [[mcphail-1983-gatherings]]: narrative review of about 15 years of field and archival work. It finds recurring elementary forms of behaviour across gatherings, demonstrations and riots. No pooled numbers.
+- [[mcphail-1991-madding-crowd]]: the book-length critique of earlier theories, plus a taxonomy of behaviour in gatherings. The text was not opened; no statistics are verified.
+- [[mcphail-1994-dark-side-purpose]]: review arguing that strain and the frustration-aggression chain fail as accounts of riot participation. These three are one author's line and count once.
+- [[couch-1968-collective-behavior-stereotypes]]: an earlier conceptual critique. Many traits assigned to crowds lack evidence, or apply equally to ordinary organised groups.
+- [[schweingruber-2005-crowd-myths]]: content analysis of 20 introductory sociology textbooks, coded for seven crowd myths. Every book contained at least one; the count ran from one to five. This audits textbooks, not crowds.
+- [[waddington-2008-madness-mob]]: an independent sociologist argues, from the French riots of 2005, that even destructive crowd violence has a guiding and limiting logic.
+
+No source here is a replication, meta-analysis or preregistered test. The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested and makes the same split.
+
+## Best counter-evidence
+- [[templeton-2018-walking-together]] tracked 280 walking trajectories. A group primed with a shared identity walked slower, further and closer together than ordinary pedestrians. That is hard to derive from individual purposes alone. Limits: one study, no random assignment, authors from the rival school.
+- [[reicher-1984-st-pauls]] reads the limits on targets in one riot as the mark of a shared identity. Description of acts does not explain why some targets were left alone.
+- [[waddington-2008-madness-mob]] was written because the group-mind idea still had academic defenders in the 2000s. The critique did not end the debate.
+- The perception control account of riots has no independent test in the library.
+
+## Rival explanations
+- Shared social identity: people act alike because they define themselves as one category and follow its norms. See [[social-identity-model-of-crowds]].
+- Independent people responding to the same signal: a police charge, a goal or a speaker moves many people at once with no coordination among them. McPhail's method is the tool that separates this from joint action.
+- Selection, not influence: people with similar goals choose to attend the same gathering. Similar conduct then reflects who came, not what the gathering did to them.
+- Multi-level accounts: structural, political, cultural and situational factors combine.
+
+## Real example
+The French riots of October to November 2005. Public commentary described a mob out of control, and one academic proposal asked sociologists to look again at the group mind. [[waddington-2008-madness-mob]] answered with a level-by-level reading of the same events and concluded that the violence was directed and restrained.
+
+## How to use it
+- Analysis: before writing "the crowd did X", state what share of people did X, for how long, and from what record.
+- Trading: "the market panicked" is a crowd-as-one-actor statement. Break it into who sold, in what size and in what order. See [[positioning-and-crowding]].
+- Marketing and sales: an audience is a set of small companion groups with their own purposes. Measure what attendees do, not the room's "mood".
+- Safety planning: plan for purposive people. See [[panic-myth]].
+
+## How it fails or backfires
+- Description without explanation: a perfect count of acts still gives no forecast.
+- Over-individualising: treating a gathering as only separate actors misses cases where a shared category does organise conduct.
+- "Purposive" can be stretched to fit any act after the fact. Then it explains nothing.
+- Counting needs video or trained observers.
+
+## Diagnostic questions
+1. What share of those present did the act, and for how long?
+2. Is the source a count or a summary impression?
+3. Did people arrive alone or with companions, and did they act with those companions?
+4. Did a common external signal precede the common act?
+5. Which targets or actions were available and left untouched?
+6. Would the account survive if "the crowd" were replaced by named subgroups?

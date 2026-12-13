@@ -1,0 +1,82 @@
+---
+id: retail-herding
+type: model-card
+title: Retail herding
+branch: 6
+grade: contested
+sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd]
+related: [attention-driven-trading, institutional-herding, noise-traders, limits-to-arbitrage, sentiment-measures, trading-apps, meme-stocks, informational-cascades, social-proof, wisdom-of-crowds]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  order imbalance: Buy volume minus sell volume in a stock, scaled by total volume.
+  correlated trading: Many unrelated accounts ending up on the same side of the same stock in the same period.
+  market order: An order to trade at once at the best available price.
+  limit order: An order to trade only at a stated price or better.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands and matches ledger claims retail-attention-herds-predict-poor-returns and investor-sentiment-predicts-returns. Clustering has three teams but no replication, meta-analysis or preregistered study; the return sign is disputed."
+    - "Abstracts re-fetched: Kumar and Lee 2006, Dorn 2008, Barber 2009, Barber 2024, Kelley 2013, Boehmer 2021 (OpenAlex or Crossref) and Eaton 2022 (EconPapers). 1.85 million trades, 4.4 percentage points, -14.8%, 6.6% and about 10 basis points all match."
+    - "Fix: removed 'at one United States discount broker' from the Kumar line. The abstract does not name the data source."
+    - "Counter-evidence is fair: Kelley, Boehmer and Welch are stated at full strength, and the Boehmer mis-signing critique is in its note. OpenAlex search found no retraction or failed replication."
+---
+## Claim
+Small investors buy and sell the same stocks at the same time more often than chance predicts, and this shared flow moves prices where retail investors dominate and arbitrage is costly.
+
+## Mechanism
+1. Small investors face thousands of stocks and little time. They consider only what reaches them: news, price jumps, app lists, friends, forums.
+2. The same few stocks reach many people at once. Their orders line up in direction without any plan to coordinate.
+3. In stocks with a small float and few institutional holders, the one-sided flow is large next to normal volume. Market makers take the other side and widen prices to carry the inventory.
+4. The price moves in the direction of the flow. Arbitrageurs lean against it only where shorting is cheap and safe (see [[limits-to-arbitrage]]).
+5. The price move is itself a signal. It pulls in more of the same flow (see [[attention-driven-trading]] and [[feedback-loops]]).
+6. When the flow stops, the pressure fades. Whether the price then reverses depends on horizon, order type and how concentrated the buying was.
+
+## Boundary conditions
+- Holds best in small, low-priced stocks with little institutional ownership and costly arbitrage.
+- Holds best for inexperienced app users. Clients of traditional brokers show a different pattern.
+- The price effect has a horizon. The same data set can show gains over a week and losses over a year.
+- "Herding" here means correlated trading. No study below observes one investor copying another.
+
+## Evidence
+- [[kumar-2006-retail-sentiment-comovement]]: more than 1.85 million retail trades, 1991 to 1996. The shared flow explains why retail-heavy stocks move together, after allowing for macroeconomic news and analyst revisions.
+- [[barber-2009-retail-trades-move-markets]]: small trades as a retail proxy. Stocks heavily bought by individuals did well the next week. Over the next year they trailed heavily sold stocks by 4.4 percentage points.
+- [[dorn-2008-correlated-trading]]: clients of a German broker cluster on one side of a stock at horizons from one day to one quarter. A different team and country, but not designed as a replication.
+- [[eaton-2022-brokerage-outages]]: platform outages as natural experiments. When Robinhood was down, high-retail-interest stocks had smaller order imbalances, more liquidity and lower volatility. Outages at traditional brokers gave the opposite signs. This is the nearest thing to causal evidence, and it concerns market quality, not returns.
+- [[barber-2024-resolving-paradox]]: a long-short strategy on retail order imbalance earned -14.8% a year among heavily retail-traded stocks and 6.6% among other stocks. Same team as the 2009 paper.
+
+Grade: contested. The clustering itself has three teams and two countries behind it. No replication, meta-analysis or preregistered study exists in the library. The price consequence is disputed. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested; [[investor-sentiment-predicts-returns]], also contested, covers the wider sentiment version.
+
+## Best counter-evidence
+- [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news.
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them.
+- [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 was well timed. Users added to holdings in the March 2020 fall.
+
+These sources do not deny the clustering. They deny that the cluster is uninformed or self-harming on average.
+
+## Rival explanations
+- Independent people responding to the same signal. Shared news, the same earnings release or the same price move produces correlated orders with no social influence. The account-level designs cannot separate this from imitation.
+- Selection, not influence. People who open accounts at one discount broker or one app share age, wealth and taste for risk. Similar people make similar trades without affecting each other. The Robinhood outage contrast may partly reflect who the clients are.
+- Information. Retail orders may carry real knowledge about firms, as in the Kelley and Tetlock result.
+- Liquidity provision. Correlated limit orders get hit by the same price move.
+
+## Real example
+Robinhood outages, as studied in [[eaton-2022-brokerage-outages]]. When the app failed, its users could not trade. In the stocks they favoured, one-sided market orders shrank, liquidity improved and volatility fell. When traditional retail brokers failed, the same measures got worse.
+
+## How to use it
+- Trading analysis: name the population before using the word "retail". Ask which broker, which order type, which horizon. Treat concentrated retail flow in an illiquid stock as a source of temporary price pressure with an uncertain sign afterwards.
+- Marketing and sales: products reach small investors through the same narrow channels. Honest disclosure of how many clients hold a product is real [[social-proof]]. Invented popularity figures are out of scope.
+
+## How it fails or backfires
+- Treating all retail flow as "dumb money" fails. The average sign at short horizons is positive.
+- Equal-weighted tests and money-weighted outcomes can disagree. A signal can predict returns while the people behind it lose money.
+
+## Diagnostic questions
+1. Which retail population is this: app users, discount-broker clients, or all small trades?
+2. Is the flow concentrated in a few stocks, or spread across the market?
+3. Is there a shared public signal that would explain the same orders without any imitation?
+4. Market orders or limit orders?
+5. What horizon is the return claim about: a week, a month, a year?

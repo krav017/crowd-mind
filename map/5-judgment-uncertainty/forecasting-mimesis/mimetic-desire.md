@@ -1,0 +1,77 @@
+---
+id: mimetic-desire
+type: model-card
+title: "Mimetic desire (Girard), a philosophical lens"
+branch: 5
+grade: hypothesis
+sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab]
+related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  mimetic desire: "Girard's thesis that people want an object because a model wants it or seems to."
+  mediator: "The model whose apparent desire points the subject at an object."
+  external mediation: "Copying a model who is out of reach, so no contest follows."
+  internal mediation: "Copying a peer who can reach the same object, so copying turns into rivalry."
+  goal contagion: "Inferring another person's goal from their behaviour and then pursuing it oneself."
+---
+## Claim
+Girard's lens says people want things because a model wants them, and that close models turn copied wanting into rivalry; only a narrow laboratory core has been tested, and it rests on one lab.
+
+## Mechanism
+This is a lens from literary criticism, not a measured model. Its steps are:
+1. A subject is unsure what is worth wanting.
+2. A model, the mediator, wants an object or appears to.
+3. The subject reads the model's wanting as a sign of the object's value and wants it too.
+4. If the model is distant, such as a hero from books, the copying is open and causes no conflict.
+5. If the model is a peer, both reach for the same scarce object. Each one's wanting raises the other's.
+6. The contest grows and the object fades behind it. The rival becomes the real focus.
+
+## Boundary conditions
+- The lens applies best where value is uncertain and wanting is visible, as with fashion and status goods.
+- Steps 5 and 6, and the later scapegoat thesis, have no test in the library.
+- The source is a reading of novels. It cannot show that any specific desire was copied ([[girard-1961-deceit-desire-novel]]).
+
+## Evidence
+- [[girard-1961-deceit-desire-novel]]: interpretation of European novels. No data. History and vocabulary only.
+- [[lebreton-2012-mimetic-desires-brain]]: laboratory experiment with brain imaging. Objects shown as the goal of another agent's action were rated more desirable than other objects. Sample and effect size not verified. Replicated only by the same lab.
+- [[salganik-2006-music-lab]]: web experiment, 14,341 participants. Showing earlier download counts made success more unequal and less predictable. Visible wanting moved choice, with no single model and no rivalry.
+- [[henrich-2001-evolution-of-prestige]] and [[tarde-1890-laws-of-imitation]]: theory. Both say people copy successful or superior models. Neither is a test of Girard; see [[prestige-bias]] and [[tarde-imitation]].
+
+Grade: hypothesis. The lens as a whole is untested. The narrow core, step 3, would be contested if graded alone. No ledger claim exists yet.
+
+Proposed test: a preregistered, multi-site direct replication of the object-rating design, run outside the original lab. Add a second arm in which the model is a peer who competes for the same single item, and measure effort to win and ratings of the rival. Step 3 predicts a rating rise in both arms. Steps 5 and 6 predict more effort and hostility in the peer arm only.
+
+## Best counter-evidence
+- [[brohmer-2021-goal-contagion-meta]]: meta-analysis of 48 effects and 4,751 participants. The pooled effect was g = 0.30, 95% CI 0.21 to 0.40. A selection model that corrects for publication bias gave g = 0.15, 95% CI -0.02 to 0.32. That interval includes zero. Goal contagion is a neighbour of Girard's claim, not the same thing.
+- [[corcoran-2020-goal-contagion-null]]: three experiments, 840 students. Observers inferred the other person's goal but did not adopt it. Same team as the meta-analysis, so one source. The null used text stories and one goal.
+- Critics summarised in the Girard note call the full system unfalsifiable: the scapegoat thesis absorbs counter-examples.
+
+## Rival explanations
+- Independent people responding to the same signal. Two people may want the same house because it is a good house. Shared wanting needs no model when the object's quality is plain to both.
+- Selection, not influence. People with similar tastes become friends and rivals. Their desires then match because of who they are. Observational data cannot separate this from copying ([[shalizi-2011-homophily-contagion]]).
+- Informational social learning. A model's choice is evidence about quality. The observer updates a belief and wants the object for itself. No rivalry follows; see [[informational-cascades]] and [[social-proof]].
+- Status. An object many people chase signals rank. The desire is for rank; see [[status-seeking]].
+
+## Real example
+The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, different songs rose to the top in different worlds, and the gap between hits and the rest widened. The authors report that the best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
+
+## How to use it
+- Use it to generate questions, not to explain. Ask who the model is, then look for evidence.
+- Marketing and sales: show real, verifiable use by people the buyer regards as peers or near superiors. Fabricated demand signals are out of scope.
+- Trading: crowded positions in assets with uncertain value fit the lens; see [[positioning-and-crowding]] and [[meme-stocks]]. The lens gives a story, not a probability, and no signal to act on.
+
+## How it fails or backfires
+- It explains everything after the fact. Any desire can be assigned a model in hindsight.
+- It hides quality: a product wanted for good reasons is misread as hype.
+- Staged demand, once detected, destroys trust; see [[synthetic-consensus]].
+
+## Diagnostic questions
+1. Can a specific model be named, and did the subject see that model's choice before wanting the object?
+2. Does the wanting drop when the model loses interest and the object stays the same?
+3. Would the person want it if nobody else could know they had it?
+4. Is the model a peer who competes for the same item, or a distant figure?
+5. Has attention moved from the object to beating a rival?
+6. Could shared information about quality explain the same pattern?

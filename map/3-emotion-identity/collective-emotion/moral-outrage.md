@@ -1,0 +1,84 @@
+---
+id: moral-outrage
+type: model-card
+title: Moral outrage
+branch: 3
+grade: contested
+sources: [crockett-2017-moral-outrage-digital-age, brady-2025-moral-contagion-replication, brady-2021-social-learning-outrage, batson-2007-anger-at-unfairness, jordan-2016-third-party-punishment-signal, sawaoka-2018-paradox-viral-outrage, burton-2021-reconsidering-moral-contagion, brady-2023-overperception-outrage]
+related: [pile-ons, digital-emotion-contagion, virality-drivers, engagement-ranking, affective-polarization, ingroup-and-outgroup, status-seeking, pluralistic-ignorance, descriptive-and-injunctive-norms, collective-action-framing]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands; both ledger claims are contested and each leg is single-lab or disputed."
+    - "Abstracts of Brady 2025, Brady 2021, Batson 2007, Jordan 2016 (Europe PMC) and Sawaoka 2018 re-fetched; numbers match."
+    - "Fix: the Brady 2021 abstract says positive social feedback, not likes and shares; two sentences corrected."
+    - "Fix: Jordan 2016 does not test a no-audience condition; boundary sentence softened."
+    - "Fix: added the replication status of Batson 2007 to the counter-evidence bullet."
+glossary:
+  moral outrage: Anger at a broken moral standard, expressed as blame or a call to punish.
+  empathic anger: Anger felt because someone the person cares about was harmed.
+  third-party punishment: Punishing a wrongdoer who did not harm the punisher.
+  overperception: Reading more outrage into a post than its author reports feeling.
+---
+## Claim
+Public expression of moral anger grows where an audience rewards it and a group norm supports it, but how much of it is principled, how far it spreads and whom it persuades are all disputed.
+
+## Mechanism
+1. A person sees an act that breaks a rule their group holds.
+2. They feel anger. It is strongest when they or someone they care about is the victim. [[batson-2007-anger-at-unfairness]]
+3. They condemn the act in front of others. Condemnation signals that the speaker can be trusted. [[jordan-2016-third-party-punishment-signal]]
+4. The audience responds. Approval makes the next outraged post more likely. [[brady-2021-social-learning-outrage]]
+5. The person also copies how much outrage is normal in their network. [[brady-2021-social-learning-outrage]]
+6. Readers judge posts as angrier than their authors felt, so the norm looks harsher than it is. [[brady-2023-overperception-outrage]]
+7. Volume builds. Past some point, onlookers start to pity the target. [[sawaoka-2018-paradox-viral-outrage]]
+
+The idea that digital media change how outrage is expressed entered the literature as a commentary without data. Treat it as the dated origin of the hypothesis. [[crockett-2017-moral-outrage-digital-age]]
+
+## Boundary conditions
+- The signalling account needs an audience; the source does not test punishment with no observer. When a clearer signal of character was on offer, the chance to help, people punished less. [[jordan-2016-third-party-punishment-signal]]
+- Feedback matters most where norms are unclear. In ideologically extreme networks, where outrage was already common, users responded less to social feedback and followed the norm. [[brady-2021-social-learning-outrage]]
+- The victim must matter to the observer. Without empathic concern, unfairness to a stranger produced little anger. [[batson-2007-anger-at-unfairness]]
+
+## Evidence
+- Spread: a preregistered replication with N = 849,266 gave an incidence rate ratio of 1.17 per moral-emotional word. A meta-analysis of 27 studies from 5 labs, N = 4,821,006, gave 1.13, with a 95% interval of 1.06 to 1.20. All pooled studies are observational, and the replication is by the original lab. [[brady-2025-moral-contagion-replication]]
+- Reinforcement: two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus two experiments with 240 people in total. Positive feedback on outrage predicted later outrage. No effect size verified. [[brady-2021-social-learning-outrage]]
+- Signalling: in economic games, third parties who punished were trusted more and behaved in a more trustworthy way. Sample sizes not verified. [[jordan-2016-third-party-punishment-signal]]
+
+Grade: contested. The two ledger claims are both contested: [[moral-outgroup-content-spreads-further]] and [[outrage-is-socially-reinforced-online]]. The spread result has only a same-lab replication and an unresolved independent critique. The reinforcement, signalling and backlash results are each single-lab findings.
+
+## Best counter-evidence
+- An independent re-analysis tested the moral contagion model with out-of-sample prediction and specification curves. It predicted sharing no better than a nonsense model. The original lab reports the opposite. No third party has settled it. [[burton-2021-reconsidering-moral-contagion]]
+- When personal anger, empathic anger and anger at a broken rule were separated in experiments, the authors found the first two and little of the third. Much of what is counted as moral outrage may be anger on behalf of one's own side. A same-lab follow-up agrees. The source note lists an independent 2018 test whose result was not read, so this point is open. [[batson-2007-anger-at-unfairness]]
+- Viral outrage backfires with observers. Across six experiments with 3,377 participants, a commenter was judged more harshly when many others had posted similar outrage, and sympathy for the offender rose. [[sawaoka-2018-paradox-viral-outrage]]
+
+## Rival explanations
+- Independent people responding to the same signal. A scandal reaches thousands of people at once through news. Each reacts alone. The wave looks like spread between users but needs none.
+- Selection, not influence. Angry users follow angry accounts. Networks then look outraged because of who joined them, not because of what feedback taught them.
+- Ranking, not psychology. An engagement-ranked feed shows heated posts to more people. See [[engagement-ranking]].
+- Measurement artefact. Word lists count moral-emotional terms, not felt anger, and readers overperceive anger in text. [[brady-2023-overperception-outrage]]
+
+## Real example
+The Twitter record studied by Brady and colleagues: 7,331 real users and 12.7 million of their tweets. Within users, an outraged post that drew more positive feedback was followed by more outrage. In the most ideologically extreme networks the link to feedback was weaker and users tracked the local norm. This is an observed pattern in real behaviour, not a randomized test. [[brady-2021-social-learning-outrage]]
+
+## How to use it
+- Marketing: a brand under fire should estimate how many distinct people are angry, not how loud the feed is. Observers overread anger in posts.
+- Campaigns with a real grievance: state the harm, name a concrete remedy, and keep the volume proportionate. Onlookers turn against pile-ons.
+- Trading: outrage volume about a firm is a noisy signal. The pooled sharing effect is modest and correlational, and says nothing about customer behaviour.
+- Never target individuals. See [[pile-ons]] for detection and defence.
+
+## How it fails or backfires
+- Scale flips sympathy toward the target. [[sawaoka-2018-paradox-viral-outrage]]
+- Outrage travels mainly inside one camp, so it hardens the other side. See [[affective-polarization]].
+- A false norm forms: people believe their side is angrier than it is and match it. See [[pluralistic-ignorance]].
+
+## Diagnostic questions
+1. Who is the victim, and is that person one of the outraged group's own?
+2. Is there an audience whose approval is visible as likes, shares or replies?
+3. Did the wave start from one broadcast event that everyone saw at once?
+4. How many distinct accounts are involved, and were they already hostile before?
+5. Is the anger measured by word counts, by reader ratings or by the authors' own reports?

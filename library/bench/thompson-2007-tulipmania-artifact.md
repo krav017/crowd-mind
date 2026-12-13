@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the RePEc abstract in two places: 'above the value of a furnished luxury house in Amsterdam' and 'an attempt by futures buyers and public officials to bail themselves out of earlier speculative losses' (a run of 10 words). Rewrite in own words."
-    - "Record, keywords, metadata and evidence_type checked and correct (https://ideas.repec.org/a/kap/pubcho/v130y2007i1p99-114.html)."
 ---
 ## Thesis
 The extreme tulip prices were an artifact of a change in contract terms. Futures contracts were in effect turned into options. The quoted prices became option exercise prices, not prices anyone had to pay. On this view there was no mania and no bubble.

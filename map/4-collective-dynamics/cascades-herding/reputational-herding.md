@@ -1,0 +1,73 @@
+---
+id: reputational-herding
+type: model-card
+title: Reputational herding
+branch: 4
+grade: contested
+sources: [scharfstein-1990-herd-behavior-investment, hong-2000-analysts-career-concerns, chevalier-1999-career-concerns-fund-managers, clement-2005-analyst-herding, roider-2016-reputational-herding-lab, bernhardt-2006-who-herds, chen-2006-analysts-weighting, jegadeesh-2010-do-analysts-herd]
+related: [informational-cascades, analyst-herding, institutional-herding, normative-conformity, status-seeking, positioning-and-crowding, groupthink, limits-to-arbitrage, preference-falsification]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {reputational herding: "copying peers because being wrong alone damages a career more than being wrong together", career concerns: "the effect of expected future pay and job security on present decisions", anti-herding: "shading a forecast away from the consensus to stand out", bold forecast: "a forecast that moves away from both the consensus and the forecaster's own earlier number"}
+---
+## Claim
+Professionals who are judged against their peers copy each other and discard their own information, because being wrong alone costs more reputation than being wrong with the crowd.
+
+## Mechanism
+1. An agent (fund manager, analyst, executive) decides for a principal who cannot see the agent's ability.
+2. The principal infers ability from results and from whether the agent acted like the others.
+3. Able agents tend to receive similar signals, so agreement looks like ability.
+4. An agent who deviates and fails looks weak. An agent who fails with the group shares the blame.
+5. So a later mover copies the earlier mover, even against the own signal.
+6. Private information is lost. The group's choices look like a consensus but hold few independent views ([[scharfstein-1990-herd-behavior-investment]]).
+
+## Boundary conditions
+- It needs career risk, hidden ability and evaluation relative to peers.
+- The prediction is strongest for people with little track record. An established name can afford to deviate.
+- Incentives can run the other way. Where standing out wins clients or rankings, the same logic rewards exaggeration ([[chen-2006-analysts-weighting]]).
+- The task matters. Evidence of herding is better for stock recommendations than for earnings forecasts.
+
+## Evidence
+- [[scharfstein-1990-herd-behavior-investment]]: the founding model. Theory only, no data.
+- [[hong-2000-analysts-career-concerns]]: security analysts, with job tenure as the proxy for career concerns. Less experienced analysts forecast later and stay closer to the consensus.
+- [[chevalier-1999-career-concerns-fund-managers]]: United States mutual fund managers, 1992 to 1994. Job loss depended more on performance for younger managers. Younger managers took less unsystematic risk and held more conventional portfolios. Sample and effect sizes not verified.
+- [[clement-2005-analyst-herding]]: bold forecast revisions were more likely from experienced, previously accurate analysts, and were more accurate than herding revisions.
+- [[jegadeesh-2010-do-analysts-herd]]: prices reacted more to recommendations that moved away from the consensus, which implies analysts shade toward it. The test does not observe motive.
+
+All field evidence is correlational. No replication, meta-analysis or large preregistered study exists in the library. The ledger claim [[analysts-herd-for-career-reasons]] is graded contested, as is [[institutional-herding-is-modest]]. This card is contested.
+
+## Best counter-evidence
+- [[roider-2016-reputational-herding-lab]] is the most direct test. A laboratory asset market let reputational incentives arise between subject investors and subject employers. A sizable share of investors followed the trend even without reputation at stake, and reputational concerns added little. It is one unreplicated study with students and small stakes.
+- [[bernhardt-2006-who-herds]] built a test that allows for shared information. In earnings forecasts it found the opposite bias: analysts overshoot the consensus in the direction of their own information. This was read in the working paper abstract.
+- [[chen-2006-analysts-weighting]], a different team, found that analysts overweight private information on average. The authors attribute the pattern to incentives.
+- [[jegadeesh-2010-do-analysts-herd]] found more herding at larger brokerages, while [[clement-2005-analyst-herding]] found more boldness there. One career story does not predict both.
+
+## Rival explanations
+- **Independent people responding to the same signal.** Analysts and managers read the same filings, hear the same calls and use similar models. Clustering near the consensus follows without any copying.
+- **Selection, not influence.** Young professionals may differ from old ones in skill, fund type or information. Survivors with long tenure may be the better informed, which also makes them earlier and bolder. Tenure then marks ability, not career risk.
+- **Informational copying.** The agent believes the others know something, as in [[informational-cascades]]. Beliefs move; reputation plays no part. The evidence in [[jegadeesh-2010-do-analysts-herd]] fits this equally well.
+- **Plain trend-following.** The laboratory result suggests people follow trends with no reputational motive.
+
+## Real example
+United States mutual funds, 1992 to 1994. [[chevalier-1999-career-concerns-fund-managers]] related manager exits to past performance by age, then compared portfolios. A bad year cost younger managers their posts more often. Their portfolios were more conventional. The study does not show that one caused the other.
+
+## How to use it
+- Analysis: when professionals move together, ask whether they are paid to be right or paid to avoid being wrong alone.
+- Markets: a consensus among agents with career risk may hold fewer independent views than its head count suggests. A deviation from consensus by such an agent tends to carry more information. This describes a mechanism and gives no direction or timing.
+- Sales: a buyer inside an organization often fears blame more than a poor result. Real evidence that comparable firms made the same choice lowers that personal risk. Use only true, checkable references.
+- Management: judge forecasters on accuracy over many calls, not on distance from peers.
+
+## How it fails or backfires
+- Reading motive from clustering. Closeness to consensus alone cannot separate reputation, shared data and belief.
+- Assuming the direction. Some incentive systems pay for standing out, and anti-herding results.
+- Applying a forecast-task result to recommendations, or the reverse.
+
+## Diagnostic questions
+1. Who evaluates these people, and are they compared with peers or with an absolute result?
+2. What happened in the past to people who deviated and were wrong, against those who were wrong with the group?
+3. Do the least established members stay closest to the consensus?
+4. Did all of them receive the same public information at the same time?
+5. Does the clustering survive a test that allows for shared information?
+6. Does the reward system pay for standing out?

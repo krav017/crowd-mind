@@ -1,0 +1,81 @@
+---
+id: pilgrimage-crowds
+type: model-card
+title: Pilgrimage crowds
+branch: 8
+grade: contested
+sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms]
+related: [collective-effervescence, social-identity-theory, self-categorization-theory, ingroup-and-outgroup, shared-fate, identity-fusion, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, festival-crowds, sport-crowds]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  pilgrimage crowd: A mass gathering of people who travel to a sacred site for a shared rite.
+  communitas: Victor Turner's term for a spontaneous unity among pilgrims that suspends rank and status.
+  visa lottery design: A natural experiment that compares applicants who won a random draw with those who lost.
+  reported safety: How safe a person says they feel, as distinct from measured physical risk.
+---
+## Claim
+Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious identity, reported well-being and goodwill toward fellow pilgrims, but the best evidence is one natural experiment and one field project, and the same crowds hold rival groups and fatal densities.
+
+## Mechanism
+1. A person commits time, money and effort to travel to a sacred site.
+2. At the site the pilgrim joins a very large crowd doing the same rites at the same time.
+3. The pilgrim sees the crowd as sharing the same identity. See [[self-categorization-theory]].
+4. That perception lets the pilgrim act out a valued identity in public and feel close to strangers. Hardship is read as shared. See [[shared-fate]].
+5. The pilgrim mixes with people from other regions, sects and classes who hold the same faith.
+6. Identity and practice are stronger after return. Attitudes toward the groups met on the journey may soften.
+7. Identification also makes density feel safe. Physical risk does not fall with it.
+
+## Boundary conditions
+- Depends on perceiving a shared identity. Low identifiers feel less safe as density rises.
+- Mixing across groups appears to matter for attitudes to others.
+- Subgroups keep their own boundaries inside the one gathering.
+- Follow-up in the Indian project is one month.
+- Outcomes are self-reported attitudes and feelings. Behaviour toward outsiders was not observed.
+
+## Evidence
+- [[durkheim-1912-elementary-forms]] proposed that religious assembly renews attachment to the group. Victor Turner later described pilgrim unity as communitas. Both are history. Turner is known here only through his critics.
+- [[clingingsmith-2009-impact-hajj]]: Pakistan allocated Hajj visas by lottery. Winners, compared with losers, followed global Islamic practice more and local customs less. Belief in harmony among ethnic groups, sects and religions rose. Views on women's education and work became more favourable. Effect sizes were not read.
+- [[tewari-2012-mass-gatherings-wellbeing]]: 416 pilgrims at a month-long Hindu festival in north India and 127 non-attending controls, measured one month before and one month after. Pilgrims reported a rise in well-being relative to controls.
+- [[khan-2016-collective-participation-identity]]: the same project. One month later pilgrims identified more strongly as Hindu and prayed more. Controls did not change.
+- [[hopkins-2015-explaining-effervescence]]: survey of the 416 pilgrims. Perceived shared identity predicted positive experience through enacting the identity and intimacy with others.
+- [[alnabulsi-2014-hajj-density-safety]]: survey of 1,194 pilgrims in Mecca in 2012. High identifiers reported more safety at higher density. Low identifiers reported less.
+- The three Indian papers are one project and count once. The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested.
+
+## Best counter-evidence
+- [[eade-1991-contesting-the-sacred]] collects ethnographies of Christian shrines, including Lourdes and Jerusalem. Pilgrims, clergy and townspeople bring competing meanings to one site. Unity is not the default. The book was not opened; the note rests on the publisher's description.
+- [[helbing-2007-crowd-disasters]] reads the Mina disaster of 12 January 2006 from video. Flow turned stop-and-go and then turbulent, and people fell. Shared devotion gave no protection.
+- No second lottery study exists. The Hajj result is one country and one cohort.
+- In the Indian project pilgrims chose to attend, so pilgrims and controls may differ in ways the design cannot remove.
+- Hajj pilgrims from different regions reported different safety levels.
+
+## Rival explanations
+- Selection, not influence. Devout and healthy people go on pilgrimage. Only the lottery design answers this, and only for attitudes.
+- Independent people responding to the same signal. Each pilgrim responds to the same rites, sermons and sacred place. The change may come from the religious content, not from the crowd.
+- Effort justification. A costly journey gets rated as worthwhile.
+- Intergroup contact. The lottery authors credit mixing with pilgrims from around the world. That is contact between groups, not crowd emotion. See [[ingroup-and-outgroup]].
+- Expectancy. Pilgrims expect to return changed and say so.
+
+## Real example
+The Magh Mela in north India is a month-long Hindu gathering on a riverbank. Conditions are crowded and hard. Researchers measured pilgrims and comparable villagers before and after one festival. Pilgrims came back reporting better well-being and stronger Hindu identity. The comparison group did not.
+
+## How to use it
+- Crowd management: reported safety depends on identification and on seeing others as supportive. Communicate to pilgrims as one group. Still set limits by measured density and flow. See [[crowd-safety-engineering]].
+- Public health: count well-being gains next to disease and crush risks.
+- Marketing: effortful shared journeys with a real common purpose go with attachment. Do not stage unity that is not there.
+- Forecasting: expect stronger practice after return, not tolerance toward groups never met.
+
+## How it fails or backfires
+- Felt safety can delay the response to real danger. See [[crowd-crush]] and [[crowd-density-and-flow]].
+- Stronger in-group identity can sharpen the line against outsiders. The Hajj study did not find this, but it is one study. See [[identity-fusion]].
+- Rival groups contest the site. A unity message can inflame a group that feels left out.
+
+## Diagnostic questions
+- Did people choose to attend, or was attendance decided by something like a lottery?
+- Which identity do pilgrims name: the whole faith, a sect, a nation, a village?
+- Did they mix with other groups, or travel and lodge with their own?
+- Is the outcome a feeling, a stated attitude or an observed act, and how long after return?
+- What is the density at the narrowest point, and does anyone measure it in real time?
+- Who else has a stake in the site, and do they tell the same story?

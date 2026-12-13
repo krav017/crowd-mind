@@ -1,0 +1,51 @@
+---
+id: gu-2025-collective-oscillations
+type: source-note
+title: "Emergence of collective oscillations in massive human crowds"
+authors: ["Gu, François", "Guiselin, Benjamin", "Bain, Nicolas", "Zuriguel, Iker", "Bartolo, Denis"]
+year: 2025
+venue: "Nature, 638(8049), 112-119"
+doi_or_url: 10.1038/s41586-024-08514-6
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1038/s41586-024-08514-6
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag."
+    - "Full text opened on Europe PMC (PMC11798876)."
+    - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. No independent re-measurement or comment found."
+  fixes:
+    - "Critique: the note said the finding is in line with the earlier turbulence reports. The full text disputes the turbulence label, so the sentence is corrected."
+    - "Method: added the crowd size, the years measured and the Duisburg density from the full text."
+---
+## Thesis
+A confined crowd of thousands, once dense enough, starts to swing in large slow orbits on its own. No one leads it and no one intends it. The motion follows from mechanics.
+
+## Method
+Measurement of the motion of thousands of densely packed people at the San Fermín festival in Spain, followed by a mechanical model built from the measurements and from symmetry arguments. The authors then looked for the same motion in footage from the start of the 2010 Love Parade disaster. Abstract read on OpenAlex. Full text read on Europe PMC (PMC11798876): the festival opening gathers more than 5,000 people each year on a square about 50 m by 20 m, spectra are shown for 2019, 2022, 2023 and 2024, and the Duisburg crowd was analysed at a density of 8 plus or minus 1 people per square metre.
+
+## Key findings
+- Dense crowds organised into large oscillators that moved hundreds of people in orbits, without outside guidance.
+- A model with a particular friction-like force reproduces the transition to these oscillations and the measurements.
+- Similar motion appeared at the onset of the Love Parade disaster.
+- The authors propose a way to anticipate the onset.
+
+## Replication and critique
+No retraction or correction on the Crossref record. Published in 2025; no independent re-measurement by another group was found in the OpenAlex citing list on 2026-12-13. The check on Love Parade footage is by the same team, so it is a robustness test, not an outside replication. One author is also on [[pastor-2015-faster-is-slower]]. The festival crowd was dense but not a disaster, which is a strength for the argument: the collective motion appears without any emergency or fear. On one point the paper agrees with [[helbing-2007-crowd-disasters]] and [[ma-2013-crowd-quakes]], from different labs with different methods: a very dense crowd moves collectively without anyone intending it. On another it disagrees. The full text says the Duisburg motion was periodic, not turbulent, and treats the turbulence label as a misdescription. Which description is right is open.
+
+## What it changes in the map
+Third lab and third setting showing that uncontrolled collective motion starts from density alone. Strong support for the physical half of the crush claim.
+
+## Cards that depend on it
+Crowd crushes from density. Crowd turbulence. Early warning of crowd danger.

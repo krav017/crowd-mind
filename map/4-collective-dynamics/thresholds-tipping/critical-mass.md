@@ -1,0 +1,72 @@
+---
+id: critical-mass
+type: model-card
+title: Critical mass
+branch: 4
+grade: contested
+sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades]
+related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {critical mass: "the set of early contributors whose action makes a collective effort self-sustaining", production function: "the rule that turns added contributions into more of the shared good", accelerating returns: "each added contribution yields more than the one before", decelerating returns: "each added contribution yields less than the one before", start-up cost: "what the first contributors pay before the effort returns anything"}
+---
+## Claim
+A collective effort becomes self-sustaining once a core of early contributors passes a critical size, but that size depends on payoffs and on who the contributors are, so no fixed share of a population holds.
+
+## Mechanism
+1. A shared good needs contributions: a protest, a standard, a norm, a network.
+2. People differ in interest and resources. A small set cares more, or can afford more, than the typical member.
+3. That set acts first and pays the start-up cost.
+4. What happens next depends on the production function ([[oliver-1985-critical-mass]]).
+5. With accelerating returns, each contribution raises the value of the next. Once the core has paid the early cost, joining pays for wider and wider circles. Participation takes off.
+6. With decelerating returns, the first contributions buy most of the good. Others then free-ride. The effort is supplied by a few and does not grow.
+7. Below the critical size, early contributions are wasted and the effort dies back. Above it, the process feeds itself. See [[threshold-models]].
+
+## Boundary conditions
+- Accelerating cases have a hard start. Contracts or conventions are the fitting remedy ([[oliver-1985-critical-mass]]).
+- The critical size moves with the cost of deviating first ([[andreoni-2021-social-tipping]]).
+- It moves with group size and with how readily people change ([[iacopini-2022-critical-mass-groups]]).
+- It depends on who the core are. A core made of the easiest converts may not reach the rest ([[efferson-2019-harmful-traditions]]).
+- Results from coordination tasks do not carry over to contests over power, where the other side can use force.
+
+## Evidence
+- [[oliver-1985-critical-mass]]: the founding sociological paper. Formal analysis and simulation, no field or laboratory data. Its abstract gives no share of the population as a threshold.
+- [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention. Confederates who never gave way overturned the convention once they passed a critical size. The editor's summary puts it at roughly 25%. The authors say the size should vary with the setting.
+- [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It did not test a fixed share.
+- [[xie-2011-committed-minorities]]: a physics model with no human data. Its critical committed fraction is about 10%.
+
+Two independent experiments show that tipping past a critical point occurs. Neither is a replication, meta-analysis or large preregistered study, and no independent replication of the roughly 25% result exists. The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card takes the same grade. The ledger claim [[the-3-5-percent-rule]] is graded dead.
+
+## Best counter-evidence
+- In [[andreoni-2021-social-tipping]] harmful norms persisted widely, because deviating first cost too much.
+- The numbers disagree: about 10% in one model, roughly 25% in one experiment, very small or large in [[iacopini-2022-critical-mass-groups]].
+- [[efferson-2019-harmful-traditions]] shows in models that converting a seed group can produce anything from negligible to decisive spillover.
+- [[chenoweth-2020-three-point-five-rule]]: the author of the best-known protest threshold records two campaigns above it that failed. Bahrain in 2011 to 2014 exceeded 6% at its peak. Brunei in 1962 reached about 4%. She calls the rule "a tendency, rather than a law".
+
+## Rival explanations
+- **Independent people responding to the same signal.** A border opens, a price falls or a law changes. Everyone's payoff shifts at once. The early core were only the fastest responders.
+- **Selection, not influence.** The people who join later already wanted to. They waited for safety. See [[preference-falsification]].
+- **Information.** Turnout reveals facts about the opponent's weakness. People update beliefs. See [[informational-cascades]].
+- **Organisation.** Resources, leaders and prior networks produce the growth. See [[resource-mobilization]].
+
+## Real example
+Leipzig, 1989 to 1991. A case study covers 42 Monday demonstrations in five protest cycles ([[lohmann-1994-informational-cascades]]). Turnout grew, the regime's position collapsed, and turnout later dwindled. The case is often told as a critical mass story. The study itself argues for the information rival: the size of each march told the wider public something hidden about the regime. The same note lists Soviet non-intervention and the opening of the Hungarian border as outside causes a turnout series cannot rule out.
+
+## How to use it
+- Analysis: first ask whether returns accelerate or decelerate. Only the first kind can take off.
+- Marketing and sales: products whose value grows with the number of users face the start-up problem. Concentrate early real users in one interacting group so they meet each other. Report true counts only.
+- Markets: liquidity and attention can show accelerating returns, since each participant makes a venue more useful to the next. The model gives no threshold and no timing.
+
+## How it fails or backfires
+- Quoting 25%, 10% or 3.5% as a rule. Each figure comes from one model, one design or one dataset.
+- Faking the mass. Invented counts and planted supporters are deception, and discovery destroys trust. Describe them only to detect them.
+- Recruiting the already convinced. The count rises and the resistant majority does not move.
+
+## Diagnostic questions
+1. Does each added participant make joining more valuable for the next, or less?
+2. Who paid the start-up cost, and what did they get back?
+3. Was a critical size stated before take-off, or named afterwards?
+4. Did an outside change shift everyone's payoff at the same time?
+5. Can the opposing side impose costs that grow with participation?

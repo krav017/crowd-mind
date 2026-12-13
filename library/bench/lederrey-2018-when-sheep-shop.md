@@ -1,0 +1,45 @@
+---
+id: lederrey-2018-when-sheep-shop
+type: source-note
+title: "When Sheep Shop: Measuring Herding Effects in Product Ratings with Natural Experiments"
+authors: ["Lederrey, Gael", "West, Robert"]
+year: 2018
+venue: "Proceedings of the 2018 World Wide Web Conference (WWW 2018), 793-802"
+doi_or_url: 10.1145/3178876.3186160
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1145/3178876.3186160
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1145/3178876.3186160; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+---
+## Thesis
+The first rating a product happens to get pulls later ratings toward it, and the pull lasts.
+
+## Method
+A natural experiment, observational. The same beers were matched across two rating sites. The authors compared cases where a beer got a high first rating on one site and a low first rating on the other. This holds product quality roughly constant. Record and abstract opened on OpenAlex.
+
+## Key findings
+- After a very high first rating, the second rating was on average half a standard deviation higher than after a very low first rating for the same beer.
+- The effect was still visible after 20 or more ratings.
+- The abstract gives no count of beers or ratings.
+
+## Replication and critique
+The OpenAlex record opened on 2026-12-13 carries no retraction flag. It is not randomized, so site differences could confound it; the matched design reduces but does not remove that risk. It agrees in direction with the randomized studies [[muchnik-2013-social-influence-bias]] and [[glenski-2017-rating-effects-reddit]]. It conflicts with the quick correction in [[godinho-de-matos-2016-culling-the-herd]].
+
+## What it changes in the map
+It extends the early-signal effect to ratings of a physical consumer product, outside any experimenter's platform. Its weight is below the randomized studies.
+
+## Cards that depend on it
+Social influence bias in ratings. Herding in online ratings. Cumulative advantage.

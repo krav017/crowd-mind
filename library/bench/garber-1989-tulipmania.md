@@ -14,22 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: garber-tulips
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the abstract. 'A pattern of high but rapidly depreciating prices for rare bulbs is typical of the flower bulb industry' is the abstract's sentence with the word order barely changed. Rewrite in own words."
-    - "Record, metadata and evidence_type checked and correct (https://api.openalex.org/works/doi:10.1086/261615). Nothing else to change."
 ---
 ## Thesis
 Most of the Dutch tulip episode was not madness. High prices for rare bulbs, falling fast over time, are normal in the bulb trade. Only the final month, in common bulbs, is left as a possible bubble.
 
 ## Method
-Economic history. The author compiles time series of prices for individual tulip varieties and examines the market fundamentals that could have driven them. Abstract read on OpenAlex.
+Economic history. The author builds price series for single tulip varieties and asks whether supply and demand could account for them. Abstract read on OpenAlex.
 
 ## Key findings
 - By the paper's account, earlier writers listed the tulips as a mania without checking whether supply and demand could explain the prices.

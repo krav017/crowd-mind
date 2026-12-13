@@ -1,0 +1,82 @@
+---
+id: voter-model
+type: model-card
+title: Voter model
+branch: 4
+grade: contested
+sources: [holley-1975-voter-model, fernandez-gracia-2014-voter-model-voters, sobkowicz-2009-opinion-physics-reality, flache-2017-models-social-influence, windrum-2007-empirical-validation-abm]
+related: [agent-based-models, bounded-confidence-models, tarde-imitation, conformist-transmission, homophily, committed-minorities, informational-conformity, echo-chambers]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {voter model: "a model in which each agent holds one of two states and adopts the state of a randomly chosen neighbour", noisy voter model: "a voter model in which agents sometimes pick a state at random instead of copying", dual process: "a second, simpler random process whose behaviour reveals the long-run behaviour of the first", spatial correlation: "how similar two places are as a function of the distance between them"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands. Empirical support is one model-fitting study on aggregate vote shares; no individual-level test, replication or meta-analysis. No ledger claim exists."
+    - "Abstracts of Holley and Liggett 1975 and Fernandez-Gracia 2014 re-fetched on OpenAlex; all statements match. The card has no numbers."
+    - "Fix: the sentence that a few non-copying agents can dominate the long run had no source in the library. Softened to a pointer to committed-minorities."
+---
+## Claim
+If people simply copy a randomly chosen contact, opinion drifts with no pull toward truth or majority, and a version with added noise and commuting is consistent with the geography of United States vote shares, though no study shows that individuals actually change votes this way.
+
+## Mechanism
+1. Each agent holds one of two opinions.
+2. At each step one agent is picked at random.
+3. That agent picks one contact at random and adopts the contact's opinion. There is no persuasion, no evidence and no majority check.
+4. Like-minded patches form and their borders wander.
+5. In the plain model nothing restores a lost opinion. Pure copying has no memory.
+6. The noisy version adds a small chance that an agent decides at random. This keeps both opinions alive.
+7. The applied version also lets agents commute between home and work, so copying follows real mobility ([[fernandez-gracia-2014-voter-model-voters]]).
+
+The name is a label chosen by mathematicians. The founding paper makes no claim about human voters ([[holley-1975-voter-model]]).
+
+## Boundary conditions
+- The model suits low-information, low-stakes choices where copying is cheap.
+- It has no place for conviction, identity, argument or media. Where these dominate, it should fail.
+- It differs from [[conformist-transmission]]. A voter-model agent copies one contact in proportion to frequency. A conformist copies the majority more than its share.
+- The applied version predicts statistics of many places. It does not predict who wins.
+
+## Evidence
+- [[holley-1975-voter-model]]: pure mathematics, no data. A duality theorem links the copying system to a simpler process and gives a complete account of its long-run behaviour.
+- [[fernandez-gracia-2014-voter-model-voters]]: a model fitted to observational data. Agents copy, sometimes decide at random, and commute on real population and mobility data. The output matches the stationary spread of county vote shares in United States presidential elections. It also matches spatial correlations that fall off logarithmically with distance. The match holds when counties are merged into districts and states.
+
+The support is one model-fitting study on aggregate data. It is not a replication, a meta-analysis or a preregistered study. No individual-level test of the copying rule is in the library. The grade is contested. No ledger claim covers the voter model.
+
+## Best counter-evidence
+- The bare model was not the one that fit. Only the version with noise and commuting matched the data ([[fernandez-gracia-2014-voter-model-voters]]). The pure copying rule is at best one ingredient.
+- The fit is to fluctuations and correlations. Other processes could give the same patterns. The study does not observe anyone copying.
+- [[sobkowicz-2009-opinion-physics-reality]]: physics-style opinion models are often studied for their own sake and have weak links to observed behaviour.
+- [[flache-2017-models-social-influence]]: influence models need tests of both their micro assumptions and their macro predictions. The voter model has a partial macro test and no micro test.
+- [[windrum-2007-empirical-validation-abm]]: there is no agreed validation method, so "the model fits" has no fixed meaning.
+
+## Rival explanations
+- **Independent people responding to the same signal.** Neighbouring counties share an economy, local media and campaign spending. Their votes move together with no copying between residents.
+- **Selection, not influence.** People move to places where others resemble them. Spatial correlation then reflects sorting ([[homophily]]), not opinion change.
+- **Stable demographics.** Age, religion, income and ethnicity vary smoothly across space and predict votes directly.
+- **Majority pressure.** People may follow the local majority, not a random contact. That is [[normative-conformity]] or [[conformist-transmission]], a different rule with different dynamics.
+
+## Real example
+United States presidential elections at county level. A research group built a noisy voter model on real commuting data and compared its output with county vote shares. The model reproduced the spread of vote shares and the slow decay of similarity with distance, at county, district and state scale ([[fernandez-gracia-2014-voter-model-voters]]). The number of elections and counties was not on the page the librarian opened, so none is given here.
+
+## How to use it
+- Analysis: use the voter model as a null model. It shows how much clustering and drift pure copying plus noise produces. A real pattern that exceeds this baseline needs a further mechanism.
+- Marketing: for low-involvement choices, local copying alone can create regional pockets of a brand. Pockets do not prove a product advantage or a campaign effect.
+- Markets: a copy-a-contact rule with noise generates swings in the share holding a view with no news at all. This describes a mechanism. It gives no direction or timing.
+- Forecasting: the model speaks to the shape of variation across places. It gives no basis for calling a winner.
+
+## How it fails or backfires
+- Reading the name as a finding about voters.
+- Treating an aggregate fit as proof of an individual rule.
+- Applying it to identity-laden issues where people resist contacts instead of copying them. See [[affective-polarization]].
+- Ignoring committed agents. The plain model has no one who refuses to copy. For what such people can do, see [[committed-minorities]].
+
+## Diagnostic questions
+1. Is the choice low-stakes enough that copying one contact is plausible?
+2. Is there individual-level data showing a switch after contact with a holder of the other view?
+3. Do shared local conditions explain the spatial pattern without any contact?
+4. Did people sort into places before the opinion pattern formed?
+5. Does the pattern follow real contact routes, such as commuting, better than plain distance?
+6. Does opinion track a random contact or the local majority?

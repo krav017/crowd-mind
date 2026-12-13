@@ -12,4 +12,4 @@ Every sub-branch folder has its own README. At least 8 cards in this branch.
 
 The model card template in [map/README.md](../README.md).
 
-Current count: 0
+Current count: 12

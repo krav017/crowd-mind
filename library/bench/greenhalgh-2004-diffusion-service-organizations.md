@@ -1,0 +1,45 @@
+---
+id: greenhalgh-2004-diffusion-service-organizations
+type: source-note
+title: "Diffusion of Innovations in Service Organizations: Systematic Review and Recommendations"
+authors: ["Greenhalgh, Trisha", "Robert, Glenn", "Macfarlane, Fraser", "Bate, Paul", "Kyriakidou, Olivia"]
+year: 2004
+venue: "The Milbank Quarterly, 82(4), 581-629"
+doi_or_url: 10.1111/j.0887-378X.2004.00325.x
+verified: true
+verified_via: https://api.crossref.org/works/10.1111/j.0887-378X.2004.00325.x
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: review
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+---
+## Thesis
+Spreading and sustaining an innovation inside service organizations depends on more than the traits of the innovation and of individual adopters. The review offers a compact, evidence-based model of diffusion in health service organizations and lists what is still unknown.
+
+## Method
+A systematic review of a wide, mixed literature on how innovations in health service delivery and organization spread. The abstract in the Crossref record stresses two aims: content, meaning how diffusion in organizations is defined and measured, and process, meaning a search and synthesis method that others can reproduce. The abstract does not report the number of sources included.
+
+## Key findings
+- The authors propose one parsimonious model for diffusion in health service organizations.
+- They identify clear gaps where further research is needed.
+- They present the review method itself as transferable to other policy and management questions.
+- They say both the model and the method still need testing in other settings.
+- No pooled effect sizes are reported in the abstract. This is a narrative synthesis.
+
+## Replication and critique
+OpenAlex shows no retraction. The review is not a meta-analysis and gives no quantitative test of the adopter categories in [[rogers-2003-diffusion-innovations]]. Its model is offered for testing, by the authors' own statement. Its scope is health services, so transfer to consumer markets is unproven. For causal tests of the interpersonal part of diffusion theory, see [[banerjee-2013-diffusion-microfinance]]; for a failed re-test of a classic case, see [[van-den-bulte-2001-medical-innovation-revisited]].
+
+## What it changes in the map
+It is the broadest modern stocktake of diffusion research outside marketing. It moves the card from a story about individual adopters toward organizational context, and it marks which parts of the theory rest on thin evidence.
+
+## Cards that depend on it
+Diffusion of innovations.

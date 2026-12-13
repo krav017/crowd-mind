@@ -1,0 +1,48 @@
+---
+id: chacoma-2015-opinion-experiments
+type: source-note
+title: "Opinion Formation by Social Influence: From Experiments to Modeling"
+authors: ["Chacoma, Andrés", "Zanette, Damián H."]
+year: 2015
+venue: "PLoS ONE, 10(10), e0140406"
+doi_or_url: 10.1371/journal.pone.0140406
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1371/journal.pone.0140406
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Record and abstract re-fetched on OpenAlex; 85 subjects and 20 questions match. Carpentras 2022 abstract opened and matches."
+    - "Open request to librarian: the earlier experiment this one varies is not named in the abstract; add a note for it once identified from the full text."
+---
+## Thesis
+Opinion-dynamics models rest on untested assumptions about how one person shifts another. This study measures the shift in the laboratory and builds a model from the measurements.
+
+## Method
+Experiment plus simulation. 85 subjects gave quantitative answers to 20 questions, and rated their confidence, before and after seeing another opinion. The design is a variant of an earlier experiment. The measured response patterns then set the parameters of an agent-based model of a large population. Record and abstract read on OpenAlex.
+
+## Key findings
+- Changes in confidence were largely independent of the other recorded quantities.
+- Opinion change depended strongly on the subject's initial confidence.
+- Opinion change did not depend on the initial gap between the subject's answer and the reference opinion.
+- Opinion moved on much longer time scales than confidence.
+- The fitted model was used to study convergence to consensus and the effect of opinion leaders.
+
+## Replication and critique
+No retraction (OpenAlex). The sample is small and the questions are quantitative estimates, not political attitudes, so transfer to value-laden opinions is not shown. The abstract notes both similarities and differences with the earlier version of the experiment, so this is a variant, not a clean replication. A later experiment by other authors, Carpentras and colleagues (2022, JASSS, doi 10.18564/jasss.4947; abstract opened on OpenAlex, no note yet), found very weak influence overall and less movement among people with extreme opinions. Together these do not support a sharp distance cut-off, but they do not settle the question either.
+
+## What it changes in the map
+Strongest counter-evidence for the bounded-confidence card. The defining assumption of [[deffuant-2000-mixing-beliefs]] and [[hegselmann-2002-bounded-confidence]] is that influence depends on opinion distance. Here distance did not matter; confidence did. One small study; hold it loosely.
+
+## Cards that depend on it
+Bounded-confidence models. Agent-based models.

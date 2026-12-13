@@ -1,0 +1,46 @@
+---
+id: robertson-2023-negativity-news
+type: source-note
+title: "Negativity drives online news consumption"
+authors: ["Robertson, Claire", "Pröllochs, Nicolas", "Schwarzenegger, Kaoru", "Pärnamets, Philip", "Van Bavel, Jay Joseph", "Feuerriegel, Stefan"]
+year: 2023
+venue: "Nature Human Behaviour, 7(5), 812-822"
+doi_or_url: 10.1038/s41562-023-01538-4
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1038/s41562-023-01538-4
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
+    - "added the Banerjee and Urminsky 2025 preprint as the main challenge to generality (skeptic search, abstract opened at https://api.openalex.org/works/doi:10.21203/rs.3.rs-7042600/v1)"
+---
+## Thesis
+Negative words in a headline cause more people to click on a news story. Positive words cause fewer clicks. The claim is causal because the headlines were randomly assigned.
+
+## Method
+Analysis of the headline tests that the site Upworthy ran on its own readers. Each test showed different headline versions of one story to random visitors and counted clicks. The abstract reports 22,743 randomized trials, about 105,000 headline variations, about 5.7 million clicks and more than 370 million impressions. Words were scored with emotion dictionaries. Record and abstract opened on OpenAlex; publication date checked on Crossref.
+
+## Key findings
+- Positive words were slightly more common than negative words in the headlines.
+- For a headline of average length, each extra negative word raised the click-through rate by 2.3%.
+- Positive words lowered the click-through rate. The abstract gives no figure for this.
+
+## Replication and critique
+No retraction flag on OpenAlex; Crossref lists no update notice. A 2025 preprint by Banerjee and Urminsky (Research Square, DOI 10.21203/rs.3.rs-7042600/v1, not peer reviewed, abstract opened on OpenAlex) reports headline tests across 398 news platforms and five preregistered experiments with N = 8,369. It found no average effect of negative wording on engagement and large differences between platforms. If it holds, the Upworthy result does not generalize to news sites at large. Limits: one publisher, one period, a site built around emotional headlines. The outcome is clicks, not shares, so it measures attention, one step before spreading. Dictionary word counts are a rough measure of emotion; [[burton-2021-reconsidering-moral-contagion]] shows that dictionary results on engagement can be fragile. The direction differs from [[berger-2012-viral-content]], where positive articles were shared more. Clicking and sharing may follow different rules. Whether the study was a registered report was not confirmed on an opened page.
+
+## What it changes in the map
+It gives randomized evidence that negativity pulls attention to news. It does not show that negativity makes people pass content on. Cards should keep clicks and shares apart.
+
+## Cards that depend on it
+Virality drivers. Attention and ranking cards that discuss negativity bias in headlines.

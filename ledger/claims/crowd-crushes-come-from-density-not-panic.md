@@ -40,6 +40,10 @@ Why not solid: every supporting note is a case study, a review or a report. None
 
 [[feliciani-2023-crowd-accident-trends]] gives base rates. It does not test the claim.
 
+Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three press-based databases from other teams now have notes: [[hsieh-2009-human-stampedes-epidemiology]] with 215 events, [[vanumu-2020-human-stampedes-overview]] with 137 and [[yang-2024-crowd-disaster-database]] with 293. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. [[liang-2024-seoul-crowd-crush]] now has a note. Its panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
+
+Narrow version graded solid: [[dense-crowds-move-collectively-without-intent]]
+
 ## What would change the grade
 
 Up to solid: a systematic coding of many crowd disasters, by a team outside the groups cited here, that rates density, venue design and crowd behaviour from primary records and finds design and density dominant. A pooled analysis of that kind would meet the rule. The repository could also decide that convergent case evidence from independent teams is enough; that is a rule change for the orchestrator, not a grading call.

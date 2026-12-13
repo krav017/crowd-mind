@@ -35,6 +35,7 @@ A forecasting experiment run by a team outside the original project. The abstrac
 - Consistently accurate forecasters could be identified in a small pool and in a short period.
 - A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.
 - The abstract gives no accuracy scores.
+- Added by the skeptic from the full text (PMC7333631, opened at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 on 2026-12-13): 195 of the 314 registered experts stayed fully engaged. There were 14 questions, 6 to identify top forecasters and 8 to confirm them, scored with Brier scores. 2 forecasters were confirmed in the top 2% band. 8, 16 and 38 were confirmed in the top 5%, 10% and 25% bands. No significance test of persistence was found in the text and no preregistration is stated. The elite result rests on 2 people; the 25% band is the broader evidence that early rank carried over.
 - The abstract describes the original project as having more than 5,000 participants and 260 superforecasters.
 
 ## Replication and critique

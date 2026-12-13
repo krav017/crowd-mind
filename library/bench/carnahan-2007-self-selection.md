@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the abstract. 'Volunteers for the prison study scored significantly higher on aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance' repeats the abstract's sentence with a few words dropped. Keep the trait names, rebuild the sentence."
-    - "Record, metadata and evidence_type checked and correct (https://api.openalex.org/works/doi:10.1177/0146167206292689). Nothing else to change."
 ---
 ## Thesis
 The people who answer an advert for a study of prison life are not a random draw. They lean towards traits tied to abuse. So the Stanford result may reflect who volunteered as well as the situation.

@@ -36,6 +36,7 @@ Survey responses combined with web-traffic data from the 2016 United States pres
 - They made up a small share of information diets on average.
 - Consumption was concentrated in a subset of people with strong preferences for pro-attitudinal information.
 - The abstract gives no percentages.
+- Added by the skeptic from the full text (author manuscript, PMC7239673, opened at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7239673 on 2026-12-13): 62% of visits to untrustworthy websites came from the 20% of people with the most conservative information diets. Untrustworthy sites were about 6% of the online news diet. The information-diet analysis covers 2,016 panel members.
 
 ## Replication and critique
 No retraction (OpenAlex). The design was repeated for the 2020 election by a different team in [[moore-2023-untrustworthy-websites-2020]], which found the same skew and a lower overall rate. It agrees with the Twitter data in [[grinberg-2019-fake-news-twitter]]. Limits: website visits only, one election, and a source list that defines untrustworthy.

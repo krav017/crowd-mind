@@ -1,0 +1,78 @@
+---
+id: need-to-belong
+type: model-card
+title: Need to belong
+branch: 3
+grade: contested
+sources: [baumeister-1995-need-to-belong, hartgerink-2015-cyberball-meta, blackhart-2009-rejection-meta, pfundmair-2022-exclusion-radicalism, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, mcadam-1986-high-risk-activism]
+related: [status-seeking, uncertainty-identity, significance-quest, arendt-mass-atomization, hoffer-true-believer, social-identity-theory, identity-fusion, normative-conformity, clustering-and-weak-ties, resource-mobilization, fandoms, parasocial-bonds, companion-bots, collective-effervescence]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  ostracism: Being ignored or left out by others, with or without explanation.
+  Cyberball: An online ball-tossing game in which programmed players stop throwing to the participant.
+  need-threat scale: A self-report measure of how far belonging, control, self-esteem and meaning feel reduced.
+---
+## Claim
+People want a few stable bonds with regular pleasant contact, they notice exclusion at once, and groups that offer acceptance draw on that want, but exclusion alone does not push people into crowds.
+
+## Mechanism
+1. A person needs two things together: frequent pleasant contact, and a lasting bond in which the contact happens. [[baumeister-1995-need-to-belong]]
+2. Signs of exclusion are detected fast, even from strangers in a trivial game. [[hartgerink-2015-cyberball-meta]]
+3. The excluded person reports that belonging and related needs feel threatened. Mood moves less than the theory implies. [[blackhart-2009-rejection-meta]]
+4. An offer of acceptance is rewarding. In one pooled analysis of laboratory work, acceptance lifted self-esteem and rejection did not sink it; a rival meta-analysis disputes the second half. [[blackhart-2009-rejection-meta]]
+5. A crowd, club, fandom or movement supplies contact at once and can supply a bond if it meets again.
+6. The route into a group runs through people already known. The want supplies appetite; ties supply the door. [[mcadam-1986-high-risk-activism]]
+
+## Boundary conditions
+- A one-off gathering gives contact without a bond. By the two-part definition it should not satisfy the need for long.
+- The need is said to satiate: people with enough bonds seek fewer new ones. [[baumeister-1995-need-to-belong]]
+- Laboratory exclusion is mild and brief. It says little about expulsion from a valued group.
+- Population-level isolation is absorbed quickly. The reported shortfall in contact in early 2020 shrank over time. [[buecker-2021-loneliness-covid-review]]
+- The need predicts wanting a group. It does not predict which group.
+
+## Evidence
+- Founding statement: a narrative review that tested belonging against criteria for a basic motive. No pooled effect. Health links are correlational. [[baumeister-1995-need-to-belong]]
+- Meta-analysis of 120 Cyberball studies, 11,869 participants. The average effect of ostracism was large, d above 1.4, across game versions, samples and outcome types. Outcomes are mostly self-reports minutes after the game. [[hartgerink-2015-cyberball-meta]]
+- Narrative review of experiments: brief exclusion raised stated willingness to fight for a cause and approval of extreme groups. The authors call the evidence "initial". [[pfundmair-2022-exclusion-radicalism]]
+- Meta-analysis of 34 studies, 215,026 participants: loneliness scores rose during the pandemic by a standardized mean difference of 0.27 in longitudinal studies, with very high heterogeneity. [[ernst-2022-loneliness-meta-analysis]]
+
+Grade: contested. Two independent meta-analyses exist, so the base is strong for one narrow point: exclusion registers. The crowd-relevant step, that unmet belonging moves people into groups, has laboratory intention data on one side and field data on the other. No large preregistered replication of Cyberball was found. No ledger claim covers belonging yet.
+
+## Best counter-evidence
+- A meta-analysis of 192 exclusion studies found that rejected people end up emotionally flat, not distressed, and that their self-esteem equals that of neutral controls. Baumeister co-wrote it, so the limit comes from inside the camp. An independent meta-analysis of 88 experiments from the same year found the opposite, moderately lower mood and self-esteem after rejection; the dispute is recorded in the source note and is not settled. [[blackhart-2009-rejection-meta]]
+- Real joiners were not the lonely. Among accepted Freedom Summer applicants, those who went had more memberships and stronger ties to other volunteers than those who withdrew. [[mcadam-1986-high-risk-activism]]
+- Mass isolation produced a small average rise in loneliness, and the size depended on how old the baseline was. [[ernst-2022-loneliness-meta-analysis]] [[buecker-2021-loneliness-covid-review]]
+- The large Cyberball effect is measured on scales that ask directly about feeling excluded. That invites demand effects. [[hartgerink-2015-cyberball-meta]]
+
+## Rival explanations
+- Selection, not influence. People with many ties get asked more often and join more. The group did not fill a gap; it recruited along existing bonds.
+- Independent people responding to the same signal. A cause, a price or a star attracts each person separately. They arrive together and look bonded.
+- Status, not belonging. People may join for rank and respect. See [[status-seeking]].
+- Certainty or significance. The group may be answering "who am I" or "do I matter" instead. See [[uncertainty-identity]] and [[significance-quest]].
+- Information. Friends carry news of the event. Ties predict joining because they inform, not because they comfort. See [[clustering-and-weak-ties]].
+
+## Real example
+Freedom Summer, Mississippi, 1964. The project sent volunteers to register Black voters. Project files held applications from 720 people who went and 241 accepted applicants who withdrew. Both groups shared the movement's values. Those who went belonged to more organizations, had more past civil rights activity, and had stronger ties to other volunteers. Belonging worked as a pull through existing bonds, not as a push from isolation. [[mcadam-1986-high-risk-activism]]
+
+## How to use it
+- Marketing: a community forms when members meet repeatedly and recognise each other. One launch event gives contact only. Build the repeat, and use real members, never invented ones.
+- Sales: referrals from a known person carry acceptance as well as information. Welcome signals at entry matter more than warnings about being left out, by the acceptance result above.
+- Trading: retail forums give company as well as tips, which may keep holders in a position after the facts change. See [[meme-stocks]]. This is an extension; no source here measures belonging among traders.
+- Forecasting movements: count ties to current members, not lonely people.
+
+## How it fails or backfires
+- Exclusion campaigns aimed at opponents can raise their appetite for a rival group. [[pfundmair-2022-exclusion-radicalism]]
+- Fear-of-missing-out messages assume rejection stings hard. One pooled reading of the mood data says the sting is mild; a rival one says moderate. [[blackhart-2009-rejection-meta]]
+- A group that satisfies belonging raises the cost of dissent inside it. See [[normative-conformity]].
+- Reading every joiner as lonely misidentifies the target and misses the recruiters.
+
+## Diagnostic questions
+1. Did members know someone inside before they joined?
+2. Does the group meet repeatedly, or was it one occasion?
+3. Do members name people when they explain why they stay, or do they name the cause, the price or the leader?
+4. Is the supposed isolation measured, and against what baseline?
+5. What does leaving cost in lost relationships?
+6. Would the same people have come for the event alone, with no social contact?

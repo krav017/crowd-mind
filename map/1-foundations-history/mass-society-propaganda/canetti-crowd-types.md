@@ -1,0 +1,79 @@
+---
+id: canetti-crowd-types
+type: model-card
+title: "Canetti: crowd types"
+branch: 1
+grade: hypothesis
+sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, borch-2012-politics-of-crowds, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters]
+related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  open crowd: "Canetti's term for a crowd with no boundary that seeks to keep growing."
+  closed crowd: "Canetti's term for a crowd that accepts a boundary and a limit on its size."
+  discharge: "Canetti's term for the moment when crowd members drop distinctions of rank and feel equal."
+  pack: "Canetti's term for the small, bounded band he treats as the ancestor of the crowd."
+---
+## Claim
+Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and the one piece that has been examined holds only for people who identify with the crowd.
+
+## Mechanism
+The steps follow [[canetti-1960-crowds-power]]. The book was not opened. The type names below follow standard descriptions of the book and should be checked against the text before quoting.
+
+1. In daily life people keep their distance and fear the touch of strangers.
+2. In a dense crowd that fear reverses. The closer the bodies, the greater the relief.
+3. At the moment of discharge, differences of rank fall away and members feel equal.
+4. By shape, a crowd is open, with no boundary and a drive to grow, or closed, with a boundary and a limit.
+5. By ruling emotion, Canetti names baiting, flight, prohibition, reversal and feast crowds.
+6. The crowd descends from the pack, a small bounded band. Symbols such as fire, sea and forest stand for the crowd in thought.
+
+Canetti built his own terms and set aside the psychology of his day. [[brighenti-2010-crowds-packs]] reads the result as a vocabulary of forms. It is a lens.
+
+## Boundary conditions
+- The touch reversal appears only among people who identify with the crowd. For others, density stays unpleasant.
+- Felt comfort has a hard physical ceiling. Past a certain density, flow turns turbulent and people are crushed whatever they feel.
+- The types have no agreed measure. Two observers can sort the same event into different types.
+
+## Evidence
+- [[novelli-2013-crowdedness-identification]]: two field surveys, 48 people at an outdoor music event and 112 on a demonstration march. Stronger identification with the crowd predicted feeling less crowded, standing in the densest part, and more positive emotion. Small self-selected samples, self-report, one research group, no independent replication.
+- [[drury-2018-emergency-identity]]: narrative review. A threat that hits everyone produces a sense of common fate and then mutual help. This resembles Canetti's felt equality but does not test him. See [[shared-fate]].
+
+No study tests the typology. The grade is `hypothesis`: plausible, untested, and in need of a stated test.
+
+Proposed test. Write a coding manual for the types from observable features: boundary, growth, target, direction of movement. Have trained coders classify filmed gatherings blind. Check that coders agree. Then check whether type predicts duration, growth or injuries better than density plus identification with the crowd. If coders cannot agree, or type adds no prediction, the typology is vocabulary only.
+
+## Best counter-evidence
+- [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Observed gatherings show varied, purposive action, not one ruling emotion per crowd. See [[mcphail-critique]].
+- [[reicher-2001-crowd-dynamics]]: the standard review contrasting classic models with models of crowd sociality. A pointer to the shared-identity literature, not separate evidence. See [[social-identity-model-of-crowds]].
+- [[helbing-2007-crowd-disasters]]: video of the Mina disaster on 12 January 2006. Flow passed from smooth to stop-and-go to turbulent, and turbulence killed. The ledger grades [[crowd-crushes-come-from-density-not-panic]] `contested`.
+- The ledger grades [[the-group-mind]] `dead`. A crowd that "wants to grow" is still described as a single subject.
+
+## Rival explanations
+- Shared identity. People enjoy closeness with those they see as "us". This fits the Novelli result better than a universal reversal. The ledger grades [[crowds-follow-shared-identity-and-norms]] `contested`.
+- Selection, not influence. People who like dense crowds choose to attend and move to the centre. The crowd did not change them.
+- Independent people responding to the same signal. A goal, a police charge or a stage cue makes thousands act alike at once. No crowd emotion is needed.
+- Ritual synchrony. Bonding comes from moving and feeling in time together. The ledger grades [[collective-effervescence-bonds-ritual-crowds]] `contested`.
+
+## Real example
+A demonstration march surveyed in [[novelli-2013-crowdedness-identification]]. Among 112 marchers, those who identified more strongly with the crowd placed themselves in its central, densest part and reported more positive emotion. Positive emotion rose over the course of the march. This looks like Canetti's reversal of the fear of touch, but it was conditional on identification, not a property of density.
+
+## How to use it
+- Marketing and events: Canetti's words are useful prompts for design. Density pleases an audience that feels like one group, so build the shared identity first. See [[festival-crowds]].
+- Safety: never use felt enjoyment as a measure of safe density. Monitor flow. See [[crowd-density-and-flow]] and [[crowd-crush]].
+- Trading: "open crowd must keep growing or collapse" is a metaphor for a market that needs new buyers. It is not evidence about any market. For mechanisms see [[feedback-loops]] and [[critical-mass]].
+- Sales: no tested use.
+
+## How it fails or backfires
+- A type label feels like an explanation and stops the search for a mechanism.
+- "Baiting crowd" or "flight crowd" assigns one motive to thousands of people and can justify heavy policing.
+- Assuming density brings relief leads planners to tolerate dangerous crowding.
+
+## Diagnostic questions
+1. Do the people here see each other as one group, or only share a space?
+2. Is closeness reported as pleasant by everyone, or only by those who identify?
+3. Is the gathering bounded, and by what?
+4. What observable feature, not what mood, would place this event in a type?
+5. What is the density and the state of flow, measured apart from how people feel?
+6. Would two observers assign the same type?

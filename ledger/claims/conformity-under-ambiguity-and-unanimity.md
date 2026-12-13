@@ -29,6 +29,10 @@ The effect is also not a constant. [[perrin-1981-asch-child-of-time]] saw compli
 
 Last, the word "conform" overstates. About two thirds of critical answers stay independent. [[friend-1990-asch-misinterpretation]] shows that textbooks inflated the yielding story over time.
 
+New search, 2026-12-13. The librarian looked for the missing evidence. The grade stays contested. Ambiguity: a meta-analysis of advice-taking and two primary studies suggest people lean more on others when unsure, but three of those notes are not yet skeptic-reviewed, one of them made Asch stimuli more ambiguous and saw no conformity, and no replication of Sherif's convergence result could be read on a primary page. Unanimity: no abstract is retrievable for the Allen and Levine dissenter studies, so no independent test is in the library. [[capuano-2024-conformity-systematic-review]] confirms the bare effect in 48 articles since 2004 and pools no effect sizes.
+
+Narrow version graded solid: [[asch-minority-yields-to-wrong-majority]]
+
 ## What would change the grade
 
 Up to solid:

@@ -1,0 +1,79 @@
+---
+id: dynamic-norms
+type: model-card
+title: Dynamic norms
+branch: 2
+grade: contested
+sources: [sparkman-2017-dynamic-norms, aldoh-2021-dynamic-norms-replication, reintgen-kamphuisen-2026-dynamic-norms-meta, andreoni-2021-social-tipping, cialdini-1990-focus-theory]
+related: [descriptive-and-injunctive-norms, social-proof, threshold-models, critical-mass, committed-minorities, diffusion-of-innovations, pluralistic-ignorance]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands: one founding paper, one null direct replication, one meta-analysis with r = .03 to .10. No ledger claim exists."
+    - "Fixed: removed the static-norm comparator from two sentences. The abstract of Sparkman and Walton 2017 does not name the comparison condition."
+    - "Abstracts of Sparkman 2017, Aldoh 2021 and Reintgen Kamphuisen 2026 re-fetched on OpenAlex; all numbers match."
+glossary:
+  dynamic norm: Information that a behaviour is becoming more or less common over time.
+  static norm: Information about how common a behaviour is right now.
+  preconformity: Acting now in line with a norm one expects to hold in the future.
+---
+## Claim
+Telling people that a minority behaviour is growing can move them toward it even while the majority still does the opposite, but the average effect is very small and the best-known result failed direct replication.
+
+## Mechanism
+1. A behaviour is done by a minority. A static norm message would work against it.
+2. A message reports the trend instead: more people are starting to do this.
+3. The receiver projects the trend forward and expects a different norm in the future.
+4. The receiver conforms early to that expected norm. The original authors call this preconformity.
+5. The receiver also infers that the change matters to other people, which adds an approval signal.
+6. If step 3 fails and people do not update their forecast, nothing follows.
+
+## Boundary conditions
+- The message must be believed. A trend claim that clashes with what people see has no force.
+- Pooled moderators, from one meta-analysis: general reference groups beat specific ones, short time frames beat long ones, and messages about people changing beat messages about a behaviour changing.
+- Adding an injunctive appeal helped, which ties the effect back to [[descriptive-and-injunctive-norms]].
+- The pooled evidence covers pro-environmental behaviour only. Transfer to other domains is untested here.
+- A perceived trend is not a tipping point. Groups often stay in a harmful norm when moving first is costly. [[andreoni-2021-social-tipping]]
+
+## Evidence
+- Founding paper: five experiments, three online and two in the field. A message that Americans were starting to eat less meat raised stated interest in eating less. In a cafe, the abstract reports that meatless orders doubled. Sample sizes were not verified. [[sparkman-2017-dynamic-norms]]
+- Meta-analysis: 79 studies from 49 articles. The overall effect on pro-environmental behaviour is r = .03 to .10. Wording choices moderate it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
+- Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]]
+
+Grade: contested. One positive founding paper, one null direct replication, and a meta-analysis that finds an effect close to zero. No ledger claim exists for dynamic norms yet.
+
+## Best counter-evidence
+- Direct replication in Britain with three conditions (dynamic norm n = 276, static norm n = 284, no norm n = 286). The dynamic message changed none of the outcomes. It also failed to shift what people predicted about future meat eating, which is the first link in the proposed mechanism. [[aldoh-2021-dynamic-norms-replication]]
+- The pooled estimate of r = .03 to .10 sits far below what the founding field result implies. Early effects look inflated. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
+- Limits of the counter-evidence: the replication was online, in another country, and measured self-reports. It did not rerun the cafe study.
+
+## Rival explanations
+- Independent people responding to the same signal. If meat eating really is falling, the same prices, health news and menus that drive the trend also reach the message receivers. They may change for those reasons, not because of the trend message.
+- Selection, not influence. A field site such as a single cafe draws customers already open to the behaviour. The effect may describe them only.
+- Implied approval. The message may work as a plain injunctive cue ("people now think this matters"), with no forecasting step.
+- Publication bias. Small early positive studies are published more easily than nulls. Whether the meta-analysis corrected for this was not verified.
+
+## Real example
+In the founding paper's cafe experiment, customers were told that people were starting to eat less meat, and meatless orders were counted. The abstract reports that meatless orders doubled. It does not name the comparison condition. A later British online replication of the survey version found no effect on any outcome.
+
+## How to use it
+- Marketing and sales: when a product or habit is still a minority choice, report true growth ("up from X to Y in two years") instead of a small static share. Use real figures only.
+- Trading: narratives of the form "adoption is accelerating" are dynamic norm messages. They can draw in participants before a majority holds the position. The same framing is used to sell weak trends, so check the underlying series. See [[narrative-economics]] and [[diffusion-of-innovations]]. This describes a mechanism, not an instruction.
+- Plan for a very small effect. Test before relying on it.
+
+## How it fails or backfires
+- No belief update: people do not accept that the trend will continue, so nothing moves.
+- Exposed exaggeration: a trend claim that proves false damages the source.
+- Reactance: an audience that identifies with the current majority may treat the trend as a threat and resist it.
+
+## Diagnostic questions
+1. Is the reported trend real, and can the audience check it?
+2. Do receivers expect the trend to continue? Was that belief measured?
+3. Is the outcome observed behaviour or stated interest?
+4. Would a static norm or a plain request have done as well in the same test?
+5. Are the people being told about the trend exposed to the same forces that cause the trend?

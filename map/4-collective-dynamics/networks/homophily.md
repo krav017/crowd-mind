@@ -1,0 +1,74 @@
+---
+id: homophily
+type: model-card
+title: Homophily
+branch: 4
+grade: contested
+sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news]
+related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-polarization, affective-polarization, ingroup-and-outgroup, social-identity-theory, simple-versus-complex-contagion, network-degree-and-hubs, cumulative-advantage, social-proof]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary: {homophily: "the tendency for ties to form between similar people", choice homophily: "similarity among ties that comes from preferring similar others", induced homophily: "similarity among ties that comes from whom a person can meet", homogeneity: "the observed sameness of a network, whatever caused it", focal closure: "ties formed through a shared setting such as a class, team or residence"}
+---
+## Claim
+People are tied to similar others far more often than chance would produce, and this sameness comes from a modest preference amplified by who meets whom, not from preference alone.
+
+## Mechanism
+1. Opportunity comes first. Neighbourhoods, schools, workplaces and groups put similar people in the same place ([[mcpherson-2001-birds-of-a-feather]]).
+2. Within the people one can meet, a small preference for similar others tilts which ties form.
+3. Friends of friends meet. Shared settings produce more ties. Both kinds of closure copy the existing tilt ([[kossinets-2009-origins-homophily]]).
+4. Ties between dissimilar people end sooner, so the pattern hardens ([[mcpherson-2001-birds-of-a-feather]]).
+5. Over many rounds, a modest bias compounds into strong sorting. The logic matches [[cumulative-advantage]] and [[schelling-tipping]].
+6. Sorted networks narrow what each person hears.
+7. Sorting also makes behaviour cluster with no influence at all. Similar people do similar things. This is the main trap in reading network data ([[shalizi-2011-homophily-contagion]]).
+
+## Boundary conditions
+- Reported across marriage, friendship, work, advice and support ties ([[mcpherson-2001-birds-of-a-feather]]).
+- Strength differs by dimension. The review ranks race and ethnicity first, then age, religion, education, occupation and gender. This is a ranking of outcomes, not of preferences.
+- Weaker where settings force mixing, such as shared residence ([[wimmer-2010-beyond-racial-homophily]]).
+- Crude categories mislead. People may sort at a finer level inside a broad category.
+- Online, sorted friend networks still pass some opposing content ([[bakshy-2015-ideologically-diverse-news]]).
+
+## Evidence
+- [[mcpherson-2001-birds-of-a-feather]]: narrative review of the sociological literature. No pooled effect sizes.
+- [[kossinets-2009-origins-homophily]]: longitudinal data from one university community. Very similar pairs were more likely to form a tie. Tie formation was strongly shaped by friends of friends and by shared classes or groups.
+- [[wimmer-2010-beyond-racial-homophily]]: one college cohort on Facebook, modelled with several mechanisms at once. Shared residence, reciprocity, closure and non-racial similarity each shaped ties more than racial preference did.
+- [[bakshy-2015-ideologically-diverse-news]]: 10.1 million United States Facebook users. Friend networks were ideologically sorted.
+- [[gonzalez-bailon-2023-ideological-segregation]]: aggregated data on 208 million United States Facebook users in 2020. Ideological segregation in political news was high and rose from potential exposure to actual exposure to engagement.
+- Grade. The pattern is reported by independent teams with different data, and no source in the library disputes that it exists. But the library holds no replication, meta-analysis or large preregistered study of it. By the grading rule the card is contested. The split between preference and opportunity is contested on the evidence as well.
+
+## Best counter-evidence
+- Sameness is not preference. In the best decomposition available here, racial preference was one mechanism among several and not the largest ([[wimmer-2010-beyond-racial-homophily]]).
+- Sorted networks do not seal people in. Friends still supplied cross-cutting news, and individual choice of what to click limited exposure more than feed ranking did ([[bakshy-2015-ideologically-diverse-news]]). The ledger claim [[echo-chambers-enclose-most-users]] is graded contested and leans toward dead.
+- The platform studies rest on internal classifiers that outsiders cannot audit ([[gonzalez-bailon-2023-ideological-segregation]]).
+- Homophily and influence cannot be separated in ordinary observational data, in either direction ([[shalizi-2011-homophily-contagion]]).
+
+## Rival explanations
+- Opportunity, not taste. People befriend those nearby. Nearby people are similar because institutions sorted them first.
+- Influence, not selection. Friends may become alike after the tie forms. Then similarity is an effect of the tie, not its cause.
+- Selection, not influence. The reverse case, and the usual error: clustered behaviour is read as spread when similar people simply chose each other. One large matched-sample study found that earlier methods overstated peer influence by 300% to 700% ([[aral-2009-influence-homophily]]).
+- Independent people responding to the same signal. Friends share a city, an employer and a news diet. They act alike because the same outside event reached each of them.
+
+## Real example
+Obesity clusters among friends in a long-running United States cohort. The original authors read this as spread from person to person. Critics showed that the method could not separate spread from friends being alike or sharing surroundings. The ledger claim [[network-contagion-of-obesity-and-happiness]] is graded contested for this reason. The clustering is real. Its cause is not settled.
+
+## How to use it
+- Marketing: a customer's contacts resemble the customer. Referral programmes work partly because the network pre-selects likely buyers. That is targeting by selection. Do not report it as persuasion.
+- Measurement: when adoption clusters among friends, discount any claimed peer effect heavily unless exposure was randomized.
+- Sales: similarity between seller and buyer is a real basis of trust only when it is true. Faked similarity is out of scope.
+- Trading: an investor forum is a sorted sample. Agreement there measures who joined, not what the wider market thinks. See [[echo-chambers]] and [[group-polarization]].
+
+## How it fails or backfires
+- A message tuned to a sorted group travels poorly outside it.
+- Seeding inside one sorted cluster saturates it and stops at its border.
+- Reading sameness as prejudice, or as contagion, leads to the wrong fix.
+
+## Diagnostic questions
+1. Did these people become alike after they met, or were they alike before?
+2. Whom could they have met? What sorted them into the same place?
+3. Is the similarity measured on a crude category that hides finer sorting?
+4. Was exposure to peers assigned at random?
+5. Could one outside event have reached all of them separately?
+6. How much opposing content still crosses the tie?

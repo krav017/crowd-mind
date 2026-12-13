@@ -27,6 +27,10 @@ Two halves, real evidence on both sides of each. That is contested.
 
 One more limit. All these tasks lack prices. Drehmann, Oechssler and Roider (2005, doi 10.1257/000282805775014317, abstract opened at https://api.openalex.org/works/doi:10.1257/000282805775014317, no note yet) ran more than 6,400 subjects and found that a flexible market price prevented herding.
 
+New search, 2026-12-13. The grade stays contested. [[noth-2002-cascades-overconfidence]] adds a third lab that observed cascades, and [[ziegelmeyer-2013-weizsacker-comment]] now has a note: under-following is confirmed and smaller than first estimated. The fragility half gained nothing. [[bikhchandani-2024-cascades-social-learning]] is a theory review by the original authors and pools no break rates. [[celen-2004-cascades-vs-herds]] and [[alevy-2007-cascades-market-professionals]] give no cascade rates in their abstracts. The price boundary is now a two-lab result: [[drehmann-2005-herding-contrarian-internet]] and [[cipriani-2005-herd-behavior-laboratory-market]]. It was not split off as solid. Its only replication, [[cipriani-2009-herding-professionals]], is same-lab and shows herding returning in part under event uncertainty.
+
+Narrow version graded solid: [[lab-cascades-form-but-subjects-under-follow]]
+
 ## What would change the grade
 
 Up to solid:

@@ -27,6 +27,8 @@ Boundary conditions of the 2018 result: the only incentive was to coordinate, th
 
 A single famous study from one lab is contested at best. The 25% figure should not be quoted as a law.
 
+New search, 2026-12-13. One independent human experiment now exists. [[ye-2021-inertia-trend-seeking]] put bot minorities of 17%, 25% or 33% into 20 groups of 12, with real money at stake, and 16 groups flipped. It is small, it states no preregistration, it uses a different game, and the outcome per share was not read. So it supports "a committed minority well under half can flip a convention" and not a 25% law. [[mlakar-2026-consistent-minorities-tipping]] is from the same group and adds no independent source. [[everall-2025-pareto-tipping]] pooled take-off thresholds across 13 papers and found a band of 10% to 43%. It measures the adopter share at take-off, not the size of a committed minority. It is a review, not a meta-analysis, and the 2018 study is among its inputs. [[ehret-2022-group-identities-tipping]] adds a hard limit: a partisan label that changed no payoff stopped tipping. No narrow version meets the solid rule, because no source is a replication, a meta-analysis or a large preregistered study. The grade stays contested.
+
 ## What would change the grade
 
 Up to solid:

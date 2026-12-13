@@ -1,0 +1,76 @@
+---
+id: emotional-contagion-mimicry
+type: model-card
+title: Emotional contagion by mimicry
+branch: 3
+grade: contested
+sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others]
+related: [emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, mcdougall-group-emotion, le-bon-group-mind, collective-fear, collective-euphoria, ingroup-and-outgroup, self-categorization-theory, sport-crowds]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  primitive emotional contagion: Catching another person's mood by copying their expression without intending to.
+  facial feedback: The idea that the state of one's own face shifts one's own feeling.
+  matched motor hypothesis: The view that seeing a specific emotional expression triggers the same muscle pattern in the observer.
+  valence: Whether a feeling or expression is pleasant or unpleasant.
+---
+## Claim
+People catch each other's moods because they copy faces, voices and postures, and the copied expression feeds back into their own feeling.
+
+## Mechanism
+1. Person A shows an emotion in face, voice or posture.
+2. Person B sees or hears it and copies it, without intending to.
+3. Feedback from B's own face and body shifts B's feeling toward A's.
+4. B now shows the emotion and becomes a source for others.
+5. In a dense group the chain repeats, and moods converge.
+
+This is the standard three-step chain: mimicry, feedback, convergence. [[hatfield-1994-emotional-contagion]] The whole chain has not been tested in a crowd.
+
+## Boundary conditions
+- Needs perceptual contact: people must see or hear each other.
+- One theory holds that mimicry depends on the relationship between the two people. It predicts more copying inside a group that shares a goal and less across group lines. [[hess-2013-emotional-mimicry-social-regulation]]
+- Evidence supports copying of pleasant versus unpleasant tone. Copying of specific emotions, such as fear versus anger, is thinly supported.
+- The feedback step is shown for expressions people know they are making. It is not shown for unnoticed ones. [[coles-2022-many-smiles]]
+
+## Evidence
+- The founding statement is a book-length review across several fields. It proposes the chain. No effect sizes are verified. [[hatfield-1994-emotional-contagion]]
+- Step 3, the failed test. A registered replication in 17 laboratories reran the 1988 pen-in-mouth study. The original difference in funniness ratings was 0.82 units on a 10-point scale. The pooled replication difference was 0.03 units, 95% confidence interval -0.11 to 0.16. [[wagenmakers-2016-facial-feedback-rrr]]
+- Step 3, the partial rescue. A preregistered adversarial study with 3,878 participants in 19 countries found that copying a pictured smile and forming a smile on instruction both raised reported happiness. The pen task gave less conclusive evidence. No effect size is verified. [[coles-2022-many-smiles]]
+- Steps 2 to 3 as a correlation. A meta-analysis of 162 effects from 28 studies found a significant but weak positive link between measured facial mimicry and empathy, and no significant link with emotion recognition. No pooled coefficient is verified. [[holland-2021-facial-mimicry-meta]]
+
+Grade: contested. The strong studies exist, but they test feedback inside one person, not transfer between people, and they point both ways. No verified study in the library shows mimicry carrying emotion through a crowd. No ledger claim covers face-to-face mimicry. The nearest, [[emotional-contagion-through-feeds]], is contested.
+
+## Best counter-evidence
+- The best-known proof of unnoticed facial feedback did not replicate. [[wagenmakers-2016-facial-feedback-rrr]]
+- Where feedback does appear, people know they are smiling. Demand effects stay a live explanation. [[coles-2022-many-smiles]]
+- Mimicry is tied to empathy only loosely, and the pooled studies are correlational. A weak link cannot be the main engine of transfer. [[holland-2021-facial-mimicry-meta]]
+- A review of transfer studies concludes that people do copy expressions, but that transfer of feeling does not appear to depend directly on that copying. [[parkinson-2011-interpersonal-emotion-transfer]]
+
+## Rival explanations
+- Independent people responding to the same signal. A goal, a bang or a price move reaches everyone at once. Faces match because the event matches.
+- Selection, not influence. People in one crowd chose to be there. Fans of one team arrive with the same hopes.
+- Social appraisal. The other person's emotion is information about the event, and the observer re-judges the event. See [[emotional-contagion-appraisal]].
+- Mimicry as a result, not a cause. People who already feel close copy each other more. Affiliation drives both the copying and the shared feeling. See [[self-categorization-theory]].
+
+## Real example
+The pen study itself is the documented case. In 1988 a single experiment reported that a forced smile-like mouth shape made cartoons funnier. It became the standard proof of step 3. In 2016, 17 laboratories under one protocol found a difference near zero. In 2022 the original author joined critics in a 19-country test, and the effect survived only for deliberate smiles. The best-known single proof stood for 28 years before a coordinated rerun. [[wagenmakers-2016-facial-feedback-rrr]] [[coles-2022-many-smiles]]
+
+## How to use it
+- Sales and service: a genuine warm expression raises the chance of a warm response from someone who already sees you as on their side. Expect a small shift in tone, not a change of mind.
+- Marketing: real customers' real reactions carry pleasant or unpleasant tone. Never stage them.
+- Trading: on a trading floor or a live video feed, visible alarm may spread tone. No verified evidence shows mimicry driving prices. Visible mood more likely reflects a shared signal. See [[collective-fear]].
+- Events: lines of sight between audience members matter if any of this holds. See [[sport-crowds]] and [[collective-effervescence]].
+
+## How it fails or backfires
+- Across group lines, a smile can be read as mockery and trigger the opposite expression.
+- A performed emotion that observers detect as performed loses its effect and costs trust.
+- Analysts who assume automatic contagion revive the "mindless crowd" picture of [[le-bon-group-mind]] and [[mcdougall-group-emotion]], and miss what the crowd is reacting to.
+
+## Diagnostic questions
+1. Could people see or hear each other, or only the event?
+2. Did the mood reach people who could not perceive the event themselves?
+3. Did it cross group lines, or stop at them?
+4. Was the shared feature only pleasant or unpleasant tone, or a specific emotion with a specific target?
+5. Did expressions change before reported feelings, or after?

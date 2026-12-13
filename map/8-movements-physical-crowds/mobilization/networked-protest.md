@@ -1,0 +1,89 @@
+---
+id: networked-protest
+type: model-card
+title: Networked protest
+branch: 8
+grade: contested
+sources: [bennett-2012-connective-action, tufekci-2017-twitter-tear-gas, boulianne-2020-twenty-years-digital-media, boulianne-2015-social-media-participation, enikolopov-2020-social-media-protest, larson-2019-networks-protest, gonzalez-bailon-2011-protest-recruitment, hassanpour-2014-media-disruption]
+related: [resource-mobilization, political-opportunity, collective-action-framing, threshold-models, critical-mass, simple-versus-complex-contagion, clustering-and-weak-ties, homophily, informational-cascades, structural-virality, riot-escalation, meme-stocks]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  connective action: Protest organized by people sharing personalized content across media networks, with little formal organization.
+  tactical freeze: The inability of a leaderless movement to change tactics or negotiate once the state adapts.
+  capacity signal: What a protest's size tells opponents about the organizing strength behind it.
+---
+## Claim
+
+Digital networks let protest gather quickly without formal organizations, and the same speed leaves movements with little capacity to decide, adapt or negotiate.
+
+## Mechanism
+
+1. Platforms cut the cost of learning that an event is planned and that others will go.
+2. People share personal versions of a message. The sharing does the organizing. No membership is needed.
+3. A person joins after several contacts have joined. See [[simple-versus-complex-contagion]] and [[threshold-models]].
+4. Dense clusters of mutual ties turn online exposure into attendance.
+5. Turnout grows in days, without the months of preparation that large marches once required.
+6. The movement arrives at its peak with no leaders, no decision procedure and few trained people.
+7. When the state adapts, the movement cannot change tactics. It stalls or fades.
+
+## Boundary conditions
+
+- The effect needs an existing grievance. Connectivity without one does little.
+- It needs users concentrated on one platform.
+- It is strongest at the start of a protest. A revolt under way can continue without connectivity.
+- States use the networks too.
+
+## Evidence
+
+- [[bennett-2012-connective-action]]: the founding typology. Collective action rests on organizations and shared identity. Connective action rests on personalized sharing. Built from a few cases, not tested.
+- [[enikolopov-2020-social-media-protest]]: instrumental variable study of Russian cities in 2011. A 10% rise in VK penetration raised the probability of a protest by 4.6% and the number of protesters by 19%. Cities split between two platforms had fewer protests. One country, one wave. A 2023 corrigendum exists and was not read.
+- [[gonzalez-bailon-2011-protest-recruitment]]: Twitter traces from Spain, May 2011. Recruitment shows the pattern of complex contagion. The outcome is posting, not attending.
+- [[larson-2019-networks-protest]]: the Charlie Hebdo march, Paris, January 2015. People who attended were more tied to each other than similar people who stayed home.
+- [[boulianne-2020-twenty-years-digital-media]]: meta-analysis of survey research across 20 years and 50 countries, with more than 300,000 respondents. The link between digital media use and participation is positive and grew over time. Survey correlations. The outcome is broad participation, not street protest.
+
+The ledger claim [[social-media-lowers-protest-coordination-costs]] is graded contested. This card may not out-grade it. The two meta-analyses share one author, cover general participation, and do not test turnout. The fragility half of the claim rests on one qualitative book. The grade is contested.
+
+## Best counter-evidence
+
+- [[boulianne-2015-social-media-participation]]: 36 studies. More than 80% of coefficients were positive, but only half were significant. Panel studies were less likely to show positive significant results than cross-sectional surveys. The designs best able to rule out self-selection show the weakest link.
+- [[hassanpour-2014-media-disruption]]: Egypt cut internet and mobile service during the 2011 uprising. Protest became more dispersed across Cairo. One shutdown, mid-uprising. The measure is dispersion, not total turnout.
+- [[enikolopov-2020-social-media-protest]]: the same network also raised support for the government.
+- [[tufekci-2017-twitter-tear-gas]]: the fragility argument comes from cases the author chose, several of which she attended. It has not been tested on a systematic sample.
+- No study in the library tests the collective-versus-connective distinction itself.
+
+## Rival explanations
+
+1. **Independent people responding to the same signal.** A fraud report or a killing reaches everyone by television and word of mouth. People turn out for that reason. The platform records the wave and does not cause it.
+2. **Selection, not influence.** Politically active people use social media more. Friends who march together were alike before. See [[homophily]]. The panel result and the Paris comparison both leave this open.
+3. **Organizations in the background.** Established groups did the work and the platform was their loudspeaker. See [[resource-mobilization]].
+4. **Political opening.** The regime looked weak at that moment. Any channel would have carried the news. See [[political-opportunity]].
+
+## Real example
+
+Russia, 2011. A wave of protests crossed Russian cities. Cities with more VK users were more likely to see a protest and saw larger ones. The identified channel was cheaper coordination, not exposure to criticism of the government. The same cities showed more support for the government. The network served both sides.
+
+## How to use it
+
+- Forecasting: read fast online growth as evidence of reach, not of staying power. Ask what decision structure exists for the second month.
+- Marketing: a launch that spreads by personal sharing can scale with no budget for organization. Retention then needs hosts, rules and a place to meet. Use real customer stories only.
+- Sales: a referral wave produces leads quickly. Without a process to follow up, the wave passes.
+- Markets: retail crowds that form on one platform can coordinate attention quickly and disperse as quickly. See [[meme-stocks]]. This describes speed and fragility. It gives no direction for prices.
+
+## How it fails or backfires
+
+- Crowd size is misread as strength, by the movement and by observers.
+- Tactical freeze: no one can negotiate or change course.
+- Authorities flood channels with noise or use them to identify participants.
+- A shutdown meant to stop protest can scatter it into many local gatherings.
+
+## Diagnostic questions
+
+1. How many days passed between the first call and the peak turnout?
+2. Who can decide a change of tactics, and how?
+3. Were participants clustered in mutual ties, or strangers?
+4. Is the audience on one platform or split across several?
+5. Was there a grievance shock that would explain turnout without the platform?
+6. Did formal organizations exist before the event?

@@ -1,0 +1,73 @@
+---
+id: affective-polarization
+type: model-card
+title: Affective polarization
+branch: 7
+grade: contested
+sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, rathje-2021-outgroup-animosity]
+related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  affective polarization: the gap between warmth toward one's own party and warmth toward the other party
+  ideological polarization: growing distance between camps on policy positions, a separate thing from dislike
+  feeling thermometer: a survey scale, usually 0 to 100, on which people rate how warm they feel toward a group
+---
+## Claim
+Partisans can grow to dislike the other camp without moving apart on policy, and this dislike has risen in the United States but not in every rich democracy.
+
+## Mechanism
+1. Party becomes a social identity, not only a set of policy views ([[social-identity-theory]]).
+2. Identity splits the world into us and them ([[ingroup-and-outgroup]]). Warmth goes to the in-group. Distrust goes to the out-group.
+3. Campaigns and partisan media attack the other side. Exposure to those attacks reinforces a biased picture of opponents.
+4. Posts about the enemy earn more shares than posts about one's own side. Posters learn this, and ranking systems can pick it up ([[engagement-ranking]], [[moral-outrage]]).
+5. People picture the other side as its loudest elites, not as ordinary voters.
+6. The gap in feeling widens. Policy distance does not have to change.
+
+Steps 3 to 5 are proposed causes of the rise. Each is disputed.
+
+## Boundary conditions
+- Most evidence is from the United States. Trends elsewhere differ.
+- The standard measure is a survey thermometer. It may capture dislike of party elites more than dislike of fellow citizens.
+- A shift in feeling is not a shift in behaviour. The step from dislike to political harm is the weakest link.
+
+## Evidence
+- Founding study. Pooled US surveys over time show Democrats and Republicans increasingly dislike each other. The link between that feeling and policy attitudes is inconsistent ([[iyengar-2012-affect-not-ideology]]). Size of the trend: not verified.
+- Independent trend check. A second team measured twelve OECD countries over about forty years. The United States had the largest increase. Five countries rose less. Six fell ([[boxell-2024-cross-country-affective-polarization]]).
+- Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by roughly 2 points on a 100-point thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
+- Hostile content travels. In 2,730,215 posts from news media and members of Congress, posts about the out-group were shared about twice as often as posts about the in-group ([[rathje-2021-outgroup-animosity]]). Observational; elite accounts only.
+- It is hard to lower. A meta-analysis of 77 treatments from 25 studies found an average drop of 5.4 points on a 101-point scale, gone within two weeks ([[holliday-2025-depolarization-hard]]).
+
+## Best counter-evidence
+- Consequences. Five survey experiments with 12,341 participants moved affective polarization a lot and found no change in many feared outcomes, such as excusing norm violations or opposing compromise ([[broockman-2022-affective-polarization-norms]]). The manipulations were brief.
+- Platforms as cause. A randomized deactivation of Facebook (19,857 users) and Instagram (15,585 users) for 6 weeks before the 2020 US election found effects on affective polarization near zero ([[allcott-2024-deactivation-2020-election]]). US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
+- Independence. Holliday and Broockman share an author. The two Boxell papers share a team.
+- The ledger has no claim for the rise itself. The nearest claims, [[algorithms-drive-polarization]] and [[moral-outgroup-content-spreads-further]], are contested. So is this card: the US rise has two independent sources, but neither is a replication or meta-analysis of the trend, and causes and consequences are both in dispute.
+
+## Rival explanations
+- Independent people responding to the same signal. Party elites did grow more hostile and more distinct. Voters may each be reacting to real elite behaviour.
+- Selection, not influence. People sorted into parties that match their race, religion and region. The parties look more alien because their membership changed, not because media made anyone angrier.
+- Measurement artifact. If respondents think of politicians when rating a party, the rise is partly rising dislike of elites.
+
+## Real example
+The 2020 US election. Researchers working with Meta paid random samples of users to leave Facebook or Instagram for 6 weeks before the vote. Affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by about 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; platform use as a whole showed no short-run effect.
+
+## How to use it
+- Analysis: say which polarization you mean. Dislike and policy distance are separate measures with separate trends.
+- Marketing and sales: a brand that takes a party-coded stance should expect the reaction to follow identity, not product quality. Test with real customer data before assuming a boycott or a rally.
+- Messaging: out-group attack earns reach. That describes a risk, not a method; see [[pile-ons]] and [[demagoguery]].
+- Markets: partisan feeling colours survey answers about the economy. Treat party-split sentiment readings as partly expressive. No trading instruction follows.
+
+## How it fails or backfires
+- Treating dislike as the cause of every democratic problem. Lowering it in experiments did not restore support for norms.
+- Blaming one technology. The cross-country and age-group trends do not fit a simple internet story.
+- Expecting a quick fix. Stacking or repeating treatments did not make the drop larger or longer ([[holliday-2025-depolarization-hard]]).
+
+## Diagnostic questions
+1. Is the measure feeling toward the other side, or distance on issues?
+2. Does the survey item ask about party elites or about ordinary voters?
+3. Did the trend start before the proposed cause, and does it appear in groups with low exposure to that cause?
+4. Does the same cause exist in countries where polarization fell?
+5. Is there evidence of changed behaviour, or only changed thermometer scores?

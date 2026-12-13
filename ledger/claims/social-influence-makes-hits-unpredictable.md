@@ -32,6 +32,8 @@ Counter-evidence and limits:
 - Larger seeded advantages gave little extra gain in van de Rijt 2014. Its authors read that as a more modest role for cumulative advantage than earlier work assumed.
 - No source is a large preregistered study.
 
+New search, 2026-12-13. The grade stays contested and no narrow version reaches solid. Unpredictability half: [[fox-2021-academic-literature-market]] is a second small independent multiple-worlds test, with 215 users in 4 worlds, and it is an unreviewed preprint. [[salganik-2009-web-experiments-cultural-markets]] replicates with 2,930 participants but is the same lab. [[abeliuk-2017-taming-unpredictability]] shows unpredictability depends on the ranking policy. Early-signal half: [[cai-2009-observational-learning-restaurant]] and [[godinho-de-matos-2016-culling-the-herd]] add randomized field evidence for a short-run effect, and the second finds quick correction for known, costly films. [[glenski-2017-rating-effects-reddit]] was proposed as the replication of Muchnik. It is not one: a random up-vote raised Reddit posts by 11.02% on average but did nothing for comments, the item type Muchnik treated. No meta-analysis of popularity-signal experiments was found. [[tucker-2011-popularity-information-field]] and [[krumme-2012-quantifying-social-influence]] qualify the inequality half.
+
 ## What would change the grade
 
 Up to solid:

@@ -1,0 +1,81 @@
+---
+id: status-seeking
+type: model-card
+title: Status seeking
+branch: 3
+grade: contested
+sources: [anderson-2015-desire-for-status, von-rueden-2016-status-reproductive-success, durkee-2020-status-allocation, henrich-2001-evolution-of-prestige, jimenez-2019-prestige-bias-review, brand-2020-prestige-online, lucchini-2022-reddit-committed-minorities, merton-1968-matthew-effect]
+related: [need-to-belong, significance-quest, uncertainty-identity, prestige-bias, payoff-biased-learning, cumulative-advantage, reputational-herding, source-credibility, charisma, identity-leadership-model, committed-minorities, meme-stocks, finfluencers, fandoms, mimetic-desire]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  status: Respect, admiration and deference that others give freely.
+  prestige: Status granted for skill or value that others want access to.
+  dominance: Rank taken by force or threat.
+  dual-pathway model: The view that prestige and dominance are two separate routes to rank.
+---
+## Claim
+People seek respect and deference from others as a motive separate from belonging, and groups grant it mainly to those seen as useful to the group, so a crowd attracts effort by offering visible rank.
+
+## Mechanism
+1. People track who is respected and where they stand. [[anderson-2015-desire-for-status]]
+2. They act to look valuable, and they prefer settings where they rank higher. [[anderson-2015-desire-for-status]]
+3. A group grants status to members who can and will produce benefits for others. [[durkee-2020-status-allocation]]
+4. Deference is visible. Newcomers read it as a cue to who is worth copying. [[henrich-2001-evolution-of-prestige]]
+5. Recognition piles up on those who already have it. [[merton-1968-matthew-effect]]
+6. A new crowd, forum or movement opens a fresh ladder. Early and visible contributors gain rank fast, which rewards joining early and acting in public.
+7. Threats to rank draw strong reactions. [[anderson-2015-desire-for-status]]
+
+## Boundary conditions
+- Status must be visible. With no audience, counters or titles, the pull is weak.
+- The group must value what the person can offer. Status is local to a group.
+- People use prestige cues mainly when they cannot see success directly. [[brand-2020-prestige-online]]
+- Human status effects are modest next to those in other primates. Rigid rank hierarchies are a poor model. [[von-rueden-2016-status-reproductive-success]]
+- The evolutionary data cover men in small-scale societies only.
+
+## Evidence
+- Founding source: a narrative review testing status against criteria for a basic motive. It reports that well-being and health track granted status, that the motive does not reduce to belonging, and that it appears across cultures. No pooled effect; much of the evidence is correlational. [[anderson-2015-desire-for-status]]
+- Phylogenetic meta-analysis of 288 associations from 46 studies in 33 nonindustrial societies. Men's status went with reproductive success at r = 0.19, in foragers as in farmers. The figure given for nonhuman primates is r = 0.80. [[von-rueden-2016-status-reproductive-success]]
+- Rating study: 515 US raters scored 240 traits; 2,751 raters in 14 nations had judged each trait's effect on status. Benefit generation explained most of the variance. [[durkee-2020-status-allocation]]
+- Online experiment with 269 participants: prestige, counted as times copied, emerged from behaviour and was used when success information was missing. [[brand-2020-prestige-online]]
+
+Grade: contested. The motive has a review and an independent meta-analysis behind it, but that meta-analysis is correlational and has no replication. What earns status is in open dispute. The related ledger claim [[conformist-and-prestige-biased-learning]] is contested, and this card does not out-grade it.
+
+## Best counter-evidence
+- In joint models, the ability and will to inflict costs was a weak or null predictor of status. That cuts against the dominance route in [[henrich-2001-evolution-of-prestige]]. Dual-pathway authors objected that the predictors overlap too much to separate; the original team re-analysed and kept its conclusion. The dispute is open. [[durkee-2020-status-allocation]]
+- A selection effect of r = 0.19 is small. It fits a weak pressure, and health or kin support could drive both status and family size. [[von-rueden-2016-status-reproductive-success]]
+- Nearly 20 years after prestige bias was proposed, a review still had to weigh evidence for and against it. [[jimenez-2019-prestige-bias-review]]
+- Health may raise status as much as status raises health. [[anderson-2015-desire-for-status]]
+
+## Rival explanations
+- Payoff, not status. People copy and follow the skilled because it pays. Deference is a side effect. See [[payoff-biased-learning]].
+- Belonging. Effort that looks like rank-seeking may be a bid for acceptance. See [[need-to-belong]].
+- Independent people responding to the same signal. Many people back the same person because each can see that person's results, not because others defer.
+- Selection, not influence. People sort into groups where they already rank high. The group did not raise their effort; it collected the already able.
+- Cumulative advantage. Early luck is amplified by attention, with no status motive needed. See [[cumulative-advantage]].
+
+## Real example
+The GameStop squeeze, January 2021. On Reddit, commitment in posts rose before the first price surge, and the early committed users sat at the centre of the conversation network. The community's shared identity grew as the action went on. [[lucchini-2022-reddit-committed-minorities]] The study did not measure a status motive. Reading the central position of committed posters as rank earned by visible commitment is this card's interpretation.
+
+## How to use it
+- Marketing: give real contributors visible, earned recognition, such as verified reviewer or founding member marks. Recognition must follow real contribution. Invented badges or fake endorsers are fabricated proof and out of scope.
+- Sales: show whom respected peers in the buyer's own field chose, with their consent. Status is local, so a famous outsider counts for less.
+- Trading: public track records and follower counts act as prestige cues when skill is hard to see. Expect followers to weight them most when direct evidence is missing. See [[finfluencers]]. Mechanism only.
+- Movements: a new movement offers rank to people blocked elsewhere. Ask who gains standing by joining early.
+
+## How it fails or backfires
+- Intimidation alone is an unreliable route to rank in settled groups.
+- Visible rankings can shift effort from being useful to looking useful.
+- A status threat in public hardens resistance. Corrections that humiliate fail.
+- Prestige cues can detach from competence. The crowd then copies the visible, not the able.
+- Status in one group does not transfer to another.
+
+## Diagnostic questions
+1. Is standing visible here: counts, titles, leaderboards, who gets quoted?
+2. What does this group reward: benefit to members, or threat?
+3. Can followers see results directly, or only signs of deference?
+4. Who gained rank by joining early, and do they recruit?
+5. Does behaviour change when the audience is removed?
+6. Were high-ranked members already able before they arrived?

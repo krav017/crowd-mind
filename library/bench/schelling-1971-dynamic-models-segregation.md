@@ -1,0 +1,42 @@
+---
+id: schelling-1971-dynamic-models-segregation
+type: source-note
+title: "Dynamic models of segregation"
+authors: ["Schelling, Thomas C."]
+year: 1971
+venue: "Journal of Mathematical Sociology, 1(2), 143-186"
+doi_or_url: 10.1080/0022250X.1971.9989794
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1080/0022250X.1971.9989794
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: theory
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Strong segregation can emerge from many individual location choices, even when no single person wants it. The pattern at the top does not mirror the motives at the bottom.
+
+## Method
+Abstract theory, no field data. The paper has three parts. First, a simulation: members of two visible groups move across a space, each judging a neighbourhood centred on their own position. Second, an analytic model of a bounded area that people enter or leave. Third, an application of that analysis to neighbourhood tipping. Record confirmed via Crossref and OpenAlex; abstract read on OpenAlex. Grid sizes and tolerance values were not on an opened page.
+
+## Key findings
+- Movement dynamics produce more separation than individual preferences ask for.
+- Collective results do not map simply onto individual incentives.
+- Motives cannot usually be inferred from the aggregate pattern. A segregated map does not prove strong prejudice.
+- The models generate side effects such as density and vacancy patterns.
+- The author says a general theory of tipping "begins to emerge" from the bounded-area analysis.
+
+## Replication and critique
+No retraction (OpenAlex). The model has been reproduced in simulation many times; that confirms the logic, not the real-world fit. Field tests disagree. [[card-2008-tipping-segregation]] finds tipping-like jumps in white population flows in United States census tracts. [[easterly-2009-racial-tipping-point]] uses similar data and reports that the model's predictions mostly fail. Bruch and Mare (2006, American Journal of Sociology, doi 10.1086/507856; abstract opened on OpenAlex, no note yet) report that segregation in such models needs threshold-shaped preferences, and that survey vignettes show smooth preferences instead. That result was challenged. A published comment by van de Rijt, Siegel and Macy (2009, American Journal of Sociology, doi 10.1086/588795; preprint abstract opened at https://arxiv.org/abs/0801.0719v1) reports that a rebuild of the model found the published results for linear and empirical preferences to be incorrect. In their runs, strong ethnic preferences gave more segregation with linear functions than with thresholds. Do not cite Bruch and Mare 2006 against Schelling without this correction; see [[schelling-1978-micromotives]]. (Critique added by the skeptic on 2026-12-13.)
+
+## What it changes in the map
+Founding source for Schelling tipping. The same ideas appear in book form in [[schelling-1978-micromotives]]. Treat it as a proof of possibility: mild preferences can yield sharp sorting. Whether real neighbourhoods tip at a point is an empirical question with mixed answers.
+
+## Cards that depend on it
+Schelling tipping. Threshold models. Micro-macro inference errors. Agent-based simulation.

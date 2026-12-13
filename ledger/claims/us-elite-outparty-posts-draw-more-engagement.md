@@ -1,0 +1,60 @@
+---
+id: us-elite-outparty-posts-draw-more-engagement
+type: claim
+claim: Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises
+grade: contested
+supporting: [rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, marks-2025-ingroup-solidarity-crises]
+opposing: [kasper-2025-ingroup-outgroup-sharing, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love]
+status: verified
+author_agent: skeptic
+reviewer_agent: librarian
+last_checked: 2026-12-13
+grade_history:
+  - {date: 2026-12-13, grade: solid, reason: "narrow version split from moral-outgroup-content-spreads-further: Rathje 2021 (2,730,215 posts) is confirmed by an independent, preregistered study of 1,195,844 tweets with a different classifier (Yu 2024); no failed replication on US elite posts was found"}
+  - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than what the two independent sources share. Partisan accounts appear only in the 2025 study, which is linked to the Rathje group. Likes were measured only by Yu 2024; Rathje 2021 measured shares, retweets and reactions. The two agree only on shares of US politicians' posts."}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "grade lowered from solid to contested; reasons in grade_history and in the body"
+  notes:
+    - "all five cited notes opened; abstracts of Rathje 2021 and Yu 2024 re-fetched at OpenAlex, Marks 2025 also; every number in the body is in those abstracts"
+    - "a sentence limited to shares of US politicians' posts would meet the solid rule on Rathje 2021 plus Yu 2024"
+---
+## Why this grade
+
+Parent claim: [[moral-outgroup-content-spreads-further]]
+
+This is an association in engagement data. It is not a causal effect of wording and not a preference of the typical user.
+
+Support. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 Facebook and Twitter posts by news media and members of Congress. Posts about the out-group were shared about twice as often as posts about the in-group. [[yu-2024-partisanship-social-media]] is the large preregistered leg: a different team, a different classifier, 1,195,844 tweets from 564 US politicians. Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party. [[marks-2025-ingroup-solidarity-crises]], preregistered, 62,118 posts by 484 partisan accounts in 2024, found out-group hostility is typically the dominant predictor. It shares co-authors with the Rathje group and adds no independent voice.
+
+Second-key review, 2026-12-13. The two independent sources overlap on less than the sentence says.
+
+- Accounts. Both cover US politicians. Partisan accounts other than politicians appear only in the 2025 study, which is linked to the Rathje group. The 2021 study did include news media accounts, and found a weaker effect there.
+- Outcome. Both measured shares or retweets. Only the 2024 study measured likes. The 2021 study measured reactions, not likes.
+- Contrast. Only the 2024 study compares attacks on the out-party with praise of the in-party.
+
+The part both confirm is narrower: US politicians' posts about the other party are shared more than their posts about their own. The sentence as written goes beyond that, so it is contested.
+
+Limits and counter-evidence.
+- Crises. The same 2024 study found in-group solidarity led after each party's July 2024 crisis. The claim excludes those periods.
+- Users. [[kasper-2025-ingroup-outgroup-sharing]] ran three experiments, N = 609. US partisans said they would rather share posts favouring their own party. The outcome is stated intention, so it limits the claim to observed engagement; it does not refute it.
+- Measure. The 2021 study counts out-group words, not attacks as such. Only the 2024 study compares attacks with praise directly, and it covers Twitter only.
+- Country. [[martin-gutierrez-2024-in-party-love]] found the reverse at community level in Spain. Nothing here extends beyond the United States.
+- Ranking. No source separates user choice from what the feed shows.
+
+## What would change the grade
+
+Up to solid:
+- An independent team finding the same edge for US partisan accounts that are not politicians, and for likes.
+- Or cut the sentence to the part that passes now: posts by US politicians about the other party are shared more than posts about their own party.
+
+Would weaken it further:
+- A preregistered study of US politicians' posts on a current platform that finds no engagement edge for out-party posts outside crises.
+- Evidence that the edge disappears in chronological feeds, which would make it a ranking artefact.
+- A re-analysis showing the edge comes from a few accounts or from the classifiers used.
+
+Wider claim to solid:
+- For ordinary users: a field experiment that randomises out-party wording and measures real shares.
+- For other countries: a preregistered non-US test that compares out-party attacks with in-party praise, per post.

@@ -1,0 +1,84 @@
+---
+id: le-bon-group-mind
+type: model-card
+title: "Le Bon: group mind, suggestion, contagion"
+branch: 1
+grade: dead
+sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits]
+related: [tarde-imitation, mcdougall-group-emotion, freud-leader-identification, mcphail-critique, social-identity-model-of-crowds, deindividuation-and-side, what-died-and-why, panic-myth, emotional-contagion-mimicry]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade dead confirmed; equals the ledger claim the-group-mind; framed as history throughout"
+    - "re-fetched abstracts of postmes-1998 and reicher-1984; 60 studies and the bounded-action reading match"
+    - "counter-evidence is fair: the card states that the critics disagree, that the Reicher and Postmes lines are not independent, and that a minority defence of Le Bon exists"
+    - "no fixes needed"
+last_checked: 2026-12-13
+glossary:
+  group mind: "Le Bon's supposed single collective mind that replaces the minds of crowd members."
+  suggestion: "Le Bon's term for uncritical acceptance of ideas, modelled on hypnosis."
+  group fallacy: "Allport's name for treating a crowd or group as if it had a mind of its own."
+---
+## Claim
+Le Bon claimed in 1895 that people in a crowd lose their individual minds and merge into one impulsive, credulous collective mind that leaders steer by suggestion; this is history, and modern evidence does not support it.
+
+## Mechanism
+This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. No step was ever measured.
+
+1. Anonymity. The person is hidden in the mass and stops feeling responsible.
+2. Contagion. Feelings and acts pass from person to person like an infection.
+3. Suggestion. Members accept ideas without criticism, as if hypnotised.
+4. Group mind. The result is one collective mind that thinks in images, not arguments.
+5. Leadership. A leader moves this mind by affirmation, repetition and prestige.
+
+## Boundary conditions
+- Le Bon set none. He applied the same account to street crowds, juries, voters and parliaments. A theory with no stated limits cannot be tested.
+- The opposite of the claim is not "crowds are calm". People in crowds do change what they do. What is rejected is the replaced, primitive mind.
+- The side remarks on repetition, prestige and vivid images are separate claims. They stand or fall on later experiments, not on this book. See [[source-credibility]] and [[social-proof]].
+
+## Evidence
+- [[lebon-1895-crowd]]: armchair argument from anecdotes about French history and the press. No observation, survey or experiment. It is the origin of the claim, not support for it.
+- No study tests a group mind directly, because the claim was never made measurable.
+- The ledger claim [[the-group-mind]] is graded dead. This card takes the same grade.
+
+## Best counter-evidence
+- [[allport-1924-social-psychology]]: rejected the crowd mind as a "group fallacy" within 30 years. Only individuals have minds. This is argument, not crowd data.
+- [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Recorded behaviour is purposive and varied. See [[mcphail-critique]].
+- [[reicher-1984-st-pauls]]: a field study of one riot. Participation and targets both had socially patterned limits. A mindless crowd would not show them. One qualitative case, by a proponent of the rival theory.
+- [[postmes-1998-deindividuation]]: a meta-analysis of 60 studies. Anonymity and group immersion did not produce general norm-breaking. People followed the local norm more closely. Its authors co-wrote the rival model with Reicher, so it is not an independent line from the riot study.
+- [[dezecache-2015-contagion-limits]]: an opinion article arguing that the contagion model of emotion has limits.
+- [[drury-2026-psychology-crowd-behavior]]: a current review that explains crowd conduct by shared identity. Written by an advocate of that view.
+- Fair limits: the critics disagree with each other. Allport and McPhail put the cause in individuals. The Reicher group puts it in shared identity. The ledger claims [[crowds-follow-shared-identity-and-norms]] and [[anonymity-makes-crowds-antisocial]] are both graded contested. The source note records a minority paper defending Le Bon against the identity school; it reports no new test.
+
+## Rival explanations
+- Shared identity and norms: people act alike because they define themselves as one group and follow its norms. See [[social-identity-model-of-crowds]] and [[deindividuation-and-side]].
+- Independent people responding to the same signal: a police charge, a verdict or a price move reaches everyone at once. Similar action needs no contagion.
+- Selection, not influence: people who already share a grievance choose to attend. Allport made this point about the Bastille: the hatreds existed before the crowd did.
+- Observer bias: Le Bon wrote to advise elites who feared crowds. A hostile observer sees unity and madness where a count of acts shows variety.
+
+## Real example
+The St Pauls riot, Bristol, April 1980. Press accounts could describe a mob out of control. [[reicher-1984-st-pauls]] found bounded participation and patterned action: the crowd did some things and left others undone. Le Bon's model predicts indiscriminate spread. The study reads the limits as the mark of a shared identity. That reading is one author's, and the ledger holds the positive account as contested. The negative finding, that the action had limits, is what counts against Le Bon.
+
+## How to use it
+Use it as a detector of bad analysis, not as a tool.
+
+- Trading: "the market lost its mind" is a Le Bon sentence. Replace it with who sold, in what size, in what order and on what signal. See [[positioning-and-crowding]] and [[informational-cascades]].
+- Marketing and sales: do not plan on a suggestible mass. Audiences check claims. Persuasion with real proof works through [[social-proof]] and [[source-credibility]], each with its own evidence and limits.
+- Safety and policing: plans that assume a mad crowd tend to be coercive. See [[policing-legitimacy]] and [[panic-myth]].
+
+## How it fails or backfires
+- It predicts nothing. It says crowds are capable of anything, so every outcome fits.
+- It blames the crowd and hides the other party. Conflict often grows out of dealings between crowd and police. See [[elaborated-social-identity-model]].
+- A manager who treats a crowd as mindless stops talking to it. That removes the main channel for de-escalation.
+
+## Diagnostic questions
+1. Does the account say "the crowd" did something, with no count of who did it?
+2. Which available targets or actions were left untouched?
+3. What norm was in play locally, and did behaviour follow it?
+4. Did a common external signal come before the common act?
+5. Who is describing the crowd, and what did they stand to gain from calling it mad?
+6. Could any outcome have contradicted the explanation offered?

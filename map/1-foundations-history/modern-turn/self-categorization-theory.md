@@ -1,0 +1,87 @@
+---
+id: self-categorization-theory
+type: model-card
+title: Self-categorization theory
+branch: 1
+grade: contested
+sources: [turner-1987-rediscovering-social-group, abrams-1990-knowing-what-to-think, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot]
+related: [social-identity-theory, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, identity-leadership-model, informational-conformity, normative-conformity, group-polarization]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  depersonalization: "Seeing oneself as an interchangeable member of a category instead of a unique person; not a loss of self."
+  salience: "Which level of self-definition, personal or group, is switched on in a given situation."
+  prototype: "The position or person that best represents what the group is, in contrast to other groups."
+  referent informational influence: "Conforming to what defines one's own category, not to pressure from individuals."
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+---
+## Claim
+When a shared category becomes salient, people define themselves as interchangeable members of it and take its norms as their own, so influence flows only from those seen as in-group.
+
+## Mechanism
+1. Levels. The self can be defined at several levels, from unique person to member of a group.
+2. Salience. The situation switches one level on. A contrast with another group is a common switch.
+3. Depersonalization. At the group level, people see themselves and fellow members as alike on what defines the category.
+4. Norm inference. Members work out what the category stands for from what typical members say and do.
+5. Influence. Members treat in-group others as valid guides to reality and conform to the category norm.
+6. Prototypes. Members who best fit the category gain the most influence.
+7. Switching. When the context changes, a different level or category takes over, and behaviour changes with it.
+
+## Boundary conditions
+- The category must be salient. A label that nobody is thinking about does nothing.
+- The norm must be known or inferable. With no cue to the norm, salience gives no direction.
+- Effects of identity vary with culture in the collective-action literature; see [[social-identity-model-of-crowds]].
+- Online, only visual anonymity shows a clear link to conformity.
+- Depersonalization is not measured directly. It is inferred from outcomes.
+
+## Evidence
+- [[turner-1987-rediscovering-social-group]]: the founding book. It was not read; no numbers are verified from it.
+- [[abrams-1990-knowing-what-to-think]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. Sample sizes are not verified. No preregistered replication was found.
+- [[barreto-2017-prototypical-leaders]]: meta-analysis of 35 studies, N = 6,678. Leader prototypicality and leader evaluation correlate at r = .49. Correlational studies give r = .60, experiments r = .35.
+- [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect, stronger among followers who identify more with the group.
+- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity.
+
+The meta-analyses test derived predictions, not depersonalization itself. Both leadership pools have authors who built the theory. The ledger grades [[identity-leadership]] and [[crowds-follow-shared-identity-and-norms]] as contested. No ledger claim covers self-categorization directly.
+
+## Best counter-evidence
+- The core process has no direct measure. A theory whose engine is inferred from its outputs is hard to refute.
+- The gap between r = .60 in surveys and r = .35 in experiments suggests reverse causation: liked leaders come to be seen as typical.
+- [[huang-2016-anonymity-conformity-meta]] found no clear effect for two of three kinds of anonymity, and the overall effect is small.
+- [[hornsey-2008-historical-review]] discusses limitations of the approach. Its abstract does not list them, so none is credited to it here.
+- Salience is often identified after the fact. Then any outcome can be assigned to whichever identity fits.
+
+## Rival explanations
+- Normative and informational influence: people conform to be liked or to be right, with no category needed. See [[normative-conformity]] and [[informational-conformity]]. One lab's experiments do not settle it.
+- Independent people responding to the same signal: members of a category often share information and interests. They may reach the same view separately, without influencing each other.
+- Selection, not influence: people join groups whose norms they already hold. Uniformity inside the group then reflects who joined. See [[homophily]].
+- Bounded reciprocity: people follow in-group norms because they expect repayment and fear exclusion, not because the self is redefined.
+
+## Real example
+Haringey, London, August 2011. Interviewees described a shared anti-police identity that let people from rival postcodes act together. A higher-level category replaced the local ones for the duration of the event. The account rests on 41 retrospective interviews analysed by proponents of the approach. See [[stott-2018-normative-dimensions-riot]].
+
+## How to use it
+- Analysis: ask which identity is switched on, and what its norm is, before predicting conduct.
+- Marketing: a message from a typical member of the audience's own category should carry more weight than the same message from an outsider. Use real members and real testimony only.
+- Sales: establish a true shared category before making a claim. Do not invent one.
+- Trading: an investor community with a salient "us against them" frame may discount outside analysis and weight insiders. That is a risk of one-sided information, not a price forecast. See [[meme-stocks]] and [[echo-chambers]].
+- Leadership: see [[identity-leadership-model]].
+
+## How it fails or backfires
+- Making a category salient also makes its boundary salient. Outsiders may be pushed away.
+- Guessing the norm wrong. Salience then amplifies conduct the communicator did not want.
+- A spokesperson seen as untypical loses the effect.
+- Naming the salient identity only after the behaviour is known.
+
+## Diagnostic questions
+1. Which category were people using for themselves at the time, and how do we know from evidence gathered beforehand?
+2. Was there a contrast group present or in mind?
+3. What did members believe the group norm to be?
+4. Did influence stop at the group boundary?
+5. Did conduct change when the context made a different identity relevant?
+6. Could prior similarity among those who joined explain the uniformity?

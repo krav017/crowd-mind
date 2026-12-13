@@ -1,0 +1,76 @@
+---
+id: narrative-economics
+type: model-card
+title: Narrative economics
+branch: 6
+grade: contested
+sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news]
+related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, attention-driven-trading, virality-drivers, structural-virality, simple-versus-complex-contagion, framing-effects, agenda-setting, collective-action-framing, finfluencers, meme-stocks, crypto-cycles, misinformation-spread]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
+  topic: A cluster of words that appear together in text. It shows what is discussed, not what people conclude.
+  new-era story: A story that says old valuation rules no longer apply because the world has changed.
+  reverse causality: The case where prices move first and the story spreads because of the price move.
+---
+## Claim
+Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.
+
+## Mechanism
+1. An event or a price move needs explaining.
+2. A simple story supplies a cause and implies an action: buy before it is too late, cut spending, blame a named group.
+3. The story spreads through conversation, news and social media.
+4. People who hold the story change their expectations and then their choices.
+5. The combined choices move prices or activity. The move looks like proof of the story (see [[market-reflexivity]]).
+6. The story fades as people tire of it, as events contradict it, or as a rival story replaces it.
+
+Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no direct test in the library.
+
+## Boundary conditions
+- Holds best where facts are ambiguous and feedback is slow: valuation of new technology, causes of inflation.
+- Weak where a hard constraint binds. A story does not override a margin call.
+- A rise in mentions of a word is not a narrative. A narrative needs a causal account, a social setting and an implied action.
+- The epidemic picture may not fit. Most popular online content grows through a few large broadcasts, not long person-to-person chains.
+
+## Evidence
+- [[shiller-2019-narrative-economics]]: the founding book, grown from a 2017 presidential address. Argument by historical cases, with epidemic models as the frame. No effect sizes. Shiller concedes that narratives are hard to study scientifically.
+- [[shiller-2015-irrational-exuberance]]: the earlier price-story-price loop, with new-era stories as the amplifier. The loop is not tested directly.
+- [[andre-2026-narratives-macroeconomy]]: surveys of more than 10,000 United States households and 100 experts during the recent inflation surge. Open answers were coded as causal graphs. Experiments show that narratives shape inflation expectations and how people read new information. Effect sizes not verified. Outcomes are stated expectations, not spending or prices.
+- [[bybee-2023-narrative-asset-pricing]]: topics extracted from Wall Street Journal text, used as risk factors. They beat standard characteristic-based factor models out of sample. Size of the gain not verified.
+
+Grade: contested. The evidence supports two weaker links: a story, once held, moves stated expectations, and news themes relate to priced risk. Each rests on one primary study with no independent replication. The strong claim, that stories spread like epidemics and cause price moves, is untested. No ledger claim covers narratives; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
+
+## Best counter-evidence
+- [[roos-2024-narratives-economics]]: a survey of the field. It finds no theory and no agreed definition of an economic narrative. Only part of the literature treats stories as causes. Topic models measure topics, not narratives.
+- Reverse causality. A story may spread because prices moved. The historical cases are chosen after the fact, when the winning story is known.
+- The news-topic result is about priced risk. News may report risks investors already price. That is information, not contagion.
+- [[goel-2016-structural-virality]]: across a billion diffusion events on Twitter, structural virality was typically low. Popularity came mostly from the largest broadcast. That undercuts the person-to-person epidemic picture. The related ledger claims [[influencers-start-cascades]] and [[false-news-spreads-faster-than-true]] are both graded contested.
+- [[vosoughi-2018-true-false-news]]: false stories out-travelled true ones on Twitter, so reach does not track truth. A reanalysis recorded in that note found the structural differences nearly vanish once cascades are matched on size.
+
+## Rival explanations
+- Independent people responding to the same signal. Prices at the shop rise. Each household sees it and expects more inflation. The shared story is a by-product.
+- Selection, not influence. People pick the story that fits what they already believe or already own. Holders of an asset adopt its bullish story after they buy.
+- Broadcast, not contagion. A few large outlets push one frame to everyone at once (see [[agenda-setting]]).
+
+## Real example
+The United States inflation surge of the early 2020s, as studied in [[andre-2026-narratives-macroeconomy]]. Households explained inflation in their own words. Households stressed supply-side causes more than demand-side causes and often gave politically charged explanations. In experiments, giving people a narrative changed what they expected inflation to do. This documents step 4. It does not show the stories spreading by contagion or moving prices.
+
+## How to use it
+- Trading analysis: list the stories now used to justify a price. For each, write the causal claim and the action it implies. Then ask what observable fact would contradict it. Story prevalence is context, not a signal with a known probability.
+- Marketing: a product spreads more easily with a short causal story that tells the buyer what to do. The story must be true and the proof real.
+- Defence: when a story says act now, check who broadcasts it and what they hold (see [[finfluencers]]).
+
+## How it fails or backfires
+- Story-telling about stories. Any price move can be assigned a narrative afterwards.
+- Counting words and calling it a narrative.
+- A marketing story that outruns the product fails when buyers test it.
+
+## Diagnostic questions
+- Is this a story with a cause and an implied action, or only a topic?
+- Did the story spread before the price moved, or after?
+- Did it travel through many small chains or one large broadcast?
+- Who holds it, and did they hold the asset before they held the story?
+- What fact would end the story, and is anyone watching for it?

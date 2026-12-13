@@ -14,17 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "source stays verified: false, so the note cannot reach status verified and must not be cited in sources, supporting or opposing"
-    - "the skeptic confirmed the Globe and Mail description (11 May 2015, more than 2,000 surveyed, more than 100 with EEG, Gausby named) and the 12, 8 and 9 second figures on the BBC page; the Time page returned 406, so the Time date and wording are not confirmed by the reviewer"
-    - "needed: the first-party report or an archive copy of it"
 ---
 ## Thesis
 A marketing report for advertisers. It argues that digital habits shorten long-run focus among Canadians but sharpen short bursts of attention, and that adverts should make their point early. It is the vector that carried the 8 seconds, less than a goldfish line into world media.

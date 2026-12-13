@@ -25,6 +25,8 @@ Counter-evidence. [[eckles-2024-long-ties]] shows by model that a small chance o
 
 Solid needs a replication, a meta-analysis or a large preregistered study. None exists for this claim. [[guilbeault-2018-complex-contagions-review]] is a narrative review from the same lab and does not count.
 
+New search, 2026-12-13. The reinforcement half gained randomized support from an unrelated team. [[lee-2025-complex-contagion-field-experiment]], with about 4 million focal people, found that two encouraged friends raised adoption more than two single exposures would predict. But the behaviour was a free data coupon, the paper states no preregistration, and it is not a replication of the 2010 design. [[alexander-2022-seeding-urban-india]] and [[beaman-2021-network-targeting]] fit reinforcement, but neither randomized the number of sources per person. On a costly, repeated behaviour, [[aral-2017-exercise-contagion]] found the count-of-friends effect vanished once structural diversity was controlled. The network half got weaker. [[wan-2025-reach-reinforcement]] is a second model, after [[eckles-2024-long-ties]], in which clustered networks win only in a small part of the parameter space. [[st-onge-2023-nonlinear-bias]] shows that observational exposure curves can make a simple contagion look complex. No human replication of clustered against random networks was found. No narrow version meets the solid rule. The grade stays contested.
+
 ## What would change the grade
 
 Up to solid:

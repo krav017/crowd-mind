@@ -1,0 +1,41 @@
+---
+id: walasek-2024-loss-aversion-meta
+type: source-note
+title: "A meta-analysis of loss aversion in risky contexts"
+authors: ["Walasek, Lukasz", "Mullett, Timothy L.", "Stewart, Neil"]
+year: 2024
+venue: "Journal of Economic Psychology, 103, 102740"
+doi_or_url: 10.1016/j.joep.2024.102740
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1016/j.joep.2024.102740
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: meta-analysis
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+When the loss aversion parameter of cumulative prospect theory is estimated from individual choices between mixed gambles, the average is far below the textbook value. Losses weigh a little more than gains, not twice as much, and the data behind the estimate are thin.
+
+## Method
+Random-effects meta-analysis of studies that fitted the lambda parameter of cumulative prospect theory to individual choices between risky prospects. The authors refit models to the datasets they could obtain. Record read on Crossref; abstract read on OpenAlex.
+
+## Key findings
+- Pooled lambda is 1.31, 95% interval 1.10 to 1.53.
+- The benchmark cited in the abstract is the 1992 estimate by Tversky and Kahneman of 2.25.
+- Few studies have estimated lambda from individual choices between mixed gambles, and few datasets are fit for refitting.
+- Much of the data is of poor quality, so parameters cannot be estimated precisely.
+
+## Replication and critique
+No retraction (Crossref has no update record; OpenAlex `is_retracted` false). A larger meta-analysis, [[brown-2024-loss-aversion-meta-analysis]], pools reported estimates from many methods and finds a mean near 2. The two differ in scope: this paper uses only choice data it could refit under one model. The interval here still sits above 1, so it supports the direction of the asymmetry and disputes its size. For the argument that the asymmetry is not general see [[gal-2018-loss-of-loss-aversion]] and [[yechiam-2019-acceptable-losses]]; for stake size see [[zeif-2022-loss-aversion-small-losses]]; for a defence see [[mrkva-2020-moderating-loss-aversion]]. A 2018 SSRN version exists (doi 10.2139/ssrn.3189088).
+
+## What it changes in the map
+It sets the lower bound for the size of loss aversion in risky choice. A card should state a range of roughly 1.3 to 2, depending on method, and never the bare "losses hurt twice as much". It fills the gap flagged in the loss-aversion ledger claim.
+
+## Cards that depend on it
+Loss aversion. Prospect theory. Framing of offers and prices.

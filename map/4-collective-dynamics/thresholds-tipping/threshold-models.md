@@ -1,0 +1,72 @@
+---
+id: threshold-models
+type: model-card
+title: Threshold models (Granovetter)
+branch: 4
+grade: contested
+sources: [granovetter-1978-threshold, macy-2020-predictability-paradox, gonzalez-bailon-2011-protest-recruitment, watts-2002-global-cascades, centola-2010-online-network-experiment, andreoni-2021-social-tipping, eckles-2024-long-ties, kuran-1991-now-out-of-never]
+related: [schelling-tipping, critical-mass, committed-minorities, informational-cascades, simple-versus-complex-contagion, preference-falsification, network-degree-and-hubs, clustering-and-weak-ties, homophily, agent-based-models, riot-escalation, networked-protest]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {threshold: "the number or share of others who must already be acting before a given person joins", threshold distribution: "how thresholds are spread across the members of a group", instigator: "a person with a threshold of zero, who acts with nobody else acting", cascade window: "the range of network density in which a small seed can spread to most of a network"}
+---
+## Claim
+Each person joins a collective act only after enough others have joined, so the outcome depends on how these thresholds are spread across the group and not on the group's average attitude.
+
+## Mechanism
+1. The choice is binary: riot or not, strike or not, adopt or not.
+2. Each person has a threshold. It is the count or share of others who must already be acting before joining pays for that person.
+3. People with a threshold of zero act first. They are the instigators.
+4. Their action satisfies the people with the next lowest thresholds. Those people join and satisfy the next group.
+5. The chain runs until nobody remaining has a threshold at or below the current level of participation. Participation settles there.
+6. A gap in the sequence stops the chain. Two groups with almost the same average attitude can therefore end far apart.
+7. On a network, each person counts only their own contacts. Spread then depends on local structure as well as on thresholds ([[watts-2002-global-cascades]]).
+
+## Boundary conditions
+- The model fits binary, visible acts where the value of acting depends on how many others act.
+- The sharp sensitivity to one missing person belongs to the version with exact, fixed thresholds. Random individual behaviour softens it ([[macy-2020-predictability-paradox]]).
+- On networks, large cascades need a window of density: not too sparse to connect, not too dense to tip ([[watts-2002-global-cascades]]).
+
+## Evidence
+- [[granovetter-1978-threshold]]: the founding paper. It is a formal model with no new data. It shows that small changes in the threshold distribution can produce large changes in the outcome.
+- [[watts-2002-global-cascades]]: theory and simulation on random networks. Large cascades occur only in a window of connectivity.
+- [[andreoni-2021-social-tipping]]: a laboratory experiment with real payoffs. A threshold model predicted whether groups abandoned a harmful norm in 96% of instances. Thresholds there followed from payoffs set by the experimenters.
+- [[centola-2010-online-network-experiment]]: an online experiment. People were much more likely to adopt a health behaviour after signals from several network neighbours than after one.
+- [[gonzalez-bailon-2011-protest-recruitment]]: an observational study of Twitter during the Spanish protests of May 2011. Users tended to post after several accounts they followed had posted.
+
+No replication, meta-analysis or large preregistered study of the threshold model is in the library, and no study measured individual thresholds in a real crowd beforehand. The grade is contested. No ledger claim covers the model itself. The neighbouring claim [[complex-contagion]] is graded contested.
+
+## Best counter-evidence
+- [[macy-2020-predictability-paradox]] shows in simulation that a little random behaviour bridges gaps in the threshold sequence. Outcomes then track the strength of shared interest. The knife-edge result weakens.
+- [[eckles-2024-long-ties]] shows that a small chance of adopting below threshold reverses a well-known network conclusion drawn from strict thresholds.
+- The two experiments used built settings. Neither shows that people in a street crowd carry stable thresholds.
+- The Twitter study's timing data cannot fully separate influence from shared interests.
+
+## Rival explanations
+- **Independent people responding to the same signal.** A verdict, a price rise or a broadcast reaches everyone at once. People act at different speeds. The curve looks like a chain but nobody reacted to anybody.
+- **Selection, not influence.** People who share a grievance are already connected to each other. Friends act in sequence because they are alike, as described in [[homophily]].
+- **Information, not numbers.** Early actors reveal facts about risk or about the opponent. Later actors update beliefs; their willingness did not change. See [[informational-cascades]].
+
+## Real example
+Spain, May 2011. Recruitment to the protests was traced on Twitter by timing each user's first protest message against the activity of accounts that user followed ([[gonzalez-bailon-2011-protest-recruitment]]). The pattern showed social influence and joining after several contacts had joined. Early participants had no typical network position. The study covers online posting, not street turnout.
+
+## How to use it
+- Analysis: ask who can act with nobody else acting, and who comes next. Average mood is a weak guide.
+- Marketing and sales: adoption that depends on visible use by others needs a first tier of buyers with low thresholds and a second tier that can see them. Show real adoption counts to the people who are close to their threshold. Never invent the counts.
+- Markets: positions taken because others hold them can unwind in the same chained way. The model gives no timing, size or direction.
+- Forecasting: treat point predictions from threshold stories as low confidence. Give wide probability ranges.
+
+## How it fails or backfires
+- Hindsight fitting. After any event, a threshold distribution can be drawn that produces it.
+- Seeding the wrong people. Recruiting only zero-threshold enthusiasts leaves a gap before the cautious majority. The chain stalls and the stall is visible.
+- A displayed low count tells near-threshold people to stay out.
+- Reading [[kuran-1991-now-out-of-never]] as a forecast tool. That account explains surprise after the fact. It does not say when.
+
+## Diagnostic questions
+1. Is the act binary and visible, and can people see how many others are doing it?
+2. Who acted first, and would they have acted alone?
+3. Did participation rise in steps that follow earlier participation, or all at once after a common signal?
+4. Was any threshold measured or stated before the event, or only inferred afterwards?
+5. Do people join after several of their own contacts join, or after one?

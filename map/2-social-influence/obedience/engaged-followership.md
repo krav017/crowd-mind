@@ -1,0 +1,89 @@
+---
+id: engaged-followership
+type: model-card
+title: Engaged followership
+branch: 2
+grade: contested
+sources: [reicher-2012-working-toward-experimenter, haslam-2014-nothing-by-mere-authority, birney-2022-toxic-science, haslam-2014-happy-service, hollander-2017-normalizing-trust, haslam-2012-contesting-conformity, haslam-2014-meta-milgram, caspar-2016-coercion-agency]
+related: [obedience-to-authority, identity-leadership-model, social-identity-theory, self-categorization-theory, charisma, source-credibility, what-died-and-why]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  engaged followership: Carrying out a leader's request because one identifies with the leader's cause, not because one was ordered.
+  analogue paradigm: A milder laboratory task built to mimic the structure of the Milgram procedure without shocks.
+  prototypicality: How far a person or project looks like a typical example of a valued group or category.
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "changed 'indirect support' from the pooled Milgram analysis to 'indirectly relevant': the abstract gives no direction for the factors"
+    - "softened 'no independent replication exists' to 'none is in the library'"
+    - "corrected the Study 3 explanation: the comparison cause gained standing, the favoured cause did not lose it"
+    - "added the authors' 2018 reply to the Hollander critique for fairness"
+    - "marked the Study 4 link as indirect"
+---
+## Claim
+People carry out harmful or unpleasant instructions to the extent that they identify with the authority and believe its cause is worthy, and they stop when they identify with the victim instead.
+
+## Mechanism
+1. A leader presents a project as serving a valued shared goal, such as scientific progress.
+2. The follower comes to see leader and self as part of one group with that goal. See [[social-identity-theory]].
+3. Requests are read as what the shared project needs, not as commands from outside.
+4. The follower acts willingly and may use initiative. Unpleasant acts become service to the cause, which eases strain.
+5. A rival identification competes. When the victim's appeal becomes more salient than the leader's, the follower breaks off.
+6. A bare order signals that leader and follower are not on one side. Compliance falls.
+7. Afterwards the follower feels satisfaction at having helped.
+
+## Boundary conditions
+- The model needs a cause the follower can value. It predicts little when the authority offers no purpose.
+- It predicts more following when the project looks typical of the valued category ([[birney-2022-toxic-science]]).
+- The direct tests use mild tasks. Transfer to severe harm is an inference.
+
+## Evidence
+All direct support comes from one research group and counts as one line of evidence.
+
+- [[reicher-2012-working-toward-experimenter]]: theory paper with a reanalysis of Milgram's variations. The share going to 450 volts changed in step with conditions that favour identification with the experimenter or with the learner. The test is after the fact. No effect size is in the abstract.
+- [[haslam-2014-nothing-by-mere-authority]]: experiment in an analogue paradigm. Participants applied negative words to increasingly pleasant groups. Continuing rose with how far the prod appealed to science and fell with how far it was an order. Sample size not verified.
+- [[birney-2022-toxic-science]]: four studies, three preregistered. In two, people told the work served neuroscience completed more trials than people told it served social science. A third study did not reproduce the effect. A fourth, correlational, linked seeing the study as typical science to more following, through indirect paths only.
+- [[haslam-2014-happy-service]]: archive study of participant feedback from the Yale series. Many participants reported being glad to have taken part.
+- [[haslam-2012-contesting-conformity]]: review essay with historical work on officials who used initiative.
+- Indirectly relevant, from an independent team: [[haslam-2014-meta-milgram]] pooled 21 Milgram conditions (N = 740) and found eight factors, among them experimenter legitimacy, that predict going to the maximum. Identification is not tested, and the abstract does not give the direction of each factor.
+
+Grade: contested. No independent replication or meta-analysis of the model is in the library. Its best preregistered test gave a partial result. The ledger claim [[automatic-obedience]] is also contested; this model is its main opponent.
+
+## Best counter-evidence
+- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants did not tend to explain themselves by identification with science. They treated the situation as harmless and trusted the experimenter. Limit: spoken accounts can hide motives. The model's authors replied that trust in the experimenter can itself express shared identity; that reply makes the model harder to falsify.
+- The failed third study in [[birney-2022-toxic-science]], explained only after the fact.
+- [[caspar-2016-coercion-agency]]: people acting under orders showed a weaker implicit sense of agency than people acting freely. This keeps a responsibility-shift account alive. Limit: the measure's meaning is debated.
+- The archive feedback was collected after debriefing. It can reflect a wish to look good, not the motive during the task.
+
+## Rival explanations
+- **Obedience in an agentic state.** The follower hands over responsibility and executes. See [[obedience-to-authority]].
+- **Normalising trust.** The follower judges that a reputable institution would not allow real harm, so continuing feels safe ([[hollander-2017-normalizing-trust]]).
+- **Independent people responding to the same signal.** A prod that mentions the needs of the experiment carries information: the task matters and is under control. Each person may update on that content alone, with no shared identity.
+- **Selection, not influence.** People who volunteer for science studies already value science. Their following may reflect who signed up.
+
+## Real example
+The Yale archive holds feedback from Milgram's participants. Haslam and colleagues report that the reaction most in need of explanation was satisfaction at having contributed, not distress ([[haslam-2014-happy-service]]). Hollander and Turowetz analysed interviews from the same archive and read them as trust, not identification ([[hollander-2017-normalizing-trust]]). One archive supports both sides.
+
+## How to use it
+- **Analysis.** Before assuming coercion, ask what cause members believe they serve.
+- **Marketing and sales.** The model predicts that a request tied to a purpose the customer already holds beats a bare directive. The purpose must be real and the proof honest. See [[identity-leadership-model]].
+- **Markets.** Communities around an asset or a firm can act as followers of a cause. The model predicts that commitment tracks belief in the mission and drops when leaders appear to act against the group. This is a mechanism, not a signal.
+- **Defence.** Give the affected party a visible voice.
+
+## How it fails or backfires
+- Commands, threats and pulling rank reduce following, on the model's own evidence.
+- If a rival cause gains standing, the advantage of the favoured cause may vanish, as the authors suggest for their third study.
+- Leaders who look self-serving lose the shared identity.
+- Analysts can read conviction into people who merely trusted the setting.
+
+## Diagnostic questions
+1. Do followers describe a cause in their own words, or only cite instructions?
+2. Do they take initiative beyond what was asked?
+3. Did compliance fall when the leader switched from explaining to ordering?
+4. With whom do followers say "we": the leader's side or the affected party's?
+5. Was their satisfaction measured before any official justification was supplied?
+6. Could trust in the institution or doubt about real harm explain the same behaviour?

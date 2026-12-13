@@ -1,0 +1,77 @@
+---
+id: festival-crowds
+type: model-card
+title: Festival crowds
+branch: 8
+grade: contested
+sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade]
+related: [collective-effervescence, collective-euphoria, shared-fate, social-identity-model-of-crowds, emotional-contagion-mimicry, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, sport-crowds, pilgrimage-crowds]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  transformative experience: A self-reported sense of having been deeply changed by an event.
+  moral regard: The range of people a person feels moral concern for.
+  perceived emotional synchrony: The felt sense of sharing one emotion with everyone present.
+  expectancy effect: A result produced by what participants or experimenters expect, not by the treatment.
+---
+## Claim
+People at music and arts festivals who sense a shared identity with the crowd report closeness to strangers, intense positive emotion and a wider circle of concern, but cause, duration and behavioural change are not established.
+
+## Mechanism
+1. People choose to attend an event built around music or art. They arrive expecting a good time.
+2. On site they see others who share the taste and the purpose. A shared identity becomes visible.
+3. That perception changes how strangers treat each other: more ease, more help, less guardedness.
+4. Shared attention, music and movement produce a felt unison of emotion. See [[collective-effervescence]].
+5. The experience intensifies over the days on site.
+6. Some people leave feeling changed and report wider moral concern.
+7. The same identification makes density feel safe. Felt safety and physical safety can part. See [[crowd-density-and-flow]].
+
+## Boundary conditions
+- Requires identification with the crowd. Outsiders can find the same noise and density unpleasant.
+- Stronger at multi-day events with long time on site.
+- Shown for self-reported feelings and attitudes, not for giving.
+- Stops applying when density in a confined space passes safe limits. Physics takes over.
+- Online co-viewing is not covered. See [[parasocial-crowds-synchronize-like-physical-ones]], graded hypothesis.
+
+## Evidence
+- [[durkheim-1912-elementary-forms]] is the origin of the idea that assembly creates emotional energy. It is history, not evidence.
+- [[neville-2011-experience-collective-participation]]: interviews with football fans and student demonstrators, then a questionnaire at a music festival. Shared identity went with closer relations among strangers and a more intense positive experience. Sample sizes were not read.
+- [[yudkin-2022-transformative-mass-gatherings]]: field surveys at secular multi-day gatherings in the United States and United Kingdom over 5 years. Samples were 1,217 during events, 1,866 within four weeks after and 710 at six months. Transformative experiences were common and rose with time on site. Moral regard widened day by day.
+- [[pizarro-2022-collective-effervescence-meta]]: meta-analysis of 50 studies with 182,738 participants across many kinds of gathering. Effervescence goes with group identity, positive emotion and well-being. The pooled figures are correlations between self-reports.
+- [[paez-2015-perceived-emotional-synchrony]]: four studies of marches and demonstrations. Felt synchrony carried the gains in identity and positive affect.
+- [[drury-2015-averting-disaster-music-event]]: a survey of 48 attendees and 20 interviews at one overcrowded music event. Identification with the crowd predicted feeling safe, through expected help and trust.
+- The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested. This card cannot grade higher.
+
+## Best counter-evidence
+- In [[yudkin-2022-transformative-mass-gatherings]] generosity was high at every site but did not rise with time on site. The one behaviour-like measure stayed flat.
+- No festival study read here has a stay-at-home comparison group. Attendance is self-selected.
+- [[atwood-2022-expectancy-synchrony]] shows that people expect synchrony to bond them without doing any. Most synchrony experiments lack controls for experimenter bias.
+- [[helbing-2012-love-parade]] documents a festival where crowd turbulence killed people. Goodwill in the crowd does not protect against density.
+
+## Rival explanations
+- Selection, not influence. Open, sociable people buy the ticket. Their warmth on site may be what they brought.
+- Independent people responding to the same signal. Everyone hears the same music at the same moment. Matching emotion does not need a shared identity or contagion. Compare [[emotional-contagion-mimicry]].
+- Expectancy and demand. People report the transformation that the event's reputation promised.
+- Substances and time away from work. Each can lift mood without any crowd process.
+
+## Real example
+The Love Parade in Duisburg on 24 July 2010 was a free electronic music festival. Visitors entered and left through a shared tunnel and ramp. Density rose until people stumbled and piled up in a domino effect. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
+
+## How to use it
+- Marketing: the documented product is felt connection among people who share an identity. Design for a common theme and shared moments. Promise only what attendees report.
+- Sales: testimonials must be real and typical.
+- Safety: treat the crowd as a partner. Members expect to help each other. See [[collective-resilience]]. Still set limits by people per square metre, not by mood. See [[crowd-safety-engineering]].
+
+## How it fails or backfires
+- High identification makes dangerous density feel safe. Warnings from the crowd come late.
+- An event sold as life-changing invites disappointment.
+- After a disaster, organisers may blame crowd behaviour. See [[panic-myth]].
+
+## Diagnostic questions
+- Do attendees describe the crowd as "us", and what defines the "us"?
+- Is the reported change a feeling, an attitude or a recorded behaviour?
+- Who is the comparison group, and did people choose to attend?
+- What did attendees expect before they arrived?
+- What is the density at the tightest point, and who is measuring it?

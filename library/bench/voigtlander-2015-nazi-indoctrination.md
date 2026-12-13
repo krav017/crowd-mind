@@ -1,0 +1,45 @@
+---
+id: voigtlander-2015-nazi-indoctrination
+type: source-note
+title: "Nazi indoctrination and anti-Semitic beliefs in Germany"
+authors: ["Voigtländer, Nico", "Voth, Hans-Joachim"]
+year: 2015
+venue: "Proceedings of the National Academy of Sciences, 112(26), 7931-7936"
+doi_or_url: 10.1073/pnas.1414822112
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1073/pnas.1414822112
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: voigtlander-voth
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Indoctrination that fills school, youth groups and media for years can leave beliefs that last a lifetime. Germans who grew up under the Nazi regime still held more anti-Semitic views decades later.
+
+## Method
+Observational cohort comparison. The authors used survey data on attitudes toward Jews from a representative sample of Germans interviewed in 1996 and 2006. They compared people who were children between 1933 and 1945 with people born earlier or later, and compared districts by their pre-1914 vote for anti-Semitic parties. Only the abstract was read.
+
+## Key findings
+- People raised under the regime were much more anti-Semitic than cohorts born before or after.
+- The share of committed anti-Semites in those cohorts was 2 to 3 times the share in the whole population.
+- Average views, not only the extreme tail, were more negative among those born in the 1920s and 1930s.
+- The effect was largest in districts that had backed anti-Semitic parties before 1914. Indoctrination worked best where prejudice already existed.
+
+## Replication and critique
+- No retraction; OpenAlex marks the record as not retracted.
+- The design is not an experiment. Cohorts differ in war experience, loss and postwar life, not only in schooling.
+- The exposure was years of schooling and youth organization, not media alone.
+- Radio evidence from the same period also shows dependence on prior attitudes: [[adena-2015-radio-nazis]].
+- A related paper by the same authors on Nazi Party entry has drawn a published critique; see [[satyanath-2017-bowling-for-fascism]].
+
+## What it changes in the map
+It is the best support for Ellul's claim that a total environment shapes people. It also sets the boundary: childhood, years of exposure, state monopoly and a receptive local culture.
+
+## Cards that depend on it
+Ellul total propaganda; limits of mass persuasion; Arendt mass atomization.

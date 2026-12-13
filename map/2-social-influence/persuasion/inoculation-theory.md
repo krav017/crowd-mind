@@ -1,0 +1,92 @@
+---
+id: inoculation-theory
+type: model-card
+title: Inoculation theory
+branch: 2
+grade: contested
+sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, capewell-2024-decay-without-posttest, maertens-2025-booster-shots, modirrousta-galian-2023-gamified-inoculation, simchon-2026-inoculation-sdt-meta]
+related: [prebunking, debunking, misinformation-spread, epistemic-vigilance, elaboration-likelihood-model, source-credibility, cialdini-principles, propaganda, conspiracy-belief, ai-persuasion]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  inoculation: A warning of a coming persuasive attack plus a weak version of it with a rebuttal.
+  refutational preemption: The part of an inoculation message that raises counterarguments and answers them in advance.
+  discernment: The ability to tell reliable from unreliable items, as distinct from doubting everything.
+  response bias: A general lean toward calling items false or true, whatever their content.
+  booster: A later reminder or practice test that refreshes the lesson.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "All eight cited notes are verified: true and status: verified after this batch."
+    - "McGuire 1961 record re-fetched (Crossref, OpenAlex, PubMed): no abstract, and the card cites it as origin only. 54 cases, 6,464, 22,632, 42 studies, 42,530, d = -0.36, 0.20, -0.35 with CI -0.79 to 0.09, 503, 673, d = 0.010 and 0.416, 11,759, 33 experiments and 37,025 all trace to verified notes."
+    - "Grade contested equals the ledger claim prebunking-durability. The immediate effect has an independent meta-analysis; durability and discernment are disputed."
+    - "Classic threat account is framed as history and marked unsupported. Ten sections, five rivals, six diagnostic questions."
+  fixes:
+    - "Grade paragraph: five of eight sources from one group corrected to four (Roozenbeek 2022, Capewell 2024, Maertens 2025, Simchon 2026 carry independence_group cambridge-inoculation)."
+---
+## Claim
+Warning people about a persuasive attack and letting them rebut a weak version of it makes them harder to persuade soon afterwards, and the protection fades within days to weeks unless refreshed.
+
+## Mechanism
+1. Forewarning: the person is told that an attempt to change their mind is coming.
+2. Weak dose: the person meets a diluted form of the attack, or of the technique behind it.
+3. Rebuttal: the person receives or builds counterarguments.
+4. The person stores the rebuttal and the label for the trick.
+5. Later attack: the person recognises it and resists.
+6. Decay: the stored lesson is forgotten. Reminders and practice tests restore it.
+
+The classic theory said that felt threat drives step 3. The pooled record did not support that. [[banas-2010-inoculation-meta]] The current account gives memory the main role. [[maertens-2025-booster-shots]]
+
+## Boundary conditions
+- Classic studies measured attitudes after a persuasive attack. Modern studies measure recognition of manipulation techniques.
+- Rebutting the same arguments as the later attack and rebutting different ones worked equally well. [[banas-2010-inoculation-meta]]
+- Text and video can stay effective for one month. Games appear to fade faster. [[maertens-2025-booster-shots]]
+- It works before exposure. After a belief has formed, see [[debunking]].
+
+## Evidence
+- Origin: McGuire and Papageorgis, 1961. The record carries no abstract. It is cited as origin only, not as evidence. [[mcguire-1961-belief-defense-immunity]]
+- Meta-analysis of 54 cases from the classic literature, independent of the modern misinformation group: inoculation beat both supportive messages and no treatment. [[banas-2010-inoculation-meta]]
+- Seven preregistered studies of short technique videos: six randomised studies with 6,464 participants and a YouTube field study with 22,632. Viewers recognised manipulation techniques better. [[roozenbeek-2022-inoculation-videos]]
+- Meta-analysis by an outside team, 42 studies, 42,530 participants: misinformation credibility d = -0.36, credibility discernment d = 0.20. A correction and a published critique of its inclusion rules make these numbers provisional. [[lu-2023-inoculation-meta]]
+- Five preregistered longitudinal experiments, 11,759 participants: memory boosters strengthen fading effects. [[maertens-2025-booster-shots]]
+
+Grade: contested. The immediate effect is well supported. The matching ledger claim, [[prebunking-durability]], is contested, and a card may not out-grade the ledger. Four of the eight sources come from one research group.
+
+## Best counter-evidence
+- Decay is fast. In two preregistered studies (503 and 673 participants), viewers tested only at 48 hours did not differ from controls: d = 0.010. Viewers who also took a test right after the video still showed an effect at 48 hours: d = 0.416. [[capewell-2024-decay-without-posttest]]
+- In the classic literature, resistance decayed after two weeks. [[banas-2010-inoculation-meta]]
+- A re-analysis of five game studies found no gain in telling true from fake. Players called more of everything false. [[modirrousta-galian-2023-gamified-inoculation]]
+- A re-analysis of 33 experiments with 37,025 participants found better discrimination and no rise in response bias. Two of its authors built the interventions. [[simchon-2026-inoculation-sdt-meta]]
+- The effect on intention to share misinformation was not significant in the outside meta-analysis: d = -0.35, 95% CI -0.79 to 0.09. [[lu-2023-inoculation-meta]]
+
+## Rival explanations
+- General scepticism. The treatment does not build a specific defence. It makes people doubt all content for a while.
+- Testing effect. The measured protection comes from the practice test that follows the treatment, not from the treatment.
+- Demand effect. Participants taught a technique give the expected answer when asked to spot it.
+- Selection, not influence. In field use, people who watch a prebunking video to the end or choose to play a game are those already wary of manipulation.
+- Independent people responding to the same signal. Treated and untreated people may both reject a weak attack because it is plainly false.
+
+## Real example
+Researchers ran short videos as advertisements on YouTube. Each video explained one manipulation technique, such as scapegoating or a false dichotomy. The field study covered 22,632 users. Those who saw a video were better at recognising the technique afterwards. Later work by the same group found that without an immediate practice test the effect of such a video was gone within 48 hours.
+
+## How to use it
+- Communications: warn an audience before a known attack arrives. Name the technique, show a weak example and give the rebuttal. Schedule boosters. See [[prebunking]].
+- Marketing and sales: tell customers in advance the true objection a competitor will raise and answer it honestly. This is persuasion with real proof. Shielding a false claim from valid criticism is out of scope.
+- Trading: the mechanism explains why a community that has rehearsed answers to the standard bear case, or bull case, resists new versions of it.
+
+## How it fails or backfires
+- No booster: the effect fades.
+- Blanket distrust: people may reject true information along with false.
+- A forewarning from a distrusted sender reads as manipulation itself. See [[source-credibility]].
+- It protects existing beliefs, including wrong ones. Groups can inoculate members against accurate correction.
+
+## Diagnostic questions
+1. Did the warning come before or after exposure to the attack?
+2. Was the outcome measured within minutes, days or months?
+3. Did participants take a practice test that could act as a booster?
+4. Did belief in true items fall as well?
+5. Is the outcome recognition of a technique, belief, or actual sharing?
+6. Who ran the evaluation, and do they have a stake in the intervention?

@@ -1,0 +1,73 @@
+---
+id: engagement-ranking
+type: model-card
+title: Engagement ranking
+branch: 7
+grade: contested
+sources: [covington-2016-youtube-recommendations, milli-2025-engagement-divisive-content, piccardi-2025-feed-reranking, guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, hosseinmardi-2021-radical-content-youtube, kleinberg-2023-inconsistent-preferences-engagement, brady-2023-algorithm-mediated-social-learning]
+related: [attention-economy, moral-outrage, affective-polarization, echo-chambers, virality-drivers, feedback-loops, digital-emotion-contagion, cumulative-advantage]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  engagement ranking: ordering a feed by a model's prediction of clicks, watch time, likes, replies or shares
+  reverse-chronological feed: a feed that shows posts newest first with no predictive ordering
+  proxy gap: the distance between the behaviour a system optimizes and what the user would choose on reflection
+  reranking audit: an outside tool that reorders a user's real feed to test what ranking does
+---
+## Claim
+Feeds ordered by predicted engagement show more emotional and out-group-hostile content than a time-ordered feed would, and this changes exposure strongly while its effect on attitudes is small or undetected.
+
+## Mechanism
+1. The platform holds more items than a user can see ([[attention-economy]]).
+2. A model predicts a behaviour for each item and user: a click, minutes watched, a reply, a share.
+3. The feed sorts by that prediction. The metric is a design choice and is tuned by live A/B tests.
+4. Users react more to some content types. Emotional, moral and out-group-hostile posts draw more reactions ([[moral-outrage]]).
+5. The model learns this and ranks such posts higher.
+6. Behaviour in the moment can differ from what the user wants on reflection. The model sees only the behaviour, so the gap is invisible to it.
+
+## Boundary conditions
+- It holds where the feed is sorted by a behavioural prediction and supply exceeds viewing time.
+- The amplified content depends on the metric. Clicks reward bait. Watch time rewards holding power. Replies reward conflict.
+- Ranking objectives are documented first-hand only for YouTube in 2016. Systems change often.
+- User choice still dominates in places: subscriptions, searches and outside links bypass ranking.
+- The step from exposure to lasting attitude change is not established.
+
+## Evidence
+- What the system optimizes. YouTube engineers describe a two-stage recommender whose ranking is mostly a function of expected watch time per impression. They moved away from clicks because click ranking promoted videos people opened and abandoned ([[covington-2016-youtube-recommendations]]).
+- What gets amplified. A preregistered audit compared each participant's engagement-ranked Twitter timeline with a time-ordered baseline. Ranking raised emotionally charged posts hostile to the out-group. Users did not prefer the political posts the algorithm chose ([[milli-2025-engagement-divisive-content]]).
+- Political mix. Twitter's own randomized experiment, with a control group of nearly 2 million accounts, found more amplification for the mainstream right than the mainstream left in six of seven countries, and no extra amplification for the extremes ([[huszar-2022-algorithmic-amplification-politics]]).
+- Effect of exposure. A preregistered 10-day field experiment on X with 1,256 participants moved hostile political posts down or up. Out-party feeling shifted by roughly 2 points on a 100-point scale, in opposite directions ([[piccardi-2025-feed-reranking]]). It tests what ranked content does. It does not test engagement ranking as deployed.
+- Theory. A formal model shows when optimizing engagement lowers user welfare ([[kleinberg-2023-inconsistent-preferences-engagement]]). A review argues that ranking exploits social-learning biases toward prestigious, in-group, moral and emotional information ([[brady-2023-algorithm-mediated-social-learning]]). Neither reports data.
+
+## Best counter-evidence
+- A large field experiment on Facebook and Instagram in 2020 replaced the ranked feed with a time-ordered one for 3 months. Time on platform fell substantially. Polarization, knowledge and other attitudes did not change significantly. On Facebook the time-ordered feed showed less uncivil content, but both platforms showed more political content and more content from untrustworthy sources ([[guess-2023-feed-algorithms]]).
+- A panel of more than 300,000 Americans, 2016 to 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]]). The panel logged what people watched on desktop browsers, not what was recommended to them.
+- The reranking effect is small, short and unreplicated.
+- The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them.
+
+## Rival explanations
+- Selection, not influence. Users choose whom to follow and what to watch. Hostile content reaches people who already want it.
+- Independent people responding to the same signal. An election or scandal makes many users post and react to hostile content at once, with or without ranking.
+- Social reinforcement. Likes and shares teach posters to express more outrage; the ledger grades [[outrage-is-socially-reinforced-online]] as contested.
+
+## Real example
+In 2016 YouTube published its recommender design. The engineers reported that ranking by click-through had promoted clickbait, so they ranked by expected watch time instead. The objective is a human choice, and each proxy has its own failure.
+
+## How to use it
+- Marketing: learn which behaviour each platform's feed rewards, and check that it matches your goal. Reach bought with hostile or bait content tends to cost trust. Use real proof and honest claims.
+- Trading: ranked feeds concentrate notice on few tickers and stories. Treat a trending asset as evidence of attention, not of value. See [[attention-driven-trading]] and [[finfluencers]]. This is a mechanism, not a signal to act on.
+- Analysis: before blaming an algorithm, split exposure from attitude, and ranking from user choice.
+
+## How it fails or backfires
+- Inferring belief change from exposure change. The large experiment found the first without the second.
+- Assuming extremes are favoured. The Twitter experiment found they were not.
+- Optimizing a proxy until users quit. The formal model predicts rising engagement followed by abrupt exit.
+
+## Diagnostic questions
+1. What behaviour does this feed predict and sort by, and who documented it?
+2. Compared with a time-ordered feed for the same user, which content types rise?
+3. Did users reach the content by ranking, or by subscription, search or outside link?
+4. Is the outcome measured exposure, feeling, belief or behaviour, and over how many weeks?
+5. Would users pick the same items if asked what they want to see?

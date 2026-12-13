@@ -33,6 +33,10 @@ Why not solid. The rule is met on paper: independent teams, one meta-analysis, t
 
 Known limits. All evidence is observational. Most samples are US political accounts on Twitter.
 
+New search, 2026-12-13. Six notes were added and passed review. The Spanish study now has a note: [[martin-gutierrez-2024-in-party-love]]. [[marks-2025-ingroup-solidarity-crises]] and [[kyrychenko-2024-social-identity-ukraine]] show the out-group edge gives way to in-group solidarity under threat; both share co-authors with the Rathje group. [[klinger-2023-campaigns-uglier]] finds more engagement for negative campaigning in 12 European countries, so non-US evidence is mixed. [[kasper-2025-ingroup-outgroup-sharing]] and [[rebasso-2026-moral-content-selection]] find that typical users do not prefer out-group-hostile or moral-emotional content in choice tasks. The moral-emotional half gained only opposing evidence. The joined claim stays contested.
+
+Narrow version, lowered to contested at second-key review: [[us-elite-outparty-posts-draw-more-engagement]]
+
 ## What would change the grade
 
 Up to solid:

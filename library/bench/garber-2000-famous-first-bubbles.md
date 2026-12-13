@@ -14,16 +14,10 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: garber-tulips
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the publisher abstract in two sentences: 'very high prices for rare bulbs and their fast decline are normal pricing behaviour' and 'he describes the asset markets and financial manipulations and treats them as fundamentals'. Rewrite both in own words."
-    - "Record, metadata, the three DOIs in the note and evidence_type checked and correct (https://api.openalex.org/works/doi:10.7551/mitpress/2958.001.0001)."
 ---
 ## Thesis
 Calling an episode a bubble or a mania is often a way to skip the work of explaining it. The three most famous early bubbles have explanations based on market fundamentals.

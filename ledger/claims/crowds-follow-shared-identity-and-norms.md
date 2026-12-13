@@ -25,6 +25,10 @@ The semi-independent and independent tests are mixed. [[adang-2015-project-x-har
 
 One network, no independent replication, mixed outside tests. That is contested.
 
+Follow-up search, 2026-12-13. The grade stays contested. One narrow part now stands alone: stronger identification with a group predicts joining its collective action. Two meta-analyses, [[vanzomeren-2008-simca]] and [[agostini-2021-collective-action-meta]], and an independent German lab, [[simon-1998-collective-identification]] and [[sturmer-2004-collective-identification-panel]], agree on it. That is about who joins, not about what guides conduct inside a crowd, so the positive half of this claim is no better supported than before. [[newson-2018-football-warriors]] is a partial outside test: among 465 Brazilian fans, group bonding plus felt threat went with reported violence and maladjustment did not. It measures identity fusion, a different construct, at one time point. A second narrow version, that anonymity moves people toward the group norm, was considered and not granted. [[huang-2016-anonymity-conformity-meta]] is the only independent check on [[postmes-1998-deindividuation]]. Its full text (https://ijoc.org/index.php/ijoc/article/download/4037/1544) pools 23 effects from 2,042 people, with single effects from -0.41 to 0.76, no test for publication bias, and no clear effect for two of three kinds of anonymity. [[chu-2026-anonymity-cyber-aggression]] pools surveys and finds anonymity goes with more online aggression. No field study from outside the network measured identity before or during a crowd event.
+
+Narrow version graded solid: [[identification-predicts-collective-action-participation]]
+
 ## What would change the grade
 
 Up to solid:

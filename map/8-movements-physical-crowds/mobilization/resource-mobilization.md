@@ -1,0 +1,89 @@
+---
+id: resource-mobilization
+type: model-card
+title: Resource mobilization
+branch: 8
+grade: contested
+sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass]
+related: [political-opportunity, collective-action-framing, networked-protest, critical-mass, threshold-models, social-identity-theory, hoffer-true-believer, arendt-mass-atomization, riot-escalation, moral-outrage]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  social movement organization: A formal group that collects and spends money, labour and contacts in pursuit of a movement's goal.
+  social movement industry: All the organizations that pursue the same broad goal and compete for the same supporters.
+  benefactor: An outside organization that gives a movement group money, space or staff.
+---
+## Claim
+
+Movements rise and fall with the supply of money, labour, skills and organization, not with the level of grievance, which is fairly constant.
+
+## Mechanism
+
+1. Grievances exist in most populations most of the time. They are a poor guide to timing.
+2. Resources vary: money, free time, meeting space, skilled organizers, media access, allies.
+3. Organizations collect these resources and spend them on recruitment, events and pressure.
+4. Organizations in one cause compete and cooperate like firms in an industry.
+5. A few resource-rich people or groups pay the start-up cost. Others join once the action looks viable. This is the logic of [[critical-mass]].
+6. Recruitment runs through existing memberships and friendships, not through isolated individuals.
+7. When resources dry up, organizations die and activity falls, whatever the grievance.
+
+## Boundary conditions
+
+- The theory fits sustained, organized campaigns. It fits short, disruptive outbursts poorly. See [[riot-escalation]].
+- It fits protest that scales online without formal organizations poorly. See [[networked-protest]].
+- The kind and mix of resources matter, not only the amount.
+- It says little about why people care. [[collective-action-framing]] and [[social-identity-theory]] cover that gap.
+- It says little about the state. [[political-opportunity]] covers that gap.
+
+## Evidence
+
+- [[mccarthy-1977-resource-mobilization]]: the founding essay. A vocabulary and a set of propositions. No data.
+- [[cress-1996-mobilization-margins]]: fieldwork on 15 homeless movement organizations in 8 U.S. cities. Three resource configurations marked the survivors. Support from benefactors secured survival. Small-N, one team, not replicated. The outcome is survival, not turnout.
+- [[mcadam-1986-high-risk-activism]]: applications of 720 Freedom Summer volunteers and 241 accepted applicants who withdrew. Those who went had more organizational memberships and more ties to other volunteers. This supports step 6. One campaign.
+- [[oliver-1985-critical-mass]]: formal model and simulations. It shows why a few high-resource contributors can start action. No field data.
+- [[vanzomeren-2008-simca]] and [[agostini-2021-collective-action-meta]]: meta-analyses of 182 effects and of 1,235 effects. Belief that the group can succeed has a medium-sized effect on collective action. This is a psychological proxy for resources. It is not a test of organizational resources. The two share an author and count as one source.
+
+No replication, meta-analysis or preregistered test of the organizational claim is in the library. No ledger claim covers it. The grade is contested.
+
+## Best counter-evidence
+
+- [[chenoweth-2017-structural-conditions]]: resource variables gave only some power to predict the onset of major nonviolent uprisings. The political opportunity model did better. Forecasts for 2011 and 2012 were mixed for every model.
+- [[vanzomeren-2008-simca]]: felt injustice has a medium-sized effect on participation. The founding essay set grievance aside. Grievance, as felt, is not a constant.
+- [[piven-1991-collective-protest]]: the theory, in the authors' word, "normalizes" protest. It plays down rule-breaking, which is what makes protest different from routine politics. Only the opening argument of this essay was verified.
+- The Cress and Snow result cuts both ways: resources mattered, but outside money did not tame tactics, against one prediction in the debate.
+
+## Rival explanations
+
+1. **Independent people responding to the same signal.** A price shock, a court ruling or a police killing reaches everyone at once. Turnout rises without any organization doing the work.
+2. **Selection, not influence.** People already committed join organizations. Membership then marks commitment and does not cause turnout. McAdam's sample all applied first, so it cannot rule this out.
+3. **Reverse causation.** Success attracts donors. Resources follow mobilization instead of producing it.
+4. **Political opening.** The state weakens or divides, and every group mobilizes more, rich or poor. See [[political-opportunity]].
+
+## Real example
+
+Freedom Summer, 1964. The project sent volunteers to Mississippi to register Black voters. Agreement with the cause led people to apply. It did not separate those who went from those who withdrew. Those who went had more memberships, more past activism and more ties to other volunteers. Networks and organizations turned sympathy into bodies on the ground.
+
+## How to use it
+
+- Forecasting: rate a movement by its organizations, funding sources and trained people, not by the anger in the news. Hold the estimate loosely; structural forecasts of onset have been mixed.
+- Marketing and community building: a customer community lasts when it has hosts, a budget and a meeting place. Enthusiasm alone decays. Recruit through existing groups.
+- Sales: ask who inside the buying group has the time and standing to organize support. A sympathetic buyer without those resources rarely carries a decision.
+- Markets: a campaign of retail investors or activist shareholders persists when someone pays coordination costs. This describes durability. It says nothing about price direction.
+
+## How it fails or backfires
+
+- It misses sudden events with no organization behind them.
+- It treats large turnout as proof of capacity. Online tools can produce turnout without capacity.
+- Formal organization can slow a movement and make it cautious. The evidence on this is disputed.
+- Counting resources after a success explains nothing. Specify them before.
+
+## Diagnostic questions
+
+1. Who pays for this, and who does the unpaid work?
+2. Which organizations existed before the first event?
+3. Did participants know each other through earlier memberships?
+4. Did activity change when funding or staff changed, with grievance constant?
+5. Did resources arrive before the growth or after it?
+6. Would a shared external signal explain the timing as well?

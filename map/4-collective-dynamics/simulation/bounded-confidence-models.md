@@ -1,0 +1,81 @@
+---
+id: bounded-confidence-models
+type: model-card
+title: Bounded-confidence models
+branch: 4
+grade: contested
+sources: [deffuant-2000-mixing-beliefs, hegselmann-2002-bounded-confidence, chacoma-2015-opinion-experiments, flache-2017-models-social-influence, sobkowicz-2009-opinion-physics-reality, windrum-2007-empirical-validation-abm, bail-2018-opposing-views-polarization, macy-2019-opinion-cascades]
+related: [agent-based-models, voter-model, group-polarization, echo-chambers, homophily, affective-polarization, source-credibility, informational-conformity]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {bounded confidence: "the assumption that a person is moved only by opinions within a fixed distance of their own", confidence bound: "the largest opinion gap across which influence still happens", opinion cluster: "a group of agents that end with the same opinion and no longer influence outsiders", fragmentation: "an end state with many separate opinion clusters"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands. The founding sources are simulations with no human data; the one laboratory test in the library cuts against the distance rule. No ledger claim exists."
+    - "Abstracts of Deffuant 2000 and Chacoma 2015 (OpenAlex) and Hegselmann and Krause 2002 (jasss.org) re-fetched; 85 subjects and 20 questions match. The Bail 2018 statements match its verified note."
+    - "Fix: 'the experiment above' in How to use it pointed at the wrong study; it now names chacoma-2015-opinion-experiments."
+    - "Caution: the library holds no test that favours a distance effect. Carpentras 2022 (less change among people with extreme opinions) is recorded only inside the Chacoma note. The card says so honestly."
+---
+## Claim
+If people shift only toward opinions already close to their own, a population can freeze into separate opinion camps with no hostility between them, but the one human experiment in the library did not find that influence depends on opinion distance.
+
+## Mechanism
+1. Each agent holds an opinion as a number on a line.
+2. Each agent has a confidence bound. It is the largest gap across which another opinion still counts.
+3. Agents meet. In the pairwise version two agents meet at random ([[deffuant-2000-mixing-beliefs]]). In the averaging version every agent looks at all opinions at once ([[hegselmann-2002-bounded-confidence]]).
+4. If the gap is inside the bound, the agent moves toward the other opinion or toward the local average. If the gap is outside, nothing happens.
+5. Nearby opinions pull together into clusters.
+6. Once two clusters are further apart than the bound, they stop influencing each other for good.
+7. A wide bound gives one consensus. A narrow bound gives two camps or many fragments.
+
+The model produces camps from tolerance limits alone. Nobody dislikes anybody. Nobody moves away from a rival.
+
+## Boundary conditions
+- Everything rests on the cut-off in step 4. Without a distance effect the model reduces to plain averaging and predicts consensus.
+- Opinions must lie on one dimension that people can compare.
+- The basic versions contain no repulsion. They cannot produce camps that move apart, only camps that stop converging.
+- The founding papers give simulations and mathematics. They contain no human data.
+
+## Evidence
+- [[deffuant-2000-mixing-beliefs]]: simulation. A high threshold made opinions converge on an average. A low threshold left several clusters, each uniform inside.
+- [[hegselmann-2002-bounded-confidence]]: analysis plus simulation. One framework covers classical consensus models and the bounded-confidence model. The outcomes studied are consensus, polarization and fragmentation.
+- [[flache-2017-models-social-influence]]: a review co-written by an author of the pairwise model. It says the micro assumptions of such models still need empirical testing.
+
+The model's internal behaviour has been reproduced many times in simulation. That confirms the logic, not the fit to people. No supportive human test of the confidence bound is in the library. There is no replication, meta-analysis or large preregistered study. The grade is contested. No ledger claim covers bounded confidence. The neighbouring claims [[group-polarization-in-deliberation]] and [[echo-chambers-enclose-most-users]] are both graded contested.
+
+## Best counter-evidence
+- [[chacoma-2015-opinion-experiments]]: 85 subjects answered 20 quantitative questions before and after seeing another opinion. Opinion change did not depend on the initial gap. It depended strongly on the subject's own confidence. This cuts against the defining assumption. Limits: a small sample, and estimation questions instead of political attitudes.
+- [[bail-2018-opposing-views-polarization]]: a field experiment on Twitter. Republicans paid to follow a bot that reposted liberal accounts became substantially more conservative. Distant views were not ignored. They pushed people away. The basic model has no such move. The effect was significant for one party only.
+- [[sobkowicz-2009-opinion-physics-reality]] and [[windrum-2007-empirical-validation-abm]]: opinion simulations are weakly tied to observation, and no agreed validation method exists.
+
+## Rival explanations
+- **Independent people responding to the same signal.** Each camp follows its own leaders and media. Members move together because they hear the same cues, not because they average with each other.
+- **Selection, not influence.** People choose like-minded contacts first ([[homophily]]). Clusters then exist without any opinion change.
+- **Repulsion.** People move away from disliked groups. See [[affective-polarization]].
+- **Persuasive arguments.** Like-minded discussion supplies one-sided arguments and shifts the group further. See [[group-polarization]].
+- **Path dependence.** Which camp owns which position can depend on who spoke first ([[macy-2019-opinion-cascades]]).
+
+## Real example
+The 2018 Twitter exposure experiment. United States partisans who used Twitter often were paid to follow, for one month, a bot that reposted messages from the other side. A bounded-confidence model predicts no change when the gap is wide. Republicans in the treatment group instead moved further right ([[bail-2018-opposing-views-polarization]]). The event shows what the model leaves out.
+
+## How to use it
+- Analysis: use the model as a proof of possibility. Stable camps do not require hatred. Then test whether a distance cut-off exists in the case at hand.
+- Marketing and sales: the model suggests a message far from the audience's position gets no hearing, and a nearer message gets some. The laboratory experiment in [[chacoma-2015-opinion-experiments]] did not find this distance effect, so treat it as a hypothesis to test with real audiences and honest claims. Speaker credibility may matter more; see [[source-credibility]].
+- Markets: bulls and bears who discount each other entirely can hold separate views for long periods. This describes a possible mechanism only. It gives no direction and no timing.
+
+## How it fails or backfires
+- Reading a simulated phase diagram as a fact about people.
+- Assuming exposure to the other side is harmless at worst. It can repel.
+- Fitting a confidence bound after the event. Any cluster count can be matched this way.
+- Forgetting that opinions have many dimensions and that confidence, not distance, may set how far people move.
+
+## Diagnostic questions
+1. Is there data showing that people ignore opinions beyond some distance?
+2. Do the camps stand still, or do they move apart?
+3. Did people pick like-minded contacts before their opinions converged?
+4. Does each camp follow its own leaders and media?
+5. Does opinion change track the listener's confidence or the speaker's credibility better than distance?

@@ -1,0 +1,40 @@
+---
+id: kross-2019-counting-emotion-words
+type: source-note
+title: "Does counting emotion words on online social networks provide a window into people's subjective experience of emotion? A case study on Facebook"
+authors: ["Kross, Ethan", "Verduyn, Philippe", "Boyer, Margaret", "Drake, Brittany", "Gainsburg, Izzy", "Vickers, Brian", "Ybarra, Oscar", "Jonides, John"]
+year: 2019
+venue: "Emotion, 19(1), 97-107"
+doi_or_url: 10.1037/emo0000416
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1037/emo0000416
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: critique
+independence_group:
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Counting emotion words in posts does not reveal how the writer feels. Studies of emotion on social networks rest on the assumption that it does, and this paper tests that assumption directly.
+
+## Method
+Two parts. First, data from 4 experience-sampling studies of young adults, who reported their feelings through the day; these reports were compared with the emotion words in the same people's Facebook posts. Second, simulations checked what happens to that relationship as the number of observations grows. Human judges also rated how emotional each post was. Record and abstract read at OpenAlex and Crossref.
+
+## Key findings
+- Self-reported feelings did not predict emotion-word use on Facebook, and word use did not predict feelings.
+- With very large samples the simulations produced significant relationships, but in 3 of 6 models the sign was opposite to the expected one.
+- Judges' ratings of the posts did predict how people felt, in all analyses.
+
+## Replication and critique
+No retraction on the record. The participants were young adults and the platform was Facebook, so other groups and platforms are untested here. Null results in modest samples can miss small true links; the simulations address this in part. The finding strikes at the measure used in [[kramer-2014-facebook-emotional-contagion]], [[coviello-2014-detecting-emotional-contagion]] and [[ferrara-2015-measuring-emotional-contagion]]: all three infer emotion from word counts. It supports the measurement doubts in [[panger-2015-reassessing-facebook-experiment]] and [[goldenberg-2020-digital-emotion-contagion]].
+
+## What it changes in the map
+It separates contagion of expression from contagion of feeling. The feed studies show that wording spreads. This paper shows that wording is a poor proxy for mood, so the felt-emotion claim stays unproven.
+
+## Cards that depend on it
+Digital emotion contagion.

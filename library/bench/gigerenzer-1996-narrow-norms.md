@@ -1,0 +1,41 @@
+---
+id: gigerenzer-1996-narrow-norms
+type: source-note
+title: "On narrow norms and vague heuristics: A reply to Kahneman and Tversky"
+authors: ["Gigerenzer, Gerd"]
+year: 1996
+venue: "Psychological Review, 103(3), 592-596"
+doi_or_url: 10.1037/0033-295X.103.3.592
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1037/0033-295X.103.3.592
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: critique
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The heuristics-and-biases programme rests on two weak points. It judges answers against statistical norms that are too narrow, and it explains errors with heuristics so loosely defined that they can account for any result. Research should build precise process models that say when an illusion appears and when it goes away.
+
+## Method
+A short theoretical reply in Psychological Review to a 1996 article by Kahneman and Tversky, which had answered Gigerenzer's earlier critiques. No new data. Record read on Crossref; abstract and opening text read on OpenAlex.
+
+## Key findings
+- Labels such as representativeness and availability are post hoc: the reply says they explain "everything and nothing".
+- Gigerenzer rejects the summary of his position as a claim that frequency formats remove every illusion. He says his models predict when frequency judgments are valid and when they are not.
+- The useful question is not how often an illusion disappears but why and under what conditions.
+- He frames the dispute as one about research strategy, not about single results.
+
+## Replication and critique
+No retraction (OpenAlex `is_retracted` false; Crossref has no update record). This is one side of an exchange; the other side is Kahneman and Tversky's 1996 reply in the same journal, which has no note here. A later preregistered test (Chandrashekar and colleagues 2021, Meta-Psychology, doi 10.15626/mp.2020.2474, N = 1,032, abstract read on Crossref) found that frequency wording and semantic ambiguity did not remove the conjunction effect for the Linda profile, while the effect failed to appear for a second profile. That result cuts against the strong ambiguity account and also shows the effect depends on context.
+
+## What it changes in the map
+This is the strongest critique for the heuristics-and-biases card. It forces two checks before naming a bias: what norm makes the answer wrong, and what process model predicts the error. For the founding statement see [[tversky-1974-heuristics-biases]].
+
+## Cards that depend on it
+Heuristics and biases. Dual-process thinking. Ecological rationality (if a card is written).

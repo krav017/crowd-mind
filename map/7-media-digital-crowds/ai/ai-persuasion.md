@@ -1,0 +1,80 @@
+---
+id: ai-persuasion
+type: model-card
+title: AI persuasion
+branch: 7
+grade: contested
+sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
+related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  post-training: extra training of a language model for one task, here persuasion
+  microtargeting: tailoring a message to one person's demographic or political profile
+  information density: the number of relevant facts and arguments delivered per message
+---
+## Claim
+In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
+
+## Mechanism
+1. A person reads a message or chats with a model about an issue.
+2. The model produces fluent, on-topic arguments in seconds.
+3. It answers the person's own objections with specific facts and claims. This is information density.
+4. The person weighs the arguments on their merits ([[elaboration-likelihood-model]]). Stated attitude moves a little.
+5. People do not discount a message much because a machine wrote it ([[source-credibility]]).
+6. Cost per message is near zero. The same exchange can run with many people at once.
+7. Persuasion works in either direction. The same route carries true and false claims.
+
+## Boundary conditions
+- The evidence covers text only: single messages and typed chat. Face-to-face talk is untested.
+- Outcomes are survey answers taken minutes after exposure. Effects after weeks: not verified.
+- The human benchmark is mostly untrained people.
+- Participants are paid to read. In the field, people must first choose to pay attention.
+- Bigger models and personal tailoring add little. Training and prompting add more.
+
+## Evidence
+- Meta-analysis of head-to-head tests: 7 studies, 17,422 participants. Model versus human difference g = 0.02, not significant. Heterogeneity was high, I-squared 75.97% ([[holbling-2025-llm-persuasion-meta-analysis]]).
+- Three preregistered experiments, total N = 4,829. Model-written policy messages beat a neutral control and matched messages by lay writers ([[bai-2025-llm-messages-policy]]).
+- An older meta-analysis of 121 experiments, N = 53,977, found AI sources as persuasive as human sources overall. Most of its studies predate current models ([[huang-2023-ai-persuasion-meta-analysis]]).
+- Live debates, preregistered, N = 900. GPT-4 with personal data was the more persuasive side 64.4% of the time when the two sides differed ([[salvi-2025-conversational-persuasiveness-gpt4]]).
+- What drives it: three experiments, N = 76,977, 19 models. Post-training raised persuasiveness by up to 51% and prompting by up to 27%, both relative gains. Scale and personalization mattered less. Accuracy fell as persuasiveness rose ([[hackenburg-2025-levers-political-persuasion]]).
+- Against experts: a preprint with four preregistered experiments, 6,923 people. AI beat canvassers and champion debaters in text chat ([[hackenburg-2026-ai-out-persuades-experts]]). It is not peer reviewed. All Hackenburg notes come from one lab group and count as one source.
+- The ledger grades [[llms-persuade-as-well-as-humans]] as contested. This card takes the same grade. Parity with lay people is well supported. Superiority, durability and field effects are not.
+
+## Best counter-evidence
+- Field persuasion is weak in general. The ledger grades [[mass-persuasion-is-easy]] as dead. A cheap persuader that matches humans inherits small human-sized effects.
+- A critique argues that cheaper supply changes little, because attention and demand limit exposure ([[simon-2023-misinformation-reloaded]]). It is a commentary with no new data.
+- Tailoring failed its main test. In a preregistered study of 8,587 people, targeted GPT-4 messages moved attitudes 4.83 points and generic ones 6.20 points. The difference was not significant ([[hackenburg-2024-llm-microtargeting]]).
+- The Salvi paper was corrected in 2026. The claimed gain from personal data is no longer significant.
+- When the AI was held to human typing speed and message length, coached experts tied it. The edge is volume and speed, not a new skill.
+
+## Rival explanations
+- Selection, not influence. Study volunteers agree to read and reply. People who would ignore or leave the chat are not in the data.
+- Demand effects. Participants may report a shift because the study seems to want one.
+- Weak benchmark. Models may tie or win because untrained humans write poor arguments, not because models are strong.
+- Independent people responding to the same signal. In the field, an opinion shift after an AI campaign may follow a news event that reached everyone at once.
+
+## Real example
+The 2026 preprint ran a donation study with a UK fundraising firm. Professional canvassers and an AI system each asked people by text to give to Save the Children. The AI raised more than three times as much as the canvassers ([[hackenburg-2026-ai-out-persuades-experts]]). This is the only behavioural result in the cited sources. It awaits peer review and replication.
+
+## How to use it
+- Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as tailored copy in the main test.
+- Sales: text chat favours the side that can supply specifics fastest. Use real product evidence only. Check every claim, because tuning for persuasion lowered accuracy in the source study.
+- Trading: assume persuasive text about any asset is now cheap to produce. The volume of confident commentary carries less information about real conviction than before.
+- Defence: see [[inoculation-theory]] and [[epistemic-vigilance]]. Undisclosed AI persuaders and false claims are out of scope.
+
+## How it fails or backfires
+- Optimizing for persuasion degrades truthfulness. False claims found later destroy trust.
+- Effects measured after minutes may be gone in days.
+- Outside a study, people can leave the chat.
+- The same tool argues the other side equally well. An opponent can use it too.
+
+## Diagnostic questions
+1. Was the outcome a survey answer, or behaviour?
+2. How long after exposure was it measured?
+3. Who were the human persuaders: lay people or trained ones?
+4. Did the audience choose to engage, or were they paid to read?
+5. Was the gain from more facts, or from tailoring?
+6. Were the model's claims checked for accuracy?

@@ -1,0 +1,43 @@
+---
+id: boulianne-2015-social-media-participation
+type: source-note
+title: "Social media use and participation: a meta-analysis of current research"
+authors: ["Boulianne, Shelley"]
+year: 2015
+venue: "Information, Communication & Society, 18(5), 524-538"
+doi_or_url: 10.1080/1369118x.2015.1008542
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1080/1369118x.2015.1008542
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: meta-analysis
+independence_group: boulianne-meta
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+After the Arab Spring and the Obama campaigns, many assumed social media transform political participation. The pooled research shows a positive relationship, but not clear proof that it is causal or large.
+
+## Method
+A meta-analysis of 36 studies on social media use and participation in civic and political life. It tallies the direction and statistical significance of the reported coefficients and compares study designs. Abstract read on OpenAlex. Full text not read.
+
+## Key findings
+- More than 80% of coefficients were positive.
+- Only half of the coefficients were statistically significant.
+- Studies using panel data were less likely to report positive and significant coefficients than cross-sectional surveys.
+- Social media use appeared to have minimal impact on participation in election campaigns.
+- The author leaves open whether the relationship is causal and transformative.
+- Pooled effect size: not verified, the abstract gives none.
+
+## Replication and critique
+No retraction on the OpenAlex record. The synthesis counts signs and significance, which is a weaker method than pooling effect sizes. The design contrast is its main result and its main warning: the designs best able to rule out self-selection show the weakest link. The same author's larger follow-up, [[boulianne-2020-twenty-years-digital-media]], reports coefficients growing over time; the two share an author and are not independent. Outcomes are mostly self-reported civic and political acts, not attendance at protests. For causal designs on protest see [[enikolopov-2020-social-media-protest]] and [[qin-2024-social-media-china]].
+
+## What it changes in the map
+Serves as counter-evidence in the networked protest card: politically active people may simply use social media more. It tempers the enthusiasm of [[bennett-2012-connective-action]] and fits the caution in [[tufekci-2017-twitter-tear-gas]].
+
+## Cards that depend on it
+Networked protest. Social media and protest coordination.

@@ -1,0 +1,86 @@
+---
+id: group-polarization
+type: model-card
+title: Group polarization
+branch: 2
+grade: contested
+sources: [moscovici-1969-group-polarizer, myers-1976-group-polarization, isenberg-1986-group-polarization-meta, schkade-2010-deliberation-extremism, sunstein-2009-going-to-extremes, sieber-2019-processing-effort, gronlund-2015-enclave-deliberation, luskin-2022-deliberative-distortions]
+related: [echo-chambers, affective-polarization, informational-conformity, normative-conformity, homophily, groupthink, bounded-confidence-models, informational-cascades, elaboration-likelihood-model, social-proof]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  group polarization: After discussion, a group's average position sits further out in the direction its members already leaned.
+  risky shift: The older name for the same pattern when the topic is a choice about risk.
+  persuasive arguments: The account that members shift because they hear new arguments for the side they already favour.
+  social comparison: The account that members shift to look at least as committed as the others in the room.
+  enclave deliberation: Discussion inside a group whose members all start on the same side.
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; all are verified: true after JOB 1. Re-fetched abstracts of Schkade 2010, Isenberg 1986 (truncated at '21 pu'), Luskin 2022, Sieber 2019 and Gronlund 2015 on OpenAlex: statements and the numbers 21 sources, 1974 to 1982, 2,601 pairs and 21 polls match."
+    - "Grade contested stands and equals the ledger claim group-polarization-in-deliberation. The meta-analysis was not read past a cut-off abstract, the field support is one team, and no preregistered replication of the basic effect turned up in an OpenAlex search."
+    - "No retraction flags. Counter-evidence (Luskin, Gronlund) is stated fairly with its own limits. Three rival explanations, ten sections, usable diagnostics. No buy or sell instruction; no text close to source wording."
+  fixes:
+    - "Mechanism step 5: 'agreement raises confidence' is marked unverified in the Sunstein note; flagged as such and the homogenization half sourced to Schkade."
+    - "Boundary conditions: 'moderators and balanced briefings remove it' is not on any opened page; narrowed to what the Gronlund abstract supports."
+    - "Evidence: 'reproduce the shift' for Sieber 2019 went beyond the abstract; reworded. 'Field experiment' for Schkade changed to 'Deliberation experiment', the abstract's term."
+---
+## Claim
+Free discussion among people who already lean the same way tends to move the group further in that direction, but rules, facilitation and mixed membership can cancel or reverse the shift.
+
+## Mechanism
+1. Members arrive with a shared lean. Nobody holds the opposite view strongly.
+2. The pool of arguments voiced is lopsided. Each member hears new reasons for the side they already favour and few against it.
+3. Each member also learns where the others stand. Some move to be at least as committed as the group average.
+4. Which route does the work depends on effort. Distracted or uninvolved members follow the visible group position. Engaged members follow argument quality. [[sieber-2019-processing-effort]]
+5. Spread of opinion inside the group falls. [[schkade-2010-deliberation-extremism]] A further step, that agreement raises confidence, is attributed to Sunstein's book and was not read on an opened page.
+6. The group mean ends further out than the mean of the members' starting views.
+
+## Boundary conditions
+- It needs a like-minded starting composition. Mixed groups behave differently.
+- It appears in free talk. Deliberative norms and procedures can cancel it. [[gronlund-2015-enclave-deliberation]] Which design features do the work was not read on an opened page.
+- Isolation from outside voices is described as the accelerator. [[sunstein-2009-going-to-extremes]]
+- The step from one small group to a whole society is an extrapolation, not a finding.
+
+## Evidence
+- Origin: a 1969 paper framed the group as a polarizer of attitudes, extending the earlier risky shift work. Its design and numbers were not read, so it is cited for the concept only. [[moscovici-1969-group-polarizer]]
+- A 1976 review gave the effect its standing. Its text was not read; it is cited for priority only. [[myers-1976-group-polarization]]
+- Meta-analysis: effect sizes from 21 sources, studies from 1974 to 1982, organised around the social comparison and persuasive arguments accounts. The pooled effect sizes were not read on an opened page, so none is given here. [[isenberg-1986-group-polarization-meta]]
+- Deliberation experiment: self-identified liberals and conservatives deliberated in separate groups. Views became more extreme, agreement inside groups rose and diversity of opinion fell. The shift also appeared in anonymous private statements. No effect sizes verified. [[schkade-2010-deliberation-extremism]]
+- Modern laboratory work: three experiments tie each mechanism to processing effort. Two gave individuals information about a group; one used real discussion. The abstract gives no size for the basic shift. One laboratory, no independent replication found. [[sieber-2019-processing-effort]]
+
+Grade: contested, matching the ledger claim [[group-polarization-in-deliberation]]. The only meta-analysis could not be read past a truncated abstract. The verified support is one experiment from one team plus one laboratory's mechanism study. No modern preregistered replication of the basic effect was found.
+
+## Best counter-evidence
+- 2,601 group-issue pairs from 21 Deliberative Polls: no routine polarization. The faint pattern ran toward slight moderation. The size of any distortion depended on the design of the deliberation. The authors created the method, so this is not an independent evaluation. [[luskin-2022-deliberative-distortions]]
+- Independent test: people with restrictive views on immigration were placed in like-minded groups run under deliberative rules. They became more tolerant, not more extreme. One experiment, one issue. [[gronlund-2015-enclave-deliberation]]
+- Both results concern structured deliberation. They limit the claim; they do not test free talk among the like-minded.
+
+## Rival explanations
+- Selection, not influence. People who already hold stronger views choose like-minded groups and stay in them, while moderates leave. The group mean moves with no one changing their mind. See [[homophily]].
+- Independent people responding to the same signal. Members of one camp read the same news between measurements. Each moves alone. A no-discussion control group is needed to rule this out.
+- Public conformity only. Members state a stronger view in the room and keep their private view. The anonymous-statement result argues against this in one study. See [[normative-conformity]].
+
+## Real example
+In the deliberation experiment described in [[sunstein-2009-going-to-extremes]] and reported in [[schkade-2010-deliberation-extremism]], liberals who discussed climate change with other liberals grew more concerned. Conservatives who discussed same-sex unions with other conservatives grew more opposed. Each group also became more uniform inside.
+
+## How to use it
+- Marketing and community: a forum of existing fans will tend to rate the product higher after talking to each other. Treat that as a biased sample of the market, not as demand evidence. Test with mixed or cold audiences.
+- Sales: a buying committee whose members all lean one way before the meeting is likely to leave more committed to that lean. Supply the strongest real counter-arguments early, with real proof.
+- Trading: a chat room or desk that shares one view of an asset is likely to grow more confident without new information. That raises the probability of crowded positioning; it says nothing about direction or timing. See [[positioning-and-crowding]] and [[echo-chambers]].
+
+## How it fails or backfires
+- The analyst assumes polarization in a group that is in fact mixed or moderated, and predicts extremism that does not come.
+- The analyst credits discussion for a shift that selection produced.
+- Forced exposure to the other side is assumed to cure it. The book note records one field experiment in which such exposure backfired. [[sunstein-2009-going-to-extremes]]
+
+## Diagnostic questions
+1. Did members lean the same way before they met, and how was that measured?
+2. Did individuals move, or did the membership change?
+3. Was the talk free, or run under rules with a moderator and balanced material?
+4. Does the shift show in private, anonymous answers?
+5. Did a comparable group that did not talk move the same way?
+6. Were opposing arguments voiced at all?

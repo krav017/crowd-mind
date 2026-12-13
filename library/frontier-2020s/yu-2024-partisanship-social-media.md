@@ -12,7 +12,7 @@ verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: frontier
-evidence_type: primary-study
+evidence_type: large-preregistered
 independence_group:
 status: verified
 author_agent: librarian
@@ -23,6 +23,8 @@ review:
   date: 2026-12-13
   fixes:
     - "wording moved further from the abstract: third key finding"
+    - "2026-12-13 second pass: evidence_type changed from primary-study to large-preregistered. The abstract, re-fetched at OpenAlex, calls the project pre-registered and gives 1,195,844 tweets from 564 politicians"
+    - "stale sentence fixed: the Scientific Reports paper now has a note and is linked"
 ---
 ## Thesis
 Politicians post more praise of their own party than attacks on the other. Their audiences do the opposite of rewarding that balance: attacks on the out-party get more likes and shares.
@@ -37,7 +39,7 @@ Preregistered observational study. The authors collected 1,195,844 tweets from 5
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction (OpenAlex). This is an independent, preregistered confirmation of the engagement result in [[rathje-2021-outgroup-animosity]], by a different team with a different classification method. It also corrects the supply side: hostile content draws more engagement per post but is not most of what politicians post. The study is observational and limited to US elites on Twitter, so it shows association with engagement, not a causal effect of tone. The OpenAlex search also returned a 2024 Scientific Reports paper whose title reports in-party love spreading more efficiently than out-party hate; it was not opened and has no note.
+No retraction (OpenAlex). This is an independent, preregistered confirmation of the engagement result in [[rathje-2021-outgroup-animosity]], by a different team with a different classification method. It also corrects the supply side: hostile content draws more engagement per post but is not most of what politicians post. The study is observational and limited to US elites on Twitter, so it shows association with engagement, not a causal effect of tone. A Spanish Twitter study with a community-level measure points the other way: [[martin-gutierrez-2024-in-party-love]].
 
 ## What it changes in the map
 Gives the out-group half of the claim a second, independent leg. Adds the distinction between what is posted and what is rewarded.

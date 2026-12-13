@@ -1,0 +1,85 @@
+---
+id: debunking
+type: model-card
+title: Debunking and corrections
+branch: 7
+grade: solid
+sources: [johnson-1994-continued-influence, chan-2017-debunking-meta, walter-2019-continued-influence-meta, nyhan-2010-when-corrections-fail, wood-2019-elusive-backfire-effect, guess-2020-counter-attitudinal-backlash, swire-thompson-2020-backfire-review, nyhan-2021-backfire-durability]
+related: [prebunking, misinformation-spread, conspiracy-belief, inoculation-theory, epistemic-vigilance, source-credibility, ai-persuasion, affective-polarization, what-died-and-why]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  debunking: correcting a false claim after people have already met it
+  continued influence effect: a corrected falsehood keeps shaping what people infer about an event
+  worldview backfire: the dead claim that a correction threatening identity strengthens the false belief
+  familiarity backfire: the dead claim that repeating a myth in order to correct it makes it feel truer
+review:
+  verdict: pass
+  date: 2026-12-13
+  checks:
+    - "Opened all eight source notes; each is verified: true, and the three new ones passed this batch. Re-fetched the abstracts of Chan 2017, Walter 2019, Johnson 1994, Guess 2020 and Nyhan 2021: k = 52 and N = 6,878, d ranges, 32 studies and 6,527 with r = -.05, three survey experiments, decay and elite cues all match."
+    - "Grade solid stands for direction only, as the card states: two verified meta-analyses with different first authors, labs and methods agree that corrections move belief and leave a trace. No ledger claim covers this, so there is no ledger ceiling; the opposite claim backfire-effect is dead. Size of the residue and durability are not solid and the card says so. A ledger claim should be written to hold this grade."
+    - "No retraction flags on OpenAlex; no published reanalysis of Chan 2017 found. The 2010 backfire study is framed as a superseded finding. Three rival explanations, ten sections, usable diagnostic questions. No trading instruction."
+  fixes:
+    - "Claim: 'its gain fades' changed to 'its gain often fades', the strength the Nyhan 2021 abstract supports."
+    - "Real example: 'Larger studies' changed to 'Later studies'. Sample sizes of the 2010 study and of Wood 2019 were not read on an opened page."
+---
+## Claim
+A correction moves belief toward the facts and seldom backfires, but it does not fully erase the false claim, and its gain often fades.
+
+## Mechanism
+1. A false detail enters a person's account of an event. It often fills the slot of the cause.
+2. A correction arrives. The person accepts it and updates.
+3. A bare denial leaves the causal slot empty. The mind keeps using the old detail when it reasons about the event.
+4. A correction that supplies a plausible replacement cause fills the slot and leaves less residue.
+5. Over time the correction fades, or trusted leaders repeat the false claim. Belief drifts back.
+6. Reversal past the start is rare.
+
+## Boundary conditions
+- Corrections do better when coherent, when they fit the audience's worldview, and when they come from the original source of the false claim.
+- They do worse when the false claim came from a credible source, was repeated before the correction, or was corrected late.
+- Most pooled studies are laboratory tasks with fictional reports, measured minutes later.
+- The solid grade covers direction only. Size of the residue and durability are disputed.
+
+## Evidence
+- Origin. Laboratory experiments showed that a retracted detail kept driving inferences when it explained the event, and that an alternative cause reduced this better than a plain negation ([[johnson-1994-continued-influence]]). Sample sizes: not verified.
+- First pool. A meta-analysis of 52 effect sets and 6,878 participants put the debunking effect at d between 1.14 and 1.33, and the persistence of misinformation after debunking at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
+- Second pool. An independent meta-analysis of 32 studies and 6,527 participants compared corrected groups with never-exposed groups. Average continued influence was r = -.05, small and only just significant ([[walter-2019-continued-influence-meta]]).
+- The two agree on direction: corrections work and a trace remains. They disagree sharply on the size of the trace. Do not quote one figure without the other.
+- Backfire tests. Three survey experiments, one on a nationally representative sample, found no backlash even under conditions meant to favour it ([[guess-2020-counter-attitudinal-backlash]]). A second team reports the same direction ([[wood-2019-elusive-backfire-effect]]). A review judged backfire not robust and pointed to unreliable measures ([[swire-thompson-2020-backfire-review]]).
+- Grade. Two verified meta-analyses with different authors and methods support the direction. That meets the rule for solid. The ledger has no claim for "corrections work but leave a residue". The opposite claim, [[backfire-effect]], is graded dead.
+
+## Best counter-evidence
+- The origin of the backfire idea is a real study with archived data. It reported that corrections could sometimes strengthen a misperception among people whose views were challenged ([[nyhan-2010-when-corrections-fail]]). Its design was not read at source. No meta-analysis of backfire was opened, so the rate is not known to be zero.
+- Durability. The original author now writes that corrections usually improve accuracy somewhat, and that the gains often decay or are swamped by elite and media cues. Misperceptions can last for years after debunking ([[nyhan-2021-backfire-durability]]).
+- In the first pool, more detailed debunking went with a larger correction and also larger persistence.
+
+## Rival explanations
+- Demand effects. Participants told that a detail was wrong report the corrected answer to the researcher without changing what they think.
+- Selection, not influence. In the field, people who read fact-checks are already more accurate and more trusting of the checker. Their accuracy is not caused by the check.
+- Independent people responding to the same signal. A false belief can fall across a crowd because events disprove it, not because a correction reached anyone.
+
+## Real example
+In 2010 a political science paper reported that some corrections strengthened false political beliefs. The term backfire effect spread. Later studies did not find the effect. In 2021 the original first author wrote that later research and coverage had overstated the finding ([[nyhan-2021-backfire-durability]]). See [[what-died-and-why]].
+
+## How to use it
+- Analysis: after a false claim is corrected, forecast a real drop in belief, a small residue, and drift back if trusted voices keep repeating the claim.
+- Marketing and sales: when a false rumor hits a product, correct early, before repetition. State what is true and what did cause the event, not only what is false. Use real, checkable proof and a source the audience trusts. Repeat the correction.
+- Trading: a denied rumor can keep shaping how some holders reason about a firm. Expect belief to move most of the way back, not all the way. This describes a mechanism, not a signal to act on.
+- Defence: do not stay silent out of fear of backfire. With lead time, see [[prebunking]].
+
+## How it fails or backfires
+- A bare denial with no replacement cause leaves the old story in use.
+- A late correction meets a claim already repeated many times.
+- A source the group distrusts is discounted. See [[source-credibility]].
+- Fixing a belief does not by itself change a vote, a purchase or a loyalty.
+
+## Diagnostic questions
+1. Did the correction supply an alternative cause, or only a denial?
+2. How many times was the false claim repeated before the correction, and how late was it?
+3. Who issued the correction, and does the audience trust that source?
+4. Are trusted leaders still repeating the false claim?
+5. Was belief measured minutes later or weeks later?
+6. Did behaviour change, or only the belief rating?

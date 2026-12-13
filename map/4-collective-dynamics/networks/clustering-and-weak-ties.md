@@ -1,0 +1,73 @@
+---
+id: clustering-and-weak-ties
+type: model-card
+title: Clustering and weak ties
+branch: 4
+grade: contested
+sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties]
+related: [small-world-networks, homophily, network-degree-and-hubs, simple-versus-complex-contagion, diffusion-of-innovations, informational-cascades, echo-chambers, networked-protest, social-proof]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary: {clustering: "how often two contacts of the same person are also tied to each other", triadic closure: "the tendency for two people with a shared contact to become tied", weak tie: "a tie with little contact, intimacy or overlap of friends", bridge: "a tie that links groups which otherwise share few or no ties", bandwidth: "the volume of information that flows over one tie", tie strength: "how close a tie is, measured by contact or by shared contacts"}
+---
+## Claim
+Social networks are made of tight clusters joined by sparser ties, and as a group the weaker ties carry most of the new information between clusters, although one strong tie is usually worth more than one weak tie.
+
+## Mechanism
+1. Friends of friends tend to meet and become friends. This is triadic closure ([[kossinets-2009-origins-homophily]]).
+2. Closure builds clusters: groups where most contacts know each other. The clustering measure counts this ([[watts-1998-small-world-networks]]).
+3. Inside a cluster, people hear the same things from several sources. Information is redundant.
+4. The stronger a tie, the more the two friendship circles overlap. Weaker ties overlap less ([[granovetter-1973-weak-ties]]).
+5. So ties that leave the cluster are more often weak. They reach people who know different things.
+6. New information, such as a job lead, is more likely to arrive over such a tie.
+7. But little flows over a weak tie. Novelty received is reach multiplied by flow ([[aral-2011-diversity-bandwidth]]).
+8. Net result: weak ties win on count, strong ties win per tie, and moderately weak ties may be the best trade.
+
+## Boundary conditions
+- Holds for cheap information that one contact can pass on. See [[simple-versus-complex-contagion]].
+- Weak ties help more in more digital industries. Strong ties help more in less digital ones ([[rajkumar-2022-weak-ties-causal]]).
+- Strong ties matter more where income inequality is higher ([[gee-2017-paradox-weak-ties]]).
+- Bridging pays when contacts' knowledge overlaps little and changes slowly ([[aral-2011-diversity-bandwidth]]).
+- The premise that bridges are weak does not always hold ([[park-2018-long-range-ties]]).
+
+## Evidence
+- [[granovetter-1973-weak-ties]]: theory. It is the origin of the claim, not proof of it.
+- [[watts-1998-small-world-networks]]: model plus three real networks. High clustering and short paths can coexist.
+- [[kossinets-2009-origins-homophily]]: longitudinal data from one university. New ties form mostly through shared friends and shared settings.
+- [[rajkumar-2022-weak-ties-causal]]: randomized experiments on LinkedIn's recommendation algorithm, more than 20 million people over 5 years. Weaker ties raised job moves up to a point, then returns fell: an inverted U. The abstract gives no effect sizes. One platform; no replication.
+- [[gee-2017-paradox-weak-ties]]: observational Facebook data, almost 17 million ties in 55 countries. More people ended up at a weak tie's employer, because weak ties are numerous.
+- The ledger claim [[weak-ties-carry-novel-opportunities]] is graded contested. No replication, meta-analysis or large preregistered study is in the library. This card is contested too.
+
+## Best counter-evidence
+- Per tie, strong ties win. In every one of the 55 countries, the chance of joining a given friend's employer rose with tie strength ([[gee-2017-paradox-weak-ties]]).
+- Bridging ties can deliver less novelty than strong, high-volume ties. Shown at one recruiting firm ([[aral-2011-diversity-bandwidth]]).
+- Bridges may not be weak. Across 11 population-scale networks, long-range ties were nearly as strong as ties among close friends ([[park-2018-long-range-ties]]).
+- A review inside sociology finds that two links in the argument are assumed, not shown: that weak ties are bridges, and that they pass information well ([[kim-2023-weak-ties-review]]).
+
+## Rival explanations
+- Counting, not strength. Weak ties deliver more only because people have far more of them. This fits both Gee studies.
+- Selection, not influence. People who collect many weak ties may be more mobile, more ambitious or in faster-moving fields. They would change jobs more anyway. The LinkedIn randomization answers this for that platform only.
+- Independent people responding to the same signal. Two acquaintances may both move to a growing employer because both saw the same hiring wave. The Gee outcome, working where a friend works, cannot separate this from help.
+
+## Real example
+Over 5 years, LinkedIn ran randomized experiments on its connection-recommendation tool. The experiments varied how many weak ties members were shown. The published analysis reports about 2 billion new ties and 600,000 new jobs. Adding weaker ties raised job moves up to a point. The gain faded for the very weakest ties ([[rajkumar-2022-weak-ties-causal]]).
+
+## How to use it
+- Marketing: to carry news of a product into a new segment, look for people with ties into that segment, not for the most devoted fans. Fans mostly talk to each other.
+- Sales: a warm introduction over a strong tie converts better per attempt. Weak ties supply more leads in total. Plan for both: volume from acquaintances, close rates from trusted referrers.
+- Trading: a tight cluster of traders tends to share one view and one source set. Agreement inside a cluster is weak evidence. Ask what the bridges into other groups report. See [[informational-cascades]].
+
+## How it fails or backfires
+- The weakest ties carry too little to matter. Adding thousands of near-strangers adds noise.
+- A weak tie will pass on a link but will not vouch for you.
+- Behaviour that needs reinforcement stalls on a single thin bridge. See [[simple-versus-complex-contagion]].
+- High clustering feels like consensus. It can hide how unusual a group's view is. See [[echo-chambers]] and [[homophily]].
+
+## Diagnostic questions
+1. Do the people repeating this claim know each other? If yes, count them as one source.
+2. Which ties leave the cluster, and how much actually flows over them?
+3. Is the result stated per tie or in aggregate?
+4. Does passing this item cost the sender anything? If yes, expect strong ties to carry it.
+5. Was tie strength assigned at random, or did people choose their ties?

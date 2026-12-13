@@ -1,0 +1,83 @@
+---
+id: committed-minorities
+type: model-card
+title: Committed minorities and tipping of conventions
+branch: 2
+grade: contested
+sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, chenoweth-2020-three-point-five-rule]
+related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "grade contested confirmed and equal to ledger claim committed-minorities-flip-conventions: one lab carries the human committed-minority result; Andreoni 2021 and Mlakar 2026 are independent but do not replicate the design"
+    - "abstracts of centola-2018 (plus the editor's summary in Crossref) and andreoni-2021 re-opened; roughly 25%, 96%, about 10% and more than 6% all trace to verified notes"
+    - "How it fails: 'reads as extremism and hardens the majority' went beyond the source; softened and linked to mlakar-2026"
+    - "How to use it, Markets: unsourced statement about trader conventions softened from 'can' to 'might' and flagged as untested"
+---
+## Claim
+A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
+
+## Mechanism
+1. A group follows a convention. Each person keeps to it because matching others pays.
+2. A subgroup adopts an alternative and uses it in every interaction.
+3. Ordinary members meet committed members. Each failed match gives them a reason to try the alternative next time.
+4. When the committed share is small, these trials die out.
+5. Past a critical share, people who try the alternative meet it again before they revert. Adoption feeds itself.
+6. The group tips abruptly, the signature of a threshold process. See [[threshold-models]] and [[critical-mass]].
+
+## Boundary conditions
+- The mechanism fits pure coordination: the only goal is to match others. It weakens when the old norm carries identity, sanctions or material payoffs.
+- The critical share moves with the cost of deviating first ([[andreoni-2021-social-tipping]]).
+- It moves with group size and with how readily people change ([[iacopini-2022-critical-mass-groups]]).
+- It depends on who the committed are. A minority drawn from the easiest converts may leave the resistant majority untouched ([[efferson-2019-harmful-traditions]]).
+- The minority must interact with the rest. A sealed-off cluster tips nobody.
+
+## Evidence
+- [[centola-2018-tipping-points]]: an online experiment. Groups settled on a naming convention. Confederates who always used a different name were then added in varying proportions. Minorities above a critical size consistently overturned the convention. The editor's summary puts that size at roughly 25%. The abstract says the size should vary with the setting.
+- [[xie-2011-committed-minorities]]: a model with no human data. It gives a critical committed fraction of about 10%.
+- [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs and no planted confederates. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It confirms threshold dynamics but does not replicate the committed-minority design.
+- [[mlakar-2026-consistent-minorities-tipping]]: an independent group experiment on minority consistency and tipping. It did not test a 25% share.
+- [[ashery-2025-llm-conventions]]: committed minorities of LLM agents imposed a new convention on agent populations. These are machines, and the paper shares an author with the 2018 experiment.
+
+The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card matches it. One lab carries the human result, with no replication or meta-analysis in the library.
+
+## Best counter-evidence
+- In [[andreoni-2021-social-tipping]] harmful norms persisted widely. Deviating first cost too much, even when people set that cost themselves. Payoffs did the work, not a fixed share.
+- [[efferson-2019-harmful-traditions]] shows in models that spillovers from a converted seed group range from negligible to decisive, even when conformity drives every choice.
+- [[mlakar-2026-consistent-minorities-tipping]] found that never giving way also made the minority look uncompromising, and that perception impeded tipping.
+- The reported thresholds disagree: about 10% in one model, roughly 25% in one experiment, and very small or large in [[iacopini-2022-critical-mass-groups]].
+- The 2018 experiment had minimal stakes, and its confederates could not be worn down. Real members can be.
+
+## Rival explanations
+- **Independent people responding to the same signal.** A convention can flip because a law, a price or a technology changed for everyone at once. The minority were only the earliest responders.
+- **Selection, not influence.** The "committed" share may grow because people who already preferred the alternative reveal it once it looks safe. That is unmasking, as in [[preference-falsification]], not conversion.
+- **Payoff change.** The alternative became better, and adoption would occur with no committed core.
+- **Elite cue.** An authority endorsed the change, and followers matched that cue.
+
+## Real example
+Bahrain, 2011 to 2014. The author of the 3.5% rule records that this campaign reached more than 6% of the population at its peak and still failed ([[chenoweth-2020-three-point-five-rule]]). The contest was over power and coercion, not coordination. The related claim [[the-3-5-percent-rule]] is graded dead. Thresholds from naming games do not transfer to settings with strong sanctions.
+
+## How to use it
+- Marketing and sales: for products whose value lies in matching others, such as standards, formats and shared tools, track the share of users who never revert inside one interacting group. Use real adopters only.
+- Markets: conventions among traders, such as which metric or venue counts, might shift abruptly once enough participants hold to the alternative. No source in the library tests this in markets. This gives no threshold, timing or direction.
+- Detection: a block of coordinated accounts or agents that never yields is the manipulation form of this mechanism ([[ashery-2025-llm-conventions]]). Fabricating one is out of scope. See [[synthetic-consensus]].
+
+## How it fails or backfires
+- The minority stalls below the critical share and burns out.
+- Rigid consistency can read as refusal to compromise, which impeded tipping in [[mlakar-2026-consistent-minorities-tipping]].
+- The old convention marks identity, so each failed match strengthens it.
+- A fake committed block is exposed and discredits the alternative.
+
+## Diagnostic questions
+1. Is this a convention, kept mainly because others keep it, or does the old behaviour carry its own payoff or sanction?
+2. What share of the interacting group uses the alternative every time and never reverts?
+3. What does the first deviation cost an ordinary member?
+4. Are the committed typical of the group or drawn from its easiest converts?
+5. Did an outside change in law, price or technology hit everyone in the same period?
+6. Was the switch abrupt, as a threshold process predicts, or gradual?

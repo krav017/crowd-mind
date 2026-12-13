@@ -1,0 +1,83 @@
+---
+id: mcdougall-group-emotion
+type: model-card
+title: "McDougall: group emotion"
+branch: 1
+grade: contested
+sources: [mcdougall-1920-group-mind, allport-1924-social-psychology, hatfield-1994-emotional-contagion, dezecache-2015-contagion-limits, kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, quarantelli-1954-panic, johnson-1987-who-concert]
+related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, emotional-contagion-mimicry, emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, collective-fear, panic-myth, what-died-and-why]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "grade contested confirmed; matches the contested ledger claims it cites, and the dead parts are labelled dead"
+    - "re-fetched abstracts of kramer-2014, johnson-1987 and quarantelli-1954; 689,003 confirmed in the significance statement on PubMed Central"
+    - "fix: 'panic flight is rare' attributed to the standard reading, since the Quarantelli abstract gives no frequency"
+    - "fix: 'died outside the venue' changed to 'before the concert began', which is what the abstract supports"
+    - "fix: removed 'a little' for the Facebook effect; no effect size is in a verified note"
+last_checked: 2026-12-13
+glossary:
+  sympathetic induction: "McDougall's term for an emotion being aroused in an observer by the sight of its expression in others."
+  organised group: "In McDougall, a lasting group with a shared self-idea, traditions, rivals and division of roles."
+---
+## Claim
+McDougall claimed in 1920 that a crowd intensifies emotion because each member's expressed feeling directly arouses the same feeling in the others, and that this lowers thinking unless the group is organised; the intensification idea is a live but contested hypothesis, and the panic and group-mind parts are dead.
+
+## Mechanism
+The steps are McDougall's propositions in [[mcdougall-1920-group-mind]]. He reported no experiment and no systematic observation.
+
+1. One member expresses an emotion in face, voice or posture.
+2. Sympathetic induction: seeing the expression arouses the same emotion in observers.
+3. Observers express it in turn. Members excite each other in a loop.
+4. The result is what he called the "exaltation or intensification of emotion".
+5. Strong emotion hampers observation and reasoning. In danger, fear at full force sweeps away self-restraint. That is his account of panic.
+6. Organisation reverses the loss. Five conditions lift a group above the crowd: continuity, a shared idea of the group, rivalry with other groups, traditions, and differentiated roles.
+
+## Boundary conditions
+- The claim is about people who can see and hear each other. Online evidence concerns text in feeds and is a different setting.
+- Induction is not context-free. The Hatfield note reports the argument that mimicry depends on the relation between the people and tracks pleasant versus unpleasant tone, not specific emotions.
+- Panic flight, on the standard reading, is rare and needs specific conditions: perceived entrapment, a sense that the group is powerless, and felt isolation ([[quarantelli-1954-panic]]).
+- The library holds no meta-analysis of emotion transfer in face-to-face groups.
+
+## Evidence
+- [[hatfield-1994-emotional-contagion]]: a book-length review that restates induction as three steps: mimicry, bodily feedback, convergence of feeling. No effect sizes verified. The full chain is weakly tested.
+- [[kramer-2014-facebook-emotional-contagion]]: a randomised field experiment on Facebook, with 689,003 users according to its significance statement. Lowering positive posts in the feed led to fewer positive and more negative words in users' own posts, and the reverse. Limits: word counts are not felt emotion, and the journal published an expression of concern about consent. A feed is not a crowd.
+- [[goldenberg-2020-digital-emotion-contagion]]: a review that treats proof of real emotional transfer online as unsettled.
+- Ledger: [[emotional-contagion-through-feeds]] is graded contested. [[collective-effervescence-bonds-ritual-crowds]] is graded contested. [[the-group-mind]] is graded dead.
+
+## Best counter-evidence
+- [[dezecache-2015-contagion-limits]]: an opinion article arguing that the contagion model has hardened into near dogma and has limits. It treats emotional expressions as signals in communication. Only the short abstract was opened.
+- [[quarantelli-1954-panic]]: field data on disasters. Panic is a narrow behaviour with specific conditions, not the general response to danger. This contradicts McDougall's panic passage. The ledger claim [[mass-panic-in-disasters-is-rare]] is graded contested, since the evidence is case-based.
+- [[johnson-1987-who-concert]]: interview transcripts from a fatal crowd crush. People helped each other. They did not trample others in blind fear.
+- [[allport-1924-social-psychology]]: the crowd strengthens responses the person already has. No new mind and no transfer are needed.
+
+## Rival explanations
+- Independent people responding to the same signal: everyone at a match sees the same goal, and everyone in a fire smells the same smoke.
+- Selection, not influence: people who already feel strongly choose to attend the rally or the concert.
+- Appraisal: others' reactions are information about what the event means for me. I become afraid because I conclude there is danger, not because fear was induced. See [[emotional-contagion-appraisal]].
+- Shared identity: feeling one with the others produces a sense of emotional union. See [[collective-effervescence]].
+- Physical cause: in a crush, pressure kills, not fear. See [[crowd-crush]].
+
+## Real example
+The Who concert, Riverfront Coliseum, Cincinnati, late 1979. People died before the concert began, and the press told the story as a stampede of fans. McDougall's model predicts exactly that: induced emotion at full force, then trampling. [[johnson-1987-who-concert]] analysed interview transcripts from patrons and police on duty. People did not run over others to get in. They tried to help those near them. Most of the competition was an effort to get out of the crush. The study is one event with no stated sample, so it sets no base rate. It does show the model failing in a case the press took as a clear illustration.
+
+## How to use it
+- Trading: "fear spread through the market" is a McDougall sentence. Check first whether sellers saw the same news or faced the same margin calls. See [[collective-fear]] and [[forced-selling]].
+- Marketing and events: a live audience may strengthen feeling, but the cause may be the shared event or shared identity. Compare matched groups first.
+- Online: expressed emotion in a feed shifts expressed emotion in one large experiment; the size of the shift is not verified here. The ranking system sits between sender and receiver. See [[digital-emotion-contagion]].
+- Safety: plan for cooperative, information-seeking people. See [[panic-myth]] and [[crowd-safety-engineering]].
+
+## How it fails or backfires
+- Venue managers who expect panic may withhold information that people need in order to leave.
+- Analysts who assume contagion miss the common cause, then overrate how far a mood will travel.
+- The crowd-versus-organised-group contrast flatters institutions. Organised groups also err. See [[groupthink]].
+
+## Diagnostic questions
+1. Did the people share one stimulus, or did emotion appear in those who had not seen the stimulus?
+2. Did emotion follow contact in time, person by person?
+3. Were participants already alike in feeling before they gathered?
+4. Is the measure felt emotion, or only expression or word use?
+5. In an emergency, were exits seen as closing, and did people feel alone?

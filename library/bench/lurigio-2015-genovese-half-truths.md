@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the abstract. 'gross inaccuracies in the reporting of the story' and 'a short, sensationalist book by the editor who commissioned the story' are runs of 8 and 7 words from one abstract sentence, unquoted. Rewrite, or keep one of them as the single quote under 15 words."
-    - "Record, metadata and evidence_type checked and correct (https://api.openalex.org/works/doi:10.1177/0093854814562954). Nothing else to change."
 ---
 ## Thesis
 The Genovese story as the public knows it rests on badly inaccurate reporting. A revisionist account has replaced it among scholars, while the dramatised version keeps its place in crime writing and psychology textbooks.

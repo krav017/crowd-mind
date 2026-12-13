@@ -1,0 +1,43 @@
+---
+id: helbing-2005-self-organized-pedestrian
+type: source-note
+title: "Self-Organized Pedestrian Crowd Dynamics: Experiments, Simulations, and Design Solutions"
+authors: ["Helbing, Dirk", "Buzna, Ľuboš", "Johansson, Anders", "Werner, Torsten"]
+year: 2005
+venue: "Transportation Science, 39(1), 1-24"
+doi_or_url: 10.1287/trsc.1040.0108
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1287/trsc.1040.0108
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: bench
+evidence_type: primary-study
+independence_group: helbing-lab
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The shape of a walkway changes how a crowd organises itself, so geometry is a safety tool. Experiments plus calibrated simulation can tell designers which shapes keep flow smooth and pressure low.
+
+## Method
+Video-recorded experiments on pedestrian flow in corridors, at bottlenecks and at intersections. The recordings were used to calibrate simulation models, and the models were then used to propose design changes. Abstract read on OpenAlex. Numbers of participants and runs are not given there.
+
+## Key findings
+- Geometry affects not only capacity but also the distribution of time gaps between walkers, which the authors read as a sign of self-organisation.
+- Suitably placed obstacles can stabilise flow patterns and make them more fluid.
+- Crossing flows can be improved by using the stripes that crossing streams form on their own.
+- Wider egress routes in stadiums, theatres and lecture halls are recommended, to cut waiting at the back and shock waves driven by impatience.
+- Zigzag layouts and columns are proposed to lower pressure in a crowd the authors call panicking.
+- Applications named: passenger ship evacuation and pilgrim flows on the Jamarat bridge.
+
+## Replication and critique
+No retraction (OpenAlex record). The obstacle proposal has weak empirical backing. The review [[shiwakoti-2019-obstacle-near-exit]] finds large uncertainty about when an obstacle helps and little verification with people. The panic framing is rejected by [[haghani-2019-panic-irrationality-herding]]. Many design claims rest on simulation, in the line of [[helbing-2000-escape-panic]].
+
+## What it changes in the map
+It is the founding statement of design-led crowd safety: change the venue, not the people. Treat widening of egress routes as well supported in spirit and the obstacle and zigzag ideas as proposals.
+
+## Cards that depend on it
+Crowd safety engineering (founding source). Crowd density and flow (self-organisation at bottlenecks). Crowd crush.

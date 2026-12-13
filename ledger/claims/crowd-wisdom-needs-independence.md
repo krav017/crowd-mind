@@ -27,6 +27,10 @@ So "only when errors are independent" is contradicted by experiments from three 
 
 Boundary: all these tasks have known numeric or factual answers. Opinion questions may behave differently.
 
+New search, 2026-12-13. The benefit side now meets the solid rule as a separate, narrow claim. [[becker-2019-wisdom-partisan-crowds]] is preregistered, has 1,120 people and repeats its own design; the error of the group mean fell 35% and 31%. Unrelated labs agree. The harm side does not meet the rule. [[da-2020-harnessing-wisdom-crowds]] adds a randomized field experiment in which forecasts made without sight of others gave a more accurate consensus. With [[frey-2021-sequential-wisdom]] that makes two unrelated teams for "exposure before the first answer hurts the aggregate". Neither is a replication, a meta-analysis or a large preregistered study, so that half stays contested. The rewording suggested below should not include "centralised influence lowers accuracy". [[almaatouq-2020-adaptive-networks]] found that networks which rewire toward accurate members had 18% lower group error than fixed ones. [[almaatouq-2022-initial-estimates]] found that the effect of network shape depends on how first estimates are distributed. The claim as worded still fails on "only". The grade stays contested.
+
+Narrow version graded solid: [[exchange-after-first-estimates-helps]]
+
 ## What would change the grade
 
 Up to solid, for a reworded claim: "Sequential or centralised social influence lowers crowd accuracy; evenly spread influence after independent first judgments does not."

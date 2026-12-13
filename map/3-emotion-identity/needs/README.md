@@ -13,4 +13,4 @@ Sub-branch of branch 3. Planned cards:
 
 The model card template in [map/README.md](../../README.md).
 
-Current count: 0
+Current count: 4

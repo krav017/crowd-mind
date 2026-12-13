@@ -1,0 +1,84 @@
+---
+id: institutional-herding
+type: model-card
+title: Institutional herding
+branch: 6
+grade: contested
+sources: [lakonishok-1992-institutional-trading, wermers-1999-mutual-fund-herding, sias-2004-institutional-herding, choi-2009-industry-herding, dasgupta-2011-trade-persistence, cai-2019-bond-herding, frey-2014-measuring-fund-herding, scharfstein-1990-herd-behavior-investment]
+related: [reputational-herding, informational-cascades, retail-herding, analyst-herding, positioning-and-crowding, forced-selling, liquidity-cascades, limits-to-arbitrage, payoff-biased-learning]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  same-quarter herding measure: The share of funds on the buy side of a stock in a quarter, compared with the share chance would give.
+  cross-quarter herding: Institutional demand for a stock this quarter following institutional demand last quarter.
+  spurious herding: Funds trading alike because they received the same information, not because they watched each other.
+  sell herd: Many institutions selling the same security in the same period.
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Grade contested stands and matches ledger claims institutional-herding-is-modest and rational-herding-and-fragile-cascades. No replication or meta-analysis; Choi 2009 and Sias 2004 share an author and the card says so."
+    - "Abstracts re-fetched: Cai 2019 and Choi 2009 (EconPapers), Cai working paper and Wermers 1999 (Crossref). 40%, 4 percent over six months, 1975 to 1994 match; 769 funds and 1985 to 1989 are in the verified Lakonishok note."
+    - "Fix: the claim and one boundary line said herding is stronger across quarters than within one. The two measures are on different scales and no source compares sizes. Reworded to 'shows more clearly in cross-quarter tests'."
+    - "Scharfstein and Stein 1990 is framed as a model that shows possibility, not size. Frey 2014 critique is stated without claiming a bias direction."
+---
+## Claim
+Professional investors trade the same securities in the same direction, weakly within a quarter in large stocks and more visibly in cross-quarter tests, in small stocks and in corporate bonds; how much of this is imitation is unsettled.
+
+## Mechanism
+1. Fund managers hold similar mandates, benchmarks and data. They are also judged against each other.
+2. Reputation. A manager who fails alone looks weak; one who fails with the group shares the blame. Copying earlier movers can be rational for the manager even when it wastes private information (see [[reputational-herding]]).
+3. Inference. A manager sees that others bought and reads it as information (see [[informational-cascades]]).
+4. Common signals. Rating changes, earnings news, index changes and client flows hit many funds at once.
+5. Demand that persists across quarters pushes prices. In liquid stocks the push may speed price discovery. In small stocks and illiquid bonds it can overshoot.
+6. Persistent one-sided trading leaves crowded positions. Selling under outflows can force more selling (see [[forced-selling]] and [[positioning-and-crowding]]).
+
+## Boundary conditions
+- Weak in the average large stock within one quarter. Stronger in small stocks and among growth funds.
+- Shows more clearly in cross-quarter tests than in the same-quarter measure. The two statistics are not on one scale, so this is not a size comparison.
+- Much stronger in corporate bonds than in equities, above all on the sell side and in speculative-grade, small, illiquid issues.
+- The measured level depends on the yardstick. Results from different samples are not directly comparable.
+
+## Evidence
+- [[lakonishok-1992-institutional-trading]]: 769 equity pension funds, 1985 to 1989. No substantial same-quarter herding in single stocks, except small ones.
+- [[wermers-1999-mutual-fund-herding]]: mutual funds, 1975 to 1994. Little herding in the average stock, more in small stocks and growth funds. Stocks bought by herds beat stocks sold by herds by 4 percent over six months, read as faster price adjustment.
+- [[sias-2004-institutional-herding]]: institutional demand follows last quarter's institutional demand. Part is funds following other funds. Momentum trading explains little of it.
+- [[choi-2009-industry-herding]]: the same test at industry level. The cross-quarter correlation in the share of institutions buying averages 40%. The authors attribute it mainly to correlated signals. Shares an author with the Sias paper.
+- [[dasgupta-2011-trade-persistence]]: stocks bought by institutions several quarters in a row later underperform. The effect sits in smaller stocks.
+- [[cai-2019-bond-herding]]: herding in United States corporate bonds is well above equity levels. Buy herds are followed by lasting price changes. Sell herds are followed by large drops that reverse.
+- [[scharfstein-1990-herd-behavior-investment]]: the reputation model. It shows the mechanism is possible and gives no size.
+
+Grade: contested. No replication, meta-analysis or preregistered study is in the library. The ledger claim [[institutional-herding-is-modest]] is contested for the same reason: "modest" describes one measure. [[rational-herding-and-fragile-cascades]], also contested, covers the theory.
+
+## Best counter-evidence
+- The two founding studies find little herding in the average stock. Taken at face value, the popular picture of fund managers stampeding is wrong for large equities.
+- Where herds form, short-run returns continue instead of reversing in the Wermers data. That fits informed trading, not a bubble.
+- [[choi-2009-industry-herding]] itself points to shared signals, which is not social influence.
+- [[frey-2014-measuring-fund-herding]] shows the standard same-quarter measure is biased under a simple trading model, with a bias that varies by data set. This cuts both ways: low readings do not prove low herding, and readings across asset classes may not compare cleanly. The direction of the bias was not read.
+
+## Rival explanations
+- Independent people responding to the same signal. Funds receive the same news, ratings and analyst reports. [[bikhchandani-2000-herd-behavior-financial-markets]] calls this spurious herding and treats identification as the known weak point.
+- Selection, not influence. Funds with the same style, benchmark or regulatory constraint hold and trade the same names. Growth funds cluster because they are growth funds.
+- Flow-driven trading. Client inflows and outflows force funds to buy and sell what they already own. The clients herd, not the managers.
+
+## Real example
+Corporate bonds in the financial crisis, as documented in [[cai-2019-bond-herding]]. Institutional sell herds in speculative-grade and illiquid bonds were followed by large price drops that later reversed. Price distortion from sell herding was worst in that period. Buy herds in the same market did not reverse.
+
+## How to use it
+- Trading analysis: treat persistent institutional buying over several quarters as a marker of crowding, with long-horizon reversal as a tendency in smaller stocks, not a rule. Treat sell herds in illiquid credit as a source of temporary dislocation.
+- Risk: ask who else holds the position and what would force them out together.
+- Sales to institutions: professional buyers weigh peer adoption heavily because being wrong alone is costly. Real client lists and verifiable references address that concern. Invented ones are fraud and out of scope.
+
+## How it fails or backfires
+- Reading every cluster as a herd. Most same-quarter clustering in large stocks is small.
+- Fading institutional demand early. Short-run continuation is the documented pattern.
+- Trusting a single herding statistic. The measure is contested.
+
+## Diagnostic questions
+1. Same-quarter clustering or cross-quarter following? Which measure is being quoted?
+2. Is there a public event, rating change or flow shock that explains the common trade?
+3. How liquid is the security, and which side is the herd on?
+4. For how many quarters has the one-sided demand persisted?
+5. Do the funds share a style or benchmark that would make them trade alike without watching each other?

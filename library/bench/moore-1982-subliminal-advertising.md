@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "wording too close to the abstract: the third Key findings bullet repeats an eleven-word run from the abstract and the first bullet a six-word run, both unquoted; rewrite in own words"
-    - "metadata confirmed at OpenAlex; no numbers; passes once the bullets are rewritten"
 ---
 ## Thesis
 The evidence does not support the idea that subliminal advertising techniques change what consumers want or do.

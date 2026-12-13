@@ -1,0 +1,79 @@
+---
+id: market-reflexivity
+type: model-card
+title: Reflexivity in markets
+branch: 6
+grade: contested
+sources: [soros-1987-alchemy-finance, hommes-2013-reflexivity-expectations-feedback, heemeijer-2009-expectations-feedback, bond-2012-real-effects-financial-markets, delong-1990-positive-feedback-trading, brunnermeier-2004-hedge-funds-bubble, notturno-2013-soros-popper, fama-2014-two-pillars]
+related: [reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, noise-traders, limits-to-arbitrage, informational-cascades, threshold-models, positioning-and-crowding, forced-selling, meme-stocks]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  expectations feedback: A market where the realised price depends on what participants forecast the price to be.
+  positive feedback: A loop in which a higher expected price produces a higher realised price.
+  negative feedback: A loop in which a higher expected price produces a lower realised price, as when it raises supply.
+  almost self-fulfilling equilibrium: A state where wrong beliefs are nearly confirmed by the prices they produce.
+  feedback effect: The influence of market prices on the real decisions of managers, lenders and regulators.
+---
+## Claim
+Market prices do not only reflect fundamentals but also change them, so a biased belief can confirm itself for a time and then reverse.
+
+## Mechanism
+1. Participants hold a view of an asset. The view is imperfect.
+2. They trade on it. The price moves toward the view.
+3. The new price changes real conditions. Higher collateral values unlock more credit. A higher share price lets a firm raise money cheaply. Managers and lenders read the price as information.
+4. The changed conditions look like confirmation. The view strengthens.
+5. Trend-following rules now pay, so more traders adopt them. Informed traders may buy ahead of the trend-followers instead of leaning against them.
+6. The gap between belief and what the asset can earn widens until the flow of new money or credit stops.
+7. The same loop then runs downward: lower prices, less credit, weaker fundamentals.
+
+This card applies the general [[reflexivity]] loop to prices. Steps 1 to 4 are the two-way link. Steps 5 to 7 are the boom-bust claim, which is the disputed part.
+
+## Boundary conditions
+- Needs positive feedback. In laboratory markets with negative feedback, prices settled quickly at the equilibrium value.
+- Needs a channel from price to fundamentals: collateral lending, share issuance, or decisions that read the price.
+- Gives no date for the reversal. That is the main limit on testing it.
+- It is a lens as much as a model.
+
+## Evidence
+- [[soros-1987-alchemy-finance]]: the founding statement. A practitioner's book with cases and a trading diary. No formal model, no statistics.
+- [[heemeijer-2009-expectations-feedback]]: laboratory markets where the price is computed from participants' forecasts. Positive feedback made large fluctuations likely. Negative feedback did not. Effect sizes not verified.
+- [[hommes-2013-reflexivity-expectations-feedback]]: a review that restates reflexivity as expectations feedback. It reports a later experiment from the same laboratory with markets of 21 to 32 people, where large bubbles formed in six of seven markets.
+- [[bond-2012-real-effects-financial-markets]]: a mainstream review. Prices feed back into real decisions because decision makers learn from them. This supports the two-way link, through rational learning and not bias.
+- [[delong-1990-positive-feedback-trading]]: a model, not data. Rational speculators can profit by buying ahead of trend-followers, which destabilises prices.
+- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds held technology stocks heavily during the technology bubble and cut positions before the falls. One episode.
+
+Grade: contested. The two-way link is accepted in academic finance. The boom-bust claim rests on one laboratory group, one model and one field episode. The library holds no independent replication and no meta-analysis. No ledger claim covers reflexivity itself; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
+
+## Best counter-evidence
+- [[fama-2014-two-pillars]]: no reliable evidence that large price declines can be predicted.
+- Feedback does not imply mispricing. In the models reviewed by [[bond-2012-real-effects-financial-markets]], prices can move fundamentals and still be efficient.
+- Laboratory stakes are small, horizons are short, and participants forecast without trading. Field relevance is argued, not shown.
+- [[notturno-2013-soros-popper]]: a sympathetic Popper scholar accepts that reflexivity matters but rejects the claim that it is special to social science or needs its own method. This attacks the philosophy and leaves the loop standing.
+- The theory does not say when a loop reverses. Any boom, bust or flat market can be described in its terms.
+
+## Rival explanations
+- Independent people responding to the same signal. Good news about earnings arrives. Investors buy and lenders lend, each on the news itself. Price and fundamentals rise together with no loop between them.
+- Selection, not influence. We remember the firms and markets where a high price was followed by real growth or by collapse. Run-ups where nothing followed go untold.
+- Rational learning. Managers use prices as information. Feedback exists, yet nobody's belief is biased.
+
+## Real example
+The technology stock bubble, with the United States market peak in 2000 (date from [[fama-2014-two-pillars]]). [[brunnermeier-2004-hedge-funds-bubble]] examined hedge fund stock holdings in that period. The funds were heavily invested in technology stocks. They captured the rise and reduced holdings in stocks shortly before those stocks fell. That matches step 5: informed money joined the trend. It is one episode, and funds that timed it badly and closed may be missing.
+
+## How to use it
+- Trading analysis: map the loop before judging the price. Name the channel from price to fundamentals, and ask what would cut it. Treat the result as a description of fragility, not a forecast of direction or date.
+- Marketing: real popularity can feed itself. Visible adoption brings partners, reviews and better terms, which improve the product. Use only true adoption figures.
+
+## How it fails or backfires
+- Used after the fact, it explains everything and predicts nothing.
+- Spotting a loop says nothing about how long it runs. Acting early against it can be ruinous.
+- Mistaking shared news for feedback. Check whether price leads the fundamental or both follow a third cause.
+
+## Diagnostic questions
+- Does the price change any input used to justify the price?
+- Is the feedback positive or negative? Does a higher price draw in buyers or draw out supply?
+- Are trend-following rules paying, and who has switched to them?
+- Are informed holders leaning against the move or riding it?
+- What outside flow of money or credit keeps the loop running, and what would stop it?

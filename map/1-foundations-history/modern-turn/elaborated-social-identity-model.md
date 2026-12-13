@@ -1,0 +1,92 @@
+---
+id: elaborated-social-identity-model
+type: model-card
+title: Elaborated social identity model (ESIM)
+branch: 1
+grade: contested
+sources: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, drury-2000-new-social-identities, stott-2008-tackling-hooliganism, stott-2018-normative-dimensions-riot, nassauer-2019-situational-breakdowns, tiratelli-2021-riot-patterns, gorringe-2012-facilitating-ineffective-protest]
+related: [social-identity-model-of-crowds, self-categorization-theory, riot-escalation, policing-legitimacy, mcphail-critique, feedback-loops, sport-crowds, networked-protest]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  indiscriminate policing: "Treating every member of a crowd as dangerous, whatever each person is doing."
+  empowerment: "The sense, built by acting together with success, that the group can enforce its own view of what is right."
+  self-policing: "Crowd members restraining or isolating those who seek conflict."
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+---
+## Claim
+Crowd conflict develops through interaction between groups: when a powerful out-group, usually police, treats a mixed crowd as one dangerous mass, crowd members come to see themselves as one group opposed to it, and conflict spreads.
+
+## Mechanism
+1. A crowd starts mixed. Most members see themselves as peaceful. A few seek conflict.
+2. Police see the whole crowd as a threat.
+3. Police have the power to act on that view. They contain, charge or disperse everyone.
+4. Members who came peacefully now share a fate with the few. They see the police action as illegitimate.
+5. A wider "us" forms. Those who seek conflict gain influence inside it.
+6. Resistance comes to seem legitimate to people who had rejected it.
+7. Acting together with success builds empowerment. Each success makes the next act more likely.
+8. Identity is an outcome as well as an input. Some participants leave with a changed view of themselves.
+
+Reverse path: targeted, low-profile policing keeps the peaceful norm, and the crowd isolates the few.
+
+## Boundary conditions
+- It needs an out-group with power to impose its view of the crowd.
+- It needs a crowd that is mixed at the start. A crowd that arrives united in violent intent is outside the model.
+- It covers escalation. It says little on how riots end.
+- Composition still matters. See [[social-identity-model-of-crowds]] on the violence-prone minority.
+
+## Evidence
+- [[reicher-1996-battle-westminster]]: case study of a student demonstration in London in November 1988. Categories were remade during the exchange with police. It generates hypotheses and does not test them.
+- [[stott-1998-how-conflict-escalates]]: case study of England supporters at the 1990 World Cup. Police treated all fans as a threat. Fans who had first rejected violence came into conflict with police.
+- [[drury-2000-new-social-identities]]: participant observation at one environmental protest. Some participants showed a radicalized self-concept afterwards.
+- [[stott-2008-tackling-hooliganism]]: structured observation and a fan survey at Euro 2004. Disorder among England fans was largely absent under non-paramilitary policing. No numbers are in the abstract. Policing style was not randomly assigned.
+- [[stott-2018-normative-dimensions-riot]]: Haringey, 2011, 41 interviews. Targets moved from police to looting. Empowerment is described as a feedback loop.
+
+All five come from one research network. Independent work:
+- [[nassauer-2019-situational-breakdowns]]: protests in Germany and the United States, 1960 to 2010. Violence is produced inside the event when routine interaction breaks down.
+- [[tiratelli-2021-riot-patterns]]: 414 British riots, 1800 to 1939. Riots often began with a provocation or a police intervention.
+
+No replication, meta-analysis or preregistered study exists. The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
+
+## Best counter-evidence
+- [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That cuts against police strategy as the main lever.
+- [[tiratelli-2021-riot-patterns]] concludes that identity and triggers explain less than assumed. Organised state force often ended riots.
+- [[gorringe-2012-facilitating-ineffective-protest]]: in Edinburgh in 2009, a force committed to facilitation often fell back on containment. The remedy is fragile.
+- The source note says the Euro 2004 evaluators helped design the policing. The abstract does not confirm this.
+- Looting is a hard case. Personal gain is a rival motive, and the Haringey abstract reports no test against it.
+- Interviews are retrospective. Blaming the police also excuses the speaker.
+
+## Rival explanations
+- Predisposition: violent individuals choose events where conflict is likely, and they do the violence.
+- Selection, not influence: police deploy heavy tactics where they expect trouble. Heavy policing and disorder then go together without one causing the other.
+- Independent people responding to the same signal: a baton charge gives each person present a private reason to resist or flee. No shared identity is needed for many to react alike.
+- Thresholds: people join once enough others have. See [[threshold-models]].
+
+## Real example
+England fans at two tournaments. In Italy in 1990, police treated all fans as a threat, and conflict spread to fans who had rejected it. In Portugal in 2004, policing in the match cities was low-profile, disorder among England fans was largely absent, and violent fans were pushed to the margin. See [[stott-1998-how-conflict-escalates]] and [[stott-2008-tackling-hooliganism]]. The events differ in more than policing, so the contrast illustrates and does not prove.
+
+## How to use it
+- Event management and moderation: act on what individuals do. Blanket sanctions can unite a community against the moderator. See [[pile-ons]].
+- Marketing: a firm that treats all complaining customers as hostile can turn a mixed group into a hostile bloc.
+- Forecasting: a powerful actor treating a mixed group as uniform raises the probability of escalation. See [[riot-escalation]] and [[policing-legitimacy]].
+- Trading: when authorities or brokers restrict a whole class of retail traders, a mixed group may harden into "us against them". This is not a price forecast. See [[meme-stocks]].
+
+## How it fails or backfires
+- Used as blame, it ignores composition and prior intent.
+- Facilitation adopted on paper and dropped under pressure.
+- Targeting needs good information on who is doing what.
+- Any escalation can be retold afterwards as illegitimate out-group action.
+
+## Diagnostic questions
+1. Was the crowd mixed in intent at the start?
+2. Did the powerful party treat everyone the same, whatever each was doing?
+3. Did previously peaceful members change what they called legitimate, and when?
+4. Did the crowd restrain its own militants before the intervention?
+5. Were tactics chosen because trouble was already expected?
+6. What ended the event?

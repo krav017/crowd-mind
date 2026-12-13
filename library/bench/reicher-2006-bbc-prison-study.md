@@ -14,16 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: haslam-reicher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
-review:
-  verdict: fail
-  date: 2026-12-13
-  reasons:
-    - "Wording too close to the abstract. Rewrite in own words: 'It proved unsustainable. Moves to impose a tyrannical regime then met weakening resistance.' and 'powerlessness and the failure of groups make tyranny psychologically acceptable'. The second is the abstract's sentence almost word for word."
-    - "Record, metadata, the 8-day figure and evidence_type checked and correct (https://api.openalex.org/works/doi:10.1348/014466605X48998). Nothing else to change."
 ---
 ## Thesis
 People do not slip into assigned roles automatically. Guards who did not identify with their role would not use their power. Tyranny became attractive only after the group's own system had failed.

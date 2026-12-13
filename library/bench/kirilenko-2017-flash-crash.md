@@ -1,0 +1,44 @@
+---
+id: kirilenko-2017-flash-crash
+type: source-note
+title: "The Flash Crash: High-Frequency Trading in an Electronic Market"
+authors: ["Kirilenko, Andrei", "Kyle, Albert S.", "Samadi, Mehrdad", "Tuzun, Tugkan"]
+year: 2017
+venue: "The Journal of Finance, 72(3), 967-998"
+doi_or_url: 10.1111/jofi.12498
+verified: true
+verified_via: https://api.openalex.org/works?per-page=4&search=Flash%20Crash%20High-Frequency%20Trading%20in%20an%20Electronic%20Market%20Kirilenko
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The Flash Crash of 6 May 2010 followed the rapid execution of one large automated selling program in E-mini S&P 500 futures. The most active intraday intermediaries traded during the fall the same way they had traded before it.
+
+## Method
+The authors use audit-trail, transaction-level data for the E-mini contract on 6 May 2010 and the three days before. The data identify accounts, so traders can be sorted by behaviour. The most active intermediaries that carry no formal market-making duty are labelled high-frequency traders. Only the abstract was read.
+
+## Key findings
+- The event was a period of large, temporary selling pressure in one futures market.
+- The trading pattern of high-frequency traders did not change when prices fell.
+- The abstract gives no price or volume figures, so none are given here.
+
+## Replication and critique
+- No retraction (OpenAlex record).
+- This is a single event over four trading days. It cannot show how often such episodes happen.
+- [[brogaard-2018-hft-extreme-price-movements]] studies many extreme moves in stocks and finds that fast traders supply liquidity in isolated moves and demand it when several stocks move together.
+- A different reading exists. Menkveld and Yueshen (Management Science, 2019, DOI 10.1287/mnsc.2018.3040; abstract opened at OpenAlex, no note yet) give suggestive evidence that a breakdown of cross-market arbitrage made the large seller depend on one venue's liquidity.
+- The paper does not test the margin loop in [[brunnermeier-2009-market-funding-liquidity]]. Intraday intermediaries with small inventories are not the leveraged holders that model describes.
+
+## What it changes in the map
+It gives the best-documented anatomy of a fast liquidity cascade. The lesson is narrow: intermediaries that never held much inventory did not step in to hold more.
+
+## Cards that depend on it
+Liquidity cascades; forced selling.

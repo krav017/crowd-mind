@@ -1,0 +1,40 @@
+---
+id: liebst-2019-sources-effervescence
+type: source-note
+title: "Exploring the Sources of Collective Effervescence: A Multilevel Study"
+authors: ["Liebst, Lasse Suonperä"]
+year: 2019
+venue: "Sociological Science, 6, 27-42"
+doi_or_url: 10.15195/v6.a2
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.15195/v6.a2
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+Collective effervescence is cited often and measured rarely. Where it is measured, it turns out to be tied to place: it clusters in space and goes with being inside a dense crowd.
+
+## Method
+Survey answers from visitors to a large music festival, joined to geospatial records of the setting and of movement patterns. Multilevel regression separates person-level from location-level variation. The strength of evidence is judged with both frequentist and Bayesian tests. Abstract read on OpenAlex.
+
+## Key findings
+- Reported effervescence is strongly clustered by location within the festival.
+- The clearest correlate is the morphological fact of being in a crowd of people.
+- The author reads this as support for Durkheim's emphasis on physical assembly, and as a tool for festival design.
+
+## Replication and critique
+No retraction on the record. The design is cross-sectional and observational at one festival. People choose where to stand, so excited people may seek out the dense spots; the study cannot separate that from density causing the feeling. The abstract gives no sample size or effect size, so none is recorded here. The author is a sociologist outside the Páez and Rimé group behind [[paez-2015-perceived-emotional-synchrony]], which makes this an independent measurement. It is not a replication of their scale. Skeptic check: abstract re-opened on OpenAlex on 2026-12-13; no direct replication at a second festival was found.
+
+## What it changes in the map
+It moves effervescence from a pure self-report construct toward something linked to measurable crowd density. It supports the founding idea in [[durkheim-1912-elementary-forms]] that gathering bodies in one place matters. It also raises a rival: the social-identity account in [[khan-2016-collective-participation-identity]] says shared identity, not density, does the work.
+
+## Cards that depend on it
+Collective effervescence. Collective euphoria.

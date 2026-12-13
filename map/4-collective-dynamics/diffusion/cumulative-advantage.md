@@ -1,0 +1,82 @@
+---
+id: cumulative-advantage
+type: model-card
+title: Cumulative advantage
+branch: 4
+grade: contested
+sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray]
+related: [social-proof, informational-cascades, feedback-loops, network-degree-and-hubs, diffusion-of-innovations, bass-diffusion-model, status-seeking, prestige-bias, virality-drivers, engagement-ranking, attention-driven-trading, wisdom-of-crowds]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens because early losers stop competing", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "added the near-miss counter-finding recorded in the Bol note to the counter-evidence"
+    - "changed 'no longer applying' and 'stopped applying' to 'applied less often' to match the abstract"
+---
+## Claim
+An early lead in success, even an arbitrary one, raises the chance of later success, so outcomes become more unequal than quality differences alone would make them; the effect starts easily, has diminishing returns and often fades when quality differences are clear.
+
+## Mechanism
+1. Two people or products of similar quality start level.
+2. One gets an early edge: a grant, a first up-vote, a spot high on a chart. The edge can be luck.
+3. The edge is visible. Others use it as a cheap signal of quality. See [[social-proof]].
+4. Attention and resources flow to the leader. Work by the already known is more visible ([[merton-1968-matthew-effect]]).
+5. The leader also gets more credit for the same work ([[merton-1968-matthew-effect]]).
+6. Near-losers lose heart and stop competing. The field thins ([[bol-2018-matthew-effect-funding]]).
+7. The new success becomes the next round's signal. The loop repeats. See [[feedback-loops]].
+
+The term has several senses ([[diprete-2006-cumulative-advantage-review]]). This card means the causal one: advantage itself produces later advantage.
+
+## Boundary conditions
+- Strongest when options are close in quality, quality is hard to judge and few choices have been made.
+- Weak when one option is clearly better and many choices accumulate ([[van-de-rijt-2019-self-correcting]]).
+- Returns diminish. Larger initial gifts did not produce much larger later gains ([[van-de-rijt-2014-success-breeds-success]]).
+- Asymmetric on rating systems. Upward pushes stick. Downward pushes are mostly corrected ([[muchnik-2013-social-influence-bias]]).
+- Quality bounds luck. The best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]).
+
+## Evidence
+- [[merton-1968-matthew-effect]]: the founding essay. Theory from cases of joint authorship and multiple discovery. No sample, no test.
+- [[salganik-2006-music-lab]]: a web experiment with 14,341 participants. Showing earlier download counts raised both inequality and unpredictability of song success.
+- [[salganik-2008-leading-herd-astray]]: the same lab, 12,207 participants. Inverted download counts became real for most songs. The very best songs climbed back.
+- [[muchnik-2013-social-influence-bias]]: a randomized field experiment on a news site with more than 100,000 items. One positive first vote raised the chance of a positive next rating by 32% and raised final ratings by 25% on average.
+- [[van-de-rijt-2014-success-breeds-success]]: randomized field experiments in live systems. Arbitrary gifts of money, ratings, awards or endorsements all raised later success against controls.
+- [[bol-2018-matthew-effect-funding]]: a natural experiment at a grant threshold. Narrow winners gathered more than twice the funding of narrow losers over the next 8 years. Part of the gap came from losers applying less often.
+
+Three independent groups give randomized or near-randomized evidence for the causal step. The Bol and van de Rijt papers share one lab and count as one. None of these sources is typed as a replication, a meta-analysis or a large preregistered study. The ledger claim [[social-influence-makes-hits-unpredictable]] is graded contested, and a card may not out-grade the ledger. The grade is contested.
+
+## Best counter-evidence
+[[van-de-rijt-2019-self-correcting]] reanalysed earlier experiments in which early social information favoured inferior options. In each, the better options gained over time. In a new experiment run to convergence, the better option ended up dominant in every trial. Durable success of a worse option therefore needs special conditions that block correction. The limit of this critique: its new experiment used options with a clear quality ranking, which songs and opinions often lack.
+
+A second limit concerns science funding. A study of a different funder, recorded in the critique section of [[bol-2018-matthew-effect-funding]], found that near-miss applicants who stayed in the system later outperformed narrow winners. An early win brought more money in one program; it did not bring better later work in the other.
+
+## Rival explanations
+- Selection, not influence. Stable unobserved quality produces both the early win and the later wins. A widening gap is not proof that advantage causes advantage ([[diprete-2006-cumulative-advantage-review]]). Random assignment and threshold designs exist to rule this out.
+- Independent people responding to the same signal. Each chooser judges quality alone and many reach the same verdict. Popularity then tracks quality with no feedback.
+- Resources, not signal. An early grant buys time and equipment. Later success follows from the means, not from reputation.
+- Participation. Losers quit. The winner faces fewer rivals.
+
+## Real example
+In a large academic grant program, applicants scored just above the funding cutoff were compared with those just below. Review scores were almost identical. Over the following 8 years the narrow winners gathered more than twice as much funding. Narrow losers applied for other grants less often ([[bol-2018-matthew-effect-funding]]). The verified note does not name the program.
+
+## How to use it
+- Marketing: early real traction is worth more than the same traction later. Show true counts early. Never fabricate them; manipulated rankings reduced total downloads in [[salganik-2008-leading-herd-astray]].
+- Marketing: forecast a range of outcomes for a launch, not a winner. See [[virality-drivers]].
+- Sales: real early endorsements and awards are legitimate proof. Expect diminishing returns from adding more.
+- Trading: attention concentrates on what is already visible. See [[attention-driven-trading]]. This describes where attention goes, not where prices go.
+
+## How it fails or backfires
+- Assuming the lead compounds without limit. It does not.
+- Assuming a weak product can be carried by seeded popularity. Crowds often correct, given enough choices.
+- Faking the early signal. It is out of scope ethically, it degrades the market and it is detectable when popularity and independent quality measures diverge.
+
+## Diagnostic questions
+1. Was the early lead visible to later choosers?
+2. How close in quality are the leader and the runners-up, by a measure taken without popularity cues?
+3. How many independent choices have accumulated since the lead appeared?
+4. Did near-losers drop out?
+5. Would the leader still lead if rankings were hidden?

@@ -1,0 +1,76 @@
+---
+id: emotional-contagion-appraisal
+type: model-card
+title: Emotional contagion by social appraisal
+branch: 3
+grade: contested
+sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris]
+related: [emotional-contagion-mimicry, digital-emotion-contagion, informational-conformity, collective-fear, moral-outrage, ingroup-and-outgroup, self-categorization-theory, source-credibility, affect-heuristic, panic-myth, shared-fate]
+status: verified
+author_agent: theorist
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+glossary:
+  social appraisal: Using another person's emotion as evidence about how to judge an event.
+  appraisal: A person's judgment of what an event means for them, such as how risky or important it is.
+  emotion transfer: One person's emotion producing a similar emotion in another, by any route.
+---
+## Claim
+People come to share an emotion because they read each other's emotions as information about an event and re-judge that event, not because they copy faces.
+
+## Mechanism
+1. An event or choice is in front of two or more people.
+2. Person A reacts with visible emotion: fear, excitement, anger.
+3. Person B notices the reaction and what it is aimed at. Cues such as where A is looking can do this without B being aware.
+4. B treats the reaction as evidence. "She is afraid of this, so it may be dangerous."
+5. B's judgment of the event shifts: more risky, more important, more unfair.
+6. B's own emotion follows the new judgment.
+7. B's reaction becomes evidence for the next person.
+
+The emotion is about something. [[emotional-contagion-mimicry]] needs no object. This route is [[informational-conformity]] applied to feeling.
+
+## Boundary conditions
+- Needs a shared object. The crowd catches fear of something.
+- Works best when the event is ambiguous and B has little evidence of their own.
+- Depends on the source. B must think A's reaction is a valid guide: same situation, same interests, some competence. See [[source-credibility]] and [[ingroup-and-outgroup]].
+- Should fail, or reverse, when B judges the event differently from A. A rival's joy at a goal is bad news.
+
+## Evidence
+- A narrative review sets out the two routes and what each predicts. It concludes that people do copy expressions automatically, but that transfer of feeling does not appear to depend directly on that copying. Transfer can follow changes in how the observer interprets the event. No new data. [[parkinson-2011-interpersonal-emotion-transfer]]
+- A diary study: 41 participants recorded decisions that involved other people over 3 weeks. Their own anxiety and excitement tracked the emotion they perceived in the other person. Appraisals of risk and importance partly mediated the transfer of anxiety. No coefficients are verified. [[parkinson-2009-affecting-others]]
+- An independent theory paper argues that people copy what an expression means in its setting, not muscle movements as such, and that copying varies with the relationship. So even mimicry depends on interpretation. No new data. [[hess-2013-emotional-mimicry-social-regulation]]
+- Indirect support: a meta-analysis of 162 effects from 28 studies found facial mimicry only weakly related to empathy and unrelated to emotion recognition. That leaves room for a second route. It does not test appraisal. [[holland-2021-facial-mimicry-meta]]
+
+Grade: contested. The direct evidence is one small correlational diary study and one review from the same lab: one group. The library holds no replication, meta-analysis or large preregistered test of this route. No ledger claim exists yet.
+
+## Best counter-evidence
+- In the diary study the other person's emotion still predicted the participant's emotion after appraisals were controlled. Something more direct, or unmeasured, remained. [[parkinson-2009-affecting-others]]
+- The same study is self-report from one person in each pair. Mediation in correlational data cannot prove causal order. Feeling anxious may make a choice look riskier, not the reverse.
+- The rival account has a tested step: deliberately copied smiles did raise reported happiness in a preregistered study of 3,878 people. [[coles-2022-many-smiles]] The rival's standard statement is [[hatfield-1994-emotional-contagion]].
+
+## Rival explanations
+- Independent people responding to the same signal. Two people facing the same risky choice both feel anxious with no transfer. This is the main threat to the diary evidence.
+- Selection, not influence. People choose partners, friends and crowds that already judge the world as they do.
+- Mimicry and feedback. Feeling passes through copied expression, with no judgment in between. See [[emotional-contagion-mimicry]].
+- Reverse causation. Mood colours judgment. See [[affect-heuristic]].
+
+## Real example
+After the Paris attacks of November 2015, a study of 62,114 Twitter users found a shared negative emotional response in tweets right away, then a rise in solidarity words that lasted months. Most of these users were not at the scene and saw no faces. Their shared emotion had a clear object. That fits the appraisal route better than mimicry. It does not prove it: everyone also saw the same news, the design is correlational, and the measure is word use, not felt emotion. [[garcia-2019-collective-emotions-paris]]
+
+## How to use it
+- Marketing and sales: a real customer's real reaction tells an uncertain buyer how to judge a product. Show who reacted and to what. Use real reactions only.
+- Trading: in hard-to-value situations, visible alarm or excitement among informed-looking participants raises the probability that others re-rate the risk. This describes a mechanism. It is not a signal.
+- Crisis communication: if this route holds, calm from a trusted, visibly informed source should lower risk appraisals, and calm that contradicts what people can see should raise them. Neither is tested in the sources here. See [[panic-myth]] and [[collective-fear]].
+- Movements: anger spreads when people accept the judgment that an act was unfair. See [[moral-outrage]].
+
+## How it fails or backfires
+- Out-group or distrusted sources produce no shift, or the opposite emotion.
+- A confident wrong reaction spreads a wrong judgment. Shared fear then feels like confirmation.
+- Staged reactions exploit this route. Detect them; never build them. See [[synthetic-consensus]].
+
+## Diagnostic questions
+1. What is the emotion about? Can people name the object?
+2. Did people's judgment of the event change, or only their mood?
+3. Did the emotion spread to people who could not see faces, such as readers of text?
+4. Whose reactions moved people: anyone nearby, or sources seen as informed and on their side?
+5. Did opponents show the opposite emotion to the same event?

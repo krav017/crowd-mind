@@ -1,0 +1,78 @@
+---
+id: lippmann-pseudo-environment
+type: model-card
+title: "Lippmann: pseudo-environment and stereotypes"
+branch: 1
+grade: contested
+sources: [lippmann-1922-public-opinion, mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, jussim-2015-stereotype-accuracy, bursztyn-2022-misperceptions-about-others, sparkman-2022-false-social-reality, kalla-2018-minimal-persuasive-effects, borch-2012-politics-of-crowds]
+related: [bernays-engineering-consent, ellul-total-propaganda, agenda-setting, framing-effects, pluralistic-ignorance, echo-chambers, propaganda, epistemic-vigilance, heuristics-and-biases, narrative-economics, attention-economy, what-died-and-why]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  pseudo-environment: "Lippmann's term for the simplified picture of the world that stands between a person and events they cannot see."
+  stereotype (Lippmann): "A ready-made picture of a group or situation that saves effort and protects the holder's position."
+  issue salience: "How important the public rates an issue, as distinct from which side people take on it."
+---
+## Claim
+Lippmann argued in 1922 that people act on pictures of a world they mostly cannot see, so whoever supplies the pictures steers attention; the salience part has measured support, the "distorting stereotype" part is disputed, and the step from pictures to controlled opinion is not supported.
+
+## Mechanism
+The steps are Lippmann's argument in [[lippmann-1922-public-opinion]]. He reported no data.
+
+1. Most public events happen out of sight. Citizens learn of them only through reports.
+2. Reports are selected and compressed. News signals that an event happened. It is not the full truth about it.
+3. People fit each report into stereotypes: ready-made pictures that save effort and defend their position.
+4. The result is a pseudo-environment, a picture in the head that stands in for the world.
+5. People act on the picture. The consequences land in the real world.
+6. Whoever selects the reports and the symbols can therefore shape what a public attends to.
+
+The modern, testable version of step 6 is agenda setting: coverage moves which issues people call important. It is a weaker claim than persuasion.
+
+## Boundary conditions
+- Strongest for remote matters people cannot check: foreign affairs, national statistics, what strangers think.
+- Weak for matters people meet directly, such as prices or their own street.
+- Holds for attention. It does not hold as a rule for which side people take.
+- The pooled agenda-setting evidence ends in 2015. Its fit to personal feeds is not established here.
+
+## Evidence
+- [[mccombs-1972-agenda-setting]]: the first test. It compared what news outlets stressed in an election campaign with what voters ranked as important. The design is a correlation at one point in time. Sample size and correlations: not verified.
+- [[luo-2018-agenda-setting-meta]]: meta-analysis of 67 studies from 1972 to 2015. Grand mean effect 0.487. Studies that correlated across content categories averaged 0.51. Most studies are cross-sectional, and correlations over a few issue categories overstate the effect on any one person.
+- [[bursztyn-2022-misperceptions-about-others]]: review pooling 434 elicited perceptions and more than one million observations. Pictures of what other people think are often wrong, lean to one side, and are worst for out-groups. This supports step 4 for one class of facts.
+- [[borch-2012-politics-of-crowds]]: history of crowd and mass theory. Context, not a test.
+
+Two different first authors and one meta-analysis would meet the formal rule for `solid` on salience alone. The card covers more than salience, and most of the pooled studies cannot show direction. The grade stays `contested`. No ledger claim covers agenda setting or stereotype accuracy.
+
+## Best counter-evidence
+- [[jussim-2015-stereotype-accuracy]]: a narrative review arguing that beliefs about groups often match measured group differences, and that this is among the most replicable results in social psychology. If so, stereotypes are often compressed information, not distortion. The review gives no pooled effect in its abstract, and the claim is itself disputed.
+- [[kalla-2018-minimal-persuasive-effects]]: 40 earlier field experiments plus 9 new ones found an average effect of campaign contact on candidate choice of about zero in United States general elections. Supplying pictures does not hand over opinions. The ledger grades [[mass-persuasion-is-easy]] `dead`.
+- People are not sealed inside one picture. The ledger grades [[echo-chambers-enclose-most-users]] `contested`, leaning dead.
+
+## Rival explanations
+- Independent people responding to the same signal. A war or a price shock makes editors and citizens rank the same issue high without one leading the other.
+- Reverse causation. Media follow audience interest. Cross-sectional designs cannot rule this out.
+- Selection, not influence. People choose outlets that match what they already care about.
+- Accurate compression. A stereotype may match the group average and lose only detail.
+
+## Real example
+Climate policy support in the United States. [[sparkman-2022-false-social-reality]] surveyed 6,119 adults. True support for major climate policies was 66 to 80%. The average guess of that support was 37 to 43%. Underestimates appeared in every state and demographic group assessed. No one in the sample could see the whole country. Each person answered from a picture, and the pictures were wrong in the same direction.
+
+## How to use it
+- Trading: prices react to the picture traders hold, which lags and simplifies the facts. Ask what the consensus picture is, who supplies it, and which checkable fact would break it. See [[narrative-economics]]. Mechanism only.
+- Marketing: coverage and visibility buy attention, not agreement. Measure salience and preference separately. See [[agenda-setting]].
+- Sales: find the buyer's existing picture of the category before presenting. A true, checkable fact that corrects a wrong picture of what peers do can move belief. The ledger grades [[pluralistic-ignorance-is-common-and-correctable]] `contested`, because behaviour often moves little and briefly.
+
+## How it fails or backfires
+- Treating the audience as passive. People check messages against what they know. See [[epistemic-vigilance]].
+- Assuming every stereotype is false, then "correcting" a belief that was roughly right.
+- Reading a salience correlation as proof that media caused the opinion.
+- Lippmann's remedy, expert bodies supplying facts, assumes experts hold no pseudo-environment of their own.
+
+## Diagnostic questions
+1. Can the people involved observe this matter directly, or only through reports?
+2. Who selects the reports, and what is left out?
+3. Did attention move, or did positions move? Which was measured?
+4. Did coverage rise before public concern, or after it?
+5. Is there an outside measure to test the picture against, such as a survey or a count?
+6. Is the shared belief wrong, or is it a rough but accurate summary?

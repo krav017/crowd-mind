@@ -1,0 +1,77 @@
+---
+id: meme-stocks
+type: model-card
+title: Meme stocks
+branch: 6
+grade: contested
+sources: [pedersen-2022-game-on, lucchini-2022-reddit-committed-minorities, bradley-2024-wallstreetbets-research, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, cookson-2023-echo-chambers, welch-2022-robinhood-crowd, aliber-2023-manias-panics-crashes]
+related: [short-squeezes, committed-minorities, retail-herding, attention-driven-trading, trading-apps, finfluencers, social-identity-theory, shared-fate, echo-chambers, limits-to-arbitrage, minsky-kindleberger-anatomy, informational-cascades, positioning-and-crowding, narrative-economics]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  meme stock: A stock whose price and volume are driven for a time by coordinated attention in online communities.
+  due diligence post: A forum post that presents research and a recommendation on one stock.
+  fanatic investor: In Pedersen's model, an investor with a fixed view who does not update on others' views.
+  naive investor: In Pedersen's model, an investor who forms beliefs by averaging the views of the people followed.
+---
+## Claim
+A meme stock is a price surge produced when a committed core in an online community holds a fixed view, the network spreads that view to many small buyers, and a shared identity keeps them holding against the price signal.
+
+## Mechanism
+1. A small group forms a strong view on one stock. Some of it rests on real research.
+2. Members of this core post often and sit at the centre of the conversation network (see [[committed-minorities]]).
+3. Other users learn from the people they follow. Stubborn voices pull the average belief toward their own.
+4. Users pick sources that agree with them, so doubt reaches them less often (see [[echo-chambers]]).
+5. Easy trading apps turn belief into orders from many accounts at once (see [[trading-apps]], [[retail-herding]]).
+6. The price rises. If short sellers are crowded, their forced buying adds to it (see [[short-squeezes]]).
+7. Holding becomes a mark of group membership. Selling is read as leaving the group (see [[shared-fate]]).
+8. Fame draws in attention-seekers. The share of research in the forum falls. New buying slows, and the price falls back.
+
+## Boundary conditions
+- Needs a concentrated community with central, persistent posters.
+- Needs a target small enough for retail flow to move, and a reason arbitrageurs stay out (see [[limits-to-arbitrage]]).
+- A crowded short position makes the surge far sharper. Without one, expect a smaller move.
+- The identity step needs an outgroup. A story of small investors against funds supplies one.
+
+## Evidence
+- [[pedersen-2022-game-on]]: formal theory. A market with naive learners, fanatics and rational investors produces bubbles, volume bursts, momentum and reversal. Which side wins depends on how many influencers follow each. Fitted to GameStop after the event. No empirical estimates.
+- [[lucchini-2022-reddit-committed-minorities]]: Reddit posts joined to GameStop market data. Commitment in the community rose before the first price surge. The early committed users were central in the conversation network. Group identity markers grew as the action went on. One event, observational.
+- [[bradley-2024-wallstreetbets-research]]: research posts on Wallstreetbets predicted returns and cash-flow news before the GameStop squeeze. Afterwards they did not, and more posts pushed price pressure and attention-grabbing stocks.
+- [[eaton-2022-brokerage-outages]]: herding by inexperienced app users loads market makers with inventory risk.
+- [[barber-2022-attention-induced-trading]]: the most crowded Robinhood buys were followed by an average abnormal return of -4.7% over 20 days.
+- [[cookson-2023-echo-chambers]]: on StockTwits, a bull is five times more likely than a bear to follow a user who is bullish on the same stock.
+
+None of these is a replication, meta-analysis or large preregistered study. Related ledger claims are all contested: [[retail-attention-herds-predict-poor-returns]], [[influencers-start-cascades]] and [[bubbles-are-identifiable-in-advance]]. The card is graded contested.
+
+## Best counter-evidence
+The mob story is too simple. [[bradley-2024-wallstreetbets-research]] shows the forum carried real information before it became famous. Early buyers may have acted on sound analysis. [[welch-2022-robinhood-crowd]] shows the pooled portfolio of app users did well from mid-2018 to mid-2020. The Reddit study shows timing order only. Posts are not trades, so it cannot say who bought.
+
+## Rival explanations
+- Independent people responding to the same signal. Short-interest data were public. Many investors could read them and buy without persuading each other.
+- Selection, not influence. Committed posters did not convert anyone. People who already held the view gathered in the forum, and a growing forum changes who posts.
+- Market mechanics. Forced buying by short sellers can produce the surge with little social influence. See [[short-squeezes]].
+- Ordinary mania. Cheap credit and a new-era story fit the old stage pattern in [[aliber-2023-manias-panics-crashes]] and [[minsky-kindleberger-anatomy]]. It gives no timing.
+
+## Real example
+GameStop, January 2021. Commitment on Reddit's Wallstreetbets rose first. The price surged after. The committed users were central in the discussion. Identity language strengthened as the episode ran. Research posts on the forum predicted returns before the squeeze and not after it.
+
+## How to use it
+- Trading: read a meme episode as a movement, not as a price signal. Check three things: a committed core, a crowded short position, and a falling share of research posts. Together they raise the probability of both a sharp surge and a sharp reversal. They do not give a date.
+- Marketing: communities form around a shared opponent and a costly act of loyalty. A brand with real, checkable proof can earn that. Faked grassroots support is fraud and out of scope.
+- Detection: coordinated posts from new accounts, price targets without analysis, and calls to hold as a duty are marks of promotion, not research.
+- No instruction to buy or sell follows from this card.
+
+## How it fails or backfires
+- The forum's fame destroys its information. The signal that drew people in stops working once they arrive.
+- Identity keeps late buyers holding through the fall. The loyal lose most.
+- Picking the next meme stock from one loud account fails. Single influencers are unreliable triggers.
+
+## Diagnostic questions
+1. Did posting commitment rise before the price, or after it?
+2. Are the most active posters central and persistent, or new accounts?
+3. Is there a crowded short position or other forced buyer?
+4. Do posts argue from cash flows, or from loyalty and price pressure?
+5. Is selling described as betrayal?
+6. Could public data alone explain the buying, with no forum at all?

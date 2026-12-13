@@ -1,0 +1,44 @@
+---
+id: da-silva-2023-significance-quest-meta
+type: source-note
+title: "Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism"
+authors: ["Da Silva, Caroline", "Trottier, Dominique", "Amadio, Nicolas", "Domingo, Bruno", "Sarg, Rachel", "Benbouriche, Massil"]
+year: 2023
+venue: "Trauma, Violence, & Abuse, 25(2), 1184-1200 (online 2023, issue dated April 2024)"
+doi_or_url: 10.1177/15248380231176056
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1177/15248380231176056
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: meta-analysis
+independence_group: 
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+---
+## Thesis
+The three elements of significance-quest theory, need, narrative and network, each go with violent extremism, but not equally. The pooled evidence supports the model in outline and shows that measurement choices drive what studies find.
+
+## Method
+A PRISMA-reported meta-analysis by a team outside the theory's home lab. Searches covered databases, a call for unpublished data and backward citation tracking. Seventeen reports with 42 studies met the criteria: quantitative primary data linking at least one of the three elements, or the quest itself, to violent extremism. Random-effects models pooled each link. Subgroup tests examined sampling and measurement. Abstract read on OpenAlex. The skeptic also opened the authors' open preprint of the full text on 2026-12-13 (https://osf.io/6muyd/download); the coefficients and design counts below come from it. Of the 42 studies, 33 were cross-sectional and 9 experimental.
+
+## Key findings
+- All pooled associations were statistically significant.
+- The quest for significance: strong association.
+- Narrative and network: moderate associations.
+- Need for significance: low association.
+- Results depended on how variables were measured or manipulated, not on how samples were drawn.
+- Pooled correlations, read in the preprint full text: need r = .15, quest r = .34, narrative r = .24, network r = .26. Heterogeneity was high for all four.
+- Publication bias was detected for the need link among published studies, and not for the other three.
+
+## Replication and critique
+No retraction (OpenAlex). This is the main independent quantitative check on [[kruglanski-2014-significance-quest]] and [[kruglanski-2022-significance-quest-theory]]. Limits: 17 reports is a thin base, and many of the primary studies come from the theory's own authors, so the pool is less independent than the meta-analysts are. Outcomes are mostly stated intentions, not acts; the authors name this as a limit. The designs are mostly cross-sectional, which leaves direction of cause open. The weak result for the need itself cuts against the theory's first link. The broader review [[wolfowicz-2021-radicalization-risk-factors]] finds such attitudinal factors small next to criminogenic ones.
+
+## What it changes in the map
+It lets the quest-for-significance card cite a meta-analysis. It also tells the card what to hold back: the motive alone predicts little, and the narrative and the network carry much of the weight.
+
+## Cards that depend on it
+Quest for significance. Exclusion and radical groups, see [[pfundmair-2022-exclusion-radicalism]].

@@ -1,0 +1,78 @@
+---
+id: forced-selling
+type: model-card
+title: Forced selling
+branch: 6
+grade: contested
+sources: [shleifer-1992-liquidation-values, coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, brunnermeier-2005-predatory-trading, brunnermeier-2009-market-funding-liquidity, stein-2009-sophisticated-investors, shleifer-1997-limits-of-arbitrage, welch-2022-robinhood-crowd]
+related: [liquidity-cascades, short-squeezes, positioning-and-crowding, limits-to-arbitrage, institutional-herding, retail-herding, noise-traders, feedback-loops, minsky-kindleberger-anatomy]
+status: draft
+author_agent: theorist
+reviewer_agent:
+last_checked: 2026-12-13
+glossary:
+  fire sale: A sale made under compulsion at a price below what the asset fetches in calm conditions.
+  natural buyer: A holder who values an asset most because it knows or uses that asset best.
+  flow pressure: A measure of how much a stock is traded by funds that face large investor inflows or outflows.
+  redemption: A withdrawal of money from a fund by its investors.
+---
+## Claim
+When holders must sell for reasons unrelated to the asset, and the usual buyers are constrained at the same moment, the price falls below its calm-market level until fresh capital arrives.
+
+## Mechanism
+1. A holder loses the choice to wait. The cause is a redemption, a margin call, a risk limit or a debt deadline.
+2. The holder sells what it has. The sale carries no news about the asset.
+3. The natural buyers hold similar assets and face the same shock. They are short of cash too.
+4. The asset goes to outsiders who know it less well. They demand a discount.
+5. Other traders may see the sale coming. They sell first and buy back later, which deepens the fall (see [[brunnermeier-2005-predatory-trading]]).
+6. The lower price marks down every other holder. Some of them now hit their own limits (see [[liquidity-cascades]]).
+7. If the discount was a pure pressure effect, the price recovers when the selling stops. A recovery is the signature. No recovery means the fall was news.
+
+## Boundary conditions
+- Strongest when holders are leveraged, similar and funded by the same lenders.
+- Strongest in specialised or thinly traded assets with few outside buyers.
+- Weak for unlevered funds in large, liquid stocks. There the measured effect is small.
+- Fails when unconstrained buyers stand ready. Deep markets absorb one seller.
+- A manager who chooses to sell on bad news is not a forced seller.
+
+## Evidence
+- [[shleifer-1992-liquidation-values]]: the founding model. The seller's loss is set by the buyers' constraints. Distress is shared within an industry, so the best buyers are absent when needed. Theory, no data.
+- [[coval-2007-asset-fire-sales]]: mutual fund holdings and flows, 1980 to 2003. Funds with large outflows cut positions. Stocks held in common by such funds show price pressure. Traders on the other side earn returns for supplying liquidity. Flow-driven trades are predictable. The abstract gives no effect sizes.
+- [[brunnermeier-2009-market-funding-liquidity]], [[stein-2009-sophisticated-investors]] and [[shleifer-1997-limits-of-arbitrage]]: theory. Rising margins force sales, private leverage harms other holders, and arbitrage capital can fail when gaps are widest.
+
+The library holds one empirical study and one critique of its method, and no replication or meta-analysis. The grade is contested. The related ledger claim [[limits-to-arbitrage-let-mispricing-persist]] is also graded contested.
+
+## Best counter-evidence
+[[wardlaw-2020-flow-pressure]] is the strongest. The standard flow-pressure measure, used by the papers that built on the 2007 design, contains the stock's own return in the same quarter. It partly measures the thing it is meant to explain. With that component removed, outflows produce a fairly negligible quarterly decline. No later reversal appears, and a reversal is what a temporary discount should leave. Many published results that used the measure no longer hold.
+
+The critique has limits. It tests one measure, in equity mutual funds, at quarterly frequency. It does not test leveraged holders facing margin calls. The library has no data study of that case.
+
+[[welch-2022-robinhood-crowd]] adds a negative case. Robinhood users increased their holdings in the March 2020 fall. The author reads this as no wave of margin calls. A sharp fall does not prove forced selling.
+
+## Rival explanations
+- Independent people responding to the same signal. Bad news about a firm makes funds sell and makes fund investors withdraw. Sales and price falls then share a cause. This is the core of the Wardlaw critique.
+- Selection, not influence. Funds that suffer outflows chose weak stocks. Those stocks would have fallen anyway.
+- Voluntary herding. Managers sell because peers sell, with no constraint binding (see [[institutional-herding]]).
+
+## Real example
+United States equity mutual funds, 1980 to 2003. [[coval-2007-asset-fire-sales]] reported that stocks shared by funds under heavy outflows came under price pressure and that buyers earned returns for stepping in. [[wardlaw-2020-flow-pressure]] later showed that the measure used by the follow-on literature was contaminated by the stocks' own returns. The record is now both an example of the mechanism and a warning about its measurement.
+
+## How to use it
+- Trading analysis: separate two cases before estimating risk. Unlevered funds meeting redemptions is the weak case. Leveraged holders with a common lender is the strong case in theory, but it is untested in this library.
+- A known, large, constrained position is exposed. Others have a reason to trade against it.
+- Use reversal as the test. State in advance what recovery would look like and by when.
+- This card describes mechanisms and probabilities. It gives no instruction to buy or sell.
+- Marketing and sales: limited use. A clearance sale with a real, stated reason is the honest parallel. A false deadline is out of scope.
+
+## How it fails or backfires
+- Calling every sharp fall a fire sale. Most falls carry news.
+- Assuming a rebound. A discount with no forced seller behind it does not revert.
+- Stepping in early. Forced sellers can keep selling, and the buyer can become the next one.
+
+## Diagnostic questions
+1. Who is selling, and can they wait? Name the constraint: redemption, margin, risk limit or deadline.
+2. Are the natural buyers hit by the same shock at the same time?
+3. Did any news about the asset arrive? Would unconstrained holders also sell on it?
+4. Is the selling predictable to others, and are they trading ahead of it?
+5. Does the pressure measure contain the asset's own return?
+6. Did the price recover after the selling stopped?

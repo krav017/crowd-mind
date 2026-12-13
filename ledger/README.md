@@ -15,4 +15,4 @@ Evidence grades:
 
 See [claims/README.md](claims/README.md).
 
-Current count: 72
+Current count: 79
