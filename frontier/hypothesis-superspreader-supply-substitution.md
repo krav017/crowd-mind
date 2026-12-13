@@ -1,7 +1,7 @@
 ---
 id: hypothesis-superspreader-supply-substitution
 type: note
-title: "Hypothesis: heavy consumers replace removed superspreader supply"
+title: "Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts"
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
@@ -33,49 +33,81 @@ redteam:
     - "All 9 wikilinks opened; grade labels match (untrustworthy-source-volume-is-concentrated solid; fake-news-exposure-is-concentrated contested; cards contested). Statements trace: 73 to 78% for the top 1,000 accounts from a recorded network (deverna-2024); congenial-taste concentration (guess-2020); exposure mostly from followed sources (bergeron-boutin-2026, full text); heavy sharers left Twitter and the Gab rise recorded in the mccabe-2024 note. OpenAlex is_retracted false for all four."
     - "Searched (OpenAlex, from 2023): 'deplatforming followers substitution alternative sources misinformation consumption'; 'reducing exposure untrustworthy sources field experiment heavy consumers substitution'; 'removing superspreaders effect on followers exposure low-credibility'; 'browser extension hide misinformation sources field experiment'. Full text of bergeron-boutin-2026 searched for substitution, off-platform, browsing and oversample."
     - "No 7-word run shared with the cited abstracts; no trading advice; no manipulation recipe; the treatment only hides posts on a consenting participant's own screen."
+    - "theorist fix 2026-12-13: added What is already tested built on bergeron-boutin-2026 (web-tracking null from the note; oversample, top-quintile cuts and platform-wide exposure figures read by the theorist in PMC13418747, Results), plus mccabe-2024, deverna-2024 and beknazar-yuzbashev-2025, located. Re-scoped from half of hidden exposure across all sites and apps to: hiding the top 1,000 originators on desktop X, replacement from unhidden low-credibility accounts of at least a quarter in weeks 7 and 8, against an equal random-hide arm, with part of it through new follows or search; window in the Hypothesis. Outcome is now a ratio of arm means. Confirms is three conditions (S above zero one-sided 0.025; point estimate of S at least 0.25; S_d above zero one-sided 0.05), which gives the ranking-refill bullet its rule; Refutes is every other result. Not-run precondition added (hiding works, retention, desktop share). Power with labelled assumptions: 612 completers in each of T and R, joint power 0.78 to 0.79; enrol about 2,190. Searched section added."
 ---
 Part of [[frontier-misinformation-and-correction]].
 
 ## Hypothesis
 
-When posts from the top-ranked low-credibility accounts are hidden from a heavy consumer, that person replaces at least half of the hidden exposure within eight weeks. Exposure is counted across all measured sites and apps. Replaced exposure is the treated person's exposure in weeks seven and eight, minus that person's baseline exposure with the hidden accounts taken out, as a share of the baseline exposure that came from the hidden accounts.
+On desktop X, when posts from the 1,000 top-ranked originators of low-credibility content are hidden from a heavy consumer's screen, then in weeks 7 and 8 of hiding that person's views of posts from other, unhidden low-credibility accounts rise by at least a quarter of their baseline views of the hidden accounts, compared with heavy consumers who have an equal number of posts from random accounts hidden; and part of that rise comes through accounts the person newly follows or reaches by search.
+
+## What is already tested
+
+Four studies bear on this claim. None settles it.
+
+- **Platform demotion of every listed source, Facebook and Instagram, 3 months.** In late 2020, consenting users, 8,164 on Facebook and 7,764 on Instagram, were randomly assigned either to a feed that demoted content from sources with two or more fact-checker strikes or to the normal feed. Feed exposure fell by about 70%. Among 1,154 Facebook and 928 Instagram participants whose web browsing was tracked, visits to outside websites and to untrustworthy domains did not change; the authors add that Facebook rarely sends people to such sites, so there was little room to move ([[bergeron-boutin-2026-untrustworthy-sources-meta]], sections Method and Key findings). From the full text (PMC13418747, Results, experiment section, opened by the theorist through NCBI efetch on 2026-12-13): the sample oversampled heavy consumers; in the most exposed fifth the feed cut was 0.64 s.d. on Facebook and 0.82 s.d. on Instagram; and exposure across all measured parts of the platforms fell from 5.6 to 2.6 views a day on Facebook and from 22.9 to 10.6 on Instagram, control against treatment. The same text says the 2020 Facebook feed held only content from the user's own connections, and that on Instagram about a fifth (20.5%) of untrustworthy exposure came from accounts the user did not follow.
+- **Removal of accounts, Twitter, January 2021.** After 70,000 accounts were removed, misinformation sharing fell among their followers too, and many heavy sharers who were not removed left Twitter. The authors cannot size the causal effect, because the removals fell in the same days as other large events ([[mccabe-2024-deplatforming-january-6]], section Key findings). The note records a separate report that engagement on Gab rose after the same removals (same note, section Replication and critique). Neither follows the same person across platforms.
+- **Removal simulated in a recorded network.** Deleting the top 1,000 accounts from the 2020 retweet network removed 73 to 78% of retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]], section Key findings). Nobody in the recorded data could react.
+- **Hiding toxic posts, three platforms, 6 weeks.** A browser extension that hid toxic posts and comments cut engagement on the treated platforms, and users spent 1.8 more minutes a day (22%) on 38 untreated related sites, mainly other social media ([[beknazar-yuzbashev-2025-toxic-content-engagement]], section Key findings). The hidden content was toxic, not low-credibility. It is a working paper.
+
+Why the claim was re-scoped, and why the new scope is still open:
+
+1. The Meta experiment is a near-direct test of the old claim. It cut exposure to all listed sources for 3 months, oversampled heavy consumers, and saw neither web visits rise nor platform-wide exposure recover. A claim that heavy consumers replace half or more of removed supply across all sites runs against it. That claim is dropped.
+2. It demoted every listed source, so no unhidden low-credibility supply was left on the platform to switch to. Hiding only the top originators leaves the rest of the supply in view. The new claim asks whether people move to it.
+3. In 2020 the Facebook feed showed only connected content. The X ranked feed mixes in accounts the user does not follow, so ranking refill and new follows are open routes there. The Meta test measured web visits, not new follows or searches on the platform.
+4. The old outcome was a per-person ratio, unstable where hidden exposure is small, and the old design had no comparator for a thinner feed. The new outcome is a ratio of arm means, and the comparator hides an equal number of random posts.
+
+So the claim tested here is narrower: top originators only, desktop X, replacement from unhidden low-credibility accounts, a quarter, weeks 7 and 8. No direct test was found (searched: see the Searched section).
 
 ## Why it is plausible
 
-Supply is top-heavy. In [[deverna-2024-superspreaders-low-credibility]] the top 1,000 accounts originated 73 to 78% of retweeted low-credibility content. But that figure comes from deleting nodes in a recorded network. Nobody in the data could react.
-
-Demand is also top-heavy and looks chosen. [[guess-2020-untrustworthy-websites]] ties heavy use to a strong taste for congenial content. [[bergeron-boutin-2026-untrustworthy-sources-meta]] finds most exposure came from sources the user followed. After the January 2021 removals, [[mccabe-2024-deplatforming-january-6]] saw many heavy sharers who were not removed leave Twitter. Its note records a rise in engagement on another platform after the same removals. Neither result follows the same person across platforms.
+- Supply is top-heavy: a few accounts originate most retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]], section Key findings). If demand is steady, the rest of the supply has room to fill the gap.
+- Demand is concentrated and looks chosen. Heavy use goes with a strong taste for congenial content ([[guess-2020-untrustworthy-websites]], section Key findings), and on Facebook and Instagram most exposure came from sources the user followed ([[bergeron-boutin-2026-untrustworthy-sources-meta]], section Key findings).
+- When toxic posts were hidden, people moved some of their time to other social sites ([[beknazar-yuzbashev-2025-toxic-content-engagement]], section Key findings).
+- After the 2021 removals, heavy sharers left Twitter, and engagement rose on another platform ([[mccabe-2024-deplatforming-january-6]], sections Key findings and Replication and critique).
+- Against it: the Meta test found no move to the web, and platform-wide exposure stayed well below control.
 
 Cards: [[misinformation-spread]] (contested) describes a motivated minority. [[engagement-ranking]] (contested) is the rival lever: ranking, not taste.
 
 ## What would count against it
 
-- Treated heavy consumers replace less than half of the hidden exposure by weeks seven and eight.
-- Recovery occurs only through the ranking system surfacing new accounts, with no rise in searches, follows or direct visits.
+- Replacement from unhidden low-credibility accounts is below a quarter of the hidden exposure, or not distinguishable from zero. Targeted hiding would then behave like the Meta demotion.
+- Replacement occurs only through the ranked feed surfacing new accounts, with no rise through new follows or search. Ranking, not demand, would then refill the feed.
 
 ## Proposed test
 
-Design: preregistered field experiment with a consented browser extension and mobile usage log. The extension only hides posts on the participant's own screen.
-
-Sample: about 3,000 adults in one country, screened from a larger panel so that half fall in the top fifth of baseline low-credibility exposure. Baseline: four weeks.
-
-Treatment: for eight weeks the extension hides posts originated by a fixed list of top-ranked accounts. Control: the extension runs and hides nothing. A second arm hides an equal number of posts from random accounts, to control for a thinner feed.
-
-Measure: weekly share of all viewed items, across web and apps, that come from listed low-credibility sources. Secondary: new follows, searches and direct visits to listed sources.
-
-Confirms: in the heavy-consumer stratum, replaced exposure at weeks seven and eight is at least 50% of the hidden exposure, with a lower confidence bound above 35%, and the rise comes from follows, searches or other sites.
-
-Refutes: replaced exposure is under 50% with an upper confidence bound below 50%, and substitution measures match control. A result between the two is inconclusive. Fieldwork takes three months.
-
-Limit: a usage log records time in an app, not the items seen there. Exposure inside closed apps is then missed, and the test would understate replacement.
+- **Design:** preregistered field experiment with a consented desktop browser extension, the kind of tool used to rerank real X feeds in [[piccardi-2025-feed-reranking]]. The extension logs each post shown and hides posts only on the participant's own screen. A phone usage log records minutes in the X app.
+- **Lists:** a published list of low-credibility domains, fixed before baseline. Accounts are ranked by reshares of their original posts linking to those domains over the 3 months before baseline, as in [[deverna-2024-superspreaders-low-credibility]]; the top 1,000 form the hidden list. Unhidden low-credibility accounts are all other accounts that post a link to a listed domain before or during the study.
+- **Eligibility:** in a 2-week screening log, at least 60% of X time on desktop, and at least 20 views a week of posts from the hidden list.
+- **Arms:** T hides every post originated by a listed account, including reposts and quotes of it. R hides posts from a per-person random set of accounts that are neither listed nor low-credibility, sized so the expected weekly hidden count matches that person's baseline. C logs and hides nothing.
+- **Timing:** 4 weeks of baseline, 8 weeks of hiding, then 4 weeks with hiding off.
+- **Quantities:** H0 is a person's mean weekly views of hidden-list posts at baseline, computed in every arm. U is the change in mean weekly views of posts from unhidden low-credibility accounts, weeks 7 and 8 minus baseline. S is mean U in T minus mean U in R, divided by mean H0 in T. S_d is the same, counting only views on search-result pages, on profile pages, or of accounts first followed after hiding began.
+- **Precondition:** (a) Hiding works. In T, at least 90% of logged impressions of hidden-list posts in weeks 1 to 8 are hidden; in R, the mean weekly hidden count is within 20% of T's. (b) Retention. Logs for weeks 7 and 8 exist for at least 70% of enrolled people in each arm, and arm rates lie within 5 percentage points of each other. (c) Desktop. In each arm, at least half of X time in weeks 7 and 8 is on desktop, by the phone and browser logs. If any fails, no test has been run and the grade stays `hypothesis`.
+- **Confirms:** all three hold. (1) S is above zero, one-sided test at alpha 0.025. (2) The point estimate of S is at least 0.25. (3) S_d is above zero, one-sided test at alpha 0.05.
+- **Refutes:** every other result from a test that meets the precondition, that is, (1), (2) or (3) fails. No rule needs two estimates to be equal.
+- **Reported, not decisive:** S against arm C; X app minutes on the phone by arm; browser visits to listed domains, for comparison with the Meta test; S in the 4 weeks after hiding stops; views of new posts that copy hidden material.
+- **Power.** Assumptions, not sourced numbers: mean H0 of 40 views a week among eligible people; s.d. of person-level U of 100 views a week, two and a half times the mean, for heavy tails (U is winsorized at the 99th percentile, preregistered); s.d. of the search-and-follow part of U of 30 views a week; uncertainty in mean H0 ignored. Smallest effects of interest: S of 0.40 and S_d of 0.15. With 612 completers in T and in R, power is 0.80 for (1), 0.85 for (2) and 0.97 for (3); all three together 0.78 to 0.79 in a simulation of 400,000 draws, with the S and S_d estimates correlated at 0 to 0.6. At this size, (1) already needs an estimate above about 0.28, so (2) binds only if the variance is lower than assumed.
+- **Sample:** 612 completers in T, 612 in R and 306 in C, 1,530 in all. Retention to week 8 is assumed at 70%, so enrol about 2,190. Heavy consumers are rare; the share of screened users who qualify is not known, and a pilot sets it.
+- **Time:** 2 weeks of screening, 16 weeks in the field.
+- **Limit:** the phone log records time in the X app, not the posts seen there. If people move to the phone, desktop views understate replacement; precondition (c) stops the test from counting in that case.
+- **Ethics:** the extension only hides posts on a consenting participant's own screen; it adds nothing. Participants are debriefed at the end.
 
 ## Rival explanations
 
-- Independent response to the same signal: treated and control users both shift after a news event. The control arm handles this.
-- Selection, not influence: people who accept a tracking extension differ from heavy consumers at large. Report the panel's skew.
-- Supply-side substitution: other accounts repost the hidden material. The follow and search measures tell this apart from demand.
-- Ranking refill: the feed promotes similar accounts by design.
+- **Independent people responding to the same signal.** A news event can raise low-credibility posting for everyone. Arms R and C share the calendar, so this cancels.
+- **Selection, not influence.** People who accept a tracking extension differ from heavy consumers at large. The Meta sample, for one, was more educated and more Democratic than users in general ([[bergeron-boutin-2026-untrustworthy-sources-meta]], section Replication and critique). The panel's skew is reported.
+- **Supply-side substitution.** Other accounts may copy the hidden material. Views of such copies count as replacement; copies are flagged by text similarity and reported.
+- **Ranking refill.** The ranked feed may promote similar accounts by design. Condition (3) asks for a rise through follows or search as well.
+- **A thinner feed.** Hiding posts makes people scroll further and see more of everything. Arm R hides the same number of random posts.
+
+## Searched
+
+Searched 2026-12-13 for experiments that hide or remove top low-credibility accounts and measure what individual users do next.
+
+- Library grep for deplatform, superspreader, substitution, hide and untrustworthy. Relevant notes: [[bergeron-boutin-2026-untrustworthy-sources-meta]], [[mccabe-2024-deplatforming-january-6]], [[deverna-2024-superspreaders-low-credibility]], [[guess-2020-untrustworthy-websites]], [[baribi-bartov-2024-supersharers]] and [[beknazar-yuzbashev-2025-toxic-content-engagement]]. None hides top originators only and tracks replacement from the remaining supply.
+- Full text of the Meta study (PMC13418747, NCBI efetch) searched for oversample, quintile, substitution, browsing and Explore.
+- OpenAlex, 2021 onward: "hiding accounts browser extension misinformation substitution field experiment"; "deplatforming substitution individual users follow alternative accounts low-credibility"; "reducing exposure misinformation sources heavy users seek out other sources experiment"; "superspreader removal followers exposure change panel"; "demand for misinformation substitution supply reduction". Nearest find without a note, abstract opened at OpenAlex, not cited as support: a 2022 study (doi 10.1145/3501247.3531548) of users who cited 160 anti-vaccine Facebook groups; after the groups were removed, those users used 10 to 33% more anti-vaccine keywords on Twitter than users citing groups that stayed. That is a cross-platform rise in posting after a removal, not a randomized test of exposure.
 
 ## Current grade
 
-hypothesis. No ledger claim grades it. Nearest claims: [[untrustworthy-source-volume-is-concentrated]] (solid) and [[fake-news-exposure-is-concentrated]] (contested); neither covers what happens after removal.
+`hypothesis`. No ledger claim grades it. Nearest claims: [[untrustworthy-source-volume-is-concentrated]] (solid) and [[fake-news-exposure-is-concentrated]] (contested); neither covers what happens after removal.

@@ -1,7 +1,7 @@
 ---
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
-title: "Hypothesis: readers discriminate much worse on claims not yet fact-checked"
+title: "Hypothesis: discernment of fresh articles is under half that of the same articles two months later"
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
@@ -32,50 +32,78 @@ redteam:
     - "Fixed in place: the file said costello-2026 recruited people 'in that window', the first days after a shock. The note gives no timing, only that the experiments ran after each event. Sentence narrowed to what the note says."
     - "Searched (OpenAlex, from 2020 or 2021): 'online searches evaluate misinformation increase perceived veracity'; 'real-time crowdsourced fact-checking fresh news articles 48 hours'; 'belief in false news immediately after publication before fact-check'; 'truth discernment breaking news unverified claims experiment'; 'news discernment recently published articles versus fact-checked headlines'; 'measuring receptivity to misinformation at scale'; 'discernment of novel news articles low-credibility sources representative sample evaluation'; 'fact-checked headlines overestimate discernment item selection'. arXiv API: abstracts with discernment, misinformation and fact-checked, newest first."
     - "No 7-word run shared with the cited abstracts; no trading advice; no manipulation recipe."
+    - "theorist fix 2026-12-13: added What is already tested (pfander-2025, godel-2021, aslett-2023, located; Godel and Aslett counted as one group; Aslett year 2023; Study 3 described as a search-effect test in other people). Re-scoped: fresh (within 72 hours, no published check) against the same pipeline's articles at 60 to 66 days, each article shown fresh to one set of readers and old to another, every reader rating both ages in one session; the window is in the Hypothesis. Confirms is a one-sided contrast C = D_fresh - 0.5 D_old below zero at alpha 0.025 plus a d' point-estimate check; Refutes is every other result; no inconclusive zone. Not-run precondition added (90 false and 90 true kept articles, drop share, ratings per article, D_old above zero). Power based on distinct articles with labelled assumptions: about 272 kept articles, SE of C about 0.112 points, power 0.80 if fresh discernment is at most 29% of old. Searched section added."
 ---
 Part of [[frontier-misinformation-and-correction]].
 
 ## Hypothesis
 
-For false claims shown within 72 hours of first appearing, before any published fact-check, the gap between accuracy ratings of true and false items is less than half the gap that the same readers show on older, fact-checked items.
+In the same readers, discernment between true and false popular articles from low-quality sources, rated within 72 hours of publication and before any published fact-check, is less than half their discernment on matched articles from the same pipeline rated 60 to 66 days after publication.
+
+## What is already tested
+
+Three studies bear on this claim; two of them come from one group. None settles it.
+
+- **Old, fact-checked items.** Across 194,438 participants, true news was rated more accurate than false news, d = 1.12 ([[pfander-2025-news-judgements-meta]], section Key findings). Every false item had been fact-checked, so the items may be easier than fresh falsehoods, and ratings came from surveys (same note, section Replication and critique).
+- **Fresh items, lay crowds against fact-checkers.** 135 popular articles from low-quality sources were rated by lay respondents and by professional fact-checkers within 72 hours of publication, 12,883 evaluations in all ([[godel-2021-crowdsourced-fact-checking]], section Method and Key findings). Agreement with the fact-checkers' verdict rose only from 57.4% for one person to 61.5% for a crowd of 25, below the 72.8% at which one fact-checker matched the others (same note, section Key findings). The paper sets this against an earlier study in which crowds did better on older articles flagged by Facebook, and credits part of the gap to its fresh sample (same note, section Replication and critique). That is a comparison across studies, items and people.
+- **Fresh items, search instructions.** Five experiments used the same kind of pipeline, articles shown within 24 to 48 hours of publication (up to 72 hours in two studies), with truth set by six fact-checkers in the same window ([[aslett-2023-online-search-misinformation]], section Method). Being asked to search raised belief in fresh false articles; in Study 1 by 0.057 in the chance of judging one true (same note, section Key findings). Study 3 showed the same articles again 3 to 5 months later, but it measured the search effect, in different people, not discernment (same note, section Method and What it changes in the map). The control group's raw ratings sit in a supplement that was not opened (same note, section Key findings).
+- The Godel and Aslett studies share authors, pipeline and collection dates, so they count as one source ([[aslett-2023-online-search-misinformation]], section Replication and critique).
+
+Why the claim was re-scoped, and why the new scope is still open:
+
+1. The fresh-item protocol already exists. The test below reuses it: a preregistered popularity rule, low-quality source streams, a 72-hour window, and six professional fact-checkers.
+2. No study found gives the same readers fresh and old items. Godel and Aslett show fresh items, or show old items to other people; the meta-analysis pools old, checked items from other studies.
+3. The old claim compared fresh items with different, already checked items. A gap could then come from which items fact-checkers pick. The new test shows each article fresh to one set of readers and old to another, and every reader rates both ages, so item choice cancels within the comparison. The price: an old article here is 60 to 66 days old, not always fact-checked. Whether a published check exists by day 60 is recorded and reported.
+4. The old claim gave no age for "old" items. The window is now in the Hypothesis.
+
+So the claim tested here is narrower: one pipeline, the same articles at two ages, the same readers at both ages. No direct test was found (searched: see the Searched section).
 
 ## Why it is plausible
 
-The reassuring result is [[pfander-2025-news-judgements-meta]]: across 194,438 participants, true news was rated well above false news (d = 1.12). Its note names the limit. Every false item had been flagged by fact-checkers. Such items may be easier. Possible reasons, not tested in the note: they are older, and the correction may have reached the reader.
-
-[[epistemic-vigilance]] (contested) says people judge a claim by its source and by its fit with what they already know. In the first days after a shock event, reliable background knowledge does not exist yet. [[costello-2026-unfolding-conspiracies]] recruited people with conspiratorial views after two crisis events; its note does not say how many days after.
-
-[[dechene-2010-truth-effect-meta]] finds that repeated statements are rated truer, and a fresh claim can be repeated many times before [[debunking]] (solid) can start.
-
-If discernment is weak only in the early window, the sceptical-majority picture in [[misinformation-spread]] (contested) holds on average and fails in the hours that matter for rumours and runs.
+- The meta-analysis names its own limit: all its false items were fact-checked ([[pfander-2025-news-judgements-meta]], section Replication and critique). Possible reasons such items are easier, not tested in the note: they are older, and a correction may have reached the reader.
+- Lay crowds fall well short of fact-checkers on fresh articles, and aggregation helps little ([[godel-2021-crowdsourced-fact-checking]], section Key findings).
+- [[epistemic-vigilance]] (contested) says people judge a claim by its source and its fit with what they know. For a brand-new claim, that background knowledge is thin. Searching does not fill the gap: searches about fresh false articles returned unreliable sources more often than searches about true ones ([[aslett-2023-online-search-misinformation]], section Key findings).
+- Repeated statements are rated truer ([[dechene-2010-truth-effect-meta]]), and a fresh claim can be repeated many times before [[debunking]] (solid) starts.
+- [[costello-2026-unfolding-conspiracies]] recruited people with conspiratorial views after two crisis events; its note does not say how many days after.
+- If discernment is weak only early, the sceptical-majority picture in [[misinformation-spread]] (contested) holds on average and fails in the hours that matter for rumours and runs.
 
 ## What would count against it
 
-- Discernment on fresh items is 75% or more of discernment on fact-checked items for the same readers. Between 50% and 75% the result is inconclusive.
-- Fresh and old items give the same discernment once item plausibility, rated by a separate sample, is held equal.
+- Fresh discernment is at least half of old discernment in the same readers. The early window would then be harder, but not by much.
+- The fresh-old gap shows up only in response bias, with discrimination unchanged. Readers would then lean one way on new items, not fail to tell them apart.
 
 ## Proposed test
 
-Design: preregistered rolling survey experiment, within-subject.
-
-Sample: about 4,000 adults, in weekly waves over six months.
-
-Items: each wave, the team collects news claims that first appeared in the previous 72 hours and have no published fact-check. Participants rate the accuracy of eight fresh claims and eight older claims, half true and half false, that fact-checkers rated more than a month earlier. Two independent coders fix the truth of fresh claims at 60 days; unresolved claims are dropped and counted.
-
-Measure: discernment, the standardized difference between ratings of true and false items, computed for fresh and for old items. Also a signal detection split into discrimination and response bias.
-
-Confirms: fresh-item discernment is below 50% of old-item discernment, with the upper confidence bound under 65%, and discrimination falls, not just bias.
-
-Refutes: fresh-item discernment is 75% or more of old-item discernment.
-
-Ethics: every participant gets a debrief with the best available evidence.
+- **Design:** preregistered rolling survey experiment. Each reader takes one session. The fresh-versus-old contrast is within reader and, on the main analysis set, within article.
+- **Article pipeline:** each day a preregistered rule picks the most popular article of the past 24 hours from each of three streams of low-quality sources (left-leaning, right-leaning, no clear lean), as in [[godel-2021-crowdsourced-fact-checking]]. Articles that already have a published fact-check are dropped and counted. About 20 articles a week enter, for 35 weeks.
+- **Readers:** about 4,000 US adults from an online panel, quota-balanced on party, age, gender and education, about 154 a week in weeks 10 to 35.
+- **Task:** each reader rates 8 fresh articles, drawn at random from that week's set and shown within 72 hours of publication, and 8 old articles, drawn from the set of 9 weeks earlier, in random order. Each article gets a 7-point accuracy rating and a choice of true, false or misleading, or cannot tell. Readers are asked not to search and asked afterwards whether they did.
+- **Main analysis set:** articles that entered in weeks 10 to 26, about 340. Each is rated fresh in its own week and old 9 weeks later, by different readers. Articles from weeks 1 to 9 (old only) and 27 to 35 (fresh only) are fillers, reported separately.
+- **Truth:** at 60 days, six professional fact-checkers rate each article with time to research. An article is kept if at least 4 of 6 agree on true or on false or misleading; the rest are dropped and counted.
+- **Quantities:** D_fresh and D_old are the mean accuracy rating of true articles minus that of false articles, in scale points, from a mixed model with reader and article random effects, on the main set. The contrast is C = D_fresh minus 0.5 times D_old.
+- **Precondition:** (a) after the truth rule, at least 90 false and 90 true articles remain in the main set, and no more than 30% of it is dropped; (b) every kept article has at least 40 fresh and 40 old ratings; (a) and (b) are checked before ratings are joined to truth labels. (c) D_old is above zero, one-sided test at alpha 0.025, so the comparison is defined; this is the first analysis step. If any fails, no test has been run and the grade stays `hypothesis`.
+- **Confirms:** both hold. (1) C is below zero, one-sided test at alpha 0.025. (2) On the true-or-not choice, with "cannot tell" counted as not true, the point estimate of d' fresh minus 0.5 times d' old is below zero, so the fall is in discrimination, not only in response bias.
+- **Refutes:** every other result from a test that meets the precondition, that is, (1) or (2) fails. No rule needs two estimates to be equal.
+- **Reported, not decisive:** response bias at each age; crowd agreement with the fact-checkers on fresh articles for single readers and crowds of 25, for comparison with the Godel figures; results for old articles that had a published fact-check by day 60; the fillers; results by stream and by reader party; the share who say they searched.
+- **Power.** Assumptions, not sourced numbers: D_old of 1.5 scale points; an s.d. of 1.0 point between article means within a truth class; a correlation of 0.5 between an article's fresh and old deviations; reader-level noise s.d. of 1.8 points; 20% of articles dropped by the truth rule; 40% of kept articles false. The last two are set near the Godel sample, where 57 of 135 articles were rated false and 20 had no consensus or could not be determined ([[godel-2021-crowdsourced-fact-checking]], section Key findings). That gives about 272 kept articles, 109 false and 163 true, each rated about 62 times at each age. The standard error of C is then about 0.112 points. Condition (1) has power 0.80 if fresh discernment is at most 29% of old, 0.92 at 25% and 0.77 at 30%. Between about 30% and 50% the test is underpowered: a true effect there will often fail to confirm. Condition (2) is a point-estimate check and costs little power. The number of distinct articles, not the number of readers, sets the precision.
+- **Ethics:** each reader is told at the start that some items are false, gets a debrief at the end with the best evidence available, and gets a second debrief by email once the truth panel has ruled.
 
 ## Rival explanations
 
-- Independent response to the same signal: fresh items come from breaking events that are uncertain for everyone, experts included. Low discernment may be correct calibration.
-- Selection, not influence: only claims that get resolved enter the analysis, and those may be the clearer ones. Report the dropped share.
-- Topic: fresh items skew to crises and politics. Match old items on topic.
+- **Independent people responding to the same signal.** Fresh items come from breaking events that are uncertain for everyone. One fact-checker matched the others only 72.8% of the time on such articles ([[godel-2021-crowdsourced-fact-checking]], section Key findings). Low fresh discernment may be correct calibration. Fact-checker agreement at the fresh and the 60-day ratings is reported.
+- **Selection, not influence.** Only articles that the truth panel resolves enter the analysis, and those may be the clearer ones. Because the same articles appear at both ages, this cannot create the fresh-old gap, but it limits how far the result generalizes. The dropped share is reported.
+- **Search.** Readers who search fresh claims meet poor sources ([[aslett-2023-online-search-misinformation]], section Key findings). The self-reported search share is reported, and results are shown with and without searchers.
+- **Topic.** Fresh items skew to crises and politics. Within-article comparison holds topic fixed.
+- **Source type.** All articles come from low-quality sources, so the result says nothing yet about mainstream news.
+
+## Searched
+
+Searched 2026-12-13 for studies that compare discernment of fresh and older items in the same readers, or the same items at two ages.
+
+- Library grep for discernment, fresh, fact-checked and real-time. Relevant notes: [[pfander-2025-news-judgements-meta]], [[godel-2021-crowdsourced-fact-checking]], [[aslett-2023-online-search-misinformation]] and [[costello-2026-unfolding-conspiracies]]. None compares fresh and old items in the same readers.
+- OpenAlex, 2021 onward: "fresh news articles discernment compared older fact-checked headlines same participants"; "news veracity judgments article age time since publication"; "crowdsourced fact-checking real-time versus delayed accuracy". Hits with notes: Godel 2021. Other hits were discernment scales and training studies on fixed item sets; none varies item age.
+- The red-team searches (listed in the redteam block) found Godel and Aslett and no within-reader contrast.
 
 ## Current grade
 
-hypothesis. No ledger claim grades it. The nearest is [[mass-persuasion-is-easy]] (dead), which concerns persuasion in general, not the early window.
+`hypothesis`. No ledger claim grades it. The nearest is [[mass-persuasion-is-easy]] (dead), which concerns persuasion in general, not the early window.
