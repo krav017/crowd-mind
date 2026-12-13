@@ -26,6 +26,8 @@ review:
     - "2026-12-13 second pass: evidence_type changed from primary-study to large-preregistered. The abstract, re-fetched at OpenAlex, calls the project pre-registered and gives 1,195,844 tweets from 564 politicians"
     - "stale sentence fixed: the Scientific Reports paper now has a note and is linked"
     - "red-team 2026-12-13 (third pass): FAIL on wording, fixed in place. The Method list of offices repeated an 18-word run from the abstract and two Key findings bullets were near-verbatim. All three rewritten. Metadata, both numbers and the pre-registered label re-confirmed at OpenAlex and Crossref."
+  redteam:
+    - "2026-12-13 Phase 5 red-team, from scratch: pass. Crossref and OpenAlex re-fetched; title, three authors, Political Behavior 46(2) 799-824, online 8 January 2023, print June 2024, DOI match; is_retracted false; no Crossref update-to; CC BY confirms access open. 1,195,844 tweets, 564 elites, the office list, pre-registration, the Democrats as the opposition and the like-and-share result are all in the abstract. No 7-word run shared with the abstract. OpenAlex citing works (77) searched for comment, reply, replication, reanalysis, correction, retraction: none on this paper. frontier/review.md line 72 matches. No change."
 ---
 ## Thesis
 Politicians post more praise of their own party than attacks on the other. Their audiences do the opposite of rewarding that balance: attacks on the out-party get more likes and shares.

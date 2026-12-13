@@ -18,12 +18,17 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  redteam:
+    - "2026-12-13 Phase 5 red-team, from scratch: minor. Crossref and OpenAlex re-fetched; title, two authors, Safety Science 166, 106229, 2023 and DOI match; is_retracted false; no Crossref update-to; CC BY confirms access open. 21 deaths, more than 500 injured, about 900 interviewed, random sample of 136, staircase and pole, helping most mentioned, rejection of mass panic, falls plus transversal waves and the hole mechanism are all in the abstract. arXiv version 2303.03977 opened: the witnesses were questioned by police and the authors discuss interrogators' leading questions about panic, which supports the legal-setting caveat. Fix: Thesis said people 'fought for the exits'; the abstract says some tried to reach the only visible ways out at the expense of others. Reworded. OpenAlex citing works (48) searched for comment, reply, replication, reanalysis, correction, retraction: none on this paper. No 7-word run shared with the abstract. frontier/review.md line 240 matches for this note."
 ---
 ## Thesis
-People inside the Duisburg crush were afraid, helped each other, and sometimes fought for the exits. They did not describe a mass panic. The lethal process was falls combined with sideways waves in a packed crowd.
+People inside the Duisburg crush were afraid, helped each other, and some pushed toward the only visible ways out at the cost of others. They did not describe a mass panic. The lethal process was falls combined with sideways waves in a packed crowd.
 
 ## Method
-Content analysis of a random sample of 136 police witness statements, drawn from about 900 interviews with people who had been in the crowd. Coding covered perception, behaviour, emotion, bodily experience and collective dynamics. Abstract read on OpenAlex.
+Content analysis of a random sample of 136 police witness statements, drawn from about 900 interviews with people who had been in the crowd. Coding covered perception, behaviour, emotion, bodily experience and collective dynamics. Abstract read on OpenAlex; the arXiv version (2303.03977) was opened for the sampling and interview setting.
 
 ## Key findings
 - The disaster killed 21 visitors and injured more than 500.
