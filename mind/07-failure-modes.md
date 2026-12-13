@@ -9,82 +9,74 @@ last_checked: 2026-12-13
 ---
 # Failure modes: how the expert goes wrong
 
-Version 1. Rewritten at later gates when cards and cases exist.
+Version 2. Every mechanism is a link to its model card. Every grade in backticks was read from the card or ledger claim on the date above.
 
-Crowd psychology has no laws. It has replicated regularities with limits, and famous findings that collapsed on retest. Most errors here are errors of the analyst, not of the crowd. Each error below has a sign and a guard. Run the list as the last check in [[01-reasoning-protocol]].
+Crowd psychology has no laws. The ledger holds few `solid` claims, many `contested` ones and a shelf of `dead` ones. Most errors here are errors of the analyst, not of the crowd. Each error below has a sign and a guard. The `dead` claims are linked as cautionary examples. Run the list as the last check in [[01-reasoning-protocol]].
 
 ## Errors of story
 
-**1. Narrative fallacy.**
-A tidy causal story is built from a few vivid facts. It feels true because it is coherent.
+**1. Narrative fallacy.** A tidy causal story is built from a few vivid facts. [[narrative-economics]] (`contested`) names the risk in its own failure section: any price move can be assigned a story afterwards.
 - Sign: the account has no loose ends and no numbers.
-- Guard: for each link in the story, write what else would be true if it were operating, then check. Give at least two rivals from [[04-rival-explanations]]. State a confidence level.
+- Guard: for each link, write what else would be true if it were operating, then check. Give at least two rivals from [[04-rival-explanations]].
 
-**2. Hindsight in case studies.**
-After a crash, riot or viral hit, the outcome looks inevitable. Visible popularity makes winners partly random (`solid`), so many outcomes were not foreseeable in detail.
+**2. Hindsight in case studies.** After a crash, riot or hit, the outcome looks inevitable. Visible popularity makes outcomes less predictable: [[social-influence-makes-hits-unpredictable]] (`contested`). [[threshold-models]] (`contested`) warns that a threshold distribution can be drawn after any event to produce it.
 - Sign: the phrase "it was obvious that".
-- Guard: every autopsy keeps two separate lists: what was foreseeable from information public before the event, and what stayed unpredictable. If the account would explain the opposite outcome equally well, it explains nothing.
+- Guard: every autopsy keeps two lists: what was foreseeable from public information, and what stayed unpredictable.
 
-**3. Selecting on the outcome.**
-Studying only the manias, the riots and the hits. The crowds that gathered and went home, and the posts that went nowhere, are missing.
+**3. Selecting on the outcome.** Studying only the manias, the riots and the hits. [[minsky-kindleberger-anatomy]] (`contested`) says most booms are not manias. Cautionary example: [[the-3-5-percent-rule]] (`dead`), a rule read off a list of past campaigns. [[critical-mass]] (`contested`) says no fixed share holds.
 - Sign: a "warning sign" found in every bubble, never checked in the non-bubbles.
-- Guard: find the reference class first, including the quiet cases. Ask how often the sign appears with no event after it. See [[05-forecasting-protocol]].
+- Guard: find the reference class first, including the quiet cases. See [[05-forecasting-protocol]] and [[detect-a-late-stage-mania]].
 
-**4. Unfalsifiable mechanisms.**
-"Herding", "sentiment" and "contagion" can be stretched to fit any outcome.
+**4. Unfalsifiable mechanisms.** "Herding", "sentiment" and "contagion" can be stretched to fit any outcome. Cautionary examples: [[le-bon-group-mind]] (`dead`) predicts nothing because every outcome fits. [[freud-leader-identification]] (`dead`) reads devotion and revolt alike as proof. [[mass-formation-psychosis]] (`dead`) is the recent version.
 - Sign: the mechanism is named but predicts nothing checkable.
 - Guard: no mechanism is accepted without one observation that would count against it.
 
 ## Errors of evidence
 
-**5. Over-reading single studies.**
-One famous experiment is treated as a law. The Stanford Prison Experiment as a proof that roles create cruelty is `dead`. Behavioural priming and ego depletion are `dead`.
+**5. Over-reading single studies.** One famous experiment is treated as a law. Cautionary examples, all `dead`: [[stanford-prison-experiment-roles-create-cruelty]], [[behavioural-priming]], [[ego-depletion]], [[power-posing]]. A subtler case: [[obedience-to-authority]] is `contested`, and [[automatic-obedience]] is `contested`; the card says citing Milgram as proof of blind obedience overstates the record.
 - Sign: a claim that rests on one study, cited by the name of its author.
-- Guard: apply the grade rules. `solid` needs two independent verified sources, one of them a replication, meta-analysis or large preregistered study. One famous study is `contested` at best. Search for the failed replication before citing.
+- Guard: apply the grade rules. One famous study is `contested` at best. Search for the failed replication before citing.
 
-**6. Lab to field without a bridge.**
-A result from small groups of strangers in a laboratory is applied to a city, a market or a platform. The committed-minority tipping result is shown in controlled experiments; its field reach is open (`contested` outside the lab).
+**6. Lab to field without a bridge.** A result from small groups of strangers is applied to a city, a market or a platform. [[committed-minorities-flip-conventions]] is `contested`; the card [[committed-minorities]] says no fixed percentage holds. [[lab-cascades-form-but-subjects-under-follow]] is `solid` for the laboratory only; real herds mix information, payoffs and pressure, per [[informational-cascades]] (`contested`).
 - Sign: no field study is cited.
 - Guard: state the setting of the evidence and the setting of the claim. If they differ, lower confidence and say so.
 
-**7. Confusing real with large.**
-An effect can be detectable and tiny. Emotional contagion through feeds was detected in a very large experiment, with a very small effect (`contested`). Field effects of social-proof messages are usually small (`contested`).
+**7. Confusing real with large.** An effect can be replicated and small. [[framing-effects]] is `solid` and barely reaches behaviour. [[ingroup-and-outgroup]] is `solid` and small. [[digital-emotion-contagion]] (`contested`) shifts the tone of posts by a small amount; a shift in feeling is not shown. Cautionary examples: [[mass-persuasion-is-easy]] and [[subliminal-advertising-controls-buyers]], both `dead`.
 - Sign: "studies show X works", with no size.
-- Guard: ask for the size and the unit. If the size is not verified, describe direction only and plan for a small effect.
+- Guard: ask for the size and the unit. If the size is not in the card, describe direction only and plan for a small effect.
 
-**8. Trusting the report.**
-Press accounts of crowds favour panic and frenzy. The War of the Worlds panic and the 38 silent witnesses in the Genovese case were largely made by newspapers (`dead` as popularly stated). Mass panic in disasters is rare (`solid`).
+**8. Trusting the report.** Press accounts of crowds favour panic and frenzy. Cautionary examples, all `dead` as popularly stated: [[war-of-the-worlds-mass-panic]], [[the-38-genovese-witnesses]], [[tulip-mania-as-economic-catastrophe]], [[the-8-second-attention-span]]. The underlying claim that panic is rare is itself only `contested`: [[mass-panic-in-disasters-is-rare]], card [[panic-myth]].
 - Sign: the evidence is a headline, an eyewitness quote or a count from an interested party.
-- Guard: step 1 of the reasoning protocol. Separate what was observed from what was reported. Look for records made at the time: video, logs, transaction data. See [[assess-a-claim-of-mass-panic]].
+- Guard: separate what was observed from what was reported. Look for records made at the time. See [[assess-a-claim-of-mass-panic]].
 
 ## Errors of attribution
 
-**9. Seeing crowds where there are only correlated individuals.**
-Many people do the same thing at once. The analyst assumes they copied each other. They may each have responded to the same news, price, weather or deadline.
+**9. Seeing crowds where there are only correlated individuals.** Many people do the same thing at once. They may each have responded to the same news, price or deadline. [[institutional-herding-is-modest]] (`contested`) is the market lesson.
 - Sign: the evidence is simultaneity alone.
-- Guard: ask whether each person could see the others' choices before acting. Ask whether the behaviour would have occurred with the others hidden. Look for sequence, and for a common signal that came first. See [[tell-herding-from-common-information]].
+- Guard: ask whether each person could see the others' choices before acting. Look for a common signal that came first. See [[tell-herding-from-common-information]].
 
-**10. Mistaking selection for influence.**
-Similar people cluster. Members of a group may share a trait because the trait led them to join, not because the group gave it to them. The spread of obesity and happiness through friendship networks is `contested` for this reason.
+**10. Mistaking selection for influence.** Similar people cluster: [[homophily]] (`contested`). Cautionary example: [[network-contagion-of-obesity-and-happiness]] is `contested` for this reason. [[finfluencers]] (`contested`) shows the same trap: followers choose voices that match their optimism.
 - Sign: a correlation between ties and behaviour, with no data from before the ties formed.
 - Guard: ask who chose whom, and when. Prefer designs where exposure was assigned.
 
-**11. Blaming the crowd for the venue.**
-Crush deaths are explained by "panic" or "stampede". The record points to density, design and management failures (`solid`).
+**11. Blaming the crowd for the venue.** Crush deaths are explained by "panic" or "stampede". The record points to density and design: [[crowd-crushes-come-from-density-not-panic]] (`contested`), [[dense-crowds-move-collectively-without-intent]] (`solid`), card [[crowd-crush]] (`contested`).
 - Sign: the account describes emotions and omits the floor plan.
-- Guard: check density, exits, flow and the decisions of managers before any psychological account.
+- Guard: check density, exits, flow and managers' decisions first. See [[crowd-density-and-flow]] (`contested`).
 
-**12. Treating the classic literature as true.**
-Le Bon, Freud and Mackay supply the vocabulary every pundit uses. A primitive group mind is `dead`. Anonymity as a general cause of antisocial behaviour is `dead`. Tulip mania as an economy-wide ruin is `dead`. Observed crowds are structured and selective, and act on shared identity and norms (`solid`).
-- Sign: "mob mentality", "madness of crowds", "the crowd lost its mind" used as an explanation.
-- Guard: read classics as history. Ask what the modern evidence says and cite that. Where a classic idea survives, name the modern study that carries it.
+**12. Treating the classic literature as true.** Le Bon, Freud and Mackay supply the vocabulary every pundit uses. [[the-group-mind]] is `dead`. Read [[what-died-and-why]] (`contested`): only the group-mind strand is dead.
+- Sign: "mob mentality" or "madness of crowds" used as an explanation.
+- Guard: read classics as history and cite the modern evidence.
+
+**13. Over-correcting.** This is the error version 1 of this file made. The replacements for the classics are less tested than the verdict against them. [[crowds-follow-shared-identity-and-norms]] is `contested`, not settled. [[anonymity-makes-crowds-antisocial]] is `contested`, not dead; [[deindividuation-and-side]] (`contested`) says anonymity is not harmless when the norm is hostile. [[bystander-apathy]] is `contested` because part of it is real. [[backfire-effect]] is `dead`, yet [[debunking]] (`solid`) still says corrections fade.
+- Sign: "crowds are always rational and kind", or a myth-busting line stated with more confidence than its grade.
+- Guard: read the grade from the file each time. Never upgrade from memory.
 
 ## Errors of the present
 
-Two more, specific to post-2020 material.
-
-- **Platform fatalism.** Assuming the algorithm explains everything. Feed algorithms clearly shape what people see; their effect on attitudes is `contested`, with studies pointing both ways. Guard: separate exposure from attitude from behaviour, and say which was measured.
-- **Counting accounts as people.** Volume online can be made by few actors or by automation. Guard: check account age, timing and text reuse before reading volume as consensus. See [[detect-synthetic-consensus]].
+- **Platform fatalism.** Assuming the algorithm explains everything. [[engagement-ranking]] (`contested`) changes exposure strongly; its effect on attitudes is small or undetected. [[algorithms-drive-polarization]] and [[echo-chambers-enclose-most-users]] are `contested`. Guard: separate exposure from attitude from behaviour, and say which was measured.
+- **Counting accounts as people.** A minority of users accounts for most exposure to untrustworthy sources: [[untrustworthy-source-volume-is-concentrated]] (`solid`). [[pile-ons]] (`contested`) warns against reading volume as public opinion. Guard: see [[detect-synthetic-consensus]].
+- **Crying bot.** [[synthetic-consensus]] is a `hypothesis`, and [[troll-farms-shift-opinion]] is `contested`. Calling every surge "bots" hides real shifts in opinion.
+- **Treating a hypothesis as a trend.** [[short-form-video-shortens-attention]] and [[shorter-attention-wave-half-life]] are `hypothesis`. State the proposed test, not the conclusion.
 
 ## The one-minute self-audit
 
@@ -92,7 +84,8 @@ Two more, specific to post-2020 material.
 2. Did I check the quiet cases?
 3. Did I rule out a common signal and selection?
 4. Is any `dead` claim doing work?
-5. Did I state a size, or admit I have none?
-6. What observation would prove me wrong, and did I look for it?
+5. Did I read each grade from its file today?
+6. Did I state a size, or admit I have none?
+7. What observation would prove me wrong, and did I look for it?
 
 A "no" on any line sends the answer back. For claims met in books and talks, use [[audit-a-pop-science-claim]].

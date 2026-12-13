@@ -1,0 +1,44 @@
+---
+id: cftc-2021-tether-bitfinex-order
+type: source-note
+title: "CFTC Orders Tether and Bitfinex to Pay Fines Totaling $42.5 Million (Release 8450-21)"
+authors: ["Commodity Futures Trading Commission"]
+year: 2021
+venue: "U.S. Commodity Futures Trading Commission, press release 8450-21, 15 October 2021"
+doi_or_url: https://www.cftc.gov/PressRoom/PressReleases/8450-21
+verified_via: https://www.cftc.gov/PressRoom/PressReleases/8450-21
+access: open
+tier: frontier
+evidence_type: report
+independence_group:
+verified: true
+verified_on: 2026-12-13
+unverified_reason:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+A US regulator found that the largest dollar-pegged token was not fully backed during the 2017 boom, despite the issuer's public claims. The order was settled, not tried in court.
+
+## Method
+Official announcement of two settled enforcement orders, opened on the regulator's site. It summarises the findings of the orders against the Tether companies and against the operators of the Bitfinex trading platform. The orders themselves were not opened. Settled findings are the agency's account, accepted without a trial.
+
+## Key findings
+All figures are from the opened release.
+- Penalties: 41 million US dollars for Tether and 1.5 million for Bitfinex.
+- From at least 1 June 2016 to 25 February 2019 the issuer said every token was backed by fiat currency held in its bank accounts.
+- In a 26-month sample from 2016 through 2018, fiat reserves covered the tokens in circulation on only 27.6% of days.
+- Reserves included unsecured receivables and non-fiat assets, and were mixed with Bitfinex operating and customer funds.
+- The promised routine professional audits were not completed.
+- Reserve funds were moved to Bitfinex, including during a liquidity shortfall there.
+
+## Replication and critique
+This is an enforcement finding, not a study. It shows the reserve claim was false; it does not show that token issuance raised the Bitcoin price. That causal step is argued in [[griffin-2020-bitcoin-untethered]] and disputed by the time-series work summarised there. No reversal or withdrawal of the order was searched for beyond the release page.
+
+## What it changes in the map
+It moves one premise of the manipulation account from allegation to regulator finding. During the 2017 rise, buyers relied on a backing claim that was untrue on most sampled days. Crowd confidence partly rested on false proof.
+
+## Cards that depend on it
+None yet. Candidate use: the 2017 case, and cards on false social proof and trust in intermediaries.

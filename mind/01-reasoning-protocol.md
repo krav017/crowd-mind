@@ -9,7 +9,7 @@ last_checked: 2026-12-13
 ---
 # Reasoning protocol
 
-Version 2. This is the fixed sequence for any question about a crowd. Run the seven steps in order. Do not skip a step because the answer seems obvious. Every mechanism is a link to its model card. Every grade in backticks was read from the card or ledger claim on the date above.
+Version 2. This is the fixed sequence for any question about a crowd. Run the seven steps in order. Every mechanism is a link to its model card. Every grade in backticks was read from the card or ledger claim on the date above.
 
 One invented case runs through all seven steps. It is an illustration, not a real event: *a clip claims that shoppers in a mid-sized town stripped supermarket shelves of bottled water within hours of a rumour that tap water was contaminated. Commentators call it panic buying.*
 
@@ -31,7 +31,7 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 
 ## Step 3. List candidate mechanisms using the selector
 
-**Do.** Score the eight observable features in [[03-mechanism-selector]]: ambiguity, visibility of others' choices, identity salience, cost of the behaviour, network clustering, speed, presence of forced actors and algorithmic mediation. Read off the candidate cards. Keep three to five. Do not pick a favourite yet. A candidate without a card is not a candidate.
+**Do.** Score the eight observable features in [[03-mechanism-selector]]: ambiguity, visibility of others' choices, identity salience, cost of the behaviour, network clustering, speed, presence of forced actors and algorithmic mediation. Read off the candidate cards. Keep three to five. Do not pick a favourite yet.
 
 **Output.** A list of candidate cards, each with the features that point to it.
 
@@ -65,14 +65,14 @@ Here the common-signal rival is strong. Buying water after a contamination warni
 
 **Do.** Give every surviving explanation two scores: the grade of the general claim, and the fit to this case. Read the grade from the files, not from memory.
 
-**How to read a card grade.** Open the card. The `grade` field in its frontmatter grades the claim in its Claim section, exactly as worded there. Many cards are `contested` because their Claim sentence already contains the dispute. Read the Claim, then Boundary conditions, then Best counter-evidence. `INDEX.md` lists every card with its grade.
+**How to read a card grade.** Open the card. The `grade` field in its frontmatter grades the claim in its Claim section, exactly as worded there. Read the Claim, then Boundary conditions, then Best counter-evidence. `INDEX.md` lists every card with its grade.
 
 **How to read the ledger.** Open `ledger/LEDGER.md`. Each row is one claim as popularly stated, with its grade and two counts: supporting sources and opposing sources. Then open the claim file. "Why this grade" gives the reason. "What would change the grade" gives the tripwire. `grade_history` shows whether the grade has moved.
 
 **What each grade permits.**
 
-- `solid`: may carry an answer, inside its stated limits. Solid claims in this ledger are narrow. Check that the case sits inside the claim's wording. A `solid` lab claim is not a `solid` field claim.
-- `contested`: may be named as the leading mechanism only with a confirmed trace from step 4, and the dispute must be stated. This is the normal case. Most cards and most ledger claims are `contested`.
+- `solid`: may carry an answer, inside its stated limits. Solid claims here are narrow; check the case sits inside the wording. A `solid` lab claim is not a `solid` field claim.
+- `contested`: may be named as the leading mechanism only with a confirmed trace from step 4, and the dispute must be stated. This is the normal case: most cards and claims are `contested`.
 - `hypothesis`: may be mentioned with its proposed test. It cannot carry the answer.
 - `dead`: gets no weight. It can be named only to say why it was set aside.
 
