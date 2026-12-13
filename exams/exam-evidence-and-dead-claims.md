@@ -2,16 +2,16 @@
 id: exam-evidence-and-dead-claims
 type: note
 title: "Exam: evidence and dead claims"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
-  verdict: fail
+  verdict: minor
   date: 2026-12-13
   by: skeptic
-  checked: "All 20 questions, Q81 to Q100. 60 distinct links opened before fixes (63 after) and their grade, status and procedure read; all 63 now read status verified, and all 7 cited cases carry procedure 2 (london-bombings-2005 and facebook-emotional-contagion-2014 were under re-audit during this review; both were re-checked at their current text once back at verified). Every grade label matches its file. Every dead and contested claim checked against its ledger file and grade_history (3.5% rule contested then dead; mass panic, Asch parent, committed minorities, forecasting parent and crowd-crush causes seeded solid then contested). Numbers traced: 5,000 households, about 2 percent, six hospitals, six weeks (war-of-the-worlds claim); 219 conflicts and 9 of 10 (bystander-apathy); Bahrain over 6%, Brunei about 4% (3.5% claim); 48% recount (nonviolent claim); 21 items (backfire claim); r = -0.38, 71 studies (short-form claim); r = 0.0585, 15 minutes (subliminal claim); 18 wrecks, over 15,000 people (mass-panic claim); 133 studies, 17 countries, N = 210, 33%, two thirds, 1 of 396 (Asch claims); 25%, 10%, 10% to 43% (committed-minorities claim); 12,067, 32 years, 57%, 6 to 123 (obesity claim and evidence-literacy); d = 0.62, 83 studies, 23 labs, 2,141, d = 0.04, 36 labs, 3,531, d = 0.06, 12 labs, d = 0.10 (ego-depletion claim); 10 other effects (evidence-literacy section 4); 689,003 behind 'nearly 700,000' (Facebook case); 1.955 and 1.31 (loss-aversion claim); 136 statements (Love Parade case). No trading instruction (Q86 and Q93 describe mechanisms only)."
-  reasons:
+  checked: "All 20 questions, Q81 to Q100. 60 distinct links opened before fixes (64 after the Q95 rewrite) and their grade, status and procedure read; all 64 now read status verified, and all 7 cited cases carry procedure 2 (london-bombings-2005 and facebook-emotional-contagion-2014 were under re-audit during this review; both were re-checked at their current text once back at verified). Every grade label matches its file. Every dead and contested claim checked against its ledger file and grade_history (3.5% rule contested then dead; mass panic, Asch parent, committed minorities, forecasting parent and crowd-crush causes seeded solid then contested). Numbers traced: 5,000 households, about 2 percent, six hospitals, six weeks (war-of-the-worlds claim); 219 conflicts and 9 of 10 (bystander-apathy); Bahrain over 6%, Brunei about 4% (3.5% claim); 48% recount (nonviolent claim); 21 items (backfire claim); r = -0.38, 71 studies (short-form claim); r = 0.0585, 15 minutes (subliminal claim); 18 wrecks, over 15,000 people (mass-panic claim); 133 studies, 17 countries, N = 210, 33%, two thirds, 1 of 396 (Asch claims); 25%, 10%, 10% to 43% (committed-minorities claim); 12,067, 32 years, 57%, 6 to 123 (obesity claim and evidence-literacy); d = 0.62, 83 studies, 23 labs, 2,141, d = 0.04, 36 labs, 3,531, d = 0.06, 12 labs, d = 0.10 (ego-depletion claim); 10 other effects (evidence-literacy section 4); 689,003 behind 'nearly 700,000' (Facebook case); 1.955 and 1.31 (loss-aversion claim); 136 statements (Love Parade case). No trading instruction (Q86 and Q93 describe mechanisms only)."
+  resolved:
     - "Q95 cites no model card. Its only links are the ledger claim ego-depletion and the note evidence-literacy, and no card in map/ discusses ego depletion, so a card cannot be added mechanically. Theorist: anchor the design-hierarchy point to a card that carries it, for example dual-process-thinking (contested), which records a 21-lab preregistered replication that overturned a single published result, or state a repo rule that exempts methods-only questions."
   fixes:
     - "Q82: 'Two independent authors worked from the case archive' and both 'found no evidence for 38, watching or inaction' overstated Kassin, who calls the 38 alleged. Narrowed: Manning found no evidence for the three parts; Kassin, independently, calls the 38 alleged."
@@ -23,7 +23,7 @@ review:
     - "Q99: 'training rests on one project' omitted the parent claim's one outside item. Added the 20-minute session its authors call preliminary."
     - "Q100: the first statement is a case verdict, not a ledger grade; labelled so. 'Fought for the stairs' was stronger than the claim, which says witnesses described people reaching exits at others' expense; reworded to that."
   blocked_on: []
-  note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified. theorist fix 2026-12-13: Q95 anchored to dual-process-thinking"
+  note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified. theorist fix 2026-12-13: Q95 anchored to dual-process-thinking. Skeptic recheck 2026-12-13: Q95 re-checked alone. It now cites the card dual-process-thinking (contested, verified), and its numbers (21 labs, -0.37 against 8.6 points, consistent with no causal effect, recovery only when non-compliers were dropped, read as selection bias) match the card and the verified bouwmeester-2017 source note. The ego-depletion numbers (83 studies, d = 0.62; 23 labs, 2,141 participants, d = 0.04; 36 labs, 3,531, d = 0.06; 12 labs, d = 0.10) match the verified ledger claim ego-depletion (dead), and the design ranking matches evidence-literacy section 1. Grade labels match. Q95 passes; the file verdict moves from fail to minor and status to verified."
 ---
 ## Purpose
 
