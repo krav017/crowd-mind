@@ -14,10 +14,17 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: prri-qanon-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and every figure re-read on the PRRI page (dated 05.27.2021, PRRI Staff). Tab 'Three Components of the QAnon Conspiracy Movement': core claim 15% agree, 82% disagree (R 23, I 14, D 8); storm 20% and 77% (R 28, I 18, D 14); violence 15% and 85% (R 28, I 13, D 7). Tab 'A Profile of QAnon Believers': believers 14%, doubters 46%, rejecters 40%; believers R 23, I 12, D 7; 18% against 6% by college; 48%, 20% and 5% by most-trusted TV source. Section on other conspiracy theories: 73%, 29% and 7%. Tab 'Survey Methodology and Citations': 8 to 30 March 2021, 5,149 KnowledgePanel plus 476 opt-in, calibration, plus or minus 1.5 points with design effect 1.4. All as stated"
+    - "Clifford, Kim and Sullivan 2019 confirmed: Crossref gives the three authors, Public Opinion Quarterly 83(4), 690-722; the OpenAlex abstract says common formats inflate conspiracy-belief estimates against an explicit-choice format, as the note says"
+    - "independence: shares the March 2021 survey with prri-2022-persistence-of-qanon (same independence_group); separate panel and format from the Ipsos opt-in poll. Own words; no long quote"
 ---
 ## Thesis
 A survey report, not an argument. It measures agreement with three specific QAnon claims among US adults in March 2021, and links agreement to party, religion and the TV news source a person trusts most.

@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "Crossref record re-fetched: four authors (De Zeeuw, Hagen, Peeters, Jokubauskaite), published 26 October 2020; the full HTML text on firstmonday.org shows Volume 25, Number 11, 2 November 2020. Table 1 counts (74,015; 203,011; 177,449; 5,352; 16,254; 458), the figure 1 window from 28 October 2017 to 1 November 2018, note 29, the 'late October 2018' slip under figure 1, the 1,000 to 5,000 daily Q posts from February 2018 and the warning on early 8chan data (section Q-native hotspots), the figure 2 caption (4chan thread announcing the move to 8chan), the Reddit ban effects and absence of a cross-platform waterbed effect (Platform governance), the Normiefication caveat on belief, and the conclusion on weak moderation on 8chan and YouTube were all read at the stated places"
+    - "independence: Papasavva section 2.3 and table 1 confirm qanon.news as a shared data source, and de Zeeuw cites the NBC article in Methodology and Findings; the note states the partial dependence"
 ---
 ## Thesis
 QAnon moved from a fringe imageboard to mainstream news in steps. It started on 4chan's /pol/, settled on 8chan, spread fast through YouTube and Reddit, which acted as bridges, and only then drew heavy news coverage. Spread across platforms is not the same as growth in belief.

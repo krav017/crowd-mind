@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: prri-qanon-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  fixes:
+    - "record and every figure re-read on the PRRI page (dated 02.24.2022, PRRI Staff). Tab 'QAnon Beliefs and Believers': pooled 22% storm, 18% violence, 16% core claim; composite 16%, 48%, 34%; believers 14% March, 16% July, 17% September, 17% October; doubters 46 to 49%; rejecters 40% to 34%; R 25, I 14, D 9; 47% of Republicans who most trust far-right outlets; 'held mostly steady'. Subsection 'Demographics of QAnon Believers': 86% without a four-year degree. Tab 'Methodology Note': 19,399 respondents, plus or minus 0.9 with design effect 1.6, 2,776 believers at plus or minus 2.4; the four listed surveys name a June 2021 wave while the body says July, as the note records. End note 3: acquiescence caveat, as stated"
+    - "no significance test for the March to October change appears on the page, as the note says. Own words"
 ---
 ## Thesis
 A trend report. Belief in core QAnon claims did not fade in 2021, after Trump left office, the platform bans and Q's silence. The share of believers rose slightly through the year.
