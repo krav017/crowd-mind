@@ -2,23 +2,33 @@
 id: hypothesis-exchange-helps-mean-hurts-vote
 type: note
 title: "Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "Full check run. Cited notes becker-2021, becker-2019 and frey-2021, the three cards and the ledger claim opened; grades beside links match. Abstracts re-fetched at OpenAlex for becker-2021, becker-2019 and frey-2021. Becker-2021 says exchange of numeric estimates can make the vote less accurate while the average estimate improves, and that initially wrong groups grow more wrong; the file matches. The 35% and 31% figures and the design details (groups of 35, average of four neighbours, two rounds, three-answer controls) match the becker-2019 note."
+    - "Re-scoped in place: becker-2021 is itself a direct test of the core split, from one lab with one new dataset and three reanalysed. The file now says so in the Hypothesis and Current grade sections. What stays untested is the preregistered form with thresholds fixed in advance, wrong-majority items and a no-exchange control, run by an outside lab. On the ledger rule, the one-lab result alone would be contested, not solid."
+    - "Fixed in place: Refutes did not mirror Confirms. A wrong share that grows in networks but no more than in controls was neither. Refutes now covers it, and a mean error that does not fall in networks also refutes the joint hypothesis."
+    - "Fixed in place: frey-2021 bullet now says its votes were sequential with no private first answer, a different setting from this design."
+    - "Search for replications and critiques: OpenAlex citing works of becker-2021 (35 listed, 2026-12-13) and keyword searches on the crowd classification problem found no outside replication, failed replication or retraction."
+    - "Falsifiable, with a concrete refuting result. No trading advice, no manipulation recipe, no close wording found."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].
 
 ## Hypothesis
 
-When a group exchanges numeric estimates after private first answers, the error of its mean falls, and on items where the first majority is on the wrong side of a yes-or-no threshold, the share voting wrongly rises.
+When a group exchanges numeric estimates after private first answers, the error of its mean falls, and on items where the first majority is on the wrong side of a yes-or-no threshold, the share voting wrongly rises more than in a group that answers again without exchange. The form tested here has thresholds fixed in advance and is run, preregistered, by a lab outside the original group.
 
 ## Why it is plausible
 
 - One lab reported this split: exchange raised the majority's vote share whatever its accuracy, and a vote could get worse while the average estimate got better ([[becker-2021-crowd-classification]]). No outside replication was found, and the note gives no sample or effect sizes.
 - The mean side is well supported. Group-mean error fell 35% and 31% in a preregistered design with 1,120 people ([[becker-2019-wisdom-partisan-crowds]]).
-- An unrelated team found that wrong majorities on hard two-option tasks stayed wrong when votes were visible ([[frey-2021-sequential-wisdom]]).
+- An unrelated team found that wrong majorities on hard two-option tasks stayed wrong when votes were visible ([[frey-2021-sequential-wisdom]]). Its votes were cast in sequence with no private first answer, a different setting from this design.
 - Card logic: [[wisdom-of-crowds]] (contested) is about averages. [[informational-cascades]] (contested) and [[informational-conformity]] (contested) describe pull toward the visible majority.
 
 ## What would count against it
@@ -33,7 +43,7 @@ When a group exchanges numeric estimates after private first answers, the error 
 - **Data and sample:** paid online participants; 40 networks of 35 and 20 control groups, about 2,100 people; 8 questions, half chosen from a pilot so that the first majority is wrong.
 - **Measure:** change in error of the group mean, and change in the share on the correct side of the threshold, from round 1 to round 3, split by whether the round 1 majority was right.
 - **Confirms:** mean error falls in networks, and on wrong-majority items the wrong share grows more in networks than in controls.
-- **Refutes:** the wrong share shrinks or stays flat in networks on those items.
+- **Refutes:** on those items the wrong share in networks grows no more than in controls, stays flat or shrinks; or the error of the mean does not fall in networks.
 - **Feasibility:** a standard online experiment; a few months.
 
 ## Rival explanations
@@ -44,4 +54,4 @@ When a group exchanges numeric estimates after private first answers, the error 
 
 ## Current grade
 
-`hypothesis`. The ledger lists [[becker-2021-crowd-classification]] as opposing evidence under [[exchange-after-first-estimates-helps]] (solid) and grades no claim on votes.
+`hypothesis`, for the preregistered outside form stated above. The core split has one direct test, [[becker-2021-crowd-classification]], from one lab; on the ledger rule that alone would be contested. The ledger lists it as opposing evidence under [[exchange-after-first-estimates-helps]] (solid) and grades no claim on votes.

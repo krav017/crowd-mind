@@ -6,6 +6,15 @@ status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-13
+review:
+  verdict: fail
+  date: 2026-12-13
+  reasons:
+    - "Not checked as untested. OpenAlex searches on 2026-12-13 (wisdom of the silicon crowd; correlated errors in large language models; LLM ensemble forecasting against human crowds; ForecastBench) found direct and near-direct work the file does not mention. Schoenegger and colleagues 2024 (doi 10.1126/sciadv.adp1528): a 12-model ensemble on 31 binary questions was statistically indistinguishable from a 925-person tournament crowd, and the models showed a shared acquiescence bias. Kim and colleagues 2025 (arXiv 2506.07962): over 350 models, substantial error correlation, 60% agreement when both models err on one leaderboard; benchmarks, not forecasts, and no human comparison. Khiani 2026 (OSF, doi 10.17605/osf.io/x6kqg): a study measuring error correlation across nine models from six vendors against the Survey of Professional Forecasters; the record states the design and no result. Douven 2026 (doi 10.1145/3839337): 15 models on 254 prediction-market questions; learned aggregation beat every single model; training cut-off contamination was a major confound. Karger and colleagues 2025 (arXiv 2409.19839): expert forecasters beat the best single model."
+    - "The sentence 'This file rests on card logic, not on a direct result' is no longer true of the literature. Kim 2025 supports the premise; Schoenegger 2024 may count against the consequence. The counter-evidence is not stated."
+    - "Re-scope needed. Khiani 2026 appears to run this exact comparison in financial forecasting. The proposed test (12 models, binary questions) closely follows Schoenegger 2024 without saying so. State what the proposed test adds beyond these, for example pooling gain at matched individual accuracy and a clean post-cut-off question set."
+    - "The theorist may cite only verified source notes. The rewrite waits on librarian notes for the five works above; until then they can be named but not used as support."
+    - "Checked and correct: grossmann-2023 and ashery-2025 summaries match their notes and abstracts; card grades for wisdom-of-crowds, forecasting-and-calibration and synthetic-consensus match their files. No trading advice, no manipulation recipe, no close wording."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].
