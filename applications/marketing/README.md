@@ -8,4 +8,4 @@ How to move an audience with real evidence of what others do and think.
 
 Pattern table with columns: crowd pattern, mechanism (card links), move, how it fails, cases.
 
-Current count: 0
+Current count: 1

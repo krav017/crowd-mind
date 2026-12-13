@@ -1513,8 +1513,24 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[zhuravskaya-2020-political-effects-internet]] · Political Effects of the Internet and Social Media
 - [[zimbardo-2020-dehumanizing-environments]] · Continuing to acknowledge the power of dehumanizing environments: Comment on Haslam et al. (2019) and Le Texier (2019)
 
-### Frontier (0)
+### Frontier (16)
 
+- [[frontier-feeds-and-polarization]] · Frontier review: feeds, ranking and polarization after 2020
+- [[frontier-generative-ai-and-synthetic-crowds]] · Frontier review: generative AI and synthetic crowds after 2020
+- [[frontier-misinformation-and-correction]] · Frontier review: misinformation and correction after 2020
+- [[frontier-retail-investors-and-social-finance]] · Frontier review: retail investors and social finance after 2020
+- [[hypothesis-ai-persuasion-attention-cap]] · Hypothesis: voluntary attention cuts the effect of AI persuasion by more than half
+- [[hypothesis-ai-persuasion-edge-fades]] · Hypothesis: the AI edge over trained human persuaders disappears over repeated contact
+- [[hypothesis-fact-check-selection-spread-gap]] · Hypothesis: fact-check selection sets the sign of the false-versus-true reach gap
+- [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: finfluencer audiences grow with bullish tone, not with past accuracy
+- [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge lowers forum signal through newcomers, not veterans
+- [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: readers discriminate much worse on claims not yet fact-checked
+- [[hypothesis-hostile-content-dose]] · Hypothesis: hostile-content dose, not ranking as such, moves out-party feeling
+- [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: the engagement edge of out-party attacks comes mostly from ranking and a vocal minority
+- [[hypothesis-network-level-feed-effects]] · Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users
+- [[hypothesis-run-chatter-follows-large-exits]] · Hypothesis: in on-chain runs, large exits lead the social-media spike
+- [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers replace removed superspreader supply
+- [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI voices shift the perceived majority more than private opinion
 
 ### Methods (6)
 
@@ -1533,8 +1549,11 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[calibration]] · Forecast calibration report
 - [[reasoning-2026-12]] · Reasoning for the December 2026 seed forecasts
 
-### Applications (0)
+### Applications (3)
 
+- [[crowd-patterns-in-marketing]] · Crowd patterns in marketing: a field manual
+- [[crowd-patterns-in-sales]] · Crowd patterns in sales: a field manual
+- [[crowd-patterns-in-markets]] · Crowd patterns in markets: a field manual
 
 ### Exams (0)
 

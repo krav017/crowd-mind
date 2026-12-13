@@ -8,4 +8,4 @@ How crowd mechanisms show up in prices and positioning. Descriptive, probabilist
 
 Pattern table with columns: crowd pattern, mechanism (card links), move, how it fails, cases.
 
-Current count: 0
+Current count: 1
