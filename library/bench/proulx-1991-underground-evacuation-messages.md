@@ -1,0 +1,64 @@
+---
+id: proulx-1991-underground-evacuation-messages
+type: source-note
+title: "To Prevent 'Panic' In An Underground Emergency: Why Not Tell People The Truth?"
+authors: ["Proulx, Guylène", "Sime, Jonathan D."]
+year: 1991
+venue: "Fire Safety Science 3, 843-852 (International Association for Fire Safety Science)"
+doi_or_url: 10.3801/iafss.fss.3-843
+verified: true
+verified_via: https://publications.iafss.org/publications/fss/3/843
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+An alarm bell alone does not get people out of an underground station. People start to move much sooner when they are told what is happening, where, and what to do. Telling them that there is a fire did not cause disorder.
+
+## Method
+Field experiment commissioned by the Tyne and Wear Passenger Transport Executive (Newcastle, UK). Stage 1 appraised wayfinding and information in the Metro's sub-surface stations. Stage 2 ran five unannounced drills, on real passengers, in one complex station (Monument). A fire scenario was set on one escalator, and uniformed fire officers blocked it. Each drill used a different communication condition:
+
+1. Alarm bell only.
+2. Bell plus two station staff with a local public-address (PA) system.
+3. Bell plus a short, repeated, non-directive control-room PA ("evacuate the station").
+4. Bell plus staff plus directive control-room PA (board trains from the platforms, leave by exits from the concourse).
+5. Bell plus a directive control-room PA that also named the incident and its location; no staff.
+
+Outcomes: time to start moving, defined as the moment half or more of a waiting crowd began to move (coded from video at two gathering points: the concourse and the foot of the blocked escalator); time to clear the station; and whether behaviour fitted the danger. Data came from 12 CCTV cameras, observer counts and 133 questionnaires.
+
+Record confirmed on Crossref (https://api.crossref.org/works/10.3801/iafss.fss.3-843) and OpenAlex. Abstract read on the IAFSS page above. Full text read in the open PDF at https://publications.iafss.org/publications/fss/3/843/view/fss_3-843.pdf.
+
+## Key findings
+All numbers from Table 1 and the results text of the full PDF. Times are minutes:seconds from the first bell.
+
+| drill | start, concourse | start, escalator foot | station clear |
+|---|---|---|---|
+| 1 bell only | 8:15 | 9:00 | never; drill ended at 14:47 |
+| 2 staff | 2:15 | 3:00 | 8:00 |
+| 3 short PA | 1:15 | 7:40 | 10:30 |
+| 4 staff + directive PA | 1:15 | 1:30 | 6:45 |
+| 5 directive PA naming the fire | 1:30 | 1:00 | 5:45 (two late family groups at 7:00 and 10:15) |
+
+- Bell only: the two waiting crowds (66 and 45 people) moved only when the fire brigade arrived and told them to leave. Of 25 to 29 interviewees, most heard the bell; 76% thought it was not a real emergency.
+- The short non-directive PA moved the concourse crowd fast but left 48 people waiting at the blocked escalator for 7:40. They did not know where to go.
+- Staff in drill 2 were fast but sent platform passengers up to the concourse, the most dangerous area in this scenario. The staff also knew a drill was coming, which the authors say likely sped them up.
+- The PA that named the fire and its place produced no screaming or rushing. In drill 5, 57% of interviewees judged it a real emergency, the only drill with a majority.
+
+## Replication and critique
+- No retraction flag on OpenAlex. An OpenAlex search of citing works for comment, reply, replication, critique and failed (2026-12-13) found no critique.
+- Limits, from the full text: one station, one run per condition, no statistical test. Conditions differ in more than one feature (staff, PA content, PA timing: the control-room PA in drills 3 and 5 began more than a minute after the bell by design). Fire officers on the escalators may have lowered the sense of threat.
+- Consistent with later video coding: [[van-der-wal-2021-incident-videos]] (different team, different method). [[forssberg-2019-pre-movement-time]] adds 2,486 pre-movement times from unannounced drills.
+- Fits [[drury-2013-disaster-myths]]: the fear that truthful warnings cause panic was not borne out here.
+
+## What it changes in the map
+Gives a direct, if small, field test of warning content. It supports "specific instructions beat a bare alarm". It does not isolate staff as the active ingredient: a directive PA with no staff was as fast as staff plus PA.
+
+## Cards that depend on it
+Panic myth. Evacuation and pre-movement delay. Crowd safety engineering. Frontier file hypothesis-staff-guidance-cuts-delay.

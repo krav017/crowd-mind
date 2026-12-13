@@ -6,59 +6,88 @@ domain: markets
 event_date: 2000
 mechanisms: [limits-to-arbitrage, market-reflexivity, institutional-herding, positioning-and-crowding, noise-traders]
 sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+review:
+  notes:
+    - "2026-12-13 converted to case procedure 2 by analyst: re-opened the OpenAlex abstracts of Griffin, Brunnermeier and Nagel, Ofek and Richardson, Lamont and Thaler, Battalio and Schultz, Phillips and colleagues, Shleifer and Vishny, and De Long and colleagues; re-opened the bubble section of Fama's lecture in the Nobel Foundation copy (pp. 375-377 of that copy); checked the Shiller book at Crossref (2015 edition) and Open Library (first publication year 2000). Every Timeline bullet and Who-moved-first claim now carries a locator. The December 1996 rows now say who reports what: the Phillips abstract names Greenspan's remark; Fama reports that Shiller's own website says he warned Greenspan at a 3 December 1996 lunch, two days before the speech. Fama's index is now named as the CRSP value-weight wealth index with dividends, with its dates (3 December 1996, 1 September 2000, 11 March 2003). The March 2000 book row is narrowed: the month comes from the library note, not an opened record; the book's text was not opened. Added Fama's dating of the 2000-2002 fall as one of the five largest declines. Who moved first: the motive sentence now reports the authors' own model reading instead of saying the motive is unsourced; 'individuals moved last' narrowed to what the Griffin abstract says. Five absence claims narrowed with searched lists, and the Phillips abstract's epigraph quoting Krueger on 8 trillion dollars is reported as a quotation, not a measurement. Added Strongest counter-account: Fama's lecture as the strongest scholarly rival, with Pastor and Veronesi on valuation. No official inquiry account exists in the library; a primary record of Greenspan's December 1996 speech is requested from the librarian."
 ---
 ## Timeline
 
-- Mid-1995. Explosive behaviour in the Nasdaq index begins, by a test run years later ([[phillips-2011-explosive-behavior]]).
-- December 1996. The Federal Reserve chairman warns about exuberance ([[phillips-2011-explosive-behavior]]).
-- December 1996. Shiller also warns. The market index in Fama's check stands at 1518 ([[fama-2014-two-pillars]]).
-- 1997 to March 2000. Technology stocks rise more than five-fold ([[griffin-2011-tech-bubble]]).
-- 1998 to 2000. In some technology carve-outs the parent trades below the value of the subsidiary shares it holds ([[lamont-2003-carve-outs]]).
-- March 2000. A book arguing that United States stocks are overvalued appears ([[shiller-2015-irrational-exuberance]]). Technology prices turn. Institutions sell broadly; individuals buy more ([[griffin-2011-tech-bubble]]).
-- September 2000. The index in Fama's check peaks at 3191 ([[fama-2014-two-pillars]]).
-- March 2003. That index bottoms at 1739, about 15 percent above its December 1996 level ([[fama-2014-two-pillars]]).
+Page numbers for [[fama-2014-two-pillars]] are those printed in the Nobel Foundation copy of the lecture (the copy the library note records as read), not the journal pages. All other sources were read at the abstract only.
 
-Not established in the library: the Nasdaq peak level and day, the size of the decline, counts of public offerings, first-day returns, firm failures, margin debt, and any role of conflicted analyst research. No reviewed source note covers the last item, so this case makes no claim about it.
+- Mid-1995. A recursive test for explosive prices, run years later, dates the start of explosive behaviour in the Nasdaq index to mid-1995 ([[phillips-2011-explosive-behavior]], abstract).
+- 3 to 5 December 1996. The Phillips abstract places Alan Greenspan's irrational-exuberance remark in December 1996 ([[phillips-2011-explosive-behavior]], abstract). Fama reports that Shiller's own website says Shiller warned Greenspan at a lunch on 3 December 1996 that stock prices were irrationally high, and that the speech followed two days later ([[fama-2014-two-pillars]], pp. 376-377).
+- 3 December 1996. Per Fama, the CRSP index of US stock market wealth, with dividends reinvested, stood at 1518 ([[fama-2014-two-pillars]], p. 377).
+- 1997 to March 2000. Per the Griffin abstract, technology stocks rose more than five-fold, and institutions bought more of the new technology supply than individuals did ([[griffin-2011-tech-bubble]], abstract).
+- 1998 to 2000. In the Lamont and Thaler sample of US technology carve-outs, the parent's share price was below the value of the subsidiary shares each parent share was due to receive; 3Com and Palm is the named example ([[lamont-2003-carve-outs]], abstract).
+- 1999 to 2000. Per the Battalio and Schultz abstract, at the peak of the internet boom, prices implied by options almost never diverged from stock prices, and the public could short internet stocks cheaply through options ([[battalio-2006-options-bubble]], abstract).
+- 2000. The first edition of Shiller's Irrational Exuberance appears ([[shiller-2015-irrational-exuberance]], record). The library note gives March 2000 and says the book argued US stocks were overvalued; the month and the summary come from the note, not from an opened copy of the book.
+- March 2000. Per the Griffin abstract, technology stocks reverse; institutions sell broadly while individuals, above all discount brokerage clients, speed up their buying ([[griffin-2011-tech-bubble]], abstract).
+- 1 September 2000. Per Fama, the CRSP wealth index peaks at 3191 ([[fama-2014-two-pillars]], p. 377).
+- August 2000 to September 2002. Fama lists this as one of the five largest declines in his month-end chart of US stock market wealth since 1925 ([[fama-2014-two-pillars]], p. 376).
+- 11 March 2003. Per Fama, the CRSP wealth index bottoms at 1739, about 15% above its 3 December 1996 level; on prices alone, without dividends, it was also higher (648 against 618) ([[fama-2014-two-pillars]], p. 377).
+- After the lockups. Per the Ofek and Richardson abstract, internet stocks earned average long-run excess returns as low as minus 33% after lockup expirations ([[ofek-2003-dotcom-mania]], abstract).
+
+The sources read for this case do not give the Nasdaq peak level and day, a measured size of the decline, counts of public offerings, first-day returns, firm failures, margin debt, or any role of conflicted analyst research. The Phillips abstract field carries an epigraph quoting Alan Krueger (2005) that internet stocks created and destroyed 8 trillion US dollars of wealth; that is a quotation, not a measurement by the authors, and this case does not use it as one (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract; [[lamont-2003-carve-outs]], abstract; [[battalio-2006-options-bubble]], abstract; [[pastor-2006-nasdaq-bubble]], NBER working-paper abstract; [[phillips-2011-explosive-behavior]], abstract; [[greenwood-2019-bubbles-for-fama]], abstract; [[fama-2014-two-pillars]], pp. 375-377; [[shiller-2015-irrational-exuberance]], record only; [[shleifer-1997-limits-of-arbitrage]], abstract; [[delong-1990-positive-feedback-trading]], abstract).
 
 ## Who moved first
 
-On the way up, institutions. They bought more of the new supply of technology shares than individuals did. Hedge funds were the most aggressive buyers ([[griffin-2011-tech-bubble]]). Why they chose to is not sourced.
+On the way up, institutions. Per the Griffin abstract, from 1997 to March 2000 institutions bought more of the new technology supply than individuals; hedge funds were the most aggressive buyers, and independent investment advisors and mutual funds, net of flows, put in the most capital ([[griffin-2011-tech-bubble]], abstract). Per the Brunnermeier and Nagel abstract, hedge funds were heavily invested in technology stocks rather than leaning against them ([[brunnermeier-2004-hedge-funds-bubble]], abstract). The motive is the authors' reading, not an observation: both abstracts read their data as rational traders riding a bubble ([[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract).
 
-On the way down, two candidates. First, hedge funds, which cut holdings of stocks shortly before those stocks fell ([[brunnermeier-2004-hedge-funds-bubble]]). Second, insiders freed by lockup expirations ([[ofek-2003-dotcom-mania]]). The two accounts name different sellers and the library does not reconcile them. Individuals moved last and in the opposite direction.
+On the way down, two candidates. First, hedge funds, which cut positions in stocks that were about to decline ([[brunnermeier-2004-hedge-funds-bubble]], abstract), within a broad institutional sell-off at the March 2000 reversal ([[griffin-2011-tech-bubble]], abstract). Second, insiders freed by an unprecedented level of lockup expirations ([[ofek-2003-dotcom-mania]], abstract). The two accounts name different sellers. The three abstracts read do not reconcile them, and the library notes record no paper that does (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract).
+
+Individuals went the other way. Per the Griffin abstract, they accelerated their buying as the reversal came, especially discount brokerage clients ([[griffin-2011-tech-bubble]], abstract).
 
 ## Mechanisms that fired
 
-**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot close it. Trace: parents worth less than their own stakes in subsidiaries, with shorting costly or impossible. The theory is in [[shleifer-1997-limits-of-arbitrage]]. If short-sale limits held prices up, option-implied prices should split from stock prices. [[battalio-2006-options-bubble]] looked and found almost no split, and cheap shorting through options. So the short-sale version is disputed. Risk and capital limits remain as the surviving form.
+**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot close it. Trace: per the Lamont and Thaler abstract, parents traded below the value of their own stakes in subsidiaries, and options prices implied shorting costs high enough to remove any exploitable profit. The theory is in [[shleifer-1997-limits-of-arbitrage]]: arbitrage uses capital and is risky, so it can fail when prices are far from value (abstract). If short-sale limits held prices up across internet stocks, option-implied prices should split from stock prices. Per its abstract, [[battalio-2006-options-bubble]] looked and found almost no split, and cheap shorting through options. So the short-sale version is disputed. Risk and capital limits remain as the surviving form.
 
-**[[market-reflexivity]]** (`contested`). The card's step 5 says informed traders buy ahead of trend-followers instead of leaning against them. The model is [[delong-1990-positive-feedback-trading]]. Trace: hedge funds were heavily invested, captured the rise and avoided much of the fall. If the card operated, skilled money should exit near the turn. That was seen. Limit: funds that timed it badly and closed may be missing from the data.
+**[[market-reflexivity]]** (`contested`). The card's step 5 says informed traders buy ahead of trend-followers instead of leaning against them. The model is [[delong-1990-positive-feedback-trading]] (abstract). Trace: per the Brunnermeier and Nagel abstract, hedge funds were heavily invested, captured the upturn and avoided much of the downturn. If the card operated, skilled money should exit near the turn. That was seen. Limit, from the library note on that paper: funds that timed it badly and closed may be missing from the data.
 
-**[[institutional-herding]]** (`contested`). Trace: several classes of institution bought through the rise, and the reversal came with a broad institutional sell-off. If herding operated, they should move in the same direction at the same time. They did. The card's own warning applies: common mandates and common news produce the same pattern without imitation. No source observes one fund copying another.
+**[[institutional-herding]]** (`contested`). Trace: per the Griffin abstract, several classes of institution bought through the rise, and the reversal came with a broad institutional sell-off. If herding operated, they should move in the same direction at the same time. They did. The card's own warning applies: common mandates and common news produce the same pattern without imitation. Neither abstract that covers institutions observes one fund copying another (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract).
 
-**[[positioning-and-crowding]]** (`contested`). The card says many similar holders carry a hidden exit risk. Trace: a broad, simultaneous institutional exit in March 2000, read by the authors as rational traders riding a bubble until they sell together. The card needs a second condition, such as leverage or a shared lender. Neither is sourced here.
+**[[positioning-and-crowding]]** (`contested`). The card says many similar holders carry a hidden exit risk. Trace: a broad, simultaneous institutional exit in March 2000, which the Griffin abstract reads as rational arbitrageurs failing to trade against a bubble until a coordinated sell-off. The card needs a second condition, such as leverage or a shared lender. The abstracts read for this case do not report either (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract).
 
-**[[noise-traders]]** (`contested`). Trace: individuals, above all discount brokerage clients, bought faster as prices fell. [[ofek-2003-dotcom-mania]] adds that optimists set the price while pessimists were kept out. This contests the popular account. Small investors did not lead the rise. They absorbed the institutions' selling.
+**[[noise-traders]]** (`contested`). Trace: per the Griffin abstract, individuals, above all discount brokerage clients, bought faster as prices fell. Per its abstract, [[ofek-2003-dotcom-mania]] links disagreement among investors, under short-sale limits, to high prices, so optimists set the price. This contests the popular account. Small investors did not lead the rise. They absorbed the institutions' selling.
+
+## Strongest counter-account
+
+No official inquiry into the episode is in the library. The strongest primary rival is Fama's Nobel lecture ([[fama-2014-two-pillars]], pp. 375-377), backed on valuation by [[pastor-2006-nasdaq-bubble]] (NBER working-paper abstract).
+
+Where Fama disagrees with this case:
+- He says the available research gives no reliable evidence that stock market declines are ever predictable, so confident talk of bubbles rests on belief ([[fama-2014-two-pillars]], p. 375).
+- He reads the largest declines in his chart, including August 2000 to September 2002, as prices forecasting recessions, not as corrections of irrational rises ([[fama-2014-two-pillars]], p. 376).
+- On Shiller's 3 December 1996 warning, he finds the wealth index at its 11 March 2003 low still about 15% above the warning level, so he sees little evidence that prices were irrationally high in 1996 ([[fama-2014-two-pillars]], p. 377).
+- He warns that judging forecasters by those proved right is selection after the event ([[fama-2014-two-pillars]], p. 375).
+- Pastor and Veronesi add that peak Nasdaq valuations can be matched by a high but, in their judgement, plausible level of uncertainty about firms' future profitability ([[pastor-2006-nasdaq-bubble]], NBER working-paper abstract).
+
+Where Fama agrees, or concedes ground:
+- Prices rose steeply and then fell: the index more than doubled from 1518 to 3191 before falling ([[fama-2014-two-pillars]], p. 377).
+- He says that, except for August 2000 to September 2002, the size of each large decline seems to match the severity of its recession ([[fama-2014-two-pillars]], p. 376). So by his own account the 2000-2002 fall is the one that does not fit his recession reading.
+
+What his account does not address: the carve-out gaps, where the same claim traded at two prices in live markets ([[lamont-2003-carve-outs]], abstract), and the record of who bought and sold ([[griffin-2011-tech-bubble]], abstract). His index is the whole US market with dividends, not the technology sector, so it is a weak test of a sector bubble.
 
 ## Rival explanations
 
-1. **Popular account: naive day traders inflated a mania.** Trading records point the other way: institutions supplied most of the buying. Verdict: weakened, not dead. One study of trading records contradicts it. The hedge fund holdings study fits that result but does not measure retail buying.
-2. **Prices were defensible.** [[pastor-2006-nasdaq-bubble]] shows that high uncertainty about a young firm's future profit growth raises its value, and judges the uncertainty needed for peak valuations plausible. It is a calibration fitted afterwards. It does not explain the carve-out gaps. Verdict: alive.
+1. **Popular account: naive day traders inflated a mania.** Trading records point the other way: per the Griffin abstract, institutions supplied most of the buying. Verdict: weakened, not dead. One study of trading records contradicts it. The hedge fund holdings study fits that result but does not measure retail buying.
+2. **Prices were defensible.** [[pastor-2006-nasdaq-bubble]] shows that high uncertainty about a young firm's future profit growth raises its value, and judges the uncertainty needed for peak valuations plausible (NBER working-paper abstract). It is a calibration fitted afterwards. It does not explain the carve-out gaps. Verdict: alive.
 3. **Independent people responding to the same signal.** Each investor saw the same new technology and the same rising earnings hopes. This explains shared buying with no influence. It struggles with identical claims at different prices. Verdict: alive for the rise, weakened by the carve-outs.
 4. **Selection, not influence.** The episode is studied because it fell. In Fama's check, the index at its 2003 low was still above the 1996 warning level. Hedge funds that "knew" are the ones that survived to report. Verdict: alive.
 
 ## What was foreseeable
 
-- Elevated risk. Two warnings came in December 1996 and a valuation argument in March 2000. See [[bubbles-are-identifiable-in-advance]] (`contested`).
+- Elevated risk. Two warnings came in December 1996, and Shiller's book appeared in 2000. See [[bubbles-are-identifiable-in-advance]] (`contested`).
 - Mispricing in specific pairs. The carve-out gaps were visible in live prices.
-- Higher crash odds after sharp run-ups, per [[greenwood-2019-bubbles-for-fama]]. That study was published later and a later out-of-sample test weakens it.
+- Higher crash odds after sharp run-ups, per the [[greenwood-2019-bubbles-for-fama]] abstract. That study was published later, and the library note records a later out-of-sample working paper that weakens it.
 
 ## What stayed unpredictable
 
-- The date. The 1996 warning preceded more than three years of gains. The explosive-price test dated the start only after the event and gives no end date.
-- The trigger. Lockup expirations and institutional exit are both proposed. Neither was named in advance in any source held here.
+- The date. The 1996 warning preceded more than three years of gains. The explosive-price test dated the start only after the event, and its abstract gives no end date.
+- The trigger. Lockup expirations and institutional exit are both proposed after the event. None of the sources read for this case shows either one named in advance as the trigger (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract; [[phillips-2011-explosive-behavior]], abstract; [[fama-2014-two-pillars]], pp. 375-377; [[shiller-2015-irrational-exuberance]], record only).
 
 ## Lessons
 
@@ -67,17 +96,19 @@ On the way down, two candidates. First, hedge funds, which cut holdings of stock
 3. An early warning can be right on level and useless on timing. Ties to [[bubbles-are-identifiable-in-advance]].
 4. Check who is on the other side of a fall. Here individuals bought it. Ties to [[noise-traders]].
 
+No instruction to buy or sell follows from this case.
+
 ## Sources
 
-- [[griffin-2011-tech-bubble]]: who bought and sold, and the five-fold rise.
-- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds rode the rise and cut before falls.
-- [[ofek-2003-dotcom-mania]]: short-sale limits and lockup expirations.
-- [[lamont-2003-carve-outs]]: parent and subsidiary mispricing, 1998 to 2000.
-- [[battalio-2006-options-bubble]]: options evidence against binding short-sale limits.
-- [[pastor-2006-nasdaq-bubble]]: the rational-valuation rival.
-- [[phillips-2011-explosive-behavior]]: explosive start dated to mid-1995, and the chairman's December 1996 warning.
-- [[greenwood-2019-bubbles-for-fama]]: run-ups and crash odds.
-- [[shiller-2015-irrational-exuberance]]: the March 2000 valuation warning.
-- [[shleifer-1997-limits-of-arbitrage]]: theory of limited arbitrage.
-- [[delong-1990-positive-feedback-trading]]: theory of riding a trend.
-- [[fama-2014-two-pillars]]: the index check from Shiller's December 1996 warning, and the selection point.
+- [[griffin-2011-tech-bubble]]: who bought and sold, and the five-fold rise. Abstract only.
+- [[brunnermeier-2004-hedge-funds-bubble]]: hedge funds rode the rise and cut before falls. Abstract only.
+- [[ofek-2003-dotcom-mania]]: short-sale limits and lockup expirations. Abstract only.
+- [[lamont-2003-carve-outs]]: parent and subsidiary mispricing, 1998 to 2000. Abstract only.
+- [[battalio-2006-options-bubble]]: options evidence against binding short-sale limits. Abstract only.
+- [[pastor-2006-nasdaq-bubble]]: the rational-valuation rival. NBER working-paper abstract only.
+- [[phillips-2011-explosive-behavior]]: explosive start dated to mid-1995, and the chairman's December 1996 remark. Abstract only.
+- [[greenwood-2019-bubbles-for-fama]]: run-ups and crash odds. Abstract only.
+- [[shiller-2015-irrational-exuberance]]: the 2000 valuation book. Record only; the text was not opened.
+- [[shleifer-1997-limits-of-arbitrage]]: theory of limited arbitrage. Abstract only.
+- [[delong-1990-positive-feedback-trading]]: theory of riding a trend. Abstract only.
+- [[fama-2014-two-pillars]]: the index check from Shiller's December 1996 warning, the 2000-2002 decline, and the selection point. Bubble section, pp. 375-377 of the Nobel Foundation copy.

@@ -6,9 +6,10 @@ domain: markets
 event_date: 2017-12-17
 mechanisms: [crypto-cycles, attention-driven-trading, limits-to-arbitrage, market-reflexivity, minsky-kindleberger-anatomy]
 sources: [hale-2018-futures-bitcoin-prices, howell-2020-initial-coin-offerings, benedetti-2021-digital-tulips, cftc-2021-tether-bitfinex-order, griffin-2020-bitcoin-untethered, liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, aliber-2023-manias-panics-crashes]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -22,59 +23,75 @@ review:
     - "Rival 1 verdict changed from 'dead as stated' to 'weakened as stated, not dead': one unreplicated study of issuers cannot kill a claim about buyers. Removed 'even at the peak', which the Howell abstract does not support."
     - "Foreseeable: 'futures launch dates were public in advance' is in no verified note. Replaced with what the Fed letter states and flagged the gap."
     - "Added the missing citation for attention predicting crypto returns, and a citation for the uncited Timeline rows. 'Published in 2020' narrowed to the journal date held in the note. 'Visibly paid' narrowed to the sourced average."
+    - "2026-12-13 converted to case procedure 2 by analyst: re-opened the San Francisco Fed letter web page, CFTC release 8450-21, the OpenAlex abstracts for Howell, Griffin, Liu and Kogan, and the Crossref abstract of the Benedetti working paper. Letter paragraphs counted from the summary paragraph, captions skipped; CFTC paragraphs counted from the Washington paragraph, headings skipped. Every Timeline bullet and Who-moved-first claim now carries a locator, and every number names its report. Added the letter's statement that the price had not regained its peak by late April 2018, and the 12,000 against 200,000 bitcoins figure to the 17 December row. Who moved first narrowed to what was searched and now gives the letter's narrative order as narrative, not data. Minsky credit stage: replaced 'leverage not sourced' with the CFTC release finding of financed retail trading at Bitfinex from March 2016 to December 2018, no size given. Twitter link narrowed to cryptocurrency prices, as the abstract says. Adoption belief labelled a conjecture per the Kogan abstract. Grobys-Sapkota and Wei named as recorded in the Liu and Griffin notes. Five absence claims narrowed with searched lists. Added Strongest counter-account: Griffin and Shams as the primary rival on the rise, the San Francisco Fed letter as the official rival on the turn, and the CFTC release's narrower finding; issuer's own response requested from the librarian."
 ---
 ## Timeline
 
-- From at least 1 June 2016. The issuer of the Tether token states that every token is backed by fiat currency in its bank accounts ([[cftc-2021-tether-bitfinex-order]]).
-- Until 22 February 2017. Bitcoin trades under 1,150 US dollars ([[hale-2018-futures-bitcoin-prices]]).
-- From January 2017. Almost all token sales (ICOs) in the buyer-return sample date from here on ([[benedetti-2021-digital-tulips]]).
-- February to December 2017. The price rises for about ten months, with two sharp falls on the way ([[hale-2018-futures-bitcoin-prices]], also the source for the next three rows).
-- 10 December 2017. Bitcoin futures open on the Chicago Board Options Exchange. Trading is thin.
-- 17 December 2017. Futures open on the Chicago Mercantile Exchange. Bitcoin peaks at 19,511 US dollars the same day.
-- After the peak. The fall is deeper and longer than the two earlier falls of 2017.
-- 15 October 2021. A US regulator announces settled orders: in a 26-month sample from 2016 through 2018, fiat reserves covered the tokens in circulation on only 27.6% of days.
+Paragraph numbers for the San Francisco Fed letter count the text paragraphs of the opened web page, starting with the summary paragraph under the date line and skipping figure captions and source lines. Paragraph numbers for the CFTC release count the body paragraphs from the "Washington, D.C." paragraph, skipping headings.
 
-Not established in the library: the size and trough date of the 2018 decline, ICO money raised per calendar year, any ICO failure or fraud rate, and the regulatory statements on token sales made in 2017.
+- From at least 1 June 2016. Per the CFTC release, the Tether order finds that the issuer told customers and the market that every token in circulation was backed by fiat currency held in its bank accounts ([[cftc-2021-tether-bitfinex-order]], para 6).
+- Until 22 February 2017. The San Francisco Fed letter, citing Bloomberg data, says the price of one bitcoin stayed under 1,150 US dollars ([[hale-2018-futures-bitcoin-prices]], para 2).
+- From January 2017. The working-paper abstract of Benedetti and Kostovetsky says nearly all of the 2,390 completed token sales (ICOs) in its sample took place from January 2017 onward ([[benedetti-2021-digital-tulips]], abstract).
+- February to December 2017. Per the San Francisco Fed letter, the price rises for about ten months ([[hale-2018-futures-bitcoin-prices]], para 2). The letter's Figure 2 compares the three largest falls of 2017; the two earlier ones regained their pre-fall level in about a month ([[hale-2018-futures-bitcoin-prices]], para 10).
+- 10 December 2017. Per the letter, bitcoin futures open on the Chicago Board Options Exchange, and trading is thin ([[hale-2018-futures-bitcoin-prices]], para 8).
+- 17 December 2017. Per the letter, futures open on the Chicago Mercantile Exchange, and bitcoin peaks the same day at 19,511 US dollars ([[hale-2018-futures-bitcoin-prices]], para 2; para 8). The letter gives about 12,000 bitcoins of average futures volume in the first week against an estimated 200,000 bitcoins of spot turnover ([[hale-2018-futures-bitcoin-prices]], para 12).
+- After the peak. Per the letter, the fall is clearly larger than the two earlier falls of 2017, and as of late April 2018 the price had not returned to its pre-futures peak ([[hale-2018-futures-bitcoin-prices]], para 10).
+- 15 October 2021. The CFTC announces settled orders against Tether and Bitfinex. Per the release, Tether's fiat reserves covered the tokens in circulation on only 27.6% of days in a 26-month sample from 2016 through 2018 ([[cftc-2021-tether-bitfinex-order]], para 7).
+
+The sources read do not give the size or trough date of the 2018 decline, ICO money raised per calendar year, any ICO failure or fraud rate, or any regulatory statement on token sales made in 2017 (searched: [[hale-2018-futures-bitcoin-prices]], paras 1-17, full letter; [[cftc-2021-tether-bitfinex-order]], press release, full text, orders not opened; [[howell-2020-initial-coin-offerings]], abstract; [[benedetti-2021-digital-tulips]], abstract of the working paper; [[griffin-2020-bitcoin-untethered]], abstract; [[liu-2021-risks-returns-cryptocurrency]], abstract; [[kogan-2024-cryptos-different]], abstract; [[aliber-2023-manias-panics-crashes]], chapter-title records).
 
 ## Who moved first
 
-The library holds no entry-order data. No source shows which group of buyers came first in 2017.
+None of the sources read gives entry-order data, so the order in which groups of buyers entered in 2017 is not established (searched: [[hale-2018-futures-bitcoin-prices]], paras 1-17, full letter; [[benedetti-2021-digital-tulips]], abstract of the working paper; [[griffin-2020-bitcoin-untethered]], abstract; [[kogan-2024-cryptos-different]], abstract; [[liu-2021-risks-returns-cryptocurrency]], abstract; [[howell-2020-initial-coin-offerings]], abstract). The San Francisco Fed letter tells the order as a story, not as data: optimists bought first and their rising price drew more people in, while pessimists had no way to bet against them until futures opened ([[hale-2018-futures-bitcoin-prices]], para 7).
 
-Two partial answers exist. In token sales, the first movers were sale-stage buyers. On average they were paid 179% from sale price to first market price, over a holding period that averaged 16 days. That figure comes from the 2018 working-paper abstract; the journal version may differ ([[benedetti-2021-digital-tulips]]). In Bitcoin itself, a forensic study traces dip-timed purchases made with Tether to one entity ([[griffin-2020-bitcoin-untethered]]). Per that study, the pattern fits unbacked issuance better than cash demand. The attribution rests on address-clustering heuristics and is contested.
+Two partial answers exist.
+
+- In token sales, sale-stage buyers came before market buyers by construction. Per the Benedetti and Kostovetsky working-paper abstract, they earned on average 179% from sale price to first opening market price, over a holding period that averaged 16 days ([[benedetti-2021-digital-tulips]], abstract). The journal version may report different figures; it was not checked.
+- In Bitcoin itself, the Griffin and Shams abstract says purchases made with Tether came after market falls and were followed by sizable price rises, and that the flow traces to one entity ([[griffin-2020-bitcoin-untethered]], abstract). Per that abstract, the pattern fits unbacked issuance better than demand from cash investors. The entity attribution rests on the authors' blockchain algorithms and is contested; see the source note's critique section.
 
 ## Mechanisms that fired
 
-**[[crypto-cycles]]** (`contested`). The card says traders read a rising price as proof of future adoption and buy after rises. Evidence: each coin's own past return predicts its later return, and returns track user-adoption measures, not production cost ([[liu-2021-risks-returns-cryptocurrency]]). The same retail traders lean against price moves in stocks and gold but chase them in crypto ([[kogan-2024-cryptos-different]]). If the card operated, buying should follow price rises. That was seen in account data from one platform. Limit: the adoption belief is a conjecture reached by elimination; nobody measured beliefs. An independent test on 143 coins found no significant momentum payoffs.
+**[[crypto-cycles]]** (`contested`). The card says traders read a rising price as proof of future adoption and buy after rises. Evidence: the Liu and Tsyvinski abstract reports strong time-series momentum, so a coin's own past return predicts its later return, and returns load on network factors built to track user adoption, not on production-cost factors ([[liu-2021-risks-returns-cryptocurrency]], abstract). The Kogan abstract reports that the same eToro retail traders are contrarian in stocks and gold but follow a momentum-like strategy in crypto ([[kogan-2024-cryptos-different]], abstract). If the card operated, buying should follow price rises; that was seen in account data from one platform. Limit: the Kogan abstract calls the adoption belief a conjecture; nobody measured beliefs. Grobys and Sapkota (2019), recorded in [[liu-2021-risks-returns-cryptocurrency]] (replication and critique section), found no significant momentum payoffs across 143 coins, possibly with a different, cross-sectional design.
 
-**[[attention-driven-trading]]** (`contested`). The card says attention spikes concentrate retail buying. Evidence: attention measures predict later crypto returns ([[liu-2021-risks-returns-cryptocurrency]]), and token prices are related to Twitter activity ([[benedetti-2021-digital-tulips]]). If it operated, the most-watched assets should later give back gains. The sources do not test reversal for 2017. The card was built on stocks; its use here is by extension.
+**[[attention-driven-trading]]** (`contested`). The card says attention spikes concentrate retail buying. Evidence: per the Liu and Tsyvinski abstract, proxies for investor attention strongly forecast later crypto returns ([[liu-2021-risks-returns-cryptocurrency]], abstract), and the Benedetti and Kostovetsky working-paper abstract relates cryptocurrency prices to Twitter activity ([[benedetti-2021-digital-tulips]], abstract). If the card operated, the most-watched assets should later give back gains. The two abstracts read do not test reversal for 2017 (searched: [[liu-2021-risks-returns-cryptocurrency]], abstract; [[benedetti-2021-digital-tulips]], abstract of the working paper). The card was built on stocks; its use here is by extension.
 
-**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot trade against it. Evidence: before December 2017 Bitcoin could be bought but not easily sold short, so optimists set the price ([[hale-2018-futures-bitcoin-prices]]). If it operated, the price should turn when shorting opens. It peaked on the day the larger futures market opened. Limit: this is one coincidence in time. First-week futures volume was about 12,000 bitcoins against 200,000 in spot. Later formal tests exist but were not opened.
+**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot trade against it. Evidence: the San Francisco Fed letter says that before December 2017 there was no bitcoin derivatives market, so betting on a fall was extremely difficult and speculative demand came only from optimists ([[hale-2018-futures-bitcoin-prices]], para 7). If the card operated, the price should turn when shorting opens. It peaked on the day the larger futures market opened ([[hale-2018-futures-bitcoin-prices]], para 8). Limit: this is one coincidence in time, and the letter's own first-week figures (about 12,000 bitcoins of futures against 200,000 of spot) show the new market was small ([[hale-2018-futures-bitcoin-prices]], para 12). Two later formal tests are listed in the source note but were not opened.
 
-**[[market-reflexivity]]** (`contested`). The card needs a channel from price to fundamentals. Evidence: exchange listing of a token raised later employment at the issuing venture, and the authors read this as a causal effect of token liquidity ([[howell-2020-initial-coin-offerings]]). A liquid, rising token let issuers fund real work. If the loop operated, ventures should shrink when the market fell. No source in the library tests that.
+**[[market-reflexivity]]** (`contested`). The card needs a channel from price to fundamentals. Evidence: the Howell, Niessner and Yermack abstract reports an instrumental-variables result that exchange listing of a token causes higher later employment at the issuer, which the authors read as a real effect of token liquidity ([[howell-2020-initial-coin-offerings]], abstract). A liquid, rising token let issuers fund real work. If the loop operated, ventures should shrink when the market fell. The abstract has no timing split and does not test this (searched: [[howell-2020-initial-coin-offerings]], abstract).
 
-**[[minsky-kindleberger-anatomy]]** (`contested`). Used as a checklist, not a forecast. Displacement: a new financing channel, with more than 1,500 token sales raising 12.9 billion US dollars. Easy money: the supply-driven account of unbacked token issuance. Fraud in the boom: the false backing claim. [[aliber-2023-manias-panics-crashes]] carries a Bitcoin chapter, but only its chapter titles were read. The card requires credit. Leverage in 2017 is not sourced, so the fit is partial.
+**[[minsky-kindleberger-anatomy]]** (`contested`). Used as a checklist, not a forecast. Displacement: a new financing channel; the Howell abstract counts more than 1,500 token sales raising 12.9 billion US dollars ([[howell-2020-initial-coin-offerings]], abstract). Easy money: the supply-driven account of unbacked token issuance ([[griffin-2020-bitcoin-untethered]], abstract). Fraud in the boom: the false backing claim ([[cftc-2021-tether-bitfinex-order]], para 6). Credit: the CFTC release says the Bitfinex order finds financed retail trading on that platform from at least 1 March 2016 through at least 31 December 2018, mostly funded by customers lending to other customers ([[cftc-2021-tether-bitfinex-order]], para 9; para 10). The release gives no size for that leverage, so the card's credit stage is only partly shown. [[aliber-2023-manias-panics-crashes]] has a Bitcoin chapter, but only its chapter titles were read ([[aliber-2023-manias-panics-crashes]], record).
+
+## Strongest counter-account
+
+The strongest primary account against this case's crowd reading is the forensic study by Griffin and Shams. Its abstract says the 2017 patterns are most consistent with unbacked digital money inflating prices, not with demand from cash investors ([[griffin-2020-bitcoin-untethered]], abstract).
+
+- Where it disagrees. The case treats price-chasing buyers as the engine of the rise. Griffin and Shams put part of the rise on dip-timed purchases with Tether, traced to one entity and clustered below round prices ([[griffin-2020-bitcoin-untethered]], abstract). On their reading, crowd buying was partly a response to price support, not its source.
+- Where it agrees. Both accounts place the boom in 2017 and see purchases followed by price rises. Neither reads the rise as driven by production cost or other fundamentals.
+- The official record is narrower than either. The CFTC release finds the reserve claim false on most sampled days ([[cftc-2021-tether-bitfinex-order]], para 6; para 7). The release reports no finding on whether issuance moved the Bitcoin price (searched: [[cftc-2021-tether-bitfinex-order]], press release, full text; the two orders were not opened).
+- The San Francisco Fed letter is the official rival on the turn, not the rise. It reads the peak as the end of one-sided optimist demand once futures let pessimists trade ([[hale-2018-futures-bitcoin-prices]], para 9; para 17). It agrees with the case that optimists' buying drew more buyers in during the rise ([[hale-2018-futures-bitcoin-prices]], para 7).
+- Counter to the counter. Wei (2018), recorded in [[griffin-2020-bitcoin-untethered]] (replication and critique section), found in a vector autoregression that Tether issuance did not move later Bitcoin returns. That paper has no note of its own. The issuer's own published response to the study or the order is not held in the library (searched: grep of library/ for "Tether" on 2026-12-13; every hit is a regulator, central-bank or academic note, none from the issuer); a librarian request is filed.
 
 ## Rival explanations
 
-1. **Popular account: a pure mania for worthless paper.** Tested, and weakened. Issuer survival and growth tracked disclosure, commitment and quality signals ([[howell-2020-initial-coin-offerings]]). That is one primary study without replication, and it measures issuers, not buyers. Verdict: weakened as stated, not dead; alive as a partial account of buyers.
-2. **Supply-side support, not crowd demand.** Purchases with Tether came after falls and were followed by price rises; buying clustered below round numbers ([[griffin-2020-bitcoin-untethered]]). The regulator finding confirms the reserve claim was false. It does not show that issuance moved the price. A time-series study found issuance did not move later Bitcoin returns. Verdict: alive, contested.
-3. **Independent people responding to the same signal.** Every buyer saw the same public price and the same fast payoffs to earlier buyers. Momentum buying needs no one to copy anyone. The account data cannot separate this from influence. Verdict: alive.
-4. **Selection, not influence.** The return samples hold completed, listed sales. The abstract gives no median and no share of tokens that never listed. The momentum-chasing traders are self-selected users of one platform that promotes copying. Verdict: alive.
-5. **Market structure.** A one-sided market overprices until pessimists can trade. Verdict: alive, on thin evidence.
+1. **Popular account: a pure mania for worthless paper.** Tested, and weakened. Per the Howell abstract, issuer success (more employment, no failure) was associated with disclosure, credible commitment and quality signals ([[howell-2020-initial-coin-offerings]], abstract). That is one primary study without replication, and it measures issuers, not buyers. Verdict: weakened as stated, not dead; alive as a partial account of buyers.
+2. **Supply-side support, not crowd demand.** See the counter-account above ([[griffin-2020-bitcoin-untethered]], abstract). The regulator finding confirms the reserve claim was false; it does not show that issuance moved the price. Verdict: alive, contested.
+3. **Independent people responding to the same signal.** Every buyer saw the same public price and the same fast payoffs to earlier buyers. Momentum buying needs no one to copy anyone. The eToro account data cannot separate this from influence ([[kogan-2024-cryptos-different]], abstract). Verdict: alive.
+4. **Selection, not influence.** The return sample holds completed sales ([[benedetti-2021-digital-tulips]], abstract). The abstract gives no median and no share of tokens that never listed (searched: [[benedetti-2021-digital-tulips]], abstract of the working paper). The momentum-chasing traders are self-selected users of one platform, eToro ([[kogan-2024-cryptos-different]], abstract); the library note adds that the platform promotes copying other traders, which may itself favour trend-following. Verdict: alive.
+5. **Market structure.** A one-sided market overprices until pessimists can trade ([[hale-2018-futures-bitcoin-prices]], para 17). Verdict: alive, on thin evidence.
 
 ## What was foreseeable
 
-- Short selling was hard. This was a known feature of the market before December 2017 ([[hale-2018-futures-bitcoin-prices]]).
-- The arrival of a futures market. Before December 2017 no Bitcoin derivatives market existed, a public fact. When the launch dates were announced is not in the library.
-- Early token buyers were paid within weeks on average, per the working-paper figures above.
+- Short selling was hard. The San Francisco Fed letter says no bitcoin derivatives market existed before December 2017 ([[hale-2018-futures-bitcoin-prices]], para 7). That was a known feature of the market at the time.
+- The arrival of a futures market. The letter does not say when the launch dates were announced (searched: [[hale-2018-futures-bitcoin-prices]], paras 1-17, full letter).
+- Early token buyers were paid within weeks on average, per the working-paper figures above ([[benedetti-2021-digital-tulips]], abstract).
 - Elevated risk after a ten-month rise. See [[bubbles-are-identifiable-in-advance]] (`contested`).
 
 ## What stayed unpredictable
 
-- The date of the peak. The futures account was written in May 2018, after the turn.
-- The backing shortfall. The promised audits were never completed, so buyers could not check the claim. The finding came in 2021.
-- The dip-timed flow pattern. The journal article appeared in 2020.
-- Which tokens would survive. Quality signals shifted the odds; the abstract gives no failure rate.
+- The date of the peak. The futures account is dated 7 May 2018, after the turn ([[hale-2018-futures-bitcoin-prices]], title block and date line).
+- The backing shortfall. Per the CFTC release, Tether did not complete the routine professional audits it had promised, so buyers could not check the claim ([[cftc-2021-tether-bitfinex-order]], para 8). The finding came in October 2021.
+- The dip-timed flow pattern. The journal article appeared in 2020 ([[griffin-2020-bitcoin-untethered]], record).
+- Which tokens would survive. Quality signals shifted the odds; the Howell abstract gives no failure rate (searched: [[howell-2020-initial-coin-offerings]], abstract).
 
 ## Lessons
 
@@ -86,11 +103,11 @@ Two partial answers exist. In token sales, the first movers were sale-stage buye
 
 ## Sources
 
-- [[hale-2018-futures-bitcoin-prices]]: price timeline, peak, futures dates, the short-selling account.
-- [[howell-2020-initial-coin-offerings]]: issuer outcomes and the count and value of token sales.
-- [[benedetti-2021-digital-tulips]]: early returns to token buyers and the link to Twitter activity.
-- [[cftc-2021-tether-bitfinex-order]]: the regulator finding on Tether reserves.
-- [[griffin-2020-bitcoin-untethered]]: the supply-side manipulation account and its critics.
-- [[liu-2021-risks-returns-cryptocurrency]]: momentum and attention as return predictors.
-- [[kogan-2024-cryptos-different]]: retail traders chase crypto prices but not stock prices.
-- [[aliber-2023-manias-panics-crashes]]: the stage vocabulary, from chapter titles only.
+- [[hale-2018-futures-bitcoin-prices]]: price timeline, peak, futures dates, the short-selling account. Full letter opened.
+- [[howell-2020-initial-coin-offerings]]: issuer outcomes and the count and value of token sales. Abstract.
+- [[benedetti-2021-digital-tulips]]: early returns to token buyers and the link to Twitter activity. Working-paper abstract.
+- [[cftc-2021-tether-bitfinex-order]]: the regulator finding on Tether reserves and on financed trading at Bitfinex. Full release; orders not opened.
+- [[griffin-2020-bitcoin-untethered]]: the supply-side account and its critics. Abstract.
+- [[liu-2021-risks-returns-cryptocurrency]]: momentum and attention as return predictors. Abstract.
+- [[kogan-2024-cryptos-different]]: retail traders chase crypto prices but not stock prices. Abstract.
+- [[aliber-2023-manias-panics-crashes]]: the stage vocabulary, from chapter-title records only.

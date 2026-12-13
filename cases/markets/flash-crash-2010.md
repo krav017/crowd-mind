@@ -6,9 +6,10 @@ domain: markets
 event_date: 2010-05-06
 mechanisms: [liquidity-cascades, feedback-loops, limits-to-arbitrage]
 sources: [cftc-sec-2010-flash-crash-findings, menkveld-2019-flash-crash-fragmented, andersen-2014-vpin-dispute, cftc-2015-sarao-spoofing-complaint, kirilenko-2017-flash-crash, brogaard-2018-hft-extreme-price-movements, brunnermeier-2009-market-funding-liquidity]
-status: verified
+procedure: 2
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -22,49 +23,69 @@ review:
     - "Replaced 'The seller knew its own rule ignored price' with a statement about the rule's design. No note records what the seller knew."
   open:
     - "The outcome of the Sarao case and the Aldrich, Grundfest and Laughlin paper are not in the library. The case says so. Request to librarian: add both."
+  notes:
+    - "2026-12-13 converted to case procedure 2 by analyst: re-opened the CFTC and SEC joint report PDF at sec.gov and read the executive summary (printed pp. 1-8) plus section I.4 to I.5 (printed pp. 15-17); re-opened CFTC release 7156-15 (paragraphs counted from the Washington, DC paragraph); re-read the OpenAlex abstracts of Menkveld and Yueshen, Kirilenko and colleagues, Andersen and Bondarenko, and Brunnermeier and Pedersen, and the Crossref abstract of the Brogaard working paper. Every Timeline bullet and Who-moved-first claim now carries a printed page or paragraph locator. Added from the report: the European debt-crisis news and the 1 p.m. euro fall (p. 1), the 20-minute execution against more than 5 hours for a past program (p. 2), HFT selling of about 2,000 contracts from 2:41 to 2:44 p.m. (p. 3), the 1.7% fall to 1056 in 15 seconds (p. 4), the 2:45:33 restart and the program running to about 2:51 p.m. (p. 4), participants' reported fear of an unknown event (pp. 4-5), and cross-market firms ceasing their strategies by 2:45 p.m. (p. 17). The feedback-loop link is no longer the analyst's inference: the report states it (p. 3). 'The library does not record what that news was' removed: the report names it. 'No cited source measures fear' replaced: the report records self-reported fear, acting through pauses and withdrawal. The limits-to-arbitrage paragraph now shows the report partly agreeing with Menkveld (pp. 4, 17). 'In every account the first movers were programs' narrowed to the two accounts that name a first actor for the afternoon drop. Absence claims narrowed with searched lists. Added Strongest counter-account: the joint report itself where it departs from the case (HFT selling, fear, arbitrageurs), and CFTC release 7156-15 as the strongest primary dissent on who moved first."
 ---
 ## Timeline
 
-Thing to explain: on one afternoon, United States stock index futures fell more than 5% in about four and a half minutes, the fall stopped, and hundreds of securities traded at prices far from their level twenty minutes earlier. Times are US Eastern. Figures are from [[cftc-sec-2010-flash-crash-findings]] unless another source is named.
+Thing to explain: on one afternoon, United States stock index futures fell more than 5% in about four and a half minutes, the fall stopped, and hundreds of securities traded at prices far from their level minutes earlier. Times are US Eastern. Page numbers for [[cftc-sec-2010-flash-crash-findings]] (the joint report) are the printed page numbers of the PDF at sec.gov; printed p. 1 is the first page of the executive summary. Paragraph numbers for [[cftc-2015-sarao-spoofing-complaint]] count the body paragraphs of the release page from the "Washington, DC" paragraph.
 
-- For over two hours before the drop: a layering program allegedly placed large sell orders in E-mini S&P 500 futures and cancelled most of them, adding close to $200 million of downward pressure ([[cftc-2015-sarao-spoofing-complaint]]; an allegation made in 2015).
-- By 2:30 p.m.: the Dow was down about 2.5%. Buy-side depth in the E-mini had fallen 55% since morning.
-- 2:32 p.m.: a mutual fund complex began selling 75,000 E-mini contracts, about $4.1 billion. Its algorithm targeted 9% of the prior minute's volume and ignored price and time.
-- 2:41 to 2:45:27 p.m.: the E-mini fell more than 5%. The exchange-traded fund SPY fell more than 6%. High-frequency traders passed over 27,000 contracts among themselves between 2:45:13 and 2:45:27 p.m. and bought about 200 net.
-- 2:45:28 p.m.: a five-second exchange pause stopped the fall.
-- 2:40 to 3:00 p.m.: over 20,000 trades in more than 300 securities printed 60% or more away from their 2:40 prices. They were later cancelled.
-- Close: indices ended about 3% down.
+- Morning to 1 p.m. Per the joint report, US trading opened to unsettling news about the European debt crisis, premiums for protection against a Greek default rose, and at about 1 p.m. the euro began a sharp fall against the dollar and the yen ([[cftc-sec-2010-flash-crash-findings]], p. 1).
+- For over two hours before the drop. Per CFTC release 7156-15, the complaint alleges that a layering program placed large sell orders in E-mini S&P 500 futures, most later cancelled, applying close to 200 million US dollars of downward pressure. This is an allegation made in 2015 ([[cftc-2015-sarao-spoofing-complaint]], para 5).
+- By 2:30 p.m. Per the joint report, the Dow was down about 2.5%, the VIX was up 22.5% from the open, and buy-side depth in the E-mini had fallen from nearly 6 billion US dollars in the early morning to 2.65 billion, a 55% decline ([[cftc-sec-2010-flash-crash-findings]], p. 1). SPY depth fell 20% over the same span, per the same report ([[cftc-sec-2010-flash-crash-findings]], p. 2).
+- 2:32 p.m. Per the joint report, a mutual fund complex began selling 75,000 E-mini contracts, about 4.1 billion US dollars, as a hedge. Its algorithm targeted 9% of the previous minute's volume, without regard to price or time ([[cftc-sec-2010-flash-crash-findings]], p. 2).
+- 2:41 to 2:44 p.m. Per the joint report, high-frequency traders, who had built a net long position of about 3,300 contracts, sold about 2,000 contracts to cut it; the combined selling took the E-mini down about 3% in four minutes ([[cftc-sec-2010-flash-crash-findings]], p. 3). The report says the sell algorithm raised its selling rate as volume rose ([[cftc-sec-2010-flash-crash-findings]], p. 3).
+- 2:45:13 to 2:45:27 p.m. Per the joint report, high-frequency traders traded over 27,000 contracts, about 49% of volume, while buying only about 200 net, and the E-mini fell a further 1.7% in these 15 seconds to its low of 1056 ([[cftc-sec-2010-flash-crash-findings]], pp. 3-4).
+- 2:41 to 2:45:27 p.m. Per the joint report, the E-mini fell more than 5% and SPY more than 6% in four and a half minutes ([[cftc-sec-2010-flash-crash-findings]], p. 4).
+- About 2:45 p.m. Per the joint report, many cross-market trading firms had stopped running their cross-market strategies because of the abnormal price changes ([[cftc-sec-2010-flash-crash-findings]], p. 17).
+- 2:45:28 p.m. Per the joint report, the exchange's Stop Logic paused E-mini trading for five seconds; trading resumed at 2:45:33 p.m. and prices stabilised ([[cftc-sec-2010-flash-crash-findings]], p. 4).
+- To about 2:51 p.m. Per the joint report, the sell algorithm kept selling as prices rose ([[cftc-sec-2010-flash-crash-findings]], p. 4).
+- 2:40 to 3:00 p.m. Per the joint report, over 20,000 trades in more than 300 securities printed 60% or more away from their 2:40 p.m. prices; the exchanges and FINRA cancelled them after the close ([[cftc-sec-2010-flash-crash-findings]], p. 6).
+- Close. Per the joint report, major indices closed about 3% down on the day ([[cftc-sec-2010-flash-crash-findings]], p. 1).
 
 ## Who moved first
 
-It is contested. The 2010 report names one seller: a mutual fund complex using an automated program. Its order was large and its rule had no price limit. The 2015 complaint alleges that fake orders had already tilted the order book. The regulator says the conduct contributed to market conditions, not that it caused the crash. The case outcome is not in the library. A third reading asks why buyers elsewhere did not arrive ([[menkveld-2019-flash-crash-fragmented]]). In every account the first movers were programs following rules.
+It is contested. The joint report names one seller for the afternoon drop: a mutual fund complex that started an automated sell program at 2:32 p.m., with no price limit, which executed in about 20 minutes where a past program of the same size had taken more than 5 hours ([[cftc-sec-2010-flash-crash-findings]], p. 2). The 2015 CFTC release alleges that a layering program had already run for over two hours before the drop; it says the conduct contributed to an order-book imbalance that contributed to the conditions for the crash, not that it caused the crash ([[cftc-2015-sarao-spoofing-complaint]], para 5). The release does not give the case outcome, and no other library source does (searched: [[cftc-2015-sarao-spoofing-complaint]], press release, full page; [[cftc-sec-2010-flash-crash-findings]], pp. 1-8 and 15-17; [[kirilenko-2017-flash-crash]], abstract; [[menkveld-2019-flash-crash-fragmented]], abstract). A third reading asks why buyers elsewhere did not arrive: a breakdown of cross-market arbitrage left the large seller with local liquidity only ([[menkveld-2019-flash-crash-fragmented]], abstract).
+
+Before any of these, the market had already fallen on European debt news: the Dow was down about 2.5% by 2:30 p.m., per the joint report ([[cftc-sec-2010-flash-crash-findings]], p. 1). In the two accounts that name a first actor for the afternoon drop, that actor ran an automated program ([[cftc-sec-2010-flash-crash-findings]], p. 2; [[cftc-2015-sarao-spoofing-complaint]], para 5).
 
 ## Mechanisms that fired
 
-**[[liquidity-cascades]]** (`contested`). The card says a fall feeds on itself when the traders who absorb selling lose the capital or the will to do so. Evidence here: depth was already down 55% before the large order began, and fast traders passed contracts to each other while absorbing almost none. If the card operated, stress should be broad, and the fall should end when trading stops. Both were seen: more than 300 securities were hit, and a five-second pause ended the futures fall. [[brogaard-2018-hft-extreme-price-movements]] fits: fast traders supply liquidity in single-stock moves and take it when many stocks move together. The margin loop of [[brunnermeier-2009-market-funding-liquidity]] was not shown. [[kirilenko-2017-flash-crash]] finds the most active intermediaries traded during the fall as they had before it. The capacity form of the card has a trace. The funding form has none.
+**[[liquidity-cascades]]** (`contested`). The card says a fall feeds on itself when the traders who absorb selling lose the capital or the will to do so. Evidence here: per the joint report, E-mini depth was already down 55% before the large order began, and fast traders passed contracts among themselves while buying about 200 net (pp. 1, 3). If the card operated, stress should be broad, and the fall should end when trading stops. Both were seen: more than 300 securities were hit (p. 6), and a five-second pause ended the futures fall (p. 4). The report also records the will to supply liquidity failing: firms' automated systems paused, and firms weighed risk and position limits, intraday profit and loss, and possible trade breaks before resuming; some widened quotes and a significant number withdrew completely (pp. 4-5). [[brogaard-2018-hft-extreme-price-movements]] fits: per its abstract, fast traders supply liquidity in single-stock moves and take it when many stocks move together. [[kirilenko-2017-flash-crash]] finds, per its abstract, that the most active intermediaries traded during the fall as they had before it. The margin loop of [[brunnermeier-2009-market-funding-liquidity]] (abstract) is not shown: the report pages read do not describe margin calls forcing sales (searched: [[cftc-sec-2010-flash-crash-findings]], pp. 1-8 and 15-17; [[kirilenko-2017-flash-crash]], abstract). The capacity and risk-limit form of the card has a trace. The funding form has none in what was read.
 
-**[[feedback-loops]]** (`contested`). The card says a positive loop enlarges a small push until a brake engages. Evidence here: the sell program sized itself on recent volume, not on price. Fast traders' churn raised volume without adding net buying. Higher volume would then call for more selling. This link is the analyst's inference from two facts in the summary; the library note does not state it. If a positive loop ran, the fall should accelerate and then stop at a brake, not at a price level. The market took the day until 2:30 p.m. to lose about 2.5%, then more than 5% in under five minutes. The pause was the brake. The card's market evidence is one laboratory experiment.
+**[[feedback-loops]]** (`contested`). The card says a positive loop enlarges a small push until a brake engages. Evidence here: the joint report states that the sell algorithm responded to rising volume by feeding orders faster, even though earlier orders were arguably not yet absorbed by fundamental buyers or arbitrageurs (p. 3). Fast traders' churn raised volume without adding net buying (p. 3). Higher volume then called for more selling. If a positive loop ran, the fall should accelerate and then stop at a brake, not at a price level. Per the report, the market took the day until 2:30 p.m. to lose about 2.5%, then the E-mini fell more than 5% in four and a half minutes (pp. 1, 4). The pause was the brake (p. 4). The card's market evidence is one laboratory experiment.
 
-**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a mispricing often cannot trade enough to remove it. Evidence here: a break in arbitrage between venues left the large seller dependent on one venue's buyers. The authors call their evidence suggestive. If the card operated, prices should drift far from value and snap back once capital returns. Trades 60% away from recent prices, later cancelled, match that. The official report instead treats cross-market arbitrageurs as buyers who carried selling pressure into stocks. The library does not reconcile the two.
+**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a mispricing often cannot trade enough to remove it. Evidence here: per its abstract, [[menkveld-2019-flash-crash-fragmented]] gives what the authors call suggestive evidence that a breakdown of cross-market arbitrage left the large seller dependent on one venue's buyers. The joint report partly agrees. It says cross-market arbitrageurs first carried the selling into stocks by buying the E-mini and selling SPY and baskets (p. 3), but that at the low, fundamental buyers and arbitrageurs were unable or unwilling to supply enough buying (p. 4), and that many cross-market firms had stopped those strategies by 2:45 p.m. (p. 17). If the card operated, prices should drift far from value and snap back once capital returns. Trades 60% or more away from 2:40 p.m. prices, later cancelled, match that (p. 6).
+
+## Strongest counter-account
+
+The official account is the joint CFTC and SEC staff report ([[cftc-sec-2010-flash-crash-findings]], executive summary, pp. 1-8). It is also this case's base timeline, so most of it agrees. Where it agrees: one large automated sell program that ignored price, a market already thin, fast traders churning without net buying, a pause that stopped the fall, and the lesson that high volume is not liquidity (pp. 1-4, 6).
+
+Where it departs from this case's reading:
+- Fast traders as sellers. The report counts high-frequency traders among the sellers who drove the E-mini down about 3% from 2:41 to 2:44 p.m. (p. 3), and says equity high-frequency traders were net sellers overall in the falling market (p. 5). This case leans on the audit-trail finding that their pattern did not change ([[kirilenko-2017-flash-crash]], abstract). The two fit together only if unchanged behaviour includes selling inventory into a fall.
+- Fear. The report records that a number of participants said they feared a cataclysmic event they did not yet know about, because prices fell across many kinds of securities at once (pp. 4-5). That is self-reported fear, and it weakens this case's earlier line that the crash needed no fear. It agrees with this case that the fear acted through pauses, risk checks and withdrawal, not through a stampede of sellers (pp. 4-5).
+- Arbitrageurs. The report's main story has arbitrageurs carrying the selling into stocks (p. 3), where Menkveld and Yueshen stress their failure ([[menkveld-2019-flash-crash-fragmented]], abstract). The report's own later pages narrow the gap (pp. 4, 17).
+
+The strongest primary dissent is the CFTC's own 2015 release. It alleges that a layering program had applied close to 200 million US dollars of downward pressure for over two hours before the drop and contributed to the conditions for the crash ([[cftc-2015-sarao-spoofing-complaint]], para 5). The 2010 report pages read do not mention spoofing (searched: [[cftc-sec-2010-flash-crash-findings]], pp. 1-8 and 15-17). The release agrees that the crash itself was a sharp E-mini fall followed by a quick rebound ([[cftc-2015-sarao-spoofing-complaint]], para 5). It is an allegation; its outcome is not in the library.
 
 ## Rival explanations
 
-- **Independent people responding to the same signal.** The market was already down about 2.5% before the sell program began. Holders may each have sold and quoted wider on the same news. The library does not record what that news was. Test: a fall on news does not revert. The close, about 3% down, was above the low implied by the spike, so part of the fall reverted. Common information can account for the day's loss, not for the spike.
+- **Independent people responding to the same signal.** Per the joint report, the news was the European debt crisis, and the Dow was down about 2.5% by 2:30 p.m. before the sell program began (p. 1). Holders may each have sold and quoted wider on the same news. Test: a fall on news does not revert. Per the same report, indices were already down over 4% from the prior close just before the plunge and closed about 3% down (p. 1), so the 5-6% plunge reverted. Common information can account for the day's loss, not for the spike.
 - **Selection, not influence.** This day is studied because it was extreme. Absorbed shocks are not written up, and absorption is the usual result for isolated moves. One day gives no base rate.
-- **One large order.** The official account. A big order in a thin market needs no cascade. Alive. It does not by itself explain broken trades in 300 securities.
-- **Manipulation.** The spoofing allegation. Alive, untested: the one paper that assesses it could not be read.
-- **The popular accounts: panic, or fast traders caused it.** No cited source measures fear; the programs followed fixed rules ([[panic-myth]] warns against the label). The audit-trail study finds fast traders did not change behaviour. Both weakened.
+- **One large order.** The official account. A big order in a thin market needs no cascade. Alive. It does not by itself explain broken trades in more than 300 securities.
+- **Manipulation.** The spoofing allegation. Alive, untested in this library. Aldrich, Grundfest and Laughlin (2016) assess it, but the library note records that their text could not be opened.
+- **The popular accounts: panic, or fast traders caused it.** Panic as a mass flight of frightened sellers does not fit: the selling programs followed fixed rules, and the fear the report records worked through system pauses and withdrawal of liquidity (pp. 4-5); [[panic-myth]] warns against the label. Fast traders sold inventory during the fall (p. 3), but the audit-trail study finds they did not change behaviour ([[kirilenko-2017-flash-crash]], abstract), and a broader study finds little evidence that they cause extreme moves ([[brogaard-2018-hft-extreme-price-movements]], abstract). Both popular accounts weakened, not dead.
 
 ## What was foreseeable
 
-- By 2:30 p.m. the fall in depth and the weak market were visible to participants.
-- That liquidity can vanish suddenly was in the published theory by 2009.
-- The sell program's rule ignored price by design. Its operator could have known that.
+- By 2:30 p.m. the fall in depth and the weak market were in the order book. The joint report measures them after the event (p. 1).
+- That liquidity can vanish suddenly was in the published theory by 2009 ([[brunnermeier-2009-market-funding-liquidity]], abstract).
+- The sell program's rule ignored price by design, and per the joint report the same trader's earlier program of equal size had used price- and time-aware methods and taken more than 5 hours (p. 2).
 
 ## What stayed unpredictable
 
 - The minute, the depth of the fall and its spread to single stocks.
-- The claim that an order-flow toxicity gauge warned in advance. [[andersen-2014-vpin-dispute]] finds the gauge reached no unusual extreme before the crash. The dispute is unresolved.
+- The claim that an order-flow toxicity gauge warned in advance. Per its abstract, [[andersen-2014-vpin-dispute]] finds the gauge reached no unusual extreme before the crash. The dispute is unresolved.
 - That a five-second pause would be enough to stop it.
 - The alleged spoofing, which became public five years later.
 
@@ -74,16 +95,16 @@ It is contested. The 2010 report names one seller: a mutual fund complex using a
 2. A rule that reacts to an outcome others also produce can form a positive loop; look for the brake before the event ([[feedback-loops]]).
 3. Extreme prices can persist for minutes when the links between pools of buyers fail ([[limits-to-arbitrage-let-mispricing-persist]], `contested`).
 4. Do not name a culprit from simultaneity. Sort common information from interaction first ([[tell-herding-from-common-information]]).
-5. A market crash does not need fear. Constraints and rules can produce the same picture ([[panic-myth]], `contested`).
+5. Fear can be present without a stampede. Here it acted through automated pauses and risk checks, which removed buyers rather than adding sellers ([[panic-myth]], `contested`).
 
 No instruction to buy or sell follows from this case.
 
 ## Sources
 
-- [[cftc-sec-2010-flash-crash-findings]]: timeline and figures. Executive summary only.
-- [[kirilenko-2017-flash-crash]]: audit-trail data; fast traders did not change pattern.
+- [[cftc-sec-2010-flash-crash-findings]]: timeline and figures. Executive summary (printed pp. 1-8) and section I.4 to I.5 (printed pp. 15-17) read.
+- [[kirilenko-2017-flash-crash]]: audit-trail data; fast traders did not change pattern. Abstract only.
 - [[menkveld-2019-flash-crash-fragmented]]: arbitrage breakdown. Abstract only.
-- [[cftc-2015-sarao-spoofing-complaint]]: the spoofing allegation. Allegations only.
-- [[andersen-2014-vpin-dispute]]: contests the early-warning claim.
-- [[brogaard-2018-hft-extreme-price-movements]]: fast traders absorb isolated moves, not broad ones.
-- [[brunnermeier-2009-market-funding-liquidity]]: theory.
+- [[cftc-2015-sarao-spoofing-complaint]]: the spoofing allegation. Full release page; allegations only.
+- [[andersen-2014-vpin-dispute]]: contests the early-warning claim. Abstract only.
+- [[brogaard-2018-hft-extreme-price-movements]]: fast traders absorb isolated moves, not broad ones. Working-paper abstract only.
+- [[brunnermeier-2009-market-funding-liquidity]]: theory. Abstract only.
