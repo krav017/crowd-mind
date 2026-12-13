@@ -1,0 +1,43 @@
+---
+id: ssci-2019-russian-social-media
+type: source-note
+title: "Russian Active Measures Campaigns and Interference in the 2016 U.S. Election, Volume 2: Russia's Use of Social Media, with Additional Views"
+authors: ["United States Senate Select Committee on Intelligence"]
+year: 2019
+venue: "United States Senate, 116th Congress, 1st Session (later printed in Senate Report 116-290)"
+doi_or_url: https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf
+verified: true
+verified_via: https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.
+
+## Method
+A committee inquiry. It used data that Facebook, Twitter and Google handed to the committee, two commissioned outside analyses (one is [[howard-2018-ira-polarization-report]]), hearings and staff interviews. The cover page of the opened PDF places it in the 116th Congress, 1st Session. The committee's publication page lists the five volumes together as Senate Report 116-290. Figures below were read in the Findings section of the opened PDF.
+
+## Key findings
+- IRA activity was overtly and almost always supportive of Trump and harmful to Clinton.
+- No single group was targeted more than African Americans. Over 66 percent of IRA Facebook advertisements contained a race-related term.
+- Paid advertising was a small part. The IRA spent about 100,000 US dollars on advertisements over two years, against running costs of about 1.25 million US dollars a month.
+- Unpaid content dominated: over 61,500 Facebook posts, 116,000 Instagram posts and 10.4 million tweets.
+- Activity rose after Election Day 2016: Instagram up 238 percent, Facebook 59 percent, Twitter 52 percent.
+- The IRA drew unwitting Americans into offline activity.
+
+## Replication and critique
+No retraction. The report measures output and engagement. It does not estimate any effect on votes. It leans on data chosen and supplied by the platforms. Individual-level studies found no detectable attitude change: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. See also [[mueller-2019-russian-interference-report]].
+
+## What it changes in the map
+It moves attention from advertisements to unpaid posting, and from election day to a longer campaign that continued afterwards.
+
+## Cards that depend on it
+Troll farms and opinion change. Reach versus persuasion. Identity-targeted messaging.

@@ -2,12 +2,16 @@
 
 # Cases
 
-0 case autopsies.
+4 case autopsies.
 
-## physical (0)
+## physical (4)
 
 | id | case | date | mechanisms | status |
 |---|---|---|---|---|
+| [[st-pauls-riot-1980]] | St Pauls riot, Bristol, 1980 | 1980-04-02 | [[social-identity-model-of-crowds]], [[riot-escalation]], [[policing-legitimacy]], [[mcphail-critique]], [[clustering-and-weak-ties]] | draft |
+| [[love-parade-2010]] | Love Parade crush, Duisburg, 2010 | 2010-07-24 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[collective-resilience]], [[festival-crowds]] | draft |
+| [[london-riots-2011]] | England riots, August 2011 | 2011-08-06 | [[riot-escalation]], [[elaborated-social-identity-model]], [[social-identity-model-of-crowds]], [[feedback-loops]], [[threshold-models]], [[mcphail-critique]] | draft |
+| [[astroworld-2021]] | Astroworld festival crush, Houston, 2021 | 2021-11-05 | [[crowd-crush]], [[crowd-density-and-flow]], [[crowd-safety-engineering]], [[panic-myth]], [[lippmann-pseudo-environment]] | draft |
 
 ## markets (0)
 

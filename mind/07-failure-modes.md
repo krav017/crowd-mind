@@ -2,10 +2,16 @@
 id: 07-failure-modes
 type: note
 title: "Failure modes: how the expert goes wrong"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "All grades beside links match the linked files. Dead claims appear only as cautionary examples; classics are framed as history. No numbers."
+    - "Fixed: the concentration claim now carries its United States 2016 and 2020 scope, as the ledger claim does."
 ---
 # Failure modes: how the expert goes wrong
 
@@ -74,7 +80,7 @@ Crowd psychology has no laws. The ledger holds few `solid` claims, many `contest
 ## Errors of the present
 
 - **Platform fatalism.** Assuming the algorithm explains everything. [[engagement-ranking]] (`contested`) changes exposure strongly; its effect on attitudes is small or undetected. [[algorithms-drive-polarization]] and [[echo-chambers-enclose-most-users]] are `contested`. Guard: separate exposure from attitude from behaviour, and say which was measured.
-- **Counting accounts as people.** A minority of users accounts for most exposure to untrustworthy sources: [[untrustworthy-source-volume-is-concentrated]] (`solid`). [[pile-ons]] (`contested`) warns against reading volume as public opinion. Guard: see [[detect-synthetic-consensus]].
+- **Counting accounts as people.** In United States data from 2016 and 2020, a minority of users accounted for most exposure to untrustworthy sources: [[untrustworthy-source-volume-is-concentrated]] (`solid`). [[pile-ons]] (`contested`) warns against reading volume as public opinion. Guard: see [[detect-synthetic-consensus]].
 - **Crying bot.** [[synthetic-consensus]] is a `hypothesis`, and [[troll-farms-shift-opinion]] is `contested`. Calling every surge "bots" hides real shifts in opinion.
 - **Treating a hypothesis as a trend.** [[short-form-video-shortens-attention]] and [[shorter-attention-wave-half-life]] are `hypothesis`. State the proposed test, not the conclusion.
 

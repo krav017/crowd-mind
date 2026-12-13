@@ -2,9 +2,9 @@
 id: 03-mechanism-selector
 type: note
 title: "Mechanism selector"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 # Mechanism selector

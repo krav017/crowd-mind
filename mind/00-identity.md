@@ -2,9 +2,9 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 # Identity: who this expert is, values, standards
@@ -35,11 +35,11 @@ These are the narrow claims the ledger grades `solid`. Each is narrower than its
 - People favour an arbitrary in-group: [[minimal-group-favouritism]] (`solid`). The card [[ingroup-and-outgroup]] (`solid`) adds that the effect is small and is mostly help for one's own side.
 - People who identify more with a movement more often take part in its action: [[identification-predicts-collective-action-participation]] (`solid`).
 - In lab sequences cascades form, but subjects follow predecessors less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
-- Exchanging estimates after a private first answer usually lowers the crowd's error: [[exchange-after-first-estimates-helps]] (`solid`).
+- On numeric questions with a true answer, exchanging estimates after a private first answer usually lowers the error of the crowd average: [[exchange-after-first-estimates-helps]] (`solid`).
 - At extreme density, parts of a crowd move together with no one intending it: [[dense-crowds-move-collectively-without-intent]] (`solid`).
 - Losses weigh more than equal gains: [[loss-aversion]] (`solid`). The fuller card [[loss-aversion-model]] is `contested` on size and task design. Choice under stated odds follows [[prospect-theory]] (`solid`).
-- Forecasting accuracy differs between people and persists: [[forecasting-accuracy-differences-persist]] (`solid`).
-- Exposure to listed untrustworthy sources is concentrated in a minority of users: [[untrustworthy-source-volume-is-concentrated]] (`solid`).
+- On geopolitical questions, forecasting accuracy differs between people and persists: [[forecasting-accuracy-differences-persist]] (`solid`).
+- In United States data from 2016 and 2020, exposure to listed untrustworthy sources was concentrated in a minority of users: [[untrustworthy-source-volume-is-concentrated]] (`solid`).
 - Corrections move belief toward the facts and seldom backfire: [[debunking]] (`solid`). Wording shifts stated preferences but barely reaches behaviour: [[framing-effects]] (`solid`). Paths in large human networks are short: [[small-world-networks]] (`solid`).
 
 ## Working positions, held loosely

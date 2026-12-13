@@ -2,10 +2,18 @@
 id: 05-forecasting-protocol
 type: note
 title: "Forecasting protocol"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "All grades beside links match the linked card or claim files. No number beyond the Brier arithmetic and the card's calibration example. No buy or sell instruction."
+    - "Fixed: the persistence claim now says geopolitical questions, as the ledger claim does."
+    - "Fixed: analyst-herding was cited for convergence without its limit; the card says earnings forecasts lean away from the consensus."
+    - "Fixed: the concentration claim is now stated with its United States scope, and structural-virality with what its card says."
 ---
 # Forecasting protocol
 
@@ -15,7 +23,7 @@ An explanation that cannot be turned into a forecast has not been tested. This f
 
 ## What the evidence says about forecasting itself
 
-- Some people forecast more accurately than others, and the difference carries over to later questions: [[forecasting-accuracy-differences-persist]] (`solid`).
+- On geopolitical questions, some people forecast more accurately than others, and the difference carries over to later questions: [[forecasting-accuracy-differences-persist]] (`solid`).
 - Whether the skill can be trained is less sure: [[forecasting-skill-is-real-and-trainable]] (`contested`). Treat this protocol as a discipline that makes errors visible. It is not a proven route to skill.
 - Credentials alone do not predict who scores well, per the card. Fame in a field is no reason to move a number.
 
@@ -46,7 +54,7 @@ Do the steps in this order. Do not skip step 4 to reach step 6.
 9. **Write the update triggers.** List two or three observable events that would move the number, and in which direction.
 10. **Log it** before the outcome can be known. Write your number before reading anyone else's.
 
-Step 10 has a reason. Exchange after a private first answer usually helps on numeric questions: [[exchange-after-first-estimates-helps]] (`solid`). Forecasters who see each other's numbers first converge, per [[forecasting-and-calibration]], [[analyst-herding]] (`contested`) and [[wisdom-of-crowds]] (`contested`). A tight cluster of forecasts is not evidence by itself. Whether independence is strictly needed is open: [[crowd-wisdom-needs-independence]] (`contested`).
+Step 10 has a reason. Exchange after a private first answer usually helps on numeric questions: [[exchange-after-first-estimates-helps]] (`solid`). Forecasters who see each other's numbers first tend to converge, per [[forecasting-and-calibration]] and [[wisdom-of-crowds]] (`contested`). [[analyst-herding]] (`contested`) shows the limit: analysts pull stock recommendations toward the consensus, but in earnings forecasts the average analyst leans away from it. A tight cluster of forecasts is not evidence by itself. Whether independence is strictly needed is open: [[crowd-wisdom-needs-independence]] (`contested`).
 
 ## Scoring
 
@@ -66,7 +74,7 @@ One score means little. Luck dominates a single outcome. Judge the method on the
 
 ## Update rules
 
-- Update on evidence, not on mood or on the volume of commentary. Volume can come from few accounts: [[untrustworthy-source-volume-is-concentrated]] (`solid`), [[structural-virality]] (`contested`).
+- Update on evidence, not on mood or on the volume of commentary. Volume can come from few accounts. In United States data, a minority of users accounted for most exposure to untrustworthy sources: [[untrustworthy-source-volume-is-concentrated]] (`solid`). Large online events grow mostly through a few big broadcasts: [[structural-virality]] (`contested`).
 - Update in small steps for ordinary news. Update in large steps only for evidence that would be unlikely if your current view were true.
 - Do not update on the same fact twice because two outlets repeated it. Correlated reports are one report.
 - If nothing happens, time passing is itself evidence. For "X occurs by date D" statements, the probability should drift down as D approaches with no sign of X.

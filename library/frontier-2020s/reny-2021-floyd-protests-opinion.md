@@ -1,0 +1,41 @@
+---
+id: reny-2021-floyd-protests-opinion
+type: source-note
+title: "The Opinion-Mobilizing Effect of Social Protest against Police Violence: Evidence from the 2020 George Floyd Protests"
+authors: ["Reny, Tyler T.", "Newman, Benjamin J."]
+year: 2021
+venue: "American Political Science Review, 115(4), 1499-1507"
+doi_or_url: 10.1017/s0003055421000460
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.1017/s0003055421000460
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: frontier
+evidence_type: primary-study
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The 2020 George Floyd protests did not move American opinion as one block. They shifted the views of people already low in racial prejudice and politically liberal, and left conservatives and high-prejudice respondents almost where they were.
+
+## Method
+Regression discontinuity in time. The authors use weekly cross-sections of a large national survey (Nationscape) and treat the date of Floyd's killing and the protests that followed as an unplanned break. Abstract opened on OpenAlex. The 2022 corrigendum (PDF opened on cambridge.org) gives about 6,100 respondents per weekly wave and about 870 per day.
+
+## Key findings
+- Favourable views of the police fell quickly after the protests began, among liberals and low-prejudice respondents.
+- The same groups came to see more discrimination against Black Americans.
+- Conservatives and high-prejudice respondents showed no change, or small shifts that faded.
+- The authors read this as further racial and partisan sorting of attitudes on policing. Effect sizes are not in the abstract: not verified.
+
+## Replication and critique
+No retraction (OpenAlex record). A corrigendum (10.1017/s0003055422000235) re-ran the analysis on the public data release because the first version used interviews later dropped from that release. The authors report no substantive change. Limits: a break in time cannot separate the killing video from the protests, and the design tracks groups, not the same people. [[pressman-2022-protests-under-trump]] supplies the protest counts this study lacks.
+
+## What it changes in the map
+It contests the popular account that summer 2020 produced a broad national conversion. The measured effect is polarisation: movement inside one camp, stability in the other.
+
+## Cards that depend on it
+Protest effects on public opinion; group polarisation; the black-lives-matter-2020 case autopsy.

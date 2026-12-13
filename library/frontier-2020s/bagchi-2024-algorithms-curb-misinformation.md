@@ -1,0 +1,41 @@
+---
+id: bagchi-2024-algorithms-curb-misinformation
+type: source-note
+title: "Social media algorithms can curb misinformation, but do they?"
+authors: ["Bagchi, Chhandak", "Menczer, Filippo", "Lundquist, Jennifer", "Tarafdar, Monideepa", "Paik, Anthony", "Grabowicz, Przemyslaw A."]
+year: 2024
+venue: "arXiv preprint 2409.18393; Science eLetter, 26 September 2024"
+doi_or_url: https://arxiv.org/abs/2409.18393
+verified: true
+verified_via: http://export.arxiv.org/api/query?search_query=all:%22curb+misinformation%22+AND+au:Bagchi&max_results=3
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: critique
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The Meta 2020 feed experiment compared a chronological feed with a default algorithm that was not the normal one. Emergency changes made after the election lowered misinformation in the control group. Readers may therefore draw the wrong lesson about the everyday algorithm.
+
+## Method
+A short critique of [[guess-2023-feed-algorithms]], posted on arXiv on 27 September 2024. The arXiv record gives a journal reference to a Science eLetter dated 26 September 2024 and a Zenodo DOI (10.5281/zenodo.13787981). The authors examine misinformation exposure in the control group against the timing of Facebook's temporary ranking changes. Only the arXiv abstract was read. The data and effect sizes were not opened and are not verified here.
+
+## Key findings
+- Facebook made a series of temporary emergency changes to feed ranking after the 2020 US presidential election. They were meant to slow voter-fraud misinformation.
+- The original paper did not account for these changes in its reporting or conclusions.
+- The changes systematically cut misinformation in the control group, which used the algorithmic feed.
+- The result may not describe the algorithm used outside the study period.
+
+## Replication and critique
+No retraction. This is an eLetter and preprint, not a peer-reviewed article. The original team replied. A later PNAS letter reports that the reply concedes results might have differed under other ranking choices: [[freiling-2025-industry-control-reply]]. The team's reply itself was not opened. Science revisited the papers in an editorial: [[thorp-2024-context-matters]]. The critique bears on the feed-ranking paper most. It bears less on [[allcott-2024-deactivation-2020-election]].
+
+## What it changes in the map
+It limits the reach of the null result. The finding holds for one platform, one election and one unusually cautious version of the algorithm.
+
+## Cards that depend on it
+Algorithmic amplification and polarisation. External validity of platform experiments.

@@ -1,0 +1,43 @@
+---
+id: pressman-2022-protests-under-trump
+type: source-note
+title: "Protests under Trump, 2017-2021"
+authors: ["Pressman, Jeremy", "Chenoweth, Erica", "Leung, Tommy", "Perkins, L. Nathan", "Ulfelder, Jay"]
+year: 2022
+venue: "Mobilization: An International Quarterly, 27(1), 13-26"
+doi_or_url: 10.17813/1086-671x-27-1-13
+verified: true
+verified_via: https://api.openalex.org/works/doi:10.17813/1086-671x-27-1-13
+verified_on: 2026-12-13
+unverified_reason:
+access: paywalled
+tier: frontier
+evidence_type: dataset
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+Protest in the United States stayed at a high level through the whole Trump presidency, and the great majority of events were nonviolent. The 2020 antiracism protests were among the most widely spread protests ever reported in the country.
+
+## Method
+Descriptive paper from the Crowd Counting Consortium. The team collected and aggregated event reports from 2017 to 2021 and coded location, claims, arrests and injuries. Abstract opened on OpenAlex; record matched on Crossref.
+
+## Key findings
+- The largest subset of protests opposed Trump and his administration's policies. Grievances varied.
+- The National Student Walkout and the 2020 antiracism protests had the broadest geographic spread of any reported United States protests.
+- Most protests had no arrests and no injuries.
+- Where arrests occurred, most were for nonviolent civil disobedience, not for aggression against people.
+- In 2020 a sustained right-wing counter-mobilisation began around lockdowns, policing and race, and the false election claim.
+- Event counts and participant totals are not in the abstract: not verified.
+
+## Replication and critique
+No retraction (OpenAlex record). The data rest on news and social media reports, so small events and unreported violence can be missed, and "no arrests or injuries" is a proxy for peacefulness. An independent project reaches a similar share with different coding: [[kishi-2020-acled-summer-demonstrations]]. Agreement between the two is the main support for the "mostly peaceful" claim.
+
+## What it changes in the map
+It gives the peer-reviewed base rate for violence at 2020 protests and links the summer wave to the counter-mobilisation that ended at the Capitol.
+
+## Cards that depend on it
+Protest diffusion; nonviolent discipline; counter-mobilisation; the black-lives-matter-2020 and capitol-january-6-2021 case autopsies.

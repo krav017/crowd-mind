@@ -2,18 +2,25 @@
 id: audit-a-pop-science-claim
 type: playbook
 title: "Audit a pop-science claim about crowds"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "All 18 grades beside links opened and matched (debunking and dense-crowds-move-collectively-without-intent solid; the-38-genovese-witnesses, backfire-effect, le-bon-group-mind, the-group-mind and war-of-the-worlds-mass-panic dead; the rest contested)."
+    - "The working prior was counted in ledger/claims: 51 contested, 14 dead, 9 solid, 6 hypothesis. Le Bon is treated as history and graded dead. The worked example refuses to promote the debunk and keeps both halves at contested."
+    - "Grading rule in step 12 equals the rule in CLAUDE.md. No number in the file beyond that rule. Six sections present with content; steps are concrete and ordered. No buy or sell instruction."
 ---
 # Audit a pop-science claim about crowds
 
 ## When to use
 
-Use this when a book, talk, article or colleague states a confident fact about how crowds behave, and you are about to rely on it. Examples: "people panic in disasters", "anonymity makes crowds violent".
+Use this when a book, talk, article or colleague states a confident fact about how crowds behave, and you are about to rely on it.
 
-Working prior from the verified ledger: most graded claims are `contested`. `solid` claims are a small minority, and `dead` claims outnumber them. Fame tells you little. Expect "contested" as the usual verdict.
+Working prior from the verified ledger: most graded claims are `contested`. `solid` claims are a small minority, and `dead` claims outnumber them. Fame tells you little.
 
 ## Inputs needed
 
@@ -26,8 +33,8 @@ Working prior from the verified ledger: most graded claims are `contested`. `sol
 
 1. **Write the claim as one testable sentence.** Strip the story. "Crowds are irrational" becomes "people in crowds act against their own stated goals more than people alone".
 2. **Split it into halves.** Many ledger claims hold in a weak form and fail in the strong form. Mark the words that carry the strong form: "always", "automatically", "reliably", "most".
-3. **Check the ledger and the map first.** If the claim or its card is graded, read the reasons. Stop unless new evidence exists. For classic crowd theory start at [[what-died-and-why]] (`contested`).
-4. **Trace the claim to a primary source.** Follow citations back to a study, a dataset or an archive. A book citing a book is not a source. A trail that ends nowhere is grounds for `dead`.
+3. **Check the ledger and the map first.** If the claim or its card is graded, read the reasons. For classic crowd theory start at [[what-died-and-why]] (`contested`).
+4. **Trace the claim to a primary source.** Follow citations back to a study, a dataset or an archive. A trail that ends nowhere is grounds for `dead`.
 5. **Open the primary source.** Read at least the abstract and the method. Record the URL opened.
 6. **Compare the claim with the finding.** List what the retelling changed: the population, the size, the conditions, the direction.
 7. **Classify the design.** Anecdote, case study, lab experiment, field experiment, observational data or model. See [[evidence-literacy]].
@@ -44,16 +51,14 @@ Working prior from the verified ledger: most graded claims are `contested`. `sol
 - The one-sentence claim and the source's actual finding are written side by side.
 - A search for failed replications and critiques was run, and its terms are noted.
 - The grade follows the rule, not the fame of the author.
-- Each half of the claim has its own grade.
 - Every number you repeat appears on a page you opened.
 
 ## Common errors
 
-- **Grading the person.** A famous name and a memorable experiment are not evidence.
-- **Treating "the behaviour replicates" as "the explanation holds".** In [[obedience-to-authority]] (`contested`) the behaviour has partial replications, while the ledger claim [[automatic-obedience]] is `contested` because "automatically" has no support. The rival account, [[engaged-followership]], is also `contested`.
-- **Promoting the debunk.** A dead myth does not make its opposite `solid`. The replacement theories are less tested than the negative verdict, per [[what-died-and-why]].
+- **Treating "the behaviour replicates" as "the explanation holds".** In [[obedience-to-authority]] (`contested`) the behaviour has partial replications, while the ledger claim [[automatic-obedience]] is `contested` because "automatically" has no support.
+- **Promoting the debunk.** A dead myth does not make its opposite `solid`. See [[what-died-and-why]].
 - **Splitting the difference.** If the archive refutes the story, the story is `dead`, even when a weaker neighbouring claim survives. [[the-38-genovese-witnesses]] is `dead`; [[bystander-apathy]] is `contested`. Grade them separately.
-- **Believing the correction backfires.** The ledger grades [[backfire-effect]] as `dead`, and [[debunking]] is `solid` for direction only: corrections move belief toward the facts, incompletely, and the gain often fades.
+- **Believing the correction backfires.** The ledger grades [[backfire-effect]] as `dead`, and [[debunking]] is `solid` for direction only: corrections move belief toward the facts, and the gain often fades.
 - **Ignoring your own liking.** Claims you find flattering need the audit most. See [[07-failure-modes]].
 
 ## Worked example
@@ -62,14 +67,14 @@ Claim heard in a workshop: "When disaster strikes, crowds panic and trample each
 
 Step 1: testable form: "In emergencies, most people in crowds respond with uncontrolled, selfish flight." Step 2: two halves. One is about conduct: panic is the usual response. One is about cause: crush deaths come from panic.
 
-Step 3: the ledger grades [[mass-panic-in-disasters-is-rare]] as `contested`. Many independent lines point the same way, but none is a replication, a meta-analysis or a large preregistered study. The card [[panic-myth]] is `contested`. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as `contested`, and the card [[crowd-crush]] is `contested`.
+Step 3: the ledger grades [[mass-panic-in-disasters-is-rare]] as `contested`. Many independent lines agree, but none is a replication, a meta-analysis or a large preregistered study. The card [[panic-myth]] is `contested`. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as `contested`, and the card [[crowd-crush]] is `contested`.
 
-Step 4: the workshop slide cites no study. The idea traces to classic crowd theory. [[le-bon-group-mind]] and the ledger claim [[the-group-mind]] are `dead`. That is history, not evidence.
+Step 4: the workshop slide cites no study. The idea traces to classic crowd theory. [[le-bon-group-mind]] and the ledger claim [[the-group-mind]] are `dead`.
 
-Step 7: the evidence against the workshop claim is case studies, survivor interviews and narrative reviews. Step 9: the fair counter-evidence is real. Per [[panic-myth]], panic has no agreed definition, so "rare" is hard to test. Flight occurs when escape routes seem to be closing. Survivor accounts are collected after the event. Per [[collective-resilience]] (`contested`), shipwreck survival records sit badly with general cooperation. Step 10: one famous panic story fails in the archive. [[war-of-the-worlds-mass-panic]] is `dead`.
+Step 9: the fair counter-evidence is real. Per [[panic-myth]], panic has no agreed definition, so "rare" is hard to test. Flight occurs when escape routes seem to be closing. Per [[collective-resilience]] (`contested`), shipwreck survival records sit badly with general cooperation. Step 10: one famous panic story fails in the archive. [[war-of-the-worlds-mass-panic]] is `dead`.
 
 Step 11: rivals for an apparent stampede: people independently reacting to the same alarm, and physical pressure at high density that no individual chose. The second is covered by the `solid` ledger claim [[dense-crowds-move-collectively-without-intent]].
 
 Step 12: two halves, two verdicts. "Panic is the usual response": no traceable support, and the evidence leans against it. The ledger does not grade this strong form as `dead`, so the audit does not either. It holds the opposite claim at `contested`. "Crush deaths come from panic": the evidence points to density and design, also at `contested`.
 
-Step 13: the conduct grade would rise with a systematic, preregistered coding of emergency footage. It would fall if such records showed selfish flight as the usual response. The honest sentence for the workshop: "The evidence leans against mass panic, and that lean is contested, not settled."
+Step 13: the conduct grade would rise with a systematic, preregistered coding of emergency footage.

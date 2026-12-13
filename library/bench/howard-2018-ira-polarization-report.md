@@ -1,0 +1,43 @@
+---
+id: howard-2018-ira-polarization-report
+type: source-note
+title: "The IRA, Social Media and Political Polarization in the United States, 2012-2018"
+authors: ["Howard, Philip N.", "Ganesh, Bharath", "Liotsiou, Dimitra", "Kelly, John", "François, Camille"]
+year: 2018
+venue: "Computational Propaganda Research Project, University of Oxford; United States Senate Documents series"
+doi_or_url: https://digitalcommons.unl.edu/senatedocs/1/
+verified: true
+verified_via: https://digitalcommons.unl.edu/senatedocs/1/
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+The Internet Research Agency (IRA) ran a multi-year, multi-platform campaign to polarise US voters. Unpaid posts carried further than advertisements, and the campaign grew after 2016 instead of stopping.
+
+## Method
+A descriptive report by researchers at Oxford and Graphika. It analyses the account data that social media firms gave to the Senate Select Committee on Intelligence. OpenAlex dates it 2018 and types it as a report. The repository page opened here gives a 2019 posting date. The abstract was read on that page and at OpenAlex. No DOI was found.
+
+## Key findings
+- Between 2013 and 2018 the IRA campaigns on Facebook, Instagram and Twitter reached tens of millions of US users.
+- Over 30 million users shared IRA Facebook and Instagram posts between 2015 and 2017.
+- US-focused activity started on Twitter in 2013, then spread to Facebook, Instagram and YouTube.
+- Peaks in activity tracked dates in the US political calendar and crises.
+- Messages urged African American voters to boycott the election or follow wrong voting procedures, and pushed far-right voters towards confrontation.
+- Facebook advertisement volume peaked in April 2017. Posting on Instagram and Facebook rose after the election.
+
+## Replication and critique
+No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. Individual-level tests found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. The committee's own volume is [[ssci-2019-russian-social-media]].
+
+## What it changes in the map
+It supplies the descriptive base: platforms, order of entry, target groups. It shows that voter suppression messaging, not only persuasion, was a stated aim.
+
+## Cards that depend on it
+Troll farms and opinion change. Identity-targeted messaging. Reach versus persuasion.

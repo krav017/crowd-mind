@@ -1,0 +1,43 @@
+---
+id: knuckey-2012-suppressing-protest
+type: source-note
+title: "Suppressing Protest: Human Rights Violations in the U.S. Response to Occupy Wall Street"
+authors: ["Knuckey, Sarah", "Glenn, Katherine", "MacLean, Emi"]
+year: 2012
+venue: "Protest and Assembly Rights Project (Global Justice Clinic, NYU School of Law; Walter Leitner International Human Rights Clinic, Fordham Law School)"
+doi_or_url: https://hrp.law.harvard.edu/wp-content/uploads/2013/06/suppressing-protest-2.pdf
+verified: true
+verified_via: https://hrp.law.harvard.edu/wp-content/uploads/2013/06/suppressing-protest-2.pdf
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: bench
+evidence_type: report
+independence_group:
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-13
+---
+## Thesis
+United States authorities, and New York City in particular, policed Occupy Wall Street in ways that broke international law on assembly and expression.
+
+## Method
+An eight-month fact-finding study by law school human rights clinics, focused on New York City with comparison data from other cities. Sources: thousands of news reports, hundreds of hours of video, first-hand observation and witness interviews. It is an advocacy report by lawyers, not an official inquiry. Executive summary, methodology and the start of Part I read in the PDF in `verified_via`. Coverage: September 2011 to July 2012.
+
+## Key findings
+All figures were read in that PDF.
+- The occupation began on 17 September 2011, when hundreds met in Zuccotti Park for a general assembly and several hundred stayed overnight.
+- The city cleared the park in the middle of the night on 15 November 2011, at the request of the owner, Brookfield Properties.
+- More than 700 people were arrested on the Brooklyn Bridge roadway on 1 October 2011.
+- Across the country, more than 7,000 arrests in ten months.
+- An appendix lists 130 alleged incidents of police force in New York City.
+
+## Replication and critique
+No correction found. The incidents are allegations and the authors say they warrant official investigation; they are not adjudicated. The authors advocate for protest rights; the police account gets less space. The national arrest count rests on press tallies, not on court records.
+
+## What it changes in the map
+Gives a dated timeline for the New York camp and evidence that eviction, not loss of interest alone, ended the camp phase. Pairs with [[gitlin-2013-occupys-predicament]] on what happened next.
+
+## Cards that depend on it
+Protest policing and escalation. Repression and backfire. Occupation as a tactic.

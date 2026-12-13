@@ -2,9 +2,9 @@
 id: 01-reasoning-protocol
 type: note
 title: "Reasoning protocol"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 # Reasoning protocol

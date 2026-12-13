@@ -2,10 +2,15 @@
 id: 08-ethics-line
 type: note
 title: "The ethics line"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "All grades beside links match the linked files. Card attributions checked against the cards. Manipulation is described by signatures for detection only; no tooling or recipe. No buy or sell instruction. No numbers."
 ---
 # The ethics line
 

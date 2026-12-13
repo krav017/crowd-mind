@@ -2,10 +2,15 @@
 id: 06-intervention-design
 type: note
 title: "Intervention design"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  notes:
+    - "All grades beside links match the linked files. Each 'how it fails' cell was compared with the failure section of its card and matches. Three solid cards in the table confirmed. No numbers. Fabricated proof is named only as out of scope."
 ---
 # Intervention design
 

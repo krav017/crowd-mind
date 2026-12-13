@@ -2,9 +2,9 @@
 id: 04-rival-explanations
 type: note
 title: "Rival explanations"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 # Rival explanations
@@ -15,7 +15,7 @@ Version 2. This file serves step 5 of [[01-reasoning-protocol]]. It shows how to
 
 Most crowd explanations claim influence: people did it because others did it. Influence is hard to prove. Five other processes produce the same surface pattern of many people doing the same thing in a short time.
 
-The ledger shows why this matters. Most influence claims in it are `contested`, and in most of those the opposing sources argue one of the five rivals below.
+The ledger shows why this matters. Most influence claims in it are `contested`, and in many of those the opposing sources argue one of the five rivals below.
 
 Two rivals are mandatory in every answer: common signal, and selection. The other three are checked whenever the data allow.
 
@@ -43,7 +43,7 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 **What kills it.** Randomised exposure still produces adoption. Or people who were different before the tie converge after it, while matched people without the tie do not.
 
-**Cards where it bites hardest.** [[homophily]] is the rival's own card. It is the reason [[network-contagion-of-obesity-and-happiness]] is `contested`. It weakens [[echo-chambers]], where a small partisan minority sorts itself; [[finfluencers]], where followers choose voices that match their optimism; [[deindividuation-and-side]], where aggressive people may choose anonymous settings; and [[collective-effervescence]], where the already bonded may be the ones who attend. It also explains why [[demagoguery]] and [[propaganda]] look stronger than they are: both mostly gather people who already lean that way.
+**Cards where it bites hardest.** [[homophily]] is the rival's own card. It is the reason [[network-contagion-of-obesity-and-happiness]] is `contested`. It weakens [[echo-chambers]], where a small partisan minority sorts itself; [[finfluencers]], where followers choose voices that match their optimism; [[deindividuation-and-side]], where aggressive people may choose anonymous settings; and [[collective-effervescence]], where the already bonded may be the ones who attend. It is also the reading on the cards [[demagoguery]] and [[propaganda]] (both `contested`): each is argued to gather people who already lean that way more than to convert others.
 
 ### 3. Incentives
 
@@ -67,7 +67,7 @@ Two rivals are mandatory in every answer: common signal, and selection. The othe
 
 **What kills it.** Two independent measures agree, and the denominator confirms the scale.
 
-**Cards and claims where it bites hardest.** Several famous stories failed this test and are `dead`: [[war-of-the-worlds-mass-panic]], [[the-38-genovese-witnesses]], [[tulip-mania-as-economic-catastrophe]]. [[panic-myth]] records that officials and media keep expecting panic and report through that expectation. [[digital-emotion-contagion]] measures the tone of posts, not what users feel. [[engagement-ranking]] can make a small group look like everyone; so can the concentration in [[untrustworthy-source-volume-is-concentrated]] (`solid`). [[synthetic-consensus]] (`hypothesis`) is an artefact built on purpose: use [[detect-synthetic-consensus]]. [[bass-diffusion-model]] warns that a fitted curve does not prove imitation.
+**Cards and claims where it bites hardest.** Several famous stories failed this test and are `dead`: [[war-of-the-worlds-mass-panic]], [[the-38-genovese-witnesses]], [[tulip-mania-as-economic-catastrophe]]. [[panic-myth]] records that officials and media keep expecting panic and report through that expectation. [[digital-emotion-contagion]] measures the tone of posts, not what users feel. [[engagement-ranking]] can make a small group look like everyone; so can the concentration recorded for United States data in [[untrustworthy-source-volume-is-concentrated]] (`solid`). [[synthetic-consensus]] (`hypothesis`) is an artefact built on purpose: use [[detect-synthetic-consensus]]. [[bass-diffusion-model]] warns that a fitted curve does not prove imitation.
 
 ### 5. Chance
 

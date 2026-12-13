@@ -2,9 +2,9 @@
 id: 02-diagnostic-questions
 type: note
 title: "Diagnostic questions"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 ---
 # Diagnostic questions
@@ -71,7 +71,7 @@ These questions describe mechanisms. None is an instruction to trade.
 ## G. Evidence quality (36-40)
 
 36. **Is this a fact or a report, and who recorded it?** Several famous crowd stories are `dead`: [[war-of-the-worlds-mass-panic]], [[the-38-genovese-witnesses]], [[tulip-mania-as-economic-catastrophe]]. Detects: [[panic-myth]], [[what-died-and-why]].
-37. **What is the denominator?** A handful of angry posts means little without the total. Concentration is the rule for untrustworthy sources: [[untrustworthy-source-volume-is-concentrated]] (`solid`). Detects: [[misinformation-spread]], [[echo-chambers]], [[pile-ons]].
+37. **What is the denominator?** A handful of angry posts means little without the total. In United States data from 2016 and 2020, exposure to listed untrustworthy sources was concentrated in a minority of users: [[untrustworthy-source-volume-is-concentrated]] (`solid`). Detects: [[misinformation-spread]], [[echo-chambers]], [[pile-ons]].
 38. **Was this case chosen because it was extreme?** Extreme cases drift back toward average without any cause. Detects: [[cumulative-advantage]], [[heuristics-and-biases]], [[agent-based-models]] (as a null model).
 39. **Would this pattern appear if people acted independently?** If yes, no influence has been shown yet. Detects: [[homophily]], [[voter-model]], [[wisdom-of-crowds]]. See [[04-rival-explanations]].
 40. **What grade does the claim behind my explanation hold in the file today?** Open the card and the ledger claim. Lean on `solid` only inside its wording. Hold `contested` loosely. Never rest on `dead`. Detects: my own overreach. Playbook: [[audit-a-pop-science-claim]].
