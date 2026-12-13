@@ -42,6 +42,19 @@ review:
     - "Re-traced without change: South Sea bank rode with no short-sale or agency limit; Dale price gap with the Shea rebuttal; tulip prices visible, evidence hidden; flash-crash depth fall, rebound and absent margin loop; SVB 8 March announcement, 9 March outflow, large uninsured depositors, correlational Twitter link; GameStop identity markers growing and short covering a small share of buy volume (SEC p. 26); 1929 bankers' public buying failed and the index fell to July 1932; housing story implied and ranked weakest; dot-com broad institutional exit with no leverage or shared lender found, carve-out gaps and cheap shorting via options."
     - "Trading-advice scan repeated on the new text: no buy, sell, hold, short, size or timing instruction. Each added clause narrows a seen-in line; none adds a figure from outside its case."
   cases_cited: [us-housing-bubble-2008, wall-street-crash-1929, bitcoin-bubble-2017, south-sea-bubble-1720, dot-com-bubble-2000, crypto-cycle-2021, tulip-mania-1637, flash-crash-2010, silicon-valley-bank-run-2023, gamestop-2021]
+  redteam:
+    - date: 2026-12-13
+      seed: 20261218
+      by: skeptic
+      counting: "Rows counted from 1 across all six pattern tables in document order (bubbles, crashes, herding, retail, momentum, narrative), excluding header and separator lines: 6 + 6 + 5 + 6 + 4 + 3 = 30, the unit count in DECISIONS.md."
+      rows_checked: [4, 5, 9, 11]
+      verdicts:
+        - "Row 4 (crypto-cycles; bitcoin-bubble-2017, crypto-cycle-2021): pass. Kogan abstract re-fetched (momentum-like trading in crypto, adoption belief a conjecture); BIS Working Paper 1049 page opened (new users follow a rising price); Griffin abstract re-fetched (one entity, dip-timed). Neither case measures the belief."
+        - "Row 5 (collective-euphoria hypothesis, sentiment-measures contested; no case): pass. Observables, the unmeasured shared joy, after-the-fact labelling and lasting high valuations are all on the cards. No claim beyond hypothesis."
+        - "Row 9 (panic-myth, mcphail-critique, collective-fear; flash-crash-2010, silicon-valley-bank-run-2023): pass. CFTC-SEC findings pp. 4-5 opened (cftc.gov copy; sec.gov returned a rate-limit page): participants feared an unknown cataclysmic event and paused or withdrew. Cipriani abstract re-fetched: runs led by large depositors, similar weak banks not run."
+        - "Row 11 (informational-cascades, liquidity-cascades, rational-herding-and-fragile-cascades; crypto-cycle-2021): pass. Liu, Makarov and Schoar abstract re-fetched (visible fundamentals and exits; larger investors moved first). Briola et al. arXiv 2207.13914 abstract opened: no herding across 61 large coins in the down-market. FTX first movers not established, as the row says."
+      fixes: []
+      result: "4 rows checked: 4 pass, 0 minor, 0 fail. Grades of all linked cards and ledger claims equal their current files; all are status verified; the four cited cases carry procedure: 2. No buy, sell, hold, short, size or timing instruction; no wording close to a source."
 ---
 # Crowd patterns in markets: a field manual
 

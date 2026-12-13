@@ -42,6 +42,22 @@ review:
     - "Re-traced without change: WTC unsure people sought confirmation (Kuligowski abstract); Freedom Summer goers had stronger and wider ties, selection alive; tulip prices visible, evidence hidden; Leipzig lesson on a stable public surface and the survey finding that expected repression made no difference; Leipzig threshold chain with no threshold measured; GameStop committed core with share unmeasured; War of the Worlds contacts and calls mostly checks; IRA staff posing as citizens through fictitious personas (Special Counsel p. 14)."
     - "Ethics scan repeated: every move uses true, consented, checkable proof; fabrication, fake urgency, room pressure, planted allies and faked credentials appear only in the detection table; no individual is targeted. No buy or sell instruction. No figure added."
   cases_cited: [world-trade-center-evacuation-2001, freedom-summer-1964, tulip-mania-1637, leipzig-monday-demonstrations-1989, capitol-january-6-2021, silicon-valley-bank-run-2023, gamestop-2021, war-of-the-worlds-1938, ira-troll-farm-2016]
+  redteam:
+    - date: 2026-12-13
+      seed: 20261218
+      by: skeptic
+      counting: "Rows counted from 1 across all six pattern tables in document order (sections 1 to 5, then the detection table), excluding header and separator lines: 5 + 5 + 4 + 6 + 5 + 5 = 30, the unit count in DECISIONS.md."
+      rows_checked: [3, 6, 8, 9, 15, 22, 24]
+      verdicts:
+        - "Row 3 (reputational-herding; no case): pass. Move is the card's sales use; failure clauses match the card's how-it-fails and counter-evidence. Roider abstract re-fetched on OpenAlex (doi 10.1080/15427560.2016.1203322): reputational concerns did not create substantial herding."
+        - "Row 6 (group-polarization; no case): pass. Move and failures follow the card's sales use and boundary conditions; the 'yes holds' step is marked as inference."
+        - "Row 8 (pluralistic-ignorance; no case): pass. Follows the card and the break-pluralistic-ignorance playbook (step 4 gap rule, release to all, no traceable answer). Bursztyn 2020 abstract re-fetched: one paper's correction result in Saudi Arabia."
+        - "Row 9 (preference-falsification, normative-conformity; Leipzig): pass. Opp and Gern abstract re-fetched: expected repression irrelevant; case lesson 1 holds the stable-surface line. Team-level measure only; no individual exposed."
+        - "Row 15 (descriptive-and-injunctive-norms; no case): pass. Boomerang, uncertain approval remedy, ceiling and the no-message comparison all on the card."
+        - "Row 22 (framing-effects solid, elaboration-likelihood-model contested; no case): pass. Every clause is on one of the two cards; the row claims stated interest, not purchases, within the solid grade."
+        - "Row 24 (inoculation-theory; no case): pass. Booster, blanket distrust, distrusted sender and the out-of-scope line are on the card."
+      fixes: []
+      result: "7 rows checked: 7 pass, 0 minor, 0 fail. Grades of all linked cards and ledger claims equal their current files; all are status verified; the one cited case (Leipzig) carries procedure: 2. No fabricated proof, impersonation or targeting outside detection; no wording close to a source."
 ---
 # Crowd patterns in sales: a field manual
 
