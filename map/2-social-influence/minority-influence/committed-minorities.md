@@ -4,12 +4,12 @@ type: model-card
 title: Committed minorities and tipping of conventions
 branch: 2
 grade: contested
-sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, chenoweth-2020-three-point-five-rule]
+sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
 review:
   verdict: pass
@@ -19,6 +19,11 @@ review:
     - "abstracts of centola-2018 (plus the editor's summary in Crossref) and andreoni-2021 re-opened; roughly 25%, 96%, about 10% and more than 6% all trace to verified notes"
     - "How it fails: 'reads as extremism and hardens the majority' went beyond the source; softened and linked to mlakar-2026"
     - "How to use it, Markets: unsourced statement about trader conventions softened from 'can' to 'might' and flagged as untested"
+redteam_round2_fix:
+  date: 2026-12-14
+  agent: theorist
+  changed: "Evidence, ashery line: now gives the 2% to 67% range by model and its full-text location, keeps 'machines' and the shared author (Baronchelli), adds the Barrie preprint reply (convergence may be recall, not emergence; tipping not tested separately) and marks the line as context, not support. Best counter-evidence, thresholds bullet: adds 2% to 67% across four LLMs (ashery) and medians of 3% to 35% by network position (passaro, same group). How to use it, Detection: adds that hub placement needed the smallest share, about a sixth of random placement, in machine simulations (passaro). sources gains barrie-2025-llm-data-leakage and passaro-2026-network-llm-tipping, both verified. Grade stays contested: the human result still rests on one lab, and the machine lines add nothing to it."
+  why: "ashery-2025-llm-conventions failed gate 5 red-team round 2 for an unrecorded data-leakage critique and was fixed and re-signed; its dependent-cards section asks this card to carry the leakage caveat and the model-dependent range."
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
@@ -43,7 +48,7 @@ A minority that never abandons a new behaviour can flip an established conventio
 - [[xie-2011-committed-minorities]]: a model with no human data. It gives a critical committed fraction of about 10%.
 - [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs and no planted confederates. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It confirms threshold dynamics but does not replicate the committed-minority design.
 - [[mlakar-2026-consistent-minorities-tipping]]: an independent group experiment on minority consistency and tipping. It did not test a 25% share.
-- [[ashery-2025-llm-conventions]]: committed minorities of LLM agents imposed a new convention on agent populations. These are machines, and the paper shares an author with the 2018 experiment.
+- [[ashery-2025-llm-conventions]]: in a naming game played only by language-model agents, a block of agents that never switched moved a population that agreed on one name onto its own name. The share needed ran from 2% of agents with one model to 67% with another, a share the authors note is not a minority (Key findings, full-text section on tipping points). These are machines, not people, and the paper shares an author, Baronchelli, with the 2018 experiment. A reply, posted as a preprint, argues that the agents' convergence may reflect recall of coordination games from the models' training data, so emergence is not shown; it does not test the tipping result on its own ([[barrie-2025-llm-data-leakage]], Thesis and Replication and critique). This line is context for the mechanism, not support for the human claim.
 
 The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card matches it. One lab carries the human result, with no replication or meta-analysis in the library.
 
@@ -51,7 +56,7 @@ The ledger claim [[committed-minorities-flip-conventions]] is graded contested, 
 - In [[andreoni-2021-social-tipping]] harmful norms persisted widely. Deviating first cost too much, even when people set that cost themselves. Payoffs did the work, not a fixed share.
 - [[efferson-2019-harmful-traditions]] shows in models that spillovers from a converted seed group range from negligible to decisive, even when conformity drives every choice.
 - [[mlakar-2026-consistent-minorities-tipping]] found that never giving way also made the minority look uncompromising, and that perception impeded tipping.
-- The reported thresholds disagree: about 10% in one model, roughly 25% in one experiment, and very small or large in [[iacopini-2022-critical-mass-groups]].
+- The reported thresholds disagree: about 10% in one model, roughly 25% in one experiment, and very small or large in [[iacopini-2022-critical-mass-groups]]. Machine agents spread wider still: 2% to 67% across four language models in one study ([[ashery-2025-llm-conventions]], Key findings), and medians of 3% to 35% by network position in simulations from the same group ([[passaro-2026-network-llm-tipping]], Key findings).
 - The 2018 experiment had minimal stakes, and its confederates could not be worn down. Real members can be.
 
 ## Rival explanations
@@ -66,7 +71,7 @@ Bahrain, 2011 to 2014. The author of the 3.5% rule records that this campaign re
 ## How to use it
 - Marketing and sales: for products whose value lies in matching others, such as standards, formats and shared tools, track the share of users who never revert inside one interacting group. Use real adopters only.
 - Markets: conventions among traders, such as which metric or venue counts, might shift abruptly once enough participants hold to the alternative. No source in the library tests this in markets. This gives no threshold, timing or direction.
-- Detection: a block of coordinated accounts or agents that never yields is the manipulation form of this mechanism ([[ashery-2025-llm-conventions]]). Fabricating one is out of scope. See [[synthetic-consensus]].
+- Detection: a block of coordinated accounts or agents that never yields is the manipulation form of this mechanism ([[ashery-2025-llm-conventions]]). In machine simulations, a block placed on hubs needed the smallest share, about a sixth of what random placement needed ([[passaro-2026-network-llm-tipping]], Key findings), so central accounts are the first place to look. That result is from model-driven agents, not people. Fabricating one is out of scope. See [[synthetic-consensus]].
 
 ## How it fails or backfires
 - The minority stalls below the critical share and burns out.

@@ -47,10 +47,14 @@ redteam_round2:
     - "Close wording: no 7-word run shared with any of 175 OpenAlex abstracts of the file's DOI sources."
     - "Dependency for the orchestrator: section 6 Suspected 'Planted minorities of bots' cites ashery-2025-llm-conventions, which fails this round (a published data-leakage critique is unrecorded). The bullet is accurate to the note as it stands; revisit it once the note is fixed."
 redteam_round2_fix:
-  date: 2026-12-14
-  agent: theorist
-  changed: "Suspected item 'Popularity selects against skill among finfluencers': added that kakhbod-2023-finfluencers was revised in May 2025 (CEPR DP20204) and that the revision changes the stated cause from homophily to an engagement-first platform. Only that line of the body was edited."
-  why: "kakhbod-2023-finfluencers failed gate 5 red-team round 2 for an unrecorded revision that changes its stated mechanism; the note now records both versions."
+  - date: 2026-12-14
+    agent: theorist
+    changed: "Suspected item 'Popularity selects against skill among finfluencers': added that kakhbod-2023-finfluencers was revised in May 2025 (CEPR DP20204) and that the revision changes the stated cause from homophily to an engagement-first platform. Only that line of the body was edited."
+    why: "kakhbod-2023-finfluencers failed gate 5 red-team round 2 for an unrecorded revision that changes its stated mechanism; the note now records both versions."
+  - date: 2026-12-14
+    agent: theorist
+    changed: "Section 6 Suspected item 'Planted minorities of bots can flip a convention': 'Model-only populations also tip and show a group lean' replaced. It now says one naming-game study with language-model agents and no humans found a never-switching block moved the population at 2% to 67% of agents by model (ashery-2025-llm-conventions, Key findings); adds the preprint reply that the convergence may be recall of coordination games from training data, which does not test tipping separately (barrie-2025-llm-data-leakage); adds same-group network simulations with medians of 3%, 16% and 35% by placement (passaro-2026-network-llm-tipping, marked same group). The group-lean clause was dropped: the item is about tipping, and the lean is mixed with ten names. Bin (Suspected) and card label unchanged. Mirrors the matching item in frontier-generative-ai-and-synthetic-crowds, so this file still adds no claim of its own. The existing redteam_round2_fix block was turned into a list to hold both entries."
+    why: "ashery-2025-llm-conventions failed gate 5 red-team round 2 for an unrecorded data-leakage critique and was fixed and re-signed; the old sentence read the machine result as unqualified tipping and gave no range. The skeptic's round 2 notes asked for this bullet to be re-checked once the note was fixed."
 ---
 ## What changed after 2020, and how to read this file
 
@@ -213,7 +217,7 @@ Searched: the Unknown list of [[frontier-generative-ai-and-synthetic-crowds]].
 
 **Suspected**
 
-- **Planted minorities of bots can flip a convention.** Bot minorities of 17 to 33% flipped 16 of 20 small paid groups ([[ye-2021-inertia-trend-seeking]]). Model-only populations also tip and show a group lean ([[ashery-2025-llm-conventions]]). Card: [[committed-minorities]] (contested).
+- **Planted minorities of bots can flip a convention.** Bot minorities of 17 to 33% flipped 16 of 20 small paid groups ([[ye-2021-inertia-trend-seeking]]). One naming-game study ran language-model agents with no humans: a block that never switched moved the population to its name, and the share this took ran from 2% to 67% of agents depending on the model ([[ashery-2025-llm-conventions]], Key findings, full-text section on tipping points). A reply, posted as a preprint, argues the agents' convergence may come from recall of coordination games in the training data rather than from emergence; it does not test the tipping result on its own ([[barrie-2025-llm-data-leakage]], Thesis and Replication and critique). Simulations by the same group, with choice rules taken from four models, put the median share on the most uneven network at 3% for blocks on hubs, 16% at random and 35% on poorly linked nodes ([[passaro-2026-network-llm-tipping]], Key findings; same group, not independent). Card: [[committed-minorities]] (contested).
 - **Several coordinated sources beat one repeated source for cheap sharing.** A bot field experiment ([[monsted-2017-twitter-bots]]) and a coupon experiment on about 4 million people ([[lee-2025-complex-contagion-field-experiment]]). Neither measures opinion. Card: [[simple-versus-complex-contagion]] (contested).
 - **Bots lack reach.** Verified accounts were more central than bots in two events ([[gonzalez-bailon-2021-bots-less-central]]).
 - **Coordinated AI comments win over people who disagree and narrow opinion, in one sitting.** One study of 1,000 US adults: the coordinated campaign moved the average no more than independent AI comments, but converted more readers who started opposed and cut the variance of opinion by 11.9%. It measured private agreement, not perceived majority, against an undirected human baseline ([[go-2026-coordinated-llm-comments]]). Card: [[synthetic-consensus]] (hypothesis).
