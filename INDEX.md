@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (445)
+### Sources: frontier-2020s (446)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1436,6 +1436,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[kim-2023-weak-ties-review]] · What Makes Weak Ties Strong?
 - [[kim-2025-correlated-llm-errors]] · Correlated Errors in Large Language Models
 - [[kim-2026-itaewon-early-warning-index]] · A behavioral early-warning index for crowd-crush risk in confined pedestrian corridors: A simulation study of the 2022 Itaewon disaster
+- [[kirk-2025-relationship-seeking-ai]] · Neural steering vectors reveal dose and exposure-dependent impacts of human-AI relationships
 - [[kishi-2020-acled-summer-demonstrations]] · Demonstrations and Political Violence in America: New Data for Summer 2020
 - [[klein-2024-fusion-outgroup-trust]] · Identity fusion is associated with outgroup trust and social exploration: Evidence for the fusion-secure base hypothesis
 - [[kleinberg-2023-inconsistent-preferences-engagement]] · The Challenge of Understanding What Users Want: Inconsistent Preferences and Engagement Optimization

@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1180 sources, 1180 verified.
+1181 sources, 1181 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (445)
+## frontier-2020s (446)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -1004,6 +1004,7 @@
 | [[kim-2023-do-analysts-herd]] | Kim, Jin Yeub et al. | 2023 | Do Financial Analysts Herd? | Global Economic Review, 52(3), 202-219 | 10.1080/1226508x.2023.2230984 | yes | frontier |
 | [[kim-2023-weak-ties-review]] | Kim, Minjae and Fernandez, Roberto M. | 2023 | What Makes Weak Ties Strong? | Annual Review of Sociology, 49(1), 177-193 | 10.1146/annurev-soc-030921-034152 | yes | frontier |
 | [[kim-2026-itaewon-early-warning-index]] | Kim, Seong-Wook et al. | 2026 | A behavioral early-warning index for crowd-crush risk in confined pedestrian corridors: A simulation study of the 2022 Itaewon disaster | Developments in the Built Environment, 28, 101052 | 10.1016/j.dibe.2026.101052 | yes | frontier |
+| [[kirk-2025-relationship-seeking-ai]] | Kirk, Hannah Rose et al. | 2025 | Neural steering vectors reveal dose and exposure-dependent impacts of human-AI relationships | arXiv preprint 2512.01991 (v2, 18 February 2026) | https://arxiv.org/abs/2512.01991 | yes | frontier |
 | [[kishi-2020-acled-summer-demonstrations]] | Kishi, Roudabeh and Jones, Sam | 2020 | Demonstrations and Political Violence in America: New Data for Summer 2020 | Armed Conflict Location and Event Data Project (ACLED), US Crisis Monitor report | https://acleddata.com/2020/09/03/demonstrations-political-violence-in-america-new-data-for-summer-2020/ | yes | frontier |
 | [[klein-2024-fusion-outgroup-trust]] | Klein, Jack W. et al. | 2024 | Identity fusion is associated with outgroup trust and social exploration: Evidence for the fusion-secure base hypothesis | British Journal of Social Psychology, 63(3), 1184-1206 | 10.1111/bjso.12724 | yes | frontier |
 | [[kleinberg-2023-inconsistent-preferences-engagement]] | Kleinberg, Jon et al. | 2023 | The Challenge of Understanding What Users Want: Inconsistent Preferences and Engagement Optimization | Management Science (articles in advance, 7 November 2023) | 10.1287/mnsc.2022.03683 | yes | frontier |

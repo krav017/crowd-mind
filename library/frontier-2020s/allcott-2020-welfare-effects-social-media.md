@@ -28,7 +28,7 @@ review_2:
     - "Linked opposing notes lemahieu-2025 and ferguson-2025 re-read: both are verified and support 'no reliable average effect' with the dispute stated."
   fixes:
     - "Method: 'Some users were paid to deactivate' changed to 'assigned to switch off'. Payment is not in any page opened (abstract at AEA, Crossref, OpenAlex; NBER and AEA PDF returned 403); marked not verified."
-    - "Method: rewrote 'for the four weeks before the 2018 midterm election', a 7-word run shared with the abstract."
+    - "Method: rewrote the timing phrase, which shared a 7-word run with the abstract."
   note: "independence_group is empty. allcott-2024 shares the first author and Gentzkow with this paper but sits in group meta-2020-election (shared dataset). By CLAUDE.md the two are not independent lines; any solid grade must not count them as two."
 librarian_fix:
   date: 2026-12-14
