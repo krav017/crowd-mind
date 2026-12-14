@@ -14,10 +14,25 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  auditor: skeptic
+  scope: "gate 5 round 4, new note, checked from scratch against the version 1 PDF"
+  checks:
+    - "OSF https://api.osf.io/v2/preprints/sgvr8_v1/ re-opened: title, version 1, published 2026-09-19. Crossref 10.31234/osf.io/sgvr8_v1: sole author Altay, posted 2026-09-19, CC BY 4.0. Crossref 10.2139/ssrn.7489220: same title and author. OpenAlex W7213673615 merges both DOIs and osf.io/sgvr8, is_retracted false, cited_by 0."
+    - "PDF https://osf.io/download/6aad58a2b9bb74b5ddebb275/ re-fetched: 44 pages, byte-identical (md5) to the coordinator's local copy."
+    - "Page-located figures checked: top 1% median 70% from the 5 of 19 concentration studies that give exactly the top 1%, range 37-80% (p. 9 text and Figure 5 caption; p. 1 abstract gives the 70% median); general-news comparison 30-43% from 4 panels (Figure 5 caption, p. 9); 'rests on 19 studies' (p. 12); Twitter/X in 13 of 19 concentration studies and YouTube and TikTok in 67 and 50 of 274 content analyses (p. 4); 'essentially unmeasured' (p. 11); none for TikTok, a handful for YouTube, WhatsApp, Telegram (p. 12); GRADE moderate for five constructs and very low for content prevalence (p. 10); limits English-only, AI-assisted pipeline, meta-regression independence, no registration (pp. 12-13); 443 studies, 1,048 estimates, 1.3%, 12.0%, 13.0%, 57.7%, 19.8%, 23.0% (p. 1); larger studies lower (p. 9); 30,958 records, search dates and 66 countries (p. 15); English-only (p. 14); 134, 120, 44%, health share (p. 3); 314 of 443 from 2020 on (p. 4); 63 of 81 behavioural studies classify whole sources (p. 11)."
+    - "References checked: 3 Allen 2020, 12 Guess 2020, 15 Grinberg 2019 (Table 1, p. 2; p. 3); 4 Ecker and colleagues 2025, American Psychologist 80(6), doi 10.1037/amp0001448, cited pp. 1, 11 and 13; 36 Altay and Mercier 2026, a commentary on Ecker 2025, doi 10.1037/amp0001550. The conflict-of-interest sentence is fair; the paper itself declares no competing interests (p. 21, funding and competing-interests statement). budak-2024-misinformation-harms does record the 2024 Nature comment by Ecker and colleagues."
+    - "evidence_type review is right: a systematic review that reports study-level medians and a variance-explained meta-regression, not a pooled effect estimate."
+    - "No 7-word run shared with the abstract."
+  fixes:
+    - "Close wording with the full text reworded in five places: the What-it-changes gap sentence, the browsing-panels sentence and the TikTok/handful sentence (now one short quote, 'essentially unmeasured'), the United States sentence, and the GRADE list."
+    - "Data line: the PDF names GitHub only; the Zenodo record comes from OpenAlex (W7225332687). Reworded so p. 1 is not cited for Zenodo."
 ---
 ## Thesis
 Published figures for how much misinformation people meet differ by orders of magnitude, and most of that spread comes from how each study counted, not from what it studied. Measured in behaviour, false or unreliable content is a small slice of what people see online. It is a much larger slice of what people say they see. A tiny group of heavy users accounts for most of the exposure and sharing that does occur.
@@ -29,7 +44,7 @@ Single-author systematic review following PRISMA 2020, not prospectively registe
 - Corpus: 443 studies with 1,048 estimates (p. 1). Each estimate is sorted into one of six constructs: content prevalence, audience exposure, reach, self-reported recall, sharing and concentration (Table 1, p. 2).
 - Analysis: study-level medians per construct, plus a meta-regression reported only as variance explained (pp. 12-13). Risk of bias was appraised for every study but reported descriptively; certainty was rated with GRADE (p. 10).
 - Screening and extraction were AI-assisted at every stage, checked against gold sets, a second model family, a blind re-extraction and two human coders (pp. 12-13).
-- Data and code are public: a GitHub replication package and a Zenodo dataset record (p. 1; OpenAlex lists the dataset as doi 10.5281/zenodo.23978949).
+- Data and code are public: the PDF links a GitHub replication package (p. 1), and OpenAlex lists a Zenodo dataset record for it (doi 10.5281/zenodo.23978949, W7225332687).
 
 Record checks: OSF preprint API (title, sole contributor, posted 2026-09-19, licence CC BY 4.0 per Crossref), Crossref for both DOIs, OpenAlex work W7213673615, which merges the PsyArXiv and SSRN DOIs into one record. Full text read in the 44-page PDF at https://osf.io/download/6aad58a2b9bb74b5ddebb275/.
 
@@ -40,10 +55,10 @@ Page numbers are PDF pages of version 1.
 - Surveys give much higher figures: 57.7% of respondents report having seen misinformation and 19.8% report sharing it. Content analyses classify a median 23.0% of sampled items as misinformation (p. 1).
 - How a study identified misinformation (fact-checkers, domain lists, coders or classifiers) and whether it rated whole sources or single items accounted for a larger share of the spread between estimates than topic or platform did (p. 1). Larger studies report lower figures (p. 9).
 - **Concentration.** Of 19 concentration studies, 5 report a figure for exactly the top 1% of users. Their study-level median is 70% of all exposure to, or sharing of, misinformation, with a range of 37% to 80% (pp. 1, 9; Figure 5). For general news in 4 panels that report both, the top 1% median is lower, with a range of 30% to 43% (p. 9). The discussion repeats the 70% figure and says it rests on 19 studies (p. 12).
-- **Video and messaging platforms.** Almost all behavioural studies come from browsing panels and Twitter/X. Behavioural exposure on YouTube, TikTok, WhatsApp and Telegram is described as essentially unmeasured (p. 11). No study in the corpus gives a behavioural exposure or reach estimate for TikTok, and only a handful do for YouTube, WhatsApp and Telegram (p. 12). YouTube and TikTok appear often in content analyses (67 and 50 of 274) but in at most 5 studies of any other construct (p. 4).
+- **Video and messaging platforms.** Nearly every behavioural study draws on browsing panels or Twitter/X. The author calls behavioural exposure on YouTube, TikTok, WhatsApp and Telegram "essentially unmeasured" (p. 11). The corpus holds no behavioural exposure or reach estimate for TikTok and very few for the other three (p. 12). YouTube and TikTok appear often in content analyses (67 and 50 of 274) but in at most 5 studies of any other construct (p. 4).
 - Twitter/X supplies 13 of the 19 concentration studies (p. 4). So the 70% figure says little about video or closed messaging apps.
-- Coverage is skewed. 134 of 443 studies include the United States, 120 of them as the only country, and 44% cover Western countries only. About two thirds concern health topics, and 314 of 443 studies collected data in 2020 or later (pp. 3-4).
-- GRADE certainty is moderate for exposure, reach, recall, concentration and sharing, and very low for content prevalence (p. 10).
+- Coverage is skewed. 134 of 443 studies include the United States, 120 study it alone, and 44% cover Western countries only. About two thirds concern health topics, and 314 of 443 studies collected data in 2020 or later (pp. 3-4).
+- GRADE certainty is rated moderate for five constructs (sharing, concentration, exposure, reach and recall) and very low for content prevalence (p. 10).
 
 ## Replication and critique
 No retraction: OpenAlex marks the work as not retracted. Version check on 2026-12-14: the OSF versions endpoint lists only sgvr8_v1, Crossref and OpenAlex show no journal version, and the SSRN DOI is merged into the same OpenAlex record. A cites search (OpenAlex `cites:W7213673615`) returned 0 citing works, and OpenAlex searches for comments or replies from September 2026 found none. It is too new for replication.
@@ -56,7 +71,7 @@ Known limits, most stated by the author (pp. 12-13): English-language reports on
 - The author is a party to the debate. He led [[altay-2023-misinformation-on-misinformation]] and [[altay-2022-quantifying-infodemic]], which argue that alarm runs ahead of the evidence. The review cites the opposing view, Ecker and colleagues 2025 in American Psychologist (reference 4, doi 10.1037/amp0001448, pp. 1 and 13), and a reply to it co-written by the author (reference 36). Neither has a library note; only the reference list entries were read. A related 2024 Nature comment by Ecker and colleagues is recorded under [[budak-2024-misinformation-harms]].
 
 ## What it changes in the map
-It gives a pooled, systematic figure for exposure concentration (top 1%, median 70%). Before this, the library had single studies such as [[grinberg-2019-fake-news-twitter]] and [[baribi-bartov-2024-supersharers]], and the narrative review [[budak-2024-misinformation-harms]]. It also documents the gap left open in the frontier: behavioural exposure on video and messaging platforms is almost unmeasured. The pooled figure should not be read as covering those platforms.
+It gives a systematic, study-level figure for how concentrated exposure and sharing are (top 1%, median 70%, from 5 studies). Before this, the library had single studies such as [[grinberg-2019-fake-news-twitter]] and [[baribi-bartov-2024-supersharers]], and the narrative review [[budak-2024-misinformation-harms]]. It also documents a gap the frontier must keep open: almost nobody has logged what people actually see on video apps or closed messaging apps. The pooled figure should not be read as covering those platforms.
 
 ## Cards that depend on it
 None yet. Candidate users: the misinformation-spread card in branch 7 and the frontier note on misinformation and correction, both owned by the theorist.
