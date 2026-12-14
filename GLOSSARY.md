@@ -252,7 +252,7 @@ Every term, one line each, linked to its card.
 - **Festival crowds**: People at music and arts festivals who sense a shared identity with the crowd report closeness to strangers, intense positive emotion and a wider circle of concern, but cause, duration and behavioural change are not established. [[festival-crowds]]
 - **filter bubble**: a narrowed information stream said to be produced by personalization algorithms without the user's knowledge [[echo-chambers]]
 - **finfluencer**: A person who gives investment opinions to a large social media audience. [[finfluencers]]
-- **Finfluencers**: In financial social media, audience size does not track accuracy and may run against it, because followers choose voices that match their optimism and platforms reward engagement, not results. [[finfluencers]]
+- **Finfluencers**: In financial social media, audience size does not track accuracy and may run against it; the central study named followers who pick voices that match their optimism as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither candidate cause has been tested causally. [[finfluencers]]
 - **fire sale**: A sale made under compulsion at a price below what the asset fetches in calm conditions. [[forced-selling]]
 - **flow**: Number of people passing a line per metre of width per second. [[crowd-density-and-flow]]
 - **flow pressure**: A measure of how much a stock is traded by funds that face large investor inflows or outflows. [[forced-selling]]
