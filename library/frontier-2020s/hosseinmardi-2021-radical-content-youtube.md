@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -22,12 +22,13 @@ critscan_fix:
   date: 2026-12-14
   found: "Same-group companion study: Hosseinmardi, Ghasemian, Rivera-Lanas, Horta Ribeiro, West and Watts 2024, 'Causally estimating the effect of YouTube's recommender system using counterfactual bots', PNAS 121(8), e2313377121, doi 10.1073/pnas.2313377121 (abstract at OpenAlex, metadata at Crossref). Bots that followed only recommendations consumed less partisan content than bots replaying real users, and the sidebar dropped a partisan history within about 30 videos. Covers the recommender after the 2019 changes, which this note said the 2016-2019 panel could not address. Also checked and dismissed: Zhou and Mengoni 2022 (doi 10.1109/wi-iat55865.2022.00068), a comment-network study of vaccine videos that does not re-examine this paper."
   changed: "Replication and critique records the companion study and narrows the limit about post-2019 data. Findings unchanged. Status lowered to draft for skeptic re-check."
+  resolved: "2026-12-14, skeptic, verdict minor. Companion study abstract re-opened at OpenAlex (W4391773993, PNAS 121(8), e2313377121, 13 February 2024, six authors including Hosseinmardi, Ghasemian and Watts): counterfactual bots, less partisan consumption when following only the recommender, strongest for heavy partisan consumers, sidebar forgets within roughly 30 videos, homepage slower, claim limited to the period since the 2019 changes. All match. Zhou and Mengoni abstract re-opened (WI-IAT 2022, pp. 415-422): comment networks on 1,646 COVID-19 vaccine videos; it does not test this paper. Fixed in place: two runs shared with the 2021 abstract (panel sentence) reworded; retraction line given a searched list."
 ---
 ## Thesis
 The claim that YouTube's recommender pulls users toward the far right does not fit browsing data. Viewing of political video mostly follows tastes that users show across the whole web.
 
 ## Method
-An observational panel study. The authors used a representative panel of more than 300,000 Americans with individual browsing records, on and off YouTube, from January 2016 to December 2019. Political news channels were labeled by type. Abstract read on OpenAlex. The study is large but not preregistered and not an experiment.
+An observational panel study. The authors used browsing records from a representative US panel of over 300,000 people, covering viewing both on YouTube and elsewhere on the web between January 2016 and December 2019. Political news channels were labeled by type. Abstract read on OpenAlex. The study is large but not preregistered and not an experiment.
 
 ## Key findings
 - News viewing on YouTube is dominated by mainstream, largely centrist sources.
@@ -38,7 +39,7 @@ An observational panel study. The authors used a representative panel of more th
 - Exact shares are not in the abstract. Not verified.
 
 ## Replication and critique
-- No retraction on the OpenAlex record.
+- No retraction (searched: OpenAlex `is_retracted` field and Crossref update relations for the DOI, 2026-12-14).
 - A second team with survey-linked browsing data reached a compatible result: extremist viewing concentrates among already resentful users and arrives mostly by subscriptions and outside links: [[chen-2023-youtube-subscriptions]].
 - Evidence on the other side. A comment-based audit of 349 channels reported that users move over time from milder to more extreme channels (Ribeiro and colleagues 2020, DOI 10.1145/3351095.3372879). An audit with 100,000 automated accounts found that problematic channels were at most 2.5% of recommendations but reached over 36.1% of the accounts (Haroon and colleagues 2023, DOI 10.1073/pnas.2213020120). Both abstracts were read on OpenAlex by the skeptic. Neither has a source note yet, so neither may be cited by a card.
 - Limits, read by the skeptic in the preprint text (https://arxiv.org/pdf/2011.12843): the panel records what people watched, not what was recommended and ignored. It covers desktop browsing only, in one country. Channel labels are a rough proxy for the content of single videos. The data stop in December 2019, so they say little about the recommender after that date. Absence of a systematic effect does not rule out effects on a few users.

@@ -14,14 +14,15 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 critscan_fix:
   date: 2026-12-14
   found: "Open peer review on the EGUsphere discussion page (https://egusphere.copernicus.org/preprints/2023/egusphere-2023-2241/, opened 2026-12-14): a community comment (CC1, Sibel Eker) and Referee 1 raised definition and search-transparency problems; Referee 3 in the second round warned that stressing a 20-25% critical mass as general could mislead. Also a 2026 conceptual critique of fixed social-tipping thresholds (Ejsing, Environmental Science and Policy, doi 10.1016/j.envsci.2026.104439, abstract read at OpenAlex) that cites this paper."
   changed: "Replaced 'no critique found' in Replication and critique with the review points and the 2026 critique; narrowed the absence claim with a searched list. Status lowered to draft for skeptic re-check."
+  resolved: "2026-12-14, skeptic, verdict minor. EGUsphere discussion page re-opened: CC1 by Sibel Eker 8 Feb 2024 (definition of social tipping, network question, S-curve question, objectives too ambitious), RC1 anonymous 15 Apr 2024 (search cut to 33 studies, hasty writing), editor major revisions 5 Jun 2024, Eker recommends publication 25 Sep 2024, anonymous Referee 3 on 12 Oct 2024 (point 3 on a 20-25% range), publication subject to technical corrections 12 Oct and 19 Nov 2024; all as the note says. Ejsing abstract re-opened at OpenAlex (Environmental Science and Policy 182, 104439, July 2026): genealogy critique, thresholds usually 25% to 40%, drift toward control; matches. OpenAlex lists it among 18 citing works, re-run 2026-12-14. Fixed in place: one run shared with the Referee 3 report reworded; retraction line given a searched list."
 review:
   verdict: pass
   date: 2026-12-13
@@ -45,10 +46,10 @@ Literature review with a pooled comparison of published trajectories. The search
 - Trust, clustering and social proximity were the factors most consistently reported to help.
 
 ## Replication and critique
-No retraction in OpenAlex. Published January 2025 after open review in EGUsphere (discussion paper egusphere-2023-2241, page opened 2026-12-14). The public review raised points that bear on how the result is used:
+No retraction or correction (searched: OpenAlex `is_retracted` field and Crossref update relations, 2026-12-14). Published January 2025 after open review in EGUsphere (discussion paper egusphere-2023-2241, page opened 2026-12-14). The public review raised points that bear on how the result is used:
 - A community comment (CC1, Sibel Eker, February 2024) questioned how the paper defines social tipping. It asked whether tipping needs a network at all and whether a plain S-shaped adoption curve counts as tipping. It also noted that the stated aims claim more than a review of a few network studies can deliver.
 - Referee 1 (April 2024) asked how a large literature search was cut to the 33 starting studies, and found the writing hasty in places.
-- The editor asked for major revisions in June 2024. In the second round, an anonymous referee listed as Referee #3 (October 2024) warned that stressing a 20-25% critical mass as a general tipping point could mislead, since a typical range may not exist across contexts. Eker recommended publication after the revision, and the editor then asked only for technical corrections. The authors' replies and tracked changes are attached on that page and were not read here, so how far the final text answers each point is not verified.
+- The editor asked for major revisions in June 2024. In the second round, an anonymous referee listed as Referee #3 (October 2024) warned that presenting 20-25% as a general critical mass could mislead, since contexts may have no common range. Eker recommended publication after the revision, and the editor then asked only for technical corrections. The authors' replies and tracked changes are attached on that page and were not read here, so how far the final text answers each point is not verified.
 - A 2026 essay, Ejsing, "Social tipping points revisited" (Environmental Science and Policy, doi 10.1016/j.envsci.2026.104439, abstract read at OpenAlex, OpenAlex lists it as citing this paper), argues that the social-tipping field has drifted toward fixed thresholds, usually 25% to 40%, and toward promises of control that the original complexity idea did not support. It is a conceptual critique, not a reanalysis.
 No other comment, reply or reanalysis was found (searched: OpenAlex works citing this DOI, 18 records, titles scanned on 2026-12-14; Crossref has-review relations).
 

@@ -22,7 +22,7 @@
 | [[bubbles-are-identifiable-in-advance]] | Asset bubbles can be identified before they burst | contested | 5 | 4 | verified | 2026-12-13 |
 | [[bystander-apathy]] | Bystanders in groups do not help | contested | 4 | 3 | verified | 2026-12-13 |
 | [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 5 | 0 | verified | 2026-12-13 |
-| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 2 | 2 | verified | 2026-12-13 |
+| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 2 | 2 | draft | 2026-12-14 |
 | [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 4 | 3 | verified | 2026-12-13 |
 | [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 8 | 3 | verified | 2026-12-13 |
 | [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 4 | 4 | verified | 2026-12-13 |
@@ -58,7 +58,7 @@
 | [[retail-attention-herds-predict-poor-returns]] | Stocks bought in retail attention herds earn poor subsequent returns | contested | 4 | 3 | verified | 2026-12-13 |
 | [[social-influence-makes-hits-unpredictable]] | Visible popularity makes cultural hits more unequal and less predictable | contested | 6 | 1 | verified | 2026-12-13 |
 | [[social-media-harms-teen-mental-health]] | Social media harms adolescent mental health at population scale | contested | 6 | 6 | verified | 2026-12-13 |
-| [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | verified | 2026-12-13 |
+| [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | draft | 2026-12-14 |
 | [[social-proof-messaging-effects]] | Social-proof messages reliably shift behaviour | contested | 7 | 4 | verified | 2026-12-13 |
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 1 | verified | 2026-12-13 |
 | [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-13 |
@@ -84,4 +84,4 @@
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 3 | 2 | verified | 2026-12-13 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 1 | verified | 2026-12-13 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-13 |
-| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 2 | verified | 2026-12-13 |
+| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 2 | draft | 2026-12-14 |

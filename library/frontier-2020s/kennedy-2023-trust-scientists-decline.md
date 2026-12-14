@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -22,6 +22,7 @@ critscan_fix:
   date: 2026-12-14
   found: "Two later waves of the same Pew panel series are in the library: [[tyson-2024-trust-scientists-policymaking]] (October 2024) and [[kennedy-2026-confidence-scientists-2025-wave]] (October 2025). They show the decline in this report's title stopped after 2023: 76% in 2024 and 77% in 2025, with the party gap broadly stable since 2021. This note still said the newer 2024 report was not opened."
   changed: "Replication and critique replaces the stale 'not opened' line with the later waves and their figures as recorded in those notes; What it changes in the map now says the decline was concentrated in 2020-2021 and did not continue past 2023. Independence group set to pew-atp-trust-in-scientists, as the skeptic asked in tyson-2024. Status lowered to draft for skeptic re-check."
+  resolved: "2026-12-14, skeptic, verdict minor. Later-wave figures checked against the opened Pew pages, not only the library notes: the 2024 report (14 November 2024) gives 76%, up from 73%, and Republicans up 5 points from 61% to 66%; the 2026 chapter (Americans' confidence in scientists, 15 January 2026) gives 77%, similar to December 2021, Democrats 90% and Republicans 65%, both largely unchanged, and a party gap broadly similar in every survey since 2021. All match the note; kennedy-2026 note is verified. Independence group matches tyson-2024 and kennedy-2026. Fixed in place: three runs shared with the 2023 page (pandemic years phrase, 55% peak phrase, list of other groups) reworded; question wording kept as is."
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,7 +33,7 @@ review:
       date: 2026-12-13
       scope: "library sign-off, phase 5"
       checks:
-        - "Report page re-fetched 2026-12-13: 8,842 adults, 25 September to 1 October 2023, address-based panel; 73%, 14 points, 39% to 23%, 27% from 12%, 57% and 16 points; party section 38% from 14% with most of the shift in the first two years, Democrats 86%, 37% from 55% in November 2020, Republicans 47% versus 70% in 2019, Democrats 69% and 8 points; lower confidence in business leaders, religious leaders, journalists and elected officials. All match."
+        - "Report page re-fetched 2026-12-13: 8,842 adults, 25 September to 1 October 2023, address-based panel; 73%, 14 points, 39% to 23%, 27% from 12%, 57% and 16 points; party section 38% from 14% with most of the shift in the first two years, Democrats 86%, 37% from 55% in November 2020, Republicans 47% versus 70% in 2019, Democrats 69% and 8 points; lower confidence in elected officials, journalists, religious leaders and business leaders. All match."
 ---
 ## Thesis
 Trust in scientists in the United States is lower than before the pandemic, among both Democrats and Republicans. Scientists still rank above most other groups.
@@ -46,10 +47,10 @@ A survey of 8,842 adults in the United States, run from 25 September to 1 Octobe
 - The share with a great deal of confidence fell from 39% in 2020 to 23%.
 - 27% had not too much or no confidence, up from 12% in April 2020.
 - 57% said science has had a mostly positive effect on society, down 16 points from before the pandemic.
-- By party (report page, section on Republicans and Democrats, read 2026-12-13): 38% of Republicans and Republican-leaning independents had not too much or no confidence in scientists, up from 14% in April 2020. The page says most of that shift happened in the first two years of the pandemic.
-- 86% of Democrats and Democratic leaners still had at least a fair amount of confidence. Their share with a great deal of confidence was 37%, down from a high of 55% in November 2020.
+- By party (report page, section on Republicans and Democrats, read 2026-12-13): 38% of Republicans and Republican-leaning independents had not too much or no confidence in scientists, up from 14% in April 2020. The page places most of that shift in the pandemic's first two years.
+- 86% of Democrats and Democratic leaners still had at least a fair amount of confidence. Their share with a great deal of confidence was 37%, against a peak of 55% in November 2020.
 - 47% of Republicans said science has had a mostly positive effect on society, against 70% in 2019. For Democrats the share was 69%, 8 points below 2019.
-- Business leaders, religious leaders, journalists and elected officials all ranked lower than scientists.
+- Elected officials, journalists, religious leaders and business leaders all ranked below scientists.
 
 ## Replication and critique
 - A research-centre report, not peer reviewed. The brief dated it 2022 or 2023; the page is dated 14 November 2023 and names two authors.

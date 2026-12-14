@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -22,6 +22,7 @@ critscan_fix:
   date: 2026-12-14
   found: "PNAS letter exchange read in full at Europe PMC (PMC11513910, PMC11513937). Teeny and Matz (doi 10.1073/pnas.2418005121) cite this paper as support for AI-enhanced personalization. The Hackenburg and Margetts reply (doi 10.1073/pnas.2418817121, its reference 11) names this paper among studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment with many targeting attributes."
   changed: "Replication and critique now records the exchange and the design objection. Findings unchanged. Status lowered to draft for skeptic re-check."
+  resolved: "2026-12-14, skeptic, verdict minor. Both letters re-read in full through the Europe PMC full-text service. Teeny and Matz cite this paper as their reference 7; the reply lists it as reference 11 in its design contrast and does not reanalyse it. Both match the note. Crossref update filter and OpenAlex is_retracted re-checked for the DOI: nothing. Fixed in place: the first retraction line given a searched list."
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,7 +42,7 @@ From the abstract:
 - No numbers are in the abstract.
 
 ## Replication and critique
-No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Independent of [[matz-2024-generative-ai-personalized-persuasion]], which finds a similar matching gain. Against it: [[hackenburg-2024-llm-microtargeting]] found little extra gain from microtargeting with model-written messages. The outcome is rated persuasiveness of single ads in a study, not votes. This paper was drawn into a PNAS exchange on [[hackenburg-2024-llm-microtargeting]] (PNAS 121(43), 17 October 2024; both letters read in full at Europe PMC). Teeny and Matz (doi 10.1073/pnas.2418005121) cite it as support for AI-enhanced personalization. In reply, Hackenburg and Margetts (doi 10.1073/pnas.2418817121, their reference 11) list it among cited studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment that targeted many attributes. The reply does not reanalyse this paper's data. No other comment or reply was found (searched: Crossref and OpenAlex records, OpenAlex citing-work titles, OpenAlex search "Simchon microtargeting" with comment, reply or critique, 2026-12-14). Lewandowsky also co-authored [[lewandowsky-2019-science-by-social-media]]; the two share a lab group.
+No retraction or correction (searched: Crossref update relations and OpenAlex `is_retracted` field for the DOI, 2026-12-14). Independent of [[matz-2024-generative-ai-personalized-persuasion]], which finds a similar matching gain. Against it: [[hackenburg-2024-llm-microtargeting]] found little extra gain from microtargeting with model-written messages. The outcome is rated persuasiveness of single ads in a study, not votes. This paper was drawn into a PNAS exchange on [[hackenburg-2024-llm-microtargeting]] (PNAS 121(43), 17 October 2024; both letters read in full at Europe PMC). Teeny and Matz (doi 10.1073/pnas.2418005121) cite it as support for AI-enhanced personalization. In reply, Hackenburg and Margetts (doi 10.1073/pnas.2418817121, their reference 11) list it among cited studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment that targeted many attributes. The reply does not reanalyse this paper's data. No other comment or reply was found (searched: Crossref and OpenAlex records, OpenAlex citing-work titles, OpenAlex search "Simchon microtargeting" with comment, reply or critique, 2026-12-14). Lewandowsky also co-authored [[lewandowsky-2019-science-by-social-media]]; the two share a lab group.
 
 ## What it changes in the map
 It supports the claim that AI makes personality targeting cheap. It does not show that it changes behaviour at the ballot box.

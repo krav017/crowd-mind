@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -22,6 +22,7 @@ critscan_fix:
   date: 2026-12-14
   found: "The later wave (Pew, 15 January 2026, October 2025 fieldwork) now has a library note, [[kennedy-2026-confidence-scientists-2025-wave]]; this note said it had none and that its 2025 figures were not read."
   changed: "Replication and critique now links the 2025-wave note and gives its headline figures as recorded there (77% overall, Democrats 90%, Republicans 65%, gap similar since 2021). The stale absence claim is removed. Findings unchanged. Status lowered to draft for skeptic re-check."
+  resolved: "2026-12-14, skeptic, verdict minor. The 2026 overview and confidence chapter re-opened at pewresearch.org: 5,111 adults, 20 to 26 October 2025; overview says party differences are far wider than before the pandemic, Republicans less confident, Democrats largely unchanged; chapter gives 77% against 76% a year earlier, Democrats 90%, Republicans 65%, both largely unchanged, gap broadly similar since 2021. All match the note and the verified kennedy-2026 note. Fixed in place: three runs shared with the 2024 page (weighting list, real-world problems item, active-role item) reworded; question wording elsewhere kept."
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,7 +35,7 @@ Confidence in scientists in the United States stopped falling in 2024 and edged 
 ## Method
 - Report page opened on 2026-12-13. It returned HTTP 200 at the address above, dated 14 November 2024, by Alec Tyson and Brian Kennedy. The brief named only Pew Research Center; the page names the two authors, so they are listed here.
 - Sample: 9,593 US adults surveyed from 21 to 27 October 2024 on Pew's American Trends Panel (wave 158). The panel is recruited by random sampling of home addresses.
-- Interviews were online or by live telephone. Results are weighted to the adult population by gender, race, ethnicity, partisan affiliation, education and other factors (page, "How we did this").
+- Interviews were online or by live telephone. Weights align the sample with the adult population on partisan affiliation, education, gender, race, ethnicity and other factors (page, "How we did this").
 - Trend figures compare against earlier waves of the same panel.
 
 ## Key findings
@@ -44,8 +45,8 @@ As read on the report page (section names in brackets):
 - Republicans and Republican leaners: 66% at least a fair amount, up 5 points from 61% in October 2023. The page calls this the first rise among Republicans since the pandemic began. In April 2020 the figure was 85%. Now 34% express little or no confidence, against 14% in April 2020 [same section].
 - White and Black adults no longer differ in confidence. The page says the gap closed mainly because trust fell among White Republicans, not because it rose among Black adults [Differences by race and ethnicity].
 - Strong confidence was 34% among four-year college graduates and 22% among others. The page says Democrats drive most of that gap [Differences by education].
-- 45% described research scientists as good communicators, 9 points lower than in 2019. Among Republicans, the share seeing scientists as focused on real-world problems fell from 69% in 2019 to 52% [Public perceptions; Views of scientists' traits by party].
-- 51% said scientists should take an active role in policy debates; 48% said they should stay out. In 2019 and early 2020 the active-role figure was 60%, and in September 2022 it was 48% [Views on scientists' judgment and role in policymaking].
+- 45% described research scientists as good communicators, 9 points lower than in 2019. Among Republicans, the share who think scientists focus on solving problems in the real world fell from 69% in 2019 to 52% [Public perceptions; Views of scientists' traits by party].
+- 51% backed an active part for scientists in public debates over science policy; 48% said they should stick to establishing facts and stay out. In 2019 and early 2020 the active-role figure was 60%, and in September 2022 it was 48% [Views on scientists' judgment and role in policymaking].
 
 ## Replication and critique
 - A research-centre report, not peer reviewed. No retraction or correction notice on the page.

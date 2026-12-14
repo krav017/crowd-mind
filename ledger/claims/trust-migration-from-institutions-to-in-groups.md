@@ -5,17 +5,24 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 review:
-  verdict: minor
-  date: 2026-12-13
-  fixes:
-    - "red-team pass: Gallup and Pew figures re-read on the opened pages; no number changed. The statement that all three United States sources share survey sources was narrowed to the two whose notes show it. A pointer to an unnoted series on trust in other people was added as counter-evidence to the migration half; it is not counted in opposing."
+  note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
+  skeptic_fix:
+    date: 2026-12-14
+    checked: "Yang and Ma abstract re-opened at OpenAlex (W7125588728, preprint, 2026-01-24, not retracted): scalar invariance not established, ranks change for 62 of 68, populism and SDO links near zero or non-robust, attitudes toward science still related. The cologna-2025 note records the original article's own configural-only statement. Independence: brady-2022, gallup-2026 and pew-2025 share us-confidence-surveys; kennedy-2023 is pew-atp-trust-in-scientists; valgardsson-2025 and cologna-2025 carry no group and have distinct teams."
+    grade: "hypothesis kept. The claim uses cologna-2025 only for the majority-trust level, which the reanalysis leaves alone; the migration half still has no source."
+  red_team_2026_12_13:
+    verdict: minor
+    date: 2026-12-13
+    fixes:
+      - "red-team pass: Gallup and Pew figures re-read on the opened pages; no number changed. The statement that all three United States sources share survey sources was narrowed to the two whose notes show it. A pointer to an unnoted series on trust in other people was added as counter-evidence to the migration half; it is not counted in opposing."
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
+  - {date: 2026-12-14, grade: hypothesis, reason: "cologna-2025 limits added after the critique scan (configural-only invariance; Yang and Ma 2026 preprint on ranks and populism links). The majority-trust level used here is undisputed. Grade unchanged."}
 ---
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no source at all.
@@ -27,7 +34,7 @@ The limits are large.
 - Most of the fall in trust in government happened between 1964 and 1980. It is old, and it predates social media.
 - It is not universal. The military stood at 58% in 1975 and 61% in 2026.
 - [[valgardsson-2025-crisis-political-trust]] pooled 3,377 surveys from 143 countries up to 2019. Trust in representative institutions fell. Trust in implementing institutions was stable or rising.
-- [[cologna-2025-trust-scientists-68-countries]], a preregistered survey of 71,922 people, found majority trust in scientists in most countries. It is one cross-section and shows no trend.
+- [[cologna-2025-trust-scientists-68-countries]], a preregistered survey of 71,922 people, found majority trust in scientists in most countries. It is one cross-section and shows no trend. Only that level is used here, and it is not in dispute. The country comparisons are weaker. The article itself reports only configural invariance across countries. A 2026 reanalysis of the shared data by Yang and Ma, an unreviewed preprint, found that scalar invariance fails, that 62 of the 68 country ranks change once this is handled, and that the links from trust to science-related populism and to social dominance orientation become near zero or fragile. So the study cannot rank countries or tie trust to populism across countries.
 
 The migration half. None of these sources measures trust in friends, family, peers or in-groups. A fall in one place does not show a rise in another. [[brady-2022-declining-confidence-institutions]] offers a rival reading: trust was re-sorted by party, and each side kept the institutions it sees as its own. The Edelman Trust Barometer is the usual source for the peer half. It could not be opened, so it is not cited.
 
