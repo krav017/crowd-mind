@@ -14,7 +14,7 @@
 | [[minimal-group-favouritism]] | People favour their in-group even when groups are arbitrary | solid | 5 | 2 | verified | 2026-12-13 |
 | [[untrustworthy-source-volume-is-concentrated]] | In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter | solid | 5 | 1 | verified | 2026-12-13 |
 | [[ai-dialogue-reduces-conspiracy-belief]] | Conversations with a large language model durably reduce conspiracy beliefs | contested | 5 | 3 | verified | 2026-12-13 |
-| [[algorithms-drive-polarization]] | Feed algorithms drive political polarization | contested | 6 | 10 | draft | 2026-12-14 |
+| [[algorithms-drive-polarization]] | Feed algorithms drive political polarization | contested | 6 | 10 | verified | 2026-12-14 |
 | [[analysts-herd-for-career-reasons]] | Security analysts herd toward consensus for career reasons | contested | 5 | 2 | verified | 2026-12-13 |
 | [[anomaly-returns-persist-where-arbitrage-is-costly]] | Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short | contested | 5 | 2 | verified | 2026-12-13 |
 | [[anonymity-makes-crowds-antisocial]] | Anonymity in a crowd makes people antisocial | contested | 2 | 5 | verified | 2026-12-13 |
