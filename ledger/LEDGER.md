@@ -52,7 +52,7 @@
 | [[nudges-reliably-change-behaviour]] | Nudges reliably change behaviour | contested | 3 | 3 | verified | 2026-12-13 |
 | [[outrage-is-socially-reinforced-online]] | Likes and shares teach users to express more moral outrage over time | contested | 2 | 1 | verified | 2026-12-13 |
 | [[pluralistic-ignorance-is-common-and-correctable]] | People often misjudge what their peers privately think, and correcting the misperception changes behaviour | contested | 6 | 2 | verified | 2026-12-13 |
-| [[prebunking-durability]] | Prebunking protects crowds from misinformation durably | contested | 5 | 3 | verified | 2026-12-13 |
+| [[prebunking-durability]] | Prebunking protects crowds from misinformation durably | contested | 5 | 3 | draft | 2026-12-14 |
 | [[preference-falsification-and-sudden-cascades]] | Hidden private preferences make regimes look stable until a sudden cascade | contested | 5 | 3 | verified | 2026-12-13 |
 | [[rational-herding-and-fragile-cascades]] | Rational people can herd on thin information, and the resulting cascades are fragile | contested | 5 | 4 | verified | 2026-12-13 |
 | [[retail-attention-herds-predict-poor-returns]] | Stocks bought in retail attention herds earn poor subsequent returns | contested | 4 | 3 | verified | 2026-12-13 |
