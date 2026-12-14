@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (435)
+### Sources: frontier-2020s (436)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1380,6 +1380,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[haslam-2023-dual-agency-capitol]] · Examining the role of Donald Trump and his supporters in the 2021 assault on the U.S. Capitol: A dual-agency model of identity leadership and engaged followership
 - [[hauenstein-2024-teams-training]] · Rethinking the Role of Teams and Training in Geopolitical Forecasting: The Effect of Uncontrolled Method Variance on Statistical Conclusions
 - [[heath-2023-reusing-natural-experiments]] · Reusing Natural Experiments
+- [[higham-2024-difference-scores-discernment]] · Mean rating difference scores are poor measures of discernment: The role of response criteria
 - [[himmelstein-2021-forecasting-forecaster-accuracy]] · Forecasting forecaster accuracy: Contributions of past performance and individual differences
 - [[hobolt-2023-partisan-echo-chambers]] · The Polarizing Effect of Partisan Echo Chambers
 - [[holbling-2025-llm-persuasion-meta-analysis]] · A meta-analysis of the persuasive power of large language models
@@ -1636,7 +1637,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-finfluencer-audience-ignores-accuracy]] · Hypothesis: on StockTwits, follower growth over 3 months tracks bullish tone more than past accuracy
 - [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such
 - [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: discernment of fresh articles is under half that of the same articles two months later
-- [[hypothesis-hostile-content-dose]] · Hypothesis: demoting hostile out-party posts alone warms out-party feeling, more at a higher dose, over 26 weeks
+- [[hypothesis-hostile-content-dose]] · Hypothesis: demoting posts hostile to the out-party warms out-party feeling at 26 weeks, more at full than at half dose
 - [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-over-praise engagement edge
 - [[hypothesis-identity-tags-block-tipping]] · Hypothesis: within 30 rounds, a 25% committed minority tips a partisan-labelled convention in under half as large a share of groups as a neutral one
 - [[hypothesis-model-ensembles-share-errors]] · Hypothesis: on clean questions, 8 models from 8 developers gain less from averaging than 8 people of matched accuracy

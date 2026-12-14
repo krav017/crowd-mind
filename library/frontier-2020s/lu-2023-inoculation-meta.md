@@ -16,7 +16,7 @@ evidence_type: meta-analysis
 independence_group:
 status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: pass
@@ -48,23 +48,46 @@ redteam_round3:
     - "Wording: 7-word runs with the abstract are only the statistics."
 ---
 ## Thesis
-Across studies, inoculation lowers the credibility people give to misinformation and improves their discernment. Its effect on the intention to share misinformation is not established.
+Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.
 
 ## Method
-A PRISMA systematic review and meta-analysis. Four databases were searched. The pool is 42 independent studies with 42,530 participants. Moderators include intervention type, topic, measurement time and research team. Record and abstract were read via OpenAlex; volume 25, article e49255 via Crossref.
+A PRISMA systematic review and meta-analysis. Four databases were searched. The pool is 42 independent studies with 42,530 participants. Moderators include intervention strategy and type, topic, measurement time and research team. Record and abstract were read via OpenAlex; volume 25, article e49255 via Crossref. The Introduction (PMC10498317, opened through the PMC OAI service on 2026-12-14) defines discernment as the gap between real-item and false-item ratings. All pooled effects are standardized mean differences between intervention and control groups.
 
 ## Key findings
+From the abstract. Each discernment figure is a difference-score result; see Replication and critique.
 - Misinformation credibility: d = -0.36, 95% CI -0.50 to -0.23.
 - Real information credibility: d = 0.20, 95% CI 0.06 to 0.33.
-- Credibility discernment: d = 0.20, 95% CI 0.13 to 0.28.
-- Sharing discernment: d = 0.18, 95% CI 0.12 to 0.24.
+- Real information sharing intention: d = 0.09, 95% CI 0.03 to 0.16.
 - Misinformation sharing intention: d = -0.35, 95% CI -0.79 to 0.09, not significant.
+- Credibility discernment (difference score): d = 0.20, 95% CI 0.13 to 0.28.
+- Sharing discernment (difference score): d = 0.18, 95% CI 0.12 to 0.24.
+- Moderators: the abstract reports passive, content-based inoculation as more effective. The letter below disputes how studies were coded as active or passive.
 
 ## Replication and critique
-Not retracted. A 2025 correction (doi 10.2196/80134, abstract opened via OpenAlex) clarified the Methods section. Loughnan and colleagues (2025, doi 10.2196/64430, abstract opened via OpenAlex) raise serious concerns: by their count at least 11 studies in the misinformation credibility analysis should have been excluded. Treat the pooled numbers as provisional. The abstract reports no pooled estimate of durability. The authors are outside the Cambridge group, which helps independence.
+Not retracted (OpenAlex is_retracted false, 2026-12-14). No replication of the pooled analysis found.
+
+**Letter by Loughnan, van Stekelenburg, Pouwels and Kleemans (Radboud University), JMIR 27, e64430, published 28 August 2025, doi 10.2196/64430.** Full text opened at PMC12428163 through the PMC OAI service (CC BY). Received 17 July 2024 (JMIR preprint 10.2196/preprints.64430, Crossref). It rests on the paper's supplements, the primary papers, and two rounds of email with one author. Its full report sits on OSF and in four appendices. Points, by the letter's own section headings:
+- Misinformation credibility: at least 11 studies, carrying 35.7% of the weight, should have been left out. Eight measured another construct; three gave only composite scales.
+- Real information credibility: at least 11 studies, carrying 41.1% of the weight, measured another construct and should have been left out. At least 1 reviewed study should have been added.
+- Credibility discernment: by the paper's own rules, at least 2 more studies (N = 1,215) that sit in both credibility analyses should have been added.
+- Misinformation sharing intention: 1 study (8.2% of the weight) set two inoculation arms against each other without random assignment between them.
+- Real information sharing intention: 3 studies (19.3% of the weight) measured another construct or had no no-intervention control.
+- Wrong experimental conditions: in six extracted data sets the groups were not the comparison the analysis was meant to capture. This touched both credibility analyses and real information sharing intention.
+- Implausible sample sizes: for 3 studies that reported only unstandardized effects, the group sizes the authors estimated were implausible. Since d and its standard error were computed from those sizes, both credibility analyses were affected. Other sample-size errors were also noted.
+- Active versus passive: interventions were sorted by medium, not by whether participants took part in the refutation. At least 9 high-powered studies were misclassified, which undercuts the moderator result.
+
+So the letter questions five of the six pooled outcomes by name and the main moderator. Sharing discernment is not named, but it is computed from the two sharing-intention analyses that are.
+
+**Correction, JMIR 27, e80134, 13 August 2025, doi 10.2196/80134.** Full text opened at PMC12391837 through the PMC OAI service. It amends the Methods text only. It widens eligibility to quasi-experimental studies and adds a sensitivity check that drops one such study (Apuke 2022). It adds an exclusion rule for studies without a control group. It adds the difference-score definition of discernment. It states that where a study gave only a total sample, the total was split equally between arms, and that four queried authors did not reply. It reports no change to the pooled estimates and does not mention the letter.
+
+**Author reply.** None found. Searched 2026-12-14: Crossref for JMIR items titled as an authors' reply to this letter, and OpenAlex works citing the paper with "reply" or "response" in the title.
+
+**Measurement critique.** [[higham-2024-difference-scores-discernment]] (Current Opinion in Psychology, 2024) cites this meta-analysis in its reference list. It argues that a mean-rating difference score mixes true discrimination with response criteria, so it can report better discernment when none exists. Signal detection measures such as ROC area are its remedy. The same lab re-analysed five game studies with ROC methods and found no discrimination gain, only more "false" answers to everything ([[modirrousta-galian-2023-gamified-inoculation]]). A signal detection meta-analysis of 33 experiments by a team that includes the games' developers reports the reverse: better discrimination for games and videos and no shift in response bias ([[simchon-2026-inoculation-sdt-meta]]). That dispute is unresolved by a neutral team. None of the three re-estimates Lu's pool of 42 studies, so Lu's d = 0.20 for discernment has not been re-checked with a criterion-free measure.
+
+Independence: the authors are outside the Cambridge inoculation group.
 
 ## What it changes in the map
-An outside meta-analysis that supports a small immediate effect on discernment, with disputed methods. It does not support the durability half of the claim.
+Treat it as weak outside support for one thing: inoculation lowers the rated credibility of false items right after the intervention, and even that pooled estimate has a disputed study set. Its discernment gain is a difference-score result. It cannot by itself separate better discrimination from a general shift toward calling items false, and its inputs are disputed by a published letter with no reply. Cite it for discernment only next to the signal detection evidence on both sides. It reports no pooled estimate of durability, so it adds nothing to the durability half of the prebunking claim.
 
 ## Cards that depend on it
-Prebunking and inoculation. Discernment versus blanket scepticism. Effect sizes of misinformation interventions.
+[[prebunking]], [[inoculation-theory]]. Ledger: [[prebunking-durability]].

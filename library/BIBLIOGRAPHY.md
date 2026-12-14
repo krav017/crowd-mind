@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1170 sources, 1170 verified.
+1171 sources, 1171 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (435)
+## frontier-2020s (436)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -801,7 +801,7 @@
 | [[beaman-2021-network-targeting]] | Beaman, Lori et al. | 2021 | Can Network Theory-Based Targeting Increase Technology Adoption? | American Economic Review, 111(6), 1918-1943 | 10.1257/aer.20200295 | yes | frontier |
 | [[becker-2021-crowd-classification]] | Becker, Joshua Aaron et al. | 2021 | The Crowd Classification Problem: Social Dynamics of Binary-Choice Accuracy | Management Science, 68(5), 3949-3965 | 10.1287/mnsc.2021.4127 | yes | frontier |
 | [[beknazar-yuzbashev-2025-toxic-content-engagement]] | Beknazar-Yuzbashev, George et al. | 2025 | Toxic Content and User Engagement on Social Media: Evidence from a Field Experiment | SSRN working paper; also Warwick Economics Research Papers No. 1543 (January 2025) | 10.2139/ssrn.5130929 | yes | frontier |
-| [[beknazar-yuzbashev-2026-toxicity-mental-health]] | Beknazar-Yuzbashev, George et al. | 2026 | Social Media Toxicity and Mental Health | CESifo Working Papers, No. 12855 | 10.65864/d815h2wtjp | yes | frontier |
+| [[beknazar-yuzbashev-2026-toxicity-mental-health]] | Beknazar-Yuzbashev, George et al. | 2026 | Social Media Toxicity and Mental Health | CESifo Working Papers, No. 12855; also Warwick Economics Research Papers, No. 1624 | 10.65864/d815h2wtjp | yes | frontier |
 | [[benedetti-2021-digital-tulips]] | Benedetti, Hugo and Kostovetsky, Leonard | 2021 | Digital Tulips? Returns to investors in initial coin offerings | Journal of Corporate Finance, 66, 101786 | 10.1016/j.jcorpfin.2020.101786 | yes | frontier |
 | [[benjamin-2023-hybrid-forecasting]] | Benjamin, Daniel M. et al. | 2023 | Hybrid forecasting of geopolitical events | AI Magazine, 44(1), 112-128 | 10.1002/aaai.12085 | yes | frontier |
 | [[benmelech-2023-branch-density-runs]] | Benmelech, Efraim et al. | 2023 | Bank Branch Density and Bank Runs | NBER Working Paper 31462, National Bureau of Economic Research | 10.3386/w31462 | yes | frontier |
@@ -951,6 +951,7 @@
 | [[haslam-2023-dual-agency-capitol]] | Haslam, S. Alexander et al. | 2023 | Examining the role of Donald Trump and his supporters in the 2021 assault on the U.S. Capitol: A dual-agency model of identity leadership and engaged followership | The Leadership Quarterly, 34(2), 101622 | 10.1016/j.leaqua.2022.101622 | yes | frontier |
 | [[hauenstein-2024-teams-training]] | Hauenstein, Clifford E. et al. | 2024 | Rethinking the Role of Teams and Training in Geopolitical Forecasting: The Effect of Uncontrolled Method Variance on Statistical Conclusions | Psychological Science, 36(1), 3-18 | 10.1177/09567976241266481 | yes | frontier |
 | [[heath-2023-reusing-natural-experiments]] | Heath, Davidson et al. | 2023 | Reusing Natural Experiments | The Journal of Finance, 78(4), 2329-2364 | 10.1111/jofi.13250 | yes | frontier |
+| [[higham-2024-difference-scores-discernment]] | Higham, Philip A. et al. | 2024 | Mean rating difference scores are poor measures of discernment: The role of response criteria | Current Opinion in Psychology | 10.1016/j.copsyc.2023.101785 | yes | frontier |
 | [[himmelstein-2021-forecasting-forecaster-accuracy]] | Himmelstein, Mark et al. | 2021 | Forecasting forecaster accuracy: Contributions of past performance and individual differences | Judgment and Decision Making, 16(2), 323-362 | 10.1017/S1930297500008597 | yes | frontier |
 | [[hobolt-2023-partisan-echo-chambers]] | Hobolt, Sara B. et al. | 2023 | The Polarizing Effect of Partisan Echo Chambers | American Political Science Review, 118(3), 1464-1479 | 10.1017/S0003055423001211 | yes | frontier |
 | [[holland-2021-facial-mimicry-meta]] | Holland, Alison C. et al. | 2021 | Facial mimicry, empathy, and emotion recognition: a meta-analysis of correlations | Cognition and Emotion, 35(1), 150-168 | 10.1080/02699931.2020.1815655 | yes | frontier |
