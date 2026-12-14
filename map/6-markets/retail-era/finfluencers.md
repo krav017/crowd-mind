@@ -9,7 +9,7 @@ related: [homophily, echo-chambers, source-credibility, prestige-bias, parasocia
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   finfluencer: A person who gives investment opinions to a large social media audience.
   negative skill: Advice that is followed by returns below the benchmark more often than chance would give.
@@ -24,36 +24,53 @@ review:
     - "No retraction flags. Counter-evidence is fair and the contrarian result is explicitly not advice. Four rivals, ten sections, usable diagnostics. Detection items only for undisclosed promotion."
   fixes:
     - "Mechanism step 3 stated an unsourced fact about small investors and shorting; reworded as an explicit assumption."
+redteam_round2_fix:
+  date: 2026-12-14
+  agent: theorist
+  why: "kakhbod-2023-finfluencers failed gate 5 red-team round 2: the paper was revised in May 2025 (CEPR DP20204) and the revision replaces homophily with an engagement-first platform as its stated mechanism and drops the 2023 shares, returns and contrarian figure from its abstract. The librarian split the note's Key findings by version; this card is re-aligned to it. Both abstracts and the Crossref record for the DOI re-opened by the theorist on 2026-12-14."
+  changed:
+    - "Claim: the two causes are now stated as candidates, each attributed to its version of the central study, and neither as causally tested."
+    - "Mechanism step 2: split into two parallel candidate routes, choice (homophily, March 2023 version) and ranking ([[engagement-ranking]], May 2025 revision); numbering of later steps unchanged. Step 6 attributed to the March 2023 version. Step 7 now cites the 2025 finding that low-skill accounts' optimistic tweets come before price reversals, framed as timing."
+    - "Boundary conditions: the central study is noted as revised once."
+    - "Evidence: figures labelled March 2023 version; 2025 revision findings added; 'Returns are before costs.' replaced by 'The abstracts do not say whether returns are net of costs.'; revision noted under the evidence summary."
+    - "Best counter-evidence: 28% skilled labelled as March 2023, with the 2025 revision's 'a minority'."
+    - "How to use it and How it fails: contrarian result and cost statement attributed to the right version."
+    - "Grade unchanged at contested: the association is reported in both versions, Chen 2014 and Bradley 2024 still point the other way, and only the stated cause changed."
 ---
 ## Claim
-In financial social media, audience size does not track accuracy and may run against it, because followers choose voices that match their optimism and platforms reward engagement, not results.
+In financial social media, audience size does not track accuracy and may run against it; the central study named followers who pick voices that match their optimism as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither candidate cause has been tested causally.
 
 ## Mechanism
 1. An investor holds a position and wants to feel right about it.
-2. The investor follows accounts that agree (see [[homophily]], [[echo-chambers]]).
+2. Two candidate routes bring followers to confident, agreeable accounts. They can act together, and neither has been tested causally.
+   - Choice: the investor follows accounts that agree (see [[homophily]], [[echo-chambers]]). The March 2023 version of [[kakhbod-2023-finfluencers]] reads its result this way.
+   - Ranking: the platform's feed promotes accounts whose posts draw reactions, not accounts whose calls prove right (see [[engagement-ranking]]). The May 2025 revision of [[kakhbod-2023-finfluencers]] explains its result with a model of this kind and no longer mentions homophily.
 3. Small investors who hold shares and do not short have more use for bullish voices than bearish ones. This step is an assumption; no source here measures it.
 4. Confident, optimistic accounts gain followers. Follower count then works as a cue of competence (see [[social-proof]], [[prestige-bias]]).
 5. Nobody scores the advice. Followers rarely track outcomes, so poor records are not punished (see [[epistemic-vigilance]]).
-6. Advice from large accounts moves retail orders and follower beliefs. Followers become too optimistic.
-7. Prices move with the flow and later drift back. Followers bear the loss.
+6. Advice from large accounts moves retail orders and follower beliefs. Followers become too optimistic. (The March 2023 version of [[kakhbod-2023-finfluencers]] reports both.)
+7. Prices move with the flow and later drift back. Followers bear the loss. In the May 2025 revision, the low-skill accounts' tweets are overly optimistic and come before price reversals ([[kakhbod-2023-finfluencers]]). That is an order in time, not proof that the tweets moved the price.
 
 ## Boundary conditions
 - Applies to personality-led advice with large followings. It does not apply to pooled written analysis from many contributors.
 - Strongest where followers already hold the asset and trade on their beliefs.
 - Weakens where track records are public and easy to check.
 - Information value can vanish when a community becomes famous.
-- The central study covers one platform and is a working paper.
+- The central study covers one platform and is a working paper, revised once (2023, 2025).
 
 ## Evidence
-- [[kakhbod-2023-finfluencers]]: tweet-level data, advice scored against later abnormal returns. 28% of influencers were skilled, with monthly abnormal returns of 2.6%. 16% were unskilled. 56% had negative skill, with -2.3% a month. Negatively skilled accounts had more followers and more effect on retail trading. Working paper. The shares depend on the statistical model. Returns are before costs.
+- [[kakhbod-2023-finfluencers]]: working paper; tweet-level data from one stock-picking platform; each influencer's advice scored against later abnormal returns.
+  - March 2023 version: 28% of influencers were skilled, with monthly abnormal returns of 2.6%. 16% were unskilled. 56% had negative skill, with -2.3% a month. Negatively skilled accounts had more followers and more effect on retail trading than skilled ones. The authors read this as homophily.
+  - May 2025 revision: most influencers are unskilled or antiskilled, with negative abnormal returns, and a minority are skilled; no shares are given. The low-skill accounts draw more engagement and larger followings than skilled ones, and their tweets are overly optimistic and come before price reversals. The authors now explain the pattern with a model in which the platform rewards engagement, not skill. Homophily is not mentioned.
+  - Neither version tests its stated mechanism causally. The shares depend on the statistical model. The abstracts do not say whether returns are net of costs.
 - [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, bulls see 62 more bullish and 24 fewer bearish messages than bears. Beliefs formed this way go with lower later returns.
 - [[pedersen-2022-game-on]]: theory. In a network of naive learners, the views of stubborn nodes come to dominate.
 - [[bakshy-2011-everyones-influencer]] and [[cha-2010-million-follower-fallacy]]: outside finance, large accounts produce large cascades on average, but follower count alone says little about who moves others, and no single account is a reliable trigger.
 
-Each finance study stands alone. None is a replication, a meta-analysis or a large preregistered study. The ledger grades [[influencers-start-cascades]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
+Each finance study stands alone. The central study was revised once and changed its stated cause; the association between low skill and large audiences is in both versions. None is a replication, a meta-analysis or a large preregistered study. The ledger grades [[influencers-start-cascades]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.
 
 ## Best counter-evidence
-[[chen-2014-stock-opinions-social-media]] measured the tone of articles and reader comments on a large United States investor platform. Both predicted later stock returns and earnings surprises. Predicting earnings points to real information, not only price pressure. [[bradley-2024-wallstreetbets-research]] found that research posts on Wallstreetbets predicted returns and cash-flow news before the GameStop squeeze. Kakhbod and colleagues also find that more than a quarter of influencers are skilled. The fair reading: skill exists online, and popularity is a poor guide to where it sits.
+[[chen-2014-stock-opinions-social-media]] measured the tone of articles and reader comments on a large United States investor platform. Both predicted later stock returns and earnings surprises. Predicting earnings points to real information, not only price pressure. [[bradley-2024-wallstreetbets-research]] found that research posts on Wallstreetbets predicted returns and cash-flow news before the GameStop squeeze. Kakhbod and colleagues also find that 28% are skilled (March 2023 version; the 2025 revision says a minority). The fair reading: skill exists online, and popularity is a poor guide to where it sits.
 
 ## Rival explanations
 - Selection, not influence. Followers were already optimistic and would have bought anyway. The influencer is a mirror. The echo-chamber study shows selective following but cannot show that exposure caused the losses.
@@ -69,11 +86,11 @@ Reddit's Wallstreetbets around January 2021. Before the GameStop squeeze, resear
 - Marketing: reach and persuasion are different things. Many ordinary voices with real experience of a product are often a more reliable seed than one star. Paid promotion must be disclosed, and claims must rest on real results.
 - Sales: a client who quotes an influencer is often seeking agreement. Ask what evidence would change the view.
 - Detection: undisclosed payment, price targets without analysis, urgency and deleted past calls mark promotion.
-- No instruction to buy or sell follows from this card, including the contrarian result in the source.
+- No instruction to buy or sell follows from this card, including the contrarian result in the March 2023 version of the source.
 
 ## How it fails or backfires
 - Dismissing all online analysis throws away the skilled minority and the informative forums.
-- Betting against popular accounts as a rule. The result is one working paper, before costs, on one platform.
+- Betting against popular accounts as a rule. The result is one working paper, revised once, on one platform, with costs not stated in its abstracts.
 - Brands that hire reach without checking record inherit the influencer's failures.
 
 ## Diagnostic questions
