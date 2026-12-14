@@ -2,9 +2,9 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -71,6 +71,7 @@ skeptic_routed_fix:
     where: "Shown, prebunking item"
     changed: "'found no meaningful change in posting or retweeting' sat close to a 7-word run of the 2025 Royal Society Open Science abstract; reworded to 'found no meaningful shift in what targeted users posted or retweeted', the wording review.md uses. Figures unchanged (967,640 users, about 7.5% exposed)."
     why: "Skeptic-routed: close wording to a source abstract."
+    resolved: "2026-12-14, skeptic: pass, verified. RSOS 2025 abstract re-fetched at OpenAlex (doi 10.1098/rsos.251377, is_retracted false). The prebunking Shown item shares no 7-, 6- or 5-word run with it. 967,640 users and about 7.5% exposed match the abstract and the roozenbeek-2022 note (Replication and critique). Frontmatter parses with no duplicate keys."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 

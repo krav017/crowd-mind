@@ -52,7 +52,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
 - [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
 
 **norms**
