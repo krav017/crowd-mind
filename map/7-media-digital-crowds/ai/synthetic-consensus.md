@@ -4,7 +4,7 @@ type: model-card
 title: Synthetic consensus
 branch: 7
 grade: hypothesis
-sources: [schroeder-2026-ai-swarms, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
+sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
 status: draft
 author_agent: theorist
@@ -31,12 +31,18 @@ redteam_round4_fix:
     agent: theorist
     changed: "Evidence, Goldstein bullet: 'Sample size: not verified.' replaced by the final sample of 8,221 US adults, which the goldstein-2024-ai-generated-propaganda note records from the full text (Europe PMC PMC10878360; Method and review notes). Grade unchanged (hypothesis): the number concerns supply, not a change in perceived majority. Status set to draft, reviewer_agent cleared."
     why: "Gate 5 red-team round 4 routed fix: the note now holds the sample size from the opened full text."
+crossfile_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "sources; Mechanism lead and step 7; Evidence; Best counter-evidence; Diagnostic questions"
+    changed: "go-2026-coordinated-llm-comments (verified) added to sources and to Evidence as a partial test: +0.29 and +0.27 against +0.02 on a 7-point scale, variance down 11.9% for the coordinated campaign only, labels lowered believability without reliably stopping the shift; no perceived-majority outcome, no account-share dose, undirected human baseline. lewandowsky-2019-science-by-social-media (verified) added to sources and Evidence for comments shifting perceived consensus with human writers. 'No cited source tests' narrowed to perceived majority and account share. Coordinated-versus-independent null (+0.27 against +0.29, p = .781) added to Best counter-evidence. Weak spot W23: one bounded context line under Mechanism step 7 from ashery-2025 (2% to 67% by model), passaro-2026 (hubs 3%, random 16%, low-degree 35%), mehdizadeh-2026 (split states) and barrie-2025 (leakage caveat), marked context, not support, and not added to sources; Diagnostic question 7 on central positions. Grade unchanged: hypothesis."
+    why: "Skeptic cross-file absence check, item 14, and handoff weak spot W23."
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
 
 ## Mechanism
-This is a proposed chain. Steps 1 to 3 have evidence. Steps 4 to 7 do not.
+This is a proposed chain. Steps 1 to 3 have evidence. Step 4 has one partial test in people: planted AI comments shifted private agreement, but perceived majority was not measured. Steps 5 to 7, as stated for AI accounts, are untested in people.
 1. A language model writes varied, native-sounding text at near-zero cost.
 2. An operator runs many personas.
 3. Readers and gatekeepers cannot reliably tell the text from human writing.
@@ -44,6 +50,7 @@ This is a proposed chain. Steps 1 to 3 have evidence. Steps 4 to 7 do not.
 5. Members count voices. They infer that many independent people hold the view ([[social-proof]], [[informational-conformity]]).
 6. Dissenters see themselves as outnumbered and go quiet ([[spiral-of-silence-model]], [[pluralistic-ignorance]]).
 7. If the fake share passes a tipping size, the visible norm flips ([[committed-minorities]], [[critical-mass]]).
+   Context, not support: in machine-only naming games, a block of language-model agents that never switched moved the population at shares from 2% to 67% of agents, depending on the model ([[ashery-2025-llm-conventions]], Key findings). Simulations by the same group put the median share at 3% for a block on hubs, against 16% at random and 35% on poorly linked nodes ([[passaro-2026-network-llm-tipping]], Key findings). An unrelated group found that centralised networks of such agents can stall with several names in use ([[mehdizadeh-2026-llm-naming-topology]], Key findings). A reply argues the convergence may come from recall of known coordination games, not from interaction ([[barrie-2025-llm-data-leakage]], Thesis). No person took part in any of these runs.
 
 ## Boundary conditions
 - It needs a setting where people judge opinion by counting visible voices: comment threads, reviews, letters to officials.
@@ -58,7 +65,9 @@ This is a proposed chain. Steps 1 to 3 have evidence. Steps 4 to 7 do not.
 - Undetectability. A field experiment sent 32,398 emails to 7,132 US state legislators. Offices replied to GPT-3 letters almost as often as to human letters. The gap was 2% ([[kreps-2023-ai-constituent-letters]]).
 - Tipping. In an online naming game, a committed minority of roughly 25% overturned a convention ([[centola-2018-tipping-points]]). The minority were scripted confederates. Stakes were minimal. One lab.
 - History of the concern. A 2016 review warned that social bots could harm online ecosystems ([[ferrara-2016-rise-social-bots]]). It measured no effect.
-- No cited source tests whether AI accounts change what people think the majority believes. Hence the grade: hypothesis.
+- Partial test. In an online experiment with 1,000 US adults, AI comments under news articles pulled readers toward the campaign's side by +0.29 (independent AI) and +0.27 (coordinated AI) on a 7-point agreement scale, against +0.02 for human comments. Only the coordinated campaign narrowed opinion, cutting its variance by 11.9%, and it won over more readers who started opposed ([[go-2026-coordinated-llm-comments]], Key findings, p. 42366). Detector labels lowered how believable readers found the comments but did not reliably stop the shift (same note, p. 42367). It measured private agreement, not perceived majority share. It did not vary the share of fake accounts. Its human baseline was undirected threads, not a directed human campaign (same note, What it changes in the map; Replication and critique). One conference study, one sitting, no replication.
+- Comments and perceived consensus, with human writers. In a lab study, whether comments under a blog post endorsed or rejected it changed how widely readers thought the post's view was shared, and that perceived consensus partly shaped their own views ([[lewandowsky-2019-science-by-social-media]], Key findings). The comments were not presented as fake, and the note gives no effect sizes.
+- No cited source tests whether AI accounts change what people think the majority believes, or whether any change grows with the share of fake accounts. Hence the grade: hypothesis.
 
 ## Best counter-evidence
 - A real human-run operation left no trace. A panel of 1,239 US Twitter users showed no substantial change on 6 measures after contact with Russian troll accounts. The trolls mostly reached people already polarized ([[bail-2020-ira-twitter-attitudes]]). The ledger grades [[troll-farms-shift-opinion]] as contested, near the bottom.
@@ -66,6 +75,7 @@ This is a proposed chain. Steps 1 to 3 have evidence. Steps 4 to 7 do not.
 - Supply is not the limit. A critique argues that attention and demand cap the effect of more and better content ([[simon-2023-misinformation-reloaded]]). It addresses misinformation supply, not fake majorities, and has no new data.
 - A reply rate is a weak outcome. Offices send form answers. Equal replies do not show that votes moved.
 - These nulls concern older operations. They lower the prior. They do not test AI swarms.
+- Coordination added little on average. In the one direct experiment, coordinated AI comments moved the average reader no more than independent AI comments (+0.27 against +0.29, p = .781); the extra effect sat among readers who started opposed ([[go-2026-coordinated-llm-comments]], Key findings, p. 42366).
 
 ## Rival explanations
 - Independent people responding to the same signal. Many similar posts can follow one news event. Similar wording can come from one shared article.
@@ -96,3 +106,4 @@ This card is for detection and defence. Fabricated social proof is out of scope.
 4. Do costly signals agree with the visible count: votes, purchases, turnout, named people?
 5. Who gains if this view looks like the majority?
 6. Did anyone's stated estimate of majority opinion actually change?
+7. Do the accounts pushing the view sit in central positions, such as moderators, high-follower hubs or top-ranked comment slots? In machine-only simulations a block placed on hubs tipped a convention at about a sixth of the share random placement needed ([[passaro-2026-network-llm-tipping]], Key findings). That is a lead for where to look, not a measured effect on people.

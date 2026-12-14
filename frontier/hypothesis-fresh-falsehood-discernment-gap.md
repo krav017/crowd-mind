@@ -2,9 +2,9 @@
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
 title: "Hypothesis: discernment of fresh articles is under half that of the same articles two months later"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -34,6 +34,12 @@ redteam:
     - "No 7-word run shared with the cited abstracts; no trading advice; no manipulation recipe."
     - "theorist fix 2026-12-13: added What is already tested (pfander-2025, godel-2021, aslett-2023, located; Godel and Aslett counted as one group; Aslett year 2023; Study 3 described as a search-effect test in other people). Re-scoped: fresh (within 72 hours, no published check) against the same pipeline's articles at 60 to 66 days, each article shown fresh to one set of readers and old to another, every reader rating both ages in one session; the window is in the Hypothesis. Confirms is a one-sided contrast C = D_fresh - 0.5 D_old below zero at alpha 0.025 plus a d' point-estimate check; Refutes is every other result; no inconclusive zone. Not-run precondition added (90 false and 90 true kept articles, drop share, ratings per article, D_old above zero). Power based on distinct articles with labelled assumptions: about 272 kept articles, SE of C about 0.112 points, power 0.80 if fresh discernment is at most 29% of old. Searched section added."
     - "skeptic recheck 2026-12-13: minor, verified. All four red-team defects fixed. What is already tested names pfander-2025, godel-2021 and aslett-2023, counts the last two as one group, and locates each; Godel figures (135 articles, 12,883 evaluations, 57.4% to 61.5% against 72.8%, 57 false and 20 unresolved) re-checked in the journal PDF and Aslett figures (0.057, windows, Study 3 at 3 to 5 months with new respondents) in PMC10794132. The re-scoped claim (same readers, same pipeline's articles at under 72 hours and at 60 to 66 days) is untested in the library and in the skeptic's searches (Searched). Window in the Hypothesis. Confirms is a one-sided contrast plus a d' point-estimate check; Refutes is every other result; precondition (a) to (c) defines a test not run. Power recomputed from the stated assumptions: article variance 1 + 1.8^2/62 = 1.052; weight 1/109 + 1/163 = 0.0153; Var(D) = 0.0161 at each age; covariance 0.5 x 0.0153 = 0.0077; Var(C) = 0.0161 + 0.25 x 0.0161 - 0.0077 = 0.0125, SE 0.112. Power 0.92 at 25%, 0.805 at 29%, 0.77 at 30%, as stated. 340 x 0.8 = 272 kept, 40% false = 109; 154 readers x 8 / 20 articles = 61.6 ratings per article per age. Fix in place: the Task drew old articles from the set 9 weeks earlier, which allows ages of about 57 to 69 days; it now limits them to 60 to 66 days on the session day, as the Hypothesis says (ratings per article unchanged). A 7-word run with the Godel abstract in this block's own defect text reworded. All 10 wikilinks open; grade labels match. No other 7-word run with the cited abstracts; no trading advice; no manipulation recipe; the debrief covers the ethics of showing unresolved claims."
+crossfile_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Searched"
+    changed: "Added Shevchenko, Buchanan and Reips 2026 (doi 10.1038/s41598-026-39555-8, abstract opened at OpenAlex, no note) with its reason: fresh items only, no fresh-versus-old contrast, researcher-made false items. Untested status unchanged."
+    why: "Skeptic cross-file absence check, item 10 (optional): a study recorded in the misinformation theme file was missing from this file's Searched list."
 ---
 Part of [[frontier-misinformation-and-correction]].
 
@@ -105,6 +111,7 @@ Searched 2026-12-13 for studies that compare discernment of fresh and older item
 - OpenAlex, 2021 onward: "fresh news articles discernment compared older fact-checked headlines same participants"; "news veracity judgments article age time since publication"; "crowdsourced fact-checking real-time versus delayed accuracy". Hits with notes: Godel 2021. Other hits were discernment scales and training studies on fixed item sets; none varies item age.
 - The red-team searches (listed in the redteam block) found Godel and Aslett and no within-reader contrast.
 - Skeptic recheck, 2026-12-13. OpenAlex, 2024 onward: "news article age discernment same participants fresh versus older"; "truth discernment breaking news newly published articles compared fact-checked headlines"; "time since publication accuracy judgments misinformation within-subject"; "real-time fact-checking crowd fresh articles discernment 2024". arXiv API, newest first: abs:discernment AND abs:misinformation AND abs:fresh; abs:discernment AND abs:news AND abs:publication AND abs:time; abs:"breaking news" AND abs:veracity AND abs:participants. No study found gives the same readers fresh and older items, or the same items at two ages, with discernment as the outcome. The Aslett Study 2 and Study 3 pair (same false articles, within 48 hours and 3 to 5 months after publication, different people) is the nearest; it shows false articles only, so it gives no discernment (full text, PMC10794132, opened through NCBI efetch).
+- Theorist cross-file check, 2026-12-14. Shevchenko, Buchanan and Reips 2026, Scientific Reports, doi 10.1038/s41598-026-39555-8 (abstract opened at OpenAlex; no note, not cited as support), already named in [[frontier-misinformation-and-correction]], Unknown: 110 people rated live news headlines on their phones for two weeks, with false versions written on the fly by a language model, and discernment fell under time pressure. It streams only fresh items and runs no fresh-versus-old contrast, and its false items were made by the researchers, so it does not test the claim.
 
 ## Current grade
 
