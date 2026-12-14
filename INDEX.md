@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (437)
+### Sources: frontier-2020s (438)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1408,6 +1408,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[jack-2023-tic-incidence-covid]] · Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study
 - [[jacobs-2020-anomalies-across-globe]] · Anomalies across the globe: Once public, no longer existent?
 - [[jahani-2023-long-ties-prosperity]] · Long ties, disruptive life events, and economic prosperity
+- [[jaidka-2026-elite-effect]] · The Elite Effect: Blocking Political Leaders on X Decreases Misinformation Susceptibility and Low-credibility Content Sharing
 - [[jakesch-2023-ai-language-heuristics]] · Human heuristics for AI-generated language are flawed
 - [[jiang-2024-bank-fragility-2023]] · Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs?
 - [[jin-2026-learning-digital-crowd]] · Learning in the Digital Crowd? The Evolution of User Behavior on Financial Social Media

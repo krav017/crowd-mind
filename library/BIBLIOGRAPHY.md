@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1172 sources, 1172 verified.
+1173 sources, 1173 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (437)
+## frontier-2020s (438)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -976,6 +976,7 @@
 | [[jack-2023-tic-incidence-covid]] | Jack, Ruth H. et al. | 2023 | Impact of the COVID-19 pandemic on incidence of tics in children and young people: a population-based cohort study | eClinicalMedicine, 57, 101857 | 10.1016/j.eclinm.2023.101857 | yes | frontier |
 | [[jacobs-2020-anomalies-across-globe]] | Jacobs, Heiko and Müller, Sebastian | 2020 | Anomalies across the globe: Once public, no longer existent? | Journal of Financial Economics, 135(1), 213-230 | 10.1016/j.jfineco.2019.06.004 | yes | frontier |
 | [[jahani-2023-long-ties-prosperity]] | Jahani, Eaman et al. | 2023 | Long ties, disruptive life events, and economic prosperity | Proceedings of the National Academy of Sciences, 120(28), e2211062120 | 10.1073/pnas.2211062120 | yes | frontier |
+| [[jaidka-2026-elite-effect]] | Jaidka, Kokil et al. | 2026 | The Elite Effect: Blocking Political Leaders on X Decreases Misinformation Susceptibility and Low-credibility Content Sharing | Research Square preprint (Social Sciences), version 1, posted 19 June 2026 | 10.21203/rs.3.rs-9347980/v1 | yes | frontier |
 | [[jakesch-2023-ai-language-heuristics]] | Jakesch, Maurice et al. | 2023 | Human heuristics for AI-generated language are flawed | Proceedings of the National Academy of Sciences, 120(11), e2208839120 | 10.1073/pnas.2208839120 | yes | frontier |
 | [[jiang-2024-bank-fragility-2023]] | Jiang, Erica Xuewei et al. | 2024 | Monetary tightening and U.S. bank fragility in 2023: Mark-to-market losses and uninsured depositor runs? | Journal of Financial Economics, 159, 103899 | 10.1016/j.jfineco.2024.103899 | yes | frontier |
 | [[jin-2026-learning-digital-crowd]] | Jin, Hengda et al. | 2026 | Learning in the Digital Crowd? The Evolution of User Behavior on Financial Social Media | SSRN working paper | 10.2139/ssrn.6804820 | yes | frontier |

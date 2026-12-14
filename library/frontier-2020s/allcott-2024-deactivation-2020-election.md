@@ -16,8 +16,14 @@ evidence_type: large-preregistered
 independence_group: meta-2020-election
 status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
+librarian_fix:
+  - date: 2026-12-14
+    changes:
+      - "Full text re-opened through Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11126999/fullTextXML). Confirmed and added: the primary analysis samples (19,857 Facebook, 15,585 Instagram) are limited to people who used the platform more than 15 minutes a day at baseline; on Facebook they are what remained of 10.6 million invited and 52,821 willing to deactivate; samples are weighted to US platform users on race, party, education and (among heavier users) baseline activity. The skeptic's Method sentence (27% assigned to 6 weeks, control paid to deactivate for 1 week) matches the text and is kept."
+      - "Thesis and What it changes now carry the scope: heavier users, against a 1-week-deactivation control."
+      - "Follow-ups recorded in Replication and critique. Emotional-state companion: OpenAlex W4409633598 (NBER w33697, April 2025) and W7224252896 with Crossref https://api.crossref.org/works/10.1257/pol.20240806 (AEJ: Economic Policy 18(4) 188-207, November 2026); abstract read on both; author's copy listed on https://allcott.people.stanford.edu/research. Average-user paper: OpenAlex W4412653049 and Crossref 10.2139/ssrn.5341362 give title, three authors and 2025 only; no abstract on either; SSRN page 403 (curl and web fetch); not on Allcott's Stanford research page; one web search found no other copy. Its content was not read."
 critscan_fix:
   date: 2026-12-14
   found: "PNAS correction, doi 10.1073/pnas.2607249123, published 18 March 2026 (Crossref record https://api.crossref.org/works/10.1073/pnas.2607249123 lists it as a correction to this article). Its text, read through the PMC efetch service (PMC13011935), says a reviewer had received a 2021 grant from a Facebook research programme within 48 months of the review and this should have been disclosed; the article was updated to add the disclosure."
@@ -46,10 +52,10 @@ redteam_round4:
     - "Librarian: add the more-than-15-minutes-a-day restriction of the primary samples and the 1-week control to Method and limits; open and record the 2025 average-user paper (try Allcott's site or another mirror) and the emotional-state companion; state whether either changes the note's reading. Not blocking for other files: downstream uses of 19,857 and 15,585 in frontier-feeds-and-polarization, affective-polarization, algorithms-drive-polarization and the meta-election case describe them as participants, which stays true."
 ---
 ## Thesis
-Six weeks without Facebook or Instagram before a national election barely moves political attitudes. It lowers online political participation.
+Among people who used Facebook or Instagram for more than 15 minutes a day, six weeks off the platform before a national election barely moved political attitudes, compared with a control group that stayed off for one week. It lowered online political participation.
 
 ## Method
-A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the samples as 19,857 Facebook and 15,585 Instagram users, from whom a random subset was assigned to deactivate for 6 weeks; per the full text (PMC11126999), 27% were assigned to that arm and the control group deactivated for 1 week. The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
+A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the samples as 19,857 Facebook and 15,585 Instagram users, from whom a random subset was assigned to deactivate for 6 weeks; per the full text (PMC11126999), 27% were assigned to that arm and the control group deactivated for 1 week. The full text says the users were recruited, and the primary analysis samples restricted, to people on the focal platform for more than 15 minutes a day at baseline. On Facebook, 10.6 million users were invited and 52,821 consented and were willing to deactivate; 19,857 met all conditions. Samples are weighted to match US platform users on race, party, education and baseline activity. Effects are estimated with instrumental variables to allow for imperfect compliance. The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
 
 ## Key findings
 - Deactivating either platform lowered an index of political participation, mostly online participation.
@@ -60,8 +66,12 @@ A randomized deactivation experiment run with Meta before the 2020 US election. 
 ## Replication and critique
 No retraction (searched: OpenAlex `is_retracted` field and Crossref update relations for the DOI, 2026-12-14). PNAS issued a correction on 18 March 2026 (doi 10.1073/pnas.2607249123; text read through PubMed Central, PMC13011935). It adds an undisclosed conflict of interest of one peer reviewer, who had received a 2021 grant from a Facebook research programme. It changes no data, estimate or conclusion, but it adds to the independence concern below: a tie to Meta reached the peer review as well as the author list. This is the closest thing to a large replication of [[allcott-2020-welfare-effects-social-media]], and it does not repeat that study's drop in polarization. Limits: Meta employees are coauthors and outsiders cannot rerun it; six weeks in one election season cannot show slow, cumulative effects; and users who deactivate still live among people who did not. It is not independent of the other Meta 2020 papers, so they count as one group.
 
+Later work on the same experiment (searched 2026-12-14):
+- Allcott, Gentzkow, Wittenbrink and others, "The Effect of Deactivating Facebook and Instagram on Users' Emotional State", NBER Working Paper 33697 (2025), published in American Economic Journal: Economic Policy 18(4), 188-207 (November 2026), doi 10.1257/pol.20240806. Abstract read on OpenAlex and Crossref. Against the same 1-week control, six weeks off Facebook improved a combined measure of happiness, depression and anxiety by 0.060 SD, and six weeks off Instagram by 0.041 SD. Exploratory splits put the Facebook gain among people over 35 and the Instagram gain among women under 25. It has no note yet. It does not change the political reading. It shows the same deactivation did move a non-political outcome, so the political nulls are not simply a manipulation that did nothing. Same team and data, so it is not independent support.
+- Allcott, Kiefer and Tangkitvanich, "The Effects of Facebook and Instagram on Political Outcomes for the Average User", SSRN 2025, doi 10.2139/ssrn.5341362. Only the record was seen (OpenAlex W4412653049, Crossref); neither serves an abstract, and the SSRN page returned 403. Not read. The title suggests it carries the estimates from heavier users to the typical user, which is exactly the scope limit above, but what it finds is unknown. Until it is read, the nulls here hold for users above 15 minutes a day.
+
 ## What it changes in the map
-It is the strongest single piece of evidence against the claim that platform use drives polarization in the short run. It does not test long-run or society-wide effects.
+It is the strongest single piece of evidence against the claim that platform use drives polarization in the short run. That evidence is scoped: it covers people who used the platform more than 15 minutes a day, and it compares six weeks off with one week off, not with no break. It does not test long-run or society-wide effects, or light users.
 
 ## Cards that depend on it
 Algorithmic amplification; echo chambers and polarization; deactivation experiments; platform-run research and independence.
