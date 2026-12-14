@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1171 sources, 1171 verified.
+1172 sources, 1172 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (436)
+## frontier-2020s (437)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -953,6 +953,7 @@
 | [[heath-2023-reusing-natural-experiments]] | Heath, Davidson et al. | 2023 | Reusing Natural Experiments | The Journal of Finance, 78(4), 2329-2364 | 10.1111/jofi.13250 | yes | frontier |
 | [[higham-2024-difference-scores-discernment]] | Higham, Philip A. et al. | 2024 | Mean rating difference scores are poor measures of discernment: The role of response criteria | Current Opinion in Psychology | 10.1016/j.copsyc.2023.101785 | yes | frontier |
 | [[himmelstein-2021-forecasting-forecaster-accuracy]] | Himmelstein, Mark et al. | 2021 | Forecasting forecaster accuracy: Contributions of past performance and individual differences | Judgment and Decision Making, 16(2), 323-362 | 10.1017/S1930297500008597 | yes | frontier |
+| [[hirshleifer-2026-ai-opinion-ecosystems]] | Hirshleifer, David et al. | 2026 | AI, Opinion Ecosystems, and Finance | NBER Working Paper 34807, National Bureau of Economic Research | 10.3386/w34807 | yes | frontier |
 | [[hobolt-2023-partisan-echo-chambers]] | Hobolt, Sara B. et al. | 2023 | The Polarizing Effect of Partisan Echo Chambers | American Political Science Review, 118(3), 1464-1479 | 10.1017/S0003055423001211 | yes | frontier |
 | [[holland-2021-facial-mimicry-meta]] | Holland, Alison C. et al. | 2021 | Facial mimicry, empathy, and emotion recognition: a meta-analysis of correlations | Cognition and Emotion, 35(1), 150-168 | 10.1080/02699931.2020.1815655 | yes | frontier |
 | [[holliday-2025-depolarization-hard]] | Holliday, Derek E. et al. | 2025 | Why depolarization is hard: Evaluating attempts to decrease partisan animosity in America | Proceedings of the National Academy of Sciences, 122(39) | 10.1073/pnas.2508827122 | yes | frontier |

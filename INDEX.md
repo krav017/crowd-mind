@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (436)
+### Sources: frontier-2020s (437)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1382,6 +1382,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[heath-2023-reusing-natural-experiments]] · Reusing Natural Experiments
 - [[higham-2024-difference-scores-discernment]] · Mean rating difference scores are poor measures of discernment: The role of response criteria
 - [[himmelstein-2021-forecasting-forecaster-accuracy]] · Forecasting forecaster accuracy: Contributions of past performance and individual differences
+- [[hirshleifer-2026-ai-opinion-ecosystems]] · AI, Opinion Ecosystems, and Finance
 - [[hobolt-2023-partisan-echo-chambers]] · The Polarizing Effect of Partisan Echo Chambers
 - [[holbling-2025-llm-persuasion-meta-analysis]] · A meta-analysis of the persuasive power of large language models
 - [[holland-2021-facial-mimicry-meta]] · Facial mimicry, empathy, and emotion recognition: a meta-analysis of correlations

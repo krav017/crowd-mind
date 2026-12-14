@@ -14,10 +14,14 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: efferson-vogt-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
+librarian_fix:
+  - date: 2026-12-14
+    changes:
+      - "Method: the reading route for the CESifo WP 9737 full text now points to the EconStor bitstream, https://www.econstor.eu/bitstream/10419/260867/1/cesifo1_wp9737.pdf, opened 2026-12-14 (PDF, 117 pages; cover page names WP 9737, the five authors and hdl.handle.net/10419/260867). Spot-checked in it: 908 participants in 77 groups, 805 in 68 after removals, osf.io/6adbx, sessions October 28 to December 16, 2020. The ifo.de URL, re-tried the same day, returned an HTML challenge page, not the PDF. Past review entries that name ifo.de are left as history."
 redteam_round4:
   date: 2026-12-14
   verdict: minor
@@ -44,7 +48,7 @@ review:
 Tipping can move a group fast, but it cannot be counted on. When a choice is tied to group identity, even by a label that changes no payoff, a norm that should tip stays stuck.
 
 ## Method
-Coordination experiment run around the 2020 US federal elections. Participants were paid to coordinate. After a group had settled on a norm, an intervention created pressure to move to a new one. The control arm labelled the choices neutrally. The identity arm labelled them with partisan political images. Payoffs were the same in both arms. Abstract opened at PubMed (PMID 36138223); authors and pages cross-checked at https://api.crossref.org/works/10.1038/s41562-022-01440-5. Sample size, group size, the form of the intervention and preregistration status are not in the journal abstract. They were read in the working-paper version: CESifo Working Paper No. 9737 (2022), titled "Group Identities Make Fragile Tipping Points", same five authors. Record confirmed on EconStor (https://www.econstor.eu/handle/10419/260867, opened by web fetch on 2026-12-13); full-text PDF read from https://www.ifo.de/DocDL/cesifo1_wp9737.pdf. The working paper may differ in detail from the published article, which was not read.
+Coordination experiment run around the 2020 US federal elections. Participants were paid to coordinate. After a group had settled on a norm, an intervention created pressure to move to a new one. The control arm labelled the choices neutrally. The identity arm labelled them with partisan political images. Payoffs were the same in both arms. Abstract opened at PubMed (PMID 36138223); authors and pages cross-checked at https://api.crossref.org/works/10.1038/s41562-022-01440-5. Sample size, group size, the form of the intervention and preregistration status are not in the journal abstract. They were read in the working-paper version: CESifo Working Paper No. 9737 (2022), titled "Group Identities Make Fragile Tipping Points", same five authors. Record confirmed on EconStor (https://www.econstor.eu/handle/10419/260867, opened 2026-12-13 and again 2026-12-14). Full-text PDF: https://www.econstor.eu/bitstream/10419/260867/1/cesifo1_wp9737.pdf (117 pages, opened 2026-12-14). The ifo.de copy used on 2026-12-13 no longer serves the PDF. The working paper may differ in detail from the published article, which was not read.
 
 Design details from the working paper (Experimental Design section, page 5, and Methods, page 21):
 - Groups of 12, recruited on Prolific and screened by a pre-survey so that each group was all Republicans or all Democrats. Participants were not told their group shared a party. Dropouts left groups of 10 to 12.
