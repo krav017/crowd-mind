@@ -5,9 +5,9 @@ claim: Prebunking protects crowds from misinformation durably
 grade: contested
 supporting: [roozenbeek-2022-inoculation-videos, banas-2010-inoculation-meta, lu-2023-inoculation-meta, simchon-2026-inoculation-sdt-meta, maertens-2025-booster-shots]
 opposing: [maertens-2021-long-term-inoculation, capewell-2024-decay-without-posttest, modirrousta-galian-2023-gamified-inoculation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-14
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -23,6 +23,18 @@ review:
       - "Countersign reason 2: -0.36 now described as pooled over 31 studies and all delays; immediate-only -0.37 added."
     grade: "contested kept. The fading evidence comes from banas-2010, maertens-2021 and capewell-2024, not from Lu, so removing Lu's split as evidence of decay does not move the grade. maertens-2025 still shows one month at best, and the response-bias dispute is open."
   countersign:
+    date: 2026-12-14
+    agent: librarian
+    verdict: signed; status verified
+    opened:
+      - "Lu 2023 full text re-opened through the PMC OAI service (PMC10498317). Table 1, misinformation credibility: measuring time Q 4.13, P .12; immediately -0.37 (k 24); one week -0.43 (k 4); two weeks or more -0.19 (k 3). Results text prints P = .13. Discussion, third point: no timing difference, read as possible good durability. Main effect -0.36 is over the 24 + 4 + 3 = 31 studies."
+      - "All eight cited notes re-read; no number in the claim departs from them."
+    confirmed:
+      - "Withheld reason 1 fixed: all three timing cells, the non-significant test, both printed P values and Lu's own reading are given, and the split is called unable to show decay or durability."
+      - "Withheld reason 2 fixed: -0.36 is described as pooled over 31 studies and every delay; -0.37 is given for the 24 immediate studies."
+      - "Supporting and opposing lists unchanged and right. Groups unchanged: five in cambridge-inoculation, modirrousta-galian-2023 in southampton-higham-sdt, banas-2010 and lu-2023 with no group and distinct first authors. Contested is justified; the grade was not touched."
+    note: "lu-2023 returns to draft on 2026-12-14 for a one-sentence librarian fix in its map section ('right after the intervention' to 'pooled across delays'). The claim already states the pooled reading, so the fix does not affect this countersign."
+  countersign_withheld:
     date: 2026-12-14
     agent: librarian
     verdict: not signed; stays draft

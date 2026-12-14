@@ -5,9 +5,9 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-14
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
@@ -15,6 +15,18 @@ review:
     date: 2026-12-14
     checked: "Yang and Ma abstract re-opened at OpenAlex (W7125588728, preprint, 2026-01-24, not retracted): scalar invariance not established, ranks change for 62 of 68, populism and SDO links near zero or non-robust, attitudes toward science still related. The cologna-2025 note records the original article's own configural-only statement. Independence: brady-2022, gallup-2026 and pew-2025 share us-confidence-surveys; kennedy-2023 is pew-atp-trust-in-scientists; valgardsson-2025 and cologna-2025 carry no group and have distinct teams."
     grade: "hypothesis kept. The claim uses cologna-2025 only for the majority-trust level, which the reanalysis leaves alone; the migration half still has no source."
+  countersign:
+    date: 2026-12-14
+    agent: librarian
+    verdict: signed; status verified
+    opened:
+      - "Yang and Ma abstract at https://api.openalex.org/works/doi:10.31234/osf.io/xc6t7_v2 (W7125588728, posted 2026-01-24, two authors, is_retracted false): configural and metric invariance supported, scalar not; ranks change for 62 of 68; populism and social dominance links near zero or non-robust; attitudes toward science still strongly related."
+      - "Pew page https://www.pewresearch.org/2025/05/08/americans-trust-in-one-another/ re-opened: 46% in 1972 to 34% in 2018 (General Social Survey), as the text says."
+      - "All six cited notes re-read: brady-2022, gallup-2026, pew-2025, kennedy-2023, valgardsson-2025, cologna-2025."
+    confirmed:
+      - "Every figure matches its note: Congress 42% to 9%, newspapers 39% to 17%, military 58% to 61% (Gallup); 73% in 1958 to 17% in September 2025 (Pew); 73% for scientists (Pew 2023); 3,377 surveys in 143 countries to 2019; 71,922 respondents, preregistered. The cologna-2025 limits match its note and the opened abstract."
+      - "Lists and groups right: brady-2022, gallup-2026 and pew-2025 share us-confidence-surveys and the text treats them as one family; kennedy-2023 is pew-atp-trust-in-scientists; valgardsson-2025 and cologna-2025 have no group and distinct teams. Hypothesis is justified and carries a proposed test. Grade not touched."
+    advisory: "Not blocking. The kennedy-2023 note now records two later waves of the same Pew panel: 76% in 2024 and 77% in 2025, so the post-2020 fall stopped after 2023. The claim's sentence ('a fall ... after 2020, to 73%') stays true, but the skeptic may want to add the levelling-off at the next edit."
   red_team_2026_12_13:
     verdict: minor
     date: 2026-12-13

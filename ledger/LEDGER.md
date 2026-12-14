@@ -52,13 +52,13 @@
 | [[nudges-reliably-change-behaviour]] | Nudges reliably change behaviour | contested | 3 | 3 | verified | 2026-12-13 |
 | [[outrage-is-socially-reinforced-online]] | Likes and shares teach users to express more moral outrage over time | contested | 2 | 1 | verified | 2026-12-13 |
 | [[pluralistic-ignorance-is-common-and-correctable]] | People often misjudge what their peers privately think, and correcting the misperception changes behaviour | contested | 6 | 2 | verified | 2026-12-13 |
-| [[prebunking-durability]] | Prebunking protects crowds from misinformation durably | contested | 5 | 3 | draft | 2026-12-14 |
+| [[prebunking-durability]] | Prebunking protects crowds from misinformation durably | contested | 5 | 3 | verified | 2026-12-14 |
 | [[preference-falsification-and-sudden-cascades]] | Hidden private preferences make regimes look stable until a sudden cascade | contested | 5 | 3 | verified | 2026-12-13 |
 | [[rational-herding-and-fragile-cascades]] | Rational people can herd on thin information, and the resulting cascades are fragile | contested | 5 | 4 | verified | 2026-12-13 |
 | [[retail-attention-herds-predict-poor-returns]] | Stocks bought in retail attention herds earn poor subsequent returns | contested | 4 | 3 | verified | 2026-12-13 |
 | [[social-influence-makes-hits-unpredictable]] | Visible popularity makes cultural hits more unequal and less predictable | contested | 6 | 1 | verified | 2026-12-13 |
 | [[social-media-harms-teen-mental-health]] | Social media harms adolescent mental health at population scale | contested | 6 | 6 | verified | 2026-12-13 |
-| [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | draft | 2026-12-14 |
+| [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | verified | 2026-12-14 |
 | [[social-proof-messaging-effects]] | Social-proof messages reliably shift behaviour | contested | 7 | 4 | verified | 2026-12-13 |
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 1 | verified | 2026-12-13 |
 | [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-13 |
@@ -84,4 +84,4 @@
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 3 | 2 | verified | 2026-12-13 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 1 | verified | 2026-12-13 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-13 |
-| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 2 | draft | 2026-12-14 |
+| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 2 | verified | 2026-12-14 |

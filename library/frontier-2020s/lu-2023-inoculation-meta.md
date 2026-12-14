@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
+librarian_fix:
+  date: 2026-12-14
+  reason: "What it changes in the map described the pooled misinformation-credibility estimate (d -0.36) as an effect 'right after the intervention'. In Table 1 of the full text (PMC10498317, re-opened through the PMC OAI service on 2026-12-14) -0.36 is the main effect over 31 studies and all delays (24 immediate, 4 at one week, 3 at two weeks or more). The immediate-only figure is -0.37 (k 24)."
+  changes:
+    - "The first sentence of What it changes in the map now calls -0.36 pooled over 31 studies and every delay and gives -0.37 for the 24 immediate studies. No other text, number or field changed."
+  status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
 review:
   verdict: pass
   date: 2026-12-13
@@ -100,7 +106,7 @@ So the letter questions five of the six pooled outcomes by name and the main mod
 Independence: the authors are outside the Cambridge inoculation group.
 
 ## What it changes in the map
-Treat it as weak outside support for one thing: inoculation lowers the rated credibility of false items right after the intervention, and even that pooled estimate has a disputed study set. Its discernment gain is a difference-score result. It cannot by itself separate better discrimination from a general shift toward calling items false, and its inputs are disputed by a published letter with no reply. Cite it for discernment only next to the signal detection evidence on both sides. Its only evidence on durability is a timing split of the misinformation-credibility analysis (Table 1, PMC10498317): d = -0.37 when measured at once (k = 24), -0.43 at one week (k = 4) and -0.19 at two weeks or more (k = 3; 95% CI -0.34 to -0.04). The timing test was not significant (P = .12 in the table, .13 in the text). Three studies, taken from the analysis whose study set the letter disputes, are too few to show lasting protection, and the longest-delay estimate is about half the immediate one.
+Treat it as weak outside support for one thing: inoculation lowers the rated credibility of false items. The pooled d = -0.36 covers 31 studies and every measurement delay; the 24 studies that measured at once give d = -0.37 (Table 1, PMC10498317). Even that pooled estimate has a disputed study set. Its discernment gain is a difference-score result. It cannot by itself separate better discrimination from a general shift toward calling items false, and its inputs are disputed by a published letter with no reply. Cite it for discernment only next to the signal detection evidence on both sides. Its only evidence on durability is a timing split of the misinformation-credibility analysis (Table 1, PMC10498317): d = -0.37 when measured at once (k = 24), -0.43 at one week (k = 4) and -0.19 at two weeks or more (k = 3; 95% CI -0.34 to -0.04). The timing test was not significant (P = .12 in the table, .13 in the text). Three studies, taken from the analysis whose study set the letter disputes, are too few to show lasting protection, and the longest-delay estimate is about half the immediate one.
 
 ## Cards that depend on it
 [[prebunking]], [[inoculation-theory]]. Ledger: [[prebunking-durability]].

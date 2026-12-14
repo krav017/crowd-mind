@@ -24,6 +24,25 @@ review:
       - "ashery-2025 added in text as non-human, same-author evidence with a 2% to 67% model-dependent range; not counted."
       - "'No independent human replication' narrowed to the naming-game design, so it no longer clashes with the later ye-2021 paragraph."
     grade: "contested kept. Not solid: still no replication, meta-analysis or large preregistered study of the 25% figure. Not dead: centola-2018 and ye-2021 show human groups tipped by committed minorities well under half."
+  countersign:
+    date: 2026-12-14
+    agent: librarian
+    verdict: not signed; stays draft
+    opened:
+      - "EGUsphere discussion page for egusphere-2023-2241: Referee #3, 12 Oct 2024, point 3, on a 20-25% critical mass as possibly misleading. Matches."
+      - "Ejsing 2026 at https://api.openalex.org/works/doi:10.1016/j.envsci.2026.104439 (W7167813966, one author, 2026-07-10, is_retracted false): thresholds usually 25% to 40%; drift from complexity to control. Matches."
+      - "Andreoni 2021 abstract and full text at Europe PMC (PMC8072257)."
+      - "Author lists for centola-2018, iacopini-2022, ashery-2025, ye-2021 and mlakar-2026 at OpenAlex and Crossref (see the librarian_fix entries on iacopini-2022 and mlakar-2026)."
+      - "All nine linked notes re-read: centola-2018, xie-2011, iacopini-2022, andreoni-2021, ye-2021, mlakar-2026, everall-2025, ashery-2025, ehret-2022."
+    confirmed:
+      - "The three skeptic changes match their notes: the everall-2025 referee warning and the Ejsing essay; ashery-2025 as non-human, same-author evidence with a 2% to 67% range, not counted; 'no independent human replication' narrowed to the naming-game design."
+      - "Every other figure matches: roughly 25% from the editor's summary; about 10% in xie-2011; 17%, 25% or 33% bots in 20 groups of 12 with 16 flips in ye-2021; a 10% to 43% band over 13 papers in everall-2025."
+      - "Lists right. Contested is justified: no replication, meta-analysis or large preregistered study of the 25% figure; centola-2018 and ye-2021 show human tipping well under half. Grade not touched."
+    reasons:
+      - "The andreoni-2021 sentence misstates the finding: 'A threshold model predicted norm change in 96% of instances.' The abstract (Europe PMC, PMC8072257) says the model correctly predicted, in 96% of instances, whether a society would succeed or fail to abandon a harmful norm. The andreoni-2021 note says the same. As written, the sentence reads as if norm change was predicted, or happened, in 96% of cases, which clashes with the next sentence on wide persistence. Suggested wording: 'A threshold model correctly predicted, in 96% of instances, whether a group would drop a harmful norm.'"
+    advisory:
+      - "Not blocking. 'used real payoffs' is true: the Andreoni full text (Methods, PMC8072257) says subjects were paid in cash for all 31 periods at 0.03 US dollars per point, 36.10 dollars on average with a 10-dollar show-up fee, 1,020 participants in 54 societies. The andreoni-2021 note still says payment rules are not verified. That note needs a librarian update (requested in the librarian's report); the claim sentence can stand."
+      - "Not blocking. Independence groups changed on 2026-12-14 (librarian): mlakar-2026 joins groningen-social-diffusion with ye-2021, and iacopini-2022 joins baronchelli-naming-game with ashery-2025 and passaro-2026. centola-2018 stays centola-lab. The body text stays true under the new groups and the independence count of the listed sources does not change (still four groups across both lists). The skeptic_fix independence line above, which says iacopini-2022 and mlakar-2026 carry no group, is now out of date and should be refreshed at the next edit."
 ---
 ## Why this grade
 

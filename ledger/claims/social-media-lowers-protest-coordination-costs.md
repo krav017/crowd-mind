@@ -5,9 +5,9 @@ claim: Social media penetration increases protest participation
 grade: contested
 supporting: [enikolopov-2020-social-media-protest, manacorda-2020-liberation-technology, qin-2024-social-media-china, lorenz-spreen-2022-digital-media-democracy, gonzalez-bailon-2011-protest-recruitment, larson-2019-networks-protest, zhuravskaya-2020-political-effects-internet]
 opposing: [hassanpour-2014-media-disruption, tufekci-2017-twitter-tear-gas]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-14
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -18,6 +18,16 @@ review:
     date: 2026-12-14
     checked: "Corrigendum PDF re-downloaded from the Econometric Society (24 pages): 58 of 625 cities; effective F 10.97 to 0.698 with corrected spherical distances; road-distance fix F 14.41 (Table VIII, col. 1); protest 0.466 to 0.430 (Table VIII); Putin vote 0.152 to 0.100 (Table IX); both called still significant (Section 2). Independence groups re-checked: enikolopov-2020 and zhuravskaya-2020 share enikolopov-petrova; manacorda-2020, qin-2024, gonzalez-bailon-2011, larson-2019, hassanpour-2014 and tufekci-2017 carry no group and have distinct first authors; lorenz-spreen-2022 is a review."
     grade: "contested kept. The corrigendum leaves the direction in place under the authors' fix but shows the instrument is sensitive to controls, which argues against any upgrade."
+  countersign:
+    date: 2026-12-14
+    agent: librarian
+    verdict: signed; status verified
+    opened:
+      - "Corrigendum PDF downloaded from the Econometric Society address recorded in the enikolopov-2020 note (24 pages, pdfinfo). Read: 58 of 625 cities with wrong coordinates (Section 1); first stage 0.1323 to 0.0287 and effective F 10.97 to about 0.698 with corrected coordinates; driving distances give first stage 0.1415 and effective F 14.41 (Table VIII, col. 1); protest 0.466 to 0.430 and Putin vote 0.152 to 0.100, both still significant (Section 2)."
+      - "All nine cited notes re-read: enikolopov-2020, manacorda-2020, qin-2024, lorenz-spreen-2022, gonzalez-bailon-2011, larson-2019, zhuravskaya-2020, hassanpour-2014, tufekci-2017."
+    confirmed:
+      - "Every statement matches its note: 4.6% and 19% from the original specification; Africa 1998 to 2012 with an effect only in downturns; spread between Chinese cities through news of events elsewhere; 496 articles with no pooled effect; recruitment through ties without a net platform effect; Cairo dispersion after the 2011 shutdown; fast but fragile mobilisation."
+      - "Lists right. Groups right: enikolopov-2020 and zhuravskaya-2020 share enikolopov-petrova and the text says the review is not independent; the other seven carry no group and have distinct first authors. Contested is justified: no replication, meta-analysis or large preregistered study, and the main instrument is sensitive to one control choice. Grade not touched."
 ---
 ## Why this grade
 
