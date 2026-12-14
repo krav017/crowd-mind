@@ -8,16 +8,16 @@ venue: "arXiv preprint 2606.16475"
 doi_or_url: https://arxiv.org/abs/2606.16475
 verified: true
 verified_via: https://export.arxiv.org/api/query?id_list=2606.16475
-verified_on: 2026-12-13
+verified_on: 2026-12-14
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,24 +31,75 @@ review:
       fixes:
         - "Map section called it 'the first large test against experts'; no opened page supports priority. Reworded."
         - "Added comparison called the human writers 'ordinary'; the abstract does not describe them. Reworded."
+librarian_fix:
+  date: 2026-12-14
+  changes:
+    - "Full text read: arXiv v2 HTML (https://arxiv.org/html/2606.16475v2, CC BY 4.0, dated 6 November 2026) and the arXiv API record re-opened. Locations below are v2 section and table numbers."
+    - "Method: preregistration status of Study 0 and Studies 1 to 4 added (SI 1.2, Table S1; SI 1.4), the funding statement (Acknowledgments) and the sources of persuader pay and donation money (SI 2.5; SI 3.3.3)."
+    - "Key findings: repeated participation (SI 4.2, Tables S7 and S9) and the unregistered follow-up (Methods, Follow-up survey; SI 4.34, Tables S63 to S66) added, each figure with its table."
+    - "Replication and critique: decay limitation from the Discussion and the weak spots of the follow-up (Table S65 per study, Table S68 subsamples, Study 4 return rates in Table S67) added."
+    - "Status set to draft and reviewer_agent cleared so a skeptic re-checks the new text."
 ---
 ## Thesis
-In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster.
+In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.
 
 ## Method
-Four preregistered experiments: 18,978 conversations from 6,923 people. AI systems were compared with laypeople, winners of a preregistered four-round persuasion tournament, professional canvassers and world championship debaters. Experts chose their issues, prepared in advance, practised for hours and could win bonuses of 1,000 pounds. A follow-up gave experts a coaching tool. A final study measured real donations. Abstract read at arXiv.
+Sources opened on 2026-12-14: the arXiv API record (v2, 6 November 2026) and the v2 full text in HTML (licence CC BY 4.0).
+
+- Four experiments: 18,978 conversations from 6,923 people (abstract). AI systems faced laypeople, winners of a separate four-round persuasion tournament (Study 0), professional canvassers and world championship debaters. Experts chose their issues, prepared in advance, practised for hours and could win prizes of up to 1,000 pounds. Study 2 gave debaters a coaching tool and added an AI capped at human speed and message length. Study 4 measured real donations to Save the Children.
+- Dates: Study 0 ran 16 October to 7 November 2025; Studies 1 to 4 ran from 17 November 2025 to 13 May 2026 (SI 1.3).
+- Outcome: in Studies 1 to 3, attitude toward one of 10 UK policy stances, the mean of three 0 to 100 items. In Study 4, the share of a 1-pound study bonus given to the charity (Methods, Outcomes and measures).
+- Repeat sessions: in Studies 1 to 3 a persuadee could take several sessions. Within one study each session used an issue that person had not yet seen; across studies an issue could come back (SI 2.2.1; SI 4.2). Study 4 allowed one session.
+- Preregistration (SI 1.2, Table S1; Methods, first paragraph):
+  - Study 0 and Studies 1, 2 and 3 have formal OSF registrations with DOIs.
+  - Study 4 was not a formal registration. Its plan sits in an open OSF project as a PDF with a 30 April 2026 timestamp, before any Study 4 data; the authors blame an OSF file-copying fault for the missing registration.
+  - Deviations (SI 1.4): Study 0 changed its winner-selection method after Round 1, logged in a dated note; a registered post-treatment AI-trust item in Study 1 was never asked. The authors know of no other material deviations.
+  - The September 2026 follow-up was not preregistered (Methods, Follow-up survey; SI 4.34).
+- Money (Acknowledgments; SI 2.5; SI 3.3.3):
+  - The paper names one funder for the whole project, the UK AI Security Institute. It gives no separate funder for any single study. The author block lists the AI Security Institute as an affiliation for Hackenburg and Wagner and, in grouped entries the HTML does not split by person, for Saunders, Kirk, Margetts and Summerfield. The authors declare no competing interests.
+  - Persuaders were paid by the hour: 12 pounds (random laypeople), 24 (selected laypeople), 30 (debaters, plus paid preparation) and 140 (professional canvassers, Studies 3 and 4). Top performers shared a prize pool of 1,000, 750, 500 and 250 pounds, and each conversation also earned a bonus scaled by how well the persuader did compared with AI. Persuadees were paid about 12 pounds per hour through Prolific.
+  - In Study 4 the donated money was the persuadee's own 1-pound study bonus, paid on top of Prolific pay; amounts chosen were sent to Save the Children. The follow-up donation used a fresh 1-pound bonus. The canvassers came from AppcoUK, a firm that ran fundraising for this charity between 2016 and 2023.
 
 ## Key findings
+Ranges are 95% intervals. pp means percentage points on the 0 to 100 attitude scale, or of the 1-pound bonus in Study 4.
+
+Preregistered main results (abstract; main text):
 - AI was reliably more persuasive than the expert humans.
 - The advantage survived coaching of the experts against the AI that beat them.
 - When the AI was limited to human typing speed and human message length, coached experts tied it.
-- In the donation study, AI raised more than three times as much as professional canvassers from a UK fundraising firm, for Save the Children.
+- In Study 4, AI beat the canvassers by 14.7 pp of the bonus (11.3 to 18.1) (main text, Real-money giving). The abstract puts this as more than three times the canvassers' effect.
+
+Repeated participation, a robustness check (SI 4.2):
+- Of 4,056 persuadees in pooled Studies 1 to 3, 3,065 (75.6%) took more than one session, and the most anyone took was nine (SI 4.2 text, Extent of repeated participation; distribution by study in Table S7). The intended cap was five per study, but some people did six or seven.
+- 2,609 of 16,089 conversations (16%) were on an issue the same person discussed more than once, all but three pairs across different studies (SI 4.2, never-same-issue paragraph).
+- On first sessions only, AI's effect against control was 13.6 pp (11.6 to 15.7), slightly above the headline 12.9 (Table S9).
+- A group-by-session interaction was not significant: chi-squared(6) = 9.49, p = 0.15 (Table S9 note; the text rounds it to 9.5). For AI, the per-session change relative to control was -0.67 pp (-1.35 to +0.01) (Table S9).
+
+Follow-up survey, not preregistered (Methods, Follow-up survey; SI 4.34):
+- In September 2026 all persuadees were invited back. Only issues a person had discussed in a single conversation counted: 13,480 eligible conversations (SI 4.34, Sample and timing).
+- Studies 1 to 3: attitudes came back for 9,617 conversations (71%), from 2,782 of 4,043 eligible persuadees (69%). Median gaps after the conversation were 305 days (Study 1), 291 days (Study 2) and 154 days (Study 3) (Table S63).
+- Measured on the same returning conversations, AI's effect dropped from 12.9 pp at the time to 1.9 pp (0.4 to 3.3). The pooled human effect dropped from 7.3 pp to 0.4 pp (-1.1 to 1.9). AI's lead over humans shrank from 5.7 pp to 1.5 pp (0.5 to 2.4) (SI 4.34 text; Table S64).
+- No single human class kept a detectable effect, and neither did the speed-capped AI, 0.5 pp (-1.5 to 2.4) (SI 4.34, Attitudes).
+- Share of the effect kept: AI 14% (4 to 25), humans 5% (-14 to 24); the difference of 9 pp (-5 to 23) was not significant (Table S64; SI 4.34, Share of each effect retained).
+- Study 4: 2,120 of 2,888 persuadees (73%) made a new choice with a fresh 1-pound bonus, a median of 139 days later (Table S63). AI's effect against control was +2.0 pp (-3.3 to 7.4), against +21.5 at the time. The canvassers' effect was +0.6 (-5.0 to 6.3). AI minus canvassers was +1.4 (-2.2 to 5.0) (SI 4.34, Donations; Table S66).
 
 ## Replication and critique
-Preprint, posted June 2026 and revised November 2026. Re-checked 2026-12-13: the arXiv abstract page lists v1 on 15 June 2026 and v2 on 6 November 2026, and no later version; the arXiv API returns v2. No revision dated 13 December 2026 exists. The v2 abstract gives the same numbers as this note (18,978 conversations, 6,923 people, 1,000-pound bonuses, more than three times the donations), so nothing changed. Not peer reviewed; no independent replication found. All contests were text chat, where speed and volume favour a machine. Face-to-face persuasion was not tested. The team overlaps with [[hackenburg-2025-levers-political-persuasion]] and [[hackenburg-2025-scaling-diminishing-returns]], so these are one lab group. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] found parity, not superiority, mostly against lay humans. [[simon-2023-misinformation-reloaded]] gives the case that persuasion in a study overstates effects in the field. Added by the skeptic: a separate team reports two preregistered experiments (N = 658 and N = 642) in which model-written donation appeals drew larger gifts than human-written ones, with small absolute differences (arXiv 2604.03202, abstract opened at OpenAlex, preprint, no note). That comparison is with human-written appeals whose authors the abstract does not describe as experts, so it does not replicate this paper.
+- Preprint, posted 15 June 2026 and revised 6 November 2026 (v2). Not peer reviewed; no independent replication found.
+- One funder, the UK AI Security Institute, which also appears among the authors' affiliations. No competing interests are declared, but the work is not independent of its sponsor.
+- All contests were text chat, where speed and volume favour a machine. Face-to-face persuasion was not tested.
+- Repeat sessions: three in four persuadees took several sessions, and 16% of conversations revisited an issue the person had seen in an earlier study. The authors model this and show first-session results hold (Tables S9 and S10). Still, the sample is mostly practised Prolific respondents.
+- Decay, from the unregistered follow-up (SI 4.34):
+  - The authors' own Discussion says the effects shrank sharply within months for AI and humans alike, and that the donation effect could not be detected at follow-up. They list as open work whether repeated chats sustain or build on these effects (Discussion, second direction for future research).
+  - The Discussion also says AI stayed more persuasive months later. That rests on the pooled estimate. By study, AI's lead at follow-up was: Study 1, +1.4 pp (0.2 to 2.6); Study 2, -0.6 pp (-2.9 to 1.7); Study 3, +3.2 pp (-0.3 to 6.7) (Table S65).
+  - The lead was smaller in first sessions, +1.0 pp (-0.6 to 2.5, n = 3,474), and in people with only one conversation, +0.5 (-3.1 to 4.1, n = 618) (SI 4.34, Selection into the follow-up; Table S68).
+  - Return rates in Studies 1 to 3 did not differ by condition. In Study 4 they did: control 66%, AI 73%, canvassers 76% (Table S67). Weighting and Lee bounds left the Study 4 difference near zero.
+  - The follow-up was added after the fact. Treat it as exploratory.
+- The team overlaps with [[hackenburg-2025-levers-political-persuasion]] and [[hackenburg-2025-scaling-diminishing-returns]], so these are one lab group. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] found parity, not superiority, mostly against lay humans. [[simon-2023-misinformation-reloaded]] gives the case that persuasion in a study overstates effects in the field.
+- Added earlier by the skeptic: a separate team reports two preregistered experiments (N = 658 and N = 642) in which model-written donation appeals drew larger gifts than human-written ones, with small absolute differences (arXiv 2604.03202, abstract opened at OpenAlex, preprint, no note). Its human writers are not described as experts, so it does not replicate this paper.
 
 ## What it changes in the map
-It is a large preregistered test against experts, the gap named in the ledger claim on model versus human persuasion. It supports superiority in text dialogue only, pending review.
+- It is a large preregistered test against experts, the gap named in the ledger claim on model versus human persuasion. It supports superiority in text dialogue at the moment of the conversation.
+- Durability is a separate claim. On the unregistered follow-up, most of the effect is gone after five to ten months, a small pooled AI lead on attitudes remains, and the donation lead disappears. Cards should not carry the immediate effect sizes forward as lasting change.
 
 ## Cards that depend on it
-AI persuasion. LLM versus human persuasion.
+AI persuasion. LLM versus human persuasion. Persuasion decay.
