@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 glossary:
   affective polarization: the gap between warmth toward one's own party and warmth toward the other party
   ideological polarization: growing distance between camps on policy positions, a separate thing from dislike
@@ -29,6 +29,12 @@ review:
     - "How it fails: 'larger or longer' changed to 'substantially larger or longer' to match the abstract."
     - "Red-team re-audit 2026-12-13, verdict minor. All eight abstracts re-fetched on OpenAlex, plus Hall 2025 and Kingzette 2021; numbers match. Fixed: mechanism step 3 tracked the Iyengar abstract and stated a correlational finding as fact, reworded; Piccardi effect changed from 'roughly 2' to 'a little more than 2' points to match the Science abstract; the Markets line was unsourced and in tension with Broockman 2022, now hedged and cited."
     - "Second red-team re-audit 2026-12-13, verdict minor. Abstracts of all eight sources plus Allcott 2020, Hall 2025 and Kingzette 2021 re-fetched on OpenAlex; every number matches. Fixed: the Markets line stated a null on economic perceptions that the Broockman abstract does not report separately, now worded to what the abstract says; the platform counter-evidence left out the 2018 deactivation study that found lower polarization, now added with its note in sources; the Real example conclusion narrowed to the largest test."
+crossfile_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Best counter-evidence, Platforms as cause bullet; Real example"
+    changed: "Both deactivation sentences now give the scope of allcott-2024: samples of 19,857 Facebook and 15,585 Instagram users who spent more than 15 minutes a day on the platform; 27% asked to stay off for 6 weeks; control group stayed off for 1 week. Real example no longer implies the whole samples left; its closing line now reads 'a six-week break by heavier users' instead of 'platform use as a whole'. Grade contested kept. Status set to draft, reviewer_agent cleared."
+    why: "allcott-2024-deactivation-2020-election corrected in red-team round 4 (Thesis, Method, What it changes); frontier/review.md section 2 and frontier-feeds-and-polarization Shown item 2 carry the same scope."
 ---
 ## Claim
 Partisans can grow to dislike the other camp without moving apart on policy, and this dislike has risen in the United States but not in every rich democracy.
@@ -57,7 +63,7 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 
 ## Best counter-evidence
 - Consequences. Five survey experiments with 12,341 participants moved affective polarization a lot and found no change in many feared outcomes, such as excusing norm violations or opposing compromise ([[broockman-2022-affective-polarization-norms]]). The manipulations were brief. Correlational survey work logged in that note points the other way: polarized partisans backed or opposed constitutional protections depending on which party held power.
-- Platforms as cause. A randomized deactivation of Facebook (19,857 users) and Instagram (15,585 users) for 6 weeks before the 2020 US election found effects on affective polarization near zero ([[allcott-2024-deactivation-2020-election]]). An earlier, smaller study by an overlapping team points the other way: four weeks off Facebook before the 2018 midterm election lowered political polarization ([[allcott-2020-welfare-effects-social-media]]). The larger study did not repeat that drop. US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
+- Platforms as cause. A randomized deactivation test ran before the 2020 US election. Its Facebook sample (19,857 users) and Instagram sample (15,585 users) were people who spent more than 15 minutes a day on the platform. The 27% asked to stay off for 6 weeks were compared with a control group that stayed off for 1 week, and the effects on affective polarization were near zero ([[allcott-2024-deactivation-2020-election]], Thesis and Method). The test does not cover light users or compare a break with no break. An earlier, smaller study by an overlapping team points the other way: four weeks off Facebook before the 2018 midterm election lowered political polarization ([[allcott-2020-welfare-effects-social-media]]). The larger study did not repeat that drop. US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
 - Independence. Holliday and Broockman share an author (Westwood). Holliday and Iyengar share an author (Lelkes). The two Boxell papers share a team, and Gentzkow is also an author of the deactivation study.
 - The ledger has no claim for the rise itself. The nearest claims, [[algorithms-drive-polarization]] and [[moral-outgroup-content-spreads-further]], are contested. So is this card: the US rise has two independent sources, but neither is a replication or meta-analysis of the trend, and causes and consequences are both in dispute.
 
@@ -67,7 +73,7 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 - Measurement artifact. If respondents think of politicians when rating a party, the rise is partly rising dislike of elites.
 
 ## Real example
-The 2020 US election. Researchers working with Meta randomly assigned samples of users to leave Facebook or Instagram for 6 weeks before the vote. Affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by a little more than 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; platform use as a whole showed no short-run effect in the largest test.
+The 2020 US election. Researchers working with Meta recruited people who spent more than 15 minutes a day on Facebook or Instagram. They randomly picked about a quarter of them to leave for 6 weeks before the vote; the rest left for 1 week. Against that control, affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by a little more than 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; a six-week break by heavier users showed no short-run effect in the largest test.
 
 ## How to use it
 - Analysis: say which polarization you mean. Dislike and policy distance are separate measures with separate trends.

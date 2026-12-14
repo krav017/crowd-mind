@@ -2,9 +2,9 @@
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
 title: "Hypothesis: discernment of fresh articles is under half that of the same articles two months later"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -40,6 +40,7 @@ crossfile_fix:
     where: "Searched"
     changed: "Added Shevchenko, Buchanan and Reips 2026 (doi 10.1038/s41598-026-39555-8, abstract opened at OpenAlex, no note) with its reason: fresh items only, no fresh-versus-old contrast, researcher-made false items. Untested status unchanged."
     why: "Skeptic cross-file absence check, item 10 (optional): a study recorded in the misinformation theme file was missing from this file's Searched list."
+    resolved: "2026-12-14, skeptic recheck (set B): pass; status verified. Shevchenko, Buchanan and Reips 2026 (Scientific Reports, doi 10.1038/s41598-026-39555-8, W7128695752) abstract re-opened at OpenAlex: 110 participants, headlines rated on smartphones for two weeks as outlets published them, false variants generated on the fly by a GPT-4 model, discernment lower under time constraint. The Searched bullet states this fairly; the item streams only fresh items with no fresh-versus-old contrast and uses researcher-made false items, so it is not a test, and the untested status stands. No 7-word run with the abstract. Frontmatter parses with a duplicate-key-rejecting loader."
 ---
 Part of [[frontier-misinformation-and-correction]].
 

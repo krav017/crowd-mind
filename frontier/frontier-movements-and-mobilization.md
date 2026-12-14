@@ -2,9 +2,9 @@
 id: frontier-movements-and-mobilization
 type: note
 title: "Frontier review: movements and mobilization after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: pass
@@ -77,6 +77,7 @@ crossfile_fix:
     where: "redteam_round4 searches record (Roman and colleagues 2025); Unknown, policy item"
     changed: "Roman and colleagues 2025 (doi 10.1017/s1537592725000052) was recorded as title only, not assessed. Abstract opened at OpenAlex and open PDF read: regression discontinuity in time on incident-level stop data from Seattle, Austin, Philadelphia and Los Angeles (windows March 2015 to February 2023, pp. 1255-1256); stops fell and stayed down after May 2020; 911 calls in two cities do not explain the drop; arrests per stop rose; Black-white stop gaps narrowed in three of four cities; no clear public-safety effect (p. 1251, abstract). Record updated and the study named in the policy Unknown as police behaviour, not policy, no note, not cited as support; searched list extended."
     why: "Skeptic cross-file absence check, item 9 and its update."
+    resolved: "2026-12-14, skeptic recheck (set B): pass; status verified. Roman, Fredriksson, Cassella, Epp and Walker 2025 (Perspectives on Politics 23(4), pp. 1250-1270, CC BY 4.0) re-opened: Crossref and OpenAlex (W4408840596) records and abstract, and the open PDF from cambridge.org. Journal p. 1251: regression discontinuity in time, a discontinuous and persistent drop in stops in all four cities, 911 calls in two cities do not drive it, arrest rates improved in all contexts, Black/white stop disparities fell in all but one, no consistent rise in violent crime. Pp. 1255-1256: data catalogue and stop windows (Austin January 2019 to December 2020; Los Angeles July 2018 to February 2023; Philadelphia January 2018 to December 2022; Seattle March 2015 to February 2022), so March 2015 to February 2023 holds. The policy Unknown names it as police behaviour, not policy, no note, not cited as support; the redteam_round4 search record is updated to match. The policy absence is scoped to the library and its search list. No 7-word run with the abstract or the PDF text. Frontmatter parses with a duplicate-key-rejecting loader."
 ---
 
 Scope: protest waves of 2018 to 2021, online mobilization, radicalization, repression and tipping of norms. Cards used, all graded contested: [[networked-protest]], [[political-opportunity]], [[resource-mobilization]], [[collective-action-framing]], [[riot-escalation]], [[policing-legitimacy]], [[elaborated-social-identity-model]], [[identity-leadership-model]], [[critical-mass]], [[committed-minorities]], [[threshold-models]], [[significance-quest]], [[engagement-ranking]]. Ledger claims: [[identification-predicts-collective-action-participation]] (solid), [[social-media-lowers-protest-coordination-costs]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested), [[nonviolent-campaigns-succeed-more-often]] (contested), [[committed-minorities-flip-conventions]] (contested), [[identity-leadership]] (contested), [[the-3-5-percent-rule]] (dead).
