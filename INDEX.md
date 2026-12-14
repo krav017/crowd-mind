@@ -239,7 +239,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **polarization**
 
-- [[affective-polarization]] · Affective polarization · `contested` · draft
+- [[affective-polarization]] · Affective polarization · `contested` · verified
 - [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · verified
 
 **propaganda-agenda-framing**

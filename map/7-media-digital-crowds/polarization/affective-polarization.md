@@ -6,9 +6,9 @@ branch: 7
 grade: contested
 sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 glossary:
   affective polarization: the gap between warmth toward one's own party and warmth toward the other party
@@ -35,6 +35,7 @@ crossfile_fix:
     where: "Best counter-evidence, Platforms as cause bullet; Real example"
     changed: "Both deactivation sentences now give the scope of allcott-2024: samples of 19,857 Facebook and 15,585 Instagram users who spent more than 15 minutes a day on the platform; 27% asked to stay off for 6 weeks; control group stayed off for 1 week. Real example no longer implies the whole samples left; its closing line now reads 'a six-week break by heavier users' instead of 'platform use as a whole'. Grade contested kept. Status set to draft, reviewer_agent cleared."
     why: "allcott-2024-deactivation-2020-election corrected in red-team round 4 (Thesis, Method, What it changes); frontier/review.md section 2 and frontier-feeds-and-polarization Shown item 2 carry the same scope."
+    resolved: "2026-12-14, skeptic, verdict minor, verified; grade contested kept. Platforms-as-cause bullet and Real example checked against the allcott-2024 note (Thesis, Method) and the full text (Europe PMC fullTextXML for PMC11126999; introduction para 3, Experimental Design para 4, Empirical Strategy para 2): 19,857 and 15,585, over 15 min a day, 27% (about a quarter) to 6 weeks, control off 1 week, polarization effects close to zero (abstract). Smaller earlier study traced to the allcott-2020 note. Piccardi line re-checked against its OpenAlex abstract: 10 days, 1,256, X, 2024, preregistered, more than 2 points on a 100-point thermometer. Fixed in place: Piccardi sentence shared an 8-word run with the abstract, reworded; Real example said affective polarization did not move, now near zero to match the abstract; the closing line now names the one-week comparison break so the conclusion carries the same scope as the sentences before it."
 ---
 ## Claim
 Partisans can grow to dislike the other camp without moving apart on policy, and this dislike has risen in the United States but not in every rich democracy.
@@ -57,7 +58,7 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 ## Evidence
 - Founding study. Pooled US surveys over time show Democrats and Republicans increasingly dislike each other. The link between that feeling and policy attitudes is inconsistent ([[iyengar-2012-affect-not-ideology]]). Size of the trend: not verified.
 - Independent trend check. A second team measured twelve OECD countries over about forty years. The United States had the largest increase. Five countries rose less. Six fell ([[boxell-2024-cross-country-affective-polarization]]).
-- Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by a little more than 2 points on a 100-point thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
+- Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by a little over 2 points on a 0-100 feeling thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
 - Hostile content travels. In 2,730,215 posts from news media and members of Congress, posts about the out-group were shared about twice as often as posts about the in-group ([[rathje-2021-outgroup-animosity]]). Observational; elite accounts only.
 - It is hard to lower. A meta-analysis of 77 treatments from 25 studies found an average drop of 5.4 points on a 101-point scale, decaying within two weeks ([[holliday-2025-depolarization-hard]]). One longitudinal experiment logged in that note disagrees: three brief treatments over a week had effects lasting at least a month.
 
@@ -73,7 +74,7 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 - Measurement artifact. If respondents think of politicians when rating a party, the rise is partly rising dislike of elites.
 
 ## Real example
-The 2020 US election. Researchers working with Meta recruited people who spent more than 15 minutes a day on Facebook or Instagram. They randomly picked about a quarter of them to leave for 6 weeks before the vote; the rest left for 1 week. Against that control, affective polarization did not move ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by a little more than 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; a six-week break by heavier users showed no short-run effect in the largest test.
+The 2020 US election. Researchers working with Meta recruited people who spent more than 15 minutes a day on Facebook or Instagram. They randomly picked about a quarter of them to leave for 6 weeks before the vote; the rest left for 1 week. Against that control, the effect on affective polarization was near zero ([[allcott-2024-deactivation-2020-election]]). Four years later, during the 2024 campaign, an outside team reranked hostile posts on X and did move it, by a little more than 2 points ([[piccardi-2025-feed-reranking]]). Read together: specific hostile content matters a little; a six-week break by heavier users, set against a one-week break, showed no short-run effect in the largest test.
 
 ## How to use it
 - Analysis: say which polarization you mean. Dislike and policy distance are separate measures with separate trends.
