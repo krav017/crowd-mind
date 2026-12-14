@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: wellcome-global-monitor
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -32,16 +32,38 @@ librarian_fix:
     - "Key findings: change in strong trust for every group in the battery, 95 countries, 2018 to 2025, added from p. 14 and Table S16 (supplement p. 10). The doctors-and-nurses change is in Table S16 only."
     - "Replication and critique: the p. 23 remark on neighbours and the 88-country common-set result added."
     - "Status set to draft and reviewer_agent cleared so a skeptic re-checks the new text."
+skeptic_fulltext_review:
+  verdict: pass
+  date: 2026-12-14
+  scope: "full skeptic check of the librarian's 2026-12-14 update"
+  sources_opened:
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/ (version 1, latest, published 2026-11-09, not withdrawn) and https://api.osf.io/v2/preprints/sbgjq_v1/versions/ (one version)"
+    - "https://osf.io/download/yfc2k/ (48-page PDF): cover, abstract, printed pp. 3 to 24, supplement pp. 1, 4, 6 to 7, 10"
+    - "https://api.crossref.org/works/10.31235/osf.io/sbgjq_v1 (posted 2026-11-09, no updated-by, 0 citations) and https://api.openalex.org/works/doi:10.31235/osf.io/sbgjq_v1 (not retracted, 0 citations)"
+  checks:
+    - "Trust battery: order, answer scale, NGO and healer items in 2018 and 2020 only, separate later science item, unlogged question order (printed p. 6; Table S8) all match."
+    - "Every Table S16 figure for the 95-country and 88-country sets matches; printed p. 14 carries all but the doctors-and-nurses change, as the note says. 88 and 94 countries for government and journalists match the Figure 1 note."
+    - "p. 23 caveat on contact and neighbours matches; it is printed p. 23 (PDF p. 24)."
+    - "All other numbers traced: 330,363; 95 (67 and 28); 3.96 billion; 3.8, 5.5, 1.7; 112 and 89; 4.8 and 4.2; 2.1; 5.6; 33.3, 35.9, 39.4; -0.2; 4.9 and 4.7; 3.5, 0.9, 2.6; 3.4; 6.2."
+    - "Party absence claim: the PDF has no party, partisan, vote or ideology item; the only polarisation measure is a country-level index in exploratory meta-regressions. Claim holds."
+    - "Copying: no 7-word prose run shared with the PDF (remaining matches are a proper name, a section heading and a run of numbers). Item and answer labels in quotation marks are measurement labels; one substantive quote of 4 words."
+  fixes:
+    - "Thesis said 'in most countries' trust in scientists held or rose; no count of countries supports that. Now 'in the average country'."
+    - "Population weighting: strong trust in science alone is not resolved, -1.2 (-3.9 to 0.7), while scientists rose 2.5 (Table S9; Discussion, printed p. 22). Added to Thesis, Key findings and the map section, which had implied a fall for every weighting."
+    - "Sample: 108 countries in all three waves, 107 after dropping China. Reworded."
+    - "Mode: the 2020-peak argument holds only under the author's common-effect assumption, and the switch-to-telephone estimate alone was unresolved (Table 2). Added; 'mode artefact' replaced. The map line now limits the 6-point mode effect to the science item."
+    - "Locators added for the 3.7-point population estimate (printed p. 12) and the cross-section limit (printed p. 13). Added that no preregistration is reported and that the paper's meta-regressions are labelled exploratory."
 ---
 ## Thesis
-Trusting "science" and trusting "scientists" are two different things, and they moved apart across the pandemic. In most countries, people kept or slightly raised their strong trust in scientists as people. Strong trust in science as an enterprise fell. A survey that asks only about scientists would miss the loss.
+Trusting "science" and trusting "scientists" are two different things, and they moved apart across the pandemic. In the average country, strong trust in scientists as people held or rose slightly, while strong trust in science as an enterprise fell. Weighted by population, the fall for science alone is not resolved. A survey that asks only about scientists would miss the loss.
 
 ## Method
 Records opened on 2026-12-13 and re-opened on 2026-12-14: the Crossref record (posted 9 November 2026, type preprint, licence CC BY 4.0), the OpenAlex record (abstract; `is_retracted` false; 0 citations), the OSF preprint record (version 1, not withdrawn) and the full preprint PDF from OSF (48 pages).
 
 - Not peer reviewed. The cover page says on 8 November 2026 it went to the journal Public Understanding of Science for review. Single author, no funding declared. The author states he used generative AI tools to help write code and edit text.
 - Data: public microdata of the Wellcome Global Monitor, fielded by Gallup in 2018, 2020 and 2025, roughly 1,000 respondents aged 15 or older in each country and wave (Data and methods, Data and items).
-- Sample: 107 countries asked in all three waves, with China dropped because it moved to an online non-probability panel in 2025. 330,363 respondents in all (same section).
+- Sample: 108 countries asked in all three waves. China was dropped because it moved to an online non-probability panel in 2025, leaving 107 countries and 330,363 respondents in all (same section).
+- No preregistration is reported. The paper itself labels its country-level meta-regressions as exploratory (printed p. 11; Table S22); this note reports none of them.
 - Main comparison: 2018 against 2025 in the 95 countries interviewed in the same mode both years (67 face-to-face, 28 telephone). Together they hold about 3.96 billion residents aged 15 or older (section Interview mode).
 - Trust items (printed p. 6, Data and items; Supplementary Table S8, supplement pp. 6 to 7):
   - A battery asked how much the person trusted each of these groups, in this order: (1) neighbours, (2) the national government, (3) "scientists in this country", (4) journalists, (5) doctors and nurses. The four answers ran from "a lot" down to "not at all".
@@ -68,11 +90,11 @@ All from the opened preprint; ranges are 95% intervals.
   - Journalists and the national government were not asked everywhere, so the government and journalist items cover 88 and 94 countries (Figure 1 note, p. 14).
 - In 2018 science led scientists on strong trust by 3.8 points. The gap then narrowed by 5.5 points (4.1 to 6.9), so by 2025 scientists led by 1.7 points (Results, Trust in science and scientists).
 - Every one of the 112 specifications pointed the same way. The interval excluded zero in 89 of them (same section).
-- Weighted by population, the narrowing was 3.7 points (2.4 to 5.2). The author converts the shift to about 150 million adults (96 to 204 million) (Discussion).
+- Weighted by population, the narrowing was 3.7 points (2.4 to 5.2) (printed p. 12; Table S9). The author converts the shift to about 150 million adults (96 to 204 million) (Discussion, printed p. 22). With population weights, strong trust in scientists rose 2.5 points (0.4 to 4.2), but the fall for science alone, -1.2 (-3.9 to 0.7), is not resolved (Table S9; Discussion, printed p. 22).
 - Route differed by mode group. Across the 67 countries interviewed in person, mainly low- and middle-income, the science item lost 4.8 points of strong trust (2.9 to 6.7). In the 28 telephone countries, nearly all high-income, the scientists item gained 4.2 points (1.2 to 7.2), and the share answering "don't know" about science about doubled (Results).
 - The "don't know" rise came when the questionnaire was shortened. The author calls it the least secure finding (Discussion).
 - The share answering "not at all" about science went up 2.1 points (1.5 to 2.8). For scientists the change was not resolved (Results, Consensus and the rejection tail).
-- Telephone interviewing went with about 5.6 to 6 points more strong trust in science and no detectable change for scientists (abstract; Results, The telephone protocol). On that basis the author argues that much of the measured 2020 peak in trust in science was a mode artefact.
+- Telephone interviewing went with about 5.6 to 6 points more strong trust in science and no detectable change for scientists (abstract; Results, The telephone protocol). On that basis, and assuming the same telephone effect applies everywhere, the author argues that much of the measured 2020 peak in strong trust in science came from the switch to telephone interviewing (Results, Comparing countries in 2025, printed pp. 20 to 21). The switch to telephone alone, 2018 to 2020, was not resolved for the science item, 2.7 points (-0.6 to 6.1); the estimate leans on the switch back (Table 2, printed pp. 19 to 20).
 - Wellcome's published global decline is mostly China's change of method. Without China, strong trust in scientists went from 33.3% in 2018 to 35.9% in 2025 rather than falling. Measured from the 2020 peak it still fell, from 39.4% to 35.9% (Results, From the global headline).
 - Stringency did not predict the shift: −0.2 points per standard deviation (−1.7 to 1.3). The compulsory-vaccination estimates were unresolved, and the author says they leave room for effects that matter (Results, Pandemic restrictions and trust in government).
 - The narrowing of the gap was about equal in people with and without trust in their national government: 4.9 against 4.7 points (Results, Who shifted).
@@ -90,16 +112,16 @@ All from the opened preprint; ranges are 95% intervals.
   - The telephone estimate mixes interview channel with sampling and weighting.
   - Each outcome is a single item.
   - Countries vary widely: the spread (standard deviation) of true changes across countries is 6.2 points, a figure given for the change in the gap between the two items (Results, Who shifted).
-  - The data are repeated cross-sections, not a panel.
+  - The data are repeated cross-sections, not a panel (printed p. 13).
 - Party test: the paper never measures party support or a party gap in reactions to pandemic measures. Trust in the national government is the nearest proxy. It therefore tests the cross-national change, not a partisan moderator.
 - US-only series that ask only about scientists are a different outcome: [[kennedy-2023-trust-scientists-decline]], [[tyson-2024-trust-scientists-policymaking]].
 - Cross-sectional level of trust in scientists across 68 countries: [[cologna-2025-trust-scientists-68-countries]].
 
 ## What it changes in the map
-- Global trust: a claim that "trust in science fell after Covid" has to say which item it means. Across these 95 countries, trust in scientists as people did not fall from 2018 to 2025, while trust in science as an enterprise did.
+- Global trust: a claim that "trust in science fell after Covid" has to say which item it means. In the average of these 95 countries, strong trust in scientists as people did not fall from 2018 to 2025, while strong trust in science as an enterprise did. Weighted by population, the rise for scientists and the narrowing of the gap hold, but the fall for science alone is not resolved.
 - Hypotheses that predict a fall in trust in scientists driven by party splits now have a cross-national baseline that cuts against a general fall.
 - Rejection: outright rejection of science grew most among government distrusters. That fits a politicisation account of the extreme tail only.
-- Method: a change of survey mode can move trust items by about 6 points. Any trend that spans 2020 needs a same-mode check.
+- Method: a change of survey mode went with about 6 points on the science item, with no detectable change for the scientists item. Any trend that spans 2020 needs a same-mode check.
 
 ## Cards that depend on it
 Institutional trust; source credibility; trust migration from institutions to in-groups. Frontier files: [[frontier-pandemic-collective-behaviour]] and [[hypothesis-science-trust-fall-is-partisan]].

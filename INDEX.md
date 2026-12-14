@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (446)
+### Sources: frontier-2020s (447)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1591,6 +1591,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tay-2026-short-format-claims]] · Addressing the methodological limits of the short-format claims paradigm in psychological research on misinformation
 - [[terren-2021-echo-chambers-systematic-review]] · Echo Chambers on Social Media: A Systematic Review of the Literature
 - [[texas-task-force-2022-concert-safety]] · Report from the Texas Task Force on Concert Safety
+- [[thomas-2023-disrupting-hate-deplatforming]] · Disrupting hate: The effect of deplatforming hate organizations on their online audience
 - [[thorp-2024-context-matters]] · Context matters in social media
 - [[thrul-2025-reanalysis-abstinence-length]] · Social media reduction or abstinence interventions are providing mental health benefits: Reanalysis of a published meta-analysis
 - [[tiratelli-2021-riot-patterns]] · Crowds, Police and Provocations: Temporal Patterns of Rioting in Britain, 1800-1939

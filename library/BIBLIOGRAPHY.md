@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1181 sources, 1181 verified.
+1182 sources, 1182 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (446)
+## frontier-2020s (447)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -1155,6 +1155,7 @@
 | [[terren-2021-echo-chambers-systematic-review]] | Terren, Ludovic and Borge-Bravo, Rosa | 2021 | Echo Chambers on Social Media: A Systematic Review of the Literature | Review of Communication Research, 9 | 10.12840/issn.2255-4165.028 | yes | frontier |
 | [[texas-task-force-2022-concert-safety]] | Texas Task Force on Concert Safety | 2022 | Report from the Texas Task Force on Concert Safety | Office of the Governor of Texas, Texas Music Office, presented 19 April 2022 | https://gov.texas.gov/uploads/files/press/2022_Report_Texas_Task_Force_on_Concert_Safety.pdf | yes | frontier |
 | [[grossmann-2023-societal-change-forecasts]] | The Forecasting Collaborative et al. | 2023 | Insights into the accuracy of social scientists' forecasts of societal change | Nature Human Behaviour, 7(4), 484-501 | 10.1038/s41562-022-01517-1 | yes | frontier |
+| [[thomas-2023-disrupting-hate-deplatforming]] | Thomas, Daniel Robert and Wahedi, Laila A. | 2023 | Disrupting hate: The effect of deplatforming hate organizations on their online audience | Proceedings of the National Academy of Sciences, 120(24), e2214080120 | 10.1073/pnas.2214080120 | yes | frontier |
 | [[thorp-2024-context-matters]] | Thorp, H. Holden and Vinson, Valda J. | 2024 | Context matters in social media | Science, 385(6716), 1393 | 10.1126/science.adt2983 | yes | frontier |
 | [[thrul-2025-reanalysis-abstinence-length]] | Thrul, Johannes et al. | 2025 | Social media reduction or abstinence interventions are providing mental health benefits: Reanalysis of a published meta-analysis | Psychology of Popular Media, 14(2), 207-209 | 10.1037/ppm0000574 | yes | frontier |
 | [[tiratelli-2021-riot-patterns]] | Tiratelli, Matteo | 2021 | Crowds, Police and Provocations: Temporal Patterns of Rioting in Britain, 1800-1939 | Sociology, 56(4), 749-765 | 10.1177/00380385211058027 | yes | frontier |

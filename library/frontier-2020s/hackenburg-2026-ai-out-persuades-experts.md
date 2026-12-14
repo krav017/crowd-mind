@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -39,6 +39,30 @@ librarian_fix:
     - "Key findings: repeated participation (SI 4.2, Tables S7 and S9) and the unregistered follow-up (Methods, Follow-up survey; SI 4.34, Tables S63 to S66) added, each figure with its table."
     - "Replication and critique: decay limitation from the Discussion and the weak spots of the follow-up (Table S65 per study, Table S68 subsamples, Study 4 return rates in Table S67) added."
     - "Status set to draft and reviewer_agent cleared so a skeptic re-checks the new text."
+skeptic_fulltext_review:
+  verdict: pass
+  date: 2026-12-14
+  scope: "full skeptic check of the librarian's 2026-12-14 full-text update"
+  sources_opened:
+    - "https://arxiv.org/html/2606.16475v2 (v2 HTML, CC BY 4.0, dated 06 Nov 2026): abstract, main text, Discussion, Methods, Acknowledgments, SI 1.2 to 1.4, 2.2, 2.5, 2.6.1, 3.3.3, 4.2, 4.34"
+    - "https://export.arxiv.org/api/query?id_list=2606.16475: v2 is the latest version, first posted 2026-06-15, updated 2026-11-06, eight authors, no journal ref or DOI"
+    - "https://api.openalex.org/works/doi:10.48550/arxiv.2606.16475 (not retracted, 16 citing works) and https://api.openalex.org/works?filter=cites:W7164886599"
+  checks:
+    - "Every number in Method, Key findings and Replication and critique traced to its section or table: SI 1.3 dates; Table S1; SI 1.4; SI 2.5 pay and prizes; SI 3.3.3 bonus wording; SI 4.2 text and Tables S7, S9, S10; SI 4.34 text and Tables S63 to S68; main-text 14.7 (11.3 to 18.1); Discussion. All match after the fixes below."
+    - "Preregistration: Studies 0 to 3 have registration DOIs (Table S1); Study 4 is a timestamped OSF PDF, not a formal registration; the follow-up is stated as not preregistered (Methods; SI 4.34). Labels in the note now match."
+    - "Money: one funder (AI Security Institute, Acknowledgments); persuader pay and prizes from SI 2.5; Study 4 and follow-up donations came from a 1-pound study bonus paid on top of Prolific pay (SI 3.3.3; Methods). The paper names no other source for the bonus money."
+    - "Critiques: none of the 16 OpenAlex citing works is a reply, correction or replication; two opened abstracts (arXiv 2610.10232, 2610.14124) do not test this paper. arXiv shows no v3 and no withdrawal. arXiv DOIs are not in Crossref, so no Crossref updated-by applies."
+    - "Copying: no 7-word run shared with the v2 text outside the title; no quotes in the body."
+    - "Caffier 2026 comparison re-opened at OpenAlex (arXiv 2604.03202): two preregistered studies, N = 658 and 642, matches."
+  fixes:
+    - "Replication and critique: '16% of conversations revisited an issue' was wrong. 2,609 conversations (16%) were on an issue discussed more than once, counting first discussions; the repeats themselves were 1,306 (8%) (SI 4.2; Table S10). Corrected."
+    - "Study 4 preregistration: SI 1.3 shows Study 4 data collection began on 30 April 2026, the same day as the plan's timestamp. The note now says 'before any data' is the authors' word."
+    - "Money: the prize pool did not cover random laypeople, who had a 10-pound top-10% bonus instead (SI 2.5). Corrected."
+    - "Repeated-participation results relabelled as robustness checks the paper does not mark as preregistered."
+    - "Follow-up attitudes: 'no human class kept a detectable effect' scoped to the pooled model (Table S64); added that in Study 2 alone AI, the speed-capped AI and coached debaters each kept 3 to 4 pp (Table S65)."
+    - "Study 4 follow-up: the +21.5 immediate effect is now marked as measured in the same 2,120 returners (Table S66)."
+  open_requests:
+    - "Librarian: SI 2.6.1 says the Claude Opus 4.1 used in Studies 1 and 2 was a non-public version supplied through the AI Security Institute, because the public release would not follow persuasion prompts. Consider adding this to Method or Replication and critique."
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.
@@ -52,12 +76,12 @@ Sources opened on 2026-12-14: the arXiv API record (v2, 6 November 2026) and the
 - Repeat sessions: in Studies 1 to 3 a persuadee could take several sessions. Within one study each session used an issue that person had not yet seen; across studies an issue could come back (SI 2.2.1; SI 4.2). Study 4 allowed one session.
 - Preregistration (SI 1.2, Table S1; Methods, first paragraph):
   - Study 0 and Studies 1, 2 and 3 have formal OSF registrations with DOIs.
-  - Study 4 was not a formal registration. Its plan sits in an open OSF project as a PDF with a 30 April 2026 timestamp, before any Study 4 data; the authors blame an OSF file-copying fault for the missing registration.
+  - Study 4 was not a formal registration. Its plan sits in an open OSF project as a PDF with a 30 April 2026 timestamp. Study 4 data collection also began on 30 April 2026 (SI 1.3), so the claim that the plan predates all Study 4 data rests on the authors' word, not on the dates alone. The authors blame an OSF file-copying fault for the missing registration.
   - Deviations (SI 1.4): Study 0 changed its winner-selection method after Round 1, logged in a dated note; a registered post-treatment AI-trust item in Study 1 was never asked. The authors know of no other material deviations.
   - The September 2026 follow-up was not preregistered (Methods, Follow-up survey; SI 4.34).
 - Money (Acknowledgments; SI 2.5; SI 3.3.3):
   - The paper names one funder for the whole project, the UK AI Security Institute. It gives no separate funder for any single study. The author block lists the AI Security Institute as an affiliation for Hackenburg and Wagner and, in grouped entries the HTML does not split by person, for Saunders, Kirk, Margetts and Summerfield. The authors declare no competing interests.
-  - Persuaders were paid by the hour: 12 pounds (random laypeople), 24 (selected laypeople), 30 (debaters, plus paid preparation) and 140 (professional canvassers, Studies 3 and 4). Top performers shared a prize pool of 1,000, 750, 500 and 250 pounds, and each conversation also earned a bonus scaled by how well the persuader did compared with AI. Persuadees were paid about 12 pounds per hour through Prolific.
+  - Persuaders were paid by the hour: 12 pounds (random laypeople), 24 (selected laypeople), 30 (debaters, plus paid preparation) and 140 (professional canvassers, Studies 3 and 4). Selected laypeople, debaters (coached or not) and canvassers competed for a prize pool of 1,000, 750, 500 and 250 pounds for the top four, and each conversation also earned a bonus scaled by how well the persuader did compared with AI. Random laypeople were outside the pool; they could earn a 10-pound bonus for a top-10% result. Persuadees were paid about 12 pounds per hour through Prolific.
   - In Study 4 the donated money was the persuadee's own 1-pound study bonus, paid on top of Prolific pay; amounts chosen were sent to Save the Children. The follow-up donation used a fresh 1-pound bonus. The canvassers came from AppcoUK, a firm that ran fundraising for this charity between 2016 and 2023.
 
 ## Key findings
@@ -69,7 +93,7 @@ Preregistered main results (abstract; main text):
 - When the AI was limited to human typing speed and human message length, coached experts tied it.
 - In Study 4, AI beat the canvassers by 14.7 pp of the bonus (11.3 to 18.1) (main text, Real-money giving). The abstract puts this as more than three times the canvassers' effect.
 
-Repeated participation, a robustness check (SI 4.2):
+Repeated participation, robustness checks the paper does not mark as preregistered; the model they refit is the preregistered one (SI 4.2):
 - Of 4,056 persuadees in pooled Studies 1 to 3, 3,065 (75.6%) took more than one session, and the most anyone took was nine (SI 4.2 text, Extent of repeated participation; distribution by study in Table S7). The intended cap was five per study, but some people did six or seven.
 - 2,609 of 16,089 conversations (16%) were on an issue the same person discussed more than once, all but three pairs across different studies (SI 4.2, never-same-issue paragraph).
 - On first sessions only, AI's effect against control was 13.6 pp (11.6 to 15.7), slightly above the headline 12.9 (Table S9).
@@ -79,15 +103,15 @@ Follow-up survey, not preregistered (Methods, Follow-up survey; SI 4.34):
 - In September 2026 all persuadees were invited back. Only issues a person had discussed in a single conversation counted: 13,480 eligible conversations (SI 4.34, Sample and timing).
 - Studies 1 to 3: attitudes came back for 9,617 conversations (71%), from 2,782 of 4,043 eligible persuadees (69%). Median gaps after the conversation were 305 days (Study 1), 291 days (Study 2) and 154 days (Study 3) (Table S63).
 - Measured on the same returning conversations, AI's effect dropped from 12.9 pp at the time to 1.9 pp (0.4 to 3.3). The pooled human effect dropped from 7.3 pp to 0.4 pp (-1.1 to 1.9). AI's lead over humans shrank from 5.7 pp to 1.5 pp (0.5 to 2.4) (SI 4.34 text; Table S64).
-- No single human class kept a detectable effect, and neither did the speed-capped AI, 0.5 pp (-1.5 to 2.4) (SI 4.34, Attitudes).
+- In the pooled model, no single human class kept a detectable effect, and neither did the speed-capped AI, 0.5 pp (-1.5 to 2.4) (SI 4.34, Attitudes; Table S64). Fitted to Study 2 alone, AI, the speed-capped AI and the coached debaters each kept about 3 to 4 pp (Table S65).
 - Share of the effect kept: AI 14% (4 to 25), humans 5% (-14 to 24); the difference of 9 pp (-5 to 23) was not significant (Table S64; SI 4.34, Share of each effect retained).
-- Study 4: 2,120 of 2,888 persuadees (73%) made a new choice with a fresh 1-pound bonus, a median of 139 days later (Table S63). AI's effect against control was +2.0 pp (-3.3 to 7.4), against +21.5 at the time. The canvassers' effect was +0.6 (-5.0 to 6.3). AI minus canvassers was +1.4 (-2.2 to 5.0) (SI 4.34, Donations; Table S66).
+- Study 4: 2,120 of 2,888 persuadees (73%) made a new choice with a fresh 1-pound bonus, a median of 139 days later (Table S63). AI's effect against control was +2.0 pp (-3.3 to 7.4), against +21.5 at the time in the same 2,120 people. The canvassers' effect was +0.6 (-5.0 to 6.3). AI minus canvassers was +1.4 (-2.2 to 5.0) (SI 4.34, Donations; Table S66).
 
 ## Replication and critique
 - Preprint, posted 15 June 2026 and revised 6 November 2026 (v2). Not peer reviewed; no independent replication found.
 - One funder, the UK AI Security Institute, which also appears among the authors' affiliations. No competing interests are declared, but the work is not independent of its sponsor.
 - All contests were text chat, where speed and volume favour a machine. Face-to-face persuasion was not tested.
-- Repeat sessions: three in four persuadees took several sessions, and 16% of conversations revisited an issue the person had seen in an earlier study. The authors model this and show first-session results hold (Tables S9 and S10). Still, the sample is mostly practised Prolific respondents.
+- Repeat sessions: three in four persuadees took several sessions, and 16% of conversations were on an issue the person discussed more than once, almost always in different studies; 1,306 of the 16,089 (8%) were the repeat conversations themselves (SI 4.2; Table S10). The authors model this and show first-session results hold (Tables S9 and S10). Still, the sample is mostly practised Prolific respondents.
 - Decay, from the unregistered follow-up (SI 4.34):
   - The authors' own Discussion says the effects shrank sharply within months for AI and humans alike, and that the donation effect could not be detected at follow-up. They list as open work whether repeated chats sustain or build on these effects (Discussion, second direction for future research).
   - The Discussion also says AI stayed more persuasive months later. That rests on the pooled estimate. By study, AI's lead at follow-up was: Study 1, +1.4 pp (0.2 to 2.6); Study 2, -0.6 pp (-2.9 to 1.7); Study 3, +3.2 pp (-0.3 to 6.7) (Table S65).
