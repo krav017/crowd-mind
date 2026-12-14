@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: minor
   date: 2026-12-13
@@ -28,6 +28,10 @@ review:
     - "Links checked: mccabe-2024-deplatforming-january-6 exists in library/frontier-2020s."
   fixes:
     - "One 7-word run shared with the abstract (the 10-33% sentence) reworded."
+librarian_fix:
+  date: 2026-12-14
+  agent: librarian
+  reason: "Replication and critique now links the new note thomas-2023-disrupting-hate-deplatforming (PNAS 10.1073/pnas.2214080120, full text read via Europe PMC PMC10268571) and states how its same-platform result relates to this cross-platform one. Status set to draft for skeptic re-check."
 ---
 ## Thesis
 When Facebook removed groups that pushed anti-vaccine content, the Twitter users linked to those groups posted more anti-vaccine language on Twitter afterwards. Moderation on one platform can push the same talk onto another.
@@ -44,7 +48,7 @@ All from the abstract (OpenAlex record above).
 - Sample size in accounts, the keyword list and the size of each estimate within the 10-33% range: not verified (full text not opened).
 
 ## Replication and critique
-OpenAlex is_retracted false. No direct replication or critique was found (OpenAlex search of works citing it, queries "deplatforming" and "spillover", 2026-12-13). Related work found in that search, not opened and not cited as support: a 2023 PNAS study of deplatforming hate groups on Facebook (doi 10.1073/pnas.2214080120) and a 2025 SSRN paper on multihoming users and moderation (doi 10.2139/ssrn.5093800).
+OpenAlex is_retracted false. No direct replication or critique was found (OpenAlex search of works citing it, queries "deplatforming" and "spillover", 2026-12-13). Related work found in that search: a 2023 PNAS study of deplatforming hate groups on Facebook, now opened in full and noted as [[thomas-2023-disrupting-hate-deplatforming]]; and a 2025 SSRN paper on multihoming users and moderation (doi 10.2139/ssrn.5093800), not opened and not cited as support. Thomas and Wahedi measure the same platform that did the removing and find that the audience saw and posted less hate, with a short backlash among the closest users that faded within the 73-day window. They do not observe other platforms, which is exactly where this paper finds the rise. The two results fit together: removal can clean up the platform that acts while part of the talk moves elsewhere.
 
 Limits visible from the abstract. Group removal was not random; Facebook chose what to remove, so removed and kept groups may differ in ways the design does not absorb. The outcome is keyword counts, not exposure or belief. The window is one month. The treated users are those who already linked the groups on Twitter, a cross-platform minority. Contrast [[mccabe-2024-deplatforming-january-6]], where removals on Twitter cut the spread of misinformation on Twitter itself; the two do not conflict, since one measures the same platform and the other a second one.
 
