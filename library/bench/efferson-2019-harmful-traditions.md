@@ -13,11 +13,16 @@ unverified_reason:
 access: open
 tier: bench
 evidence_type: theory
-independence_group: 
-status: verified
+independence_group: efferson-vogt-lab
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+librarian_fix:
+  - date: 2026-12-14
+    changes:
+      - "independence_group set to efferson-vogt-lab. OpenAlex (https://api.openalex.org/works/doi:10.1038/s41562-019-0768-2, W2990577472, and https://api.openalex.org/works/doi:10.1038/s41562-022-01440-5, W4296689017) shows the same author IDs on both papers: Charles M. Efferson A5076982741 and Sonja Vogt A5067605351. ehret-2022-group-identities-tipping already carries this group. Record re-checked: title, three authors, online 2019-12-02, not retracted."
+      - "Replication and critique: added that ehret-2022 is a same-lab experiment, not independent confirmation."
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,7 +44,7 @@ Analytical and simulation models, described by the authors as empirically inform
 - The abstract gives no tipping share, so no number is recorded here.
 
 ## Replication and critique
-No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. Its claims about targeting have not been tested in a field experiment found in this search.
+No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. Its claims about targeting have not been tested in a field experiment found in this search. The closest experiment, [[ehret-2022-group-identities-tipping]], comes from the same lab (Efferson and Vogt are authors of both), so it does not count as independent support for the identity point.
 
 ## What it changes in the map
 It adds a selection warning to the committed-minority card. A minority recruited from the easiest converts can leave the resistant majority untouched. Count the committed share, then ask who they are and whether the practice marks identity.
