@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1167 sources, 1167 verified.
+1170 sources, 1169 verified.
 
 ## core-50 (60)
 
@@ -749,10 +749,11 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (432)
+## frontier-2020s (435)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
+| [[ashery-2025-llm-conventions]] |  |  |  |  |  | NO |  |
 | [[levy-2021-social-media-news-polarization]] | Levy, Ro'ee | 2021 | Social Media, News Consumption, and Polarization: Evidence from a Field Experiment | American Economic Review, 111(3), 831-870 | 10.1257/aer.20191777 | yes | frontier |
 | [[oconnell-2021-pandemic-panic-buying-uk]] | O'Connell, Martin et al. | 2021 | Preparing for a pandemic: spending dynamics and panic buying during the COVID-19 first wave | Fiscal Studies, 42(2), 249-264 | 10.1111/1475-5890.12271 | yes | frontier |
 | [[prime-ministers-office-2021-step-4]] | Prime Minister's Office, 10 Downing Street | 2021 | Prime Minister confirms move to Step 4 | GOV.UK press release, 12 July 2021 | https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4 | yes | frontier |
@@ -779,7 +780,6 @@
 | [[antonakis-2021-charismatic-speech]] | Antonakis, John et al. | 2021 | "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership | Management Science, 68(9), 6355-6381 | 10.1287/mnsc.2021.4219 | yes | frontier |
 | [[arbuckle-2022-functional-tic-vs-provisional]] | Arbuckle, Amanda L. et al. | 2022 | Functional tic-like presentations differ strikingly from Provisional Tic Disorder | F1000Research, 11, 1566 (version 2, 2023) | 10.12688/f1000research.129252.2 | yes | frontier |
 | [[ardia-2025-revisiting-retail-order-imbalance]] | Ardia, David et al. | 2025 | Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions | Financial Markets and Portfolio Management, 40(2), 273-306 | 10.1007/s11408-025-00487-4 | yes | frontier |
-| [[ashery-2025-llm-conventions]] | Ashery, Ariel Flint et al. | 2025 | Emergent social conventions and collective bias in LLM populations | Science Advances, 11(20), eadu9368 | 10.1126/sciadv.adu9368 | yes | frontier |
 | [[aslett-2023-online-search-misinformation]] | Aslett, Kevin et al. | 2023 | Online searches to evaluate misinformation can increase its perceived veracity | Nature, 625(7995), 548-556 | 10.1038/s41586-023-06883-y | yes | frontier |
 | [[assemblee-nationale-2021-maintien-ordre]] | Assemblée nationale et al. | 2021 | Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786) | Assemblée nationale, 15e législature, rapport n° 3786 | https://www.assemblee-nationale.fr/dyn/15/rapports/ceordre/l15b3786_rapport-enquete | yes | frontier |
 | [[atwood-2022-expectancy-synchrony]] | Atwood, Stephanie et al. | 2022 | Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research | Open Mind, 6, 1-11 | 10.1162/opmi_a_00067 | yes | frontier |
@@ -793,6 +793,7 @@
 | [[barber-2024-resolving-paradox]] | Barber, Brad M. et al. | 2024 | Resolving a Paradox: Retail Trades Positively Predict Returns but Are Not Profitable | Journal of Financial and Quantitative Analysis, 59(6), 2547-2581 | 10.1017/s0022109023000601 | yes | frontier |
 | [[baribi-bartov-2024-supersharers]] | Baribi-Bartov, Sahar et al. | 2024 | Supersharers of fake news on Twitter | Science, 384(6699), 979-982 | 10.1126/science.adl4435 | yes | frontier |
 | [[barr-2023-bethnal-green]] | Barr, Dermot et al. | 2023 | Beyond ‘stampedes’: Towards a new psychology of crowd crush disasters | British Journal of Social Psychology, 63(1), 52-69 | 10.1111/bjso.12666 | yes | frontier |
+| [[barrie-2025-llm-data-leakage]] | Barrie, Christopher and Törnberg, Petter | 2025 | Emergent LLM behaviors are observationally equivalent to data leakage | arXiv preprint 2505.23796 (cs.CL) | 10.48550/arXiv.2505.23796 | yes | frontier |
 | [[barroso-2022-crowding-momentum]] | Barroso, Pedro et al. | 2022 | Crowding and Tail Risk in Momentum Returns | Journal of Financial and Quantitative Analysis, 57(4), 1313-1342 | 10.1017/s0022109021000624 | yes | frontier |
 | [[bartolucci-2021-costa-concordia]] | Bartolucci, Andrea et al. | 2021 | Cooperative and competitive behaviour among passengers during the Costa Concordia disaster | Safety Science, 134, 105055 | 10.1016/j.ssci.2020.105055 | yes | frontier |
 | [[barton-2022-scarcity-meta]] | Barton, Belinda et al. | 2022 | Scarcity tactics in marketing: A meta-analysis of product scarcity effects on consumer purchase intentions | Journal of Retailing, 98(4), 741-758 | 10.1016/j.jretai.2022.06.003 | yes | frontier |
@@ -979,7 +980,7 @@
 | [[jones-2025-retail-trading-china]] | Jones, Charles M. et al. | 2025 | Retail Trading and Return Predictability in China | Journal of Financial and Quantitative Analysis, 60(1), 68-104 | 10.1017/s0022109024000085 | yes | frontier |
 | [[juul-2021-cascade-size-matching]] | Juul, Jonas L. and Ugander, Johan | 2021 | Comparing information diffusion mechanisms by matching on cascade size | Proceedings of the National Academy of Sciences, 118(46), e2100786118 | 10.1073/pnas.2100786118 | yes | frontier |
 | [[kadivar-2024-online-calls-iran]] | Kadivar, Mohammad Ali et al. | 2024 | Online calls for protest and offline mobilization in autocracies: evidence from the 2017 Dey Protests in Iran | European Sociological Review, 41(1), 84-96 (online 16 April 2024) | 10.1093/esr/jcae017 | yes | frontier |
-| [[kakhbod-2023-finfluencers]] | Kakhbod, Ali et al. | 2023 | Finfluencers | Swiss Finance Institute Research Paper No. 23-30 (SSRN working paper) | 10.2139/ssrn.4428232 | yes | frontier |
+| [[kakhbod-2023-finfluencers]] | Kakhbod, Ali et al. | 2023 | Finfluencers | SSRN working paper; Swiss Finance Institute Research Paper No. 23-30 (March 2023); revised as CEPR Discussion Paper No. 20204 (May 2025) | 10.2139/ssrn.4428232 | yes | frontier |
 | [[kalda-2021-smartphone-investing]] | Kalda, Ankit et al. | 2021 | Smart(Phone) Investing? A within Investor-time Analysis of New Technologies and Trading Behavior | NBER Working Paper 28363 | 10.3386/w28363 | yes | frontier |
 | [[kalla-2020-exclusionary-attitudes]] | Kalla, Joshua L. and Broockman, David E. | 2020 | Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments | American Political Science Review | 10.1017/s0003055419000923 | yes | frontier |
 | [[karger-2025-forecastbench]] | Karger, Ezra et al. | 2025 | ForecastBench: A Dynamic Benchmark of AI Forecasting Capabilities | International Conference on Learning Representations 2025 (per OpenAlex); arXiv 2409.19839 | https://arxiv.org/abs/2409.19839 | yes | frontier |
@@ -1042,6 +1043,7 @@
 | [[mateo-2022-belarus-pre-existing-networks]] | Mateo, Emma | 2022 | "All of Belarus has come out onto the streets": exploring nationwide protest and the role of pre-existing social networks | Post-Soviet Affairs, 38(1-2), 26-42 | 10.1080/1060586x.2022.2026127 | yes | frontier |
 | [[matz-2024-generative-ai-personalized-persuasion]] | Matz, S. C. et al. | 2024 | The potential of generative AI for personalized persuasion at scale | Scientific Reports, 14, article 4692 | 10.1038/s41598-024-53755-0 | yes | frontier |
 | [[mccabe-2024-deplatforming-january-6]] | McCabe, Stefan D. et al. | 2024 | Post-January 6th deplatforming reduced the reach of misinformation on Twitter | Nature, 630(8015), 132-140 | 10.1038/s41586-024-07524-8 | yes | frontier |
+| [[mehdizadeh-2026-llm-naming-topology]] | Mehdizadeh, Aliakbar and Hilbert, Martin | 2026 | Exploring the Topology and Memory of Consensus: How LLM Agents Agree, Fragment, or Settle When Forming Conventions | arXiv preprint 2606.04197 (cs.MA); submitted to the Journal of Artificial Societies and Social Simulation | 10.48550/arXiv.2606.04197 | yes | frontier |
 | [[mehrvarz-2021-mina-trauma-management]] | Mehrvarz, S. H. et al. | 2021 | Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede | Iranian Red Crescent Medical Journal | 10.32592/ircmj.2021.23.3.92 | yes | frontier |
 | [[mercier-2022-discussion-crowds-wiser]] | Mercier, Hugo and Claidière, Nicolas | 2022 | Does discussion make crowds any wiser? | Cognition, 222, 104912 | 10.1016/j.cognition.2021.104912 | yes | frontier |
 | [[mertens-2021-effectiveness-of-nudging]] | Mertens, Stephanie et al. | 2021 | The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains | Proceedings of the National Academy of Sciences, 119(1), e2107346118 | 10.1073/pnas.2107346118 | yes | frontier |
@@ -1075,6 +1077,7 @@
 | [[prri-2021-qanon-american-politics]] | PRRI Staff | 2021 | Understanding QAnon's Connection to American Politics, Religion, and Media Consumption | PRRI (Public Religion Research Institute), survey report, 27 May 2021 | https://www.prri.org/research/qanon-conspiracy-american-politics-report/ | yes | frontier |
 | [[prri-2022-persistence-of-qanon]] | PRRI Staff | 2022 | The Persistence of QAnon in the Post-Trump Era: An Analysis of Who Believes the Conspiracies | PRRI (Public Religion Research Institute), survey report, 24 February 2022 | https://www.prri.org/research/the-persistence-of-qanon-in-the-post-trump-era-an-analysis-of-who-believes-the-conspiracies/ | yes | frontier |
 | [[papasavva-2022-gospel-according-to-q]] | Papasavva, Antonis et al. | 2022 | The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information | Proceedings of the International AAAI Conference on Web and Social Media, 16, 735-746 | 10.1609/icwsm.v16i1.19330 | yes | frontier |
+| [[passaro-2026-network-llm-tipping]] | Passaro, Roberto et al. | 2026 | Network topology shapes consensus and vulnerability in LLM populations | arXiv preprint 2610.31165 (physics.soc-ph) | 10.48550/arXiv.2610.31165 | yes | frontier |
 | [[pedersen-2022-game-on]] | Pedersen, Lasse Heje | 2022 | Game on: Social networks and markets | Journal of Financial Economics, 146(3), 1097-1119 | 10.1016/j.jfineco.2022.05.002 | yes | frontier |
 | [[petherick-2021-pandemic-fatigue-adherence]] | Petherick, Anna et al. | 2021 | A worldwide assessment of changes in adherence to COVID-19 protective behaviours and hypothesized pandemic fatigue | Nature Human Behaviour, 5(9), 1145-1160 | https://doi.org/10.1038/s41562-021-01181-x | yes | frontier |
 | [[pew-2025-public-trust-government]] | Pew Research Center | 2025 | Public Trust in Government: 1958-2025 | Pew Research Center | https://www.pewresearch.org/politics/2025/12/04/public-trust-in-government-1958-2025/ | yes | frontier |

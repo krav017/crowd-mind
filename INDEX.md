@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (432)
+### Sources: frontier-2020s (435)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1205,7 +1205,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[antonakis-2021-charismatic-speech]] · "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership
 - [[arbuckle-2022-functional-tic-vs-provisional]] · Functional tic-like presentations differ strikingly from Provisional Tic Disorder
 - [[ardia-2025-revisiting-retail-order-imbalance]] · Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions
-- [[ashery-2025-llm-conventions]] · Emergent social conventions and collective bias in LLM populations
+- [[ashery-2025-llm-conventions]] · ashery-2025-llm-conventions
 - [[aslett-2023-online-search-misinformation]] · Online searches to evaluate misinformation can increase its perceived veracity
 - [[assemblee-nationale-2021-maintien-ordre]] · Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786)
 - [[atwood-2022-expectancy-synchrony]] · Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research
@@ -1219,6 +1219,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[barber-2024-resolving-paradox]] · Resolving a Paradox: Retail Trades Positively Predict Returns but Are Not Profitable
 - [[baribi-bartov-2024-supersharers]] · Supersharers of fake news on Twitter
 - [[barr-2023-bethnal-green]] · Beyond ‘stampedes’: Towards a new psychology of crowd crush disasters
+- [[barrie-2025-llm-data-leakage]] · Emergent LLM behaviors are observationally equivalent to data leakage
 - [[barroso-2022-crowding-momentum]] · Crowding and Tail Risk in Momentum Returns
 - [[bartolucci-2021-costa-concordia]] · Cooperative and competitive behaviour among passengers during the Costa Concordia disaster
 - [[barton-2022-scarcity-meta]] · Scarcity tactics in marketing: A meta-analysis of product scarcity effects on consumer purchase intentions
@@ -1476,6 +1477,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[mateo-2022-belarus-pre-existing-networks]] · "All of Belarus has come out onto the streets": exploring nationwide protest and the role of pre-existing social networks
 - [[matz-2024-generative-ai-personalized-persuasion]] · The potential of generative AI for personalized persuasion at scale
 - [[mccabe-2024-deplatforming-january-6]] · Post-January 6th deplatforming reduced the reach of misinformation on Twitter
+- [[mehdizadeh-2026-llm-naming-topology]] · Exploring the Topology and Memory of Consensus: How LLM Agents Agree, Fragment, or Settle When Forming Conventions
 - [[mehrvarz-2021-mina-trauma-management]] · Evaluation of trauma management in injured Iranian Hajj pilgrims in 2015 Mina stampede
 - [[mercier-2022-discussion-crowds-wiser]] · Does discussion make crowds any wiser?
 - [[mertens-2021-effectiveness-of-nudging]] · The effectiveness of nudging: A meta-analysis of choice architecture interventions across behavioral domains
@@ -1506,6 +1508,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[orben-2020-social-deprivation-adolescence]] · The effects of social deprivation on adolescent development and mental health
 - [[orben-2022-windows-developmental-sensitivity]] · Windows of developmental sensitivity to social media
 - [[papasavva-2022-gospel-according-to-q]] · The Gospel according to Q: Understanding the QAnon Conspiracy from the Perspective of Canonical Information
+- [[passaro-2026-network-llm-tipping]] · Network topology shapes consensus and vulnerability in LLM populations
 - [[pedersen-2022-game-on]] · Game on: Social networks and markets
 - [[petherick-2021-pandemic-fatigue-adherence]] · A worldwide assessment of changes in adherence to COVID-19 protective behaviours and hypothesized pandemic fatigue
 - [[pew-2020-qanon-five-facts]] · 5 facts about the QAnon conspiracy theories

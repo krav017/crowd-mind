@@ -4,11 +4,11 @@ type: source-note
 title: "Finfluencers"
 authors: ["Kakhbod, Ali", "Kazempour, Seyed Mohammad", "Livdan, Dmitry", "Schuerhoff, Norman"]
 year: 2023
-venue: "Swiss Finance Institute Research Paper No. 23-30 (SSRN working paper)"
+venue: "SSRN working paper; Swiss Finance Institute Research Paper No. 23-30 (March 2023); revised as CEPR Discussion Paper No. 20204 (May 2025)"
 doi_or_url: 10.2139/ssrn.4428232
 verified: true
-verified_via: https://econpapers.repec.org/paper/chfrpseri/rp2330.htm
-verified_on: 2026-12-13
+verified_via: https://api.crossref.org/works/10.2139/ssrn.4428232
+verified_on: 2026-12-14
 unverified_reason:
 access: open
 tier: frontier
@@ -38,26 +38,62 @@ redteam_round2:
     - "Crossref record: title, four authors, posted-content, 2023; no update-to, no updated-by. OpenAlex: preprint, is_retracted false, no abstract. Crossref search for a journal version (query 'Finfluencers Kakhbod'): none found. 2023 EconPapers abstract (verified_via) re-opened: 28%, 2.6%, 16%, 56%, -2.3%, more followers and more effect on retail trading, too optimistic most times, 1.2% contrarian out of sample all match the Key findings. evidence_type primary-study is right. No critique or failed replication found."
   requests:
     - "Librarian (blocking for this note): mark the Key findings as from the March 2023 version (SFI Research Paper 23-30); add the May 2025 version (CEPR DP20204) and the current SSRN abstract with what it reports; state that the revision explains the pattern by engagement-first ranking, not homophily, and that its abstract drops the shares and the contrarian figure; rewrite 'What it changes in the map' to match. Then the theorist should re-check map/6-markets/retail-era/finfluencers.md (Mechanism step 2 cites homophily) and the link in cookson-2023-echo-chambers."
+redteam_round2_response:
+  date: 2026-12-14
+  agent: librarian
+  opened:
+    - "https://api.crossref.org/works/10.2139/ssrn.4428232 (record for the note's DOI: title, four authors, SSRN posted-content 2023; abstract is the 2025 text)"
+    - "https://econpapers.repec.org/paper/cprceprdp/20204.htm (CEPR DP20204, dated 2025-05; same abstract as Crossref)"
+    - "https://econpapers.repec.org/paper/chfrpseri/rp2330.htm (SFI 23-30, dated 2023-03, 55 pages; the 2023 abstract with all six figures)"
+    - "https://api.openalex.org/works/doi:10.2139/ssrn.4428232 (preprint, is_retracted false, no abstract, 38 citing works)"
+    - "cepr.org/publications/DP20204 and papers.ssrn.com abstract 4428232 both returned 403; full texts not read"
+  changes:
+    - "verified_via moved to the Crossref record for the DOI; venue names both versions."
+    - "Key findings split into the March 2023 version, the May 2025 version and a list of what changed."
+    - "Homophily is now attributed to the 2023 version only; the 2025 mechanism (engagement-first platform) stated; the link to cookson-2023 recast as a candidate cause, not the paper's mechanism."
+    - "What it changes in the map and Cards that depend on it rewritten."
+    - "Opposing evidence now links dim-2025-social-media-analysts-skill, which has its own note."
 ---
 ## Thesis
-Most financial influencers give advice that loses money, and the worst ones have the largest audiences. Popularity selects against skill.
+On a finance social-media platform, audience size runs against skill. Most stock-picking influencers show no skill or negative skill, and these accounts draw bigger followings than the skilled minority. Both versions of the paper make this claim. They give different reasons for it (see Key findings).
 
 ## Method
-Observational study of single tweets posted on one social media platform. The authors score each influencer's stock advice against later abnormal returns, sort influencers into skilled, unskilled and negatively skilled, and relate skill to follower counts, retail trading, follower beliefs and prices. Abstract and series record opened on EconPapers; the DOI was confirmed on Crossref. This is a 55-page working paper dated March 2023. EconPapers lists a 2025 version; no journal publication was confirmed.
+Observational. The authors take advice from single tweets on one stock-picking platform, score each influencer's calls against later abnormal returns, and sort influencers into skilled, unskilled and negatively skilled ("antiskilled") groups. They then relate skill to followers, engagement, retail trading, follower beliefs and prices. The 2025 version adds a formal model.
+
+Two versions exist under one title and the same four authors:
+- March 2023: Swiss Finance Institute Research Paper No. 23-30, 55 pages. Abstract read on EconPapers (https://econpapers.repec.org/paper/chfrpseri/rp2330.htm).
+- May 2025: CEPR Discussion Paper No. 20204. Abstract read on EconPapers (https://econpapers.repec.org/paper/cprceprdp/20204.htm).
+
+The note's DOI (10.2139/ssrn.4428232) is the SSRN record. Crossref lists it as an SSRN preprint posted in 2023, but the abstract it now holds is the 2025 text, word for word the CEPR one. The CEPR and SSRN pages returned 403, so neither full text was read. No journal version was found (Crossref bibliographic query and OpenAlex title search, 2026-12-14). OpenAlex holds no abstract for the DOI.
 
 ## Key findings
+### March 2023 version (SFI Research Paper 23-30), from its abstract
 - 28% of influencers are skilled, with monthly abnormal returns of 2.6%.
 - 16% are unskilled.
 - 56% have negative skill, with monthly abnormal returns of -2.3%.
 - Negatively skilled influencers have more followers and more effect on retail trading than skilled ones.
-- Their advice makes followers too optimistic most of the time.
+- Their advice makes followers too optimistic most of the time, and the followers' bias swings and persists.
 - Betting against influencer advice earned 1.2% a month out of sample.
+- Mechanism stated: homophily. The abstract reads the larger audiences of antiskilled accounts as a sign that like-minded people cluster in influencers' networks.
+
+### May 2025 version (CEPR Discussion Paper 20204; same text on the Crossref record for the DOI), from its abstract
+- Most influencers are unskilled or antiskilled, with negative abnormal returns. A minority are skilled. No shares are given.
+- Unskilled and antiskilled accounts draw more engagement and larger followings than skilled ones.
+- Their tweets are overly optimistic and come before price reversals.
+- The paper frames the danger as low-skill accounts posting more and drawing more followers.
+- Mechanism stated: a model in which the platform rewards engagement rather than skill. Bad advice then spreads and the crowd's pooled belief is distorted. Homophily is not mentioned.
+
+### What changed between versions
+- Mechanism: from homophily (followers choosing like-minded voices) to an engagement-first platform (the platform favouring accounts that draw reactions).
+- Dropped from the abstract: the 28%, 16% and 56% shares, the 2.6% and -2.3% monthly returns, the 1.2% contrarian result, and the effect on retail trading.
+- Added to the abstract: engagement as an outcome, optimistic tweets followed by price reversals, and the model.
+- Whether the 2025 full text still reports the dropped figures is not verified. Cite them as figures of the March 2023 version.
 
 ## Replication and critique
-No retraction notice found. Not peer reviewed in the version opened, and no independent replication was found. Skill labels come from a statistical model, so the three shares depend on its assumptions. The abstracts opened do not say whether returns are net of trading costs. One platform and one period are covered. Opposing evidence: [[chen-2014-stock-opinions-social-media]] found social-media stock opinions predicted returns, and [[bradley-2024-wallstreetbets-research]] found forum research informative until 2021. A related paper by Dim on social-media analysts' skill (Journal of Financial and Quantitative Analysis, 2025) was seen on Crossref; its abstract was not opened.
+No retraction notice found (OpenAlex is_retracted false; no Crossref update notice). Neither version is peer reviewed, and no independent replication was found. The authors themselves changed the stated mechanism between versions. That is a reason to treat the association as the finding and both mechanisms as readings of it: neither abstract describes a causal test of homophily or of ranking. Skill labels come from a statistical model, so the group shares depend on its assumptions. Neither abstract says whether returns are net of trading costs. One platform is covered. Opposing evidence: [[chen-2014-stock-opinions-social-media]] found social-media stock opinions predicted returns; [[bradley-2024-wallstreetbets-research]] found forum research informative until 2021; [[dim-2025-social-media-analysts-skill]], a peer-reviewed study of Seeking Alpha writers, found a majority skilled, without measuring followers. Titles of the 38 citing works listed by OpenAlex (2026-12-14) showed no critique or reanalysis.
 
 ## What it changes in the map
-It names the field and gives the core claim for the card: audience size and accuracy are negatively related. The mechanism offered is homophily, followers choosing voices that match their optimism, which ties to [[cookson-2023-echo-chambers]]. Descriptive; the contrarian result is not advice.
+It gives the core association for finfluencers: on one platform, accounts with no skill or negative skill have larger audiences than skilled ones. Both versions report this, so the association can be cited from either. The cause is open. The 2023 version points to homophily, which [[cookson-2023-echo-chambers]] measures directly as selective following on StockTwits; the 2025 version points to engagement-first ranking, the subject of [[engagement-ranking]]. A card may name both as candidate causes, attributed to their versions, and must not call either one the paper's settled mechanism. The optimistic tweets followed by price reversals in the 2025 version bear on the price-pressure-then-reversal step. The group shares, the returns and the contrarian figure must be labelled as March 2023 figures. Descriptive; the contrarian result is not advice.
 
 ## Cards that depend on it
-Finfluencers. Meme stocks.
+[[finfluencers]]: the Evidence bullet needs the March 2023 label on its figures and must drop "Returns are before costs"; the Mechanism needs the 2025 engagement reading beside homophily. Also cited by [[frontier-retail-investors-and-social-finance]], [[review]] and [[hypothesis-finfluencer-audience-ignores-accuracy]].
