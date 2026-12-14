@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,18 @@ review:
     - "record re-fetched at https://api.crossref.org/works/10.1126/sciadv.adu9368 and https://api.openalex.org/works/doi:10.1126/sciadv.adu9368; metadata and findings match the opened abstract; first author 'Ashery, Ariel Flint' per Crossref; no retraction flag"
     - "three Key findings bullets tracked the abstract sentence by sentence and were reworded"
     - "search for an independent re-run or critique (OpenAlex) found none; the note already says so"
+redteam_round2:
+  date: 2026-12-14
+  verdict: fail
+  auditor: skeptic
+  checked:
+    - "Crossref (10.1126/sciadv.adu9368): Ashery, Ariel Flint; Aiello; Baronchelli; Science Advances 11(20) eadu9368, 2025-05-16, no update-to. OpenAlex: is_retracted false, 375 citing works. Bibliographic fields, evidence_type primary-study and the three abstract-based findings match the opened abstract. No 7-word run shared with the abstract."
+  reasons:
+    - "Missed published critique. Barrie and Tornberg 2025, arXiv 2505.23796 (abstract opened at https://api.openalex.org/works/doi:10.48550/arxiv.2505.23796), is a direct reply to this paper: it argues the conventions are better explained by data leakage, since the models recognise the naming game and recall its outcomes from pre-training, so the behaviour is not shown to be emergent. Replication and critique says no critique or re-run was found, and the Thesis and What it changes in the map read the conventions as emergent without this caveat. Record the critique and qualify the Thesis and map sentences."
+    - "Absence claim too wide: 'No independent re-run was found in this search.' Mehdizadeh and Hilbert 2026, arXiv 2606.04197 (abstract opened at OpenAlex), an unrelated group, ran 432 networked naming-game simulations with LLM agents on 16-agent topologies and found fragmented plateaus in centralised networks. The same group's follow-up, Passaro and colleagues 2026, arXiv 2610.31165 (abstract opened; shares Flint, Aiello and Baronchelli), measured critical masses of committed agents by network position (medians 3%, 16% and 35% on the most heterogeneous topology). Record both, the second as same-group."
+    - "Thesis overstates: 'The critical-mass pattern seen with people also appears with machines.' The opened abstract says committed adversarial minorities can impose a convention and, as the note itself says, gives no threshold. A critical mass is not shown on an opened page; say that a committed minority could flip the convention."
+  requests:
+    - "Librarian (not blocking the hypothesis files; blocking this note): rewrite Replication and critique and the Thesis with the three points above; consider short notes for Barrie and Tornberg 2025 and Passaro 2026. After the fix, the frontier/review.md section 6 Suspected bullet that cites this note should be re-checked."
 ---
 ## Thesis
 Populations of large language model agents form shared conventions without central control. A committed minority of agents can then push the whole population onto a different convention. The critical-mass pattern seen with people also appears with machines.

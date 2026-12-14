@@ -17,15 +17,26 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at OpenAlex (abstract) and Crossref (eClinicalMedicine 57, 101857, five authors). 3,867,709 people, 14,734,062 person-years, 11,245 first records; girls 12-18 2.5, 10.3, 13.1 with rate ratios 4.2 and 5.3; boys 12-18, girls 4-11 and boys 4-11 rates all match. Minor: the Thesis says rates rose in every group; boys 4-11 dipped in 2020 (13.4 to 13.2) before rising in 2021, as the Key findings show. The authors' own interpretation says all groups increased, so left as is."
+redteam_round2:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 2, part B, from scratch"
+  checked:
+    - "Crossref (eClinicalMedicine 57, 101857, March 2023, five authors; no update-to or updated-by) and OpenAlex (verified_via; is_retracted false) re-opened. All numbers checked against the OpenAlex abstract: 3,867,709; 14,734,062; 11,245; girls 12-18 2.5, 10.3, 13.1 with intervals; rate ratios 4.2 (3.6-4.8) and 5.3 (4.7-6.0); boys 12-18 4.6, 4.7, 6.2; girls 4-11 4.9, 5.7, 7.6; boys 4-11 13.4, 13.2, 15.1; rising share with anxiety. All match. evidence_type primary-study is right."
+    - "Critique search: OpenAlex citing works filtered to letters, errata, comments and replications (none); Crossref title search (no comment or correction). Linked notes pringsheim-2021, martino-2022 and conelea-2022 exist and say what the note claims."
+    - "Wording: 7-word runs with the abstract are only the dataset's proper name (UK Clinical Practice Research Datalink (CPRD) Aurum); accepted."
+  fixes:
+    - "Thesis said rates rose in every age and sex group during the pandemic; boys aged 4 to 11 dipped in 2020 (13.4 to 13.2). Narrowed to 'by 2021, above the 2015-2019 level in every group', with the 2020 dip stated."
 ---
 ## Thesis
-New tic diagnoses in English primary care rose in every age and sex group during the pandemic. The rise was far larger in girls aged 12 to 18 than in anyone else.
+By 2021, new tic diagnoses in English primary care were above the 2015-2019 level in every age and sex group; boys aged 4 to 11 first dipped slightly in 2020. The rise was far larger in girls aged 12 to 18 than in anyone else.
 
 ## Method
 Population-based cohort from the UK Clinical Practice Research Datalink (CPRD) Aurum, covering England. People aged 4-11 and 12-18, 1 January 2015 to 31 December 2021. First recorded motor or vocal tic. Years 2015-2019 pooled as baseline; 2020 and 2021 reported separately. Incidence rates per 10,000 person-years and negative binomial incidence rate ratios. Abstract read in OpenAlex; metadata cross-checked at https://api.crossref.org/works/10.1016/j.eclinm.2023.101857. Full text not read.

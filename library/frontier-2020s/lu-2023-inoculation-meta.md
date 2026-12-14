@@ -17,12 +17,21 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+redteam_round2:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  scope: "gate 5 red-team round 2, part B, from scratch"
+  checked:
+    - "Crossref (JMIR 25, e49255, 2023, five authors; no update-to) and OpenAlex (verified_via; is_retracted false) re-opened. Every number checked against the abstract: 42 studies, 42,530 participants, four databases; d -0.36 (-0.50 to -0.23), 0.20 (0.06 to 0.33), 0.20 (0.13 to 0.28), 0.18 (0.12 to 0.24), -0.35 (-0.79 to 0.09, P = .12). All match. evidence_type meta-analysis is right."
+    - "Correction 10.2196/80134 (Crossref and OpenAlex, erratum, 13 August 2025): clarifications to Methods, as the note says. Loughnan and colleagues 2025, 10.2196/64430 (OpenAlex text): at least 11 studies, weighted 35.7%, should have been excluded from the misinformation-credibility analysis; matches the note. Crossref search found no author reply. A 2026 signal detection re-analysis (simchon-2026-inoculation-sdt-meta, already in the library, Cambridge group) supports discernment gains; it is not a critique of this paper."
+    - "Wording: the only 7-word runs with the abstract are the statistics themselves (d and confidence intervals). No defect found."
 ---
 ## Thesis
 Across studies, inoculation lowers the credibility people give to misinformation and improves their discernment. Its effect on the intention to share misinformation is not established.

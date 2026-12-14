@@ -25,6 +25,17 @@ review:
     - "Record re-opened at Crossref (title, Bandy and Lazovich, ICWSM 17(1), 24-33) and OpenAlex (is_retracted false, 10 citing works). Full text re-opened at the AAAI OJS PDF and every figure checked at its page: employee footnote p. 24; 65,711 and 56,003 validation sets, 98% accuracy, 75% and 77% flagged as toxic, precision 52% and recall 25%, impression rule 50% for 0.5 s, p. 26; 200 million accounts, 188 billion impressions, 630,000 and 13 million accounts, 842 million and 24 billion impressions, 71% and 87%, 142 or more, Gini 0.88 and 0.94, p. 27; top 1% with 28% and 45%, 6.3%, 0.9% against 0.4%, 0.55% against 0.59%, drop clearest at 10 to 1,000 impressions a day and not significant for light users, medians 95 and 116, p. 28; 15 against 19, p. 29; bots not removed, no demographic analysis, chronological feed does not clearly improve exposure, p. 30."
     - "Fixed in place: the 15 against 19 locator now gives the text page (29) and the Figure 5 caption page (30)."
     - "Independence from huszar-2022 stated correctly (same holdback). Own words; no run of 7 words shared with the abstract. No trading advice."
+redteam_round2:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 2, part B, from scratch"
+  checked:
+    - "Crossref (https://api.crossref.org/works/10.1609/icwsm.v17i1.22123): title, Bandy and Lazovich, ICWSM 17, pp. 24-33, 2023; no update-to or updated-by; Crossref filter updates: returns 0. OpenAlex: is_retracted false. Bibliographic fields and verified_via correct."
+    - "AAAI OJS PDF re-downloaded and every number checked at its page: employee footnote p. 24; 65,711 and 56,003, five annotators, 98%, 75% and 77%, precision 52% and recall 25%, 50% for 0.5 s, p. 26; 200 million and 188 billion, 630,000 and 13 million, 842 million and 24 billion, rare switching, demotion models mainly for out-of-network content, 71%, 87%, 142 or more, Gini 0.88 and 0.94, p. 27; 28% and 45%, 6.3%, 0.9% against 0.4%, 0.55% against 0.59%, larger drop at 10 to 1,000 a day and not significant for light users, medians 95 and 116, about 500, p. 28; 15 against 19, p. 29; no bot control and no demographic analysis, p. 30. All match."
+    - "evidence_type primary-study is right (randomized platform holdback, not preregistered). OpenAlex citing works (10) and letter, erratum and retraction filters: no critique, comment or replication."
+  fixes:
+    - "Method, RQ1 data: 'account with at least one impression on an English' shared a 7-word run with the full text (p. 27); reworded. No 7-word run with the abstract."
 ---
 ## Thesis
 
@@ -37,7 +48,7 @@ Insults and targeted cursing that break no platform rule ("marginally abusive" c
 - An impression counts when at least half of a tweet is on screen for at least 0.5 seconds (Methods, Data, p. 26).
 - Classifier: a BERT model fine-tuned on human-labelled tweets, the same model used in an earlier Twitter prompt-before-posting study (Methods, p. 26). Only English-language tweets are scored. Categories include calls to cost someone their job, targeted cursing, and claims of mental or moral inferiority (Table 1, p. 26).
 - Classifier validation on a disjoint set of 56,003 tweets from February 2022, each labelled by five annotators: 98% overall accuracy, but precision 52% and recall 25% (Methods, p. 26). On a 65,711-tweet November 2021 subset, 75% of flagged tweets were called toxic by at least one annotator (p. 26).
-- RQ1 data (descriptive): every account with at least one impression on an English tweet in November 2021, over 200 million accounts and 188 billion impressions (Table 2 and Data, pp. 26-27).
+- RQ1 data (descriptive): all accounts that registered one or more impressions of English tweets in November 2021, over 200 million accounts and 188 billion impressions (Table 2 and Data, pp. 26-27).
 - RQ2 data (experimental): Twitter's long-running "timelines quality holdback". A random set of accounts is kept on a reverse-chronological feed. In November 2021 this held 630,000 reverse-chronological accounts (842 million impressions) and 13 million ranked accounts (24 billion impressions) (Table 2 and Data, p. 27). This is the same experiment used by [[huszar-2022-algorithmic-amplification-politics]].
 - The reverse-chronological arm sees only followed accounts and their retweets. The ranked arm adds out-of-network "recommended" tweets and includes some models meant to demote marginal content, mainly from out-of-network accounts (Data, p. 27). Randomization is per account, and ranked users may switch to chronological, which the authors say is rare (p. 27).
 - Metrics: marginal impression rate (marginal English impressions divided by all English impressions), volume, Gini coefficient and top 1% share. Confidence intervals by bootstrap, 1,000 iterations, 99% level (Metrics, p. 27; figure captions, pp. 28-29).

@@ -17,7 +17,15 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round2:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  notes:
+    - "Gate 5 red-team round 2, part A (seed 20261217), from scratch. Crossref (https://api.crossref.org/works/10.1177/15248380231176056): title, six authors, TVA 25(2) 1184-1200, online 2023-06-05, print April 2024, no update-to. OpenAlex (verified_via): same record, is_retracted false. Abstract re-read: 17 reports, 42 studies, PRISMA, random effects, strong for quest, moderate for narrative and network, low for need, measurement but not sampling moderates. All match."
+    - "OSF preprint re-opened (https://osf.io/6muyd/download, 20 pages): 33 cross-sectional and 9 experimental; r = .15 need, .34 quest, .24 narrative, .26 network; I-squared 84, 94, 87 and 76; publication bias detected only for need among published studies; every included study measured intentions, not behaviour (Measures and Limitations). All match the note. Included reports are dominated by Belanger, Kruglanski, Jasko, Webber and Moyano, which supports the independence caveat."
+    - "evidence_type meta-analysis is right. Critique search: all 26 OpenAlex citing works scanned for comment, reply, critique, replication, reanalysis, correction or retraction; one 2024 review revisiting radicalization theories, no comment on this paper. No 7-word run shared with the abstract; no quote. No change."
 ---
 ## Thesis
 The three elements of significance-quest theory, need, narrative and network, each go with violent extremism, but not equally. The pooled evidence supports the model in outline and shows that measurement choices drive what studies find.

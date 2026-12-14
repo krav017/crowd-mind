@@ -17,7 +17,7 @@ independence_group: hybrid-forecasting-competition
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,13 @@ review:
     - "number fixed: the Season 2 split is 199 of 398 questions in the text, not 94; same-score Season 1 correlations added"
   redteam:
     - "2026-12-13 Phase 5 red-team, from scratch: pass. Crossref and OpenAlex re-fetched; title, three authors, JDM 16(2) 323-362, March 2021 and DOI match; is_retracted false; no Crossref update-to; CC BY-NC-ND confirms access open. Publisher PDF (verified_via) re-opened: IARPA HFC, SAGE team; Season 1 March to November 2018, core sample 326 of 559 active volunteers, 188 questions, halves of 94; Season 2 April to November 2019, 547 MTurk forecasters, 398 questions, first half 199 in the text and 94 in the Table 8 caption; Table 2 between-period values 0.29 to 0.41 with same-score 0.36, 0.40, 0.36; Table 8 0.49 to 0.66; out-of-sample test set 64 questions and 202 forecasters. All match. Second author appears on Good Judgment Project papers in the reference list. OpenAlex citing works (34) searched for comment, reply, replication, reanalysis, correction, retraction: none. No 7-word run shared with the abstract or PDF beyond a numeric phrase. frontier/review.md line 252 (0.29 to 0.66) matches. No change."
+redteam_round2:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  notes:
+    - "Gate 5 red-team round 2, part A (seed 20261217), from scratch. Crossref: three authors, JDM 16(2) 323-362, March 2021, CC BY-NC-ND 3.0, no update-to. OpenAlex: is_retracted false, 34 citing works. Publisher PDF (verified_via) re-opened: Season 1 March to November 2018, 559 active, core 326, 188 questions, halves of 94; Table 2 between-period 0.29 to 0.41, same-score 0.36, 0.40, 0.36; Season 2 April to November 2019, 547 MTurk forecasters, 398 questions, first 199 in the text, Table 8 caption says 94; Table 8 between-period 0.49 to 0.66; out of sample 64 questions and 202 forecasters. All match."
+    - "evidence_type primary-study is right. Critique search: all 34 citing works scanned for comment, reply, critique, replication, reanalysis, correction or retraction: none. No 7-word run shared with the abstract; no quote. No change."
 ---
 ## Thesis
 Forecasting skill is a stable trait that can be measured. Early on, tests of intelligence help to spot good forecasters. Once a track record exists, past accuracy is the better guide to future accuracy.
