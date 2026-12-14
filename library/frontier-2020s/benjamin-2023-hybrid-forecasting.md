@@ -1,0 +1,67 @@
+---
+id: benjamin-2023-hybrid-forecasting
+type: source-note
+title: "Hybrid forecasting of geopolitical events"
+authors: ["Benjamin, Daniel M.", "Morstatter, Fred", "Abbas, Ali E.", "Abeliuk, Andres", "Atanasov, Pavel", "Bennett, Stephen", "Beger, Andreas", "Birari, Saurabh", "Budescu, David V.", "Catasta, Michele", "Ferrara, Emilio", "Haravitch, Lucas", "Himmelstein, Mark", "Hossain, KSM Tozammel", "Huang, Yuzhong", "Jin, Woojeong", "Joseph, Regina", "Leskovec, Jure", "Matsui, Akira", "Mirtaheri, Mehrnoosh", "Ren, Xiang", "Satyukov, Gleb", "Sethi, Rajiv", "Singh, Amandeep", "Sosic, Rok", "Steyvers, Mark", "Szekely, Pedro A.", "Ward, Michael D.", "Galstyan, Aram"]
+year: 2023
+venue: "AI Magazine, 44(1), 112-128"
+doi_or_url: 10.1002/aaai.12085
+verified: true
+verified_via: https://api.crossref.org/works/10.1002/aaai.12085
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: primary-study
+independence_group: hybrid-forecasting-competition
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: minor
+  date: 2026-12-13
+  signoff:
+    - verdict: minor
+      date: 2026-12-13
+      scope: "library sign-off, phase 5 reopen"
+      checks:
+        - "Crossref (https://api.crossref.org/works/10.1002/aaai.12085) and OpenAlex re-fetched: 29 authors, AI Magazine 44(1) 112-128, CC BY-NC 4.0, no update-to; OpenAlex is_retracted false, 39 citing works now (38 when noted)."
+        - "arXiv full text (https://arxiv.org/pdf/2412.10981v1, 20 pages, dated 18 February 2023) opened. Checked: RCT-B April to November 2019, 398 questions, mean duration 87.07 days, $20 per task, at least five forecasts (p. 9); 547 SAGE users, 538 control from the same pool on a different platform (pp. 6, 10); 177 of 398 with charts (p. 6); Table 1 0.3065 against 0.3398 and 0.3052 against 0.3325, d = 0.126 (p. 10); backcast 31% and 97% of the 0.0333 gap (p. 11); machine weight of eight or four average forecasters (p. 11); Table 3 means -0.021, 0.051, 0.039, 0.002 and z-Brier -0.618 against -0.545 (p. 11); correlation 0.3 (p. 13); 6% and 2%-3% (p. 13); d = 0.56 and up to 7% (p. 14); modest gains (pp. 15-16). All match."
+        - "Fixed in place: Method said questions had 2 to 5 answer options; p. 9 gives 205 with two options and 193 with more than two (154 ordinal, 39 nominal) and no maximum. Replaced with those counts."
+        - "independence_group hybrid-forecasting-competition is correct (same RCT-B season as himmelstein-2021; Atanasov, Budescu and Himmelstein are shared authors). No 7-word run shared with the abstract or full text other than the title. No trading advice."
+---
+## Thesis
+A forecasting system that shows people machine forecasts and then blends human and machine forecasts can beat a human-only crowd on real geopolitical questions. The gains were consistent but small. The bigger payoff was scale: machine forecasts kept the blend accurate when fewer people answered each question.
+
+## Method
+Record opened at Crossref (title, 29 authors, AI Magazine 44(1), pages 112-128, March 2023, CC BY-NC 4.0, no update-to notice) and OpenAlex (W4361287583, is_retracted false). Abstract read at OpenAlex. The Wiley full text returned a bot check, so the full text was read in the authors' arXiv version, arXiv:2412.10981 v1 (https://arxiv.org/abs/2412.10981; arXiv lists the AI Magazine reference as its journal reference; the PDF is dated 18 February 2023). Page numbers below are pages of that arXiv PDF and may differ from the journal pages.
+
+- Setting (p. 9): the SAGE system built by a USC-led team for IARPA's Hybrid Forecasting Competition, second trial (RCT-B), April to November 2019. 398 questions on politics, health, economics and science; 205 had two answer options and 193 had more (154 ordered, 39 unordered); mean open period about 87 days.
+- People (pp. 6, 9-11): 547 SAGE forecasters recruited on Amazon Mechanical Turk, paid $20 per weekly task of at least 5 forecasts, plus small accuracy prizes. A separate control of 538 forecasters from the same pool used a different platform run by the competition's test team, with no charts or machine forecasts. 1,085 users in total.
+- Within SAGE, random assignment to three arms (p. 6): B, historical data charts; C, charts plus an ARIMA machine forecast; D, C plus controls to adjust the model. Charts and model forecasts existed for 177 of the 398 questions.
+- Aggregation (pp. 7-8): recent forecasts only, weights by past accuracy and update habits, recalibration for overconfidence, and machine forecasts entered with the weight of several average forecasters.
+- Scoring (pp. 9-10): a Brier score variant from 0 (perfect) to 2, averaged over each question's open days. Up to 40 official and 60 experimental submission slots per team.
+
+## Key findings
+- **Aggregate (p. 10, Table 1).** Best official SAGE slot Brier 0.3065 against 0.3398 for the best control slot; an effect size of d = 0.126 in favour of SAGE. Experimental slots: 0.3052 against 0.3325.
+- **Where the gain came from (p. 11).** In backcasting, applying SAGE's human-aggregation rule to control forecasts alone recovered about 31% of the gap. Applying it to the pooled control and SAGE human forecasts recovered about 97%. Adding machine forecasts at the aggregation stage supplied the rest.
+- **Individuals (pp. 11-12, Table 3).** Arms C and D beat arm B. By mean standardised Brier, the control group scored best of all four arms (-0.021 against 0.051, 0.039 and 0.002). Only the most skilled forecasters with model access beat control (z-Brier -0.618 against -0.545 for control). The interactive arm D did not add accuracy, and its tools were rarely used.
+- **Models alone (pp. 12-13).** A simple ARIMA plus exponential-smoothing ensemble beat the average human forecast but trailed the best human-only aggregate. Model and human scores correlated only about 0.3 across questions, so they failed on different questions.
+- **Scale (pp. 13-14).** Forecasters who saw model forecasts produced aggregates about 6% better in Brier score; adding models at the aggregation stage cut Brier scores by a further 2% to 3% (the paper writes "2%-3% points"). No single stage was statistically significant on its own. When human forecasts were randomly removed, including models slowed the loss of accuracy.
+- **Other parts (p. 14).** Brief training beat a reading control (d = 0.56). A question-recommender gave up to 7% lower Brier scores over a popularity ranking.
+- Authors' summary (p. 16): gains from hybrid forecasting were consistent but modest.
+
+## Replication and critique
+- Crossref shows no correction or retraction; OpenAlex is_retracted false (checked 2026-12-13).
+- The main contrast is not a clean randomised human-only versus hybrid test. The control ran on another platform with another team's aggregation, and the best SAGE slot also fed on control forecasts. The paper's own backcast puts most of the gain on the human-aggregation rule, with machine forecasts adding only the last few percent.
+- At the individual level, model access helped only skilled forecasters; the average control forecaster did at least as well.
+- The program's test team set the rules and recruitment favoured retention over accuracy incentives, as the authors note (p. 16).
+- Same competition and season as [[himmelstein-2021-forecasting-forecaster-accuracy]], with shared authors (Atanasov, Budescu, Himmelstein). Hence `independence_group: hybrid-forecasting-competition`. Abeliuk, Benjamin, Morstatter and Galstyan also published a 2020 study of machine influence on these forecasters (cited as their reference 3; no note).
+- OpenAlex lists 38 citing works (searched 2026-12-13, all titles read). None is a comment, reply, reanalysis or failed replication. Two reviews bear on it, no note yet: Mellers and colleagues 2023, doi 10.1177/17456916231185339, and Karimi and Carvalho 2026, doi 10.1287/deca.2025.0484 (both abstracts read at OpenAlex). Both describe hybrid systems as often helping, with open problems in trust and correlated errors.
+
+## What it changes in the map
+It is the largest direct field test of a human-machine forecasting crowd in the library. It moves human-AI hybrid crowds from untested to tested once, in one competition, with small aggregate gains. It also shows that how human forecasts are weighted mattered more than adding the machine. Pre-2023 machine models here are time-series methods, not language models, so it says nothing direct about crowds that include chatbots.
+
+## Cards that depend on it
+[[wisdom-of-crowds]]. [[forecasting-and-calibration]]. Frontier file: [[frontier-collective-intelligence-and-forecasting]] (Unknown item on human-AI hybrid crowds). Related note: [[schoenegger-2024-silicon-crowd]].

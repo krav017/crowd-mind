@@ -91,6 +91,6 @@ Scope: crowd physics, crushes, density sensing, evacuation, safety engineering a
 
 ## Open hypotheses
 
-- [[hypothesis-oscillation-onset-warning]]: slow collective oscillation appears before injuries and can be detected in time to act.
-- [[hypothesis-warning-to-stop-interval]]: the delay between the first logged distress signal and the stopping of inflow predicts deaths better than crowd size.
-- [[hypothesis-staff-guidance-cuts-delay]]: live staff guidance shortens the delay before people move, compared with an alarm alone.
+- [[hypothesis-oscillation-onset-warning]]: a frozen detector of slow collective oscillation fires at least 5 minutes before the first fall in more than half of crush incidents and in fewer than a quarter of equally dense crowds that stay safe.
+- [[hypothesis-warning-to-stop-interval]]: the delay between the first logged distress signal and the stopping of inflow separates incidents that turned fatal from those that did not, better than attendance does.
+- [[hypothesis-staff-guidance-cuts-delay]]: staff on the floor who speak a directive script start people moving sooner than the same script over the public-address system.

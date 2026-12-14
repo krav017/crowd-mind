@@ -1,0 +1,67 @@
+---
+id: stein-2023-realtime-user-ratings
+type: source-note
+title: "Realtime user ratings as a strategy for combatting misinformation: an experimental study"
+authors: ["Stein, Jonas", "Frey, Vincenz", "van de Rijt, Arnout"]
+year: 2023
+venue: "Scientific Reports, 13, article 1626"
+doi_or_url: 10.1038/s41598-023-28597-x
+verified: true
+verified_via: https://api.crossref.org/works/10.1038/s41598-023-28597-x
+verified_on: 2026-12-13
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: large-preregistered
+independence_group: frey-van-de-rijt
+status: verified
+author_agent: librarian
+reviewer_agent: skeptic
+last_checked: 2026-12-13
+review:
+  verdict: pass
+  date: 2026-12-13
+  signoff:
+    - verdict: pass
+      date: 2026-12-13
+      scope: "library sign-off, phase 5 reopen"
+      checks:
+        - "Crossref (https://api.crossref.org/works/10.1038/s41598-023-28597-x) and OpenAlex re-fetched: three authors, Scientific Reports 13, article 1626, CC BY 4.0, no update-to; OpenAlex is_retracted false, 11 citing works, all titles read, none a comment, reanalysis or replication."
+        - "Publisher PDF (https://www.nature.com/articles/s41598-023-28597-x.pdf) opened: 4,000 participants, 80 groups of 50, 25 per side, 80,000 decisions, MTurk and Prolific (pp. 2, 5); conditions with 20 groups each (p. 5); H1 68.5% against 64.0%, ATE 4.4; true 71.6 against 66.7, false 65.0 against 61.1, ATE 3.9, p = 0.049; H2 75.7 against 69.5, ATE 6.2; H3 42.1 against 50.1 and 55.7 against 60.6, ATE 4.8, p = 0.033 (p. 5); no accuracy incentives (p. 7); OSF p5byq and data dates August to December 2021 (p. 8); ideal types on a continuum (p. 2). All match."
+        - "The note's flag on two cells is correct: p. 5 prints 'independent 72.9% versus conservative-first 62.9%' beside a positive ATE of 9.0, and 50.1 to 42.1 beside an ATE of 8.9. Keeping those cells as not verified is right."
+        - "Grade-relevant: evidence_type large-preregistered is justified (preregistered on OSF, 4,000 people); independence_group frey-van-de-rijt is correct (Frey and van de Rijt are both authors of frey-2021)."
+        - "No 7-word run shared with the abstract or full text other than the title and one marked numeric quote under 15 words. No trading advice."
+---
+## Thesis
+Showing people how earlier raters judged a message's truth can make later raters more accurate, but only when the early raters are a political mix. When a message is first rated by people whose politics it flatters, and it is false, the visible tally pulls later raters toward the wrong verdict.
+
+## Method
+Record opened at Crossref (title, three authors, Scientific Reports volume 13, article 1626, published 28 January 2023, CC BY 4.0 licence, no update-to or retraction notice) and OpenAlex (W4318353732, is_retracted false). Abstract read at OpenAlex. Full text read on the publisher page (https://www.nature.com/articles/s41598-023-28597-x) and its PDF; page numbers below are PDF pages.
+
+- Simulation model first (pp. 3-4): each agent's chance of rating correctly depends on item difficulty, an ideological bias term and the running share of correct prior ratings. Five hypotheses derived from it (H1 to H5).
+- Online experiment (p. 5 and Methods, p. 8): 4,000 participants from Amazon Mechanical Turk and Prolific, half self-identified liberals and half conservatives, in 80 groups of 50 (25 of each side). Each person rated the same 20 tweet-length statements as true or false, one person at a time, giving 80,000 decisions.
+- Statements (p. 8): 5 per cell of liberal or conservative leaning by true or false. True items summarised a published post-2015 finding; false items inverted one.
+- Three conditions (p. 5): independent (no tally shown, 20 groups); integrated (tally shown, liberals and conservatives alternate, 20 groups); segregated (tally shown, all raters whose side the message favours go first, then the other side; 20 groups liberal-first and 20 conservative-first).
+- Preregistered on OSF (osf.io/p5byq), with data and code there (p. 8). Data collected 18 August to 31 December 2021. Tests: permutation tests for H1-H3, multilevel logistic regressions for H4-H5. Analyses kept only items with average independent error below 0.5 (p. 8).
+- No pay for accuracy, and raters' politics were hidden from one another (Discussion, p. 7).
+
+## Key findings
+- **Mixed order helps (H1, p. 5).** With the tally shown and sides alternating, 68.5% of ratings were correct against 64.0% in independent groups (ATE 4.4 points, p < 0.001). The gain held for true items (71.6% vs 66.7%) and for false items (65.0% vs 61.1%, p = 0.049).
+- **Aligned-first helps for true items (H2, p. 5).** Liberal-first groups rating liberal-leaning true items: 75.7% vs 69.5% independent (ATE 6.2 points). Conservative-first on conservative-leaning true items: reported ATE 9.0 points.
+- **Aligned-first backfires for false items (H3, p. 5).** Liberal-first groups on liberal-leaning false items: 42.1% correct vs 50.1% independent. Conservative-first on conservative-leaning false items: 55.7% vs 60.6% (ATE 4.8 points, p = 0.033).
+- **No clear individual-level trend (H4, H5, p. 5).** Position-in-sequence effects predicted by the model were mostly absent or mixed. The authors suggest people may react only to lopsided tallies, not to small shifts.
+- The authors conclude that real-time ratings can work on well-mixed platforms and are likely to do harm on highly segregated ones (p. 7).
+
+## Replication and critique
+- Crossref shows no correction or retraction; OpenAlex is_retracted false (checked 2026-12-13).
+- Two reported pairs on p. 5 do not reconcile with their effect sizes. Conservative-first true items read "independent 72.9% versus conservative-first 62.9%" next to a positive ATE of 9.0 points. Liberal-first false items read 50.1% to 42.1%, an 8.0-point gap, next to an ATE of 8.9. The direction stated in the text and figure is clear; the exact percentages for those two cells should be treated as not verified until the OSF data are checked.
+- The segregated condition is an extreme ideal type: every aligned rater goes first. The authors say real platforms sit somewhere between their two orders (p. 2).
+- Not incentivised, and raters' identities were hidden, which removes the partisan signalling seen on real platforms (p. 7).
+- Same authors as [[frey-2021-sequential-wisdom]] (Frey, van de Rijt) and same senior author as [[van-de-rijt-2019-self-correcting]], so it is not independent of that line. Hence `independence_group: frey-van-de-rijt`.
+- OpenAlex lists 11 citing works (searched 2026-12-13, all titles read). None is a comment, reply, reanalysis or replication. The nearest follow-up is a model by the first author: Stein and colleagues 2026, PNAS, doi 10.1073/pnas.2518472123 (abstract read at OpenAlex), where unconstrained exchange harmed even ideal Bayesian agents. No note yet.
+
+## What it changes in the map
+It is counter-evidence to the broad claim that seeing others' answers before your own harms the crowd. In this test, a visible running tally raised accuracy in mixed groups for both true and false items. Harm appeared only under a specific order: a false message rated first by the side it flatters. The boundary condition is ideological sorting of who answers first, not visibility as such. It also bears on crowd fact-checking tools such as Community Notes (see [[drolsbach-2023-community-fact-checked]]).
+
+## Cards that depend on it
+[[wisdom-of-crowds]]. [[informational-cascades]]. [[informational-conformity]]. [[homophily]]. [[echo-chambers]]. [[misinformation-spread]]. Frontier files: [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-blind-first-forecast-gain]], [[hypothesis-exchange-helps-mean-hurts-vote]].
