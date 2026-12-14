@@ -14,10 +14,19 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: southampton-higham-sdt
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: pass
+  date: 2026-12-14
+  checks:
+    - "Crossref re-opened (verified_via): three authors, volume 56, article 101785, issued April 2024, CC BY on the version of record from 13 December 2023, 50 references, one of them doi 10.2196/49255. OpenAlex W4389955603: year 2023, is_retracted false, cited_by_count 29; abstract read there. Europe PMC: PMID 38171059, year 2024. Year 2024 (issue) is a defensible choice and the note explains it."
+    - "Every Key findings bullet checked against the OpenAlex abstract; no number is claimed. OSF node x8z9d re-opened: its title matches the paper and its two folders are a worked example and an example from the literature, as the note says."
+    - "Both leads (doi 10.3758/s13423-025-02827-x and 10.21203/rs.3.rs-6660774/v1) appear in the OpenAlex citing list; no citing work is titled as a reply or rebuttal."
+    - "evidence_type critique and independence_group southampton-higham-sdt are right; the group is now also set on modirrousta-galian-2023-gamified-inoculation, which shares two authors. No ledger claim graded solid cites either note, so no independence count changes."
+    - "Wording: no 7-word run shared with the abstract or the Lu full text."
 ---
 ## Thesis
 A common way to score whether a misinformation intervention helps people tell true from false content is to subtract the mean rating of false items from the mean rating of true items. The authors argue this score is not a clean measure of discernment. It moves when people change where they set their threshold for saying "true", so it can show a gain that is not a real gain in telling the two apart. They recommend signal detection measures, such as the area under the ROC curve.

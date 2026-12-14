@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "Two later items the note omitted. (1) The Fed Office of Inspector General's Material Loss Review of Silicon Valley Bank, Board Report 2023-SR-B-013, 25 September 2023; summary page opened at https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm. (2) kelly-2025-rushing-to-judgment, already in the library, which lists this review in its references (Barr 2023) and argues that social media and banking apps do not explain the speed of the 2023 runs (pp. 28-30 of the Chicago Fed PDF, re-opened 2026-12-14)."
+  changed: "Replication and critique now records the OIG review as an oversight check that broadly agrees on causes and names a different run trigger in its summary, and records the Kelly and Rose critique of the social-media framing. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,6 +48,8 @@ All figures below are from the report PDF.
 ## Replication and critique
 - This is a self-assessment by the supervisor, as the press release itself says.
 - It asserts the social-media role without measuring it. [[cookson-2026-social-media-bank-run]] tests it. [[cipriani-2024-tracing-bank-runs]] shows large institutional depositors drove the March 2023 runs.
+- The Federal Reserve's Office of Inspector General published its own Material Loss Review of the bank on 25 September 2023 (Board Report 2023-SR-B-013; only the summary page was read). The Inspector General's office audits the Board separately from its supervisors, so this is an oversight check on the self-assessment, though still inside the Federal Reserve. Its summary agrees on the main causes: a customer base concentrated in technology, a high uninsured share, long-dated securities with large unrealized losses, weak risk management, and supervision that did not keep up with the bank's growth. It names the run's trigger as management's poor communication about its balance-sheet moves together with the Silvergate news. The summary page does not mention social media; the full report was not read, so whether it discusses social media is not verified.
+- [[kelly-2025-rushing-to-judgment]] lists this review among its sources and argues against the speed-through-technology story the review tells. Its points: the runners were large institutions using wire transfers, which were fast long before apps (p. 28); press reports put warnings in private chats and email before Twitter, so public posts trailed the run (p. 30). It is an unrefereed working paper whose evidence on timing comes from press reports.
 - [[jiang-2024-bank-fragility-2023]] argues the losses were not unusual; the uninsured funding was.
 
 ## What it changes in the map

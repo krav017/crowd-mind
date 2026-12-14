@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "Reanalysis preprint by Yang and Ma, 'Reconsidering Global Comparisons of Scientist Trustworthiness' (PsyArXiv, doi 10.31234/osf.io/xc6t7_v2, 2026), abstract read at https://api.openalex.org/works/doi:10.31234/osf.io/xc6t7_v2. Using the shared data, it finds no scalar invariance, country ranks that change for 62 of 68 countries under alignment, and non-robust links with populist attitudes and social dominance orientation."
+  changed: "Added the reanalysis to Replication and critique; qualified the between-country finding in Key findings and the map paragraph; absence claims given searched lists. Status lowered to draft for skeptic re-check."
 ---
 ## Thesis
 Public worry about a collapse of trust in science is not matched by survey data. In most countries most people trust scientists and want them more involved in society and policy.
@@ -28,18 +32,20 @@ A preregistered survey of 71,922 respondents in 68 countries, published in volum
 ## Key findings
 - In most countries a majority trusts scientists.
 - Most respondents agree scientists should engage more in society and policymaking.
-- Trust varies between and within countries, partly with political orientation.
+- Trust varies between and within countries, partly with political orientation. The between-country part rests on averaged observed scores; see the 2026 reanalysis under Replication and critique.
 - The authors find no widespread lack of trust, but warn that a distrustful minority can still affect policy.
 - Trust scores by country are not in the abstract. Not verified.
 
 ## Replication and critique
-- No retraction on the OpenAlex record.
+- No retraction on the OpenAlex record (checked 2026-12-14).
+- A reanalysis by another team, Yang and Ma 2026 (PsyArXiv preprint, version 2, doi 10.31234/osf.io/xc6t7_v2, abstract read at OpenAlex), used the shared data. Their main points: the original paper itself reported that the trust scale lacked metric and scalar invariance across countries, yet compared countries on weighted means of observed scores. With alignment methods, only two of the four trust dimensions, competence and openness, gave usable solutions in the path closest to the original. On those aligned scores, the ranks of 62 of the 68 countries changed. Links between trust and science-related populism or social dominance orientation became near zero or fragile; the link with attitudes toward science held. It is an unreviewed preprint. No reply from the original authors was found (searched: OpenAlex for the reanalysis title and for the original title with reply, 2026-12-14).
+- What survives: the abstract-level claim that majorities trust scientists in most countries is a within-country level, which the reanalysis does not dispute in its abstract. Country-by-country ranks and cross-national correlates are the parts now in doubt.
 - The study is one cross-section. It cannot show a trend up or down.
 - In the United States a repeated survey does show a fall after 2020: [[kennedy-2023-trust-scientists-decline]]. A high level and a recent decline can both be true.
 - Many national samples came from online panels, which may over-represent educated respondents.
 
 ## What it changes in the map
-It is the main opposing source for the trust-migration claim. One major institution, science, still holds majority trust across the world. Any statement that people have moved their trust from institutions to peers must exclude science or show a trend this study cannot show.
+It is the main opposing source for the trust-migration claim. One major institution, science, still holds majority trust across the world. Do not use it to rank countries or to tie trust to populism across countries until the measurement dispute in the 2026 reanalysis is settled. Any statement that people have moved their trust from institutions to peers must exclude science or show a trend this study cannot show.
 
 ## Cards that depend on it
 Institutional trust; trust in science; expert authority; trust migration.

@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "PNAS correction, doi 10.1073/pnas.2607249123, published 18 March 2026 (Crossref record https://api.crossref.org/works/10.1073/pnas.2607249123 lists it as a correction to this article). Its text, read through the PMC efetch service (PMC13011935), says a reviewer had received a 2021 grant from a Facebook research programme within 48 months of the review and this should have been disclosed; the article was updated to add the disclosure."
+  changed: "Replication and critique records the correction and states that it changes no result; the 'no retraction' line now gives a searched list. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,7 +39,7 @@ A randomized deactivation experiment run with Meta before the 2020 US election. 
 - Effects on affective polarization, issue polarization, perceived election legitimacy, candidate favorability and turnout were precisely estimated and near zero.
 
 ## Replication and critique
-No retraction on the OpenAlex record. This is the closest thing to a large replication of [[allcott-2020-welfare-effects-social-media]], and it does not repeat that study's drop in polarization. Limits: Meta employees are coauthors and outsiders cannot rerun it; six weeks in one election season cannot show slow, cumulative effects; and users who deactivate still live among people who did not. It is not independent of the other Meta 2020 papers, so they count as one group.
+No retraction (OpenAlex record, checked 2026-12-14). PNAS issued a correction on 18 March 2026 (doi 10.1073/pnas.2607249123; text read through PubMed Central, PMC13011935). It adds an undisclosed conflict of interest of one peer reviewer, who had received a 2021 grant from a Facebook research programme. It changes no data, estimate or conclusion, but it adds to the independence concern below: a tie to Meta reached the peer review as well as the author list. This is the closest thing to a large replication of [[allcott-2020-welfare-effects-social-media]], and it does not repeat that study's drop in polarization. Limits: Meta employees are coauthors and outsiders cannot rerun it; six weeks in one election season cannot show slow, cumulative effects; and users who deactivate still live among people who did not. It is not independent of the other Meta 2020 papers, so they count as one group.
 
 ## What it changes in the map
 It is the strongest single piece of evidence against the claim that platform use drives polarization in the short run. It does not test long-run or society-wide effects.

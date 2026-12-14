@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "Open peer review on the EGUsphere discussion page (https://egusphere.copernicus.org/preprints/2023/egusphere-2023-2241/, opened 2026-12-14): a community comment (CC1, Sibel Eker) and Referee 1 raised definition and search-transparency problems; Referee 3 in the second round warned that stressing a 20-25% critical mass as general could mislead. Also a 2026 conceptual critique of fixed social-tipping thresholds (Ejsing, Environmental Science and Policy, doi 10.1016/j.envsci.2026.104439, abstract read at OpenAlex) that cites this paper."
+  changed: "Replaced 'no critique found' in Replication and critique with the review points and the 2026 critique; narrowed the absence claim with a searched list. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,7 +45,14 @@ Literature review with a pooled comparison of published trajectories. The search
 - Trust, clustering and social proximity were the factors most consistently reported to help.
 
 ## Replication and critique
-No retraction in OpenAlex. Published January 2025; no critique found. Three limits matter. First, the threshold measured is the adopter share at take-off, not the size of a committed minority that refuses to yield, so it is not the quantity tested in [[centola-2018-tipping-points]]. Second, it is not a formal meta-analysis: no effect sizes are weighted, some curves were read off figures, and only five experimental datasets are included, the 2018 study among the sources. Third, the roughly 25% average covers tipping events only; over all results, including curves that did not tip, the main text gives 21%. It is typed review for these reasons. It cites [[andreoni-2021-social-tipping]] and [[xie-2011-committed-minorities]] among its inputs.
+No retraction in OpenAlex. Published January 2025 after open review in EGUsphere (discussion paper egusphere-2023-2241, page opened 2026-12-14). The public review raised points that bear on how the result is used:
+- A community comment (CC1, Sibel Eker, February 2024) questioned how the paper defines social tipping. It asked whether tipping needs a network at all and whether a plain S-shaped adoption curve counts as tipping. It also noted that the stated aims claim more than a review of a few network studies can deliver.
+- Referee 1 (April 2024) asked how a large literature search was cut to the 33 starting studies, and found the writing hasty in places.
+- The editor asked for major revisions in June 2024. In the second round, an anonymous referee listed as Referee #3 (October 2024) warned that stressing a 20-25% critical mass as a general tipping point could mislead, since a typical range may not exist across contexts. Eker recommended publication after the revision, and the editor then asked only for technical corrections. The authors' replies and tracked changes are attached on that page and were not read here, so how far the final text answers each point is not verified.
+- A 2026 essay, Ejsing, "Social tipping points revisited" (Environmental Science and Policy, doi 10.1016/j.envsci.2026.104439, abstract read at OpenAlex, OpenAlex lists it as citing this paper), argues that the social-tipping field has drifted toward fixed thresholds, usually 25% to 40%, and toward promises of control that the original complexity idea did not support. It is a conceptual critique, not a reanalysis.
+No other comment, reply or reanalysis was found (searched: OpenAlex works citing this DOI, 18 records, titles scanned on 2026-12-14; Crossref has-review relations).
+
+Three limits matter. First, the threshold measured is the adopter share at take-off, not the size of a committed minority that refuses to yield, so it is not the quantity tested in [[centola-2018-tipping-points]]. Second, it is not a formal meta-analysis: no effect sizes are weighted, some curves were read off figures, and only five experimental datasets are included, the 2018 study among the sources. Third, the roughly 25% average covers tipping events only; over all results, including curves that did not tip, the main text gives 21%. It is typed review for these reasons. It cites [[andreoni-2021-social-tipping]] and [[xie-2011-committed-minorities]] among its inputs.
 
 ## What it changes in the map
 It shows that "about 25%" is a rough centre of a 10% to 43% band for take-off in systems that do tip. It does not confirm a 25% law for committed minorities.

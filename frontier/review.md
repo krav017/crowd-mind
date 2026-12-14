@@ -77,6 +77,14 @@ redteam_round3_fix:
       - "Section 2 Suspected, 'Reranking hostile content moves feelings a little': added that a toxicity-hiding trial with affective polarization as a preregistered primary outcome has run (6 weeks, 12-week follow-up), with political results not yet reported, and that its published report found worse anxiety and depression symptoms; links beknazar-yuzbashev-2026-toxicity-mental-health and hypothesis-hostile-content-dose."
       - "Hypothesis table: row for hypothesis-hostile-content-dose rewritten to the re-scoped claim (posts hostile to the out-party; full against half dose with posts moved held equal; symptom monitoring with a harm-only stopping rule); status cell 'draft (reopened after red-team round 3)'. Table header sentence changed from 'on 2026-12-13; all 24 are verified' to 'on 2026-12-14; 23 are verified and one is reopened as draft' (statuses of all 24 files checked)."
     why: "hypothesis-hostile-content-dose failed gate 5 red-team round 3 and was re-scoped; the matching review lines and row were stale."
+redteam_round3_recheck:
+  date: 2026-12-14
+  auditor: skeptic
+  verdict: pass
+  checked:
+    - "Section 2 Suspected, reranking item (line ~137): every statement matches beknazar-yuzbashev-2026-toxicity-mental-health and the Warwick full text (affective polarization a primary outcome of AEARCTR-0013997; 6 weeks of treatment, 12-week follow-up; political results not reported; the paper uses political items only as covariates; symptoms rose)."
+    - "Hypothesis table header and row (lines ~357 and ~369): 24 hypothesis files, 23 with status verified and hypothesis-hostile-content-dose draft; the row's claim and test match that file's Hypothesis and Proposed test. The hypothesis failed its round-3 re-check today, so 'draft (reopened after red-team round 3)' and '23 are verified' remain true; no edit needed."
+    - "No 7-word run shared with the Warwick text."
 ---
 ## What changed after 2020, and how to read this file
 

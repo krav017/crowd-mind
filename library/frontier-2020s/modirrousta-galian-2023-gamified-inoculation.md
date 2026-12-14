@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: critique
-independence_group:
+independence_group: southampton-higham-sdt
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic

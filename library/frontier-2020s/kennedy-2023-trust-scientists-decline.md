@@ -13,11 +13,15 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: report
-independence_group: 
-status: verified
+independence_group: pew-atp-trust-in-scientists
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "Two later waves of the same Pew panel series are in the library: [[tyson-2024-trust-scientists-policymaking]] (October 2024) and [[kennedy-2026-confidence-scientists-2025-wave]] (October 2025). They show the decline in this report's title stopped after 2023: 76% in 2024 and 77% in 2025, with the party gap broadly stable since 2021. This note still said the newer 2024 report was not opened."
+  changed: "Replication and critique replaces the stale 'not opened' line with the later waves and their figures as recorded in those notes; What it changes in the map now says the decline was concentrated in 2020-2021 and did not continue past 2023. Independence group set to pew-atp-trust-in-scientists, as the skeptic asked in tyson-2024. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -49,13 +53,13 @@ A survey of 8,842 adults in the United States, run from 25 September to 1 Octobe
 
 ## Replication and critique
 - A research-centre report, not peer reviewed. The brief dated it 2022 or 2023; the page is dated 14 November 2023 and names two authors.
-- The page points to a newer 2024 report, which was not opened. Not verified.
+- Later waves of the same series have their own notes. In October 2024, 76% had at least a fair amount of confidence, up from 73% here; Republicans rose from 61% to 66%, the first rise since the pandemic began ([[tyson-2024-trust-scientists-policymaking]], Key findings). In October 2025 the figure was 77%, close to its December 2021 level, with Democrats at 90% and Republicans at 65%; the report says the party gap has been broadly similar in every survey since 2021 ([[kennedy-2026-confidence-scientists-2025-wave]], Key findings). So the decline in this report's title did not continue after 2023. All three reports are one panel series, not independent confirmations.
 - The comparison point of April 2020 may be a crisis peak. The page reports an early rise only for Democrats' strongest confidence. Part of the fall may be a return from that peak.
 - A 68-country survey finds majority trust in scientists: [[cologna-2025-trust-scientists-68-countries]]. That is a level, this is a trend.
 - One country only.
 
 ## What it changes in the map
-It shows that even the most trusted institution lost ground after 2020 in the United States. It supports a post-2020 decline. It gives no data on trust in peers, so it cannot confirm migration.
+It shows that even the most trusted institution lost ground after 2020 in the United States. It supports a post-2020 decline, which later waves of the same series place mostly in 2020 and 2021 and show levelling off from 2023. It gives no data on trust in peers, so it cannot confirm migration.
 
 ## Cards that depend on it
 Trust in science; institutional trust; trust migration; expert authority.

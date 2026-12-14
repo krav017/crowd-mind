@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: pass
@@ -39,13 +39,26 @@ redteam_round3:
   scope: "gate 5 red-team round 3, part B (seed 20261219), from scratch"
   reasons:
     - "The note understates the published critique it cites. It says Loughnan and colleagues 2025 (doi 10.2196/64430) found at least 11 studies that should have left the misinformation-credibility analysis. The full letter (PMC12428163, opened through the PMC OAI service) also says: at least 11 studies, weighted 41.1%, should have left the real-information credibility analysis and 1 should have been added; 2 eligible studies were missing from credibility discernment; 1 study (8.2%) should have left misinformation sharing intention and 3 (19.3%) real-information sharing intention; six extracted data sets used the wrong experimental groups, affecting both credibility estimates; three studies had implausible sample sizes; and at least 9 high-powered studies were misclassified as active or passive. The note reports the real-information credibility estimate (d 0.20) and the discernment estimates as if only the misinformation analysis were in doubt."
-    - "A published critique of the measure behind the note's main claim is missing. Lu and colleagues compute discernment as the difference between real-information and misinformation ratings (Introduction, PMC10498317; the 2025 correction, doi 10.2196/80134, adds the same definition to Data Extraction). Higham, Modirrousta-Galian and Seabrooke 2023 (Current Opinion in Psychology, doi 10.1016/j.copsyc.2023.101785, abstract read at OpenAlex; Crossref reference list shows it cites this meta-analysis) argue that mean-difference discernment scores are confounded by response criteria and can wrongly show improved discernment. The library already holds the dispute (modirrousta-galian-2023-gamified-inoculation; simchon-2026-inoculation-sdt-meta, a signal-detection meta-analysis by an overlapping team that finds discrimination gains for games and videos). The Thesis ('improves their discernment') and What it changes ('supports a small immediate effect on discernment') state the result without this caveat or these links."
+    - "A published critique of the measure behind the note's main claim is missing. Lu and colleagues compute discernment as real-item ratings minus false-item ratings (Introduction, PMC10498317; the 2025 correction, doi 10.2196/80134, adds the same definition to Data Extraction). Higham, Modirrousta-Galian and Seabrooke 2023 (Current Opinion in Psychology, doi 10.1016/j.copsyc.2023.101785, abstract read at OpenAlex; Crossref reference list shows it cites this meta-analysis) argue that mean-difference discernment scores are confounded by response criteria and can wrongly show improved discernment. The library already holds the dispute (modirrousta-galian-2023-gamified-inoculation; simchon-2026-inoculation-sdt-meta, a signal-detection meta-analysis by an overlapping team that finds discrimination gains for games and videos). The Thesis ('improves their discernment') and What it changes ('supports a small immediate effect on discernment') state the result without this caveat or these links."
   requests:
     - "Librarian: rewrite Replication and critique with the full scope of the Loughnan letter, add the Higham 2023 critique (new source note) and link modirrousta-galian-2023 and simchon-2026; restate the Thesis and What it changes so the discernment result is a difference-score result with a live measurement dispute. Then return for skeptic re-check."
   checked:
     - "Crossref (JMIR 25, e49255, 29 August 2023, five authors; has-preprint relation; no update-to) and OpenAlex (verified_via; is_retracted false) re-opened. Numbers match the abstract: 42 studies, 42,530 participants, four databases; d -0.36 (-0.50 to -0.23), 0.20 (0.06 to 0.33), 0.20 (0.13 to 0.28), 0.18 (0.12 to 0.24), -0.35 (-0.79 to 0.09, P = .12). evidence_type meta-analysis is right. Correction 10.2196/80134 (13 August 2025) opened in full at PMC: it widens eligibility to quasi-experimental studies, removes one such study in a sensitivity check, defines discernment as a difference score and states that some arm sizes were split equally; the note's 'clarified the Methods section' is the correction's own description. No author reply to the letter found (Crossref search)."
     - "Citing works: all 142 OpenAlex citing works filtered by title; Semantic Scholar citation contexts read for 38."
     - "Wording: 7-word runs with the abstract are only the statistics."
+  resolved:
+    date: 2026-12-14
+    verdict: pass, with fixes in place
+    by: skeptic
+    checked:
+      - "Reason 1 fixed. The letter's full text re-opened (PMC OAI, pmc.ncbi.nlm.nih.gov/api/oai/v1/mh, PMC12428163). Every point in Replication and critique matches it: 11 studies and 35.7% (misinformation credibility, 8 other construct, 3 composite only); 11 and 41.1% plus 1 to add (real credibility); 2 to add, N = 1,215 (credibility discernment); 1 and 8.2% (misinformation sharing); 3 and 19.3% (real sharing); six wrong-condition data sets; 3 implausible sample sizes; at least 9 misclassified as active or passive; received 17 July 2024, published 28 August 2025; two email exchanges; full report on OSF and in four appendices."
+      - "Correction re-opened (PMC12391837): eligibility widened to quasi-experimental studies with an Apuke 2022 sensitivity check; no-control exclusion added; difference-score definition added to Data Extraction; equal split of total samples; four queried authors did not reply; no change to pooled estimates stated. All match."
+      - "Reason 2 fixed. higham-2024-difference-scores-discernment exists and was checked (signed the same day); modirrousta-galian-2023 and simchon-2026 linked and described as their notes say. Thesis and What it changes now call discernment a difference-score result under dispute. Crossref search found no author reply to the letter."
+    fixes:
+      - "Sharing discernment: 'computed from the two sharing-intention analyses' was wider than the correction, which also admits ready-made difference scores. Narrowed."
+      - "What it changes said the paper reports no pooled durability estimate. Table 1 of the full text (PMC10498317) gives a timing split of the misinformation-credibility analysis: -0.37 (k 24), -0.43 (k 4), -0.19 at two weeks or more (k 3, CI -0.34 to -0.04), timing test P .12 (.13 in the text). The sentence was replaced with these figures and their limits."
+      - "Round-3 reason 2 above reworded: it shared a 7-word run with the paper's Introduction."
+    wording: "No 7-word run shared with the Lu full text, the letter, the correction or the Higham abstract, other than the title and the statistics."
 ---
 ## Thesis
 Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.
@@ -76,7 +89,7 @@ Not retracted (OpenAlex is_retracted false, 2026-12-14). No replication of the p
 - Implausible sample sizes: for 3 studies that reported only unstandardized effects, the group sizes the authors estimated were implausible. Since d and its standard error were computed from those sizes, both credibility analyses were affected. Other sample-size errors were also noted.
 - Active versus passive: interventions were sorted by medium, not by whether participants took part in the refutation. At least 9 high-powered studies were misclassified, which undercuts the moderator result.
 
-So the letter questions five of the six pooled outcomes by name and the main moderator. Sharing discernment is not named, but it is computed from the two sharing-intention analyses that are.
+So the letter questions five of the six pooled outcomes by name and the main moderator. Sharing discernment is not named. Under the correction's definition it takes either a reported difference score or the two separate sharing measures from the same studies, so errors in the sharing inputs can carry into it.
 
 **Correction, JMIR 27, e80134, 13 August 2025, doi 10.2196/80134.** Full text opened at PMC12391837 through the PMC OAI service. It amends the Methods text only. It widens eligibility to quasi-experimental studies and adds a sensitivity check that drops one such study (Apuke 2022). It adds an exclusion rule for studies without a control group. It adds the difference-score definition of discernment. It states that where a study gave only a total sample, the total was split equally between arms, and that four queried authors did not reply. It reports no change to the pooled estimates and does not mention the letter.
 
@@ -87,7 +100,7 @@ So the letter questions five of the six pooled outcomes by name and the main mod
 Independence: the authors are outside the Cambridge inoculation group.
 
 ## What it changes in the map
-Treat it as weak outside support for one thing: inoculation lowers the rated credibility of false items right after the intervention, and even that pooled estimate has a disputed study set. Its discernment gain is a difference-score result. It cannot by itself separate better discrimination from a general shift toward calling items false, and its inputs are disputed by a published letter with no reply. Cite it for discernment only next to the signal detection evidence on both sides. It reports no pooled estimate of durability, so it adds nothing to the durability half of the prebunking claim.
+Treat it as weak outside support for one thing: inoculation lowers the rated credibility of false items right after the intervention, and even that pooled estimate has a disputed study set. Its discernment gain is a difference-score result. It cannot by itself separate better discrimination from a general shift toward calling items false, and its inputs are disputed by a published letter with no reply. Cite it for discernment only next to the signal detection evidence on both sides. Its only evidence on durability is a timing split of the misinformation-credibility analysis (Table 1, PMC10498317): d = -0.37 when measured at once (k = 24), -0.43 at one week (k = 4) and -0.19 at two weeks or more (k = 3; 95% CI -0.34 to -0.04). The timing test was not significant (P = .12 in the table, .13 in the text). Three studies, taken from the analysis whose study set the letter disputes, are too few to show lasting protection, and the longest-delay estimate is about half the immediate one.
 
 ## Cards that depend on it
 [[prebunking]], [[inoculation-theory]]. Ledger: [[prebunking-durability]].

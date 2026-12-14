@@ -51,6 +51,11 @@ redteam_round3_fix:
     agent: theorist
     changed: "Why it is plausible, third bullet: 'ranking selected hostile out-group posts that users did not prefer' rewritten as two findings, as in the What is already tested item on the Milli audit: ranking raised emotional posts hostile to the out-group, and users did not prefer the political posts it chose. No other line changed."
     why: "Gate 5 red-team round 3 found the sentence merged two milli-2025-engagement-divisive-content findings; the preference result concerns the political posts the ranker chose, not the hostile posts."
+redteam_round3_recheck:
+  date: 2026-12-14
+  auditor: skeptic
+  verdict: pass
+  checked: "Why it is plausible, third bullet (line ~88): the two Milli findings now match the note's Key findings separately (ranking amplified emotional out-group-hostile posts; users did not prefer the political tweets it chose). The rest of the bullet re-checked: brady-2026 Key findings (ranked feed served more moral outrage and toxic content), bandy-2023 Key findings (0.55% against 0.59% marginal rate), beknazar-yuzbashev-2025 Key findings (engagement fell). No other line changed. Status verified stands."
 ---
 
 Part of [[frontier-feeds-and-polarization]].

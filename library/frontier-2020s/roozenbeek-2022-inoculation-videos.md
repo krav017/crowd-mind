@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: cambridge-inoculation
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "Same-group field follow-up: Roozenbeek, Lasser, Marks and colleagues 2025, 'Misinformation interventions and online sharing behaviour: lessons learned from two pre-registered field studies', Royal Society Open Science 12(11), 251377, doi 10.1098/rsos.251377 (abstract at OpenAlex; full text read at Europe PMC, PMC12646748). It ran this paper's emotional-manipulation video (its reference 20) as Twitter/X ads to 967,640 targeted users and found no meaningful change in posting or retweeting; only about 7.5% of targeted users were actually exposed, and results flipped with analysis window. Also checked: Seabrooke, Modirrousta-Galian and Higham 2025 (doi 10.3758/s13423-025-02827-x) and Neylan and colleagues 2023 (doi 10.1038/s41598-023-43885-2); both concern games, not these videos."
+  changed: "Key findings now say the sharing result is a stated choice in study tasks, not observed sharing. Replication and critique records the 2025 field follow-up and the two game papers. What it changes in the map says behaviour on platforms is untested. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,15 +38,17 @@ Seven preregistered studies. Six were randomised controlled studies with 6,464 p
 ## Key findings
 - Viewers recognised the techniques better and were more confident in doing so.
 - They were better at telling trustworthy from untrustworthy content.
-- The quality of their sharing decisions improved.
+- The quality of their sharing decisions improved. These were choices made inside the study tasks. The YouTube field study did not observe what people later watched or shared, as the same group's 2025 follow-up points out (see below).
 - Effects held across the political spectrum.
 - The abstract gives no effect sizes and no follow-up interval, so none are recorded here.
 
 ## Replication and critique
-No retraction found. The abstract reports immediate effects only. Durability is the open point. Later work from the same group found that such effects fade and can vanish within days unless reinforced, see [[capewell-2024-decay-without-posttest]] and [[maertens-2025-booster-shots]]. The outcome is technique recognition, not belief in or sharing of real false stories in daily use. Possible industry ties of co-authors to the platform owner were not checked on an opened page. An outside team, Pennycook and colleagues (2024, Nature Human Behaviour, doi 10.1038/s41562-024-02023-2, abstract opened via Europe PMC), ran five studies with 7,286 participants using real true and false headlines. An emotional-manipulation inoculation helped people spot the technique but did not improve their ability to tell true from false. It did so only when paired with an accuracy prompt. No source note exists for that paper yet. The response-bias critique in [[modirrousta-galian-2023-gamified-inoculation]] targets the games, not these videos.
+No retraction found. The abstract reports immediate effects only. Durability is the open point. Later work from the same group found that such effects fade and can vanish within days unless reinforced, see [[capewell-2024-decay-without-posttest]] and [[maertens-2025-booster-shots]]. The outcome is technique recognition, not belief in or sharing of real false stories in daily use. Possible industry ties of co-authors to the platform owner were not checked on an opened page. An outside team, Pennycook and colleagues (2024, Nature Human Behaviour, doi 10.1038/s41562-024-02023-2, abstract opened via Europe PMC), ran five studies with 7,286 participants using real true and false headlines. An emotional-manipulation inoculation helped people spot the technique but did not improve their ability to tell true from false. It did so only when paired with an accuracy prompt. No source note exists for that paper yet. The response-bias critique in [[modirrousta-galian-2023-gamified-inoculation]] targets the games, not these videos. A 2025 preregistered retest of the Bad News game with 150 Indian participants found no gain in discrimination once headline sets were counterbalanced (Seabrooke, Modirrousta-Galian and Higham, Psychonomic Bulletin & Review, doi 10.3758/s13423-025-02827-x, abstract read at OpenAlex). It also concerns a game, not these videos.
+
+Field test of behaviour. The same group later ran this paper's emotional-manipulation video as Twitter/X ads in two preregistered field studies (Roozenbeek, Lasser, Marks and colleagues 2025, Royal Society Open Science 12(11), 251377, doi 10.1098/rsos.251377; abstract read at OpenAlex, full text at Europe PMC, PMC12646748, which cites this paper as the source of the video). The campaigns targeted 967,640 US users who had earlier shared misinformation; controls saw a video on an unrelated topic. The authors found no meaningful change in posting or retweeting of negative-emotional or low-quality content. They attribute the null mainly to the platform's matching of ad audiences: only about 7.5% of targeted users were actually exposed. They also report that different analyses and time windows (1, 6 or 24 hours) gave different and even opposite significant results. A follow-up survey drew only 68 valid responses. So the step from better technique recognition to better sharing on a live platform has not been shown, and the one attempt was too noisy to test it (searched: OpenAlex citing-work titles; OpenAlex search "Roozenbeek inoculation videos" with comment, reply, critique or reanalysis, 2026-12-14).
 
 ## What it changes in the map
-Best evidence that prebunking works right after exposure and can be delivered to tens of thousands. It is silent on how long protection lasts.
+Best evidence that prebunking works right after exposure and can be delivered to tens of thousands. It is silent on how long protection lasts. Whether it changes what people share on a live platform is untested: the only field attempt failed to deliver the treatment to most of its targets.
 
 ## Cards that depend on it
 Prebunking and inoculation. Technique-based versus fact-based corrections. Scaling of interventions. Decay of interventions.

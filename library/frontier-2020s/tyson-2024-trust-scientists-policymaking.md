@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "The later wave (Pew, 15 January 2026, October 2025 fieldwork) now has a library note, [[kennedy-2026-confidence-scientists-2025-wave]]; this note said it had none and that its 2025 figures were not read."
+  changed: "Replication and critique now links the 2025-wave note and gives its headline figures as recorded there (77% overall, Democrats 90%, Republicans 65%, gap similar since 2021). The stale absence claim is removed. Findings unchanged. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -48,7 +52,7 @@ As read on the report page (section names in brackets):
 - Same panel, same question and the same two authors as [[kennedy-2023-trust-scientists-decline]]. The two are one series, not independent sources; both should carry independence group `pew-atp-trust-in-scientists`.
 - The item asks only about scientists, not about science as an enterprise. [[ireland-2026-science-versus-scientists-trust]] shows across 95 countries that the two items can move in opposite directions.
 - Mode: the panel mixes online and telephone answers. The page gives no mode breakdown for the trend.
-- A later wave exists. Pew's report of 15 January 2026, by Brian Kennedy and Emma Kikuchi, surveyed 5,111 adults from 20 to 26 October 2025. Its overview says the party gap in trust in scientists is far wider than before the pandemic, with Republicans less confident and Democrats largely unchanged. Opened 2026-12-13 at https://www.pewresearch.org/science/2026/01/15/do-americans-think-the-country-is-losing-or-gaining-ground-in-science/. Its 2025 figures were not read, and it has no note.
+- A later wave exists. Pew's report of 15 January 2026, by Brian Kennedy and Emma Kikuchi, surveyed 5,111 adults from 20 to 26 October 2025. Its overview says the party gap in trust in scientists is far wider than before the pandemic, with Republicans less confident and Democrats largely unchanged. Opened 2026-12-13 at https://www.pewresearch.org/science/2026/01/15/do-americans-think-the-country-is-losing-or-gaining-ground-in-science/. Its figures are recorded in [[kennedy-2026-confidence-scientists-2025-wave]]: 77% had at least a fair amount of confidence, against 76% here; Democrats 90% and Republicans 65%, both largely unchanged from this wave, with a party gap the report calls broadly similar in every survey since 2021. The 2024 uptick therefore held but did not grow. The 1-point Republican difference (66% here, 65% in 2025) is within sampling error, as that note says.
 
 ## What it changes in the map
 - The US fall in trust in scientists did not keep deepening after 2023. It flattened and edged up in 2024 but stayed below April 2020.

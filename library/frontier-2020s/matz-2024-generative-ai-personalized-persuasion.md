@@ -14,10 +14,14 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  found: "PNAS letter exchange read in full at Europe PMC (PMC11513910, PMC11513937). Teeny and Matz (doi 10.1073/pnas.2418005121), two authors of this paper, cite it as evidence for AI-enhanced personalization. The Hackenburg and Margetts reply (doi 10.1073/pnas.2418817121) names this paper among studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment with many targeting attributes."
+  changed: "Replication and critique now records the exchange and the design objection raised against this paper. Findings unchanged. Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,6 +43,8 @@ From the abstract:
 
 ## Replication and critique
 No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Independent of [[simchon-2024-ai-political-microtargeting]], which reaches a similar result with another team. Both test single static messages in online samples with stated or inferred profiles, not real ad delivery. Against it: [[hackenburg-2024-llm-microtargeting]] also tested static model-written messages and found no significant gain from microtargeting on political attributes, and [[hackenburg-2025-levers-political-persuasion]] found personalization a weak lever in dialogue. Matz matched on psychological traits, Hackenburg mostly on demographic and political attributes, which may explain part of the gap. The conflict is unresolved.
+
+The two camps argued it out in PNAS 121(43), 17 October 2024; both letters were read in full at Europe PMC. Teeny and Matz (doi 10.1073/pnas.2418005121; Teeny and Matz are both authors of this paper) cite this study as evidence that generative AI can make personalized persuasion work. They argue that tailoring helps only when the reader can perceive it and when the trait matters to the reader. In reply, Hackenburg and Margetts (doi 10.1073/pnas.2418817121, reference 10 of their letter) list this paper among cited studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment that targeted many attributes. The reply does not reanalyse this paper's data. The objection is about outcome and design, and this note has not checked it against the full text (searched: Crossref and OpenAlex records, OpenAlex citing-work titles, OpenAlex search "Matz personalized persuasion" with comment, reply or critique, 2026-12-14).
 
 ## What it changes in the map
 It is one of two independent results showing a matching gain from model-written messages. It keeps the question of AI microtargeting open rather than closed.
