@@ -17,12 +17,25 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch"
+  checked:
+    - "Crossref and OpenAlex re-opened for doi 10.51685/jqd.2022.020: title, three authors (Altay, Nielsen, Fletcher), Journal of Quantitative Description: Digital Media volume 2, 26 August 2022; no update relations; is_retracted false."
+    - "Every number checked against the abstract: 905 billion visits; 54 billion Facebook engagements; four countries; 2017 to 2021; 2.3% and 14.0%; 1.4% and 6.8%; UK pattern on Facebook. All match. evidence_type primary-study is right."
+    - "Citing works scanned for comment, reply, critique, replication and erratum: none of this paper. Oswald and Munzert 2026 (doi 10.51685/jqd.2026.006, abstract opened) find untrustworthy sources under 1% of German desktop diets in 2017 and 2024, consistent with the note."
+  fixes:
+    - "verified_via was an OpenAlex title search URL; replaced with the Crossref DOI record opened today, verified_on 2026-12-14."
+    - "The two share lines repeated the abstract's 7-word runs ('of web traffic and 14.0% of Facebook engagement'); reworded, numbers unchanged."
+    - "'No retraction (OpenAlex)' now gives its searched list."
 ---
 ## Thesis
 When the pandemic raised demand for news, the extra attention went mostly to trustworthy outlets. Untrustworthy outlets stayed a small part of web traffic and a larger but still minority part of Facebook engagement.

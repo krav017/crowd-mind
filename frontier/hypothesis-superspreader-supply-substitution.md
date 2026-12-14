@@ -2,7 +2,7 @@
 id: hypothesis-superspreader-supply-substitution
 type: note
 title: "Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -49,6 +49,26 @@ redteam_round2:
     - "Searched: the Mitts 2022 note was called a draft note; it is now verified. Wording corrected."
     - "Searched: 'used 10 to 33% more anti-vaccine keywords on Twitter' shared a 7-word run with the Mitts abstract; reworded."
     - "Searched: this audit's searches added as a round 2 bullet. No direct test found."
+redteam_round4:
+  date: 2026-12-14
+  verdict: fail
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch; earlier review blocks not trusted"
+  defects:
+    - "Missed near-direct test. Jaidka, Lelkes, Mukerjee and Aneja 2026, 'The Elite Effect: Blocking Political Leaders on X Decreases Misinformation Susceptibility and Low-credibility Content Sharing', Research Square preprint, doi 10.21203/rs.3.rs-9347980/v1 (OpenAlex W7165199207, abstract opened 2026-12-14; the Research Square page served only the title). A preregistered field experiment in which a custom mobile app edited participants' real X timelines: control, hiding posts authored by political elites, or also hiding posts that mention them. Both arms lowered exposure to low-credibility and highly partisan material and lowered resharing of it. This is the same lever as the hypothesis (hide a named set of accounts on X, keep follow networks, measure low-credibility exposure afterwards), and its net drop bears directly on whether hidden supply is replaced. What is already tested and the line 'No direct test was found' do not know it. The hidden set is political elites, not the top 1,000 low-credibility originators, and the abstract does not say whether exposure from unhidden low-credibility accounts rose, so the claim may survive, but only after the theorist places it."
+    - "Same study, design consequence. The file restricts the claim and the test to desktop X and adds precondition (c) because the phone log cannot record posts. The Elite Effect study manipulated and so logged X timelines inside a mobile app. The desktop restriction and its stated Limit need to be justified against that, or the design changed."
+  checked:
+    - "All 13 wikilinks resolve; source notes verified: true; grade labels match (misinformation-spread and engagement-ranking contested; untrustworthy-source-volume-is-concentrated solid; fake-news-exposure-is-concentrated contested)."
+    - "What is already tested checked at its places: bergeron-boutin-2026 note (8,164 and 7,764; about 70%; 1,154 and 928 web-tracked, no change; oversample; -0.64 and -0.82 s.d., -0.81 later; 5.6 to 2.6 and 22.9 to 10.6 views a day; 2020 feed connected-only; 20.5% from unconnected accounts among 15,214 Instagram users); mccabe-2024 (70,000; followers; cannot size; Gab rise in Replication and critique); deverna-2024 (top 1,000, 73 to 78%); beknazar-yuzbashev-2025 (1.8 minutes a day, 22%, 38 sites; working paper). All match."
+    - "Power recomputed with own script: SE of S = 100 x sqrt(2/612) / 40 = 0.143; power 0.799 for (1) at S = 0.40; P(estimate at least 0.25) = 0.853; SE of S_d 0.0429, power 0.968 for (3) at 0.15; (1) needs an estimate above 0.280; joint 0.775 independent and 0.790 at correlation 0.6 in 400,000 draws; enrolment 1,530 / 0.7 = 2,186. Matches the file."
+    - "Decision rule: Confirms three numbered conditions, Refutes every other result; not-run precondition present; window in the Hypothesis. These parts pass."
+    - "No 7-word run shared with the OpenAlex abstracts of the cited DOI sources."
+  reasons:
+    - "Theorist: add the Elite Effect study to What is already tested (abstract-level, preprint, no note yet) and to Why it is plausible or against it; say what it does and does not test (elite authors, not top low-credibility originators; net exposure, not replacement from unhidden accounts, as far as the abstract shows); justify or drop the desktop-only restriction now that a mobile app has edited real X timelines; recheck the 'No direct test was found' line and the Searched section."
+    - "Theorist, Searched: the 2023 SSRN paper 'The Supply of Misinformation: A Field Experiment' (doi 10.2139/ssrn.4365063) is still listed as not assessed. A search-engine summary (not an opened page) describes paid online workers asked to make misleading graphs, a study of who produces misinformation, not of hiding accounts; the EconBiz record page was blocked by a bot check. Record what could and could not be opened."
+    - "Librarian: a source note for doi 10.21203/rs.3.rs-9347980/v1 (abstract at OpenAlex; full text and preregistration ID still to be found). Blocking for this file."
+  searches:
+    - "OpenAlex from 2024, 2026-12-14: 'browser extension hide accounts X Twitter field experiment misinformation exposure'; 'superspreaders removal substitution exposure other accounts users'; 'reducing exposure to low-credibility accounts feed experiment X users' (this one found the Elite Effect study); 'deplatforming effects on followers consumption alternative sources individual-level'; 'feed intervention untrustworthy sources demand substitution search follow'; 'Toxic Content and User Engagement on Social Media: Evidence from a Field Experiment' (from 2023; only the Warwick repository copy, doi 10.82444/warw.35249689, no journal version). Web search for the SSRN supply paper. Other hits read at OpenAlex, not tests: Bobek and Prollochs 2026 (doi 10.1145/3774904.3792984), community fact-checks and follower counts; Clementson 2026 (doi 10.37016/mr-2020-216), an essay."
 ---
 Part of [[frontier-misinformation-and-correction]].
 

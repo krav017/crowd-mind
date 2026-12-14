@@ -38,6 +38,18 @@ librarian_fix:
   date: 2026-12-14
   agent: librarian
   reason: "kakhbod-2023 red-team round 2: the 2025 revision of kakhbod-2023 drops homophily for an engagement-first platform, so selective following is recast as one candidate cause of its pattern, not the paper's mechanism."
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch"
+  checked:
+    - "OpenAlex W4292113010 (verified_via) and Crossref re-opened: title, three authors, Review of Financial Studies 36(2) 450-500, online 17 August 2022, print 20 January 2023; no update relations; is_retracted false."
+    - "Every number and statement checked against the abstract: about 400,000 StockTwits users; five times; 62 more bullish and 24 fewer bearish messages over 50 days; professionals too; strongest among those who trade; lower ex post returns, more siloing, more volume. evidence_type primary-study is right; no shared lab with the linked notes."
+    - "Kakhbod sentence matches the kakhbod-2023 note's two versions."
+    - "No 7-word run shared with the abstract."
+  fixes:
+    - "The 'No independent replication on another platform' line had no searched list. Added the searches run on 2026-12-14 and two Chinese-forum echo-chamber papers (doi 10.1016/j.frl.2026.110006; SSRN 10.2139/ssrn.5625050) whose abstracts no index serves, marked not assessed. A 2025 master's thesis that reuses the paper's StockTwits measures (handle 10400.14/53698) is not an independent replication and is not listed."
 ---
 ## Thesis
 Investors build their own echo chambers. On an investor social network, people follow voices that agree with their position, and those who do so earn less.

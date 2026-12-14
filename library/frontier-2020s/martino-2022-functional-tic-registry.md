@@ -17,13 +17,26 @@ independence_group: tic-clinic-network
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "print date tied to the Crossref record"
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch"
+  checked:
+    - "Crossref (verified_via) and OpenAlex re-opened: title, 22 authors in order, European Journal of Neurology 30(2) 334-343, online 6 November 2022, print February 2023; no update relations; is_retracted false."
+    - "Every number checked against the abstract: 10 centres; last quarter of 2019 to June 2022; 294 patients; 97%; 87%; 70% peak within 1 month; 20% remission; 85% and 81%; under one fifth prior tic disorder; 66%, 28%, 24%, 23%; almost 60% exposure; drugs mostly no benefit. All match."
+    - "Gary and colleagues 2026 (doi 10.3389/frcha.2026.1936806) re-opened at OpenAlex: 39 studies, multiple reports from the same data repositories. Matches the note."
+    - "Citing works (63) scanned: no comment, reply, erratum or critique. Two follow-up studies (Nilles and colleagues 2023, doi 10.1111/ene.16051; Tomczak and colleagues 2024, doi 10.1002/brb3.3451) report improvement over 6 to 12 months in other samples; they do not revise this paper. evidence_type dataset (a registry) and independence_group tic-clinic-network are acceptable."
+  fixes:
+    - "'Almost 60% explicitly reported exposure to tic-related social media content' shared a 9-word run with the abstract; reworded, number unchanged."
+    - "'No correction found' now gives its searched list."
 ---
 ## Thesis
 Pooled data from specialist centres confirm that functional tic-like behaviours differ clinically from primary tic disorders, and point to social modelling as the main contributing factor during the pandemic.

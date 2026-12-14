@@ -17,7 +17,20 @@ independence_group: robinhood-holdings-2018-2020
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch; the note had no earlier review block"
+  checked:
+    - "OpenAlex (verified_via) and Crossref re-opened: title, one author, Journal of Finance 77(3) 1489-1527, online 14 April 2022, print June 2022; no update relations; is_retracted false. NBER w27866 is the earlier working-paper version; the journal article is the version of record."
+    - "Every statement checked against the abstract: holdings rose in the March 2020 bear market, no collective panic or margin calls; rewarded in the bull market; tilt to high past share and dollar volume, mostly big stocks, despite interest in experience stocks such as cannabis; consensus portfolio mid-2018 to mid-2020 with good timing and good alpha. evidence_type primary-study and independence_group robinhood-holdings-2018-2020 are right."
+    - "Citing works searched by title for comment, reply, response and Robinhood: no comment or reply on this paper."
+  fixes:
+    - "Two runs shared with the abstract reworded: 'toward stocks with high past share volume and dollar volume' and 'had both good timing and good alpha'. Script check now finds none."
+    - "'No retraction (OpenAlex)' now gives its searched list."
+    - "Added one limit: the data are counts of accounts holding each stock, and the portfolio weights by that count (UCLA Anderson Review summary, opened); a 2026 review of Robintrack studies (Wagner, doi 10.61351/mf.v4i4.746, abstract opened at OpenAlex) warns such counts do not show dollar flows."
 ---
 ## Thesis
 Robinhood users as a group did not behave like a panicking, self-harming herd. Their aggregate portfolio from mid-2018 to mid-2020 did well.

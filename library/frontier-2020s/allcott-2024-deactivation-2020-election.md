@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
@@ -26,6 +26,24 @@ critscan_fix:
 review:
   verdict: pass
   date: 2026-12-13
+redteam_round4:
+  date: 2026-12-14
+  verdict: fail
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch; earlier blocks not trusted"
+  defects:
+    - "Wrong description of the sample numbers. Method said the abstract gives 'the subset randomized to deactivate for 6 weeks as 19,857 Facebook and 15,585 Instagram users'. The abstract randomizes a subset of those users; the full text (PMC11126999, opened through the PMC page 2026-12-14) gives 19,857 and 15,585 as the primary analysis samples, split 27% deactivation and 73% control, and the control group deactivated for 1 week, not 0. Fixed in place, but the defect class is a wrong number."
+    - "Sample scope missing. The full text limits the primary analysis samples to participants who used the focal platform for more than 15 minutes a day at baseline. The note's Thesis and What it changes read the nulls as general; they hold for heavier users against a 1-week-deactivation control."
+    - "Later work from the same experiment not recorded. Allcott, Kiefer and Tangkitvanich 2025, 'The Effects of Facebook and Instagram on Political Outcomes for the Average User', SSRN doi 10.2139/ssrn.5341362 (OpenAlex W4412653049 opened; no abstract served; SSRN page returned 403), whose title says it estimates the political effects for the average user. Allcott, Gentzkow and Wittenbrink, 'The Effect of Deactivating Facebook and Instagram on Users' Emotional State', NBER w33697 (2025) and AEJ: Economic Policy doi 10.1257/pol.20240806 (2026), reports a companion outcome from the same experiment. The note's limits ('six weeks ... cannot show', sample generality) should be checked against both."
+  checked:
+    - "Crossref and OpenAlex re-opened: title, 32 authors in order, PNAS 121(21) e2321584121, online 13 May 2024; OpenAlex is_retracted false. Crossref updated-by lists one correction, doi 10.1073/pnas.2607249123, 18 March 2026; the note records it correctly."
+    - "Key findings checked against the abstract: participation index down, mainly online; no significant knowledge-index effect, secondary less news knowledge and possibly less misinformation belief; Trump net-vote drop below the preregistered threshold; polarization, legitimacy, favorability and turnout near zero. All match. evidence_type large-preregistered and independence_group meta-2020-election are right."
+    - "OpenAlex citing works (157) scanned for comment, reply, critique, reanalysis, correction and letter: no critique found; Li and colleagues 2026 PLOS One (doi 10.1371/journal.pone.0354486) is a separate panel study, not a reanalysis."
+    - "No 7-word run shared with the abstract after the fix."
+  fixes:
+    - "Method sentence on 19,857 and 15,585 rewritten: samples, a random subset assigned to 6 weeks, 27% in that arm, control deactivated for 1 week (PMC11126999)."
+  reasons:
+    - "Librarian: add the more-than-15-minutes-a-day restriction of the primary samples and the 1-week control to Method and limits; open and record the 2025 average-user paper (try Allcott's site or another mirror) and the emotional-state companion; state whether either changes the note's reading. Not blocking for other files: downstream uses of 19,857 and 15,585 in frontier-feeds-and-polarization, affective-polarization, algorithms-drive-polarization and the meta-election case describe them as participants, which stays true."
 ---
 ## Thesis
 Six weeks without Facebook or Instagram before a national election barely moves political attitudes. It lowers online political participation.

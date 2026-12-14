@@ -17,12 +17,23 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at Crossref (Psychological Medicine 51(2), 201-211) and OpenAlex abstract: 25 studies, 72,004 participants, 58 effect sizes; g = 0.17 (s.e. 0.05, CI 0.06-0.24); positive functioning g = -0.12 not significant; anxiety and depression small and significant, loneliness and others not; no significant moderator. All match."
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 4, part B (seed 20261220), from scratch"
+  checked:
+    - "Crossref and OpenAlex re-opened: title, two authors, Psychological Medicine 51(2) 201-211, online 13 January 2021; no update-to or updated-by; OpenAlex is_retracted false. Crossref links a PsyArXiv preprint (doi 10.31234/osf.io/pqct5), the earlier version of this paper, not a revision."
+    - "Every number checked against the abstract: 25 studies, 72,004 participants, 58 effect sizes; g = 0.17 (s.e. 0.05, 95% CI 0.06-0.24, p = 0.001); positive functioning g = -0.12 (95% CI -0.33 to 0.09); anxiety and depression significant; the other five outcomes not; seven moderators, none significant. evidence_type meta-analysis is right."
+    - "Critique search: OpenAlex titles of citing works (914) filtered for comment, reply, response, critique, reanalysis, corrigendum, erratum and lockdown; no comment, reply or reanalysis of this paper found."
+  fixes:
+    - "Three runs of 7 or more words shared with the abstract reworded: the design sentence (title phrase), the g = 0.17 statistics line (order changed, numbers unchanged) and the list of non-significant outcomes (order changed). Script check now finds no shared 7-word run."
 ---
 ## Thesis
 Lockdowns had a small effect on mental health symptoms on average, with wide variation. Most people were resilient.
