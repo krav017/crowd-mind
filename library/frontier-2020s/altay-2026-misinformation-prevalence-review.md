@@ -24,7 +24,7 @@ librarian_fix:
   reason: "Added the country split by construct from Supplementary Note A5 of the version 1 PDF (https://osf.io/download/6aad58a2b9bb74b5ddebb275/, re-fetched 2026-12-14, 44 pages, md5 f3f83d89a91e249aa6497d282a20ddcc)."
   checked:
     - "p. 30, top: the United States leads every construct, most of all exposure (15 of 18 studies) and concentration (12 of 19). Both figures match the brief. The sentence starts on p. 29 but the numbers sit on p. 30."
-    - "p. 30: content analysis is the most international construct, with 81 global, 31 multi-country and 58 US studies."
+    - "p. 30: content analysis is the most international construct, counting 81 worldwide studies and 31 spanning several countries, against 58 from the United States."
     - "Platforms of the 7 concentration studies without the United States: the PDF does not say. Supplementary Fig. 2 (p. 31) is a chart with no study list; the platform counts on p. 4 and p. 29 are not split by country. Not recorded."
 review:
   verdict: minor
@@ -66,7 +66,7 @@ Page numbers are PDF pages of version 1.
 - **Video and messaging platforms.** Nearly every behavioural study draws on browsing panels or Twitter/X. The author calls behavioural exposure on YouTube, TikTok, WhatsApp and Telegram "essentially unmeasured" (p. 11). The corpus holds no behavioural exposure or reach estimate for TikTok and very few for the other three (p. 12). YouTube and TikTok appear often in content analyses (67 and 50 of 274) but in at most 5 studies of any other construct (p. 4).
 - Twitter/X supplies 13 of the 19 concentration studies (p. 4), and browsing panels 4 of them (p. 29). The United States appears in 12 of the 19 (p. 30). So the 70% figure says little about video or closed messaging apps, or about countries outside the United States.
 - Coverage is skewed. 134 of 443 studies include the United States, 120 study it alone, and 44% cover Western countries only. About two thirds concern health topics, and 314 of 443 studies collected data in 2020 or later (pp. 3-4).
-- The behavioural constructs lean hardest on the United States. It appears in 15 of the 18 exposure studies and 12 of the 19 concentration studies. Content analysis is the most international set: 81 global and 31 multi-country studies against 58 from the United States (Supplementary Note A5, p. 30). The PDF does not say which platforms the 7 non-US concentration studies use.
+- The behavioural constructs lean hardest on the United States. It appears in 15 of the 18 exposure studies and 12 of the 19 concentration studies. Content analysis is the most international set: 81 of its studies are worldwide and 31 span several countries, against 58 from the United States (Supplementary Note A5, p. 30). The PDF does not say which platforms the 7 non-US concentration studies use.
 - GRADE certainty is rated moderate for five constructs (sharing, concentration, exposure, reach and recall) and very low for content prevalence (p. 10).
 
 ## Replication and critique

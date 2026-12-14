@@ -14,10 +14,20 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: talk2ai-trento
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  checked:
+    - "arXiv API re-opened (https://export.arxiv.org/api/query?id_list=2604.16935): title, eight authors in order (Aghazhadeh spelling as on the record), v1 only, submitted 2026-04-18, cs.AI. v1 PDF re-downloaded (https://arxiv.org/pdf/2604.16935v1, 20 pages)."
+    - "Every located claim checked: topic known, model unknown, 50-word opener, three canned challenges in the first 3 rounds, metacognition framing (section 2.3, p. 5); Mistral 8b with Ministral link and health misinformation in Methods (section 2.1, p. 5); 61,600 quips (section 1.2, p. 4); DistilBERT on Mistral Small 3.2 translations with per-class thresholds (section 2.4, p. 6); anchors at 0, 50, 100 and median shift about 10 (section 2.6, p. 7); shuffled null, random intercept per participant, 58 features (sections 2.6-2.9); self-loops above and opposite-pole jumps below the null (section 3.1, p. 9); 17% and 14.5% (section 3.2, p. 10); Table 1 R2 0.255/0.339/0.442/0.240 (p. 12); trust strongest for Q1 and Q2 (section 3.3, p. 11); Table 2 marginal 0.111/0.174/0.214/0.055 and conditional 0.442/0.554/0.642/0.434 (p. 13); Q1 read as felt influence (section 4, p. 15); conclusion on social appraisal against conviction and costly action (pp. 15-16); limits in section 4.1 (pp. 16-17)."
+    - "Critique search: OpenAlex W7155060243, is_retracted false; the 3 citing works listed (DelusionEval, two same-lab preprints); none a critique or replication."
+    - "The critique of the title is fair: no comparison group, self-rated outcomes, trait correlations. evidence_type primary-study and the shared independence_group with the data paper are right. No 7-word run shared with either PDF or the arXiv abstract (script check)."
+  fixes:
+    - "Quotes cut to one (the title phrase): 'over 60,000 turns' and 'quip' are now paraphrased."
 ---
 ## Thesis
 Across four weekly chats with a language model, most people's stated conviction stayed where it began. Who reported being swayed was predictable from stable traits, above all trust in language models, more than from anything in the chats. The authors read their opinion-change item as a felt sense of being influenced, not as durable belief change.
@@ -41,7 +51,7 @@ Analysis of the Talk2AI panel described in [[carrillo-2026-talk2ai-dataset]]: sa
 - New preprint, not peer reviewed. No withdrawal (arXiv record checked 2026-12-14). OpenAlex (W7155060243) lists 3 citing works on 2026-12-14, none a critique or replication.
 - The title says models persuade "only psychologically susceptible humans". The design cannot show that. There is no comparison group, Q1 is a self-rating that the authors themselves say should not be read as stable belief change (section 4, p. 15), and trait predictors of a self-rating are correlations, not causes.
 - The models were not instructed to argue a side ([[carrillo-2026-talk2ai-dataset]], p. 4), so "persuasion" here means exposure to an AI that critiques one's reasoning, not directed advocacy.
-- Inconsistencies with the data paper: this paper says Mistral 8b (section 2.1), the data paper Mistral Large; this abstract counts "over 60,000 turns" where the data paper counts 30,800 turns, because here each message is a "quip" (61,600; section 1.2); this abstract lists social media misinformation as a topic, while its own Methods and the data paper say health misinformation.
+- Inconsistencies with the data paper: this paper says Mistral 8b (section 2.1), the data paper Mistral Large; this abstract counts more than 60,000 turns where the data paper counts 30,800 turns, because here each single message counts as a quip (61,600; section 1.2); this abstract lists social media misinformation as a topic, while its own Methods and the data paper say health misinformation.
 - Fallacy rates come from an automatic classifier run on machine translations, with per-class thresholds set by the authors; the authors list this as a limit (section 4.1).
 - Same lab and same data as the data paper: one independence group.
 

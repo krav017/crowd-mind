@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1179 sources, 1179 verified.
+1180 sources, 1180 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (444)
+## frontier-2020s (445)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -885,6 +885,7 @@
 | [[costello-2026-unfolding-conspiracies]] | Costello, Thomas H. et al. | 2026 | Reducing belief in conspiracy theories as they unfold using large language models | Proceedings of the National Academy of Sciences, 123(48), e2628011123 | 10.1073/pnas.2628011123 | yes | frontier |
 | [[da-silva-2023-significance-quest-meta]] | Da Silva, Caroline et al. | 2023 | Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism | Trauma, Violence, & Abuse, 25(2), 1184-1200 (online 2023, issue dated April 2024) | 10.1177/15248380231176056 | yes | frontier |
 | [[da-2020-harnessing-wisdom-crowds]] | Da, Zhi and Huang, Xing | 2020 | Harnessing the Wisdom of Crowds | Management Science, 66(5), 1847-1867 | 10.1287/mnsc.2019.3294 | yes | frontier |
+| [[dahlke-2026-ai-untrustworthy-websites-2024]] | Dahlke, Ross et al. | 2026 | Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election | PsyArXiv preprint (Center for Open Science), version 1, posted 2026-02-11 | 10.31234/osf.io/qtdmg_v1 | yes | frontier |
 | [[dang-2021-ego-depletion-multilab]] | Dang, Junhua et al. | 2021 | A Multilab Replication of the Ego Depletion Effect | Social Psychological and Personality Science, 12(1), 14-24 | 10.1177/1948550619887702 | yes | frontier |
 | [[de-freitas-2025-ai-companions-loneliness]] | De Freitas, Julian et al. | 2025 | AI Companions Reduce Loneliness | Journal of Consumer Research, 52(6), 1126-1148 | 10.1093/jcr/ucaf040 | yes | frontier |
 | [[deverna-2024-superspreaders-low-credibility]] | DeVerna, Matthew et al. | 2024 | Identifying and characterizing superspreaders of low-credibility content on Twitter | PLoS ONE, 19(5), e0302201 | 10.1371/journal.pone.0302201 | yes | frontier |

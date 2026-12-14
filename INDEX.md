@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (444)
+### Sources: frontier-2020s (445)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1310,6 +1310,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[da-2020-harnessing-wisdom-crowds]] · Harnessing the Wisdom of Crowds
 - [[da-costa-2023-collective-behavior-review]] · Social movements and collective behavior: an integration of meta-analysis and systematic review of social psychology studies
 - [[da-silva-2023-significance-quest-meta]] · Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism
+- [[dahlke-2026-ai-untrustworthy-websites-2024]] · Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election
 - [[dang-2021-ego-depletion-multilab]] · A Multilab Replication of the Ego Depletion Effect
 - [[de-freitas-2025-ai-companions-loneliness]] · AI Companions Reduce Loneliness
 - [[deffner-2020-dynamic-social-learning]] · Dynamic social learning in temporally and spatially variable environments

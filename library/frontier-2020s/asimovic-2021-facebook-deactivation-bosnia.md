@@ -14,10 +14,23 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap-deactivation-ethnic
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  checked:
+    - "Crossref record re-opened (https://api.crossref.org/works/10.1073/pnas.2022819118): title, four authors in order, PNAS 118(25) e2022819118, online 2021-06-15, CC BY-NC-ND; updated-by lists one correction, 10.1073/pnas.2614308123, 2026-05-11. OpenAlex W3171472364: is_retracted false, cited_by_count 115."
+    - "Full text re-read at Europe PMC fullTextXML for PMC8237683. Every number traced: 556 randomized; 159 and 194 endline (353); 92 and 64 never confirmed; leavers balanced across arms; compliance above 98%; twice-daily script plus random manual checks; 58.92/15.71/6.52/13.03% ethnic shares; 7-14 July 2019 and 11 July; index -0.24 SD (SE 0.105); thermometer -0.24 SD; cooperation -0.21 SD (SE 0.112, P < 0.10); traits and perceived evaluations near zero; news knowledge -0.27 SD (SE 0.106); unsure 3.62 vs 3.29 of 8; anxiety -0.37 SD (SE 0.108, P < 0.01) survives FDR, well-being index 0.18 SD does not; subgroup n 172/179/176, Benjamini-Hochberg at 0.05, Fig. 3; 134 friend lists (38%); 0.72 SD US rise since 1978, one third. Limits (small-sample overestimate, calmer weeks, hate posters unlikely to join) all in the Discussion."
+    - "Correction confirmed: Crossref record https://api.crossref.org/works/10.1073/pnas.2614308123 (update-to 10.1073/pnas.2022819118, 2026-05-11); Europe PMC search by DOI gives PMID 42114002, PMC13187782; text read at the Europe PMC fullTextXML and the NCBI BioC copy of PMC13187782. It adds competing interests only (editor's two small 2020 Facebook gifts and a shared 15-author non-research article with Tucker; Tucker's co-chair role on the 2020 Facebook and Instagram Election Study, planning from February 2020)."
+    - "Critique search: OpenAlex cites filter returned 107 works on 2026-12-14; titles scanned for comment, reply, replication, reanalysis, deactivation, Bosnia, Cyprus, ethnic. Only the same-lab Cyprus rerun is a replication. FORRT atlas page re-opened: 1 replication, outcome mixed."
+    - "evidence_type primary-study and independence_group shared with the Cyprus rerun are right. No 7-word run shared with the full text, the correction or the Cyprus abstract (script check). One quoted word ('unsure')."
+  fixes:
+    - "Replication heading 'Failed direct replication by the same lab' reworded: Cyprus is the same design in a new country, the main effect did not repeat and the moderator partly did (FORRT: mixed)."
+    - "Correction bullet: Tucker's role stated as in the correction (co-chair of the external academic team of the US 2020 Facebook and Instagram Election Study), not 'Meta's project'; that allcott-2024 is one paper of that study."
+    - "Citing-work count given as both OpenAlex cited_by_count (115) and works returned by the cites filter (107)."
 ---
 ## Thesis
 In Bosnia and Herzegovina, people who switched off their Facebook accounts for one week around the Srebrenica genocide remembrance came out of that week with cooler feelings toward the other ethnic groups, not warmer ones. The authors had preregistered the opposite. Their exploratory reading is that, for people living in ethnically uniform towns, Facebook was one of the few places they met the other groups at all.
@@ -42,9 +55,9 @@ All from the full text, Results section and Figure 1 (effects in control-group S
 - The authors compare the 0.24 SD drop to one third of the rise in US partisan affective polarization from 1978 to 2016.
 
 ## Replication and critique
-- **Failed direct replication by the same lab.** The preregistered rerun in Cyprus could not reject a zero main effect on outgroup attitudes ([[asimovic-2023-deactivation-replication-cyprus]]). It did find the same moderation by offline-network diversity, in one subsample only. The FORRT replication atlas (https://forrt.org/flora-replication-atlas/doi/10.1073/pnas.2022819118/, opened 2026-12-14) lists one replication with outcome "mixed". Both studies come from one team, so they are one independence group, not two confirmations.
-- **Correction, 2026.** PNAS published a correction on 11 May 2026 (doi 10.1073/pnas.2614308123; Crossref record https://api.crossref.org/works/10.1073/pnas.2614308123; text read at Europe PMC, PMC13187782). It adds competing interests: in 2020 the handling editor had accepted two small, unrestricted Facebook gifts and had co-written a non-research article with Tucker; and Tucker co-led the outside academics on Meta's 2020 US election research project ([[allcott-2024-deactivation-2020-election]]), which started planning in February 2020. No data or estimate changes.
-- **No retraction** (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref `updated-by` lists only the correction). OpenAlex citing works (115) searched for comment, reply, critique and reanalysis: no published critique of this study found.
+- **Main effect not repeated by the same lab.** The preregistered rerun of the same design in Cyprus could not reject a zero main effect on outgroup attitudes ([[asimovic-2023-deactivation-replication-cyprus]]). It did find the same moderation by offline-network diversity, in one subsample only. The FORRT replication atlas (https://forrt.org/flora-replication-atlas/doi/10.1073/pnas.2022819118/, opened 2026-12-14) lists one replication with outcome "mixed". Both studies come from one team, so they are one independence group, not two confirmations.
+- **Correction, 2026.** PNAS published a correction on 11 May 2026 (doi 10.1073/pnas.2614308123; Crossref record https://api.crossref.org/works/10.1073/pnas.2614308123; text read at Europe PMC, PMC13187782). It adds competing interests: in 2020 the handling editor had accepted two small, unrestricted Facebook gifts and had co-written a non-research article with Tucker; and Tucker co-chaired the external academic team of the US 2020 Facebook and Instagram Election Study, which started planning in February 2020 ([[allcott-2024-deactivation-2020-election]] is one paper from that study). No data or estimate changes.
+- **No retraction** (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref `updated-by` lists only the correction). OpenAlex citing works (cited_by_count 115; 107 returned by the cites filter) searched for comment, reply, critique and reanalysis: no published critique of this study found.
 - **Limits stated by the authors or visible in the design.** 353 completers, so the effect may be overstated (the authors say so). Treatment-arm attrition was higher. The subgroup story is post hoc. All outcomes are self-reports made by people who knew their arm. One week during a charged commemoration; the authors say the effect may differ in calmer weeks. People who use Facebook to spread hatred were unlikely to join a US university study.
 - The news-knowledge and anxiety results line up with [[allcott-2020-welfare-effects-social-media]]; the outgroup result runs against that paper's drop in polarization.
 

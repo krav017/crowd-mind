@@ -14,10 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+review_2:
+  verdict: minor
+  date: 2026-12-14
+  checked:
+    - "Crossref re-opened (https://api.crossref.org/works/10.1257/aer.20190658): title, four authors in order, AER 110(3) 629-676; no updated-by. OpenAlex W2911601927: is_retracted false. Publisher abstract re-read at https://www.aeaweb.org/articles?id=10.1257/aer.20190658, including item (iv) that the indexed copies truncate. Each Key findings bullet matches it."
+    - "librarian_fix checked: both Asimovic links resolve to notes verified today; the Bosnian sentence (lower out-group regard; lower news knowledge and anxiety) matches that study's Results in PMC8237683; the Cyprus sentence (preregistered, same team, could not reject zero) matches its abstract."
+    - "Critique search: OpenAlex cites filter with title searches for replication, comment, reanalysis, deactivation and welfare effects on 2026-12-14; no comment or reanalysis of this paper; deactivation follow-ups are allcott-2024 (cited), Ventura 2025 (WhatsApp, Brazil) and a 2026 AI-deactivation preprint, none a replication of this design."
+    - "Linked opposing notes lemahieu-2025 and ferguson-2025 re-read: both are verified and support 'no reliable average effect' with the dispute stated."
+  fixes:
+    - "Method: 'Some users were paid to deactivate' changed to 'assigned to switch off'. Payment is not in any page opened (abstract at AEA, Crossref, OpenAlex; NBER and AEA PDF returned 403); marked not verified."
+    - "Method: rewrote 'for the four weeks before the 2018 midterm election', a 7-word run shared with the abstract."
+  note: "independence_group is empty. allcott-2024 shares the first author and Gentzkow with this paper but sits in group meta-2020-election (shared dataset). By CLAUDE.md the two are not independent lines; any solid grade must not count them as two."
 librarian_fix:
   date: 2026-12-14
   changed: "Replication and critique: the two Asimovic deactivation trials, cited before by DOI with no note, now link their notes asimovic-2021-facebook-deactivation-bosnia and asimovic-2023-deactivation-replication-cyprus; the Cyprus rerun is marked as same-team; one sentence added that the Bosnian trial also found lower news knowledge and lower anxiety (PNAS full text, PMC8237683, Results). Status lowered to draft for skeptic re-check."
@@ -32,7 +44,7 @@ review:
 Leaving Facebook for a month changes how people spend time, what they know and how divided they are. The platform as a whole, not one ranking rule, is the treatment.
 
 ## Method
-A randomized field experiment in the United States. Some users were paid to deactivate their Facebook accounts for the four weeks before the 2018 midterm election. Others kept using it. Record opened at Crossref; abstract read at Crossref and OpenAlex. The sample size is not in the abstract: not verified.
+A randomized field experiment in the United States. Some users were assigned to switch off Facebook for a four-week stretch that ended with the 2018 midterm election. Others kept using it. Record opened at Crossref; abstract read at Crossref and OpenAlex. The sample size and any payment to participants are not in the abstract: not verified.
 
 ## Key findings
 - Deactivation cut online activity and raised offline activity, such as watching television alone and time with family and friends.

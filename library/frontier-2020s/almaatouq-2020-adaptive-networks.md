@@ -23,7 +23,7 @@ librarian_fix:
   agent: librarian
   reason: "Added the Experiment 2 feedback results and the feedback timing. Read in the Europe PMC full text (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7260971/fullTextXML). That text has no page numbers, so locations are given as section headings."
   checked:
-    - "Results, 'Individual and Collective Outcomes': full versus own-only feedback 20% lower individual error (P = 0.001) and 16% lower group error (P = 0.024); own-only versus none 11% lower group error overall (P = 0.096) and 29% in adapted periods (P = 0.003). All four match the brief."
+    - "Results, 'Individual and Collective Outcomes': full versus own-only feedback cut individual error by 20% (P = 0.001) and group error by 16% (P = 0.024); own-only versus none cut group error by 11% overall (P = 0.096) and by 29% in adapted periods (P = 0.003). All four match the brief."
     - "Results, 'The Performance of the Best Individual': with no feedback the best member did not show the larger gain in adapted periods that the other conditions showed. Matches the brief, with one nuance: that member still cut overall error by 15% (P = 0.057)."
     - "Feedback timing: performance feedback came after each round's final guess (design text for E1 and E2). No delayed or noisy feedback arm in either experiment; the word 'delay' does not occur in the full text. Noise in peer feedback was varied only in the simulation (SI Fig. S11, cited, not opened)."
 review:
@@ -40,7 +40,7 @@ Crowds get wiser when people can choose whom to listen to and can see who has be
 Two web experiments and a simulation. Participants from Amazon Mechanical Turk (719 in experiment 1, 702 in experiment 2) worked in groups of 12 on 20 rounds of estimating the correlation in a scatter plot, with pay tied to accuracy. Each round began with an independent guess. Experiment 1 compared working alone, a fixed network with three neighbours each, and a dynamic network in which people could pick up to three others to follow. Experiment 2 kept the dynamic network and varied performance feedback: none, own only, or everyone's. It also had a solo arm with no feedback. Signal quality was reshuffled at round 11, and nobody was told how good their own plot was (Fig. 1 legend). Feedback, where given, arrived at the end of every round, after the final guess. Neither experiment tested late or noisy feedback; only the simulation added noise to peer scores (Results, citing SI Fig. S11). Record and abstract opened via OpenAlex; full text opened at Europe PMC (PMC7260971).
 
 ## Key findings
-- Compared with fixed networks, dynamic networks had on average 17% lower individual error and 18% lower group error.
+- Against fixed networks, dynamic networks cut mean individual error by 17% and group error by 18%.
 - In the rounds after the network had adapted, the reductions were 36% for individuals and 40% for groups.
 - With rewiring and feedback, collective estimates beat the group's best member.
 - Two mechanisms: ties shifted toward high performers, and accurate people resisted influence more.

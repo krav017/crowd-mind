@@ -8,16 +8,28 @@ venue: "Safety Science, 205, 107438 (issue January 2027)"
 doi_or_url: 10.1016/j.ssci.2026.107438
 verified: true
 verified_via: https://api.crossref.org/works/10.1016/j.ssci.2026.107438
-verified_on: 2026-12-13
+verified_on: 2026-12-14
 unverified_reason:
 access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
+librarian_fix:
+  date: 2026-12-14
+  agent: librarian
+  reason: "Retried the abstract by allowed routes. None served it, so design and results stay unread. Method now lists each route and its answer."
+  tried:
+    - "Crossref https://api.crossref.org/works/10.1016/j.ssci.2026.107438: record only, no abstract field. Links point to Elsevier text-mining URLs."
+    - "OpenAlex https://api.openalex.org/works/doi:10.1016/j.ssci.2026.107438 (W7204764237): no abstract_inverted_index, oa_status closed, no repository copy, 0 citing works, not retracted. Both authors at the Indian Institute of Science, Bangalore. Title search found no preprint or conference version; the first author's OpenAlex profile has 1 work."
+    - "Semantic Scholar Graph API (DOI lookup): abstract null, tldr null, openAccessPdf status CLOSED."
+    - "ScienceDirect page https://www.sciencedirect.com/science/article/pii/S0925753526003292: HTTP 403. Not retried with other headers."
+    - "Elsevier Article Retrieval API (doi, JSON and XML) answered 200 but returned core metadata only: no abstract, no text; openaccess 0, cover date 2027-01-31. Scopus Abstract Retrieval API returned an identifier (2-s2.0-105048742950) and no abstract."
+    - "ORCID public API for the second author (0000-0002-2350-9681): one entry for this paper, sourced from Crossref, DOI link only."
+    - "IISc ePrints repository search: HTTP 403. Not pursued further."
 review:
   verdict: minor
   date: 2026-12-13
@@ -35,7 +47,7 @@ review:
 Not verified beyond the title. The title says the paper proposes a framework that uses CCTV video to give early warning of crowd danger at dense religious gatherings.
 
 ## Method
-Not read. The record exists on Crossref and OpenAlex (title, two authors, Safety Science volume 205, article 107438; Crossref issue date January 2027, OpenAlex year 2026). Neither record carries an abstract. Semantic Scholar has no abstract. The publisher page (sciencedirect.com, PII S0925753526003292) returned HTTP 403, and the Elsevier text-mining link refused the request. No open copy was found.
+Not read. The record exists on Crossref and OpenAlex (title, two authors, Safety Science volume 205, article 107438; Crossref issue date January 2027, OpenAlex year 2026). OpenAlex places both authors at the Indian Institute of Science, Bangalore. Retried on 2026-12-14: Crossref, OpenAlex, the Semantic Scholar API, the Elsevier article and Scopus abstract APIs, and the second author's ORCID record all lack an abstract. The ScienceDirect page and the IISc ePrints search both returned HTTP 403. No preprint, conference version or open copy was found. Details are in the librarian_fix block.
 
 ## Key findings
 Not verified. Whether the framework uses a density-oscillation or periodic-motion signal could not be determined: no abstract or text was opened.

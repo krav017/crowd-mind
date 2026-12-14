@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  checked:
+    - "Crossref re-opened (https://api.crossref.org/works/10.24251/hicss.2026.352): title, four authors in order, proceedings-article, HICSS 59, 2026, resource hdl.handle.net/10125/111748; no abstract, no updated-by. OpenAlex W7154372069: abstract present, is_retracted false, CC BY-NC-ND, 1 citing work (Aljazzar and Alivi, book chapter on short-form AI aesthetics). Semantic Scholar: no abstract, lists only the ScholarSpace PDF."
+    - "Every number and finding traced to the OpenAlex abstract: 787 videos, 30 creators, 12 November 2024 to 14 April 2025, Elaboration Likelihood Model, negative link of inauthenticity with liking and sharing, positive moderating role of the label."
+    - "Statement that the full text was not read is honest: the ScholarSpace bitstream and the handle page both returned a Cloudflare Turnstile 'Checking your browser' page to a plain request on 2026-12-14 (not bypassed, no user-agent change). The note keeps to the abstract and lists what it does not say."
+    - "The sign-convention caution is fair: the abstract does not define the direction of the moderation. Limits (30 creators, nesting, non-random labels, observational) follow from the abstract's design."
+    - "evidence_type primary-study is right; independence_group empty is fine (no related note). No 7-word run shared with the abstract (script check). No quotes."
+  fixes:
+    - "Removed the untraced statement that HICSS papers are peer reviewed but short; no page about the review process was opened."
 ---
 ## Thesis
 On TikTok, videos that are less authentic draw less liking and sharing, and an AI label changes how strong that penalty is. The authors use the result to judge whether platform AI-labelling policies work.
@@ -37,7 +48,7 @@ From the abstract only:
 ## Replication and critique
 - No replication found. No retraction or correction (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref record has no `updated-by`). OpenAlex lists one citing work, a paper on short-form AI aesthetics, not a critique.
 - Limits visible from the abstract alone: 30 creators is a small and probably non-random set; videos are nested in creators; labels were not randomized, so labelled and unlabelled videos may differ in many ways; one platform over five months. Association, not effect.
-- A conference paper; HICSS papers are peer reviewed but short.
+- A conference proceedings paper. Its review process and length were not checked.
 
 ## What it changes in the map
 It is one small observational sign that AI labels on a live platform interact with how audiences reward synthetic video. It does not show that labels cut the reach or persuasive effect of synthetic content. The causal test of deployed labels is still missing.

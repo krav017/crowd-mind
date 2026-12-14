@@ -14,10 +14,21 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: nyu-csmap-deactivation-ethnic
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  checked:
+    - "Crossref record re-opened (https://api.crossref.org/works/10.1177/20531680231205157): title, three authors in order, Research & Politics 10(4) 20531680231205157, online 2023-10-18, CC BY-NC; no updated-by. OpenAlex W4387746386: is_retracted false, 16 citing works, any_repository_has_fulltext false (one DOAJ index entry, no full text). Abstract read at Crossref, OpenAlex and the CSMaP page (all three identical)."
+    - "Every Key findings bullet traced to the abstract: null main effect; significant offline-heterogeneity interaction in the 2021 subsample, same direction as Bosnia; lower anxiety; suggestive lower news knowledge in the 2021 subsample only."
+    - "Statement that the full text was not read is honest: journals.sagepub.com full and PDF pages returned HTTP 403 with a Cloudflare 'Just a moment' challenge to a plain request on 2026-12-14 (not bypassed, no user-agent change); Semantic Scholar lists only the publisher PDF; OpenAlex lists no repository copy. The not-verified list (sample size, dates, deactivation length, index, effect sizes, intervals) is correct and nothing in the note goes beyond the abstract."
+    - "Critique search: all 16 OpenAlex citing works listed and scanned; none is a comment, reply or reanalysis. FORRT entry re-opened (a replication attempt; outcome for the original recorded as mixed, read from the abstract)."
+    - "evidence_type replication and the shared independence_group with the Bosnian study are right. No 7-word run shared with the abstract or the Bosnian full text (script check)."
+  fixes:
+    - "Removed quotation marks from 'cannot reject zero', a paraphrase that read as a quote; the abstract's wording differs."
 ---
 ## Thesis
 The same team reran its Bosnian Facebook-deactivation experiment in Cyprus, another society split along ethnic lines. The headline result, that a week off Facebook lowers regard for the other group, did not come back. The pattern behind it, that the effect depends on how mixed a person's offline surroundings are, partly did.
@@ -37,7 +48,7 @@ From the abstract only:
 ## Replication and critique
 - This note is itself the replication of [[asimovic-2021-facebook-deactivation-bosnia]]. The FORRT replication atlas (https://forrt.org/flora-replication-atlas/doi/10.1177/20531680231205157/, opened 2026-12-14) files it as a replication attempt; its entry for the 2021 paper records the outcome as "mixed", read from the abstract.
 - Same lead author and lab as the original, so it does not add an independent line of evidence. A failed same-lab replication still counts against the original main effect.
-- A null that "cannot reject zero" is not proof of zero. Without the full text, the width of the interval, and so whether the Cyprus study could have detected a 0.24 SD effect, is unknown.
+- Failing to reject a zero effect is not proof of a zero effect. Without the full text, the width of the interval, and so whether the Cyprus study could have detected a 0.24 SD effect, is unknown.
 - The moderator support comes from one subsample. In the original, that moderator was not preregistered. Here the abstract does not say whether it was.
 - The abstract describes the Bosnian effect as driven by people with more ethnically uniform offline networks. In the 2021 paper that was an exploratory analysis, so the summary states it more firmly than the original did.
 - No retraction or correction (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref record carries no `updated-by`). OpenAlex lists 16 citing works; none is a comment or reanalysis.
