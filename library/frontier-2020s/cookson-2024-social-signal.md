@@ -17,12 +17,24 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Crossref record re-opened (JFE 158, 103870, August 2024, four authors, preprint link). Working paper of 10 May 2023 re-opened in full at runi.ac.il and the published-layout copy at the GitHub URL: section 4.2.2, Tables 8 and 9, Appendix A12 and A16, footnotes 7 and 22; 12.5, 11.1 and 10.3 bps, 6,200, 13,000, 4,300, 17,000, 8,040, 8,180 and -0.096 at the 10% level all match. IDEAS abstract statements match. The footnote-7 conflict is stated fairly. Wording is the note's own."
+redteam_round3:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 3, part A (seed 20261219), from scratch"
+  checked:
+    - "Crossref re-opened: JFE 158, article 103870, issued August 2024, four authors, has-preprint SSRN 10.2139/ssrn.4241505, no update-to or updated-by. OpenAlex W4399316383: is_retracted false, 182 citing works."
+    - "Working paper of May 2023 (runi.ac.il PDF) and the published-layout copy re-opened and searched: section 4.2.2, Table 8 (WP) and Table 9 (published) columns 1, 3 and 4; 12.5, 11.1 and 10.3 bps; 6,200, 13,000, 4,300, 17,000, 8,040 and 8,180; -0.096 in Appendix Table A12 at the 10% level against footnote 7; Appendix A16 and footnote 22 in the published version; WP Table 9 short-squeeze split. All match. Published abstract claims match the article's first page."
+    - "Critique and replication search: OpenAlex cites:W4399316383 with comment, reply, critique, replication, GameStop, newcomer, new users, informativeness and meme stock in the title. Nearest finds are other return-predictability papers (anonymity natural experiment 2026, meme-stock sentiment 2026, REIT sentiment 2025); none re-tests the new-user split. Akimitsu and Hounyo 2026 confirmed at Crossref."
+  fixes:
+    - "Key findings shared a 7-word run with the published abstract, in the sentence on the first principal component of sentiment; reworded."
+    - "Replication and critique gave the Bradley et al. horizon as 20-day returns; the Bradley working paper (russelljame.com, opened) uses 5 and 21 trading days, as the bradley-2024 note records. Corrected."
 ---
 ## Thesis
 Attention to a stock looks much the same on Twitter, StockTwits and Seeking Alpha, but sentiment does not. The platforms differ because their users and their design differ. After the January 2021 GameStop episode, the next-day return signal in social media sentiment vanished, and on StockTwits the loss sat in users who had joined since January 2020.
@@ -38,7 +50,7 @@ Sources opened:
 
 ## Key findings
 From the abstract (IDEAS):
-- Attention is highly correlated across the three platforms; sentiment is not, and its first principal component explains little more than purely platform-specific sentiment would.
+- Attention is highly correlated across the three platforms; sentiment is not. The leading common component of sentiment adds little beyond what each platform's own sentiment explains.
 - Differences across platforms trace to who posts (professionals versus novices) and to design, such as character limits.
 - Sentiment predicts higher next-day returns; attention predicts lower next-day returns.
 
@@ -54,7 +66,7 @@ GameStop and new users. The published abstract does not mention this result. It 
 - No retraction (OpenAlex is_retracted false; no update notice on Crossref). No independent replication found in an OpenAlex search of citing works (182 citing records, 2026-12-13).
 - The split by join date is a sample split, not an experiment. New users differ from established users in more than tenure, for example in interest in short squeezes, which the authors show.
 - The formal test that new and established users changed by different amounts is weak: 10% level in both versions.
-- Next-day sentiment on one platform is not the same outcome as 20-day returns after Wallstreetbets research posts in [[bradley-2024-wallstreetbets-research]]. Both papers point to newcomers, from different teams and data.
+- Next-day sentiment on one platform is not the same outcome as 5-day and 21-day returns after Wallstreetbets research posts in [[bradley-2024-wallstreetbets-research]]. Both papers point to newcomers, from different teams and data.
 - On Seeking Alpha outside any surge, [[jin-2026-learning-digital-crowd]] finds the return signal comes from newer users, which runs the other way on tenure.
 - Lead for later work, not read beyond the abstract: Akimitsu and Hounyo 2026 (SSRN doi 10.2139/ssrn.7682885) model sentiment reliability as a function of contributor mix.
 

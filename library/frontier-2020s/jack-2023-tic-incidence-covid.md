@@ -34,6 +34,15 @@ redteam_round2:
     - "Wording: 7-word runs with the abstract are only the dataset's proper name (UK Clinical Practice Research Datalink (CPRD) Aurum); accepted."
   fixes:
     - "Thesis said rates rose in every age and sex group during the pandemic; boys aged 4 to 11 dipped in 2020 (13.4 to 13.2). Narrowed to 'by 2021, above the 2015-2019 level in every group', with the 2020 dip stated."
+redteam_round3:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  scope: "gate 5 red-team round 3, part B (seed 20261219), from scratch"
+  checked:
+    - "Crossref (eClinicalMedicine 57, 101857, March 2023, five authors, no update-to or updated-by) and OpenAlex (verified_via; online 16 February 2023; is_retracted false) re-opened. Every number matches the abstract: 3,867,709 people, 14,734,062 person-years, 11,245 first records; girls 12-18 2.5 (2.3-2.7), 10.3 (9.5-11.3), 13.1 (12.1-14.1); rate ratios 4.2 (3.6-4.8) and 5.3 (4.7-6.0); boys 12-18 4.6, 4.7, 6.2; girls 4-11 4.9, 5.7, 7.6; boys 4-11 13.4, 13.2, 15.1; rising share with anxiety. The Thesis wording (above baseline by 2021 in every group, with the 2020 dip in boys 4-11) matches. evidence_type primary-study is right."
+    - "Version and critique search: OpenAlex lists OSF preprint copies, earlier versions of the same work. All 18 OpenAlex citing works read by title, abstracts opened for the two with later trend data in their titles (a Korean claims study of mental-disorder visits, no tic series); Europe PMC (PMID 36820099) lists no comment or correction. No critique found. Linked notes pringsheim-2021, martino-2022 and conelea-2022 exist and are verified."
+    - "Wording: 7-word runs with the abstract are only the dataset's proper name."
 ---
 ## Thesis
 By 2021, new tic diagnoses in English primary care were above the 2015-2019 level in every age and sex group; boys aged 4 to 11 first dipped slightly in 2020. The rise was far larger in girls aged 12 to 18 than in anyone else.

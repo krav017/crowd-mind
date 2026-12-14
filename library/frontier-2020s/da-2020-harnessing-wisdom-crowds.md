@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,15 @@ review:
     - "Crossref and OpenAlex re-fetched: metadata and dates match; no retraction flag. Every finding, including the November 2015 switch, is in the abstract; no sample or effect sizes used."
   redteam:
     - "red-team 2026-12-13 (second pass): FAIL, fixed in place: the first finding repeated a 17-word abstract sentence almost word for word (rule 3); rewritten in own words. Metadata, findings and the November 2015 date re-checked on OpenAlex and Crossref"
+redteam_round3:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  scope: "gate 5 red-team round 3, part B (seed 20261219), from scratch"
+  checked:
+    - "Crossref (Management Science 66(5), 1847-1867, May 2020, two authors, no update-to or updated-by) and OpenAlex (verified_via; online 1 August 2019; is_retracted false; green open access through the SSRN copy) re-opened. Every finding is in the abstract: more public information viewed, less weight on private information; better individual forecasts, worse consensus; randomized restriction by stock and user gave a better consensus; blind platform from November 2015. No numbers are used. evidence_type primary-study is right."
+    - "Version and critique search: the SSRN copy is the earlier working paper of the same work. All 192 OpenAlex citing works read by title, with abstracts opened for the nine that touch Estimize or herding (for example Yan and colleagues 2026, an observational study of opinion leaders on an investment platform); none is a comment, reply, reanalysis or replication. Linked notes frey-2021 and becker-2019 exist and are verified; the statements about them match."
+    - "Wording: no 6-word run shared with the abstract beyond two short design phrases; no quote."
 ---
 ## Thesis
 Seeing others' forecasts first makes each forecaster better and the crowd worse. People lean on the public numbers, so their private information never reaches the average.

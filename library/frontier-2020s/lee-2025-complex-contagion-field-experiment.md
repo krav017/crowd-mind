@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,18 +25,28 @@ review:
     - "Crossref and OpenAlex re-fetched: title, authors, DOI match; no retraction flag. Crossref pages 601-633 differ from the PDF, which prints 685-714; PDF kept."
     - "Publisher PDF opened: about 50 million subscribers, 60 megabytes, about 4 million focal nodes, 12.8% and 0.8% adoption, 70,000-person shared sample all found in the text. No preregistration statement found."
     - "evidence_type primary-study stands: not billed as a replication, not preregistered."
+redteam_round3:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 3, part B (seed 20261219), from scratch"
+  checked:
+    - "Crossref (title, three authors, DOI; pages 601-633) and OpenAlex (verified_via is the publisher PDF; is_retracted false; no update-to) re-opened. Publisher PDF re-opened: pp. 685-714 printed, published 16 October 2025; 50 million subscribers, 60 megabytes, about 4 million focal nodes, 12.8% and 0.8% adoption (p. 695), 70,000-person de-identified sample (p. 685), the two named limits (p. 708) and the Wan et al. point on clustered spread (pp. 688, 707, note 10) all match. No preregistration statement in the PDF, so primary-study is right."
+    - "Critique and version search: all 12 OpenAlex citing works read by title (none a comment, reply, reanalysis or replication); OpenAlex also lists an SSRN copy, an earlier version, which the note does not rely on. Linked notes wan-2025, centola-2010 and monsted-2017 exist and are verified; Mønsted et al. 2017 is cited in the PDF."
+  fixes:
+    - "Wording: three sentences shared 7-word runs with the PDF (the carrier's subscriber count, the adoption-rate sentence, and the clustered-spread sentence). Rewritten in own words; no 7-word run with the abstract or PDF remains."
 ---
 ## Thesis
 A second source adds more than a second independent chance to adopt. Signals from two friends amplify each other. The authors treat this synergy, not faster spread on clustered networks, as the proper test of complex contagion.
 
 ## Method
-Randomized field experiment run with the largest mobile carrier of a large Asian country, which had about 50 million subscribers. The campaign seeded a shareable coupon for 60 megabytes of free mobile data. A peer encouragement design randomly exposed people to one or to two friends who had been encouraged to share the coupon. About 4 million focal people were observed. Three analytical methods were used to identify the causal effect. The full open-access PDF was opened. Crossref confirms title, authors and DOI (https://api.crossref.org/works/10.15195/v12.a28) but lists pages 601-633; the PDF itself prints 685-714, which is used here. No preregistration is mentioned in the text I read.
+Randomized field experiment run with the largest mobile carrier of a large Asian country, a firm with roughly 50 million customers. The campaign seeded a shareable coupon for 60 megabytes of free mobile data. A peer encouragement design randomly exposed people to one or to two friends who had been encouraged to share the coupon. About 4 million focal people were observed. Three analytical methods were used to identify the causal effect. The full open-access PDF was opened. Crossref confirms title, authors and DOI (https://api.crossref.org/works/10.15195/v12.a28) but lists pages 601-633; the PDF itself prints 685-714, which is used here. No preregistration is mentioned in the text I read.
 
 ## Key findings
 - All three methods rejected the model of independent cascades. Two exposed friends produced more adoption than two separate single exposures would predict.
-- Overall adoption was 12.8% among seeds and 0.8% among focal people.
+- Of the seeds, 12.8% adopted the product; of the focal people, 0.8% did.
 - Embeddedness, the number of friends two people share, moderated the strength of reinforcement.
-- The authors state that a network-level pattern such as faster spread on clustered networks is not a reliable sign of reinforcement.
+- The authors argue that whole-network patterns, for example quicker diffusion on clustered than on random networks, can miss real reinforcement.
 - Limits named by the authors: they see spillovers, not the mechanism; the design compares only one against two encouraged friends.
 
 ## Replication and critique

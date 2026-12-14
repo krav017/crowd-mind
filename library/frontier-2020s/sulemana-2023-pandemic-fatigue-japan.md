@@ -24,9 +24,20 @@ review:
   notes:
     - "skeptic check 2026-12-14: OpenAlex record re-fetched (title, five authors, Sustainability 15(7) 6220, published 2023-04-04, is_retracted false, 11 citing works) and abstract read; the MDPI article page opened and every locator checked: 2,046 and 1,990 observations, 1,580 combined (section 2.1); three 1-5 items and the binary decline flag (Table 1); median age 61 and 62 (section 3.1); means 4.6 to 4.3, 4.8 to 4.7, 4.3 to 4.1 (section 3.1; Table 2 gives 4.626, 4.322, 4.866, 4.754, 4.379, 4.125); 10%, 4% and 13% are the shares with the decline flag (Table 2 means 0.109, 0.044, 0.136); men for all three, financial satisfaction for hand hygiene, household size for masks, log assets for distancing, exercise against dropping hand hygiene (section 3.3); limits on self-report, unmeasured reasons such as medical advice, and two waves while emergency rules were relaxed (section 5); special issue on financial literacy and health behaviour (article page)."
     - "Fixed in place: one sentence shared an 8-word run with the abstract (regular exercisers and hand hygiene); reworded. No trading advice."
+redteam_round3:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  scope: "gate 5 red-team round 3, part A (seed 20261219), from scratch"
+  checked:
+    - "OpenAlex (verified_via) re-opened: title, five authors, Sustainability 15(7) 6220, 4 April 2023, is_retracted false, 11 citing works. Crossref now returns the record (same fields, no update-to or updated-by)."
+    - "MDPI article page re-opened and searched: 2046 and 1990 observations and 1580 combined (section 2.1); median age 61 and 62 (section 3.1); Table 2 means 4.626, 4.322, 4.866, 4.754, 4.379, 4.125 and decline shares 0.109, 0.044, 0.136; section 3.3 decline probit (men for all three, financial satisfaction for hand hygiene, household size for masks, log assets for distancing, exercise against dropping hand hygiene); section 5 limits (self-report, unmeasured medical reasons, two waves while emergency rules were relaxed); special issue on financial literacy and rational health behaviour. All match."
+    - "Critique search: all 11 OpenAlex citing works listed by title (cites:W4362614886); none is a comment, reply, critique or replication. The 2024 systematic review (doi 10.46234/ccdcw2024.068) confirmed at Crossref. No later version on the MDPI page."
+  fixes:
+    - "Thesis shared a 7-word run with the abstract (the date span running into the next sentence); reworded."
 ---
 ## Thesis
-In Japan, self-reported hand washing, mask wearing and social distancing all slipped between January 2021 and January 2022. Men, people with more wealth or financial satisfaction, and larger households were more likely to drop a measure. Regular exercise went with a lower chance of giving up hand washing.
+In Japan, self-reported hand washing, mask wearing and social distancing all slipped from January 2021 to January 2022. Men, people with more wealth or financial satisfaction, and larger households were more likely to drop a measure. Regular exercise went with a lower chance of giving up hand washing.
 
 ## Method
 - Records opened on 2026-12-14: OpenAlex (in verified_via; published 4 April 2023) for the bibliographic record and abstract. The MDPI article page (`https://www.mdpi.com/2071-1050/15/7/6220`) for methods, results and limitations. The Crossref API returned an empty response for this DOI on two tries, so it was not used.
