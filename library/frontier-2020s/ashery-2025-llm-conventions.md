@@ -36,7 +36,8 @@ redteam_round2:
     - "Absence claim too wide: 'No independent re-run was found in this search.' Mehdizadeh and Hilbert 2026, arXiv 2606.04197 (abstract opened at OpenAlex), an unrelated group, ran 432 networked naming-game simulations with LLM agents on 16-agent topologies and found fragmented plateaus in centralised networks. The same group's follow-up, Passaro and colleagues 2026, arXiv 2610.31165 (abstract opened; shares Flint, Aiello and Baronchelli), measured critical masses of committed agents by network position (medians 3%, 16% and 35% on the most heterogeneous topology). Record both, the second as same-group."
     - "Thesis overstates: 'The critical-mass pattern seen with people also appears with machines.' The opened abstract says committed adversarial minorities can impose a convention and, as the note itself says, gives no threshold. A critical mass is not shown on an opened page; say that a committed minority could flip the convention."
   requests:
-    - "Librarian (not blocking the hypothesis files; blocking this note): rewrite Replication and critique and the Thesis with the three points above; consider short notes for Barrie and Tornberg 2025 and Passaro 2026. After the fix, the frontier/review.md section 6 Suspected bullet that cites this note should be re-checked."librarian_fix:
+    - "Librarian (not blocking the hypothesis files; blocking this note): rewrite Replication and critique and the Thesis with the three points above; consider short notes for Barrie and Tornberg 2025 and Passaro 2026. After the fix, the frontier/review.md section 6 Suspected bullet that cites this note should be re-checked."
+librarian_fix:
   date: 2026-12-14
   changes:
     - "Thesis rewritten: the convergence is reported as observed model behaviour under one prompt, with the Barrie and Tornberg data-leakage reading stated beside the authors' emergence reading. The unsupported 'critical-mass pattern' sentence is removed."

@@ -1205,7 +1205,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[antonakis-2021-charismatic-speech]] · "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership
 - [[arbuckle-2022-functional-tic-vs-provisional]] · Functional tic-like presentations differ strikingly from Provisional Tic Disorder
 - [[ardia-2025-revisiting-retail-order-imbalance]] · Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions
-- [[ashery-2025-llm-conventions]] · ashery-2025-llm-conventions
+- [[ashery-2025-llm-conventions]] · Emergent social conventions and collective bias in LLM populations
 - [[aslett-2023-online-search-misinformation]] · Online searches to evaluate misinformation can increase its perceived veracity
 - [[assemblee-nationale-2021-maintien-ordre]] · Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786)
 - [[atwood-2022-expectancy-synchrony]] · Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research

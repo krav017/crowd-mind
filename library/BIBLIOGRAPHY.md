@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1170 sources, 1169 verified.
+1170 sources, 1170 verified.
 
 ## core-50 (60)
 
@@ -753,7 +753,6 @@
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
-| [[ashery-2025-llm-conventions]] |  |  |  |  |  | NO |  |
 | [[levy-2021-social-media-news-polarization]] | Levy, Ro'ee | 2021 | Social Media, News Consumption, and Polarization: Evidence from a Field Experiment | American Economic Review, 111(3), 831-870 | 10.1257/aer.20191777 | yes | frontier |
 | [[oconnell-2021-pandemic-panic-buying-uk]] | O'Connell, Martin et al. | 2021 | Preparing for a pandemic: spending dynamics and panic buying during the COVID-19 first wave | Fiscal Studies, 42(2), 249-264 | 10.1111/1475-5890.12271 | yes | frontier |
 | [[prime-ministers-office-2021-step-4]] | Prime Minister's Office, 10 Downing Street | 2021 | Prime Minister confirms move to Step 4 | GOV.UK press release, 12 July 2021 | https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4 | yes | frontier |
@@ -780,6 +779,7 @@
 | [[antonakis-2021-charismatic-speech]] | Antonakis, John et al. | 2021 | "Just Words? Just Speeches?" On the Economic Value of Charismatic Leadership | Management Science, 68(9), 6355-6381 | 10.1287/mnsc.2021.4219 | yes | frontier |
 | [[arbuckle-2022-functional-tic-vs-provisional]] | Arbuckle, Amanda L. et al. | 2022 | Functional tic-like presentations differ strikingly from Provisional Tic Disorder | F1000Research, 11, 1566 (version 2, 2023) | 10.12688/f1000research.129252.2 | yes | frontier |
 | [[ardia-2025-revisiting-retail-order-imbalance]] | Ardia, David et al. | 2025 | Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions | Financial Markets and Portfolio Management, 40(2), 273-306 | 10.1007/s11408-025-00487-4 | yes | frontier |
+| [[ashery-2025-llm-conventions]] | Ashery, Ariel Flint et al. | 2025 | Emergent social conventions and collective bias in LLM populations | Science Advances, 11(20), eadu9368 | 10.1126/sciadv.adu9368 | yes | frontier |
 | [[aslett-2023-online-search-misinformation]] | Aslett, Kevin et al. | 2023 | Online searches to evaluate misinformation can increase its perceived veracity | Nature, 625(7995), 548-556 | 10.1038/s41586-023-06883-y | yes | frontier |
 | [[assemblee-nationale-2021-maintien-ordre]] | Assemblée nationale et al. | 2021 | Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786) | Assemblée nationale, 15e législature, rapport n° 3786 | https://www.assemblee-nationale.fr/dyn/15/rapports/ceordre/l15b3786_rapport-enquete | yes | frontier |
 | [[atwood-2022-expectancy-synchrony]] | Atwood, Stephanie et al. | 2022 | Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research | Open Mind, 6, 1-11 | 10.1162/opmi_a_00067 | yes | frontier |
