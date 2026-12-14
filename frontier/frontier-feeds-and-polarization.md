@@ -2,10 +2,19 @@
 id: frontier-feeds-and-polarization
 type: note
 title: "Frontier review: feeds, ranking and polarization after 2020"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: fail
+  auditor: skeptic
+  reasons:
+    - "Unknown, Outside the United States: 'The only non-US feed experiment with an attitude outcome found is a single-session German experiment with 750 people' is too wide. The verified note allcott-2020-welfare-effects-social-media, which this file cites under Suspected, records two non-US randomized deactivation trials with attitude outcomes, abstracts opened at OpenAlex: Asimovic, Nagler, Bonneau and Tucker 2021 (PNAS, doi 10.1073/pnas.2022819118), Bosnia and Herzegovina, one week of Facebook deactivation around the July 2019 genocide remembrance, deactivated users reported lower regard for ethnic out-groups; and Asimovic, Nagler and Tucker 2023 (Research and Politics, doi 10.1177/20531680231205157), a preregistered rerun in Cyprus that could not reject a null. This file treats deactivation as a feed change (Shown item 2 counts the Meta deactivation test among changes to one person's feed; Suspected, Leaving the platform). The bullet's library grep (Germany, Europe, Brazil, India) missed both. Fix: name both trials (one week each, inter-ethnic attitudes, opposite results, no notes) and narrow the sentence to ranking or recommender experiments, or to multi-week experiments; the second sentence (no multi-week experiment outside the US) can stand. frontier/review.md section 2 Unknown carries the same claim and must change with it."
+  checked:
+    - "All 5 Shown items, 8 Suspected items, 8 Unknown bullets, What changed and Open hypotheses read against the notes; every number traced to its note (script plus reading); all 59 distinct wikilinks resolve; grade labels match their files. Shown item 5 and the narrow item-2 sentence are stated as meeting the solid rule with no ledger claim; other Shown items carry contested."
+    - "Fresh searches, OpenAlex from 2021: 'feed ranking experiment affective polarization six months long-term'; 'cluster randomized social media experiment network spillover polarization'; 'engagement-based ranking change politicians posts negativity Facebook 2018 parties'; 'social media deactivation experiment polarization outside United States'. Apart from the Asimovic trials, nothing answers an Unknown. Near find for the supply-side bullet, abstract opened, not a test of ranking: Figeac, Neihouser and Le Coz 2024 (Media and Communication, doi 10.17645/mac.8487), 17,060 posts by French parties in 2022, themes mostly not chosen by user engagement; the theorist may add it to the searched list. Hotham 2026 (SSRN doi 10.2139/ssrn.7642160) on Facebook's 2018 change and European party pages has no abstract."
 review:
   verdict: pass
   date: 2026-12-13

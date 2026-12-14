@@ -17,7 +17,19 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  checked:
+    - "Gate 5 red-team round 5, part B (seed 20261221), from scratch. Crossref (verified_via): title, three authors, Applied Geography 154, 102948, May 2023, no update-to or updated-by; the updates filter returns 0 items. OpenAlex: online 2023-03-29, is_retracted false, all three authors at the University of Liverpool, no other version. Full text re-read at Europe PMC (PMC10050284, full-text XML)."
+    - "Every Method and Key findings line checked at its section: data and window 1 January 2017 to 17 April 2020 (4.1); challenger, payroll and government cards, young and low-income skew (4.1, 7); OxCGRT bands 0, 1-25, 26-50, 51-75, 76-100 (3.2, Table 1); nested random-intercept models, spline, weekend, public holiday, ACS 2019, store density, weather anomalies (3.1-3.2, 4.2, Table 2); 319,788 observations and 230 state-by-stringency groups, state-level variances 48.02 against 6.05 in-store spend (Table 2, 5.2.2); in-store and online year-on-year patterns, Ohio and West Virginia, early online states (5.1); fewer larger trips, commute or stockpiling, CARES Act and stimulus (6.1); cases, deaths and threat left out for collinearity (6.1); no product data (6.2, 7); Fig. 3 and Fig. 4b slips (5.2.1, 6.1). All match. evidence_type primary-study is right."
+    - "Critique search: OpenAlex cites:W4361286022 (17 works listed, all titles read): no comment, reply, correction or replication."
+    - "Citing files checked: hypothesis-stockpiling-follows-announcements (What is already tested, Refutes), frontier-pandemic-collective-behaviour, frontier/review.md; all match the note."
+  fixes:
+    - "Thesis shared a 7-word run with the abstract (the stock phrase on the start of the pandemic); reworded. Remaining shared runs are the band labels, the tracker name and the data consortium name."
+    - "Replication and critique: added that section 6.2 describes the national online stringency pattern (fall at moderate bands, uptick at the highest) differently from section 5.2, which Key findings follow. Completeness fix; no finding changed."
 review:
   verdict: minor
   date: 2026-12-13
@@ -28,7 +40,7 @@ review:
     - "Key findings, stringency models (national): 'Online transactions and spend fell at moderate bands and rose again at the highest' did not match section 5.2. The text reports a steep decline in online transactions across bands, and online spend declining with a level-4 estimate near zero and wide intervals. Reworded to match."
 ---
 ## Thesis
-At the start of the COVID-19 pandemic, Walmart shoppers in the United States made fewer physical trips while keeping in-store spending about level, and moved to online buying across the whole country. How sales tracked lockdown strictness varied a great deal from state to state.
+In the first weeks of the COVID-19 pandemic, Walmart shoppers in the United States made fewer physical trips while keeping in-store spending about level, and moved to online buying across the whole country. How sales tracked lockdown strictness varied a great deal from state to state.
 
 ## Method
 Record confirmed at Crossref (Applied Geography, volume 154, article 102948, May 2023 issue; three authors, all at the University of Liverpool). Abstract read at OpenAlex (https://api.openalex.org/works/doi:10.1016/j.apgeog.2023.102948), which lists the paper as open access and not retracted. Full text read at Europe PMC (PMC10050284), released under Elsevier's COVID-19 resource-centre permission.
@@ -56,6 +68,7 @@ Limits, from the paper and from reading it:
 - Stringency bands are ordinal levels. They mix how strict a rule was with how long it had been in place, and say nothing about the day a rule was announced.
 - "Fewer, larger trips" is inferred from falling transactions with steady spend. It is not measured per basket, and the authors offer commuting loss as an alternative to stockpiling.
 - Small labelling slips in the text: the stringency random effects are described as "Fig. 3" where the figure shown is Fig. 4, and the stimulus spending peak is placed in "Fig. 4 b" where it appears in Fig. 1. These do not change the findings.
+- The text describes the national online stringency results two ways. Section 5.2 reports a steep decline in online transactions across the bands. Section 6.2 says online transactions and spend fell at moderate bands and then turned up at the highest, and reads the online rise as sparked by the strictest rules. Key findings above follow section 5.2, the results section; the figures were not read as data, so which wording fits them better is not settled here.
 - Its in-store trip pattern differs from the household scanner result in [[oconnell-2021-pandemic-panic-buying-uk]], where extra UK demand came mostly from more households buying. Different country, sample and measure, so this is a contrast, not a contradiction.
 
 ## What it changes in the map

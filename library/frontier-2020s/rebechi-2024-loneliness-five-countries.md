@@ -18,6 +18,16 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checked:
+    - "Gate 5 red-team round 5, part B (seed 20261221), from scratch. Crossref (https://api.crossref.org/works/10.1016/j.ehb.2024.101427): title, six authors, volume 55, article 101427, December 2024 issue, no update-to, updated-by or relation. OpenAlex (verified_via): online 2024-08-20, is_retracted false, earlier versions IZA DP 17223 and SSRN 4926541 (submitted versions; no later revision)."
+    - "Abstract re-read: every Thesis and Key findings line matches. evidence_type primary-study is right."
+    - "IZA DP 17223 opened (https://docs.iza.org/dp17223.pdf, 40 pages, submitted version, author order differs): COME-HERE started in April 2020, so 'no measurement from before the pandemic' holds; the age profile by wave is shown only in appendix figures, so the note's caution that the abstract does not say whether the age gap held in each year stands."
+    - "Critique search: OpenAlex cites:W4401794226 (27 works listed, all titles read): no comment, reply, correction or replication. Europe PMC record for PMID 39167991: no comment or correction list. No 7-word run shared with the abstract or the IZA text."
+    - "Citing files checked: frontier/review.md and frontier-pandemic-collective-behaviour (youngest loneliest, no pre-2020 baseline) and orben-2020 note match. Mismatch outside this unit, reported: ledger/claims/lasting-isolation-residue.md says the youngest were the loneliest 'through 2022', which this note says the abstract does not support."
 redteam_round3:
   date: 2026-12-14
   verdict: minor

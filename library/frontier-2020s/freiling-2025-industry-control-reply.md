@@ -17,7 +17,15 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checked:
+    - "Gate 5 red-team round 5, part B (seed 20261221), from scratch. Crossref (https://api.crossref.org/works/10.1073/pnas.2522924122): title, two authors, PNAS 122(47), e2522924122, 2025-11-17, no update-to or updated-by; relation has-preprint 10.31235/osf.io/j74k3_v2 (a preprint, not a later revision). OpenAlex (verified_via): type letter, is_retracted false, 1 citing work (a 2026 Annals of the ICA essay, not a reply)."
+    - "Letter text served by OpenAlex re-read: every Thesis and Key findings line matches (Meta's internal classifiers for political views and misinformation; no outside inspection, so review and replication suffer; break-glass measures during fieldwork; not referenced in the Science or Nature papers; the team's response concedes results might have differed). Crossref reference list: ref 8 is the Bagchi eLetter, so 'originates with bagchi-2024' holds; ref 9 is the team's eLetter response; the letter answered is Gonzalez-Bailon and Lazer, PNAS 122, e2522011122, whose Crossref record was opened (no abstract). evidence_type critique is right."
+    - "No 7-word run shared with the letter text. Citing files checked: cases/digital/meta-election-studies-2020, frontier-misinformation-and-correction, frontier-feeds-and-polarization, frontier/review.md, bagchi-2024 and thorp-2024 notes; all match. Observation, not a defect: the letter's quoted phrase on the live algorithm giving less polarizing news is attributed to its ref 7, which is Thorp's Science editorial (10.1126/science.adt2983, the thorp-2024 note's DOI); that note says the passage read does not name the eLetter, which stays true."
 review:
   verdict: pass
   date: 2026-12-13

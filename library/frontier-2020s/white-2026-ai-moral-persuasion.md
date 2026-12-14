@@ -18,6 +18,11 @@ status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checked: "Crossref v4 record re-opened (posted 10 December 2026, four authors, is-version-of v3 and the concept DOI, no update relation); v5 and v6 DOIs return 404, so v4 is the latest. OpenAlex W7160534980 still serves the N = 500 pilot abstract for this DOI, as the note says; is_retracted false; 0 citing works. v4 PDF re-downloaded from the OpenAlex link and every located number checked: N = 2,972, Grok 4.5, five rounds, meat d = 0.44 and 0.17, 47% vs 27% (18.4 points), 42% vs 33% (7.7 points), meat eating p = .795, charity d = 0.32 and 0.11, 1.66 cents (p. 4); arm sizes 791 and 795, seasons control, 1,926 at follow-up, debrief and corrective chat (Fig. 1, p. 5); 15.7%, no donation effect at a month, 37% mediated, pilot N = 500 (p. 6); GPT-4o pilot, political violence d = 1.05 and 0.23 (p. 7); lying d = 0.68, heads 7% vs 11%, 4.3 points (p. 8); demand, consistency and salience listed and unpredictability (p. 12); 3,438 recruited, AsPredicted, $3.00 and $0.60 (p. 13); no multiple-comparison correction as preregistered (p. 15). evidence_type primary-study is a true description (preregistered, not peer reviewed); independence_group shared with white-2025 and lin-2025, as stated. No 7-word run shared with the v4 abstract or the PDF text. Citing files (frontier/review.md section 5, frontier-generative-ai-and-synthetic-crowds, caffier-2026, lin-2025, white-2025) agree with the note."
 review:
   verdict: pass
   date: 2026-12-14

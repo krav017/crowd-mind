@@ -6,6 +6,15 @@ status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checked:
+    - "Reopen bar met: What is already tested cites jack-2023 at Method, Key findings and Replication and critique (3,867,709; 2.5, 10.3, 13.1 with 12.1-14.1; rate ratios 4.2 and 5.3; boys 4-11 13.4, 13.2, 15.1; mental health share rose; coding limits), prime-ministers-office-2021 (12 July release confirming 19 July 2021), institute-for-government-2021 (23 and 26 March 2020, 1 June 2020, 6 January 2021, planned 8 March 2021), martino-2022 (294, almost 60%, 66% anxiety), hartung-2025 (social media time made no difference; 11 of 30 helped by the diagnosis), bartholomew-2012 (slow motor type). All match their notes. Windows (12 months before, 24 after, 2024-2025) are in the Hypothesis sentence. Confirms (1)-(5) are one-sided; Refutes is every other result; precondition (a)-(d) is a not-run rule."
+    - "Power recomputed with my own script (statsmodels quasi-Poisson, Pearson dispersion, gamma-Poisson counts with shape 50, 1,000 draws per row, two seasonal phases): central 0.80 and 0.82 (each condition 0.99, 0.99, 0.91, 0.85-0.88); peak October 2021 0.87-0.89; peak at the test date 0.78-0.80; peak April 2022 0.45-0.49; rise 2% 0.78-0.81; ratio 0.38 0.89-0.93; ratio 0.45 0.34-0.38; dispersion over 20 0.54-0.57, over 200 0.94-0.96; false confirms January 2021 0.035-0.05, April 2021 0.34-0.35, October 2020 0.001, January 2023 0. My central figure is a little above the file's 0.75 and inside the earlier skeptic range 0.74-0.82; the false-confirm rates for an early turn match that range. Conclusions unchanged: adequate power for the central case, weak separation of a turn in April 2021."
+    - "Fresh searches, OpenAlex from 2024: 'functional tic-like behaviours incidence 2023 2024 decline'; 'tic disorder diagnoses adolescent girls 2022 2023 2024 electronic health records trend'; 'functional neurological disorder tics referrals after pandemic decrease clinic'. Finds opened: Casaletto 2026 review (doi 10.1007/s11910-026-01480-8) and the Cavanna 2024 review already listed, neither with a post-2022 series; Hartung 2024 abstract re-read at PubMed (PMID 39033669): prevalence 2019 to 2021 only, no exposure base rate. Library grep for tic notes: 11 notes, none with new cases after 2022 (radhakrishnan-2022 ends January 2022). No direct test."
+    - "Grade labels match (social-media-induced-illness, collective-fear, need-to-belong, parasocial-bonds contested; mass-social-media-induced-illness contested). Twins in frontier/review.md (section 3 Unknown, hypothesis table) and frontier-pandemic-collective-behaviour (Open hypotheses) agree."
 previous_review:
   verdict: fail
   date: 2026-12-13

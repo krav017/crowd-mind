@@ -2,10 +2,20 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: fail
+  auditor: skeptic
+  reasons:
+    - "Unknown, 'What happens outside paid, single-issue settings': it lists other issues, including salient ones, and overt persuasion repeated over weeks as unmeasured. Talk2AI is recorded in hypothesis-ai-persuasion-edge-fades (What is already tested; Searched) and in this file's own review notes, but not here: Carrillo and colleagues 2026, arXiv 2604.04354 (abstract opened at OpenAlex), 770 Italian adults in four weekly sessions of persuasive conversations with one of four models on climate change, math anxiety and health misinformation, 3,080 conversations; its companion analysis, arXiv 2604.16935 (abstract opened), reports inertia in convictions across the waves despite repeated exposure to AI arguments, with susceptibility concentrated in some people. AI only, self-reported opinion change, paid panel status not checked. The 'in the library' scope does not cure this under the cross-file rule. Fix: record Talk2AI and its companion as finds without notes, and narrow the bullet to what stays unmeasured (for example an unpaid sample, a human-persuader arm over weeks, behaviour)."
+    - "Unknown, 'Whether detection works on live platforms': 'Still unmeasured: whether watermarks or provenance labels, as deployed on a platform, cut the reach or the effect of synthetic content' is contradicted by a published observational study the searches missed: Wang, Bao, Delen and Okcular 2026, Proceedings of HICSS 59, doi 10.24251/hicss.2026.352 (abstract opened at OpenAlex; the ScholarSpace PDF returned an HTML page, so full text not read): 787 TikTok videos from 30 creators, 12 November 2024 to 14 April 2025; video inauthenticity went with less liking and sharing, and the platform's AI-label disclosure moderated that relation. Small, observational, one platform. Fix: narrow to 'no causal or experimental test of deployed labels or watermarks on reach or effect' and record the study as a find without a note; frontier/review.md section 6 Unknown (live-platform detection) must be updated to match."
+  checked:
+    - "Shown (3 items), Suspected (18 items), Unknown (7 bullets), What changed and Open hypotheses read against the cited notes; all 72 distinct wikilinks resolve; every number traced (script plus reading). Spot-checked at source: Holbling reference list at OpenAlex (Bai W4411873400 and Salvi W4410496075 both present); Hackenburg 2026 PNAS abstract (14,779 people, 19.7 points); Dan 2025 (N = 2,085) and Dobber 2020 (N = 278) abstracts; Krishna 2023 (70.3% to 4.6% at 1% false positives) and Yang and Menczer (1,140 accounts) abstracts. Authorship overlaps (Rand on Costello and Levers; Tappin and Hewitt on Liu and Levers) match the notes' author lists. Grade labels match their files."
+    - "Fresh searches, OpenAlex: 'AI-generated comments perceived majority opinion experiment', 'bot accounts number perceived public opinion experiment', 'LLM personas online forum perceived consensus experiment' (2025 on; nothing beyond the finds already listed); 'AI-generated content label platform field experiment engagement', 'provenance labels deployed social media platform effect sharing AI images', 'made with AI label Meta TikTok effect engagement', 'AI-generated label TikTok videos engagement observational', 'C2PA content credentials users field study trust', 'AI disclosure label deployed platform natural experiment engagement' (2024 on; found the HICSS study above; other hits are survey experiments, for example Electronic Markets 2026, doi 10.1007/s12525-026-00883-2, n = 325 and 371); 'AI chatbot versus human persuader repeated conversations over weeks attitude', 'LLM persuasion longitudinal repeated exposure weeks human comparison' (found Talk2AI, already recorded elsewhere); deepfake field searches found only survey experiments (Kluser and colleagues 2025, PsyArXiv, N = 1,904) and a Sudan case analysis (arXiv 2609.31625), neither a field measure of votes."
 review:
   verdict: minor
   date: 2026-12-13

@@ -5,7 +5,16 @@ title: "Hypothesis: a frozen oscillation detector fires at least 5 minutes befor
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checked:
+    - "Reopen bar met: What is already tested has located citations (gu-2025 Method and Key findings: more than 5,000 people, spectra for 2019, 2022, 2023 and 2024, Duisburg onset, proposed anticipation; ma-2013 Key findings: pressure as warning; gerlach-2021 Key findings: waves 16:45-16:50 and pile 16:45-16:49; kim-2026 Key findings: AUC 0.92 and 0.74, three cells in four, 25 runs, five indicators). Each matches its note. The claim is untested; the 5-minute lead and 30-minute window sit in the Hypothesis sentence; Confirms (1) and (2) are one-sided, Refutes is every other result; precondition (a)-(d) is a not-run rule."
+    - "Power recomputed with an independent script (scipy exact binomial): critical counts 15 of 20 and 5 of 40 (sizes 0.021 and 0.043); power 0.804 and 0.794, joint 0.64 at 0.8 and 0.1; 0.975 at 0.9 and 0.05; 0.33 at 0.7 and 0.1; 0.15 for the 10 and 20 plan; 0.78 at 25 and 50. Largest one-sided Fisher p over count pairs meeting both rules: 2.5e-06. All match the file."
+    - "Fresh searches, OpenAlex from 2025: 'collective oscillations dense crowd early warning crush video lead time'; 'crowd crush early warning retrospective footage incident-free controls false alarm'; 'dense crowd oscillation detection real-time monitoring festival'; works citing gu-2025 (129, titles scanned for warn, detect, anticipate, predict, monitor, onset, crush, replication, comment). Finds: Wu and Yi 2026 (doi 10.1016/j.dibe.2026.101092, abstract opened: trajectory analysis and social-force simulation of non-mainstream behaviour, no warning test); bhargavan-2026 and Teng 2026 (ssci.2026.107537) still have no abstract at OpenAlex or Crossref, as the file says (bhargavan-2026 has a bibliographic-only note that claims nothing). No direct test."
+    - "Grade labels match (crowd-crush, crowd-density-and-flow, crowd-safety-engineering contested; dense-crowds-move-collectively-without-intent solid, whose text does say the motion-to-death link is inferred; crowd-crushes-come-from-density-not-panic contested). Twins in frontier/review.md (hypothesis table) and frontier-crowd-safety-and-dynamics (Open hypotheses) agree. No 7-word run shared with the cited abstracts."
 review:
   verdict: pass
   date: 2026-12-13

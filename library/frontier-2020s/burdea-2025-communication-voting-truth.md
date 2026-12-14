@@ -17,7 +17,14 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round5:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  checked: "Crossref (European Journal of Political Economy 90, article 102768, issue December 2025, two authors, no update-to or updated-by) and OpenAlex (W4415216196, published 2025-10-15, is_retracted false) re-opened; no earlier working-paper version found (OpenAlex search on authors and title, Crossref bibliographic query). Published PDF re-downloaded from LMU (14 pages, CC BY 4.0 line on p. 1) and every located statement checked at its page: 32 statements, two sets of 16, PolitiFact true or false only (p. 5, note 3); groups of five, $1, reshuffling, no interim feedback (p. 5); three minutes of chat (p. 6); 250 subjects, 13 sessions, 12-23 April 2019 (p. 7); difficulty cut-offs and exploratory label (p. 7); 52.3/59.7 and 53.1/59.7, p = 0.027 (p. 7); Table 2 group 0.92/0.83, 0.52/0.56, 0.22/0.44 (p. 7); Table 3 chat 0.058, chat x easy -0.140, chat x hard 0.175 and posteriors better only on hard items (p. 8); note 11 (p. 8); Fig. 2 (p. 9); 100% and 0% items (p. 10); unanimity 65-70% against 15-20% (p. 11); talker and confident-member results (pp. 14-16); Morton contrast (p. 16). evidence_type primary-study right. OpenAlex citing works: one 2026 dissertation; no comment, reply or replication. No 7-word run shared with the abstract or the full text. Citing files (hypothesis-exchange-helps-mean-hurts-vote, frontier-collective-intelligence-and-forecasting, frontier/review.md section 10) say what the note says."
+  fixes:
+    - "Method said each round had a prior, a vote and a posterior. The paper elicits all 16 priors in one part, then 16 votes, then 16 posteriors (Table 1 and text, pp. 5-6). Sequence bullet rewritten; added that chat sessions used one statement set and posteriors followed the group's votes and, with chat, its discussion (p. 6)."
 review:
   verdict: pass
   date: 2026-12-13
@@ -38,7 +45,7 @@ Record opened at Crossref (title, two authors, European Journal of Political Eco
 
 - Lab experiment at the Pittsburgh Experimental Economics Laboratory, 12-23 April 2019: 250 University of Pittsburgh undergraduates in 13 sessions (p. 7).
 - 32 statements in two sets of 16, each half true and half false (p. 5): policy facts mostly worded to favour one party, and fact-checked claims by named politicians (PolitiFact true or false ratings only).
-- Each round (pp. 5-6): a private prior belief (0 to 100, paid by an incentive-compatible lottery), then a five-person majority vote with $1 to each member if the group was right, then a posterior belief after seeing the group's votes. Groups were reshuffled every round; no feedback on accuracy until the end.
+- Sequence (pp. 5-6): each part ran 16 rounds, one statement per round. Subjects first gave private prior beliefs on all 16 statements (0 to 100, paid by an incentive-compatible lottery), then cast 16 five-person majority votes with $1 to each member if the group was right, then gave posterior beliefs after seeing how their group voted (and, with chat, what it said). Groups were reshuffled every round; no feedback on accuracy until the end. Vote sessions then repeated the three parts with the other statement set; chat sessions used one set only (p. 5).
 - Treatments (pp. 5-6): Vote (no talk) or Chat (up to 3 minutes of free text before voting).
 - Item difficulty was set after the fact from average prior accuracy: easy above 0.6, medium 0.4 to 0.6, hard below 0.4 (p. 7). The authors label the difficulty split exploratory (p. 7). Data and materials on OSF (osf.io/kbe9n).
 
