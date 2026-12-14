@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,28 +27,52 @@ review:
   fixes:
     - "Removed \"such as age or income\": the abstract names no specific sociodemographic factors."
     - "\"Deprivation markers predict weakly\" went beyond the abstract; reworded to what it reports."
+librarian_fix:
+  date: 2026-12-14
+  agent: librarian
+  reason: "Full text read (Europe PMC fullTextXML, PMC10121227, CC BY). Replaced the abstract-only statement. Added the outcome counts (section 6.1.2), the behaviour meta-analysis (section 6.3.3, Table 7) with its tiers, the moderate tiers for attitudes and intentions (6.3.1, 6.3.2), and the design limit (6.2.7, 7.4.1, 8.2.3). Flagged small text-table mismatches in Table 7. Status set to draft for skeptic re-check."
 ---
 ## Thesis
-No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest.
+No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. Factors tied to ordinary crime carry the largest estimates.
 
 ## Method
-A systematic review with random-effects meta-analyses, one per factor. The authors searched more than 20 databases, plus German and Dutch sources and grey literature. They included observational studies from OECD countries that measured radical attitudes, intentions or behaviours. The result was 127 studies with 206 samples and 1,302 effect sizes covering more than 100 factors. Only the abstract was read.
+A systematic review with random-effects meta-analyses, one per factor and outcome. The authors searched more than 20 databases, plus German and Dutch sources and grey literature. They included observational studies from OECD countries that measured radical attitudes, intentions or behaviours.
+
+Records opened on 2026-12-14: OpenAlex (verified_via; W4205813396, volume 17, issue 3, e1174, is_retracted false) and the full text at Europe PMC, https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10121227/fullTextXML (licence CC BY). Everything below was read in that full text; locations are section and table numbers, since the article has no page numbers.
+
+Sample (section 6.1.2):
+- 127 included studies, published 2003 to 2020, giving 206 separate samples.
+- Outcomes: radical attitudes in 108 samples (all self-report except one clinician-rated study); radical intentions in 61 samples; radical behaviours in 12 studies, of which 5 compared terrorists with the general population and 7 compared terrorists with non-violent radicals. Some samples carried more than one outcome.
+- Designs: 186 samples cross-sectional, 9 longitudinal, 10 case-control.
+
+Tiers (section 6.3): the authors sort pooled correlations into very small (r = .00 to .10), small (.10 to .30), moderate (.30 to .50) and large (.50 to .70), and warn that small effects can still matter in practice.
 
 ## Key findings
-- Sociodemographic factors are studied most and have the smallest estimates.
-- Attitudinal and experiential factors are larger but still too small for interventions on them to cut risk much.
-- Traditional criminogenic factors and psychological factors show the largest estimates.
-- Most studies were cross-sectional. Samples came from 20 OECD countries.
+Radical behaviour (section 6.3.3, Table 7):
+- 33 factors pooled from 137 effect sizes: 7 protective factors (39 effect sizes) and 26 risk factors (98 effect sizes).
+- Risk factors ranged from r = .01 to .63. Protective factors ranged from r = -.03 to -.22; law abidance (-.22) and law legitimacy (-.17) were the largest.
+- Moderate tier, as listed in the text: deviant or radical peers (.30), radical attitudes (.30), online contact with extremists (.31), past military service (.33), criminal history (.35), recent job loss (.37) and male gender (.39).
+- Large tier: prior incarcerations, r = .63, from 2 effect sizes (combined N = 7,110).
+- Not significant: religious upbringing, religious conversion, immigrant status, relationship problems, anger and current military service.
+- Small tier includes unemployment (.19), thrill-seeking (.19), low self-control (.28) and mental health (.16).
+
+Radical attitudes (section 6.3.1, Table 5): 838 effect sizes across 100 factors; risk factors ran from r = .00 to .43. The 11 moderate factors were police contact, thrill-seeking, similar peers, symbolic threat, moral neutralizations, in-group superiority, realistic threat, political extremism, low life attachment, machismo and dehumanization. Sociodemographic factors filled most of the very small tier.
+
+Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Moderate factors included past activism, collective relative deprivation, moral neutralizations, in-group superiority, anger, commitment to a cause, activist intentions, negative affect and radical attitudes. Obsessive passion and identity fusion were large.
+
+Small mismatches between the text and Table 7, noted so readers do not over-read single values:
+- Past military service is listed in the moderate tier, but Table 7 marks it only at p < .10 (CI -.01 to .60). Current military service (.35) sits in the moderate band of the table but is non-significant, so the text leaves it out.
+- Anger (.20, CI -.06 to .43) is named in the text both as non-significant and in the small tier. Summing k in Table 7 gives 40 protective effect sizes, not the 39 stated in the text.
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- An earlier journal version by the same team appeared in the Journal of Quantitative Criminology (DOI 10.1007/s10940-019-09439-4). Its abstract could not be opened, so this note rests on the Campbell version.
-- Cross-sectional data cannot separate causes of radicalization from its results.
-- Outcomes are mostly attitudes and intentions. Violent behaviour is rare and less well covered.
-- No direct critique was found in the Crossref searches run for this note.
+- An earlier journal version by the same team appeared in the Journal of Quantitative Criminology (DOI 10.1007/s10940-019-09439-4). Section 7.5.1 compares the two; this note rests on the Campbell version.
+- Design limit, stated by the authors (sections 6.2.7, 7.4.1, 8.2.3). These are correlations, mostly cross-sectional. The behaviour evidence comes from case comparisons: known terrorists set against the general population or against non-violent radicals. That shows how groups differ after the fact. It is not prospective prediction, and it cannot say that changing a factor would change risk. The authors call the factors "putative" for this reason.
+- The behaviour pool is thin. It rests on 12 studies, several factors have only 2 effect sizes, and heterogeneity is high for many of them (for male gender, I-squared is about 99.7% and the CI runs from .10 to .61).
+- No direct critique was found in the Crossref searches run for the first version of this note.
 
 ## What it changes in the map
-It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers carry the smallest estimates. The abstract does not report separate estimates for poverty, displacement or isolation. A card on the true believer should be graded with this in view.
+It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers carry the smallest estimates, while prior incarceration, criminal history, deviant peers and recent job loss stand out for violent behaviour. Unemployment is small for behaviour (.19) and very small for attitudes. A card on the true believer should be graded with this in view, and should treat the behaviour figures as group differences, not forecasts.
 
 ## Cards that depend on it
 Hoffer true believer; Arendt mass atomization.

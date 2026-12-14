@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
+librarian_fix:
+  date: 2026-12-14
+  agent: librarian
+  reason: "Added the country split by construct from Supplementary Note A5 of the version 1 PDF (https://osf.io/download/6aad58a2b9bb74b5ddebb275/, re-fetched 2026-12-14, 44 pages, md5 f3f83d89a91e249aa6497d282a20ddcc)."
+  checked:
+    - "p. 30, top: the United States leads every construct, most of all exposure (15 of 18 studies) and concentration (12 of 19). Both figures match the brief. The sentence starts on p. 29 but the numbers sit on p. 30."
+    - "p. 30: content analysis is the most international construct, with 81 global, 31 multi-country and 58 US studies."
+    - "Platforms of the 7 concentration studies without the United States: the PDF does not say. Supplementary Fig. 2 (p. 31) is a chart with no study list; the platform counts on p. 4 and p. 29 are not split by country. Not recorded."
 review:
   verdict: minor
   date: 2026-12-14
@@ -56,8 +64,9 @@ Page numbers are PDF pages of version 1.
 - How a study identified misinformation (fact-checkers, domain lists, coders or classifiers) and whether it rated whole sources or single items accounted for a larger share of the spread between estimates than topic or platform did (p. 1). Larger studies report lower figures (p. 9).
 - **Concentration.** Of 19 concentration studies, 5 report a figure for exactly the top 1% of users. Their study-level median is 70% of all exposure to, or sharing of, misinformation, with a range of 37% to 80% (pp. 1, 9; Figure 5). For general news in 4 panels that report both, the top 1% median is lower, with a range of 30% to 43% (p. 9). The discussion repeats the 70% figure and says it rests on 19 studies (p. 12).
 - **Video and messaging platforms.** Nearly every behavioural study draws on browsing panels or Twitter/X. The author calls behavioural exposure on YouTube, TikTok, WhatsApp and Telegram "essentially unmeasured" (p. 11). The corpus holds no behavioural exposure or reach estimate for TikTok and very few for the other three (p. 12). YouTube and TikTok appear often in content analyses (67 and 50 of 274) but in at most 5 studies of any other construct (p. 4).
-- Twitter/X supplies 13 of the 19 concentration studies (p. 4). So the 70% figure says little about video or closed messaging apps.
+- Twitter/X supplies 13 of the 19 concentration studies (p. 4), and browsing panels 4 of them (p. 29). The United States appears in 12 of the 19 (p. 30). So the 70% figure says little about video or closed messaging apps, or about countries outside the United States.
 - Coverage is skewed. 134 of 443 studies include the United States, 120 study it alone, and 44% cover Western countries only. About two thirds concern health topics, and 314 of 443 studies collected data in 2020 or later (pp. 3-4).
+- The behavioural constructs lean hardest on the United States. It appears in 15 of the 18 exposure studies and 12 of the 19 concentration studies. Content analysis is the most international set: 81 global and 31 multi-country studies against 58 from the United States (Supplementary Note A5, p. 30). The PDF does not say which platforms the 7 non-US concentration studies use.
 - GRADE certainty is rated moderate for five constructs (sharing, concentration, exposure, reach and recall) and very low for content prevalence (p. 10).
 
 ## Replication and critique
@@ -65,7 +74,7 @@ No retraction: OpenAlex marks the work as not retracted. Version check on 2026-1
 
 Known limits, most stated by the author (pp. 12-13): English-language reports only; an AI-assisted pipeline; no preregistration; a meta-regression whose independence assumption the large behavioural studies break. Further limits:
 
-- The concentration median rests on 5 studies, mostly Twitter/X and browsing panels.
+- The concentration median rests on 5 studies, mostly Twitter/X and browsing panels, drawn from a set of 19 in which 12 include the United States (p. 30).
 - Most behavioural estimates classify whole sources by domain lists, not single claims (p. 11), so the low figures depend on that instrument.
 - Its Table 1 examples and introduction draw on studies already in the library: [[grinberg-2019-fake-news-twitter]], [[guess-2020-untrustworthy-websites]] and [[allen-2020-fake-news-ecosystem]] (pp. 2-3; references 15, 12 and 3). It is not independent of that line of work.
 - The author is a party to the debate. He led [[altay-2023-misinformation-on-misinformation]] and [[altay-2022-quantifying-infodemic]], which argue that alarm runs ahead of the evidence. The review cites the opposing view, Ecker and colleagues 2025 in American Psychologist (reference 4, doi 10.1037/amp0001448, pp. 1 and 13), and a reply to it co-written by the author (reference 36). Neither has a library note; only the reference list entries were read. A related 2024 Nature comment by Ecker and colleagues is recorded under [[budak-2024-misinformation-harms]].
