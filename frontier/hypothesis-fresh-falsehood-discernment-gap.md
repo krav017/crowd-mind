@@ -5,7 +5,7 @@ title: "Hypothesis: discernment of fresh articles is under half that of the same
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: minor
   date: 2026-12-13
