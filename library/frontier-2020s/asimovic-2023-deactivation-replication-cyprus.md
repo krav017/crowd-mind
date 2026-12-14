@@ -1,0 +1,49 @@
+---
+id: asimovic-2023-deactivation-replication-cyprus
+type: source-note
+title: "Replicating the effects of Facebook deactivation in an ethnically polarized setting"
+authors: ["Asimovic, Nejla", "Nagler, Jonathan", "Tucker, Joshua A."]
+year: 2023
+venue: "Research & Politics, 10(4), 20531680231205157"
+doi_or_url: 10.1177/20531680231205157
+verified: true
+verified_via: https://api.crossref.org/works/10.1177/20531680231205157
+verified_on: 2026-12-14
+unverified_reason:
+access: open
+tier: frontier
+evidence_type: replication
+independence_group: nyu-csmap-deactivation-ethnic
+status: draft
+author_agent: librarian
+reviewer_agent:
+last_checked: 2026-12-14
+---
+## Thesis
+The same team reran its Bosnian Facebook-deactivation experiment in Cyprus, another society split along ethnic lines. The headline result, that a week off Facebook lowers regard for the other group, did not come back. The pattern behind it, that the effect depends on how mixed a person's offline surroundings are, partly did.
+
+## Method
+Preregistered replication that applies the design of [[asimovic-2021-facebook-deactivation-bosnia]] in Cyprus. Record opened at Crossref (title, three authors, Research & Politics 10(4), published online 18 October 2023, CC BY-NC licence). Abstract read at Crossref, at OpenAlex (W4387746386) and on the authors' centre page (https://csmapnyu.org/research/academic-research/replicating-the-effects-of-facebook-deactivation-in-an-ethnically-polarized-setting).
+
+Full text not read. The publisher's open-access PDF and HTML pages (journals.sagepub.com) returned a browser challenge on 2026-12-14; Unpaywall and Semantic Scholar list only that publisher copy, and OpenAlex reports no repository copy. So the following are not verified: sample size, dates of data collection, length of deactivation in Cyprus, the outcome index, effect sizes and confidence intervals. The abstract refers to a "2021 subsample", which implies data from more than one round, but the rounds are not described there.
+
+## Key findings
+From the abstract only:
+- Main effect on attitudes toward the ethnic outgroup: the authors cannot reject a null of no effect. The Bosnian result is not replicated.
+- Within the 2021 subsample, the interaction between offline-network diversity and deactivation is significant and has the same direction as in Bosnia.
+- Deactivation lowered anxiety, in line with [[allcott-2020-welfare-effects-social-media]] and the Bosnian study.
+- There is suggestive evidence of lower news knowledge, again only in the 2021 subsample.
+
+## Replication and critique
+- This note is itself the replication of [[asimovic-2021-facebook-deactivation-bosnia]]. The FORRT replication atlas (https://forrt.org/flora-replication-atlas/doi/10.1177/20531680231205157/, opened 2026-12-14) files it as a replication attempt; its entry for the 2021 paper records the outcome as "mixed", read from the abstract.
+- Same lead author and lab as the original, so it does not add an independent line of evidence. A failed same-lab replication still counts against the original main effect.
+- A null that "cannot reject zero" is not proof of zero. Without the full text, the width of the interval, and so whether the Cyprus study could have detected a 0.24 SD effect, is unknown.
+- The moderator support comes from one subsample. In the original, that moderator was not preregistered. Here the abstract does not say whether it was.
+- The abstract describes the Bosnian effect as driven by people with more ethnically uniform offline networks. In the 2021 paper that was an exploratory analysis, so the summary states it more firmly than the original did.
+- No retraction or correction (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref record carries no `updated-by`). OpenAlex lists 16 citing works; none is a comment or reanalysis.
+
+## What it changes in the map
+It downgrades the Bosnian finding from "deactivation worsens outgroup attitudes" to "may worsen them where offline contact is scarce; the average effect did not travel". Read together, the two studies show that the sign of a platform's effect on intergroup feeling is not fixed. A claim built on them stays `contested` until an independent team tests the offline-contact moderator with a preregistered design.
+
+## Cards that depend on it
+Should cite it: frontier/frontier-feeds-and-polarization.md (Unknown, Outside the United States); frontier/review.md (section 2 Unknown); ledger/claims/algorithms-drive-polarization.md (Why this grade, currently cites the DOI with no note); [[allcott-2020-welfare-effects-social-media]] (Replication and critique). Relevant cards: [[affective-polarization]]; intergroup contact; deactivation experiments.

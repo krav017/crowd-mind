@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1174 sources, 1174 verified.
+1179 sources, 1179 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (439)
+## frontier-2020s (444)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -781,6 +781,8 @@
 | [[arbuckle-2022-functional-tic-vs-provisional]] | Arbuckle, Amanda L. et al. | 2022 | Functional tic-like presentations differ strikingly from Provisional Tic Disorder | F1000Research, 11, 1566 (version 2, 2023) | 10.12688/f1000research.129252.2 | yes | frontier |
 | [[ardia-2025-revisiting-retail-order-imbalance]] | Ardia, David et al. | 2025 | Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions | Financial Markets and Portfolio Management, 40(2), 273-306 | 10.1007/s11408-025-00487-4 | yes | frontier |
 | [[ashery-2025-llm-conventions]] | Ashery, Ariel Flint et al. | 2025 | Emergent social conventions and collective bias in LLM populations | Science Advances, 11(20), eadu9368 | 10.1126/sciadv.adu9368 | yes | frontier |
+| [[asimovic-2021-facebook-deactivation-bosnia]] | Asimovic, Nejla et al. | 2021 | Testing the effects of Facebook usage in an ethnically polarized setting | Proceedings of the National Academy of Sciences, 118(25), e2022819118 | 10.1073/pnas.2022819118 | yes | frontier |
+| [[asimovic-2023-deactivation-replication-cyprus]] | Asimovic, Nejla et al. | 2023 | Replicating the effects of Facebook deactivation in an ethnically polarized setting | Research & Politics, 10(4), 20531680231205157 | 10.1177/20531680231205157 | yes | frontier |
 | [[aslett-2023-online-search-misinformation]] | Aslett, Kevin et al. | 2023 | Online searches to evaluate misinformation can increase its perceived veracity | Nature, 625(7995), 548-556 | 10.1038/s41586-023-06883-y | yes | frontier |
 | [[assemblee-nationale-2021-maintien-ordre]] | Assemblée nationale et al. | 2021 | Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786) | Assemblée nationale, 15e législature, rapport n° 3786 | https://www.assemblee-nationale.fr/dyn/15/rapports/ceordre/l15b3786_rapport-enquete | yes | frontier |
 | [[atwood-2022-expectancy-synchrony]] | Atwood, Stephanie et al. | 2022 | Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research | Open Mind, 6, 1-11 | 10.1162/opmi_a_00067 | yes | frontier |
@@ -848,6 +850,8 @@
 | [[candia-2026-moral-saturation]] | Candia, Cristian et al. | 2026 | Saturation of moral language predicts lower content engagement on social media | Nature Human Behaviour (online first, 2 September 2026) | 10.1038/s41562-026-02560-y | yes | frontier |
 | [[capewell-2024-decay-without-posttest]] | Capewell, Georgia et al. | 2024 | Misinformation interventions decay rapidly without an immediate posttest | Journal of Applied Social Psychology | 10.1111/jasp.13049 | yes | frontier |
 | [[capuano-2024-conformity-systematic-review]] | Capuano, Carla and Chekroun, Peggy | 2024 | A Systematic Review of Research on Conformity | International Review of Social Psychology, 37(1), article 13 | 10.5334/irsp.874 | yes | frontier |
+| [[carrillo-2026-talk2ai-dataset]] | Carrillo, Alexis et al. | 2026 | Talk2AI: A Longitudinal Dataset of Human–AI Persuasive Conversations | arXiv preprint 2604.04354 (cs.HC) | https://arxiv.org/abs/2604.04354 | yes | frontier |
+| [[carrillo-2026-talk2ai-llm-persuasion]] | Carrillo, Alexis et al. | 2026 | LLMs can persuade only psychologically susceptible humans on societal issues, via trust in AI and emotional appeals, amid logical fallacies | arXiv preprint 2604.16935 (cs.AI) | https://arxiv.org/abs/2604.16935 | yes | frontier |
 | [[castro-2022-deterrence-or-defiance]] | Castro, Francisca | 2022 | Deterrence or Defiance? How Severity and Selectivity Shape Protest Responses to Repression | OSF Preprints (version 1 posted 25 January 2022; version 2, the DOI cited here, posted 22 July 2025) | 10.31219/osf.io/2nfhz_v2 | yes | frontier |
 | [[chapkovski-2025-gamified-risk-taking]] | Chapkovski, Philipp et al. | 2025 | Gamified risk-taking | Journal of Behavioral and Experimental Finance, 46, 101049 | 10.1016/j.jbef.2025.101049 | yes | frontier |
 | [[chellappoo-2020-rethinking-prestige]] | Chellappoo, Azita | 2020 | Rethinking prestige bias | Synthese, 198(9), 8191-8212 | 10.1007/s11229-020-02565-8 | yes | frontier |
@@ -1173,6 +1177,7 @@
 | [[vohs-2021-ego-depletion-multisite]] | Vohs, Kathleen D. et al. | 2021 | A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect | Psychological Science, 32(10), 1566-1581 | 10.1177/0956797621989733 | yes | frontier |
 | [[walasek-2024-loss-aversion-meta]] | Walasek, Lukasz et al. | 2024 | A meta-analysis of loss aversion in risky contexts | Journal of Economic Psychology, 103, 102740 | 10.1016/j.joep.2024.102740 | yes | frontier |
 | [[wan-2025-reach-reinforcement]] | Wan, Allison et al. | 2025 | Diffusion of complex contagions is shaped by a trade-off between reach and reinforcement | Proceedings of the National Academy of Sciences, 122(28), e2422892122 | 10.1073/pnas.2422892122 | yes | frontier |
+| [[wang-2026-tiktok-ai-label-deepfakes]] | Wang, Qinhui et al. | 2026 | Understanding the Impact of AI Label Disclosure on Engagement with Deepfakes Videos | Proceedings of the 59th Hawaii International Conference on System Sciences (HICSS) | 10.24251/hicss.2026.352 | yes | frontier |
 | [[wardlaw-2020-flow-pressure]] | Wardlaw, Malcolm | 2020 | Measuring Mutual Fund Flow Pressure as Shock to Stock Returns | The Journal of Finance, 75(6), 3221-3243 | 10.1111/jofi.12962 | yes | frontier |
 | [[welch-2022-robinhood-crowd]] | Welch, Ivo | 2022 | The Wisdom of the Robinhood Crowd | The Journal of Finance, 77(3), 1489-1527 | 10.1111/jofi.13128 | yes | frontier |
 | [[white-2025-ai-effective-giving]] | White, Joshua Paul et al. | 2025 | Increasing the effectiveness of charitable giving with AI-generated persuasion | PsyArXiv preprint (Center for Open Science), version 3 of 6 May 2026; first posted 2 September 2025 | 10.31234/osf.io/6cyn4 | yes | frontier |

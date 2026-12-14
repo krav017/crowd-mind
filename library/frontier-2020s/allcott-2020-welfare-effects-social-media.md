@@ -14,10 +14,13 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+librarian_fix:
+  date: 2026-12-14
+  changed: "Replication and critique: the two Asimovic deactivation trials, cited before by DOI with no note, now link their notes asimovic-2021-facebook-deactivation-bosnia and asimovic-2023-deactivation-replication-cyprus; the Cyprus rerun is marked as same-team; one sentence added that the Bosnian trial also found lower news knowledge and lower anxiety (PNAS full text, PMC8237683, Results). Status lowered to draft for skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,7 +42,7 @@ A randomized field experiment in the United States. Some users were paid to deac
 - The abstract gives no effect sizes. Not verified.
 
 ## Replication and critique
-No retraction on the OpenAlex record. The same lead authors ran a much larger deactivation study in 2020 with the platform's cooperation, [[allcott-2024-deactivation-2020-election]]. There the effects on affective and issue polarization were close to zero. So the polarization result did not repeat in the bigger sample, while the loss of news knowledge partly did. The well-being gain is also disputed: pooled abstinence experiments in [[lemahieu-2025-social-media-abstinence]] and [[ferguson-2025-social-media-experiments]] find no reliable average effect. Participants knew their condition, so self-reports may carry demand effects. Deactivation does not always point the same way: a one-week trial in Bosnia and Herzegovina found that people who deactivated reported lower regard for ethnic out-groups (Asimovic, Nagler, Bonneau and Tucker 2021, doi 10.1073/pnas.2022819118), and a preregistered rerun in Cyprus could not reject a zero effect (Asimovic, Nagler and Tucker 2023, doi 10.1177/20531680231205157). Both abstracts were read at OpenAlex; neither has a note yet.
+No retraction on the OpenAlex record. The same lead authors ran a much larger deactivation study in 2020 with the platform's cooperation, [[allcott-2024-deactivation-2020-election]]. There the effects on affective and issue polarization were close to zero. So the polarization result did not repeat in the bigger sample, while the loss of news knowledge partly did. The well-being gain is also disputed: pooled abstinence experiments in [[lemahieu-2025-social-media-abstinence]] and [[ferguson-2025-social-media-experiments]] find no reliable average effect. Participants knew their condition, so self-reports may carry demand effects. Deactivation does not always point the same way: a one-week trial in Bosnia and Herzegovina found that people who deactivated reported lower regard for ethnic out-groups ([[asimovic-2021-facebook-deactivation-bosnia]]), and a preregistered rerun in Cyprus by the same team could not reject a zero effect ([[asimovic-2023-deactivation-replication-cyprus]]). The Bosnian trial also found lower news knowledge and lower anxiety after deactivation, in line with this paper.
 
 ## What it changes in the map
 It is the best early causal evidence that using a platform adds to polarization, and it is now weakened by its own larger follow-up. It tests the whole platform. It cannot separate the feed algorithm from the network, the content or the time spent.

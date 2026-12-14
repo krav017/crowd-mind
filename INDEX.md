@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (439)
+### Sources: frontier-2020s (444)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1207,6 +1207,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[arbuckle-2022-functional-tic-vs-provisional]] · Functional tic-like presentations differ strikingly from Provisional Tic Disorder
 - [[ardia-2025-revisiting-retail-order-imbalance]] · Revisiting Boehmer et al. (2021): recent period, alternative method, different conclusions
 - [[ashery-2025-llm-conventions]] · Emergent social conventions and collective bias in LLM populations
+- [[asimovic-2021-facebook-deactivation-bosnia]] · Testing the effects of Facebook usage in an ethnically polarized setting
+- [[asimovic-2023-deactivation-replication-cyprus]] · Replicating the effects of Facebook deactivation in an ethnically polarized setting
 - [[aslett-2023-online-search-misinformation]] · Online searches to evaluate misinformation can increase its perceived veracity
 - [[assemblee-nationale-2021-maintien-ordre]] · Rapport de la commission d'enquête relative à l'état des lieux, la déontologie, les pratiques et les doctrines de maintien de l'ordre (n° 3786)
 - [[atwood-2022-expectancy-synchrony]] · Expectancy Effects Threaten the Inferential Validity of Synchrony-Prosociality Research
@@ -1272,6 +1274,8 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[candia-2026-moral-saturation]] · Saturation of moral language predicts lower content engagement on social media
 - [[capewell-2024-decay-without-posttest]] · Misinformation interventions decay rapidly without an immediate posttest
 - [[capuano-2024-conformity-systematic-review]] · A Systematic Review of Research on Conformity
+- [[carrillo-2026-talk2ai-dataset]] · Talk2AI: A Longitudinal Dataset of Human–AI Persuasive Conversations
+- [[carrillo-2026-talk2ai-llm-persuasion]] · LLMs can persuade only psychologically susceptible humans on societal issues, via trust in AI and emotional appeals, amid logical fallacies
 - [[castro-2022-deterrence-or-defiance]] · Deterrence or Defiance? How Severity and Selectivity Shape Protest Responses to Repression
 - [[cftc-2021-tether-bitfinex-order]] · CFTC Orders Tether and Bitfinex to Pay Fines Totaling $42.5 Million (Release 8450-21)
 - [[cftc-2022-ftx-complaint]] · CFTC Charges Sam Bankman-Fried, FTX Trading and Alameda with Fraud and Material Misrepresentations (Release 8638-22)
@@ -1605,6 +1609,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vohs-2021-ego-depletion-multisite]] · A Multisite Preregistered Paradigmatic Test of the Ego-Depletion Effect
 - [[walasek-2024-loss-aversion-meta]] · A meta-analysis of loss aversion in risky contexts
 - [[wan-2025-reach-reinforcement]] · Diffusion of complex contagions is shaped by a trade-off between reach and reinforcement
+- [[wang-2026-tiktok-ai-label-deepfakes]] · Understanding the Impact of AI Label Disclosure on Engagement with Deepfakes Videos
 - [[wardlaw-2020-flow-pressure]] · Measuring Mutual Fund Flow Pressure as Shock to Stock Returns
 - [[welch-2022-robinhood-crowd]] · The Wisdom of the Robinhood Crowd
 - [[white-2025-ai-effective-giving]] · Increasing the effectiveness of charitable giving with AI-generated persuasion
