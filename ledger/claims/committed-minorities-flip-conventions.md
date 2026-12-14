@@ -5,9 +5,9 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-14
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -25,6 +25,19 @@ review:
       - "'No independent human replication' narrowed to the naming-game design, so it no longer clashes with the later ye-2021 paragraph."
       - "2026-12-14, second pass: the andreoni-2021 sentence said a threshold model predicted norm change in 96% of instances; the paper says the model correctly predicted, in 96% of instances, whether a society would succeed or fail to drop a harmful norm (abstract and Results, Europe PMC PMC8072257). Reworded, as the librarian proposed; the payment facts from Materials and Methods added to back 'real payoffs'; independence line refreshed."
     grade: "contested kept. Not solid: still no replication, meta-analysis or large preregistered study of the 25% figure. Not dead: centola-2018 and ye-2021 show human groups tipped by committed minorities well under half."
+  countersign_2:
+    date: 2026-12-14
+    agent: librarian
+    verdict: signed; status verified
+    opened:
+      - "Andreoni 2021 full text at https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8072257/fullTextXML (PMC8072257), re-fetched 2026-12-14."
+      - "andreoni-2021, centola-2018, xie-2011, iacopini-2022, ashery-2025, passaro-2026, ye-2021, mlakar-2026, everall-2025 and ehret-2022 notes: independence_group and author lists re-read."
+    confirmed:
+      - "96% sentence now matches: the abstract says the model correctly predicts in 96% of instances when a society will succeed or fail to abandon a detrimental norm; Results give it as 23 of 24 societies. The claim wording ('whether a group would drop a harmful norm') is faithful."
+      - "Payment facts match Materials and Methods word for word in substance: paid privately in cash, all 31 periods paid, $0.03 per point, $36.10 mean per subject including a $10 show-up fee. 1,020 participants in 54 societies matches Experimental Conditions (and 54 sessions with 1,020 subjects in Materials and Methods). The andreoni-2021 note records the same, with locations."
+      - "Recount right. Groups: centola-2018 centola-lab; iacopini-2022, ashery-2025, passaro-2026 baronchelli-naming-game; ye-2021, mlakar-2026 groningen-social-diffusion; ehret-2022 efferson-vogt-lab; xie-2011, andreoni-2021, everall-2025 blank. Baronchelli is an author on centola-2018, iacopini-2022, ashery-2025 and passaro-2026. Xie, Andreoni and Everall author lists share no name with any other listed note. So supporting has 2 independent units (centola-lab; xie-2011); both lists carry 4 labels but 3 independent units (centola-2018 with iacopini-2022 via Baronchelli; xie-2011; andreoni-2021)."
+      - "Contested justified: no replication, meta-analysis or large preregistered study of the 25% figure; centola-2018 and ye-2021 show human groups tipped by minorities well under half; andreoni-2021 shows thresholds move with payoffs (23%, 30% and 43% conditions in the full text). Grade not touched."
+    advisory: "Not blocking. The andreoni-2021 full text puts the model's predicted cut-off near 35% (sharp drop in change beyond a 35% tipping threshold, Results). 'No fixed share did the work' stays fair because that threshold is set by the payoff ratio, but a later edit could name it."
   countersign:
     date: 2026-12-14
     agent: librarian

@@ -5,9 +5,9 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-14
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
@@ -20,6 +20,18 @@ review:
     changed: "Decline paragraph: 'a fall in trust in scientists after 2020, to 73%' now adds that the fall levelled off, with 76% in 2024 and 77% in 2025, linking the two later-wave notes. They are context from the same panel, not new independent support, so the supporting list is unchanged."
     grade: "hypothesis kept. The levelling-off weakens the decline half for science a little further; the migration half still has no source."
     status: "Lowered from verified to draft, reviewer_agent cleared, for a librarian countersign (two-key rule)."
+  countersign_2:
+    date: 2026-12-14
+    agent: librarian
+    verdict: signed; status verified
+    opened:
+      - "https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (HTTP 200): Key findings give 76%, up slightly from 73% in October 2023, a halt to the pandemic decline."
+      - "https://www.pewresearch.org/science/2026/01/15/americans-confidence-in-scientists/ (HTTP 200): Key takeaways give 77% (28% and 49%), 76% the year before, similar to December 2021."
+      - "tyson-2024, kennedy-2026 and kennedy-2023 notes re-read: all verified: true, status verified, group pew-atp-trust-in-scientists."
+    confirmed:
+      - "The added clause matches both notes and both pages: 73% in 2023, 76% in 2024, 77% in 2025 (October fieldwork each year). 'Levelled off' fits the pages' own wording (a halt to the decline; about the same as last year)."
+      - "The two new links are treated as same-panel context, not as independent support, and the lists are unchanged. Right, given the shared independence group."
+      - "Hypothesis justified; the migration half still has no source and the test is stated. Grade not touched."
   countersign:
     date: 2026-12-14
     agent: librarian
