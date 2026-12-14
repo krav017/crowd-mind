@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: baronchelli-naming-game
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   date: 2026-12-14
@@ -30,6 +30,7 @@ librarian_fix:
     - "independence_group set to baronchelli-naming-game."
     - "Replication and critique now names the group and the overlap with centola-2018."
   status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
+  resolved: "2026-12-14, skeptic: pass, verified; group call kept. OpenAlex W3210401123 (2022-03-18, not retracted) and Crossref re-opened: Iacopini, Petri, Baronchelli, Barrat, Communications Physics, 18 March 2022. Baronchelli carries OpenAlex ID A5068182184 here, on ashery-2025 (Flint, Aiello, Baronchelli) and on centola-2018 (Centola, Becker, Brackbill, Baronchelli), all re-opened. The first and last authors are at other institutions, so a separate group was possible; the skeptic keeps baronchelli-naming-game because the three papers share an author and one model line on the committed-minority share, and grouping them can only lower an independence count. The by-hand link to centola-2018 is stated in the note and is binding on any claim or card that counts the two."
 ---
 ## Thesis
 There is no single critical mass. The minority share needed to overturn a convention depends on how readily people change and on the size of the groups in which they interact.

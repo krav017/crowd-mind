@@ -5,16 +5,21 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
   skeptic_fix:
-    date: 2026-12-14
+  - date: 2026-12-14
     checked: "Yang and Ma abstract re-opened at OpenAlex (W7125588728, preprint, 2026-01-24, not retracted): scalar invariance not established, ranks change for 62 of 68, populism and SDO links near zero or non-robust, attitudes toward science still related. The cologna-2025 note records the original article's own configural-only statement. Independence: brady-2022, gallup-2026 and pew-2025 share us-confidence-surveys; kennedy-2023 is pew-atp-trust-in-scientists; valgardsson-2025 and cologna-2025 carry no group and have distinct teams."
     grade: "hypothesis kept. The claim uses cologna-2025 only for the majority-trust level, which the reanalysis leaves alone; the migration half still has no source."
+  - date: 2026-12-14
+    checked: "kennedy-2023 note (later-waves bullet and its critscan resolved line), tyson-2024 note (Key findings: 76% in October 2024, up from 73%) and kennedy-2026 note (Key findings: 77% in October 2025, close to the December 2021 level). All three are verified: true and signed, and all sit in pew-atp-trust-in-scientists, one panel series."
+    changed: "Decline paragraph: 'a fall in trust in scientists after 2020, to 73%' now adds that the fall levelled off, with 76% in 2024 and 77% in 2025, linking the two later-wave notes. They are context from the same panel, not new independent support, so the supporting list is unchanged."
+    grade: "hypothesis kept. The levelling-off weakens the decline half for science a little further; the migration half still has no source."
+    status: "Lowered from verified to draft, reviewer_agent cleared, for a librarian countersign (two-key rule)."
   countersign:
     date: 2026-12-14
     agent: librarian
@@ -39,7 +44,7 @@ grade_history:
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no source at all.
 
-The decline half, United States. [[gallup-2026-confidence-institutions]] shows confidence in Congress at 42% in 1973 and 9% in 2026, and newspapers at 39% and 17%. [[pew-2025-public-trust-government]] shows trust in the federal government at 73% in 1958 and 17% in September 2025. [[brady-2022-declining-confidence-institutions]] reviews the same kind of series; its abstract names no data set. The Pew compilation includes Gallup polls. The three are treated as one evidence family, not three confirmations. [[kennedy-2023-trust-scientists-decline]] adds a fall in trust in scientists after 2020, to 73%.
+The decline half, United States. [[gallup-2026-confidence-institutions]] shows confidence in Congress at 42% in 1973 and 9% in 2026, and newspapers at 39% and 17%. [[pew-2025-public-trust-government]] shows trust in the federal government at 73% in 1958 and 17% in September 2025. [[brady-2022-declining-confidence-institutions]] reviews the same kind of series; its abstract names no data set. The Pew compilation includes Gallup polls. The three are treated as one evidence family, not three confirmations. [[kennedy-2023-trust-scientists-decline]] adds a fall in trust in scientists after 2020, to 73% in 2023, which then levelled off: later waves of the same Pew panel give 76% in 2024 and 77% in 2025 ([[tyson-2024-trust-scientists-policymaking]], [[kennedy-2026-confidence-scientists-2025-wave]]).
 
 The limits are large.
 

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix:
       - "Method: sample, society size, conditions and payment rules added with section locations."
       - "Replication and critique: the sentence marking payment rules as unverified is replaced with the confirmed rules; the confederate point now cites the full-text search."
       - "Status set to draft and reviewer_agent cleared for skeptic re-check; verified stays true."
+    resolved: "2026-12-14, skeptic: pass, verified. Full text re-opened through the Europe PMC REST fullTextXML service for PMC8072257 (first call returned HTTP 500, second returned the JATS article). Each new fact read at its location: Materials and Methods (paid privately in cash at session end; all 31 periods paid; $0.03 per point; $36.10 mean per subject including a $10 show-up fee; under 75 min; 54 sessions, 1,020 UCSD students, mean age 20, 54% female); Experimental Conditions (1,020 participants in 54 societies, nine conditions); Fig. 1 legend (societies of 20 in all but one condition; 31 periods, random pairing). Full-text search for 'confederate' and 'deception' re-run: no hits, as recorded. OpenAlex record W3033920440 re-opened (three authors, 2021-04-15, is_retracted false). No 7-word run shared with the abstract or the full text. Not blocking, for the librarian: the Results section gives the 96% as 23 of the 24 societies compared with the model's prediction (Fig. 4 discussion) and reports a sharp drop in the chance of change beyond a 35% tipping threshold; neither is in the note yet."
 ---
 ## Thesis
 A threshold model predicts when a group will abandon a harmful norm. Tipping is real, but groups often stay stuck in a bad norm because the cost of deviating first is too high.

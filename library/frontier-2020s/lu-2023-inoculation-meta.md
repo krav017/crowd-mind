@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   date: 2026-12-14
@@ -24,6 +24,7 @@ librarian_fix:
   changes:
     - "The first sentence of What it changes in the map now calls -0.36 pooled over 31 studies and every delay and gives -0.37 for the 24 immediate studies. No other text, number or field changed."
   status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
+  resolved: "2026-12-14, skeptic: pass, verified. Full text re-opened through the Europe PMC REST fullTextXML service (PMC10498317). Table 1, misinformation credibility assessment: main effect -0.36 (k 31); measuring time immediately -0.37 (k 24), one week -0.43 (k 4), two weeks or more -0.19 (k 3, CI -0.34 to -0.04), Q 4.13, P .12. The edited sentence matches; 31 = 24 + 4 + 3. No other text changed. No 7-word run shared with the abstract or full text other than outcome names with their statistics."
 review:
   verdict: pass
   date: 2026-12-13

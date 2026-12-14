@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: groningen-social-diffusion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   date: 2026-12-14
@@ -29,6 +29,7 @@ librarian_fix:
     - "independence_group set to groningen-social-diffusion."
     - "Replication and critique and What it changes in the map now say the paper is not independent of ye-2021."
   status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
+  resolved: "2026-12-14, skeptic: pass, verified. OpenAlex re-opened for both papers: W7131314787 (2026-02-24, not retracted) lists Mlakar A5056832961, Bolderdijk A5011873652, Risselada A5003935443 and Fennis A5052480262, all at Groningen; W3197526462 (ye-2021) lists the same four IDs among its seven Groningen authors. Every author of this paper is on ye-2021 and both study minorities and tipping in coordination games, so groningen-social-diffusion is justified and kept. The edited Replication and critique and What it changes sentences match the records; no other text changed."
 review:
   verdict: pass
   date: 2026-12-13
