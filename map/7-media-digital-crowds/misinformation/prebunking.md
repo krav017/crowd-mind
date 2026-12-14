@@ -9,7 +9,7 @@ related: [inoculation-theory, debunking, misinformation-spread, conspiracy-belie
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   prebunking: warning people about a false claim or a manipulation technique before they meet it
   technique-based prebunk: a prebunk that teaches a manipulation move, such as scapegoating, instead of rebutting one claim
@@ -21,6 +21,12 @@ review:
     - "Opened all eight source notes; each is verified: true and status verified. Re-fetched the abstracts of Roozenbeek 2022, Capewell 2024, Lu 2023 and Maertens 2025: 6,464 and 22,632, 503 and 673 with d = 0.416 and 0.010, 42 studies with 42,530 and d = 0.20, 11,759 and one month all match."
     - "Grade contested stands and equals the ledger claim prebunking-durability. Most modern evidence is one research group; the outside meta-analysis has a published critique. McGuire 1961 is framed as history and not read at source."
     - "No retraction flags on OpenAlex. Decay and response-bias critiques are stated fairly, with the reply and its conflict of interest. Five rival explanations, ten sections, usable diagnostic questions. The marketing line requires true examples and a named source."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Evidence (Modern scale, Outside pool, Grade), Real example; sources adds higham-2024-difference-scores-discernment"
+    changed: "Roozenbeek 2022 sharing gains restated as choices inside study tasks, with the 2025 Twitter/X field test (no change in posting or retweeting, about 7.5% exposed). Lu 2023 restated: false-item credibility d = -0.36 kept; discernment d = 0.20 named as a difference score under dispute (Higham 2024, Modirrousta-Galian 2023); Loughnan letter scope widened to five of six pooled outcomes and the moderator. Grade paragraph no longer counts two independent meta-analyses. Grade stays contested."
+    why: "lu-2023-inoculation-meta failed red-team round 3 and was corrected; roozenbeek-2022-inoculation-videos gained a field test in the critique scan."
 ---
 ## Claim
 Warning people about a manipulation technique before they meet it improves their ability to spot it right away, but the gain fades within days to weeks unless it is refreshed.

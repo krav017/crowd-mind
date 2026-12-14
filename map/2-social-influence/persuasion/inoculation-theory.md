@@ -9,7 +9,7 @@ related: [prebunking, debunking, misinformation-spread, epistemic-vigilance, ela
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   inoculation: A warning of a coming persuasive attack plus a weak version of it with a rebuttal.
   refutational preemption: The part of an inoculation message that raises counterarguments and answers them in advance.
@@ -26,6 +26,12 @@ review:
     - "Classic threat account is framed as history and marked unsupported. Ten sections, five rivals, six diagnostic questions."
   fixes:
     - "Grade paragraph: five of eight sources from one group corrected to four (Roozenbeek 2022, Capewell 2024, Maertens 2025, Simchon 2026 carry independence_group cambridge-inoculation)."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Evidence (Roozenbeek and Lu bullets, Grade paragraph), Real example; sources adds higham-2024-difference-scores-discernment"
+    changed: "Lu 2023 discernment d = 0.20 named as a disputed difference score with CIs and the full scope of the Loughnan letter; Roozenbeek 2022 sharing gains limited to study tasks, with the 2025 field test; 'immediate effect is well supported' narrowed to the developers' trials. Grade stays contested."
+    why: "lu-2023-inoculation-meta corrected after red-team round 3; roozenbeek-2022 critique scan."
 ---
 ## Claim
 Warning people about a persuasive attack and letting them rebut a weak version of it makes them harder to persuade soon afterwards, and the protection fades within days to weeks unless refreshed.

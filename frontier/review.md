@@ -85,6 +85,12 @@ redteam_round3_recheck:
     - "Section 2 Suspected, reranking item (line ~137): every statement matches beknazar-yuzbashev-2026-toxicity-mental-health and the Warwick full text (affective polarization a primary outcome of AEARCTR-0013997; 6 weeks of treatment, 12-week follow-up; political results not reported; the paper uses political items only as covariates; symptoms rose)."
     - "Hypothesis table header and row (lines ~357 and ~369): 24 hypothesis files, 23 with status verified and hypothesis-hostile-content-dose draft; the row's claim and test match that file's Hypothesis and Proposed test. The hypothesis failed its round-3 re-check today, so 'draft (reopened after red-team round 3)' and '23 are verified' remain true; no edit needed."
     - "No 7-word run shared with the Warwick text."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Section 2 Shown YouTube item (about line 139); Section 4 Shown uninsured-funding item (191); Section 5 Suspected tailoring item (225); Section 8 Suspected trust item (300); Section 11 Shown protest and tipping items (339, 342); Section 12 Shown prebunking item (357)"
+    changed: "Cipriani 'similarly weak banks not run on' replaced by the revision's joint drivers and item labelled contested; tailoring item adds the weak manipulation check and the disputed outcomes of the two positive studies; trust item adds the measurement reanalysis (no country ranking); protest item adds the corrigendum's first-stage collapse and preferred fix; tipping item adds the warnings against a general 25% threshold; prebunking item relabelled contested and headed as technique recognition, with the field test, the difference-score dispute and the letter scope; YouTube item adds the companion bot study (optional). The reranking item, the hypothesis table header and the hostile-content-dose row were not touched."
+    why: "Critique scan of 2026-12-14 and lu-2023 red-team round 3 correction."
 ---
 ## What changed after 2020, and how to read this file
 

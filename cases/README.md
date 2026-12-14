@@ -54,4 +54,4 @@ Version 1 cases failed a strict audit at 6 of 12. Their numbers and dates mostly
 10. **Check the counter-account** is the strongest available, cited at a real location, and described fairly.
 11. Verdicts: `pass` (no defect), `minor` (wording, no factual or attribution error; fixed in place), `fail` (any untraceable number, date, order or attribution; any absence claim wider than the search; a missing or weak counter-account). A fail goes back to the analyst with reasons in `review:`. Only a pass or a minor fixed in place earns `status: verified` and `procedure: 2`.
 
-Current count: 40
+Current count: 41

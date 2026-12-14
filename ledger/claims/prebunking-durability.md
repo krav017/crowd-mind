@@ -14,6 +14,24 @@ grade_history:
   - {date: 2026-12-14, grade: contested, reason: "re-checked after gate 5 red-team round 3. lu-2023 kept under supporting but restated: its discernment figure is a disputed difference score, a published letter questions five of its six pooled outcomes, and its only timing evidence is three studies at two weeks or more. Grade unchanged."}
 review:
   note: "Text changed by the skeptic on 2026-12-14 (lu-2023 paragraph, one durability sentence, higham-2024 link). Needs a countersign by a non-skeptic agent before it returns to verified; the librarian signed the earlier text."
+  countersign:
+    date: 2026-12-14
+    agent: librarian
+    verdict: not signed; stays draft
+    opened:
+      - "Lu 2023: OpenAlex abstract (doi 10.2196/49255, is_retracted false) and full text through the PMC OAI service (PMC10498317), Table 1."
+      - "Higham 2024: OpenAlex abstract and Crossref record (volume 56, article 101785; reference list includes 10.2196/49255)."
+      - "Modirrousta-Galian 2023 and Simchon 2026: OpenAlex abstracts (five re-analysed studies; 33 experiments, N 37,025; authors include Lewandowsky and van der Linden)."
+      - "Pennycook 2024: Europe PMC record (five studies, 7,286 participants; Goldberg and Lewandowsky among the authors)."
+    confirmed:
+      - "Lu: 42 studies; difference-score discernment d 0.20; letter scope (five of six outcomes plus the main moderator); correction limited to Methods; no author reply. All match the note and the opened pages."
+      - "Higham, Modirrousta-Galian and Simchon sentences match their notes and abstracts. No one has re-scored Lu's pool with a signal detection measure, as the Lu note says."
+      - "Other sentences match their notes: banas-2010 (54 cases, decay after two weeks), roozenbeek-2022 (seven studies, 22,632 in the field study), maertens-2021 (not significant at two months without retesting), capewell-2024 (0.010 against 0.416 at 48 hours), maertens-2025 (five experiments, 11,759, one month)."
+      - "Five of the eight listed sources are in cambridge-inoculation; banas-2010 and lu-2023 carry no group and are outside it; modirrousta-galian-2023 is southampton-higham-sdt. Groups are correct. Contested holds: real evidence on both sides, and well over two independent sources."
+    reasons:
+      - "Lu's timing split is reported selectively. The durability paragraph gives -0.37 at once and -0.19 at two weeks or more (k 3) and says this points toward fading. Table 1 also gives -0.43 at one week (k 4), larger than the immediate value, and the timing test is not significant (Q 4.13, P .12). Lu's own Discussion (Moderator Analysis subsection) reads that null as a hint of good durability. The Lu note states the -0.43 and the P value; the claim drops both. Add them, and say the split cannot show either decay or durability."
+      - "Minor: 'false items were rated less credible right after inoculation (d = -0.36)'. In Table 1, -0.36 is the main effect over 31 studies at all delays, 7 of them delayed. The immediate-only figure is -0.37 (k 24). Say 'pooled across delays' or use -0.37."
+    grade: "No change asked. Both fixes leave contested in place."
 ---
 ## Why this grade
 

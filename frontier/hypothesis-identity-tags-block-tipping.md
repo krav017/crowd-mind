@@ -49,6 +49,12 @@ redteam_round2:
     - "Reopen bar: 30-round window and outcome rounds 21 to 30 in the Hypothesis; claim untested; Confirms two numbered one-sided tests at alpha 0.05; Refutes every other result; seven-part not-run precondition; power recomputed by an independent script (20,000 draws, Agresti-Caffo Wald plus rank-sum under A3, precondition f): 0.839 at p_N 0.8 and p_P 0.20 with 45 groups per arm; 0.591 at 0.25; 0.323 at 0.30; 0.635 at p_N 0.7; false confirmation 0.038 at the boundary. Matches the file (0.84, 0.59, 0.32, 0.63, 0.04). Seat count 1,620 + 520 + 400 = 2,540 checks."
     - "Fresh searches, 2026-12-14. OpenAlex from 2024-06: 'committed minority confederates partisan coordination game experiment tipping'; 'norm change experiment political identity labels committed minority'; 'identity-laden convention critical mass online experiment'. Works citing ehret-2022 (19) and ye-2021 (36) since 2025-06, filtered for minority, tipping, convention, identity, partisan or norm. arXiv API: abs committed minority AND abs identity (one hit, LLM agents, 2026). Nearest finds: the 2026 PNAS threshold paper (doi 10.1073/pnas.2508061123) and the 2025 Nottingham model, already recorded; an LLM-agent tipping preprint (arXiv 2609.25194), no humans. No experiment plants a committed minority among identity-labelled options."
     - "No 7-word run shared with the six OpenAlex abstracts of the cited DOI sources. Scripted seats disclosed at debriefing; no manipulation recipe. No change."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "What is already tested, Where take-off sits"
+    changed: "Added the open-review referee warning and the 2026 Ejsing essay against reading about 25% as a general threshold."
+    why: "everall-2025 critique scan."
 ---
 
 Part of [[frontier-movements-and-mobilization]].

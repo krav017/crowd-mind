@@ -9,7 +9,7 @@ related: [resource-mobilization, political-opportunity, collective-action-framin
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   connective action: Protest organized by people sharing personalized content across media networks, with little formal organization.
   tactical freeze: The inability of a leaderless movement to change tactics or negotiate once the state adapts.
@@ -26,6 +26,12 @@ review:
     - "Red-team re-audit 2026-12-13: abstracts of Enikolopov 2020, both Boulianne syntheses, Bennett 2012, Hassanpour 2014, Larson 2019 and Gonzalez-Bailon 2011 re-fetched on OpenAlex; all numbers match. Fixes: the grievance boundary condition had no source on the card; it now cites the verified Manacorda 2020 note, added to sources. The one-platform condition said needs on the strength of one study; softened."
     - "Red-team re-audit 2026-12-13, verdict fail, fixed in place: the card cited 4.6% and 19% while saying the 2023 corrigendum was not read. The corrigendum is open access; its text was opened at https://www.econometricsociety.org/publications/econometrica/2023/05/01/Online-Corrigendum-to-Social-Media-and-Protest-Participation-Evidence-From-Russia/file/ecta200553.pdf. It reports wrong coordinates for 58 of 625 cities, a first stage that loses significance under the corrected original specification (effective F about 0.7, was 10.97), and a preferred fix with driving distances (incidence coefficient 0.430, was 0.466). Evidence and Best counter-evidence now state this. The check above that says the text was not read is superseded. Grade stays contested."
     - "How it fails: 'use them to identify participants' is not in the Tufekci note; replaced with what the note records and flagged as untraced."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Evidence, enikolopov-2020 bullet"
+    changed: "Added that corrected spherical distances collapse the first stage (effective F about 0.7) and that the authors' preferred road-distance fix (F 14.41) keeps protest (0.466 to 0.430) and Putin vote (0.152 to 0.100) significant at reduced size, with corrigendum locators."
+    why: "enikolopov-2020-social-media-protest corrigendum read in the critique scan."
 ---
 ## Claim
 

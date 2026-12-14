@@ -9,7 +9,7 @@ related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, sou
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   post-training: extra training of a language model for one task, here persuasion
   microtargeting: tailoring a message to one person's demographic or political profile
@@ -23,6 +23,12 @@ review:
     - "No retraction flags at Crossref or OpenAlex. The Salvi correction and the microtargeting null are stated. Four rival explanations, ten sections, usable diagnostic questions. No text close to source wording. No buy or sell instruction; undisclosed AI persuasion is ruled out of scope."
   fixes:
     - "Real example: 'the only behavioural result in the cited sources' was wrong, because the Huang meta-analysis pools behaviour outcomes; narrowed to current language models."
+critscan_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Best counter-evidence (tailoring bullet), How to use it (marketing line)"
+    changed: "'Tailoring failed its main test' narrowed to one test of demographic and partisan tailoring with weakly perceived personalization, citing the 2024 PNAS letter exchange and the authors' lower-bound reading."
+    why: "hackenburg-2024-llm-microtargeting critique scan (Teeny and Matz letter and reply)."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
