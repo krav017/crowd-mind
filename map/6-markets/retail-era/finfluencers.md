@@ -28,6 +28,7 @@ redteam_round2_fix:
   date: 2026-12-14
   agent: theorist
   why: "kakhbod-2023-finfluencers failed gate 5 red-team round 2: the paper was revised in May 2025 (CEPR DP20204) and the revision replaces homophily with an engagement-first platform as its stated mechanism and drops the 2023 shares, returns and contrarian figure from its abstract. The librarian split the note's Key findings by version; this card is re-aligned to it. Both abstracts and the Crossref record for the DOI re-opened by the theorist on 2026-12-14."
+  resolved: "2026-12-14, skeptic: minor, verified. Every changed sentence checked against kakhbod-2023-finfluencers (Key findings by version; Replication and critique) and both abstracts re-opened (EconPapers SFI 23-30 and CEPR DP20204; Crossref 10.2139/ssrn.4428232): 28%, 2.6%, 16%, 56%, -2.3%, more followers and more effect on retail trading (2023); unskilled or antiskilled majority, more engagement and larger followings, optimistic tweets before reversals, engagement-over-skill model, no homophily (2025). Grade contested stands. Fixed in place: Claim glossed homophily as followers picking voices that match their optimism, which the 2023 abstract does not say (now like-minded voices); 'neither has been tested causally' (Claim, Mechanism step 2, Evidence) was wider than the note, which says only that neither abstract describes a causal test and that neither full text was read; narrowed in all three places. No 7-word run shared with either abstract. YAML parses, no duplicate keys."
   changed:
     - "Claim: the two causes are now stated as candidates, each attributed to its version of the central study, and neither as causally tested."
     - "Mechanism step 2: split into two parallel candidate routes, choice (homophily, March 2023 version) and ranking ([[engagement-ranking]], May 2025 revision); numbering of later steps unchanged. Step 6 attributed to the March 2023 version. Step 7 now cites the 2025 finding that low-skill accounts' optimistic tweets come before price reversals, framed as timing."
@@ -38,11 +39,11 @@ redteam_round2_fix:
     - "Grade unchanged at contested: the association is reported in both versions, Chen 2014 and Bradley 2024 still point the other way, and only the stated cause changed."
 ---
 ## Claim
-In financial social media, audience size does not track accuracy and may run against it; the central study named followers who pick voices that match their optimism as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither candidate cause has been tested causally.
+In financial social media, audience size does not track accuracy and may run against it; the central study named homophily, followers drawn to like-minded voices, as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither version's abstract reports a causal test of its cause.
 
 ## Mechanism
 1. An investor holds a position and wants to feel right about it.
-2. Two candidate routes bring followers to confident, agreeable accounts. They can act together, and neither has been tested causally.
+2. Two candidate routes bring followers to confident, agreeable accounts. They can act together, and neither version's abstract reports a causal test of either.
    - Choice: the investor follows accounts that agree (see [[homophily]], [[echo-chambers]]). The March 2023 version of [[kakhbod-2023-finfluencers]] reads its result this way.
    - Ranking: the platform's feed promotes accounts whose posts draw reactions, not accounts whose calls prove right (see [[engagement-ranking]]). The May 2025 revision of [[kakhbod-2023-finfluencers]] explains its result with a model of this kind and no longer mentions homophily.
 3. Small investors who hold shares and do not short have more use for bullish voices than bearish ones. This step is an assumption; no source here measures it.
@@ -62,7 +63,7 @@ In financial social media, audience size does not track accuracy and may run aga
 - [[kakhbod-2023-finfluencers]]: working paper; tweet-level data from one stock-picking platform; each influencer's advice scored against later abnormal returns.
   - March 2023 version: 28% of influencers were skilled, with monthly abnormal returns of 2.6%. 16% were unskilled. 56% had negative skill, with -2.3% a month. Negatively skilled accounts had more followers and more effect on retail trading than skilled ones. The authors read this as homophily.
   - May 2025 revision: most influencers are unskilled or antiskilled, with negative abnormal returns, and a minority are skilled; no shares are given. The low-skill accounts draw more engagement and larger followings than skilled ones, and their tweets are overly optimistic and come before price reversals. The authors now explain the pattern with a model in which the platform rewards engagement, not skill. Homophily is not mentioned.
-  - Neither version tests its stated mechanism causally. The shares depend on the statistical model. The abstracts do not say whether returns are net of costs.
+  - Neither abstract reports a causal test of its stated mechanism, and neither full text was read. The shares depend on the statistical model. The abstracts do not say whether returns are net of costs.
 - [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, bulls see 62 more bullish and 24 fewer bearish messages than bears. Beliefs formed this way go with lower later returns.
 - [[pedersen-2022-game-on]]: theory. In a network of naive learners, the views of stubborn nodes come to dominate.
 - [[bakshy-2011-everyones-influencer]] and [[cha-2010-million-follower-fallacy]]: outside finance, large accounts produce large cascades on average, but follower count alone says little about who moves others, and no single account is a reliable trigger.
