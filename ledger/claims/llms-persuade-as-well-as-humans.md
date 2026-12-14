@@ -3,14 +3,27 @@ id: llms-persuade-as-well-as-humans
 type: claim
 claim: Large language models persuade at least as well as humans
 grade: contested
-supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis]
+supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts]
 opposing: [holbling-2025-llm-persuasion-meta-analysis, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix:
+  - date: 2026-12-14
+    trigger: "hackenburg-2026-ai-out-persuades-experts now has a verified note with full-text locations; the claim still said it had no note and called it four preregistered experiments. The Liu decay sentence lacked its one-session scope."
+    changes:
+      - "hackenburg-2026 added to supporting and to the direct comparisons, with preregistration stated per study: Studies 0 to 3 formally registered (SI 1.2, Table S1); Study 4 only a timestamped OSF plan dated the day its data collection began, no formal registration (SI 1.2 and 1.3)."
+      - "New durability paragraph from the unregistered follow-up (SI 4.34): AI's lead over humans fell from 5.7 to 1.5 pp (0.5 to 2.4) at median 154 to 305 days (Tables S63, S64); by study +1.4, -0.6, +3.2 pp (Table S65); donation effects undetectable at median 139 days, AI +2.0 pp (-3.3 to 7.4), canvassers +0.6, difference +1.4 (-2.2 to 5.0) (Table S66)."
+      - "Liu sentence scoped: within one session of 10 quiz questions, Claude's lead fell about 1.0 point per question from about 13 points; humans flat (liu note, Key findings, arXiv v4 p. 13, exploratory)."
+      - "Reasons for contested updated: the expert benchmark now exists in one unreviewed preprint; delayed outcomes now exist in that preprint's unregistered follow-up."
+      - "'One strong source has no note' paragraph and 'Needed in the library' line removed. Up-to-solid conditions rewritten: peer review or independent repeat of hackenburg-2026; delayed parity must involve effects that are still detectable."
+      - "Absence statements given (searched: ...) lists."
+    grade_effect: "none. Count rules could be met, but the strongest new support is an unreviewed preprint from one lab and one funder, and the only delayed evidence is unregistered and shows both sides' effects mostly gone. None of the stated up-conditions is met. contested stands."
+    checked: "hackenburg-2026 and liu-2025 notes re-read. arXiv v2 HTML of 2606.16475 re-opened on 2026-12-14 (https://arxiv.org/html/2606.16475v2): Table S1 and its footnote on the Study 4 plan; SI 1.3 dates (Study 4: 30 April to 13 May 2026); SI 4.34 text and Tables S63, S64, S66 match every figure used here."
+    status_change: "verified to draft; reviewer_agent cleared for librarian countersign"
 ---
 ## Why this grade
 
@@ -22,23 +35,22 @@ Direct comparisons:
 - [[salvi-2025-conversational-persuasiveness-gpt4]], N = 900: GPT-4 with personal data beat human debaters. A 2026 correction removed the claimed edge of personalized over plain GPT-4.
 - The preprint [[liu-2025-llm-incentivized-humans]]: one model beat paid human persuaders on quiz answers, not attitudes. It shares an author with the Salvi paper.
 - [[huang-2023-ai-persuasion-meta-analysis]], 121 experiments: AI sources matched human sources overall. Most of these predate current models.
+- [[hackenburg-2026-ai-out-persuades-experts]], a preprint (arXiv v2, 6 November 2026): 18,978 conversations with 6,923 people. AI beat expert persuaders, including professional canvassers and championship debaters who were paid and could win prizes, on UK policy attitudes and, in Study 4, on real gifts to a charity (14.7 pp of a 1-pound bonus more than canvassers). Coached debaters tied an AI held to human typing speed and message length. Preregistration is uneven: Studies 0 to 3 have formal OSF registrations; Study 4 has only a timestamped plan, posted the day its data collection began (note, Method; SI 1.2 and 1.3). One funder, the UK AI Security Institute, also appears among the authors' affiliations.
 
-These teams are separate, and one source is a meta-analysis. On a count of sources the claim could be called solid. I hold it at contested for four reasons. The meta-analysis is small, shows high heterogeneity (I-squared = 75.97%) and a significant Egger test. Its Crossref reference list includes the Bai and Salvi papers, so it probably pools primary studies cited here and is not a fully separate confirmation; the list of included studies was not read. The human benchmark is mostly untrained people. Outcomes are survey answers minutes after exposure.
+These teams are separate, and one source is a meta-analysis. On a count of sources the claim could be called solid. I hold it at contested for four reasons. The meta-analysis is small, shows high heterogeneity (I-squared = 75.97%) and a significant Egger test. Its Crossref reference list includes the Bai and Salvi papers, so it probably pools primary studies cited here and is not a fully separate confirmation; the list of included studies was not read. Outside one unreviewed preprint, the human benchmark is mostly untrained people. Most outcomes are survey answers minutes after exposure; the only delayed measure, in the same preprint, is unregistered and is described below.
 
-Counter-evidence, stated fairly. In [[liu-2025-llm-incentivized-humans]] a second model beat humans only when deceiving, and the model edge faded over repeated contact. [[huang-2023-ai-persuasion-meta-analysis]] found AI weaker than humans on behavioural intentions. [[hackenburg-2025-scaling-diminishing-returns]] found a ceiling for single messages as models grow. None of this shows models are worse than humans on attitudes. It shows the result depends on model, task and outcome.
+Counter-evidence, stated fairly. In [[liu-2025-llm-incentivized-humans]] a second model beat humans only when deceiving. Within one session of 10 quiz questions with the same persuader, Claude's lead of about 13 points on the first question shrank by about 1 point per question, while the humans stayed flat (liu note, Key findings; arXiv v4 p. 13, an exploratory analysis). That is decay inside one sitting, not over days. [[huang-2023-ai-persuasion-meta-analysis]] found AI weaker than humans on behavioural intentions. [[hackenburg-2025-scaling-diminishing-returns]] found a ceiling for single messages as models grow. None of this shows models are worse than humans on attitudes (searched: liu-2025, huang-2023, hackenburg-2025-scaling-diminishing-returns and hackenburg-2026 notes, Key findings and Replication and critique). It shows the result depends on model, task and outcome.
+
+Durability. The expert preprint's follow-up was not preregistered (SI 4.34). Persuadees were re-asked a median 154 to 305 days later, about 5 to 10 months (Table S63). AI's lead over human persuaders on attitudes fell from 5.7 to 1.5 percentage points (95% CI 0.5 to 2.4), as AI's own effect fell from 12.9 to 1.9 pp and the humans' from 7.3 to 0.4 pp (Table S64). By study the lead was +1.4, -0.6 and +3.2 pp, and only the first interval excludes zero (Table S65). For donations, a median 139 days later (about 4.5 months), neither AI's effect (+2.0 pp, -3.3 to 7.4) nor the canvassers' could be detected, and the two did not differ (+1.4 pp, -2.2 to 5.0) (Table S66). So the expert-beating edge is an immediate one. Months later AI is still not worse than humans, but both sides' effects are mostly gone, and parity between two near-zero effects says little.
 
 Background only, no human arm: [[hackenburg-2024-llm-microtargeting]] and [[hackenburg-2025-levers-political-persuasion]].
-
-One strong source has no note. Hackenburg and colleagues (2026, arXiv 2606.16475, opened at https://arxiv.org/abs/2606.16475) report four preregistered experiments with 6,923 people in which AI out-persuaded expert humans. It is a preprint.
 
 ## What would change the grade
 
 Up to solid:
-- A verified note for the 2026 expert-human preprint once it is peer reviewed, or an independent team repeating it.
+- A peer-reviewed version of [[hackenburg-2026-ai-out-persuades-experts]] with the same result, or an independent team repeating the expert comparison.
 - An updated meta-analysis with more than 7 studies that still finds parity or better, with lower heterogeneity.
-- Parity on behaviour or on attitudes measured weeks later.
+- Parity on behaviour or on attitudes measured weeks later, in a preregistered design where the effects are still detectable at that point. The Hackenburg follow-up does not meet this: it was unregistered, and the donation effects and most attitude effects were no longer detectable.
 
 Down to dead:
 - Preregistered studies from two teams in which trained human persuaders reliably beat current models on the same task.
-
-Needed in the library: a note for arXiv 2606.16475.

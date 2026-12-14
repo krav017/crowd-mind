@@ -14,7 +14,7 @@
 | [[minimal-group-favouritism]] | People favour their in-group even when groups are arbitrary | solid | 5 | 2 | verified | 2026-12-13 |
 | [[untrustworthy-source-volume-is-concentrated]] | In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter | solid | 5 | 1 | verified | 2026-12-13 |
 | [[ai-dialogue-reduces-conspiracy-belief]] | Conversations with a large language model durably reduce conspiracy beliefs | contested | 5 | 3 | verified | 2026-12-13 |
-| [[algorithms-drive-polarization]] | Feed algorithms drive political polarization | contested | 6 | 10 | verified | 2026-12-14 |
+| [[algorithms-drive-polarization]] | Feed algorithms drive political polarization | contested | 6 | 12 | draft | 2026-12-14 |
 | [[analysts-herd-for-career-reasons]] | Security analysts herd toward consensus for career reasons | contested | 5 | 2 | verified | 2026-12-13 |
 | [[anomaly-returns-persist-where-arbitrage-is-costly]] | Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short | contested | 5 | 2 | verified | 2026-12-13 |
 | [[anonymity-makes-crowds-antisocial]] | Anonymity in a crowd makes people antisocial | contested | 2 | 5 | verified | 2026-12-13 |
@@ -43,7 +43,7 @@
 | [[institutional-herding-is-modest]] | Institutional investors herd, but the measured effect is modest | contested | 2 | 2 | verified | 2026-12-13 |
 | [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 6 | 1 | verified | 2026-12-13 |
 | [[limits-to-arbitrage-let-mispricing-persist]] | Noise-trader risk and limits to arbitrage let mispricing persist | contested | 7 | 1 | verified | 2026-12-13 |
-| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 5 | 4 | verified | 2026-12-13 |
+| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 6 | 4 | draft | 2026-12-14 |
 | [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 3 | verified | 2026-12-13 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 4 | 2 | verified | 2026-12-13 |
 | [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 6 | 2 | verified | 2026-12-13 |
@@ -80,8 +80,8 @@
 | [[tulip-mania-as-economic-catastrophe]] | Tulip mania ruined the Dutch economy | dead | 1 | 1 | verified | 2026-12-13 |
 | [[war-of-the-worlds-mass-panic]] | The 1938 War of the Worlds broadcast caused nationwide mass panic | dead | 1 | 4 | verified | 2026-12-13 |
 | [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 7 | 4 | verified | 2026-12-13 |
-| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 4 | 2 | verified | 2026-12-13 |
+| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 4 | 2 | draft | 2026-12-14 |
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 3 | 2 | verified | 2026-12-13 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 1 | verified | 2026-12-13 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-13 |
-| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 2 | verified | 2026-12-14 |
+| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 3 | draft | 2026-12-14 |
