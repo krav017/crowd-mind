@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (428)
+### Sources: frontier-2020s (432)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1251,6 +1251,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[brady-2023-algorithm-mediated-social-learning]] · Algorithm-mediated social learning in online social networks
 - [[brady-2023-overperception-outrage]] · Overperception of moral outrage in online social networks inflates beliefs about intergroup hostility
 - [[brady-2025-moral-contagion-replication]] · Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis
+- [[brady-2026-redesigning-algorithms-norms]] · Redesigning algorithms to intervene on social norm misperceptions during a national election
 - [[braghieri-2022-social-media-mental-health]] · Social Media and Mental Health
 - [[brand-2020-prestige-online]] · The emergence and adaptive use of prestige in an online social learning task
 - [[brand-2021-domain-specific-prestige]] · Trusting the experts: The domain-specificity of prestige-biased social learning
@@ -1419,6 +1420,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[keane-2021-consumer-panic-covid]] · Consumer panic in the COVID-19 pandemic
 - [[kelly-2025-rushing-to-judgment]] · Rushing to Judgment and the Banking Crisis of 2023
 - [[kennedy-2023-trust-scientists-decline]] · Americans' Trust in Scientists, Positive Views of Science Continue to Decline
+- [[kennedy-2026-confidence-scientists-2025-wave]] · Do Americans Think the Country Is Losing or Gaining Ground in Science?
 - [[khiani-2026-correlated-minds-prereg]] · Correlated Minds: State-Dependent Error Correlation Across Large Language Models in Financial Forecasting, Benchmarked Against Human Professional Forecasters
 - [[kim-2023-do-analysts-herd]] · Do Financial Analysts Herd?
 - [[kim-2023-weak-ties-review]] · What Makes Weak Ties Strong?
@@ -1443,6 +1445,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[lemahieu-2025-social-media-abstinence]] · The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis
 - [[leong-2025-sentiment-replication]] · Re-examining investor sentiment and stock returns: A replication and extension of Baker and Wurgler (2006)
 - [[levy-2021-social-media-news-polarization]] · Social Media, News Consumption, and Polarization: Evidence from a Field Experiment
+- [[liang-2023-vaccine-mobility-107-countries]] · Human mobility increased with vaccine coverage and attenuated the protection of COVID-19 vaccination: A longitudinal study of 107 countries
 - [[liang-2024-seoul-crowd-crush]] · Unraveling the causes of the Seoul Halloween crowd-crush disaster
 - [[lin-2025-ai-voter-persuasion]] · Persuading voters using human–artificial intelligence dialogues
 - [[lindstrom-2021-reward-learning-social-media]] · A computational reward learning account of social media engagement
@@ -1566,6 +1569,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[stott-2025-columbus-dialogue-policing]] · The Columbus model: crowd psychology, dialogue policing and protest management in the U.S.A.
 - [[stray-2026-prosocial-ranking-challenge]] · The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement
 - [[su-2024-itaewon-preventable]] · Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush
+- [[sulemana-2023-pandemic-fatigue-japan]] · Pandemic Fatigue in Japan: Factors Affecting the Declining COVID-19 Preventive Measures
 - [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
 - [[sutin-2022-personality-change-pandemic]] · Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States
 - [[swire-thompson-2020-backfire-review]] · Searching for the backfire effect: Measurement and design considerations
@@ -1630,7 +1634,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-forum-fame-dilutes-signal]] · Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such
 - [[hypothesis-fresh-falsehood-discernment-gap]] · Hypothesis: discernment of fresh articles is under half that of the same articles two months later
 - [[hypothesis-hostile-content-dose]] · Hypothesis: demoting hostile out-party posts alone warms out-party feeling, more at a higher dose, over 26 weeks
-- [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: over 8 weeks on X, ranking supplies most of the attack-over-praise engagement edge
+- [[hypothesis-hostility-edge-from-ranking]] · Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-over-praise engagement edge
 - [[hypothesis-identity-tags-block-tipping]] · Hypothesis: within 30 rounds, a 25% committed minority tips a partisan-labelled convention in under half as large a share of groups as a neutral one
 - [[hypothesis-model-ensembles-share-errors]] · Hypothesis: on clean questions, 8 models from 8 developers gain less from averaging than 8 people of matched accuracy
 - [[hypothesis-network-level-feed-effects]] · Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users

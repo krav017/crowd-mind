@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1163 sources, 1163 verified.
+1167 sources, 1167 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (428)
+## frontier-2020s (432)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -827,6 +827,7 @@
 | [[brady-2023-algorithm-mediated-social-learning]] | Brady, William J. et al. | 2023 | Algorithm-mediated social learning in online social networks | Trends in Cognitive Sciences | 10.1016/j.tics.2023.06.008 | yes | frontier |
 | [[brady-2023-overperception-outrage]] | Brady, William J. et al. | 2023 | Overperception of moral outrage in online social networks inflates beliefs about intergroup hostility | Nature Human Behaviour, 7(6), 917-927 | 10.1038/s41562-023-01582-0 | yes | frontier |
 | [[brady-2025-moral-contagion-replication]] | Brady, William J. et al. | 2025 | Estimating the effect size of moral contagion in online networks: A pre-registered replication and meta-analysis | PNAS Nexus, 4(11), pgaf327 | 10.1093/pnasnexus/pgaf327 | yes | frontier |
+| [[brady-2026-redesigning-algorithms-norms]] | Brady, William J. et al. | 2026 | Redesigning algorithms to intervene on social norm misperceptions during a national election | Nature 655(8124), 942-956 | 10.1038/s41586-026-10536-1 | yes | frontier |
 | [[braghieri-2022-social-media-mental-health]] | Braghieri, Luca et al. | 2022 | Social Media and Mental Health | American Economic Review, 112(11), 3660-3693 | 10.1257/aer.20211218 | yes | frontier |
 | [[brand-2020-prestige-online]] | Brand, Charlotte Olivia et al. | 2020 | The emergence and adaptive use of prestige in an online social learning task | Scientific Reports, 10(1), 12095 | 10.1038/s41598-020-68982-4 | yes | frontier |
 | [[brand-2021-domain-specific-prestige]] | Brand, Charlotte Olivia et al. | 2021 | Trusting the experts: The domain-specificity of prestige-biased social learning | PLoS ONE, 16(8), e0255346 | 10.1371/journal.pone.0255346 | yes | frontier |
@@ -987,6 +988,7 @@
 | [[keane-2021-consumer-panic-covid]] | Keane, Michael and Neal, Timothy | 2021 | Consumer panic in the COVID-19 pandemic | Journal of Econometrics, 220(1), 86-105 | 10.1016/j.jeconom.2020.07.045 | yes | frontier |
 | [[kelly-2025-rushing-to-judgment]] | Kelly, Steven and Rose, Jonathan | 2025 | Rushing to Judgment and the Banking Crisis of 2023 | Federal Reserve Bank of Chicago Working Paper No. 2025-04 | 10.21033/wp-2025-04 | yes | frontier |
 | [[kennedy-2023-trust-scientists-decline]] | Kennedy, Brian and Tyson, Alec | 2023 | Americans' Trust in Scientists, Positive Views of Science Continue to Decline | Pew Research Center | https://www.pewresearch.org/science/2023/11/14/americans-trust-in-scientists-positive-views-of-science-continue-to-decline/ | yes | frontier |
+| [[kennedy-2026-confidence-scientists-2025-wave]] | Kennedy, Brian and Kikuchi, Emma | 2026 | Do Americans Think the Country Is Losing or Gaining Ground in Science? | Pew Research Center | https://www.pewresearch.org/science/2026/01/15/do-americans-think-the-country-is-losing-or-gaining-ground-in-science/ | yes | frontier |
 | [[khiani-2026-correlated-minds-prereg]] | Khiani, Rajan | 2026 | Correlated Minds: State-Dependent Error Correlation Across Large Language Models in Financial Forecasting, Benchmarked Against Human Professional Forecasters | OSF Registries (OSF Preregistration), registered 29 August 2026 | 10.17605/osf.io/x6kqg | yes | frontier |
 | [[kim-2025-correlated-llm-errors]] | Kim, Elliot et al. | 2025 | Correlated Errors in Large Language Models | arXiv 2506.07962; accepted to ICML 2025 (arXiv comment) | https://arxiv.org/abs/2506.07962 | yes | frontier |
 | [[kim-2023-do-analysts-herd]] | Kim, Jin Yeub et al. | 2023 | Do Financial Analysts Herd? | Global Economic Review, 52(3), 202-219 | 10.1080/1226508x.2023.2230984 | yes | frontier |
@@ -1010,6 +1012,7 @@
 | [[lemahieu-2025-social-media-abstinence]] | Lemahieu, Laura et al. | 2025 | The effects of social media abstinence on affective well-being and life satisfaction: a systematic review and meta-analysis | Scientific Reports, 15(1), 7581 | 10.1038/s41598-025-90984-3 | yes | frontier |
 | [[leong-2025-sentiment-replication]] | Leong, Kaiwen et al. | 2025 | Re-examining investor sentiment and stock returns: A replication and extension of Baker and Wurgler (2006) | Economic Inquiry, 64(1), 88-119 | 10.1111/ecin.13290 | yes | frontier |
 | [[liang-2024-seoul-crowd-crush]] | Liang, Haoyang et al. | 2024 | Unraveling the causes of the Seoul Halloween crowd-crush disaster | PLoS ONE, 19(7), e0306764 | 10.1371/journal.pone.0306764 | yes | frontier |
+| [[liang-2023-vaccine-mobility-107-countries]] | Liang, Li-Lin et al. | 2023 | Human mobility increased with vaccine coverage and attenuated the protection of COVID-19 vaccination: A longitudinal study of 107 countries | Journal of Global Health 13, article 06009 | 10.7189/jogh.13.06009 | yes | frontier |
 | [[lin-2025-ai-voter-persuasion]] | Lin, Hause et al. | 2025 | Persuading voters using human–artificial intelligence dialogues | Nature, 648(8093), 394-401 | 10.1038/s41586-025-09771-9 | yes | frontier |
 | [[lindstrom-2021-reward-learning-social-media]] | Lindström, Björn et al. | 2021 | A computational reward learning account of social media engagement | Nature Communications, 12(1), 1311 | 10.1038/s41467-020-19607-x | yes | frontier |
 | [[linvill-2020-troll-factories]] | Linvill, Darren L. and Warren, Patrick L. | 2020 | Troll Factories: Manufacturing Specialized Disinformation on Twitter | Political Communication, 37(4), 447-467 | 10.1080/10584609.2020.1718257 | yes | frontier |
@@ -1129,6 +1132,7 @@
 | [[stott-2025-columbus-dialogue-policing]] | Stott, Clifford et al. | 2025 | The Columbus model: crowd psychology, dialogue policing and protest management in the U.S.A. | Policing and Society, 36(2), 155-177 | 10.1080/10439463.2025.2532546 | yes | frontier |
 | [[stray-2026-prosocial-ranking-challenge]] | Stray, Jonathan et al. | 2026 | The Prosocial Ranking Challenge: Reducing Polarization on Social Media without Sacrificing Engagement | arXiv preprint 2603.19626 (cs.SI), version 2 | https://arxiv.org/abs/2603.19626 | yes | frontier |
 | [[su-2024-itaewon-preventable]] | Su, Zhaohui et al. | 2024 | Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush | Disaster Medicine and Public Health Preparedness, 18, e116 | 10.1017/dmp.2024.94 | yes | frontier |
+| [[sulemana-2023-pandemic-fatigue-japan]] | Sulemana, Abdul-Salam et al. | 2023 | Pandemic Fatigue in Japan: Factors Affecting the Declining COVID-19 Preventive Measures | Sustainability 15(7), article 6220 | 10.3390/su15076220 | yes | frontier |
 | [[sun-2023-mental-health-134-cohorts]] | Sun, Ying et al. | 2023 | Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts | BMJ | 10.1136/bmj-2022-074224 | yes | frontier |
 | [[sutin-2022-personality-change-pandemic]] | Sutin, Angelina R. et al. | 2022 | Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States | PLoS ONE | 10.1371/journal.pone.0274542 | yes | frontier |
 | [[swire-thompson-2020-backfire-review]] | Swire-Thompson, Briony et al. | 2020 | Searching for the backfire effect: Measurement and design considerations | Journal of Applied Research in Memory and Cognition, 9(3), 286-299 | 10.1016/j.jarmac.2020.06.006 | yes | frontier |
