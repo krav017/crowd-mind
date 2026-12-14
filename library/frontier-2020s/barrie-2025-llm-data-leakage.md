@@ -14,10 +14,25 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  scope: "first sign-off of a new note written for the gate 5 red-team round 2 fix of ashery-2025-llm-conventions"
+  checked:
+    - "arXiv API (verified_via) re-opened: title, Barrie and Törnberg, v1 2025-05-26, cs.CL primary, no journal_ref. OpenAlex W4414855135: 2025, is_retracted false, cited_by_count 23."
+    - "arXiv PDF v1 (8 pages) checked at each locator: 14 models in footnote 2 (p. 3); prompt and ten queries per model (pp. 3 to 4); worked gpt-4.1 example and 'not explicitly a naming game' (pp. 4 to 5); GPT-4.1 annotation with manual checks of every snippet (p. 5); Figure 1 (p. 6); defence judged insufficient (p. 3); obfuscation doubted, novel game, sparse autoencoders and perplexity as open options (pp. 5 to 6); extension to all generative ABMs (p. 5)."
+    - "Absence claims carry searches; re-run: no reply by the original authors in the 22 citing works returned, and no leakage terms in the Passaro PDF v1 text."
+    - "Larooij and Törnberg 2025 and Quadri 2026 records opened on OpenAlex; descriptions match."
+    - "evidence_type critique is right; independence_group empty is right (different authors from the Baronchelli group)."
+    - "7-word scan against the abstract and full text: no shared run outside the title. One two-word quote, from the title."
+    - "No retraction, correction or published critique of this reply found."
+  fixes:
+    - "Key findings: 'memory rule' corrected to the inventory-pruning rule the reply describes (pp. 1 to 2); the agents' 5-round memory is a different thing."
+    - "Citing-works count corrected: cited_by_count 23, 22 returned by the cites filter."
 ---
 ## Thesis
 A direct reply to [[ashery-2025-llm-conventions]]. The authors argue that the naming-game conventions reported there are better explained by data leakage than by emergence. The models have met coordination games in their training data, recognise the set-up, and know how such games end. Their in-game behaviour therefore cannot be told apart from recall of that knowledge.
@@ -30,7 +45,7 @@ Records opened 2026-12-14: arXiv API (verified_via), OpenAlex (https://api.opena
 ## Key findings
 - Most of the 14 models named the set-up a coordination game and said the best move after a match is to repeat it. Fewer predicted global convergence, but many did (p. 5; Figure 1, p. 6).
 - In the worked example the model did not call it a naming game; it recognised the general structure of a repeated coordination game (p. 5).
-- The authors argue that the simulation's memory rule makes repeating a matched name likely by construction, so that part of the convergence is mechanical (p. 2).
+- The authors argue that an inventory-pruning rule in the simulation code, which narrows an agent's word list to the last matched name, makes repeating that name likely by construction, so that part of the convergence is mechanical (pp. 1 to 2).
 - They judge the original authors' defence, that no winning strategy is fixed in advance, insufficient (p. 3).
 - They doubt that hiding the game, for example with unusual tokens, would stop recognition. They suggest a truly novel game, sparse-autoencoder probes or perplexity tests as possible checks, and say none is settled (pp. 5 to 6).
 - They extend the point to all generative agent-based models that try to reproduce known results about human systems.
@@ -39,7 +54,7 @@ Records opened 2026-12-14: arXiv API (verified_via), OpenAlex (https://api.opena
 - No retraction (OpenAlex, 2026-12-14). A preprint; no peer-reviewed version found in the OpenAlex record.
 - Main limit: the test asks the models a separate question outside the game. It shows the relevant knowledge is available. It does not show that this knowledge drives the choices made inside the game. The authors' own word is "observationally equivalent", a claim of non-identification, not proof of recall.
 - The critique addresses convergence. It does not test the collective-bias or committed-minority results of the original paper separately.
-- No reply from the original authors was found (searched 2026-12-14: OpenAlex works citing W4414855135, 23 listed; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026). The same group's later network study, [[passaro-2026-network-llm-tipping]], does not mention leakage, contamination or memorisation (searched its arXiv PDF v1 text).
+- No reply from the original authors was found (searched 2026-12-14: OpenAlex works citing W4414855135, cited_by_count 23 with 22 returned by the cites filter; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026). The same group's later network study, [[passaro-2026-network-llm-tipping]], does not mention leakage, contamination or memorisation (searched its arXiv PDF v1 text).
 - A Zenodo deposit, Quadri 2026 (doi 10.5281/zenodo.22111945; abstract read at OpenAlex; no note), describes contamination probes aimed at this critique. Not peer reviewed; results not read.
 - One author, Tornberg, also co-wrote a review arguing that validation is the central problem for LLM social simulation (Larooij and Tornberg 2025, Artificial Intelligence Review, doi 10.1007/s10462-025-11412-6; title seen in the OpenAlex citing list only; no note).
 

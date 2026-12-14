@@ -14,21 +14,38 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
-  verdict: pass
-  date: 2026-12-13
+  verdict: minor
+  date: 2026-12-14
+  scope: "re-sign after the librarian fix of the gate 5 red-team round 2 fail"
+  checked:
+    - "Crossref and OpenAlex re-opened: title, three authors, Science Advances 11(20) eadu9368, 2025-05-16, no update-to, is_retracted false. Europe PMC full text PMC12077490 re-opened: is-retracted no."
+    - "Full text checked at each stated place: N = 24, W = 10, H = 5 default (Results opening); four models; 40/40/27/20 runs (Fig. 2 caption); W = 2, N = 24 (48 for Llama-3-70B-Instruct) (Fig. 3 caption); 2% and 67%, 'no longer a minority', Llama-3.1 spontaneous switch, stronger name needs a larger block (Tipping points and critical mass, paragraph after Fig. 3); robustness to prompt, labels and non-fine-tuned models (Results). Passaro 2026 p. 2 independently restates the 2% to 67% range."
+    - "Barrie and Tornberg arXiv PDF v1 checked: 14 models (footnote 2, p. 3), ten queries each (p. 4), GPT-4.1 coding with hand checks (p. 5), Figure 1 (p. 6), defence judged insufficient (p. 3). Passaro PDF v1 and Mehdizadeh PDF v1 checked for every figure cited here; neither mentions leakage, contamination, memorisation or Barrie."
+    - "Absence claim (reply by the original authors) re-run: OpenAlex cites filter on W4414855135 (22 works) and the stated OpenAlex search; no reply by Flint, Aiello or Baronchelli."
+    - "7-word scan against the abstract, the Europe PMC full text and the three arXiv texts: only shared runs are model-name lists. One quote limit respected."
+    - "independence_group baronchelli-naming-game matches passaro-2026-network-llm-tipping."
   fixes:
-    - "record re-fetched at https://api.crossref.org/works/10.1126/sciadv.adu9368 and https://api.openalex.org/works/doi:10.1126/sciadv.adu9368; metadata and findings match the opened abstract; first author 'Ashery, Ariel Flint' per Crossref; no retraction flag"
-    - "three Key findings bullets tracked the abstract sentence by sentence and were reworded"
-    - "search for an independent re-run or critique (OpenAlex) found none; the note already says so"
+    - "Key findings bullet 2 narrowed to the full text: no single-agent lean in the two-name test for all four models (Fig. 2B), mixed with ten names (Llama-3 and Llama-3.1 agents did lean)."
+    - "Barrie critique bullet: 'memory rule' corrected to the inventory-pruning rule Barrie and Tornberg describe (pp. 1 to 2)."
+    - "Reply-search count corrected: cited_by_count 23, 22 works returned by the cites filter."
+    - "What it changes in the map: 'has not been answered in print' narrowed to 'no published reply from the original authors', since the Quadri 2026 Zenodo deposit is an (unreviewed) attempted answer."
+  history:
+    - verdict: pass
+      date: 2026-12-13
+      fixes:
+        - "record re-fetched at https://api.crossref.org/works/10.1126/sciadv.adu9368 and https://api.openalex.org/works/doi:10.1126/sciadv.adu9368; metadata and findings match the opened abstract; first author 'Ashery, Ariel Flint' per Crossref; no retraction flag"
+        - "three Key findings bullets tracked the abstract sentence by sentence and were reworded"
+        - "search for an independent re-run or critique (OpenAlex) found none; the note already says so"
 redteam_round2:
   date: 2026-12-14
   verdict: fail
   auditor: skeptic
+  resolved: "2026-12-14, skeptic: all three reasons resolved by the librarian fix. (1) Barrie and Tornberg 2025 recorded with its own note, its limits stated, and the Thesis and map section qualified. (2) The 'no independent re-run' sentence is gone; Mehdizadeh and Hilbert 2026 (independent) and Passaro 2026 (same group) recorded with notes, and the one remaining absence claim carries its search. (3) The critical-mass sentence is gone; the 2% to 67% range was confirmed in the Europe PMC full text at the stated section. Re-signed with three minor fixes (see review)."
   checked:
     - "Crossref (10.1126/sciadv.adu9368): Ashery, Ariel Flint; Aiello; Baronchelli; Science Advances 11(20) eadu9368, 2025-05-16, no update-to. OpenAlex: is_retracted false, 375 citing works. Bibliographic fields, evidence_type primary-study and the three abstract-based findings match the opened abstract. No 7-word run shared with the abstract."
   reasons:
@@ -58,7 +75,7 @@ Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/scia
 
 ## Key findings
 - With no central control, every agent in a population ended up using the same name (abstract; Results, section on spontaneous emergence, Fig. 1).
-- Populations leaned toward some names as a group, although agents tested one at a time showed no such lean (abstract; Fig. 2).
+- Populations leaned toward some names as a group, although agents tested one at a time showed no such lean (abstract; Fig. 2). The single-agent result holds in the two-name test for all four models (Fig. 2B caption). With ten names it is mixed: Llama-2 and Claude agents showed no lean, while Llama-3 and Llama-3.1 agents did (Results, collective-bias section).
 - A block of adversarial agents that never switched could move the rest of the population onto its own name (abstract).
 - The abstract states no threshold. The full text does (Results, section "Tipping points and critical mass", paragraph after Fig. 3). Above a model-specific share the whole population switched; below it the population stayed mixed. The share needed ran from 2% of agents for Llama-3-70B-Instruct to 67% for Llama-2-70b-Chat, which the authors note is no longer a minority. In Llama-3.1-70B-Instruct populations, a population holding the weaker name moved to the stronger name with no committed agents at all.
 - The name a population was more likely to pick from empty memory took a larger committed block to overturn than the other name (same section).
@@ -66,10 +83,10 @@ Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/scia
 
 ## Replication and critique
 - **Retraction.** None found. Crossref shows no update notice, OpenAlex marks it not retracted, and the Europe PMC record marks it not retracted (all opened 2026-12-14).
-- **Direct critique: data leakage.** Barrie and Tornberg 2025 ([[barrie-2025-llm-data-leakage]]), an arXiv preprint, reply to this paper by name. They argue the conventions are better explained by recall: the models recognise a coordination game and already know how such games end, so the convergence is not shown to be emergent. Their test gave 14 models the original payoff text and asked, ten times per model, what known model it resembled, what to do after a match, and how play would end. Most models, including some used in the original paper, named a coordination game and the right move after a match, and many predicted global convergence (arXiv PDF v1, pp. 3 to 5; Figure 1 on p. 6). They also argue that the memory rule in the simulation code makes repeating a matched name likely by construction (p. 2).
+- **Direct critique: data leakage.** Barrie and Tornberg 2025 ([[barrie-2025-llm-data-leakage]]), an arXiv preprint, reply to this paper by name. They argue the conventions are better explained by recall: the models recognise a coordination game and already know how such games end, so the convergence is not shown to be emergent. Their test gave 14 models the original payoff text and asked, ten times per model, what known model it resembled, what to do after a match, and how play would end. Most models, including some used in the original paper, named a coordination game and the right move after a match, and many predicted global convergence (arXiv PDF v1, pp. 3 to 5; Figure 1 on p. 6). They also argue that an inventory-pruning rule in the simulation code, which narrows an agent's word list after a match, makes repeating a matched name likely by construction (pp. 1 to 2).
 - **Limits of that critique.** It asks the models a separate question outside the game. That shows the knowledge is available to them; it does not show that the knowledge drives their choices inside the game. The authors' own claim is observational equivalence, not proof of recall. In their worked example the model called the set-up a coordination game, not a naming game (p. 5). The critique tests convergence; it does not test the collective-bias or committed-minority results separately.
 - **The authors' earlier defence.** The full text says the results hold across prompt wording, name labels, and also in models that were not fine-tuned (Results, Supplementary Text cited there). Barrie and Tornberg answer the supplement's argument that no winning strategy is fixed in advance and judge it insufficient (p. 3).
-- **Reply by the original authors.** None found (searched 2026-12-14: OpenAlex list of the 23 works citing Barrie and Tornberg, W4414855135; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026).
+- **Reply by the original authors.** None found (searched 2026-12-14: OpenAlex works citing Barrie and Tornberg, W4414855135, cited_by_count 23 with 22 returned by the cites filter; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026).
 - **Same-group follow-up.** Passaro and colleagues 2026 ([[passaro-2026-network-llm-tipping]]), an arXiv preprint, shares Flint (the same person as Ashery, Ariel Flint), Aiello and Baronchelli. It does not query live models: it runs simulations of 1,000 to 100,000 agents driven by choice rules extracted from four LLMs. On the most heterogeneous network, the median committed share needed to overturn a convention was 3% when committed agents sat on hubs, 16% when placed at random and 35% when placed on low-degree nodes (abstract). It is not independent of this paper, and its text does not mention leakage, contamination or memorisation (searched the arXiv PDF v1 text for those words, 2026-12-14).
 - **Independent groups.** Mehdizadeh and Hilbert 2026 ([[mehdizadeh-2026-llm-naming-topology]]), an arXiv preprint from an unrelated group, ran 432 networked naming-game simulations with Gemini 2.0 Flash agents on eight fixed 16-agent networks. Centralised networks settled quickly onto a split state rather than full agreement (abstract). It extends the design to networks and memory length; it is not a direct re-run, and its text does not mention leakage (searched the arXiv PDF v1 text, 2026-12-14). De Marzo, Castellano and Garcia 2026 (Science Advances, doi 10.1126/sciadv.aea6091; abstract read at OpenAlex; no note, not cited as support) used a two-option majority-following task, not a naming game; they report that coordination fails above a critical group size that grows with model capability.
 - **Unreviewed rebuttal attempt.** A Zenodo deposit, Quadri 2026 (doi 10.5281/zenodo.22111945; abstract read at OpenAlex; no note), describes contamination probes aimed at the leakage critique in small open-weight models. It is not peer reviewed and its results were not read; not cited as support.
@@ -78,7 +95,7 @@ Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/scia
 - (searched 2026-12-14: arXiv API id_list 2505.23796, 2606.04197 and 2610.31165; OpenAlex search "Barrie Tornberg data leakage emergent"; OpenAlex works citing W4414855135; Europe PMC search DOI:10.1126/sciadv.adu9368.)
 
 ## What it changes in the map
-It adds a machine-only case to the committed-minority mechanism, at hypothesis level and with a standing caveat. The runs show that, for these models under this prompt, a block of agents that never switches can move a population to a new name. They do not show that machine conventions arise the way human ones do: the leakage reading in [[barrie-2025-llm-data-leakage]] fits the same data and has not been answered in print. They also give no single critical share: the full text reports 2% to 67% across four models. The same group's network simulations add that placement matters, with hub placement tipping at the smallest share ([[passaro-2026-network-llm-tipping]]). The manipulation route, a coordinated block of agents that never yields, matters for detection and defence, not for use.
+It adds a machine-only case to the committed-minority mechanism, at hypothesis level and with a standing caveat. The runs show that, for these models under this prompt, a block of agents that never switches can move a population to a new name. They do not show that machine conventions arise the way human ones do: the leakage reading in [[barrie-2025-llm-data-leakage]] fits the same data and has no published reply from the original authors (an unreviewed third-party deposit, Quadri 2026, attempts one). They also give no single critical share: the full text reports 2% to 67% across four models. The same group's network simulations add that placement matters, with hub placement tipping at the smallest share ([[passaro-2026-network-llm-tipping]]). The manipulation route, a coordinated block of agents that never yields, matters for detection and defence, not for use.
 
 ## Cards that depend on it
 [[committed-minorities]] (machine evidence line and detection line). [[synthetic-consensus]]. Frontier notes on machine crowds and model ensembles. Each must carry the leakage caveat and must not cite this paper for a critical-mass threshold without the model-dependent range.

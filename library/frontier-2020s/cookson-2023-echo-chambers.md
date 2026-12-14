@@ -14,15 +14,26 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
-  verdict: pass
-  date: 2026-12-13
-  checks:
-    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  verdict: minor
+  date: 2026-12-14
+  scope: "re-sign after the librarian recast of the kakhbod-2023 link (gate 5 red-team round 2)"
+  checked:
+    - "OpenAlex W4292113010 (verified_via) and Crossref 10.1093/rfs/hhac058 re-opened: title, three authors, Review of Financial Studies 36(2) 450-500, published online 2022-08-17, is_retracted false, no update-to."
+    - "Every number and statement checked against the abstract: 400,000 users, StockTwits, five times, 62 and 24 messages, 50 days, professional investors, strongest among those who trade, lower ex post returns, more siloing, more volume."
+    - "Recast kakhbod sentence checked against both kakhbod abstracts (EconPapers SFI 23-30 and CEPR DP20204): homophily is the 2023 reading, engagement-over-skill the 2025 reading; selective following is now offered as one candidate cause only. Resolves the round 2 request."
+    - "evidence_type primary-study is right. No retraction, correction or failed replication found."
+  fixes:
+    - "Key findings bullet 2 shared a 9-word run with the abstract (the 62 and 24 message counts); reworded, numbers unchanged. 7-word scan of the body now finds no shared run."
+  history:
+    - verdict: pass
+      date: 2026-12-13
+      checks:
+        - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
 librarian_fix:
   date: 2026-12-14
   agent: librarian
@@ -36,7 +47,7 @@ Observational study of about 400,000 users of the investor network StockTwits. U
 
 ## Key findings
 - A self-declared bull is five times more likely than a bear to follow a user who is bullish on the same stock.
-- Over the same 50 days, bulls see 62 more bullish messages and 24 fewer bearish messages than bears.
+- In a matched 50-day window, a bull's feed carries 62 extra bullish posts and 24 fewer bearish posts than a bear's.
 - The pattern appears among professional investors too.
 - It is strongest among users who trade on their beliefs.
 - Beliefs formed this way go with lower later returns, more separated information and more trading volume.

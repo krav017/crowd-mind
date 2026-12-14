@@ -14,15 +14,26 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
-  verdict: pass
-  date: 2026-12-13
-  checks:
-    - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+  verdict: minor
+  date: 2026-12-14
+  scope: "re-sign after the librarian recast of the kakhbod-2023 sentence (gate 5 red-team round 2)"
+  checked:
+    - "OpenAlex W3124798136 (verified_via) and Crossref 10.1093/rfs/hhu001 re-opened: title, four authors, Review of Financial Studies 27(5) 1367-1403, 2014, is_retracted false, no update-to; OpenAlex marks it closed access, matching access paywalled."
+    - "Every statement checked against the abstract; the abstract names no platform, sample size or period, as the note says."
+    - "Recast kakhbod sentence checked: 'most unskilled or negatively skilled' is in both versions; the 56% share is correctly labelled as March 2023 (EconPapers SFI 23-30). bradley-2024 and cookson-2023 statements match their notes. Resolves the round 2 request."
+    - "evidence_type primary-study is right. No retraction or correction found."
+  fixes:
+    - "Key findings bullet 1 shared a 7-word run with the abstract ('predict future stock returns and earnings surprises'); reworded. 7-word scan of the body now finds no shared run."
+  history:
+    - verdict: pass
+      date: 2026-12-13
+      checks:
+        - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
 librarian_fix:
   date: 2026-12-14
   agent: librarian
@@ -35,7 +46,7 @@ Amateur stock opinions posted online carry real information. What users write, a
 Archival study using textual analysis. The authors measure the tone of articles on one of the most popular investor social media platforms in the United States, and of the comments readers post under them. They test whether that tone predicts future stock returns and earnings surprises. Record and abstract opened via OpenAlex. The abstract does not name the platform, the sample size or the period.
 
 ## Key findings
-- Views expressed in articles predict future stock returns and earnings surprises.
+- The tone of the articles forecasts later returns and earnings surprises.
 - Views expressed in reader comments predict them as well.
 The abstract reports no effect sizes; none are recorded here.
 

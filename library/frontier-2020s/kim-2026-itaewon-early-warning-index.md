@@ -14,14 +14,20 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
-  verdict: minor
-  date: 2026-12-13
-  signoff:
+  verdict: pass
+  date: 2026-12-14
+  scope: "re-sign after the librarian wording fix requested by gate 5 red-team round 2"
+  checked:
+    - "OpenAlex W7214095012 (verified_via) re-opened: title, five authors, Developments in the Built Environment 28, 101052, gold open access, is_retracted false, cited_by_count 0. Crossref: journal-article, issued 2026-12, no abstract, no update-to."
+    - "Every number and statement checked against the abstract: 1:1 corridor, transit and floating-population inputs, 9.48 plus or minus 0.59 agents per square metre, 22:17 against 22:15, Individual Control Index, four indicators, 25 simulations, out-of-sample operating points, fourth of five, AUC 0.92 and 0.74, three-quarters of cells, approaches finding under a mechanical criterion."
+    - "7-word scan of the whole body against the abstract: no shared run. The wording fix resolved the non-blocking round 2 request. No quotes."
+    - "evidence_type primary-study and empty independence_group are right. No retraction, correction or comment found."
+  history:
     - verdict: minor
       date: 2026-12-13
       scope: "library sign-off, phase 5"
