@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1173 sources, 1173 verified.
+1174 sources, 1174 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (438)
+## frontier-2020s (439)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -770,6 +770,7 @@
 | [[alsharawy-2025-tiktok-influencers]] | Alsharawy, Abdelaziz et al. | 2025 | What Is the Effect of Political Influencers on TikTok? Early Results From a Field Experiment With Young Adults | Political Studies Review, 24(1), 113-125, SAGE (online first 15 March 2025) | 10.1177/14789299251323741 | yes | frontier |
 | [[altay-2022-quantifying-infodemic]] | Altay, Sacha et al. | 2022 | Quantifying the "infodemic": People turned to trustworthy news outlets during the 2020 coronavirus pandemic | Journal of Quantitative Description: Digital Media, 2 | 10.51685/jqd.2022.020 | yes | frontier |
 | [[altay-2023-misinformation-on-misinformation]] | Altay, Sacha et al. | 2023 | Misinformation on Misinformation: Conceptual and Methodological Challenges | Social Media + Society, 9(1) | 10.1177/20563051221150412 | yes | frontier |
+| [[altay-2026-misinformation-prevalence-review]] | Altay, Sacha | 2026 | Rare on screens but on everyone's mind: a systematic review of misinformation prevalence, exposure, and concentration | PsyArXiv preprint (Center for Open Science), version 1, posted 2026-09-19; also listed on SSRN as 10.2139/ssrn.7489220 | 10.31234/osf.io/sgvr8_v1 | yes | frontier |
 | [[amsalem-2020-framing-meta-analysis]] | Amsalem, Eran and Zoizner, Alon | 2020 | Real, but Limited: A Meta-Analytic Assessment of Framing Effects in the Political Domain | British Journal of Political Science, 52(1), 221-237 (online 2020, issue dated 2022) | 10.1017/s0007123420000253 | yes | frontier |
 | [[andre-2024-climate-action-support]] | Andre, Peter et al. | 2024 | Globally representative evidence on the actual and perceived support for climate action | Nature Climate Change | 10.1038/s41558-024-01925-3 | yes | frontier |
 | [[andre-2026-narratives-macroeconomy]] | Andre, Peter et al. | 2026 | Narratives about the Macroeconomy | Review of Economic Studies, 93(6), 3494-3533 | 10.1093/restud/rdag014 | yes | frontier |

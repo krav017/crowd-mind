@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: efferson-vogt-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   - date: 2026-12-14
     changes:
       - "independence_group set to efferson-vogt-lab. OpenAlex (https://api.openalex.org/works/doi:10.1038/s41562-019-0768-2, W2990577472, and https://api.openalex.org/works/doi:10.1038/s41562-022-01440-5, W4296689017) shows the same author IDs on both papers: Charles M. Efferson A5076982741 and Sonja Vogt A5067605351. ehret-2022-group-identities-tipping already carries this group. Record re-checked: title, three authors, online 2019-12-02, not retracted."
       - "Replication and critique: added that ehret-2022 is a same-lab experiment, not independent confirmation."
+    resolved: "2026-12-14, skeptic, verdict minor. OpenAlex re-opened for W2990577472 and W4296689017: Charles M. Efferson A5076982741 and Sonja Vogt A5067605351 are on both; efferson-vogt-lab is right and ehret-2022 carries it. Record re-checked: Crossref title, three authors, 4(1) 55-68, online 2019-12-02, no update notice (updates filter 0); OpenAlex is_retracted false. Semantic Scholar abstract re-read; Thesis, Method and Key findings match; no 7-word run shared with it. Fixed in place: the absence claim 'not tested in a field experiment found in this search' had no search record and was too wide. A scan of the 143 OpenAlex works citing it found Cassidy and colleagues 2024, a cluster-randomized trial on whom to target against child marriage. The sentence is narrowed to the representative-seed claim and the adjacent trial is recorded. Side note for the librarian: Efferson is also an author of mcelreath-2008-payoff-frequency-strategies, which carries a different group (efferson-richerson-lab); no claim or card cites it together with this note or ehret-2022 today."
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,7 +45,7 @@ Analytical and simulation models, described by the authors as empirically inform
 - The abstract gives no tipping share, so no number is recorded here.
 
 ## Replication and critique
-No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. Its claims about targeting have not been tested in a field experiment found in this search. The closest experiment, [[ehret-2022-group-identities-tipping]], comes from the same lab (Efferson and Vogt are authors of both), so it does not count as independent support for the identity point.
+No retraction is flagged in Crossref. This is a model, so it cannot confirm or refute an experiment. It challenges the reading of [[centola-2018-tipping-points]] as a fixed share that flips any convention, and it agrees with the payoff-dependent thresholds in [[andreoni-2021-social-tipping]]. It extends [[granovetter-1978-threshold]]: the shape of the threshold distribution decides the outcome. No field test of its specific claim, a representative seed sample against one biased toward easy converts, is recorded in this library. Adjacent field evidence exists: Cassidy and colleagues 2024 (IFS working paper, doi 10.1920/wp.ifs.2024.2324; abstract read on OpenAlex W4399105855, no note yet) ran a cluster-randomized trial in Pakistan and report that which spouse was targeted changed whether reductions in child marriage spread to the village level. The closest experiment, [[ehret-2022-group-identities-tipping]], comes from the same lab (Efferson and Vogt are authors of both), so it does not count as independent support for the identity point.
 
 ## What it changes in the map
 It adds a selection warning to the committed-minority card. A minority recruited from the easiest converts can leave the resistant majority untouched. Count the committed share, then ask who they are and whether the practice marks identity.

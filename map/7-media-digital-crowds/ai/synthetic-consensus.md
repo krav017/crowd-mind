@@ -6,10 +6,10 @@ branch: 7
 grade: hypothesis
 sources: [schroeder-2026-ai-swarms, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 glossary:
   synthetic consensus: an appearance of wide agreement produced by AI accounts that pose as separate people
   AI swarm: many coordinated AI agents that act as distinct personas without a human writing each post
@@ -26,6 +26,11 @@ review:
     - "Evidence: the Goldstein bullet said curated model text matched real propaganda; the abstract says under certain conditions. Qualifier added."
     - "Evidence: 'No source tests' narrowed to 'No cited source tests', because an uncited direct test exists."
     - "Real example: 'on policy issues' and 'Legislators later described ways to screen' were not in the abstract; reworded to what the abstract supports."
+redteam_round4_fix:
+  - date: 2026-12-14
+    agent: theorist
+    changed: "Evidence, Goldstein bullet: 'Sample size: not verified.' replaced by the final sample of 8,221 US adults, which the goldstein-2024-ai-generated-propaganda note records from the full text (Europe PMC PMC10878360; Method and review notes). Grade unchanged (hypothesis): the number concerns supply, not a change in perceived majority. Status set to draft, reviewer_agent cleared."
+    why: "Gate 5 red-team round 4 routed fix: the note now holds the sample size from the opened full text."
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
@@ -49,7 +54,7 @@ This is a proposed chain. Steps 1 to 3 have evidence. Steps 4 to 7 do not.
 
 ## Evidence
 - The threat model. A policy forum by 22 authors describes agent swarms that join communities and fake agreement ([[schroeder-2026-ai-swarms]]). It reports no experiment. Its claims are forecasts.
-- Supply. In a preregistered survey experiment, GPT-3 articles raised agreement with propaganda theses. With human editing or curation they matched real foreign propaganda under some conditions ([[goldstein-2024-ai-generated-propaganda]]). Sample size: not verified.
+- Supply. In a preregistered survey experiment, GPT-3 articles raised agreement with propaganda theses. With human editing or curation they matched real foreign propaganda under some conditions ([[goldstein-2024-ai-generated-propaganda]]). The final sample was 8,221 US adults, recorded in the note from the full text (Method).
 - Undetectability. A field experiment sent 32,398 emails to 7,132 US state legislators. Offices replied to GPT-3 letters almost as often as to human letters. The gap was 2% ([[kreps-2023-ai-constituent-letters]]).
 - Tipping. In an online naming game, a committed minority of roughly 25% overturned a convention ([[centola-2018-tipping-points]]). The minority were scripted confederates. Stakes were minimal. One lab.
 - History of the concern. A 2016 review warned that social bots could harm online ecosystems ([[ferrara-2016-rise-social-bots]]). It measured no effect.

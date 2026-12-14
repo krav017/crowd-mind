@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   - date: 2026-12-14
     changes:
       - "evidence_type changed from primary-study to large-preregistered. Full text re-opened at https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10878360/fullTextXML: the abstract and introduction call it a preregistered survey experiment; the Methods say the preregistration plan is on the Open Science Framework and that the attention-check and under-3-minute exclusions followed it, giving a final sample of 8,221. This matches repo use: preregistered studies of about 700 to 8,600 people carry large-preregistered (e.g. hobolt-2023 with 724, becker-2019 with 1,120, hackenburg-2024 with 8,587)."
       - "Method and Replication and critique: added the OSF preregistration, the preregistered fine-tuned GPT-3 arms reported only in a footnote, the SocArXiv preprint and the Harvard Dataverse replication package. The OSF plan itself was not opened."
+    resolved: "2026-12-14, skeptic, verdict minor. Europe PMC full text PMC10878360 re-opened: the abstract and introduction call it a preregistered survey experiment of 8,221 US respondents; Methods say the plan is on the Open Science Framework and the attention-check and under-3-minute exclusions followed it, giving 8,221; Lucid, December 2021; 24.4%, 47.4% and 43.5% match. Footnote a: fine-tuned GPT-3 arms were preregistered and run, fine-tuning hurt the content, readers sent to the plan and SI section 3. SocArXiv fp87b and Dataverse doi 10.7910/DVN/LAZ7AA are named in the article. Repo practice confirmed: hobolt-2023, becker-2019 (1,120) and hackenburg-2024 carry large-preregistered; an 8,221-person preregistered experiment fits that use. Crossref re-opened: no updated-by, updates filter 0, CC BY 4.0; OpenAlex is_retracted false. No 7-word run shared with the abstract. Fixed in place: retraction check date updated."
 review:
   verdict: pass
   date: 2026-12-13
@@ -42,7 +43,7 @@ One preregistered survey experiment with US respondents. Readers saw either an a
 - The authors conclude that a propagandist can produce convincing content with little effort.
 
 ## Replication and critique
-No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13). No independent replication found. The outcome is survey agreement measured right after reading. The study shows cheap production, not reach or belief change in the field. The model is GPT-3 davinci, now old. Not every preregistered arm appears in the main results: arms in which GPT-3 had first been fine-tuned on Washington Post politics articles were preregistered and run, but the authors report in a footnote that fine-tuning damaged the content and refer readers to the plan for details. An earlier version was posted on SocArXiv (osf.io/preprints/socarxiv/fp87b); data and code are on the Harvard Dataverse (doi 10.7910/DVN/LAZ7AA). Neither was opened. [[simon-2023-misinformation-reloaded]] argues that cheaper supply changes little because demand and attention limit exposure. [[bail-2020-ira-twitter-attitudes]] found no detectable attitude effect from a real human-run operation.
+No correction or retraction listed at Crossref or OpenAlex (checked 2026-12-13 and 2026-12-14). No independent replication found. The outcome is survey agreement measured right after reading. The study shows cheap production, not reach or belief change in the field. The model is GPT-3 davinci, now old. Not every preregistered arm appears in the main results: arms in which GPT-3 had first been fine-tuned on Washington Post politics articles were preregistered and run, but the authors report in a footnote that fine-tuning damaged the content and refer readers to the plan for details. An earlier version was posted on SocArXiv (osf.io/preprints/socarxiv/fp87b); data and code are on the Harvard Dataverse (doi 10.7910/DVN/LAZ7AA). Neither was opened. [[simon-2023-misinformation-reloaded]] argues that cheaper supply changes little because demand and attention limit exposure. [[bail-2020-ira-twitter-attitudes]] found no detectable attitude effect from a real human-run operation.
 
 ## What it changes in the map
 It fixes the supply side of synthetic consensus: the cost of varied, native-sounding text falls close to zero. It says nothing about whether many such texts create a false impression of majority opinion.

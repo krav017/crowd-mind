@@ -14,13 +14,27 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
+review:
+  verdict: minor
+  date: 2026-12-14
+  auditor: skeptic
+  scope: "gate 5 round 4, new note, checked from scratch"
+  checks:
+    - "Crossref https://api.crossref.org/works/10.3386/w34807 re-opened: title, five authors in order, NBER, type report, issued February 2026, no update-to or updated-by."
+    - "OpenAlex https://api.openalex.org/works/W7128497740 re-opened: same title and authors, 2026-02-01, is_retracted false, green open access, second location doi 10.2139/ssrn.6200400. Abstract rebuilt from the inverted index; every Key findings bullet is in it; no number is claimed."
+    - "NBER page https://www.nber.org/papers/w34807 re-opened: Working Paper 34807, issue date February 2026. The Acknowledgements and Disclosures paragraph thanks GPTZero for access to its AI detection API and says the paper previously circulated as 'Social Finance in the Age of AI: A Tale of Two Platforms'. Both points match the note."
+    - "Version check re-run: Crossref 10.2139/ssrn.6200400 carries the current title and the same five authors; OpenAlex title search 'tale of two platforms' (61 hits) and full-text search 'Social Finance in the Age of AI' (4 hits) show no work by these authors under the old title; Crossref bibliographic query finds none; OpenAlex works of A5067662277 from 2024 list only W7128497740 for this paper. The note's statement is right and correctly hedged on SSRN drafts."
+    - "Citing works re-run: OpenAlex cites:W7128497740 returns 15; titles screened, none a replication or critique. Hu and Leung abstract re-read (AI moderator on r/WallStreetBets, October 2024) and Nadeem and Kamran abstract re-read (investor attitudes survey): both described correctly. Wang and Yang 2026 Crossref record re-opened: no abstract, as stated."
+    - "No 7-word run shared with the abstract. evidence_type primary-study is right for an observational working paper."
+  fixes:
+    - "Thesis: 'it goes with better information in prices' went beyond the abstract, which reports return-predicting sentiment, more informative retail order flow and lower spreads. Reworded to those three items."
 ---
 ## Thesis
-Text written with help from generative AI does not push investor crowds in one direction. Its link to market outcomes depends on the platform. On a site built around long-form analysis it goes with better information in prices. On a meme-trading forum it goes with emotional, self-reinforcing sentiment and more speculative trading.
+Text written with help from generative AI does not push investor crowds in one direction. Its link to market outcomes depends on the platform. On a site built around long-form analysis it goes with post sentiment that predicts returns, more informative retail order flow and narrower bid-ask spreads. On a meme-trading forum it goes with emotional, self-reinforcing sentiment and more speculative trading.
 
 ## Method
 Observational study of two financial social media platforms, Seeking Alpha and the WallStreetBets forum on Reddit. Posts are classed as AI-assisted or not, and that use is linked to the tone and content of posts, to later stock returns, to retail order flow, to bid-ask spreads, to trading volume and to volatility. The NBER page thanks GPTZero for access to its AI-detection API, so the AI label appears to come from a detection tool, not from author disclosure. Nothing is randomized; the abstract describes associations and timing (what comes before what).

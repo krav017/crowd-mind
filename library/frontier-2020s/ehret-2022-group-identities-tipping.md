@@ -14,14 +14,15 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: efferson-vogt-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   - date: 2026-12-14
     changes:
       - "Method: the reading route for the CESifo WP 9737 full text now points to the EconStor bitstream, https://www.econstor.eu/bitstream/10419/260867/1/cesifo1_wp9737.pdf, opened 2026-12-14 (PDF, 117 pages; cover page names WP 9737, the five authors and hdl.handle.net/10419/260867). Spot-checked in it: 908 participants in 77 groups, 805 in 68 after removals, osf.io/6adbx, sessions October 28 to December 16, 2020. The ifo.de URL, re-tried the same day, returned an HTML challenge page, not the PDF. Past review entries that name ifo.de are left as history."
+    resolved: "2026-12-14, skeptic, verdict pass. EconStor bitstream https://www.econstor.eu/bitstream/10419/260867/1/cesifo1_wp9737.pdf re-fetched: the first request with a browser user agent returned an Anubis bot-check page (not solved); a plain request returned the PDF, 117 pages, cover naming CESifo WP 9737, the five authors and hdl.handle.net/10419/260867. Spot-checks found: 908 participants in 77 groups and 805 in 68 after removing 9 groups (Methods, Analyses; Supplementary 5.4, which also gives 35 neutral and 33 identity groups); osf.io/6adbx (Methods; Supplementary 5.8); 28 October to 16 December 2020 (Methods, Participants; Supplementary 5.3); Prolific; 10 randomly selected members; 25 post-intervention periods; Republican groups on the Trump image and Democrat groups on the Biden image. EconStor handle page re-opened. IDEAS RePEc record for ces:ceswps:_9737 confirms title, authors and series. PubMed 36138223 abstract and OpenAlex W4296689017 (not retracted; 64 citing works) re-opened; Crossref updates filter 0. No 7-word run shared with the abstract. No change needed."
 redteam_round4:
   date: 2026-12-14
   verdict: minor

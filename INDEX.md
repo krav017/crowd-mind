@@ -216,7 +216,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 - [[ai-persuasion]] · AI persuasion · `contested` · verified
 - [[companion-bots]] · Companion bots · `contested` · verified
-- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
+- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · draft
 
 **attention-ranking**
 
@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (438)
+### Sources: frontier-2020s (439)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1196,6 +1196,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[alsharawy-2025-tiktok-influencers]] · What Is the Effect of Political Influencers on TikTok? Early Results From a Field Experiment With Young Adults
 - [[altay-2022-quantifying-infodemic]] · Quantifying the "infodemic": People turned to trustworthy news outlets during the 2020 coronavirus pandemic
 - [[altay-2023-misinformation-on-misinformation]] · Misinformation on Misinformation: Conceptual and Methodological Challenges
+- [[altay-2026-misinformation-prevalence-review]] · Rare on screens but on everyone's mind: a systematic review of misinformation prevalence, exposure, and concentration
 - [[amsalem-2020-framing-meta-analysis]] · Real, but Limited: A Meta-Analytic Assessment of Framing Effects in the Political Domain
 - [[andre-2024-climate-action-support]] · Globally representative evidence on the actual and perceived support for climate action
 - [[andre-2026-narratives-macroeconomy]] · Narratives about the Macroeconomy
