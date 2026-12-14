@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-14
 previous_review:
   verdict: pass
   date: 2026-12-13
@@ -29,6 +29,15 @@ review:
   date: 2026-12-13
   notes:
     - "Re-check of the independence_group change. Crossref record re-opened: six authors including Aiello and Alessandretti, RSOS 9(4), 211488. Abstract re-read at OpenAlex; findings match; is_retracted false. Shared authors with desiderio-2025 confirmed; group label justified."
+librarian_fix:
+  - date: 2026-12-14
+    reason: "Independence check against the baronchelli-naming-game group (ashery-2025-llm-conventions, iacopini-2022-critical-mass-groups, passaro-2026-network-llm-tipping). OpenAlex record re-opened on 2026-12-14: authors include Aiello and Baronchelli; is_retracted false; the abstract frames the events with prior findings on committed minorities triggering cascades."
+    decision: "Different research line, so the group stays reddit-gamestop-shared-authors. This paper is an observational study of one Reddit and GameStop episode with market data; the group's papers are naming-game experiments, LLM agent populations and simulations of committed minorities. The shared authors and the shared committed-minority frame are recorded in Replication and critique so the paper is never counted as independent of those notes."
+    checked:
+      - "No ledger claim or model card lists this note together with any baronchelli-naming-game note in sources, supporting or opposing (grep of map/ and ledger/, 2026-12-14). Only frontier/review.md cites both, in different bullets (section 4 forum timing; section 6 bot minorities)."
+    changes:
+      - "Replication and critique: one sentence on shared authors with the naming-game group added."
+      - "Status set to draft and reviewer_agent cleared for skeptic re-check."
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.
@@ -43,7 +52,7 @@ Observational study joining Reddit discussion data with market data for GameStop
 The abstract gives no counts or effect sizes; none are recorded here.
 
 ## Replication and critique
-No retraction (OpenAlex). This is one event studied after the fact. Timing order does not prove cause: rising prices and rising commitment may both follow an outside trigger, such as public short-interest data. The commitment measure is the authors' own construction from post content. Forum posts are not trades, so the study cannot say who bought. The authors of a Finance Research Letters paper on brokerage accounts during the frenzy (Hasso and colleagues, 2022) examined actual participants; its abstract could not be opened, so it is not summarised here. [[bradley-2024-wallstreetbets-research]] shows the forum's content changed after the event. [[pedersen-2022-game-on]] gives the matching theory. Authorship overlap: Aiello and Alessandretti are also authors of [[desiderio-2025-gamestop-collective-action]], so the two are not independent. This paper shares no author with [[mancini-2022-gamestop-consensus]], but the group label is shared by all three because the overlap chains through Desiderio 2025; that is the cautious choice when counting independent sources.
+No retraction (OpenAlex). This is one event studied after the fact. Timing order does not prove cause: rising prices and rising commitment may both follow an outside trigger, such as public short-interest data. The commitment measure is the authors' own construction from post content. Forum posts are not trades, so the study cannot say who bought. The authors of a Finance Research Letters paper on brokerage accounts during the frenzy (Hasso and colleagues, 2022) examined actual participants; its abstract could not be opened, so it is not summarised here. [[bradley-2024-wallstreetbets-research]] shows the forum's content changed after the event. [[pedersen-2022-game-on]] gives the matching theory. Authorship overlap: Aiello and Alessandretti are also authors of [[desiderio-2025-gamestop-collective-action]], so the two are not independent. This paper shares no author with [[mancini-2022-gamestop-consensus]], but the group label is shared by all three because the overlap chains through Desiderio 2025; that is the cautious choice when counting independent sources. The paper also shares Aiello and Baronchelli with [[ashery-2025-llm-conventions]] and [[passaro-2026-network-llm-tipping]], and Baronchelli with [[iacopini-2022-critical-mass-groups]], and it reads the GameStop episode through that line's committed-minority theory; it is a separate observational line, so it keeps its own group, but it must never be counted as independent of those three notes on any claim or card where they appear together.
 
 ## What it changes in the map
 It links meme stocks to collective-action mechanisms: a committed core, network centrality and growing identity. That makes a meme stock closer to a movement than to a classic information cascade. One case; hold loosely.
