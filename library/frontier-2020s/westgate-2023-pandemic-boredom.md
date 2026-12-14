@@ -33,7 +33,7 @@ Design (abstract; accepted manuscript pp. 11-12):
 
 ## Key findings
 From the abstract.
-- Boredom was higher in countries with more COVID-19 cases and in countries with more stringent lockdowns.
+- Country-level boredom ran higher where COVID-19 case counts were higher and where lockdown rules were stricter.
 - Within-person changes in boredom did not predict later drops in social distancing (n = 8,031), and distancing did not predict later boredom.
 - Across four behaviours (handwashing, staying home, self-quarantine and avoiding crowds), there was little evidence of a reliable link with boredom over time in either direction.
 - The authors conclude that boredom was not a material public health risk during lockdown.

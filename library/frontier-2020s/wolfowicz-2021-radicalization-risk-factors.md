@@ -42,23 +42,23 @@ Records opened on 2026-12-14: OpenAlex (verified_via; W4205813396, volume 17, is
 
 Sample (section 6.1.2):
 - 127 included studies, published 2003 to 2020, giving 206 separate samples.
-- Outcomes: radical attitudes in 108 samples (all self-report except one clinician-rated study); radical intentions in 61 samples; radical behaviours in 12 studies, of which 5 compared terrorists with the general population and 7 compared terrorists with non-violent radicals. Some samples carried more than one outcome.
+- Outcomes: radical attitudes in 108 samples (all self-report except one clinician-rated study); radical intentions in 61 samples; radical behaviours in 12 studies: 5 set terrorists against the general population, and 7 set them against radicals who stayed non-violent. Some samples carried more than one outcome.
 - Designs: 186 samples cross-sectional, 9 longitudinal, 10 case-control.
 
 Tiers (section 6.3): the authors sort pooled correlations into very small (r = .00 to .10), small (.10 to .30), moderate (.30 to .50) and large (.50 to .70), and warn that small effects can still matter in practice.
 
 ## Key findings
 Radical behaviour (section 6.3.3, Table 7):
-- 33 factors pooled from 137 effect sizes: 7 protective factors (39 effect sizes) and 26 risk factors (98 effect sizes).
+- 33 factors pooled from 137 effect sizes: 26 risk factors (k = 98) and 7 protective factors (k = 39).
 - Risk factors ranged from r = .01 to .63. Protective factors ranged from r = -.03 to -.22; law abidance (-.22) and law legitimacy (-.17) were the largest.
 - Moderate tier, as listed in the text: deviant or radical peers (.30), radical attitudes (.30), online contact with extremists (.31), past military service (.33), criminal history (.35), recent job loss (.37) and male gender (.39).
 - Large tier: prior incarcerations, r = .63, from 2 effect sizes (combined N = 7,110).
-- Not significant: religious upbringing, religious conversion, immigrant status, relationship problems, anger and current military service.
+- Not significant: current military service, anger, religious upbringing, religious conversion, immigrant status and relationship problems.
 - Small tier includes unemployment (.19), thrill-seeking (.19), low self-control (.28) and mental health (.16).
 
-Radical attitudes (section 6.3.1, Table 5): 838 effect sizes across 100 factors; risk factors ran from r = .00 to .43. The 11 moderate factors were police contact, thrill-seeking, similar peers, symbolic threat, moral neutralizations, in-group superiority, realistic threat, political extremism, low life attachment, machismo and dehumanization. Sociodemographic factors filled most of the very small tier.
+Radical attitudes (section 6.3.1, Table 5): 838 effect sizes across 100 factors; risk factors ran from r = .00 to .43. The 11 moderate factors were dehumanization, machismo, low life attachment, political extremism, police contact, thrill-seeking, similar peers, moral neutralizations, symbolic and realistic threat, and in-group superiority. Sociodemographic factors filled most of the very small tier.
 
-Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Moderate factors included past activism, collective relative deprivation, moral neutralizations, in-group superiority, anger, commitment to a cause, activist intentions, negative affect and radical attitudes. Obsessive passion and identity fusion were large.
+Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Its moderate tier lists ten entries, among them radical attitudes, moral neutralizations, anger, negative affect, past activism, activist intentions, in-group superiority, collective relative deprivation and commitment to a cause (perceived discrimination is also listed there, though the text calls it non-significant). Obsessive passion and identity fusion were large.
 
 Small mismatches between the text and Table 7, noted so readers do not over-read single values:
 - Past military service is listed in the moderate tier, but Table 7 marks it only at p < .10 (CI -.01 to .60). Current military service (.35) sits in the moderate band of the table but is non-significant, so the text leaves it out.

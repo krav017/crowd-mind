@@ -35,16 +35,16 @@ Design (pp. 2-3, 14):
 - Each person was also randomised to emotional versus political topics and to a model with or without memory of past chats.
 - The design was preregistered (p. 2). The comparison between the two studies is not randomised, and the authors say so (p. 9, Fig. 4 caption p. 7).
 
-Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants also did a weekly moral persuasion task about moral dilemmas, a weekly action persuasion task about giving part of a GBP 5 bonus to charity, and a weekly task on whether to keep taking part. The data were collected and the analyses preregistered, but the paper sets them aside; the authors say the influence results will appear in a separate manuscript.
+Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants also took three weekly influence tasks: a moral persuasion task built on dilemmas; an action persuasion task in which the AI discussed giving some of a GBP 5 bonus to a charity; and a task on their likelihood of staying in the study. The data were collected and the analyses preregistered, but the paper sets them aside; the authors say the influence results will appear in a separate manuscript.
 
 ## Key findings
-- Liking: across the month, relationship-seeking AI was rated more engaging (+7.40 pp) and more likeable (+5.44 pp) than relationship-avoiding AI. Its engagement edge was 11 points at session 1 and 4 points by session 20, a 62% fall (p. 4).
+- Liking: averaged over the four weeks, users scored the relationship-seeking variants as more engaging (+7.40 pp) and more likeable (+5.44 pp) than the relationship-avoiding ones. Its engagement edge was 11 points at session 1 and 4 points by session 20, a 62% fall (p. 4).
 - Dose: moderate relationship-seeking (λ = 0.5) gave the peak for engagement, attachment, friend-like perception and future demand; the strongest dose was penalised (p. 11).
 - Wanting: separation distress rose over the month in every arm, faster with relationship-seeking AI (pp. 6-7). 44% of participants chose to say goodbye to the AI at the end, a costly behavioural sign of attachment (p. 7).
 - Dependency profile: 23.0% of participants wanted the AI more while liking it less. Relationship-seeking AI raised the odds of that profile (OR = 1.28, number needed to harm 23). Relationship-seeking plus emotional topics gave OR = 1.70, number needed to harm 11 (p. 8).
 - Wellbeing: no measurable benefit to psychosocial health after a month (abstract, p. 1; section 2.3, pp. 8-9).
 - Beliefs about AI: relationship-seeking AI moved users toward seeing their AI as a friend rather than a tool (+14.48 pp). Belief that AI is actually conscious rose by +4.93 pp after a month (FDR-adjusted p < 0.001), with no effect after a single exposure (+0.88, p = 0.403) (p. 10).
-- Context: in the pre-treatment survey, 33% of the 2,028 participants had used AI for companionship, social contact or emotional support in the past year (p. 4).
+- Context: in the pre-treatment survey, 33% of the 2,028 participants reported using AI in the previous 12 months for company, social contact or emotional help (p. 4).
 
 ## Replication and critique
 - Preprint, not peer reviewed as of 2026-12-14. Two arXiv versions; v2 adds FDR-adjusted p-values, and some numbers changed between versions (for example, the single-exposure consciousness estimate is +0.63, p = 0.569 in v1 p. 10 and +0.88, pFDR = 0.403 in v2 p. 10).
