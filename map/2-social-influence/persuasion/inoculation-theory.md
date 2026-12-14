@@ -4,7 +4,7 @@ type: model-card
 title: Inoculation theory
 branch: 2
 grade: contested
-sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, capewell-2024-decay-without-posttest, maertens-2025-booster-shots, modirrousta-galian-2023-gamified-inoculation, simchon-2026-inoculation-sdt-meta]
+sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, higham-2024-difference-scores-discernment, capewell-2024-decay-without-posttest, maertens-2025-booster-shots, modirrousta-galian-2023-gamified-inoculation, simchon-2026-inoculation-sdt-meta]
 related: [prebunking, debunking, misinformation-spread, epistemic-vigilance, elaboration-likelihood-model, source-credibility, cialdini-principles, propaganda, conspiracy-belief, ai-persuasion]
 status: verified
 author_agent: theorist
@@ -49,11 +49,11 @@ The classic theory said that felt threat drives step 3. The pooled record did no
 ## Evidence
 - Origin: McGuire and Papageorgis, 1961. The record carries no abstract. It is cited as origin only, not as evidence. [[mcguire-1961-belief-defense-immunity]]
 - Meta-analysis of 54 cases from the classic literature, independent of the modern misinformation group: inoculation beat both supportive messages and no treatment. [[banas-2010-inoculation-meta]]
-- Seven preregistered studies of short technique videos: six randomised studies with 6,464 participants and a YouTube field study with 22,632. Viewers recognised manipulation techniques better. [[roozenbeek-2022-inoculation-videos]]
-- Meta-analysis by an outside team, 42 studies, 42,530 participants: misinformation credibility d = -0.36, credibility discernment d = 0.20. A correction and a published critique of its inclusion rules make these numbers provisional. [[lu-2023-inoculation-meta]]
+- Seven preregistered studies of short technique videos: six randomised studies with 6,464 participants and a YouTube field study with 22,632. Viewers recognised manipulation techniques better. Their better sharing choices were made inside the study tasks; a 2025 field test that ran one video as Twitter/X ads found no change in what targeted users posted or retweeted, though only about 7.5% of them were exposed. [[roozenbeek-2022-inoculation-videos]]
+- Meta-analysis by an outside team, 42 studies, 42,530 participants: misinformation credibility d = -0.36 (95% CI -0.50 to -0.23), credibility discernment d = 0.20 (95% CI 0.13 to 0.28), both from the abstract. [[lu-2023-inoculation-meta]] The discernment figure is a difference score, real-item ratings minus false-item ratings, and such scores can show a gain when people merely call more items false. [[higham-2024-difference-scores-discernment]] Its meaning is therefore disputed and has not been re-checked with a criterion-free measure. A 2025 letter reports inclusion, extraction and coding errors that reach five of the six pooled outcomes and the active-versus-passive moderator, with no author reply found. Treat all its numbers as provisional.
 - Five preregistered longitudinal experiments, 11,759 participants: memory boosters strengthen fading effects. [[maertens-2025-booster-shots]]
 
-Grade: contested. The immediate effect is well supported. The matching ledger claim, [[prebunking-durability]], is contested, and a card may not out-grade the ledger. Four of the eight sources come from one research group.
+Grade: contested. The immediate gain in technique recognition is well supported in the developers' own trials. Outside support is thinner: the one outside meta-analysis has a disputed study set and a disputed discernment measure. The matching ledger claim, [[prebunking-durability]], is contested, and a card may not out-grade the ledger. Four of the eight sources come from one research group.
 
 ## Best counter-evidence
 - Decay is fast. In two preregistered studies (503 and 673 participants), viewers tested only at 48 hours did not differ from controls: d = 0.010. Viewers who also took a test right after the video still showed an effect at 48 hours: d = 0.416. [[capewell-2024-decay-without-posttest]]
@@ -70,7 +70,7 @@ Grade: contested. The immediate effect is well supported. The matching ledger cl
 - Independent people responding to the same signal. Treated and untreated people may both reject a weak attack because it is plainly false.
 
 ## Real example
-Researchers ran short videos as advertisements on YouTube. Each video explained one manipulation technique, such as scapegoating or a false dichotomy. The field study covered 22,632 users. Those who saw a video were better at recognising the technique afterwards. Later work by the same group found that without an immediate practice test the effect of such a video was gone within 48 hours.
+Researchers ran short videos as advertisements on YouTube. Each video explained one manipulation technique, such as scapegoating or a false dichotomy. The field study covered 22,632 users. Those who saw a video were better at recognising the technique afterwards. A 2025 rerun of one video as Twitter/X ads found no change in posting or retweeting, but most targets never saw it. Later work by the same group found that without an immediate practice test the effect of such a video was gone within 48 hours.
 
 ## How to use it
 - Communications: warn an audience before a known attack arrives. Name the technique, show a weak example and give the rebuttal. Schedule boosters. See [[prebunking]].

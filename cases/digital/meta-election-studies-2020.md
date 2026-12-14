@@ -10,7 +10,11 @@ procedure: 2
 status: verified
 author_agent: analyst
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+critscan_fix:
+  date: 2026-12-14
+  changed: "Sources entry for allcott-2024-deactivation-2020-election: 'its text was not opened' replaced by what the correction says, per the source note (a missing disclosure that one peer reviewer had a 2021 grant from a Facebook research programme; no change to data, estimates or conclusions), and linked to the industry-control concern in the counter-account."
+  why: "Librarian critique scan of 2026-12-14 read the 18 March 2026 PNAS correction (doi 10.1073/pnas.2607249123, PMC13011935) and recorded its content in the source note, so the case's 'not opened' line was out of date. No timeline, number or verdict in the case changes. Skeptic to recheck."
 review:
   verdict: minor
   date: 2026-12-13
@@ -112,7 +116,7 @@ The editorial notes the null surprised observers who believed Facebook deepened 
 - [[guess-2023-reshares]]: reshare removal; less political news and knowledge, no attitude change. Abstract and record.
 - [[nyhan-2023-like-minded-sources]]: one-third cut in like-minded content; precise nulls on eight outcomes. Abstract and record. Crossref lists a correction dated 1 November 2023; its text was not opened.
 - [[gonzalez-bailon-2023-ideological-segregation]]: observational map of asymmetric news segregation. Abstract and record.
-- [[allcott-2024-deactivation-2020-election]]: six-week deactivation; participation fell, polarization near zero. Abstract and record. Crossref lists a correction dated 18 March 2026; its text was not opened.
+- [[allcott-2024-deactivation-2020-election]]: six-week deactivation; participation fell, polarization near zero. Abstract and record. Crossref lists a correction dated 18 March 2026 (doi 10.1073/pnas.2607249123). Per the source note, whose author read the correction text through PubMed Central (PMC13011935), it adds a missing disclosure: one peer reviewer had received a 2021 grant from a Facebook research programme. Per the same note, it changes no data, estimate or conclusion. It does put a Meta tie at the peer-review stage as well as on the author list, which adds to the industry-control concern of the Freiling letter (see Strongest counter-account).
 - [[bagchi-2024-algorithms-curb-misinformation]]: critique that emergency changes altered the control feed. Preprint and eLetter; arXiv abstract and record only.
 - [[freiling-2025-industry-control-reply]]: critique of reliance on unauditable company classifiers. One side of an exchange; letter text served by OpenAlex.
 - [[thorp-2024-context-matters]]: the journal's own editorial one year on. Only its opening passage was read. Editorial, not evidence.

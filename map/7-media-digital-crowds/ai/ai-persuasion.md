@@ -55,7 +55,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 ## Best counter-evidence
 - Field persuasion is weak in general. The ledger grades [[mass-persuasion-is-easy]] as dead. A cheap persuader that matches humans inherits small human-sized effects.
 - A critique argues that cheaper supply changes little, because attention and demand limit exposure ([[simon-2023-misinformation-reloaded]]). It is a commentary with no new data.
-- Tailoring failed its main test. In a preregistered study of 8,587 people, targeted GPT-4 messages moved attitudes 4.83 points and generic ones 6.20 points. The difference was not significant ([[hackenburg-2024-llm-microtargeting]]).
+- Tailoring on demographic and partisan traits gave no gain in one large test. In a preregistered study of 8,587 people, targeted GPT-4 messages moved attitudes 4.83 points and generic ones 6.20 points; the difference was not significant (P = 0.226) ([[hackenburg-2024-llm-microtargeting]]). In a 2024 PNAS letter exchange, both sides agreed readers barely perceived the tailoring, and the authors call the null a lower bound for current models. It is evidence against this kind of tailoring with one model and one prompt, not proof that tailoring never helps.
 - The Salvi paper was corrected in 2026. The claimed gain from personal data is no longer significant.
 - When the AI was held to human typing speed and message length, coached experts tied it. The edge is volume and speed, not a new skill.
 
@@ -69,7 +69,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 The 2026 preprint ran a donation study with a UK fundraising firm. Professional canvassers and an AI system each asked people by text to give to Save the Children. The AI raised more than three times as much as the canvassers ([[hackenburg-2026-ai-out-persuades-experts]]). This is the only behavioural result for a current language model in the cited sources. It awaits peer review and replication.
 
 ## How to use it
-- Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as tailored copy in the main test.
+- Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as demographically tailored copy in one large test, where readers barely noticed the tailoring.
 - Sales: text chat favours the side that can supply specifics fastest. Use real product evidence only. Check every claim, because tuning for persuasion lowered accuracy in the source study.
 - Trading: assume persuasive text about any asset is now cheap to produce. The volume of confident commentary carries less information about real conviction than before.
 - Defence: see [[inoculation-theory]] and [[epistemic-vigilance]]. Undisclosed AI persuaders and false claims are out of scope.
