@@ -45,7 +45,7 @@
 | [[ice-bucket-challenge-2014]] | ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast | 2014 | [[normative-conformity]], [[status-seeking]], [[prestige-bias]], [[network-degree-and-hubs]], [[virality-drivers]], [[attention-economy]] | verified |
 | [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | verified |
 | [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | verified |
-| [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | verified |
+| [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | draft |
 | [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | verified |
 | [[tiktok-tics-2021]] | Tic-like behaviours and social media, 2020-2021 | 2021 | [[social-media-induced-illness]], [[parasocial-bonds]], [[prestige-bias]], [[engagement-ranking]], [[homophily]] | verified |
 
