@@ -46,6 +46,7 @@ critscan_fix:
     where: "What is already tested, Level-not-change bullet"
     changed: "Added the 2026 Yang and Ma reanalysis: no scalar invariance, 62 of 68 ranks change on aligned scores, populism and SDO links fragile, majority level not disputed; the survey cannot rank countries."
     why: "cologna-2025 critique scan."
+    resolved: "2026-12-14, skeptic, verdict minor. cologna-2025 note re-read; Yang and Ma abstract re-fetched at OpenAlex (10.31234/osf.io/xc6t7_v2): configural and metric invariance held, scalar failed; ranks of 62 of 68 changed; populism and social dominance links near zero or not robust; all as stated. Frontmatter parses. Fixed in place: (1) the US bullet still said the October 2025 wave had no note, though the tyson-2024 note was corrected and kennedy-2026-confidence-scientists-2025-wave is verified; replaced with that note's figures (77%; Democrats 90%, Republicans 65%; gap broadly similar since 2021) and 'two reports' made three. (2) The cross-country caveat now starts from the original article's own report of configural invariance only, as the cologna note does. (3) 'The within-country majority level is not disputed' narrowed to what the reanalysis abstract says."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

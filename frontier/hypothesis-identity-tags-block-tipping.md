@@ -55,6 +55,7 @@ critscan_fix:
     where: "What is already tested, Where take-off sits"
     changed: "Added the open-review referee warning and the 2026 Ejsing essay against reading about 25% as a general threshold."
     why: "everall-2025 critique scan."
+    resolved: "2026-12-14, skeptic, verdict minor. everall-2025 note re-read; Everall and Ejsing abstracts re-fetched at OpenAlex. The added referee and essay sentence matches the note. No 7-word run with either abstract. Frontmatter parses. Fixed in place: 'model and experimental results' corrected to 'model and empirical results', as the note counts them."
 ---
 
 Part of [[frontier-movements-and-mobilization]].

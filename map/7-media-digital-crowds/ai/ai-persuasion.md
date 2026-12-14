@@ -29,6 +29,7 @@ critscan_fix:
     where: "Best counter-evidence (tailoring bullet), How to use it (marketing line)"
     changed: "'Tailoring failed its main test' narrowed to one test of demographic and partisan tailoring with weakly perceived personalization, citing the 2024 PNAS letter exchange and the authors' lower-bound reading."
     why: "hackenburg-2024-llm-microtargeting critique scan (Teeny and Matz letter and reply)."
+    resolved: "2026-12-14, skeptic, verdict pass. hackenburg-2024 note re-read with its letter-exchange section. The tailoring bullet and marketing line match it: 8,587 people, 4.83 against 6.20 points, P = 0.226; Teeny and Matz found the tailoring barely perceived; the authors' reply accepts marginal perceptibility and calls the null a lower bound for current models. 'Bigger models and personal tailoring add little' (Boundary conditions) rests on hackenburg-2025-levers, not on the corrected note. Grade contested equals the ledger claim llms-persuade-as-well-as-humans. No 7-word run with the Hackenburg 2024, Matz 2024 or Simchon 2024 abstracts. Frontmatter parses. No fixes."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.

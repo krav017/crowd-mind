@@ -32,6 +32,7 @@ critscan_fix:
     where: "Evidence (Roozenbeek and Lu bullets, Grade paragraph), Real example; sources adds higham-2024-difference-scores-discernment"
     changed: "Lu 2023 discernment d = 0.20 named as a disputed difference score with CIs and the full scope of the Loughnan letter; Roozenbeek 2022 sharing gains limited to study tasks, with the 2025 field test; 'immediate effect is well supported' narrowed to the developers' trials. Grade stays contested."
     why: "lu-2023-inoculation-meta corrected after red-team round 3; roozenbeek-2022 critique scan."
+    resolved: "2026-12-14, skeptic, verdict minor. Same checks as prebunking: lu-2023, higham-2024 and roozenbeek-2022 notes re-read; Lu, Higham, Roozenbeek 2022 and RSOS 2025 abstracts re-fetched at OpenAlex. Numbers match (6,464; 22,632; 967,640; 7.5%; 42 studies; 42,530; d = -0.36, 0.20, -0.35 with their CIs). Grade contested equals the ledger claim prebunking-durability. No 7-word run with any abstract except statistics. Frontmatter parses. Fixed in place: Grade paragraph 'four of the eight sources' corrected to nine, since higham-2024 was added; 'no change' in posting or retweeting corrected to 'no meaningful change' twice (Evidence, Real example); 'has not been re-checked with a criterion-free measure' narrowed to the cited reanalyses."
 ---
 ## Claim
 Warning people about a persuasive attack and letting them rebut a weak version of it makes them harder to persuade soon afterwards, and the protection fades within days to weeks unless refreshed.

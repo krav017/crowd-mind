@@ -32,6 +32,7 @@ critscan_fix:
     where: "Evidence, enikolopov-2020 bullet"
     changed: "Added that corrected spherical distances collapse the first stage (effective F about 0.7) and that the authors' preferred road-distance fix (F 14.41) keeps protest (0.466 to 0.430) and Putin vote (0.152 to 0.100) significant at reduced size, with corrigendum locators."
     why: "enikolopov-2020-social-media-protest corrigendum read in the critique scan."
+    resolved: "2026-12-14, skeptic, verdict minor. enikolopov-2020 note re-read; the corrigendum figures in the Evidence bullet match it (58 of 625 cities; effective F about 0.7 from 10.97, Section 1; road-distance F 14.41; protest 0.466 to 0.430 and Putin vote 0.152 to 0.100, both still significant, Section 2, Tables VIII and IX). Grade contested equals the ledger claim social-media-lowers-protest-coordination-costs. Frontmatter parses. Fixed in place: (1) the 4.6% and 19% sentence shared a run of more than 7 words with the 2020 abstract; reworded. (2) Best counter-evidence said the results return with one distance only; the note says keeping one distance or adding noise lifts the effective F to about 8 to 12 and that the road-distance fix gives estimates close to the original; restated with that. (3) the boulianne-2020 sentence shared a 7-word run with the lorenz-spreen-2022 abstract; reworded."
 ---
 ## Claim
 
