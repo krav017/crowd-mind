@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: replication
-independence_group: 
+independence_group: moore-dahlke-hancock-yougov-pulse
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -24,6 +24,14 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: preprint full text checked, no user-share concentration statistic found"
+independence_review:
+  date: 2026-12-14
+  agent: skeptic
+  change: "independence_group set to moore-dahlke-hancock-yougov-pulse; status unchanged"
+  checks:
+    - "Shared authors: PubMed PMID 37055575 and Crossref 10.1038/s41562-023-01564-2 list Moore, Dahlke and Hancock; Crossref 10.31234/osf.io/qtdmg_v1 lists Dahlke, Moore and Hancock for dahlke-2026-ai-untrustworthy-websites-2024."
+    - "Shared panel: the open preprint (https://osf.io/6bgqh/download) says the 2020 data came from YouGov's Pulse plugin, the same source as 2016. dahlke-2026 (PDF https://osf.io/download/jnakm/, pp. 6, 25) uses YouGov Pulse in 2024 and reuses this paper's 2020 data as its comparison."
+    - "Effect: the two notes count as one group for the solid rule. This note's independence from guess-2020-untrustworthy-websites (different team) is unchanged."
 ---
 ## Thesis
 The 2016 picture of who visits untrustworthy websites held in 2020, with fewer people exposed and a smaller role for Facebook.

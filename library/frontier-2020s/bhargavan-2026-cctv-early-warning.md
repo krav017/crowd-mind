@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   date: 2026-12-14
@@ -31,9 +31,20 @@ librarian_fix:
     - "ORCID public API for the second author (0000-0002-2350-9681): one entry for this paper, sourced from Crossref, DOI link only."
     - "IISc ePrints repository search: HTTP 403. Not pursued further."
 review:
-  verdict: minor
-  date: 2026-12-13
-  signoff:
+  verdict: pass
+  date: 2026-12-14
+  auditor: skeptic
+  scope: "bibliographic record only; checked that the retry log is true and that the note bars use as support"
+  checks:
+    - "Crossref https://api.crossref.org/works/10.1016/j.ssci.2026.107438 re-fetched: title, Bhargavan and Verma (Verma ORCID 0000-0002-2350-9681), Safety Science volume 205, article 107438, issued January 2027, no abstract field, no updated-by or update-to; links point to Elsevier text-mining URLs. Matches the log."
+    - "OpenAlex W7204764237: publication date 2026-09-01, no abstract_inverted_index, oa_status closed, no repository full text, 0 citing works, is_retracted false, both authors at the Indian Institute of Science Bangalore. OpenAlex title search finds no preprint or conference version. Matches."
+    - "Semantic Scholar Graph API by DOI: abstract null, tldr null, openAccessPdf CLOSED. Elsevier Article Retrieval API (plain request, JSON): HTTP 200, core metadata only, openaccess 0, cover date 2027-01-31, no abstract. ORCID public API for the second author: this paper listed, source Crossref. All match the log."
+    - "ScienceDirect and IISc ePrints not retried: the log records HTTP 403 and no header changes, and no bot challenge was attempted here either."
+    - "Honesty: Thesis, Method and Key findings claim nothing beyond the title and the record. What it changes in the map bars citing it as support for any claim. frontier/hypothesis-oscillation-onset-warning.md line 109 describes it the same way (no abstract, signal unknown)."
+    - "evidence_type primary-study is a guess from the title ('framework'); it cannot be confirmed until the text is read. Harmless while the note is barred from use as support; re-check on reading."
+    - "Copying: the body holds only the title's own wording and bibliographic data. No quotes."
+  fixes: []
+  prior:
     - verdict: minor
       date: 2026-12-13
       scope: "library sign-off, phase 5"
