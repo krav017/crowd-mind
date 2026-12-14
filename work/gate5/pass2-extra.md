@@ -1,0 +1,6 @@
+## Skeptic review of almaatouq, altay, dahlke, bhargavan (all verified) and moore-2023 (independence group set)
+- altay-2026: Supplementary Fig. 2 counts a study once per country label, and the labels include "global" and "multi-country". So do NOT say "7 non-US concentration studies". Say: 12 of 19 concentration studies and 15 of 18 exposure studies carry a US label (Supplementary Note A5, p. 30); the base leans on the United States.
+- dahlke-2026: AI-generated sites were 1.6% of untrustworthy web visits in 2024 (p. 16); 6.5% (CI 4.6-8.5) of US adults visited one, against 2.6% (CI 1.3-4.0) in 2020. The 2020 baseline method is unexplained (the later NewsGuard list was applied to 2020 logs), so be cautious on the rise. Domain-level, US-only, browser logs. Registered four weeks after logging began; the paper used 810 sites, against more than 1,100 planned; there is an undisclosed deviation in H5 and H11. Same independence group as moore-2023.
+- collective-intelligence:82: "719 and 702 participants" sits beside the 18% and 40% cuts, which come from Experiment 1 alone (N = 719). Fix it.
+- misinformation:125 is accurate; it may add that in the 2024 wave mean visits among the exposed rose from 22.8 to 46.0 (dahlke) — not a top-share figure, so the gap stands.
+- bhargavan-2026: title-only, verified as a record; it may be named only as a title-only record.

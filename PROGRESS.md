@@ -4,6 +4,33 @@
 
 ## Next action
 
+> **PAUSED 2026-12-14 at the owner's request, mid gate 5. Resume here.** Nothing is lost: everything below is committed, and the fix lists are in `work/gate5/`. Files that are **draft** right now, and why:
+> - **Theorist fix pass 1 was stopped partway.** It changed body text in 11 files and had not yet added its `theorist_fix` blocks. The orchestrator set these to draft:
+>   - frontier-collective-intelligence-and-forecasting, frontier-crowd-safety-and-dynamics, frontier-feeds-and-polarization, frontier-misinformation-and-correction, frontier-movements-and-mobilization, frontier-pandemic-collective-behaviour, frontier-retail-investors-and-social-finance;
+>   - hypothesis-ai-persuasion-edge-fades, hypothesis-hostility-edge-from-ranking, hypothesis-science-trust-fall-is-partisan;
+>   - map/3-emotion-identity/needs/need-to-belong.
+>
+>   `frontier/review.md` and `frontier/frontier-generative-ai-and-synthetic-crowds.md` are draft from the round 5 fails, and pass 1 had not reached them. Use `git diff 1193488 -- frontier map` to see the partial pass-1 edits. They are unreviewed: keep them or redo them.
+> - **The skeptic review of 8 library notes was stopped.** wolfowicz-2021-radicalization-risk-factors, mitts-2022-anti-vaccine-removal, cipriani-2024-tracing-bank-runs, bradley-2024-wallstreetbets-research and rebechi-2024-loneliness-five-countries show `reviewer_agent: skeptic` but are draft. kirk-2025-relationship-seeking-ai, thomas-2023-disrupting-hate-deplatforming and westgate-2023-pandemic-boredom are new and unreviewed. All 8 need a full skeptic check before they are cited.
+> - **The librarian countersign was stopped before it changed anything.** Four ledger claims wait for it: algorithms-drive-polarization, llms-persuade-as-well-as-humans, lasting-isolation-residue and trust-migration-from-institutions-to-in-groups. The skeptic's fixes are in; the librarian countersign is still owed.
+>
+> **Exact resume steps:**
+> 1. A skeptic reviews the 8 library notes above.
+> 2. The librarian countersigns the 4 ledger claims, and updates "Cards that depend on it" in the two Asimovic notes (they still say the polarization claim cites the DOI with no note).
+> 3. A theorist finishes fix pass 1. The scope is `work/gate5/theorist-pass1.md`: check each in-scope item against the partial diff, do review.md and the gen-AI theme, and add `theorist_fix_r5` blocks.
+> 4. Then the theorist runs pass 2, the 7 items that wait on notes:
+>    - kirk-2025 (companion bot, plus review.md twins);
+>    - thomas-2023 (platform bans; also check hypothesis-superspreader-supply-substitution);
+>    - wolfowicz-2021 (radicalization acts, plus review.md twins);
+>    - almaatouq-2020 (feedback);
+>    - bhargavan-2026 (title-only record);
+>    - altay-2026 (concentration outside the US; use the wording in `pass2-extra.md`);
+>    - dahlke-2026 (share of AI-written falsehood; review.md s12 twin; also the collective-intelligence "719 and 702" fix).
+> 5. A skeptic rechecks every file changed in steps 3 and 4, and every ledger claim the librarian countersigned.
+> 6. Gate 5 round 6: `random.seed(20261222)`, same method (DECISIONS.md, round 4 and 5 rows). The gate is at most 1 fail of 18, all fixed.
+> 7. Then step 5 of the session brief: run validate, pytest, build_index and stats; write HANDOFF.md from `work/HANDOFF-draft.md`; set the next action to "Phase 8: read HANDOFF.md, then synthesis."; delete `work/`; push; stop.
+
+
 Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
 
 **1. Phase 4: gate 4 passed.** All 40 cases on case procedure version 2 and verified. Red-team round 2 (`random.seed(20261214)`): kony-2012, wall-street-crash-1929, capitol-january-6-2021, justine-sacco-2013, ice-bucket-challenge-2014, silicon-valley-bank-run-2023, bitcoin-bubble-2017, world-trade-center-evacuation-2001; all minor, 0 fails (3+4+5+3+3+2+4+5 = 29 mechanical fixes, wording and locators). `CASE_V2_REQUIRED = True`. Non-blocking librarian requests from the case audits go to HANDOFF.md.

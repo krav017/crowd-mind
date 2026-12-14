@@ -106,7 +106,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **needs**
 
-- [[need-to-belong]] · Need to belong · `contested` · verified
+- [[need-to-belong]] · Need to belong · `contested` · draft
 - [[significance-quest]] · Quest for significance · `contested` · verified
 - [[status-seeking]] · Status seeking · `contested` · verified
 - [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · verified

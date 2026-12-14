@@ -6,10 +6,10 @@ branch: 3
 grade: contested
 sources: [baumeister-1995-need-to-belong, hartgerink-2015-cyberball-meta, blackhart-2009-rejection-meta, pfundmair-2022-exclusion-radicalism, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, mcadam-1986-high-risk-activism]
 related: [status-seeking, uncertainty-identity, significance-quest, arendt-mass-atomization, hoffer-true-believer, social-identity-theory, identity-fusion, normative-conformity, clustering-and-weak-ties, resource-mobilization, fandoms, parasocial-bonds, companion-bots, collective-effervescence]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 glossary:
   ostracism: Being ignored or left out by others, with or without explanation.
   Cyberball: An online ball-tossing game in which programmed players stop throwing to the participant.
@@ -44,7 +44,7 @@ Grade: contested. Two independent meta-analyses exist, so the base is strong for
 ## Best counter-evidence
 - A meta-analysis of 192 exclusion studies found that rejected people end up emotionally flat, not distressed, and that their self-esteem equals that of neutral controls. Baumeister co-wrote it, so the limit comes from inside the camp. An independent meta-analysis of 88 experiments from the same year found the opposite, moderately lower mood and self-esteem after rejection; the dispute is recorded in the source note and is not settled. [[blackhart-2009-rejection-meta]]
 - Real joiners were not the lonely. Among accepted Freedom Summer applicants, those who went had more memberships and stronger ties to other volunteers than those who withdrew. [[mcadam-1986-high-risk-activism]]
-- Mass isolation produced a small average rise in loneliness, and the size depended on how old the baseline was. [[ernst-2022-loneliness-meta-analysis]] [[buecker-2021-loneliness-covid-review]]
+- Mass isolation produced a small average rise in loneliness, and that result held across bias ratings, designs and the timing of the baseline. [[ernst-2022-loneliness-meta-analysis]] An earlier review found rises mainly where the baseline lay months or years before the pandemic, and stable or falling loneliness where it lay only days or weeks before. [[buecker-2021-loneliness-covid-review]]
 - The large Cyberball effect is measured on scales that ask directly about feeling excluded. That invites demand effects. [[hartgerink-2015-cyberball-meta]]
 
 ## Rival explanations
