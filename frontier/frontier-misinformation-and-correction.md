@@ -2,9 +2,9 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -65,6 +65,12 @@ critscan_fix:
     changed: "Item relabelled contested and headed as technique recognition; Roozenbeek sharing gains limited to study tasks with the 2025 Twitter/X field test; Lu d = -0.36 kept, discernment d = 0.20 named as a disputed difference score (higham-2024 linked); Loughnan letter scope widened."
     why: "lu-2023 corrected after red-team round 3; its only outside support for the Shown item is now disputed, so the item needs a contested label."
     resolved: "2026-12-14, skeptic, verdict minor. The prebunking Shown item now carries a contested label in its heading and links the contested card and ledger claim; its sentences match the lu-2023, higham-2024 and roozenbeek-2022 notes and the RSOS 2025 abstract (967,640 users, about 7.5% exposed). The accuracy-prompt Unknown item describes the field trial's targets without calling them misinformation sharers. Grade labels beside links match their files. Frontmatter parses. Fixed in place: 'found no change' corrected to 'no meaningful change'; 'no one has re-checked it' narrowed to the cited reanalyses; a 7-word run shared with the hosseinmardi-2021 abstract (panel phrase, Unknown list) reworded."
+skeptic_routed_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Shown, prebunking item"
+    changed: "'found no meaningful change in posting or retweeting' sat close to a 7-word run of the 2025 Royal Society Open Science abstract; reworded to 'found no meaningful shift in what targeted users posted or retweeted', the wording review.md uses. Figures unchanged (967,640 users, about 7.5% exposed)."
+    why: "Skeptic-routed: close wording to a source abstract."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 
@@ -80,7 +86,7 @@ Scope: spread of false and low-quality content since 2020, superspreaders, corre
 
 **Corrections work and backfire is not the rule.** [[chan-2017-debunking-meta]] and [[walter-2019-continued-influence-meta]] are independent meta-analyses: corrections help, a residue remains, and its size is disputed. [[guess-2020-counter-attitudinal-backlash]] found no backlash in three experiments on attitudes, a wider notion than belief after a factual correction. Ledger: [[backfire-effect]] (dead).
 
-**Prebunking raises technique recognition at once and fades (contested).** The item carries the contested label because its only outside support is now disputed. Immediate gains: [[roozenbeek-2022-inoculation-videos]], seven preregistered studies including 22,632 YouTube users. The video outcome is recognition of a manipulation technique, not belief in real false stories, and the better sharing choices were made inside study tasks. A 2025 field test by the same group ran one of the videos as Twitter/X ads to 967,640 users and found no meaningful change in posting or retweeting, though only about 7.5% of targets were exposed (same note, Replication and critique). The outside meta-analysis [[lu-2023-inoculation-meta]] found lower rated credibility of false items, d = -0.36 (abstract). Its discernment gain, d = 0.20, is a difference score of real-item minus false-item ratings, which can rise when people merely call more items false ([[higham-2024-difference-scores-discernment]]); none of the cited reanalyses re-checks it with a criterion-free measure. A 2025 letter reports inclusion, extraction and coding errors that reach five of its six pooled outcomes, with no author reply found (same note, Replication and critique). Decay: [[banas-2010-inoculation-meta]] after two weeks, in the older literature on attitudes; [[capewell-2024-decay-without-posttest]] within 48 hours when no practice test is given, from the developers' own group and not yet replicated outside it. Ledger: [[prebunking-durability]] (contested).
+**Prebunking raises technique recognition at once and fades (contested).** The item carries the contested label because its only outside support is now disputed. Immediate gains: [[roozenbeek-2022-inoculation-videos]], seven preregistered studies including 22,632 YouTube users. The video outcome is recognition of a manipulation technique, not belief in real false stories, and the better sharing choices were made inside study tasks. A 2025 field test by the same group ran one of the videos as Twitter/X ads to 967,640 users and found no meaningful shift in what targeted users posted or retweeted, though only about 7.5% of targets were exposed (same note, Replication and critique). The outside meta-analysis [[lu-2023-inoculation-meta]] found lower rated credibility of false items, d = -0.36 (abstract). Its discernment gain, d = 0.20, is a difference score of real-item minus false-item ratings, which can rise when people merely call more items false ([[higham-2024-difference-scores-discernment]]); none of the cited reanalyses re-checks it with a criterion-free measure. A 2025 letter reports inclusion, extraction and coding errors that reach five of its six pooled outcomes, with no author reply found (same note, Replication and critique). Decay: [[banas-2010-inoculation-meta]] after two weeks, in the older literature on attitudes; [[capewell-2024-decay-without-posttest]] within 48 hours when no practice test is given, from the developers' own group and not yet replicated outside it. Ledger: [[prebunking-durability]] (contested).
 
 ## Suspected
 

@@ -6,9 +6,9 @@ branch: 2
 grade: contested
 sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
 review:
@@ -25,6 +25,12 @@ redteam_round2_fix:
   changed: "Evidence, ashery line: now gives the 2% to 67% range by model and its full-text location, keeps 'machines' and the shared author (Baronchelli), adds the Barrie preprint reply (convergence may be recall, not emergence; tipping not tested separately) and marks the line as context, not support. Best counter-evidence, thresholds bullet: adds 2% to 67% across four LLMs (ashery) and medians of 3% to 35% by network position (passaro, same group). How to use it, Detection: adds that hub placement needed the smallest share, about a sixth of random placement, in machine simulations (passaro). sources gains barrie-2025-llm-data-leakage and passaro-2026-network-llm-tipping, both verified. Grade stays contested: the human result still rests on one lab, and the machine lines add nothing to it."
   why: "ashery-2025-llm-conventions failed gate 5 red-team round 2 for an unrecorded data-leakage critique and was fixed and re-signed; its dependent-cards section asks this card to carry the leakage caveat and the model-dependent range."
   resolved: "2026-12-14, skeptic: minor, verified. Sources list: all ten notes verified: true; barrie-2025 and passaro-2026 are each cited in the body. Evidence line (51) matches ashery Key findings (2% to 67%, 67% not a minority per the authors, Baronchelli shared) and barrie (Thesis; tipping not tested separately). Counter-evidence (59) and Detection (74) match passaro Key findings (3%, 16%, 35%, about a sixth). Fixed in place: both passaro statements now say they hold on the most uneven network, as the abstract and note state. Grade contested stands: the human result rests on one lab and the machine lines are marked context. No 7-word run shared with the ashery, barrie or passaro abstracts. YAML parses."
+skeptic_routed_fix:
+  - date: 2026-12-14
+    agent: theorist
+    where: "Evidence, andreoni-2021 line"
+    changed: "'no planted confederates' was stated as fact; the paper does not say this. Now reads that the paper describes none and a full-text search for 'confederate' and 'deception' found none, as the source note records. The 96% sentence now says the model correctly predicted whether a group would drop a harmful norm, matching the note's Key findings."
+    why: "Skeptic-routed: the claim went beyond what the source note supports."
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
@@ -47,7 +53,7 @@ A minority that never abandons a new behaviour can flip an established conventio
 ## Evidence
 - [[centola-2018-tipping-points]]: an online experiment. Groups settled on a naming convention. Confederates who always used a different name were then added in varying proportions. Minorities above a critical size consistently overturned the convention. The editor's summary puts that size at roughly 25%. The abstract says the size should vary with the setting.
 - [[xie-2011-committed-minorities]]: a model with no human data. It gives a critical committed fraction of about 10%.
-- [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs and no planted confederates. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It confirms threshold dynamics but does not replicate the committed-minority design.
+- [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. The paper describes no planted confederates; a search of its full text for "confederate" and "deception" found none (same note, Replication and critique). A threshold model correctly predicted, in 96% of instances, whether a group would drop a harmful norm. It confirms threshold dynamics but does not replicate the committed-minority design.
 - [[mlakar-2026-consistent-minorities-tipping]]: an independent group experiment on minority consistency and tipping. It did not test a 25% share.
 - [[ashery-2025-llm-conventions]]: in a naming game played only by language-model agents, a block of agents that never switched moved a population that agreed on one name onto its own name. The share needed ran from 2% of agents with one model to 67% with another, a share the authors note is not a minority (Key findings, full-text section on tipping points). These are machines, not people, and the paper shares an author, Baronchelli, with the 2018 experiment. A reply, posted as a preprint, argues that the agents' convergence may reflect recall of coordination games from the models' training data, so emergence is not shown; it does not test the tipping result on its own ([[barrie-2025-llm-data-leakage]], Thesis and Replication and critique). This line is context for the mechanism, not support for the human claim.
 
