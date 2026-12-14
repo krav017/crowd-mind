@@ -2,9 +2,9 @@
 id: frontier-pandemic-collective-behaviour
 type: note
 title: "Frontier review: collective behaviour in the COVID-19 pandemic"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -107,6 +107,7 @@ crossfile_fix:
     where: "Suspected, vaccine misinformation item"
     changed: "'No replication in the library' was contradicted by allen-2024-vaccine-skeptical-facebook (verified): replaced by the second, independent team's smaller effect, 1.5 percentage points per debunked item among 8,603 US participants (Key findings, OSF working paper Study 1), and the reason the item stays Suspected. Matches the twin item in frontier-misinformation-and-correction (Suspected, vaccine intent)."
     why: "Skeptic cross-file absence check, item 6."
+    resolved: "2026-12-14, skeptic, verdict pass. The Suspected vaccine item matches allen-2024-vaccine-skeptical-facebook (verified; Key findings, OSF working paper Study 1: 8,603 US participants, 1.5 percentage points per debunked item, wide spread across items; flagged as not the published version) and loomba-2021 (6.2 and 6.4 points among those who would definitely accept). The two teams share no author. 'Neither is a direct replication, a meta-analysis or a large preregistered study' keeps the item under Suspected by the grade rule. It matches its twin in frontier-misinformation-and-correction (Suspected, vaccine intent) and section 12 of review.md. No 7-word run shared with the Allen 2024 or Loomba 2021 abstracts."
 ---
 Scope: compliance, norms, panic buying, shared identity, trust, vaccination and socially spread illness, 2020 onward. Cards used: [[descriptive-and-injunctive-norms]] (contested), [[source-credibility]] (contested), [[identity-leadership-model]] (contested), [[shared-fate]] (contested), [[collective-resilience]] (contested), [[panic-myth]] (contested), [[collective-fear]] (contested), [[informational-cascades]] (contested), [[social-media-induced-illness]] (contested), [[need-to-belong]] (contested), [[conspiracy-belief]] (contested), [[collective-narcissism]] (contested), [[sport-crowds]] (contested), [[le-bon-group-mind]] (dead). Rumour and news exposure are covered in [[frontier-misinformation-and-correction]]. Cases: [[tiktok-tics-2021]], [[covid-infodemic-2020]].
 
