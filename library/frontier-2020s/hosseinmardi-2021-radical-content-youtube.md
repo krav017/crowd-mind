@@ -23,6 +23,14 @@ critscan_fix:
   found: "Same-group companion study: Hosseinmardi, Ghasemian, Rivera-Lanas, Horta Ribeiro, West and Watts 2024, 'Causally estimating the effect of YouTube's recommender system using counterfactual bots', PNAS 121(8), e2313377121, doi 10.1073/pnas.2313377121 (abstract at OpenAlex, metadata at Crossref). Bots that followed only recommendations consumed less partisan content than bots replaying real users, and the sidebar dropped a partisan history within about 30 videos. Covers the recommender after the 2019 changes, which this note said the 2016-2019 panel could not address. Also checked and dismissed: Zhou and Mengoni 2022 (doi 10.1109/wi-iat55865.2022.00068), a comment-network study of vaccine videos that does not re-examine this paper."
   changed: "Replication and critique records the companion study and narrows the limit about post-2019 data. Findings unchanged. Status lowered to draft for skeptic re-check."
   resolved: "2026-12-14, skeptic, verdict minor. Companion study abstract re-opened at OpenAlex (W4391773993, PNAS 121(8), e2313377121, 13 February 2024, six authors including Hosseinmardi, Ghasemian and Watts): counterfactual bots, less partisan consumption when following only the recommender, strongest for heavy partisan consumers, sidebar forgets within roughly 30 videos, homepage slower, claim limited to the period since the 2019 changes. All match. Zhou and Mengoni abstract re-opened (WI-IAT 2022, pp. 415-422): comment networks on 1,646 COVID-19 vaccine videos; it does not test this paper. Fixed in place: two runs shared with the 2021 abstract (panel sentence) reworded; retraction line given a searched list."
+redteam_round4:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checks:
+    - "Re-audited from scratch. OpenAlex W3189072387 (not retracted) and Crossref (PNAS 118(32) e2101967118, six authors) re-fetched; abstract matches every finding; no 7-word run shared with it."
+    - "Comparison notes checked: Ribeiro 2020 (349 channels) and Haroon 2023 (100,000 sock puppets, 2.5%, 36.1%) abstracts; Hosseinmardi 2024 companion confirmed."
+    - "Citing works screened by title (about 290): no reply, reanalysis or failed replication. Closest, abstracts opened: Brown and colleagues 2026 Political Communication (audit, no radicalization pathway, a push toward moderately conservative content) and Liu and colleagues 2025 PNAS (limited polarization); both agree in direction and are not critiques."
 ---
 ## Thesis
 The claim that YouTube's recommender pulls users toward the far right does not fit browsing data. Viewing of political video mostly follows tastes that users show across the whole web.

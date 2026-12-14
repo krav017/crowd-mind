@@ -47,6 +47,17 @@ redteam_round2:
     - "Power recomputed in an independent simulation (400,000 draws, s.d. 20, design effect 1.28 in the human arm, 1,500 per arm, week correlation 0): 0.999, 0.952, 0.882, 0.917, joint 0.808. Matches the file. Unclustered TOST alone: 0.80 at 1,096 and 0.61 at 800, by normal approximation. 2,150 enrolled per arm at 70% retention gives about 1,500."
     - "Close wording: no 7-word run shared with the Liu, Hackenburg 2026, Velez and Talk2AI arXiv abstracts, the go-2026 and hackenburg-2025 OpenAlex abstracts, or the Liu v4 full text. No trading advice; no manipulation recipe."
     - "Fresh searches (listed in Searched, round 2 bullet) found no AI-versus-human comparison over repeated contact; two nearest hits recorded there. No defect found; the search record line is the only edit."
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  checks:
+    - "Re-audited from scratch. Liu arXiv 2505.09662v4 PDF reopened: p. 13 (human trend p = .927; Claude about 13 points above at question 1, falling about 1.0 per question; DeepSeek about 7 and 0.8, footnote 3), p. 47 (29 minutes, N = 1,242), 10 questions. Hackenburg 2026 18,978 and 6,923, Velez 3,160, 0.034 and 0.36, Go +0.29, +0.27, +0.02 match their notes. Grade labels match."
+    - "Power recomputed with an independent script, 400,000 draws: 0.999, 0.952, 0.882, 0.917, joint 0.808; test 3 alone unclustered 0.80 at 1,096; enrolment 2,150 checks."
+    - "Fresh searches: OpenAlex from 2025-06 'AI versus human persuader repeated conversations over weeks attitude', 'large language model persuasion longitudinal multiple sessions human comparison', 'persuasive advantage of AI declines repeated exposure human persuaders', 'chatbot persuasion four weekly sessions'; arXiv API abs persuasion AND human AND weekly (Talk2AI only); OSF registrations 'AI persuasion'. Akbulut 2026 (arXiv 2609.20077) opened: no persuader comparison. No direct test."
+  fixes:
+    - "Rival 'Humans may gain with contact through rapport' attributed rapport to source-credibility; the card names goodwill. Reworded to goodwill and marked as untested by the card."
+    - "'epistemic-vigilance predicts that people learn to discount' overstated the card, which states a check (does the source wish me well?), not a learning prediction. Reworded as an implication."
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 
@@ -76,8 +87,8 @@ No direct test was found (searched: see the Searched section).
 
 - In the one AI-versus-human comparison with repeated contact, the model's edge narrowed with each question and the human level held ([[liu-2025-llm-incentivized-humans]], full text p. 13).
 - The edge is volume and speed. Coached experts tied the AI once it was held to human speed and message length ([[hackenburg-2026-ai-out-persuades-experts]], section Key findings). Models gain by information density ([[hackenburg-2025-levers-political-persuasion]]). [[ai-persuasion]] (contested) lists durability as not verified.
-- Listeners adapt. [[epistemic-vigilance]] (contested) predicts that people learn to discount a source that pushes every time.
-- Humans may gain with contact through rapport, a route in [[source-credibility]] (contested).
+- Listeners adapt. [[epistemic-vigilance]] (contested) has listeners ask whether a source wishes them well; by implication, a source that pushes every time may come to fail that check and be discounted. The card does not state this as a tested prediction.
+- Humans may gain with contact if listeners come to judge them as well-meaning; [[source-credibility]] (contested) names goodwill as one basis of trust. The card does not test gains from repeated contact.
 
 ## What would count against it
 

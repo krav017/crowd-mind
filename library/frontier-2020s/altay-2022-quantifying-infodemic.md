@@ -7,8 +7,8 @@ year: 2022
 venue: "Journal of Quantitative Description: Digital Media, 2"
 doi_or_url: 10.51685/jqd.2022.020
 verified: true
-verified_via: https://api.openalex.org/works?search=Quantifying%20the%20infodemic%3A%20People%20turned%20to%20trustworthy%20news%20outlets%20during%20the%202020%20coronavirus%20pandemic&per-page=1
-verified_on: 2026-12-13
+verified_via: https://api.crossref.org/works/10.51685/jqd.2022.020
+verified_on: 2026-12-14
 unverified_reason:
 access: open
 tier: frontier
@@ -33,11 +33,11 @@ Descriptive comparative analysis of news outlets in the United States, United Ki
 ## Key findings
 - Online news consumption rose in 2020, and trustworthy outlets gained the most web traffic.
 - On Facebook, trustworthy outlets gained most in the United Kingdom; elsewhere both kinds gained.
-- Untrustworthy outlets took 2.3% of web traffic and 14.0% of Facebook engagement.
-- Outlets that regularly publish false content took 1.4% of web traffic and 6.8% of Facebook engagement.
+- Untrustworthy outlets: 2.3% of all web visits and 14.0% of Facebook engagement.
+- Outlets that often publish false content: 1.4% of web visits and 6.8% of Facebook engagement.
 
 ## Replication and critique
-No retraction (OpenAlex). The measure is outlet-level, so false items from trustworthy outlets and true items from untrustworthy ones are miscounted. It covers news outlets only, not posts by individuals, groups or video channels. The Facebook share is several times the web share, which shows that the platform measured changes the answer. It agrees with [[allen-2020-fake-news-ecosystem]] on low overall prevalence.
+No retraction or correction (searched: OpenAlex `is_retracted` field, Crossref update relations for the DOI, and OpenAlex titles of citing works for comment, reply, critique, replication and erratum, 2026-12-14). The measure is outlet-level, so false items from trustworthy outlets and true items from untrustworthy ones are miscounted. It covers news outlets only, not posts by individuals, groups or video channels. The Facebook share is several times the web share, which shows that the platform measured changes the answer. It agrees with [[allen-2020-fake-news-ecosystem]] on low overall prevalence.
 
 ## What it changes in the map
 It gives verified shares for untrustworthy news in four countries, and shows the share is higher in social engagement than in browsing.

@@ -31,7 +31,7 @@ review:
 Six weeks without Facebook or Instagram before a national election barely moves political attitudes. It lowers online political participation.
 
 ## Method
-A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the subset randomized to deactivate for 6 weeks as 19,857 Facebook and 15,585 Instagram users. The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
+A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the samples as 19,857 Facebook and 15,585 Instagram users, from whom a random subset was assigned to deactivate for 6 weeks; per the full text (PMC11126999), 27% were assigned to that arm and the control group deactivated for 1 week. The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
 
 ## Key findings
 - Deactivating either platform lowered an index of political participation, mostly online participation.

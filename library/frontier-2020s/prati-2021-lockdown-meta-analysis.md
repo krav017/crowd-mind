@@ -28,13 +28,13 @@ review:
 Lockdowns had a small effect on mental health symptoms on average, with wide variation. Most people were resilient.
 
 ## Method
-Rapid review and random-effects meta-analysis of longitudinal studies and natural experiments only, not cross-sectional surveys. 25 studies, 72,004 participants, 58 effect sizes. Meta-regression on age, gender, continent, death rate, lockdown length, publication status and design. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1017/S0033291721000015). Full text not read.
+Rapid review with a random-effects meta-analysis. Only longitudinal designs and natural experiments were pooled; cross-sectional surveys were left out. 25 studies, 72,004 participants, 58 effect sizes. Meta-regression on age, gender, continent, death rate, lockdown length, publication status and design. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1017/S0033291721000015). Full text not read.
 
 ## Key findings
 All from the abstract.
-- Mental health symptoms: g = 0.17 (s.e. 0.05, 95% CI 0.06-0.24, p = 0.001). Small.
+- Symptoms of mental ill health: a small rise, g = 0.17 (95% CI 0.06-0.24; p = 0.001; s.e. 0.05).
 - Positive psychological functioning: g = -0.12 (95% CI -0.33 to 0.09), not significant.
-- Anxiety and depression showed significant but small effects. Social support, loneliness, general distress, negative affect and suicide risk did not.
+- Anxiety and depression showed significant but small effects. Loneliness, social support, negative affect, general distress and suicide risk did not.
 - Heterogeneity was substantial, and none of the tested moderators explained it.
 
 ## Replication and critique

@@ -37,11 +37,11 @@ A retrospective international registry. Ten tertiary tic centres audited patient
 - Complex movements in 85%, vocalizations in 81%.
 - Fewer than one in five had a prior primary tic disorder.
 - Comorbidity: anxiety 66%, depression 28%, autism 24%, ADHD 23%.
-- Almost 60% explicitly reported exposure to tic-related social media content.
+- Close to 60% said outright that they had watched tic content on social media.
 - Tic-suppressing drugs mostly did not help.
 
 ## Replication and critique
-No correction found. The registry is the largest sample located, but it is retrospective, has no control group, and relies on self-reported exposure. About 40% reported no exposure to tic content, and base rates of such viewing among unaffected teenagers are not given, so the exposure figure cannot be turned into a risk. High anxiety and depression rates support a vulnerability-plus-stress reading. Authors overlap with [[pringsheim-2021-functional-tic-like-behaviors]] and [[mueller-vahl-2022-social-media-illness]], so it is not independent of them. A 2026 systematic review counted 39 studies and noted that many draw on the same data repositories (Gary and colleagues, 10.3389/frcha.2026.1936806, abstract read at Crossref).
+No retraction or correction (searched: OpenAlex `is_retracted` field, Crossref update relations for the DOI, and OpenAlex titles of the 63 citing works for comment, reply, letter, erratum and retraction, 2026-12-14). The registry is the largest sample located, but it is retrospective, has no control group, and relies on self-reported exposure. About 40% reported no exposure to tic content, and base rates of such viewing among unaffected teenagers are not given, so the exposure figure cannot be turned into a risk. High anxiety and depression rates support a vulnerability-plus-stress reading. Authors overlap with [[pringsheim-2021-functional-tic-like-behaviors]] and [[mueller-vahl-2022-social-media-illness]], so it is not independent of them. A 2026 systematic review counted 39 studies and noted that many draw on the same data repositories (Gary and colleagues, 10.3389/frcha.2026.1936806, abstract read at Crossref).
 
 ## What it changes in the map
 It gives the claim its best numbers and its main limit in the same line: most patients, not all, had seen the content.

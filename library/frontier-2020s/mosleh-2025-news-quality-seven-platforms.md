@@ -17,7 +17,7 @@ independence_group: mosleh-rand-news-quality
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
 review:
   verdict: minor
   date: 2026-12-13
@@ -33,6 +33,13 @@ review:
     - "Telegram settled: the text does not state it; SI Fig. S2 shows seven platforms only and Telegram sits apart in SI Table S3, so 10,966,502 is read as the seven-platform sample. Telegram sampling details added."
     - "'it is every rated news link posted' changed to the collected posts with rated links."
     - "'the team's withdrawn 2024 preprint' reworded to name the same authors; the PNAS paper does not cite the preprint, so the note does not call one a replacement of the other."
+redteam_round4:
+  date: 2026-12-14
+  verdict: pass
+  auditor: skeptic
+  checks:
+    - "Re-audited from scratch. Crossref (PNAS 122(44) e2425739122, 30 October 2025, three authors, no update notice) and OpenAlex W4415706888 (not retracted; 15 citing works, none a comment or reply) re-fetched. Full text PMC12595477 opened: 10,966,502; 345 servers; 8,599 of 120,979; r(5) = -0.929; 0.78; b = -0.011 and -0.013 with SEs; Q(6) 12.922 and 9.828; about 7%; X impressions b = -0.003; GPT-4o lean validation; platform windows; stated limits. All match."
+    - "No 7-word run shared with the abstract except the title. evidence_type and independence_group fit; the withdrawn 2024 preprint is handled in mosleh-2024."
 ---
 ## Thesis
 On every platform studied, the same user's posts linking to lower-quality news sites drew more engagement than that user's posts linking to higher-quality sites. Partisan lean behaved differently: which side drew more engagement depended on the platform's user base.

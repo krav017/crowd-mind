@@ -17,7 +17,16 @@ independence_group: efferson-vogt-lab
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  checks:
+    - "Re-audited from scratch. Crossref (Nature Human Behaviour 6(12) 1669-1679, 22 September 2022, five authors, no update or retraction notice), OpenAlex W4296689017 (not retracted) and PubMed 36138223 abstract re-fetched; thesis and findings match. The ifo.de PDF link now returns a web page; the CESifo WP 9737 PDF was re-read from the EconStor bitstream instead and confirms 908 players in 77 groups cut to 805 in 68 (35 neutral, 33 identity), osf.io/6adbx, 28 October to 16 December 2020, Prolific, 10 random members, 25 periods."
+    - "No 7-word run shared with the abstract except the title; one quote, three words. evidence_type and independence_group right."
+  fixes:
+    - "'No replication or critique found' had no search record; the citing-work screen and three searches are now listed."
 review:
   verdict: pass
   date: 2026-12-13
@@ -52,7 +61,7 @@ Design details from the working paper (Experimental Design section, page 5, and 
 - No effect sizes are in the abstract.
 
 ## Replication and critique
-No retraction in OpenAlex. No replication or critique found. The trigger for change was a payoff change for about half of each group, not a planted committed minority, so it is not a test of a critical share. Groups were politically uniform, so the identity labels marked the group's own side; mixed-party groups were not tested. It comes from the lab behind [[efferson-2019-harmful-traditions]] and is independent of [[centola-2018-tipping-points]]. It agrees with [[andreoni-2021-social-tipping]] that tipping is real in neutral coordination settings and fails when deviation is costly, here in identity terms.
+No retraction in OpenAlex. No replication or critique found (searched 2026-12-14: the 64 works citing it in OpenAlex, by title, with abstracts opened for the closest four, Mlakar 2026 Scientific Reports, von Flue, Vogt and Efferson 2026 JEP: General, Mlakar 2024 Journal of Conflict Resolution and Janas 2025 Current Opinion in Psychology, none a replication or critique; OpenAlex searches 'group identity social tipping experiment replication', 'partisan labels coordination norm change experiment' and 'identity tipping point coordination game polarization experiment'). The trigger for change was a payoff change for about half of each group, not a planted committed minority, so it is not a test of a critical share. Groups were politically uniform, so the identity labels marked the group's own side; mixed-party groups were not tested. It comes from the lab behind [[efferson-2019-harmful-traditions]] and is independent of [[centola-2018-tipping-points]]. It agrees with [[andreoni-2021-social-tipping]] that tipping is real in neutral coordination settings and fails when deviation is costly, here in identity terms.
 
 ## What it changes in the map
 It adds an identity boundary to every tipping claim. A share that flips a neutral convention may flip nothing when the choice marks a side.

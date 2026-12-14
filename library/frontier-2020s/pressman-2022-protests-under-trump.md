@@ -17,7 +17,17 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-14
+redteam_round4:
+  date: 2026-12-14
+  verdict: minor
+  auditor: skeptic
+  checks:
+    - "Re-audited from scratch. OpenAlex W4221074504 (not retracted, 20 citing works) and Crossref re-fetched: five authors, Mobilization 27(1) 13-26, March 2022. Thesis and all five findings match the abstract; no numbers in the note; evidence_type dataset fits."
+    - "Critique search: all 20 citing works screened by title, none a comment, reanalysis or failed replication; OpenAlex searches 'Crowd Counting Consortium data validity' and 'protest event data bias ACLED Crowd Counting Consortium comparison' found none."
+  fixes:
+    - "Close wording: Key findings bullet 2 shared an 8-word run with the abstract ('had the broadest geographic spread of any reported'); reworded."
+    - "What it changes said the counter-mobilisation 'ended at the Capitol'; the abstract does not say this. Narrowed to what the abstract names."
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,7 +44,7 @@ Descriptive paper from the Crowd Counting Consortium. The team collected and agg
 
 ## Key findings
 - The largest subset of protests opposed Trump and his administration's policies. Grievances varied.
-- The National Student Walkout and the 2020 antiracism protests had the broadest geographic spread of any reported United States protests.
+- The National Student Walkout and the 2020 antiracism protests reached more places than any earlier recorded protest in United States history.
 - Most protests had no arrests and no injuries.
 - Where arrests occurred, most were for nonviolent civil disobedience, not for aggression against people.
 - In 2020 a sustained right-wing counter-mobilisation began around lockdowns, policing and race, and the false election claim.
@@ -44,7 +54,7 @@ Descriptive paper from the Crowd Counting Consortium. The team collected and agg
 No retraction (OpenAlex record). The data rest on news and social media reports, so small events and unreported violence can be missed, and "no arrests or injuries" is a proxy for peacefulness. An independent project with different coding points the same way for summer 2020: [[kishi-2020-acled-summer-demonstrations]]. This abstract gives no percentage, so the two agree in direction, not on a measured share. That agreement is the main support for the "mostly peaceful" claim.
 
 ## What it changes in the map
-It gives a peer-reviewed statement that most protests from 2017 to 2021 had no arrests or injuries (no figure for 2020 alone was read) and links the summer wave to the counter-mobilisation that ended at the Capitol.
+It gives a peer-reviewed statement that most protests from 2017 to 2021 had no arrests or injuries (no figure for 2020 alone was read) and dates a sustained right-wing counter-mobilisation to 2020, around lockdowns, policing and race, and the false election claim. The abstract does not follow it to the Capitol on 6 January 2021.
 
 ## Cards that depend on it
 Protest diffusion; nonviolent discipline; counter-mobilisation; the black-lives-matter-2020 and capitol-january-6-2021 case autopsies.

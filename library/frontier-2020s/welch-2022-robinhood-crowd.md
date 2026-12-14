@@ -28,11 +28,11 @@ Empirical study of Robinhood users' stock holdings from mid-2018 to mid-2020. Th
 ## Key findings
 - Users increased their holdings during the March 2020 bear market, which indicates no collective panic and no wave of margin calls.
 - That steadiness was rewarded in the following bull market.
-- Users tilted mainly toward stocks with high past share volume and dollar volume, mostly large stocks, despite visible interest in some novelty stocks such as cannabis firms.
-- The consensus portfolio had both good timing and good alpha.
+- Despite visible interest in some novelty stocks such as cannabis firms, users leaned mostly toward stocks that had traded heavily before, in shares and in dollars; these were mostly large firms.
+- The consensus portfolio timed the market well and also earned good alpha.
 
 ## Replication and critique
-No retraction (OpenAlex). This is the leading opposing source. It and Barber and colleagues read overlapping data differently. Welch measures the whole crowd portfolio over two years. Barber and colleagues measure the extreme herding episodes, where many users pile into one stock in a day. Both can hold: the average holding did fine, the most crowded buys did badly. The window is short and ends in a strong bull market, so the good result may not generalise.
+No retraction or correction (searched: OpenAlex `is_retracted` field, Crossref update relations for the DOI, and OpenAlex titles of citing works for comment, reply, response and Robinhood, 2026-12-14). This is the leading opposing source. It and Barber and colleagues read overlapping data differently. Welch measures the whole crowd portfolio over two years. Barber and colleagues measure the extreme herding episodes, where many users pile into one stock in a day. Both can hold: the average holding did fine, the most crowded buys did badly. The window is short and ends in a strong bull market, so the good result may not generalise. The data are daily counts of how many Robinhood accounts held each stock, and the crowd portfolio weights a stock by that count, not by money held (UCLA Anderson Review summary, https://anderson-review.ucla.edu/robinhood, opened 2026-12-14). A 2026 review of studies built on such counts (Robintrack, May 2018 to August 2020) warns that they show breadth of ownership and do not show dollar flows on their own (Wagner, doi 10.61351/mf.v4i4.746, abstract opened at OpenAlex).
 
 ## What it changes in the map
 Blocks the broad reading that retail crowds lose in general. The claim survives only in its narrow form, about extreme attention herds. Descriptive finding; not advice.
