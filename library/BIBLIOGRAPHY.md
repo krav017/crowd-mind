@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1182 sources, 1182 verified.
+1183 sources, 1183 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (447)
+## frontier-2020s (448)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -1183,6 +1183,7 @@
 | [[wang-2026-tiktok-ai-label-deepfakes]] | Wang, Qinhui et al. | 2026 | Understanding the Impact of AI Label Disclosure on Engagement with Deepfakes Videos | Proceedings of the 59th Hawaii International Conference on System Sciences (HICSS) | 10.24251/hicss.2026.352 | yes | frontier |
 | [[wardlaw-2020-flow-pressure]] | Wardlaw, Malcolm | 2020 | Measuring Mutual Fund Flow Pressure as Shock to Stock Returns | The Journal of Finance, 75(6), 3221-3243 | 10.1111/jofi.12962 | yes | frontier |
 | [[welch-2022-robinhood-crowd]] | Welch, Ivo | 2022 | The Wisdom of the Robinhood Crowd | The Journal of Finance, 77(3), 1489-1527 | 10.1111/jofi.13128 | yes | frontier |
+| [[westgate-2023-pandemic-boredom]] | Westgate, Erin C. et al. | 2023 | Pandemic boredom: Little evidence that lockdown-related boredom affects risky public health behaviors across 116 countries | Emotion, 23(8), 2370-2384 | 10.1037/emo0001118 | yes | frontier |
 | [[white-2025-ai-effective-giving]] | White, Joshua Paul et al. | 2025 | Increasing the effectiveness of charitable giving with AI-generated persuasion | PsyArXiv preprint (Center for Open Science), version 3 of 6 May 2026; first posted 2 September 2025 | 10.31234/osf.io/6cyn4 | yes | frontier |
 | [[white-2026-ai-moral-persuasion]] | White, Joshua Paul et al. | 2026 | Changing moral beliefs and behaviors using human-AI dialogues | PsyArXiv preprint, version 4 of 10 December 2026 | 10.31234/osf.io/6qf9p_v4 | yes | frontier |
 | [[wolf-2025-online-experience-sharing]] | Wolf, Wouter and Dotson, Kayley | 2025 | Online experience sharing without explicit social interaction does not foster social bonding | Cyberpsychology: Journal of Psychosocial Research on Cyberspace | 10.5817/cp2025-1-3 | yes | frontier |

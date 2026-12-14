@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-14
 librarian_fix:
   date: 2026-12-14
@@ -28,10 +28,23 @@ librarian_fix:
     - "Feedback timing: performance feedback came after each round's final guess (design text for E1 and E2). No delayed or noisy feedback arm in either experiment; the word 'delay' does not occur in the full text. Noise in peer feedback was varied only in the simulation (SI Fig. S11, cited, not opened)."
 review:
   verdict: pass
-  date: 2026-12-13
+  date: 2026-12-14
+  auditor: skeptic
+  scope: "full skeptic check after the librarian added the Experiment 2 results; every number in the body traced"
   checks:
-    - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag."
-    - "Full text opened at Europe PMC (PMC7260971): 719 and 702 participants, groups of 12, three neighbours, 20 rounds, change at round 11, and 17%, 18%, 36% and 40% error reductions all found."
+    - "Crossref 10.1073/pnas.1917687117 re-fetched: six authors, PNAS, 2020-05-11, CC BY-NC-ND 4.0, no updated-by or update-to (no correction, no retraction). OpenAlex W3023751895: is_retracted false, 229 citing works."
+    - "Europe PMC full text re-fetched (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7260971/fullTextXML). Method: N 719 and 702, groups of 12, 20 rounds, independent first guess each round, up to three neighbours, E2 solo arm without feedback, signal reshuffled at round 11 and participants not told signal quality (Fig. 1 legend), prizes in proportion to performance, feedback given after the final guess of each round; the word 'delay' does not occur; feedback noise only in the simulation (SI Fig. S11). All match."
+    - "Results, 'Individual and Collective Outcomes': E1 17% and 18% overall, 36% and 40% adapted; E2 full against own score 20% (P = 0.001) and 16% (P = 0.024), adapted 32% and 29%; own score against none 7% (P = 0.17), 21% (P = 0.0004), 11% (P = 0.096), 29% (P = 0.003); E2 full-feedback arm treated as a replication of the E1 dynamic arm, no significant difference (SI Table S3). All match."
+    - "Results, 'The Performance of the Best Individual': 30%, 21% (P = 0.009) and 15% (P = 0.057); no adaptation in the no-feedback arm; first-answer best member 12% under full feedback only. Popularity-performance r = 0.62, 0.3, 0.2. All match."
+    - "Critique search: OpenAlex cites:W3023751895 with search terms replication, comment, reply, critique, failed, correction (72, 50, 17, 19, 76, 24 hits; titles screened, none a failed replication or critique of this paper); typed filter for erratum, retraction, letter, editorial: 0. The note's 'no outside replication found' stands."
+    - "Copying: no 7-word run shared with the Europe PMC full text (script check). No quotes."
+  fixes: []
+  prior:
+    - verdict: pass
+      date: 2026-12-13
+      checks:
+        - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag."
+        - "Full text opened at Europe PMC (PMC7260971): 719 and 702 participants, groups of 12, three neighbours, 20 rounds, change at round 11, and 17%, 18%, 36% and 40% error reductions all found."
 ---
 ## Thesis
 Crowds get wiser when people can choose whom to listen to and can see who has been right. The network rewires toward accurate members, and accurate members hold their ground.

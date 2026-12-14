@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (447)
+### Sources: frontier-2020s (448)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1615,6 +1615,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[wang-2026-tiktok-ai-label-deepfakes]] · Understanding the Impact of AI Label Disclosure on Engagement with Deepfakes Videos
 - [[wardlaw-2020-flow-pressure]] · Measuring Mutual Fund Flow Pressure as Shock to Stock Returns
 - [[welch-2022-robinhood-crowd]] · The Wisdom of the Robinhood Crowd
+- [[westgate-2023-pandemic-boredom]] · Pandemic boredom: Little evidence that lockdown-related boredom affects risky public health behaviors across 116 countries
 - [[white-2025-ai-effective-giving]] · Increasing the effectiveness of charitable giving with AI-generated persuasion
 - [[white-2026-ai-moral-persuasion]] · Changing moral beliefs and behaviors using human-AI dialogues
 - [[who-2020-situation-report-13-infodemic]] · Novel Coronavirus (2019-nCoV) Situation Report 13
