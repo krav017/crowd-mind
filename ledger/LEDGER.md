@@ -80,7 +80,7 @@
 | [[tulip-mania-as-economic-catastrophe]] | Tulip mania ruined the Dutch economy | dead | 1 | 1 | verified | 2026-12-13 |
 | [[war-of-the-worlds-mass-panic]] | The 1938 War of the Worlds broadcast caused nationwide mass panic | dead | 1 | 4 | verified | 2026-12-13 |
 | [[identity-first-sorting-by-feeds]] | Recommendation feeds sort people by identity first and information second | hypothesis | 7 | 4 | verified | 2026-12-13 |
-| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 4 | 2 | draft | 2026-12-14 |
+| [[lasting-isolation-residue]] | Lockdown isolation left a lasting residue in the social behaviour of some cohorts | hypothesis | 4 | 2 | verified | 2026-12-19 |
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 3 | 2 | verified | 2026-12-13 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 1 | verified | 2026-12-13 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-13 |

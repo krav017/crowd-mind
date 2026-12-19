@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: nyu-csmap-deactivation-ethnic
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-14
@@ -30,6 +30,18 @@ review:
   fixes:
     - "Removed quotation marks from 'cannot reject zero', a paraphrase that read as a quote; the abstract's wording differs."
 librarian_fix_2: {date: 2026-12-19, agent: librarian, scope: "link-only edit", change: "Cards that depend on it: the ledger claim algorithms-drive-polarization no longer cites the DOI with no note; it lists this note in opposing. The list of files that should cite the note became the list of files that do. No bibliographic field, finding or critique line changed; verified status kept."}
+librarian_fix_3:
+  date: 2026-12-19
+  agent: librarian
+  scope: "content edit; status verified to draft for skeptic re-check"
+  opened:
+    - "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/EEYIXI (dataset record: title, three authors, description, dates, version 2.0, CC0 1.0, five files, none restricted)"
+    - "https://api.datacite.org/dois/10.7910/DVN/EEYIXI (same title and creators; submitted 2023-08-16, available 2023-08-17, updated 2023-09-15)"
+    - "https://dataverse.harvard.edu/api/access/datafile/7306334 (codebook, PDF, 14 pages, read in full as text)"
+    - "https://dataverse.harvard.edu/api/access/datafile/7306345/metadata/ddi and .../7306338/metadata/ddi (variable metadata: 543 cases and 122 variables; 108 cases and 21 variables)"
+    - "https://dataverse.harvard.edu/api/access/datafile/7306345 (public CC0 data file; rows counted by year and treatment indicator only)"
+  change: "Method: added the authors' Harvard Dataverse deposit, what its codebook and file metadata show (two years of data, 2020 and 2021; endline items worded around seven days, this week and the past week; the outcome items; file row counts), and what they do not show. The not-verified list was narrowed to match. Replication and critique: one line that data and code are public. No bibliographic field and no finding from the abstract changed."
+  not_read: "The two R scripts in the deposit and the article full text. Index construction, estimates and intervals stay unverified."
 ---
 ## Thesis
 The same team reran its Bosnian Facebook-deactivation experiment in Cyprus, another society split along ethnic lines. The headline result, that a week off Facebook lowers regard for the other group, did not come back. The pattern behind it, that the effect depends on how mixed a person's offline surroundings are, partly did.
@@ -37,7 +49,18 @@ The same team reran its Bosnian Facebook-deactivation experiment in Cyprus, anot
 ## Method
 Preregistered replication that applies the design of [[asimovic-2021-facebook-deactivation-bosnia]] in Cyprus. Record opened at Crossref (title, three authors, Research & Politics 10(4), published online 18 October 2023, CC BY-NC licence). Abstract read at Crossref, at OpenAlex (W4387746386) and on the authors' centre page (https://csmapnyu.org/research/academic-research/replicating-the-effects-of-facebook-deactivation-in-an-ethnically-polarized-setting).
 
-Full text not read. The publisher's open-access PDF and HTML pages (journals.sagepub.com) returned a browser challenge on 2026-12-14; Unpaywall and Semantic Scholar list only that publisher copy, and OpenAlex reports no repository copy. So the following are not verified: sample size, dates of data collection, length of deactivation in Cyprus, the outcome index, effect sizes and confidence intervals. The abstract refers to a "2021 subsample", which implies data from more than one round, but the rounds are not described there.
+Full text not read. The publisher's open-access PDF and HTML pages (journals.sagepub.com) returned a browser challenge on 2026-12-14; Unpaywall and Semantic Scholar list only that publisher copy, and OpenAlex reports no repository copy. So the following are not verified from the article: the reported sample size, the fieldwork dates within each year, the stated length of deactivation in Cyprus, how the outcome index is built, effect sizes and confidence intervals. The abstract refers to a "2021 subsample", which implies data from more than one round, but the rounds are not described there. The authors' deposit, below, supplies the years and the item wording, and nothing else on that list.
+
+Replication deposit, opened 2026-12-19: Harvard Dataverse, doi:10.7910/DVN/EEYIXI (record: https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/EEYIXI; codebook, a 14-page PDF: https://dataverse.harvard.edu/api/access/datafile/7306334). It has the article's title and the same three authors, and its description says it holds the replication material for the paper, then forthcoming in Research & Politics. Deposited 16 August 2023, published 17 August 2023, version 2.0 released 15 September 2023, licence CC0 1.0. It holds five files: the analysis data, a file on participants who left the study, the codebook and two R scripts. The scripts were not read.
+
+What the deposit shows:
+- Two years of data. The codebook's `year` variable is the year of data collection, coded 20 and 21. That explains the abstract's 2021 subsample: data were collected in 2020 and again in 2021.
+- File sizes. Dataverse's variable metadata lists 543 cases and 122 variables for the analysis file, and 108 cases and 21 variables for the file on leavers. In the public analysis file, 319 rows are coded 2020 and 224 are coded 2021; the treatment indicator is 1 in 270 rows and 0 in 273. These are rows in the deposited files. The sample size the article reports was not read, so 543 is not to be cited as the paper's N.
+- Two communities, three survey languages. The codebook codes ethnic group as Greek or Turkish and the survey language as Greek, Turkish or English.
+- Endline wording. Eight well-being items (satisfied, joyous, depressed, fulfilled, isolated, nervous, bored, lonely) each ask how the respondent felt over the seven days, on a 7-point agreement scale. Five activity items compare free time this week with what was usual before the study. Four items ask about content seen in the past week. This wording fits a deactivation of one week, as in Bosnia. The codebook does not state the length of deactivation or any fieldwork date.
+- Outcome items listed: a 0 to 100 feeling thermometer for the other ethnic group; nine trait ratings each for the out-group and the in-group; five social-distance items; two cooperation items; three items on group victimhood; eight news-knowledge headlines scored -1, 0 or 1, with different headlines for 2020 and 2021 on some items. The codebook does not say how the paper combines these into an index.
+- Offline contact. The codebook has an item on the share of out-group friends in a person's offline network, in five bands, and two items on offline interaction with the other community. It does not say which one the paper uses as its measure of offline-network diversity.
+- One slip in the codebook: the entry for the in-group thermometer repeats the out-group question and names BiH, not Cyprus.
 
 ## Key findings
 From the abstract only:
@@ -52,6 +75,7 @@ From the abstract only:
 - Failing to reject a zero effect is not proof of a zero effect. Without the full text, the width of the interval, and so whether the Cyprus study could have detected a 0.24 SD effect, is unknown.
 - The moderator support comes from one subsample. In the original, that moderator was not preregistered. Here the abstract does not say whether it was.
 - The abstract describes the Bosnian effect as driven by people with more ethnically uniform offline networks. In the 2021 paper that was an exploratory analysis, so the summary states it more firmly than the original did.
+- Data and code are public under CC0 at Harvard Dataverse (doi:10.7910/DVN/EEYIXI, opened 2026-12-19), so others can re-run the analysis. No independent re-analysis was found among the citing works listed below.
 - No retraction or correction (searched 2026-12-14: OpenAlex `is_retracted` false; Crossref record carries no `updated-by`). OpenAlex lists 16 citing works; none is a comment or reanalysis.
 
 ## What it changes in the map
