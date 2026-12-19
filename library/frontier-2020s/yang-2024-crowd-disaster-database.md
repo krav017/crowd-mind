@@ -32,23 +32,62 @@ librarian_wording_r6b:
   changed:
     - before: "- 293 crowd disasters from 1989 to 2021."
       after: "- 293 crowd disasters, dated 1989 to 2021."
+librarian_fix_r6s:
+  date: 2026-12-19
+  agent: librarian
+  answers: "work/gate5/sweep-r6-g2.md, finding 2.1 (note written from the abstract; the full text holds the definition, the coded fields and the reliability figures)"
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages): open repository copy of the published article. All pages have extractable text; sections 4, 5 and 6, Tables 3 and 4 and the data-availability statement read."
+  changes:
+    - "Method: definition of crowd disaster and the three inclusion rules, the source split (246 and 47), the six coded characteristics with their subcategories, what the time field is, and the absence of an attendance field."
+    - "Key findings: cluster sizes, data-quality scores, coder agreement, the 21% identification rate for time, casualty shares, the cluster with the highest non-fatal share, data availability. The bullet about what the abstract omits is removed."
+    - "Replication and critique: affiliations corrected (one author is at Karlsruhe); the sentence that the full text should be read is replaced by what it holds."
+    - "What it changes in the map: three limits for use as a base-rate source."
+  note_arithmetic: "The sum of cluster sizes (293) and the figure of about 30 re-coded incidents (15 per coder, two coders) are this note's own."
+  not_confirmed:
+    - "Appendix A (codebook) and the supplementary file at the article DOI were not opened; the exact definition of the casualty field is therefore unconfirmed."
+    - "The completeness score is read as 99% from section 6.1.2; the event list itself was not available to check any count."
+  sweep_figures: "All figures the sweep gives for this paper were found at the stated sections."
+  wording_check: "No run of 7 or more tokens shared with the PDF text or the abstract (script check on the body and on this block)."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
 
 ## Method
-The authors built a database with strict inclusion rules and defined characteristics, drawn from earlier reviews and a case study of the 2014 Shanghai crush. The main source was the Factiva news archive plus internet sources. A data-quality procedure was applied. K-Modes cluster analysis grouped the events. Abstract read on OpenAlex.
+The authors built a database with written inclusion rules and a codebook, drawing on earlier reviews and on their own study of the Shanghai crush of 2014. A data-quality procedure was applied. K-Modes cluster analysis grouped the events.
+
+Definition (section 4.1, p. 5). A crowd disaster is an incident where people are hurt or killed because of the high density of the people around them. Injury-only events are therefore inside the definition. Three inclusion rules follow: the incident happened between 1 January 1989 and 31 December 2021; a well-known news publisher reported it in Chinese or English; and people were injured or died from crowd force.
+
+Sources (sections 4.1, pp. 5 to 6). A keyword search of the Factiva news archive in English and Chinese, then Wikipedia and a crowd-safety website as supplements. Of the 293 incidents, 246 came from the Factiva search, 47 of those only from Chinese-language news; the other 47 came from the supplementary sources. Up to three news articles per incident were kept as the data source. No official inquiry reports were used.
+
+Coding (section 4.2, pp. 6 to 8). Six characteristics per incident:
+- Social scenario: seven types (sports event, performance, religion, jostle, organised event, nightclub, school).
+- Physical environment: four types (stadium, building, open area, restricted area).
+- Information: six types, each a reason for people to want to move faster, such as fire, imminent danger, an unexpected incident or a scarce desirable.
+- Physical space: three types (staircase and escalators, entrance and exit, bridge and tunnel), each split by low or high desired velocity and by flow direction, 17 subcategories in all.
+- Time: two values, ingress and egress, both standing for long waiting. This field does not record a clock time, a date or a duration.
+- Casualty: four levels (0; 1 to 10; 11 to 50; over 50).
+Each field can also take "other", "no" or "unknown". There is no field for attendance or crowd size (searched the PDF for: attendance, crowd size).
+
+Full text read on 2026-12-19 in the open copy at the KIT repository (https://publikationen.bibliothek.kit.edu/1000172908/154187255, 15 pages, page numbers here are PDF pages). The codebook (Appendix A, supplementary file) was not opened. Abstract also read on OpenAlex.
 
 ## Key findings
 - 293 crowd disasters, dated 1989 to 2021.
-- Nine clusters, each treated as a distinct type of disaster.
-- The abstract does not list the clusters or the share of events with each causal factor.
+- Nine clusters, each treated as a distinct type of disaster. Cluster sizes (Table 4, p. 10): cluster 1 has 25 incidents, clusters 2, 3 and 4 have 24 each, cluster 5 has 50, cluster 6 has 43, cluster 7 has 25, cluster 8 has 19 and cluster 9 has 59. They add up to 293 (this note's sum).
+- Data quality (section 6.1, pp. 9 to 10). 1,758 data fields were tested. Consistency, the share of fields not coded "other", is 94.90%. Completeness is given as 99%.
+- Coder agreement (section 6.1.3 and Table 3, p. 10). Each of two coders re-coded 15 incidents drawn from the other's set, about 10% of the database. Agreement was 100% on social scenario and on casualty. Physical environment: 96.67%, kappa 0.951. Information: 90%, kappa 0.876. Physical space: 80%, kappa 0.758. Time: 96.67%, kappa 0.870.
+- What Time codes and how often it was found (section 6.2.5, p. 12). Time means whether people had been waiting long at ingress or egress. It was identified in only 21% of the database. Ingress marks 70% of cluster 1 and 80% of cluster 7; egress marks 73.68% of cluster 8.
+- Casualties (section 6.2.6, p. 12). Most disasters fall below 10 casualties. 14% exceed 50 deaths. In cluster 6, 58.13% exceed 50, and the authors note that many of those victims died from fire, which the news sources do not let them separate.
+- The type with the highest non-fatal share is cluster 4, at 50% (section 6.2.6). Cluster 4 is the school type: schools are 70.83% of it (section 6.2.1, p. 10), and its typical physical space is a staircase or escalator at high desired velocity (section 6.2.3, p. 11). The authors suggest, without data, that children's lower body mass explains the lower death rate.
+- School is the least common scenario overall, 7% of the database; religion is the most common, then performance (section 6.2.1).
+- Section 6.2.6 speaks of the casualty levels as deaths and calls level 0 non-fatal. The codebook that defines the field was not opened, so whether the field counts deaths only is not confirmed here.
+- Data availability (p. 14): the data are offered on request; a supplementary file sits at the article DOI. Neither was obtained. No public event list was found in the paper.
 
 ## Replication and critique
-No retraction on the record. The team is at Imperial College London, outside the groups already cited. This is the nearest match found to the systematic coding of many disasters that the grading note asks for. It does not close the gap, for three reasons visible in the abstract: the source is news, not primary records; the output is a typology, not a rating of density against behaviour; and no dominance finding is reported. The full text may hold per-factor counts and should be read. A 2025 study in Frontiers in Public Health coded 209 overcrowding cases by organisational pattern (doi 10.3389/fpubh.2025.1555735, abstract read on OpenAlex); it also clusters and does not rank causes.
+No retraction on the record. Four of the five authors are at Imperial College London and one is at the Karlsruhe Institute of Technology (p. 1), outside the groups already cited. This is the nearest match found to the systematic coding of many disasters that the grading note asks for. It does not close the gap, for reasons now checked in the full text: the source is news, at most three articles per event, not primary records; the output is a typology, not a rating of density against behaviour; no ranking of causes is reported; and density is built into the definition, so the database cannot test whether density caused harm. The word panic appears only in the literature review, where the authors say media use it for the high-desired-velocity case; it is not a coded field. The time field was identifiable in about one event in five. Coder agreement was checked on about 30 incidents, and it was lowest (80%) for physical space. A 2025 study in Frontiers in Public Health coded 209 overcrowding cases by organisational pattern (doi 10.3389/fpubh.2025.1555735, abstract read on OpenAlex); it also clusters and does not rank causes.
 
 ## What it changes in the map
-Third independent press-based database, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. Shows the field is converging on systematic coding. No pooled test of panic against density yet.
+Third independent press-based database, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. Shows the field is converging on systematic coding. No pooled test of panic against density yet. Unlike the Feliciani list it admits injury-only events with no lower bound on injuries, and it has a casualty level of zero deaths. It has no crowd-size field and no clock times, so it cannot give a fatality rate per attendee or a warning interval. The event list is not public.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters. Forecasting crowd risk.
