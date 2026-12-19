@@ -7,7 +7,7 @@ year: 2025
 venue: "arXiv preprint 2505.23796 (cs.CL)"
 doi_or_url: 10.48550/arXiv.2505.23796
 verified: true
-verified_via: http://export.arxiv.org/api/query?id_list=2505.23796
+verified_via: https://export.arxiv.org/api/query?id_list=2505.23796
 verified_on: 2026-12-14
 unverified_reason:
 access: open
@@ -54,7 +54,7 @@ Records opened 2026-12-14: arXiv API (verified_via), OpenAlex (https://api.opena
 - No retraction (OpenAlex, 2026-12-14). A preprint; no peer-reviewed version found in the OpenAlex record.
 - Main limit: the test asks the models a separate question outside the game. It shows the relevant knowledge is available. It does not show that this knowledge drives the choices made inside the game. The authors' own word is "observationally equivalent", a claim of non-identification, not proof of recall.
 - The critique addresses convergence. It does not test the collective-bias or committed-minority results of the original paper separately.
-- No reply from the original authors was found (searched 2026-12-14: OpenAlex works citing W4414855135, cited_by_count 23 with 22 returned by the cites filter; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026). The same group's later network study, [[passaro-2026-network-llm-tipping]], does not mention leakage, contamination or memorisation (searched its arXiv PDF v1 text).
+- No reply from the original authors was found (searched 2026-12-14: OpenAlex works citing W4414855135, cited_by_count 23 with 22 returned by the cites filter; OpenAlex search "Baronchelli Aiello Flint naming game memorization reply", 2025 to 2026; re-run 2026-12-19: cited_by_count 31, 30 returned by the cites filter, none with Ashery, Aiello or Baronchelli among its authors; arXiv still lists version 1 only). The same group's later network study, [[passaro-2026-network-llm-tipping]], does not mention leakage, contamination or memorisation (searched its arXiv PDF v1 text).
 - A Zenodo deposit, Quadri 2026 (doi 10.5281/zenodo.22111945; abstract read at OpenAlex; no note), describes contamination probes aimed at this critique. Not peer reviewed; results not read.
 - One author, Tornberg, also co-wrote a review arguing that validation is the central problem for LLM social simulation (Larooij and Tornberg 2025, Artificial Intelligence Review, doi 10.1007/s10462-025-11412-6; title seen in the OpenAlex citing list only; no note).
 

@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group:
+independence_group: penn-css-nielsen-panel
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
@@ -43,7 +43,7 @@ An observational panel study. The authors used browsing records from a represent
 - Far-right viewers are a small and stable share of news viewers. They are more engaged than average.
 - "Anti-woke" content grew steadily. Its viewers also consume far-right content off the platform.
 - The authors found no evidence that recommendations systematically cause far-right viewing.
-- They found no clear evidence that anti-woke channels act as a gateway.
+- Nor did they find clear evidence that "anti-woke" viewing leads people on to the far right.
 - Exact shares are not in the abstract. Not verified.
 
 ## Replication and critique

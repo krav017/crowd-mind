@@ -14,10 +14,21 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "Replication and critique said the pool is mostly survey experiments with outcomes measured minutes after exposure. Only the abstract was read, and it says nothing on timing or on the kind of experiment."
+  opened:
+    - "OpenAlex record, https://api.openalex.org/works/doi:10.1017/s0007123420000253 (HTTP 200): abstract; volume 52, issue 1, pages 221-237; is_retracted false; closed access, no repository copy listed."
+    - "Crossref record, https://api.crossref.org/works/10.1017/s0007123420000253 (HTTP 200): same abstract; online 27 August 2020; print January 2022; no update field."
+  not_opened: "The full text. OpenAlex lists no open copy, and the publisher page was not requested."
+  found: "The abstract speaks of 138 experiments and of more realistic studies with frame competition. It does not say whether the experiments were surveys, where they were run or when outcomes were measured."
+  change: "Replication and critique, third bullet: the sentence is withdrawn and replaced by an absence statement with its searched list. No other line changed."
+  status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,7 +52,7 @@ A systematic meta-analysis of framing experiments in the political domain, cover
 ## Replication and critique
 - OpenAlex marks the record as not retracted. Crossref gives online publication on 27 August 2020 and the print issue as January 2022.
 - I found no published critique of this meta-analysis.
-- The pool is mostly survey experiments with outcomes measured minutes after exposure. Durability outside the lab is a separate question.
+- The abstract does not say what kind of experiments were pooled, where they were run or how long after exposure outcomes were measured, so this note records nothing on how long framing effects last (searched: the abstract at OpenAlex and at Crossref, 2026-12-19, for survey, laboratory, lab, online, field, minute, immediate, delay, later, follow-up, durab and persist; no hit). An earlier version of this line said the pool is mostly survey experiments with outcomes measured minutes after exposure. No opened page says that, and the sentence is withdrawn.
 - Meta-analytic averages can be inflated by publication bias. Whether and how the authors corrected for it was not on the opened page.
 - The result agrees with field evidence on persuasion: [[kalla-2018-minimal-persuasive-effects]] and [[coppock-2020-political-advertising]].
 
