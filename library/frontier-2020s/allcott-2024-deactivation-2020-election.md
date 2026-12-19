@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 librarian_fix:
   - date: 2026-12-14
     changes:
@@ -51,18 +51,46 @@ redteam_round4:
     - "Method sentence on 19,857 and 15,585 rewritten: samples, a random subset assigned to 6 weeks, 27% in that arm, control deactivated for 1 week (PMC11126999)."
   reasons:
     - "Librarian: add the more-than-15-minutes-a-day restriction of the primary samples and the 1-week control to Method and limits; open and record the 2025 average-user paper (try Allcott's site or another mirror) and the emotional-state companion; state whether either changes the note's reading. Not blocking for other files: downstream uses of 19,857 and 15,585 in frontier-feeds-and-polarization, affective-polarization, algorithms-drive-polarization and the meta-election case describe them as participants, which stays true."
+librarian_fix_r6s:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "Key findings did not say that turnout and Trump vote were prespecified primary outcomes, that turnout was also checked against state voting records, what the interval on turnout excludes, or the figures behind the vote result that missed the preregistered threshold."
+  opened:
+    - "Full text, PMC11126999, through NCBI efetch, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11126999&retmode=xml (HTTP 200, 155,275 bytes, CC BY-NC-ND 4.0). Read: Experimental Design; Empirical Strategy; Effects on Primary and Secondary Outcomes (opening, Knowledge, Polarization, Perceived Legitimacy of Election, Political Participation and Turnout, Candidate Evaluations and Vote Choice, Postendline Effects)."
+  confirmed:
+    - "Effects on Primary and Secondary Outcomes, first paragraph: Fig. 3 shows eight prespecified primary outcomes; the bottom two, turnout and Trump vote, are in original units."
+    - "Political Participation and Turnout, first paragraph: turnout is an indicator for reported voting. Second paragraph: no significant turnout effect on either platform; the 95% CI bounds rule out effects larger than about 1.6 percentage points in either direction. Third paragraph: effect also close to zero and insignificant on the validated turnout variable; similar for Instagram."
+    - "Experimental Design, sixth paragraph: participants matched to state voting records for a validated turnout measure."
+    - "Candidate Evaluations and Vote Choice, second paragraph: Facebook effect on Trump vote -0.026 units, P = 0.015, Q = 0.076, 95% CI -0.046 to -0.005, short of the preregistered Q below 0.05; Instagram 95% CI -0.012 to 0.034. Third paragraph: 1.3% switching or 2.6% not voting."
+    - "Empirical Strategy, first paragraph: plan registered 22 September 2020, updated 3 November 2020; two-sided tests; sharpened FDR-adjusted Q-values; Q below 0.05."
+  checked_and_left:
+    - "The other Key findings bullets were re-read against the same sections (knowledge index, polarization, legitimacy, participation) and hold."
+    - "The text describes the estimate as the effect of 5 weeks of deactivation (Empirical Strategy, eighth paragraph), which is the 6-week arm less the control group's 1 week. The note's wording, six weeks against a one-week control, says the same and was left."
+  status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+  changed:
+    - before: "The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex."
+      after: "The abstract refers to a preregistered significance threshold. The full text defines it: the analysis plan, registered on 22 September 2020 and updated on 3 November 2020, set two-sided tests with Q-values adjusted for the false discovery rate, and Q below 0.05 counts as significant (Empirical Strategy, first paragraph). Record and abstract read at Crossref and OpenAlex. The full text (PMC11126999) was re-read through NCBI efetch on 2026-12-19 for the sections named in Key findings."
+    - before: "- Effects on affective polarization, issue polarization, perceived election legitimacy, candidate favorability and turnout were precisely estimated and near zero.\n"
+      after: "- Effects on affective polarization, issue polarization, perceived election legitimacy, candidate favorability and turnout were precisely estimated and near zero.\n\nFrom the full text (PMC11126999), section Effects on Primary and Secondary Outcomes:\n- Turnout and Trump vote were two of the eight prespecified primary outcomes (first paragraph of the section; Fig. 3).\n- The primary turnout measure is self-reported: whether the participant said they voted. Deactivating Facebook did not change it significantly, nor did deactivating Instagram. The 95% intervals exclude effects larger than about 1.6 percentage points, up or down (Political Participation and Turnout, first and second paragraphs).\n- Turnout was also measured without self-report, by matching participants to state voting records (Experimental Design, sixth paragraph). On that validated measure the Facebook effect was again near zero and not significant, and the text says the Instagram results were similar (Political Participation and Turnout, third paragraph). No interval is printed for the validated measure.\n- Trump vote is coded 1 for a reported Trump vote, -1 for a reported Biden vote and 0 otherwise. Facebook deactivation lowered it by 0.026 units (P = 0.015, Q = 0.076, 95% CI -0.046 to -0.005). The preregistered rule was Q below 0.05, so by the study's own rule this is not significant, although the unadjusted interval excludes zero. Instagram deactivation had no significant effect on it (95% CI -0.012 to 0.034) (Candidate Evaluations and Vote Choice, first and second paragraphs).\n- The authors size the 0.026 units as what would follow if 1.3% of Trump voters had switched to Biden, or 2.6% had not voted (same section, third paragraph).\n"
 ---
 ## Thesis
 Among people who used Facebook or Instagram for more than 15 minutes a day, six weeks off the platform before a national election barely moved political attitudes, compared with a control group that stayed off for one week. It lowered online political participation.
 
 ## Method
-A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the samples as 19,857 Facebook and 15,585 Instagram users, from whom a random subset was assigned to deactivate for 6 weeks; per the full text (PMC11126999), 27% were assigned to that arm and the control group deactivated for 1 week. The full text says both the recruits and the primary analysis samples were limited to people who spent over 15 minutes a day on that platform at baseline. On Facebook, 10.6 million users were invited and 52,821 consented and were willing to deactivate; 19,857 met all conditions. Samples are weighted to match US platform users on race, party, education and baseline activity. Effects are estimated with instrumental variables to allow for imperfect compliance. The abstract refers to a preregistered significance threshold. Record and abstract read at Crossref and OpenAlex. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
+A randomized deactivation experiment run with Meta before the 2020 US election. The abstract gives the samples as 19,857 Facebook and 15,585 Instagram users, from whom a random subset was assigned to deactivate for 6 weeks; per the full text (PMC11126999), 27% were assigned to that arm and the control group deactivated for 1 week. The full text says both the recruits and the primary analysis samples were limited to people who spent over 15 minutes a day on that platform at baseline. On Facebook, 10.6 million users were invited and 52,821 consented and were willing to deactivate; 19,857 met all conditions. Samples are weighted to match US platform users on race, party, education and baseline activity. Effects are estimated with instrumental variables to allow for imperfect compliance. The abstract refers to a preregistered significance threshold. The full text defines it: the analysis plan, registered on 22 September 2020 and updated on 3 November 2020, set two-sided tests with Q-values adjusted for the false discovery rate, and Q below 0.05 counts as significant (Empirical Strategy, first paragraph). Record and abstract read at Crossref and OpenAlex. The full text (PMC11126999) was re-read through NCBI efetch on 2026-12-19 for the sections named in Key findings. Part of the same project as [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]] and [[gonzalez-bailon-2023-ideological-segregation]].
 
 ## Key findings
 - Deactivating either platform lowered an index of political participation, mostly online participation.
 - Facebook deactivation did not significantly change an overall knowledge index. Secondary analyses suggest less general news knowledge and possibly less belief in online misinformation.
 - A possible drop in self-reported net votes for Trump did not pass the preregistered threshold.
 - Effects on affective polarization, issue polarization, perceived election legitimacy, candidate favorability and turnout were precisely estimated and near zero.
+
+From the full text (PMC11126999), section Effects on Primary and Secondary Outcomes:
+- Turnout and Trump vote were two of the eight prespecified primary outcomes (first paragraph of the section; Fig. 3).
+- The primary turnout measure is self-reported: whether the participant said they voted. Deactivating Facebook did not change it significantly, nor did deactivating Instagram. The 95% intervals exclude effects larger than about 1.6 percentage points, up or down (Political Participation and Turnout, first and second paragraphs).
+- Turnout was also measured without self-report, by matching participants to state voting records (Experimental Design, sixth paragraph). On that validated measure the Facebook effect was again near zero and not significant, and the text says the Instagram results were similar (Political Participation and Turnout, third paragraph). No interval is printed for the validated measure.
+- Trump vote is coded 1 for a reported Trump vote, -1 for a reported Biden vote and 0 otherwise. Facebook deactivation lowered it by 0.026 units (P = 0.015, Q = 0.076, 95% CI -0.046 to -0.005). The preregistered rule was Q below 0.05, so by the study's own rule this is not significant, although the unadjusted interval excludes zero. Instagram deactivation had no significant effect on it (95% CI -0.012 to 0.034) (Candidate Evaluations and Vote Choice, first and second paragraphs).
+- The authors size the 0.026 units as what would follow if 1.3% of Trump voters had switched to Biden, or 2.6% had not voted (same section, third paragraph).
 
 ## Replication and critique
 No retraction (searched: OpenAlex `is_retracted` field and Crossref update relations for the DOI, 2026-12-14). PNAS issued a correction on 18 March 2026 (doi 10.1073/pnas.2607249123; text read through PubMed Central, PMC13011935). It adds an undisclosed conflict of interest of one peer reviewer, who had received a 2021 grant from a Facebook research programme. It changes no data, estimate or conclusion, but it adds to the independence concern below: a tie to Meta reached the peer review as well as the author list. This is the closest thing to a large replication of [[allcott-2020-welfare-effects-social-media]], and it does not repeat that study's drop in polarization. Limits: Meta employees are coauthors and outsiders cannot rerun it; six weeks in one election season cannot show slow, cumulative effects; and users who deactivate still live among people who did not. It is not independent of the other Meta 2020 papers, so they count as one group.

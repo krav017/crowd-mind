@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,29 +29,74 @@ review:
         - "Crossref and OpenAlex re-fetched: single author, ACM Transactions on Social Computing 9(3) 1-18, issued 7 September 2026, CC BY 4.0, abstract on both. 15 models, 254 questions, MLP and logistic aggregators, symbolic regression, 35.8% to 8.9%, moderate rank stability and the market comparison all match the abstract."
       fixes:
         - "Thesis said contamination explains 'much of the apparent skill of the largest models'. The abstract reports that the gap between large and small models shrank on clean questions, not that their skill came from contamination. Reworded."
+librarian_fix_r6s:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "Gate 5 sweep r6-g1, finding F4-4: the note was written from the abstract. The full text gives the clean-subset design, the plain-mean and median scores there, and what the 35.8% and 8.9% are gaps between."
+  version_read: "arXiv version 2 (dated 2026-07-22). The ACM version of record was not read: https://dl.acm.org/doi/10.1145/3839337 and https://dl.acm.org/doi/pdf/10.1145/3839337 both returned HTTP 403; no retry with another client."
+  opened:
+    - "arXiv HTML version 2, https://arxiv.org/html/2607.18269v2 (HTTP 200, 263,413 bytes). Read: section 1 in part, sections 2.1 to 2.8, 3 to 3.5, 4.1 to 4.5, acknowledgments, supplementary-materials statement; Tables 1 to 6."
+    - "arXiv API, https://export.arxiv.org/api/query?id_list=2607.18269 (HTTP 200): one author, version 2 updated 2026-07-22."
+    - "Crossref, https://api.crossref.org/works/10.1145/3839337 (HTTP 200): ACM Transactions on Social Computing 9(3), 1-18, 7 September 2026, CC BY 4.0, no update listed. OpenAlex record for the DOI (HTTP 200): abstract re-read."
+  confirmed:
+    - "Section 2.1: 208 questions (107 yes, 101 no); 48 resolve after 1 September 2025; 46 added; clean subset 94 (44 yes, 50 no); 254 in all; 160 used for training."
+    - "Section 3.1: on the 94, logistic regression 0.241, neural network 0.264, arithmetic mean 0.313, median 0.343."
+    - "Table 2: single models 0.273 to 0.413 on the 208 set. Section 3.5 and Table 6: arithmetic mean of 15 models 0.266 on the 208 set."
+    - "Table 3: 35.8% and 8.9% are local-crowd against cloud-crowd gaps under the arithmetic mean (0.345 against 0.254; 0.340 against 0.312)."
+    - "Section 3.4: weights follow error decorrelation (rs = +0.482), not accuracy rank (rs = -0.075)."
+  corrections_to_the_old_note:
+    - "Thesis said that on clean questions models still trail the prediction market. The market comparison uses all 208 questions with the market read at each model's cut-off, not the clean subset."
+    - "Thesis said a crowd of models can be wiser than any single model. That holds for the two learned mixes only."
+    - "Replication and critique said the abstract does not give the train and test split. The full text does: 160 older questions for fitting, 94 clean ones for scoring."
+  derived_by_this_note:
+    - "Mean of the fifteen Table 2 scores: 5.136 / 15 = 0.342; gap to the pooled 0.266 is 0.076, or 22%. Matches the sweep's figure of near 0.22, which is a share, not Brier points."
+    - "The comparison with 0.25 is this note's; the paper does not make it."
+  not_confirmed:
+    - "Single-model Brier scores on the 94 clean questions: shown only in Figure 1; no numbers in the text."
+    - "Whether the ACM version of record differs from arXiv version 2. The arXiv API summary words two abstract sentences differently from the version 2 HTML abstract (outperformed against achieved lower Brier scores; match against perform comparably); the figures are the same."
+  status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
 ---
 ## Thesis
-A crowd of language models can be wiser than any single model, but much of the apparent edge of the largest models over small ones disappears on questions that resolved after training, which points to answers seen in training. On clean questions, models still trail the prediction market.
+A learned, weighted mix of language models can forecast better than any single model in the pool. A plain average or median did not manage that on questions no model could have seen resolved. Much of the apparent edge of large cloud models over small local ones disappears on those clean questions, which points to answers seen in training. Read at each model's own cut-off date, the prediction market still beat every model.
 
 ## Method
-Fifteen language models gave probabilities on 254 binary questions taken from prediction markets. The author compared simple aggregation rules (such as averaging) with learned aggregators (a small neural network and a logistic regression) using Brier scores. He then split out a clean subset of questions that resolved after every model's training cutoff, and compared models with the market price at each model's cutoff. Abstract read on Crossref and on OpenAlex (https://api.openalex.org/works/doi:10.1145/3839337). Crossref issue date September 2026.
+Fifteen language models gave probabilities on 254 binary questions taken from Manifold Markets, a play-money prediction market (section 2.1).
+
+Question counts (section 2.1). The first set has 208 questions with resolution dates from June 2024 to March 2026, each with 75 or more traders; 107 resolved yes and 101 no. The latest training cut-off among the models is August 2025, so the clean subset is defined as questions that resolve later than 1 September 2025. Only 48 of the 208 qualify. The author added 46 more questions chosen by the same rules, which gives a clean subset of 94 (44 yes, 50 no) and 254 questions in all. The other 160 questions of the first set are the training data for the learned mixes.
+
+Models (section 2.2, Table 1). Five small models run locally and ten cloud models, with stated cut-offs from March 2023 to August 2025. The prompt told each model to answer from training knowledge and not to search the internet (section 2.3). After retries, 12 of 3,120 model-question queries on the first set and 4 of 1,410 on the clean subset gave no usable number.
+
+Pooling rules (section 2.4). Four fixed rules: arithmetic mean, median, geometric (log-odds) mean and harmonic mean. Two learned rules: a small neural network and a logistic regression, both fitted on the 160 older questions and scored on the 94 clean ones. Symbolic regression was used to describe what the network had learned. Score: Brier.
+
+Market comparison (section 2.8). Two baselines: the closing market price, and the market price at each model's cut-off date. Where a market had no trade before a cut-off, its opening probability was used; that happened for about 55 markets (26%) for each of the four earliest-cut-off models.
+
+Version read. arXiv version 2 (https://arxiv.org/html/2607.18269v2, dated 22 July 2026), read on 2026-12-19: sections 2.1 to 2.8, 3 to 3.5 and 4.1 to 4.5. Its acknowledgments thank two referees, so it postdates review. It is not the ACM version of record: dl.acm.org returned HTTP 403 for the article page and for the PDF, and neither was read. Record and abstract read on Crossref and on OpenAlex (https://api.openalex.org/works/doi:10.1145/3839337). Crossref issue date September 2026.
 
 ## Key findings
-From the abstract.
-- Learned aggregators beat every single model and every simple aggregation rule.
-- Logistic regression did about as well as the neural network, so the gain comes from a weighted linear mix of diverse models.
-- A symbolic regression of the network's mapping recovered a signal based on disagreement between models.
-- Contamination was pervasive: the gap between large cloud models and small local models shrank from 35.8% to 8.9% on the clean subset.
-- Model rankings were only moderately stable.
-- Even with the market read at each model's own cutoff, models were substantially less accurate than the market.
+From arXiv version 2 unless marked.
+- The clean subset, 94 questions (section 3.1). Logistic regression scored 0.241 and the neural network 0.264. The arithmetic mean of all 15 models scored 0.313 and the median 0.343.
+- The paper states that both learned mixes scored better than every single model and every fixed rule on those 94 questions (section 4.1). Single-model scores on the clean subset are shown only in Figure 1, without printed numbers.
+- Tests against the arithmetic mean (section 3.1). Neural network: better on 62 of 94 questions, sign test p = .002, permutation test p = .049. Logistic regression: a 23% lower mean score, permutation test p = .002, but better on only 46 of 94 questions, sign test p = .837. Its edge sits in a few questions.
+- This note's comparison, not the paper's: a constant answer of 0.5 scores 0.25 on the Brier scale. On the clean questions the plain mean (0.313), the median (0.343) and the neural network (0.264) all scored worse than that, and the logistic regression (0.241) only just better. The paper does not draw this comparison (searched: version 2 text for 0.25, chance, uninform).
+- The first set, 208 questions (Table 2; section 3.5). Single models ranged from 0.273 (Claude Sonnet 4.6) to 0.413 (Mistral 7B). The arithmetic mean of all 15 scored 0.266. Outcomes of most of these questions predate some models' cut-offs.
+- Computed by this note from the fifteen printed Table 2 scores, not a figure in the paper: their unweighted mean is 0.342. The mean-rule pool's 0.266 is 0.076 below it, about 22% of that mean, on a set where leakage is possible.
+- What 35.8% and 8.9% measure (Table 3). They are gaps between two pooled crowds, not between single models: the 5 local models pooled by arithmetic mean against the 10 cloud models pooled the same way. On the 208 set the local crowd scored 0.345 and the cloud crowd 0.254, a gap of 35.8%. On the 94 clean questions they scored 0.340 and 0.312, a gap of 8.9%. Under the median the gap went from 33.6% to 3.1%. On the 48 clean questions nested in the first set the gap was 13.4% (footnote 8).
+- Leakage signs (section 3.2, Table 4). Every model with enough questions inside its training window was more accurate on them than on later ones, by 0.05 to 0.26. Model rankings on the 208 set and on the clean subset correlated at rho = 0.532.
+- What the learned weights follow (section 3.4). Across models, the size of a logistic-regression weight correlated with how independent that model's errors were (rs = +0.482) and not with its own accuracy rank (rs = -0.075). Nine of the fifteen weights were negative.
+- Symbolic regression (section 3.3). The simplest useful formula contrasts two models, Gemini Pro and Claude Haiku. It scored 0.231 on 203 questions of the first set, against 0.265 for the 15-model mean on the same questions, and 0.243 on the clean subset.
+- Market (section 3.5, Table 6). This comparison uses all 208 questions, not the clean subset. The closing market price scored 0.098 against 0.266 for the model mean. With the market read at each model's cut-off, every model's score was 1.61 to 2.64 times the market's (mean 1.95), and the model mean's was 2.01 times the market's at the August 2025 cut-off.
 
 ## Replication and critique
 - Single author, one question set. No comment, reply or retraction found on OpenAlex (2026-12-13).
-- Learned aggregators need resolved questions to train on, so their edge depends on how the train and test questions were split; the abstract does not give the split.
-- Agrees with [[karger-2025-forecastbench]] (different team) that leakage must be removed before models are scored. Qualifies [[schoenegger-2024-silicon-crowd]].
+- The learned mixes were fitted on the 160 older questions, the ones open to leakage, and scored on the clean 94. The author names this as a shift between training and test conditions and says the weights might not be stable on other training sets (section 4.5).
+- The logistic regression's edge over the plain mean is not consistent across questions (sign test p = .837).
+- The clean subset is small. The author calls 94 questions too few for stable model rankings and asks for 200 to 300 (section 4.5). One prompt was used, and no large open-weight model was included.
+- The market is play-money. For early cut-offs many market prices are opening values set by the market's creator, a point the author tests in a footnote and reports as not changing the result (section 2.8, footnote 7).
+- Code and data are said to be in an Open Science Framework repository (Supplementary materials). The repository was not opened.
+- Agrees with [[karger-2025-forecastbench]] (different team) that leakage must be removed before models are scored. Qualifies [[schoenegger-2024-silicon-crowd]]: the author argues the two do not conflict, because a tournament's one-shot median is a lower bar than a live market in which traders react to each other (section 4.4).
 
 ## What it changes in the map
-Model crowds show a real aggregation gain, but published model-versus-human comparisons on past questions should be discounted. Prediction markets stay the stronger aggregator.
+On clean questions the gain from pooling models came from learned weights that exploit differences in error patterns, not from equal-weight averaging: the plain mean and median of 15 models did worse than a constant 0.5. Published model-versus-human comparisons on past questions should be discounted for leakage. A live prediction market stayed far ahead of the models.
 
 ## Cards that depend on it
 Wisdom of crowds. Prediction markets. Forecasting and calibration. Frontier file hypothesis-model-ensembles-share-errors.

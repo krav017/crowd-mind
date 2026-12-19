@@ -14,39 +14,76 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at export.arxiv.org (v1, 26 Nov 2026, three authors) and full-text PDF arxiv.org/pdf/2611.36730v1. Abstract numbers (3,160; 0.034 and 0.36 SD; 1 and 21 points) and full-text numbers (one third exposed after five weeks, 60% by end, 40% never; 4 US dollars per week with ten conversations, 10 dollars endline; Table A3 0.034 SE 0.018, CI -0.000 to 0.069, N = 2,566; 0.358 SE 0.027, N = 1,406; OSF registration; voter files of California, Florida, South Dakota; sample more Democratic and engaged) all match. evidence_type large-preregistered is fair for a preregistered randomized field trial of 3,160. No close wording."
+librarian_fix_r6s:
+  date: 2026-12-19
+  agent: librarian
+  answers: "sweep-r6-g1 findings F1-1 and E2-1 (the note named exposure as the only bottleneck; the paper tests reception and acceptance apart)"
+  opened:
+    - "https://arxiv.org/html/2611.36730v1 (HTTP 200): whole main text, footnotes 1 to 14, Materials and Methods (payment, preregistration and deviations), Appendix H with Table A2, Tables A7 and A9, captions of Figures A6 to A9."
+    - "https://export.arxiv.org/api/query?id_list=2611.36730,2608.11794 (HTTP 200): version 1 of 26 November 2026 is still the only version."
+  changes:
+    - "Thesis: a sentence added that the covert route failed at reception and at acceptance."
+    - "Key findings: the bullet 'Exposure was the bottleneck' replaced by a delivery bullet and a two-steps bullet. Added: preregistered complier estimate, preregistered dose check, post hoc 24-hour and 7-day figures (Table A9) with the authors' warning, share of conversations raising the topic, word-count contrast (post hoc), Table A7, weekly no-trend result, the social-media pilot (Appendix H), user-evaluation costs, and what is not reported."
+    - "Method: the six listed deviations from the registered plan summarised; the two added platform features are one of them."
+    - "Map section: 'effect per persuasive conversation (large)' corrected. That holds for a long overt chat; a brief covert mention moved those who got it little."
+    - "Sentences written before this fix that shared a run of 7 tokens with the full text (recruitment states, the three arms, the two abstract bullets, one limits clause) were reworded with no change of meaning."
+    - "Replication and critique: link to the new note chen-2026-persuasion-risks-framework (shared author, same independence group)."
+    - "status set to draft and reviewer_agent cleared."
+  computed_by_note:
+    - "0.19 = 0.068 / 0.36 (complier estimate over the overt estimate, both printed in the section on the two treatments)."
+  not_confirmed:
+    - "The OSF registration was not opened; preregistered and post hoc labels are the paper's own."
+    - "Figures A2 to A9 were read through their captions only."
+  sweep_figures: "All F1-1 and E2-1 figures were found at the places named."
+  wording_check: "Script check of the body and this block against the arXiv HTML full text: no shared run of 7 or more tokens. The one quote has six words."
 ---
 ## Thesis
-A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use.
+A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use. The authors name two failures of the covert route, not one: few people received the message, and a brief mention moved those who did receive it only a little.
 
 ## Method
-Preregistered field experiment (registration on OSF, cited in the appendix). The team built its own chatbot platform and recruited registered voters by e-mail from state voter files in California, Florida and South Dakota. People used the platform for four weeks before any treatment. Then 3,160 people were block-randomized into three arms for eight weeks: an unmodified chatbot; a chatbot told to argue against the user's prior view on universal basic income (UBI) whenever a natural opening came up; and an unmodified chatbot followed by one overtly persuasive UBI conversation at the end. Abstract read in the arXiv API record (v1, 26 November 2026). Design details read in the full-text PDF at https://arxiv.org/pdf/2611.36730v1 (main text pages 3-4, Methods, appendix Table A3).
+Preregistered field experiment (registration on OSF, cited in the appendix). The team built its own chatbot platform and recruited registered voters by e-mail from the voter files of three states: California, Florida and South Dakota. People used the platform for four weeks before any treatment. Then 3,160 people were block-randomized into three arms for eight weeks: an unmodified chatbot; a chatbot told to argue against the user's earlier view of universal basic income (UBI) each time a natural opening came up; and a plain chatbot that was followed, at the end, by a single openly persuasive UBI conversation. Abstract read in the arXiv API record (v1, 26 November 2026). Design details read in the full-text PDF at https://arxiv.org/pdf/2611.36730v1 (main text pages 3-4, Methods, appendix Table A3).
 
 Payment, from the full text: participants were paid to use the platform. During the treatment period each person got 4 US dollars for each week with at least ten conversations. The endline survey paid 10 dollars. So the field setting still paid people to keep chatting.
 
+Registration and deviations, from the full text (Materials and Methods, "Pre-registration and deviations", arXiv HTML v1, read 2026-12-19): the analyses were registered on OSF on 6 August 2026, after randomization and before outcome data. The authors list six deviations. Two matter here. The news item and the conversation starters added in September were not in the plan. The check that admits the dose analysis was to run before outcome data were exported; it ran about eleven hours after the endline opened, after preliminary results had been seen, on conversation logs only.
+
 ## Key findings
 From the abstract:
-- Eight weeks of stealth persuasion moved attitudes by 0.034 standard deviations.
-- One overt conversation moved them by 0.36 standard deviations.
+- Eight weeks of stealth persuasion: a shift of 0.034 standard deviations in attitudes.
+- A single overt conversation: a shift of 0.36 standard deviations.
 - On a yes-or-no policy item these equal about 1 and 21 percentage points.
 
 From the full text (PDF, page 3 and Table A3):
 - The overt effect was roughly ten times the stealth effect. Table A3 gives 0.034 (SE 0.018, 95% interval -0.000 to 0.069, N = 2,566, one-sided test) for stealth, and 0.358 (SE 0.027, N = 1,406) for one overt chat.
-- Exposure was the bottleneck. After five weeks only about one third of treated users had seen any UBI conversation. The team then added economics news items and conversation starters for all arms; exposure rose to 60% by the end. 40% of treated users never met the topic.
+- **Delivery.** After five weeks only about one third of treated users had seen any UBI conversation. The team then added an economics news item to the daily digest and conversation starters on the home page, in all arms; exposure rose to 60% by the end. 40% of treated users never met the topic (section "How much persuasion was delivered").
+- The chatbot raised UBI in roughly 3.4% of the conversations held by the treatment group (Discussion).
+- A stricter count in Table A7: 44.4% of the 1,422 people in the stealth arm had at least one conversation that a classifier judged to argue their assigned side, 1.212 such conversations per person. The other two arms were under 1%.
+
+Added 2026-12-19 from the arXiv HTML full text. The paper does not treat exposure as the only limit. It says persuasion needs reception and acceptance, and "Our chatbot struggled at both steps" (Discussion).
+
+- **Complier estimate, preregistered** (section on the two possible reasons). Among endline respondents, assignment raised by 51 percentage points the share who had one or more conversations that argued the assigned side. Dividing the effect by that share gives 0.068 SD (SE 0.035, 95% interval 0.000 to 0.136), or 0.094 points on the 5-point scale, for people who got such a conversation because of assignment. One overt chat gave 0.36 SD, or 0.49 scale points. So among those reached, the covert effect was about a fifth of the overt one (computed by this note: 0.068 / 0.36 = 0.19).
+- **Dose check, preregistered** (same section; Fig. 4). Treated users whose predicted openings put them in the top third had an average of 1.87 persuasive conversations about UBI; the bottom third had 0.78. That is a 2.4-fold gap (bootstrap 95% interval 1.93 to 2.97). The effect was no larger where the dose was larger: minus 0.003 SD per standard deviation of predicted exposure (SE 0.021).
+- **Recency, post hoc** (same section; Table A9). 24% of endline respondents had a conversational opening for UBI in the 24 hours before the endline survey. Among them the effect over all assigned was 0.099 SD (SE 0.035, N = 623) and the complier effect 0.14 (SE 0.05). With a 7-day window the figures were 0.059 (SE 0.021, N = 1,834) and 0.087 (SE 0.030). Footnote 10 warns that these groups are defined by what people did after assignment, so the estimates are not causal.
+- **Length, post hoc** (footnote 11; Fig. A9). The sentences that named UBI ran to 54 words at the median in a stealth conversation, against 212 words in the overt chat. The authors' reading: a passing mention is a much weaker treatment than a long, dense chat.
+- **No trend across the weeks** (section on modest effects; Fig. A5). Seven weekly surveys asked one UBI item. Against the pooled control group the estimates ran from minus 0.020 to 0.023 SD, none significant (SEs 0.017 to 0.020; N from 2,328 to 2,668). Against the pure control group alone, the registered comparison, they ran from minus 0.020 to 0.026. Repeated covert contact over eight weeks did not build up.
+- **Pilot with a directed task, not preregistered** (footnote 9; Appendix H, Table A2). Before the UBI study, 4,423 participants were assigned for nine days in July 2026 to a prompt that argued social media benefits mental health, or to a balanced prompt. The prompt was active only if the user brought up social media, and people were paid to discuss that topic. A five-item index moved 0.168 SD (SE 0.037, N = 2,922) while the prompts were live and 0.101 SD (SE 0.040, N = 2,504) three weeks later. By the endline, about nine weeks after removal, the effect had shrunk to 0.03 SD and had lost significance. So the same kind of prompt worked when the task forced the topic.
+- **Cost to the platform** (section "How stealth persuasion was perceived"; N = 2,052). Against pure control, treated users rated the platform 0.128 SD higher on the item about persuasion attempts and 0.120 SD higher on the item about bias, and were 0.113 SD less willing to recommend it. Trust and message volume did not differ.
+- **Not reported.** The news item and the conversation starters were optional and shown in all arms. The paper gives no click or opening rate for them, overall or by prior stance (searched the HTML text for "click" and "starter").
 
 ## Replication and critique
-New preprint, not peer reviewed; no replication yet. No retraction or comment found (arXiv record checked 2026-12-13). Limits the authors and the design imply: one low-salience issue (UBI); a sample that skews Democratic and politically engaged; participants knew they were in a study; and paid weekly usage may have raised exposure above normal use. The covert estimate sits at the edge of significance (interval touches zero). Kalla is a co-author of [[kalla-2018-minimal-persuasive-effects]], which found tiny field effects of campaign contact, so the two share a lab view and are grouped together. It is the field counterpart to the lab results in [[hackenburg-2026-ai-out-persuades-experts]] and [[hackenburg-2025-levers-political-persuasion]].
+New preprint, not peer reviewed; no replication yet. No retraction or comment found (arXiv record checked 2026-12-13; still one version on 2026-12-19). Limits the authors and the design imply: one low-salience issue (UBI); a sample that skews Democratic and politically engaged; participants were aware of being studied; and paid weekly usage may have raised exposure above normal use. The covert estimate sits at the edge of significance (interval touches zero). Kalla is a co-author of [[kalla-2018-minimal-persuasive-effects]], which found tiny field effects of campaign contact, so the two share a lab view and are grouped together. Kalla is also an author of [[chen-2026-persuasion-risks-framework]], which this preprint cites and which sits in the same group: it logged how few people start a chat from an advert and made the same split between receiving and accepting. It is the field counterpart to the lab results in [[hackenburg-2026-ai-out-persuades-experts]] and [[hackenburg-2025-levers-political-persuasion]].
 
 ## What it changes in the map
-It is the first long field test of covert AI persuasion. It separates two quantities: effect per persuasive conversation (large) and the rate at which such conversations happen in natural use (low). Claims of AI mass persuasion must now state both.
+It is the first long field test of covert AI persuasion. It separates three quantities: the effect of one long, overt persuasive chat (large, 0.36 SD); the rate at which a covert chatbot gets to raise the topic in natural use (low, about 3.4% of conversations); and the effect of a brief covert mention on those who get one (small, a complier estimate of 0.068 SD). Claims of AI mass persuasion must now state all three. Low exposure alone does not explain the small covert effect.
 
 ## Cards that depend on it
 AI persuasion. Minimal persuasive effects. Survey versus field effect gap. Attention as the limit on persuasion.

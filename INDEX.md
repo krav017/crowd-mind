@@ -1180,8 +1180,9 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (449)
+### Sources: frontier-2020s (452)
 
+- [[abels-2025-hybrid-human-llm-crowds]] · Wisdom from Diversity: Bias Mitigation Through Hybrid Human-LLM Crowds
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
 - [[alexander-2022-seeding-urban-india]] · Algorithms for seeding social networks can enhance the adoption of a public health intervention in urban India
@@ -1282,6 +1283,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[chapkovski-2025-gamified-risk-taking]] · Gamified risk-taking
 - [[chellappoo-2020-rethinking-prestige]] · Rethinking prestige bias
 - [[chen-2023-youtube-subscriptions]] · Subscriptions and external links help drive resentful users to alternative and extremist YouTube channels
+- [[chen-2026-persuasion-risks-framework]] · A Framework to Assess the Persuasion Risks Large Language Model Chatbots Pose to Democratic Societies
 - [[cheng-2022-total-mobilization-from-below]] · Total Mobilization from Below: Hong Kong's Freedom Summer
 - [[chenoweth-2020-future-nonviolent-resistance]] · The Future of Nonviolent Resistance
 - [[chenoweth-2020-three-point-five-rule]] · Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule
@@ -1566,6 +1568,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[select-committee-2022-january-6-final-report]] · Final Report of the Select Committee to Investigate the January 6th Attack on the United States Capitol
 - [[shapiro-2021-tv-advertising]] · TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands
 - [[shen-2021-self-censorship]] · In Search of Self-Censorship
+- [[shen-2025-forced-selective-propaganda]] · The effects of forced versus selective exposure to propaganda in China
 - [[siddiqui-2025-bangladesh-repression-backfire]] · A Mixed-Methods Analysis of Repression and Mobilization in Bangladesh's July Revolution Using Machine Learning and Statistical Modeling
 - [[sieben-2023-love-parade-eyewitnesses]] · Inside a Life-Threatening Crowd: Analysis of the Love Parade Disaster from the Perspective of Eyewitnesses
 - [[simchon-2024-ai-political-microtargeting]] · The persuasive effects of political microtargeting in the age of generative artificial intelligence

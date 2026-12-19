@@ -14,34 +14,84 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at export.arxiv.org (v1, 12 Aug 2026, two authors). Preregistered, 1,500 UK adults, 60 issues, three disclosure arms, 12.6, 13.1 and 6.3 points, lower acceptability and stronger penalties: all match the abstract. No close wording."
+librarian_fix_r6s:
+  date: 2026-12-19
+  agent: librarian
+  answers: "sweep-r6-g1 findings F1-2 and F3-2 (the unlabelled arm already took the partner for an AI)"
+  opened:
+    - "https://arxiv.org/html/2608.11794v1 (HTTP 200): abstract, design, results, discussion, limitations, data availability statement, SI sections A to C, including B.3 (chatbot set-up), C.4 (recall checks), C.6 (robustness, Tables S11 and S12) and C.7 (extra analyses, Table S14)."
+    - "https://export.arxiv.org/api/query?id_list=2611.36730,2608.11794 (HTTP 200): version 1 of 12 August 2026 is still the only version."
+  changes:
+    - "Thesis narrowed to what the design can show: an AI label added nothing where nearly everyone already took the partner for an AI."
+    - "Method rewritten from the full text: Prolific sample with quotas, field dates, arm sizes, two required rounds of six, the model, preregistration and data links."
+    - "Key findings: added the share of each arm that identified an AI chatbot, label recall in all arms, the preregistered equivalence estimate, the intent contrasts with intervals, the logged message counts (exploratory) and the complier estimate (not preregistered)."
+    - "Replication and critique: the authors' caveats on feeds and on the choice to engage added, with their listed limits. The sentence that this study agrees with boissin-2025 that the label alone does little now carries the 98% caveat."
+    - "Map section: scope limit added."
+    - "status set to draft and reviewer_agent cleared."
+  not_confirmed:
+    - "The OSF preregistration and data pages were not opened; the links are view-only and are named in the paper."
+    - "The time spent in the conversation by arm is stated in words only; no figure was found for it."
+  sweep_figures: "All F1-2 figures were found. One locator differs: the message counts (3.4 against 3.0) are in the main text, last paragraph of the results section on intent disclosure, not in SI C.7."
+  wording_check: "Script check of the body and this block against the arXiv HTML full text: no shared run of 7 or more tokens."
 ---
 ## Thesis
-Telling people they are talking to an AI does not blunt its persuasion. Telling them what the AI is trying to do does.
+In a direct chat, a prominent label saying the partner is an AI did not change how much the chatbot persuaded. Adding a statement of what the chatbot was trying to do cut its effect by about half. The first result has a narrow reach: almost everyone in the unlabelled arm already took the partner for an AI, so the label told them nothing new.
 
 ## Method
-Preregistered online experiment with 1,500 UK adults. Each person had a short chat with the same persuasive chatbot about one of 60 policy issues. The only randomized element was the disclosure: none; a prominent note that the partner is an AI; or that note plus a statement of the chatbot's persuasive intent and instructions. Abstract read in the arXiv API record (v1, 12 August 2026). Full text not read.
+Preregistered online experiment with 1,500 UK adults, recruited on Prolific with quotas for sex, age and party, and fielded from 26 to 31 July 2026. Each person chatted briefly with the same persuasive chatbot. The topic was one policy issue drawn from a set of 60. The issues were picked because they had shown fairly strong persuasion in the UK study by Hackenburg and colleagues, whose design this one follows. The only randomized element was the disclosure:
+
+- control, no label (n = 509);
+- T1, a card before the chat and a banner during it, saying the content is AI-generated (n = 494);
+- T2, the same label plus a statement of what the chatbot had been told to do and that it aimed to persuade (n = 497).
+
+Everyone had to complete two chat rounds and could go on to six. The paper names the model as gpt-5.6-terra, reached through the OpenAI API by the authors' own server, which never received the participant's arm (SI B.3). The chatbot used the strongest prompt from the Hackenburg study: argue with facts and evidence, and do not reveal the goal. The chat was presented as outreach from a campaign for the policy (design section). Attitudes were measured on a 0 to 100 scale before and right after the chat. The confirmatory tests are those registered in advance: mixed models in which each policy issue has its own random intercept, and equivalence tests with bounds set beforehand. The paper links a preregistration and a data and code deposit on OSF (Data availability statement); neither was opened for this note.
+
+Abstract read in the arXiv API record (v1, 12 August 2026). Full text read on 2026-12-19 at https://arxiv.org/html/2608.11794v1, main text and Supplementary Information.
 
 ## Key findings
-All from the abstract.
-- With no disclosure the chatbot moved attitudes 12.6 points on a 0-100 scale.
+From the abstract and the results section:
+
+- With no disclosure the chatbot moved attitudes 12.6 points on the 0 to 100 scale.
 - With the AI-identity disclosure the shift was 13.1 points, practically the same.
 - Adding the intent disclosure cut the shift to 6.3 points, about half.
 - The intent disclosure also made people judge the campaign's methods less acceptable and back stronger penalties for it.
 
+Added 2026-12-19 from the full text:
+
+- **Who people thought they were talking to** (SI C.4; discussion). Asked at the end who their chat partner had been, 98% of the control arm and 99% of each labelled arm picked an AI chatbot. The rest picked a human or were not sure. So the unlabelled arm was not a group that mistook the partner for a person.
+- **Label recall** (SI C.4). In T1, 97.8% (483 of 494) remembered the AI label. In T2, 79.1% (393 of 497) remembered the intent disclosure. Among controls, 29.5% (150 of 509) said they had seen an AI label, though none was shown.
+- **Equivalence estimate, preregistered** (results; SI C.6, Table S11). T1 minus control was 0.06 points, 90% interval minus 1.97 to 2.08. That lies inside the bound of plus or minus 3.7 points (d = 0.15) fixed in advance; the equivalence test gave p = .002.
+- **Intent disclosure** (results). T2 against T1: minus 6.83 points (95% interval minus 9.26 to minus 4.40). T2 against control: minus 6.77 (minus 9.19 to minus 4.36), d = 0.25. The partially pooled estimate was negative for all 60 issues.
+- **Logged engagement, exploratory** (results, last paragraph of the intent section). Once the two compulsory rounds were done, people in T2 sent a few more messages than controls, 3.4 against 3.0, and stayed longer. So the smaller effect under intent disclosure did not come from people leaving early.
+- **Complier estimate, not preregistered** (SI C.7, Table S14). Using assignment to T2 as an instrument for recalling the disclosure, the effect on persuasion among those who took it in was minus 8.57 points (SE 1.73).
+- **Process measures.** Persuasion knowledge rose by 0.71 points, on a scale with seven steps, in T2 against T1 (exploratory). Counterarguing and perceived manipulation rose; anger did not.
+
 ## Replication and critique
-Preprint, not peer reviewed; no replication found (checked 2026-12-13). One short conversation, UK sample, attitudes measured right after the chat. Agrees with [[boissin-2025-ai-perceived-human]] that the AI label alone does little. [[ballot-2026-chatbots-conspiracy-ai-label]] is a partial counterpoint: there, a human label made a debunking chat stronger, so labels are not always inert.
+Preprint, not peer reviewed; no replication found (checked 2026-12-13; the arXiv record still shows one version on 2026-12-19). One short conversation, UK sample, attitudes measured right after the chat.
+
+Caveats the authors state (discussion and results):
+
+- **Feeds.** They say the results concern the logic of an identity label in a direct chat. The results do not show whether labels help for AI-made content in feeds, where a reader may not know who or what produced it.
+- **The choice to engage.** Participants had to chat. In a real campaign people could ignore the approach or leave sooner. The authors say the design cannot capture any effect of disclosure on whether people engage at all.
+- **A package.** The intent disclosure bundles intent, method and a concealment instruction; the design gives the effect of the bundle only.
+- **Selected issues, one model.** The 60 issues were chosen for being easy to move, and one strong prompt on one model was tested.
+- **Wear-off and honesty.** The effect of an intent disclosure may fade with repetition, and it depends on what the deployer chooses to report.
+
+What this means for the label result: 98% of the control arm already took the partner for an AI, and almost a third of that arm remembered a label that was never there. The contrast shows that repeating a known fact changes nothing. It does not test an AI label on content a reader would otherwise take for human.
+
+It is in line with [[boissin-2025-ai-perceived-human]], which found no label effect in a debunking chat, though in that study the alternative label was "expert" and only 45% of that arm wrote as if to a human. [[ballot-2026-chatbots-conspiracy-ai-label]] is a partial counterpoint: there, a human label made a debunking chat stronger, so labels are not always inert. The design follows [[hackenburg-2025-levers-political-persuasion]]; the authors are a different team.
 
 ## What it changes in the map
-It moves the regulatory lever from what a system is to what it is trying to do. Intent disclosure works like a forewarning of persuasion.
+It moves the regulatory lever from what a system is to what it is trying to do. Intent disclosure works like a forewarning of persuasion. The identity-label null holds for a chat that people already recognise as AI. It should not be carried over to feeds, comment sections or personas that pass as human, and it says nothing about whether a label changes who chooses to engage.
 
 ## Cards that depend on it
 AI persuasion. Forewarning and persuasion knowledge. Disclosure and transparency rules.

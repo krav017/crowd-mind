@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1184 sources, 1184 verified.
+1187 sources, 1187 verified.
 
 ## core-50 (60)
 
@@ -749,13 +749,14 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (449)
+## frontier-2020s (452)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
 | [[levy-2021-social-media-news-polarization]] | Levy, Ro'ee | 2021 | Social Media, News Consumption, and Polarization: Evidence from a Field Experiment | American Economic Review, 111(3), 831-870 | 10.1257/aer.20191777 | yes | frontier |
 | [[oconnell-2021-pandemic-panic-buying-uk]] | O'Connell, Martin et al. | 2021 | Preparing for a pandemic: spending dynamics and panic buying during the COVID-19 first wave | Fiscal Studies, 42(2), 249-264 | 10.1111/1475-5890.12271 | yes | frontier |
 | [[prime-ministers-office-2021-step-4]] | Prime Minister's Office, 10 Downing Street | 2021 | Prime Minister confirms move to Step 4 | GOV.UK press release, 12 July 2021 | https://www.gov.uk/government/news/prime-minister-confirms-move-to-step-4 | yes | frontier |
+| [[abels-2025-hybrid-human-llm-crowds]] | Abels, Axel and Lenaerts, Tom | 2025 | Wisdom from Diversity: Bias Mitigation Through Hybrid Human-LLM Crowds | Proceedings of the Thirty-Fourth International Joint Conference on Artificial Intelligence (IJCAI-25), 321-329 | 10.24963/ijcai.2025/37 | yes | frontier |
 | [[agostini-2021-collective-action-meta]] | Agostini, Maximilian and van Zomeren, Martijn | 2021 | Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints | Psychological Bulletin, 147(7), 667-700 | 10.1037/bul0000256 | yes | frontier |
 | [[aldoh-2021-dynamic-norms-replication]] | Aldoh, Alaa et al. | 2021 | Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption | Sustainability, 13(15), 8315 | 10.3390/su13158315 | yes | frontier |
 | [[alexander-2022-seeding-urban-india]] | Alexander, Marcus et al. | 2022 | Algorithms for seeding social networks can enhance the adoption of a public health intervention in urban India | Proceedings of the National Academy of Sciences, 119(30), e2120742119 | 10.1073/pnas.2120742119 | yes | frontier |
@@ -856,6 +857,7 @@
 | [[chapkovski-2025-gamified-risk-taking]] | Chapkovski, Philipp et al. | 2025 | Gamified risk-taking | Journal of Behavioral and Experimental Finance, 46, 101049 | 10.1016/j.jbef.2025.101049 | yes | frontier |
 | [[chellappoo-2020-rethinking-prestige]] | Chellappoo, Azita | 2020 | Rethinking prestige bias | Synthese, 198(9), 8191-8212 | 10.1007/s11229-020-02565-8 | yes | frontier |
 | [[chen-2023-youtube-subscriptions]] | Chen, Annie Y. et al. | 2023 | Subscriptions and external links help drive resentful users to alternative and extremist YouTube channels | Science Advances | 10.1126/sciadv.add8080 | yes | frontier |
+| [[chen-2026-persuasion-risks-framework]] | Chen, Zhongren et al. | 2026 | A Framework to Assess the Persuasion Risks Large Language Model Chatbots Pose to Democratic Societies | Journal of Experimental Political Science, pp. 1-14 (published online 4 June 2026; no volume assigned in the Crossref record) | 10.1017/xps.2026.10032 | yes | frontier |
 | [[cheng-2022-total-mobilization-from-below]] | Cheng, Edmund W. et al. | 2022 | Total Mobilization from Below: Hong Kong's Freedom Summer | The China Quarterly, 251, 629-659 | 10.1017/s0305741022000236 | yes | frontier |
 | [[chenoweth-2020-future-nonviolent-resistance]] | Chenoweth, Erica | 2020 | The Future of Nonviolent Resistance | Journal of Democracy | 10.1353/jod.2020.0046 | yes | frontier |
 | [[chenoweth-2020-three-point-five-rule]] | Chenoweth, Erica | 2020 | Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule | Carr Center Discussion Paper 2020-005, Harvard Kennedy School | https://www.hks.harvard.edu/centers/carr/publications/questions-answers-and-some-cautionary-updates-regarding-35-rule | yes | frontier |
@@ -1129,6 +1131,7 @@
 | [[schultz-2024-short-squeezes]] | Schultz, Paul | 2024 | Short Squeezes and Their Consequences | Journal of Financial and Quantitative Analysis, 59(1), 68-96 | 10.1017/s0022109022001533 | yes | frontier |
 | [[shapiro-2021-tv-advertising]] | Shapiro, Bradley T. et al. | 2021 | TV Advertising Effectiveness and Profitability: Generalizable Results From 288 Brands | Econometrica | 10.3982/ecta17674 | yes | frontier |
 | [[shen-2021-self-censorship]] | Shen, Xiaoxiao and Truex, Rory | 2021 | In Search of Self-Censorship | British Journal of Political Science | 10.1017/s0007123419000735 | yes | frontier |
+| [[shen-2025-forced-selective-propaganda]] | Shen, Xiaoxiao | 2025 | The effects of forced versus selective exposure to propaganda in China | Political Science Research and Methods, 14(3), 946-966 (first published online 15 August 2025; issue dated July 2026) | 10.1017/psrm.2025.10040 | yes | frontier |
 | [[siddiqui-2025-bangladesh-repression-backfire]] | Siddiqui, Md. Saiful Bari and Roy, Anupam Debashis | 2025 | A Mixed-Methods Analysis of Repression and Mobilization in Bangladesh's July Revolution Using Machine Learning and Statistical Modeling | arXiv preprint (stat.AP), version 1, 5 October 2025; the authors state it was submitted to Social Forces | https://arxiv.org/abs/2510.06264 | yes | frontier |
 | [[sieben-2023-love-parade-eyewitnesses]] | Sieben, Anna and Seyfried, Armin | 2023 | Inside a Life-Threatening Crowd: Analysis of the Love Parade Disaster from the Perspective of Eyewitnesses | Safety Science, 166, 106229 | 10.1016/j.ssci.2023.106229 | yes | frontier |
 | [[simchon-2024-ai-political-microtargeting]] | Simchon, Almog et al. | 2024 | The persuasive effects of political microtargeting in the age of generative artificial intelligence | PNAS Nexus, 3(2), pgae035 | 10.1093/pnasnexus/pgae035 | yes | frontier |
