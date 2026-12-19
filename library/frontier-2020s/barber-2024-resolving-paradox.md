@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -24,6 +24,12 @@ librarian_wording_r6:
   changed:
     - before: "... strategies built on extreme quintiles of retail order imbalance."
       after: "... strategies built on the extreme quintiles of that imbalance."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Two findings look contradictory: retail order imbalance predicts higher returns, yet retail investors lose money on their trades. Both are true, because retail buying is concentrated in attention-grabbing stocks that go on to underperform.

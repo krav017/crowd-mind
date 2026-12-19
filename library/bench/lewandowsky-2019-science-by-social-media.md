@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -29,6 +29,12 @@ librarian_wording_r6:
   changed:
     - before: "blog posts that did or did not support the scientific consensus on"
       after: "blog posts that either supported the scientific consensus on climate change or"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Comments under a blog post change what readers think other readers believe, and that perceived consensus in turn shapes readers' own views on climate science.

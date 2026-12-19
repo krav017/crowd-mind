@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
       after: "Motives, strategies and prior plans explain less than events between a march's"
     - before: "A book-length comparative study of protests in Germany and the United States"
       after: "A book-length comparative study of protests in the United States and Germany"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. Motives, strategies and prior plans explain less than events between a march's start and the first blow.

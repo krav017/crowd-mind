@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
   changed:
     - before: "- Russian television raised average support for parties and candidates with a"
       after: "- Russian television raised average support for candidates and parties whose agenda"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Openly partisan foreign television changed votes in Ukraine. It worked on viewers who already leaned its way and failed, or backfired, on those who leaned against it.

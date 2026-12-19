@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -24,6 +24,12 @@ librarian_wording_r6:
   changed:
     - before: "The within-items criterion is the rise in rated truth from the first"
       after: "The within-items criterion is how much rated truth rises between the first"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 A statement seen before is judged more likely to be true than a new one. Repetition alone does this. The authors pool the experiments on this truth effect and ask how large it is under two ways of measuring it.

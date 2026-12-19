@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "The authors took community fact-checks written in the Birdwatch pilot on Twitter,"
     - before: "- Misleading posts were estimated to receive 36.62% fewer retweets than not-misleading"
       after: "- The estimate is that misleading posts received 36.62% fewer retweets than"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Whether false posts out-spread accurate ones depends on which posts get fact-checked. Among posts checked by Twitter's community fact-checkers, the misleading ones spread less.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
       after: "The authors took 62,118 posts from 484 US partisan accounts and analysed"
     - before: "- Out-group hostility is typically the dominant predictor of engagement."
       after: "- The dominant predictor of engagement is typically out-group hostility."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Hostility to the other side usually drives engagement among US partisans. After a crisis hits a party, solidarity with one's own side takes over.

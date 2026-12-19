@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "Persuasive messages have small effects on average. A common defence"
     - before: "receiver (partisanship), content (attack or promotional) and context (battleground state or not,"
       after: "receiver (partisanship), content (promotional or attack) and context (battleground state or not,"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Persuasive messages have small effects on average. A common defence is that averages hide big effects for the right ad, audience or moment. The authors test that defence and reject it.

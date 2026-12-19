@@ -33,6 +33,13 @@ librarian_wording_r6:
       after: "- Domestic content, from news media and politicians, far outweighed the Russian"
     - before: "- No evidence of a meaningful relationship between exposure and change in"
       after: "- The authors found no evidence that exposure was meaningfully related to"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: fail
+  checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
+  reasons:
+    - "Key findings, the bullet on concentrated exposure (1% and 70%), shares a run of 8 tokens with the abstract, and the whole bullet follows the abstract's clause with a few words dropped. It is older than this batch. The sweep left it out because its label list counts 'of' as a statistic label. Reword and resubmit."
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.

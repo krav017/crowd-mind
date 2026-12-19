@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "United Kingdom household scanner data on fast-moving consumer goods during the first"
     - before: "- Most of the extra demand came from more households than usual"
       after: "- Most of the extra demand came because more households than usual"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The UK pre-lockdown buying spike came mostly from many more households buying storable goods, not from a few households buying huge amounts. Per-transaction limits therefore do little to prevent empty shelves.

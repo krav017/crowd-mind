@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -29,6 +29,12 @@ librarian_wording_r6:
   changed:
     - before: "The team generated 720 persuasive messages on 10 US political issues from"
       after: "The team used 24 language models, which span several orders of magnitude"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Bigger models are not much more persuasive. For one-shot political messages, persuasiveness flattens quickly as model size grows.

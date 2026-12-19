@@ -14,9 +14,9 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -28,6 +28,12 @@ librarian_wording_r6:
       after: "- Most content that the Third-Party Fact-Checking Program at Meta rated as"
     - before: "- Sources favoured by conservative audiences were more prevalent on the platform"
       after: "- On the platform, sources that conservative audiences favoured were more prevalent"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Political news audiences on Facebook are highly segregated by ideology, and the segregation is lopsided. Conservatives have a large set of news sources that almost only conservatives see. Liberals have no matching corner.

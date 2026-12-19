@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -35,6 +35,12 @@ librarian_wording_r6:
   changed:
     - before: "Searches covered PubMed, Scopus, Web of Science, Google Scholar and the WHO"
       after: "Searches covered Scopus, PubMed, Google Scholar, Web of Science and the WHO"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 No single measure prevents deaths in dense crowds. The authors argue that layered measures (layout, entry control, monitoring, trained staff, public messages) work better together than alone. They also say the evidence for any of this is thin and mostly comes from simulations and case descriptions.

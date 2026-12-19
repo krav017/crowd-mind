@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_change: "2026-12-13: independence wording corrected; lucchini-2022 is independent of this paper only, not of desiderio-2025; status lowered from verified to reviewed until the skeptic re-checks the change."
 review:
@@ -30,6 +30,12 @@ librarian_wording_r6:
   changed:
     - before: "The authors state that the model cannot be validated with available data."
       after: "The authors state that available data cannot validate the model."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Talk about GameStop on the r/wallstreetbets forum grew in volume and positive tone well before the price jump of mid-January 2021. The authors propose that rising engagement can push a forum from mixed opinions to consensus.

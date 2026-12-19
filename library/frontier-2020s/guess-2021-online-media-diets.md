@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "- Mainstream news sites and portals made up about a quarter of"
     - before: "- A small group of partisans drove a disproportionate amount of traffic"
       after: "- Traffic to ideologically slanted websites came disproportionately from a small group"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 7 tokens remains in the overlap bullet: two years and a percentage with their connectives (number string). The sentence is built differently from the abstract's."
 ---
 ## Thesis
 Most Americans, left and right, read a fairly centrist mix of online news. Echo chambers exist for a small group of partisans, who generate much of the traffic to slanted sites.

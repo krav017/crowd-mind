@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: google-mobility-oxcgrt-panels
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -34,6 +34,12 @@ librarian_wording_r6:
       after: "in four location types: workplaces, retail and recreation, transit stations, and grocery"
     - before: "- The rise was larger in lower-income countries, up to 7.9 points"
       after: "- In lower-income countries the rise was larger, up to 7.9 points"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 7 tokens remains, a confidence interval (number string)."
 ---
 ## Thesis
 As COVID-19 vaccine coverage rose across countries, people went out more. That extra movement gave back part of what vaccination gained against case growth. The authors read this as risk compensation (the Peltzman effect): people take more risks when they feel protected.

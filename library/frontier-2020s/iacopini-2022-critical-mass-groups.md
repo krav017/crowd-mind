@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: baronchelli-naming-game
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix:
   date: 2026-12-14
@@ -37,6 +37,12 @@ librarian_wording_r6:
   changed:
     - before: "... very small when individuals have a limited propensity to change their views."
       after: "... very small when individuals' propensity to change their views is limited."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 There is no single critical mass. The minority share needed to overturn a convention depends on how readily people change and on the size of the groups in which they interact.

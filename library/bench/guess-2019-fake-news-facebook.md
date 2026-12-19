@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -29,6 +29,12 @@ librarian_wording_r6:
   changed:
     - before: "- Users over 65 shared nearly seven times as many fake news"
       after: "- Among users over 65, sharing of fake news articles was nearly"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Sharing fake news on Facebook during the 2016 campaign was uncommon. Age predicted it more strongly than anything else measured.

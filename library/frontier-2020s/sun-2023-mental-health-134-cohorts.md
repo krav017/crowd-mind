@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -38,6 +38,12 @@ librarian_wording_r6:
       after: "though the authors warn that many studies carry a high risk of"
     - before: "- The authors report high risk of bias in many studies and"
       after: "- The authors report substantial heterogeneity and, in many studies, a high"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Across cohorts measured before and during the pandemic, mental health in the general population barely moved. The widely reported mental health crisis does not appear in these cohort data, though the authors warn that many studies carry a high risk of bias.

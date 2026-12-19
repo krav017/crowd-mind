@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -30,6 +30,12 @@ librarian_wording_r6:
   changed:
     - before: "Information does not spread like a virus, and the word helped create"
       after: "Information does not spread the way a virus does, and the word"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 "Infodemic" is a misleading metaphor. Information does not spread the way a virus does, and the word helped create the impression of a phenomenon whose evidence base was thin.

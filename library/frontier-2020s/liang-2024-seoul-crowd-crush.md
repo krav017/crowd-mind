@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -34,6 +34,12 @@ librarian_wording_r6:
   changed:
     - before: "- Simulated average crowd pressure peaked at 1,063 N/m, maximum 1,961 N/m."
       after: "- Simulated crowd pressure: the average peaked at 1,063 N/m, maximum 1,961"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The 2022 Seoul crush followed from an unusually large crowd, two flows meeting head-on in a narrow street, and what the authors call escalating panic.

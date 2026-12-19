@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: tic-clinic-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -29,6 +29,12 @@ librarian_wording_r6:
   changed:
     - before: "eight Tourette clinics in Canada, the United States, the United Kingdom, Germany"
       after: "eight Tourette clinics in Australia, Germany, the United Kingdom, the United States"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Specialist clinics in several countries saw the same thing at once: teenage girls and young women with sudden, complex tic-like behaviours that fit a functional neurological disorder, not Tourette syndrome.

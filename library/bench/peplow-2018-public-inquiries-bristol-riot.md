@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -30,6 +30,12 @@ librarian_wording_r6:
   changed:
     - before: "More militant groups and the black youth who had been on the"
       after: "The more militant groups did not, and nor did the black youth"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The aftermath of St Pauls matters as much as the night itself. Parts of the local community asked for a public inquiry. The author reads that demand as political action by a marginalised group whose other channels of complaint had failed. Government granted one only after the larger violence in Brixton the next year.

@@ -29,6 +29,13 @@ librarian_wording_r6:
   changed:
     - before: "Towns where Fox News entered the cable line-up by 2000 moved toward"
       after: "Towns whose cable line-up gained Fox News by 2000 moved toward the"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: fail
+  checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
+  reasons:
+    - "Key findings, the bullet on the gain of 0.4 to 0.7 points, shares a run of 10 tokens with the abstract and differs from the abstract's sentence by two words. It is older than this batch. The sweep left it out because its label list counts 'to', 'of' and 'and' as statistic labels. The bullet keeps the abstract's subject, verb and figures in the same order, so it is the source's wording, not a number string. Reword and resubmit."
 ---
 ## Thesis
 A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.

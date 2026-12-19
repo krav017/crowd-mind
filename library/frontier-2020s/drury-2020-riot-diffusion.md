@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
       after: "Comparison of three riot locations in the England disorders of August 2011."
     - before: "- For some participants earlier rioting was highly self-relevant, and shared identity"
       after: "- For some participants the earlier rioting had high self-relevance, and they"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Riots spread from place to place through identity, not through blind imitation. News of rioting elsewhere moves people by two routes. Some see the earlier rioters as "us". Others learn that a shared opponent, the police, can be beaten.

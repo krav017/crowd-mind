@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: quattrociocchi-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -30,6 +30,12 @@ librarian_wording_r6:
   changed:
     - before: "Comparative observational analysis of more than 100 million pieces of content on"
       after: "Comparative observational analysis. The data are over 100 million pieces of content"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 On controversial topics, users of Facebook and Twitter sort into like-minded clusters and pass information mostly within them. The degree of sorting depends on the platform.

@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: simca-meta
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "The authors call this SIMCA, the social identity model of collective action."
     - before: "... stronger effects than non-affective injustice and non-politicized identity."
       after: "... stronger effects than their non-affective and non-politicized counterparts."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Three things predict whether people join collective action: felt injustice, belief that the group can succeed, and identification with the group. Identity is the hub. It predicts action directly and also feeds the other two. The authors call this SIMCA, the social identity model of collective action.

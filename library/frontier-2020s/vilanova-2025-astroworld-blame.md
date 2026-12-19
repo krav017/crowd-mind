@@ -29,6 +29,13 @@ librarian_wording_r6:
   changed:
     - before: "Textual analysis of the festival's coverage in 11 major news and popular"
       after: "Textual analysis of how 11 major publications in news and popular culture"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: fail
+  checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
+  reasons:
+    - "Key findings, the bullet that opens 'The abstract states that', shares a run of 8 tokens with the abstract, and its clause is the abstract's with one article dropped, unquoted. It is older than this batch. The sweep left it out because its label list counts 'of' and 'and' as statistic labels. Reword and resubmit."
 ---
 ## Thesis
 News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.

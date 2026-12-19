@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
       after: "It has paid less attention to the spread of riots, to how"
     - before: "- It proposes a life-cycle model of riots that covers spread, ending"
       after: "- It proposes a model of the riot life cycle that covers"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Riot research asks too narrow a question. Recent scholarship has concentrated on why riots start. It has paid less attention to the spread of riots, to how they end and to what follows. A life-cycle model should replace the focus on causes.

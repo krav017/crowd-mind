@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -26,6 +26,12 @@ librarian_wording_r6:
       after: "It pooled 303 effect sizes, taken from 67 experimental articles in which"
     - before: "- True news was rated more accurate than false news: Cohen's d"
       after: "- Accuracy ratings were higher for true news than for false news,"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Ordinary readers can tell true news from fact-checked false news. When they err, they err toward doubt, not toward belief.

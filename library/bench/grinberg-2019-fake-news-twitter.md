@@ -35,6 +35,13 @@ librarian_wording_r6:
       after: "- One cluster of fake news sources had a shared audience on"
     - before: "- Across the political spectrum, most political news exposure still came from"
       after: "- Mainstream media still supplied most political news exposure, for people across"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: fail
+  checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
+  reasons:
+    - "Key findings, first bullet (1% and 80%), shares a run of 7 tokens with the abstract. It is older than this batch. The sweep left it out because its label list counts 'of' as a statistic label. The bullet keeps the abstract's subject, verb and figures in the same order, so it is the source's wording, not a number string. The batch reworded the second bullet for the same construction. Reword and resubmit."
 ---
 ## Thesis
 Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.

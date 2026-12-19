@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
   changed:
     - before: "Each was assigned a triggering factor: rumours, fire, structural failure, narrow passage,"
       after: "Each was assigned a triggering factor: overcrowding, narrow passage, structural failure, fire,"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 A list of 137 crowd incidents over 134 years can be sorted by trigger. Physical squeeze points and overcrowding account for the largest shares of deaths, but rumours are a substantial trigger too, and fire appears among the triggers.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -35,6 +35,12 @@ librarian_wording_r6:
   changed:
     - before: "built and adapted a new framework, Public Order and Public Safety (POPS),"
       after: "built and adapted a new framework called Public Order and Public Safety"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 A US police department can replace force-led protest policing with a model built on dialogue, facilitation and graded use of tactics, drawn from the Elaborated Social Identity Model. The authors report that in Columbus, Ohio, this approach helped contain conflict, isolated confrontational people and let protest crowds police themselves.

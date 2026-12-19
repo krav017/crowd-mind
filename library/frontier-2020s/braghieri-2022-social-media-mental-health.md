@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -27,6 +27,12 @@ librarian_wording_r6:
   changed:
     - before: "- The rollout of Facebook at a college had a negative effect"
       after: "- Student mental health was negatively affected when Facebook was rolled out"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 When Facebook arrived at a US college, student mental health there got worse. The likely channel is unfavourable social comparison.

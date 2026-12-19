@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -24,6 +24,12 @@ librarian_wording_r6:
   changed:
     - before: "- Trust in implementing institutions has been stable or rising."
       after: "- For implementing institutions, trust has been stable or rising."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 10 tokens remains in Method: counts of projects and countries and two years (number string, borderline). Reported to the orchestrator."
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.

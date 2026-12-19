@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: lazer-twitter-voter-panel
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -33,6 +33,12 @@ librarian_wording_r6:
       after: "- 2,107 voters accounted for 80% of all fake news that the"
     - before: "- These supersharers reached 5.2% of registered voters on the platform."
       after: "- These supersharers reached 5.2% of the platform's registered voters."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 In the 2020 election, a few thousand ordinary voters produced most of the fake news that a Twitter panel of hundreds of thousands shared. They did it by hand, through persistent retweeting.

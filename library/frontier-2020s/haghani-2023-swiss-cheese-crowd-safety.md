@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "- Five layers are named: incident response, community preparedness, operational control, planning"
     - before: "... Vision Zero target: deaths and severe injuries in crowded spaces brought to"
       after: "... Vision Zero target: bring crowded-space deaths and severe injuries to zero by"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 No single measure keeps a crowd safe. Safety comes from several imperfect layers stacked so that when one fails another still stops the accident. The authors borrow the Swiss cheese picture from accident research and apply it to crowds.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -31,6 +31,12 @@ librarian_wording_r6:
       after: "... with methods that apply controls for joint cascade statistics: the true and"
     - before: "- For videos, images, news and petitions, structural differences remain after size"
       after: "- Among videos, images, news and petitions, the structural differences remain after"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Depth, breadth and speed of a cascade all depend on its size. Compare cascades of equal size, and most of the reported structural gap between false and true news disappears.

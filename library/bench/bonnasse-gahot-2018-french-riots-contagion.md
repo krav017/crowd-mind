@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -30,6 +30,12 @@ librarian_wording_r6:
   changed:
     - before: "... inside each city and between cities, through geographic proximity or media."
       after: "... inside each city and, through media or geographic proximity, between cities."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The 2005 French riots spread like an epidemic. A contagion model with few parameters and one measure of neighbourhood deprivation reproduces where and when rioting occurred.

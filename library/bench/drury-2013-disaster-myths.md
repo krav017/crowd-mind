@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -32,6 +32,12 @@ librarian_wording_r6:
       after: "Respondents were sports event stewards, civilian safety professionals, police officers and comparison"
     - before: "They rated three disaster myths: mass panic, civil disorder and helplessness."
       after: "They rated three disaster myths. These were mass panic, civil disorder and"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The people who manage crowds believe in mass panic. That belief is tied to a preference for controlling the public instead of informing it.

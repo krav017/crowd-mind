@@ -14,9 +14,9 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
@@ -24,6 +24,12 @@ librarian_wording_r6:
   changed:
     - before: "A field experiment on Facebook during the 2020 US election."
       after: "A Facebook field experiment during the 2020 US election."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 The reshare button is a strong pipe for political news, including low-quality news. Closing that pipe for a user changes exposure and knowledge but leaves political attitudes where they were.

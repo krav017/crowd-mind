@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -36,6 +36,12 @@ librarian_wording_r6:
       after: "- Dramatization, populist content, negative emotion and negative campaigning all rose from"
     - before: "- Populist content drew more reactions in 2014 but not in 2019."
       after: "- In 2014, though not in 2019, populist content drew more reactions."
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 ---
 ## Thesis
 Parties in Europe campaign more negatively on Facebook than they used to, and it pays: negative posts get more engagement.

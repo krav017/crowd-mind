@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -29,6 +29,12 @@ librarian_wording_r6:
   changed:
     - before: "- No evidence that interaction with IRA accounts substantially changed any of"
       after: "- The authors found no evidence of a substantial change, from interaction"
+review_wording_r6:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  checked: "Rewording only; meaning, numbers and links unchanged against the diff."
+  run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 8 tokens remains in Method: the sample size with the sample's label (borderline). The sentence is built differently from the abstract's. Reported to the orchestrator."
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter did not measurably change Americans' political attitudes or behaviour. The trolls mostly reached people who were already polarized.

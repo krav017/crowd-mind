@@ -41,3 +41,10 @@ Line numbers are as of commit 825f1d8; find statements by their text. Each faile
 ## C. Sweep findings
 
 Findings from the full-text sweep (`work/gate5/sweep-r6-g1.md` to `-g4.md`) are appended to this list by the orchestrator as they arrive.
+
+## D. Twins reported by the librarian after the note fixes (2026-12-19)
+
+8. `ledger/claims/identity-first-sorting-by-feeds.md` about line 20: "Identity came first and the feed followed." The chen-2023 paper disclaims causal direction (Discussion, limitation 2). Skeptic rewords; librarian countersigns.
+9. `ledger/claims/moral-outgroup-content-spreads-further.md` about line 51 and `ledger/claims/us-elite-outparty-posts-draw-more-engagement.md` about line 30: lean on "preregistered" for yu-2024; the engagement test was a registered open question. Skeptic rewords; librarian countersigns.
+10. `map/7-media-digital-crowds/misinformation/misinformation-spread.md` about line 47: shares a 7-token run with the Allen 2020 abstract ("0.15% of Americans' daily media diet"). Theorist rewords.
+11. `map/7-media-digital-crowds/attention-ranking/engagement-ranking.md`: cites hosseinmardi-2021; check against the note as extended.
