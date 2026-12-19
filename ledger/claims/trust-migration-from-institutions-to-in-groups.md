@@ -5,10 +5,10 @@ claim: "Trust is migrating from institutions to in-groups and peers"
 grade: hypothesis
 supporting: [brady-2022-declining-confidence-institutions, gallup-2026-confidence-institutions, pew-2025-public-trust-government, kennedy-2023-trust-scientists-decline]
 opposing: [valgardsson-2025-crisis-political-trust, cologna-2025-trust-scientists-68-countries, ireland-2026-science-versus-scientists-trust]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: librarian
+last_checked: 2026-12-19
 review:
   note: "Text changed by the skeptic on 2026-12-14 to match the corrected cologna-2025 note. Returned to draft for a non-skeptic countersign."
   skeptic_fix:
@@ -64,6 +64,24 @@ skeptic_fix:
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
   - {date: 2026-12-14, grade: hypothesis, reason: "cologna-2025 limits added after the critique scan (configural-only invariance; Yang and Ma 2026 preprint on ranks and populism links). The majority-trust level used here is undisputed. Grade unchanged."}
+countersign_3:
+  by: librarian
+  date: 2026-12-19
+  result: verified
+  scope: "Countersign of the top-level skeptic_fix of 2026-12-14: ireland-2026 added to opposing, the rewritten migration paragraphs, the new limit on the decline half, and the new searched lists. The rest of the file was re-read against its notes as well."
+  opened:
+    - "All 14 notes linked in the file read in library/ (7 in the two lists, 7 more in the body): each is verified true with status verified and reviewer skeptic."
+    - "Ireland preprint PDF re-opened at https://osf.io/download/yfc2k/ (48 pages). Printed p. 6: the battery asks about people in the respondent's neighbourhood, the national government, scientists, journalists, and doctors and nurses. Printed p. 13: repeated cross-sections, not people moving between answers. Printed p. 14 and the Figure 1 note: national government up 3.6 (1.4 to 5.7), neighbours down 1.7 (0.4 to 3.0); government and journalists asked in 88 and 94 countries. Supplementary Table S16, supplement p. 10: national government 3.6 [1.4, 5.7], neighbours -1.7 [-3.0, -0.4], 95 countries."
+  confirmed:
+    - "Lists: every slug in supporting (4) and opposing (3) exists in library/ and is verified true with status verified."
+    - "Every sentence that cites ireland-2026 matches the note (Method, trust items and design; Key findings) and the PDF: number, interval, page, the 95 same-mode countries, the 88 asked the government item, repeated cross-sections, unreviewed preprint, shared data family with gallup-2019-wellcome-global-monitor (both notes say so)."
+    - "Figures from the other notes re-read and unchanged: Congress 42% and 9%, newspapers 39% and 17%, military 58% and 61% (gallup-2026); 73% in 1958 and 17% in September 2025, most of the fall between 1964 and 1980 (pew-2025); 73%, 76% and 77% (kennedy-2023, tyson-2024, kennedy-2026); 3,377 surveys, 143 countries, to 2019 (valgardsson-2025); 71,922, configural invariance only, 62 of 68 ranks (cologna-2025)."
+    - "Absence statements each carry a searched list. Re-run on 2026-12-19: none of the eight institutional-trust notes reports trust in friends, family, peers or in-groups; a library-wide search of note bodies for interpersonal, generalised and social trust, trust in other people, trust between strangers, neighbours, peers and Edelman returns only ireland-2026, petherick-2021, fazio-2023 and stray-2026, plus klein-2024 on general trust, and none of them tracks trust in people over time beside institutional trust; no Edelman note; the Pew page on trust in other people is linked from no library note."
+    - "Use of the four side notes is fair: petherick-2021 takes interpersonal trust from the World Values Survey as a country moderator; fazio-2023 and stray-2026 report trust in other people as an outcome; klein-2024 relates general trust to fusion."
+    - "Grade: hypothesis fits the rule. The migration half has no direct test, the one nearby measure is a single preprint of repeated cross-sections on neighbours, and the file states a proposed test with supporting and refuting outcomes."
+    - "Frontmatter parsed with a loader that rejects duplicate keys: none. The earlier countersign and countersign_2 sit under review; this key is new at both levels."
+  advisory:
+    - "Not blocking. fazio-2023 studies exposure to a viral campaign in survey data, not an assigned treatment, so 'an outcome of an intervention' is loose for that note."
 ---
 ## Why this grade
 The claim has two halves: trust in institutions is falling, and that trust is moving to peers and in-groups. The first half has partial support. The second half has no supporting source, and the nearest measure points the other way.

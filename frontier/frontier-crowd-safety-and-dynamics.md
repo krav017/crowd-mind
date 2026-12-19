@@ -5,7 +5,7 @@ title: "Frontier review: crowd safety and crowd dynamics after 2020"
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -66,6 +66,14 @@ crossfile_fix:
     changed: "'No controlled test that separates staff from message content was found' narrowed to response delay or start time. Named two VR messenger experiments that measure exit or route choice, not start time (Lu and colleagues 2025, doi 10.1007/s10694-025-01746-6: 131 people, 1,048 choices, wardens' instructions and perceived authority moved exit choice; Kim and colleagues 2026, doi 10.1016/j.dibe.2026.101104: an embodied virtual safety manager gave the highest route compliance), each marked no note, not cited as support; abstracts opened at OpenAlex 2026-12-14. Searched list extended with the searches of hypothesis-staff-guidance-cuts-delay."
     why: "Skeptic cross-file absence check, item 1: the absence was wider than the study recorded in hypothesis-staff-guidance-cuts-delay."
     resolved: "2026-12-14, skeptic recheck (set B): minor; status verified. Lu 2025 (W4410506457; S. Lu, M. Rodriguez, Z. Feng, D. Paes; Fire Technology) and Kim 2026 (W7134184881; J. Kim and colleagues; Developments in the Built Environment) re-opened at OpenAlex, not retracted: 131 participants, 1,048 choices, 12 scenarios; wardens' instructions and social influence moved exit choice, and perceived authority (metro staff or firefighters) changed the warden effect; the virtual safety manager on a simulated smartphone gave the highest sustained compliance. Both measure exit or route choice, not start time, as the item says; both marked no note, not cited as support. The narrowed absence (staff against message content on response delay or start time) is supported by the cited search lists, including every search in hypothesis-staff-guidance-cuts-delay, Searched for a direct test. Fixed in place: 'AR arrows' is not in the Kim abstract, which names AR navigation; reworded. No 7-word run with either abstract. Frontmatter parses with a duplicate-key-rejecting loader."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: triage T2 advisories."
+  changes:
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Suspected, staff guidance: forssberg-2019 added as a lead (46.6 s against 65.4 s, one drill each, alarm type also differed; Key findings, Table 6)."
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: What changed since 2020, policing: narrowed to an outside causal test of dialogue policing."
+    - "Not changed (pass 2): Unknown, live density sensing (bhargavan-2026)."
 ---
 
 Scope: crowd physics, crushes, density sensing, evacuation, safety engineering and crowd policing since 2020. Cards used: [[crowd-crush]] (contested), [[crowd-density-and-flow]] (contested), [[crowd-safety-engineering]] (contested), [[panic-myth]] (contested), [[collective-resilience]] (contested), [[policing-legitimacy]] (contested), [[riot-escalation]] (contested), [[elaborated-social-identity-model]] (contested), [[agent-based-models]] (contested), [[bystander-intervention]] (contested). Ledger claims: [[dense-crowds-move-collectively-without-intent]] (solid), [[crowd-crushes-come-from-density-not-panic]] (contested), [[mass-panic-in-disasters-is-rare]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested). Cases: [[itaewon-crush-2022]], [[astroworld-2021]], [[love-parade-2010]].

@@ -5,7 +5,7 @@ title: "Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-ov
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 redteam_round5:
   date: 2026-12-14
   verdict: minor
@@ -83,6 +83,13 @@ redteam_round4:
     - "Rationale 1 said 'roughly five times' the engagement; Gauthier's increases are 408% to 508%, so 'about five to six times' with the range."
     - "Rival 'Network change' said users came to follow more activist accounts; the note gives conservative accounts 3.7 points and activist accounts 2.3 points at P = 0.061. Now stated with both."
     - "Searched library list omitted beknazar-yuzbashev-2026-toxicity-mental-health, the companion toxic-hiding trial; added as checked, no time-ordered arm."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: Bluesky engagement split (triage T2 item 9)."
+  changes:
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: What is already tested, Bluesky bullet; counter-evidence bullet; rival 'Users skip what the ranker pushes': 'engagement' split into whether users engaged (no significant change) and the share models (4.39 and 1.56 points lower, 0.51 higher; brady-2026, Key findings, SI pp. 185-186)."
+    - "New on 2026-12-19: counter-evidence bullet: states that reading the supplementary models as shares is the note's step, not confirmed against the paywalled main text."
 ---
 
 Part of [[frontier-feeds-and-polarization]].
@@ -122,7 +129,7 @@ Why the claim was re-scoped, and why the new scope is still open:
 
 ## What would count against it
 
-- **Ranking raised exposure but not whether users engaged.** In the 8-week Bluesky registered report, a feed with more intergroup, moralized, emotional and toxic posts did not significantly change whether users engaged with such posts. On the share of a user's engagements going to each content type, the supplementary models show a shift away from negative-valence posts (4.39 points lower) and toxic posts (1.56 points lower) and toward intergroup posts (0.51 points higher) under ranking ([[brady-2026-redesigning-algorithms-norms]], Key findings, SI p. 185-186). If out-party attack posts behave like negative or toxic posts, the edge in what users engage with is their own preference, and ranking adds little to it. This is the closest test found, and it leans against the claim.
+- **Ranking raised exposure but not whether users engaged.** In the 8-week Bluesky registered report, a feed with more intergroup, moralized, emotional and toxic posts did not significantly change whether users engaged with such posts. On the share of a user's engagements going to each content type, the supplementary models show a shift away from negative-valence posts (4.39 points lower) and toxic posts (1.56 points lower) and toward intergroup posts (0.51 points higher) under ranking ([[brady-2026-redesigning-algorithms-norms]], Key findings, SI p. 185-186). Reading these models as shares is the note's own step, not confirmed against the paywalled main text. If out-party attack posts behave like negative or toxic posts, the edge in what users engage with is their own preference, and ranking adds little to it. This is the closest test found, and it leans against the claim.
 - **Ranking lowered the abusive share.** In the Twitter holdback the share of marginally abusive impressions was slightly lower under ranking ([[bandy-2023-marginally-abusive-exposure]], Key findings, Fig. 3). If attack posts are a similar case, the exposure route runs the wrong way.
 - **Out-group interactions may draw less engagement.** Falkenberg and colleagues 2024, Nature Communications, doi 10.1038/s41467-024-53868-0, abstract opened at OpenAlex on 2026-12-14, no source note, so not cited as support: across nine countries on Twitter, out-group interactions were more toxic than in-group ones but drew lower engagement. If that holds for attack posts, there may be little edge to explain in either arm.
 - **The edge is not fixed.** In-group solidarity led engagement after party crises ([[marks-2025-ingroup-solidarity-crises]]). In Spain, communities built on in-party support spread content better than hostile ones ([[martin-gutierrez-2024-in-party-love]]).

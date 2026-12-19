@@ -5,7 +5,7 @@ title: "Frontier review: retail investors and social finance after 2020"
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -70,6 +70,12 @@ crossfile_fix:
     changed: "'The AI label comes from a detection tool, not from authors' changed to 'appears to come from a detection tool, not from authors' own disclosure', matching frontier/review.md section 4 and the note's Method, which infers the detector from the GPTZero acknowledgement on the NBER page. Bullet reread against the tightened Thesis and Key findings of hirshleifer-2026-ai-opinion-ecosystems: the Seeking Alpha clauses already carry the three items (return-forecasting sentiment, more informative retail order flow, narrower spreads); the WallStreetBets clause now also names the more emotional posts and the sentiment passing between users, which the note lists. Status stays draft."
     why: "frontier/review.md red-team round 4 resolution reworded the same sentence there; hirshleifer-2026 Thesis tightened by the skeptic."
     resolved: "2026-12-14, skeptic recheck: pass. 'Appears to come from a detection tool' matches the note's Method (inferred from the NBER acknowledgement of GPTZero, not stated as the method); the WallStreetBets emotional and contagion clause is in the note's Key findings and the abstract. frontier/review.md section 4 twin aligned to this bullet (spreads, emotional posts, sentiment passing between users, authors' own disclosure, the Wang and Yang caveat). Open hypotheses line for hypothesis-forum-fame-dilutes-signal checked against that file's Hypothesis (30-day doubling, pre-surge signal condition, 21-day returns, 12 months, surge cohort, matched no-surge forums): matches; 'near zero' changed to 'near zero or below' to match the file. No 7-word run shared with the hirshleifer-2026, Cheng 2025, kakhbod-2023 or dim-2025 abstracts. Frontmatter parses with a duplicate-key-rejecting loader. No trading advice."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: triage T1 item 6."
+  changes:
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, run channels: 'Single channels' loosened to 'One or two channels at a time'; cookson-2026 joins Twitter exposure with classic run risk (Key findings)."
 ---
 
 Scope: meme stocks, trading apps, crypto cycles, the March 2023 bank runs, finfluencers and attention-driven trading. Mechanisms and probabilities only; nothing here is an instruction to buy or sell. Cards used, all graded contested: [[meme-stocks]], [[trading-apps]], [[finfluencers]], [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[short-squeezes]], [[forced-selling]], [[limits-to-arbitrage]], [[echo-chambers]], [[committed-minorities]], [[informational-cascades]], [[panic-myth]]. Ledger claims: [[retail-attention-herds-predict-poor-returns]] (contested), [[limits-to-arbitrage-let-mispricing-persist]] (contested), [[influencers-start-cascades]] (contested). Cases: [[gamestop-2021]], [[silicon-valley-bank-run-2023]], [[crypto-cycle-2021]].

@@ -4,3 +4,11 @@
 - collective-intelligence:82: "719 and 702 participants" sits beside the 18% and 40% cuts, which come from Experiment 1 alone (N = 719). Fix it.
 - misinformation:125 is accurate; it may add that in the 2024 wave mean visits among the exposed rose from 22.8 to 46.0 (dahlke) — not a top-share figure, so the gap stands.
 - bhargavan-2026: title-only, verified as a record; it may be named only as a title-only record.
+
+## Twins found by theorist pass 1 and left for pass 2 (2026-12-19)
+- frontier/hypothesis-superspreader-supply-substitution.md about line 173: Rathje and colleagues (doi 10.31234/osf.io/acbwg_v2) is listed under "no notes"; rathje-2025-unfollowing-hyperpartisan-influencers is verified. Link it.
+- frontier/hypothesis-oscillation-onset-warning.md about line 109: doi 10.1016/j.ssci.2026.107438 is bhargavan-2026-cctv-early-warning, a title-only record. Name it as such.
+- frontier/frontier-collective-intelligence-and-forecasting.md about line 90: "719 and 702 participants" beside the 18% and 40% cuts, which come from Experiment 1 alone (N = 719).
+- map/7-media-digital-crowds/polarization/affective-polarization.md about line 67: gives the 2018 drop and the 2020 non-repeat for deactivation; add one line on the two non-US deactivation trials (Bosnia: leaving worsened outgroup regard; Cyprus: main effect not distinguishable from zero), citing the verified Asimovic notes.
+- frontier/frontier-pandemic-collective-behaviour.md about line 161: link westgate-2023-pandemic-boredom once it is verified.
+- hypothesis-hostile-content-dose, What is already tested: consider jaidka-2026-elite-effect as a further near-test (its Searched line already links it).

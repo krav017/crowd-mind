@@ -5,7 +5,7 @@ title: "Hypothesis: from 2018 to 2025, strong trust in scientists fell where pan
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -47,6 +47,14 @@ critscan_fix:
     changed: "Added the 2026 Yang and Ma reanalysis: no scalar invariance, 62 of 68 ranks change on aligned scores, populism and SDO links fragile, majority level not disputed; the survey cannot rank countries."
     why: "cologna-2025 critique scan."
     resolved: "2026-12-14, skeptic, verdict minor. cologna-2025 note re-read; Yang and Ma abstract re-fetched at OpenAlex (10.31234/osf.io/xc6t7_v2): configural and metric invariance held, scalar failed; ranks of 62 of 68 changed; populism and social dominance links near zero or not robust; all as stated. Frontmatter parses. Fixed in place: (1) the US bullet still said the October 2025 wave had no note, though the tyson-2024 note was corrected and kennedy-2026-confidence-scientists-2025-wave is verified; replaced with that note's figures (77%; Democrats 90%, Republicans 65%; gap broadly similar since 2021) and 'two reports' made three. (2) The cross-country caveat now starts from the original article's own report of configural invariance only, as the cologna note does. (3) 'The within-country majority level is not disputed' narrowed to what the reanalysis abstract says."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: ireland-2026 full-text corrections."
+  changes:
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: What is already tested, survey mode: the mode reading rests on the author's assumption of one telephone effect everywhere; the 2018 to 2020 switch alone was not resolved for science, 2.7 (-0.6 to 6.1) (ireland-2026, Key findings, printed pp. 19 to 21)."
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Why the claim was re-scoped, item 3: 'moved in opposite directions' scoped to the average country; population-weighted results added (Table S9)."
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Rival explanations, measurement: the 6 points apply to the science item only and are an association."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

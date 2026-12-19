@@ -2,10 +2,10 @@
 id: hypothesis-hostile-content-dose
 type: note
 title: "Hypothesis: demoting posts hostile to the out-party warms out-party feeling at 26 weeks, more at full than at half dose"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -93,6 +93,12 @@ redteam_round3_recheck:
     - "Re-scope point 3: 'no attitude outcome' was cited to gruning-2026 Key findings; the note says it in Replication and critique. Locator corrected."
     - "redteam_round3 reason 1 reworded where it shared a 7-word run with the Warwick text."
   wording: "No other 7-word run shared with the Warwick text or the 13997 registry page; no trading advice; no manipulation recipe."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: new twin of the stale 'no note' records, found by a DOI scan of frontier/ and map/ on 2026-12-19."
+  changes:
+    - "New on 2026-12-19: Searched, skeptic recheck of the second fix: the elite-hiding preprint (Research Square doi 10.21203/rs.3.rs-9347980/v1) was listed with no note; it has a verified note, jaidka-2026-elite-effect, now linked. 'Not out-party feeling' was too strong: the note records affective polarization as a secondary outcome with no significant change (Method; Key findings, Results 2.4). The line now says so and says why the study is not a test of this claim. What is already tested was not changed."
 ---
 Part of [[frontier-feeds-and-polarization]].
 
@@ -193,7 +199,7 @@ Searched 2026-12-13 for experiments that demote hostile or toxic posts alone for
 - Skeptic recheck, 2026-12-13. OpenAlex, 2024 onward: "toxic content user engagement field experiment browser extension"; "downranking toxic content field experiment polarization"; "browser extension reranking feed affective polarization"; "demoting hostile partisan content feed experiment months". arXiv API, sorted by date: abs:"affective polarization" AND feed AND experiment; abs:toxic AND feed AND "field experiment"; abs:downranking AND polarization; abs:reranking AND polarization; abs:"browser extension" AND polarization; abs:offensive AND filtering AND randomized. Finds: (1) Stalinski, Warwick record doi 10.82444/warw.35249689, the same paper as the SSRN record above, now covered by [[beknazar-yuzbashev-2025-toxic-content-engagement]]. (2) Beknazar-Yuzbashev and colleagues 2026, doi 10.65864/d815h2wtjp, now [[beknazar-yuzbashev-2026-toxicity-mental-health]], item 2 above. (3) Grüning and Katsaros 2026, arXiv 2607.21853, now [[gruning-2026-nextdoor-filtering]]: two Nextdoor trials, filters at 12% and 95%, no attitude outcome. (4) Allamong and colleagues 2025, OSF doi 10.31219/osf.io/yaq29_v1, no note, not cited as support: a simulated feed with AI-written users varied incivility; a built app, not demotion in a real feed over months.
 - Skeptic, red-team round 3, 2026-12-14 (recorded in the redteam_round3 block): OpenAlex searches on toxicity and political attitudes found the AEARCTR-0013997 registration (doi 10.1257/rct.13997), now item 2, and a model-based paper on a 2018 Facebook ranking change, not a demotion experiment.
 - Theorist, 2026-12-14. Library: [[brady-2026-redesigning-algorithms-norms]] (verified 2026-12-14, after the first search), now item 4; [[rathje-2025-unfollowing-hyperpartisan-influencers]], item 7. Opened the Warwick full text of the toxicity-hiding paper and the AEARCTR-0013997 registry entry (addresses in What is already tested). OpenAlex, 2024 onward: "toxicity hiding affective polarization field experiment"; "out-party animosity downranking dose field experiment"; "partisan animosity reranking long-term browser extension". No report of the AEARCTR-0013997 political results; no trial with two randomized strengths of one demotion. Records seen with no abstract served, titles only, not cited: Bao and Liu 2025, SSRN doi 10.2139/ssrn.5363611, "Spiral of Silence: Polarizing Content Creation through Moderating Toxicity"; Enikolopov and Petrova 2026, SSRN doi 10.2139/ssrn.7811778, "Political Effects of Social Media". Both are flagged for the librarian.
-- Skeptic recheck of the second fix, 2026-12-14. OpenAlex, 2025 onward: "Social Media Toxicity and Political Attitudes"; "partisan animosity downranking dose response experiment"; "toxicity filtering affective polarization field experiment"; "reranking feed out-party animosity months experiment"; "hiding toxic content political polarization browser extension". No report of the AEARCTR-0013997 political results. Nearest new find, no note, not cited as support: a preprint on hiding posts by political elites on X at two nested breadths (Research Square doi 10.21203/rs.3.rs-9347980/v1; abstract opened at OpenAlex), with misinformation susceptibility as the outcome, not out-party feeling. The rest were a lab collaborative-filtering experiment on belief accuracy and an LLM-agent simulation.
+- Skeptic recheck of the second fix, 2026-12-14. OpenAlex, 2025 onward: "Social Media Toxicity and Political Attitudes"; "partisan animosity downranking dose response experiment"; "toxicity filtering affective polarization field experiment"; "reranking feed out-party animosity months experiment"; "hiding toxic content political polarization browser extension". No report of the AEARCTR-0013997 political results. Nearest new find, without a note on that date and since noted as [[jaidka-2026-elite-effect]]: a preprint on hiding posts by political elites on X at two nested breadths (Research Square doi 10.21203/rs.3.rs-9347980/v1). Its main outcomes are exposure, sharing, knowledge and misinformation susceptibility; affective polarization was a secondary outcome and showed no significant change (same note, Method and Key findings, Results 2.4). It hides elites' posts whatever their tone, not posts hostile to the user's out-party, and its broader arm adds a different kind of post, those that mention elites, so it is not a test of this claim. The rest were a lab collaborative-filtering experiment on belief accuracy and an LLM-agent simulation.
 
 ## Current grade
 

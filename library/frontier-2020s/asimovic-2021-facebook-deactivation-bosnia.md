@@ -32,6 +32,7 @@ review:
     - "Correction bullet: Tucker's role restated to match the correction (co-chair of the outside academic team on the 2020 US election study with Facebook and Instagram) rather than 'Meta's project', and allcott-2024 named as one paper of that project."
     - "Limits bullet: the authors say hate posters possibly did not join; 'were unlikely to join' softened to match."
     - "Citing-work count given as both OpenAlex cited_by_count (115) and works returned by the cites filter (107)."
+librarian_fix_2: {date: 2026-12-19, agent: librarian, scope: "link-only edit", change: "Cards that depend on it: the ledger claim algorithms-drive-polarization no longer cites the DOI with no note; it lists this note in opposing. The list of files that should cite the note became the list of files that do. No bibliographic field, finding or critique line changed; verified status kept."}
 ---
 ## Thesis
 In Bosnia and Herzegovina, people who switched off their Facebook accounts for one week around the Srebrenica genocide remembrance came out of that week with cooler feelings toward the other ethnic groups, not warmer ones. The authors had preregistered the opposite. Their exploratory reading is that, for people living in ethnically uniform towns, Facebook was one of the few places they met the other groups at all.
@@ -66,4 +67,4 @@ All from the full text, Results section and Figure 1 (effects in control-group S
 It is the clearest causal evidence that leaving a platform can make intergroup attitudes worse, not better. It turns "social media divides people" into a conditional claim: what a platform does to outgroup feeling may depend on whether offline life offers any contact with the outgroup. That moderator is exploratory and its main effect did not reappear in Cyprus, so it is a lead, not a law. Grade any card resting on it no higher than `contested`.
 
 ## Cards that depend on it
-Should cite it: frontier/frontier-feeds-and-polarization.md (Unknown, Outside the United States); frontier/review.md (section 2 Unknown); ledger/claims/algorithms-drive-polarization.md (Why this grade, currently cites the DOI with no note); [[allcott-2020-welfare-effects-social-media]] (Replication and critique). Relevant cards: [[affective-polarization]]; intergroup contact; deactivation experiments.
+Cite it, as of 2026-12-19: ledger/claims/algorithms-drive-polarization lists this note in `opposing` and discusses it under Why this grade (Deactivation outside the United States); [[allcott-2020-welfare-effects-social-media]] (Replication and critique); frontier/frontier-feeds-and-polarization.md and frontier/review.md, both draft and under edit on that date. Relevant cards: [[affective-polarization]]; intergroup contact; deactivation experiments.

@@ -22,6 +22,27 @@ skeptic_fix:
     grade_effect: "none. The narrower Rebechi wording keeps the cohort hint; persistence past 2022 still has no source. hypothesis stands, with its proposed test."
     checked: "rebechi-2024 note re-read after the librarian update. IZA DP 17223 opened at https://docs.iza.org/dp17223.pdf on 2026-12-14; Appendix Figure A4 (PDF page 34, printed p. 31) rendered and viewed as an image: the 18 to 39 line lies above the 40 to 64 and 65+ lines in all ten waves. Text p. 7 says the appendix figures give raw group averages that do not address confounding, which the regressions then take up; that no per-year adjusted gap is reported rests on the librarian's reading recorded in the note. The other five cited notes (ernst-2022, sutin-2022, orben-2020, sun-2023, buecker-2021) re-read for data dates and outcome types."
     status_change: "verified to draft; reviewer_agent cleared for librarian countersign"
+countersign:
+  by: librarian
+  date: 2026-12-19
+  result: not signed
+  status_effect: "Stays draft. reviewer_agent left empty. The text passed every content check; the block is the status of one cited note."
+  reasons:
+    - "rebechi-2024-loneliness-five-countries sits in supporting and is verified true, but its status is draft: the librarian added the IZA DP 17223 detail on 2026-12-14 and the skeptic's re-review is still open. A claim cannot be verified while a note in its lists is unverified work. The slug was left in the list."
+  to_sign_later:
+    - "When the skeptic returns rebechi-2024 to status verified, re-check only that the note still gives these facts: ten waves from April 2020 to November 2022 in five countries; no pre-pandemic wave; raw means by age group in Appendix Figure A4 (p. 31); adjusted age gap pooled across waves (Table 2, described on p. 9). If they stand, this claim can be signed without further reading."
+  passed:
+    - "Lists: the other three supporting and both opposing slugs exist in library/ and are verified true with status verified; so are haidt-2024 and odgers-2024, linked in the body."
+    - "IZA DP 17223 re-opened at https://docs.iza.org/dp17223.pdf (40 pages; printed page = PDF page minus 3). Appendix Figure A4 is on printed p. 31 (PDF p. 34); the page was rendered and viewed: in the Age panel the 18 to 39 line lies above the 40 to 64 and 65+ lines in all ten waves, April 2020 to November 2022. Printed p. 7: the appendix figures are group averages that do not deal with confounding. Printed p. 9 reports Table 2 column 3: the 40 to 64 and 65+ groups differ from the youngest by 23.4% and 44.8% of a standard deviation. Table 2 itself (printed p. 25) has coefficients -0.234 and -0.448 and country and wave fixed effects, so the adjusted gap is pooled. Tables A2 to A6 (printed pp. 33 to 37) hold no wave-by-wave estimate of the age gap. Printed pp. 4 to 5 and 13: the panel began in April 2020, ten waves, last wave late November 2022."
+    - "Rudolph and Zacher abstract re-opened at https://api.openalex.org/works/doi:10.1111/spc3.12742: eleven waves, December 2019 to December 2022, 1,328 people in Germany, extraversion rising. No note in library/ (searched for 'Rudolph' and the DOI: only the critique line in sutin-2022)."
+    - "Sun abstract re-opened at https://api.openalex.org/works/doi:10.1136/bmj-2022-074224: the three studies had data from March to April 2020 and late 2020, as the claim says."
+    - "Other sentences match their notes: 19 longitudinal studies, 0.27, search to December 2021 (ernst-2022); 7,109 adults, about one-tenth of a standard deviation by 2021 to 2022, younger adults least favourable (sutin-2022); theory only (orben-2020); baseline days or weeks before, shrinking shortfall in contacts (buecker-2021)."
+    - "Absence statements each carry a searched list, and the six notes bear them out: no cited source has data after 2022; only the buecker-2021 diary study touches social behaviour, early in the pandemic."
+    - "Grade: hypothesis fits the rule, and the file states a proposed test with supporting and refuting outcomes."
+    - "Frontmatter parsed with a loader that rejects duplicate keys: none."
+  advisory:
+    - "Locator: Table 2 is printed on p. 25; p. 9 is the page of text that reports it. 'Table 2, p. 9' could read 'Table 2 (p. 25), reported on p. 9'."
+    - "For the rebechi-2024 re-review: the text on p. 6 gives 52,987 observations on 11,059 respondents, while Table 2 (p. 25) and Tables A3, A4 and A6 give 52,987 observations and 10,316 individuals. The note records only the first figure. The claim uses neither."
 ---
 ## Why this grade
 The claim needs three things: an effect during lockdowns, persistence after them, and concentration in some cohorts. The sources show the first, hint at the third, and reach only to 2022 on the second, too soon to call any change lasting (searched: the six notes cited below, Method and Key findings).

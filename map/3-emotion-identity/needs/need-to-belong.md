@@ -9,11 +9,17 @@ related: [status-seeking, uncertainty-identity, significance-quest, arendt-mass-
 status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 glossary:
   ostracism: Being ignored or left out by others, with or without explanation.
   Cyberball: An online ball-tossing game in which programmed players stop throwing to the participant.
   need-threat scale: A self-report measure of how far belonging, control, self-esteem and meaning feel reduced.
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: twin from round 5 part A."
+  changes:
+    - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Evidence, mass isolation bullet: the baseline-timing dependence was credited to ernst-2022, which found its results held across bias ratings, designs and baseline timing (Key findings); the dependence is now credited to buecker-2021 (Key findings)."
 ---
 ## Claim
 People want a few stable bonds with regular pleasant contact, they notice exclusion at once, and groups that offer acceptance draw on that want, but exclusion alone does not push people into crowds.

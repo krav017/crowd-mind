@@ -8,4 +8,4 @@ Orchestrator working files kept so that an interrupted session can resume. Not p
 
 Delete this folder once HANDOFF.md is written and gate 5 is closed.
 
-Current count: 9
+Current count: 12

@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 glossary:
   post-training: extra training of a language model for one task, here persuasion
   microtargeting: tailoring a message to one person's demographic or political profile
@@ -30,6 +30,15 @@ critscan_fix:
     changed: "'Tailoring failed its main test' narrowed to one test of demographic and partisan tailoring with weakly perceived personalization, citing the 2024 PNAS letter exchange and the authors' lower-bound reading."
     why: "hackenburg-2024-llm-microtargeting critique scan (Teeny and Matz letter and reply)."
     resolved: "2026-12-14, skeptic, verdict pass. hackenburg-2024 note re-read with its letter-exchange section. The tailoring bullet and marketing line match it: 8,587 people, 4.83 against 6.20 points, P = 0.226; Teeny and Matz found the tailoring barely perceived; the authors' reply accepts marginal perceptibility and calls the null a lower bound for current models. 'Bigger models and personal tailoring add little' (Boundary conditions) rests on hackenburg-2025-levers, not on the corrected note. Grade contested equals the ledger claim llms-persuade-as-well-as-humans. No 7-word run with the Hackenburg 2024, Matz 2024 or Simchon 2024 abstracts. Frontmatter parses. No fixes."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: hackenburg-2026 full-text corrections (skeptic review in work/gate5/triage-R-result.md). Not reached by the 2026-12-14 partial pass."
+  changes:
+    - "New on 2026-12-19: Boundary conditions: the one late follow-up recorded."
+    - "New on 2026-12-19: Evidence, against experts: 'four preregistered experiments' corrected to three formal registrations and a timestamped plan dated the day data collection began (hackenburg-2026, Method); the unregistered follow-up added (12.9 to 1.9; 7.3 to 0.4; lead 5.7 to 1.5, 0.5 to 2.4; Key findings; SI 4.34, Table S64)."
+    - "New on 2026-12-19: Real example: 'The AI raised more than three times as much as the canvassers' was wrong, since the ratio compares effects against control, not money raised; replaced by the 14.7-point lead on the persuadee's own 1-pound bonus (11.3 to 18.1), the missing formal registration, and the follow-up at a median 139 days, +2.0 (-3.3 to 7.4) (same note, Method and Key findings; Table S66)."
+    - "Grade unchanged: contested."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
@@ -45,7 +54,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 
 ## Boundary conditions
 - The evidence covers text only: single messages and typed chat. Face-to-face talk is untested.
-- Outcomes are survey answers taken minutes after exposure. Effects after weeks: not verified.
+- Outcomes are mostly survey answers taken minutes after exposure. Effects after weeks: not verified. One follow-up, not preregistered, came 5 to 10 months later and found most of the effect gone (see Evidence).
 - The human benchmark is mostly untrained people.
 - Participants are paid to read. In the field, people must first choose to pay attention.
 - Bigger models and personal tailoring add little. Training and prompting add more.
@@ -56,7 +65,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 - An older meta-analysis of 121 experiments, N = 53,977, found AI sources as persuasive as human sources overall. Most of its studies predate current models ([[huang-2023-ai-persuasion-meta-analysis]]).
 - Live debates, preregistered, N = 900. GPT-4 with personal data was the more persuasive side 64.4% of the time when the two sides differed ([[salvi-2025-conversational-persuasiveness-gpt4]]).
 - What drives it: three experiments, N = 76,977, 19 models. Post-training raised persuasiveness by up to 51% and prompting by up to 27%, both relative gains. Scale and personalization mattered less. Accuracy fell as persuasiveness rose ([[hackenburg-2025-levers-political-persuasion]]).
-- Against experts: a preprint with four preregistered experiments, 6,923 people. AI beat canvassers and champion debaters in text chat ([[hackenburg-2026-ai-out-persuades-experts]]). It is not peer reviewed. All Hackenburg notes come from one lab group and count as one source.
+- Against experts: a preprint with four experiments, 6,923 people. AI beat canvassers and champion debaters in text chat. Three experiments have formal registrations; the fourth, the donation study, has only a timestamped plan dated the day its data collection began ([[hackenburg-2026-ai-out-persuades-experts]], Method). In a follow-up that was not preregistered, 5 to 10 months later, AI's effect on attitudes fell from 12.9 to 1.9 points and the human persuaders' from 7.3 to 0.4, so AI's lead shrank from 5.7 to 1.5 points (95% interval 0.5 to 2.4) (same note, Key findings; SI 4.34, Table S64). It is not peer reviewed. All Hackenburg notes come from one lab group and count as one source.
 - The ledger grades [[llms-persuade-as-well-as-humans]] as contested. This card takes the same grade. Parity with lay people is well supported. Superiority, durability and field effects are not.
 
 ## Best counter-evidence
@@ -73,7 +82,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 - Independent people responding to the same signal. In the field, an opinion shift after an AI campaign may follow a news event that reached everyone at once.
 
 ## Real example
-The 2026 preprint ran a donation study with a UK fundraising firm. Professional canvassers and an AI system each asked people by text to give to Save the Children. The AI raised more than three times as much as the canvassers ([[hackenburg-2026-ai-out-persuades-experts]]). This is the only behavioural result for a current language model in the cited sources. It awaits peer review and replication.
+The 2026 preprint ran a donation study. Professional canvassers from a UK fundraising firm and an AI system each asked people by text to give part of their own 1-pound study bonus to Save the Children. AI beat the canvassers by 14.7 points of the bonus (95% interval 11.3 to 18.1). The abstract puts AI's effect against control at more than three times the canvassers' effect; that ratio compares effects, not money raised ([[hackenburg-2026-ai-out-persuades-experts]], Method and Key findings). The study had no formal registration. About 4.5 months later (median 139 days), with a fresh bonus, AI's effect on giving was +2.0 points (-3.3 to 7.4), no longer detectable (same note, Key findings; SI 4.34, Table S66). This is the only behavioural result for a current language model in the cited sources. It awaits peer review and replication.
 
 ## How to use it
 - Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as demographically tailored copy in one large test, where readers barely noticed the tailoring.

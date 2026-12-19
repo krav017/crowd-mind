@@ -29,6 +29,7 @@ review:
     - "evidence_type replication and the shared independence_group with the Bosnian study are right. No 7-word run shared with the abstract or the Bosnian full text (script check)."
   fixes:
     - "Removed quotation marks from 'cannot reject zero', a paraphrase that read as a quote; the abstract's wording differs."
+librarian_fix_2: {date: 2026-12-19, agent: librarian, scope: "link-only edit", change: "Cards that depend on it: the ledger claim algorithms-drive-polarization no longer cites the DOI with no note; it lists this note in opposing. The list of files that should cite the note became the list of files that do. No bibliographic field, finding or critique line changed; verified status kept."}
 ---
 ## Thesis
 The same team reran its Bosnian Facebook-deactivation experiment in Cyprus, another society split along ethnic lines. The headline result, that a week off Facebook lowers regard for the other group, did not come back. The pattern behind it, that the effect depends on how mixed a person's offline surroundings are, partly did.
@@ -57,4 +58,4 @@ From the abstract only:
 It downgrades the Bosnian finding from "deactivation worsens outgroup attitudes" to "may worsen them where offline contact is scarce; the average effect did not travel". Read together, the two studies show that the sign of a platform's effect on intergroup feeling is not fixed. A claim built on them stays `contested` until an independent team tests the offline-contact moderator with a preregistered design.
 
 ## Cards that depend on it
-Should cite it: frontier/frontier-feeds-and-polarization.md (Unknown, Outside the United States); frontier/review.md (section 2 Unknown); ledger/claims/algorithms-drive-polarization.md (Why this grade, currently cites the DOI with no note); [[allcott-2020-welfare-effects-social-media]] (Replication and critique). Relevant cards: [[affective-polarization]]; intergroup contact; deactivation experiments.
+Cite it, as of 2026-12-19: ledger/claims/algorithms-drive-polarization lists this note in `opposing` and discusses it under Why this grade (Deactivation outside the United States); [[allcott-2020-welfare-effects-social-media]] (Replication and critique); frontier/frontier-feeds-and-polarization.md and frontier/review.md, both draft and under edit on that date. Relevant cards: [[affective-polarization]]; intergroup contact; deactivation experiments.

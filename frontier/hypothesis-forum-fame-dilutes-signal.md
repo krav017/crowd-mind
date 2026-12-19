@@ -2,10 +2,10 @@
 id: hypothesis-forum-fame-dilutes-signal
 type: note
 title: "Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -152,6 +152,12 @@ crossfile_recheck_2:
       - "Model sub-bullet stated which estimates are drawn (four group means, independent) and that G and H are computed from shared draws; the earlier wording read as G and H drawn independently, which does not reproduce the stated figures."
       - "Feasibility: 'other than StockTwits and Wallstreetbets' narrowed to 'the January 2021 Wallstreetbets surge', matching Events (only the discovery samples are excluded)."
       - "Feasibility absence claim: searched list extended with the skeptic's check of the other forum and GameStop notes (chen-2014, lucchini-2022, mancini-2022, desiderio-2025, pedersen-2022, sec-2021); none records a forum post count, so the claim stands."
+theorist_fix_r5:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 1, gate 5: new twin of the stale 'no note' records, found by a DOI scan of frontier/ and map/ on 2026-12-19."
+  changes:
+    - "New on 2026-12-19: Searched, skeptic recheck bullet: Hirshleifer and colleagues 2026 (NBER doi 10.3386/w34807) was listed among finds with no notes; it has a verified note, hirshleifer-2026-ai-opinion-ecosystems, now linked, with its description matched to the note's Key findings. The author list (five authors, not four) is shortened to 'and colleagues'. Link-only change; the claim, precondition and test are untouched."
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 
@@ -238,7 +244,7 @@ Searched 2026-12-13 for tests of forum signal by author tenure or join date.
 
 - Theorist reopen search, 2026-12-13: OpenAlex from 2023 ("membership surge investor forum post informativeness established users"; "new members stock forum recommendations returns after growth"; "investor social media user cohort join date return predictability"); Crossref from 2023 ("forum growth newcomers stock recommendation informativeness"; "investor community influx new users signal returns"); arXiv API by date (abs:wallstreetbets AND abs:users AND abs:returns, one hit, from 2021). No test that splits forum signal by join date around a surge. Nearest new find, abstract opened at OpenAlex, no note, so not cited as support: Reichenbach and Walther 2023, doi 10.1007/s42521-023-00084-y (stocks recommended on three finance subreddits; a portfolio weighted by post counts showed insignificant positive short-term and significant negative long-term alphas; no split by author).
 
-- Skeptic recheck search, 2026-12-14: OpenAlex from 2023 ("Wallstreetbets new members returns"; "investor forum newcomers return predictability"; "Reddit stock recommendations author experience"; two further queries on StockTwits new users and user tenure timed out and returned nothing); Crossref from 2023 ("new users investor social media signal surge returns"; "stock forum user tenure post informativeness returns"); arXiv API by date (abs wallstreetbets AND newcomers, no hits). No test that splits forum signal by author join date around a surge. Nearest finds, abstracts opened at OpenAlex, no notes, so not cited as support: Buz, Schneider, Kaffee and de Melo 2024, doi 10.1145/3614419.3643993 (machine-learning models extract return signal from 1.6 million Wallstreetbets posts over 4.5 years; no split by author tenure, and a discovery sample); Hirshleifer, Peng, Wang and Zhang 2026, NBER doi 10.3386/w34807 (posts written with generative AI carry return signal on Seeking Alpha but go with emotional contagion on Wallstreetbets; by tool use, not by join date).
+- Skeptic recheck search, 2026-12-14: OpenAlex from 2023 ("Wallstreetbets new members returns"; "investor forum newcomers return predictability"; "Reddit stock recommendations author experience"; two further queries on StockTwits new users and user tenure timed out and returned nothing); Crossref from 2023 ("new users investor social media signal surge returns"; "stock forum user tenure post informativeness returns"); arXiv API by date (abs wallstreetbets AND newcomers, no hits). No test that splits forum signal by author join date around a surge. Nearest finds, abstracts opened at OpenAlex, not cited as support: Buz, Schneider, Kaffee and de Melo 2024, doi 10.1145/3614419.3643993, no note (machine-learning models extract return signal from 1.6 million Wallstreetbets posts over 4.5 years; no split by author tenure, and a discovery sample); Hirshleifer and colleagues 2026, NBER doi 10.3386/w34807, which now has a note, [[hirshleifer-2026-ai-opinion-ecosystems]] (on Seeking Alpha the sentiment of AI-assisted posts forecasts later returns, while on WallStreetBets such posts are more emotional and their sentiment passes between users; a split by tool use, not by join date; same note, Key findings).
 
 - Skeptic red-team search, 2026-12-14: OpenAlex works citing [[cookson-2024-social-signal]] (182, titles screened), [[bradley-2024-wallstreetbets-research]] (140) and [[jin-2026-learning-digital-crowd]] (0); OpenAlex title-and-abstract filter from 2023 ("new users stock returns sentiment predictability"; "newcomers investor forum return predictability"; "user tenure financial social media informativeness"; "influx new members stock forum signal"; "experienced users novice users stock message board returns"; 0 hits each) and relevance search from 2024 (four queries on new users, newcomers, tenure and platform growth against return signal); arXiv API (abs:newcomers AND abs:stock; abs:"new users" AND abs:wallstreetbets; abs:tenure AND abs:stocktwits; abs:"new users" AND abs:returns AND abs:sentiment; 0 hits each). No test that splits forum signal by author join date around a surge outside the discovery samples. Nearest new find, abstract opened at OpenAlex, no note, so not cited as support: Haq, Braud, Lee and Vallapuram 2022, doi 10.1145/3487553.3524202 (Wallstreetbets newcomers during the squeeze wrote shorter posts with more emojis and responded less to community feedback than long-term users; writing style, no return outcome, and a discovery sample).
 
