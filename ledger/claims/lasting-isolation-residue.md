@@ -5,10 +5,10 @@ claim: "Lockdown isolation left a lasting residue in the social behaviour of som
 grade: hypothesis
 supporting: [sutin-2022-personality-change-pandemic, rebechi-2024-loneliness-five-countries, ernst-2022-loneliness-meta-analysis, orben-2020-social-deprivation-adolescence]
 opposing: [sun-2023-mental-health-134-cohorts, buecker-2021-loneliness-covid-review]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: librarian
+last_checked: 2026-12-19
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
 skeptic_fix:
@@ -43,6 +43,21 @@ countersign:
   advisory:
     - "Locator: Table 2 is printed on p. 25; p. 9 is the page of text that reports it. 'Table 2, p. 9' could read 'Table 2 (p. 25), reported on p. 9'."
     - "For the rebechi-2024 re-review: the text on p. 6 gives 52,987 observations on 11,059 respondents, while Table 2 (p. 25) and Tables A3, A4 and A6 give 52,987 observations and 10,316 individuals. The note records only the first figure. The claim uses neither."
+countersign_2:
+  by: librarian
+  date: 2026-12-19
+  result: verified
+  scope: "Second pass, limited to the one open item in the countersign block above: the status of rebechi-2024-loneliness-five-countries. Every other check was passed in that block on the same day. The body was read again in this pass and still carries each statement that block lists as passed."
+  unblocked_by: "rebechi-2024-loneliness-five-countries now has status verified, reviewer_agent skeptic, last_checked 2026-12-19, with a skeptic review block of 2026-12-19 that covers the IZA DP 17223 details."
+  confirmed:
+    - "Lists re-read: all four supporting and both opposing slugs exist in library/ with verified true, status verified and reviewer skeptic. So do haidt-2024-anxious-generation and odgers-2024-great-rewiring, linked in the body."
+    - "The four facts named under to_sign_later still stand in the verified note. Ten waves, April 2020 to November 2022, in five countries: Method (pp. 1, 2, 5, 13). No wave before the pandemic: Replication and critique. Raw means by age group in Appendix Figure A4, p. 31, with the 18 to 39 line highest in all ten waves: Replication and critique, and the skeptic's review block. Adjusted age gap pooled across waves: the text on p. 9 reports column (3) of Table 2, and the table itself is printed on p. 25; no year-by-year regression of the age gap."
+    - "The three Rebechi sentences in Why this grade say the same and no more: five countries, ten waves, raw means in every wave, the gap after controls only pooled, no pre-pandemic baseline."
+    - "The note's skeptic review changed two things since the first pass: it records two respondent counts (11,059 and 10,316) and it moved the Table 2 locator to p. 25. The claim cites neither count."
+    - "Grade unchanged: hypothesis, with a proposed test and stated supporting and refuting outcomes. No grade_history entry is needed."
+    - "Frontmatter parsed with a loader that rejects duplicate keys: none."
+  advisory:
+    - "Not blocking, carried over: the body gives the locator as Table 2, p. 9. Page 9 is the text that reports the table; the table is printed on p. 25. The author may change it to match the note at the next edit. The countersigner did not edit the body."
 ---
 ## Why this grade
 The claim needs three things: an effect during lockdowns, persistence after them, and concentration in some cohorts. The sources show the first, hint at the third, and reach only to 2022 on the second, too soon to call any change lasting (searched: the six notes cited below, Method and Key findings).

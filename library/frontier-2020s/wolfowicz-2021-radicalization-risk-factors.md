@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -52,6 +52,18 @@ review_gate5_recheck:
     - "The thin-pool bullet no longer says the behaviour pool rests on 12 studies alone."
     - "Method now records the abstract's 1,302 effect sizes and that the three outcome sections sum to 1,313 (838 + 338 + 137); files that cite 1,302 can trace it to the note again."
     - "The past-military-service flag now says where the dagger is defined (p < .10 in the 6.3.1 text and the moderator tables; the Table 7 note does not define it)."
+librarian_fix_2:
+  date: 2026-12-19
+  agent: librarian
+  reason: "Two map cards need factor-level values. Full text re-opened (Europe PMC fullTextXML, PMC10121227; two HTTP 503 answers, then 200 with 1.2 MB) and Tables 4, 5, 6, 7, 9, 12 and 13 parsed row by row. Added to Key findings a table of deprivation, migration and belonging factors for attitudes (Table 5), intentions (Table 6) and behaviour (Table 7) with r, interval, k and N; the Table 4 definitions; the region split (6.3.4, Table 9); the bias and leave-one-out checks (6.3.5, 6.3.6, Tables 12 and 13); and the authors' reading (6.3.2, 7.1.1, 8.2.2). Added four table-versus-text flags. What it changes in the map now states the isolation and deprivation estimates."
+  skeptic_values_checked:
+    - "unemployment .19 for behaviour: confirmed (Table 7; k = 7, N = 54,620, CI .06 to .31)."
+    - "unemployment .05 for attitudes: confirmed (Table 5; k = 13, N = 52,596). For intentions it is .06 and not significant (Table 6; k = 2)."
+    - "SES -.04: confirmed for attitudes (Table 5; k = 27). For intentions it is -.03 and not significant (Table 6; k = 11). Table 7 has no SES row."
+    - "immigrant status not significant: confirmed for attitudes (.01, Table 5) and behaviour (.05, Table 7). Not true for intentions: Table 6 lists it as a protective factor, r = -.22, starred p < .001, and section 6.3.2 calls it the largest protective estimate."
+    - "social support -.12: confirmed (Table 5; k = 7). Attitudes only; Tables 6 and 7 have no social support row."
+    - "low integration .20 for attitudes and .11 for behaviour: both confirmed (Table 5, k = 21; Table 7, k = 2). Intentions: .18 (Table 6; k = 9)."
+  status_change: "verified to draft, so that a skeptic re-checks the addition. No bibliographic field changed."
 ---
 ## Thesis
 No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. Factors tied to ordinary crime carry the largest estimates.
@@ -82,9 +94,48 @@ Radical attitudes (section 6.3.1, Table 5): 838 effect sizes across 100 factors;
 
 Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Its moderate tier lists ten entries, among them radical attitudes, moral neutralizations, anger, negative affect, past activism, activist intentions, in-group superiority, collective relative deprivation and commitment to a cause (perceived discrimination is also listed there, though the text calls it non-significant). Obsessive passion and identity fusion were large.
 
+Deprivation, migration and belonging factors, by outcome. Read on 2026-12-19 in Table 5 (attitudes, section 6.3.1), Table 6 (intentions, 6.3.2) and Table 7 (behaviour, 6.3.3). Each cell gives the pooled r, the 95% interval, k (number of effect sizes) and the combined N. Stars are the paper's own: *** for p < .001, ** for p < .01, * for p < .05. The label ns means not significant. The label no row means the table carries no pooled estimate for that factor and outcome.
+
+| Factor | Attitudes (Table 5) | Intentions (Table 6) | Behaviour (Table 7) |
+|---|---|---|---|
+| Unemployed | .05***, .03 to .07, k = 13, N = 52,596 | .06 ns, -.02 to .14, k = 2, N = 647 | .19***, .06 to .31, k = 7, N = 54,620 |
+| Recent job loss | no row | no row | .37***, .29 to .45, k = 2, N = 8,516 |
+| Welfare recipient | .05***, .03 to .07, k = 9, N = 26,304 | no row | .06*, .01 to .10, k = 6, N = 15,082 |
+| Socioeconomic status (SES) | -.04**, -.06 to -.01, k = 27, N = 110,617 | -.03 ns, -.09 to .02, k = 11, N = 3,147 | no row |
+| Individual relative deprivation | .11***, .06 to .16, k = 15, N = 62,987 | .14, p < .10, -.00 to .28, k = 4, N = 1,558 | no row |
+| Collective relative deprivation | .16***, .12 to .19, k = 19, N = 34,041 | .36***, .26 to .44, k = 17, N = 3,641 | no row |
+| Immigrant status | .01 ns, -.02 to .04, k = 23, N = 63,157 | -.22***, -.38 to -.05, k = 8, N = 3,360 (protective) | .05 ns, -.07 to .17, k = 5, N = 13,290 |
+| Second-generation immigrant | .01 ns, -.02 to .04, k = 11, N = 85,719 | no row | no row |
+| Social support | -.12***, -.15 to -.08, k = 7, N = 12,223 | no row | no row |
+| Low integration | .20***, .15 to .25, k = 21, N = 42,783 | .18***, .11 to .26, k = 9, N = 2,318 | .11***, .08 to .13, k = 2, N = 7,293 |
+| Disconnectedness | .16***, .08 to .23, k = 7, N = 2,168 | no row | no row |
+| Anomia | .19***, .14 to .24, k = 12, N = 19,938 | .25***, .13 to .37, k = 6, N = 2,425 | no row |
+| In-group connectedness | no row | .23***, .14 to .32, k = 6, N = 1,118 | no row |
+| Out-group friends | -.09**, -.14 to -.04, k = 3, N = 1,398 | -.10, no star, -.15 to -.05, k = 3, N = 1,398 | no row |
+| General trust | -.06**, -.11 to -.02, k = 4, N = 32,546 | no row | no row |
+| School bonding | -.13***, -.16 to -.10, k = 7, N = 22,174 | no row | -.11***, -.12 to -.09, k = 4, N = 13,069 |
+| Marital status | -.04***, -.06 to -.02, k = 11, N = 37,105 | no row | -.03 ns, -.07 to .01, k = 6, N = 48,138 |
+| Relationship problems | no row | no row | .08 ns, -.07 to .23, k = 2, N = 3,706 |
+
+How the paper defines these factors (Table 4, paraphrased): SES is the income level of the person or household. Immigrant status covers the first and the second generation. Integration is how attached a person is to the society they live in; the tables score its lack as a risk. Disconnectedness is having few social contacts or little social activity. Social support is the feeling that other people give enough help. Anomia is glossed as social alienation.
+
+What the tables say about these factors:
+- Poverty markers are near zero for attitudes: SES -.04, unemployment .05, welfare receipt .05. All three are statistically significant, on pooled samples of about 26,000 to 111,000 people.
+- Unemployment is the exception for behaviour: .19, with a wide interval (.06 to .31) and I-squared of 99.07%. The authors say this estimate is close to four times the one for attitudes and intentions, and they name unemployment, male gender and deviant peers as the factors that are larger for behaviour than for the two cognitive outcomes (section 7.1.1).
+- The unemployment estimate for behaviour differs by region (section 6.3.4, Table 9): .29 in EU samples (k = 2, CI .27 to .31), .06 in US samples (k = 2, ns) and .19 in other democracies (ns; k = 3 in Table 9, 2 in the text). The between-group test is Q = 15.737, with p printed as .000. Only the EU sub-estimate is significant on its own.
+- Immigrant status is null for attitudes and behaviour and is a protective factor for intentions (-.22; section 6.3.2 calls it the largest protective estimate for that outcome). No table shows it as a significant risk. One caveat: with two trim-and-fill effect sizes imputed, the behaviour estimate rises from .05 to .12 (CI .02 to .21; Table 13).
+- Isolation and belonging factors sit in the small tier for every outcome that has a row: low integration .20, .18 and .11; disconnectedness .16; anomia .19 and .25; social support -.12. The authors place low integration and disconnectedness at the midpoint of the attitudes ranking, note that the behaviour estimate for low integration concerns self-reported radical violence, and conclude that integration matters but is not among the strongest factors (section 8.2.2).
+- Low integration for attitudes varies by region (Table 9): .16 in EU samples (k = 16), .22 in US samples (k = 3), .42 elsewhere (k = 2); Q = 13.206, p = .001. It does not vary by ideology (Table 10: .20 nonspecific, .20 Islamist, .19 right-wing). SES for attitudes flips sign outside the EU and US: -.05 (EU, k = 23), -.13 (US, k = 2), +.14 (other, k = 2); Q = 26.403.
+- Bias checks (section 6.3.6, Table 13). Low integration for attitudes shows funnel asymmetry (Egger 3.31, p printed as .000); trim-and-fill imputes 7 effect sizes and moves the estimate up, to .26 (CI .17 to .35). Unemployment for attitudes: 5 imputed, adjusted .04, Egger p = .028. Immigrant status for intentions: 1 imputed, adjusted -.23, Egger p = .037. Social support: none imputed, Egger p = .098.
+- Leave-one-out (section 6.3.5, Table 12): taking out the one study that added most heterogeneity leaves social support at -.13 (k = 6), disconnectedness at .14 (k = 6) and unemployment for attitudes at .05 (k = 12); SES for intentions moves to -.01 and anomia for intentions to .20.
+
 Small mismatches between the text and Table 7, noted so readers do not over-read single values:
 - Past military service is listed in the moderate tier, but Table 7 marks it only with a dagger (CI -.01 to .60). The Table 7 note does not define the dagger; the text of 6.3.1 and the moderator tables use it for p < .10. Current military service (.35) sits in the moderate band of the table but is non-significant, so the text leaves it out.
 - Anger (.20, CI -.06 to .43) is named in the text both as non-significant and in the small tier. Summing k in Table 7 gives 40 protective effect sizes, not the 39 stated in the text.
+- Stars against intervals. Immigrant status for intentions (-.22, CI -.38 to -.05) and unemployment for behaviour (.19, CI .06 to .31) both carry three stars. A 95% interval that comes within .05 or .06 of zero does not fit p < .001. This is the librarian's reading of the printed values, not a statement in the paper. Cite the interval, and treat both as significant at the 5% level only.
+- Out-group friendship for intentions (-.10, CI -.15 to -.05) has no star in Table 6, and the text of 6.3.2 calls it non-significant, although the printed interval excludes zero.
+- Tier labels in Table 7, as served in the Europe PMC XML: on the risk side the first seven rows (r = .01 to .08) are labelled small and the next ten (r = .11 to .28) very small, the reverse of the tiers in the text; the protective block carries a heading that names radical attitudes where the other tables name protective factors. The text of 6.3.3 is the guide: low integration and unemployment are in the small tier.
+- For unemployment and behaviour in the region split, Table 9 gives k = 3 for other democracies and the text of 6.3.4 gives k = 2.
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
@@ -94,7 +145,9 @@ Small mismatches between the text and Table 7, noted so readers do not over-read
 - No comment, correction or direct critique was found (searched: Crossref update fields for the DOI; titles of all 268 OpenAlex works citing W4205813396, 2026-12-19).
 
 ## What it changes in the map
-It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers carry the smallest estimates, while prior incarceration, criminal history, deviant peers and recent job loss stand out for violent behaviour. Unemployment is small for behaviour (.19) and very small for attitudes. A card on the true believer should be graded with this in view, and should treat the behaviour figures as group differences, not forecasts.
+It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers carry the smallest estimates, while prior incarceration, criminal history, deviant peers and recent job loss stand out for violent behaviour. Unemployment is small for behaviour (.19) and very small for attitudes (.05). SES is -.04 for attitudes. Immigrant status is null for attitudes and behaviour and protective for intentions, so the displaced part of the portrait has no support here. A card on the true believer should be graded with this in view, and should treat the behaviour figures as group differences, not forecasts.
+
+For a card on mass atomization, the review does report isolation and belonging estimates (Tables 5 to 7): low integration .20 for attitudes, .18 for intentions and .11 for behaviour; disconnectedness .16, anomia .19 and social support -.12 for attitudes. All are in the small tier and mid-ranked. Isolation is a real but modest correlate of radical attitudes, far below prior incarceration (.63) or criminal history (.35) for behaviour. That fits a many-small-causes account and does not fit isolation as the master cause. The behaviour estimate for low integration rests on 2 effect sizes of self-reported violence.
 
 ## Cards that depend on it
 Hoffer true believer; Arendt mass atomization.

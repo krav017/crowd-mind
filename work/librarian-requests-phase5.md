@@ -67,3 +67,8 @@
 - (analyst, meta-election fix) allcott-2024 note Method could add: the paper estimates the effect of 5 weeks of individual-level deactivation (Empirical Strategy, second limitation); account dates (off 23 Sep Instagram, by end of 24 Sep Facebook; controls back on 30 Sep; treatment back on 4 Nov) (Experimental Design, para 4). Earlier request stands for the team's eLetter response and the Gonzalez-Bailon and Lazer letter.
 - (librarian, countersign) Optional: allcott-2020-welfare-effects-social-media Method could add that all 2018 participants, control included, deactivated for two 24-hour periods (contrast is about four weeks against about one day).
 - (skeptic, forum-fame recheck) bradley-2024-wallstreetbets-research: add the working-paper sample counts (5,015 single-stock DD reports July 2018 to June 2021; 2,443 before and 2,572 after the squeeze; 23,659 Seeking Alpha reports; Table 1 Panels A and C; russelljame.com/wsb_10_19_23.pdf section 2.3).
+
+## From the SVB case rewrite (2026-12-19), non-blocking
+- cipriani-2024-tracing-bank-runs: record the June 2026 pages on events after 10 March (12 March guarantee pp. 1, 16, 45; discount window and BTFP p. 37 fn 32; First Republic's $30bn p. 15; Silvergate p. 9), so the case Timeline can cite them.
+- cipriani-2024-tracing-bank-runs: record whether Silicon Valley Bank is in the 624-bank sample and among the 22 run banks.
+- cipriani-2024-tracing-bank-runs: Table 6 significance for tier-1 capital and cash.

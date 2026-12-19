@@ -32,7 +32,7 @@
 | [[bitcoin-bubble-2017]] | Bitcoin and ICO boom, 2017 | 2017-12-17 | [[crypto-cycles]], [[attention-driven-trading]], [[limits-to-arbitrage]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]] | verified |
 | [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | verified |
 | [[crypto-cycle-2021]] | Crypto cycle, 2020-2022, including Terra-Luna and FTX | 2022 | [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[informational-cascades]], [[liquidity-cascades]], [[minsky-kindleberger-anatomy]] | verified |
-| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | verified |
+| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | draft |
 
 ## digital (10)
 
