@@ -158,6 +158,12 @@ theorist_fix_r5:
   scope: "Theorist fix pass 1, gate 5: new twin of the stale 'no note' records, found by a DOI scan of frontier/ and map/ on 2026-12-19."
   changes:
     - "New on 2026-12-19: Searched, skeptic recheck bullet: Hirshleifer and colleagues 2026 (NBER doi 10.3386/w34807) was listed among finds with no notes; it has a verified note, hirshleifer-2026-ai-opinion-ecosystems, now linked, with its description matched to the note's Key findings. The author list (five authors, not four) is shortened to 'and colleagues'. Link-only change; the claim, precondition and test are untouched."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 10."
+  changes:
+    - "Feasibility: locator 'section 2.3 pp. 10-11' corrected to 'pp. 9-11'; section 2.3 starts at p. 9 (this file's own review block, R2 line; the bradley-2024 note places the scrape description at p. 9 and the report counts at p. 10). No other line changed."
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 

@@ -4,12 +4,12 @@ type: model-card
 title: Affective polarization
 branch: 7
 grade: contested
-sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity]
+sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity, asimovic-2021-facebook-deactivation-bosnia, asimovic-2023-deactivation-replication-cyprus]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 glossary:
   affective polarization: the gap between warmth toward one's own party and warmth toward the other party
   ideological polarization: growing distance between camps on policy positions, a separate thing from dislike
@@ -36,6 +36,15 @@ crossfile_fix:
     changed: "Both deactivation sentences now give the scope of allcott-2024: samples of 19,857 Facebook and 15,585 Instagram users who spent more than 15 minutes a day on the platform; 27% asked to stay off for 6 weeks; control group stayed off for 1 week. Real example no longer implies the whole samples left; its closing line now reads 'a six-week break by heavier users' instead of 'platform use as a whole'. Grade contested kept. Status set to draft, reviewer_agent cleared."
     why: "allcott-2024-deactivation-2020-election corrected in red-team round 4 (Thesis, Method, What it changes); frontier/review.md section 2 and frontier-feeds-and-polarization Shown item 2 carry the same scope."
     resolved: "2026-12-14, skeptic, verdict minor, verified; grade contested kept. Platforms-as-cause bullet and Real example checked against the allcott-2024 note (Thesis, Method) and the full text (Europe PMC fullTextXML for PMC11126999; introduction para 3, Experimental Design para 4, Empirical Strategy para 2): 19,857 and 15,585, over 15 min a day, 27% (about a quarter) to 6 weeks, control off 1 week, polarization effects close to zero (abstract). Smaller earlier study traced to the allcott-2020 note. Piccardi line re-checked against its OpenAlex abstract: 10 days, 1,256, X, 2024, preregistered, more than 2 points on a 100-point thermometer. Fixed in place: Piccardi sentence shared an 8-word run with the abstract, reworded; Real example said affective polarization did not move, now near zero to match the abstract; the closing line now names the one-week comparison break so the conclusion carries the same scope as the sentences before it."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 11."
+  changes:
+    - "Best counter-evidence, Platforms as cause: the two non-US deactivation trials added. Bosnia: outgroup regard 0.24 SD lower among 353 completers (asimovic-2021-facebook-deactivation-bosnia, Method and Key findings). Cyprus: zero main effect not rejected (asimovic-2023-deactivation-replication-cyprus, Key findings, abstract only). Stated as ethnic outgroup regard, not party feeling, and as one lab."
+    - "Independence bullet: the two trials are one line of evidence. sources: both notes added."
+    - "asimovic-2023-deactivation-replication-cyprus was verified: true and status: draft on 2026-12-19 (the librarian added a data-deposit paragraph to Method; Key findings unchanged) when this was written."
+    - "Grade unchanged: contested."
 ---
 ## Claim
 Partisans can grow to dislike the other camp without moving apart on policy, and this dislike has risen in the United States but not in every rich democracy.
@@ -64,8 +73,8 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 
 ## Best counter-evidence
 - Consequences. Five survey experiments with 12,341 participants moved affective polarization a lot and found no change in many feared outcomes, such as excusing norm violations or opposing compromise ([[broockman-2022-affective-polarization-norms]]). The manipulations were brief. Correlational survey work logged in that note points the other way: polarized partisans backed or opposed constitutional protections depending on which party held power.
-- Platforms as cause. A randomized deactivation test ran before the 2020 US election. Its Facebook sample (19,857 users) and Instagram sample (15,585 users) were people who spent more than 15 minutes a day on the platform. The 27% asked to stay off for 6 weeks were compared with a control group that stayed off for 1 week, and the effects on affective polarization were near zero ([[allcott-2024-deactivation-2020-election]], Thesis and Method). The test does not cover light users or compare a break with no break. An earlier, smaller study by an overlapping team points the other way: four weeks off Facebook before the 2018 midterm election lowered political polarization ([[allcott-2020-welfare-effects-social-media]]). The larger study did not repeat that drop. US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
-- Independence. Holliday and Broockman share an author (Westwood). Holliday and Iyengar share an author (Lelkes). The two Boxell papers share a team, and Gentzkow is also an author of the deactivation study.
+- Platforms as cause. A randomized deactivation test ran before the 2020 US election. Its Facebook sample (19,857 users) and Instagram sample (15,585 users) were people who spent more than 15 minutes a day on the platform. The 27% asked to stay off for 6 weeks were compared with a control group that stayed off for 1 week, and the effects on affective polarization were near zero ([[allcott-2024-deactivation-2020-election]], Thesis and Method). The test does not cover light users or compare a break with no break. An earlier, smaller study by an overlapping team points the other way: four weeks off Facebook before the 2018 midterm election lowered political polarization ([[allcott-2020-welfare-effects-social-media]]). The larger study did not repeat that drop. Outside the United States, one lab ran two deactivation trials in ethnically divided societies; they measure regard for the other ethnic group, not party feeling. In Bosnia and Herzegovina, a week off Facebook left outgroup regard 0.24 SD lower, not higher, among 353 people who finished ([[asimovic-2021-facebook-deactivation-bosnia]], Method and Key findings). A preregistered rerun in Cyprus could not reject a zero main effect ([[asimovic-2023-deactivation-replication-cyprus]], Key findings, from the abstract). Across these studies a break from a platform has warmed feeling toward the other side, left it unchanged, or cooled it. US polarization grew most among older groups that use the internet least ([[boxell-2017-internet-use-polarization]]).
+- Independence. Holliday and Broockman share an author (Westwood). Holliday and Iyengar share an author (Lelkes). The two Boxell papers share a team, and Gentzkow is also an author of the deactivation study. The Bosnia and Cyprus trials share a lead author and lab, so they are one line of evidence.
 - The ledger has no claim for the rise itself. The nearest claims, [[algorithms-drive-polarization]] and [[moral-outgroup-content-spreads-further]], are contested. So is this card: the US rise has two independent sources, but neither is a replication or meta-analysis of the trend, and causes and consequences are both in dispute.
 
 ## Rival explanations

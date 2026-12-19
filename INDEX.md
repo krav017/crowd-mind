@@ -17,11 +17,11 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **mass-society-propaganda**
 
-- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · verified
+- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · draft
 - [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
 - [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
 - [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
-- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · verified
+- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · draft
 - [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · verified
 
 **modern-turn**
@@ -239,7 +239,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **polarization**
 
-- [[affective-polarization]] · Affective polarization · `contested` · verified
+- [[affective-polarization]] · Affective polarization · `contested` · draft
 - [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · verified
 
 **propaganda-agenda-framing**

@@ -119,6 +119,13 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, shared identity: Sparkman, Kleive and Ngu 2022 named as an outside causal test of a global identity prime, no number used. OpenAlex abstract re-opened 2026-12-19."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, pooled change after 2022: scoped to the library; Fuller-Rowell, Sultana and Kawachi 2025 named as an outside find, no number used. Abstract re-opened 2026-12-19."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: What changed since 2020, trust: average-country scope and the unresolved population-weighted fall (ireland-2026, Key findings)."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 9."
+  changes:
+    - "Unknown, why distancing waned: westgate-2023-pandemic-boredom is verified and is now linked, in place of the outside-find wording. Figures from the note: 63,336 people, 116 countries, 19 March to 6 July 2020, panel of 8,031 (Method; manuscript pp. 11-12). No causal wording: the stricter-country difference is stated as a weak cross-sectional association, significant only with all covariates entered (p. 17), and not as lockdowns raising boredom. Limits added. Searched record extended with the library grep of 2026-12-19 (4 hits)."
+    - "The pass-1 block's remark 'Link it once the note is verified' is now done."
 ---
 Scope: compliance, norms, panic buying, shared identity, trust, vaccination and socially spread illness, 2020 onward. Cards used: [[descriptive-and-injunctive-norms]] (contested), [[source-credibility]] (contested), [[identity-leadership-model]] (contested), [[shared-fate]] (contested), [[collective-resilience]] (contested), [[panic-myth]] (contested), [[collective-fear]] (contested), [[informational-cascades]] (contested), [[social-media-induced-illness]] (contested), [[need-to-belong]] (contested), [[conspiracy-belief]] (contested), [[collective-narcissism]] (contested), [[sport-crowds]] (contested), [[le-bon-group-mind]] (dead). Rumour and news exposure are covered in [[frontier-misinformation-and-correction]]. Cases: [[tiktok-tics-2021]], [[covid-infodemic-2020]].
 

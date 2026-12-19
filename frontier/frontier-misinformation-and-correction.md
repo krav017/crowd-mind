@@ -93,6 +93,17 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, Behaviour: Pierri and colleagues 2022 named as an outside observational find, not a randomized test. OpenAlex abstract re-opened 2026-12-19."
     - "New on 2026-12-19: Suspected, conspiracy belief is not rising: enders-2021 named as the same author group, not an independent check (Replication and critique); prri-2022 added as near counter-evidence for one belief set (14% in March and 17% in October 2021, no reliability test; Key findings and Replication and critique)."
     - "Not changed (pass 2): Unknown, per-user concentration outside the United States (altay-2026) and the share of AI-written falsehood (dahlke-2026)."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), items 2, 6 and 7."
+  changes:
+    - "Shown, contact is common: dahlke-2026 2024 wave added (16.5%, CI 13.7% to 19.4%; pp. 7-8), marked as the same team and not independent; 'most exposed' scoped to 2020."
+    - "Suspected, removing superspreaders: thomas-2023-disrupting-hate-deplatforming added as a third removal study, on hate content, with limits."
+    - "Unknown, replacement of hidden or removed supply: thomas-2023 added as the nearest library test of replacement, with four points of difference from the item. Its grep list omitted the note; the searched record now carries the grep of 2026-12-19 (17 hits)."
+    - "Unknown, belief after long cuts: the sentence on network-wide removals now includes thomas-2023 (views and posts of hateful content, not beliefs)."
+    - "Unknown, per-user concentration: the altay-2026 country split added with the pass2-extra wording (12 of 19 concentration studies and 15 of 18 exposure studies carry a United States label; Supplementary Note A5, p. 30). The file does not say '7 non-US studies': the count has one entry per country label plus global and multi-country labels, and the note does not identify the rest. dahlke-2026 added (22.8 to 46.0 mean visits among the exposed, p. 8), stated as not a top-share figure. The closing 'What stays open' sentence rewritten. Searched record extended."
+    - "Unknown, AI-written falsehood: dahlke-2026 added (1,069 adults; 810 listed domains; 6.5% reached, CI 4.6% to 8.5%; 1.6% of untrustworthy visits against 2.1% in 2020; p. 16) with the limits the brief names: US only, domain level, browser logs, unexplained 2020 baseline of 2.6%, registered four weeks after logging began, 810 against more than 1,100 planned, party in place of candidate support in two hypotheses, same team as moore-2023. 'Not measured' narrowed to feeds, video, messaging, item level and other countries. Searched record extended."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 

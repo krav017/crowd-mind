@@ -2,10 +2,10 @@
 id: hypothesis-oscillation-onset-warning
 type: note
 title: "Hypothesis: a frozen oscillation detector fires at least 5 minutes before the first fall in over half of crush incidents and in under a quarter of dense safe crowds"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -47,6 +47,12 @@ redteam:
     - "Close wording: no 6-word run shared with the gu-2025, ma-2013, kim-2026 or Chang 2026 abstracts. No trading advice, no manipulation recipe."
     - "theorist fix 2026-12-13: (a) added What is already tested with located citations (gu-2025, ma-2013, gerlach-2021, kim-2026) and the two Chang finds as record-only nearest finds (abstracts re-read at OpenAlex; no notes, so not cited as support), stating that a seconds-scale rise in a density-and-spacing index on Meron and Seoul footage bears against a minutes-scale lead; Searched now covers OpenAlex, Crossref and arXiv, with the theorist queries added (new title-only or abstract-read finds: a 2026 Safety Science video crush-risk paper with no abstract, a 2025 optical-flow stampede detector on low-density clips, a 2010 arXiv information-entropy crush detector, validated in simulation; none tests oscillation onset or lead time). (b) Hypothesis now names 5 minutes and a 30-minute window, more than half of incidents and fewer than a quarter of dense incident-free crowds. (c) Confirms is two numbered one-sided exact binomial tests at alpha 0.05 (15 or more of 20 incident clips lead-positive; 5 or fewer of 40 incident-free clips with an alarm); Refutes is every other result; a gap test is shown to be implied. (d) Precondition defines a test not run: set sizes, full window coverage, an independent time of first fall, estimable and matched density, a detector frozen and hashed before any test clip is opened. (e) Power by exact binomial, assumptions labelled: 0.80 and 0.79, joint 0.64, at true rates 0.8 and 0.1; 0.97 at 0.9 and 0.05; 0.33 at 0.7 and 0.1. The old 10 against 20 design would give 0.15 at 0.8 and 0.1, so the design was resized to 20 and 40."
     - "skeptic recheck 2026-12-13: minor, verified. All five red-team defects fixed. (a) What is already tested cites gu-2025 (Method, Key findings, Replication and critique), ma-2013 (Key findings), gerlach-2021 (Key findings) and kim-2026 (Key findings, Replication and critique, What it changes), each opened and matched: four years and more than 5,000 people; pressure as a warning indicator after the fact; 16:45 to 16:50 and 16:45 to 16:49; five indicators, 25 runs, AUC 0.92 and 0.74, about three-quarters of corridor cells. Both Chang abstracts re-fetched at OpenAlex: CPI from P2PNet density and nearest-neighbour spacing, Meron 2021 and Seoul 2022 footage, sharp rise in the final seconds; 50 videos, 35 incidents, three risk classes. Cob-Parro 2025 (low- and medium-density clips, frame classifier) and arXiv 1008.2160 (entropy measure in a simulation, validated against one historical event) re-fetched and match. ssci.2026.107537 and ssci.2026.107438 still have no abstract. Searched covers OpenAlex, Crossref and arXiv. (b) 5 minutes and 30 minutes are in the Hypothesis sentence, with the 5 minutes labelled an assumption. (c) Confirms is two numbered one-sided exact binomial tests; Refutes is every other result; no equality rule. (d) Not-run precondition (a) to (d) present. (e) Recomputed with scipy: critical counts 15 of 20 (size 0.021) and 5 of 40 (size 0.043); power 0.804 and 0.794, joint 0.638 at 0.8 and 0.1; joint 0.975 at 0.9 and 0.05; 0.330 at 0.7 and 0.1; 10 and 20 clips (critical 9 and 1) give 0.147; 25 and 50 clips (critical 18 and 7) give 0.782; largest one-sided Fisher p over all count pairs meeting both conditions is 2.5e-6. All as stated. Fixed in place: the title said 'most' and 'rarely'; now 'over half' and 'under a quarter', as in the Hypothesis; the same wording fix in frontier-crowd-safety-and-dynamics. Recheck search added to Searched; it found one pre-2023 near find (Bottinelli and Silverberg, arXiv 1809.07875: a density wave at a rock concert forecast about 1 s ahead from video), which fits point 1 and does not change the status. Non-blocking: precondition (c) lets the incident-free set be up to 1 person per square metre less dense than the incident set, a tolerance that favours condition (2); the report should give both density medians. No 7-word run shared with any re-fetched abstract. No trading advice, no manipulation recipe."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 5."
+  changes:
+    - "Searched, first review line: doi 10.1016/j.ssci.2026.107438 now linked to its note, bhargavan-2026-cctv-early-warning, and described as a title-only record that is not cited as support. No other line changed."
 ---
 
 Part of [[frontier-crowd-safety-and-dynamics]].

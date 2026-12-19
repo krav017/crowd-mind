@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [hoffer-1951-true-believer, wolfowicz-2021-radicalization-risk-factors, mcadam-1986-high-risk-activism, kruglanski-2014-significance-quest, pfundmair-2022-exclusion-radicalism, satyanath-2017-bowling-for-fascism]
 related: [arendt-mass-atomization, ellul-total-propaganda, canetti-crowd-types, significance-quest, need-to-belong, uncertainty-identity, identity-fusion, resource-mobilization, clustering-and-weak-ties, ingroup-and-outgroup, collective-narcissism, social-identity-theory, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
 glossary:
   true believer: "Hoffer's name for the convert who joins a mass movement to escape a self he finds spoiled."
   interchangeability: "Hoffer's claim that opposite movements compete for the same recruits because the motive, not the doctrine, drives joining."
@@ -24,6 +24,14 @@ review:
     - "Wolfowicz bullet: removed \"such as age and income\" and \"No single trait\"; the abstract names no specific factors. Reworded the inference about the misfit."
     - "McAdam bullet and Real example: \"did not separate\" and \"both groups shared the values\" overstated the abstract (\"primarily\"); reworded."
     - "Real example: removed \"mostly college students\", \"register Black voters\" and \"broad moral support\"; not on the opened page."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 11."
+  changes:
+    - "Best counter-evidence, wolfowicz bullet: 'The abstract reports no separate estimate for poverty or displacement' replaced with the factor-level values the note now records: unemployment .05 (attitudes, k = 13, Table 5), .06 not significant (intentions, k = 2, Table 6), .19 with interval .06 to .31 (behaviour, k = 7, Table 7; .29 in EU samples, not significant in US samples, Table 9); SES -.04 (attitudes only, k = 27, Table 5); recent job loss .37 (behaviour, k = 2, Table 7); immigrant status not significant for attitudes (.01) and behaviour (.05), protective for intentions (-.22, interval -.38 to -.05), with the bias-adjusted .12 for behaviour (Table 13); prior incarceration .63 and criminal history .35 (Table 7). Stated as cross-sectional group differences, not forecasts."
+    - "wolfowicz-2021-radicalization-risk-factors was verified: true and status: draft (skeptic re-check of the librarian's 2026-12-19 table values running) when this was written; cited on the coordinator's instruction of 2026-12-19."
+    - "Grade unchanged: contested."
 ---
 ## Claim
 Hoffer claimed in 1951 that mass movements of every kind recruit the same frustrated person who wants to escape a spoiled self; the misfit portrait fares badly against recruitment data, while a narrower motive, the wish to matter combined with a network that offers a route, keeps partial support.
@@ -52,7 +60,7 @@ This is an essayist's portrait. Treat it as a lens.
 Neither source is a replication or a meta-analysis of Hoffer's claim. No direct test of interchangeability was found.
 
 ## Best counter-evidence
-- [[wolfowicz-2021-radicalization-risk-factors]]: systematic review and meta-analysis of 127 studies, 206 samples and 1,302 effect sizes across more than 100 factors. Risk is spread over many factors. Sociodemographic factors gave the smallest estimates, which does not fit a portrait built on social position. The abstract reports no separate estimate for poverty or displacement. Most studies were cross-sectional.
+- [[wolfowicz-2021-radicalization-risk-factors]]: systematic review and meta-analysis of 127 studies, 206 samples and 1,302 effect sizes across more than 100 factors. Risk is spread over many factors. Sociodemographic factors gave the smallest estimates, which does not fit a portrait built on social position. The full text gives separate estimates for poverty and displacement, as pooled correlations (same note, Key findings, Tables 5 to 7). Poverty markers are near zero for radical attitudes: unemployment r = .05 (k = 13) and socioeconomic status -.04 (k = 27) (Table 5). For intentions, unemployment is not significant (.06, k = 2; Table 6). For radical behaviour, unemployment is .19, with an interval from .06 to .31 (k = 7; Table 7); it is .29 in EU samples and not significant in US samples (Table 9). Recent job loss, the marker closest to Hoffer's newly poor, is .37 for behaviour, from only 2 effect sizes (Table 7). Immigrant status is not significant for attitudes (.01) or behaviour (.05), and for intentions it is protective (-.22, interval -.38 to -.05) (Tables 5 to 7). So the poor part of the portrait has almost no support for attitudes and small support for behaviour, with job loss the one moderate marker, and the displaced part has none in the main estimates; a bias-adjusted estimate for immigrant status and behaviour rises to .12 (interval .02 to .21; Table 13). Prior incarceration (.63) and criminal history (.35) are larger for behaviour than any poverty marker (Table 7). These are differences between groups, from mostly cross-sectional samples; they are not forecasts of who will join (same note, Replication and critique).
 - [[mcadam-1986-high-risk-activism]]: applications for the 1964 Freedom Summer project. The 720 who went had more organizational memberships, more prior activism and stronger ties to other volunteers than the 241 who withdrew. The abstract names structure, not values, as what mainly separated the two groups.
 - [[satyanath-2017-bowling-for-fascism]]: 229 German towns. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. A 2025 critique disputes the econometrics, and the dispute is open.
 

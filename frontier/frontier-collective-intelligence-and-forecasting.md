@@ -71,6 +71,13 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Suspected, model populations: 'No study in the library separates interaction from recall' replaced; Quadri 2026 (Zenodo) named as recorded in ashery-2025 and barrie-2025 (Replication and critique), results not read, not cited as support. New on 2026-12-19: 'No peer-reviewed study' scoped with 'found'."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, machine-written inputs: narrowed to undisclosed inputs; benjamin-2023 named for disclosed machine forecasts added at aggregation (see Suspected; note p. 10 and p. 11)."
     - "Not changed (pass 2): the adaptive-networks Suspected item with '719 and 702 participants' and the Unknown bullet on slow or noisy feedback (almaatouq-2020)."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 4."
+  changes:
+    - "Suspected, influence that follows proven accuracy: '719 and 702 participants' sat beside the 18% and 40% cuts, which come from Experiment 1 alone (N = 719). Now split by experiment; Experiment 2 (N = 702) reported with its own 16% result and the internal replication (almaatouq-2020, Method and Key findings)."
+    - "Unknown, slow or noisy feedback: rewritten. Thinner feedback was tested once (16%, P = 0.024; 11%, P = 0.096; 29% in adapted rounds, P = 0.003; best member did not adapt with no feedback). Feedback was never delayed or degraded in the experiments; noise appears only in the simulation, whose figure the note cites unopened. Searched record extended with the library grep of 2026-12-19 (10 hits)."
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 

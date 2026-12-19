@@ -97,6 +97,14 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, Behaviour: narrowed; the 4.5-month donation follow-up recorded."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Unknown, outside paid single-issue settings: Talk2AI and the hackenburg repeat sessions recorded as near-tests, not as an answer (carrillo-2026 dataset pp. 2 and 4; companion section 3.1, p. 9; hackenburg-2026 SI 4.2, Tables S7 and S9). New on 2026-12-19: 'overt' removed from the hackenburg sessions, because the note does not record what persuadees were told; the dataset citation now also names Replication and critique, where the missing control and the self-rated outcomes are stated; opening sentence reworded."
     - "Not changed (pass 2): Unknown, bonded companion bot (kirk-2025)."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 1."
+  changes:
+    - "Unknown, bonded companion bot: rewritten. kirk-2025-relationship-seeking-ai (verified) ran weekly persuasion tasks under a relationship-seeking manipulation and holds the results for a separate manuscript not found (Method, v2 p. 17; Replication and critique). Published results stated as not persuasion results: separation distress +0.61 pp a week, FDR-adjusted p = 0.045 (v2 p. 6); belief in AI consciousness 4.93 pp higher between arms at one post-study time point (v2 p. 10). Limits added: late registration, preprint, one model family, UK adults."
+    - "Same bullet: the searched list now names the kirk note, the library grep of 2026-12-19 (companion, relationship-seeking, bonded) and the note's own re-run searches for the separate manuscript."
+    - "Not changed: Suspected, companion chats relieve loneliness briefly. The kirk note also reports no psychosocial benefit after a month (Key findings); adding it there is left as an option for the recheck."
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

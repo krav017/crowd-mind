@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [arendt-1951-origins-totalitarianism, satyanath-2017-bowling-for-fascism, mcadam-1986-high-risk-activism, pfundmair-2022-exclusion-radicalism, wolfowicz-2021-radicalization-risk-factors, ernst-2022-loneliness-meta-analysis, desmet-2022-psychology-totalitarianism, borch-2012-politics-of-crowds]
 related: [hoffer-true-believer, ellul-total-propaganda, canetti-crowd-types, le-bon-group-mind, need-to-belong, significance-quest, uncertainty-identity, clustering-and-weak-ties, resource-mobilization, preference-falsification, pluralistic-ignorance, networked-protest, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
 glossary:
   atomization: "The loss of class, club and neighbourhood ties that leaves a person socially alone."
   mass (Arendt): "People who belong to no class or organized interest group and so have no settled political home."
@@ -29,6 +29,15 @@ review:
     - "Mechanism step 6: marked the \"product of rule\" half as not verified."
     - "Wolfowicz bullet: \"no single class of factors predicts strongly\" is not what the abstract says; reworded."
     - "Real example: removed \"sports and singing societies\"; not in the abstract."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 11."
+  changes:
+    - "Best counter-evidence, wolfowicz bullet: 'The abstract gives no estimate for isolation' replaced with the values the note now records: low integration .20 (attitudes, k = 21), .18 (intentions, k = 9), .11 (behaviour, k = 2, self-reported radical violence); disconnectedness .16, anomia .19 and social support -.12, attitudes only (Table 5); all in the small tier; the authors' conclusion on integration (section 8.2.2); .63 and .35 for comparison (Table 7). Stated as cutting both ways and as cross-sectional group differences from 2003 to 2020 OECD samples, not forecasts."
+    - "Evidence: one sentence pointing to that bullet, so the 'no meta-analysis backs atomization as the cause' line stays exact."
+    - "wolfowicz-2021-radicalization-risk-factors was verified: true and status: draft (skeptic re-check of the librarian's 2026-12-19 table values running) when this was written; cited on the coordinator's instruction of 2026-12-19."
+    - "Grade unchanged: contested."
 ---
 ## Claim
 Arendt argued in 1951 that totalitarian movements recruit from isolated people left over when class ties collapse; the recruitment data available, themselves disputed, point the other way, toward well-connected joiners, so the recruitment half of the thesis is held loosely and the rest is an untested lens.
@@ -54,12 +63,12 @@ Arendt wrote in the shadow of fascism. [[borch-2012-politics-of-crowds]] shows t
 ## Evidence
 - [[pfundmair-2022-exclusion-radicalism]]: narrative review of experiments. Being shut out raised stated willingness to fight and die for a cause, approval of extreme parties and willingness to take illegal political action. The authors call the evidence "initial". Outcomes are intentions after a short manipulation.
 
-No replication, meta-analysis or large preregistered study backs atomization as the cause of totalitarian recruitment.
+No replication, meta-analysis or large preregistered study backs atomization as the cause of totalitarian recruitment. One meta-analysis finds low integration and related measures to be small correlates of radical attitudes; it is set out under Best counter-evidence, because it also shows how modest they are.
 
 ## Best counter-evidence
 - [[satyanath-2017-bowling-for-fascism]]: new data on associations in 229 towns and cities in interwar Germany. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. Clubs carried the movement. The effect was absent in federal states with more stable governments. The result is a correlation across towns. A 2025 paper by two economic historians says mistakes in the statistics and in the handling of historical sources undercut two prominent studies of the Nazi rise. Its abstract does not name them; the title of a 2022 reply by two of the authors, which answers an earlier version and was not opened, ties the critique to this one. The dispute is open.
 - [[mcadam-1986-high-risk-activism]]: 720 participants in Freedom Summer had more organizational memberships and stronger ties to other volunteers than 241 applicants who did not go. One democratic movement, so transfer is uncertain.
-- [[wolfowicz-2021-radicalization-risk-factors]]: meta-analysis of 127 studies and 1,302 effect sizes. Risk is spread over more than 100 factors, and attitudinal and experiential factors are too small for interventions on them to cut risk much. The abstract gives no estimate for isolation, so it bears on a one-cause account only indirectly.
+- [[wolfowicz-2021-radicalization-risk-factors]]: meta-analysis of 127 studies and 1,302 effect sizes. Risk is spread over more than 100 factors, and attitudinal and experiential factors are too small for interventions on them to cut risk much. The full text does give estimates for isolation and belonging, as pooled correlations (same note, Key findings, Tables 5 to 7), and they cut both ways. Low integration: r = .20 for radical attitudes (k = 21), .18 for intentions (k = 9) and .11 for behaviour, the last from 2 effect sizes of self-reported radical violence. For attitudes only: disconnectedness .16, anomia .19 and social support -.12 (Table 5). So isolation is a real correlate of radical attitudes. It is also a modest one: every one of these estimates sits in the review's small tier, well below prior incarceration (.63) and criminal history (.35) for behaviour (Table 7), and the authors conclude that integration matters but is not among the strongest factors (section 8.2.2). That fits many small causes and does not fit isolation as the master cause. Limits: these are differences between groups in mostly cross-sectional samples, not forecasts; and the studies date from 2003 to 2020 in OECD countries, not from interwar movements (same note, Method and Replication and critique).
 - [[ernst-2022-loneliness-meta-analysis]]: pandemic lockdowns were a large natural rise in isolation. Across 19 longitudinal studies loneliness rose by a standardized mean difference of 0.27, a small amount. The ledger grades [[lasting-isolation-residue]] `hypothesis`.
 
 The counter-evidence is itself disputed and partly from a different kind of movement. That is why the grade is `contested`, not `dead`. No ledger claim covers atomization directly.

@@ -74,6 +74,13 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Suspected, staff guidance: forssberg-2019 added as a lead (46.6 s against 65.4 s, one drill each, alarm type also differed; Key findings, Table 6)."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: What changed since 2020, policing: narrowed to an outside causal test of dialogue policing."
     - "Not changed (pass 2): Unknown, live density sensing (bhargavan-2026)."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 5."
+  changes:
+    - "Unknown, live density sensing: bhargavan-2026-cctv-early-warning named as a title-only record (design and results not read; the note bars its use as support). 'No note tests' narrowed to 'no note whose text or abstract was read'. Searched record extended with the library grep of 2026-12-19 (14 hits)."
+    - "Suspected, oscillation onset as a warning: the same title-only record named, so the item agrees with hypothesis-oscillation-onset-warning; 'No prospective test' scoped to the sources read."
 ---
 
 Scope: crowd physics, crushes, density sensing, evacuation, safety engineering and crowd policing since 2020. Cards used: [[crowd-crush]] (contested), [[crowd-density-and-flow]] (contested), [[crowd-safety-engineering]] (contested), [[panic-myth]] (contested), [[collective-resilience]] (contested), [[policing-legitimacy]] (contested), [[riot-escalation]] (contested), [[elaborated-social-identity-model]] (contested), [[agent-based-models]] (contested), [[bystander-intervention]] (contested). Ledger claims: [[dense-crowds-move-collectively-without-intent]] (solid), [[crowd-crushes-come-from-density-not-panic]] (contested), [[mass-panic-in-disasters-is-rare]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested). Cases: [[itaewon-crush-2022]], [[astroworld-2021]], [[love-parade-2010]].

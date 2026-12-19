@@ -191,6 +191,26 @@ theorist_fix_r5:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: section 10 Unknown, prediction markets (triage R 29): douven-2026 uses market prices only as a benchmark and the market beat its 15 models (Method, Key findings)."
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: section 12 Unknown, behaviour (triage R 31): 'in a randomized test' added; Pierri and colleagues 2022 named as an outside find. OpenAlex abstract re-opened 2026-12-19."
     - "Not changed: triage R 4 (the triage says review.md can stay). Pass-2 statements left untouched: companion bot (sections 5 and 7), live density sensing (section 9), radicalization acts (section 11), platform bans (section 11), concentration outside the US and the share of AI-written falsehood (section 12). The hypothesis table header was left as the brief asks."
+theorist_fix_r5b:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), items 1 to 9: the twins of the theme-file changes."
+  changes:
+    - "Section 1 Unknown, why distancing waned: westgate-2023-pandemic-boredom linked for one rival (8,031-person weekly panel, within-person boredom did not predict later drops in distancing; Method and Key findings); stated as a self-report panel, not a causal test; no causal wording about lockdowns and boredom."
+    - "Section 4 Shown, large holders: 'only the first version calls them institutional' was wrong; the June 2026 full text does too (cipriani-2024, Key findings, p. 17). Proxy caveat on the retail side added (pp. 2, 11-12)."
+    - "Section 4 Shown, uninsured funding: the September 2024 revision drops the weak-but-not-run remark from the abstract only; the June 2026 full text keeps it (Appendix E, p. 71: 9 of 22 run banks in the worst tenth on none of four measures); uninsured share predicts, HTM losses do not (Section 5.1, p. 28)."
+    - "Section 5 Unknown and section 7 Unknown, bonded companion bot: kirk-2025-relationship-seeking-ai added (persuasion tasks run, results unpublished, v2 p. 17; 4.93 pp between arms at one time point, v2 p. 10; late registration)."
+    - "Section 9 Unknown, live density sensing: bhargavan-2026-cctv-early-warning named as a title-only record whose design and results were not read."
+    - "Section 11 Shown, radicalization: 'Mostly attitudes, not acts' replaced. The wolfowicz behaviour pool stated with the corrected wording: 33 factors, 137 effect sizes, 12 behaviour-only studies plus 9 survey samples with self-reported radical violence, neither design following people forward (Method 6.1.2, Table 3; Key findings 6.3.3, Table 7). da-silva-2023 measured intentions only (Replication and critique)."
+    - "Section 11 Suspected, removed platforms: mccabe-2024 and thomas-2023-disrupting-hate-deplatforming added for the on-platform audience response."
+    - "Section 11 Unknown: 'acts rather than intentions' narrowed to a pooled prospective test; a second open item added on where audiences and displaced users go off the acting platform."
+    - "Section 12 Shown, contact: dahlke-2026 2024 wave added (16.5%, same team, not independent; pp. 7-8)."
+    - "Section 12 Suspected, removing superspreaders: thomas-2023 added for hate content on Facebook."
+    - "Section 12 Unknown, substitution: thomas-2023 added as the nearest test of replacement, with its limits (hate content, removal, observational, six removals, Meta-employed authors, Facebook only)."
+    - "Section 12 Unknown, concentration: altay-2026 split added with the pass2-extra wording: 12 of 19 concentration studies carry a United States label (Supplementary Note A5, p. 30); no count of non-US studies is given. dahlke-2026 added for the 2024 rise in visits among the exposed (22.8 to 46.0, p. 8), stated as not a top-share figure."
+    - "Section 12 Unknown, AI-written falsehood: dahlke-2026 added (6.5% reached, 1.6% of untrustworthy visits, p. 16) with limits: US only, domain level, browser logs, unexplained 2020 baseline, registered four weeks after logging began."
+    - "Not changed: the hypothesis table (claims and designs are unchanged) and its header."
+    - "wolfowicz-2021-radicalization-risk-factors was verified: true and status: draft (skeptic re-check of the librarian's 2026-12-19 table values running) when this was written; cited on the coordinator's instruction of 2026-12-19."
 ---
 ## What changed after 2020, and how to read this file
 
