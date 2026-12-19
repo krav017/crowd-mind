@@ -67,3 +67,9 @@ All four files have findings; none is fatal. The report gives file lines, full-t
 - hypothesis-oscillation-onset-warning: 4.1 (Gerlach dates wave onset 7 to 19 minutes before the pile; "shows no lead" is wrong; east-entry waves without a fatal pile).
 - Twins named: `frontier/frontier-pandemic-collective-behaviour.md` (about lines 191, 200), `frontier/review.md` (about lines 376, 386, 586, 588), `frontier/frontier-crowd-safety-and-dynamics.md` (about lines 109, 118). The love-parade case already has the right times; the hypothesis files must match it.
 - Counts taken from the Feliciani Zenodo file are one skeptic's own count: not to be written into any file until recounted.
+
+## E. Twins reported by skeptic E after signing the six round-6 notes (2026-12-19)
+
+12. `frontier/frontier-misinformation-and-correction.md` about line 184: "Neither note gives a share figure". The chen-2023 note now gives 15.4% and 6.1% of participants watching, and 1.7% and 0.6% of participants supplying 80% of watch time.
+13. `frontier/frontier-movements-and-mobilization.md` about line 168: says the Parler result rests on "a panel shared with" hosseinmardi-2021. The notes record the same supplier and research group, not the same panel or months. Say that.
+14. `frontier/frontier-pandemic-collective-behaviour.md` about line 236 and `frontier/review.md` about line 661: repeat the tic hypothesis as posed; follow item 2.

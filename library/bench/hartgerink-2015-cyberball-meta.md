@@ -92,17 +92,45 @@ review_2026_12_19i:
     - "Cards that depend on it: the repository was searched for the slug. One card cites it, need-to-belong. Two library notes link to it (baumeister-1995-need-to-belong, blackhart-2009-rejection-meta); neither repeats a figure."
     - "Copying: no run of 7 tokens in the body is shared with the full text. One quoted word."
   follow_up: "The need-to-belong card, Evidence, was aligned in the same pass to the two primary figures, worded so that it does not say the Results are lower throughout (its skeptic_align_2026_12_19i). When the librarian adds the subset figure, the theorist should decide whether the card carries it."
+librarian_fix_2026_12_19c:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "review_2026_12_19i failed Key findings, first bullet: 'The Results give lower figures' is true of the primary analyses only. A secondary analysis gives a higher pooled figure."
+  opened:
+    - "Open full text, PMC4449005, through NCBI efetch, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4449005&retmode=xml (HTTP 200, 223,974 bytes; licence CC BY 4.0). Read: the abstract; Method, Study inclusion criteria; the whole Results section (Primary analyses, both hypotheses; Secondary analyses: Measures, Composition, Homogeneity; Tables 3 to 5 and the Figure 3 caption); Discussion, first three paragraphs; Discussion, Williams's model, first three paragraphs; Discussion, Limitations. The running text was searched for every stated d and interaction estimate."
+  confirmed:
+    - "Results, Secondary analyses, Homogeneity, first paragraph: a subset of 19 typical Cyberball studies (three players, 30 throws, under five minutes, immediate fundamental-need measures only, single or composite) gives a mean simple ostracism effect of d = -2.05, 95% CI -2.44 to -1.65. The same paragraph gives I-squared of 83% for the subset."
+    - "Results, Primary analyses, Moderation of ostracism (Hypothesis 2): first measure, k = 52, average interaction -0.46, 95% CI -0.64 to -0.28 (first paragraph); last measure, k = 46, interaction intercept -0.20, p = .052, 95% CI -0.402 to 0.002; with three outliers removed, -0.32, p = .029 (second paragraph)."
+  other_pooled_estimates_searched:
+    - "Stated pooled simple effects in the running text of the Results: -1.36 (first measure), -0.76 (last-measure intercept; the paragraph closes on about -0.73) and -2.05 (19-study subset). No other pooled simple effect is printed as a number."
+    - "Results, Secondary analyses, Measures: subset estimates of the simple effect (all, fundamental, intrapersonal, interpersonal, model) are shown only as dots in Figure 3; the XML carries no numbers for them. The text says the effect is weaker for interpersonal than for intrapersonal measures. The bullet does not speak to these."
+    - "Tables 4 and 5 print meta-regression intercepts, -2.14 (k = 45, first measure; 95% CI -4.35 to 0.07) and -1.12 (k = 41, last measure). These are predicted values at the reference categories with covariates at zero, not pooled averages, so they are not put in the bullet."
+  noted:
+    - "Key findings, third bullet, said without qualification that both measures were open to moderation. The abstract and the Discussion say so. The Results paragraph on the last measure reports a non-significant interaction intercept (p = .052) that becomes significant when three outliers are removed. The bullet now carries both, with the locator."
+    - "Table 3 prints the overall last-measure interaction as -0.19 (95% CI -0.40 to 0.02, p = .069) and the Discussion repeats -.19; the Results text gives the intercept as -0.20 (p = .052). The bullet uses the Results text."
+  change: "Key findings, first bullet: 'The Results give lower figures' became 'The primary analyses give lower figures', and one sentence with the 19-study subset figure, its definition and locator was added. Key findings, third bullet: the Results figures on moderation added. Method, last sentence: rewritten to say the whole Results section was read, plus three passages outside it. No other line changed."
+  status_change: "none; stays draft with reviewer_agent empty for a skeptic re-check."
+  for_theorist: "The need-to-belong card may carry the subset figure (d = -2.05, 19 typical studies) beside the two primary figures; the theorist decides."
+  changed:
+    - before: "On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened for four passages only: the study inclusion criteria, the first primary analysis, the second paragraph of the Discussion and the limitations."
+      after: "On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened. The Results section was read whole, primary and secondary analyses. Outside the Results, three passages were read: the study inclusion criteria, the first three paragraphs of the Discussion and the limitations."
+    - before: "The Results give lower figures: a random-effects average"
+      after: "The primary analyses give lower figures: a random-effects average"
+    - before: "The Discussion, second paragraph, repeats -1.36 and -.76.\n"
+      after: "The Discussion, second paragraph, repeats -1.36 and -.76. One secondary analysis gives a higher figure: d = -2.05 (95% CI -2.44 to -1.65) in a subset of 19 typical Cyberball studies. Typical means three players, 30 throws, a game shorter than five minutes, and only immediate measures of fundamental needs (Results, Secondary analyses, Homogeneity, first paragraph).\n"
+    - before: "- The first measure and the last one were each open to moderation.\n"
+      after: "- The first measure and the last one were each open to moderation. That is how the abstract and the Discussion, second paragraph, put it. The Results are less even: the pooled interaction was -0.46 (95% CI -0.64 to -0.28, k = 52) on the first measure, and on the last measure its intercept was -0.20 (95% CI -0.402 to 0.002, p = .052, k = 46), which reached significance only once three outliers were removed (Results, Primary analyses, Moderation of ostracism, Hypothesis 2, first two paragraphs).\n"
 ---
 ## Thesis
 Being left out of a simple ball-tossing game hurts, the hurt is large, and it appears across many versions of the game and many kinds of people. The claim that the first reaction cannot be moderated is weaker than its authors proposed.
 
 ## Method
-A meta-analysis of 120 studies using Cyberball, with 11,869 participants in total. Cyberball is an online game in which computer-controlled players stop throwing the ball to the participant. The authors pooled effects and tested moderators: number of players, length of exclusion, number of throws, type of needs scale, gender, age, country, and type of outcome. Abstract read on OpenAlex on 2026-12-13. On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened for four passages only: the study inclusion criteria, the first primary analysis, the second paragraph of the Discussion and the limitations.
+A meta-analysis of 120 studies using Cyberball, with 11,869 participants in total. Cyberball is an online game in which computer-controlled players stop throwing the ball to the participant. The authors pooled effects and tested moderators: number of players, length of exclusion, number of throws, type of needs scale, gender, age, country, and type of outcome. Abstract read on OpenAlex on 2026-12-13. On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened. The Results section was read whole, primary and secondary analyses. Outside the Results, three passages were read: the study inclusion criteria, the first three paragraphs of the Discussion and the limitations.
 
 ## Key findings
-- Ostracism has a large average effect. The abstract gives d above 1.4 in absolute size. The Results give lower figures: a random-effects average of d = -1.36 (95% CI -1.54 to -1.18) on the first measure (k = 120), and an intercept of d = -0.76 (95% CI -0.91 to -0.61) on the last measure (k = 95) (Results, Primary analyses, Simple ostracism effect, Hypothesis 1). The Discussion, second paragraph, repeats -1.36 and -.76.
+- Ostracism has a large average effect. The abstract gives d above 1.4 in absolute size. The primary analyses give lower figures: a random-effects average of d = -1.36 (95% CI -1.54 to -1.18) on the first measure (k = 120), and an intercept of d = -0.76 (95% CI -0.91 to -0.61) on the last measure (k = 95) (Results, Primary analyses, Simple ostracism effect, Hypothesis 1). The Discussion, second paragraph, repeats -1.36 and -.76. One secondary analysis gives a higher figure: d = -2.05 (95% CI -2.44 to -1.65) in a subset of 19 typical Cyberball studies. Typical means three players, 30 throws, a game shorter than five minutes, and only immediate measures of fundamental needs (Results, Secondary analyses, Homogeneity, first paragraph).
 - It holds across structural features of the game, across samples, and across outcome types.
-- The first measure and the last one were each open to moderation.
+- The first measure and the last one were each open to moderation. That is how the abstract and the Discussion, second paragraph, put it. The Results are less even: the pooled interaction was -0.46 (95% CI -0.64 to -0.28, k = 52) on the first measure, and on the last measure its intercept was -0.20 (95% CI -0.402 to 0.002, p = .052, k = 46), which reached significance only once three outliers were removed (Results, Primary analyses, Moderation of ostracism, Hypothesis 2, first two paragraphs).
 - Time since exclusion did not predict the size of the last measure.
 - Support for the idea of a moderation-proof reflex stage is called "tenuous".
 
