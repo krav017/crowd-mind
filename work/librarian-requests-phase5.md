@@ -72,3 +72,7 @@
 - cipriani-2024-tracing-bank-runs: record the June 2026 pages on events after 10 March (12 March guarantee pp. 1, 16, 45; discount window and BTFP p. 37 fn 32; First Republic's $30bn p. 15; Silvergate p. 9), so the case Timeline can cite them.
 - cipriani-2024-tracing-bank-runs: record whether Silicon Valley Bank is in the 624-bank sample and among the 22 run banks.
 - cipriani-2024-tracing-bank-runs: Table 6 significance for tier-1 capital and cash.
+
+## Added 2026-12-19 (recheck batch 1)
+- New note: Ludwig, Mueller, Nikolajevic and Grote 2025, Information, Communication & Society, doi 10.1080/1369118x.2024.2435998 (open text at the KIT repository, publikationen.bibliothek.kit.edu/1000188950). Working news recommenders, Germany n = 1,786 and United States n = 1,306, one sitting. Same lab as ludwig-2023: one independence group. Once it exists, the theorist weighs it against feeds Shown item 4, What changed item 1 and the echo-chambers card.
+- almaatouq-2020-adaptive-networks, "What it changes in the map": says the best member could not adapt to the shift at round 11. The paper's statement is about the adapted periods in both halves (rounds 6-10 and 16-20).

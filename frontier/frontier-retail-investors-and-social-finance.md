@@ -2,7 +2,7 @@
 id: frontier-retail-investors-and-social-finance
 type: note
 title: "Frontier review: retail investors and social finance after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -84,6 +84,19 @@ theorist_fix_r5b:
     - "Shown 5: 'Only the abstracts were read ...' was stale and is replaced. The weak-but-not-run remark was dropped from the September 2024 abstract only; the June 2026 full text keeps it (cipriani-2024, Key findings; Appendix E, pp. 71-75; p. 71). Regression results added from the note: 624 banks, 22 run banks; 1.7 to 2.0 pp by the current Table 7 against a 3.5% base rate, with the text's 2.1 flagged as matching the May 2024 table; HTM losses not predictive; adjusted R-squared below 0.07; AUC 0.766 to 0.833; publicly traded predicts a run."
     - "Shown 4: twin of review.md section 4: institutional wording in the first abstract and the June 2026 full text (p. 17); retail side is a proxy (pp. 2, 11-12)."
     - "Unknown, path from a tweet to a withdrawal: the daily panel VAR added as the nearest measured order (stock returns lead payment outflows, not the reverse; Section 5.3, pp. 31-32, Table 8), with no post series. A missing full stop fixed."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "Recheck of theorist_fix_r5 and theorist_fix_r5b (gate 5: run-channel wording; cipriani-2024 full-text lines in Shown 4, Shown 5 and the tweet-to-withdrawal Unknown)."
+  checked:
+    - "Shown 5 and Shown 4 read against cipriani-2024 (Method, Key findings, Replication and critique) and against the June 2026 PDF itself, re-opened at newyorkfed.org (cover 'May 2024; revised June 2026'): 1.7 to 2.1pp in the text and 3.5% base rate (p. 28); Table 7 coefficients 0.017, 0.020, 0.020, publicly traded 0.062, 0.058, 0.052, adjusted R-squared 0.044, 0.053, 0.065, area under the ROC curve 0.766, 0.783, 0.833 (p. 29); HTM losses not a significant predictor (p. 28); about 0.8 called relatively high (p. 33); 9 of the 22 run banks in the worst decile of none of the four measures (Appendix E, p. 71); Signature's 1,600 withdrawals read as large institutional depositors; 624 banks in the regression sample. All match the file."
+    - "Unknown, path from a tweet to a withdrawal: the panel VAR is daily, January through March 2023, publicly traded banks; Granger p-values 0.021 for returns leading payment z-scores and 0.718 for the reverse (Section 5.3, pp. 31-32, Table 8). Matches. Unknown, run channels: cookson-2026 Key findings (prior Twitter exposure with classic run risk predicts more severe runs and larger outflows) match 'joins two channels'."
+    - "Shown items 4 and 5, the only Shown items changed, end with 'Grade: contested'. All 59 wikilinks resolve; grade labels match (all contested); every cited source note is verified true and status verified. Every Unknown bullet and the Shown 5 no-replication line end with a searched list."
+    - "Twins agree: frontier/review.md section 4 (large holders; uninsured funding) and hypothesis-run-chatter-follows-large-exits (What is already tested, rivals, Current grade). The case silicon-valley-bank-run-2023 is under rewrite by the analyst and was not compared."
+    - "Skeptic searches 2026-12-19. Library greps: Granger, lead-lag or panel VAR (8 notes; only cipriani-2024 orders a public signal against run outflows); mobile banking, branch density or digital bank (koont-2024, benmelech-2023). OpenAlex from 2023: 'social media posts lead deposit withdrawals intraday bank run 2023 high-frequency'; 'tweets deposit outflows Granger bank run Silicon Valley Bank hourly'; from 2024: 'bank run 2023 decomposition digital banking social media depositor concentration speed of withdrawals'. No study with a post series against deposit or payment flows, and no single design that separates the three channels. Nearest find, no abstract served: Lyocsa, Halouskova and Haugom 2023, Finance Research Letters, doi 10.1016/j.frl.2023.104209, on intraday attention and bank stock price variation by its title."
+    - "No 7-word run shared with the June 2026 full text or the two earlier abstracts (script check). Mechanisms only; no trading advice; no manipulation recipe."
+  fixes: []
 ---
 
 Scope: meme stocks, trading apps, crypto cycles, the March 2023 bank runs, finfluencers and attention-driven trading. Mechanisms and probabilities only; nothing here is an instruction to buy or sell. Cards used, all graded contested: [[meme-stocks]], [[trading-apps]], [[finfluencers]], [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[short-squeezes]], [[forced-selling]], [[limits-to-arbitrage]], [[echo-chambers]], [[committed-minorities]], [[informational-cascades]], [[panic-myth]]. Ledger claims: [[retail-attention-herds-predict-poor-returns]] (contested), [[limits-to-arbitrage-let-mispricing-persist]] (contested), [[influencers-start-cascades]] (contested). Cases: [[gamestop-2021]], [[silicon-valley-bank-run-2023]], [[crypto-cycle-2021]].
