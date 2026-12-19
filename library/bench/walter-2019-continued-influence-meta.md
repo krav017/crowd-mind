@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -84,6 +84,20 @@ librarian_second_key_2026_12_19:
     - "Cards that depend on it: 'Misinformation' and 'Rumour correction in a crisis' removed. Only the debunking card cites this note, and no card of the second name exists (searched: map/ for the slug and for a card title with rumour or rumor). The line now links [[debunking]]."
     - "Replication and critique: 'The worldview moderator' now reads 'The worldview result', to match the Method fix. The abstract does not use the word moderator. No other word changed."
   also_seen_not_used: "Three of the Chan paper's reference entries at Crossref begin with an asterisk, the usual mark for a pooled study. Only its entries without a DOI carry text there, so the mark cannot be read for the six shared works. This paper's entries carry no such mark at Crossref."
+review_2026_12_19g:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  result: "Signed. The two passages narrowed in review_2026_12_19f now carry the librarian's second key (librarian_second_key_2026_12_19), and the librarian's two own edits hold."
+  opened:
+    - "Crossref record, https://api.crossref.org/works/10.1177/0093650219854600 (HTTP 200, fetched again): abstract; 56 references, 48 with a DOI."
+    - "Crossref record of the Chan paper, https://api.crossref.org/works/10.1177/0956797617714579 (HTTP 200, fetched again): abstract; 48 references, 35 with a DOI."
+    - "The note itself, whole body, re-read from disk after the librarian's edits."
+  librarian_edits_checked:
+    - "'The worldview result' in Replication and critique: holds. The abstract does not use the word moderator, and it speaks of corrections being more successful when they fit the audience's worldview, not of reversal."
+    - "Cards that depend on it now links the debunking card only: holds. map/ searched for this note's slug; debunking is the one file that carries it."
+  body_recheck: "No other body line changed since review_2026_12_19f. No run of 7 words is shared with the abstract."
+  note_for_readers: "One fact found while checking a sibling note bears on the pool sentence. The Chan paper's open full text (https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/) shows that its own pool includes the Johnson and Seifert paper. Whether this paper pooled it is still not known, so the sentence that the overlap of the two pools is not known stands as written."
 ---
 ## Thesis
 A correction does not fully remove the effect of misinformation. The leftover effect is small on average and grows or shrinks with known features of the message, the source and the timing.
