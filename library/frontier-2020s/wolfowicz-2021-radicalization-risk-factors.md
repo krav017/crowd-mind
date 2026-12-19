@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -97,6 +97,23 @@ librarian_fix_3:
     - "Thesis: last sentence replaced with the Table 7 order for behaviour: prior incarceration .63 (k = 2), male gender .39, recent job loss .37 (k = 2), criminal history .35."
     - "Key findings: new bullet on how section 7.1.1 reads the behaviour results. It names male gender, unemployment and recent job loss as salient risk factors for behaviour. Its list of factors that are considerably larger for behaviour than for attitudes and intentions is unemployment, gender and deviant or radical peers; recent job loss is not on that list."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the two changes."
+review_2026_12_19b:
+  verdict: minor
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "The two changes of librarian_fix_3: the last sentences of the Thesis and the Key findings bullet on section 7.1.1. Older text was covered by review_gate5_recheck and review_librarian_fix_2 on the same day and was re-read only for agreement with the changes."
+  checks:
+    - "Sources opened 2026-12-19: full text at https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10121227/fullTextXML (two HTTP 503 answers, then 200 with 1,224,397 bytes); OpenAlex W4205813396 (verified_via; volume 17, issue 3, e1174, is_retracted false); Crossref for 10.1002/cl2.1174 (four authors, no update-to or relation)."
+    - "Table 7 read row by row (33 rows). Sorted by r, the top of the risk side is prior incarcerations .63*** (k = 2, N = 7,110), gender .39** (k = 7), job loss .37*** (k = 2, N = 8,516), criminal history .35** (k = 4), current military .35 with no star (CI -.23 to .75), past military .33 with a dagger (CI -.01 to .60). So the four largest significant estimates are as the Thesis says, and two are crime-history factors."
+    - "Section 7.1.1, paragraph on radical behaviours: seven factors are named as most strongly related, and they are the seven the note lists (two crime-history factors, peers, attitudes, the radical-media factor, self-control and thrill-seeking), followed by the remark on criminogenic factors. Confirmed."
+    - "Section 7.1.1, next paragraph: gender (male), unemployment and recent job loss named as salient risk factors for behaviour; current and previous military experience large but not significant; unemployment almost four times the estimate for attitudes and intentions. Confirmed. Table 5 gives unemployment .05 and Table 6 gives .06, against .19 in Table 7."
+    - "Section 7.1.1, paragraph on consistencies across outcomes: unemployment, gender and deviant or radical peers named as considerably larger for behaviour than for the two cognitive outcomes. Recent job loss is not in that list. Tables 5 and 6 were searched for job loss and have no such row. Confirmed."
+    - "Agreement inside the note: the Thesis, the factor table, the bullet on unemployment and What it changes in the map now give the same order and the same two lists."
+    - "Copying: script check for 7-word runs against the full-text XML; the only shared run is the article title in the frontmatter. One quoted word (putative)."
+  fixes:
+    - "7.1.1 bullet: one of the seven factors, radical media with active engagement, has no row of that name in Table 7. The table has online contact with extremists (.31); Table 4 defines radical media as passive exposure, and it is pooled for attitudes only (.26, Table 5). Stated in the bullet."
+    - "7.1.1 bullet: added the authors' own remark that recent job loss and unemployment can bring a loss of significance (citing Jasko and colleagues 2016). A card that depends on this note calls that reading its own, so the note should record that the review makes it too."
+    - "What it changes in the map: 'the largest estimates' now reads 'the largest significant estimates', to match the Thesis; current military service (.35) is as large as criminal history and is not significant."
 ---
 ## Thesis
 No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. For behaviour, the four largest significant estimates in Table 7 are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35). Two of the four are crime-history factors and two are background factors, so crime-linked factors do not hold the top of the ranking alone.
@@ -123,8 +140,8 @@ Radical behaviour (section 6.3.3, Table 7):
 - Not significant: current military service, anger, religious upbringing, religious conversion, immigrant status and relationship problems.
 - Small tier includes unemployment (.19), thrill-seeking (.19), low self-control (.28) and mental health (.16).
 - How the authors read these results (section 7.1.1, paragraph on radical behaviours and the paragraph on consistencies across outcomes; read 2026-12-19):
-  - As the factors most strongly tied to behaviour they list seven: criminal history, prior incarcerations, deviant or radical peers, radical attitudes, active engagement with radical media, low self-control and thrill-seeking or risk-taking. They say this echoes the attitudes results, where criminogenic factors rank among the leading risks. Two of the seven, thrill-seeking (.19) and low self-control (.28), are in the small tier of Table 7.
-  - As the point where behaviour departs from attitudes and intentions they name three background and experiential factors and call them salient risk factors for behaviour: male gender, unemployment and recent job loss. So recent job loss is among the factors section 7.1.1 calls salient.
+  - As the factors most strongly tied to behaviour they list seven: criminal history, prior incarcerations, deviant or radical peers, radical attitudes, active engagement with radical media, low self-control and thrill-seeking or risk-taking. They say this echoes the attitudes results, where criminogenic factors rank among the leading risks. Two of the seven, thrill-seeking (.19) and low self-control (.28), are in the small tier of Table 7. One of the seven has no row of that name in Table 7: the table carries online contact with extremists (.31), and Table 4 defines radical media as passive exposure, a factor pooled for attitudes only (.26, Table 5).
+  - As the point where behaviour departs from attitudes and intentions they name three background and experiential factors and call them salient risk factors for behaviour: male gender, unemployment and recent job loss. So recent job loss is among the factors section 7.1.1 calls salient. The same paragraph says that recent job loss, and unemployment more broadly, can act through other factors, and gives a loss of significance as its example, citing Jasko and colleagues (2016). That link is the authors' own remark, not a pooled estimate.
   - They add that current and previous military experience had large estimates without reaching significance.
   - Separately, they pick out three factors as considerably larger for behaviour than for both cognitive outcomes, and as candidates for explaining the step from radical views to radical acts: unemployment, gender and deviant or radical peers. Recent job loss is not on this second list. It could not be: Tables 5 and 6 have no row for it, so there is nothing to compare it with.
   - They put the unemployment estimate for behaviour at almost four times the estimate for attitudes and intentions.
@@ -185,7 +202,7 @@ Small mismatches between the text and the tables, noted so readers do not over-r
 - No comment, correction or direct critique was found (searched: Crossref update fields for the DOI; titles of all 268 OpenAlex works citing W4205813396, 2026-12-19).
 
 ## What it changes in the map
-It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers tend to carry the smallest estimates. The authors name exceptions for behaviour (section 7.1.1): in Table 7 the largest estimates are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35), with deviant peers at .30. So recent job loss ranks above criminal history, on 2 effect sizes. Unemployment is small for behaviour (.19) and very small for attitudes (.05). SES is -.04 for attitudes. Immigrant status is null for attitudes and behaviour and protective for intentions, so the displaced part of the portrait has no support in the main estimates; the one exception is the trim-and-fill figure for behaviour (.12, Table 13). A card on the true believer should be graded with this in view, and should treat the behaviour figures as group differences, not forecasts.
+It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one portrait: the frustrated, poor or displaced misfit. The pooled data say that sociodemographic markers tend to carry the smallest estimates. The authors name exceptions for behaviour (section 7.1.1): in Table 7 the largest significant estimates are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35), with deviant peers at .30. So recent job loss ranks above criminal history, on 2 effect sizes. Unemployment is small for behaviour (.19) and very small for attitudes (.05). SES is -.04 for attitudes. Immigrant status is null for attitudes and behaviour and protective for intentions, so the displaced part of the portrait has no support in the main estimates; the one exception is the trim-and-fill figure for behaviour (.12, Table 13). A card on the true believer should be graded with this in view, and should treat the behaviour figures as group differences, not forecasts.
 
 For a card on mass atomization, the review does report isolation and belonging estimates (Tables 5 to 7): low integration .20 for attitudes, .18 for intentions and .11 for behaviour; disconnectedness .16, anomia .19 and social support -.12 for attitudes. All are in the small tier and mid-ranked. Isolation is a real but modest correlate of radical attitudes. Compared within one outcome: for behaviour, low integration (.11) is well below criminal history (.35, CI .10 to .56) and prior incarceration (.63, k = 2); for attitudes, low integration (.20) is below criminal history (.29) and the moderate tier, which runs up to .43. That fits a many-small-causes account and does not fit isolation as the master cause. The behaviour estimate for low integration rests on 2 effect sizes of self-reported violence.
 

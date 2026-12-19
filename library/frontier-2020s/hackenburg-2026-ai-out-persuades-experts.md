@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -73,6 +73,24 @@ librarian_fix_2026_12_19:
     - "Key findings: the Table S9 per-session change for each class, with intervals, beside the joint test."
     - "Key findings: the Table S10 contrast between first and repeat conversations on an issue."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
+review_2026_12_19b:
+  verdict: minor
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "The four additions of librarian_fix_2026_12_19: per-session assignment, hidden partner type with the humanness ratings, the Table S9 slopes and the Table S10 first-against-repeat contrast. Older text was covered by skeptic_fulltext_review and was re-read only for agreement with the additions."
+  checks:
+    - "Sources opened 2026-12-19: arXiv API record (verified_via; HTTP 200; eight authors, posted 15 June 2026, updated 6 November 2026, v2 the only entry); v2 HTML at https://arxiv.org/html/2606.16475v2 (HTTP 200, 1,554,201 bytes), converted to text; OpenAlex W7164886599 (is_retracted false; 23 citing works, titles screened for comment, reply, correction, replication and critique: none)."
+    - "Assignment (SI 2.1; SI 2.2; SI 2.3; Table S2): the application picks a condition and a target each time a persuadee opens a session, the condition by a pseudo-random draw against the registered probabilities and the target by a separate draw with equal chances across the 10 stances, never a stance already seen in the same study; SI 2.2 states that randomisation is by conversation. Table S2 probabilities read for all four studies. Confirmed."
+    - "Same-issue pairs (SI 4.2): 2,609 of 16,089 conversations (16%), 1,062 of 4,056 persuadees, 1,303 persuadee-issue pairs, 376 pairs with the same partner type each time. Confirmed."
+    - "Partner type (Methods, first paragraph of Study designs and procedure; SI 4.25): single-blind is the paper's word; persuadees not told and not asked, with the reason given; means 47.1 and 76.5 on the 0 to 100 item; 24% of the AI conversations rated 75 or higher. Confirmed."
+    - "Table S9, last column, all six rows: -1.18 (-2.19 to -0.17), -1.12 (-2.16 to -0.08), -0.43 (-1.39 to +0.53), -1.24 (-2.26 to -0.21), -0.53 (-1.63 to +0.56), -0.67 (-1.35 to +0.01); chi-squared(6) = 9.49, p = 0.15 in the table note and 9.5 in the text; first-session AI effect +13.64 (11.56 to 15.71); headline +12.86. Confirmed."
+    - "Table S10, lower panel: +6.18 (4.66 to 7.69) on 14,783 conversations; +4.66 (1.82 to 7.50) on 1,306; the difference of the two, -1.51 (-4.09 to +1.06); the text's rounded figures. 1,306 of 16,089 is 8.1%. Confirmed."
+    - "Agreement inside the note: Thesis, Key findings and Replication and critique do not contradict the additions. evidence_type large-preregistered kept: nothing in the pages read today changes the registration record of Studies 0 to 3."
+    - "Copying: script check for 7-word runs against the v2 text; the only shared runs are the title and strings of numbers."
+  fixes:
+    - "Table S9 bullet: 'the slopes do not differ reliably between classes' claimed a test the paper does not report. The joint test sets all six class slopes against the control slope at once. Reworded, and the bullet now says that SI 4.2 reports no AI-against-human slope test and states no adjustment for six comparisons."
+    - "Humanness figures: scope added (Studies 1 to 3; unconstrained AI, 7,706 conversations, against all human classes pooled, 5,173; control and speed-capped AI left out)."
+    - "Assignment bullet: SI 2.2 added as a locator, since it states conversation-level randomisation in terms."
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.
@@ -84,8 +102,8 @@ Sources opened on 2026-12-14: the arXiv API record (v2, 6 November 2026) and the
 - Dates: Study 0 ran 16 October to 7 November 2025; Studies 1 to 4 ran from 17 November 2025 to 13 May 2026 (SI 1.3).
 - Outcome: in Studies 1 to 3, attitude toward one of 10 UK policy stances, the mean of three 0 to 100 items. In Study 4, the share of a 1-pound study bonus given to the charity (Methods, Outcomes and measures).
 - Repeat sessions: in Studies 1 to 3 a persuadee could take several sessions. Within one study each session used an issue that person had not yet seen; across studies an issue could come back (SI 2.2.1; SI 4.2). Study 4 allowed one session.
-- Assignment is per session, not per person (read 2026-12-19). The web application drew the condition afresh when a persuadee began each session, by a pseudo-random draw against fixed registered probabilities, and drew the issue separately (SI 2.1; SI 2.3, Table S2). A person who came back could therefore face a different kind of partner each time, so across sessions one persuadee's exposure is a mix of conditions. Of the 1,303 person-issue pairs discussed more than once, 376 had the same partner type every time (SI 4.2).
-- Partner type was hidden (read 2026-12-19). Persuadees were not told whether they were talking to a person or an AI, and the study did not ask them to guess, since most took several sessions and the question might have coloured later ones. The paper calls the design single-blind (Methods, Study designs and procedure; SI 4.25). Persuadees did rate how human-like the partner seemed after each conversation: on that 0 to 100 item AI partners averaged 47.1 and human partners 76.5, and 24% of AI conversations scored 75 or more (SI 4.25). So AI was partly, not fully, detected.
+- Assignment is per session, not per person (read 2026-12-19). The web application drew the condition afresh when a persuadee began each session, by a pseudo-random draw against fixed registered probabilities, and drew the issue separately (SI 2.1; SI 2.3, Table S2). SI 2.2 says in terms that the unit of randomisation is the conversation, not the persuadee. A person who came back could therefore face a different kind of partner each time, so across sessions one persuadee's exposure is a mix of conditions. Of the 1,303 person-issue pairs discussed more than once, 376 had the same partner type every time (SI 4.2).
+- Partner type was hidden (read 2026-12-19). Persuadees were not told whether they were talking to a person or an AI, and the study did not ask them to guess, since most took several sessions and the question might have coloured later ones. The paper calls the design single-blind (Methods, Study designs and procedure; SI 4.25). Persuadees did rate how human-like the partner seemed after each conversation: on that 0 to 100 item AI partners averaged 47.1 and human partners 76.5, and 24% of AI conversations scored 75 or more (SI 4.25). These figures cover Studies 1 to 3 and compare the unconstrained AI (7,706 conversations) with all human classes pooled (5,173); control and speed-capped AI conversations are left out. So AI was partly, not fully, detected.
 - Preregistration (SI 1.2, Table S1; Methods, first paragraph):
   - Study 0 and Studies 1, 2 and 3 have formal OSF registrations with DOIs.
   - Study 4 was not a formal registration. Its plan sits in an open OSF project as a PDF with a 30 April 2026 timestamp. Study 4 data collection also began on 30 April 2026 (SI 1.3), so the claim that the plan predates all Study 4 data rests on the authors' word, not on the dates alone. The authors blame an OSF file-copying fault for the missing registration.
@@ -110,7 +128,7 @@ Repeated participation, robustness checks the paper does not mark as preregister
 - 2,609 of 16,089 conversations (16%) were on an issue the same person discussed more than once, all but three pairs across different studies (SI 4.2, never-same-issue paragraph).
 - On first sessions only, AI's effect against control was 13.6 pp (11.6 to 15.7), slightly above the headline 12.9 (Table S9).
 - A group-by-session interaction was not significant: chi-squared(6) = 9.49, p = 0.15 (Table S9 note; the text rounds it to 9.5). For AI, the per-session change relative to control was -0.67 pp (-1.35 to +0.01) (Table S9).
-- Per-session change by class, relative to control, in pp per extra session (Table S9, last column; read 2026-12-19): random laypeople -1.18 (-2.19 to -0.17); selected laypeople -1.12 (-2.16 to -0.08); professional canvassers -0.43 (-1.39 to +0.53); elite debaters -1.24 (-2.26 to -0.21); coached elite debaters -0.53 (-1.63 to +0.56); AI -0.67 (-1.35 to +0.01). All six point estimates are negative. Three human classes have intervals wholly below zero; the AI interval just reaches zero. The joint test above is the paper's ground for calling the AI lead stable across sessions; read class by class, effects tend to shrink a little with each further session, and the slopes do not differ reliably between classes.
+- Per-session change by class, relative to control, in pp per extra session (Table S9, last column; read 2026-12-19): random laypeople -1.18 (-2.19 to -0.17); selected laypeople -1.12 (-2.16 to -0.08); professional canvassers -0.43 (-1.39 to +0.53); elite debaters -1.24 (-2.26 to -0.21); coached elite debaters -0.53 (-1.63 to +0.56); AI -0.67 (-1.35 to +0.01). All six point estimates are negative. Three human classes have intervals wholly below zero; the AI interval just reaches zero. The joint test above is the paper's ground for calling the AI lead stable across sessions; read class by class, effects tend to shrink a little with each further session. The joint test is the only test of the slopes that SI 4.2 reports: it sets all six class slopes against the control slope at once, and it finds no reliable difference. SI 4.2 reports no test of the AI slope against a human slope, and Table S9 gives plain 95% intervals with no adjustment stated for six comparisons.
 - First against repeat conversations on the same issue (Table S10, lower panel; SI 4.2 text; read 2026-12-19). AI's lead over all human classes pooled was +6.18 pp (4.66 to 7.69) in a person's first conversation on an issue (14,783 conversations) and +4.66 pp (1.82 to 7.50) in repeat conversations (1,306). Repeat minus first: -1.51 pp (-4.09 to +1.06), not significant. The text rounds these to +6.2, +4.7 and -1.5 (-4.1 to +1.1). The repeat estimate rests on 8% of the conversations, so its interval is wide.
 
 Follow-up survey, not preregistered (Methods, Follow-up survey; SI 4.34):

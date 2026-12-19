@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: rose-fed-bank-run-history
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -37,6 +37,24 @@ librarian_fix_2026_12_19b:
   date: 2026-12-19
   agent: librarian
   change: "Pointer only. The Inspector General's figures moved out of federal-reserve-2023-svb-review into the new note fed-oig-2023-svb-material-loss-review, so the cross-reference in Replication and critique now links that note. No figure changed."
+review_2026_12_19b:
+  verdict: pass
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Every statement added or changed by librarian_fix_2026_12_19 and librarian_fix_2026_12_19b, checked at its stated page. The rest of the note was re-read for agreement with the additions; pp. 28 and 30 were re-opened."
+  checks:
+    - "Sources opened 2026-12-19: the Chicago Fed working-paper page (HTTP 200) and the PDF linked from it (HTTP 200, 55 PDF pages; printed page = PDF page minus 1); Crossref for 10.21033/wp-2025-04 (verified_via; report, Federal Reserve Bank of Chicago, 2025, Kelly and Rose, no update-to or relation); OpenAlex W4408150266 (is_retracted false, 20 citing works)."
+    - "Seven facts: p. 2 is the introduction and ends by announcing the facts; facts 1 and 2 and the heading of fact 3 are on p. 3, the text of fact 3 and facts 4 and 5 on p. 4, facts 6 and 7 on p. 5. The corrected locator pp. 3-5 is right."
+    - "Table 1 (p. 6): four banks, events, dates and year-end 2022 assets of USD 11, 209, 110 and 213 billion. Confirmed."
+    - "8 March (p. 6): 4:06 p.m. Eastern press release, USD 24 billion of available-for-sale securities, USD 1.8 billion after-tax loss, intent to raise capital; Silvergate at 4:30 p.m.; one-notch downgrade that night; Figure 1 (p. 9) gives A3 to Baa1. Confirmed."
+    - "9 and 10 March (pp. 7, 9): USD 42 billion, about 25% of USD 165 billion, over USD 100 billion more expected; closure shortly before West Coast opening, 11:39 a.m. Eastern in Figure 1; uninsured depositors not paid in full at once; Signature USD 18.6 billion and 20%; First Republic USD 25 billion and 14%; footnote 11 on USD 173.5 billion against the 17% of the FDIC postmortems. Confirmed."
+    - "12 March and after (pp. 7-9): seizure of Signature, systemic risk exception, two bridge banks, Section 13(3) and the Bank Term Funding Program at par; USD 40 billion on 13 March; 11 banks and USD 30 billion on 16 March; USD 109 billion peak borrowing and the only failed bank to use the programme; 24 April earnings, seizure that weekend, sale to JPMorgan, dated 1 May in Figure 1. Confirmed."
+    - "Absence claim, searched with line breaks ignored: Deposit Insurance Fund and DIF do not occur; First Citizens occurs only in footnote 102 (p. 34) and in the references (p. 44); no sentence on a sale or purchase of Silicon Valley Bank was found (searched: sold, sale of SVB, acquisition, purchase, Silicon Valley Bridge Bank). The claim is scoped to the timeline and holds for the whole text."
+    - "Sale figure: footnote 4 (p. 6) cites SVB 2023 and Cohan 2023; the reference list gives the first as the holding company's Form 8-K of 8 March 2023 (p. 52) and the second as a news article (p. 41). The Federal Reserve review was opened at federalreserve.gov (118 PDF pages): USD 21 billion on printed pp. 4 and 23, over USD 40 billion on 9 March. The Inspector General's report was opened at oig.federalreserve.gov (53 pages): USD 42 billion, almost 25% of about USD 166 billion (pp. 9, 15, 29). The cross-reference to fed-oig-2023-svb-material-loss-review is right. The SEC filing itself was not opened by me either."
+    - "Agreement inside the note: Thesis, Key findings and Replication and critique do not contradict the timeline block. evidence_type critique and the independence_group are unchanged and right."
+    - "Copying: script check for 7-word runs against the PDF text; none in the body. One short quoted label (Business model)."
+  fixes: []
+  note_for_citers: "Files that still cite pp. 2-5 for the seven facts should cite pp. 3-5."
 ---
 ## Thesis
 The usual story of the 2023 US banking crisis says that unrealized bond losses plus very high uninsured deposits set the run risk, and that social media and banking apps made the runs fast. The authors argue a better account is the banks' business model: the six worst-hit banks served crypto firms and venture-capital-backed firms, sectors already under strain in 2022. That account picks out the affected banks more precisely than balance-sheet ratios do.

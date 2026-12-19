@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -45,6 +45,22 @@ librarian_fix_2026_12_19:
     - "Method: the subgroup split uses views of the removed users' content in the two weeks before the first disruption."
     - "Key findings: the authors' own timing for the reversal, within two months, is in the introduction; the longer-run data also add one treated organization."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
+review_2026_12_19b:
+  verdict: minor
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "The three additions of librarian_fix_2026_12_19: what the 44 and 73 days measure, the audience split, and the timing of the reversal. Older text was covered by the review block of the same day and was re-read only for agreement with the additions."
+  checks:
+    - "Sources opened 2026-12-19: full text of PMC10268571 at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10268571&rettype=xml (HTTP 200, 75,220 bytes; title, DOI and PMID 37276418 match), read whole with footnotes; Crossref for 10.1073/pnas.2214080120 (verified_via; two authors, volume 120, issue 24, 5 June 2023, no update-to or relation); OpenAlex W4379468430 (is_retracted false; cites filter returns 47 works, titles screened for comment, reply, correction, replication and critique: none)."
+    - "Not opened: the Europe PMC copy. Eight requests on 2026-12-19 returned HTTP 503 or 500. The NCBI copy is the same PMC record. SI Appendix was not opened, as the note says."
+    - "Panel lengths (Materials and Methods, Data; Empirical Approach): the primary dataset spans 44 days and stops before the last cluster is treated; the sampled control groups extend the data to 73 days; the longer-run models compare data ending 44 days into the panel with data extending 73 days; trends are compared in the days before the initial disruptions (Fig. 1); placebo tests use the last two pre-treatment periods. Confirmed. Neither figure is time since a removal, as the note says."
+    - "Audience split (Target Audience Subgroups): engagement measured as views of the removed users' content in the two weeks before the first disruption; top quartile, more than zero up to that quartile, and zero views. Confirmed."
+    - "Reversal (introduction; Longer-Term Results): within two months even the closest subgroup pulls back from hateful content and from the other audience members; the longer dataset has one more treated organization; organization-specific effects are less positive or negative for nearly every organization and outcome, with one exception (hateful comments, Cluster 4). Confirmed."
+    - "Agreement inside the note: Thesis, Key findings and Replication and critique do not contradict the additions. evidence_type primary-study kept."
+    - "Copying: script check for 7-word runs against the full text; the only shared run is the title in the frontmatter. One short quoted label (the name of the intervention)."
+  fixes:
+    - "Audience split: the note said the two-week window is anchored on the first disruption for everyone and not on each cluster's own removal date. The text says only 'the first disruption' and does not settle which reading is meant; Fig. 1 speaks of the initial disruptions. Narrowed to what the text says."
+    - "Panel bullet: 'the six removals are staggered inside the panel' fitted only the 73-day panel. In the 44-day panel the last cluster is never treated, so five removals fall inside it; the footnote to Longer-Term Results says the longer dataset needs the sampled controls as never-treated clusters. Reworded."
 ---
 ## Thesis
 When Facebook removed the core members of hate organizations all at once, the people who had been watching those members saw and posted less hate on average. The users closest to the removed core pushed back at first, but within about two months they too had cut their contact with hate content.
@@ -57,8 +73,8 @@ Design (Materials and Methods):
 - Audience: users who viewed more than four distinct items from removed members, or engaged with them directly, in the month before removal. A 10% random sample of each audience gave daily data on 26,359 de-identified users over 44 days.
 - Staggered difference-in-differences with counterfactual estimators: audiences of groups not yet disrupted serve as controls. Standard errors clustered by disruption and bootstrapped 500 times.
 - A second dataset adds six never-treated control groups of similar users, matched in an embedding space (cosine similarity 0.8 to 0.9) and on activity, and extends the window to 73 days.
-- What the 44 and 73 days measure (Materials and Methods, Data and Empirical Approach; read 2026-12-19). Both are lengths of the data panel, not time since a removal. The first panel runs 44 days and is cut so that the last cluster is not yet treated inside it. The second runs 73 days from the same start. Each panel opens before the first removal: the authors compare trends in the days ahead of the initial disruptions (Fig. 1) and run placebo tests on the last two pre-treatment periods. The six removals are staggered inside the panel (their dates are in SI Appendix, Fig. A.1, which was not opened). So the follow-up after any one removal is shorter than 73 days and differs by cluster. The main text does not give the days elapsed per cluster.
-- Audience split (Materials and Methods, Target Audience Subgroups; read 2026-12-19): by each user's views of the removed users' content during the two weeks before the first disruption. Three groups: the top quartile of views, users with some views below that quartile, and users with zero views. The window is anchored on the first disruption for everyone, not on each cluster's own removal date.
+- What the 44 and 73 days measure (Materials and Methods, Data and Empirical Approach; read 2026-12-19). Both are lengths of the data panel, not time since a removal. The first panel runs 44 days and is cut so that the last cluster is not yet treated inside it. The second runs 73 days from the same start. Each panel opens before the first removal: the authors compare trends in the days ahead of the initial disruptions (Fig. 1) and run placebo tests on the last two pre-treatment periods. The removals are staggered inside the panels (their dates are in SI Appendix, Fig. A.1, which was not opened). Five fall inside the 44-day panel, since its last cluster is never treated there; the 73-day panel also takes in the last removal, which is why it needs the sampled control groups as never-treated clusters (footnote to Longer-Term Results). So the follow-up after any one removal is shorter than 73 days and differs by cluster. The main text does not give the days elapsed per cluster.
+- Audience split (Materials and Methods, Target Audience Subgroups; read 2026-12-19): by each user's views of the removed users' content during the two weeks before the first disruption. Three groups: the top quartile of views, users with some views below that quartile, and users with zero views. The paper's words are the first disruption, in the singular. It does not say whether that means the earliest of the six removals or each audience's own first removal, and the caption of Fig. 1 speaks of the initial disruptions in the plural. So the anchor date of the two-week window is not settled by the main text.
 - Hate was measured with Facebook's production classifier, with a threshold set at about 0.4 precision for violating content after a manual check of about 50 posts (footnote). Results are reported as robust to a dictionary measure.
 
 ## Key findings

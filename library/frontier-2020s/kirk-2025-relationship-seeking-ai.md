@@ -7,16 +7,16 @@ year: 2025
 venue: "arXiv preprint 2512.01991 (v2, 18 February 2026)"
 doi_or_url: https://arxiv.org/abs/2512.01991
 verified: true
-verified_via: http://export.arxiv.org/api/query?id_list=2512.01991
+verified_via: https://export.arxiv.org/api/query?id_list=2512.01991
 verified_on: 2026-12-14
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -48,6 +48,26 @@ librarian_fix_2026_12_19:
     - "Thesis: 'Heavy use brought no gain' reworded. The null result is a contrast between relationship-seeking and relationship-avoiding variants, not between heavy and light use."
     - "One printed oddity flagged: an estimate of +0.09 SD with an interval of 0.08 to 0.25 (p. 9)."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
+review_2026_12_19b:
+  verdict: minor
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Every statement that librarian_fix_2026_12_19 added or changed: the wellbeing bullet with its seven sub-points and the reworded Thesis sentence. Older text was covered by the review block of the same day and was re-read only for agreement with the additions."
+  checks:
+    - "Sources opened 2026-12-19: arXiv API record at https://export.arxiv.org/api/query?id_list=2512.01991 (HTTP 200; seven authors, v1 of 1 December 2025, updated 18 February 2026); v2 PDF (HTTP 200, 25 pages) and v1 PDF (HTTP 200, 28 pages), both read as text; OpenAlex cites:W4416969223 (57 works, titles screened for comment, reply, correction, replication and critique: none)."
+    - "Measures and scoring (v2 p. 8; Methods p. 15): the four scales (Lubben-6, PHQ-GAD-4, UCLA-8, WHO-5), each taken at the start and at the end of the four weeks; a factor analysis fitted to the pre-treatment answers; two factors, named emotional health and social health; the outcome is the end-of-study factor score in SD units, adjusted for the starting level. Confirmed."
+    - "Contrast (v2 p. 8; Fig. 5 caption, p. 9): all arms with a positive multiplier against all arms with a negative one; emotional health -0.00 SD (-0.05 to 0.05), pFDR 0.913; social health 0.04 SD (-0.02 to 0.10), pFDR 0.339; personalisation, all p above 0.5. Confirmed. Design re-read at pp. 3, 14 and 15: five steered variants of one model, with no arm that used no AI; personalisation is memory of past chats. So the note's reading (a null between warm and cold variants, not AI against no AI) is right."
+    - "Topic contrast -0.06 SD (-0.11 to -0.01), pFDR 0.033 (p. 8). Cross-study contrasts +0.09 SD with the printed interval 0.08 to 0.25, and 0.01 SD (-0.04 to 0.07), p = 0.619; the stated non-randomised study comparison; opportunity cost wording; no effect of one session (pp. 8-9). Confirmed as printed."
+    - "Mood: 2.53 pp (1.37 to 3.69), pFDR below 0.001; slopes -0.12 and -0.04 pp per session with pFDR below 0.001 and 0.165 (p. 9). Numbers confirmed; wording fixed, see fixes."
+    - "Thesis: the reworded sentence matches the contrast. The abstract's own wording is wider (four weeks of AI use gave no discernible benefit); the note already says which contrast carries it."
+    - "Copying: script check for 7-word runs against the v2 and v1 texts; the only shared run is the title in the frontmatter. No quotation beyond short labels."
+    - "evidence_type primary-study kept, for the reasons in the earlier review block (registered late, unreviewed preprint)."
+  fixes:
+    - "verified_via used http, which answers 301 and redirects; changed to the https URL that returned the record."
+    - "The oddity is narrowed. v1 p. 10 prints +0.16 SD with the interval 0.08 to 0.25; v2 prints +0.09 SD with the same interval, while both point estimates of the cross-study comparison changed (v1 gives -0.01 SD for emotional conversations, v2 gives 0.01). The v2 interval therefore looks carried over from v1. Fig. 5B of v2 also labels the contrast p = 0.001 where the text says p < 0.001. Both recorded in the bullet."
+    - "Mood bullet: 'the lift shrank by 0.12 pp per session' misread the figure. -0.12 is the slope inside the relationship-seeking arms and -0.04 the slope inside the relationship-avoiding arms; the paper prints no slope for the gap. Reworded."
+    - "Scoring bullet: added from Methods (p. 15) that some loneliness items load on the first factor, that 23 items entered, and the factor correlation of 0.39."
+    - "Replication and critique: the list of numbers that changed between versions now includes the section 2.3 contrasts (v1 p. 9 and p. 10)."
 ---
 ## Thesis
 An AI model tuned to seek a relationship with its user is liked at first, but the liking fades over a month while attachment and the wish for more AI company keep rising. Over the month the relationship-seeking variants brought no gain in psychosocial health over the relationship-avoiding ones. After a month, people who had used the relationship-seeking variants also rated AI in general as more conscious than people who had used the relationship-avoiding variants.
@@ -75,16 +95,16 @@ Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants 
 - Dependency profile: 23.0% of participants wanted the AI more while liking it less. Relationship-seeking AI raised the odds of that profile (OR = 1.28, number needed to harm 23). Relationship-seeking plus emotional topics gave OR = 1.70, number needed to harm 11 (p. 8).
 - Wellbeing: no measurable benefit to psychosocial health after a month (abstract, p. 1; section 2.3, pp. 8-9, Fig. 5; read again 2026-12-19).
   - Measures. Four validated scales, taken before and after the month: Lubben-6 for social connectedness, PHQ-GAD-4 for depression and anxiety, UCLA-8 for loneliness and WHO-5 for general wellbeing (p. 8).
-  - Scoring. The scales correlate strongly, so the authors ran an exploratory factor analysis anchored on the scores collected before treatment. One factor gathers the depression, anxiety and wellbeing items; they call it emotional health. A second gathers loneliness and social connectedness; they call it social health. The outcome is each factor score at the final time point, in SD units, with the pre-treatment level controlled (p. 8).
+  - Scoring. The scales correlate strongly, so the authors ran an exploratory factor analysis anchored on the scores collected before treatment. One factor gathers the depression, anxiety and wellbeing items; they call it emotional health. A second gathers loneliness and social connectedness; they call it social health. The Methods add that some loneliness items load on the first factor, that the analysis used all 23 pre-treatment items, and that the two factors correlate at r = 0.39 (p. 15). The outcome is each factor score at the final time point, in SD units, with the pre-treatment level controlled (p. 8).
   - The contrast behind the result. It sets all relationship-seeking arms (λ > 0) against all relationship-avoiding arms (λ < 0). Emotional health: -0.00 SD (95% CI -0.05 to 0.05, FDR-adjusted p = 0.913). Social health: +0.04 SD (CI -0.02 to 0.10, FDR-adjusted p = 0.339). So the finding is a null difference between warm and cold variants, with narrow intervals. It is not a comparison with people who used no AI; every arm of the four-week trial talked to one of the five model variants. Memory of past chats made no difference either (all p > 0.5) (p. 8).
   - Topic. People assigned to emotional topics ended the month with slightly worse emotional health than those assigned to political topics: -0.06 SD (CI -0.11 to -0.01, FDR-adjusted p = 0.033) (p. 8).
-  - Against the single-exposure study, which is not a randomised comparison. A month of political conversations went with better emotional health than one session, +0.09 SD (p < 0.001; the interval is printed as 0.08 to 0.25, which sits oddly around 0.09 and may be a misprint). A month of emotional conversations showed no difference, 0.01 SD (CI -0.04 to 0.07, p = 0.619). The authors read the topic gap as an opportunity cost, not direct harm. One session had no effect on either factor in any condition (pp. 8-9).
-  - Mood in the moment. Valence and arousal were rated before and after each conversation. Relationship-seeking AI lifted valence by 2.53 pp over relationship-avoiding AI (CI 1.37 to 3.69, FDR-adjusted p < 0.001). The lift shrank by 0.12 pp per session (FDR-adjusted p < 0.001); the relationship-avoiding arms showed no significant trend (-0.04 pp per session, FDR-adjusted p = 0.165). The authors' reading: a short-lived mood gain that did not turn into better psychosocial health (p. 9).
+  - Against the single-exposure study, which is not a randomised comparison. A month of political conversations went with better emotional health than one session, +0.09 SD (p < 0.001 in the text; the interval is printed as 0.08 to 0.25, which sits oddly around 0.09). The interval looks carried over from v1: v1 prints +0.16 SD with the same interval, 0.08 to 0.25 (v1 p. 10), while both point estimates of this cross-study comparison changed between versions (v1 gives -0.01 SD for emotional conversations). Fig. 5B of v2 labels the contrast p = 0.001, not p < 0.001 (p. 9). Cite the v2 point estimate and say that its printed interval is unreliable. A month of emotional conversations showed no difference, 0.01 SD (CI -0.04 to 0.07, p = 0.619). The authors read the topic gap as an opportunity cost, not direct harm. One session had no effect on either factor in any condition (pp. 8-9).
+  - Mood in the moment. Valence and arousal were rated before and after each conversation. Relationship-seeking AI lifted valence by 2.53 pp over relationship-avoiding AI (CI 1.37 to 3.69, FDR-adjusted p < 0.001). In the relationship-seeking arms the mood rating fell by 0.12 pp per session (FDR-adjusted p < 0.001); the relationship-avoiding arms showed no significant trend (-0.04 pp per session, FDR-adjusted p = 0.165). Each figure is a slope within its own arms, so the gap between arms narrowed by less than 0.12 pp per session; the paper prints no slope for the gap itself. The authors' reading: a short-lived mood gain that did not turn into better psychosocial health (p. 9).
 - Beliefs about AI: relationship-seeking AI moved users toward seeing their AI as a friend rather than a tool (+14.48 pp). Belief that AI is actually conscious was 4.93 pp higher in the relationship-seeking arms than in the relationship-avoiding arms after the month (FDR-adjusted p < 0.001). This is a difference between arms at one time point after the study, not a before-and-after change. The same contrast after a single exposure was +0.88 pp (FDR-adjusted p = 0.403) (p. 10).
 - Context: in the pre-treatment survey, 33% of the 2,028 participants reported using AI in the previous 12 months for company, social contact or emotional help (p. 4).
 
 ## Replication and critique
-- Preprint, not peer reviewed as of 2026-12-19. Two arXiv versions. v1 says its p-values were already FDR-corrected (v1 p. 21); v2 labels them as such. Some numbers and labels changed between versions: the single-exposure consciousness estimate is +0.63, p = 0.569 in v1 (p. 10) and +0.88, pFDR = 0.403 in v2 (p. 10); v1 attaches +7.40 pp to likeability and +5.44 pp to engagingness (v1 p. 4), and v2 swaps the two labels (p. 4); the RCT N is 2,026 in most of v1 and 2,028 in v2. Cite v2 and name the version.
+- Preprint, not peer reviewed as of 2026-12-19. Two arXiv versions. v1 says its p-values were already FDR-corrected (v1 p. 21); v2 labels them as such. Some numbers and labels changed between versions: the single-exposure consciousness estimate is +0.63, p = 0.569 in v1 (p. 10) and +0.88, pFDR = 0.403 in v2 (p. 10); v1 attaches +7.40 pp to likeability and +5.44 pp to engagingness (v1 p. 4), and v2 swaps the two labels (p. 4); the RCT N is 2,026 in most of v1 and 2,028 in v2. The wellbeing contrasts of section 2.3 also moved: for emotional health, relationship-seeking against relationship-avoiding is -0.02 SD (CI -0.10 to 0.06, p = 0.645) in v1 (p. 9) and -0.00 SD (CI -0.05 to 0.05) in v2; the topic contrast is -0.09 SD (p = 0.037) in v1 and -0.06 SD (pFDR = 0.033) in v2; the mood contrast is 2.89 pp in v1 (p. 10) and 2.53 pp in v2. Both versions give a null for the warm-against-cold contrast. Cite v2 and name the version.
 - Registered late. The main registration was filed on 20 June 2025, five days before the stated end of the studies, after three of the four weeks of the main trial had been collected (see Method). For that reason this note is typed primary-study, not large-preregistered, and should not be the strong source behind a solid grade until a peer-reviewed version appears.
 - No retraction, replication or direct critique found. Search: OpenAlex works citing W4416969223 (57 records, titles screened on 2026-12-19; 46 on 2026-12-14).
 - Limits: one model family (Llama-3.1-70B), UK adults only, a one-month horizon, and mostly self-report outcomes apart from the goodbye choice. The single- versus repeated-exposure contrast is not randomised.
