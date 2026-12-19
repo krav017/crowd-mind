@@ -211,6 +211,12 @@ theorist_fix_r5b:
     - "Section 12 Unknown, AI-written falsehood: dahlke-2026 added (6.5% reached, 1.6% of untrustworthy visits, p. 16) with limits: US only, domain level, browser logs, unexplained 2020 baseline, registered four weeks after logging began."
     - "Not changed: the hypothesis table (claims and designs are unchanged) and its header."
     - "wolfowicz-2021-radicalization-risk-factors was verified: true and status: draft (skeptic re-check of the librarian's 2026-12-19 table values running) when this was written; cited on the coordinator's instruction of 2026-12-19."
+theorist_fix_r5c:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 3, 2026-12-19: section 7 twin only."
+  changes:
+    - "Section 7 Suspected, companion chatbots: heading and body aligned with the theme file. kirk-2025-relationship-seeking-ai added (2,028 UK adults, no measurable benefit to psychosocial health after the month; Key findings, v2 pp. 1 and 8-9; registered late). Card label unchanged: companion-bots (contested). No other line of review.md changed in this pass."
 ---
 ## What changed after 2020, and how to read this file
 
@@ -405,7 +411,7 @@ Coverage is thin. No theme file tests a one-sided bond, and no Shown item concer
 **Suspected**
 
 - **Single creators may have seeded the tic clusters.** The tic wave is shown (section 1); a bond is not. In the first US series, all six patients reported exposure to one specific personality ([[hull-2021-tics-tiktok]]). The German report traces its outbreak to one popular YouTube creator ([[mueller-vahl-2022-social-media-illness]]). The [[tiktok-tics-2021]] case reads one figure per cluster as fitting a bond better than general exposure to tic content. None of the ten records the case read measured a bond in any patient, and the case calls this trace inferred. Card: [[parasocial-bonds]] (contested).
-- **Companion chatbots relieve loneliness briefly; heavier use goes with worse outcomes.** One paper and a four-week preprint trial with 981 people ([[de-freitas-2025-ai-companions-loneliness]], [[fang-2025-chatbot-psychosocial-rct]]). Card: [[companion-bots]] (contested).
+- **Companion chatbots relieve loneliness briefly; at a month no benefit is shown, and heavier use goes with worse outcomes.** One paper found relief within a session and after each use over one week ([[de-freitas-2025-ai-companions-loneliness]]). A four-week preprint trial with 981 people found no effect of the assigned chat modes and worse outcomes with heavier use ([[fang-2025-chatbot-psychosocial-rct]]). A second four-week preprint trial, with 2,028 UK adults, found no measurable benefit to psychosocial health after the month ([[kirk-2025-relationship-seeking-ai]], Key findings, v2 pp. 1 and 8-9; registered late). The brief relief and the missing benefit at a month differ in horizon, not in direction. Card: [[companion-bots]] (contested).
 
 **Unknown**
 

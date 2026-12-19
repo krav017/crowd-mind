@@ -8,4 +8,4 @@ Fix lists for gate 5, round 5 and the absence triage (2026-12-14). Line numbers 
 - `pass2-extra.md`: corrections for the altay, dahlke, almaatouq and bhargavan items.
 - `theorist-pass1.md`: the prompt used for theorist fix pass 1, with its pass-1 and pass-2 split.
 
-Current count: 12
+Current count: 13
