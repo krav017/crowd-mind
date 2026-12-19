@@ -88,3 +88,6 @@
 - altay-2026-misinformation-prevalence-review: record the Supplementary Fig. 2 counting rule (PDF p. 31).
 - allcott-2020-welfare-effects-social-media: only the abstract was read. Record from the full text which polarization measure fell in 2018; the affective-polarization card and the feeds theme lean on it.
 - bhargavan-2026-cctv-early-warning: abstract still unavailable on 2026-12-19; retry later.
+
+## Added 2026-12-19 (theorist second-key check)
+- guess-2023-feed-algorithms: read the full text when a copy opens (the UNC repository copy reset the connection twice on 2026-12-19). Record the assignment procedure, share against count for the uncivil and slur results, any engagement outcome by content type, and the two errata.
