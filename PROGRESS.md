@@ -5,12 +5,20 @@
 ## Next action
 
 > **RESUMED 2026-12-19, gate 5 still open. Live state (update as steps finish):**
-> - Done since the pause: theorist fix pass 1 (17 files, draft, `theorist_fix_r5` blocks); the 8 library notes are verified (wolfowicz-2021, kirk-2025, thomas-2023, mitts-2022, cipriani-2024, bradley-2024, rebechi-2024, westgate-2023); ledger claims algorithms-drive-polarization, trust-migration-from-institutions-to-in-groups and llms-persuade-as-well-as-humans are countersigned and verified.
-> - In progress, each with its prompt in `work/gate5/`:
->   1. theorist fix pass 2 (`theorist-pass2.md`): the items that waited on notes, plus the downstream lines the note review found;
->   2. analyst rewrite of cases/markets/silicon-valley-bank-run-2023 from the cipriani-2024 full-text note (`analyst-svb.md`); gate 4 stays closed (DECISIONS.md, 2026-12-19);
->   3. librarian: Wolfowicz table values, countersign of lasting-isolation-residue, Cyprus Dataverse deposit (`librarian-wolfowicz.md`).
-> - Still owed after those: a skeptic recheck of every file changed in passes 1 and 2 (all `status: draft` files in frontier/ and map/), of the SVB case under procedure 2, and of the library notes the librarian edits; a librarian countersign if a ledger claim changes; then gate 5 round 6 with `random.seed(20261222)` (at most 1 fail of 18); then step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
+> - Done since the pause: theorist fix passes 1 to 4 (25 frontier and card files); 12 library notes written or re-verified; all four ledger claims touched are countersigned and verified, no grade moved; cases/markets/silicon-valley-bank-run-2023 rewritten from the Cipriani full text and re-verified under procedure 2 (24 fixes; gate 4 stays closed, DECISIONS.md 2026-12-19).
+> - Skeptic recheck of the 25 draft files, prompt `work/gate5/recheck.md`:
+>   - batch 1 done and verified: the feeds, pandemic, retail and collective-intelligence themes;
+>   - batch 2 running: hypotheses ai-persuasion-edge-fades, run-chatter-follows-large-exits, superspreader-supply-substitution, science-trust-fall-is-partisan, hostility-edge-from-ranking;
+>   - batch 3 running: the crowd-safety and misinformation themes; hypotheses forum-fame-dilutes-signal, fact-check-selection-spread-gap, hostile-content-dose, oscillation-onset-warning; cards need-to-belong, ai-persuasion, affective-polarization;
+>   - batch 4 running: frontier/review.md, the generative-AI and movements themes; cards hoffer-true-believer, arendt-mass-atomization, significance-quest, companion-bots.
+> - Librarian running: SVB pages recorded in cipriani-2024, kelly-2025, federal-reserve-2023-svb-review, benmelech-2023; countersign of the skeptic-added sentences in the SVB case (`librarian_countersign` block); small fixes to wolfowicz-2021 and kirk-2025.
+> - Still owed, in order:
+>   1. a skeptic re-check of the notes the librarian edits (they go back to draft);
+>   2. an analyst fix and skeptic sign-off for cases/digital/qanon-2017-2021 line 109 (no searched list; omits the Parler result and the verified note horta-ribeiro-2023-parler-deplatforming);
+>   3. theorist fixes for any recheck fail, then a recheck;
+>   4. a script check that no file outside `work/` is below `status: verified`;
+>   5. gate 5 round 6 with `random.seed(20261222)` (at most 1 fail of 18, all fixed; on a fail, fix and draw 20261223);
+>   6. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
 
 Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
 
