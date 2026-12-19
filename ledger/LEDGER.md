@@ -84,4 +84,4 @@
 | [[parasocial-crowds-synchronize-like-physical-ones]] | Parasocial online crowds synchronize emotion and action like physical crowds | hypothesis | 3 | 2 | verified | 2026-12-13 |
 | [[short-form-video-shortens-attention]] | Short-form video shortens attention | hypothesis | 4 | 1 | verified | 2026-12-13 |
 | [[shorter-attention-wave-half-life]] | Collective attention waves have a shorter half-life than a decade ago | hypothesis | 1 | 1 | verified | 2026-12-13 |
-| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 3 | draft | 2026-12-14 |
+| [[trust-migration-from-institutions-to-in-groups]] | Trust is migrating from institutions to in-groups and peers | hypothesis | 4 | 3 | verified | 2026-12-19 |
