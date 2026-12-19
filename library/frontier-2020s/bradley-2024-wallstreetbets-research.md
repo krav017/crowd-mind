@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 previous_review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,24 @@ librarian_fix:
   date: 2026-12-14
   agent: librarian
   reason: "Added sample counts from the October 2023 working paper (russelljame.com/wsb_10_19_23.pdf, re-opened 2026-12-14) with printed pages: forum users p. 8, Pushshift scrape and footnote 11 gap p. 9, Table 1 counts p. 50. Corrected the brief: 23,659 is the Seeking Alpha comparison sample, not WSB. Status set to draft for skeptic re-check."
+review_gate5_recheck:
+  verdict: pass
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Full skeptic check from scratch on the version of this note that carries the sample counts. The 2026-12-13 review blocks above do not cover those counts."
+  checks:
+    - "Sources opened 2026-12-19: Crossref (verified_via: four authors, RFS 37(5), 1409-1459, no update-to, updated-by or relation); OpenAlex W4390043602 (is_retracted false; abstract read); the October 2023 working paper at https://www.russelljame.com/wsb_10_19_23.pdf (65 pages; printed page = PDF page minus 1) and the internet appendix at https://www.russelljame.com/wsb_appendix_4_14_23.pdf (24 pages), both read as text."
+    - "p. 8: about 500,000 users in July 2018 and 10.7 million in June 2021. pp. 8-9: the two periods and the dropped event day, 13 January 2021. p. 9: Pushshift scrape; footnote 11 says reports are missing from 13 April to 4 August 2020, with a Reddit API problem as the likely cause. All confirmed."
+    - "p. 10 and Table 1 Panel A (p. 50): 5,015 reports on 906 firms (3,782 firm-days); 2,443 before and 2,572 after; buys 81% and 95%; GameStop or AMC 4.18% and 19.60%; 1.32 reports per contributor. Confirmed."
+    - "Table 1 Panel C (p. 50) and p. 12: 23,659 Seeking Alpha reports, 19,902 before and 3,757 after, 85% buys, 10.98 per contributor. Confirmed: 23,659 is the Seeking Alpha comparison sample, not a Wallstreetbets count."
+    - "Footnote 22 (p. 24) and appendix Table IA.6: 93.5%; 4.99% (t = 0.94) and 0.13% (t = 0.08); -2.64 and -2.35; 21-day returns; small-sample remark. Confirmed."
+    - "Abstract statements in Key findings re-checked against the OpenAlex abstract: supported."
+    - "Critique search: titles of all 140 OpenAlex citing works (cites:W4390043602) screened for comment, reply, correction, replication and critique; none found."
+    - "evidence_type primary-study is right. independence_group empty is right: no other library note uses this report sample."
+    - "Copying: the only run of seven words shared with the working paper was a table label naming the appendix table; reworded. No quotation."
+    - "Not checked: the published article's own tables. All counts are working-paper figures, and the note says so."
+  fixes:
+    - "One table label shared seven words with the working paper; reworded. No change to any number or finding."
 ---
 ## Thesis
 The forum was not always a mob. Research posts on Wallstreetbets predicted returns before the GameStop squeeze and stopped doing so after it.
@@ -47,7 +65,7 @@ Archival study of "due diligence" recommendation posts on Reddit's Wallstreetbet
 - Retail trades following a report were informative before the squeeze and not after.
 The abstract gives no effect sizes.
 
-New versus existing contributors (added 2026-12-13). Source: working paper dated October 2023, footnote 22, at https://www.russelljame.com/wsb_10_19_23.pdf, and Table IA.6 of the internet appendix on the same site, https://www.russelljame.com/wsb_appendix_4_14_23.pdf (file name dated April 2023; it carries the paper's earlier title). Both opened 2026-12-13.
+New versus existing contributors (added 2026-12-13). Source: working paper dated October 2023, footnote 22, at https://www.russelljame.com/wsb_10_19_23.pdf, and the internet appendix's Table IA.6, on the same site, https://www.russelljame.com/wsb_appendix_4_14_23.pdf (file name dated April 2023; it carries the paper's earlier title). Both opened 2026-12-13.
 - The appendix text says 93.5% of post-squeeze reports came from contributors with no report before the squeeze.
 - Table IA.6 adds a term for post-squeeze reports by existing contributors. The point estimates favour existing contributors: 4.99% (t = 0.94) with GameStop and AMC included, and 0.13% (t = 0.08) without them, on 21-day returns. The second is close to zero. Neither is statistically significant. The general post-squeeze decline stays significant (t = -2.64 and -2.35). These are working-paper tables; whether the published article keeps them was not checked.
 - Footnote 22 sums it up: existing contributors look more informative after the squeeze, but the difference is not reliable. The appendix text points to the small number of post-squeeze reports by existing contributors.
