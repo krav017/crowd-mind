@@ -243,3 +243,6 @@
   - Update eady-2023-ira-exposure-2016 note: Method says sample size not given; the full text gives 1,496 respondents with 70% (n = 1,042) exposed, retweets 75-80% of exposure by election day, about 4 vs 106 vs 35 posts a day, the nine-times partisan gap, the ...
   - Open the full text of Howard et al. 2018, The IRA, Social Media and Political Polarization in the United States, 2012-2018 (https://digitalcommons.unl.edu/senatedocs/1/) and record page locators for platform order, 30 million sharers, April 2017 ad peak ...
   - Any verified study measuring the effect of IRA exposure on trust in institutions or perceived division (not vote choice), for example individual-level panel or experimental work post-2019
+
+## Added 2026-12-19 (QAnon case fix)
+- New note: Buntain, Innes, Mitts and Shapiro 2023, "Cross-Platform Reactions to the Post-January 6 Deplatforming", Journal of Quantitative Description: Digital Media, doi 10.51685/jqd.2023.004. cases/digital/qanon-2017-2021 cites it through the mccabe-2024 note.
