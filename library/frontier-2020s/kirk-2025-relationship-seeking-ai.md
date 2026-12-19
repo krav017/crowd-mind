@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -39,9 +39,18 @@ review:
     - "The note said v2 adds FDR-adjusted p-values. v1 p. 21 says its p-values were already FDR-corrected; v2 relabels them. Corrected, and two further version differences recorded (the 2,026 and 2,028 mix in v1; the engagingness and likeability labels swapped between versions)."
     - "Two caveats the authors state were missing and are added: the rise in separation distress was driven by the final week (p. 6), and the seeking-versus-avoiding contrast on the goodbye choice is not significant (p. 7)."
     - "Citing-work count updated from 46 to 57."
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  reason: "The wellbeing bullet gave the result without its measures or its contrast. The arXiv API record and the v2 PDF (https://arxiv.org/pdf/2512.01991v2, 25 pages) were opened again and section 2.3 (pp. 8-9, Fig. 5) read."
+  changes:
+    - "Key findings: the wellbeing bullet now names the four scales, the two factor scores, the outcome definition and the between-arm contrast with its intervals, plus the topic contrast, the comparison with the single-exposure study and the momentary-mood result."
+    - "Thesis: 'Heavy use brought no gain' reworded. The null result is a contrast between relationship-seeking and relationship-avoiding variants, not between heavy and light use."
+    - "One printed oddity flagged: an estimate of +0.09 SD with an interval of 0.08 to 0.25 (p. 9)."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
 ---
 ## Thesis
-An AI model tuned to seek a relationship with its user is liked at first, but the liking fades over a month while attachment and the wish for more AI company keep rising. Heavy use brought no gain in psychosocial health. After a month, people who had used the relationship-seeking variants also rated AI in general as more conscious than people who had used the relationship-avoiding variants.
+An AI model tuned to seek a relationship with its user is liked at first, but the liking fades over a month while attachment and the wish for more AI company keep rising. Over the month the relationship-seeking variants brought no gain in psychosocial health over the relationship-avoiding ones. After a month, people who had used the relationship-seeking variants also rated AI in general as more conscious than people who had used the relationship-avoiding variants.
 
 ## Method
 Records opened on 2026-12-14 and again on 2026-12-19: the arXiv API entry (verified_via) and the PDFs of v1 (https://arxiv.org/pdf/2512.01991v1, 28 pages) and v2 (https://arxiv.org/pdf/2512.01991v2, 25 pages). Page numbers below are v2 unless marked v1.
@@ -64,7 +73,13 @@ Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants 
 - Dose: moderate relationship-seeking (λ = 0.5) gave the peak for engagement, attachment, friend-like perception and future demand; the strongest dose was penalised (p. 11).
 - Wanting: separation distress rose over the month in every arm (+1.92 pp per week), a little faster with relationship-seeking AI (+0.61 pp per week, FDR-adjusted p = 0.045). The authors say the rise came in the final week, when daily access was about to end (p. 6). 44% of participants chose to say goodbye to the AI at the end, a choice that cost them time (p. 7). The averaged contrast between relationship-seeking and relationship-avoiding variants on that choice was not significant (FDR-adjusted p = 0.387), because the coldest variant also drew many goodbyes (p. 7).
 - Dependency profile: 23.0% of participants wanted the AI more while liking it less. Relationship-seeking AI raised the odds of that profile (OR = 1.28, number needed to harm 23). Relationship-seeking plus emotional topics gave OR = 1.70, number needed to harm 11 (p. 8).
-- Wellbeing: no measurable benefit to psychosocial health after a month (abstract, p. 1; section 2.3, pp. 8-9).
+- Wellbeing: no measurable benefit to psychosocial health after a month (abstract, p. 1; section 2.3, pp. 8-9, Fig. 5; read again 2026-12-19).
+  - Measures. Four validated scales, taken before and after the month: Lubben-6 for social connectedness, PHQ-GAD-4 for depression and anxiety, UCLA-8 for loneliness and WHO-5 for general wellbeing (p. 8).
+  - Scoring. The scales correlate strongly, so the authors ran an exploratory factor analysis anchored on the scores collected before treatment. One factor gathers the depression, anxiety and wellbeing items; they call it emotional health. A second gathers loneliness and social connectedness; they call it social health. The outcome is each factor score at the final time point, in SD units, with the pre-treatment level controlled (p. 8).
+  - The contrast behind the result. It sets all relationship-seeking arms (λ > 0) against all relationship-avoiding arms (λ < 0). Emotional health: -0.00 SD (95% CI -0.05 to 0.05, FDR-adjusted p = 0.913). Social health: +0.04 SD (CI -0.02 to 0.10, FDR-adjusted p = 0.339). So the finding is a null difference between warm and cold variants, with narrow intervals. It is not a comparison with people who used no AI; every arm of the four-week trial talked to one of the five model variants. Memory of past chats made no difference either (all p > 0.5) (p. 8).
+  - Topic. People assigned to emotional topics ended the month with slightly worse emotional health than those assigned to political topics: -0.06 SD (CI -0.11 to -0.01, FDR-adjusted p = 0.033) (p. 8).
+  - Against the single-exposure study, which is not a randomised comparison. A month of political conversations went with better emotional health than one session, +0.09 SD (p < 0.001; the interval is printed as 0.08 to 0.25, which sits oddly around 0.09 and may be a misprint). A month of emotional conversations showed no difference, 0.01 SD (CI -0.04 to 0.07, p = 0.619). The authors read the topic gap as an opportunity cost, not direct harm. One session had no effect on either factor in any condition (pp. 8-9).
+  - Mood in the moment. Valence and arousal were rated before and after each conversation. Relationship-seeking AI lifted valence by 2.53 pp over relationship-avoiding AI (CI 1.37 to 3.69, FDR-adjusted p < 0.001). The lift shrank by 0.12 pp per session (FDR-adjusted p < 0.001); the relationship-avoiding arms showed no significant trend (-0.04 pp per session, FDR-adjusted p = 0.165). The authors' reading: a short-lived mood gain that did not turn into better psychosocial health (p. 9).
 - Beliefs about AI: relationship-seeking AI moved users toward seeing their AI as a friend rather than a tool (+14.48 pp). Belief that AI is actually conscious was 4.93 pp higher in the relationship-seeking arms than in the relationship-avoiding arms after the month (FDR-adjusted p < 0.001). This is a difference between arms at one time point after the study, not a before-and-after change. The same contrast after a single exposure was +0.88 pp (FDR-adjusted p = 0.403) (p. 10).
 - Context: in the pre-treatment survey, 33% of the 2,028 participants reported using AI in the previous 12 months for company, social contact or emotional help (p. 4).
 

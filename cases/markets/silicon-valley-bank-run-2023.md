@@ -7,7 +7,7 @@ event_date: 2023-03-10
 mechanisms: [reflexivity, threshold-models, network-degree-and-hubs, homophily, liquidity-cascades, panic-myth]
 sources: [federal-reserve-2023-svb-review, jiang-2024-bank-fragility-2023, cookson-2026-social-media-bank-run, cipriani-2024-tracing-bank-runs, brunnermeier-2009-market-funding-liquidity, kelly-2025-rushing-to-judgment, benmelech-2023-branch-density-runs]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
 reviewer_agent: skeptic
 last_checked: 2026-12-19

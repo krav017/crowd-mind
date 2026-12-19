@@ -14,15 +14,25 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: rose-fed-bank-run-history
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-14
   notes:
     - "Crossref and OpenAlex records re-opened (Chicago Fed WP 2025-04, Kelly and Rose); abstract re-read; full PDF read at chicagofed.org (wp2025-04.pdf) and every page locator checked against printed page numbers: seven facts pp. 2-5; 89%, 94%, 89%, 67% and the 45% average p. 15; some predictive power p. 17; 9 of 22 and at least 19 of 22 pp. 17-18; wires and Continental p. 28 with footnote 85; 4.3% and 2.1% p. 29 with footnote 90; private channels p. 30; five crypto lenders, 10 days, about 21% pp. 30-31; policy pp. 5-6. is_retracted false; SSRN copy 10.2139/ssrn.5164978 on Crossref. Fixed in place: 'clients used apps only' overstated p. 30 (electronic, generally through apps), reworded; one 7-word run shared with p. 15, reworded."
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  reason: "Second reading for the two-key rule. The skeptic's recheck of the case silicon-valley-bank-run-2023 used the timeline on printed pp. 6-9, which this note did not record. The Chicago Fed PDF (55 PDF pages; printed page = PDF page minus 1) was downloaded again from the link on the working-paper page and read at printed pp. 2-9, 28 and 30."
+  changes:
+    - "Key findings: the seven facts are on printed pp. 3-5; p. 2 is the introduction. Locator corrected from pp. 2-5."
+    - "Key findings: new block for the timeline, pp. 6-9 (Table 1, Figure 1), with clock times, the USD 24 billion sale figure and the 9 and 10 March outflows."
+    - "Replication and critique: the sale figure differs from the Federal Reserve review's USD 21 billion; both recorded."
+    - "Cards that depend on it: the case is now linked."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
 ---
 ## Thesis
 The usual story of the 2023 US banking crisis says that unrealized bond losses plus very high uninsured deposits set the run risk, and that social media and banking apps made the runs fast. The authors argue a better account is the banks' business model: the six worst-hit banks served crypto firms and venture-capital-backed firms, sectors already under strain in 2022. That account picks out the affected banks more precisely than balance-sheet ratios do.
@@ -33,7 +43,15 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
 - An SSRN copy exists (doi 10.2139/ssrn.5164978, record seen on Crossref).
 
 ## Key findings
-- Pp. 2-5: the seven facts. (1) Silvergate, not Silicon Valley Bank, was the first bank to be run on and to fail. (2) The crisis centred on banks whose business model focused on crypto and venture capital. (3) Unrealized losses and uninsured deposits do not explain well which banks were run on. (4) The worst-hit banks clustered on the West Coast. (5) These banks were already under market pressure in 2022. (6) Social media and banking apps do not explain the record speed. (7) Crypto and venture-capital clients may have started the runs, but once started, other large, sophisticated depositors ran as fast.
+- Pp. 3-5: the seven facts, listed after the introduction on p. 2 (facts 1 to 3 on p. 3, facts 3 to 5 on p. 4, facts 6 and 7 on p. 5). (1) Silvergate, not Silicon Valley Bank, was the first bank to be run on and to fail. (2) The crisis centred on banks whose business model focused on crypto and venture capital. (3) Unrealized losses and uninsured deposits do not explain well which banks were run on. (4) The worst-hit banks clustered on the West Coast. (5) These banks were already under market pressure in 2022. (6) Social media and banking apps do not explain the record speed. (7) Crypto and venture-capital clients may have started the runs, but once started, other large, sophisticated depositors ran as fast.
+- Pp. 6-9: the timeline (Section II, Table 1 and Figure 1; read 2026-12-19).
+  - Table 1 (p. 6) lists four banks that closed: Silvergate, voluntary liquidation, 8 March 2023; Silicon Valley Bank, FDIC made receiver, 10 March; Signature, FDIC made receiver, 12 March; First Republic, FDIC made receiver, 1 May. Assets at the end of 2022 were USD 11 billion, 209 billion, 110 billion and 213 billion.
+  - 8 March (p. 6). At 4:06 p.m. Eastern, Silicon Valley Bank put out a press release: deposits were running off faster than forecast, it was selling its USD 24 billion of available-for-sale securities for an after-tax loss of USD 1.8 billion, and it meant to raise capital. At 4:30 p.m. Silvergate said it would liquidate voluntarily. Moody's cut Silicon Valley Bank's rating by one notch that night (Figure 1, p. 9: from A3 to Baa1).
+  - 9 March (p. 7). Withdrawal requests of USD 42 billion, about 25% of USD 165 billion of deposits; more than USD 100 billion further was expected the next day.
+  - 10 March (pp. 7, 9). Regulators shut Silicon Valley Bank shortly before West Coast opening; Figure 1 puts this at 11:39 a.m. Eastern. The FDIC said at first that uninsured depositors would not get all their money at once. The same day Signature lost USD 18.6 billion, 20% of its deposits, and First Republic USD 25 billion, 14% of its deposits. Footnote 11 argues for a deposit base of USD 173.5 billion at First Republic and against the 17% that the FDIC postmortems give.
+  - 12 March (pp. 7-8). Regulators seized Signature. The FDIC used the systemic risk exception to protect uninsured depositors at both failed banks and moved them into bridge banks. That night the Federal Reserve used its Section 13(3) power to set up the Bank Term Funding Program; its loans were made against government securities valued at par.
+  - After 12 March (p. 8). First Republic lost a further USD 40 billion on 13 March. Eleven large banks placed USD 30 billion with it on 16 March. Its borrowing from the discount window and the new programme peaked at USD 109 billion, and it was the only failed bank to use the new programme. Weak deposit figures in its 24 April earnings set off a second wave; regulators seized it that weekend and sold it to JPMorgan (Figure 1 dates this 1 May).
+  - Not in the timeline: a sale of Silicon Valley Bank and any cost to the Deposit Insurance Fund (searched: full PDF text for First Citizens and Deposit Insurance Fund with line breaks ignored, 2026-12-19; First Citizens occurs only in a source list in a footnote on p. 34 and in the references on p. 44).
 - P. 15: uninsured shares were 89% at Silvergate, 94% at Silicon Valley Bank and 89% at Signature, but 67% at First Republic. PacWest and Western Alliance sat less than 10 points from the roughly 45% industry average. Several unaffected banks, such as custody banks, also had very high uninsured shares.
 - Pp. 17-18: citing [[cipriani-2024-tracing-bank-runs]], 9 of the 22 banks run on in March 2023 were not in the worst decile on any of four balance-sheet measures. By the authors' reading, at least 19 of the 22 were not in the worst decile on both uninsured deposits and unrealized losses.
 - P. 28: the runs were mainly by institutions using wire transfers, which have been fast for decades. Apps and social media are retail tools, and retail depositors hold few uninsured balances.
@@ -48,10 +66,13 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
 - It is a critique and synthesis, not a new test. "Business model" is assessed by narrative and case comparison, so it is hard to falsify and could fit after the fact. The authors themselves say the standard metrics keep some predictive power (p. 17).
 - Shares an author and an argument with [[rose-2023-speed-size-bank-runs]], so the two are one line of evidence (same `independence_group`).
 - Rivals it argues against: [[jiang-2024-bank-fragility-2023]] (losses plus uninsured leverage), [[cookson-2026-social-media-bank-run]] (social media as catalyst), [[benmelech-2023-branch-density-runs]] and [[koont-2024-digital-bank-walks]] (digital channels). Its own evidence on social media timing comes from press reports, not a measured lead-lag test.
+- The timeline's sale figure, USD 24 billion (p. 6), differs from the USD 21 billion in [[federal-reserve-2023-svb-review]] (pp. 4, 23 of that report). For its figure the paper cites the holding company's Form 8-K of 8 March 2023 and a news article. Neither number is checked here against the filing: the SEC site refused the request on 2026-12-19 (HTTP 403, it asks automated clients to declare contact details), so the filing was not opened. The 9 March figures, USD 42 billion and about 25%, are sharper than the review's figure of over USD 40 billion and match the Fed Inspector General's report, which gives USD 42 billion against about USD 166 billion of deposits (see the note on the review).
 - OpenAlex lists about 20 citing works as of 2026-12-13. None found was a direct rebuttal (searched: OpenAlex list of works citing this DOI, titles scanned on 2026-12-13).
 
 ## What it changes in the map
 It is the strongest stated rival to the claim that funding structure alone set the 2023 run risk. In its account, the crowd that ran was a small, linked set of institutional clients from two stressed sectors. Shared exposure and shared networks drove them, more than public posts or app access. It also supplies a measurable alternative: sector concentration of the deposit base.
 
 ## Cards that depend on it
-None yet. Requested as counter-evidence for frontier/frontier-retail-investors-and-social-finance.md (Shown 5) and relevant to frontier/hypothesis-run-chatter-follows-large-exits.md (p. 30, Twitter trailing private channels).
+- [[silicon-valley-bank-run-2023]] (case autopsy), for the timeline (pp. 6-9), the business-model rival and the critique of the social-media account.
+
+Also requested as counter-evidence for frontier/frontier-retail-investors-and-social-finance.md (Shown 5) and relevant to frontier/hypothesis-run-chatter-follows-large-exits.md (p. 30, Twitter trailing private channels).

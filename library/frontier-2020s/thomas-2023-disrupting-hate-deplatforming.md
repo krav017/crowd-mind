@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -36,6 +36,15 @@ review:
     - "Backlash bullet: the closest group's engagement inside the audience rose in counts but fell as a share of its total engagement (Results, Fig. 4). The note gave only the rise."
     - "Measurement bullet: states what the 0.4 figure means (roughly four in ten flagged items violating in a check of about 50 posts) and that the hate outcome therefore includes borderline content."
     - "What it changes: 'the strongest causal estimate in the library' replaced with a plain description. The design is observational on six clusters, the authors hold Meta stock and the data cannot be re-run; and the claim that the audience did not replace the lost hate is limited to Facebook and to the average user."
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  reason: "Three timing details were missing. Full text of PMC10268571 opened again on 2026-12-19 from two URLs, which gave the same article text: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10268571/fullTextXML (HTTP 200 on this request; a skeptic got 500 earlier the same day) and https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10268571&rettype=xml (HTTP 200). The introduction, Materials and Methods and the longer-run Results were read."
+  changes:
+    - "Method: 44 and 73 days are lengths of the data panel, which starts before the first removal and contains the staggered removals. They are not days elapsed since removal."
+    - "Method: the subgroup split uses views of the removed users' content in the two weeks before the first disruption."
+    - "Key findings: the authors' own timing for the reversal, within two months, is in the introduction; the longer-run data also add one treated organization."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
 ---
 ## Thesis
 When Facebook removed the core members of hate organizations all at once, the people who had been watching those members saw and posted less hate on average. The users closest to the removed core pushed back at first, but within about two months they too had cut their contact with hate content.
@@ -48,7 +57,8 @@ Design (Materials and Methods):
 - Audience: users who viewed more than four distinct items from removed members, or engaged with them directly, in the month before removal. A 10% random sample of each audience gave daily data on 26,359 de-identified users over 44 days.
 - Staggered difference-in-differences with counterfactual estimators: audiences of groups not yet disrupted serve as controls. Standard errors clustered by disruption and bootstrapped 500 times.
 - A second dataset adds six never-treated control groups of similar users, matched in an embedding space (cosine similarity 0.8 to 0.9) and on activity, and extends the window to 73 days.
-- Audience split by pre-removal views of the removed accounts: top quartile, some views, and zero views.
+- What the 44 and 73 days measure (Materials and Methods, Data and Empirical Approach; read 2026-12-19). Both are lengths of the data panel, not time since a removal. The first panel runs 44 days and is cut so that the last cluster is not yet treated inside it. The second runs 73 days from the same start. Each panel opens before the first removal: the authors compare trends in the days ahead of the initial disruptions (Fig. 1) and run placebo tests on the last two pre-treatment periods. The six removals are staggered inside the panel (their dates are in SI Appendix, Fig. A.1, which was not opened). So the follow-up after any one removal is shorter than 73 days and differs by cluster. The main text does not give the days elapsed per cluster.
+- Audience split (Materials and Methods, Target Audience Subgroups; read 2026-12-19): by each user's views of the removed users' content during the two weeks before the first disruption. Three groups: the top quartile of views, users with some views below that quartile, and users with zero views. The window is anchored on the first disruption for everyone, not on each cluster's own removal date.
 - Hate was measured with Facebook's production classifier, with a threshold set at about 0.4 precision for violating content after a manual check of about 50 posts (footnote). Results are reported as robust to a dictionary measure.
 
 ## Key findings
@@ -57,7 +67,7 @@ From the Results section.
 - Production: a small average drop in hateful posts; no change in the share of hateful content, because users posted less overall.
 - Network: audience members engaged less with one another, in counts and as a share of all their engagement.
 - Backlash: the quartile that watched the core most increased its consumption and production of hate in the short term. Its engagement within the audience rose in counts but fell as a share of its total engagement, so it also engaged more outside the audience (Figs. 2 to 4).
-- Longer run (73-day data, Fig. 5): that backlash turned negative. The closest group viewed and posted less hate and did not raise hateful engagement in other communities. The authors report that per-organization effects fall or turn negative in the longer run for nearly every organization and outcome, with one exception (hateful comments for one cluster).
+- Longer run (73-day data, Fig. 5): that backlash turned negative. The authors date the turn themselves: the introduction says that within two months even the subgroup nearest the organization had pulled back both from hate content and from the other members of the network. Given the panel design above, two months is an outer bound set by the 73-day panel, not a measured day of reversal. The longer panel also has one more treated organization than the short one; the per-organization estimates below are the authors' check that this does not drive the change (Results; read 2026-12-19). The closest group viewed and posted less hate and did not raise hateful engagement in other communities. The authors report that per-organization effects fall or turn negative in the longer run for nearly every organization and outcome, with one exception (hateful comments for one cluster).
 
 ## Replication and critique
 - No retraction (OpenAlex is_retracted false; Crossref shows no update). No comment, reply or failed replication found: OpenAlex works citing W4379468430 (47 records) screened by title on 2026-12-14.

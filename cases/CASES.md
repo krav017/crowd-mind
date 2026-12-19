@@ -32,7 +32,7 @@
 | [[bitcoin-bubble-2017]] | Bitcoin and ICO boom, 2017 | 2017-12-17 | [[crypto-cycles]], [[attention-driven-trading]], [[limits-to-arbitrage]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]] | verified |
 | [[gamestop-2021]] | GameStop short squeeze, January 2021 | 2021-01-28 | [[meme-stocks]], [[committed-minorities]], [[attention-driven-trading]], [[short-squeezes]], [[liquidity-cascades]] | verified |
 | [[crypto-cycle-2021]] | Crypto cycle, 2020-2022, including Terra-Luna and FTX | 2022 | [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[informational-cascades]], [[liquidity-cascades]], [[minsky-kindleberger-anatomy]] | verified |
-| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | verified |
+| [[silicon-valley-bank-run-2023]] | Silicon Valley Bank run, March 2023 | 2023-03-10 | [[reflexivity]], [[threshold-models]], [[network-degree-and-hubs]], [[homophily]], [[liquidity-cascades]], [[panic-myth]] | draft |
 
 ## digital (10)
 
@@ -44,7 +44,7 @@
 | [[facebook-emotional-contagion-2014]] | Facebook emotional contagion experiment, published 2014 | 2014 | [[digital-emotion-contagion]], [[engagement-ranking]], [[moral-outrage]], [[framing-effects]] | verified |
 | [[ice-bucket-challenge-2014]] | ALS Ice Bucket Challenge, 2014: a named-nomination cascade that burned fast | 2014 | [[normative-conformity]], [[status-seeking]], [[prestige-bias]], [[network-degree-and-hubs]], [[virality-drivers]], [[attention-economy]] | verified |
 | [[ira-troll-farm-2016]] | Internet Research Agency campaign around the 2016 US election: large reach, no measured persuasion | 2016 | [[propaganda]], [[homophily]], [[social-proof]], [[misinformation-spread]], [[echo-chambers]], [[agenda-setting]] | verified |
-| [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | verified |
+| [[qanon-2017-2021]] | QAnon, 2017-2021 | 2017-10-28 | [[conspiracy-belief]], [[homophily]], [[echo-chambers]], [[misinformation-spread]], [[agenda-setting]] | draft |
 | [[meta-election-studies-2020]] | Meta 2020 US election experiments: feeds changed what users saw, not what they thought | 2020 | [[engagement-ranking]], [[echo-chambers]], [[homophily]], [[affective-polarization]], [[misinformation-spread]] | verified |
 | [[covid-infodemic-2020]] | COVID-19 infodemic, 2020 | 2020-02-02 | [[misinformation-spread]], [[epistemic-vigilance]], [[collective-fear]], [[agenda-setting]], [[source-credibility]] | verified |
 | [[tiktok-tics-2021]] | Tic-like behaviours and social media, 2020-2021 | 2021 | [[social-media-induced-illness]], [[parasocial-bonds]], [[prestige-bias]], [[engagement-ranking]], [[homophily]] | verified |

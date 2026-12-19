@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -63,6 +63,16 @@ skeptic_fulltext_review:
     - "Study 4 follow-up: the +21.5 immediate effect is now marked as measured in the same 2,120 returners (Table S66)."
   open_requests:
     - "Librarian: SI 2.6.1 says the Claude Opus 4.1 used in Studies 1 and 2 was a non-public version supplied through the AI Security Institute, because the public release would not follow persuasion prompts. Consider adding this to Method or Replication and critique."
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  reason: "Four points a skeptic read in the full text today were not in the note. The arXiv API record (v2 still the latest, updated 6 November 2026) and the v2 HTML (https://arxiv.org/html/2606.16475v2) were opened again and read at Methods (Study designs and procedure), SI 2.1, SI 2.3, SI 4.2 with Tables S9 and S10, and SI 4.25."
+  changes:
+    - "Method: condition assignment is redrawn at the start of every session (SI 2.1; SI 2.3, Table S2)."
+    - "Method: persuadees were not told, and not asked, whether the partner was human or AI (Methods; SI 4.25), with the humanness ratings from SI 4.25."
+    - "Key findings: the Table S9 per-session change for each class, with intervals, beside the joint test."
+    - "Key findings: the Table S10 contrast between first and repeat conversations on an issue."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.
@@ -74,6 +84,8 @@ Sources opened on 2026-12-14: the arXiv API record (v2, 6 November 2026) and the
 - Dates: Study 0 ran 16 October to 7 November 2025; Studies 1 to 4 ran from 17 November 2025 to 13 May 2026 (SI 1.3).
 - Outcome: in Studies 1 to 3, attitude toward one of 10 UK policy stances, the mean of three 0 to 100 items. In Study 4, the share of a 1-pound study bonus given to the charity (Methods, Outcomes and measures).
 - Repeat sessions: in Studies 1 to 3 a persuadee could take several sessions. Within one study each session used an issue that person had not yet seen; across studies an issue could come back (SI 2.2.1; SI 4.2). Study 4 allowed one session.
+- Assignment is per session, not per person (read 2026-12-19). The web application drew the condition afresh when a persuadee began each session, by a pseudo-random draw against fixed registered probabilities, and drew the issue separately (SI 2.1; SI 2.3, Table S2). A person who came back could therefore face a different kind of partner each time, so across sessions one persuadee's exposure is a mix of conditions. Of the 1,303 person-issue pairs discussed more than once, 376 had the same partner type every time (SI 4.2).
+- Partner type was hidden (read 2026-12-19). Persuadees were not told whether they were talking to a person or an AI, and the study did not ask them to guess, since most took several sessions and the question might have coloured later ones. The paper calls the design single-blind (Methods, Study designs and procedure; SI 4.25). Persuadees did rate how human-like the partner seemed after each conversation: on that 0 to 100 item AI partners averaged 47.1 and human partners 76.5, and 24% of AI conversations scored 75 or more (SI 4.25). So AI was partly, not fully, detected.
 - Preregistration (SI 1.2, Table S1; Methods, first paragraph):
   - Study 0 and Studies 1, 2 and 3 have formal OSF registrations with DOIs.
   - Study 4 was not a formal registration. Its plan sits in an open OSF project as a PDF with a 30 April 2026 timestamp. Study 4 data collection also began on 30 April 2026 (SI 1.3), so the claim that the plan predates all Study 4 data rests on the authors' word, not on the dates alone. The authors blame an OSF file-copying fault for the missing registration.
@@ -98,6 +110,8 @@ Repeated participation, robustness checks the paper does not mark as preregister
 - 2,609 of 16,089 conversations (16%) were on an issue the same person discussed more than once, all but three pairs across different studies (SI 4.2, never-same-issue paragraph).
 - On first sessions only, AI's effect against control was 13.6 pp (11.6 to 15.7), slightly above the headline 12.9 (Table S9).
 - A group-by-session interaction was not significant: chi-squared(6) = 9.49, p = 0.15 (Table S9 note; the text rounds it to 9.5). For AI, the per-session change relative to control was -0.67 pp (-1.35 to +0.01) (Table S9).
+- Per-session change by class, relative to control, in pp per extra session (Table S9, last column; read 2026-12-19): random laypeople -1.18 (-2.19 to -0.17); selected laypeople -1.12 (-2.16 to -0.08); professional canvassers -0.43 (-1.39 to +0.53); elite debaters -1.24 (-2.26 to -0.21); coached elite debaters -0.53 (-1.63 to +0.56); AI -0.67 (-1.35 to +0.01). All six point estimates are negative. Three human classes have intervals wholly below zero; the AI interval just reaches zero. The joint test above is the paper's ground for calling the AI lead stable across sessions; read class by class, effects tend to shrink a little with each further session, and the slopes do not differ reliably between classes.
+- First against repeat conversations on the same issue (Table S10, lower panel; SI 4.2 text; read 2026-12-19). AI's lead over all human classes pooled was +6.18 pp (4.66 to 7.69) in a person's first conversation on an issue (14,783 conversations) and +4.66 pp (1.82 to 7.50) in repeat conversations (1,306). Repeat minus first: -1.51 pp (-4.09 to +1.06), not significant. The text rounds these to +6.2, +4.7 and -1.5 (-4.1 to +1.1). The repeat estimate rests on 8% of the conversations, so its interval is wide.
 
 Follow-up survey, not preregistered (Methods, Follow-up survey; SI 4.34):
 - In September 2026 all persuadees were invited back. Only issues a person had discussed in a single conversation counted: 13,480 eligible conversations (SI 4.34, Sample and timing).

@@ -51,4 +51,6 @@ Record confirmed on Crossref (report, NBER, July 2023, three authors) and on Ope
 It is evidence that the way a bank raises deposits, here through digital channels, shaped which banks lost uninsured money in 2023. It does not separate mobile banking from social media or from depositor concentration. Branch density can stand in for all three.
 
 ## Cards that depend on it
-None yet. Requested for frontier/frontier-retail-investors-and-social-finance.md (the run-speed Unknown).
+- [[silicon-valley-bank-run-2023]] (case autopsy): cited in the Strongest counter-account as evidence for a digital-banking channel, from the abstract.
+
+Also requested for frontier/frontier-retail-investors-and-social-finance.md (the run-speed Unknown).
