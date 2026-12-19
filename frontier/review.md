@@ -2,10 +2,31 @@
 id: review
 type: note
 title: "The post-2020 crowd: shown, suspected, unknown"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  verdict: fail
+  auditor: skeptic
+  scope: "Gate 5 red-team round 6, part A, from scratch: all twelve sections, every Unknown and absence statement, every number, the hypothesis table and What changed in the map. Earlier blocks not relied on. Nothing in the body was changed; the owner fixes and a recheck follows."
+  fail:
+    - sentence: "Also unknown: behaviour (votes, violence)"
+      where: "Section 2, Unknown, last sentence of the bullet 'Attitude effects of feeds outside the United States'."
+      contradicted_by: "allcott-2024-deactivation-2020-election, Key findings: a possible drop in self-reported net votes for Trump did not pass the preregistered threshold, and effects on turnout were precisely estimated and near zero. The same section cites this note twice and counts deactivation among changes to one person's Meta feed (Suspected, first and third items). Full text re-opened 2026-12-19 (PMC11126999 through NCBI efetch; Design, and Results, Effects on Primary and Secondary Outcomes): turnout and Trump vote were prespecified primary outcomes; participants were matched to state voting records for validated turnout; the 95% interval rules out turnout effects above about 1.6 percentage points either way; the result holds on the validated measure."
+      why_fail: "This file defines Unknown as 'the library holds no test'. The library holds one for votes. The sentence has no search of its own: the searched list that follows covers only attitude effects outside the United States. Read as scoped to outside the United States it would be true (the Bosnia and Cyprus trials report no vote outcome in their notes), but it does not say so, and its twin in frontier-feeds-and-polarization (Unknown, Behaviour) is general. Same defect class as the round 5 fail on the first half of this bullet."
+      fix_needed: "State the scope. Report the one test of votes: six weeks off Facebook or Instagram before the 2020 US election left turnout near zero and a possible fall in self-reported Trump votes below the preregistered threshold (allcott-2024, Key findings), for heavier users against a one-week break. Then say what stays untested (votes under a ranking change; votes outside the United States; violence, where only survey measures of support exist), each with a searched record. Keep it in step with the theme bullet (frontier-feeds-and-polarization, Unknown, Behaviour), to which the skeptic added this result today."
+  also_fix:
+    - "Shown items with no grade label whose theme twins are graded contested, or which cite no replication, meta-analysis or large preregistered study: section 1, panic buying in March 2020 and the tic wave (theme: 'Grade: contested' for both); section 2, the two YouTube panels (theme: 'Grade by the rule: contested'); section 9, warnings before deaths and crowd accidents counted (theme: contested for both); section 10, people discount advice (theme: 'Grade by the ledger rule: contested', one meta-analysis); section 12, average exposure is low (two primary studies as cited here; the misinformation theme adds the Meta study). Add '(contested)' and the reason, as was done for the items in sections 4, 11 and 12, or cite the support that makes the item solid by the rule. This file's own definition of Shown (replicated or large preregistered evidence from two teams) is not met by these items as cited."
+    - "Section 4, Suspected, finfluencers: 'a peer-reviewed study of non-professional analysts finds a different skill split, without measuring followers'. True as worded, but the study does measure popularity, as comments per article, and finds the opposite sign to the heading: authors above the median on popularity were more often high-skill, 15.4% against 9.7%, significant at the 5% level, one-sided (Dim 2025, Table 4, Panel B, p. 3094, and text p. 3095; open publisher PDF opened by the skeptic 2026-12-19; popularity defined in Table A1). The dim-2025 note does not record this yet (librarian). The item should state it as counter-evidence on a different platform and a different popularity measure."
+    - "What changed in the map, item 6: 'visible earlier answers hurt' is flatter than section 10, where harm holds under specific conditions and a visible tally helped a mixed crowd (stein-2023). Add 'can', or the condition."
+    - "Section 6, Unknown, first bullet (perceived majority): the hypothesis file's Searched section now names one more near-test, Jovancevic, Smith and Quayle 2026 (Acta Psychologica 266, 106811): one scripted bot in simulated groups of five did not shift a perceived-normativity item; no change is required here because the bullet is scoped to the library, but the twin may be mentioned."
+  checked:
+    - "Links: 481 wikilinks, 333 unique, all resolve; every linked library note is verified: true (walter-2019-continued-influence-meta has status draft). Grade labels beside links: 0 mismatches. Hypothesis table: 24 rows against 24 files, statuses and one-line claims match; numbers in rows trace to the files."
+    - "Numbers: every number in the body traced by script to a cited note, then by hand for sections 1 to 12 (notes opened at the cited sections). No mismatch found. Statements re-checked against notes for all sections; details in the skeptic's report."
+    - "Unknown and absence statements: library grep with three or more term sets per statement; OpenAlex searches for the most exposed (long-run feed effects, feed effects on votes, short-video abstinence, post-2022 tic series, perceived majority under planted accounts, warning delay against deaths). Only the sentence above is answered by a recorded note. Go 2026 full text re-opened (ACL Anthology PDF, 31 pages with text, searched with line breaks removed): no perceived-majority result and no varied account count, as section 6 says. Briola 2022 (arXiv 2207.13914) full text read: no post series against flows, so section 4's chatter bullet holds."
+    - "Section 4 statements on cipriani-2024, kelly-2025, liu-2026 and the others checked at note locations; section 5 on hackenburg-2026, hackenburg-2025-levers, velez-2026, kirk-2025; section 11 on wolfowicz-2021 and thomas-2023; section 12 on dahlke-2026 and altay-2026: all match."
 redteam_round5:
   date: 2026-12-14
   verdict: fail

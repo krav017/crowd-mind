@@ -5,19 +5,19 @@
 ## Next action
 
 > **RESUMED 2026-12-19, gate 5 still open. Live state (update as steps finish):**
-> - Done since the pause: theorist fix passes 1 to 4; skeptic recheck batches 1 to 4 (24 of 25 files verified; `significance-quest` card failed); a theorist second key on skeptic-added sentences (3 countersigned, `ai-persuasion` card failed and was fixed); six librarian-extended notes re-verified against full texts (cipriani-2024, kelly-2025, wolfowicz-2021, kirk-2025, hackenburg-2026, thomas-2023); new note fed-oig-2023-svb-material-loss-review; the levers one-month follow-up recorded.
-> - The librarian withheld its countersign of cases/markets/silicon-valley-bank-run-2023 (a false absence claim about the Inspector General report; DECISIONS.md 2026-12-19). The analyst has corrected the case; it is draft.
-> - Running, each with its prompt in this file's history or `work/gate5/`:
->   1. librarian: significance-quest rows in wolfowicz-2021 (`librarian_fix_4`), then the SVB case countersign;
->   2. skeptic A1: hackenburg-2025-levers note, `ai-persuasion` card, hypothesis-ai-persuasion-edge-fades, ledger claim llms-persuade-as-well-as-humans (stale search records; needs a librarian countersign after), two lines in review.md and the generative-AI theme;
->   3. skeptic A2: notes fed-oig-2023, federal-reserve-2023-svb-review, mccabe-2024; cases/digital/qanon-2017-2021 (one bullet and Lesson 4);
->   4. theorist pass 5 (`work/gate5/theorist-pass5.md`): line-level twin fixes in ten files, and the `significance-quest` card once the Wolfowicz rows are in.
+> - Done since the pause: all 25 draft files of the round-5 fix loop re-verified (four skeptic recheck batches, theorist second keys, theorist fix pass 5 and its recheck); SVB case corrected and re-signed with a new fed-oig-2023 note; ledger claim llms-persuade-as-well-as-humans countersigned; walter-2019 note re-verified after two unsupported statements were withdrawn.
+> - **Round 6 (`random.seed(20261222)`) FAILED.** Part B: 3 of 9 fail (hypothesis-tic-wave-recedes-with-restrictions, hypothesis-fresh-falsehood-discernment-gap, chen-2023-youtube-subscriptions; all three `status: draft`), 5 minor fixed in place. Part A (review.md, 4 frontier files, 4 notes): running.
+> - Running now:
+>   1. red-team round 6 part A;
+>   2. librarian: rewrite chen-2023, extend jack-2023 and aslett-2023 from full text, small fixes to hosseinmardi-2021, allen-2020, ashery-2025 (key `librarian_fix_r6`);
+>   3. skeptic D: sign johnson-1994, chan-2017, amsalem-2020, hartgerink-2015 (all draft after librarian corrections) and narrow the citing card lines;
+>   4. full-text sweep group g1 (`work/gate5/sweep-r6-fulltext.md`; report to `work/gate5/sweep-r6-g1.md`).
 > - Still owed, in order:
->   1. skeptic sign-off of the SVB case (analyst block `analyst_fix_gate5b`) after the librarian countersign;
->   2. skeptic recheck of every line theorist pass 5 changes (files carry `theorist_fix_r5f`);
->   3. librarian countersign of the ledger claim;
->   4. a script check that no file outside `work/` is below `status: verified`;
->   5. gate 5 round 6 with `random.seed(20261222)` (at most 1 fail of 18, all fixed; on a fail, fix and draw 20261223);
+>   1. sweep groups g2 (stockpiling, warning-to-stop, staff-guidance, oscillation), g3 (hostility-edge, network-level-feed, protest-news, police-force, science-trust, identity-tags, run-chatter) and g4 (blind-first, exchange-helps, finfluencer, forum-fame);
+>   2. theorist: restate or retire the tic hypothesis; correct the fresh-falsehood file; carry twins (review.md lines about 386, 427, 469, 625, 640; feeds theme 132 and 134; movements theme 155; pandemic theme 224; misinformation theme 187 and 204; attention-cap 116); fix every sweep finding;
+>   3. skeptic (ledger, then librarian countersign): the "preregistered" wording for yu-2024 in claims moral-outgroup-content-spreads-further and us-elite-outparty-posts-draw-more-engagement;
+>   4. skeptic recheck of every changed file; script check that nothing outside `work/` is below `status: verified`;
+>   5. round 7 with `random.seed(20261223)`, same draw method (at most 1 fail of 18, all fixed);
 >   6. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
 
 Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
