@@ -5,20 +5,20 @@
 ## Next action
 
 > **RESUMED 2026-12-19, gate 5 still open. Live state (update as steps finish):**
-> - Done since the pause: all 25 draft files of the round-5 fix loop re-verified (four skeptic recheck batches, theorist second keys, theorist fix pass 5 and its recheck); SVB case corrected and re-signed with a new fed-oig-2023 note; ledger claim llms-persuade-as-well-as-humans countersigned; walter-2019 note re-verified after two unsupported statements were withdrawn.
-> - **Round 6 (`random.seed(20261222)`) FAILED.** Part B: 3 of 9 fail (hypothesis-tic-wave-recedes-with-restrictions, hypothesis-fresh-falsehood-discernment-gap, chen-2023-youtube-subscriptions; all three `status: draft`), 5 minor fixed in place. Part A (review.md, 4 frontier files, 4 notes): running.
-> - Running now:
->   1. red-team round 6 part A;
->   2. librarian: rewrite chen-2023, extend jack-2023 and aslett-2023 from full text, small fixes to hosseinmardi-2021, allen-2020, ashery-2025 (key `librarian_fix_r6`);
->   3. skeptic D: sign johnson-1994, chan-2017, amsalem-2020, hartgerink-2015 (all draft after librarian corrections) and narrow the citing card lines;
->   4. full-text sweep group g1 (`work/gate5/sweep-r6-fulltext.md`; report to `work/gate5/sweep-r6-g1.md`).
+> - **Round 6 (`random.seed(20261222)`) FAILED: 4 of 18** (review.md section 2 Unknown; hypothesis-tic-wave-recedes-with-restrictions; hypothesis-fresh-falsehood-discernment-gap; chen-2023-youtube-subscriptions). Fix list: `work/gate5/r6-fixlist.md`.
+> - Class sweeps ordered after round 6:
+>   - wording: 112 runs of 7+ words shared with abstracts broken in 75 frontier-cited notes (done by the librarian; skeptic re-sign running; diffs in `work/gate5/wording-r6-diff.md`);
+>   - unread open full texts behind hypothesis files (`work/gate5/sweep-r6-fulltext.md`): group g1 done, material findings in 3 of 4 files (`work/gate5/sweep-r6-g1.md`); g2 running; g3 and g4 not started.
+> - Running now: sweep g2 (skeptic); skeptic W (re-sign 75 reworded notes + hartgerink-2015); skeptic E (sign chen-2023, jack-2023, aslett-2023, hosseinmardi-2021, allen-2020, ashery-2025 after `librarian_fix_r6`); librarian L1 (g1 notes: lewandowsky-2019, ye-2021, velez-2026, rauchfleisch-2026, ballot-2026, boissin-2025; new notes Chen and Kalla 2026, Shen 2025; key `librarian_fix_r6s`).
 > - Still owed, in order:
->   1. sweep groups g2 (stockpiling, warning-to-stop, staff-guidance, oscillation), g3 (hostility-edge, network-level-feed, protest-news, police-force, science-trust, identity-tags, run-chatter) and g4 (blind-first, exchange-helps, finfluencer, forum-fame);
->   2. theorist: restate or retire the tic hypothesis; correct the fresh-falsehood file; carry twins (review.md lines about 386, 427, 469, 625, 640; feeds theme 132 and 134; movements theme 155; pandemic theme 224; misinformation theme 187 and 204; attention-cap 116); fix every sweep finding;
->   3. skeptic (ledger, then librarian countersign): the "preregistered" wording for yu-2024 in claims moral-outgroup-content-spreads-further and us-elite-outparty-posts-draw-more-engagement;
->   4. skeptic recheck of every changed file; script check that nothing outside `work/` is below `status: verified`;
->   5. round 7 with `random.seed(20261223)`, same draw method (at most 1 fail of 18, all fixed);
->   6. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
+>   1. librarian L2: schoenegger-2024, karger-2025-forecastbench, douven-2026 from full text; new note Abels and Lenaerts 2025; dim-2025 popularity result; allcott-2024 turnout details;
+>   2. sweep g3 (hostility-edge-from-ranking, network-level-feed-effects, protest-news-not-calls, police-force-next-week-turnout, science-trust-fall-is-partisan, identity-tags-block-tipping, run-chatter-follows-large-exits) and g4 (blind-first-forecast-gain, exchange-helps-mean-hurts-vote, finfluencer-audience-ignores-accuracy, forum-fame-dilutes-signal); librarian fixes for their findings;
+>   3. skeptic signs every librarian-changed note;
+>   4. theorist: everything in `work/gate5/r6-fixlist.md` plus every sweep finding (line-level fixes and twins are listed in each sweep report);
+>   5. skeptic, then librarian countersign: ledger claims identity-first-sorting-by-feeds, moral-outgroup-content-spreads-further, us-elite-outparty-posts-draw-more-engagement, committed-minorities-flip-conventions (lines named in the fix list and sweep g1);
+>   6. skeptic recheck of every changed frontier file, card and claim; script check that nothing outside `work/` is below `status: verified`;
+>   7. round 7 with `random.seed(20261223)`, same draw method (at most 1 fail of 18, all fixed);
+>   8. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
 
 Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
 

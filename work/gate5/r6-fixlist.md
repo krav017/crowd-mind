@@ -48,3 +48,12 @@ Findings from the full-text sweep (`work/gate5/sweep-r6-g1.md` to `-g4.md`) are 
 9. `ledger/claims/moral-outgroup-content-spreads-further.md` about line 51 and `ledger/claims/us-elite-outparty-posts-draw-more-engagement.md` about line 30: lean on "preregistered" for yu-2024; the engagement test was a registered open question. Skeptic rewords; librarian countersigns.
 10. `map/7-media-digital-crowds/misinformation/misinformation-spread.md` about line 47: shares a 7-token run with the Allen 2020 abstract ("0.15% of Americans' daily media diet"). Theorist rewords.
 11. `map/7-media-digital-crowds/attention-ranking/engagement-ranking.md`: cites hosseinmardi-2021; check against the note as extended.
+
+### C1. Sweep g1 (`work/gate5/sweep-r6-g1.md`), received 2026-12-19
+
+Material findings in three of four files; the report gives the file line, the full-text location, the librarian fix and the theorist fix for each. Summary:
+- hypothesis-ai-persuasion-attention-cap: F1-1 (Velez: exposure is not the only cut; complier estimate), F1-2 (Rauchfleisch: 98% of the unlabelled arm knew it was an AI), F1-3 (Chen and Kalla 2026 logged uptake of an offered AI chat on Meta; Searched statement wrong), F1-4 (Shen 2025 has a free-choice arm; design described wrongly), F1-5 (Skurka appendix: selection rate).
+- hypothesis-ai-persuasion-edge-fades: clean; optional additions E2-1.
+- hypothesis-synthetic-majority-perception: F3-1 (Lewandowsky 2019 used ten fictitious identities and measured perceived share out of 100 readers; about 16 points), F3-2 (as F1-2), F3-3 (Ye 2021 Supplementary Table 1).
+- hypothesis-model-ensembles-share-errors: F4-1 (Schoenegger: median rule; one community forecast; no factor of 77), F4-2 (ForecastBench: pooled medians on both sides; individual forecasts public), F4-3 (Abels and Lenaerts 2025: equal-size human and model groups, error agreement and pooling reported), F4-4 (Douven: clean set is 94 questions).
+- Twins named in the report: `frontier/review.md`, `frontier/frontier-generative-ai-and-synthetic-crowds.md`, `frontier/frontier-misinformation-and-correction.md`, `frontier/frontier-collective-intelligence-and-forecasting.md`, `frontier/hypothesis-identity-tags-block-tipping.md` (Ye supplement; power assumption A1), `map/7-media-digital-crowds/ai/synthetic-consensus.md`, `ledger/claims/committed-minorities-flip-conventions.md` (skeptic).
