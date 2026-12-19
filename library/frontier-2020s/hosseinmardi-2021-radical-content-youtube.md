@@ -53,7 +53,7 @@ librarian_fix_r6:
   answers: redteam_r6 advisory (verdict minor)
   opened:
     - "https://policyreview.info/pdf/policyreview-2022-1-1652.pdf (HTTP 200, 22 pages): pp. 9, 13 to 14, 15, 16 and 20 read for this note."
-    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200, 19 pages) and https://export.arxiv.org/api/query?id_list=2011.12843 (HTTP 200): first-version title matches the review's reference; limits paragraph on p. 8."
+    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200, 29 pages) and https://export.arxiv.org/api/query?id_list=2011.12843 (HTTP 200): first-version title matches the review's reference; limits paragraph on p. 8."
     - "https://api.openalex.org/works/doi:10.1073/pnas.2101967118 (HTTP 200): record and abstract."
   changes:
     - "One bullet added to Replication and critique: the review counts the 2020 preprint among its 2 studies that did not implicate the recommender (p. 9), names this panel as one of only two real-user studies (p. 16), and misstates one of the paper's limits (p. 16 against preprint version 1, p. 8)."

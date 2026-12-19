@@ -47,12 +47,13 @@ skeptic_align_2026_12_19i:
   date: 2026-12-19
   auditor: skeptic
   verdict: minor
-  scope: "Evidence, second bullet, aligned to hartgerink-2015-cyberball-meta as signed today (its review_2026_12_19i). Closes the open item in skeptic_cut_2026_12_19h. The change restates the note; no claim is added."
+  scope: "Evidence, second bullet, aligned to the Key findings bullet of hartgerink-2015-cyberball-meta as it stands today, and read against the open full text (PMC4449005, through NCBI efetch). Closes the open item in skeptic_cut_2026_12_19h. The change restates the note; no claim is added."
   changes:
-    - "Evidence, second bullet: 'large, d above 1.4, across game versions, samples and outcome types' now gives both figures with their place: the abstract's d above 1.4 in absolute size, and the Results figures, d = -1.36 on the first measure and an intercept of d = -0.76 on the last. Both Results figures were read in the open full text (PMC4449005; Results, Primary analyses, Simple ostracism effect, Hypothesis 1)."
+    - "Evidence, second bullet: 'large, d above 1.4, across game versions, samples and outcome types' now gives the figures with their place: the abstract's d above 1.4 in absolute size, and the primary-analysis figures, d = -1.36 on the first measure and an intercept of d = -0.76 on the last. Both were read in the full text (Results, Primary analyses, Simple ostracism effect, Hypothesis 1: k = 120, 95% CI -1.54 to -1.18; k = 95, 95% CI -0.91 to -0.61)."
   not_changed:
     - "The other two statements that cite the note (Mechanism, step 2; Best counter-evidence, fourth bullet) carry no figure."
     - "The 'd above 1.4' inside recheck_r5 is a record of what was checked at the time and stays as written."
+  open_item: "The note itself was not signed today (its review_2026_12_19i). The same Results section gives a higher figure for a subset of 19 typical studies, d = -2.05 (Secondary analyses, Homogeneity), which the note does not carry yet. This bullet is worded so that it does not say the Results are lower throughout. Once the librarian adds the subset figure, the theorist should decide whether the card carries it."
   grade_effect: "none. Grade stays contested and status stays verified."
 ---
 ## Claim
@@ -75,7 +76,7 @@ People want a few stable bonds with regular pleasant contact, they notice exclus
 
 ## Evidence
 - Founding statement: a narrative review that tested belonging against criteria for a basic motive. No pooled effect. Health links are correlational. [[baumeister-1995-need-to-belong]]
-- Meta-analysis of 120 Cyberball studies, 11,869 participants. The average effect of ostracism was large across game versions, samples and outcome types. The abstract gives d above 1.4 in absolute size. The Results give lower figures: d = -1.36 on the first measure, taken straight after the game, and an intercept of d = -0.76 on the last. Outcomes are mostly self-reports minutes after the game. [[hartgerink-2015-cyberball-meta]]
+- Meta-analysis of 120 Cyberball studies, 11,869 participants. The average effect of ostracism was large across game versions, samples and outcome types. The abstract gives d above 1.4 in absolute size. The primary analyses in the Results give d = -1.36 on the first measure, taken straight after the game, and an intercept of d = -0.76 on the last. Outcomes are mostly self-reports minutes after the game. [[hartgerink-2015-cyberball-meta]]
 - Narrative review of experiments: brief exclusion raised stated willingness to fight for a cause and approval of extreme groups. The authors call the evidence "initial". [[pfundmair-2022-exclusion-radicalism]]
 - Meta-analysis of 34 studies, 215,026 participants: loneliness scores rose during the pandemic by a standardized mean difference of 0.27 in longitudinal studies, with very high heterogeneity. [[ernst-2022-loneliness-meta-analysis]]
 

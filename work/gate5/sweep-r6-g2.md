@@ -21,7 +21,7 @@ Brief: `work/gate5/sweep-r6-fulltext.md`. No file other than this one was edited
 | `hypothesis-staff-guidance-cuts-delay` | finding | material | no |
 | `hypothesis-oscillation-onset-warning` | finding (4 texts unopened) | material | no |
 
-No finding is fatal. Seven are material, five minor. All four files carry the round 6 defect class: a tested-section sentence written from an abstract or a partly read report, which the full text extends or contradicts.
+No finding is fatal. Six are material, three minor. All four files carry the round 6 defect class: a tested-section sentence written from an abstract or a partly read report, which the full text extends or contradicts.
 
 Page convention for the Gerlach PDF: printed page N is PDF page N + 4. Printed pages are cited below.
 
@@ -57,7 +57,7 @@ Full text, O'Connell, de Paula and Smith 2021:
 - Section 2.1: a balanced panel of 17,093 households in Great Britain, 1 January 2019 to 9 August 2020.
 - Fig. 1 marks 3 March (the coronavirus action plan) and 23 March. The 16 March guidance is not mentioned anywhere in the paper.
 - Section 5: retailers' purchase limits came in the last days before lockdown, when demand was already returning to normal.
-- Section 4.1: 138 categories; 30 rose by more than 25%; in those, 70% of the rise was purchase frequency. Top socio-economic group plus 54%, bottom plus 33% (section 1).
+- Sections 1 and 4.1: 138 categories; 30 rose by more than 25%; in those, 70% of the rise was purchase frequency. Top socio-economic group plus 54%, bottom plus 33% (section 1).
 
 What this changes:
 - The peak fell 2 days before the 16 March guidance and 9 days before the lockdown announcement. The rise began more than two weeks before the guidance. Counting the guidance as an announcement does not make the UK spike follow an announcement. The 10-day window from 16 March holds the falling side of the spike.
@@ -106,7 +106,7 @@ Minimal fix: librarian adds the two country shares and the fieldwork dates; theo
 
 Bentall's reference 76 is Prentice, Chen and Stantic 2020, Journal of Retailing and Consumer Services 57, 102203 (doi 10.1016/j.jretconser.2020.102203). Its title is about timed government intervention and panic buying. It is not in the file's Searched section. Full text opened: three descriptive studies in Australia (Queensland tweets from 20 March to 9 April 2020; a narrative of government measures set beside bank weekly card-spend charts; sentiment counts). No model, no regional windows, no coverage term; the authors warn against a causal reading. It is not a test. Add it to Searched as a find, not as support.
 
-Hall and colleagues 2021 matches the file's one-line description. One detail worth a line: the paper reports a spending spike in Christchurch at the August 2020 announcement for Auckland, a region other than the one restricted. That is the same cross-region spillover as in finding 1.2.
+Hall and colleagues 2021 matches the file's one-line description. One detail worth a line: the paper reports a sharp change in purchases in Christchurch at the 13 August 2020 announcement, when Auckland went to level 3 and the rest of the country, Christchurch included, only to level 2. A signal aimed mainly at another region moved buying. That is the cross-region spillover noted in finding 1.2.
 
 Fletcher 2024: conceptual, no data on buying. Nothing changes.
 
@@ -129,7 +129,7 @@ Verdict: **finding**. `kim-2026-itaewon-early-warning-index` would not open. Tex
 | `feliciani-2023-crowd-accident-trends` | `https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf` | 200, 6,159,965 bytes | 17 text pages. Read section 2 (inclusion rules, extracted fields), section 3.1 (fatality ratio and its footnote), dataset link. |
 | same, dataset | `https://zenodo.org/api/records/7523480` and `.../files/accident_data_numeric.csv/content` | 200; 200, 27,334 bytes | Record description; the numeric CSV, 281 rows, all columns. |
 | `yang-2024-crowd-disaster-database` | `https://publikationen.bibliothek.kit.edu/1000172908/154187255` | 200, 5,574,416 bytes | 15 text pages. Read sections 3.1.3, 3.1.4, 4 (definition, inclusion, characteristics), 6.1, 6.2.5, 6.2.6, Tables 2 to 5, data statement. |
-| `gerlach-2021-loveparade-ursachen` | `https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Loveparade_2010/Loveparade_Aufarbeitung_Gerlach.pdf` | 200, 5,136,630 bytes | 124 pages. Whole-PDF search by page for closure orders and times; printed pp. 20 to 22, 28, 37 to 41, 78, 103 read. PDF pp. 34 to 38 hold 6 characters each; viewed as images: simulation snapshots, 15:30 to 16:40, no text claims. |
+| `gerlach-2021-loveparade-ursachen` | `https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Loveparade_2010/Loveparade_Aufarbeitung_Gerlach.pdf` | 200, 5,136,630 bytes | 124 pages. Whole-PDF search by page for closure orders and times; printed pp. 28, 78 and 103 read in full, and the passage around each hit read on pp. 20, 21, 22, 37, 38, 39, 40, 41. PDF pp. 34 to 38 hold 6 characters each; viewed as images: simulation snapshots, 15:30 to 16:40, no text claims. |
 | `liang-2024-seoul-crowd-crush` | `efetch ... db=pmc&id=11244771` | 200, 173,678 bytes | Searched for call times, police action, inflow; hits read. |
 | `kim-2026-itaewon-early-warning-index` | `https://www.sciencedirect.com/science/article/pii/S2666165926002103/pdf` | 403 (challenge page) | **Unopened.** Elsevier article API: 200 but metadata only (2,017 bytes). Europe PMC: 0 hits. CORE: 429. |
 
@@ -153,7 +153,7 @@ Full text, Yang and colleagues 2024:
 Full text, Feliciani and colleagues 2023:
 - Section 2: events with no deaths and fewer than ten injured were excluded. So injury-only accidents with ten or more injured are in. 281 events, 1900 to 2019.
 - The dataset is public (Zenodo, doi 10.5281/zenodo.7523480, CC BY 4.0) with deaths, injured and crowd size per event.
-- Section 3.1 footnote: injury-only accidents were left out of the fatality-ratio result the file cites.
+- Footnote 2, in the results on the fatality ratio (PDF p. 5): injury-only accidents were left out of the fatality-ratio result the file cites.
 - My count from `accident_data_numeric.csv` (my computation, not the paper's): 257 fatal and 24 non-fatal events. Crowd size is non-zero for 193 fatal and 15 non-fatal; since 2000, for 138 and 7.
 
 Full text, Edelmann 2026: matches the note. Fatal events only (limitation six), no time variable, crowd size replaced by capacity in 23 of 67 events, 4,672 injured, data on Figshare (doi 10.6084/m9.figshare.32095405).
@@ -176,7 +176,7 @@ File sentences:
 - Line 104, censoring rule: covers only "where inflow was never stopped".
 
 Full text, Gerlach 2021:
-- p. 20: all passages were closed at 15:53 at the east entry and 15:55 at the west entry, on the organiser's order after agreement with police.
+- pp. 20 and 37: all passages were closed at 15:53 at the east entry and 15:55 at the west entry, on the order of the organiser's entry control after agreement with the police section.
 - p. 41: the west entry stayed shut 7 minutes (15:55 to 16:02) and the east entry 4 minutes (15:53 to 15:57), then reopened under crowd pressure. 22 people were injured at the two entries.
 - p. 38: the east entry opened six more times after 15:57. About 16,000 people entered the west tunnel between 16:02 and 16:55, and about 8,700 the east tunnel between 15:57 and 17:10. The police unit on the ramps believed both entries were still shut.
 - p. 103: the expert judges that after the fence opening at about 16:31 no coordinated control measure could still have prevented the deaths; before 16:31 a final closure might still have reduced them.
@@ -271,7 +271,7 @@ Verdict: **finding**. Four texts unopened.
 
 | note | URL opened | HTTP | what was read |
 |---|---|---|---|
-| `gerlach-2021-loveparade-ursachen` | PDF as in section 2 | 200 | Whole-PDF search by page for wave, sway, turbulence and oscillation terms in German: hits on printed pp. 13, 19, 25, 27, 28, 36, 37, 40, 41, 43, 65, 70, 73, 76, 77, 78, 82, 103, 112, 116. Printed pp. 28, 78 and 103 read in full. |
+| `gerlach-2021-loveparade-ursachen` | PDF as in section 2 | 200 | Whole-PDF search by page for wave, sway, turbulence and oscillation terms in German: hits on printed pp. 13, 19, 25, 27, 28, 36, 37, 40, 41, 43, 65, 70, 73, 76, 77, 78, 82, 100, 103, 112, 116, 117. Printed pp. 28, 78 and 103 read in full; the passage around each other hit was read. |
 | `gu-2025-collective-oscillations` | `efetch ... db=pmc&id=11798876` | 200, 243,173 bytes | Searched for Love Parade, Duisburg, onset, anticipate, warning, minutes before, monitor; read the practical-implications paragraph, the Love Parade paragraph, Fig. 1 and 2 captions, data and code statements. |
 
 Unopened:
