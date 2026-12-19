@@ -91,3 +91,8 @@
 
 ## Added 2026-12-19 (theorist second-key check)
 - guess-2023-feed-algorithms: read the full text when a copy opens (the UNC repository copy reset the connection twice on 2026-12-19). Record the assignment procedure, share against count for the uncivil and slur results, any engagement outcome by content type, and the two errata.
+
+## Added 2026-12-19 (recheck batch 4)
+- New notes for outside finds now named in frontier files: Jarvis 2024 (CoMix, doi 10.1016/j.epidem.2024.100778); Arouch 2026 (doi 10.1136/bmjph-2025-004086); Zhong and Zhang 2025 (doi 10.1017/s1537592725101941); Pi and Hunter 2026 (doi 10.1080/10447318.2026.2670529); a 2026 systematic review (doi 10.1016/j.chbah.2026.100323, title only).
+- cipriani-2024-tracing-bank-runs: record the abstract's wording on few but large depositors.
+- hackenburg-2026-ai-out-persuades-experts: session spacing still not found in the full text; evidence_type is large-preregistered although one of its four studies has only a timestamped plan (convention question).

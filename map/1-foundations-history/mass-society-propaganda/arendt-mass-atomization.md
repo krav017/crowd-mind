@@ -6,7 +6,7 @@ branch: 1
 grade: contested
 sources: [arendt-1951-origins-totalitarianism, satyanath-2017-bowling-for-fascism, mcadam-1986-high-risk-activism, pfundmair-2022-exclusion-radicalism, wolfowicz-2021-radicalization-risk-factors, ernst-2022-loneliness-meta-analysis, desmet-2022-psychology-totalitarianism, borch-2012-politics-of-crowds]
 related: [hoffer-true-believer, ellul-total-propaganda, canetti-crowd-types, le-bon-group-mind, need-to-belong, significance-quest, uncertainty-identity, clustering-and-weak-ties, resource-mobilization, preference-falsification, pluralistic-ignorance, networked-protest, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -53,6 +53,15 @@ theorist_fix_r5d:
     - "Best counter-evidence, wolfowicz bullet: the comparison of attitudes estimates with behaviour estimates replaced by two within-outcome comparisons: behaviour, low integration .11 against .35 (interval .10 to .56) and .63 (k = 2), Table 7; attitudes, low integration .20 against criminal history .29 and a moderate tier up to .43, Table 5 and the note's What it changes in the map."
     - "Grade unchanged: contested."
     - "Removed from the theorist_fix_r5b block the caveat that wolfowicz-2021-radicalization-risk-factors was status: draft when cited; the note is verified: true and status: verified on 2026-12-19 (frontmatter re-read)."
+recheck_r5:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: minor
+  checked:
+    - "Wolfowicz bullet checked in the Europe PMC full text: Table 5 risk estimates for attitudes run from .00 to .43 (dehumanization, k = 2); low integration .20 (k = 21), .18 (k = 9) and .11 (k = 2); disconnectedness .16, anomia .19, social support -.12; criminal history .29 for attitudes; .35 (.10 to .56) and .63 (k = 2) for behaviour; section 8.2.2 on integration; 127 studies published 2003 to 2020 in OECD countries. All match."
+    - "The wolfowicz note read status: draft today after a librarian edit (verified: true); accepted after this check. Template sections complete. Grade contested holds. No 7-word run shared with the full text."
+  fixes:
+    - "Evidence: the absence sentence on replications and meta-analyses scoped to the library and given a searched record (library grep, 10 notes)."
 ---
 ## Claim
 Arendt argued in 1951 that totalitarian movements recruit from isolated people left over when class ties collapse; the recruitment data available, themselves disputed, point the other way, toward well-connected joiners, so the recruitment half of the thesis is held loosely and the rest is an untested lens.
@@ -78,7 +87,7 @@ Arendt wrote in the shadow of fascism. [[borch-2012-politics-of-crowds]] shows t
 ## Evidence
 - [[pfundmair-2022-exclusion-radicalism]]: narrative review of experiments. Being shut out raised stated willingness to fight and die for a cause, approval of extreme parties and willingness to take illegal political action. The authors call the evidence "initial". Outcomes are intentions after a short manipulation.
 
-No replication, meta-analysis or large preregistered study backs atomization as the cause of totalitarian recruitment. One meta-analysis finds low integration and related measures to be small correlates of radical attitudes; it is set out under Best counter-evidence, because it also shows how modest they are.
+No replication, meta-analysis or large preregistered study in the library backs atomization as the cause of totalitarian recruitment (searched: skeptic, 2026-12-19, library grep for atomized, atomised and mass society, 10 notes; the one meta-analysis among them is wolfowicz-2021, on radicalization risk factors in OECD samples from 2003 to 2020, and none is typed as a replication or a large preregistered study). That meta-analysis finds low integration and related measures to be small correlates of radical attitudes; it is set out under Best counter-evidence, because it also shows how modest they are.
 
 ## Best counter-evidence
 - [[satyanath-2017-bowling-for-fascism]]: new data on associations in 229 towns and cities in interwar Germany. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. Clubs carried the movement. The effect was absent in federal states with more stable governments. The result is a correlation across towns. A 2025 paper by two economic historians says mistakes in the statistics and in the handling of historical sources undercut two prominent studies of the Nazi rise. Its abstract does not name them; the title of a 2022 reply by two of the authors, which answers an earlier version and was not opened, ties the critique to this one. The dispute is open.
