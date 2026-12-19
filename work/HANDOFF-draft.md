@@ -39,6 +39,8 @@ Simulations and exam questions read 0 verified because `tools/stats.py` takes st
 | 5 | cross-file absence check | n/a | 203 absence statements paired with studies recorded in other files, plus 21 library-scoped lines | 10 statements fixed in all | 6 of about 100 live paired statements (6%) | all fixed and rechecked |
 | 5 | 5 | 20261221 | 18 units | 3 | 17% | failed (review.md sections 2 and 6 Unknown, generative-AI theme, feeds theme); part B 0 fails |
 | 5 | absence triage | none (all) | 81 real absence statements in review.md and the six theme files | 24 (3 round-5 repeats, 21 new; 5 contradicted, 16 too wide) | 30% | all routed for fixing |
+| 5 | 2026-12-19 rechecks of the round-5 fix loop | none (all) | 25 draft files, then second keys | 2 files failed a recheck (significance-quest card, ai-persuasion card); 1 case reopened (SVB, false absence claim); 1 new note failed twice (fed-oig-2023); 1 claim countersign withheld | | all fixed and re-signed |
+| 5 | 6 | 20261222 | 18 units | 4 (review.md section 2 Unknown, tic-wave hypothesis, fresh-falsehood hypothesis, chen-2023) | 22% | failed; class sweeps ordered (unread open full texts; wording against abstracts) |
 @@LATERROUNDS@@
 | 7 | 1 | 20261218 | 38 of 190 units | 0 | 0% | passed |
 

@@ -1,0 +1,43 @@
+---
+id: r6-fixlist
+type: note
+title: Gate 5 round 6 fix list for the theorist
+status: draft
+author_agent: orchestrator
+reviewer_agent:
+last_checked: 2026-12-19
+---
+
+# Round 6 fix list (seed 20261222: 4 of 18 failed)
+
+Line numbers are as of commit 825f1d8; find statements by their text. Each failed file carries a `redteam_r6` frontmatter block with the full finding. Read the block before editing. Notes named here are being extended by the librarian (`librarian_fix_r6`); write from the note as it then stands, and cite locations.
+
+## A. Failed units
+
+1. `frontier/review.md` (draft). Section 2, Unknown, last sentence of the bullet on attitude effects of feeds outside the United States: "Also unknown: behaviour (votes, violence)". The allcott-2024-deactivation-2020-election note records a test of turnout and Trump vote. State the scope; report the one test of votes; then list what stays untested, each with a `(searched: ...)` record: votes under a ranking change, votes outside the US, violence beyond survey measures. Keep it in step with the Behaviour bullet of `frontier/frontier-feeds-and-polarization.md` (about line 171), which the red-team already corrected.
+   Also in review.md, from the block's `also_fix`:
+   - Seven Shown items carry no contested label though their theme twins are graded contested or they cite no replication, meta-analysis or large preregistered study: section 1 (panic buying; tic wave), section 2 (the two YouTube panels), section 9 (warnings before deaths; accidents counted), section 10 (advice discount), section 12 (average exposure low). Label each, or move it to Suspected, to match its theme twin.
+   - Section 4, finfluencers (about line 467): "without measuring followers" omits that Dim 2025 measures popularity as comments per article and finds authors above median popularity more often high-skill (15.4% against 9.7%; Table 4 Panel B, p. 3094). Wait for the dim-2025 note extension, then correct.
+   - "What changed", item 6: "visible earlier answers hurt" is flatter than section 10. Match section 10.
+   - Section 6 Unknown may name the Jovancevic 2026 near-test (see hypothesis-synthetic-majority-perception, Searched round-6 bullet) as an outside find, not support.
+   - Section 12 (about line 626): "Most studies in the first pool are lab tasks" citing chan-2017. The note now says 69.2% of samples came from laboratory settings. Use that.
+   - About line 469: "76,977 people" should be 76,977 participations by 42,357 people (same in `frontier/hypothesis-ai-persuasion-attention-cap.md` about line 116).
+   - Lines about 386, 427, 625, 640: twins of items 2 to 4 below.
+
+2. `frontier/hypothesis-tic-wave-recedes-with-restrictions.md` (draft). Jack 2023 publishes monthly rates: for girls aged 12 to 18 a peak in March 2021, then a decline, still above baseline in December 2021. The file says the turn month is unknown and that a fall beginning in the first half of 2021 would refute it. As posed (rise over the 12 months to 19 July 2021, then a turn at that date) it is already answered against. Power section: A1 says person-years are back-calculated, but Table 2 reports them; A2 assumes a mid-January 2022 peak. Restate or retire. If restated, keep only what is untested (for example the level after 2021, or a views-based claim), set the break date openly, and say the March 2021 peak was known when the new version was written. The claim "no population or clinic series of new cases after 2022 was found" still holds (the red-team re-ran the search).
+   Twins: `frontier/review.md` about lines 427 and 640; `frontier/frontier-pandemic-collective-behaviour.md` about line 224.
+
+3. `frontier/hypothesis-fresh-falsehood-discernment-gap.md` (draft). The Searched section says the Aslett Study 2 and 3 pair "shows false articles only, so it gives no discernment". Wrong: both studies hold pre-search ratings of true and false articles, for the same articles at two ages, in different readers, and the data are public. Correct the sentence, the tested-section bullet on Study 3, re-scope point 2 and "No direct test was found". Either make a reanalysis of those public ratings the first step of the test, or explain why it cannot serve. Recompute power if the design changes.
+   Twins: `frontier/review.md` about line 625; `frontier/frontier-misinformation-and-correction.md` about lines 187 and 204.
+
+4. `library/frontier-2020s/chen-2023-youtube-subscriptions.md` (librarian rewrites). Twins for the theorist: `frontier/review.md` about line 386, `frontier/frontier-feeds-and-polarization.md` about line 132, `frontier/frontier-movements-and-mobilization.md` about line 155. All three present the Yesilada and Lewandowsky review of 23 studies as counter-evidence to the two panels, but its 14 "implicating" studies include the earlier report of the Chen panel and its 2 "not implicating" include the preprint of hosseinmardi-2021. Two of the three also say many of its studies used automated accounts, which the review does not support. Rewrite from the corrected chen-2023 note.
+
+## B. Other lines found by the round 6 red-team
+
+5. `frontier/hypothesis-finfluencer-audience-ignores-accuracy.md` about lines 64 and 90, and `frontier/frontier-retail-investors-and-social-finance.md` about line 145 ("Popularity selects against skill"): same Dim 2025 omission as in item 1. The popularity result bears on the claim itself.
+6. `frontier/frontier-feeds-and-polarization.md` about line 134: says yu-2024 is preregistered support; the engagement test was a registered open question (RQ1) and the registered supply hypothesis H1 was rejected. Match the note as corrected.
+7. `frontier/hypothesis-run-chatter-follows-large-exits.md`: advisory, may mention Briola 2023 as an outside find.
+
+## C. Sweep findings
+
+Findings from the full-text sweep (`work/gate5/sweep-r6-g1.md` to `-g4.md`) are appended to this list by the orchestrator as they arrive.
