@@ -14,9 +14,9 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -28,6 +28,28 @@ librarian_fix_2026_12_19:
     - "Replication and critique: one paragraph on independence added."
   effect_on_grades: "None found. The files that cite this note, map conspiracy-belief and ledger ai-dialogue-reduces-conspiracy-belief, are both graded contested. validate.py still reports 0 errors."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check. No finding or bibliographic field changed."
+review_2026_12_19d:
+  verdict: pass
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Re-check after librarian_fix_2026_12_19: the independence_group value and the Independence paragraph, against author lists. The rest of the note re-checked against Crossref, PubMed and the Retraction Watch page."
+  opened:
+    - "Crossref API, all HTTP 200 on 2026-12-19: 10.1126/science.adq1814 (Costello, Pennycook, Rand; Science 385(6714); abstract with 2044; updated-by an expression of concern of 11 June 2026 and a correction of 22 October 2026), 10.1126/science.aej2383 (title begins RESCINDED), 10.1126/science.aem1178 (erratum), 10.31234/osf.io/h7n8u_v4 (3 authors), 10.1038/s41586-025-09771-9 (8), 10.1073/pnas.2628011123 (5), 10.1093/pnasnexus/pgaf325 (5; abstract, N = 955), 10.31234/osf.io/6cyn4 (5), 10.31234/osf.io/6qf9p_v4 (4), 10.1126/science.aea3884 (10)."
+    - "arXiv API for 2601.05050 (9 authors). PubMed efetch for PMID 39264999 (abstract with 2190; expression of concern and erratum both linked). OpenAlex record of the paper (is_retracted false) and of 10.17605/osf.io/5kpd4 (a preregistration for a replication in Japan)."
+    - "Retraction Watch page of 11 June 2026 (URL in the body, HTTP 200), full article text read."
+  confirmed:
+    - "Costello, Pennycook and Rand are the three authors of this paper and of costello-2025-just-the-facts, and are among the eight authors of lin-2025-ai-voter-persuasion."
+    - "Each of the lab's other notes lists at least one of the three: boissin-2025, costello-2026-unfolding-conspiracies and costello-2026-llm-bunking-conspiracies list all three; white-2025 lists Costello and Rand; white-2026 lists Rand. Checked on the Crossref and arXiv author lists, not only the notes' author fields. All eight notes carry independence_group pennycook-rand-ai-dialogues."
+    - "Rand is one of the ten authors of the levers paper; Costello and Pennycook are not."
+    - "Sample figures, the expression of concern, the erratum, the RESCINDED title, the Nyhan remark and the Boissin result match the records opened."
+    - "OpenAlex, works citing this paper with replication, comment, critique, reanalysis or fail in the title: no replication by another lab and no critique found."
+  fixes_in_place:
+    - "Replication and critique: the note said Retraction Watch reports stray rows in the public dataset from a code-merging error. The page opened today does not say that. It says the authors learned of problems with the public dataset that made some reported values hard to reproduce. The clause now says only that. The notice at science.org could not be opened (HTTP 403), so the code-merging detail is unconfirmed and was removed."
+    - "Independence paragraph: a stray comma before the bracket removed."
+  citing_files:
+    - "map conspiracy-belief (contested): cites this note and costello-2025-just-the-facts and calls the second a same-lab preprint. Its review note says the belief-change evidence is one lab. It does not count the two as independent."
+    - "ledger ai-dialogue-reduces-conspiracy-belief (contested): says the four same-lab notes share one lab and count as one line of evidence. meyer-2024, its outside source, shares no author with this group."
+  copying: "Script check for 7-word runs between the note body and the Crossref abstract, the PubMed abstract and the Retraction Watch text: none."
 ---
 ## Thesis
 Conspiracy beliefs are often said to resist evidence because they meet psychological needs. The authors propose a simpler reason for past failures: the counterevidence was weak and generic. Tailored, strong evidence may work.
@@ -44,9 +66,9 @@ From the abstract opened on PubMed (PMID 39264999) and Crossref:
 - Belief in unrelated conspiracies also fell, and stated behavioral intentions shifted.
 
 ## Replication and critique
-Correction history matters. Science published an editorial expression of concern on 11 June 2026 (10.1126/science.aej2383). Retraction Watch (https://retractionwatch.com/2026/06/11/science-ai-chatbots-debunk-conspiracy-theories-expression-of-concern/, opened) reports that the authors themselves flagged inconsistent screening criteria between manuscript and code, and stray rows in the public dataset from a code-merging error. An erratum followed on 22 October 2026 (10.1126/science.aem1178). Crossref now titles the expression of concern "RESCINDED", and PubMed lists both the expression of concern and the erratum on the article record (opened 2026-12-13). The authors said direction, significance and size of results were unchanged; I could not open the erratum text to confirm numbers. Not retracted. Retraction Watch also quotes Brendan Nyhan saying his lab reproduced the result in two experiments; I found no published record of that. A follow-up preprint by the same authors, "Just the facts" (10.31234/osf.io/h7n8u), tests the mechanism. It shares a lab, so it is not independent. The same holds for a preregistered experiment in PNAS Nexus by Boissin, Costello, Spinoza-Martín, Rand and Pennycook (10.1093/pnasnexus/pgaf325, abstract opened via Crossref, N = 955): belief fell whether the model was presented as an AI or as a human expert. As of 2026-12-13 I found no published replication by a different lab; OpenAlex lists only a preregistration for a replication in Japan (10.17605/osf.io/5kpd4). The abstract does not say whether the roughly 20% drop is relative or in scale points, and gives no confidence interval. Outcomes are self-reported belief, not behavior.
+Correction history matters. Science published an editorial expression of concern on 11 June 2026 (10.1126/science.aej2383). Retraction Watch (https://retractionwatch.com/2026/06/11/science-ai-chatbots-debunk-conspiracy-theories-expression-of-concern/, opened) reports that the authors themselves flagged inconsistent screening criteria between manuscript and code, and problems in the public dataset that made some reported values hard to reproduce. An erratum followed on 22 October 2026 (10.1126/science.aem1178). Crossref now titles the expression of concern "RESCINDED", and PubMed lists both the expression of concern and the erratum on the article record (opened 2026-12-13). The authors said direction, significance and size of results were unchanged; I could not open the erratum text to confirm numbers. Not retracted. Retraction Watch also quotes Brendan Nyhan saying his lab reproduced the result in two experiments; I found no published record of that. A follow-up preprint by the same authors, "Just the facts" (10.31234/osf.io/h7n8u), tests the mechanism. It shares a lab, so it is not independent. The same holds for a preregistered experiment in PNAS Nexus by Boissin, Costello, Spinoza-Martín, Rand and Pennycook (10.1093/pnasnexus/pgaf325, abstract opened via Crossref, N = 955): belief fell whether the model was presented as an AI or as a human expert. As of 2026-12-13 I found no published replication by a different lab; OpenAlex lists only a preregistration for a replication in Japan (10.17605/osf.io/5kpd4). The abstract does not say whether the roughly 20% drop is relative or in scale points, and gives no confidence interval. Outcomes are self-reported belief, not behavior.
 
-Independence. This is the first paper in one lab's line of AI-dialogue studies. Its three authors, Costello, Pennycook and Rand, are all authors of [[costello-2025-just-the-facts]] and of [[lin-2025-ai-voter-persuasion]], (author lists at Crossref, opened 2026-12-19). The lab's other notes in the library each list one or more of the three in their author fields. These notes carry one `independence_group`, pennycook-rand-ai-dialogues, and count as one source for a grade. Rand is also an author of [[hackenburg-2025-levers-political-persuasion]], which is filed with another group; agreement with that paper is between overlapping teams.
+Independence. This is the first paper in one lab's line of AI-dialogue studies. Its three authors, Costello, Pennycook and Rand, are all authors of [[costello-2025-just-the-facts]] and of [[lin-2025-ai-voter-persuasion]] (author lists at Crossref, opened 2026-12-19). The lab's other notes in the library each list one or more of the three in their author fields. These notes carry one `independence_group`, pennycook-rand-ai-dialogues, and count as one source for a grade. Rand is also an author of [[hackenburg-2025-levers-political-persuasion]], which is filed with another group; agreement with that paper is between overlapping teams.
 
 ## What it changes in the map
 It challenges the view that conspiracy belief is immune to facts. It also shows scalable, personalized persuasion by AI works in at least one direction, which is the same capability that [[schroeder-2026-ai-swarms]] warns about.

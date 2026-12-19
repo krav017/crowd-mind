@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -35,15 +35,37 @@ librarian_fix_2026_12_19:
     - "Replication and critique: the line on related work split in four. Shared authors named for each same-lab paper; the levers paper described as an overlapping team, with the earlier wording marked as wrong; a bullet on what the overlap means for counting sources; a bullet on the other Hackenburg notes."
   independence_group: "Left at pennycook-rand-ai-dialogues. The levers note stays at hackenburg-oxford-aisi. The field holds one value and each paper is filed with its lead group, so the overlap is recorded in the text of both notes. white-2025 and white-2026 already carry this note's group. costello-2024-ai-conspiracy-dialogues had the field empty and now carries the same group; see that note's fix block."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check."
+review_2026_12_19d:
+  verdict: pass
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Re-check after librarian_fix_2026_12_19. The four related-work bullets in Replication and critique checked against author lists; the rest of the note re-checked against the Crossref record and the publisher abstract."
+  opened:
+    - "Crossref API, all HTTP 200 on 2026-12-19: 10.1038/s41586-025-09771-9 (8 authors; Nature 648(8093), 394-401; 4 December 2025; no update or relation entry), 10.1126/science.aea3884 (10 authors), 10.1126/science.adq1814 (3), 10.31234/osf.io/6cyn4 (5), 10.31234/osf.io/6qf9p_v4 (4), 10.1073/pnas.2413443122 (6), 10.1073/pnas.2403116121 (2)."
+    - "arXiv API, https://export.arxiv.org/api/query?id_list=2505.09662,2606.16475 (HTTP 200): 40 and 8 authors."
+    - "Publisher page, https://www.nature.com/articles/s41586-025-09771-9 (HTTP 200): abstract and author list read; no correction, retraction or Matters Arising label on the page."
+  confirmed:
+    - "Shared authors with this paper: Costello, Pennycook and Rand (costello-2024); White, Costello and Rand (white-2025); White and Rand (white-2026); Lin and Rand (levers paper). No other author is shared with the levers paper."
+    - "No author shared with hackenburg-2024, hackenburg-2025-scaling or hackenburg-2026. Compared on surname and first initial, then on surname alone."
+    - "The levers bullet no longer calls that paper a study from another team. The note says a grader should not count this note and the levers note as two independent sources. That is right."
+    - "independence_group pennycook-rand-ai-dialogues is carried by this note and by costello-2024, white-2025 and white-2026, as the note says."
+    - "Method and Key findings match the abstract: preregistered; random assignment to an AI backing one of the top two candidates; three elections; effects larger than typical video ads; Massachusetts psychedelics measure; facts and evidence, not elaborate tactics; more inaccurate claims from models backing right-leaning candidates. Sizes still correctly marked not verified."
+  fixes_in_place:
+    - "Method, Settings: the list of three elections shared a run of more than 7 words with the abstract. Reworded; same three elections and years."
+    - "Record paragraph: the two publisher dates sat in the page's own order and wording. Reworded; dates unchanged."
+    - "Replication and critique, what the overlap means: 'accuracy suffers' replaced by 'not all of those claims are accurate'. The abstract of this paper says only that; the trade-off between persuasiveness and accuracy is the levers paper's finding."
+  copying: "Script check for 7-word runs between the note body and the publisher page after the fixes: none."
+  advisory:
+    - "The same-lab bullet names three of the seven other notes in the group. The other four also share authors with this paper: Costello, Pennycook and Rand on costello-2025-just-the-facts, costello-2026-unfolding-conspiracies, costello-2026-llm-bunking-conspiracies and boissin-2025-ai-perceived-human (Crossref and arXiv author lists opened 2026-12-19). The librarian may add them; nothing in the bullet is wrong without them."
 ---
 ## Thesis
 Chatting with an AI that backs one of the two front-runners shifts stated candidate preference in real national elections, by more than video ads usually do. The models mostly persuade with facts and evidence, but not all of those facts are true, and models arguing for right-leaning candidates made more false claims.
 
-Record: Crossref (verified_via) and OpenAlex (https://api.openalex.org/works/doi:10.1038/s41586-025-09771-9) agree on title, eight authors, Nature volume 648, issue 8093, pages 394-401, published 4 December 2025. Neither returns an abstract. The abstract, figure titles and data statement were read on the publisher page (https://www.nature.com/articles/s41586-025-09771-9); the full text is behind a paywall there, and no open full text was found (Europe PMC lists no PMC copy; the university repository link in OpenAlex gave no file). Publisher page dates: received 17 January 2025, accepted 16 October 2025. Every finding below comes from the abstract, figure titles and data statement. Sample sizes and effect sizes: not verified.
+Record: Crossref (verified_via) and OpenAlex (https://api.openalex.org/works/doi:10.1038/s41586-025-09771-9) agree on title, eight authors, Nature volume 648, issue 8093, pages 394-401, published 4 December 2025. Neither returns an abstract. The abstract, figure titles and data statement were read on the publisher page (https://www.nature.com/articles/s41586-025-09771-9); the full text is behind a paywall there, and no open full text was found (Europe PMC lists no PMC copy; the university repository link in OpenAlex gave no file). Publisher page dates: received on 17 January 2025 and accepted on 16 October 2025. Every finding below comes from the abstract, figure titles and data statement. Sample sizes and effect sizes: not verified.
 
 ## Method
 - Preregistered randomized experiments (abstract).
-- Settings: the 2024 U.S. presidential election, the 2025 Canadian federal election and the 2025 Polish presidential election, plus a Massachusetts ballot measure to legalize psychedelics (abstract).
+- Settings: three national elections, the US presidential race of 2024, Canada's federal election of 2025 and Poland's presidential election of 2025, plus a Massachusetts ballot measure to legalize psychedelics (abstract).
 - Participants were assigned at random to chat with an AI that backed one of the two front-runners (abstract).
 - Strategy coding of the AI's messages and fact-checking of its claims (abstract; Fig. 3 and Fig. 5 titles).
 - Raw transcripts and the custom model code are withheld for dual-use reasons and are available on request through Harvard Dataverse (data availability statement).
@@ -61,7 +83,7 @@ Record: Crossref (verified_via) and OpenAlex (https://api.openalex.org/works/doi
 - The comparison to video ads draws on earlier ad-effect studies such as [[coppock-2020-political-advertising]]; the paper's exact benchmark could not be read.
 - Same lab as [[costello-2024-ai-conspiracy-dialogues]], [[white-2025-ai-effective-giving]] and [[white-2026-ai-moral-persuasion]], with shared authors in each case: Costello, Pennycook and Rand with the 2024 paper; White, Costello and Rand with the 2025 giving preprint; White and Rand with the 2026 preprint (Crossref author lists for the four DOIs, opened 2026-12-19). All four notes carry the `independence_group` pennycook-rand-ai-dialogues. They are one lab's line and count as one source for a grade.
 - [[hackenburg-2025-levers-political-persuasion]] is a parallel large set of AI political persuasion studies, led from another group (its note's group is hackenburg-oxford-aisi). It is not from a separate team. Two authors of this paper, Lin and Rand, are also authors of that one (Crossref author lists for 10.1038/s41586-025-09771-9 and 10.1126/science.aea3884, opened 2026-12-19). An earlier version of this note called it a study from another team; that was wrong.
-- What the overlap means. The `independence_group` field holds one value, and each paper sits with its lead group, so a count of groups treats this note and the levers note as two. A grader should not treat them as two independent sources. Where the two papers agree, for example that models persuade mainly by supplying factual claims and that accuracy suffers, the agreement is between overlapping teams.
+- What the overlap means. The `independence_group` field holds one value, and each paper sits with its lead group, so a count of groups treats this note and the levers note as two. A grader should not treat them as two independent sources. Where the two papers agree, for example that models persuade mainly by supplying factual claims and that not all of those claims are accurate, the agreement is between overlapping teams.
 - No author is shared between this paper and the other three Hackenburg papers in the library, [[hackenburg-2024-llm-microtargeting]], [[hackenburg-2025-scaling-diminishing-returns]] and [[hackenburg-2026-ai-out-persuades-experts]] (author lists at Crossref for the first two and at the arXiv API for 2606.16475, opened 2026-12-19). They share a lab group with the levers paper, so they are one step removed, not fully unrelated.
 - Durability of the shifts: not verified from the abstract.
 

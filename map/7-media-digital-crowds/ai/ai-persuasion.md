@@ -154,6 +154,18 @@ theorist_countersign_r5e:
   advisory:
     - "For a later theorist pass with its own recheck: frontier-generative-ai-and-synthetic-crowds, Shown, first item, still says 'survey answers taken minutes later'. No source note records minutes."
     - "For the librarian: a note for the outside trial (doi above) would give the library a chat-against-static comparison at a later date from a second team."
+skeptic_check_2026_12_19d:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "One clause, changed by the theorist in theorist_countersign_r5e. Boundary conditions, second bullet, first sentence: 'Outcomes are mostly survey answers, taken straight after exposure where the source notes record the timing.' Nothing else re-audited."
+  checked:
+    - "The eight source notes, body text of each, searched for follow-up, delayed, later, durab, persist, decay, immediate, shortly, straight after, right after, after the debate, chat, conversation, treatment, message or exposure, post-treatment, before and after, minutes, session, sitting, wave and timing; Method read in full for hackenburg-2024, hackenburg-2026 and simon-2023."
+    - "No outcome timing recorded in four: holbling-2025 and huang-2023 (meta-analyses; no hit), hackenburg-2024 (Method gives design and sample, no timing) and simon-2023 (a commentary with no new data). The theorist's count holds."
+    - "Timing recorded in four, and in each the main outcome sits straight after exposure: bai-2025 (Replication and critique: immediate survey responses), salvi-2025 (Method: agreement after the debate), the levers note (Method: asked again straight after the treatment; study 1 also at one month) and hackenburg-2026 (Key findings give effects at the time of the conversation; follow-up at a median 139 to 305 days)."
+    - "'Mostly survey answers' holds: the non-survey outcomes the eight notes record are the donation in Study 4 of hackenburg-2026 and the behaviour outcomes that huang-2023 pools beside perceptions, attitudes and intentions (Method)."
+    - "No source note has the word minute. The clause agrees with the ledger claim llms-persuade-as-well-as-humans ('where the notes record it')."
+  result: "The clause holds as written. No change to the body. Status stays verified."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
