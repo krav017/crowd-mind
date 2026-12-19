@@ -43,7 +43,7 @@
 | [[institutional-herding-is-modest]] | Institutional investors herd, but the measured effect is modest | contested | 2 | 2 | verified | 2026-12-13 |
 | [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 6 | 1 | verified | 2026-12-13 |
 | [[limits-to-arbitrage-let-mispricing-persist]] | Noise-trader risk and limits to arbitrage let mispricing persist | contested | 7 | 1 | verified | 2026-12-13 |
-| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 6 | 4 | draft | 2026-12-19 |
+| [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 6 | 4 | verified | 2026-12-19 |
 | [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 3 | verified | 2026-12-13 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 4 | 2 | verified | 2026-12-13 |
 | [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 6 | 2 | verified | 2026-12-13 |

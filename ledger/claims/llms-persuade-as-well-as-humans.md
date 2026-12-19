@@ -5,9 +5,9 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts]
 opposing: [holbling-2025-llm-persuasion-meta-analysis, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-19
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -75,7 +75,7 @@ countersign_2:
     - "arXiv record https://export.arxiv.org/api/query?id_list=2505.09662: version 4, 40 authors, Liu first, Salvi second, Schoenegger third. Same arXiv number as the liu-2025 note."
     - "The nine linked notes, full text, searched for the terms in the first list. All of library/core-50, bench and frontier-2020s searched for the keywords in the second list."
   confirmed:
-    - "Teams: the Liu preprint and the Salvi paper share an author, so 'most of these teams are separate' is right."
+    - "Teams: the Liu preprint and the Salvi paper share an author, so 'most of these teams are separate' is right. [Superseded on 2026-12-19, see skeptic_fix_2026_12_19d and countersign_5: this entry checked one overlap and missed three. The Liu preprint also shares Hewitt and Tappin with hackenburg-2026 and with the levers paper, and Tappin with the scaling paper. The sentence it endorsed was rewritten. The same sentence said one source is a meta-analysis; two are, and this entry let that pass.]"
     - "Overlap passage matches the Crossref record on all three entries and on the count of 74. 'May pool' is the right strength: the list of included studies was not read, and the text says so."
     - "Outcome timing: bai-2025 calls its effects immediate (Replication and critique); salvi-2025 measures agreement after the debate (Method); liu-2025 scores the 10 quiz questions of one session (Key findings). Each matches its note."
     - "First absence sentence: in the nine linked notes a delayed model-versus-human measure appears only in hackenburg-2026 (Methods, Follow-up survey; SI 4.34). holbling-2025, huang-2023, hackenburg-2025-scaling and hackenburg-2024 hold none of the search terms; hackenburg-2025-levers has only 'shortly after a chat' and no human arm. The sentence is limited to those nine notes and says the pooled studies were not read. [Superseded on 2026-12-19, see skeptic_fix_2026_12_19c: the levers note was extended from the full text the same day and now records a one-month follow-up in its study 1, with no human persuader arm.]"
@@ -130,6 +130,36 @@ skeptic_fix_2026_12_19d:
   grade_effect: "none. The count rule for solid can still be met on paper (bai-2025, large-preregistered, plus an author-disjoint meta-analysis). The four reasons for contested do not rest on the number of teams, and fewer independent groups than the old sentence implied weakens the case for solid. No up-condition or down-condition is met. No grade_history entry. contested stands."
   not_checked: "Affiliations and funding links between teams beyond the author lists. The lists of studies pooled by the two meta-analyses stay unread, as before."
   status_change: "none. Stays draft; reviewer_agent left empty for the librarian's countersign."
+countersign_5:
+  by: librarian
+  date: 2026-12-19
+  result: verified
+  scope: "Countersign of skeptic_fix_2026_12_19d. Every overlap named in the Liu bullet and in the paragraph after the list checked against the author lists; the group counts recomputed; the Bai sentence checked against its note; the whole Why this grade section re-read. The other edits of 2026-12-19 (search records, durability figures, background line) were checked earlier today and that text has not changed."
+  opened:
+    - "Crossref API records, https://api.crossref.org/works/<DOI>, fetched 2026-12-19: 10.1038/s41598-025-30783-y (3 authors), 10.1038/s41467-025-61345-5 (5), 10.1038/s41562-025-02194-6 (4), 10.1093/joc/jqad024 (2), 10.1073/pnas.2413443122 (6), 10.1073/pnas.2403116121 (2), 10.1126/science.aea3884 (10)."
+    - "arXiv API, https://export.arxiv.org/api/query?id_list=2505.09662,2606.16475, fetched 2026-12-19: 40 authors (version 4) and 8 authors (version 2)."
+    - "OpenAlex, https://api.openalex.org/works/doi:<DOI> for 10.48550/arxiv.2505.09662, 10.48550/arxiv.2606.16475, 10.1126/science.aea3884, 10.1073/pnas.2413443122 and 10.1038/s41562-025-02194-6 (all HTTP 200 on 2026-12-19)."
+    - "Library notes bai-2025-llm-messages-policy, holbling-2025-llm-persuasion-meta-analysis and huang-2023-ai-persuasion-meta-analysis (frontmatter and Method), and the independence_group field of the four Hackenburg notes."
+  confirmed:
+    - "All 36 pairs of the nine linked notes compared by script, on surname with first initial and again on surname alone. Ten pairs share an author; both passes give the same ten."
+    - "Liu bullet: the preprint overlaps four linked notes and no others. Salvi (second author) with the Salvi paper; Hewitt and Tappin with hackenburg-2026 and with the levers paper; Tappin with the scaling paper. It shares no author with hackenburg-2024."
+    - "Hackenburg group: Hackenburg and Margetts on all four; Tappin on scaling, levers and the expert preprint; Hewitt, Saunders and Summerfield on levers and the expert preprint. No other name is shared inside the group. All four notes carry independence_group hackenburg-oxford-aisi."
+    - "holbling-2025, bai-2025 and huang-2023 share no author with any linked note. The Salvi paper shares none with any Hackenburg note."
+    - "OpenAlex: one author ID for Salvi on the Liu and Salvi records; one for Hewitt on the Liu, levers and expert records; one for Tappin on the Liu, levers, scaling and expert records."
+    - "Group counts, recomputed by merging notes that share an author. Supporting: 4 groups (Hoelbling; Bai; Huang; Salvi with Liu and the expert preprint). The largest set of supporting notes with no shared author has 5 members and leaves out the Liu preprint. Opposing: 3 groups (Hoelbling; Huang; Liu with the scaling paper). Three of the four opposing notes are also supporting notes."
+    - "Two meta-analyses: holbling-2025 and huang-2023 both carry evidence_type meta-analysis."
+    - "Bai sentence: the bai-2025 note carries evidence_type large-preregistered and records three preregistered experiments with total N = 4,829, as the Crossref abstract says. Its five authors appear on neither meta-analysis."
+    - "Seven journal papers and two preprints: the count in the bracketed search record matches the nine linked notes."
+    - "Second absence sentence recounted: 70 notes match the five keywords, 61 of them not linked here."
+    - "Lists unchanged: 6 supporting and 4 opposing slugs, all verified true with status verified."
+    - "Grade: contested is justified. The count rule for solid can be met on paper through bai-2025 and an author-disjoint meta-analysis, and the text says so. The four reasons for holding at contested do not depend on the number of teams. The lower grade stands."
+    - "Frontmatter parsed with a loader that rejects duplicate keys: none."
+  superseded_in_my_blocks:
+    - "countersign_2, confirmed, first entry: a bracketed sentence appended. No other word of that block changed."
+  my_earlier_misses: "Two earlier countersigns passed a sentence that named one overlap of four and called one source a meta-analysis when two are. Both were caught on the third pass, from the arXiv author list."
+  not_checked: "Affiliations and funding links between teams beyond the author lists. The studies pooled by the two meta-analyses."
+  advisory:
+    - "Not blocking. The liu-2025 and hackenburg-2026 notes do not yet state the Hewitt and Tappin overlap in their bodies, and liu-2025 has an empty independence_group. The claim now carries the overlap itself, so its text does not depend on those notes."
 ---
 ## Why this grade
 
