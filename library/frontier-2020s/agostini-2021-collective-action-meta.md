@@ -14,22 +14,29 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: simca-meta
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
     - "red-team 2026-12-13: three findings reworded because they tracked the abstract's wording too closely; no change of content"
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "Meta-analysis of 1,235 effects from 403 samples, total N = 123,707."
+      after: "Meta-analysis. The pool holds 1,235 effect sizes. They come from 403 samples with 123,707 participants in total."
 ---
 ## Thesis
 Four motivations drive collective action: identity, injustice, efficacy and morality. Identity and morality sit at the centre. The authors name this the dual chamber model and ask how far it holds across cultures.
 
 ## Method
-Meta-analysis of 1,235 effects from 403 samples, total N = 123,707. It includes meta-analytic structural equation models and moderator tests on cultural dimensions and values. Abstract read on OpenAlex. Full text not read.
+Meta-analysis. The pool holds 1,235 effect sizes. They come from 403 samples with 123,707 participants in total. It includes meta-analytic structural equation models and moderator tests on cultural dimensions and values. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - Each of the four motivations added its own positive effect on collective action, of medium size.

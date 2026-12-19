@@ -153,7 +153,7 @@ Full text, Yang and colleagues 2024:
 Full text, Feliciani and colleagues 2023:
 - Section 2: events with no deaths and fewer than ten injured were excluded. So injury-only accidents with ten or more injured are in. 281 events, 1900 to 2019.
 - The dataset is public (Zenodo, doi 10.5281/zenodo.7523480, CC BY 4.0) with deaths, injured and crowd size per event.
-- Footnote 2, in the results on the fatality ratio (PDF p. 5): injury-only accidents were left out of the fatality-ratio result the file cites.
+- Footnote 2, in the results on the fatality ratio (PDF p. 6): injury-only accidents were left out of the fatality-ratio result the file cites.
 - My count from `accident_data_numeric.csv` (my computation, not the paper's): 257 fatal and 24 non-fatal events. Crowd size is non-zero for 193 fatal and 15 non-fatal; since 2000, for 138 and 7.
 
 Full text, Edelmann 2026: matches the note. Fatal events only (limitation six), no time variable, crowd size replaced by capacity in 23 of 67 events, 4,672 injured, data on Figshare (doi 10.6084/m9.figshare.32095405).

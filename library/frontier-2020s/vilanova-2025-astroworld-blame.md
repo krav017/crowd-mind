@@ -36,6 +36,13 @@ review_wording_r6:
   checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
   reasons:
     - "Key findings, the bullet that opens 'The abstract states that', shares a run of 8 tokens with the abstract, and its clause is the abstract's with one article dropped, unquoted. It is older than this batch. The sweep left it out because its label list counts 'of' and 'and' as statistic labels. Reword and resubmit."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others."
+      after: "- The abstract states that dangerous overcrowding killed 10 people in a crowd of 50,000 and left thousands more injured."
 ---
 ## Thesis
 News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.
@@ -44,7 +51,7 @@ News coverage of Astroworld looked for someone to blame, and older stereotypes a
 Textual analysis of how 11 major publications in news and popular culture covered the festival. Abstract read on OpenAlex; record confirmed on Crossref. Crossref dates first publication to July 2025; the journal issue is volume 43, number 1.
 
 ## Key findings
-- The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others.
+- The abstract states that dangerous overcrowding killed 10 people in a crowd of 50,000 and left thousands more injured.
 - Coverage centred on why and how the disaster happened and on who was responsible.
 - Existing interpretive frames for Black music and Black audiences shaped the explanations offered.
 - The result was an unequal pattern of blame and perceived risk, tied to race.

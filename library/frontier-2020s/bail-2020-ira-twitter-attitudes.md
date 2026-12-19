@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -35,12 +35,19 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 8 tokens remains in Method: the sample size with the sample's label (borderline). The sentence is built differently from the abstract's. Reported to the orchestrator."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "A longitudinal panel of 1,239 Republican and Democratic Twitter users surveyed in late 2017."
+      after: "A longitudinal panel of 1,239 Twitter users, Republicans and Democrats, surveyed in late 2017."
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter did not measurably change Americans' political attitudes or behaviour. The trolls mostly reached people who were already polarized.
 
 ## Method
-A longitudinal panel of 1,239 Republican and Democratic Twitter users surveyed in late 2017. Their attitudes and online behaviour were merged with non-public Twitter data identifying Internet Research Agency (IRA) accounts. Bayesian regression tree models estimated the effect of interacting with those accounts over one month. The article went online in November 2019 and was printed in January 2020. Abstract read at Crossref.
+A longitudinal panel of 1,239 Twitter users, Republicans and Democrats, surveyed in late 2017. Their attitudes and online behaviour were merged with non-public Twitter data identifying Internet Research Agency (IRA) accounts. Bayesian regression tree models estimated the effect of interacting with those accounts over one month. The article went online in November 2019 and was printed in January 2020. Abstract read at Crossref.
 
 ## Key findings
 - The authors found no evidence of a substantial change, from interaction with IRA accounts, in any of 6 measures of political attitudes and behaviour.

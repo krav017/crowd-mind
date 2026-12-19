@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -37,6 +37,13 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 7 tokens remains in the overlap bullet: two years and a percentage with their connectives (number string). The sentence is built differently from the abstract's."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "overlapped by nearly 65% in 2015 and roughly 50% in 2016."
+      after: "overlapped by nearly 65% in 2015. In 2016 the overlap was roughly 50%."
 ---
 ## Thesis
 Most Americans, left and right, read a fairly centrist mix of online news. Echo chambers exist for a small group of partisans, who generate much of the traffic to slanted sites.
@@ -47,7 +54,7 @@ Behavioural data on Americans' web browsing in 2015 and 2016, validated by the a
 ## Key findings
 - Most people across the political spectrum had relatively moderate media diets.
 - Mainstream news sites and portals made up about a quarter of those diets.
-- Democrats' and Republicans' diet distributions overlapped by nearly 65% in 2015 and roughly 50% in 2016.
+- Democrats' and Republicans' diet distributions overlapped by nearly 65% in 2015. In 2016 the overlap was roughly 50%.
 - Traffic to ideologically slanted websites came disproportionately from a small group of partisans.
 
 ## Replication and critique

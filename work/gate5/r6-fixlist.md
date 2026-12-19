@@ -57,3 +57,13 @@ Material findings in three of four files; the report gives the file line, the fu
 - hypothesis-synthetic-majority-perception: F3-1 (Lewandowsky 2019 used ten fictitious identities and measured perceived share out of 100 readers; about 16 points), F3-2 (as F1-2), F3-3 (Ye 2021 Supplementary Table 1).
 - hypothesis-model-ensembles-share-errors: F4-1 (Schoenegger: median rule; one community forecast; no factor of 77), F4-2 (ForecastBench: pooled medians on both sides; individual forecasts public), F4-3 (Abels and Lenaerts 2025: equal-size human and model groups, error agreement and pooling reported), F4-4 (Douven: clean set is 94 questions).
 - Twins named in the report: `frontier/review.md`, `frontier/frontier-generative-ai-and-synthetic-crowds.md`, `frontier/frontier-misinformation-and-correction.md`, `frontier/frontier-collective-intelligence-and-forecasting.md`, `frontier/hypothesis-identity-tags-block-tipping.md` (Ye supplement; power assumption A1), `map/7-media-digital-crowds/ai/synthetic-consensus.md`, `ledger/claims/committed-minorities-flip-conventions.md` (skeptic).
+
+### C2. Sweep g2 (`work/gate5/sweep-r6-g2.md`), received 2026-12-19
+
+All four files have findings; none is fatal. The report gives file lines, full-text locations and fixes. Summary:
+- hypothesis-stockpiling-follows-announcements: 1.1 (O'Connell: UK staples peaked 14 March 2020, before the 16 March guidance; onset end of February), 1.2 (Keane and Neal: panic led domestic announcements in the UK and late-acting countries; effect sizes exist; the index also counts school closures and gathering bans), 1.3 (Bentall shares by country), 1.4 (Prentice 2020 missing from Searched).
+- hypothesis-warning-to-stop-interval: 2.1 (two of the cited databases hold non-fatal incidents; one is public; "Time" field meaning), 2.2 (Duisburg: the stop came first and was breached; the delay measure is undefined for a breached stop; expert's point of no return about 16:31).
+- hypothesis-staff-guidance-cuts-delay: 3.1 (van der Wal codes in-person staff and live announcements separately; the staff result is not significant on the timed measure), 3.2 (Forssberg drill counts).
+- hypothesis-oscillation-onset-warning: 4.1 (Gerlach dates wave onset 7 to 19 minutes before the pile; "shows no lead" is wrong; east-entry waves without a fatal pile).
+- Twins named: `frontier/frontier-pandemic-collective-behaviour.md` (about lines 191, 200), `frontier/review.md` (about lines 376, 386, 586, 588), `frontier/frontier-crowd-safety-and-dynamics.md` (about lines 109, 118). The love-parade case already has the right times; the hypothesis files must match it.
+- Counts taken from the Feliciani Zenodo file are one skeptic's own count: not to be written into any file until recounted.

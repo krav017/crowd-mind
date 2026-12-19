@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: penn-css-nielsen-panel
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 critscan_fix:
   date: 2026-12-14
@@ -60,6 +60,27 @@ librarian_fix_r6:
   not_confirmed:
     - "The review's Supplementary Materials S1 to S4 not opened."
   wording_check: "No run of 7 or more tokens shared with the review PDF, the preprint text or the abstract in the added text (script check, body and this block)."
+review_r6_fix:
+  date: 2026-12-19
+  reviewer: skeptic
+  verdict: minor
+  answers: "librarian_fix_r6"
+  opened:
+    - "https://policyreview.info/pdf/policyreview-2022-1-1652.pdf (HTTP 200, 22 pages): pp. 9, 13 to 17 and 20 read."
+    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200, 29 pages by pdfinfo, created 26 November 2020; page 10 holds only three references, read): pp. 1, 2, 8, 9 and 12. https://arxiv.org/pdf/2011.12843v2 (HTTP 200, 10 pages): limits paragraph."
+    - "https://api.crossref.org/works/10.1073/pnas.2101967118 and https://api.openalex.org/works/doi:10.1073/pnas.2101967118 (both HTTP 200): six authors, PNAS 118(32), e2101967118, no update-to, not retracted; abstract."
+    - "OpenAlex records for 10.1145/3351095.3372879, 10.1073/pnas.2213020120, 10.1073/pnas.2313377121 and 10.1109/wi-iat55865.2022.00068 (all HTTP 200): abstracts."
+    - "OpenAlex cites filter for W3189072387 (HTTP 200): 298 works, titles screened."
+  checked:
+    - "Added bullet. Review p. 9: Hosseinmardi and colleagues 2020 is one of the two studies that did not implicate the recommender; 14 did and 7 were mixed. Review p. 20: the reference title is the first-version title of arXiv 2011.12843. Review p. 16: this panel and Chen and colleagues 2021 are named as the only two studies that followed real users. All match."
+    - "Recorded review error confirmed. Review p. 16 says the panel-based technique lets researchers see recommended videos that viewers did not pick, and attributes this to Hosseinmardi and colleagues 2020. Preprint version 1, p. 8, limits paragraph, says the method does not allow that. Version 2 says the same."
+    - "Rest of the body against the abstracts: over 300,000 panelists, January 2016 to December 2019; the five Key findings; 349 channels; 100,000 sock puppets, 2.5% and 36.1%; counterfactual bots, roughly 30 videos, since the 2019 changes; 1,646 vaccine videos. Limits against preprint version 2: channel labels an imperfect proxy, recommended-but-not-chosen videos unseen, desktop only. All match."
+    - "Wording: no run of 7 tokens shared with the review PDF, either preprint version or the five abstracts. Quoted terms are two source terms of one or two words."
+    - "Critique check: Crossref update-to empty; OpenAlex not retracted; 298 citing titles screened; the only re-examination title is the Zhou and Mengoni paper already recorded."
+  fixes:
+    - "librarian_fix_r6, opened: the first-version PDF was recorded as 19 pages; pdfinfo gives 29 (10 of main text and references, then the supplement). Corrected."
+  not_checked:
+    - "The published PNAS full text; the review Supplementary Materials S1 to S4."
 ---
 ## Thesis
 The claim that YouTube's recommender pulls users toward the far right does not fit browsing data. Viewing of political video mostly follows tastes that users show across the whole web.

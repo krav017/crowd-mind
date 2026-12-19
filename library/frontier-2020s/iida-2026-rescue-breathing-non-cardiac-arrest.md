@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -30,6 +30,13 @@ review:
   fixes:
     - "access paywalled to open: Crossref lists a CC BY 4.0 licence for the version of record from 23 September 2026, and Europe PMC gives licence cc by. The Method paragraph said Crossref gave only the publisher's user licence; corrected."
     - "Key findings: 'The benefit was seen in children' became 'lower risks were seen in children', since the design is observational."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- 154,137 patients. 20,124 (13.1%) received CPR with rescue breaths; 134,013 (86.9%) received compression-only CPR."
+      after: "- 154,137 patients. CPR with rescue breaths went to 20,124 of them (13.1%); 134,013 (86.9%) received compression-only CPR."
 ---
 ## Thesis
 When the heart stops for a reason other than heart disease, bystander CPR that includes rescue breaths goes with slightly better 30-day outcomes than chest compressions alone. The gap is largest in children and in drowning, and smaller in asphyxia.
@@ -43,7 +50,7 @@ Sources opened on 2026-12-13. Record: Crossref (above): Resuscitation volume 228
 
 ## Key findings
 From the abstract, Results:
-- 154,137 patients. 20,124 (13.1%) received CPR with rescue breaths; 134,013 (86.9%) received compression-only CPR.
+- 154,137 patients. CPR with rescue breaths went to 20,124 of them (13.1%); 134,013 (86.9%) received compression-only CPR.
 - Rescue breaths went with slightly lower 30-day mortality (adjusted risk ratio 0.98, 95% CI 0.98 to 0.99) and slightly lower risk of poor neurological outcome at 30 days (adjusted risk ratio 0.99, 95% CI 0.99 to 0.99).
 - Lower risks were seen in children. No clear difference was seen in adults or older people.
 - By cause, associations were strongest for drowning and modest for asphyxia.

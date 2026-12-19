@@ -40,6 +40,13 @@ review_wording_r6:
   checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
   reasons:
     - "Key findings, the bullet on concentrated exposure (1% and 70%), shares a run of 8 tokens with the abstract, and the whole bullet follows the abstract's clause with a few words dropped. It is older than this batch. The sweep left it out because its label list counts 'of' as a statistic label. Reword and resubmit."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- Exposure was heavily concentrated: 1% of users accounted for 70% of exposures."
+      after: "- Exposure was heavily concentrated: 70% of all exposures fell on 1% of users."
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.
@@ -48,7 +55,7 @@ Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed
 Longitudinal survey data on US respondents, joined to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract and is not given here.
 
 ## Key findings
-- Exposure was heavily concentrated: 1% of users accounted for 70% of exposures.
+- Exposure was heavily concentrated: 70% of all exposures fell on 1% of users.
 - Exposure was concentrated among strong Republican identifiers.
 - Domestic content, from news media and politicians, far outweighed the Russian content in feeds.
 - The authors found no evidence that exposure was meaningfully related to change in attitudes, polarization or voting behaviour.

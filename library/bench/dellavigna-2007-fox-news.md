@@ -36,6 +36,13 @@ review_wording_r6:
   checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
   reasons:
     - "Key findings, the bullet on the gain of 0.4 to 0.7 points, shares a run of 10 tokens with the abstract and differs from the abstract's sentence by two words. It is older than this batch. The sweep left it out because its label list counts 'to', 'of' and 'and' as statistic labels. The bullet keeps the abstract's subject, verb and figures in the same order, so it is the source's wording, not a number string. Reword and resubmit."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- Republicans gained 0.4 to 0.7 percentage points in towns that carried Fox News."
+      after: "- In towns that carried Fox News the Republican gain was between 0.4 and 0.7 percentage points."
 ---
 ## Thesis
 A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.
@@ -44,7 +51,7 @@ A slanted news channel can shift votes. Towns whose cable line-up gained Fox New
 An observational natural experiment. Between October 1996 and November 2000 Fox News was added to cable systems in 20% of United States towns. The authors argue that, given controls, which towns got it was largely idiosyncratic. They compare changes in presidential vote share from 1996 to 2000 across 9,256 towns, and also examine turnout and Senate votes.
 
 ## Key findings
-- Republicans gained 0.4 to 0.7 percentage points in towns that carried Fox News.
+- In towns that carried Fox News the Republican gain was between 0.4 and 0.7 percentage points.
 - Fox News also affected turnout and the Republican Senate vote share.
 - The implied persuasion rate is between 3% and 28% of viewers. The figure depends on how the audience is measured.
 - The authors leave open whether the effect is temporary learning or lasting persuasion.

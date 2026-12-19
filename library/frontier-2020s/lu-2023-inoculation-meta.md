@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 librarian_fix:
   date: 2026-12-14
   reason: "What it changes in the map described the pooled misinformation-credibility estimate (d -0.36) as an effect 'right after the intervention'. In Table 1 of the full text (PMC10498317, re-opened through the PMC OAI service on 2026-12-14) -0.36 is the main effect over 31 studies and all delays (24 immediate, 4 at one week, 3 at two weeks or more). The immediate-only figure is -0.37 (k 24)."
@@ -66,6 +66,15 @@ redteam_round3:
       - "What it changes said the paper reports no pooled durability estimate. Table 1 of the full text (PMC10498317) gives a timing split of the misinformation-credibility analysis: -0.37 (k 24), -0.43 (k 4), -0.19 at two weeks or more (k 3, CI -0.34 to -0.04), timing test P .12 (.13 in the text). The sentence was replaced with these figures and their limits."
       - "Round-3 reason 2 above reworded: it shared a 7-word run with the paper's Introduction."
     wording: "No 7-word run shared with the Lu full text, the letter, the correction or the Higham abstract, other than the title and the statistics."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- Real information sharing intention: d = 0.09, 95% CI 0.03 to 0.16."
+      after: "- Intention to share real information: d = 0.09, 95% CI 0.03 to 0.16."
+    - before: "- Misinformation sharing intention: d = -0.35, 95% CI -0.79 to 0.09, not significant."
+      after: "- Intention to share misinformation: d = -0.35, 95% CI -0.79 to 0.09, not significant."
 ---
 ## Thesis
 Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.
@@ -77,8 +86,8 @@ A PRISMA systematic review and meta-analysis. Four databases were searched. The 
 From the abstract. Each discernment figure is a difference-score result; see Replication and critique.
 - Misinformation credibility: d = -0.36, 95% CI -0.50 to -0.23.
 - Real information credibility: d = 0.20, 95% CI 0.06 to 0.33.
-- Real information sharing intention: d = 0.09, 95% CI 0.03 to 0.16.
-- Misinformation sharing intention: d = -0.35, 95% CI -0.79 to 0.09, not significant.
+- Intention to share real information: d = 0.09, 95% CI 0.03 to 0.16.
+- Intention to share misinformation: d = -0.35, 95% CI -0.79 to 0.09, not significant.
 - Credibility discernment (difference score): d = 0.20, 95% CI 0.13 to 0.28.
 - Sharing discernment (difference score): d = 0.18, 95% CI 0.12 to 0.24.
 - Moderators: the abstract reports passive, content-based inoculation as more effective. The letter below disputes how studies were coded as active or passive.

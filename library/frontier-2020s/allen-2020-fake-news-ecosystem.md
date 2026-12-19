@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: penn-css-nielsen-panel
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -40,6 +40,28 @@ librarian_fix_r6:
     - "Supplementary Materials not opened."
     - "The published PNAS text of hosseinmardi-2021 was not opened; the panel statements come from the preprint's first version."
   wording_check: "No run of 7 or more tokens shared with the full text or the preprint in the added text (script check, body and this block)."
+review_r6_fix:
+  date: 2026-12-19
+  reviewer: skeptic
+  verdict: minor
+  answers: "librarian_fix_r6"
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7124954 (HTTP 200): full text, PMC7124954, read whole."
+    - "https://api.crossref.org/works/10.1126/sciadv.aay3539 and https://api.openalex.org/works/doi:10.1126/sciadv.aay3539 (both HTTP 200): five authors, Science Advances 6(14), 3 April 2020, no update-to, not retracted."
+    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200, 29 pages): pp. 2, 8, 9 and 12."
+    - "https://api.crossref.org/works/10.1093/pnasnexus/pgad035 and https://api.openalex.org/works/doi:10.1093/pnasnexus/pgad035 (both HTTP 200): four authors of the Parler paper."
+    - "OpenAlex cites filter for W3014767596 (HTTP 200): 677 works, titles screened."
+  checked:
+    - "Method additions (Materials and Methods): television panel of about 100,000; Comscore desktop and mobile panel; desktop-only Nielsen web panel, 90,000 in 2016 falling to 60,000 in 2018; 98 websites named by researchers, fact checkers and journalists. Window January 2016 to December 2018: Results, first paragraph, and Fig. 1 caption. All match."
+    - "Key findings against the abstract: at most 14.2%; television roughly five times online; 0.15%; the authors reading. All match. The reworded bullet shares no 7-token run with the abstract."
+    - "Independence paragraph: Mobius, Rothschild and Watts are on both author lists; preprint p. 2 gives the Nielsen desktop web panel from January 2016; preprint p. 12 points to reference 25 for the weights, and reference 25 (p. 9) is this paper; both acknowledgments thank Harmony Labs and Nielsen (this paper; preprint p. 8). The Parler note records Nielsen desktop and mobile panels, August 2020 to June 2021, and Crossref lists Horta Ribeiro, Hosseinmardi, West and Watts. All match."
+    - "Wording: no run of 7 tokens shared with the full text or the preprint. No quote."
+    - "Critique check: Crossref update-to empty; OpenAlex not retracted; 677 citing titles screened, no comment, reply, correction or replication of this paper."
+  grouping: "Justified. With hosseinmardi-2021 the case is strong: three shared authors, the same Nielsen desktop web panel with three overlapping years (2016 to 2018), and the later paper takes its panel weights from this one. With horta-ribeiro-2023 the case is weaker: this paper shares only Watts with it, and the Parler panels are later Nielsen panels (2020 to 2021), so the link is the group and the data supplier, as the note says. Keeping all three in one group is the conservative reading and costs little: the three papers bear on three different claims. One caution for readers of the label: on this paper only Watts lists the University of Pennsylvania; the others list MIT, Harmony Labs and Microsoft Research."
+  fixes:
+    - "Replication and critique: the note called the definition narrow and said content inside closed apps is not counted. The full text calls the definitions extremely broad, because the list includes hyperpartisan sites, and says stricter definitions change nothing (Results); it concedes that misleading content from generally reliable outlets and social media content not tied to a URL is missed (Discussion). Both sides now stated, with locators. The closed-apps clause is kept as an inference from the list-based definition."
+  not_checked:
+    - "Supplementary Materials."
 ---
 ## Thesis
 Measured against everything Americans watch and read, fake news is a very small quantity. News of any kind is a minor share of media time, and most of it comes from television.

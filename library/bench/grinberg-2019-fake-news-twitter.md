@@ -42,6 +42,13 @@ review_wording_r6:
   checked: "The reworded sentences are faithful: meaning, numbers and links unchanged against the diff. The note is held back for an older line."
   reasons:
     - "Key findings, first bullet (1% and 80%), shares a run of 7 tokens with the abstract. It is older than this batch. The sweep left it out because its label list counts 'of' as a statistic label. The bullet keeps the abstract's subject, verb and figures in the same order, so it is the source's wording, not a number string. The batch reworded the second bullet for the same construction. Reword and resubmit."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- 1% of individuals accounted for 80% of exposures to fake news sources."
+      after: "- 80% of exposures to fake news sources fell on 1% of individuals."
 ---
 ## Thesis
 Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.
@@ -50,7 +57,7 @@ Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of acco
 Observational study of Twitter accounts matched to registered United States voters during the 2016 election. The authors measured exposure to and sharing of content from fake news sources. Record and abstract opened on OpenAlex. The panel size is not in the abstract.
 
 ## Key findings
-- 1% of individuals accounted for 80% of exposures to fake news sources.
+- 80% of exposures to fake news sources fell on 1% of individuals.
 - 0.1% of individuals accounted for nearly 80% of the shares of fake news sources.
 - The people most engaged with fake news sources were older, conservative-leaning and heavy consumers of political news.
 - One cluster of fake news sources had a shared audience on the extreme right.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -69,6 +69,29 @@ librarian_fix_r6:
     - "https://export.arxiv.org/api/query?id_list=2505.23796 (HTTP 200): one entry, version 1, 26 May 2025, cs.CL, no journal reference; https://arxiv.org/abs/2505.23796v2 answers HTTP 404, so no second version exists."
   changes:
     - "Thesis: 'A published reply' corrected to a reply posted as an arXiv preprint, version 1 only, with no journal version. No other body sentence calls the reply published; the map section's 'no published reply from the original authors' is about a different thing and stands."
+review_r6_fix:
+  date: 2026-12-19
+  reviewer: skeptic
+  verdict: pass
+  answers: "librarian_fix_r6"
+  opened:
+    - "https://export.arxiv.org/api/query?id_list=2505.23796 (HTTP 200): one entry, id 2505.23796v1, published and updated 26 May 2025, primary category cs.CL, no journal reference and no DOI field."
+    - "https://arxiv.org/abs/2505.23796v2 (HTTP 404) and https://arxiv.org/abs/2505.23796v1 (HTTP 200)."
+    - "https://arxiv.org/pdf/2505.23796v1 (HTTP 200, 8 pages): pp. 1 to 6 read."
+    - "OpenAlex title search and Crossref bibliographic search for the reply title (both HTTP 200): no journal version found."
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12077490 (HTTP 200): full text of this paper, PMC12077490, Results and figure captions."
+    - "https://api.crossref.org/works/10.1126/sciadv.adu9368 and https://api.openalex.org/works/doi:10.1126/sciadv.adu9368 (both HTTP 200): three authors, Science Advances 11(20), no update-to, not retracted."
+    - "https://export.arxiv.org/api/query?id_list=2606.04197,2610.31165 (HTTP 200) and both first-version PDFs (HTTP 200); OpenAlex records for 10.1126/sciadv.aea6091 and 10.5281/zenodo.22111945 (HTTP 200)."
+    - "OpenAlex cites filter for W4410358178 (426 works) and for W4414855135 (30 works), both HTTP 200."
+  checked:
+    - "Thesis wording on the reply: an arXiv preprint, version 1 only, no journal version. Matches the arXiv record, and no published version turned up in the two searches. The body sentence that the reply has no published answer from the original authors is a different statement and stands: none of the 30 works that now cite the reply has Flint, Aiello or Baronchelli as an author."
+    - "Rest of the body against the full text: W = 10, H = 5, N = 24; four models; 40, 40, 27 and 20 runs; Fig. 2B P values 0.068, 0.116, 0.757, 0.849; ten-name single-agent result mixed; Fig. 3, N = 24 and 48, W = 2; 2% and 67%; the switch with no committed agents; the stronger name needs a larger block; robustness to prompt, labels and models without fine-tuning. All match."
+    - "Reply PDF: 14 models (footnote 2, p. 3); ten queries each (p. 4); the pruning rule (pp. 1 to 2); the worked example names a coordination game, not a naming game (p. 5); Figure 1 on p. 6; the supplement argument judged insufficient (p. 3). Passaro abstract: 1,000 to 100,000 agents; 3%, 16%, 35%; three shared authors. Mehdizadeh: 432 runs, eight 16-agent networks, Gemini 2.0 Flash in the PDF. Neither PDF contains leakage, contamination, memorisation or Barrie. De Marzo and Quadri abstracts as described."
+    - "Wording: the only 7-token run shared with any source is the list of four model names. No quote of a source sentence."
+    - "Critique check: Crossref update-to empty; OpenAlex not retracted; 426 citing titles screened; the direct reply is the Barrie preprint already recorded; no correction."
+  fixes: []
+  advisory:
+    - "The count in the reply-search bullet (23 and 22) is dated 2026-12-14; the cites filter returns 30 on 2026-12-19, with the same result."
 ---
 ## Thesis
 In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A reply posted as an arXiv preprint, version 1 only and with no journal version ([[barrie-2025-llm-data-leakage]]), argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.

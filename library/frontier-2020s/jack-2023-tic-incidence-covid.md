@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -66,6 +66,25 @@ librarian_fix_r6:
     - "Supplementary Tables S1 to S5 (code list, comorbidity by group, single-year rates, full and adjusted models) not opened."
     - "The exact dates of the three shaded periods in Fig. 1 are not printed in the text or caption."
   wording_check: "No run of 7 or more tokens shared with the full text or the abstract (script check, body and this block)."
+review_r6_fix:
+  date: 2026-12-19
+  reviewer: skeptic
+  verdict: pass
+  answers: "librarian_fix_r6"
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9932691 (HTTP 200): full text with Tables 1 to 3, PMC9932691, read whole."
+    - "https://ars.els-cdn.com/content/image/1-s2.0-S2589537023000342-gr1_lrg.jpg (HTTP 200, 2159 by 1308 pixels): Fig. 1, read by eye."
+    - "https://api.crossref.org/works/10.1016/j.eclinm.2023.101857 and https://api.openalex.org/works/doi:10.1016/j.eclinm.2023.101857 (both HTTP 200): five authors, volume 57, 101857, no update-to, not retracted."
+    - "OpenAlex cites filter for W4321132555 (HTTP 200): 18 works, titles screened."
+  checked:
+    - "Every body statement at its stated place. Methods: Aurum, March 2022 build; ages 4 to 18; 1 January 2015 to 31 December 2021; the four end-of-follow-up rules; code list reviewed by one co-author. Results: 1,788 and 170 excluded; 3,867,709; 14,734,062; 11,245 (7,113, 1,861, 2,271). Table 2: every event count, person-year total and rate in the note. Table 3: 0.99, 1.03, 1.18, 4.16; 1.13, 1.35, 1.55, 5.32. Table 1: 7.5%, 26.3%, 27.7%; anxiety 5.7%, 12.1%, 13.0%; depression 0.8%, 2.0%, 2.6%; self-harm 1.0%, 2.9%, 3.4%; eating disorders 0.5%, 0.9%, 1.5%; ADHD 9.6%, 7.8%, 8.6%, P = 0.048; girls 12 to 18 with ADHD 6.2%, 2.9%, 4.9%."
+    - "Monthly series for girls 12 to 18 (Results, Incidence rates of tics): 2.0 May 2020, 4.5 June 2020, 11.5 July 2020 as the first lockdown eased, around 20 from September to December 2020, peak 24.7 in March 2021, then decline, with December 2021 still higher than before the pandemic. Restrictions until April 2021 and schools closed March to May 2020: Introduction. Peak late in the third national lockdown, and no rise at the first: Discussion. All match."
+    - "By-eye values against the image: about 8.6 in January 2021 (note: roughly 9); about 15.5, 16.4 and 15.2 in April to June 2021 (note: roughly 15 to 16); about 9.0 to 11.2 from August to December 2021 (note: roughly 9 to 11); pooled 2015-2019 months about 1.5 to 3.5; the March 2021 point lies just inside the right edge of the third shaded band. The January 2021 value is not in the text; the note labels it and the other figure readings as read by eye and approximate, in the body and in seen_in_figure_only."
+    - "Wording: no run of 7 tokens shared with the full text or the abstract. No quote."
+    - "Critique check: Crossref update-to empty; OpenAlex not retracted; 18 citing titles screened, no comment, reply, correction or replication."
+  fixes: []
+  not_checked:
+    - "Supplementary Tables S1 to S5."
 ---
 ## Thesis
 By 2021, new tic records in English primary care were above the 2015-2019 level in every age and sex group; boys aged 4 to 11 first dipped slightly in 2020. The rise was far larger in girls aged 12 to 18 than in anyone else. Monthly data show that their rise began in summer 2020, not at the first lockdown, peaked in March 2021 and then fell, without returning to baseline by December 2021, when the data stop.

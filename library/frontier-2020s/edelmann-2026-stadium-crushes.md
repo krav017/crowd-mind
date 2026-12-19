@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,6 +29,13 @@ review:
         - "OpenAlex abstract re-fetched; Crossref confirms title, single author, Scientific Reports, published 5 December 2026, CC BY-NC-ND, no volume yet. 67 incidents, 1,470 deaths, 88% under 20,000 US dollars GDP per capita, 1950-1990 facilities, football before 2000 and multi-purpose above half, inflow control most frequent, p > 0.20 and p > 0.15, N = 67, 67 and 44: all match."
       fixes:
         - "Thesis and map section said operational failures 'matter more'. The abstract reports operational factors as significant in some model specifications only. Both sentences narrowed to what the abstract says."
+librarian_wording_r6b:
+  date: 2026-12-19
+  agent: librarian
+  check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
+  changed:
+    - before: "- GDP per capita (p > 0.20) and facility age (p > 0.15) did not predict severity in any model (N = 67, 67 and 44)."
+      after: "- Neither facility age (p > 0.15) nor GDP per capita (p > 0.20) predicted severity in any model (N = 67, 67 and 44)."
 ---
 ## Thesis
 Fatal stadium crushes cluster in poorer countries, but national wealth and stadium age do not predict how deadly a crush is. Operational factors, such as conflict and blocked escape routes, were significant in some model specifications but not in all.
@@ -43,7 +50,7 @@ From the abstract.
 - More fatal incidents occurred in facilities built in 1950 to 1990.
 - Football dominated until 2000; multi-purpose use now accounts for more than half of incidents.
 - Poor inflow control was the most common category, especially in Africa, but its crowd-adjusted severity was not higher than that of exit blockage.
-- GDP per capita (p > 0.20) and facility age (p > 0.15) did not predict severity in any model (N = 67, 67 and 44).
+- Neither facility age (p > 0.15) nor GDP per capita (p > 0.20) predicted severity in any model (N = 67, 67 and 44).
 
 ## Replication and critique
 - Single author; no comment or retraction found on OpenAlex (2026-12-13).

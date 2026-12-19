@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap-fresh-news
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -52,6 +52,33 @@ librarian_fix_r6:
     - "Supplementary Information, including Supplementary Tables 6 to 12 (the Study 2 and 3 articles) and 96 and 97 (respondent summaries), not opened; the number of true articles per study is therefore not recorded, only the number of evaluations."
     - "Why the Methods and Results headcounts for Studies 2 and 3 differ."
   wording_check: "No run of 7 or more tokens shared with the full text or the abstract in the added text (script check, body and this block)."
+review_r6_fix:
+  date: 2026-12-19
+  reviewer: skeptic
+  verdict: minor
+  answers: "librarian_fix_r6"
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10794132 (HTTP 200): full text, PMC10794132, read whole, with the Extended Data captions."
+    - "https://api.crossref.org/works/10.1038/s41586-023-06883-y and https://api.openalex.org/works/doi:10.1038/s41586-023-06883-y (both HTTP 200): six authors, Nature 625(7995), 548-556, online 20 December 2023, CC BY 4.0, no update-to, not retracted."
+    - "https://export.arxiv.org/api/query?id_list=2502.17542 (HTTP 200): Robertson and colleagues, banners on about 1% of queries."
+    - "OpenAlex cites filter for W4389991891 (HTTP 200): 207 works, titles screened."
+  checked:
+    - "Every body statement at its stated place. Evaluation counts (Results, true-news section): Study 1 6,269 and 2,275; Study 2 6,046 and 2,020; Study 3 5,908 and 1,964; Study 4 1,420 and 772; Study 5 3,141 and 1,485. All match."
+    - "Caption discrepancy confirmed: the Results text prints 5,908 and the Fig. 4a caption prints 5,098; the Fig. 4b split, 2,490 and 3,418, sums to 5,908. The Extended Data Fig. 6 caption repeats 5,098."
+    - "Study 2: first rating precedes the request to search (Methods, Study 2 and Procedure); no hypothesis preregistered, posed as an exploratory question in the Study 1 registered report; 4,252 recruited over 33 days, 1,010 rated a false article; 0.071, 22%, 0.24, 17.6% and 5.8%. Study 3: 16 March to 28 April 2020; 3 to 5 months in the Methods, 3 to 6 in the Results; 4,042, 982, 0.066, 18%, 0.23. Internal mismatches as recorded: 1,054 and 1,011 respondents and 33 articles in the Methods against 1,010 and 982 in the Results; 29 days against 33. True-news effects: 0.0212 (P = 0.083), 0.047 (P = 0.0001), 0.081, minus 0.024, 0.115, P = 0.84, with their n. All match."
+    - "Data availability statement: GitHub repository, OSF akemx for Studies 1 and 2, source data with the paper, other data on request. Matches. The repository itself was not opened here."
+    - "Absence statement re-run on the full text with the listed terms: discern 1 hit (a reference title); older 0 (one false match inside the word holder in the licence text); younger 1; years old, age group and by age 0; months after 9, none a discernment contrast. Age as a word: 4 hits in the text (twice as a covariate, once among the predictors of exposure, once in the complier comparison) and 1 in a reference title. No discernment score and no formal Study 2 against Study 3 test is reported. The statement holds."
+    - "Other statements re-checked: Study 1 (3,006; 10 days; 0.057; P = 0.037; 19%; 0.16); Study 4 (386; 0.067; P = 0.0452; 20%); Study 5 (1,677; 17 articles; 38% and 15%; P = 0.0035 and 0.926); Extended Data Fig. 8; the robust-mode check; no blinding; no sample-size planning; late 2019 to late 2021."
+    - "Wording: no run of 7 tokens shared with the full text, the abstract or the Robertson abstract. No quote."
+    - "Critique check: Crossref update-to empty; OpenAlex not retracted; 207 citing titles screened, no comment, Matters Arising, reply, correction or failed replication."
+  fixes:
+    - "What the paper does not report: the age sentence was a little wide. Age is also a demographic predictor in the Study 5 models of exposure to unreliable results and of headline queries (Results; Fig. 3). Narrowed to no contrast of belief or of the search effect by age, with that locator."
+    - "Limits: the 73% tracking figure is from the Results; the Methods section on digital trace data prints 508 of 653 treated evaluations, 78%, and the Results count 608 treated evaluations. Both now stated, with the place of each."
+    - "Key findings, control-group bullet: the note said the raw control rates are in the Supplementary Information and Source Data, which were not opened. Reworded so it no longer asserts the contents of unopened files."
+  advisory:
+    - "Further small mismatches inside the paper, not recorded in the body: Study 4 P = 0.0452 in the text and 0.0451 in the Fig. 1 caption; Fig. 2c caption P = 0.004 and 0.927 against 0.0035 and 0.926 in the text; Study 4 Cohen D printed as 0.14 and as 0.21."
+  not_checked:
+    - "Supplementary Information, Source Data and the GitHub repository."
 ---
 ## Thesis
 Telling people to search online before judging a fresh false news story made them more likely to believe it. The effect came from people whose searches returned low-quality sources, which tend to dominate results for new, fringe claims.
