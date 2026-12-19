@@ -6,7 +6,7 @@ branch: 3
 grade: contested
 sources: [baumeister-1995-need-to-belong, hartgerink-2015-cyberball-meta, blackhart-2009-rejection-meta, pfundmair-2022-exclusion-radicalism, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, mcadam-1986-high-risk-activism]
 related: [status-seeking, uncertainty-identity, significance-quest, arendt-mass-atomization, hoffer-true-believer, social-identity-theory, identity-fusion, normative-conformity, clustering-and-weak-ties, resource-mobilization, fandoms, parasocial-bonds, companion-bots, collective-effervescence]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -20,6 +20,17 @@ theorist_fix_r5:
   scope: "Theorist fix pass 1, gate 5: twin from round 5 part A."
   changes:
     - "Kept from the 2026-12-14 partial pass, checked against the note on 2026-12-19: Evidence, mass isolation bullet: the baseline-timing dependence was credited to ernst-2022, which found its results held across bias ratings, designs and baseline timing (Key findings); the dependence is now credited to buecker-2021 (Key findings)."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Skeptic recheck of theorist_fix_r5 (mass-isolation bullet), plus card template and grade."
+  checked:
+    - "Best counter-evidence, mass isolation: ernst-2022 abstract re-opened at OpenAlex: results robust to risk of bias, pseudolongitudinal designs and timing of the pre-pandemic assessment; 34 studies, 215,026 participants, SMD 0.27 in 19 longitudinal studies, I-squared 98%. buecker-2021 abstract re-opened: rises mainly with baselines months or years before, stable or falling loneliness with baselines days or weeks before. The baseline-timing dependence is now credited to buecker-2021 and the robustness to ernst-2022. Match."
+    - "Other numbers traced to the notes: 120 Cyberball studies, 11,869 participants, d above 1.4 (hartgerink-2015); 192 studies (blackhart-2009); 'initial' (pfundmair-2022); 720 and 241 (mcadam-1986). All 7 sources verified: true and status: verified."
+    - "Template: all ten sections present. Grade contested still fits: exclusion registers in two meta-analyses, but the step from unmet belonging to joining has laboratory intentions on one side and field data on the other. No 7-word run with the ernst-2022 or buecker-2021 abstracts."
+  fixes:
+    - "Boundary conditions: 'in early 2020' became 'in the early phase of the pandemic'; the buecker-2021 note says the abstract gives no dates."
 ---
 ## Claim
 People want a few stable bonds with regular pleasant contact, they notice exclusion at once, and groups that offer acceptance draw on that want, but exclusion alone does not push people into crowds.
@@ -36,7 +47,7 @@ People want a few stable bonds with regular pleasant contact, they notice exclus
 - A one-off gathering gives contact without a bond. By the two-part definition it should not satisfy the need for long.
 - The need is said to satiate: people with enough bonds seek fewer new ones. [[baumeister-1995-need-to-belong]]
 - Laboratory exclusion is mild and brief. It says little about expulsion from a valued group.
-- Population-level isolation is absorbed quickly. The reported shortfall in contact in early 2020 shrank over time. [[buecker-2021-loneliness-covid-review]]
+- Population-level isolation is absorbed quickly. The reported shortfall in contact in the early phase of the pandemic shrank over time. [[buecker-2021-loneliness-covid-review]]
 - The need predicts wanting a group. It does not predict which group.
 
 ## Evidence

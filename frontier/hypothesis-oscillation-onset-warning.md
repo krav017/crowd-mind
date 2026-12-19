@@ -2,7 +2,7 @@
 id: hypothesis-oscillation-onset-warning
 type: note
 title: "Hypothesis: a frozen oscillation detector fires at least 5 minutes before the first fall in over half of crush incidents and in under a quarter of dense safe crowds"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -53,6 +53,17 @@ theorist_fix_r5b:
   scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 5."
   changes:
     - "Searched, first review line: doi 10.1016/j.ssci.2026.107438 now linked to its note, bhargavan-2026-cctv-early-warning, and described as a title-only record that is not cited as support. No other line changed."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Skeptic recheck of theorist_fix_r5b (one Searched line)."
+  checked:
+    - "Searched, first review line: doi 10.1016/j.ssci.2026.107438 is linked to bhargavan-2026-cctv-early-warning and described as a title-only record that is not cited as support; this matches the note (Method, Key findings, What it changes in the map). Record re-opened at OpenAlex on 2026-12-19: still no abstract."
+    - "Reopen bar intact: tested section with located citations; the claim is still untested; the 30-minute window sits inside the hypothesis sentence; two numbered one-sided Confirms conditions with Refutes as every other result; a not-run precondition (a) to (d); power with labelled assumptions; a Searched section."
+    - "Own OpenAlex search of 2026-12-19 found no new test; recorded as a new Searched bullet. All 11 wikilinks resolve; the 5 linked source notes are verified."
+  fixes:
+    - "Searched: one bullet added for this recheck's OpenAlex search. No other line changed."
 ---
 
 Part of [[frontier-crowd-safety-and-dynamics]].
@@ -116,6 +127,7 @@ Searched for a prospective or blind test of oscillation onset, or of any crowd v
 - Skeptic red-team, 2026-12-13, from 2023. OpenAlex: 'crowd oscillation early warning detection video'; 'crowd crush precursor detection video early warning'; 'crowd turbulence real-time detection warning'; 'collective oscillations crowd anticipate onset'; 'crowd disaster early warning CCTV framework'. Crossref: 'crowd oscillation early warning'; 'crowd crush early warning video detection lead time'; 'crowd turbulence detection warning'. arXiv API: crowd and oscillation; crowd, crush and warning; crowd, turbulence and detection; crowd disaster and early warning; pedestrian, oscillation and crowd; crowd dynamics and warning; crowd disaster and precursor. Found the two Chang papers above; a 2026 Zenodo tool report (doi 10.5281/zenodo.24543017) scored on staged escape videos, not crushes; a 2026 YOLOv8 stampede-risk paper (doi 10.63328/ijcser-v3ri1p5) with no lead-time or incident outcome; a 2026 phantom-stampede model (doi 10.1016/j.chaos.2026.118200), simulation only.
 - Theorist, 2026-12-13, from 2023, first 10 results by title. OpenAlex: 'crowd oscillation onset early warning lead time video'; 'crowd crush detection lead time CCTV incident-free control'. Crossref: 'crowd oscillation onset warning lead time'; 'crowd crush video detection lead time before injury'. arXiv API, any year, by date: crowd and oscillation; crowd, crush and detection; crowd and early warning. New hits read: a 2026 Safety Science crowd-crush risk prediction method from video (doi 10.1016/j.ssci.2026.107537), no abstract on OpenAlex or Crossref, so unknown; a 2025 optical-flow stampede detector (doi 10.1016/j.engappai.2024.109940, abstract read) that classifies frames in low- and medium-density clips, with no lead time and no crush footage; a 2010 arXiv crush detector based on information entropy (arXiv 1008.2160, abstract read), validated in simulation against one historical event. None tests oscillation onset, lead time or false alarms in safe dense crowds.
 - Skeptic recheck, 2026-12-13, from 2023. OpenAlex: 'crowd oscillation early warning lead time' (a second query, 'crowd crush prediction video before collapse', timed out three times). Crossref: 'dense crowd collective oscillation warning detection'; 'crowd crush lead time detection retrospective footage'. arXiv API, by date: crowd and oscillation; crowd and early warning; crowd and crush. New hits read: a 2026 YOLO detector with a density-connectivity gathering alarm (doi 10.1109/cisr70722.2026.11680460, abstract read), detection accuracy only; a 2026 arXiv drone-counting study (arXiv 2608.17625, abstract read) whose flux risk module fired on congestion in 2 of 6 clips, with no crush and no lead time; and an older paper outside the 2023 window, Bottinelli and Silverberg 2018 (arXiv 1809.07875, abstract read), which forecast a density wave in concert footage about 1 s ahead. None tests oscillation onset as a warning with a lead in minutes and incident-free controls.
+- Skeptic recheck, 2026-12-19. OpenAlex from 2025: 'collective oscillation dense crowd early warning lead time crush video', 22 results, first 12 titles screened: the [[kim-2026-itaewon-early-warning-index]] simulation again and nothing else on crowd warning. The [[bhargavan-2026-cctv-early-warning]] record re-opened at OpenAlex: still no abstract, so it stays a title-only record.
 
 ## Rival explanations
 

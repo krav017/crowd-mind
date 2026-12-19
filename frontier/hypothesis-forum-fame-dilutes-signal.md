@@ -2,7 +2,7 @@
 id: hypothesis-forum-fame-dilutes-signal
 type: note
 title: "Hypothesis: a membership surge dilutes forum research through the surge cohort, not through newness as such"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -164,6 +164,16 @@ theorist_fix_r5b:
   scope: "Theorist fix pass 2, gate 5 (work/gate5/theorist-pass2.md), item 10."
   changes:
     - "Feasibility: locator 'section 2.3 pp. 10-11' corrected to 'pp. 9-11'; section 2.3 starts at p. 9 (this file's own review block, R2 line; the bradley-2024 note places the scrape description at p. 9 and the report counts at p. 10). No other line changed."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r5 (hirshleifer-2026 link) and theorist_fix_r5b (Bradley locator)."
+  checked:
+    - "Searched, skeptic recheck bullet: hirshleifer-2026-ai-opinion-ecosystems is verified: true and status: verified; the description (AI-assisted post sentiment forecasts returns on Seeking Alpha; more emotional posts whose sentiment passes between users on WallStreetBets; a split by tool use, not join date) matches its Key findings. Five authors, shortened to 'and colleagues'."
+    - "Feasibility: the Bradley working paper re-opened at russelljame.com/wsb_10_19_23.pdf (65 PDF pages). Section 2.3 starts on printed p. 9; the 500,000 and 10.7 million figures are in section 2.2; Table 1 gives 5,015, 2,443, 2,572 and 23,659. The locator 'section 2.3 pp. 9-11' is right."
+    - "Hypothesis, precondition, decision rule, power and grade untouched; reopen bar intact. All 14 wikilinks resolve; the 9 linked source notes are verified. No 7-word run with the working paper or the cited abstracts."
+  fixes: []
 ---
 Part of [[frontier-retail-investors-and-social-finance]].
 

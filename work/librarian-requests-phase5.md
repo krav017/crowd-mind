@@ -82,3 +82,9 @@
 - thomas-2023-disrupting-hate-deplatforming: record that the 73 days are the panel length including pre-removal days, that the authors put the reversal within two months, and that the quartile split uses views in the two weeks before the first disruption.
 - cookson-2026-social-media-bank-run: abstract-only note. A full-text read would settle whether the deposit-outflow analysis has timing finer than a quarter.
 - guess-2023-feed-algorithms: abstract-only, two errata unopened. It is now a near-test in hypothesis-hostility-edge-from-ranking.
+
+## Added 2026-12-19 (recheck batch 3)
+- New note: Bowles and colleagues 2025, APSR, doi 10.1017/s0003055424001394 (six months of fact-checks over WhatsApp in South Africa). Named in the misinformation theme as an outside find, not support.
+- altay-2026-misinformation-prevalence-review: record the Supplementary Fig. 2 counting rule (PDF p. 31).
+- allcott-2020-welfare-effects-social-media: only the abstract was read. Record from the full text which polarization measure fell in 2018; the affective-polarization card and the feeds theme lean on it.
+- bhargavan-2026-cctv-early-warning: abstract still unavailable on 2026-12-19; retry later.

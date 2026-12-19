@@ -106,7 +106,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **needs**
 
-- [[need-to-belong]] · Need to belong · `contested` · draft
+- [[need-to-belong]] · Need to belong · `contested` · verified
 - [[significance-quest]] · Quest for significance · `contested` · draft
 - [[status-seeking]] · Status seeking · `contested` · verified
 - [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · verified
@@ -214,7 +214,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · draft
+- [[ai-persuasion]] · AI persuasion · `contested` · verified
 - [[companion-bots]] · Companion bots · `contested` · draft
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
@@ -239,7 +239,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **polarization**
 
-- [[affective-polarization]] · Affective polarization · `contested` · draft
+- [[affective-polarization]] · Affective polarization · `contested` · verified
 - [[echo-chambers]] · Echo chambers and filter bubbles · `contested` · verified
 
 **propaganda-agenda-framing**

@@ -6,7 +6,7 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -39,6 +39,21 @@ theorist_fix_r5:
     - "New on 2026-12-19: Evidence, against experts: 'four preregistered experiments' corrected to three formal registrations and a timestamped plan dated the day data collection began (hackenburg-2026, Method); the unregistered follow-up added (12.9 to 1.9; 7.3 to 0.4; lead 5.7 to 1.5, 0.5 to 2.4; Key findings; SI 4.34, Table S64)."
     - "New on 2026-12-19: Real example: 'The AI raised more than three times as much as the canvassers' was wrong, since the ratio compares effects against control, not money raised; replaced by the 14.7-point lead on the persuadee's own 1-pound bonus (11.3 to 18.1), the missing formal registration, and the follow-up at a median 139 days, +2.0 (-3.3 to 7.4) (same note, Method and Key findings; Table S66)."
     - "Grade unchanged: contested."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Skeptic recheck of theorist_fix_r5 (hackenburg-2026 statements), plus card template and grade."
+  checked:
+    - "hackenburg-2026 note re-read; arXiv API record and v2 HTML full text re-opened 2026-12-19. Four experiments, 6,923 people; Studies 1 to 3 have formal OSF registrations and Study 4 a timestamped plan dated 30 April 2026, the day its data collection began (SI 1.2, Table S1 footnote; SI 1.3). Lead of 14.7 points of the persuadee's own 1-pound bonus (11.3 to 18.1). Follow-up not preregistered (Methods; SI 4.34): attitudes 12.9 to 1.9 and 7.3 to 0.4, lead 5.7 to 1.5 (0.5 to 2.4); donations at a median 139 days, +2.0 (-3.3 to 7.4), not detectable. The abstract's 'more than 3x' compares effects against control. All match."
+    - "Twins agree: ledger claim llms-persuade-as-well-as-humans (Studies 0 to 3 registered, Study 4 a timestamped plan; same follow-up figures), frontier-generative-ai-and-synthetic-crowds, frontier/review.md section 5 and hypothesis-ai-persuasion-edge-fades."
+    - "Template: all ten sections present. Grade contested equals the ledger claim and still fits: parity with lay writers is supported, superiority rests on one unreviewed preprint from one lab group, and its lead mostly faded in an unregistered follow-up. All 8 sources verified: true and status: verified."
+  fixes:
+    - "Real example: 'Professional canvassers from a UK fundraising firm' was a 7-word run shared with the arXiv abstract; reworded to 'a British fundraising company'."
+    - "Boundary conditions: 'Effects after weeks: not verified' was wider than the library, which holds later measures of AI chats (white-2026 at one month, costello-2024 at two months, among others). Narrowed to this card's sources, with a pointer to the ledger claim's search of 2026-12-19, which lists those notes and records that none has a human persuader arm. No number or new source added."
+    - "Real example: after 'the only behavioural result ... in the cited sources', a pointer to the theme file's Suspected item, which lists the library's other small incentivized-choice results from two more labs."
+  notes:
+    - "Advisory for the theorist, not blocking: the card could cite white-2025, white-2026 and caffier-2026 directly in Evidence, as the theme file does."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
@@ -54,7 +69,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 
 ## Boundary conditions
 - The evidence covers text only: single messages and typed chat. Face-to-face talk is untested.
-- Outcomes are mostly survey answers taken minutes after exposure. Effects after weeks: not verified. One follow-up, not preregistered, came 5 to 10 months later and found most of the effect gone (see Evidence).
+- Outcomes are mostly survey answers taken minutes after exposure. Among this card's sources, effects after weeks are measured once: a follow-up, not preregistered, came 5 to 10 months later and found most of the effect gone (see Evidence). Other library notes re-measure AI chats weeks or months later, none with a human persuader arm; the ledger claim [[llms-persuade-as-well-as-humans]] lists them (searched: that claim, Why this grade, whose search of 2026-12-19 covered the library notes that mention language models).
 - The human benchmark is mostly untrained people.
 - Participants are paid to read. In the field, people must first choose to pay attention.
 - Bigger models and personal tailoring add little. Training and prompting add more.
@@ -82,7 +97,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 - Independent people responding to the same signal. In the field, an opinion shift after an AI campaign may follow a news event that reached everyone at once.
 
 ## Real example
-The 2026 preprint ran a donation study. Professional canvassers from a UK fundraising firm and an AI system each asked people by text to give part of their own 1-pound study bonus to Save the Children. AI beat the canvassers by 14.7 points of the bonus (95% interval 11.3 to 18.1). The abstract puts AI's effect against control at more than three times the canvassers' effect; that ratio compares effects, not money raised ([[hackenburg-2026-ai-out-persuades-experts]], Method and Key findings). The study had no formal registration. About 4.5 months later (median 139 days), with a fresh bonus, AI's effect on giving was +2.0 points (-3.3 to 7.4), no longer detectable (same note, Key findings; SI 4.34, Table S66). This is the only behavioural result for a current language model in the cited sources. It awaits peer review and replication.
+The 2026 preprint ran a donation study. Professional canvassers from a British fundraising company and an AI system each asked people by text to give part of their own 1-pound study bonus to Save the Children. AI beat the canvassers by 14.7 points of the bonus (95% interval 11.3 to 18.1). The abstract puts AI's effect against control at more than three times the canvassers' effect; that ratio compares effects, not money raised ([[hackenburg-2026-ai-out-persuades-experts]], Method and Key findings). The study had no formal registration. About 4.5 months later (median 139 days), with a fresh bonus, AI's effect on giving was +2.0 points (-3.3 to 7.4), no longer detectable (same note, Key findings; SI 4.34, Table S66). This is the only behavioural result for a current language model in the cited sources. The library holds other small incentivized-choice results, from two more labs; they are listed in [[frontier-generative-ai-and-synthetic-crowds]] (Suspected). It awaits peer review and replication.
 
 ## How to use it
 - Marketing: a disclosed AI assistant that answers real objections with true, checkable facts can match an average human writer. Generic, well-argued copy did as well as demographically tailored copy in one large test, where readers barely noticed the tailoring.

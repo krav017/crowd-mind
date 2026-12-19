@@ -2,7 +2,7 @@
 id: hypothesis-fact-check-selection-spread-gap
 type: note
 title: "Hypothesis: fact-check selection inflates the false-news reshare edge, which is under 10% within author in unselected posts"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -68,6 +68,15 @@ theorist_fix_r5:
   scope: "Theorist fix pass 1, gate 5: new twin of the stale 'no note' records, found by a DOI scan of frontier/ and map/ on 2026-12-19."
   changes:
     - "New on 2026-12-19: Searched, OpenAlex bullet: the 2021 Scientific Reports study (doi 10.1038/s41598-021-01813-2) was listed among finds without notes; it has a verified note, prollochs-2021-emotions-rumors, now linked (Method: it reuses the Vosoughi cascade set). Link-only change; the claim and the test are untouched."
+recheck_r5:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r5 (prollochs-2021 link in Searched)."
+  checked:
+    - "Searched, OpenAlex bullet: doi 10.1038/s41598-021-01813-2 is prollochs-2021-emotions-rumors, verified: true and status: verified; its Method says the data are the cascade set of vosoughi-2018-true-false-news, as the line states. The two other finds still have no notes (library grep)."
+    - "Link-only change. Hypothesis, five tested studies, precondition, Confirms and Refutes, power and grade untouched; reopen bar intact. The theme file's Open hypotheses line states the same claim. All 13 wikilinks resolve; the 8 linked source notes are verified."
+  fixes: []
 ---
 Part of [[frontier-misinformation-and-correction]].
 
