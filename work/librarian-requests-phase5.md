@@ -96,3 +96,7 @@
 - New notes for outside finds now named in frontier files: Jarvis 2024 (CoMix, doi 10.1016/j.epidem.2024.100778); Arouch 2026 (doi 10.1136/bmjph-2025-004086); Zhong and Zhang 2025 (doi 10.1017/s1537592725101941); Pi and Hunter 2026 (doi 10.1080/10447318.2026.2670529); a 2026 systematic review (doi 10.1016/j.chbah.2026.100323, title only).
 - cipriani-2024-tracing-bank-runs: record the abstract's wording on few but large depositors.
 - hackenburg-2026-ai-out-persuades-experts: session spacing still not found in the full text; evidence_type is large-preregistered although one of its four studies has only a timestamped plan (convention question).
+
+## Added 2026-12-19 (skeptic A1, levers note)
+- hackenburg-2025-levers-political-persuasion: add Table S2 (p. 49, imputed: interaction -3.00, -5.36 to -0.64, p = 0.013); the interval for the 2.94 lead (1.45 to 4.43, Table S3); the definition of chat 1 and chat 2 (Methods p. 30; pp. 31, 37; Table S123); that the study 1 OSF plan (registered 4 December 2024) does not mention a follow-up; the linked Perspective (Argyle, Science 390(6777), 983-984, doi 10.1126/science.aec9293) under Replication and critique. The version of record at science.org was not opened (HTTP 403).
+- New note: JAMA Network Open 2026, doi 10.1001/jamanetworkopen.2026.16822 (1,297 parents; a GPT-4o chat against static government health materials; follow-ups at 15 and 45 days). Outside find, not cited anywhere.

@@ -17,7 +17,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **mass-society-propaganda**
 
-- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · draft
+- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · verified
 - [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
 - [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
 - [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
@@ -214,8 +214,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · draft
-- [[companion-bots]] · Companion bots · `contested` · draft
+- [[ai-persuasion]] · AI persuasion · `contested` · verified
+- [[companion-bots]] · Companion bots · `contested` · verified
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
 **attention-ranking**
