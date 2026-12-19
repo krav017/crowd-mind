@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: federal-reserve-svb-2023
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 critscan_fix:
   date: 2026-12-14
@@ -50,23 +50,42 @@ librarian_fix_2026_12_19b:
     - "Key findings: the Inspector General's 9 March figures and pages were removed from the bullet on what this review does not give; the bullet now links the two notes that hold them."
     - "independence_group set to federal-reserve-svb-2023, the same value as the new note, so the two Federal Reserve documents count as one line of evidence in grade checks. No card or claim cites either note today, so no grade changes."
   status_note: "Status stays draft, reviewer empty, for a skeptic re-check."
+review_2026_12_19c:
+  verdict: minor
+  date: '2026-12-19'
+  reviewer: skeptic
+  scope: The statements changed by librarian_fix_2026_12_19 and librarian_fix_2026_12_19b, each checked at its page. The rest was re-read for agreement.
+  opened:
+  - Review PDF at federalreserve.gov (HTTP 200, 118 PDF pages; printed page = PDF page minus 14, front matter in roman numerals), text joined into one line before searching. Cover letter pp. 1-3, p. i and p. 1 read in full; every cited statement on pp. 4, 21, 23, 24 and 94 read in place through joined-text searches. The five pages with no text (PDF 10, 14, 40, 106, 117) are blank, checked as images.
+  - The Inspector General report and Kelly and Rose PDF, for the two cross-references.
+  checks:
+  - 94 percent on p. 21. 21 billion, 1.8 billion after tax and 2.25 billion on pp. 4 and 23; 15 billion more term borrowing to 30 billion on p. 4. Over 40 billion on pp. 4 and 24 (also p. i); over 100 billion more on pp. 4 and 24; roughly 85 percent on p. 4. Closure on the morning of 10 March and the FDIC as receiver on p. 24. Wachovia and Washington Mutual on p. 4. The three-word quote on pp. 4 and 24.
+  - 'Absence statements hold: no 42 billion and no 25 percent anywhere (also searched 25% and quarter); Deposit Insurance Fund once, on p. 94, with no amount; no other loss or cost figure for the fund.'
+  - Kelly and Rose give 24 billion on their p. 6 and 42 billion with about 25 percent on their p. 7. The Inspector General report gives no dollar size for the sale.
+  - 'Inspector General material: only pointers remain (one paragraph and one line under Replication and critique, two cross-references under Key findings). The earlier wrong sentence is kept only as history in the fix blocks.'
+  - 'independence_group federal-reserve-svb-2023 is reasonable: both documents come from the Federal Reserve and rest on the same supervisory records, and the Board''s reply printed in the Inspector General report (p. 48) says that report''s findings reinforce this review.'
+  - 'Copying: no 7-word run shared with the review beyond titles and proper names.'
+  fixes:
+  - 'Four takeaways: located at p. i, the Key Takeaways page. Page 1 lists the same four items but calls them key factors.'
+  - Capital-raise phrase reordered so it no longer tracks the report's wording.
+  note: The critscan_fix block of 2026-12-14 still records the zero-hit search. It is superseded and stays as a record.
 ---
 ## Thesis
 The Federal Reserve's own review finds that Silicon Valley Bank failed because its board and managers did not manage interest-rate and liquidity risk, and because supervisors saw the weaknesses too late and acted too slowly.
 
 ## Method
-An internal review by the bank's primary federal supervisor, led by the Vice Chair for Supervision and published on 28 April 2023 with supervisory documents. The press release and the executive summary of the PDF were read. Page numbers below are the printed pages of the PDF at federalreserve.gov (118 PDF pages; the Executive Summary starts at printed p. 1, which is PDF page 15). Pages 1, 4, 21, 23 and 24 were read again on 2026-12-19.
+An internal review by the bank's primary federal supervisor, led by the Vice Chair for Supervision and published on 28 April 2023 with supervisory documents. The press release and the executive summary of the PDF were read. Page numbers below are the printed pages of the PDF at federalreserve.gov (118 PDF pages; the Executive Summary starts at printed p. 1, which is PDF page 15). Pages 1, 4, 21, 23 and 24 were read again on 2026-12-19; the skeptic also read p. i that day.
 
 ## Key findings
 All figures below are from the report PDF.
 - About 94% of its deposits were uninsured at the end of 2022 (p. 21).
-- On 8 March 2023 it announced that it had sold $21 billion of available-for-sale securities, losing $1.8 billion after tax, and that it planned to raise $2.25 billion in capital (pp. 4, 23). Page 4 adds a plan to take on $15 billion more of term borrowing, for a total of $30 billion. Other reports size the sale differently: [[kelly-2025-rushing-to-judgment]] gives $24 billion (its p. 6), and [[fed-oig-2023-svb-material-loss-review]] gives no dollar size.
+- On 8 March 2023 it announced that it had sold $21 billion of available-for-sale securities, losing $1.8 billion after tax, and that it planned a capital raise of $2.25 billion (pp. 4, 23). Page 4 adds a plan to take on $15 billion more of term borrowing, for a total of $30 billion. Other reports size the sale differently: [[kelly-2025-rushing-to-judgment]] gives $24 billion (its p. 6), and [[fed-oig-2023-svb-material-loss-review]] gives no dollar size.
 - On 9 March depositors withdrew over $40 billion. Management expected over $100 billion more on 10 March. Together that was roughly 85% of the deposit base (pp. 4, 24).
 - The review does not give $42 billion or a 25% share for 9 March (searched: full text for both figures with line breaks ignored, 2026-12-19). Those figures are in [[fed-oig-2023-svb-material-loss-review]] and in [[kelly-2025-rushing-to-judgment]] (its p. 7); the pages are recorded in those two notes.
 - California's regulator closed the bank on the morning of 10 March 2023 and made the FDIC receiver (p. 24).
 - The report compares this with about $10 billion over 8 days at Wachovia and $19 billion over 16 days at Washington Mutual in 2008 (p. 4).
 - It describes the withdrawals as coming from a concentrated network of venture investors and technology firms, "fueled by social media" (pp. 4, 24).
-- Its four key takeaways blame the bank's board and managers for not managing their risks, supervisors for underrating the weaknesses and then for not forcing fixes fast enough, and the Board's tailoring of its rules under the Economic Growth, Regulatory Relief, and Consumer Protection Act, which lowered standards (p. 1).
+- Its four key takeaways blame the bank's board and managers for not managing their risks, supervisors for underrating the weaknesses and then for not forcing fixes fast enough, and the Board's tailoring of its rules under the Economic Growth, Regulatory Relief, and Consumer Protection Act, which lowered standards (p. i, the Key Takeaways page; p. 1 lists the same four as key factors).
 
 ## Replication and critique
 - This is a self-assessment by the supervisor, as the press release itself says.

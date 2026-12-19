@@ -21,7 +21,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
 - [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
 - [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
-- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · draft
+- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · verified
 - [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · verified
 
 **modern-turn**
@@ -107,7 +107,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **needs**
 
 - [[need-to-belong]] · Need to belong · `contested` · verified
-- [[significance-quest]] · Quest for significance · `contested` · draft
+- [[significance-quest]] · Quest for significance · `contested` · verified
 - [[status-seeking]] · Status seeking · `contested` · verified
 - [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · verified
 

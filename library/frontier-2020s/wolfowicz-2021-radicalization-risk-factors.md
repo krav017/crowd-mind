@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -126,6 +126,28 @@ librarian_fix_4:
     - "All reported values confirmed as printed: .14 (.08 to .21, k = 10, N = 2,165) for attitudes; .11 (.06 to .17, k = 4, N = 1,603) for intentions; no Table 7 row; trim-and-fill .09 for attitudes and .12 for intentions."
     - "The brief gave .34 as the relative deprivation figure to set beside them. Neither the note nor the review has a relative deprivation estimate of .34. The largest is collective relative deprivation for intentions, .36 (Table 6), which the note already held. The comparison uses .36."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of this block."
+review_2026_12_19c:
+  verdict: pass
+  date: '2026-12-19'
+  reviewer: skeptic
+  scope: 'Every statement added by librarian_fix_4: the significance quest block in Key findings, the new mismatch flag, the map paragraph and the card link. Older text was covered by earlier reviews and was re-read only for agreement.'
+  opened:
+  - Full text of PMC10121227 at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10121227&retmode=xml (HTTP 200, 1,215,979 bytes; DOI and PMID 37133261 match). All 13 tables parsed row by row; sections 2.2.5, 6.3.1, 6.3.2, 6.3.5 and 7.1.1 read.
+  - OpenAlex W4205813396 (is_retracted false) and Crossref for the DOI (no update-to, no relation).
+  checks:
+  - 'Table 4 definition and the section 2.2.5 sub-section (integration, exclusion, discrimination and humiliation at person or group level, Jasko 2016, status): match, in the note''s own words.'
+  - 'Table 5: .14, three stars, .08 to .21, Q 19.60 one star, I-squared 54.08, N 2,165, k 10, small tier, risk block. Table 6: .11, three stars, .06 to .17, Q 3.70 no star, I-squared 19.00, N 1,603, k 4, small tier. Both tiers also in the texts of 6.3.1 and 6.3.2.'
+  - 'Table 7: 33 factor rows (7 protective, 26 risk); none for significance quest.'
+  - 'Relative deprivation rows: individual .11 (k 15, N 62,987) and collective .16 (k 19, N 34,041) in Table 5; individual .14 with a dagger (-.00 to .28, k 4, N 1,558) and collective .36 (.26 to .44, k 17, N 3,641, moderate tier) in Table 6. The ratio of about three is correct arithmetic and is labelled as the librarian''s.'
+  - 'Table 13: attitudes block, 4 imputed, .09 two stars, .02 to .16, Egger 2.54 (.107); intentions block, 1 imputed, .12 three stars, .07 to .17, Egger -0.964 (.332).'
+  - 'Table 12: attitudes .17, .12 to .22, I-squared 5.82, N 1,630, k 8; intentions .12 two stars, .04 to .21, I-squared 30.37, N 827, k 3.'
+  - 'Table 9 (EU .10, US .17, other .18; Q 1.649, p .438), Table 10 (.13, .18, .14; Q .676, p .713) and Table 8 (age p .932, share of men p .215, both k 10, no year row): match. The factor appears only in the attitudes blocks of all three.'
+  - 'Section 7.1.1, attitudes sub-section, around Figure 9: the machismo argument, the mediating-role sentence with Kruglanski 2014 and 2015, and the excluded studies (Sri Lanka; willingness to self-sacrifice) match. The word mediate occurs nowhere in the methods or results, so the statement that the review runs no mediation test holds (searched: full article text outside the reference lists).'
+  - 'Flag on 6.3.5 against Table 12: the text lists the factor among those reduced to a low level for intentions, while the table prints 19.00 before and 30.37 after; k 8 after removal against 10 before for attitudes. Both as printed.'
+  - 'Copying: no 7-word run shared with the article text or tables.'
+  fixes:
+  - The header of the new block now says it was read in the NCBI copy of the PMC record.
+  not_opened: Europe PMC copy (the librarian reports it was cut short today; other Europe PMC requests answered HTTP 503 for the skeptic on 2026-12-19). The NCBI copy is the same PMC record.
 ---
 ## Thesis
 No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. For behaviour, the four largest significant estimates in Table 7 are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35). Two of the four are crime-history factors and two are background factors, so crime-linked factors do not hold the top of the ranking alone.
@@ -198,7 +220,7 @@ What the tables say about these factors:
 - Leave-one-out (section 6.3.5, Table 12): taking out the one study that added most heterogeneity leaves social support at -.13 (k = 6), disconnectedness at .14 (k = 6) and unemployment for attitudes at .05 (k = 12); SES for intentions moves to -.01 and anomia for intentions to .20.
 - Imputed zeros. Two of the 11 SES effect sizes for intentions were entered as zero; without them the estimate is -.04 and still not significant (Table 6, note b).
 
-Significance quest, as this review pools it (read 2026-12-19; locations given line by line):
+Significance quest, as this review pools it (read 2026-12-19 in the NCBI copy of the same PMC record, since Europe PMC cut the file short that day; locations given line by line):
 - Definition. Section 2.2.5 files the factor under psychological and personality traits, with its own sub-heading. In the authors' account, a search for identity or significance is widely seen as a risk for religious and non-religious radicalization alike. A person can lose significance through poor integration or felt exclusion, and through discrimination or humiliation aimed at the person or at the group. People trying to win it back can be pulled toward radical groups, identities and ideas. The section adds that such loss is reported as common among radical offenders (citing Jasko and colleagues 2016), and it treats a search for status as a related need. Table 4 gives a one-line version: trying to gain, or regain, personal significance that is missing or was lost.
 - Pooled estimates. Cells give r, the 95% interval, k and combined N, with the paper's stars, as in the table above. Relative deprivation is repeated here from that table so the three can be read together.
 

@@ -26,7 +26,43 @@ librarian_note:
     - "Summary page, https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm (HTTP 200): title, report number, date, summary text."
     - "One-page summary PDF, https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-summary-sep2023.pdf (HTTP 200, 1 page)."
     - "Full report PDF, https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.pdf (HTTP 200, 53 pages), text extracted page by page. Pages 1-16, 29, 31, 46, 47 and 52 read; the whole text searched."
+  wording_tightened: "2026-12-19, during the case countersign: the 9 March bullet said pp. 15 and 29 both describe the sum as withdrawn. Page 15 says withdrew; p. 29 says a run on deposits totalling that sum. The bullet now gives each page its own wording. No figure changed."
   independence_group_reason: "Same value as federal-reserve-2023-svb-review. Both are Federal Reserve documents built on the same supervisory records for one bank, so they should not count as two independent sources for a grade."
+review_2026_12_19c:
+  verdict: fail
+  date: '2026-12-19'
+  reviewer: skeptic
+  scope: First skeptic check of this note, from scratch, including the librarian's tightened 9 March sentence. Every statement and page number checked.
+  opened:
+  - Summary page (verified_via, HTTP 200), the one-page summary PDF (1 page) and the full report PDF (53 pages), all from oig.federalreserve.gov on 2026-12-19. Text extracted page by page and joined into one line before every search. Pages 1-16, 29-31, 45-47, 52 and 53 read as text.
+  - 'Pages 48-51 have no text layer: they are scanned images of the Board''s reply. Rendered to images and read by eye, with the charts on pp. 12 and 32 and the cover.'
+  - Fed review PDF at federalreserve.gov (118 PDF pages) for the comparison lines; Kelly and Rose PDF from the Chicago Fed working-paper page (55 PDF pages) for the three Kelly lines; OpenAlex phrase search for the report title (18 works, titles screened, two abstracts read) and title search (0 records).
+  confirmed:
+  - 'Social media: one mention, p. 15, in the paragraph on the run; no footnote, no platform, no count, no causal statement; next sentence gives the 9 March withdrawals. The phrase breaks after the word social in the extracted text. Absent from pp. 2, 3-4, 11 and the p. 15 heading, from the summary page text and from the one-page summary.'
+  - 'Twitter, tweet, online, internet, mobile and digital: no occurrence in the text layer (pp. 1-47, 52-53) and none on pp. 48-51 read by eye.'
+  - 'Trigger: heading on p. 15, with pp. 2 and 11; Silvergate on p. 15 (footnote 10) and p. 29 (footnote 28) only; interview remark on p. 15; summary page wording.'
+  - '9 March: p. 9 requests of about 42 billion, almost 25 percent of about 166 billion, almost 300 percent of capital; 15.5 billion and footnote 5 on p. 10; p. 15 customers withdrew 42 billion, nearly 25 percent of 166 billion; p. 29 a run on deposits totalling 42 billion, same share; 100 billion on pp. 10, 15, 29; summary page 40 billion. The librarian''s tightened sentence matches each page.'
+  - 'Cost: p. 10, about 20 billion in the FDIC press release of 26 March 2023; footnote 6, about 16.1 billion in May 2023; summary page 16.1 billion.'
+  - 'Scope and method: objective and footnote 1 on p. 9; section 38(k) on pp. 5 and 10; 50 million on p. 10; 12 May 2023 on pp. 2 and 10; Appendix A on p. 47 (25 interviews, all Board and San Francisco Reserve Bank; March to August 2023).'
+  - 'Causes and supervision: every figure on pp. 11-15 and the items on pp. 2, 30-31 and 46 match. Seven recommendations on pp. 3-4, accepted on pp. 2 and 5.'
+  - No correction notice on the summary page. No critique of the report found among the 18 OpenAlex works; the two with promising titles (Kiraly and Mikolasek 2023; Becht, Bolton and Roell 2026) do not target this report in their abstracts.
+  - 'independence_group federal-reserve-svb-2023 is reasonable: same institution, same supervisory records, and the Board''s own reply says the findings reinforce its review (p. 48).'
+  reasons:
+  - 'False absence claim. The note said the report does not cite the Board''s review of April 2023, on a text search for its title and for Barr. Appendix B, p. 48, names the review by title and names the Vice Chair who led it, and says the Inspector General''s findings reinforce its results. The search could not see it: pp. 48-51 are scanned images with no text layer. This is the same kind of error as the earlier false claim about social media, from a different cause.'
+  - False statement. The note said no individual authors are named. Page 53 lists eight report contributors. Page 53 was not among the pages the librarian read.
+  - Absence claim too wide. The note said Kelly and Rose do not cite this report. Their reference list does not hold it, but their text (printed p. 36, footnote 110) refers to the office's reviews of both Silvergate and Silicon Valley Bank, through the office's 2024 list of open recommendations.
+  - The search-method line and librarian_note.opened say the whole text was searched. Four of the 53 pages cannot be searched as text. Every absence statement in the note needed that limit stated.
+  corrections_applied_by_skeptic:
+  - 'Method, who wrote it: p. 53 contributors stated.'
+  - 'Method, what it is not: the Board-review line narrowed to the Inspector General''s own text, with the Appendix B mention at p. 48 and the scanned-pages limit; the Signature and First Republic line given the same limit.'
+  - 'Key findings, social media: a limit-of-the-search bullet added; the other-terms line says what it rests on; the web-page line now says twitter sits in metadata tags, style rules and share and follow buttons, not only a share button.'
+  - 'Replication and critique: Kelly line narrowed and their p. 36 mention added; standing line notes the Board''s reply; the Appendix B line rewritten.'
+  - Three number-heavy runs shared with the report reworded (deposits on p. 12, securities on p. 13, the loss on the sale). No figure changed.
+  needed_to_pass:
+  - A second reader for the lines the skeptic wrote. The librarian should open p. 48 and p. 51 (as images), p. 53, and Kelly and Rose printed p. 36 with footnote 110 and the reference list, and confirm or correct those lines.
+  - 'The librarian should amend librarian_note.opened: the search covered the text layer of pp. 1-47 and 52-53, and p. 53 and pp. 48-51 were not read in the first pass.'
+  - After that the skeptic can sign. Nothing else in the note is open.
+  why_not_signed: The corrected lines are the skeptic's own reading of pages no one else has opened. The earlier false claim about this report began as a skeptic fix made in place and signed by the same hand. The two-key rule applies to these lines too.
 ---
 ## Thesis
 The Federal Reserve's Inspector General finds that Silicon Valley Bank failed because several weaknesses piled up: a client base and a deposit base concentrated in one sector, very fast growth, a large book of long-dated securities, and weak governance. The run began after managers explained their plan to raise capital badly, on the day another bank said it would close. Supervisors did not adjust their approach as the bank grew.
@@ -34,7 +70,7 @@ The Federal Reserve's Inspector General finds that Silicon Valley Bank failed be
 ## Method
 What it is. An evaluation report, numbered 2023-SR-B-013 and dated 25 September 2023 (p. 1 of 53). It is a material loss review. The Federal Deposit Insurance Act, in section 38(k), obliges the Inspector General of the bank's federal supervisor to carry one out when a failure costs the Deposit Insurance Fund more than 50 million US dollars (pp. 5, 10). The FDIC's Inspector General gave formal notice of a material loss on 12 May 2023 (p. 10).
 
-Who wrote it. The Office of Inspector General for the Board of Governors and the Consumer Financial Protection Bureau. The covering memo is signed by the office's associate head for audits and evaluations and addressed to the Board's Director of Supervision and Regulation and its Secretary (p. 5). No individual authors are named.
+Who wrote it. The Office of Inspector General for the Board of Governors and the Consumer Financial Protection Bureau. The covering memo is signed by the office's associate head for audits and evaluations and addressed to the Board's Director of Supervision and Regulation and its Secretary (p. 5). The report carries no author byline. Its last page lists eight report contributors, from a project lead and three auditors up to the associate head who signed the memo (p. 53).
 
 Objective (p. 9): to say why the failure caused a material loss to the fund, to assess how the Board and the San Francisco Reserve Bank supervised the bank from January 2018 to March 2023, and to make recommendations.
 
@@ -43,8 +79,8 @@ Evidence (Appendix A, p. 47): supervisory records (examination and inspection re
 What it is not:
 - Not an investigation. Footnote 1 says the review meets a legal mandate and has no investigatory purpose (p. 9).
 - Not a study of depositors. The interviews listed are all with Federal Reserve officials and staff; no depositor or bank manager appears in the list (p. 47). On the run the report gives daily totals only, with nothing on who withdrew or in what order (pp. 9-10, 15, 29).
-- Not a study of the wider crisis. Signature and First Republic are not mentioned (searched: full text, line breaks ignored, 2026-12-19). Silvergate appears only as an event on 8 March.
-- Not a response to the Board's own review of April 2023. The report does not cite it (searched: full text for the review's title and for Barr, line breaks ignored).
+- Not a study of the wider crisis. Signature and First Republic are not mentioned (searched: text layer of pp. 1-47 and 52-53, line breaks ignored, 2026-12-19; pp. 48-51 read by eye, see the limit of the search under Key findings). Silvergate appears only as an event on 8 March.
+- Not a response to the Board's own review of April 2023. The Inspector General's own text never cites that review (searched: text layer of pp. 1-47 and 52-53 for the review's title and for Barr, line breaks ignored). The one mention sits in Appendix B, in the Board's reply. That reply is a letter of 14 September 2023 from the Director of Supervision and Regulation. It names the review and the Vice Chair who led it, and says the Inspector General's three findings reinforce its results (p. 48; signature on p. 51). Pages 48-51 are scanned images, so no text search reaches them; the skeptic read them by eye on 2026-12-19.
 - The run itself takes about half a page of 53 (p. 15). The bulk of the report is about supervision (pp. 16-45).
 
 Records opened on 2026-12-19: the summary page (verified_via), the one-page summary PDF and the full report PDF; URLs are in the frontmatter. Page numbers below are the numbers printed in the footer of the full report (N of 53), which equal the PDF page numbers.
@@ -52,14 +88,14 @@ Records opened on 2026-12-19: the summary page (verified_via), the one-page summ
 ## Key findings
 Causes of failure, as the report states them (overview on pp. 2 and 11):
 - A concentrated business. The bank served technology, life-science and venture-capital clients, and its funding leaned on private-equity and venture-capital firms. The report's own judgment is that this left the bank exposed to the business cycles of those clients (p. 11).
-- Fast growth. Total assets doubled twice in five years: from just above 50 billion US dollars in early 2018 to more than 100 billion in 2020 and more than 200 billion in 2021. Deposits went from 103.2 billion in 2020 to 191.4 billion in 2021 (p. 12).
+- Fast growth. Total assets doubled twice in five years: from just above 50 billion US dollars in early 2018 to more than 100 billion in 2020 and more than 200 billion in 2021. Deposits were 103.2 billion in 2020 and 191.4 billion a year later (p. 12).
 - Uninsured deposits. About 94% of deposits were uninsured at the end of 2022. Managers and supervisors seem to have assumed that loyal clients would stay (pp. 9, 13).
-- Long-dated securities. Securities grew from 23 billion US dollars in 2018 to 125 billion in 2021; the held-to-maturity part grew from 15 billion to 98 billion, and about 65% of it matured in more than five years (p. 13). In 2022 the bank dropped its hedges against rising rates, which the report calls a significant error (p. 15). Unrealized losses at the end of 2022 were about 15.2 billion on held-to-maturity securities and 2.5 billion on available-for-sale securities (p. 15).
+- Long-dated securities. Securities grew from 23 billion US dollars (2018) to 125 billion (2021); the held-to-maturity part grew from 15 billion to 98 billion, and about 65% of it matured in more than five years (p. 13). In 2022 the bank dropped its hedges against rising rates, which the report calls a significant error (p. 15). Unrealized losses at the end of 2022 were about 15.2 billion on held-to-maturity securities and 2.5 billion on available-for-sale securities (p. 15).
 - Weak governance and risk management. The directors had little experience of large banks and failed to hold managers to account; the lines of defence were weak; the chief risk officer was removed in 2022 (pp. 11, 13-14).
 
 The trigger (p. 15, with pp. 2 and 11):
 - The section heading puts the deposit outflows down to two things: managers' poor explanation of the capital-raising plan, and other events in the market.
-- 8 March 2023. The holding company announced that it had sold nearly all of its available-for-sale securities at a loss of 1.8 billion US dollars and planned to raise 2 billion in capital (pp. 9, 15, 29). The report gives no dollar size for the sale.
+- 8 March 2023. The holding company announced that it had sold nearly all of its available-for-sale securities, losing 1.8 billion US dollars, and planned to raise 2 billion in capital (pp. 9, 15, 29). The report gives no dollar size for the sale.
 - The only other market event it names is Silvergate, which said the same day that it would wind down and liquidate (p. 15, footnote 10; p. 29, footnote 28).
 - The people interviewed, all Federal Reserve staff, said the bank could have managed the message and its timing better by reporting finished actions, not intentions (p. 15).
 - The summary page words the trigger as poor communication of the bank's financial moves together with the news of Silvergate's liquidation.
@@ -67,12 +103,13 @@ The trigger (p. 15, with pp. 2 and 11):
 Social media: one passing mention (p. 15).
 - What it says. In the paragraph on the run, the report says that clients grew worried by the announcement and started to speculate about whether the bank was solvent on "various social media platforms". The next sentence gives the 9 March withdrawals.
 - How much weight it carries. It is one clause. It has no footnote and no source. It names no platform, gives no time and no count, and does not say that social media caused, fed or sped up the withdrawals. The report measures nothing about social media. The point is absent from the executive summary (p. 2), from the overview of causes (p. 11), from the section heading on p. 15, and from the findings and recommendations (pp. 3-4).
-- Other terms. Twitter and tweet do not occur anywhere in the full report. Nor do online, internet, mobile or digital.
-- The two summaries. The summary text on the web page and the one-page summary PDF do not mention social media. On the web page the word twitter occurs only in the site's own share-button code, not in the summary.
+- Other terms. Twitter and tweet do not occur anywhere in the full report. Nor do online, internet, mobile or digital. This rests on a text search of pp. 1-47 and 52-53 and on a reading by eye of pp. 48-51; see the limit of the search below.
+- The two summaries. The summary text on the web page and the one-page summary PDF do not mention social media. On the web page the word twitter occurs only in the page's own furniture (metadata tags, style rules, and the share and follow buttons), not in the summary text.
 - Search method. The full report's text was joined into one line before searching, so that a phrase broken across two lines is still found. This matters: in the extracted text the phrase on p. 15 breaks after the word social, and a line-by-line search for the two words together finds nothing. An earlier search made that mistake.
+- Limit of the search. Four pages have no text layer: pp. 48-51, the Board's reply in Appendix B, are scanned images. The charts on pp. 12 and 32 are images too. A text search cannot see any of them. The skeptic read pp. 48-51 and both charts by eye on 2026-12-19. None of the words above occurs there. The only thing a text search misses is the Board's naming of its own review on p. 48 (see Method).
 
 The 9 March outflow (pp. 9-10, 15, 29):
-- About 42 billion US dollars, almost 25 percent of about 166 billion of total deposits. Page 9 calls these withdrawal requests and adds that they came to almost three times the bank's capital of 15.5 billion (equity capital from the year-end 2022 call report, footnote 5, p. 10). Pages 15 and 29 describe 42 billion as withdrawn, nearly 25 percent of 166 billion.
+- About 42 billion US dollars, almost 25 percent of about 166 billion of total deposits. Page 9 calls these withdrawal requests and adds that they came to almost three times the bank's capital of 15.5 billion (equity capital from the year-end 2022 call report, footnote 5, p. 10). Page 15 says customers withdrew 42 billion, nearly 25 percent of 166 billion. Page 29 calls the same sum and share a run on the bank's deposits. So p. 9 speaks of requests, and pp. 15 and 29 of money that left.
 - Requests for the next day reached 100 billion US dollars, which the bank could not meet (pp. 10, 15, 29).
 - The summary page rounds the run to 40 billion.
 - On 10 March 2023 California's banking regulator took possession of the bank and made the FDIC receiver (pp. 2, 10, 15).
@@ -89,7 +126,7 @@ Supervision, the report's main subject:
 - A separate matter for management: the bank's chief executive sat on the board of the San Francisco Reserve Bank. The reviewers heard of no actual conflict but see the appearance of one (p. 46).
 
 ## Replication and critique
-- Standing. The Inspector General's office is set apart from the supervisors it reviews, so this is an oversight check on the Board's self-assessment. It is still a Federal Reserve body, working from the Federal Reserve's own files and from interviews with its own staff. It is not peer reviewed. For grading, treat it and [[federal-reserve-2023-svb-review]] as one line of evidence (same `independence_group`).
+- Standing. The Inspector General's office is set apart from the supervisors it reviews, so this is an oversight check on the Board's self-assessment. It is still a Federal Reserve body, working from the Federal Reserve's own files and from interviews with its own staff. It is not peer reviewed. For grading, treat it and [[federal-reserve-2023-svb-review]] as one line of evidence (same `independence_group`). The Board's reply in Appendix B says as much from its side: it reads the findings as reinforcing its own review (p. 48).
 - Its account of the run is thin. The half page on p. 15 is a narrative with one footnote, on Silvergate. It should be cited for the official reading of causes and for its figures, not as evidence about how depositors coordinated.
 - Against [[federal-reserve-2023-svb-review]]:
   - Agrees on the causes: managers and the board failed to manage risk, supervisors were slow, deposits were about 94% uninsured, and the 8 March announcement set off the run with the Silvergate news beside it. It also agrees that the tailoring that followed the 2018 law lowered supervisory intensity (p. 31).
@@ -100,9 +137,9 @@ Supervision, the report's main subject:
   - Agrees that the business model and the Silvergate news belong in the story, and on the 9 March figures: Kelly and Rose give 42 billion US dollars and about 25% of 165 billion (their p. 7).
   - Differs on what explains the failure. This report lists uninsured deposits and unrealized losses among the causes; Kelly and Rose argue those two measures explain the 2023 runs poorly.
   - Differs on social media. Kelly and Rose read public posts as trailing private warnings (their p. 30). This report places client speculation on social media between the announcement and the withdrawals, with no evidence on timing. Neither measures it.
-  - Kelly and Rose do not cite this report (searched: their PDF text for Material Loss Review and Inspector General, line breaks ignored; they cite the same office's Silvergate review and the FDIC Inspector General's First Republic review).
+  - Kelly and Rose do not list this report in their references (searched: their PDF text for Material Loss Review and Inspector General, line breaks ignored; the list holds the same office's Silvergate review, its 2024 list of open recommendations, and the FDIC Inspector General's First Republic review). Their text points to it once without citing it: the Board accepted recommendations on concentrated business models from the office's reviews of both Silvergate and Silicon Valley Bank, sourced to the 2024 list (their p. 36, footnote 110).
 - Corrections and critiques. The summary page showed no correction or withdrawal notice when opened. OpenAlex has no record for the report itself. A phrase search there for the report's title returns 18 works that mention it; their titles were screened on 2026-12-19 and none is a comment on or a correction of the report. Those works were not opened.
-- Not read line by line: the Board's management response in Appendix B (pp. 48-51).
+- Appendix B (pp. 48-51), the Board's reply, was not read by the librarian. The skeptic read it by eye on 2026-12-19, only for the points recorded above.
 
 ## What it changes in the map
 It is the second official account of the failure and the one with the insurance-fund cost. On the run it supports a plain reading: a badly explained announcement, a second bad signal the same day, and a deposit base that could leave at once. It does not support a claim that an official audit found social media drove the run, and it does not support a claim that the audit never mentions social media. The accurate statement is narrower: one unsourced clause, nothing measured.
