@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -114,6 +114,18 @@ review_2026_12_19b:
     - "7.1.1 bullet: one of the seven factors, radical media with active engagement, has no row of that name in Table 7. The table has online contact with extremists (.31); Table 4 defines radical media as passive exposure, and it is pooled for attitudes only (.26, Table 5). Stated in the bullet."
     - "7.1.1 bullet: added the authors' own remark that recent job loss and unemployment can bring a loss of significance (citing Jasko and colleagues 2016). A card that depends on this note calls that reading its own, so the note should record that the review makes it too."
     - "What it changes in the map: 'the largest estimates' now reads 'the largest significant estimates', to match the Thesis; current military service (.35) is as large as criminal history and is not significant."
+librarian_fix_4:
+  date: 2026-12-19
+  agent: librarian
+  reason: "The review pools Significance quest by name, and the note did not record it, so the significance-quest card had to use a stand-in. Full text opened again. Europe PMC fullTextXML answered HTTP 200 but cut the file off at 307,364 bytes, so the article was read from NCBI: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10121227&retmode=xml (HTTP 200, 1,215,979 bytes). Tables 4 to 13 parsed row by row; sections 2.2.5, 6.3.1, 6.3.2, 6.3.5 and the Figure 9 passage of 7.1.1 read."
+  changes:
+    - "Key findings: new block on significance quest. Definition (section 2.2.5, Table 4); pooled estimates for attitudes (Table 5) and intentions (Table 6); no row for behaviour (Table 7); trim-and-fill (Table 13); leave-one-out (Table 12); region, ideology and meta-regression rows (Tables 9, 10, 8); the relative deprivation estimates already in the note set beside it; the authors' discussion near Figure 9 (7.1.1)."
+    - "Small mismatches: one flag added, on the leave-one-out row for significance quest and intentions."
+    - "What it changes in the map: one paragraph for a card on significance quest. Cards that depend on it: the card added."
+  brief_versus_source:
+    - "All reported values confirmed as printed: .14 (.08 to .21, k = 10, N = 2,165) for attitudes; .11 (.06 to .17, k = 4, N = 1,603) for intentions; no Table 7 row; trim-and-fill .09 for attitudes and .12 for intentions."
+    - "The brief gave .34 as the relative deprivation figure to set beside them. Neither the note nor the review has a relative deprivation estimate of .34. The largest is collective relative deprivation for intentions, .36 (Table 6), which the note already held. The comparison uses .36."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check of this block."
 ---
 ## Thesis
 No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. For behaviour, the four largest significant estimates in Table 7 are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35). Two of the four are crime-history factors and two are background factors, so crime-linked factors do not hold the top of the ranking alone.
@@ -186,6 +198,25 @@ What the tables say about these factors:
 - Leave-one-out (section 6.3.5, Table 12): taking out the one study that added most heterogeneity leaves social support at -.13 (k = 6), disconnectedness at .14 (k = 6) and unemployment for attitudes at .05 (k = 12); SES for intentions moves to -.01 and anomia for intentions to .20.
 - Imputed zeros. Two of the 11 SES effect sizes for intentions were entered as zero; without them the estimate is -.04 and still not significant (Table 6, note b).
 
+Significance quest, as this review pools it (read 2026-12-19; locations given line by line):
+- Definition. Section 2.2.5 files the factor under psychological and personality traits, with its own sub-heading. In the authors' account, a search for identity or significance is widely seen as a risk for religious and non-religious radicalization alike. A person can lose significance through poor integration or felt exclusion, and through discrimination or humiliation aimed at the person or at the group. People trying to win it back can be pulled toward radical groups, identities and ideas. The section adds that such loss is reported as common among radical offenders (citing Jasko and colleagues 2016), and it treats a search for status as a related need. Table 4 gives a one-line version: trying to gain, or regain, personal significance that is missing or was lost.
+- Pooled estimates. Cells give r, the 95% interval, k and combined N, with the paper's stars, as in the table above. Relative deprivation is repeated here from that table so the three can be read together.
+
+| Factor | Attitudes (Table 5) | Intentions (Table 6) | Behaviour (Table 7) |
+|---|---|---|---|
+| Significance quest | .14***, .08 to .21, k = 10, N = 2,165 | .11***, .06 to .17, k = 4, N = 1,603 | no row |
+| Individual relative deprivation | .11***, .06 to .16, k = 15, N = 62,987 | .14†, -.00 to .28, k = 4, N = 1,558 | no row |
+| Collective relative deprivation | .16***, .12 to .19, k = 19, N = 34,041 | .36***, .26 to .44, k = 17, N = 3,641 | no row |
+
+- Where the rows sit. Both significance quest rows are in the risk-factor block and the small tier (.10 to .30); the texts of 6.3.1 and 6.3.2 list the factor in that tier too. Heterogeneity: Q = 19.60 (starred p < .05) and I-squared 54.08 for attitudes; Q = 3.70 (no star) and I-squared 19.00 for intentions.
+- Behaviour. Table 7 has 33 rows and none is for significance quest. The review has no pooled estimate linking this factor to radical behaviour.
+- Read side by side. For attitudes the three estimates are close: .14 for significance quest against .11 and .16 for individual and collective relative deprivation. For intentions they part: significance quest is .11, individual relative deprivation .14 (not significant at 5%), and collective relative deprivation .36, in the moderate tier. The intervals for .36 and .11 do not overlap (.26 to .44 against .06 to .17). So on intentions, collective relative deprivation is about three times the significance quest estimate (librarian's arithmetic on the printed values). The significance quest pools are small: 10 effect sizes and 2,165 people, then 4 effect sizes and 1,603 people.
+- Trim and fill (section 6.3.6, Table 13). Attitudes block: 4 effect sizes imputed, adjusted r = .09 (two stars, interval .02 to .16), Egger 2.54 (p = .107). Intentions block: 1 imputed, adjusted r = .12 (three stars, interval .07 to .17), Egger -0.964 (p = .332). So .09 belongs to attitudes and .12 to intentions. The adjustment lowers the attitudes estimate and leaves the intentions estimate about where it was.
+- Leave-one-out (section 6.3.5, Table 12). Attitudes: .17 (three stars, .12 to .22), I-squared 5.82, printed with k = 8 and N = 1,630. Intentions: .12 (two stars, .04 to .21), k = 3, N = 827, I-squared 30.37.
+- Moderators, attitudes only. Region (Table 9): .10 in EU samples (k = 4, .01 to .19), .17 in US samples (k = 2, .03 to .30), .18 in other or mixed samples (k = 4, .09 to .27); between-group Q = 1.649, p = .438. Ideology (Table 10): .13 nonspecific (k = 5, .01 to .25), .18 Islamist (k = 3, .10 to .26), .14 left-wing (k = 2, .04 to .23); Q = .676, p = .713. Neither split is significant. Table 8 gives meta-regressions on mean sample age (p = .932) and share of men (p = .215), both k = 10 and both null; it has no year-of-data row for this factor.
+- How the authors discuss it (section 7.1.1, under the sub-heading for radical attitudes, the passage around Figure 9, which is a concept diagram of masculinity-related factors). Their argument runs through machismo. When a man feels his masculinity is under threat, above all in situations that cost him significance, he may try to reassert it; the examples they give of such situations are discrimination, job loss and other life events. They say this could feed authoritarian and fundamentalist views, radical attitudes and radical behaviour. Straight after the figure they draw the conclusion for this factor: the loss of significance, or the search that follows it, may not show the largest relationship with radicalization by itself, but it acts as a mediator for other key factors (citing Kruglanski and colleagues 2014 and 2015). They add that its role has been shown at length in studies this review left out, either for their setting (Sri Lanka is the example) or for their outcome (willingness to self-sacrifice is the example).
+- What that passage is and is not. It is the authors' interpretation, backed by citations. The review runs no mediation test, and Figure 9 is a diagram, not an estimate. The same idea returns in the behaviour paragraph of 7.1.1 (recent job loss and unemployment can bring a loss of significance), recorded above.
+
 Small mismatches between the text and the tables, noted so readers do not over-read single values:
 - Past military service is listed in the moderate tier, but Table 7 marks it only with a dagger (CI -.01 to .60). The Table 7 note does not define the dagger; the text of 6.3.1 and the moderator tables use it for p < .10. Current military service (.35) sits in the moderate band of the table but is non-significant, so the text leaves it out.
 - Anger (.20, CI -.06 to .43) is named in the text both as non-significant and in the small tier. Summing k in Table 7 gives 40 protective effect sizes, not the 39 stated in the text.
@@ -193,6 +224,7 @@ Small mismatches between the text and the tables, noted so readers do not over-r
 - Out-group friendship for intentions (-.10, CI -.15 to -.05) has no star in Table 6, and the text of 6.3.2 calls it non-significant, although the printed interval excludes zero.
 - Tier labels in Table 7, as served in the Europe PMC XML: on the risk side the first seven rows (r = .01 to .08) are labelled small and the next ten (r = .11 to .28) very small, the reverse of the tiers in the text; the protective block carries a heading that names radical attitudes where the other tables name protective factors. The text of 6.3.3 is the guide: low integration and unemployment are in the small tier.
 - For unemployment and behaviour in the region split, Table 9 gives k = 3 for other democracies and the text of 6.3.4 gives k = 2. The three Table 9 values (2, 2 and 3) sum to 7, the k that Table 7 gives for this factor.
+- Significance quest for intentions in the leave-one-out table. The text of 6.3.5 lists the factor among those whose heterogeneity fell to a low level once one study was removed. Table 12 prints I-squared of 19.00 before and 30.37 after, a rise. For attitudes, Table 12 prints k = 8 after removal, against k = 10 before. Both are this note's reading of the printed values; the paper does not comment on them.
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
@@ -206,5 +238,7 @@ It is the quantitative test of [[hoffer-1951-true-believer]]. Hoffer drew one po
 
 For a card on mass atomization, the review does report isolation and belonging estimates (Tables 5 to 7): low integration .20 for attitudes, .18 for intentions and .11 for behaviour; disconnectedness .16, anomia .19 and social support -.12 for attitudes. All are in the small tier and mid-ranked. Isolation is a real but modest correlate of radical attitudes. Compared within one outcome: for behaviour, low integration (.11) is well below criminal history (.35, CI .10 to .56) and prior incarceration (.63, k = 2); for attitudes, low integration (.20) is below criminal history (.29) and the moderate tier, which runs up to .43. That fits a many-small-causes account and does not fit isolation as the master cause. The behaviour estimate for low integration rests on 2 effect sizes of self-reported violence.
 
+For a card on the significance quest, the review gives a direct pooled test, so no stand-in factor is needed. The estimates are small: .14 for radical attitudes (k = 10) and .11 for radical intentions (k = 4), with no estimate for behaviour (Tables 5 to 7). Trim-and-fill puts the attitudes figure at .09 (Table 13). On intentions the factor sits well below collective relative deprivation (.36). The authors' own reading is that the quest may matter as a link between other factors more than as a strong correlate by itself (7.1.1); the review does not test that. A card should cite the pooled values with their outcome, and should present mediation as a claim the review repeats, not one it shows.
+
 ## Cards that depend on it
-Hoffer true believer; Arendt mass atomization.
+Hoffer true believer; Arendt mass atomization; [[significance-quest]].
