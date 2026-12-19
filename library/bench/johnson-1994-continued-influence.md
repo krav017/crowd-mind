@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "A skeptic reported that Cards that depend on it names a card, Rumour correction in a crisis, that does not exist."
+  checked: "map/ searched for this note's slug on 2026-12-19: one card cites it, debunking. No card has a title with rumour or rumor. The misinformation-spread card does not cite this note."
+  change: "Cards that depend on it: the two other names removed; the line now links the debunking card. No other line changed. The source record was not re-opened for this fix."
+  status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check of the one line."
+  not_changed_but_flagged: "Replication and critique says the effect was pooled in two meta-analyses. What was opened shows only that both meta-analyses carry this paper's DOI in their Crossref reference lists. Neither list of pooled studies was read."
 ---
 ## Thesis
 A retracted piece of information keeps shaping what people infer about an event. The cause is not slow editing of memory. The false detail stays in use because it fills a causal slot in the story, and a bare denial leaves that slot empty.
@@ -38,4 +46,4 @@ Not retracted. The basic effect has been reproduced many times and pooled in two
 It is the founding source for the continued influence effect and for the "fill the gap" rule in debunking: replace the false cause, do not only deny it.
 
 ## Cards that depend on it
-Debunking and corrections. Misinformation. Rumour correction in a crisis.
+- [[debunking]] (Debunking and corrections). No other card cites this note (searched: map/ for the slug, 2026-12-19).
