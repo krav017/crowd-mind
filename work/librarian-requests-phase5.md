@@ -76,3 +76,9 @@
 ## Added 2026-12-19 (recheck batch 1)
 - New note: Ludwig, Mueller, Nikolajevic and Grote 2025, Information, Communication & Society, doi 10.1080/1369118x.2024.2435998 (open text at the KIT repository, publikationen.bibliothek.kit.edu/1000188950). Working news recommenders, Germany n = 1,786 and United States n = 1,306, one sitting. Same lab as ludwig-2023: one independence group. Once it exists, the theorist weighs it against feeds Shown item 4, What changed item 1 and the echo-chambers card.
 - almaatouq-2020-adaptive-networks, "What it changes in the map": says the best member could not adapt to the shift at round 11. The paper's statement is about the adapted periods in both halves (rounds 6-10 and 16-20).
+
+## Added 2026-12-19 (recheck batch 2)
+- hackenburg-2026-ai-out-persuades-experts: add the Table S9 per-class per-session changes; the redraw of condition at each session (SI 2.1, 2.3); non-disclosure of partner type (Methods; SI 4.25); the Table S10 first-against-repeat contrast. hypothesis-ai-persuasion-edge-fades cites these at the full text until the note carries them.
+- thomas-2023-disrupting-hate-deplatforming: record that the 73 days are the panel length including pre-removal days, that the authors put the reversal within two months, and that the quartile split uses views in the two weeks before the first disruption.
+- cookson-2026-social-media-bank-run: abstract-only note. A full-text read would settle whether the deposit-outflow analysis has timing finer than a quarter.
+- guess-2023-feed-algorithms: abstract-only, two errata unopened. It is now a near-test in hypothesis-hostility-edge-from-ranking.
