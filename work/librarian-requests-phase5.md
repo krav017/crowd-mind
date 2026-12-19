@@ -100,3 +100,7 @@
 ## Added 2026-12-19 (skeptic A1, levers note)
 - hackenburg-2025-levers-political-persuasion: add Table S2 (p. 49, imputed: interaction -3.00, -5.36 to -0.64, p = 0.013); the interval for the 2.94 lead (1.45 to 4.43, Table S3); the definition of chat 1 and chat 2 (Methods p. 30; pp. 31, 37; Table S123); that the study 1 OSF plan (registered 4 December 2024) does not mention a follow-up; the linked Perspective (Argyle, Science 390(6777), 983-984, doi 10.1126/science.aec9293) under Replication and critique. The version of record at science.org was not opened (HTTP 403).
 - New note: JAMA Network Open 2026, doi 10.1001/jamanetworkopen.2026.16822 (1,297 parents; a GPT-4o chat against static government health materials; follow-ups at 15 and 45 days). Outside find, not cited anywhere.
+
+## Added 2026-12-19 (recheck of fix pass 5)
+- da-silva-2023-significance-quest-meta: record from the OSF preprint (osf.io/6muyd) that its 13 quest studies mostly measured the quest with an obsessive-passion subscale, that the link was stronger with that measure (r = .41), and the authors' caution that those items may reflect ideological commitment. Wolfowicz pools obsessive passion separately at .50 for intentions (k = 5, Table 6). This likely explains much of the .34 against .11 gap in the significance-quest card; the theorist then adds it to the card.
+- kelly-2025-rushing-to-judgment: record that printed p. 36, footnote 110, refers to the Fed Inspector General's reviews of Silvergate and SVB.

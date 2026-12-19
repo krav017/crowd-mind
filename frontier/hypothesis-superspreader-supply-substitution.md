@@ -2,7 +2,7 @@
 id: hypothesis-superspreader-supply-substitution
 type: note
 title: "Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -129,6 +129,18 @@ theorist_fix_r5f:
     - "What is already tested, Facebook removal bullet (first use of the reversal): added that the 44-day and 73-day readings do not compare the same set, and the authors' per-organization check. thomas-2023-disrupting-hate-deplatforming, Method (Design, 'What the 44 and 73 days measure': five removals inside the 44-day panel, the last removal only in the 73-day panel; footnote to Longer-Term Results) and Key findings, 'Longer run' (one more treated organization; per-organization estimates as the authors' check; Results)."
     - "What would count against it, 'Against it' bullet: one clause added, 'a panel with one more treated organization than the 44-day one, so not a like-for-like comparison'; citation widened to sections Method and Key findings."
     - "Current grade: one clause added, 'which has one more treated organization than the 44-day data, so the short and long readings are not of the same set'. Grade stays hypothesis. The Proposed test's 'Reported, not decisive' line ('the early rise ... did not last') is left as written; it only motivates a week-by-week report."
+recheck_r5f:
+  date: 2026-12-19
+  agent: skeptic
+  verdict: pass
+  scope: "The three sentences listed in theorist_fix_r5f, checked against the thomas-2023 note and the full text, and the reopen bar. The rest of the file was not re-audited."
+  checks:
+    - "Thomas full text (PMC10268571, NCBI efetch, 2026-12-19). Materials and Methods: the primary data span 44 days and stop before the last cluster's removal, so five of the six removals fall inside it; sampled never-treated control groups extend the data to 73 days. Longer-Term Results: in the longer dataset one additional organization is treated; the authors name that as a concern for comparing short and long effects and answer it with organization-specific estimates, which are less positive or negative for nearly every organization and outcome (one exception, hateful comments in one cluster). All three changed sentences match the note (Method; Key findings, Longer run) and the text."
+    - "The first use of the reversal (What is already tested) carries the caveat and the authors' check; the 'Against it' bullet and Current grade carry the caveat. Reason 6 and the 'Reported, not decisive' line use the reversal only by analogy and to motivate a weekly report; left as written."
+    - "Reopen bar holds: tested section with located citations; the claim (top originators hidden on X, replacement from unhidden low-credibility accounts counted per person) has no test in the library; weeks 7 and 8 inside the Hypothesis sentence; three numbered Confirms, (1) and (3) one-sided; Refutes is every other result; three-part precondition; power with labelled assumptions; Searched present. Current grade says what the near-test changes: it leans against the claim by analogy, is not a test, and the grade stays hypothesis."
+    - "Own grep of library/ for deplatform, superspreader, substitut, refill, banned users and network disruption: 17 notes, none a test of this claim. Twins agree: frontier-misinformation-and-correction (Unknown, replacement), frontier-movements-and-mobilization (Suspected, removals), frontier/review.md sections 11 and 12. Copying: no 7-word run shared with the Thomas full text (script check)."
+  notes:
+    - "The theorist_fix_r5f block places the 'Against it' bullet under What would count against it; the bullet is in Why it is plausible. The body is right."
 ---
 Part of [[frontier-misinformation-and-correction]].
 
