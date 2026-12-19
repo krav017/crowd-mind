@@ -210,13 +210,19 @@ theorist_fix_r5b:
     - "Section 12 Unknown, concentration: altay-2026 split added with the pass2-extra wording: 12 of 19 concentration studies carry a United States label (Supplementary Note A5, p. 30); no count of non-US studies is given. dahlke-2026 added for the 2024 rise in visits among the exposed (22.8 to 46.0, p. 8), stated as not a top-share figure."
     - "Section 12 Unknown, AI-written falsehood: dahlke-2026 added (6.5% reached, 1.6% of untrustworthy visits, p. 16) with limits: US only, domain level, browser logs, unexplained 2020 baseline, registered four weeks after logging began."
     - "Not changed: the hypothesis table (claims and designs are unchanged) and its header."
-    - "wolfowicz-2021-radicalization-risk-factors was verified: true and status: draft (skeptic re-check of the librarian's 2026-12-19 table values running) when this was written; cited on the coordinator's instruction of 2026-12-19."
 theorist_fix_r5c:
   date: 2026-12-19
   agent: theorist
   scope: "Theorist fix pass 3, 2026-12-19: section 7 twin only."
   changes:
     - "Section 7 Suspected, companion chatbots: heading and body aligned with the theme file. kirk-2025-relationship-seeking-ai added (2,028 UK adults, no measurable benefit to psychosocial health after the month; Key findings, v2 pp. 1 and 8-9; registered late). Card label unchanged: companion-bots (contested). No other line of review.md changed in this pass."
+theorist_fix_r5d:
+  date: 2026-12-19
+  agent: theorist
+  scope: "Theorist fix pass 4, 2026-12-19: frontmatter only."
+  changes:
+    - "No body line changed in this pass. Section 11 Shown was checked against frontier-movements-and-mobilization Shown 4: it gives no ranking of the behaviour estimates, so it needed no change."
+    - "Removed from the theorist_fix_r5b block the caveat that wolfowicz-2021-radicalization-risk-factors was status: draft when cited; the note is verified: true and status: verified on 2026-12-19 (frontmatter re-read)."
 ---
 ## What changed after 2020, and how to read this file
 
