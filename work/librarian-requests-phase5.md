@@ -104,3 +104,7 @@
 ## Added 2026-12-19 (recheck of fix pass 5)
 - da-silva-2023-significance-quest-meta: record from the OSF preprint (osf.io/6muyd) that its 13 quest studies mostly measured the quest with an obsessive-passion subscale, that the link was stronger with that measure (r = .41), and the authors' caution that those items may reflect ideological commitment. Wolfowicz pools obsessive passion separately at .50 for intentions (k = 5, Table 6). This likely explains much of the .34 against .11 gap in the significance-quest card; the theorist then adds it to the card.
 - kelly-2025-rushing-to-judgment: record that printed p. 36, footnote 110, refers to the Fed Inspector General's reviews of Silvergate and SVB.
+
+## Added 2026-12-19 (librarian, independence overlaps)
+- liu-2025-llm-incentivized-humans and hackenburg-2026-ai-out-persuades-experts: neither note body records that Hewitt and Tappin are authors of both (and of the levers paper; Tappin also of hackenburg-2025-scaling). liu-2025 has an empty `independence_group`. Record the overlap in prose; see weak spot W25 for the single-value limit.
+- hackenburg-2025-levers-political-persuasion, Method searched list: says hits occur "only on PDF pp. 5-6, 33, 41 and 49"; the terms also hit pp. 23, 24, 39, 117 and 118 (reference titles, a contents line, prompt text). None is relevant; tighten the clause.

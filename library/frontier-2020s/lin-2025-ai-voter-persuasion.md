@@ -14,15 +14,27 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-14
   notes:
     - "Re-opened 2026-12-14: Crossref (Nature 648(8093) 394-401, eight authors, 4 December 2025, no abstract, no update relation), OpenAlex (is_retracted false, 146 citing works), publisher page (abstract: preregistered, random assignment to an AI backing one of the top two candidates in the 2024 US, 2025 Canadian and 2025 Polish elections, effects larger than typical video ads, Massachusetts psychedelics measure, right-leaning advocates less accurate; Fig. 2, 3 and 5 titles; received 17 January 2025, accepted 16 October 2025; Dataverse dual-use statement). Every statement in the note matches. Sizes correctly left not verified. Critique search (OpenAlex citing works with replication, comment, critique, reply in the title): none. No 7-word run shared with the abstract beyond the title and election names."
+librarian_fix_2026_12_19:
+  date: 2026-12-19
+  agent: librarian
+  reason: "Replication and critique called the levers paper a set of studies from another team. The author lists show two shared authors."
+  opened:
+    - "Crossref author lists, all HTTP 200: https://api.crossref.org/works/10.1038/s41586-025-09771-9 (this paper, 8 authors); https://api.crossref.org/works/10.1126/science.aea3884 (levers paper, 10 authors); 10.1126/science.adq1814; 10.31234/osf.io/6cyn4; 10.31234/osf.io/6qf9p_v4; 10.31234/osf.io/h7n8u_v4; 10.1073/pnas.2413443122; 10.1073/pnas.2403116121."
+    - "arXiv API, https://export.arxiv.org/api/query?id_list=2505.09662,2606.16475 (HTTP 200): author lists of the Liu preprint (40 authors) and the expert preprint (8 authors)."
+  found: "Lin and Rand are authors of this paper and of the levers paper. No other author is shared between the two. This paper shares no author with the 2024, 2025 scaling or 2026 Hackenburg papers. Names were matched on surname and first initial."
+  changes:
+    - "Replication and critique: the line on related work split in four. Shared authors named for each same-lab paper; the levers paper described as an overlapping team, with the earlier wording marked as wrong; a bullet on what the overlap means for counting sources; a bullet on the other Hackenburg notes."
+  independence_group: "Left at pennycook-rand-ai-dialogues. The levers note stays at hackenburg-oxford-aisi. The field holds one value and each paper is filed with its lead group, so the overlap is recorded in the text of both notes. white-2025 and white-2026 already carry this note's group. costello-2024-ai-conspiracy-dialogues had the field empty and now carries the same group; see that note's fix block."
+  status_note: "Status set to draft and reviewer cleared for a skeptic re-check."
 ---
 ## Thesis
 Chatting with an AI that backs one of the two front-runners shifts stated candidate preference in real national elections, by more than video ads usually do. The models mostly persuade with facts and evidence, but not all of those facts are true, and models arguing for right-leaning candidates made more false claims.
@@ -47,7 +59,10 @@ Record: Crossref (verified_via) and OpenAlex (https://api.openalex.org/works/doi
 - The outcome is stated preference in a survey, not turnout or vote choice. Exposure was assigned, not chosen.
 - [[velez-2026-stealth-ai-persuasion]] found that a chatbot with a hidden lean, used in daily life over eight weeks, barely moved views, while a single forced persuasive chat moved them a lot. Lin's design is of the forced-chat type, so it estimates effect per conversation, not effect in use.
 - The comparison to video ads draws on earlier ad-effect studies such as [[coppock-2020-political-advertising]]; the paper's exact benchmark could not be read.
-- Same lab and authors as [[costello-2024-ai-conspiracy-dialogues]], [[white-2025-ai-effective-giving]] and [[white-2026-ai-moral-persuasion]]. A parallel large set of AI political persuasion studies from another team is [[hackenburg-2025-levers-political-persuasion]].
+- Same lab as [[costello-2024-ai-conspiracy-dialogues]], [[white-2025-ai-effective-giving]] and [[white-2026-ai-moral-persuasion]], with shared authors in each case: Costello, Pennycook and Rand with the 2024 paper; White, Costello and Rand with the 2025 giving preprint; White and Rand with the 2026 preprint (Crossref author lists for the four DOIs, opened 2026-12-19). All four notes carry the `independence_group` pennycook-rand-ai-dialogues. They are one lab's line and count as one source for a grade.
+- [[hackenburg-2025-levers-political-persuasion]] is a parallel large set of AI political persuasion studies, led from another group (its note's group is hackenburg-oxford-aisi). It is not from a separate team. Two authors of this paper, Lin and Rand, are also authors of that one (Crossref author lists for 10.1038/s41586-025-09771-9 and 10.1126/science.aea3884, opened 2026-12-19). An earlier version of this note called it a study from another team; that was wrong.
+- What the overlap means. The `independence_group` field holds one value, and each paper sits with its lead group, so a count of groups treats this note and the levers note as two. A grader should not treat them as two independent sources. Where the two papers agree, for example that models persuade mainly by supplying factual claims and that accuracy suffers, the agreement is between overlapping teams.
+- No author is shared between this paper and the other three Hackenburg papers in the library, [[hackenburg-2024-llm-microtargeting]], [[hackenburg-2025-scaling-diminishing-returns]] and [[hackenburg-2026-ai-out-persuades-experts]] (author lists at Crossref for the first two and at the arXiv API for 2606.16475, opened 2026-12-19). They share a lab group with the levers paper, so they are one step removed, not fully unrelated.
 - Durability of the shifts: not verified from the abstract.
 
 ## What it changes in the map
