@@ -46,6 +46,17 @@ recheck_r5:
     - "Best counter-evidence: 'The trial has four authors employed by the firm' named no trial now that there are two; it is the 981-person trial (fang-2025). Added that neither month-long trial had an arm without a chatbot."
     - "How to use it: 'They predicted dependence in the trial' replaced by what the fang note records (trust and social attraction went with dependence and problematic use)."
     - "Grade line: the skeptic's outside search added to the searched record, with two outside finds named and not cited as support."
+skeptic_cut_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "One word in Best counter-evidence. last_checked left as it was."
+  cuts:
+    - "Best counter-evidence, against benefit: 'relief measured minutes after a chat' now reads 'momentary relief measured right after a chat'. The de-freitas-2025 note records momentary effects measured right after use, over one week at most. It gives no figure in minutes. The abstract, re-opened today at https://api.openalex.org/works/doi:10.1093/jcr/ucaf040 (HTTP 200), calls the reductions momentary, places them after use, and gives one week as the span of the study."
+  not_changed:
+    - "Boundary conditions, 'right after a session and over one week at most', already uses the note's words."
+    - "Diagnostic question 1 (minutes, weeks or months) is a question, not a statement about a source."
+  grade_effect: "none. Status stays verified."
 ---
 ## Claim
 A chat with a companion bot lowers loneliness in the moment because the user feels heard, but heavy use goes with dependence, and lasting benefit is unproven.
@@ -75,7 +86,7 @@ A chat with a companion bot lowers loneliness in the moment because the user fee
 - Grade: contested. One paper shows short relief. Two four-week preprint trials show no gain at a month: one adds a correlational warning about heavy use, the other a dependency pattern tied to a relationship-seeking style. Relief is measured within a session or a week and the missing benefit at four weeks, so the two differ in horizon, not in direction. The grade stays contested: neither trial is peer reviewed, neither used a companion app, and the larger one was registered late, so it cannot serve as the large preregistered study a solid grade needs. No meta-analysis or independent replication of the relief finding is in the library (searched: library/ notes typed meta-analysis or replication for 'chatbot', 'AI companion' and 'companion bot, app or chat', 2026-12-19, no hit; four notes cover companion chatbots, all cited here; no outside search run in the theorist's pass; skeptic, 2026-12-19: OpenAlex from 2023, "companion chatbot relationship persuasion attitude change experiment bonded" and "repeated conversations AI persuasion multiple weeks longitudinal attitude durability same chatbot". Nearest finds, abstracts opened at OpenAlex, no notes, not cited as support: Pi and Hunter 2026, International Journal of Human-Computer Interaction, doi 10.1080/10447318.2026.2670529, a structured survey of seventeen longitudinal studies of social AI that compares their designs and pools no effect; and a 2026 systematic review of benefits and risks of parasocial relationships with AI, doi 10.1016/j.chbah.2026.100323, seen by title only. Neither is a meta-analysis or a replication of the relief finding). The ledger has no claim on companion bots (searched: ledger/claims/ for 'companion' and 'chatbot', 2026-12-19; two hits, both on AI persuasion or dialogue).
 
 ## Best counter-evidence
-- Against benefit: relief measured minutes after a chat says nothing about months. Neither four-week trial found a gain, and neither had an arm without a chatbot, so both compare kinds of chatbot use. The first found no improvement from any assigned condition. The second found no measurable benefit to psychosocial health after the month ([[kirk-2025-relationship-seeking-ai]], Key findings, v2 pp. 1 and 8-9).
+- Against benefit: momentary relief measured right after a chat says nothing about months. Neither four-week trial found a gain, and neither had an arm without a chatbot, so both compare kinds of chatbot use. The first found no improvement from any assigned condition. The second found no measurable benefit to psychosocial health after the month ([[kirk-2025-relationship-seeking-ai]], Key findings, v2 pp. 1 and 8-9).
 - Against harm: the link between heavy use and worse outcomes is correlational. Lonely people may simply use the bot more. Forum posts about distress were sampled on purpose and cannot give a rate. The dependency profile is a randomized contrast between model variants, but it comes from one unreviewed preprint that was registered late, and it is a pattern of wanting and liking over one month, not a measured loss of health ([[kirk-2025-relationship-seeking-ai]], Key findings, v2 p. 8; Replication and critique).
 - Against the compensation story: a meta-analysis of 120 studies on bonds with media figures found no significant pooled link between loneliness and such bonds ([[tukachinsky-2020-parasocial-meta-analysis]]). That work is not about chatbots.
 - The 981-person trial has four authors employed by the firm whose product was studied ([[fang-2025-chatbot-psychosocial-rct]], Replication and critique).

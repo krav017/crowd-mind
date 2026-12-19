@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -41,7 +41,7 @@ review_2026_12_19g:
     - "This paper's OpenAlex record, https://api.openalex.org/works/doi:10.1037/0278-7393.20.6.1420 (HTTP 200): title, two authors, volume 20, issue 6, pages 1420-1436, 1994, is_retracted false, closed access, abstract."
     - "This paper's Crossref record, https://api.crossref.org/works/10.1037/0278-7393.20.6.1420 (HTTP 200): same journal, volume, issue, pages; published 1994-11; no update or relation field; no abstract."
     - "Crossref records of the Chan paper (10.1177/0956797617714579) and the Walter paper (10.1177/0093650219854600), both HTTP 200: abstracts and reference lists. This paper's DOI is one entry in each list (48 and 56 entries)."
-    - "Open full text of the Chan paper, https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/ (HTTP 200): the reference list says asterisks mark reports included in the meta-analysis and the Johnson and Seifert entry carries one; Table 1 has two headed groups of rows for Johnson and Seifert 1994, one for a report on a warehouse fire (five rows) and one for a report on a police investigation into a theft at a home (two rows), every row coded JA and L; the table note defines JA as journal article and the column as online versus lab data collection; the Results text also names this paper among the eight pooled reports."
+    - "Open full text of the Chan paper, https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/ (HTTP 200): the reference list says asterisks mark reports included in the meta-analysis and the Johnson and Seifert entry carries one; Table 1 has two headed groups of rows for Johnson and Seifert 1994, one for a report on a warehouse fire (five rows) and one for a report on a home theft that the police looked into (two rows), every row coded JA and L; the table note defines JA as journal article and the column as online versus lab data collection; the Results text also names this paper among the eight pooled reports."
   librarian_edits_checked:
     - "Cards line: holds. map/ searched for the slug; the debunking card is the one file that carries it."
     - "Figures in the rewritten Replication and critique: hold against the two Crossref abstracts. Chan: k = 52, N = 6,878, large effects, persistence d 0.75 to 1.06. Walter: 32 studies, N = 6,527, r = -.05."
@@ -74,6 +74,25 @@ librarian_second_key_2026_12_19:
     - "'No opened page says in words that the reports were invented': holds. Fictional, fictitious, hypothetical, invented, made-up, made up and imaginary occur neither in the Chan page text nor in this paper's abstract. Fabricated and fake each occur once in the Chan text, about retracted articles and about a news site, not about the pooled reports. The Chan Method says many topics involved real-world matters and that participants had not met the message positions before; it gives the health-law materials as its example and says nothing of that kind about this paper."
     - "'Laboratory' in this note's Method: not in the abstract (searched), supported only by the L code in the Chan table, as the skeptic recorded."
   one_detail_for_the_record: "On the PMC page, Table 1 has 52 data rows: 34 coded L, 16 coded O and 2 with that cell empty (one Ecker 2010 row and one Ecker 2011 row). The Results text gives 69.2% laboratory and 30.8% online. Neither figure touches this paper's seven rows."
+review_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  result: "Signed. The two passages narrowed in review_2026_12_19g carry the librarian's second key (librarian_second_key_2026_12_19) and hold against the pages re-opened today. The Cards line holds. One label in the body is brought into line with the corrected Chan note, and one phrase in the review_2026_12_19g block is reworded."
+  opened:
+    - "Open full text of the Chan paper, https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/ (article page, HTTP 200 on a plain second request; the first request returned a bot-challenge page, which was not answered): the first line of References and the Johnson and Seifert entry; Table 1 with its note; Method; Results, Descriptions of reports and studies."
+    - "This paper's OpenAlex record, https://api.openalex.org/works/doi:10.1037/0278-7393.20.6.1420 (HTTP 200): abstract; volume 20, issue 6, pages 1420-1436; 1994; closed access; is_retracted false."
+    - "Crossref records of the Chan paper and the Walter paper (both HTTP 200): abstracts; 48 and 56 references."
+  checked_and_held:
+    - "Passage 1, which meta-analysis pooled this paper: the reference entry carries the asterisk; Table 1 has two headed groups for this paper, five rows for the warehouse fire and two for the home theft, each of the seven coded JA and L; the table note gives JA as journal article. The Walter list of pooled studies is still unread, so 'not known' stands for the second."
+    - "Passage 2, event reports: the abstract speaks of an account, a correction and inferences. The two topics are the ones in Table 1. No opened page says in words that the reports were invented (searched again: fictional, fictitious, hypothetical, invented, made-up, made up, imaginary; no occurrence in the Chan page text or in this paper's abstract)."
+    - "Figures: 6,878 participants and d 0.75 to 1.06 match the Chan abstract; 32 studies, 6,527 participants and r = -.05 match the Walter abstract."
+    - "Thesis, Method and Key findings against the abstract: Experiments 1A, 1B, 2, 3A and 3B; immediate and later correction; causal role against incidental mention or priming; a plausible alternative cause against a plain negation. Match. No effect size and no sample size is in the abstract."
+    - "Cards line: map/ searched for the slug; debunking is the one card that carries it."
+    - "Copying: no run of 7 words in the body is shared with this paper's abstract, the Chan page text or the two meta-analysis abstracts."
+  fix_in_place:
+    - "Replication and critique: '52 effect sets' now reads '52 independent samples'. The Chan note withdrew 'effect sets' today as its own label; the Chan Method counts 52 statistically independent samples. The number is unchanged."
+    - "Frontmatter, review_2026_12_19g, fourth opened item: the phrase naming the second Table 1 group ran eight words in step with the table heading. Reworded. No fact changed."
 ---
 ## Thesis
 A retracted piece of information keeps shaping what people infer about an event. The cause is not slow editing of memory. The false detail stays in use because it fills a causal slot in the story, and a bare denial leaves that slot empty.
@@ -88,7 +107,7 @@ A series of laboratory experiments (1A, 1B, 2, 3A, 3B). Participants read an acc
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-Not retracted. Later work on misinformation that outlasts its correction is plentiful: two meta-analyses pool it, [[chan-2017-debunking-meta]] (52 effect sets, 6,878 participants) and [[walter-2019-continued-influence-meta]] (32 studies, 6,527 participants). Both carry this paper's DOI in their Crossref reference lists (opened 2026-12-19). The first pooled this paper. Its open full text marks this paper's reference with the asterisk it uses for pooled reports, and its Table 1 has rows for two sets of this paper's materials, a warehouse fire and a police inquiry into a home theft, all coded as journal article and lab data (https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/, References and Table 1, opened 2026-12-19). Whether the second pooled it is not known, because its list of pooled studies was not read. No opened page says how often this paper's own result has been repeated. Both meta-analyses find that a correction leaves a residue: the first reports a large debunking effect with persistence of d between 0.75 and 1.06, the second an average residue of r = -.05. The pooled residue in the second is small, so "corrections fail" overstates this paper. The design uses event reports and inference questions. The two topics the Chan table lists for it, a fire and a theft, are not political or identity-laden. No opened page says in words that the reports were invented.
+Not retracted. Later work on misinformation that outlasts its correction is plentiful: two meta-analyses pool it, [[chan-2017-debunking-meta]] (52 independent samples, 6,878 participants) and [[walter-2019-continued-influence-meta]] (32 studies, 6,527 participants). Both carry this paper's DOI in their Crossref reference lists (opened 2026-12-19). The first pooled this paper. Its open full text marks this paper's reference with the asterisk it uses for pooled reports, and its Table 1 has rows for two sets of this paper's materials, a warehouse fire and a police inquiry into a home theft, all coded as journal article and lab data (https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/, References and Table 1, opened 2026-12-19). Whether the second pooled it is not known, because its list of pooled studies was not read. No opened page says how often this paper's own result has been repeated. Both meta-analyses find that a correction leaves a residue: the first reports a large debunking effect with persistence of d between 0.75 and 1.06, the second an average residue of r = -.05. The pooled residue in the second is small, so "corrections fail" overstates this paper. The design uses event reports and inference questions. The two topics the Chan table lists for it, a fire and a theft, are not political or identity-laden. No opened page says in words that the reports were invented.
 
 ## What it changes in the map
 It is the founding source for the continued influence effect and for the "fill the gap" rule in debunking: replace the false cause, do not only deny it.

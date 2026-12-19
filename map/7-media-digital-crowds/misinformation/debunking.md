@@ -56,6 +56,20 @@ skeptic_cut_2026_12_19:
     - "Diagnostic question 5 is a question, not a statement about any source."
   grade_effect: "none. The rule for solid asks for two verified sources with different first authors, one a meta-analysis; both are meta-analyses. Status stays verified."
   for_the_theorist: "If the card should say that the overlap between the two pools is unknown, that is new content and is the owner's to add."
+skeptic_cut_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Two narrowings to the wording of chan-2017-debunking-meta as corrected and signed today. Every statement in the body that cites the Chan or the Johnson note was read against the two notes. last_checked left as it was."
+  cuts:
+    - "Boundary conditions, third bullet: 'Most studies in the first pool are laboratory tasks with fictional reports' now reads 'In the first pool, 69.2% of samples came from laboratory settings and 30.8% from online platforms'. The Chan note withdrew 'fictional' today: the word is not in the paper, whose Method says many topics involved real-world matters. The two shares are in the note (Replication and critique) and in the paper (Results, Descriptions of reports and studies; page opened today)."
+    - "Evidence, first pool: '52 effect sets' now reads '52 independent samples'. 'Effect sets' was the Chan note's own label and the note dropped it today. The paper counts 52 statistically independent samples (Method, The selection of studies)."
+  not_changed:
+    - "Evidence, origin: laboratory experiments, causal role, alternative cause against plain negation. Matches the Johnson note as signed today."
+    - "Evidence, first pool figures (d 1.14 to 1.33 and 0.75 to 1.06) and Best counter-evidence, third bullet (detail went with larger correction and larger persistence): match the Chan note's Key findings."
+    - "'They disagree sharply on the size of the trace' matches the Walter note, which says the sizes differ sharply. The card gives no cause for the difference, and the Chan note now gives none either."
+    - "No sentence in the body says the effects are large because the studies are laboratory tasks. The older review blocks above still quote the withdrawn wording; they are history and were left."
+  grade_effect: "none. Status stays verified."
 ---
 ## Claim
 A correction moves belief toward the facts and seldom backfires, but it does not fully erase the false claim, and its gain often fades.
@@ -71,12 +85,12 @@ A correction moves belief toward the facts and seldom backfires, but it does not
 ## Boundary conditions
 - Corrections do better when coherent, when they fit the audience's worldview, and when they come from the original source of the false claim.
 - They do worse when the false claim came from a credible source, was repeated before the correction, or was corrected late.
-- Most studies in the first pool are laboratory tasks with fictional reports ([[chan-2017-debunking-meta]], Replication and critique).
+- In the first pool, 69.2% of samples came from laboratory settings and 30.8% from online platforms ([[chan-2017-debunking-meta]], Replication and critique).
 - The solid grade covers direction only. Size of the residue and durability are disputed.
 
 ## Evidence
 - Origin. Laboratory experiments showed that a retracted detail kept driving inferences when it explained the event, and that an alternative cause reduced this better than a plain negation ([[johnson-1994-continued-influence]]). Sample sizes: not verified.
-- First pool. A meta-analysis of 52 effect sets and 6,878 participants put the debunking effect at d between 1.14 and 1.33, and the persistence of misinformation after debunking at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
+- First pool. A meta-analysis of 52 independent samples and 6,878 participants put the debunking effect at d between 1.14 and 1.33, and the persistence of misinformation after debunking at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
 - Second pool. An independent meta-analysis pooled 32 studies and 6,527 participants. Average continued influence was r = -.05, small and only just significant ([[walter-2019-continued-influence-meta]]).
 - The two agree on direction: corrections work and a trace remains. They disagree sharply on the size of the trace. Do not quote one figure without the other.
 - Backfire tests. Three survey experiments, one on a nationally representative sample, found no backlash even under conditions meant to favour it ([[guess-2020-counter-attitudinal-backlash]]). A second team reports the same direction ([[wood-2019-elusive-backfire-effect]]). A review judged backfire not robust and pointed to unreliable measures ([[swire-thompson-2020-backfire-review]]).

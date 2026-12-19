@@ -25,6 +25,19 @@ review:
     - "Fix 2: one sentence added to the grade line saying the meta-analysis probably pools the Chong and Druckman experiments."
     - "Red-team re-audit 2026-12-13, verdict fail, fixed in place; grade solid kept. (1) The grade line said three independent teams agree on the bounded claim. They do not: the 1981 paper tests neither limit and the behaviour limit rests on one meta-analysis. Rewritten to say which leg has which support. (2) The Coppock study is 59 survey experiments, not field experiments; the bullet label and this block had called both field results. Relabelled. (3) Two statements about timing (largest effects and most outcomes measured minutes after exposure) trace to no opened page. Replaced with what is known. (4) The Ruggeri 2020 result ran nine words in step with its abstract. Reworded. (5) The real example gives disease-problem details that are not in the opened 1981 abstract; they were confirmed on the Wikipedia page for the framing effect, opened 2026-12-13. Abstracts of Amsalem 2020, Chong 2007, Tversky 1981, Steiger 2018, Ruggeri 2020 (PubMed), Kalla 2018 and Coppock 2020 re-fetched; all numbers match. Three more fixes in the same pass. (6) The Kalla result was stated without its scope; it covers United States general elections only, now said. (7) The Coppock bullet now names the one campaign it tested. (8) 'A counter-frame cancels most of the effect' went beyond both sources, which say small and altered but not eliminated; reworded."
     - "Weakest leg: negligible effects on behaviour rest on the one meta-analysis; the Kalla and Coppock field results bound persuasion in general and are not framing tests. The publication-bias question for the meta-analysis stays open. A ledger claim for framing should be written."
+skeptic_cut_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Two cuts that follow the sentence amsalem-2020-framing-meta-analysis withdrew today (mostly survey experiments, outcomes measured minutes after exposure). The body was read for every statement on the timing, durability or design of framing experiments. last_checked left as it was."
+  cuts:
+    - "Best counter-evidence, Timing: the second sentence is cut ('The source note says most outcomes are measured soon after exposure, but that is the librarian's reading, not a figure from an opened page.'). The source note no longer says it. The bullet now reads: 'Timing. The opened abstracts do not report how long framing effects last.' The Amsalem abstract was re-opened today at OpenAlex and Crossref and has no word on timing."
+    - "Boundary conditions, first bullet: 'and one exposure' is cut. No source note of this card says framing experiments use one exposure. The Amsalem note now states that its abstract does not say what kind of experiments were pooled. The coppock-2020 note records a single forced exposure, but for advertising experiments, which this card cites only as a bound on persuasion in general."
+  not_changed:
+    - "'Tested mostly with a single frame' stays: the chong-2007 note says it in its Thesis. For the librarian: that sentence is not in the Chong abstract (opened today at OpenAlex), which gives no share of one-frame experiments."
+    - "Evidence, meta-analysis bullet (138 experiments; medium, negligible, small) and Best counter-evidence, behaviour and publication-bias bullets: match the Amsalem note."
+    - "Diagnostic question 4 and the rival explanation on demand effects are a question and a rival account, not statements about a source."
+  grade_effect: "none. Status stays verified."
 ---
 ## Claim
 How an option or issue is described shifts stated preferences and attitudes, but the shift shrinks under competing frames and barely reaches behaviour.
@@ -44,7 +57,7 @@ Emphasis framing:
 4. A rival frame makes a second consideration equally available. The audience then compares them, and the stronger argument wins.
 
 ## Boundary conditions
-- Tested mostly with a single frame and one exposure. How long the shift lasts is not established by any opened abstract.
+- Tested mostly with a single frame. How long the shift lasts is not established by any opened abstract.
 - Small when opposing frames are both present, which is the normal state of a public debate.
 - Negligible for behaviour, as opposed to stated attitudes and emotions.
 - Quality of the frame matters more than repetition.
@@ -62,7 +75,7 @@ Emphasis framing:
 - Behaviour. The same meta-analysis that supports the card finds negligible effects on what people do.
 - Publication bias. Meta-analytic averages can be inflated. Whether the meta-analysis corrected for it was not read.
 - Circularity. Frame strength is set by pretest ratings, so "strong frames persuade" risks circularity.
-- Timing. The opened abstracts do not report how long framing effects last. The source note says most outcomes are measured soon after exposure, but that is the librarian's reading, not a figure from an opened page.
+- Timing. The opened abstracts do not report how long framing effects last.
 - Heterogeneity. A bias-corrected reappraisal of risky-choice framing found a reliable effect (d = 0.52) whose size varies with the version of the task, so there is no single framing effect. See the replication section of [[tversky-1981-framing-decisions]].
 
 ## Rival explanations

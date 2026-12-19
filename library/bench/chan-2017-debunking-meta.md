@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -40,12 +40,37 @@ librarian_fix_2026_12_19:
     - "Cards that depend on it: 'Misinformation' and 'Prebunking, as the comparison case' removed. Only the debunking card cites this note."
   not_changed: "Thesis and Key findings. They match the abstract as before."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+review_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  result: "Signed. Every sentence the librarian changed holds against the open full text. One phrase in Method is narrowed in place (wording only)."
+  opened:
+    - "Open full text, https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/. The first request returned a bot-challenge page (HTTP 200, 21,451 bytes); it was not answered. A plain second request a few seconds later returned the article page (HTTP 200, 255,666 bytes). Read: Method to the end of The selection of studies; Results, Descriptions of reports and studies; Table 1, parsed from the page row by row, with its note; the first line of References and the eight asterisked entries. The whole page text was searched with line breaks and soft hyphens removed."
+    - "Crossref and OpenAlex records for 10.1177/0956797617714579 (both HTTP 200): abstract; volume 28, issue 11, pages 1531-1546; is_retracted false at OpenAlex; no update field at Crossref."
+    - "NCBI efetch for the same article (HTTP 200): front matter only, as the librarian recorded."
+  checked_and_held:
+    - "Method, The selection of studies: eight research reports, 20 experiments, 52 statistically independent samples, N = 6,878, dated 15 February 2015. All on the page."
+    - "Results, Descriptions of reports and studies: reports published 1994 to 2015; 52 experimental and 26 control conditions; 69.2% of samples from laboratory settings and 30.8% from third-party online platforms; mean age 20 years. All on the page."
+    - "Table 1: eleven headed topic groups and 52 data rows; 34 rows coded L, 16 coded O, 2 with the cell empty. The eleven headings match the note's topic list: the 2010 health law; two groups on candidates' policy positions; a minibus accident; a plane crash; a warehouse fire, twice, from two reports; a liquor-store robbery and a bank robbery; a theft at a home; a candidate's donor. Eight distinct reports are cited in the headings."
+    - "Johnson and Seifert: the reference entry begins with an asterisk, the first line under References says what the asterisk marks, and the paper has seven rows in Table 1 (five and two)."
+    - "Real-world matters: the Method paragraph on eligibility criteria says it, and says the message positions were unfamiliar to participants. The note's paraphrase says no more."
+    - "Absence searches repeated on the page text: fictional, fictitious, hypothetical, invented, made-up, made up, imaginary, field and backfire each have no occurrence. Fabricated and fake occur once each, neither about the pooled reports."
+    - "Key findings and Thesis against the abstract: d 2.41 to 3.08, 1.14 to 1.33, 0.75 to 1.06; the result on self-generated reasons; the two results on detailed messages. Match."
+    - "Walter comparison: r = -.05 matches that abstract (Crossref, opened today). The note no longer gives a cause for the difference in size."
+    - "Cards line: map/ searched for the slug; debunking is the one card that carries it."
+    - "Copying: no run of 7 words in the body is shared with the page text or with the two abstracts."
+  fix_in_place:
+    - "Method: 'the search closed on 15 February 2015' now reads 'these are the counts as of 15 February 2015'. The page gives the date as the day by which the meta-analysis included these reports. It does not say the search closed then."
+  not_fixed_reported:
+    - "'A much smaller residue' compares d with r while the note says the two were not converted. The direction is safe (the Walter note calls its residue tiny), so the phrase stands. A converted figure would be new content for the librarian."
+    - "The Results text files the Ecker, Lewandowsky and Apai (2011) report under traffic accidents; Table 1 heads it as a plane crash. The note follows the table and says so."
 ---
 ## Thesis
 Debunking messages shift beliefs a long way back toward the truth, but the misinformation still leaves a measurable trace. How the audience and the correction behave decides how much trace remains.
 
 ## Method
-A meta-analysis of experiments that first presented misinformation and then a correction. The pool is eight research reports. They hold 20 experiments, and 52 of their samples are statistically independent, with 6,878 participants in total; the search closed on 15 February 2015 (Method, The selection of studies). The reports date from 1994 to 2015 and give 52 experimental and 26 control conditions (Results, Descriptions of reports and studies). Three effects were estimated: the impact of the misinformation, the impact of the debunking, and the persistence of the misinformation after debunking.
+A meta-analysis of experiments that first presented misinformation and then a correction. The pool is eight research reports. They hold 20 experiments, and 52 of their samples are statistically independent, with 6,878 participants in total; these are the counts as of 15 February 2015 (Method, The selection of studies). The reports date from 1994 to 2015 and give 52 experimental and 26 control conditions (Results, Descriptions of reports and studies). Three effects were estimated: the impact of the misinformation, the impact of the debunking, and the persistence of the misinformation after debunking.
 
 What was read. Record and abstract via OpenAlex on 2026-12-13. On 2026-12-19, the open full text at https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/: Method up to the end of The selection of studies, the first part of Results, Table 1 with its note, and the opening of the reference list; the whole page was searched for the terms named below. The other sections, Tables 2 to 6 and the supplement were not read.
 

@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_fix_2026_12_19:
   date: 2026-12-19
@@ -36,6 +36,24 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted. No Crossref update notice. Crossref issued date 2020-08-27; volume 52, issue 1, pages 221-237."
     - "138 experiments matches the abstract. Medium, negligible and small are the abstract's own size labels; no numeric effect size is given there and none is in the note."
     - "evidence_type meta-analysis is honest. OpenAlex searched for a published critique: none found. The publication-bias caveat stays open."
+review_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  result: "Signed. The one changed bullet holds. No body line was edited in this check."
+  opened:
+    - "OpenAlex record, https://api.openalex.org/works/doi:10.1017/s0007123420000253 (HTTP 200): abstract; volume 52, issue 1, pages 221-237; is_retracted false; closed access with no open copy listed."
+    - "Crossref record, https://api.crossref.org/works/10.1017/s0007123420000253 (HTTP 200): the same abstract; online 2020-08-27; print 2022-01; no update or relation field."
+  not_opened: "The full text."
+  checked_and_held:
+    - "Replication and critique, third bullet: the abstract names no kind of experiment, no place and no time of measurement. Searched again in both copies for survey, laboratory, lab, online, field, minute, immediate, delay, later, follow-up, durab and persist, and also for short, long, time, week and day: no occurrence. The only design words are 138 experiments and more realistic studies with frame competition."
+    - "The searched list covers both opened copies of the abstract, which are the only pages the note says were read. The absence claim is no wider than the search."
+    - "Thesis, Method and Key findings against the abstract: three decades, 138 experiments, medium effects on attitudes and emotions, negligible on behaviour, small under frame competition, elite influence constrained. Match. No numeric effect size is in the abstract or in the note."
+    - "Dates: online 27 August 2020 and print January 2022 match Crossref."
+    - "Copying: no run of 7 words in the body is shared with the abstract."
+  not_fixed_reported:
+    - "Cards that depend on it names Propaganda and Limits of mass persuasion. map/ searched for the slug: two cards carry it, framing-effects and collective-action-framing. For the librarian."
+    - "What it changes in the map says the competition limit was 'first shown' by the Chong and Druckman paper. No opened page states that priority. For the librarian."
 ---
 ## Thesis
 Political framing works, within limits. Frames move what citizens say they think and feel. They barely move what citizens do, and they lose force when a rival frame is present.

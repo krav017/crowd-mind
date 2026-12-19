@@ -31,6 +31,27 @@ librarian_fix_2026_12_19:
     - "The abstract in the full text matches the one read at OpenAlex: 120 studies, N = 11,869, d above 1.4 in absolute size."
   change: "Replication and critique: the timing sentence now carries its figures and locators. The remark on demand effects is marked as this note's caution; the paper does not use the word. Method: now says what was read. Key findings, first and third bullets: reworded only because each shared a run of seven words with the paper; no figure or meaning changed. No other line changed."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+review_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: fail
+  result: "Not signed. Every sentence the librarian changed holds. One older Key findings line no longer fits what the note now says was read. Status stays draft and reviewer_agent stays empty. No body line was edited in this check."
+  opened:
+    - "Open full text, PMC4449005, through NCBI efetch, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4449005&rettype=xml (HTTP 200, 223,974 bytes, complete to the end of the reference list, CC BY 4.0). Read: the abstract; Method, Study inclusion criteria; Results, Simple ostracism effect (Hypothesis 1); Discussion, first two paragraphs and Limitations. The whole text, tables included, was searched for the terms and figures named below."
+    - "OpenAlex record, https://api.openalex.org/works/doi:10.1371/journal.pone.0127002 (HTTP 200): the same abstract; volume 10, issue 5, e0127002; is_retracted false."
+  failed:
+    - "Key findings, first bullet: 'Ostracism has a large average effect: d above 1.4 in absolute size.' The figure is the abstract's. The section the note now says it opened gives a lower one. Results, Simple ostracism effect (Hypothesis 1): the random-effects average over 120 studies is d = -1.36, 95% CI -1.54 to -1.18, for the first measure; for the last measure (k = 95) the intercept is d = -0.76, 95% CI -0.91 to -0.61. The Discussion repeats -1.36 and -.76. No pooled estimate above 1.4 occurs anywhere in the full text outside the abstract (searched: the full XML, tables included, for 1.4). The bullet should say which figure comes from where. Suggested wording for the librarian: 'Ostracism has a large average effect. The abstract gives d above 1.4 in absolute size; the Results give d = -1.36 (95% CI -1.54 to -1.18) on the first measure and an intercept of -0.76 on the last (Results, Simple ostracism effect, Hypothesis 1).'"
+  checked_and_held:
+    - "0.84 and 0.79: Discussion, Limitations, fourth paragraph. Intrapersonal self-report was 0.84 of first measures and 0.79 of last measures."
+    - "4.85 minutes: Results, Simple ostracism effect (Hypothesis 1), second paragraph, as the mean time of the last measure. The predictor is the authors' estimated time since the end of the game; k = 95."
+    - "First and last measure: Method, Study inclusion criteria, first paragraph. The first measure is the one that immediately followed the manipulation, the last the one at the end of the study. Manipulation checks were left out."
+    - "Absence search repeated on the full text: demand, experimenter and social desirab each have no occurrence. The caution on demand effects is marked as the note's own."
+    - "Key findings, third bullet, against the abstract: the first measure and the last were each open to moderation. Same meaning as before the rewording. Bullets two, four and five also match the abstract; 'tenuous' is the one quoted word."
+    - "120 studies and N = 11,869 match the abstract."
+    - "Copying: no run of 7 words in the body is shared with the full text or with the abstract."
+  not_fixed_reported:
+    - "Cards that depend on it names Exclusion as a recruitment lever. map/ searched for the slug: one card carries it, need-to-belong. For the librarian."
+    - "The need-to-belong card (Evidence) repeats 'd above 1.4' from this note. It should follow whatever wording the librarian settles on."
 ---
 ## Thesis
 Being left out of a simple ball-tossing game hurts, the hurt is large, and it appears across many versions of the game and many kinds of people. The claim that the first reaction cannot be moderated is weaker than its authors proposed.

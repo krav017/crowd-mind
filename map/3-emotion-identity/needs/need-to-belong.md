@@ -31,6 +31,18 @@ recheck_r5:
     - "Template: all ten sections present. Grade contested still fits: exclusion registers in two meta-analyses, but the step from unmet belonging to joining has laboratory intentions on one side and field data on the other. No 7-word run with the ernst-2022 or buecker-2021 abstracts."
   fixes:
     - "Boundary conditions: 'in early 2020' became 'in the early phase of the pandemic'; the buecker-2021 note says the abstract gives no dates."
+skeptic_cut_2026_12_19h:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "The three statements that cite hartgerink-2015-cyberball-meta, read against the note as the librarian corrected it today and against the open full text (PMC4449005, through NCBI efetch). One narrowed. last_checked left as it was."
+  cuts:
+    - "Best counter-evidence, fourth bullet: 'measured on scales that ask directly about feeling excluded. That invites demand effects.' now reads 'measured mostly by self-report within minutes of the game. That leaves room for demand effects; the caution is the source note's, and the paper does not raise it.' The note does not say what the scales ask. It says outcomes are mostly self-reports (0.84 of first measures, 0.79 of last) and that the demand caution is its own. The paper's inclusion criteria left manipulation checks out."
+  not_changed:
+    - "Evidence, second bullet: 120 studies, 11,869 participants, across game versions, samples and outcome types, and 'mostly self-reports minutes after the game' match the note (Method, Key findings, Replication and critique). The last measure came a mean of 4.85 minutes after the game."
+    - "Mechanism, step 2: matches the note's reading that even trivial exclusion by strangers registers, measured straight after the game."
+  open_item: "Evidence, second bullet, 'd above 1.4': matches the note, which takes it from the abstract. The note was not signed today (its review_2026_12_19h) because the Results section gives d = -1.36 for the first measure. This bullet should follow the note once the librarian settles the wording."
+  grade_effect: "none. Status stays verified."
 ---
 ## Claim
 People want a few stable bonds with regular pleasant contact, they notice exclusion at once, and groups that offer acceptance draw on that want, but exclusion alone does not push people into crowds.
@@ -62,7 +74,7 @@ Grade: contested. Two independent meta-analyses exist, so the base is strong for
 - A meta-analysis of 192 exclusion studies found that rejected people end up emotionally flat, not distressed, and that their self-esteem equals that of neutral controls. Baumeister co-wrote it, so the limit comes from inside the camp. An independent meta-analysis of 88 experiments from the same year found the opposite, moderately lower mood and self-esteem after rejection; the dispute is recorded in the source note and is not settled. [[blackhart-2009-rejection-meta]]
 - Real joiners were not the lonely. Among accepted Freedom Summer applicants, those who went had more memberships and stronger ties to other volunteers than those who withdrew. [[mcadam-1986-high-risk-activism]]
 - Mass isolation produced a small average rise in loneliness, and that result held across bias ratings, designs and the timing of the baseline. [[ernst-2022-loneliness-meta-analysis]] An earlier review found rises mainly where the baseline lay months or years before the pandemic, and stable or falling loneliness where it lay only days or weeks before. [[buecker-2021-loneliness-covid-review]]
-- The large Cyberball effect is measured on scales that ask directly about feeling excluded. That invites demand effects. [[hartgerink-2015-cyberball-meta]]
+- The large Cyberball effect is measured mostly by self-report within minutes of the game. That leaves room for demand effects; the caution is the source note's, and the paper does not raise it. [[hartgerink-2015-cyberball-meta]]
 
 ## Rival explanations
 - Selection, not influence. People with many ties get asked more often and join more. The group did not fill a gap; it recruited along existing bonds.
