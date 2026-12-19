@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: federal-reserve-svb-2023
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-19
 librarian_note:
   date: 2026-12-19
@@ -141,6 +141,28 @@ librarian_second_key_2026_12_19b:
     - "Replication and critique: the 9 March figures line extended; one sentence added to the Kelly and Rose social-media line; the standing line given 'mostly' and the p. 47 list. No other line changed."
   for_the_skeptic: "The 85 percent sentence is a new fact in this note and rests on my reading of PDF p. 18 of the review. The same figure is already in federal-reserve-2023-svb-review (Key findings) and in the case."
   not_done: "The skeptic's advisory on adding the seat mention to federal-reserve-2023-svb-review: that note says nothing about the seat (searched: chief executive, Reserve Bank board, director of the). I did not edit it; it is outside this brief."
+review_2026_12_19e:
+  verdict: pass
+  date: 2026-12-19
+  reviewer: skeptic
+  scope: "Signing check after librarian_second_key_2026_12_19b. The seat line now has its second key. The three lines the librarian changed in Replication and critique were each checked at the page. Everything else was checked in review_2026_12_19d on the same day and has not changed."
+  opened:
+    - "The Board's review PDF (118 PDF pages; printed page = PDF page - 14, confirmed on the running heads of PDF pp. 18 and 90). Text layer searched page by page twice: lines joined, and all spaces and hyphens removed. PDF pp. 7, 18, 38, 90 and 105 read at the passages used."
+    - "This report, text layer of pp. 1-47 and 52-53 searched for a stand-alone 85 and for any share of deposits; p. 47 read again. Pages 48-51 were read by eye earlier today and hold no share of deposits."
+    - "Kelly and Rose PDF (55 PDF pages; printed page = PDF page - 1, confirmed on the page numbers of PDF pp. 29-31): printed pp. 29 and 30 read."
+  confirmed:
+    - "Seat line: second key recorded by the librarian; my reading of printed p. 76 (PDF p. 90) and of this report's p. 46 agrees with it."
+    - "9 March line. The review, printed p. 4 (PDF p. 18): over 40 billion lost on 9 March, over 100 billion more expected on 10 March, and this outflow put at roughly 85 percent of the deposit base. It gives no share for 9 March alone and no 42 billion: 25 percent, 42 billion and percent of deposits occur on no page under either search. This report holds no 85 and no two-day share; its shares of deposits are the 94 percent uninsured (pp. 9, 13, 29), the nearly 25 percent of 9 March (pp. 9, 15, 29) and nearly 8 percent lost since rates rose (p. 29)."
+    - "Kelly and Rose sentence. Printed p. 29: they report the Cookson study's estimates on Twitter exposure. Printed p. 30: the point that public posts trailed private warnings rests on quoted press reports. No figure from that study is repeated in the note."
+    - "Standing line. Appendix A (p. 47) lists relevant FDIC documents and publicly available information on the bank beside the supervisory records and the 25 interviews. 'Mostly' is right."
+    - "Cost line and seat line searches repeated with spaces and hyphens removed: same result. Deposit Insurance Fund on PDF p. 108 only; 16.1, 20 billion, conflict of interest and class A on no page; the chief executive's surname, interlock and Reserve Bank director on PDF p. 90 only; conflict on PDF pp. 24 and 58, neither about the chief executive."
+    - "Copying: script check for 7-word runs between the note body and the report, both summaries, the Board's review and Kelly and Rose after the librarian's changes and mine: none."
+  fixes_in_place:
+    - "9 March line: 'the 40 billion that left plus the 100 billion expected to follow' now says more than 40 and more than 100, as the review does. Wording only."
+    - "Cost line: the searched list now says the search was run with lines joined and again with spaces and hyphens removed."
+  advisory:
+    - "librarian_second_key_2026_12_19b calls PDF p. 18 the only page with the 85 percent figure. The string also occurs on PDF p. 105, in a footnote on resolution plans (a threshold of 85 percent of assets), which has nothing to do with deposits. The body does not say 'only', so nothing changes."
+  result: "Every line corrected in this note since its first review now has a second reader, and the two wording fixes above add no new fact. Status set to verified."
 ---
 ## Thesis
 The Federal Reserve's Inspector General finds that Silicon Valley Bank failed because several weaknesses piled up: a client base and a deposit base concentrated in one sector, very fast growth, a large book of long-dated securities, and weak governance. The run began after managers explained their plan to raise capital badly, on the day another bank said it would close. Supervisors did not adjust their approach as the bank grew.
@@ -209,8 +231,8 @@ Supervision, the report's main subject:
 - Against [[federal-reserve-2023-svb-review]]:
   - Agrees on the causes: managers and the board failed to manage risk, supervisors were slow, deposits were about 94% uninsured, and the 8 March announcement set off the run with the Silvergate news beside it. It also agrees that the tailoring that followed the 2018 law lowered supervisory intensity (p. 31).
   - Differs on emphasis. The review says the run appears to have been fed by social media and a tight depositor network, and its cover letter suggests social media may have changed the speed of runs. This report names managers' communication and market events as the trigger and gives social media one unsourced clause.
-  - Differs on some figures. For 9 March the review gives over 40 billion US dollars; this report gives about 42 billion and that day's share of deposits, almost 25 percent. The review gives no share for 9 March alone, and no 42 billion (searched: the review's text layer, 118 PDF pages, spaces and hyphens removed, for 25 percent, 42 billion and percent of deposits). It does give a share for the two days together: the 40 billion that left plus the 100 billion expected to follow came to roughly 85 percent of the deposit base (review, printed p. 4, PDF p. 18). This report gives no two-day share (searched: text layer of pp. 1-47 and 52-53 for 85; pp. 48-51 read by eye). An earlier version of this line read as if only this report gave a share. The review sizes the securities sale at 21 billion and the planned capital raise at 2.25 billion; this report says nearly all available-for-sale securities and 2 billion.
-  - Adds the cost to the insurance fund, which the review does not give (searched: the review's text layer, 118 PDF pages, line breaks ignored, for Deposit Insurance Fund, DIF, 16.1 and 20 billion; the one hit, PDF p. 108, is about the Inspector General's duty to review failures and gives no amount; the review's figures are images and were not read).
+  - Differs on some figures. For 9 March the review gives over 40 billion US dollars; this report gives about 42 billion and that day's share of deposits, almost 25 percent. The review gives no share for 9 March alone, and no 42 billion (searched: the review's text layer, 118 PDF pages, spaces and hyphens removed, for 25 percent, 42 billion and percent of deposits). It does give a share for the two days together: the more than 40 billion that left plus the more than 100 billion expected to follow came to roughly 85 percent of the deposit base (review, printed p. 4, PDF p. 18). This report gives no two-day share (searched: text layer of pp. 1-47 and 52-53 for 85; pp. 48-51 read by eye). An earlier version of this line read as if only this report gave a share. The review sizes the securities sale at 21 billion and the planned capital raise at 2.25 billion; this report says nearly all available-for-sale securities and 2 billion.
+  - Adds the cost to the insurance fund, which the review does not give (searched: the review's text layer, 118 PDF pages, with lines joined and again with spaces and hyphens removed, for Deposit Insurance Fund, DIF, 16.1 and 20 billion; the one hit, PDF p. 108, is about the Inspector General's duty to review failures and gives no amount; the review's figures are images and were not read).
   - Adds a judgment on the chief executive's seat on the board of the San Francisco Reserve Bank: no actual conflict was reported, but the seat created the appearance of one (p. 46). The review does mention the seat, once, as the reason the Reserve Bank could not act on some of the bank's applications (review, printed p. 76, PDF p. 90). It makes no judgment about a conflict (searched: the same text layer for conflict of interest, class A, interlock, CEO, chief executive and the chief executive's surname). An earlier version of this line read as if the review did not mention the seat; that was wrong.
 - Against [[kelly-2025-rushing-to-judgment]]:
   - Agrees that the business model and the Silvergate news belong in the story, and on the 9 March figures: Kelly and Rose give 42 billion US dollars and about 25% of 165 billion (their p. 7).
