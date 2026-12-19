@@ -108,3 +108,8 @@
 ## Added 2026-12-19 (librarian, independence overlaps)
 - liu-2025-llm-incentivized-humans and hackenburg-2026-ai-out-persuades-experts: neither note body records that Hewitt and Tappin are authors of both (and of the levers paper; Tappin also of hackenburg-2025-scaling). liu-2025 has an empty `independence_group`. Record the overlap in prose; see weak spot W25 for the single-value limit.
 - hackenburg-2025-levers-political-persuasion, Method searched list: says hits occur "only on PDF pp. 5-6, 33, 41 and 49"; the terms also hit pp. 23, 24, 39, 117 and 118 (reference titles, a contents line, prompt text). None is relevant; tighten the clause.
+
+## Added 2026-12-19 (skeptic C)
+- chan-2017-debunking-meta: could carry two located facts from the full text (PMC5673564): 69.2% of samples collected in laboratories and 30.8% online (Results); the warehouse-fire design has a 10-minute unrelated task between messages and questions (Method). Check "fictional reports" for most pooled studies against Table 1; the Method passage says many topics involved real-world matters.
+- costello-2024-ai-conspiracy-dialogues: a detail about stray rows from a code-merging error was removed because the Retraction Watch page as opened does not say it; the Science notice returned 403. Re-add only with a located source.
+- lin-2025-ai-voter-persuasion: the same-lab bullet names three of the seven other notes in the group; the other four share Costello, Pennycook and Rand with this paper too.

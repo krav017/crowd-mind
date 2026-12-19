@@ -25,6 +25,23 @@ review:
   fixes:
     - "Claim: 'its gain fades' changed to 'its gain often fades', the strength the Nyhan 2021 abstract supports."
     - "Real example: 'Larger studies' changed to 'Later studies'. Sample sizes of the 2010 study and of Wood 2019 were not read on an opened page."
+skeptic_fix_2026_12_19d:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "One bullet in Boundary conditions. Nothing else re-audited; last_checked left as it was."
+  fix: "'Most pooled studies are laboratory tasks with fictional reports, measured minutes later.' now reads 'Most studies in the first pool are laboratory tasks with fictional reports', with its locator. The timing clause is cut: no opened source says when most pooled studies measured belief. The sentence is scoped to the Chan pool because only that note describes the tasks."
+  opened:
+    - "chan-2017-debunking-meta and walter-2019-continued-influence-meta, read in full. The chan note supports laboratory tasks with fictional reports (Replication and critique) and gives no timing. The walter note says most pooled studies measure beliefs minutes after the correction (Replication and critique), but its Method says only the record and abstract were read."
+    - "Both abstracts re-opened at OpenAlex and Crossref (https://api.openalex.org/works/doi:10.1177/0956797617714579 and doi:10.1177/0093650219854600, HTTP 200). Neither says when belief was measured."
+    - "Full text of the Chan paper at https://pmc.ncbi.nlm.nih.gov/articles/PMC5673564/ (HTTP 200), searched with line breaks removed for minute, immediate, delay, time lag, timing, follow-up and days or weeks later. It does not code when outcomes were measured across the pooled studies. The one hit: its Method describes the warehouse-fire design, which it calls one of the most popular, as having a 10-minute unrelated task between the messages and the questions. Its Results say 69.2% of samples were collected in laboratories and 30.8% online."
+    - "The Walter and Tukachinsky manuscript at the Chapman repository returned HTTP 403 and was not read. Europe PMC holds no copy."
+  not_changed:
+    - "Diagnostic question 5 (minutes later or weeks later) is a question to ask, not a statement of fact. Left."
+  for_the_librarian:
+    - "walter-2019-continued-influence-meta, Replication and critique: 'Most pooled studies measure beliefs minutes after the correction' has no source in what the note says was read. Cut it or locate it in the full text."
+    - "chan-2017-debunking-meta could record two located facts from the open full text: the 69.2% laboratory share (Results) and the 10-minute filler task in the warehouse-fire design (Method). The same Method passage says many topics involved real-world matters, so 'fictional reports' for most pooled studies should be checked against Table 1."
+  status_effect: "none. Wording only, narrower than before. Grade solid untouched. Status stays verified."
 ---
 ## Claim
 A correction moves belief toward the facts and seldom backfires, but it does not fully erase the false claim, and its gain often fades.
@@ -40,7 +57,7 @@ A correction moves belief toward the facts and seldom backfires, but it does not
 ## Boundary conditions
 - Corrections do better when coherent, when they fit the audience's worldview, and when they come from the original source of the false claim.
 - They do worse when the false claim came from a credible source, was repeated before the correction, or was corrected late.
-- Most pooled studies are laboratory tasks with fictional reports, measured minutes later.
+- Most studies in the first pool are laboratory tasks with fictional reports ([[chan-2017-debunking-meta]], Replication and critique).
 - The solid grade covers direction only. Size of the residue and durability are disputed.
 
 ## Evidence
