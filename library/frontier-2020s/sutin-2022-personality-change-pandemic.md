@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the contrary German panel (Rudolph and Zacher 2023) to Replication and critique"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "had fallen by about one-tenth of a standard deviation."
+      after: "had fallen by about a tenth of a standard deviation."
 ---
 ## Thesis
 Adult personality is usually stable. The authors report that it shifted slightly during the pandemic, and that the shift was larger and less favourable in younger adults.
@@ -33,7 +39,7 @@ Longitudinal data from the Understanding America Study: 7,109 adults and 18,623 
 ## Key findings
 - In 2020 neuroticism fell very slightly. The other four traits did not change.
 - In 2021 to 2022 neuroticism was back at its earlier level.
-- In 2021 to 2022 extraversion, openness, agreeableness and conscientiousness had fallen by about one-tenth of a standard deviation.
+- In 2021 to 2022 extraversion, openness, agreeableness and conscientiousness had fallen by about a tenth of a standard deviation.
 - The authors equate that with about a decade of normal adult change.
 - Younger adults rose in neuroticism and fell in agreeableness and conscientiousness.
 - Age and Hispanic or Latino ethnicity moderated the changes. Race and education did not.

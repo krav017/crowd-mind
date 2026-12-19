@@ -14,25 +14,33 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: simca-meta
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The authors call this the social identity model of collective action (SIMCA)."
+      after: "The authors call this SIMCA, the social identity model of collective action."
+    - before: "... stronger effects than non-affective injustice and non-politicized identity."
+      after: "... stronger effects than their non-affective and non-politicized counterparts."
 ---
 ## Thesis
-Three things predict whether people join collective action: felt injustice, belief that the group can succeed, and identification with the group. Identity is the hub. It predicts action directly and also feeds the other two. The authors call this the social identity model of collective action (SIMCA).
+Three things predict whether people join collective action: felt injustice, belief that the group can succeed, and identification with the group. Identity is the hub. It predicts action directly and also feeds the other two. The authors call this SIMCA, the social identity model of collective action.
 
 ## Method
 Three meta-analyses, one per predictor, pooling 182 effects in total. The authors also compared SIMCA with earlier integrative models. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - Taken alone, each of the three predictors had a medium-sized effect on collective action.
-- Affective injustice and politicized identity gave stronger effects than non-affective injustice and non-politicized identity.
+- Affective injustice and politicized identity gave stronger effects than their non-affective and non-politicized counterparts.
 - Identity predicted action against both incidental and structural disadvantage. Injustice and efficacy did better for incidental disadvantage.
 - All three kept unique medium-sized effects when their overlap was controlled.
 - Identity linked the injustice and efficacy routes.

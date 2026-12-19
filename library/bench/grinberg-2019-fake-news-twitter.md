@@ -14,15 +14,27 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: lazer-twitter-voter-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... nearly 80% of fake news sources shared."
+      after: "... nearly 80% of the shares of fake news sources."
+    - before: "... news sources were conservative-leaning, older and heavy consumers of political news."
+      after: "... news sources were older, conservative-leaning and heavy consumers of political news."
+    - before: "- A cluster of fake news sources shared an audience on the"
+      after: "- One cluster of fake news sources had a shared audience on"
+    - before: "- Across the political spectrum, most political news exposure still came from"
+      after: "- Mainstream media still supplied most political news exposure, for people across"
 ---
 ## Thesis
 Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.
@@ -32,10 +44,10 @@ Observational study of Twitter accounts matched to registered United States vote
 
 ## Key findings
 - 1% of individuals accounted for 80% of exposures to fake news sources.
-- 0.1% of individuals accounted for nearly 80% of fake news sources shared.
-- The people most engaged with fake news sources were conservative-leaning, older and heavy consumers of political news.
-- A cluster of fake news sources shared an audience on the extreme right.
-- Across the political spectrum, most political news exposure still came from mainstream media.
+- 0.1% of individuals accounted for nearly 80% of the shares of fake news sources.
+- The people most engaged with fake news sources were older, conservative-leaning and heavy consumers of political news.
+- One cluster of fake news sources had a shared audience on the extreme right.
+- Mainstream media still supplied most political news exposure, for people across the political spectrum.
 
 ## Replication and critique
 No retraction (OpenAlex). The concentration result was repeated for the 2020 election by an overlapping team in [[baribi-bartov-2024-supersharers]]. Independent teams using other data reach the same conclusion: Facebook sharing in [[guess-2019-fake-news-facebook]], web browsing in [[guess-2020-untrustworthy-websites]] and its 2020 repeat [[moore-2023-untrustworthy-websites-2020]]. Limits: one platform, one election, registered voters only, and fake news defined by source, not by story.

@@ -14,19 +14,27 @@ access: paywalled
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
     - "publication date January 2021 confirmed at Crossref (https://api.crossref.org/works/10.1146/annurev-criminol-061020-124931)"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "It has paid less attention to how riots spread, how they end"
+      after: "It has paid less attention to the spread of riots, to how"
+    - before: "- It proposes a life-cycle model of riots that covers spread, ending"
+      after: "- It proposes a model of the riot life cycle that covers"
 ---
 ## Thesis
-Riot research asks too narrow a question. Recent scholarship has concentrated on why riots start. It has paid less attention to how riots spread, how they end and what follows. A life-cycle model should replace the focus on causes.
+Riot research asks too narrow a question. Recent scholarship has concentrated on why riots start. It has paid less attention to the spread of riots, to how they end and to what follows. A life-cycle model should replace the focus on causes.
 
 ## Method
 Critical narrative review by a criminologist. It surveys the bodies of work on crowd behaviour and violent crowd conduct. Abstract read on OpenAlex. Full text not read.
@@ -34,7 +42,7 @@ Critical narrative review by a criminologist. It surveys the bodies of work on c
 ## Key findings
 - The study of collective conduct was once central to social science and no longer is. Protest and riot now get little attention, most of all inside criminology.
 - The review gives a critical overview of the field and argues for a wider definition of its subject.
-- It proposes a life-cycle model of riots that covers spread, ending and aftermath as well as onset.
+- It proposes a model of the riot life cycle that covers spread, ending and aftermath as well as onset.
 - No numbers in the abstract.
 
 ## Replication and critique

@@ -14,21 +14,29 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
   fixes:
     - "skeptic 2026-12-13: independence_group was empty; set to twitter-factchecked-cascades-2006-2017 to match prollochs-2021-emotions-rumors, which reanalyses the same cascade set (PMC8608927, Data collection, reference 17). Status, grade-relevant text and verification unchanged."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Observational study of rumor cascades on Twitter from 2006 to 2017."
+      after: "Observational study of Twitter rumor cascades from 2006 to 2017."
+    - before: "The abstract reports about 126,000 stories, tweeted by about 3 million people"
+      after: "The abstract reports about 126,000 stories, tweeted more than 4.5 million times"
 ---
 ## Thesis
 On Twitter, fact-checked false stories travelled further, faster, deeper and more broadly than fact-checked true stories. The authors attribute the gap to human sharing choices, not to automated accounts.
 
 ## Method
-Observational study of rumor cascades on Twitter from 2006 to 2017. The abstract reports about 126,000 stories, tweeted by about 3 million people more than 4.5 million times. Stories were labelled true or false using six independent fact-checking organizations, which agreed on 95 to 98% of classifications. The authors compared cascade size, depth, breadth and speed, measured novelty, coded emotions in replies, and repeated the analysis with bot accounts removed. Record and abstract opened via OpenAlex; Crossref confirms Science volume 359, issue 6380, pages 1146-1151.
+Observational study of Twitter rumor cascades from 2006 to 2017. The abstract reports about 126,000 stories, tweeted more than 4.5 million times by about 3 million people. Stories were labelled true or false using six independent fact-checking organizations, which agreed on 95 to 98% of classifications. The authors compared cascade size, depth, breadth and speed, measured novelty, coded emotions in replies, and repeated the analysis with bot accounts removed. Record and abstract opened via OpenAlex; Crossref confirms Science volume 359, issue 6380, pages 1146-1151.
 
 ## Key findings
 - False stories outperformed true ones on every diffusion measure, in every topic category.

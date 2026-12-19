@@ -14,15 +14,21 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Users over 65 shared nearly seven times as many fake news"
+      after: "- Among users over 65, sharing of fake news articles was nearly"
 ---
 ## Thesis
 Sharing fake news on Facebook during the 2016 campaign was uncommon. Age predicted it more strongly than anything else measured.
@@ -33,7 +39,7 @@ An original survey linked to respondents' Facebook profile data, which recorded 
 ## Key findings
 - Sharing articles from fake news domains was a relatively rare activity.
 - Conservatives shared more such articles than liberals or moderates; in 2016 these domains were mostly pro-Trump.
-- Users over 65 shared nearly seven times as many fake news articles as the youngest age group, after controls for partisanship and ideology.
+- Among users over 65, sharing of fake news articles was nearly seven times that of the youngest age group, after controls for partisanship and ideology.
 - The abstract gives no overall share of users who shared.
 
 ## Replication and critique

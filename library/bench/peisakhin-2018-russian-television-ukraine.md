@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,12 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted. No Crossref update notice."
     - "No numbers in the note; none needed tracing. Dataverse record 10.7910/dvn/hi1x4o opened and is the replication data."
     - "Wording checked against the abstract: own words."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Russian television raised average support for parties and candidates with a"
+      after: "- Russian television raised average support for candidates and parties whose agenda"
 ---
 ## Thesis
 Openly partisan foreign television changed votes in Ukraine. It worked on viewers who already leaned its way and failed, or backfired, on those who leaned against it.
@@ -33,7 +39,7 @@ Openly partisan foreign television changed votes in Ukraine. It worked on viewer
 A natural experiment. The reach of the Russian analog television signal inside Ukraine varied from place to place for reasons the authors treat as close to random. They compare places with and without reception, using fine-grained results from the 2014 presidential and parliamentary elections and a survey of their own. Only the abstract was read.
 
 ## Key findings
-- Russian television raised average support for parties and candidates with a pro-Russian agenda. The abstract calls the increase substantial.
+- Russian television raised average support for candidates and parties whose agenda was pro-Russian. The abstract calls the increase substantial.
 - The authors attribute the change to persuasion, not to differences in turnout.
 - The effect was largest among voters with strong pro-Russian priors.
 - Among voters with strong pro-Western priors it was weaker and partly ran in reverse.

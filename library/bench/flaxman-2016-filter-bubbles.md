@@ -14,15 +14,21 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- The vast majority of online news consumption was direct visits to"
+      after: "- Direct visits to the home pages of favoured, typically mainstream, outlets"
 ---
 ## Thesis
 Social networks and search engines push readers slightly apart ideologically and, at the same time, show them more of the other side. Both effects are modest, because most news reading is direct visits to mainstream sites.
@@ -33,7 +39,7 @@ Observational study of web-browsing histories for 50,000 United States users who
 ## Key findings
 - Social and search channels were associated with greater mean ideological distance between individuals.
 - The same channels were associated with more exposure to material from a reader's less preferred side.
-- The vast majority of online news consumption was direct visits to the home pages of favoured, typically mainstream, outlets.
+- Direct visits to the home pages of favoured, typically mainstream, outlets made up the vast majority of news consumption online.
 - The effects in both directions were modest.
 
 ## Replication and critique

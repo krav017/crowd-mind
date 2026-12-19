@@ -14,26 +14,34 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: golec-cichocka-collective-narcissism
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex. Combined N = 950, 56 countries, N = 50,757, volume and pages match. Not retracted."
     - "evidence_type primary-study is honest: the abstract does not state preregistration. Shares an author with the founding paper, as the note says."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Two national surveys in the United States and the United Kingdom, with"
+      after: "Two national surveys in the United Kingdom and the United States, with"
+    - before: "... health behaviours and less support for public-health policies."
+      after: "... health behaviours and with less support for public-health policies."
 ---
 ## Thesis
 National narcissism is the belief that one's nation is great and is owed recognition by others. The paper tests whether it goes with believing and spreading conspiracy theories about COVID-19.
 
 ## Method
-Two national surveys in the United States and the United Kingdom, with a combined N of 950, plus a secondary analysis of an existing dataset from 56 countries with N = 50,757. Record and abstract were read via OpenAlex; authors and pages were confirmed via Crossref. Published online in December 2021; the print issue is dated January 2023. The abstract does not say the analyses were preregistered, so the note is filed as a primary study.
+Two national surveys in the United Kingdom and the United States, with a combined N of 950, plus a secondary analysis of an existing dataset from 56 countries with N = 50,757. Record and abstract were read via OpenAlex; authors and pages were confirmed via Crossref. Published online in December 2021; the print issue is dated January 2023. The abstract does not say the analyses were preregistered, so the note is filed as a primary study.
 
 ## Key findings
 - National narcissism was positively and robustly linked to belief in COVID-19 conspiracy theories and to readiness to pass them on.
-- Belief in those theories went with fewer health behaviours and less support for public-health policies.
+- Belief in those theories went with fewer health behaviours and with less support for public-health policies.
 - The abstract gives no effect sizes.
 - All links are correlational.
 

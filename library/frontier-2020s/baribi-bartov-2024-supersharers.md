@@ -14,25 +14,35 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: lazer-twitter-voter-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... the fake news shared on Twitter by a panel of hundreds of"
+      after: "... the fake news that a Twitter panel of hundreds of thousands shared."
+    - before: "- 2,107 voters accounted for 80% of the fake news shared by"
+      after: "- 2,107 voters accounted for 80% of all fake news that the"
+    - before: "- These supersharers reached 5.2% of registered voters on the platform."
+      after: "- These supersharers reached 5.2% of the platform's registered voters."
 ---
 ## Thesis
-In the 2020 election, a few thousand ordinary voters produced most of the fake news shared on Twitter by a panel of hundreds of thousands. They did it by hand, through persistent retweeting.
+In the 2020 election, a few thousand ordinary voters produced most of the fake news that a Twitter panel of hundreds of thousands shared. They did it by hand, through persistent retweeting.
 
 ## Method
 Observational study of a panel of 664,391 registered United States voters on Twitter during the 2020 presidential election. The authors identified the accounts responsible for most fake news sharing and described their reach and traits. Record and abstract opened on OpenAlex.
 
 ## Key findings
-- 2,107 voters accounted for 80% of the fake news shared by the whole panel.
-- These supersharers reached 5.2% of registered voters on the platform.
+- 2,107 voters accounted for 80% of all fake news that the whole panel shared.
+- These supersharers reached 5.2% of the platform's registered voters.
 - Women, older adults and registered Republicans were overrepresented among them.
 - Their volume did not appear automated; it came from manual, persistent retweeting.
 

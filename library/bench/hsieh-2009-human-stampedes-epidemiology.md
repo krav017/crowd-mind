@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: dataset
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,12 @@ review:
     - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. 215 events, 7,069 deaths in 213 events and at least 14,078 injuries in 179 events are in the abstract."
     - "Companion review doi 10.1097/dmp.0b013e3181c5b494 exists on OpenAlex with no abstract, as the note says."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Higher median deaths in the Middle East, in developing countries, outdoors"
+      after: "- Higher median deaths outdoors, in developing countries, in the Middle East"
 ---
 ## Thesis
 Deadly crowd incidents can be studied like a disease: counted from news sources and regressed on setting. Place and setting predict the death toll.
@@ -35,7 +41,7 @@ LexisNexis search followed by searches of English-language news sites for events
 ## Key findings
 - 215 events from 1980 to 2007.
 - 7,069 deaths across 213 events with death data; at least 14,078 injuries across 179 events.
-- Higher median deaths in the Middle East, in developing countries, outdoors and at religious events.
+- Higher median deaths outdoors, in developing countries, in the Middle East and at religious events.
 - In the multivariate model, developing-country setting and outdoor location went with more deaths.
 - Sport, religious, music and political events, and one-directional crowd movement, also went with more deaths.
 

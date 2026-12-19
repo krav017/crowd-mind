@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-14
@@ -62,9 +62,16 @@ librarian_fix:
     - "Replication and critique rewritten: Barrie and Tornberg 2025, Passaro et al. 2026 (same group) and Mehdizadeh and Hilbert 2026 (independent) recorded with notes; De Marzo et al. 2026 and one Zenodo deposit recorded without notes; absence claims narrowed with (searched: ...)."
     - "What it changes in the map rewritten with the leakage caveat and the model-dependent range of critical shares."
     - "verified_via now the Crossref record re-opened 2026-12-14. reviewer_agent cleared: the rewritten text has not been reviewed."
+librarian_fix_r6:
+  date: 2026-12-19
+  answers: redteam_r6 advisory on the barrie-2025 note
+  opened:
+    - "https://export.arxiv.org/api/query?id_list=2505.23796 (HTTP 200): one entry, version 1, 26 May 2025, cs.CL, no journal reference; https://arxiv.org/abs/2505.23796v2 answers HTTP 404, so no second version exists."
+  changes:
+    - "Thesis: 'A published reply' corrected to a reply posted as an arXiv preprint, version 1 only, with no journal version. No other body sentence calls the reply published; the map section's 'no published reply from the original authors' is about a different thing and stands."
 ---
 ## Thesis
-In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A published reply ([[barrie-2025-llm-data-leakage]]) argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.
+In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A reply posted as an arXiv preprint, version 1 only and with no journal version ([[barrie-2025-llm-data-leakage]]), argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.
 
 ## Method
 Populations of LLM agents played pairwise rounds of the naming game. Each agent saw a short record of its own recent rounds and picked a name. A match scored points for both players and a mismatch cost points. The study had three stages: conventions forming from empty memory, a test for collective bias, and the addition of committed agents that always pushed an alternative name. No human participants.

@@ -14,26 +14,34 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
     - "author list completed from Crossref (https://api.crossref.org/works/10.1002/ejsp.2650): Lovell and Ryan were missing"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Comparison of rioting in three locations during the August 2011 disorders in"
+      after: "Comparison of three riot locations in the England disorders of August 2011."
+    - before: "- For some participants earlier rioting was highly self-relevant, and shared identity"
+      after: "- For some participants the earlier rioting had high self-relevance, and they"
 ---
 ## Thesis
 Riots spread from place to place through identity, not through blind imitation. News of rioting elsewhere moves people by two routes. Some see the earlier rioters as "us". Others learn that a shared opponent, the police, can be beaten.
 
 ## Method
-Comparison of rioting in three locations during the August 2011 disorders in England. The authors combined multiple sources into a narrative of events and analysed interviews with 68 participants. Abstract read on OpenAlex. Full text not read.
+Comparison of three riot locations in the England disorders of August 2011. The authors combined multiple sources into a narrative of events and analysed interviews with 68 participants. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - The authors report evidence for both routes, which they label cognitive and strategic.
-- For some participants earlier rioting was highly self-relevant, and shared identity was the basis for joining.
+- For some participants the earlier rioting had high self-relevance, and they joined on the basis of shared identity.
 - For others earlier rioting was empowering because it showed police vulnerability.
 - In each location, what happened in local interaction stood between first perceptions and collective action.
 - The authors claim the model accounts for where diffusion stopped and in what order places rioted.

@@ -14,22 +14,30 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched on OpenAlex and Crossref: title, authors, year, 43(11), pages 2259-2270 match; no retraction flag. Every finding in the note is in the abstract; no numbers are claimed."
     - "One quote of two words. Wording is not close to the abstract. Limits (stated beliefs, correlational) are stated."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Respondents were police officers, civilian safety professionals, sports event stewards and comparison"
+      after: "Respondents were sports event stewards, civilian safety professionals, police officers and comparison"
+    - before: "They rated three disaster myths: mass panic, civil disorder and helplessness."
+      after: "They rated three disaster myths. These were mass panic, civil disorder and"
 ---
 ## Thesis
 The people who manage crowds believe in mass panic. That belief is tied to a preference for controlling the public instead of informing it.
 
 ## Method
-A survey. Respondents were police officers, civilian safety professionals, sports event stewards and comparison samples from the public. They rated three disaster myths: mass panic, civil disorder and helplessness. They also rated styles of crowd management. The abstract gives no sample sizes, so none are recorded.
+A survey. Respondents were sports event stewards, civilian safety professionals, police officers and comparison samples drawn from the public. They rated three disaster myths. These were mass panic, civil disorder and helplessness. They also rated styles of crowd management. The abstract gives no sample sizes, so none are recorded.
 
 ## Key findings
 - Respondents endorsed the mass panic and civil disorder myths.

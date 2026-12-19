@@ -14,25 +14,33 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; 62,118 posts and 484 accounts are in the abstract"
     - "typing ruling: stays primary-study. It is preregistered but small and shares authors with the Rathje group, so it does not count as the large preregistered leg"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The authors analysed engagement with 62,118 posts by 484 US partisan accounts"
+      after: "The authors took 62,118 posts from 484 US partisan accounts and analysed"
+    - before: "- Out-group hostility is typically the dominant predictor of engagement."
+      after: "- The dominant predictor of engagement is typically out-group hostility."
 ---
 ## Thesis
 Hostility to the other side usually drives engagement among US partisans. After a crisis hits a party, solidarity with one's own side takes over.
 
 ## Method
-Preregistered observational study. The authors analysed engagement with 62,118 posts by 484 US partisan accounts before and after two events in July 2024: the first assassination attempt on Trump (July 13) and Biden's withdrawal from the campaign (July 21). Posts were scored for in-group solidarity and out-group hostility. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes.
+Preregistered observational study. The authors took 62,118 posts from 484 US partisan accounts and analysed engagement with them before and after two events in July 2024: the first assassination attempt on Trump (July 13) and Biden's withdrawal from the campaign (July 21). Posts were scored for in-group solidarity and out-group hostility. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes.
 
 ## Key findings
-- Out-group hostility is typically the dominant predictor of engagement.
+- The dominant predictor of engagement is typically out-group hostility.
 - Engagement with in-group solidarity posts surged among Republicans after the shooting.
 - It surged among Democrats after Biden's withdrawal.
 - The authors conclude that negativity toward the other group is not always what goes viral.

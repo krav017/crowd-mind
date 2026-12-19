@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- No evidence that interaction with IRA accounts substantially changed any of"
+      after: "- The authors found no evidence of a substantial change, from interaction"
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter did not measurably change Americans' political attitudes or behaviour. The trolls mostly reached people who were already polarized.
@@ -31,7 +37,7 @@ Interacting with Russian troll accounts on Twitter did not measurably change Ame
 A longitudinal panel of 1,239 Republican and Democratic Twitter users surveyed in late 2017. Their attitudes and online behaviour were merged with non-public Twitter data identifying Internet Research Agency (IRA) accounts. Bayesian regression tree models estimated the effect of interacting with those accounts over one month. The article went online in November 2019 and was printed in January 2020. Abstract read at Crossref.
 
 ## Key findings
-- No evidence that interaction with IRA accounts substantially changed any of 6 measures of political attitudes and behaviour.
+- The authors found no evidence of a substantial change, from interaction with IRA accounts, in any of 6 measures of political attitudes and behaviour.
 - Interaction was most common among users with ideologically uniform networks, high political interest and heavy Twitter use.
 - The authors' reading: the trolls failed to sow discord because they preached to the already convinced.
 

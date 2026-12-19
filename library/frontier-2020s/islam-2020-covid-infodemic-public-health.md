@@ -14,16 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.4269/ajtmh.20-0812 (volume 103, issue 4, pages 1621-1629, twelve authors, not retracted): 2,311, 25, 87, the topic shares, 2,276 and 1,856 found"
     - "full text re-opened through the PMC open-access API for PMC7543839: about 800 deaths, 5,876 hospitalised, 60 blinded and 30 deaths in Turkey found in one passage; the note's caution on attribution is kept"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Topics: illness, transmission and mortality 24%; control measures 21%; treatment and"
+      after: "- Topics by share: 24% illness, transmission and mortality; 21% control measures;"
 ---
 ## Thesis
 Rumours, stigma and conspiracy theories about COVID-19 circulated worldwide in early 2020, most of the checked claims were false, and some caused physical harm.
@@ -33,7 +39,7 @@ Content analysis of reports gathered from fact-checking sites, Facebook, Twitter
 
 ## Key findings
 - 2,311 reports in 25 languages from 87 countries.
-- Topics: illness, transmission and mortality 24%; control measures 21%; treatment and cure 19%; cause and origin 15%; violence 1%; other 20%.
+- Topics by share: 24% illness, transmission and mortality; 21% control measures; 19% treatment and cure; 15% cause and origin; 1% violence; 20% other.
 - Of 2,276 reports with a rating, 1,856 (82%) were false.
 - The full text states that about 800 people died, 5,876 were hospitalised and 60 went blind after drinking methanol as a supposed cure, and links 30 deaths in Turkey to similar rumours.
 

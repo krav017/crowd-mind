@@ -13,31 +13,50 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: 
-status: verified
+independence_group: penn-css-nielsen-panel
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_fix_r6:
+  date: 2026-12-19
+  answers: redteam_r6 advisory on the hosseinmardi-2021 note (empty independence_group here)
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7124954 (HTTP 200): full text, PMC7124954; PMC id found at https://pmc.ncbi.nlm.nih.gov/tools/idconv/api/v1/articles/?ids=32284969&format=json (HTTP 200)."
+    - "https://api.crossref.org/works/10.1126/sciadv.aay3539 (HTTP 200): five authors, Science Advances 6(14), 3 April 2020, no update notice."
+    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200): Hosseinmardi preprint, pp. 2, 8, 9 and 12."
+    - "https://api.openalex.org/works/doi:10.1073/pnas.2101967118 and https://api.openalex.org/works/doi:10.1093/pnasnexus/pgad035 (both HTTP 200): author lists of the two companion papers."
+  changes:
+    - "independence_group set to penn-css-nielsen-panel. Basis: three shared authors with hosseinmardi-2021, the same Nielsen desktop web panel from January 2016, and that preprint citing this paper for the panel weights. horta-ribeiro-2023 shares Watts and uses later Nielsen panels."
+    - "Method: panel sizes, the 98-site definition and the January 2016 to December 2018 window added from the full text."
+    - "Replication and critique: an independence paragraph added."
+  caveat: "The overlap with horta-ribeiro-2023 is authors and data supplier, not the same months of data. The grouping is the conservative choice; a reviewer may prefer to split it."
+  not_confirmed:
+    - "Supplementary Materials not opened."
+    - "The published PNAS text of hosseinmardi-2021 was not opened; the panel statements come from the preprint's first version."
+  wording_check: "No run of 7 or more tokens shared with the full text or the preprint in the added text (script check, body and this block)."
 ---
 ## Thesis
 Measured against everything Americans watch and read, fake news is a very small quantity. News of any kind is a minor share of media time, and most of it comes from television.
 
 ## Method
-Observational study using a nationally representative multimode dataset that covers mobile, desktop and television consumption in the United States. Record opened on OpenAlex; full abstract read on PubMed (PMID 32284969). Sample size and dates are not in the abstract.
+Observational study using a nationally representative multimode dataset that covers mobile, desktop and television consumption in the United States. Record opened on OpenAlex; full abstract read on PubMed (PMID 32284969). Sample sizes and dates are not in the abstract; they come from the full text, PMC7124954, read 2026-12-19 through https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7124954. Three data sources (Materials and Methods): Nielsen's national television panel of about 100,000 people; Comscore's desktop and mobile panel; and a Nielsen web panel that covers desktop computers only, about 90,000 people in 2016 and 60,000 in 2018. Fake news is time spent on any of 98 websites flagged by researchers, fact-checkers and journalists (same section). The figures cover January 2016 to December 2018 (Results; Fig. 1 caption). Supplementary Materials not opened.
 
 ## Key findings
-- News of any sort made up at most 14.2% of Americans' daily media diets.
+- News of every kind took no more than 14.2% of the average American's daily media time.
 - Television supplied roughly five times as much news consumption as online sources.
 - Fake news made up 0.15% of the daily media diet.
 - The authors argue that misinformedness and polarization more likely stem from ordinary news content or from avoiding news.
 
 ## Replication and critique
 No retraction (OpenAlex). This is an average. It is compatible with heavy consumption by a few, which is what [[grinberg-2019-fake-news-twitter]] and [[guess-2020-untrustworthy-websites]] report. The definition is narrow: fake news as a list of sources. Misleading content from mainstream outlets and content inside closed apps are not counted. [[altay-2022-quantifying-infodemic]] finds similarly low shares in four countries. [[budak-2024-misinformation-harms]] builds on it.
+
+Independence: group penn-css-nielsen-panel. This paper shares three authors (Mobius, Rothschild and Watts) with [[hosseinmardi-2021-radical-content-youtube]]. Both draw on Nielsen's desktop web panel starting in January 2016 (this paper, Materials and Methods; Hosseinmardi preprint, arXiv 2011.12843 version 1, p. 2). That preprint cites this paper for the panel weights (version 1, p. 12 and reference 25, p. 9), and both thank Harmony Labs and Nielsen for the panel data (this paper, Acknowledgments; preprint version 1, p. 8). [[horta-ribeiro-2023-parler-deplatforming]] shares Watts with this paper and Hosseinmardi with the 2021 paper, and uses later Nielsen desktop and mobile panels, August 2020 to June 2021 (that note, Method). With the Parler paper the overlap is the group and the data supplier, not the same months of data. Count the three as one group, not as separate confirmations. The television and Comscore data used here are not shared with the other two.
 
 ## What it changes in the map
 It sets the base rate. Any card about misinformation effects must start from a share of attention well under 1% on this definition.

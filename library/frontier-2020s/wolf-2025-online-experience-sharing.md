@@ -14,16 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Participants watched a video on a shared screen together with pre-recorded partners,"
+      after: "Participants watched a video together with pre-recorded partners on a shared screen,"
 ---
 ## Thesis
 In person, people bond by attending to the same thing together, even in silence. The authors ask whether this still works on a shared screen. Their answer is that it does not when nobody communicates.
 
 ## Method
-A preregistered experiment in volume 19, issue 1, with 144 participants in the United States. Participants watched a video on a shared screen together with pre-recorded partners, or watched alone while those partners attended to something else. Both pairs and groups were tested. Bonding was self-reported. Equivalence tests compared conditions. Abstract read on OpenAlex.
+A preregistered experiment in volume 19, issue 1, with 144 participants in the United States. Participants watched a video together with pre-recorded partners on a shared screen, or watched it alone while those partners attended to something else. Both pairs and groups were tested. Bonding was self-reported. Equivalence tests compared conditions. Abstract read on OpenAlex.
 
 ## Key findings
 - Bonding scores were practically equivalent in the shared and the solo condition.

@@ -14,16 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 librarian_change: "2026-12-13: independence wording corrected; lucchini-2022 is independent of this paper only, not of desiderio-2025; status lowered from verified to reviewed until the skeptic re-checks the change."
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Re-check of the independence wording. Crossref record re-opened: authors Mancini, Desiderio, Di Clemente, Cimini; Sci Rep 12, 13780. verified_via OpenAlex search re-run and returns this record. Abstract re-read at OpenAlex: all findings and the no-validation caveat match. Shares Desiderio and Cimini with desiderio-2025 and no author with lucchini-2022; the shared independence group is the cautious choice and is explained."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The authors state that the model cannot be validated with available data."
+      after: "The authors state that available data cannot validate the model."
 ---
 ## Thesis
 Talk about GameStop on the r/wallstreetbets forum grew in volume and positive tone well before the price jump of mid-January 2021. The authors propose that rising engagement can push a forum from mixed opinions to consensus.
@@ -38,7 +44,7 @@ The authors describe the structure and time course of Reddit conversation data. 
 - The abstract gives no sample sizes or effect sizes, so none are given here.
 
 ## Replication and critique
-No retraction flag at OpenAlex. The authors state that the model cannot be validated with available data. The paper assumes Reddit users orchestrated a short squeeze. [[sec-2021-gamestop-staff-report]] found that short covering was a small share of buy volume, so the label is contested. A later paper from the same group, [[desiderio-2025-gamestop-collective-action]], adds timing tests. [[lucchini-2022-reddit-committed-minorities]] shares no author with this paper. It is not independent of the later paper, which shares two of its authors (Aiello and Alessandretti), so all three notes carry one independence group.
+No retraction flag at OpenAlex. The authors state that available data cannot validate the model. The paper assumes Reddit users orchestrated a short squeeze. [[sec-2021-gamestop-staff-report]] found that short covering was a small share of buy volume, so the label is contested. A later paper from the same group, [[desiderio-2025-gamestop-collective-action]], adds timing tests. [[lucchini-2022-reddit-committed-minorities]] shares no author with this paper. It is not independent of the later paper, which shares two of its authors (Aiello and Alessandretti), so all three notes carry one independence group.
 
 ## What it changes in the map
 It supplies an early-warning candidate: engagement and sentiment in a forum rise before the market move. It is a description plus an unvalidated model, so it supports a hypothesis, not a solid claim.

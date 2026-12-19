@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at Crossref (Journal of Marketing Theory and Practice 34(3), 439-460, six authors, online 6 Jan 2025) and OpenAlex abstract: hourly VAR, Granger tests and impulse responses; forums and Twitter/X over news portals at onset; keyword volume predicts buying; fixed prices; company transaction data. All match. The note states that Granger lead is not cause."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... a larger influence on the start of panic buying than online news"
+      after: "... a larger influence than online news portals on the start of panic"
 ---
 ## Thesis
 During a Hungarian fuel shortage under capped prices, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.
@@ -32,7 +38,7 @@ Time-series study at hourly resolution. Social-listening counts of fuel-related 
 
 ## Key findings
 All from the abstract.
-- Social media (forums and Twitter/X) had a larger influence on the start of panic buying than online news portals.
+- Social media (forums and Twitter/X) had a larger influence than online news portals on the start of panic buying.
 - The volume of content with specific keywords helped predict panic buying.
 - The abstract gives no effect sizes.
 

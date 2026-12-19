@@ -14,22 +14,30 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "limited the statement about the weight of police strategy to what the opened abstract says"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Motives, strategies and prior plans explain less than what happens between the"
+      after: "Motives, strategies and prior plans explain less than events between a march's"
+    - before: "A book-length comparative study of protests in Germany and the United States"
+      after: "A book-length comparative study of protests in the United States and Germany"
 ---
 ## Thesis
-Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. Motives, strategies and prior plans explain less than what happens between the start of a march and the first blow.
+Protest violence is produced inside the event, when routine interaction between police and protesters breaks down. Motives, strategies and prior plans explain less than events between a march's start and the first blow.
 
 ## Method
-A book-length comparative study of protests in Germany and the United States from 1960 to 2010. It traces each event step by step and weighs situational dynamics against police strategy and culture, protester claims, violent motives, the black bloc and agents provocateurs. Later chapters test the pattern on the Ferguson 2014 and Baltimore 2015 uprisings and on failed armed robberies. Publisher abstract read on OpenAlex. Case counts were not on the opened page.
+A book-length comparative study of protests in the United States and Germany from 1960 to 2010. It traces each event step by step and weighs situational dynamics against police strategy and culture, protester claims, violent motives, the black bloc and agents provocateurs. Later chapters test the pattern on the Ferguson 2014 and Baltimore 2015 uprisings and on failed armed robberies. Publisher abstract read on OpenAlex. Case counts were not on the opened page.
 
 ## Key findings
 - Unfolding situations can override the plans of both sides.

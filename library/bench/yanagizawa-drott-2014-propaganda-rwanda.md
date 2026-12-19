@@ -14,16 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "reworded a finding that tracked the abstract"
     - "red-team: added volume, issue and pages from Crossref; marked two Method statements that are not in the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- The broadcasts had a significant effect on participation in killings by"
+      after: "- Participation in killings, by militias and by ordinary civilians, was significantly"
 ---
 ## Thesis
 Mass media can drive participation in mass violence. Broadcasts by a popular Rwandan radio station that urged violence against the Tutsi minority raised killing in the villages that could receive them, and in neighbouring villages too.
@@ -32,7 +38,7 @@ Mass media can drive participation in mass violence. Broadcasts by a popular Rwa
 An observational study using village-level data from the 1994 genocide. The abstract confirms the village-level data, the comparison of villages with and without reception, and the estimate of spillovers between nearby villages. Two further points are not in the abstract opened and are not verified here: that variation in reception is treated as unrelated to violence, which would make it a natural experiment, and that participation is measured from prosecution records.
 
 ## Key findings
-- The broadcasts had a significant effect on participation in killings by militias and by ordinary civilians.
+- Participation in killings, by militias and by ordinary civilians, was significantly affected by the broadcasts.
 - About 51,000 perpetrators, roughly 10% of the overall violence, are attributed to the station.
 - Militia violence also rose in villages near those with reception.
 - By the paper's estimate, the spillover channel accounts for more militia violence than direct reception does.

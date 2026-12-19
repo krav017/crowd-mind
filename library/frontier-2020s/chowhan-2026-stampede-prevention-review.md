@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,12 +29,18 @@ review:
   fixes:
     - "Replication and critique: the citation-check bullet now records the full-text result (mismatch confirmed) in place of 'flagged, not proven'."
     - "Key findings: 'Measures most often named' became 'Measures the authors call consistently linked to better outcomes', which is what the Conclusion (p. 11) says."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Searches covered PubMed, Scopus, Web of Science, Google Scholar and the WHO"
+      after: "Searches covered Scopus, PubMed, Google Scholar, Web of Science and the WHO"
 ---
 ## Thesis
 No single measure prevents deaths in dense crowds. The authors argue that layered measures (layout, entry control, monitoring, trained staff, public messages) work better together than alone. They also say the evidence for any of this is thin and mostly comes from simulations and case descriptions.
 
 ## Method
-Systematic review registered in PROSPERO (CRD420251142906), following PRISMA 2020 and PRISMA-S. Searches covered PubMed, Scopus, Web of Science, Google Scholar and the WHO Global Health Library, for January 2010 to December 2025. Eligible designs were observational, quasi-experimental and simulation studies of crowd-safety interventions. Two reviewers screened and appraised. ROBINS-I was used for 7 intervention and simulation studies and the JBI cross-sectional checklist for 6 observational studies (Methods, Quality Assessment, p. 4). No meta-analysis: the studies were too different, so the synthesis is narrative, sorted into engineering, operational, technology and communication themes (Methods, Data Synthesis, p. 4).
+Systematic review registered in PROSPERO (CRD420251142906), following PRISMA 2020 and PRISMA-S. Searches covered Scopus, PubMed, Google Scholar, Web of Science and the WHO Global Health Library, for January 2010 to December 2025. Eligible designs were observational, quasi-experimental and simulation studies of crowd-safety interventions. Two reviewers screened and appraised. ROBINS-I was used for 7 intervention and simulation studies and the JBI cross-sectional checklist for 6 observational studies (Methods, Quality Assessment, p. 4). No meta-analysis: the studies were too different, so the synthesis is narrative, sorted into engineering, operational, technology and communication themes (Methods, Data Synthesis, p. 4).
 
 Sources opened on 2026-12-13. Record and abstract: Crossref (above), Public Health Reviews volume 47, article 1609310, published 18 June 2026, CC BY 4.0, no update notice. OpenAlex: https://api.openalex.org/works/doi:10.3389/phrs.2026.1609310 (is_retracted false, 0 citations). Full text: the journal PDF, https://www.ssph-journal.org/journals/public-health-reviews/articles/10.3389/phrs.2026.1609310/pdf (12 pages). Page numbers below are that PDF's.
 

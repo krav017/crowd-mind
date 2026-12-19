@@ -14,21 +14,27 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Abstract re-fetched on OpenAlex: 346 effect sizes, 129 datasets, N = 17,296, shifts of 32%, 37%, 48% all match. Volume 42(28), pages 24516-24541 match. No critique or retraction found. No edits."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The pool holds 346 effect sizes from 129 independent datasets with 17,296"
+      after: "The pool holds 346 effect sizes, drawn from 129 independent datasets, with"
 ---
 ## Thesis
 People move their estimates part of the way toward advice. How far they move depends mainly on what they are told about the adviser's quality.
 
 ## Method
-A meta-analysis of the judge-advisor paradigm. A participant gives an estimate, sees another person's estimate, and may revise. The weight of advice is the share of the gap that the participant closes. The pool holds 346 effect sizes from 129 independent datasets with 17,296 participants. All numbers are from the abstract returned by OpenAlex.
+A meta-analysis of the judge-advisor paradigm. A participant gives an estimate, sees another person's estimate, and may revise. The weight of advice is the share of the gap that the participant closes. The pool holds 346 effect sizes, drawn from 129 independent datasets, with 17,296 participants. All numbers are from the abstract returned by OpenAlex.
 
 ## Key findings
 - Participants shifted by 32%, 37% and 48% when the adviser was described as low, neutral or high in quality.

@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,6 +36,12 @@ redteam_round3:
   fixes:
     - "Key findings said some accounts posed as local news. The opened abstract names a News Feed type but does not say local; narrowed to 'accounts styled as news feeds'."
     - "Replication and critique said linked-data studies found no attitude change among those exposed. Bail 2020 measured interaction, not exposure, and both notes report no meaningful link rather than no change; reworded to match the two notes."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Five account types: Right Troll, Left Troll, News Feed, Hashtag Gamer"
+      after: "- Five account types: Left Troll, Right Troll, Fearmonger, Hashtag Gamer and"
 ---
 ## Thesis
 The Internet Research Agency (IRA) worked like a factory. It ran distinct types of Twitter account, each with a set job, and used each type in a consistent way.
@@ -44,7 +50,7 @@ The Internet Research Agency (IRA) worked like a factory. It ran distinct types 
 A mixed qualitative and quantitative study of Twitter accounts with known IRA affiliation. The activity covered runs from 9 September 2009 to 21 June 2018. The authors coded account handles into types, then compared how each type behaved day to day and around outside events. The record was confirmed at Crossref (volume 37, issue 4, pages 447-467) and the abstract read at OpenAlex. The number of accounts and tweets was not in the abstract and is not verified here.
 
 ## Key findings
-- Five account types: Right Troll, Left Troll, News Feed, Hashtag Gamer and Fearmonger.
+- Five account types: Left Troll, Right Troll, Fearmonger, Hashtag Gamer and News Feed.
 - Accounts of one type behaved alike. Types differed from each other in routine activity and in how they reacted to events.
 - The operation ran personas on both political sides at once, plus accounts styled as news feeds.
 - The authors compare the operation to an industrial assembly line: each account type was a standard part with one specialised job.

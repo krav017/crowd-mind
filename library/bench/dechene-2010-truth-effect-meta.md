@@ -14,16 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The within-items criterion is the rise in rated truth from the first"
+      after: "The within-items criterion is how much rated truth rises between the first"
 ---
 ## Thesis
 A statement seen before is judged more likely to be true than a new one. Repetition alone does this. The authors pool the experiments on this truth effect and ask how large it is under two ways of measuring it.
 
 ## Method
-A meta-analysis of 51 studies in which trivia statements were repeated and then rated for truth. It compares two criteria. The within-items criterion is the rise in rated truth from the first to the second showing of the same statement. The between-items criterion is the gap between repeated statements and new ones rated at the same session. Moderators were tested for each.
+A meta-analysis of 51 studies in which trivia statements were repeated and then rated for truth. It compares two criteria. The within-items criterion is how much rated truth rises between the first and second showing of the same statement. The between-items criterion is the gap between repeated statements and new ones rated at the same session. Moderators were tested for each.
 
 ## Key findings
 - Repetition raised truth ratings under both criteria.

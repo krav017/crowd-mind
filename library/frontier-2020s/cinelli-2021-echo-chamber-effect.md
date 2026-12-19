@@ -14,22 +14,28 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: quattrociocchi-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "red-team 2026-12-13: one finding reworded (it tracked the abstract word for word); the algorithm finding softened, because the abstract presents platform design as a likely influence, not as a tested cause"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Comparative observational analysis of more than 100 million pieces of content on"
+      after: "Comparative observational analysis. The data are over 100 million pieces of content"
 ---
 ## Thesis
 On controversial topics, users of Facebook and Twitter sort into like-minded clusters and pass information mostly within them. The degree of sorting depends on the platform.
 
 ## Method
-Comparative observational analysis of more than 100 million pieces of content on controversial topics, such as gun control, vaccination and abortion, from Gab, Facebook, Reddit and Twitter. Echo chambers were measured by homophily in interaction networks and by bias in diffusion toward like-minded peers. Record and abstract opened on OpenAlex.
+Comparative observational analysis. The data are over 100 million pieces of content on controversial topics, such as gun control, abortion and vaccination, taken from Reddit, Twitter, Facebook and Gab. Echo chambers were measured by homophily in interaction networks and by bias in diffusion toward like-minded peers. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - On Facebook and Twitter, most interaction took place inside clusters of like-minded users.

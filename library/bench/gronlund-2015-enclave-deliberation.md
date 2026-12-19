@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,12 +26,18 @@ review:
     - "added to Replication and critique: Strandberg, Himmelroos and Gronlund 2017 (abstract opened at OpenAlex), the direct test of rules versus free discussion"
     - "red-team 2 2026-12-13: the 2017 follow-up was called 'from the same university'; the three 2015 authors sit at three universities (OpenAlex). Reworded to the shared author and marked as not independent"
     - "red-team 2026-12-13: volume, issue and pages added to venue; one sentence with an unclear pronoun reworded"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "A population-based experiment with a pre-test and post-test."
+      after: "A population-based experiment that used a pre-test and a post-test."
 ---
 ## Thesis
 Like-minded discussion does not have to polarize. With deliberative norms and procedures in place, people in a like-minded group can move toward moderation.
 
 ## Method
-A population-based experiment with a pre-test and post-test. A survey identified people with permissive or restrictive attitudes to immigration. They were randomly assigned to like-minded small groups or to mixed groups of four permissive and four restrictive members. Discussions followed deliberative rules. Record and abstract were read via OpenAlex; volume 37, issue 4, pages 995 to 1020 via Crossref. The abstract gives no total sample size.
+A population-based experiment that used a pre-test and a post-test. A survey identified people with permissive or restrictive attitudes to immigration. They were randomly assigned to like-minded small groups or to mixed groups of four permissive and four restrictive members. Discussions followed deliberative rules. Record and abstract were read via OpenAlex; volume 37, issue 4, pages 995 to 1020 via Crossref. The abstract gives no total sample size.
 
 ## Key findings
 - People with anti-immigrant attitudes became more tolerant even in like-minded groups.

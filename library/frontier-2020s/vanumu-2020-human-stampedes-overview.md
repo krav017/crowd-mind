@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,12 +26,18 @@ review:
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
   redteam:
     - "2026-12-13 Phase 5 red-team, from scratch: minor. Crossref (CC BY 4.0, online 12 August 2020, no update-to) and OpenAlex (is_retracted false) re-fetched; title, three authors, Collective Dynamics 5, A83 and DOI match. Full text opened (collective-dynamics.eu, article A83): a three-page paper from the PED2018 conference proceedings. All six percentages and 137, 1883 and 2017 confirmed. Fixes: 'deadly' dropped from the Thesis (the paper does not say every listed event had deaths); 'sources are mostly reports' replaced by the paper's list (reports, journal papers, web searches); one trigger per event now located in Table 1; the fire share is not given as a number, so 'a large remainder' for rumours and fire narrowed to rumours at 21%; coding rules and second coder are absent from the full text, not only the abstract. frontier/review.md line 241 called all four databases press-based; this one is not, and the line was narrowed. OpenAlex citing works (11): nothing relevant."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Each was assigned a triggering factor: rumours, fire, structural failure, narrow passage,"
+      after: "Each was assigned a triggering factor: overcrowding, narrow passage, structural failure, fire,"
 ---
 ## Thesis
 A list of 137 crowd incidents over 134 years can be sorted by trigger. Physical squeeze points and overcrowding account for the largest shares of deaths, but rumours are a substantial trigger too, and fire appears among the triggers.
 
 ## Method
-The authors compiled 137 incidents worldwide from 1883 to 2017 with event type, place, deaths, injuries, probable reason and type of source. Each was assigned a triggering factor: rumours, fire, structural failure, narrow passage, overcrowding or other. Shares of deaths and injuries were then tallied. Abstract read on OpenAlex; the full text was opened at collective-dynamics.eu. It is a three-page paper from the PED2018 conference proceedings. Data came from reports, journal papers and web searches. Table 1 lists one trigger per event.
+The authors compiled 137 incidents worldwide from 1883 to 2017 with event type, place, deaths, injuries, probable reason and type of source. Each was assigned a triggering factor: overcrowding, narrow passage, structural failure, fire, rumours or other. Shares of deaths and injuries were then tallied. Abstract read on OpenAlex; the full text was opened at collective-dynamics.eu. It is a three-page paper from the PED2018 conference proceedings. Data came from reports, journal papers and web searches. Table 1 lists one trigger per event.
 
 ## Key findings
 - Religious gatherings: 64% of all deaths and 51% of injuries.

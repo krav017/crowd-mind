@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Every study that found clear evidence of echo chambers used digital"
+      after: "- Every study reporting clear evidence of echo chambers used digital trace"
 ---
 ## Thesis
 Whether a study finds echo chambers on social media depends on how it looks. Conceptual and methodological choices shape the answer.
@@ -26,7 +32,7 @@ Whether a study finds echo chambers on social media depends on how it looks. Con
 A systematic review of 55 studies that test for echo chambers on social media. The authors classify each study by focus, method and result, then look for patterns across the set. It is a narrative classification, not a meta-analysis: no pooled effect size is reported in the abstract. Record and abstract read at Crossref; abstract also read at https://api.openalex.org/works/doi:10.12840/issn.2255-4165.028. Crossref gives the second author as Borge-Bravo.
 
 ## Key findings
-- Every study that found clear evidence of echo chambers used digital trace data.
+- Every study reporting clear evidence of echo chambers used digital trace data.
 - Every study that found no evidence used self-reported data.
 - The authors recommend combining the two kinds of data in one design.
 - Counts of studies in each group: not verified on an opened page.

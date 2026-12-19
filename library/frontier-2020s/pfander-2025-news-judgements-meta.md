@@ -14,19 +14,27 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "It pooled 303 effect sizes from 67 experimental articles in which"
+      after: "It pooled 303 effect sizes, taken from 67 experimental articles in which"
+    - before: "- True news was rated more accurate than false news: Cohen's d"
+      after: "- Accuracy ratings were higher for true news than for false news,"
 ---
 ## Thesis
 Ordinary readers can tell true news from fact-checked false news. When they err, they err toward doubt, not toward belief.
 
 ## Method
-A systematic literature review with a preregistered meta-analysis. It pooled 303 effect sizes from 67 experimental articles in which participants rated the accuracy of true headlines and of false headlines that fact-checkers had flagged. The pooled sample is 194,438 participants from 40 countries on 6 continents.
+A systematic literature review with a preregistered meta-analysis. It pooled 303 effect sizes, taken from 67 experimental articles in which participants rated the accuracy of true headlines and of false headlines that fact-checkers had flagged. The pooled sample is 194,438 participants from 40 countries on 6 continents.
 
 ## Key findings
-- True news was rated more accurate than false news: Cohen's d = 1.12, interval 1.01 to 1.22.
+- Accuracy ratings were higher for true news than for false news, with Cohen's d = 1.12, interval 1.01 to 1.22.
 - People were better at rejecting false news than at accepting true news: d = 0.32, interval 0.24 to 0.39.
 - Whether a story matched the reader's politics did not change discernment.
 - Readers were more sceptical of stories that clashed with their politics: d = 0.78, interval 0.62 to 0.94.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,12 +27,18 @@ review:
   fixes:
     - "Title punctuation set to the Crossref record (dash, not colon)."
     - "'Many included sources are likely case studies' was a guess not traceable to the abstract; replaced with what the abstract does and does not say."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The search covered Scopus, PubMed, JSTOR, ScienceDirect and Google Scholar, plus reference"
+      after: "The search covered Google Scholar, ScienceDirect, JSTOR, PubMed and Scopus, plus reference"
 ---
 ## Thesis
 First responders who expect panic, looting and social breakdown make worse decisions. The harm in many disaster responses comes from those expectations more than from the hazard.
 
 ## Method
-A systematic scoping review reported to PRISMA-ScR guidelines. The search covered Scopus, PubMed, JSTOR, ScienceDirect and Google Scholar, plus reference lists and forward citations from 2020 onward. It asked how myth beliefs shape the decisions of responders such as police and fire services during the response phase. 859 sources were identified and 21 met the inclusion criteria. Details are from the abstract on OpenAlex; the Crossref record confirmed the authors and venue.
+A systematic scoping review reported to PRISMA-ScR guidelines. The search covered Google Scholar, ScienceDirect, JSTOR, PubMed and Scopus, plus reference lists and forward citations from 2020 onward. It asked how myth beliefs shape the decisions of responders such as police and fire services during the response phase. 859 sources were identified and 21 met the inclusion criteria. Details are from the abstract on OpenAlex; the Crossref record confirmed the authors and venue.
 
 ## Key findings
 - Myth beliefs act at several levels: organisational culture, training, procedures, policy and public communication.

@@ -14,16 +14,22 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Re-fetched https://api.openalex.org/works/doi:10.1111/josi.12520 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. The three claimed effects and the word \"initial\" are in the abstract."
     - "Evidence type review is honest: narrative, no pooled effect. The 2026 preprint DOI resolves on Crossref to a paper from the same group. Field counter-evidence is linked."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Exclusion raised willingness to take illegal and violent action for a"
+      after: "- Exclusion raised willingness to act illegally and violently for a political"
 ---
 ## Thesis
 Being shut out by others pushes people toward radical groups and radical acts. Exclusion is one of the triggers of radicalization, and experiments have begun to show it.
@@ -34,7 +40,7 @@ A narrative review of research programmes, mostly experiments that manipulate ex
 ## Key findings
 - Exclusion raised willingness to fight and die for a cause.
 - Exclusion raised approval of extreme and violent political parties and actions.
-- Exclusion raised willingness to take illegal and violent action for a political cause.
+- Exclusion raised willingness to act illegally and violently for a political cause.
 - The authors call the experimental evidence "initial" and set out an agenda for further work.
 
 ## Replication and critique

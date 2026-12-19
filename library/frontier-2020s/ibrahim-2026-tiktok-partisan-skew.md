@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,12 @@ review:
     - "Full text re-opened at PMC13293873. Checked at location: 21 accounts a week, seven conditions, Neutral only in Georgia, 30 April to 4 November 2024, AsPredicted preregistration, 323 runs, 284,093 (176,252 unique) (Experimental setup); 1 day conditioning and 6 days recommendations, up to 400 and 1,200 videos (Main); 40,264 transcripts, 22.8% and 26.2%, majority vote of three LLMs (Measuring political content); 11.8% in Results against 11.5% in abstract and Discussion; 48 counterfactual models (Political recommendation rates); tone (Discussion); 8 of 12 Democratic seeds from office holders, ages 22 to 24, bot detection after 11 November (Limitations)."
     - "Retraction and comment search: 48 citing works in OpenAlex screened by title; one related audit, no comment or failed replication."
     - "Close wording: the only 7-word run shared with the full text is a list of three state names."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Democratic-seeded bots got about 7.5% more cross-partisan content, mostly anti-Democratic."
+      after: "Democratic-seeded bots got more cross-partisan content, by about 7.5%, mostly anti-Democratic."
 ---
 ## Thesis
 On TikTok's For You feed during the 2024 US campaign, bot accounts trained on Republican videos were fed more same-side content than bots trained on Democratic videos, and the Democratic bots were fed more opposing content, mostly attacks on Democrats. Engagement metrics that the authors could observe do not explain the gap.
@@ -37,7 +43,7 @@ Design (full text, section Experimental setup). A sock-puppet audit. Each week f
 
 ## Key findings
 - Scale (Experimental setup): 323 successful runs over 27 weeks; 284,093 recommended videos watched (176,252 unique). 40,264 videos had transcripts, which covered 22.8% of the unique videos and 26.2% of all recommendations (section Measuring political content).
-- Asymmetry (abstract and Discussion): Republican-seeded bots received about 11.5% more same-side content than their Democratic-seeded counterparts; Democratic-seeded bots got about 7.5% more cross-partisan content, mostly anti-Democratic. The Results section (Political recommendation rates, text after Fig. 2) states the co-partisan gap as about 11.8% rather than 11.5%; the paper uses both figures.
+- Asymmetry (abstract and Discussion): Republican-seeded bots received about 11.5% more same-side content than their Democratic-seeded counterparts; Democratic-seeded bots got more cross-partisan content, by about 7.5%, mostly anti-Democratic. The Results section (Political recommendation rates, text after Fig. 2) states the co-partisan gap as about 11.8% rather than 11.5%; the paper uses both figures.
 - Drift (Political recommendation rates): both seeded groups received more same-side content as the campaign went on, and the rise was larger for Republican bots in all three states.
 - Engagement checks (Political recommendation rates; Supplementary Note 3 not opened): 48 counterfactual models built only on observable likes, comments, plays and follower counts predicted a smaller Republican skew than observed.
 - Tone (Discussion): videos attacking the other side were recommended more often than videos supporting one's own side.

@@ -14,16 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... strategies built on extreme quintiles of retail order imbalance."
+      after: "... strategies built on the extreme quintiles of that imbalance."
 ---
 ## Thesis
 Two findings look contradictory: retail order imbalance predicts higher returns, yet retail investors lose money on their trades. Both are true, because retail buying is concentrated in attention-grabbing stocks that go on to underperform.
 
 ## Method
-Empirical study of retail order imbalance and later returns. The authors split stocks by how heavily retail investors trade them and compare long-short strategies built on extreme quintiles of retail order imbalance. Standard tests weight all stocks equally, while retail money is weighted toward a few salient names. Record and abstract opened via OpenAlex; Crossref gives online publication in May 2023 and print in September 2024. Sample period is not in the abstract.
+Empirical study of retail order imbalance and later returns. The authors split stocks by how heavily retail investors trade them and compare long-short strategies built on the extreme quintiles of that imbalance. Standard tests weight all stocks equally, while retail money is weighted toward a few salient names. Record and abstract opened via OpenAlex; Crossref gives online publication in May 2023 and print in September 2024. Sample period is not in the abstract.
 
 ## Key findings
 - Among stocks with heavy retail trading, the long-short strategy earned an annualized return of -14.8%.

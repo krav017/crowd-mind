@@ -14,25 +14,33 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... with methods that control for joint cascade statistics: the true and false"
+      after: "... with methods that apply controls for joint cascade statistics: the true and"
+    - before: "- For videos, images, news and petitions, structural differences remain after size"
+      after: "- Among videos, images, news and petitions, the structural differences remain after"
 ---
 ## Thesis
 Depth, breadth and speed of a cascade all depend on its size. Compare cascades of equal size, and most of the reported structural gap between false and true news disappears.
 
 ## Method
-Reanalysis of two published Twitter datasets with methods that control for joint cascade statistics: the true and false news cascades of [[vosoughi-2018-true-false-news]], and a comparison of videos, pictures, news and petitions by Goel and colleagues. The authors also analyse classical diffusion models. Record and abstract opened on OpenAlex.
+Reanalysis of two published Twitter datasets with methods that apply controls for joint cascade statistics: the true and false news cascades of [[vosoughi-2018-true-false-news]], and the comparison by Goel and colleagues of videos, pictures, news and petitions. The authors also analyse classical diffusion models. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - For false and true news, the reported structural differences are almost entirely explained by false cascades being larger.
-- For videos, images, news and petitions, structural differences remain after size is controlled.
+- Among videos, images, news and petitions, the structural differences remain after size is controlled.
 - The authors read this as true and false news spreading by similar mechanisms, differing mainly in basic infectiousness.
 - The abstract gives no numbers.
 

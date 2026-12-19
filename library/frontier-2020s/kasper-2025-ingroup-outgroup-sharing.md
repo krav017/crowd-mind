@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; N = 609 is in the abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- The authors name polarised politicians and their followers, malign actors and"
+      after: "- The authors name malign actors, ranking algorithms, and polarised politicians with"
 ---
 ## Thesis
 When asked what they would share, US partisans choose posts that favour their own party over posts that attack the other. The viral edge of hostile content may come from the platform and from a vocal few, not from what most users prefer.
@@ -34,7 +40,7 @@ Three experiments with US partisans who use social media regularly, 609 particip
 - Participants consistently preferred to share posts favouring their own party over posts denigrating the opposition.
 - The preference largely held under in-group threat.
 - It largely held when participants were pushed to want viral reach.
-- The authors name polarised politicians and their followers, malign actors and ranking algorithms as possible sources of the earlier observational results.
+- The authors name malign actors, ranking algorithms, and polarised politicians with their followers as possible sources of the earlier observational results.
 
 ## Replication and critique
 No retraction (OpenAlex, Crossref). Published in 2025; no replication found. The team is independent of the labs behind [[rathje-2021-outgroup-animosity]] and [[yu-2024-partisanship-social-media]]. The outcome is stated intention in a survey, not behaviour on a platform, and 609 people across three studies is small. It does not contradict the observational result. Engagement data count the acts of the users who do engage; this study samples what typical partisans say they prefer. The two fit together if a minority of users or the ranking system produces most of the hostile engagement. [[milli-2025-engagement-divisive-content]] shows that engagement ranking does amplify out-group hostile posts.

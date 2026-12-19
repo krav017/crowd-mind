@@ -14,21 +14,27 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "The team generated 720 persuasive messages on 10 US political issues from"
+      after: "The team used 24 language models, which span several orders of magnitude"
 ---
 ## Thesis
 Bigger models are not much more persuasive. For one-shot political messages, persuasiveness flattens quickly as model size grows.
 
 ## Method
-The team generated 720 persuasive messages on 10 US political issues from 24 language models that span several orders of magnitude in size. A randomized survey experiment with N = 25,982 estimated how persuasive each model's messages were. Abstract read at Crossref.
+The team used 24 language models, which span several orders of magnitude in size, to generate 720 persuasive messages across 10 US political issues. A randomized survey experiment with N = 25,982 estimated how persuasive each model's messages were. Abstract read at Crossref.
 
 ## Key findings
 - Returns to size diminish sharply. Frontier models were only slightly more persuasive than models at least ten times smaller.

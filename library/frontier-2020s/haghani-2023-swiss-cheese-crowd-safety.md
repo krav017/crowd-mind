@@ -14,15 +14,23 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (OpenAlex; 20 authors counted, five layers traced, one quote of 8 words checked against the abstract)"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Five layers are named: regulation and policy, planning and risk assessment,"
+      after: "- Five layers are named: incident response, community preparedness, operational control, planning"
+    - before: "... Vision Zero target: deaths and severe injuries in crowded spaces brought to"
+      after: "... Vision Zero target: bring crowded-space deaths and severe injuries to zero by"
 ---
 ## Thesis
 No single measure keeps a crowd safe. Safety comes from several imperfect layers stacked so that when one fails another still stops the accident. The authors borrow the Swiss cheese picture from accident research and apply it to crowds.
@@ -31,11 +39,11 @@ No single measure keeps a crowd safe. Safety comes from several imperfect layers
 A position and roadmap paper by 20 authors from research and practice. It is an argument built on prior accident records and professional experience. It reports no new data and no test of the model. Abstract read on OpenAlex.
 
 ## Key findings
-- Five layers are named: regulation and policy, planning and risk assessment, operational control, community preparedness, and incident response.
+- Five layers are named: incident response, community preparedness, operational control, planning and risk assessment, and regulation and policy.
 - The model needs better use of technology for real-time data, communication, coordination and response.
 - Public education and a wide crowd safety culture are called an overlooked last line of defence, for the moment when planning and control have failed.
 - The authors state there is "no panacea solution to the crowd safety problem".
-- They call for a global Vision Zero target: deaths and severe injuries in crowded spaces brought to zero by a set year.
+- They call for a global Vision Zero target: bring crowded-space deaths and severe injuries to zero by a set year.
 
 ## Replication and critique
 No retraction (OpenAlex record). The model is a framework, so it cannot be replicated; it can only be evaluated, and no evaluation was found. No evidence is offered in the abstract that public education lowers crowd deaths. Putting weight on the public's own preparedness can shift attention from organisers, which is the failure documented in [[hillsborough-independent-panel-2012-report]] and [[helbing-2012-love-parade]]. Base rates for judging progress are in [[feliciani-2023-crowd-accident-trends]].

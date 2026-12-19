@@ -14,10 +14,18 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... as often as posts about the in-group."
+      after: "... as often as those about the in-group."
+    - before: "- Out-group language was about 4.8 times as strong a predictor as"
+      after: "- As a predictor, out-group language had about 4.8 times the strength"
 ---
 ## Thesis
 Posts about the political enemy travel further than posts about one's own side. The authors argue that this gives platforms and posters a perverse reason to produce hostile content.
@@ -26,9 +34,9 @@ Posts about the political enemy travel further than posts about one's own side. 
 Observational analysis of 2,730,215 posts on Facebook and Twitter from news media accounts and members of the United States Congress. Published in volume 118, issue 26, article e2024292118. Word lists flag in-group, out-group, negative and moral-emotional language. Models predict shares, retweets and reactions. Abstract read on OpenAlex.
 
 ## Key findings
-- Posts about the out-group were shared about twice as often as posts about the in-group.
+- Posts about the out-group were shared about twice as often as those about the in-group.
 - Each extra out-group term raised the odds of a share by 67%.
-- Out-group language was about 4.8 times as strong a predictor as negative affect words and about 6.7 times as strong as moral-emotional words.
+- As a predictor, out-group language had about 4.8 times the strength of negative affect words and about 6.7 times the strength of moral-emotional words.
 - Out-group language predicted angry reactions. In-group language predicted love reactions.
 - The pattern held across party and platform, and was stronger for politicians than for media accounts.
 

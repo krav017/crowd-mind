@@ -14,21 +14,27 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at Crossref (Memory and Cognition 47(8), 1445-1456) and OpenAlex abstract: crossed post and comment stance; rejecting comments lowered perceived reader consensus; consensus partly shaped beliefs; no numbers. Correction 10.3758/s13421-019-00965-x confirmed at Crossref (update-to this DOI) and its text at Europe PMC (PMID 31372845): figure intervals and lines omitted in production. All match."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "blog posts that did or did not support the scientific consensus on"
+      after: "blog posts that either supported the scientific consensus on climate change or"
 ---
 ## Thesis
 Comments under a blog post change what readers think other readers believe, and that perceived consensus in turn shapes readers' own views on climate science.
 
 ## Method
-Experiment that crossed two factors: blog posts that did or did not support the scientific consensus on climate change, and comments that did or did not support it. Outcomes: perceived consensus among readers, and the reader's own attitudes. Abstract read in OpenAlex (https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y); metadata from Crossref. Full text not read; sample size and effect sizes are not given here.
+Experiment that crossed two factors: blog posts that either supported the scientific consensus on climate change or did not, and comments that did or did not support it. Outcomes: perceived consensus among readers, and the reader's own attitudes. Abstract read in OpenAlex (https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y); metadata from Crossref. Full text not read; sample size and effect sizes are not given here.
 
 ## Key findings
 From the abstract:

@@ -14,18 +14,24 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "reworded a finding that tracked the abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Towns where Fox News entered the cable line-up by 2000 moved toward"
+      after: "Towns whose cable line-up gained Fox News by 2000 moved toward the"
 ---
 ## Thesis
-A slanted news channel can shift votes. Towns where Fox News entered the cable line-up by 2000 moved toward the Republican candidate compared with towns where it had not.
+A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.
 
 ## Method
 An observational natural experiment. Between October 1996 and November 2000 Fox News was added to cable systems in 20% of United States towns. The authors argue that, given controls, which towns got it was largely idiosyncratic. They compare changes in presidential vote share from 1996 to 2000 across 9,256 towns, and also examine turnout and Senate votes.

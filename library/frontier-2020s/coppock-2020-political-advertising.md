@@ -14,21 +14,29 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the 2026 Canadian conceptual replication"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Average effects of persuasive messages are small. A common defence"
+      after: "Persuasive messages have small effects on average. A common defence"
+    - before: "receiver (partisanship), content (attack or promotional) and context (battleground state or not,"
+      after: "receiver (partisanship), content (promotional or attack) and context (battleground state or not,"
 ---
 ## Thesis
-Average effects of persuasive messages are small. A common defence is that averages hide big effects for the right ad, audience or moment. The authors test that defence and reject it.
+Persuasive messages have small effects on average. A common defence is that averages hide big effects for the right ad, audience or moment. The authors test that defence and reject it.
 
 ## Method
-A survey experiment repeated weekly during the 2016 United States presidential campaign. The team tested 49 real campaign advertisements in 59 separate randomised experiments on about 34,000 people. They looked for differences in effect by sender (candidate or outside group), receiver (partisanship), content (attack or promotional) and context (battleground state or not, primary or general, early or late).
+A survey experiment repeated weekly during the 2016 United States presidential campaign. The team tested 49 real campaign advertisements in 59 separate randomised experiments on about 34,000 people. They looked for differences in effect by sender (candidate or outside group), receiver (partisanship), content (promotional or attack) and context (battleground state or not, primary or general, early or late).
 
 ## Key findings
 - Average effects on candidate favourability and vote choice were small.

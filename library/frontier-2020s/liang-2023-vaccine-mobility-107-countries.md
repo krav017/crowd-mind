@@ -14,16 +14,26 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: google-mobility-oxcgrt-panels
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-14
   notes:
     - "skeptic check 2026-12-14: Crossref record re-fetched (title, five authors, J Glob Health 13, article 06009, published 2023-04-07, no update relation); OpenAlex abstract re-fetched (is_retracted false, 10 citing works); the open PDF downloaded from jogh.org (13 pages) and every locator opened: about 75,600 country-days (p. 3); 50, 30 and 27 countries by income (p. 4); four location types, parks and residences left out (p. 3); random effects for mobility, fixed effects for case growth, Gelbach decomposition (p. 3); robustness list (pp. 4-5); 39,450 post-vaccination country-days (p. 8); 0.28 points, CI -0.43 to -0.13 (p. 7); limits (p. 10) and no causal inference (p. 11). Abstract figures 1.4 to 4.3, 7.9 (5.3 to 10.5), 19.2 (15.1 to 23.2), 33.4%, 26.4%, 15.4% match. The stringency control is confirmed (PDF p. 4 and the mobility table, p. 6)."
     - "Grade-relevant: primary observational panel; the authors' own causal disclaimer is stated; the confound with reopening and fatigue is stated fairly. Seven-word overlaps with the abstract are the title and data-source names only. No trading advice."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Data: Google COVID-19 Community Mobility Reports, the Oxford COVID-19 Government Response"
+      after: "- Data: World Development Indicators, Our World in Data, Oxford COVID-19 Government"
+    - before: "in four location types: retail and recreation, transit stations, grocery stores and"
+      after: "in four location types: workplaces, retail and recreation, transit stations, and grocery"
+    - before: "- The rise was larger in lower-income countries, up to 7.9 points"
+      after: "- In lower-income countries the rise was larger, up to 7.9 points"
 ---
 ## Thesis
 As COVID-19 vaccine coverage rose across countries, people went out more. That extra movement gave back part of what vaccination gained against case growth. The authors read this as risk compensation (the Peltzman effect): people take more risks when they feel protected.
@@ -31,15 +41,15 @@ As COVID-19 vaccine coverage rose across countries, people went out more. That e
 ## Method
 - Records opened on 2026-12-14: Crossref (in verified_via; published 7 April 2023). OpenAlex (`https://api.openalex.org/works/doi:10.7189/jogh.13.06009`) for the abstract. The open-access PDF at `https://jogh.org/wp-content/uploads/2023/04/jogh-13-06009n.pdf` (13 pages) for methods and limitations. Page numbers below are that PDF's pages.
 - Design: an observational country-day panel of 107 countries from 15 February 2020 to 6 February 2022, about 75,600 country-days (p. 3; Abstract). 50 high-income, 30 upper-middle-income and 27 lower-middle-income countries (p. 4).
-- Data: Google COVID-19 Community Mobility Reports, the Oxford COVID-19 Government Response Tracker, Our World in Data and World Development Indicators (Abstract).
-- Outcome: daily mobility against a pre-pandemic baseline in four location types: retail and recreation, transit stations, grocery stores and pharmacies, and workplaces. Parks and residences were left out (p. 3).
+- Data: World Development Indicators, Our World in Data, Oxford COVID-19 Government Response Tracker and Google COVID-19 Community Mobility Reports (Abstract).
+- Outcome: daily mobility against a pre-pandemic baseline in four location types: workplaces, retail and recreation, transit stations, and grocery stores and pharmacies. Parks and residences were left out (p. 3).
 - Models: country random effects for mobility. A separate case-growth model with country fixed effects used only post-vaccination data, about 39,450 country-days (p. 3 and p. 8). A Gelbach decomposition estimated how much of the vaccine coefficient on case growth is offset once mobility is added (p. 3).
 - Robustness: country fixed effects, 7-day moving averages, a 7-day lag on coverage, instrumental variables for coverage, and booster terms (pp. 4-5).
 
 ## Key findings
 From the abstract, checked against the PDF (p. 1, p. 6, p. 9):
 - Each 10-percentage-point rise in vaccine coverage went with a 1.4 to 4.3 percentage-point rise in mobility, depending on location type (P < 0.001).
-- The rise was larger in lower-income countries, up to 7.9 points (95% CI 5.3 to 10.5). It was also larger early in rollouts, up to 19.2 points (95% CI 15.1 to 23.2).
+- In lower-income countries the rise was larger, up to 7.9 points (95% CI 5.3 to 10.5). It was also larger early in rollouts, up to 19.2 points (95% CI 15.1 to 23.2).
 - This vaccination-linked mobility cut the vaccine's measured effect on case growth by 33.4% for retail and recreation, 26.4% for transit stations and 15.4% for grocery stores and pharmacies.
 - In the base model without mobility, a 10-point rise in effective coverage went with a 0.28-point fall in the daily case growth rate (95% CI -0.43 to -0.13) (p. 7).
 - The authors conclude that the extra mobility weakened the vaccine's effect on case growth but did not cancel it.

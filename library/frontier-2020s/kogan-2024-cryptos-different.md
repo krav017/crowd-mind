@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- In cryptocurrencies, the same traders follow a momentum-like pattern."
+      after: "- In cryptocurrencies, the pattern these same traders follow is momentum-like."
 ---
 ## Thesis
 The same retail traders behave in opposite ways across assets. They lean against price moves in stocks and gold, and chase price moves in cryptocurrencies.
@@ -32,7 +38,7 @@ Observational study of account-level trading data from the retail platform eToro
 
 ## Key findings
 - In stocks and gold, retail traders are contrarian: they buy dips and sell rises.
-- In cryptocurrencies, the same traders follow a momentum-like pattern.
+- In cryptocurrencies, the pattern these same traders follow is momentum-like.
 - The gap is not explained by trader characteristics, the mix of investors, inattention, fee differences or a taste for lottery-like assets.
 - The authors' conjecture: traders believe a rising crypto price makes wide adoption more likely, so a price rise raises their expected future price.
 The abstract gives no sample size or effect sizes; none are recorded here.

@@ -14,21 +14,27 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Crossref and OpenAlex re-fetched: single author, volume 43, issue 1, pages 36-54, online 21 July 2025 match. Abstract gives 10 deaths, 50,000 attendees, thousands injured and 11 publications. No update or retraction on Crossref."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Textual analysis of the festival's coverage in 11 major news and popular"
+      after: "Textual analysis of how 11 major publications in news and popular culture"
 ---
 ## Thesis
 News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.
 
 ## Method
-Textual analysis of the festival's coverage in 11 major news and popular culture publications. Abstract read on OpenAlex; record confirmed on Crossref. Crossref dates first publication to July 2025; the journal issue is volume 43, number 1.
+Textual analysis of how 11 major publications in news and popular culture covered the festival. Abstract read on OpenAlex; record confirmed on Crossref. Crossref dates first publication to July 2025; the journal issue is volume 43, number 1.
 
 ## Key findings
 - The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others.

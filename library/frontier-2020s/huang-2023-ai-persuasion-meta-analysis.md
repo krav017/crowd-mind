@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,12 +25,18 @@ review:
     - "red-team 2026-12-13: reworded three passages that tracked the abstract"
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "removed an untraceable statement that many pooled studies were label-only designs; the abstract does not give that share"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Each study compared AI and human agency on persuasion outcomes: perceptions, attitudes,"
+      after: "Each study compared human and AI agency on outcomes of persuasion: perceptions,"
 ---
 ## Thesis
 Across experiments that compare an AI source with a human source, the two persuade about equally.
 
 ## Method
-A meta-analysis of 121 randomized experiments, total N = 53,977. Each study compared AI and human agency on persuasion outcomes: perceptions, attitudes, intentions and behaviours. The AI agents filled many roles; the abstract names assistants, journalists and doctors as examples. Abstract read at Crossref.
+A meta-analysis of 121 randomized experiments, total N = 53,977. Each study compared human and AI agency on outcomes of persuasion: perceptions, attitudes, intentions and behaviours. The AI agents filled many roles; the abstract names assistants, journalists and doctors as examples. Abstract read at Crossref.
 
 ## Key findings
 - Pooled over all outcomes, AI and human sources persuaded equally.

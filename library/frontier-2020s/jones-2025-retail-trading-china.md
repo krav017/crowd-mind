@@ -14,15 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; the Tan, Zhang and Zhang 2024 abstract was also re-opened and matches"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... public news, and show overconfidence and a taste for gambling."
+      after: "... public news, and are overconfident with a taste for gambling."
 ---
 ## Thesis
 Retail investors are not one crowd. In China, small accounts trade badly and large accounts trade well.
@@ -32,7 +38,7 @@ Observational study with complete account-level data from China. Retail investor
 
 ## Key findings
 - Trading by retail investors with smaller accounts predicts future returns with the wrong sign.
-- Small accounts chase daily momentum, do not process public news, and show overconfidence and a taste for gambling.
+- Small accounts chase daily momentum, do not process public news, and are overconfident with a taste for gambling.
 - Retail investors with larger balances predict returns correctly, trade against recent moves, and use public news.
 - Small investors lose through poor stock picking and through costs. Large investors pick well, but costs cancel the gain.
 

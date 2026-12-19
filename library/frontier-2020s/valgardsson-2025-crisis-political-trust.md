@@ -14,10 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Trust in implementing institutions has been stable or rising."
+      after: "- For implementing institutions, trust has been stable or rising."
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.
@@ -27,7 +33,7 @@ A pooled analysis of survey data in volume 55, article e15. It combines 3,377 su
 
 ## Key findings
 - Trust in representative institutions has generally declined in recent decades worldwide.
-- Trust in implementing institutions has been stable or rising.
+- For implementing institutions, trust has been stable or rising.
 - Countries and regions differ a great deal.
 - The abstract does not list the six institutions or the size of the decline. Not verified.
 

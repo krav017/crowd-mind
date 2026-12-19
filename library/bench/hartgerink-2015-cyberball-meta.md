@@ -52,15 +52,32 @@ review_2026_12_19h:
   not_fixed_reported:
     - "Cards that depend on it names Exclusion as a recruitment lever. map/ searched for the slug: one card carries it, need-to-belong. For the librarian."
     - "The need-to-belong card (Evidence) repeats 'd above 1.4' from this note. It should follow whatever wording the librarian settles on."
+librarian_fix_2026_12_19b:
+  date: 2026-12-19
+  agent: librarian
+  trigger: "review_2026_12_19h failed Key findings, first bullet: it gave only the abstract's figure, which is higher than the one in the Results. The same review reported that the Cards line named a card that does not cite this note."
+  opened:
+    - "Open full text, PMC4449005, through NCBI efetch, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4449005&rettype=xml (HTTP 200, 223,974 bytes; licence CC BY 4.0). Read: the abstract; Results, Primary analyses, Simple ostracism effect (Hypothesis 1), all three paragraphs; Discussion, second paragraph."
+  confirmed:
+    - "Abstract: the average effect is given as d above 1.4 in absolute size."
+    - "Results, Primary analyses, Simple ostracism effect (Hypothesis 1), first paragraph: random-effects model, k = 120, average d = -1.36, 95% CI -1.54 to -1.18. This is the first measure, taken straight after the game."
+    - "Same section, second paragraph: mixed-effects regression on the last measure, k = 95, with time since the game as predictor; intercept d = -0.76, 95% CI -0.91 to -0.61."
+    - "Discussion, second paragraph: the effect fell from d = -1.36 on the first measure to d = -.76 on the last."
+  noted:
+    - "The Results section is not fully consistent on the last measure. The second paragraph closes with a summary of about -0.73 standard deviation units at the mean time of 4.85 minutes, and the third paragraph gives the last-measure 95% CI as -0.86 to -0.59. The bullet reports the intercept and its own interval, -0.76 and -0.91 to -0.61, as the regression paragraph and the Discussion state them."
+    - "map/ searched for this slug: one card cites it, need-to-belong (sources list and three body citations). No card named Exclusion as a recruitment lever exists."
+  change: "Key findings, first bullet: now gives the abstract's figure and the Results figures, each with its locator. Method, last sentence: three passages became four, because the Discussion's second paragraph is now cited. Cards that depend on it: reduced to the one card that cites this note, as a link. No other line changed."
+  status_change: "none; stays draft with reviewer_agent empty for a skeptic re-check."
+  for_theorist: "The need-to-belong card, Evidence, repeats d above 1.4 from this note. It should say which figure comes from the abstract and which from the Results."
 ---
 ## Thesis
 Being left out of a simple ball-tossing game hurts, the hurt is large, and it appears across many versions of the game and many kinds of people. The claim that the first reaction cannot be moderated is weaker than its authors proposed.
 
 ## Method
-A meta-analysis of 120 studies using Cyberball, with 11,869 participants in total. Cyberball is an online game in which computer-controlled players stop throwing the ball to the participant. The authors pooled effects and tested moderators: number of players, length of exclusion, number of throws, type of needs scale, gender, age, country, and type of outcome. Abstract read on OpenAlex on 2026-12-13. On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened for three passages only: the study inclusion criteria, the first primary analysis and the limitations.
+A meta-analysis of 120 studies using Cyberball, with 11,869 participants in total. Cyberball is an online game in which computer-controlled players stop throwing the ball to the participant. The authors pooled effects and tested moderators: number of players, length of exclusion, number of throws, type of needs scale, gender, age, country, and type of outcome. Abstract read on OpenAlex on 2026-12-13. On 2026-12-19 the open full text (PMC4449005, CC BY 4.0) was opened for four passages only: the study inclusion criteria, the first primary analysis, the second paragraph of the Discussion and the limitations.
 
 ## Key findings
-- Ostracism has a large average effect: d above 1.4 in absolute size.
+- Ostracism has a large average effect. The abstract gives d above 1.4 in absolute size. The Results give lower figures: a random-effects average of d = -1.36 (95% CI -1.54 to -1.18) on the first measure (k = 120), and an intercept of d = -0.76 (95% CI -0.91 to -0.61) on the last measure (k = 95) (Results, Primary analyses, Simple ostracism effect, Hypothesis 1). The Discussion, second paragraph, repeats -1.36 and -.76.
 - It holds across structural features of the game, across samples, and across outcome types.
 - The first measure and the last one were each open to moderation.
 - Time since exclusion did not predict the size of the last measure.
@@ -73,4 +90,4 @@ No retraction (OpenAlex). One author, Williams, built Cyberball and the model un
 It is the quantitative backbone for [[baumeister-1995-need-to-belong]]. Even trivial exclusion by strangers registers. It does not show what excluded people do next, or for how long.
 
 ## Cards that depend on it
-Need to belong. Exclusion as a recruitment lever, see [[pfundmair-2022-exclusion-radicalism]].
+[[need-to-belong]].

@@ -14,21 +14,27 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record re-opened 2026-12-13 at Crossref (BMJ Mental Health 27(1), e301018, 19 authors) and OpenAlex abstract: to 30 Aug 2021, 114 crowd reviewers, 41 studies, 7 conditions, mean OR 1.23 to 2.08, unexplained heterogeneity, rise in the first two months with stringency, infections and deaths, low to very low confidence. All match."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "A crowd of 114 reviewers extracted the data."
+      after: "The data were extracted by a crowd of 114 reviewers."
 ---
 ## Thesis
 Distress, depression and anxiety rose in the first two months of the pandemic, more where measures were stricter and cases and deaths higher. Responses varied so much between populations that the average hides most of the story.
 
 ## Method
-Systematic review of general-population studies, published to 30 August 2021, that measured the prevalence of mental health problems at two or more time points. A crowd of 114 reviewers extracted the data. Random-effects meta-analysis for changes in prevalence, and dose-response meta-analysis against days since the first national infection, containment stringency, cases and deaths. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1136/bmjment-2024-301018). Full text not read.
+Systematic review of general-population studies, published to 30 August 2021, that measured the prevalence of mental health problems at two or more time points. The data were extracted by a crowd of 114 reviewers. Random-effects meta-analysis for changes in prevalence, and dose-response meta-analysis against days since the first national infection, containment stringency, cases and deaths. Abstract read in the Crossref record and in OpenAlex (https://api.openalex.org/works/doi:10.1136/bmjment-2024-301018). Full text not read.
 
 ## Key findings
 All from the abstract.

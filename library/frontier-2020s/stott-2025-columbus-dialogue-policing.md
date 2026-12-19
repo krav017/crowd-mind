@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,12 +29,18 @@ review:
   fixes:
     - "Close wording: the first Key findings bullet shared a 13-word run with the abstract, and two other lines shared 6-word runs (the list of design principles; the court-order clause). Reworded."
     - "Critique: 'Officers of the department' became 'authors affiliated with the department', since the records give affiliation, not rank; the Stott and Maguire book added to the citing works."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "built and adapted a new framework, Public Order and Public Safety (POPS),"
+      after: "built and adapted a new framework called Public Order and Public Safety"
 ---
 ## Thesis
 A US police department can replace force-led protest policing with a model built on dialogue, facilitation and graded use of tactics, drawn from the Elaborated Social Identity Model. The authors report that in Columbus, Ohio, this approach helped contain conflict, isolated confrontational people and let protest crowds police themselves.
 
 ## Method
-Participatory action research with embedded ethnography. The researchers worked inside the Columbus Division of Police as it built and adapted a new framework, Public Order and Public Safety (POPS), after the 2020 unrest and a federal court ruling that limited the use of force. The account is longitudinal and covers more than sixty events (abstract).
+Participatory action research with embedded ethnography. The researchers worked inside the Columbus Division of Police as it built and adapted a new framework called Public Order and Public Safety (POPS), after the 2020 unrest and a federal court ruling that limited the use of force. The account is longitudinal and covers more than sixty events (abstract).
 
 Sources opened on 2026-12-13. Record: Crossref (above): Policing and Society volume 36, issue 2, pages 155-177, published online 17 July 2025, licence CC BY-NC-ND 4.0, no update notice. Crossref lists funding from the City of Columbus and the US Department of Justice (award 15JCOPS-23-GG-02066-PPSE). Abstract and affiliations: OpenAlex, https://api.openalex.org/works/doi:10.1080/10439463.2025.2532546 (is_retracted false). The full text was not opened: the publisher PDF returned a bot-check page. All findings below come from the abstract, so no location finer than "abstract" can be given.
 

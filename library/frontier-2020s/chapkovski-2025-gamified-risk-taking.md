@@ -14,26 +14,36 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Record and abstract re-fetched by the skeptic on OpenAlex; title, authors, year, venue, volume and pages match; is_retracted false; every statement and number in the note is in the abstract; wording is the note's own."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "605 participants from four countries traded a virtual asset on an experimental"
+      after: "A virtual asset was traded on an experimental platform by 605 participants"
+    - before: "The treatment platform added digital nudges, such as achievement badges and motivational"
+      after: "The treatment platform added digital nudges (motivational prompts and achievement badges, for"
+    - before: "- It was strongest among inexperienced traders with lower financial literacy."
+      after: "- It was strongest among traders who were inexperienced and had lower"
 ---
 ## Thesis
 Game-style prompts on a trading screen raise risk-taking. The people most affected are the least experienced and least financially literate.
 
 ## Method
-Randomized online experiment. 605 participants from four countries traded a virtual asset on an experimental platform. The treatment platform added digital nudges, such as achievement badges and motivational prompts, built to encourage holding the volatile asset. The control platform had none. Record and abstract opened via OpenAlex; volume and article number confirmed on Crossref. Preregistration status was not confirmed from the pages opened, so the note is filed as a primary study.
+Randomized online experiment. A virtual asset was traded on an experimental platform by 605 participants from four countries. The treatment platform added digital nudges (motivational prompts and achievement badges, for example) built to encourage holding the volatile asset. The control platform had none. Record and abstract opened via OpenAlex; volume and article number confirmed on Crossref. Preregistration status was not confirmed from the pages opened, so the note is filed as a primary study.
 
 ## Key findings
 - Nudges significantly increased risk-taking.
 - The effect was larger when the asset was more volatile.
-- It was strongest among inexperienced traders with lower financial literacy.
+- It was strongest among traders who were inexperienced and had lower financial literacy.
 - One standard deviation more financial literacy cut the effect of the nudges by 56%.
 
 ## Replication and critique

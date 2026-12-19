@@ -14,15 +14,21 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: boxell-gentzkow-shapiro
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: added the published correction (doi 10.1073/pnas.1721401115) that the note had omitted; reworded the first finding, which tracked the abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- The overall index, and all but one of the eight measures,"
+      after: "- The overall index rose more among people older than 65 than"
 ---
 ## Thesis
 If the internet and social media drove US polarization, the groups that use them most should have polarized fastest. They did not.
@@ -32,7 +38,7 @@ An observational comparison across US demographic groups. The authors combine ei
 
 ## Key findings
 - The groups with the lowest internet and social media use were the ones whose polarization grew fastest.
-- The overall index, and all but one of the eight measures, rose more among people older than 65 than among those aged 18 to 39.
+- The overall index rose more among people older than 65 than among those aged 18 to 39, and so did all but one of the eight measures.
 - The model implies the internet explains only a small share of recent growth in polarization.
 
 ## Replication and critique

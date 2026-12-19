@@ -14,27 +14,37 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Longitudinal survey data from US respondents, linked to the content of their"
+      after: "Longitudinal survey data on US respondents, joined to the content of their"
+    - before: "- Content from domestic news media and politicians far outweighed the Russian"
+      after: "- Domestic content, from news media and politicians, far outweighed the Russian"
+    - before: "- No evidence of a meaningful relationship between exposure and change in"
+      after: "- The authors found no evidence that exposure was meaningfully related to"
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.
 
 ## Method
-Longitudinal survey data from US respondents, linked to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract and is not given here.
+Longitudinal survey data on US respondents, joined to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract and is not given here.
 
 ## Key findings
 - Exposure was heavily concentrated: 1% of users accounted for 70% of exposures.
 - Exposure was concentrated among strong Republican identifiers.
-- Content from domestic news media and politicians far outweighed the Russian content in feeds.
-- No evidence of a meaningful relationship between exposure and change in attitudes, polarization or voting behaviour.
+- Domestic content, from news media and politicians, far outweighed the Russian content in feeds.
+- The authors found no evidence that exposure was meaningfully related to change in attitudes, polarization or voting behaviour.
 
 ## Replication and critique
 No correction listed at Crossref (update filter checked 2026-12-13); OpenAlex shows no retraction. Limits: one platform (Twitter, not Facebook or Instagram, where the campaign also ran); a survey sample that cannot detect very small effects or effects on a tiny subgroup; no measure of indirect routes such as news coverage of the leaks or agenda effects on journalists. The finding matches [[bail-2020-ira-twitter-attitudes]] from a different team and period. It conflicts with the aggregate correlation in [[ruck-2019-ira-twitter-polls]].

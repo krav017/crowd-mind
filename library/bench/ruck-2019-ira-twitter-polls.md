@@ -14,15 +14,21 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- About every 25,000 extra IRA re-tweets predicted a one percent rise"
+      after: "- A one percent rise in that candidate's polls was predicted by"
 ---
 ## Thesis
 Week-to-week success of Russian troll tweets came before matching moves in one candidate's poll numbers in 2016, which the authors take as a sign of possible influence.
@@ -33,7 +39,7 @@ A time-series study. Vector autoregression compared 2016 election opinion polls 
 ## Key findings
 - Changes in one candidate's poll numbers were preceded by changes in IRA re-tweet volume, best at a lag of one week.
 - Poll numbers did not predict later re-tweets or likes.
-- About every 25,000 extra IRA re-tweets predicted a one percent rise in that candidate's polls.
+- A one percent rise in that candidate's polls was predicted by about every 25,000 extra IRA re-tweets.
 - The authors conclude influence is plausible, noting the tweets were one part of a wider campaign.
 
 ## Replication and critique

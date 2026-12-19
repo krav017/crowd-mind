@@ -14,19 +14,25 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.1177/14614448211031908 (volume 25, issue 8, pages 2219-2240, online 2021-07-20, not retracted); all findings traced to the abstract; wording compared, no close run found"
     - "the 2002 coinage re-checked in the abstract at https://api.openalex.org/works/doi:10.4337/9781035301447.vol2.00053"
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "Information does not spread like a virus, and the word helped create"
+      after: "Information does not spread the way a virus does, and the word"
 ---
 ## Thesis
-"Infodemic" is a misleading metaphor. Information does not spread like a virus, and the word helped create the impression of a phenomenon whose evidence base was thin.
+"Infodemic" is a misleading metaphor. Information does not spread the way a virus does, and the word helped create the impression of a phenomenon whose evidence base was thin.
 
 ## Method
 Conceptual critique. The authors trace the origin and uptake of the term and test it against research in cognitive science and communication studies. Record and abstract opened on OpenAlex. The record gives 2021 for online publication; the journal issue is volume 25, number 8.

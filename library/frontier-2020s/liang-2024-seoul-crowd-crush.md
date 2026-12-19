@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,12 @@ review:
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
   fixes:
     - "Critique: the guess that panic was read off model indicators is replaced by what the full text says: panic is inferred from emergency calls to the police and then treated as a factor that raises pressure in the model."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- Simulated average crowd pressure peaked at 1,063 N/m, maximum 1,961 N/m."
+      after: "- Simulated crowd pressure: the average peaked at 1,063 N/m, maximum 1,961"
 ---
 ## Thesis
 The 2022 Seoul crush followed from an unusually large crowd, two flows meeting head-on in a narrow street, and what the authors call escalating panic.
@@ -38,7 +44,7 @@ Two parts. An empirical part uses mobile device data and other sources to track 
 ## Key findings
 - Device data show the population in the area rose well above normal in the hours before the crush.
 - Simulated average density during the crush: 7.57 pedestrians per square metre, maximum 9.95.
-- Simulated average crowd pressure peaked at 1,063 N/m, maximum 1,961 N/m.
+- Simulated crowd pressure: the average peaked at 1,063 N/m, maximum 1,961 N/m.
 - Maximum velocity entropy: 10.99.
 - The authors name three primary causes: the large population, the two-way collision, and escalating panic.
 - Simulated management measures lowered the indicators.

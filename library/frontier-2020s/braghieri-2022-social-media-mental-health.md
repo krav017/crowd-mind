@@ -14,13 +14,19 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- The rollout of Facebook at a college had a negative effect"
+      after: "- Student mental health was negatively affected when Facebook was rolled out"
 ---
 ## Thesis
 When Facebook arrived at a US college, student mental health there got worse. The likely channel is unfavourable social comparison.
@@ -29,7 +35,7 @@ When Facebook arrived at a US college, student mental health there got worse. Th
 A natural experiment. Facebook opened to US colleges one after another in its early years. The authors pair that staggered rollout with survey data on student mental health from the same period and use a generalized difference-in-differences design: colleges that already had Facebook are compared with those that did not yet. Record and abstract read at Crossref and OpenAlex. Sample size and effect sizes are not in the abstract: not verified.
 
 ## Key findings
-- The rollout of Facebook at a college had a negative effect on student mental health.
+- Student mental health was negatively affected when Facebook was rolled out at a college.
 - More students reported that poor mental health had impaired their academic performance.
 - Additional evidence points to unfavourable social comparisons as the mechanism.
 

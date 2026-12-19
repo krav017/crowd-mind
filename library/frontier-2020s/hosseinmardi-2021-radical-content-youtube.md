@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: penn-css-nielsen-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 critscan_fix:
   date: 2026-12-14
@@ -48,6 +48,18 @@ redteam_r6:
   advisory:
   - The Yesilada and Lewandowsky 2022 review (Internet Policy Review 11(1), PDF p. 9) counts the 2020 preprint of this paper as one of its two studies that did not implicate the recommender, and (p. 16) as one of only two studies that followed real users. Worth a line in Replication and critique.
   - allen-2020-fake-news-ecosystem has an empty independence_group although the horta-ribeiro note names it as the same group.
+librarian_fix_r6:
+  date: 2026-12-19
+  answers: redteam_r6 advisory (verdict minor)
+  opened:
+    - "https://policyreview.info/pdf/policyreview-2022-1-1652.pdf (HTTP 200, 22 pages): pp. 9, 13 to 14, 15, 16 and 20 read for this note."
+    - "https://arxiv.org/pdf/2011.12843v1 (HTTP 200, 19 pages) and https://export.arxiv.org/api/query?id_list=2011.12843 (HTTP 200): first-version title matches the review's reference; limits paragraph on p. 8."
+    - "https://api.openalex.org/works/doi:10.1073/pnas.2101967118 (HTTP 200): record and abstract."
+  changes:
+    - "One bullet added to Replication and critique: the review counts the 2020 preprint among its 2 studies that did not implicate the recommender (p. 9), names this panel as one of only two real-user studies (p. 16), and misstates one of the paper's limits (p. 16 against preprint version 1, p. 8)."
+  not_confirmed:
+    - "The review's Supplementary Materials S1 to S4 not opened."
+  wording_check: "No run of 7 or more tokens shared with the review PDF, the preprint text or the abstract in the added text (script check, body and this block)."
 ---
 ## Thesis
 The claim that YouTube's recommender pulls users toward the far right does not fit browsing data. Viewing of political video mostly follows tastes that users show across the whole web.
@@ -66,6 +78,7 @@ An observational panel study. The authors used browsing records from a represent
 ## Replication and critique
 - No retraction (searched: OpenAlex `is_retracted` field and Crossref update relations for the DOI, 2026-12-14).
 - A second team with survey-linked browsing data reached a compatible result: extremist viewing concentrates among already resentful users and arrives mostly by subscriptions and outside links: [[chen-2023-youtube-subscriptions]].
+- Where a 2022 systematic review puts this paper. Yesilada and Lewandowsky (Internet Policy Review 11(1), doi 10.14763/2022.1.1652; 22-page PDF read 2026-12-19) class the 2020 arXiv preprint of this paper as one of only 2 of their 23 studies that did not implicate the recommender; 14 did and 7 were mixed (p. 9; reference list, p. 20, whose title matches arXiv 2011.12843 version 1). They name this panel and the 2021 report behind [[chen-2023-youtube-subscriptions]] as the only two studies that followed real users (p. 16). The review is therefore not evidence separate from these two panels, and its 14-7-2 count should not be set against them. One sentence in the review reverses a limit of this paper: it says the panel method lets researchers see videos that were recommended and not chosen (p. 16), where the preprint says it cannot (version 1, p. 8).
 - Evidence on the other side. A comment-based audit of 349 channels reported that users move over time from milder to more extreme channels (Ribeiro and colleagues 2020, DOI 10.1145/3351095.3372879). An audit with 100,000 automated accounts found that problematic channels were at most 2.5% of recommendations but reached over 36.1% of the accounts (Haroon and colleagues 2023, DOI 10.1073/pnas.2213020120). Both abstracts were read on OpenAlex by the skeptic. Neither has a source note yet, so neither may be cited by a card.
 - Limits, read by the skeptic in the preprint text (https://arxiv.org/pdf/2011.12843): the panel records what people watched, not what was recommended and ignored. It covers desktop browsing only, in one country. Channel labels are a rough proxy for the content of single videos. The data stop in December 2019, so they say little about the recommender after that date. Absence of a systematic effect does not rule out effects on a few users.
 - Companion study by the same first and last authors, so not independent: Hosseinmardi and colleagues 2024, PNAS 121(8), e2313377121, doi 10.1073/pnas.2313377121 (abstract read at OpenAlex, record at Crossref). It addresses the missing counterfactual with "counterfactual bots". Bots that replayed real users' viewing were compared with bots that then followed only the recommender. On average, following only the recommender led to less partisan viewing, most clearly for heavy partisan consumers. When a bot switched to moderate content, the sidebar dropped its partisan history within roughly 30 videos; homepage recommendations shifted more slowly. The authors limit the claim to the period after YouTube's 2019 algorithm changes. This answers part of the limit above: it is evidence about the recommender after 2019. It is a bot design, not a panel of people, and it shares authors with this paper. No note exists for it yet.

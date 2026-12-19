@@ -14,16 +14,22 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "A field experiment on Facebook during the 2020 US election."
+      after: "A Facebook field experiment during the 2020 US election."
 ---
 ## Thesis
 The reshare button is a strong pipe for political news, including low-quality news. Closing that pipe for a user changes exposure and knowledge but leaves political attitudes where they were.
 
 ## Method
-A field experiment on Facebook during the 2020 US election. A random set of consenting US users received feeds with all reshared content removed for 3 months. They were compared with users on normal feeds. Outcomes were exposure, clicks and reactions, news knowledge and political attitudes. Record and abstract opened via OpenAlex; Crossref confirms Science volume 381, issue 6656, pages 404-408. The abstract gives no sample size, so none is recorded.
+A Facebook field experiment during the 2020 US election. A random set of consenting US users received feeds with all reshared content removed for 3 months. They were compared with users on normal feeds. Outcomes were exposure, clicks and reactions, news knowledge and political attitudes. Record and abstract opened via OpenAlex; Crossref confirms Science volume 381, issue 6656, pages 404-408. The abstract gives no sample size, so none is recorded.
 
 ## Key findings
 - Removing reshares substantially cut the political news users saw, including content from untrustworthy sources.

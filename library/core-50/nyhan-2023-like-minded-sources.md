@@ -14,10 +14,16 @@ access: open
 tier: G
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "which include affective polarization, ideological extremity, candidate evaluations and belief in false"
+      after: "which include belief in false claims, candidate evaluations, ideological extremity and affective"
 ---
 ## Thesis
 Most of what Facebook users see comes from sources on their own political side. Yet cutting that like-minded content by a third did not make people less polarized.
@@ -29,7 +35,7 @@ Two parts. First, a census-style description of what all active adult US Faceboo
 - Like-minded sources supply the majority of what users see.
 - Political information and news make up only a small fraction of those exposures.
 - The treatment raised exposure to cross-cutting sources and lowered exposure to uncivil language.
-- It had no measurable effect on the eight outcomes, which include affective polarization, ideological extremity, candidate evaluations and belief in false claims.
+- It had no measurable effect on the eight outcomes, which include belief in false claims, candidate evaluations, ideological extremity and affective polarization.
 - The authors describe the null results as precisely estimated.
 
 ## Replication and critique

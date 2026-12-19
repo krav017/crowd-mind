@@ -14,10 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-19
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "- On the first day of disruption, the share of participation taking"
+      after: "- The share of participation taking place in Tahrir Square fell significantly"
 ---
 ## Thesis
 Cutting off the internet and mobile phones can spread a revolt. Sudden loss of communication pushes people into the streets and into many local gatherings.
@@ -28,7 +34,7 @@ A dynamic threshold model of collective action on networks, then a test on the E
 ## Key findings
 - In the model, full connectivity can hold revolutionary action back.
 - After the blackout, protest became more dispersed across Cairo.
-- On the first day of disruption, the share of participation taking place in Tahrir Square fell significantly, according to the protester survey.
+- The share of participation taking place in Tahrir Square fell significantly on the first day of disruption, according to the protester survey.
 - Numbers: not verified, abstract gives none.
 
 ## Replication and critique

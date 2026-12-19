@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: baronchelli-naming-game
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-19
 librarian_fix:
   date: 2026-12-14
   reason: "Independence-group consistency. The group was empty although the paper shares an author, Baronchelli, with centola-2018-tipping-points (centola-lab), ashery-2025-llm-conventions and passaro-2026-network-llm-tipping (both baronchelli-naming-game)."
@@ -31,6 +31,12 @@ librarian_fix:
     - "Replication and critique now names the group and the overlap with centola-2018."
   status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
   resolved: "2026-12-14, skeptic: pass, verified; group call kept. OpenAlex W3210401123 (2022-03-18, not retracted) and Crossref re-opened: Iacopini, Petri, Baronchelli, Barrat, Communications Physics, 18 March 2022. Baronchelli carries OpenAlex ID A5068182184 here, on ashery-2025 (Flint, Aiello, Baronchelli) and on centola-2018 (Centola, Becker, Brackbill, Baronchelli), all re-opened. The first and last authors are at other institutions, so a separate group was possible; the skeptic keeps baronchelli-naming-game because the three papers share an author and one model line on the committed-minority share, and grouping them can only lower an independence count. The by-hand link to centola-2018 is stated in the note and is binding on any claim or card that counts the two."
+librarian_wording_r6:
+  date: 2026-12-19
+  agent: librarian
+  changed:
+    - before: "... very small when individuals have a limited propensity to change their views."
+      after: "... very small when individuals' propensity to change their views is limited."
 ---
 ## Thesis
 There is no single critical mass. The minority share needed to overturn a convention depends on how readily people change and on the size of the groups in which they interact.
@@ -39,7 +45,7 @@ There is no single critical mass. The minority share needed to overturn a conven
 Modelling study with no new human data. The authors extend a naming-game model of convention so that interactions happen in groups, not only in pairs, and vary people's propensity to change their view. Record and abstract opened via OpenAlex.
 
 ## Key findings
-- The critical mass can be very small when individuals have a limited propensity to change their views.
+- The critical mass can be very small when individuals' propensity to change their views is limited.
 - The minority's ability to overturn a norm depends on group size in a complex way.
 - The authors present this as reconciling the very different critical masses reported in earlier studies.
 - The abstract gives no numerical thresholds.
