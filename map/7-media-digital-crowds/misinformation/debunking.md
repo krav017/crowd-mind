@@ -42,6 +42,20 @@ skeptic_fix_2026_12_19d:
     - "walter-2019-continued-influence-meta, Replication and critique: 'Most pooled studies measure beliefs minutes after the correction' has no source in what the note says was read. Cut it or locate it in the full text."
     - "chan-2017-debunking-meta could record two located facts from the open full text: the 69.2% laboratory share (Results) and the 10-minute filler task in the warehouse-fire design (Method). The same Method passage says many topics involved real-world matters, so 'fictional reports' for most pooled studies should be checked against Table 1."
   status_effect: "none. Wording only, narrower than before. Grade solid untouched. Status stays verified."
+skeptic_cut_2026_12_19:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: minor
+  scope: "Two cuts in Evidence. No new content. The rest of the body was read for statements that lean on the withdrawn lines of walter-2019-continued-influence-meta; none found. last_checked left as it was."
+  cuts:
+    - "Evidence, second pool: the clause 'compared corrected groups with never-exposed groups' is cut. The Walter note withdrew that statement on 2026-12-19 because the abstract does not name the comparison group and the full text was not opened. The bullet now reads: 'An independent meta-analysis pooled 32 studies and 6,527 participants. Average continued influence was r = -.05, small and only just significant.' The three figures match the abstract, re-opened today at OpenAlex and Crossref."
+    - "Evidence, grade line: 'with different authors and methods' now reads 'with different authors'. Different authors is confirmed (the two Crossref author lists share no name). Independent methods is not on any opened page: the Walter list of pooled studies was not read, and the Walter reference list at Crossref includes the Chan paper. This cut goes beyond the two withdrawn statements; it follows from review_2026_12_19f on the Walter note, which is waiting for the librarian's second key."
+  not_changed:
+    - "'An independent meta-analysis' in the second-pool bullet stays. Under the repository rule, independent means different first authors or labs, and that holds."
+    - "Boundary conditions bullets 1 and 2 and the timing advice in How to use it match the six features in the Walter abstract."
+    - "Diagnostic question 5 is a question, not a statement about any source."
+  grade_effect: "none. The rule for solid asks for two verified sources with different first authors, one a meta-analysis; both are meta-analyses. Status stays verified."
+  for_the_theorist: "If the card should say that the overlap between the two pools is unknown, that is new content and is the owner's to add."
 ---
 ## Claim
 A correction moves belief toward the facts and seldom backfires, but it does not fully erase the false claim, and its gain often fades.
@@ -63,10 +77,10 @@ A correction moves belief toward the facts and seldom backfires, but it does not
 ## Evidence
 - Origin. Laboratory experiments showed that a retracted detail kept driving inferences when it explained the event, and that an alternative cause reduced this better than a plain negation ([[johnson-1994-continued-influence]]). Sample sizes: not verified.
 - First pool. A meta-analysis of 52 effect sets and 6,878 participants put the debunking effect at d between 1.14 and 1.33, and the persistence of misinformation after debunking at d between 0.75 and 1.06 ([[chan-2017-debunking-meta]]).
-- Second pool. An independent meta-analysis of 32 studies and 6,527 participants compared corrected groups with never-exposed groups. Average continued influence was r = -.05, small and only just significant ([[walter-2019-continued-influence-meta]]).
+- Second pool. An independent meta-analysis pooled 32 studies and 6,527 participants. Average continued influence was r = -.05, small and only just significant ([[walter-2019-continued-influence-meta]]).
 - The two agree on direction: corrections work and a trace remains. They disagree sharply on the size of the trace. Do not quote one figure without the other.
 - Backfire tests. Three survey experiments, one on a nationally representative sample, found no backlash even under conditions meant to favour it ([[guess-2020-counter-attitudinal-backlash]]). A second team reports the same direction ([[wood-2019-elusive-backfire-effect]]). A review judged backfire not robust and pointed to unreliable measures ([[swire-thompson-2020-backfire-review]]).
-- Grade. Two verified meta-analyses with different authors and methods support the direction. That meets the rule for solid. The ledger has no claim for "corrections work but leave a residue". The opposite claim, [[backfire-effect]], is graded dead.
+- Grade. Two verified meta-analyses with different authors support the direction. That meets the rule for solid. The ledger has no claim for "corrections work but leave a residue". The opposite claim, [[backfire-effect]], is graded dead.
 
 ## Best counter-evidence
 - The origin of the backfire idea is a real study with archived data. It reported that corrections could sometimes strengthen a misperception among people whose views were challenged ([[nyhan-2010-when-corrections-fail]]). Its design was not read at source. No meta-analysis of backfire was opened, so the rate is not known to be zero.
