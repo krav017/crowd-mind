@@ -5,17 +5,17 @@
 ## Next action
 
 > **RESUMED 2026-12-19, gate 5 still open. Live state (update as steps finish):**
-> - Done since the pause: theorist fix passes 1 to 4 (25 frontier and card files); 12 library notes written or re-verified; all four ledger claims touched are countersigned and verified, no grade moved; cases/markets/silicon-valley-bank-run-2023 rewritten from the Cipriani full text and re-verified under procedure 2 (24 fixes; gate 4 stays closed, DECISIONS.md 2026-12-19).
-> - Skeptic recheck of the 25 draft files, prompt `work/gate5/recheck.md`:
->   - batch 1 done and verified: the feeds, pandemic, retail and collective-intelligence themes;
->   - batch 2 running: hypotheses ai-persuasion-edge-fades, run-chatter-follows-large-exits, superspreader-supply-substitution, science-trust-fall-is-partisan, hostility-edge-from-ranking;
->   - batch 3 running: the crowd-safety and misinformation themes; hypotheses forum-fame-dilutes-signal, fact-check-selection-spread-gap, hostile-content-dose, oscillation-onset-warning; cards need-to-belong, ai-persuasion, affective-polarization;
->   - batch 4 running: frontier/review.md, the generative-AI and movements themes; cards hoffer-true-believer, arendt-mass-atomization, significance-quest, companion-bots.
-> - Librarian running: SVB pages recorded in cipriani-2024, kelly-2025, federal-reserve-2023-svb-review, benmelech-2023; countersign of the skeptic-added sentences in the SVB case (`librarian_countersign` block); small fixes to wolfowicz-2021 and kirk-2025.
+> - Done since the pause: theorist fix passes 1 to 4; skeptic recheck batches 1 to 4 (24 of 25 files verified; `significance-quest` card failed); a theorist second key on skeptic-added sentences (3 countersigned, `ai-persuasion` card failed and was fixed); six librarian-extended notes re-verified against full texts (cipriani-2024, kelly-2025, wolfowicz-2021, kirk-2025, hackenburg-2026, thomas-2023); new note fed-oig-2023-svb-material-loss-review; the levers one-month follow-up recorded.
+> - The librarian withheld its countersign of cases/markets/silicon-valley-bank-run-2023 (a false absence claim about the Inspector General report; DECISIONS.md 2026-12-19). The analyst has corrected the case; it is draft.
+> - Running, each with its prompt in this file's history or `work/gate5/`:
+>   1. librarian: significance-quest rows in wolfowicz-2021 (`librarian_fix_4`), then the SVB case countersign;
+>   2. skeptic A1: hackenburg-2025-levers note, `ai-persuasion` card, hypothesis-ai-persuasion-edge-fades, ledger claim llms-persuade-as-well-as-humans (stale search records; needs a librarian countersign after), two lines in review.md and the generative-AI theme;
+>   3. skeptic A2: notes fed-oig-2023, federal-reserve-2023-svb-review, mccabe-2024; cases/digital/qanon-2017-2021 (one bullet and Lesson 4);
+>   4. theorist pass 5 (`work/gate5/theorist-pass5.md`): line-level twin fixes in ten files, and the `significance-quest` card once the Wolfowicz rows are in.
 > - Still owed, in order:
->   1. a skeptic re-check of the notes the librarian edits (they go back to draft);
->   2. an analyst fix and skeptic sign-off for cases/digital/qanon-2017-2021 line 109 (no searched list; omits the Parler result and the verified note horta-ribeiro-2023-parler-deplatforming);
->   3. theorist fixes for any recheck fail, then a recheck;
+>   1. skeptic sign-off of the SVB case (analyst block `analyst_fix_gate5b`) after the librarian countersign;
+>   2. skeptic recheck of every line theorist pass 5 changes (files carry `theorist_fix_r5f`);
+>   3. librarian countersign of the ledger claim;
 >   4. a script check that no file outside `work/` is below `status: verified`;
 >   5. gate 5 round 6 with `random.seed(20261222)` (at most 1 fail of 18, all fixed; on a fail, fix and draw 20261223);
 >   6. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
