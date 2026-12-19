@@ -17,7 +17,19 @@ unverified_reason:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "Crossref and OpenAlex (W7206213537) records for 10.1016/j.jfineco.2026.104359 re-fetched: title, three authors, Journal of Financial Economics 184, article 104359, October 2026; no update relation; is_retracted false. Crossref record for the working paper 10.3386/w31160 re-fetched: NBER, April 2023."
+    - "Abstract re-read at OpenAlex. Each Key finding is in it. The abstract has no magnitudes and the note records none."
+    - "Later replies and critiques: OpenAlex citing works of the article and of the working paper screened by title for comment, reply, critique, correction and retraction. None found."
+    - "Briola and co-authors: Crossref record (Finance Research Letters 51, article 103358) and the arXiv 2207.13914 full text opened; 61 coins and the no-herding result match the note's sentence. It has no note and is context, not support."
+    - "Own words: no 7-word run shared with the abstract (script check). No quote."
+    - "Citing files checked: frontier/review.md section 4, frontier/frontier-retail-investors-and-social-finance.md, frontier/hypothesis-run-chatter-follows-large-exits.md and cases/markets/crypto-cycle-2021.md say that big, expert holders reacted first and that their exits set the run going, that holders could watch the ledger, and that early growth rested on subsidised deposit rates. Each matches Key findings and none adds a number."
+  fixes: []
 review:
   verdict: pass
   date: 2026-12-13

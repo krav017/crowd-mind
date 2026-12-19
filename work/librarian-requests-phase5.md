@@ -113,3 +113,12 @@
 - chan-2017-debunking-meta: could carry two located facts from the full text (PMC5673564): 69.2% of samples collected in laboratories and 30.8% online (Results); the warehouse-fire design has a 10-minute unrelated task between messages and questions (Method). Check "fictional reports" for most pooled studies against Table 1; the Method passage says many topics involved real-world matters.
 - costello-2024-ai-conspiracy-dialogues: a detail about stray rows from a code-merging error was removed because the Retraction Watch page as opened does not say it; the Science notice returned 403. Re-add only with a located source.
 - lin-2025-ai-voter-persuasion: the same-lab bullet names three of the seven other notes in the group; the other four share Costello, Pennycook and Rand with this paper too.
+
+## Added 2026-12-19 (round 6 and side finds)
+- amsalem-2020-framing-meta-analysis: "first shown" by Chong and Druckman has no opened source; Cards line names cards that do not cite it.
+- chong-2007-framing-competitive-democracies: first Thesis sentence (most framing experiments show one frame) is not in the abstract; locate or cut. The framing-effects card's "single frame" follows.
+- de-freitas note cited by the companion-bots card: "right after use" is the note's wording; the abstract says momentary reductions after use.
+- chan-2017-debunking-meta: "a much smaller residue" compares d with r unconverted; soften or convert with a stated method.
+- beknazar-yuzbashev-2026-toxicity-mental-health: the registry also plans to split the control group after the midline survey into an engagement-altering arm and none.
+- Possible new notes: the Aslett group's extended abstract "Measuring Belief in Fake News in Real-Time" (CEUR-WS Vol-2890); the PIMMUR audit (arXiv 2509.18052); the Argyle Perspective on Hackenburg (doi 10.1126/science.aec9293); Shaw's Focus piece on Chen 2023 (doi 10.1126/sciadv.adk2031) if not folded into the chen note.
+- `verified_via` fields that use http://export.arxiv.org now redirect; change to https when a note is next touched.

@@ -17,7 +17,19 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "Crossref record for 10.1257/aer.20191777 and OpenAlex W3134323617 re-fetched: title, single author, American Economic Review 111(3), pages 831-870, March 2021; no update or retraction relation on Crossref; is_retracted false."
+    - "Abstract re-read at OpenAlex. Each of the four Key findings is in it; the note records no number, and the abstract gives no sample size, as the note says."
+    - "Later replies and critiques: titles of the 815 OpenAlex citing works screened for comment, reply, replication, reanalysis, correction, erratum and retraction. None is aimed at this paper."
+    - "evidence_type primary-study and an empty independence_group fit a single-author field experiment outside the Meta 2020 group. Access open matches the OpenAlex open-access flag."
+    - "Own words: no 7-word run shared with the abstract (script check). No quote."
+    - "Citing files checked: frontier/frontier-feeds-and-polarization.md (Suspected, cross-cutting exposure) and frontier/review.md section 2 say counter-attitudinal news lowered hostility; ledger/claims/algorithms-drive-polarization.md adds that the ranking supplied less of that news. All three match Key findings and none adds a number."
+  fixes: []
 review:
   verdict: pass
   date: 2026-12-13

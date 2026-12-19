@@ -17,7 +17,19 @@ independence_group: oxcgrt
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  verdict: minor
+  auditor: skeptic
+  opened:
+    - "Crossref and OpenAlex records for 10.1038/s41562-021-01181-x re-fetched: Nature Human Behaviour 5(9), pages 1145-1160, published 3 August 2021, seven authors; no update relation on Crossref; is_retracted false."
+    - "Full article at nature.com re-opened. Every number in Method and Key findings was found in the article text: 14 countries, 238,797 responses, 1 April to 24 November 2020, 124 mobility countries, 50 World Values Survey countries, and each estimate and interval in Key findings."
+    - "Later replies and critiques: titles of the 483 OpenAlex citing works screened for comment, reply, matters arising, replication, reanalysis, correction and retraction. None is aimed at this paper."
+    - "evidence_type primary-study fits an observational multi-country study. The oxcgrt independence group is justified by the shared author and data source."
+    - "Citing files checked: frontier/frontier-pandemic-collective-behaviour.md (Suspected and Unknown), frontier/review.md section 1 and ledger/claims/trust-migration-from-institutions-to-in-groups.md carry, between them, the 14 countries, 238,797 responses, 124 mobility countries, the fall of about 15% with a partial rebound, the mask rise, the trust moderator and the unseparated causes. All match."
+  fixes:
+    - "Key findings, first bullet: one phrase of numbers and scale words ran seven words in common with the article. Reordered; no number changed."
 review:
   verdict: minor
   date: 2026-12-13
@@ -45,7 +57,7 @@ Multi-level mixed models control for policy strength. Residual models assign sha
 
 ## Key findings
 From the opened article; brackets give 95% intervals.
-- Distancing in self-reports, from baseline to 150 to 180 days: avoiding gatherings fell 0.68 points on a five-point scale [−0.74 to −0.62], and avoiding going out fell 0.54 points. By 210 to 240 days the net falls were smaller, at 0.54 and 0.46 points, because of a rebound around October and November (Results, Presence and patterns).
+- Distancing in self-reports, from baseline to 150 to 180 days: avoiding gatherings fell by 0.68 points [−0.74 to −0.62] and avoiding going out by 0.54 points; the survey scale has five points. By 210 to 240 days the net falls were smaller, at 0.54 and 0.46 points, because of a rebound around October and November (Results, Presence and patterns).
 - Mobility data showed the same U shape. Time at home fell 6.80 percentage points relative to baseline at 150 to 180 days, and retail and recreation visits rose 19.3 points (same section).
 - Size of the decline: self-reported distancing fell 15%, or 0.76 standard deviations, from baseline to its low point; with controls the figures were 12% and 0.61 SD. The mobility measures fell 44% and 46% of baseline adherence (same section).
 - The rebounds were small: 18%, 15% and 19% of the prior declines, and 5%, 7% and 13% with controls (same section).

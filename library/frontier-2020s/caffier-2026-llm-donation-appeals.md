@@ -7,7 +7,7 @@ year: 2026
 venue: "arXiv preprint 2604.03202 (cs.CY), version 2 of 18 July 2026"
 doi_or_url: https://arxiv.org/abs/2604.03202
 verified: true
-verified_via: http://export.arxiv.org/api/query?id_list=2604.03202
+verified_via: https://export.arxiv.org/api/query?id_list=2604.03202
 verified_on: 2026-12-13
 unverified_reason:
 access: open
@@ -17,7 +17,21 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  verdict: minor
+  auditor: skeptic
+  opened:
+    - "arXiv API record for 2604.03202 re-fetched over https: title, three authors, first posted 3 April 2026, version 2 of 18 July 2026, not withdrawn. OpenAlex W7151080741: is_retracted false, no journal version listed."
+    - "Version 2 PDF (45 pages; pages 14, 21, 41, 42, 44 and 45 are figures with captions only, and no number in the note rests on them) searched with line breaks removed. Every Key findings number sits at the stated page: 14.2% against 12.7% and d = 0.11 (p. 15); 13.3% against 10.5% (p. 22); d = 0.09 (p. 15); 13.7%, 11.1%, 11.0% (p. 22); d = 0.23 (p. 17); 89.8% and 77.3% (pp. 13, 19). Method numbers: 658 analysed, 642, 16 graduate writers, 164 lay writers, 10-dollar prize, 0.10-dollar bonus."
+    - "Citing works at OpenAlex on 2026-12-19: three (White, Allen and Caviola 2026, PsyArXiv version 4; Wei, Desai and Henderson 2026, arXiv 2610.16070; Nyilasy 2026, Current Opinion in Psychology). None is a reply, critique or replication by its title and record."
+    - "Own words: no 7-word run shared with the abstract (script check). No quote."
+    - "Citing files checked: frontier/review.md section 5 and frontier/frontier-generative-ai-and-synthetic-crowds.md (two places) carry N = 658 and 642, 14.2% against 12.7%, 13.3% against 10.5%, d = 0.09 and the 10-cent bonus. All agree with the note."
+  fixes:
+    - "Method, outcome line: the bonus was split between the participant and the six charities (p. 10), not among the charities only. The keep option is now stated. No finding changes: the shares in Key findings already imply it."
+    - "Replication and critique: the line that no citing works were found was out of date. Now names the count on 2026-12-19 and says none is a critique."
+    - "verified_via changed from http to https: the http address answers only through a redirect; the https address returned the record."
 review:
   verdict: pass
   date: 2026-12-14
@@ -33,7 +47,7 @@ Record: the arXiv API (verified_via) gives the title, three authors, first posti
 - Two preregistered online experiments on OSF, U.S. Prolific samples quota-matched on demographics: Study 1 N = 658 analysed of 750 recruited; Study 2 N = 642 (abstract; pp. 8-9, 18).
 - Within-subjects 2 x 3 design: author (human vs GPT-4.5-preview) by tailoring (generic, tailored to the reader's demographic group, tailored to a different group). Each person saw six charity posts styled as social media posts on one page (p. 8, p. 10).
 - Human authors: in Study 1, 16 graduate students trained in behavioural science; in Study 2, 164 lay Prolific users paid a $10 prize for the ten best posts (pp. 8, 10, 19).
-- Outcome: how each person split a $0.10 bonus among the six charities, with the researchers carrying out the donations; also likes and dislikes and persuasiveness ratings (pp. 8, 10).
+- Outcome: how each person split a $0.10 bonus between themselves and the six charities, so keeping all of it was allowed (p. 10), with the researchers carrying out the donations; also likes and dislikes and persuasiveness ratings (pp. 8, 10).
 
 ## Key findings
 - Study 1: AI posts got 14.2% of the bonus on average vs 12.7% for human posts, d = 0.11 (p. 15).
@@ -45,7 +59,7 @@ Record: the arXiv API (verified_via) gives the title, three authors, first posti
 - Most people gave something: 89.8% in Study 1, 77.3% in Study 2 (pp. 13, 19).
 
 ## Replication and critique
-- Not retracted (arXiv record shows no withdrawal; checked 2026-12-13). No citing works or critiques found in an OpenAlex search.
+- Not retracted (arXiv record shows no withdrawal; checked 2026-12-13). OpenAlex listed three citing works on 2026-12-19; by title and record none is a reply, critique or replication.
 - Stakes are tiny: ten cents of researcher money, not the person's own. The authors list this as a limit (p. 30).
 - All six posts appeared on one page, inviting side-by-side comparison; a feed shows appeals one at a time among other content (p. 30).
 - U.S. samples, English, one model; the authors warn the AI edge may shrink in languages with less training data (p. 29).
