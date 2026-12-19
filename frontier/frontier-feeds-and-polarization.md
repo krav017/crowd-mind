@@ -2,7 +2,7 @@
 id: frontier-feeds-and-polarization
 type: note
 title: "Frontier review: feeds, ranking and polarization after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -102,6 +102,19 @@ theorist_fix_r5f:
   changes:
     - "Unknown, hostile engagement edge: added the third randomized ranked-against-time-ordered comparison of hostile exposure. Users moved to a time-ordered feed for 3 months saw less uncivil content and fewer slurs on Facebook (guess-2023-feed-algorithms, Method and Key findings, third bullet). Limits stated: note written from the abstract (Method); incivility result for Facebook only (Key findings); default ranker under temporary emergency changes (bagchi-2024-algorithms-curb-misinformation, Key findings; abstract only, per its Method)."
     - "Same bullet: added the count sentence 'three randomized comparisons ... on Twitter, Facebook and Bluesky, and none splits engagement into attack and praise', the same words as frontier/review.md section 2 and the same count as hypothesis-hostility-edge-from-ranking, re-scope item 2. Searched list extended with a library grep for uncivil and slurs run in this pass (hits: guess-2023-feed-algorithms, nyhan-2023-like-minded-sources)."
+recheck_r5f:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "Recheck of theorist_fix_r5f (work/gate5/recheck-r5f.md): the third randomized comparison added to the Unknown bullet on the hostile engagement edge. The rest of the file was not re-audited."
+  checked:
+    - "guess-2023-feed-algorithms (verified, abstract-only note) read in full and its abstract re-opened at OpenAlex (doi 10.1126/science.abp9364, not retracted): consenting users assigned to reverse-chronological feeds in place of the default algorithms; content classed as uncivil or containing slur words fell on Facebook; 3-month study period. The bullet matches in platform, direction, duration and kind of outcome (exposure)."
+    - "The three limits match: the note's Method says it was written from the abstract; the incivility result is for Facebook only; bagchi-2024-algorithms-curb-misinformation (verified, abstract-only; arXiv 2409.18393 abstract re-opened) argues that temporary emergency changes to the default ranking were not accounted for."
+    - "Count. Three randomized ranked-against-time-ordered comparisons with a hostile-exposure result: Bandy (Twitter), Guess (Facebook) and Brady (Bluesky). The milli-2025 note is a within-person audit, not assignment to feeds, and the gauthier-2026 note records no hostile-exposure result, so three is the right count for the library."
+    - "Twins agree: hypothesis-hostility-edge-from-ranking (What is already tested, Facebook and Instagram bullet; re-scope item 2; third plausibility bullet) and frontier/review.md section 2 (line 350), which carries the count sentence in the same words. The hypothesis file also names two errata whose text could not be opened; the theme does not, which changes no number or hedge."
+    - "Absence check. The opening absence statement ends in a searched list. Library grep for chronological, time-ordered, holdback and holdout: 11 notes, none with engagement split into attack and praise across feed arms. Library grep for uncivil and slurs: guess-2023 and nyhan-2023, as the file says."
+    - "Copying: no 7-word run shared with the Guess or Bagchi abstracts (script check). Every cited note is verified true. Frontmatter parses with a loader that rejects duplicate keys."
+  fixes: []
 ---
 
 Scope: ranking algorithms, echo chambers, out-group hostility and polarization. Cards used: [[engagement-ranking]] (contested), [[echo-chambers]] (contested), [[affective-polarization]] (contested), [[group-polarization]] (contested), [[homophily]] (contested), [[moral-outrage]] (contested), [[ingroup-and-outgroup]] (solid). Ledger claims: [[algorithms-drive-polarization]] (contested), [[echo-chambers-enclose-most-users]] (contested), [[moral-outgroup-content-spreads-further]] (contested), [[us-elite-outparty-posts-draw-more-engagement]] (contested), [[identity-first-sorting-by-feeds]] (hypothesis).

@@ -6,7 +6,7 @@ branch: 1
 grade: contested
 sources: [hoffer-1951-true-believer, wolfowicz-2021-radicalization-risk-factors, mcadam-1986-high-risk-activism, kruglanski-2014-significance-quest, pfundmair-2022-exclusion-radicalism, satyanath-2017-bowling-for-fascism]
 related: [arendt-mass-atomization, ellul-total-propaganda, canetti-crowd-types, significance-quest, need-to-belong, uncertainty-identity, identity-fusion, resource-mobilization, clustering-and-weak-ties, ingroup-and-outgroup, collective-narcissism, social-identity-theory, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-19
@@ -57,6 +57,19 @@ theorist_fix_r5f:
   changes:
     - "Evidence, wolfowicz bullet: 'the authors name unemployment, male gender and deviant peers as larger for behaviour ..., and recent job loss is in the moderate tier' replaced. Now: male gender, unemployment and recent job loss are the three factors the authors call salient for behaviour; unemployment, gender and deviant or radical peers are the separate list of factors considerably larger for behaviour than for both cognitive outcomes; recent job loss is on the first list and in the moderate tier, and not on the second because Tables 5 and 6 have no row for it (wolfowicz-2021-radicalization-risk-factors, Key findings, 'How the authors read these results', section 7.1.1; Table 7)."
     - "Evidence, wolfowicz bullet: 'At the top of Table 7 for behaviour stand ...' changed to 'The largest significant estimates in Table 7 for behaviour are ...'; added that current military service is also .35 but not significant (same note, Thesis; Key findings, 'Small mismatches between the text and the tables', first bullet)."
+recheck_r5f:
+  date: 2026-12-19
+  auditor: skeptic
+  verdict: pass
+  scope: "Recheck of theorist_fix_r5f (work/gate5/recheck-r5f.md): the two changed sentences in the wolfowicz bullet under Best counter-evidence. The rest of the card was not re-audited."
+  checked:
+    - "Source re-opened: PMC10121227 through NCBI efetch (db=pmc). Table 7: prior incarcerations .63 (.57 to .67, k = 2), gender .39 (.10 to .61, k = 7), job loss .37 (.29 to .45, k = 2), criminal history .35 (.10 to .56, k = 4), current military .35 with no star (-.23 to .75, k = 2), past military .33 with a dagger (-.01 to .60), unemployed .19 (.06 to .31, k = 7), immigrant .05 (-.07 to .17). So 'the largest significant estimates' are the four the card lists, current military service ties criminal history without significance, and unemployment ranks below all four."
+    - "Section 7.1.1: the authors call gender (male), unemployment and recent job loss salient risk factors for radical behaviours, and separately name unemployment, gender and deviant or radical peers as considerably larger for behaviour than for the two cognitive outcomes. Tables 5 and 6 have no job-loss row. The card states both lists and keeps them apart, as the note does."
+    - "Other figures in the same bullet re-read in Tables 5, 6, 9 and 13: unemployment .05 (k = 13) and SES -.04 (k = 27) for attitudes; unemployment .06, not significant (k = 2), and immigrant status -.22 (-.38 to -.05) for intentions; EU .29 (k = 2) against US .06 (k = 2); trim-and-fill for immigrant status and behaviour .12 (.02 to .21, one star, 2 imputed). All match."
+    - "The wolfowicz note is verified true and read status: verified when this block was written. Twins: significance-quest (Best counter-evidence) and frontier-movements-and-mobilization (Shown 4) give the three largest estimates and criminal history at .35 with the same interval; neither names the current-military tie, which their top-three wording does not need. No mismatch."
+    - "Grade. Contested stands: the motive half rests on a theory paper and a narrative review, the recruitment half is contradicted by a meta-analysis and two primary studies, and no source is a replication or meta-analysis of Hoffer's claim. Template sections are all present."
+    - "Copying: no 7-word run shared with the full text (script check). Frontmatter parses with a loader that rejects duplicate keys."
+  fixes: []
 ---
 ## Claim
 Hoffer claimed in 1951 that mass movements of every kind recruit the same frustrated person who wants to escape a spoiled self; the misfit portrait fares badly against recruitment data, while a narrower motive, the wish to matter combined with a network that offers a route, keeps partial support.
