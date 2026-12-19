@@ -5,9 +5,9 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts]
 opposing: [holbling-2025-llm-persuasion-meta-analysis, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-19
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -65,6 +65,26 @@ countersign:
     - "Frontmatter parsed with a loader that rejects duplicate keys: none."
   advisory:
     - "The holbling-2025 reference list also holds the Schoenegger preprint, the earlier version of liu-2025. The overlap sentence could name it beside Bai and Salvi."
+countersign_2:
+  by: librarian
+  date: 2026-12-19
+  result: verified
+  scope: "Countersign of skeptic_fix_2 of 2026-12-19. Re-checked the changed passages in Why this grade: the sentence on separate teams, the overlap passage, the outcome-timing sentence and the two absence sentences. The rest of the file passed in the countersign block above and has not changed since."
+  opened:
+    - "Crossref record https://api.crossref.org/works/10.1038/s41598-025-30783-y: 74 references; reference 1 is the Salvi paper (10.1038/s41562-025-02194-6), reference 2 the Bai paper (10.1038/s41467-025-61345-5), reference 22 is Schoenegger and others, arXiv 2505.09662, under the earlier title. Published 12 December 2025; no update relation."
+    - "arXiv record https://export.arxiv.org/api/query?id_list=2505.09662: version 4, 40 authors, Liu first, Salvi second, Schoenegger third. Same arXiv number as the liu-2025 note."
+    - "The nine linked notes, full text, searched for the terms in the first list. All of library/core-50, bench and frontier-2020s searched for the keywords in the second list."
+  confirmed:
+    - "Teams: the Liu preprint and the Salvi paper share an author, so 'most of these teams are separate' is right."
+    - "Overlap passage matches the Crossref record on all three entries and on the count of 74. 'May pool' is the right strength: the list of included studies was not read, and the text says so."
+    - "Outcome timing: bai-2025 calls its effects immediate (Replication and critique); salvi-2025 measures agreement after the debate (Method); liu-2025 scores the 10 quiz questions of one session (Key findings). Each matches its note."
+    - "First absence sentence: in the nine linked notes a delayed model-versus-human measure appears only in hackenburg-2026 (Methods, Follow-up survey; SI 4.34). holbling-2025, huang-2023, hackenburg-2025-scaling and hackenburg-2024 hold none of the search terms; hackenburg-2025-levers has only 'shortly after a chat' and no human arm. The sentence is limited to those nine notes and says the pooled studies were not read."
+    - "Second absence sentence: 70 notes match the five keywords without regard to case, 61 of them not linked here, as stated. Among the 61, the notes with a later measure (costello-2024, costello-2026-unfolding-conspiracies, white-2026, velez-2026, kirk-2025, both carrillo-2026 notes) record no human persuader arm; the notes with a human-written arm (caffier-2026, goldstein-2024, kreps-2023, go-2026) record no delayed measure; boissin-2025 and ballot-2026 vary only the label on one model. An independent pass over all 61 for a human comparison together with a delay term found no note that the list misses."
+    - "Lists unchanged: 6 supporting and 4 opposing slugs, all verified true with status verified."
+    - "Grade: contested still justified; the fix narrows two statements and adds one overlap, and none of the stated conditions for moving up or down is met."
+    - "Frontmatter parsed with a loader that rejects duplicate keys: none."
+  advisory:
+    - "Not blocking. kirk-2025-relationship-seeking-ai is named in the second searched list and is status draft, under skeptic review. It is not in supporting or opposing and is not cited as support. If that review changes its design facts (one session, then a survey a month later; no human persuader arm), re-check this one list entry."
 ---
 ## Why this grade
 

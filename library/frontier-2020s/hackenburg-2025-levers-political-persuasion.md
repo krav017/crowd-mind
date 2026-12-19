@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "added pointer to the same group's 2026 preprint with a human comparison arm (abstract opened at arXiv)"
+librarian_fix_2: {date: 2026-12-19, agent: librarian, scope: "link-only edit", change: "Replication and critique: the same group's 2026 preprint with a human arm, described before as having no note, now links hackenburg-2026-ai-out-persuades-experts. No bibliographic field or finding changed; verified status kept."}
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.
@@ -39,7 +40,7 @@ Three large experiments, N = 76,977 participants in total. The team deployed 19 
 - Where persuasiveness rose, factual accuracy fell systematically.
 
 ## Replication and critique
-No correction listed at Crossref (checked 2026-12-13). The percentages are relative gains over a baseline model effect, not percentage-point shifts in opinion; the abstract gives no absolute effect. There is no human persuader arm in the abstract, so this paper speaks to what drives model persuasion, not to the model-versus-human question. Outcomes are survey attitudes shortly after a chat. A 2026 preprint led by the same first author adds the human arm (arXiv 2606.16475, abstract read at arXiv; no note yet). Authors overlap with [[hackenburg-2024-llm-microtargeting]] and [[hackenburg-2025-scaling-diminishing-returns]].
+No correction listed at Crossref (checked 2026-12-13). The percentages are relative gains over a baseline model effect, not percentage-point shifts in opinion; the abstract gives no absolute effect. There is no human persuader arm in the abstract, so this paper speaks to what drives model persuasion, not to the model-versus-human question. Outcomes are survey attitudes shortly after a chat. A 2026 preprint led by the same first author adds the human arm: [[hackenburg-2026-ai-out-persuades-experts]] (arXiv 2606.16475). Authors overlap with [[hackenburg-2024-llm-microtargeting]] and [[hackenburg-2025-scaling-diminishing-returns]].
 
 ## What it changes in the map
 It identifies information density as the working mechanism, which matches [[costello-2025-just-the-facts]]. It also shows a trade-off: optimizing for persuasion degrades truthfulness.
