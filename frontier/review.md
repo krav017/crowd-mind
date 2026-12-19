@@ -295,6 +295,25 @@ recheck_r5f:
     - "Section 4, path bullet (same item): 'deposit data are quarterly' widened to the retail theme's wording: outflows are quarterly and compared across banks, so they cannot order posts and withdrawals inside a run (cookson-2026 note, Method; Replication and critique)."
     - "Section 1, Unknown, lasting mark (coordinator item, from the skeptic who re-signed the pandemic theme): the absence statement rested on a grep for three contact phrases. Scan run on 2026-12-19: 66 library notes mention the pandemic, COVID or lockdown in their text (70 with frontmatter counted; all 70 scanned); lines pairing a year from 2023 to 2026 with a behaviour term, 6 in 6 notes (ruggeri-2024, birney-2022, graso-2026, leitner-2022, martino-2022, petherick-2021), each read, none a behaviour measure dated after restrictions ended. The scan is added to the searched list and the statement narrowed to notes on the pandemic, which is what the scan covers."
     - "Section 4, both Unknown bullets (coordinator item, twin alignment with the retail theme and the run-chatter hypothesis): 'on one day' was too narrow for the morning-against-afternoon clock. Cipriani Table 5 (p. 25) tests two run days and finds a shift on one: 28.21 points on 10 March (p < 0.01) and 4.67, not significant, on 13 March. The path bullet now reads 'its clocks are daily and morning against afternoon, the second tested on two run days, 10 and 13 March, with a shift on one'; the chatter bullet now reads 'a closure announcement against the time of day of payments, in a morning-against-afternoon test run on two run days that finds a shift on one'. The same phrase quoted in the theorist_fix_r5f block above records the earlier wording."
+theorist_countersign_r5e:
+  date: 2026-12-19
+  agent: theorist
+  verdict: countersigned
+  scope: "Second key on the sentences the skeptic wrote or rewrote in skeptic_lines_r5e (section 5, Suspected, 'The edge fades with repeated contact') and on the hypothesis-table row. Nothing else in the file was read for audit. No body sentence was changed and the status line was not touched."
+  sources_opened:
+    - "hackenburg-2025-levers-political-persuasion and hackenburg-2026-ai-out-persuades-experts, read in full (both verified: true and status: verified)."
+    - "Levers accepted manuscript, https://researchonline.lse.ac.uk/id/eprint/130605/1/combined_file_002_.pdf (HTTP 200, 139 PDF pages): PDF pp. 5-6, 33, 49 (Table S1) and 50 (Table S3)."
+    - "arXiv v2 HTML of 2606.16475, https://arxiv.org/html/2606.16475v2 (HTTP 200): SI 2.2 and 2.3; SI 4.2 text with Tables S9 and S10; SI 4.34 text with Table S64; whole text searched for attempt (the paper's word for session number) and for Holm, Bonferroni, Benjamini, multiple comparison and family-wise."
+  checked:
+    - "One-month result. 36% and 42% (PDF pp. 5-6); 3.17 and 3.75 points, down from 8.80 and 8.99; static message 3.00 of 6.05 (Table S1, PDF p. 49); lead 2.94; interaction -2.84 (-5.21 to -0.47) (Table S3, PDF p. 50). 'On the point estimate' and 'the loss could be as small as 0.47 points' read the interval correctly. The closing sentence is hedged the same way. Number, sign, location and scope match."
+    - "'The paper reports no test of the AI slope against a human slope, and Table S9 states no adjustment for six comparisons.' The note scopes the first half to SI 4.2. In the whole v2 text the group-by-attempt interaction appears only in SI 4.2 and Table S9, with one joint test (p = 0.15). 'The paper' therefore holds. The caption of Table S9 gives plain 95% intervals and names no adjustment; the paper names Holm and Benjamini-Hochberg where it adjusts elsewhere. Holds."
+    - "Table S10 sentence. Lower panel: +4.66 (1.82 to 7.50) in 1,306 repeat conversations against +6.18 (4.66 to 7.69) in 14,783 first ones; repeat minus first -1.51 (-4.09 to +1.06); the SI 4.2 text calls the difference not significant. The locator (SI 4.2, Table S10) is right."
+    - "Same passage, read for agreement: p = 0.15; -0.67 for AI with an interval of -1.35 to +0.01; -0.43 to -1.24 for the five human groups, three intervals wholly below zero (Table S9); partner drawn afresh each session (SI 2.2 and 2.3); follow-up 12.9 to 1.9, 7.3 to 0.4, lead 5.7 to 1.5 (SI 4.34 text; Table S64). Match."
+    - "Hypothesis table: the row for hypothesis-ai-persuasion-edge-fades reads verified, and that file is status: verified."
+    - "Twins: the one-month result, the 5-to-10-month follow-up and the repeat sessions carry the same figures, signs, intervals and locators in the ai-persuasion card, hypothesis-ai-persuasion-edge-fades and frontier-generative-ai-and-synthetic-crowds."
+    - "Copying: no 7-word run shared between the body and the accepted manuscript, arXiv v1 of the levers paper or the v2 HTML of the 2026 preprint (script check)."
+  advisory:
+    - "'On a second conversation about an issue already discussed': the 1,306 repeat conversations are 1,303 second and 3 third conversations (SI 4.2: 1,303 person-issue pairs, 3 of them in all three studies). The note says repeat conversations. Not changed."
 ---
 ## What changed after 2020, and how to read this file
 

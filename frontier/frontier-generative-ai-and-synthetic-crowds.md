@@ -138,6 +138,24 @@ skeptic_lines_r5e:
   edits:
     - "Suspected, one-month result: 'its edge over a plain message did not' was stated flatly, and the recheck_r5 entry above said 'down by 2.84 of 2.94 points' without the interval's reach. The Table S3 interval allows a loss as small as 0.47 points. Now hedged to the point estimate, with the interval read out, as in the ai-persuasion card and frontier/review.md."
     - "Unknown, repeat sessions: one sentence added with the Table S10 contrast between first and repeat conversations on an issue (hackenburg-2026 note, Key findings; SI 4.2, Table S10)."
+theorist_countersign_r5e:
+  date: 2026-12-19
+  agent: theorist
+  verdict: countersigned
+  scope: "Second key on the sentences the skeptic wrote or rewrote in skeptic_lines_r5e: Suspected, 'AI beats expert persuaders' (the one-month result), and Unknown, 'What happens outside paid, single-issue settings' (the Table S10 sentence). Nothing else in the file was read for audit. No body sentence was changed. status and reviewer_agent are left as they were."
+  sources_opened:
+    - "hackenburg-2025-levers-political-persuasion and hackenburg-2026-ai-out-persuades-experts, read in full (both verified: true and status: verified)."
+    - "Levers accepted manuscript, https://researchonline.lse.ac.uk/id/eprint/130605/1/combined_file_002_.pdf (HTTP 200, 139 PDF pages): PDF pp. 5-6, 33, 49 (Table S1) and 50 (Table S3)."
+    - "arXiv v2 HTML of 2606.16475, https://arxiv.org/html/2606.16475v2 (HTTP 200): SI 2.1, 2.2 and 2.3; SI 4.2 text with Tables S7, S9 and S10; SI 4.34 text with Tables S63 and S64."
+  checked:
+    - "Suspected, one-month result. 36% and 42% (PDF pp. 5-6); 3.17 and 3.75 points, down from 8.80 and 8.99; static message 3.00 of 6.05 (Table S1, PDF p. 49); lead 2.94; interaction -2.84 (-5.21 to -0.47) (Table S3, PDF p. 50). 'On the point estimate' and 'the loss could be as small as 0.47 points' read the interval correctly, and the closing sentence is hedged the same way. Number, sign, location and scope match."
+    - "Unknown, Table S10 sentence. Lower panel: +4.66 (1.82 to 7.50) in 1,306 repeat conversations against +6.18 (4.66 to 7.69) in 14,783 first ones; repeat minus first -1.51 (-4.09 to +1.06); the SI 4.2 text calls the difference not significant. The locator (SI 4.2, Table S10) is right."
+    - "Same passages, read for agreement: 3,065 of 4,056 (75.6%), up to nine sessions (SI 4.2 text; Table S7); -0.67 (-1.35 to +0.01) for AI, -0.43 to -1.24 for the five human groups, three intervals wholly below zero, p = 0.15 (Table S9); follow-up 12.9 to 1.9, 7.3 to 0.4, lead 5.7 to 1.5 (0.5 to 2.4) (SI 4.34 text; Table S64). Match."
+    - "Twins: the one-month result, the 5-to-10-month follow-up and the repeat sessions carry the same figures, signs, intervals and locators in the ai-persuasion card, hypothesis-ai-persuasion-edge-fades and frontier/review.md (section 5)."
+    - "Copying: no 7-word run shared between the body and the accepted manuscript, arXiv v1 of the levers paper or the v2 HTML of the 2026 preprint (script check)."
+  advisory:
+    - "'On a second conversation about an issue already discussed': the 1,306 repeat conversations are 1,303 second and 3 third conversations (SI 4.2: 1,303 person-issue pairs, 3 of them in all three studies). The note says repeat conversations. Not changed."
+    - "Outside the skeptic's line edits and not changed: Shown, first item, Limits, says 'survey answers taken minutes later'. No source note records minutes; the ai-persuasion card and the ledger claim llms-persuade-as-well-as-humans dropped the word on 2026-12-19. For a later theorist pass with its own recheck."
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 
