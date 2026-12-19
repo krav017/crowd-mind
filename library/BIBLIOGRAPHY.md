@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1183 sources, 1183 verified.
+1184 sources, 1184 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (448)
+## frontier-2020s (449)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -1079,6 +1079,7 @@
 | [[ntontis-2020-emergent-groups]] | Ntontis, Evangelos et al. | 2020 | Endurance or decline of emergent groups following a flood disaster: Implications for community resilience | International Journal of Disaster Risk Reduction, 45, 101493 | 10.1016/j.ijdrr.2020.101493 | yes | frontier |
 | [[nyhan-2021-backfire-durability]] | Nyhan, Brendan | 2021 | Why the backfire effect does not explain the durability of political misperceptions | Proceedings of the National Academy of Sciences, 118(15), e1912440117 | 10.1073/pnas.1912440117 | yes | frontier |
 | [[odgers-2024-great-rewiring]] | Odgers, Candice L. | 2024 | The great rewiring: is social media really behind an epidemic of teenage mental illness? | Nature, 628(8006), 29-30 | 10.1038/d41586-024-00902-2 | yes | frontier |
+| [[fed-oig-2023-svb-material-loss-review]] | Office of Inspector General for the Board of Governors of the Federal Reserve System and the Consumer Financial Protection Bureau | 2023 | Material Loss Review of Silicon Valley Bank | Office of Inspector General, Evaluation Report, Board Report 2023-SR-B-013, 25 September 2023 | https://oig.federalreserve.gov/reports/board-material-loss-review-silicon-valley-bank-sep2023.htm | yes | frontier |
 | [[olvera-2021-tiktok-tics]] | Olvera, Caroline et al. | 2021 | TikTok Tics: A Pandemic Within a Pandemic | Movement Disorders Clinical Practice, 8(8), 1200-1205 | 10.1002/mdc3.13316 | yes | frontier |
 | [[onken-2021-criticisms-civil-resistance]] | Onken, Monika et al. | 2021 | Learning from Criticisms of Civil Resistance | Critical Sociology | 10.1177/08969205211025819 | yes | frontier |
 | [[onursal-2026-arrests-delay-protest]] | Onursal, Deren and Hobbs, Adam | 2026 | Protest and handcuffs: The repressive effect of arrests | Conflict Management and Peace Science (online first, 2026; no volume or pages yet in Crossref) | 10.1177/07388942261472915 | yes | frontier |

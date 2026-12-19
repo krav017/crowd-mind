@@ -13,7 +13,7 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: report
-independence_group:
+independence_group: federal-reserve-svb-2023
 status: draft
 author_agent: librarian
 reviewer_agent:
@@ -41,6 +41,15 @@ librarian_fix_2026_12_19:
     - "Replication and critique: the Inspector General's cost estimate of USD 16.1 billion added (summary page; full report p. 10, footnote 6), and the social-media sentence corrected."
     - "Cards that depend on it: the case is now linked."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check."
+librarian_fix_2026_12_19b:
+  date: 2026-12-19
+  agent: librarian
+  reason: "The Inspector General's Material Loss Review now has its own source note, fed-oig-2023-svb-material-loss-review. Two notes holding the same figures can drift, so this one keeps only a pointer."
+  changes:
+    - "Replication and critique: the paragraph on the Inspector General's causes, trigger and social-media mention, the cost figures and the 9 March figures were removed and replaced by a link to the new note. The statement that this review itself gives no cost figure stays."
+    - "Key findings: the Inspector General's 9 March figures and pages were removed from the bullet on what this review does not give; the bullet now links the two notes that hold them."
+    - "independence_group set to federal-reserve-svb-2023, the same value as the new note, so the two Federal Reserve documents count as one line of evidence in grade checks. No card or claim cites either note today, so no grade changes."
+  status_note: "Status stays draft, reviewer empty, for a skeptic re-check."
 ---
 ## Thesis
 The Federal Reserve's own review finds that Silicon Valley Bank failed because its board and managers did not manage interest-rate and liquidity risk, and because supervisors saw the weaknesses too late and acted too slowly.
@@ -51,9 +60,9 @@ An internal review by the bank's primary federal supervisor, led by the Vice Cha
 ## Key findings
 All figures below are from the report PDF.
 - About 94% of its deposits were uninsured at the end of 2022 (p. 21).
-- On 8 March 2023 it announced that it had sold $21 billion of available-for-sale securities, losing $1.8 billion after tax, and that it planned to raise $2.25 billion in capital (pp. 4, 23). Page 4 adds a plan to take on $15 billion more of term borrowing, for a total of $30 billion. Other reports size the sale differently: [[kelly-2025-rushing-to-judgment]] gives $24 billion (its p. 6), and the Inspector General's report says only that nearly all of the available-for-sale book was sold.
+- On 8 March 2023 it announced that it had sold $21 billion of available-for-sale securities, losing $1.8 billion after tax, and that it planned to raise $2.25 billion in capital (pp. 4, 23). Page 4 adds a plan to take on $15 billion more of term borrowing, for a total of $30 billion. Other reports size the sale differently: [[kelly-2025-rushing-to-judgment]] gives $24 billion (its p. 6), and [[fed-oig-2023-svb-material-loss-review]] gives no dollar size.
 - On 9 March depositors withdrew over $40 billion. Management expected over $100 billion more on 10 March. Together that was roughly 85% of the deposit base (pp. 4, 24).
-- The review does not give $42 billion or a 25% share for 9 March (searched: full text for both figures with line breaks ignored, 2026-12-19). Those figures come from two other documents. The Inspector General's full report gives $42 billion, a little under 25% of about $166 billion of deposits (pp. 9, 15 and 29 of 53). Kelly and Rose give $42 billion of withdrawal requests, about 25% of $165 billion (their p. 7). The Inspector General's summary page rounds to a $40 billion run.
+- The review does not give $42 billion or a 25% share for 9 March (searched: full text for both figures with line breaks ignored, 2026-12-19). Those figures are in [[fed-oig-2023-svb-material-loss-review]] and in [[kelly-2025-rushing-to-judgment]] (its p. 7); the pages are recorded in those two notes.
 - California's regulator closed the bank on the morning of 10 March 2023 and made the FDIC receiver (p. 24).
 - The report compares this with about $10 billion over 8 days at Wachovia and $19 billion over 16 days at Washington Mutual in 2008 (p. 4).
 - It describes the withdrawals as coming from a concentrated network of venture investors and technology firms, "fueled by social media" (pp. 4, 24).
@@ -62,9 +71,8 @@ All figures below are from the report PDF.
 ## Replication and critique
 - This is a self-assessment by the supervisor, as the press release itself says.
 - It asserts the social-media role without measuring it. [[cookson-2026-social-media-bank-run]] tests it. [[cipriani-2024-tracing-bank-runs]] shows large institutional depositors drove the March 2023 runs.
-- The Federal Reserve's Office of Inspector General published its own Material Loss Review of the bank on 25 September 2023 (Board Report 2023-SR-B-013). The summary page, the one-page summary PDF and the full report PDF (53 pages) were opened on 2026-12-19; URLs are in the frontmatter fix block. The Inspector General's office audits the Board separately from its supervisors, so this is an oversight check on the self-assessment, though still inside the Federal Reserve. Its summary agrees on the main causes: a customer base concentrated in technology, a high uninsured share, long-dated securities with large unrealized losses, weak risk management, and supervision that did not keep up with the bank's growth. It names the run's trigger as management's poor communication about its balance-sheet moves together with the Silvergate news. Social media: the summary page and the one-page summary PDF do not mention it. The full report mentions it once. In its section on how the run began, it says that clients alarmed by the 8 March announcement took to social media platforms with doubts about whether the bank was solvent, and then gives the 9 March withdrawals (p. 15 of 53). It does not say social media fed or sped the run, and it measures nothing. Twitter and tweet do not occur (searched: full report text with line breaks ignored, for social media, Twitter and tweet, 2026-12-19). An earlier version of this note said the full report had no mention at all; that search missed a phrase split across two lines.
-- Cost. The summary page puts the estimated cost of the failure to the Deposit Insurance Fund at $16.1 billion. The full report adds that the FDIC first put the loss at about $20 billion in a press release of 26 March 2023 and revised it to about $16.1 billion in May 2023 (p. 10 of 53 and footnote 6). The review itself gives no cost figure (searched: full text for Deposit Insurance Fund with line breaks ignored, 2026-12-19; one hit, on p. 94, about when the Inspector General must review a failure, with no amount).
-- 9 March in the Inspector General's report: withdrawal requests of about $42 billion, almost 25% of about $166 billion of deposits and close to three times the bank's $15.5 billion of capital; requests for the next day reached $100 billion (pp. 9-10, 15, 29 of 53).
+- The Inspector General's review. The Federal Reserve's Office of Inspector General published its own Material Loss Review of the bank on 25 September 2023. It is an oversight check on this self-assessment, though still inside the Federal Reserve. Everything this library records from it sits in one place, [[fed-oig-2023-svb-material-loss-review]], with pages: its causes, its trigger for the run, its 9 March figures, the cost to the insurance fund, its single passing mention of social media, and where it agrees and disagrees with this review. None of that is repeated here, so the two notes cannot drift apart. An earlier version of this note said the Inspector General's full report never mentions social media. That was wrong; the correction is in the fix block above and in the new note.
+- Cost. This review gives no cost figure for the failure (searched: full text for Deposit Insurance Fund with line breaks ignored, 2026-12-19; one hit, on p. 94, about when the Inspector General must review a failure, with no amount). The estimate is in [[fed-oig-2023-svb-material-loss-review]].
 - [[kelly-2025-rushing-to-judgment]] lists this review among its sources and argues against the speed-through-technology story the review tells. Its points: the runners were large institutions using wire transfers, which were fast long before apps (p. 28); press reports put warnings in private chats and email before Twitter, so public posts trailed the run (p. 30). It is an unrefereed working paper whose evidence on timing comes from press reports.
 - [[jiang-2024-bank-fragility-2023]] argues the losses were not unusual; the uninsured funding was.
 

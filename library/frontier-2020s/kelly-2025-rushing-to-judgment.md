@@ -33,6 +33,10 @@ librarian_fix_2026_12_19:
     - "Replication and critique: the sale figure differs from the Federal Reserve review's USD 21 billion; both recorded."
     - "Cards that depend on it: the case is now linked."
   status_note: "Status set to draft and reviewer cleared for a skeptic re-check of the added lines."
+librarian_fix_2026_12_19b:
+  date: 2026-12-19
+  agent: librarian
+  change: "Pointer only. The Inspector General's figures moved out of federal-reserve-2023-svb-review into the new note fed-oig-2023-svb-material-loss-review, so the cross-reference in Replication and critique now links that note. No figure changed."
 ---
 ## Thesis
 The usual story of the 2023 US banking crisis says that unrealized bond losses plus very high uninsured deposits set the run risk, and that social media and banking apps made the runs fast. The authors argue a better account is the banks' business model: the six worst-hit banks served crypto firms and venture-capital-backed firms, sectors already under strain in 2022. That account picks out the affected banks more precisely than balance-sheet ratios do.
@@ -66,7 +70,7 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
 - It is a critique and synthesis, not a new test. "Business model" is assessed by narrative and case comparison, so it is hard to falsify and could fit after the fact. The authors themselves say the standard metrics keep some predictive power (p. 17).
 - Shares an author and an argument with [[rose-2023-speed-size-bank-runs]], so the two are one line of evidence (same `independence_group`).
 - Rivals it argues against: [[jiang-2024-bank-fragility-2023]] (losses plus uninsured leverage), [[cookson-2026-social-media-bank-run]] (social media as catalyst), [[benmelech-2023-branch-density-runs]] and [[koont-2024-digital-bank-walks]] (digital channels). Its own evidence on social media timing comes from press reports, not a measured lead-lag test.
-- The timeline's sale figure, USD 24 billion (p. 6), differs from the USD 21 billion in [[federal-reserve-2023-svb-review]] (pp. 4, 23 of that report). For its figure the paper cites the holding company's Form 8-K of 8 March 2023 and a news article. Neither number is checked here against the filing: the SEC site refused the request on 2026-12-19 (HTTP 403, it asks automated clients to declare contact details), so the filing was not opened. The 9 March figures, USD 42 billion and about 25%, are sharper than the review's figure of over USD 40 billion and match the Fed Inspector General's report, which gives USD 42 billion against about USD 166 billion of deposits (see the note on the review).
+- The timeline's sale figure, USD 24 billion (p. 6), differs from the USD 21 billion in [[federal-reserve-2023-svb-review]] (pp. 4, 23 of that report). For its figure the paper cites the holding company's Form 8-K of 8 March 2023 and a news article. Neither number is checked here against the filing: the SEC site refused the request on 2026-12-19 (HTTP 403, it asks automated clients to declare contact details), so the filing was not opened. The 9 March figures, USD 42 billion and about 25%, are sharper than the review's figure of over USD 40 billion and match the Fed Inspector General's report, which gives USD 42 billion against about USD 166 billion of deposits (pages in [[fed-oig-2023-svb-material-loss-review]]).
 - OpenAlex lists about 20 citing works as of 2026-12-13. None found was a direct rebuttal (searched: OpenAlex list of works citing this DOI, titles scanned on 2026-12-13).
 
 ## What it changes in the map

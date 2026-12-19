@@ -214,7 +214,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · verified
+- [[ai-persuasion]] · AI persuasion · `contested` · draft
 - [[companion-bots]] · Companion bots · `contested` · draft
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (448)
+### Sources: frontier-2020s (449)
 
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
 - [[aldoh-2021-dynamic-norms-replication]] · Dynamic Norms and Food Choice: Reflections on a Failure of Minority Norm Information to Influence Motivation to Reduce Meat Consumption
@@ -1343,6 +1343,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[fang-2025-chatbot-psychosocial-rct]] · How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study
 - [[fatfouta-2021-collective-narcissism-replication]] · Collective narcissism and explicit and implicit collective self-esteem revisited: A preregistered replication and extension
 - [[fazio-2023-ice-bucket-prosocial]] · Social media charity campaigns and pro-social behaviour. Evidence from the Ice Bucket Challenge
+- [[fed-oig-2023-svb-material-loss-review]] · Material Loss Review of Silicon Valley Bank
 - [[federal-reserve-2023-svb-review]] · Review of the Federal Reserve's Supervision and Regulation of Silicon Valley Bank
 - [[feliciani-2023-crowd-accident-trends]] · Trends in Crowd Accidents Based on an Analysis of Press Reports
 - [[ferguson-2025-social-media-experiments]] · Do social media experiments prove a link with mental health: A methodological and meta-analytic review
