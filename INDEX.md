@@ -215,7 +215,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **ai**
 
 - [[ai-persuasion]] · AI persuasion · `contested` · draft
-- [[companion-bots]] · Companion bots · `contested` · verified
+- [[companion-bots]] · Companion bots · `contested` · draft
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
 **attention-ranking**
