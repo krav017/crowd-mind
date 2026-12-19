@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,12 +28,28 @@ review:
     - "red-team 2026-12-13 (third pass): FAIL on wording, fixed in place. The Method list of offices repeated an 18-word run from the abstract and two Key findings bullets were near-verbatim. All three rewritten. Metadata, both numbers and the pre-registered label re-confirmed at OpenAlex and Crossref."
   redteam:
     - "2026-12-13 Phase 5 red-team, from scratch: pass. Crossref and OpenAlex re-fetched; title, three authors, Political Behavior 46(2) 799-824, online 8 January 2023, print June 2024, DOI match; is_retracted false; no Crossref update-to; CC BY confirms access open. 1,195,844 tweets, 564 elites, the office list, pre-registration, the Democrats as the opposition and the like-and-share result are all in the abstract. No 7-word run shared with the abstract. OpenAlex citing works (77) searched for comment, reply, replication, reanalysis, correction, retraction: none on this paper. frontier/review.md line 72 matches. No change."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: minor
+  opened:
+  - 'Crossref https://api.crossref.org/works/10.1007/s11109-022-09850-x and OpenAlex: title, three authors, Political Behavior 46(2), 799-824, online 8 January 2023, print June 2024, CC BY, is_retracted false, no update-to. Abstract: 1,195,844 tweets, 564 elites, pre-registered, Democrats as the opposition, likes and shares. Match.'
+  - Full text PDF (26 pages, no near-empty page) and the OSF registration hn2f5 through the OSF API (registered 28 October 2020, before data creation).
+  - '79 citing works screened by title: no critique of this paper beyond martin-gutierrez-2024-in-party-love, already linked.'
+  - 'Citing files read: frontier-feeds-and-polarization, frontier/review.md, the ledger claims moral-outgroup-content-spreads-further and one other, both graded contested.'
+  fixes:
+  - 'Replication and critique said ''an independent, preregistered confirmation of the engagement result''. The engagement test was registered as an open research question, RQ1, with no predicted direction (pp. 806-807; OSF hn2f5), and the registered supply hypothesis H1 was rejected (pp. 805, 813). Sentence rescoped and the locators added. evidence_type large-preregistered stays: the project and this analysis were registered.'
+  - 'Method: a five-word phrase shared with the abstract reworded.'
+  advisory:
+  - Online Appendix A, which lists departures from the registration (p. 807, footnote 2), was not opened.
+  - frontier/frontier-feeds-and-polarization.md line 134 and ledger/claims/moral-outgroup-content-spreads-further.md line 51 lean on 'preregistered'; they should say the engagement test was an open registered question.
 ---
 ## Thesis
 Politicians post more praise of their own party than attacks on the other. Their audiences do the opposite of rewarding that balance: attacks on the out-party get more likes and shares.
 
 ## Method
-Preregistered observational study. The authors collected 1,195,844 tweets from 564 US political elites. The set covers Congress (both chambers), people who ran for president or vice-president on a major ticket between 2000 and 2020, and Trump's Cabinet. Machine learning classified each tweet's tone toward the in-party and the out-party. Engagement was measured through likes and shares. Record and abstract opened via OpenAlex; Crossref gives online publication in January 2023 and print in June 2024.
+Preregistered observational study. The authors collected 1,195,844 tweets from 564 US political elites. The set covers Congress (both chambers), people who ran for president or vice-president on a major ticket between 2000 and 2020, and Trump's Cabinet. Machine learning classified each tweet's tone toward the politician's own party and toward the other party. Engagement was measured through likes and shares. Record and abstract opened via OpenAlex; Crossref gives online publication in January 2023 and print in June 2024.
 
 ## Key findings
 - Praise of the politician's own side outnumbered attacks on the other side in what politicians posted.

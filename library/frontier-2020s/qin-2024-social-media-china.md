@@ -17,7 +17,20 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-19
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: pass
+  opened:
+  - 'Crossref https://api.crossref.org/works/10.3982/ecta20146 and OpenAlex W4404527453: title, Qin, Strömberg and Wu, Econometrica 92(6), 1993-2026, 2024, CC BY, is_retracted false, no update-to.'
+  - 'Abstract: 13.2 billion posts, 2009 to 2017, spread across cities and across causes, protest waves, very little organizing content. Every Key findings bullet matches.'
+  - 'Full text PDF (34 pages, no near-empty page), searched with line breaks removed: event data from Radio Free Asia, China Labour Bulletin and Wickedonna, none from official sources (pp. 6-7), which supports ''incomplete sources''; local events posing little threat to the regime (pp. 6, 17, 23), which supports the scope sentence.'
+  - '62 citing works screened by title: no comment, reply, correction or failed replication.'
+  - No 7-word run shared with the abstract or the full text.
+  - 'Citing sentences read in hypothesis-protest-news-not-calls, frontier/review.md, frontier-movements-and-mobilization, the ledger claim social-media-lowers-protest-coordination-costs and two library notes: all consistent with the note.'
+  fixes: []
 ---
 ## Thesis
 Even under strict censorship, Chinese social media made protests and strikes spread from city to city.

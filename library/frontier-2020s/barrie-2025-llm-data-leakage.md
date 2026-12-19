@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-14
@@ -33,6 +33,23 @@ review:
   fixes:
     - "Key findings: 'memory rule' corrected to the inventory-pruning rule the reply describes (pp. 1 to 2); the agents' 5-round memory is a different thing."
     - "Citing-works count corrected: cited_by_count 23, 22 returned by the cites filter."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: minor
+  opened:
+  - 'arXiv API https://export.arxiv.org/api/query?id_list=2505.23796 (HTTP 200): title, Barrie and Törnberg, version 1 only, 26 May 2025, cs.CL. OpenAlex W4414855135: preprint, is_retracted false, cited_by_count 31.'
+  - 'arXiv PDF v1, all 8 pages, no near-empty page: every locator in Method and Key findings checked (footnote 2 p. 3; pp. 3-4; pp. 4-5; p. 5; Figure 1 p. 6; pp. 1-2; p. 3; pp. 5-6). All match.'
+  - '30 citing works returned by the OpenAlex cites filter, authors listed: none by Ashery, Aiello or Baronchelli. Crossref record of the original paper (10.1126/sciadv.adu9368): no update or relation. Passaro arXiv PDF v1 (35 pages; three low-text pages read by eye) searched for leak, contamin, memoris, Barrie and training data: none.'
+  - No 7-word run shared with the abstract or the PDF text.
+  - 'Citing files read: ashery-2025-llm-conventions, passaro-2026 note, frontier-generative-ai-and-synthetic-crowds, hypothesis files and review.md mentions. No false citing sentence, with one wording point reported outside this unit.'
+  fixes:
+  - verified_via pointed at http://export.arxiv.org, which now answers HTTP 301. Changed to the https address, which returns the record.
+  - Reply search re-run and dated 2026-12-19 in Replication and critique.
+  advisory:
+  - A later audit that cites this reply, PIMMUR (arXiv 2509.18052, abstract at OpenAlex), reports that frontier models named the underlying experiment in 65.2% of cases. No note; a librarian request.
+  - library/frontier-2020s/ashery-2025-llm-conventions.md line 67 calls this 'a published reply'; it is a preprint with no journal version.
 ---
 ## Thesis
 A direct reply to [[ashery-2025-llm-conventions]]. The authors argue that the naming-game conventions reported there are better explained by data leakage than by emergence. The models have met coordination games in their training data, recognise the set-up, and know how such games end. Their in-game behaviour therefore cannot be told apart from recall of that knowledge.

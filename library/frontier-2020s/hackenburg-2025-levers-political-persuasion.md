@@ -101,6 +101,24 @@ librarian_countersign:
   also_found:
     - "This paper shares two authors, Hewitt and Tappin, with the Liu preprint (liu-2025-llm-incentivized-humans; arXiv 2505.09662 v4, 40 authors). The Independence bullet does not name that overlap. The expert preprint (hackenburg-2026) shares the same two authors with the Liu preprint, and the scaling paper shares Tappin."
     - "Rand is also an author of costello-2024-ai-conspiracy-dialogues, white-2025-ai-effective-giving and white-2026-ai-moral-persuasion (Crossref). The bullet names two notes of that group, which is enough to make the point."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: minor
+  opened:
+  - 'Crossref https://api.crossref.org/works/10.1126/science.aea3884 and OpenAlex W4417076749: title, ten authors, Science 390(6777) eaea3884, is_retracted false, no update-to, no updated-by; Crossref updates filter empty.'
+  - 'Accepted manuscript https://researchonline.lse.ac.uk/id/eprint/130605/1/combined_file_002_.pdf (139 pages). Characters counted per page; the four near-empty pages (38, 47, 89, 108) read by eye: a section title, the study dates and two figure captions. The rest searched with line breaks removed.'
+  - 'Every number in Method and Key findings checked at its page: p. 4 (2 to 10 turns); p. 5 (static message, 2.94 and 3.60 points, 41% and 52%, 36% and 42%); p. 30 (Prolific, dates, 76,977 as 29,560 + 27,605 + 19,812, 42,357 people); p. 33 (items, immediate rating, debrief, durability sample); Table S1 p. 49 (8.80, 3.17, 6.05, 3.00, 8.99, 3.75; df 7,053 and 19,066); Tables S3 and S5 p. 50 (2.94, -2.65, -2.84 with interval -5.21 to -0.47, p 0.019; 3.60). All match.'
+  - 'Absence statements re-run on all 139 pages: no recontact counts or response rate; no follow-up for studies 2 and 3; no one-month figure for post-trained models, prompts or personalization. They hold.'
+  - No 7-word run shared with the accepted manuscript, arXiv v1 or the abstract.
+  - '251 citing works screened by title: no critique, correction or failed replication.'
+  - Citing sentences read in frontier-generative-ai-and-synthetic-crowds, hypothesis-ai-persuasion-edge-fades, hypothesis-ai-persuasion-attention-cap, frontier/review.md, the ledger claim llms-persuade-as-well-as-humans, the ai-persuasion card and sibling notes. Two say 76,977 'people'; reported outside this unit.
+  fixes:
+  - 'Method, follow-up, third bullet: the searched list said the five terms hit ''only on PDF pp. 5-6, 33, 41 and 49''. They also hit pp. 23-24, 39 and 117-118 on matter that does not concern the follow-up. Clause reworded as the librarian countersign had asked. The absence statement itself is true.'
+  advisory:
+  - A Perspective on this paper in the same issue (doi 10.1126/science.aec9293) is not recorded. It is commentary, not a critique that changes what the note supports.
+  - '''some joined two or all three studies'': the text supports ''more than one study'' (76,977 participations, 42,357 people).'
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.

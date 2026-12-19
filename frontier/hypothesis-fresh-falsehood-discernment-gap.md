@@ -2,10 +2,10 @@
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
 title: "Hypothesis: discernment of fresh articles is under half that of the same articles two months later"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 review:
   verdict: minor
   date: 2026-12-13
@@ -41,6 +41,29 @@ crossfile_fix:
     changed: "Added Shevchenko, Buchanan and Reips 2026 (doi 10.1038/s41598-026-39555-8, abstract opened at OpenAlex, no note) with its reason: fresh items only, no fresh-versus-old contrast, researcher-made false items. Untested status unchanged."
     why: "Skeptic cross-file absence check, item 10 (optional): a study recorded in the misinformation theme file was missing from this file's Searched list."
     resolved: "2026-12-14, skeptic recheck (set B): pass; status verified. Shevchenko, Buchanan and Reips 2026 (Scientific Reports, doi 10.1038/s41598-026-39555-8, W7128695752) abstract re-opened at OpenAlex: 110 participants, headlines rated on smartphones for two weeks as outlets published them, false variants generated on the fly by a GPT-4 model, discernment lower under time constraint. The Searched bullet states this fairly; the item streams only fresh items with no fresh-versus-old contrast and uses researcher-made false items, so it is not a test, and the untested status stands. No 7-word run with the abstract. Frontmatter parses with a duplicate-key-rejecting loader."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: fail
+  reasons:
+  - sentence: The Aslett Study 2 and Study 3 pair (same false articles, within 48 hours and 3 to 5 months after publication, different people) is the nearest; it shows false articles only, so it gives no discernment (full text, PMC10794132, opened through NCBI efetch).
+    section: Searched, skeptic recheck of 2026-12-13
+    contradicted_by: 'Aslett and colleagues 2023, Nature 625, 548-556, full text PMC10794132 (re-opened through https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10794132). Results, section ''Search effect on belief in true news'': Study 2 has 6,046 evaluations of true news and Study 3 has 5,908 (the Fig. 4a caption prints 5,098), beside 2,020 and 1,964 evaluations of false or misleading articles. Methods, Study 2: participants first rated articles without being asked to search, then rated again after searching. Methods, Study 3: the same materials and procedure, run 16 March to 28 April 2020, 3 to 5 months after publication. Data availability: all data and scripts are public.'
+    why_fail: False statement about a source, and it is the ground on which the nearest test is set aside. Studies 2 and 3 hold pre-search ratings of both true and false articles, for the same articles at two ages, in different readers. That is the within-article half of this file's own design, at 3 to 5 months in place of 60 to 66 days. The paper does not report a discernment contrast between the two ages, but its public data can give one.
+  - sentence: Study 3 showed the same articles again 3 to 5 months later, but it measured the search effect, in different people, not discernment (same note, section Method and What it changes in the map).
+    section: What is already tested, third bullet; also re-scope point 2 and 'No direct test was found'
+    contradicted_by: Same full text, same places.
+    why_fail: True as far as it goes, but with the false sentence above it tells the reader that existing data cannot speak to fresh against old discernment. They can.
+  fix_needed:
+  - 'Librarian: add to aslett-2023-online-search-misinformation that Studies 2 and 3 include true articles (evaluation counts above) and pre-search ratings, and that data and code are public. Consider a note for the same group''s extended abstract ''Measuring Belief in Fake News in Real-Time'' (MISINFO 2021, CEUR-WS Vol-2890, opened): false or misleading articles were rated true 33.2% of the time within 24 to 48 hours.'
+  - 'Theorist: correct the Searched sentence and the tested section. Say what the Study 2 and Study 3 pair changes: a same-article, two-age contrast in different readers already exists as unanalysed public data. Then either make reanalysis of those pre-search ratings the first step of the Proposed test (with the caveats that Study 3 has no preregistration, that the ages are 48 hours and 3 to 5 months, and that mainstream streams are mixed in), or explain why it cannot serve. State what the new study adds beyond it (same readers at both ages, 60 to 66 days, truth set at 60 days).'
+  - 'Twin: frontier/frontier-misinformation-and-correction.md line 187 gives the same partial account of Study 3.'
+  opened:
+  - 'Notes read at the places cited: pfander-2025-news-judgements-meta, godel-2021-crowdsourced-fact-checking, aslett-2023-online-search-misinformation, costello-2026-unfolding-conspiracies. The numbers in the file match the notes (194,438; d 1.12; 135; 12,883; 57.4%, 61.5%, 72.8%; 57 false and 20 unresolved; 0.057).'
+  - Aslett 2023 full text; the CEUR-WS extended abstract by the same group.
+  - 'OpenAlex from 2020, five searches for a fresh against old discernment test: no published within-reader contrast found. The NYU record page for the working-paper version could not be opened (no response); not pursued.'
+  - Power figures were not recomputed, because the file fails on its tested section.
 ---
 Part of [[frontier-misinformation-and-correction]].
 

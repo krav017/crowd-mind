@@ -17,7 +17,7 @@ independence_group: penn-css-nielsen-panel
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 critscan_fix:
   date: 2026-12-14
   found: "Same-group companion study: Hosseinmardi, Ghasemian, Rivera-Lanas, Horta Ribeiro, West and Watts 2024, 'Causally estimating the effect of YouTube's recommender system using counterfactual bots', PNAS 121(8), e2313377121, doi 10.1073/pnas.2313377121 (abstract at OpenAlex, metadata at Crossref). Bots that followed only recommendations consumed less partisan content than bots replaying real users, and the sidebar dropped a partisan history within about 30 videos. Covers the recommender after the 2019 changes, which this note said the 2016-2019 panel could not address. Also checked and dismissed: Zhou and Mengoni 2022 (doi 10.1109/wi-iat55865.2022.00068), a comment-network study of vaccine videos that does not re-examine this paper."
@@ -31,6 +31,23 @@ redteam_round4:
     - "Re-audited from scratch. OpenAlex W3189072387 (not retracted) and Crossref (PNAS 118(32) e2101967118, six authors) re-fetched; abstract matches every finding; no 7-word run shared with it."
     - "Comparison notes checked: Ribeiro 2020 (349 channels) and Haroon 2023 (100,000 sock puppets, 2.5%, 36.1%) abstracts; Hosseinmardi 2024 companion confirmed."
     - "Citing works screened by title (about 290): no reply, reanalysis or failed replication. Closest, abstracts opened: Brown and colleagues 2026 Political Communication (audit, no radicalization pathway, a push toward moderately conservative content) and Liu and colleagues 2025 PNAS (limited polarization); both agree in direction and are not critiques."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: minor
+  opened:
+  - 'Crossref https://api.crossref.org/works/10.1073/pnas.2101967118 and OpenAlex W3189072387: title, six authors, PNAS 118(32) e2101967118, 2 August 2021, is_retracted false, no update-to. Abstract matches every Key findings bullet.'
+  - 'arXiv preprint 2011.12843 (10 pages), p. 9 limits: desktop only, labels a proxy, recommended-but-not-chosen videos unseen. Match.'
+  - 'Ribeiro 2020, Haroon 2023 and the 2024 companion abstracts re-fetched at OpenAlex: 349 channels; 2.5% and 36.1%; about 30 videos. Match.'
+  - '298 citing works screened by title: no reply, reanalysis or failed replication.'
+  - 'Citing files read: frontier-feeds-and-polarization, frontier/review.md, chen-2023 note, horta-ribeiro-2023 note, ledger and card mentions. No false citing sentence about this note.'
+  fixes:
+  - 'Key findings, fifth bullet reworded: it shared a six-word run with the preprint text (p. 8).'
+  - independence_group set to penn-css-nielsen-panel. The horta-ribeiro-2023-parler-deplatforming note carries that group and says (Replication and critique) that this note shares the lab and the Nielsen panel and counts as the same group; the field here was empty.
+  advisory:
+  - The Yesilada and Lewandowsky 2022 review (Internet Policy Review 11(1), PDF p. 9) counts the 2020 preprint of this paper as one of its two studies that did not implicate the recommender, and (p. 16) as one of only two studies that followed real users. Worth a line in Replication and critique.
+  - allen-2020-fake-news-ecosystem has an empty independence_group although the horta-ribeiro note names it as the same group.
 ---
 ## Thesis
 The claim that YouTube's recommender pulls users toward the far right does not fit browsing data. Viewing of political video mostly follows tastes that users show across the whole web.

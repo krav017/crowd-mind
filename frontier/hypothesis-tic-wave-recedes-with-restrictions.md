@@ -2,10 +2,10 @@
 id: hypothesis-tic-wave-recedes-with-restrictions
 type: note
 title: "Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-19
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -80,6 +80,37 @@ redteam_round4:
     - "Re-audited from scratch. Jack 2023 (3,867,709; rates 2.5, 10.3, 13.1 with 12.1-14.1; rate ratios 4.2 and 5.3; boys 4-11 figures), Prime Minister's Office Step 4 dates, IfG timeline dates, Martino (294, about 60%, 66%, ten centres), Hartung 2025 and Bartholomew all match their notes at the cited places; grade labels match."
     - "Power recomputed with an independent seasonal Poisson script, 1,500 draws, four seasonal phases: central 0.73-0.84 (file 0.75), April 2022 0.46-0.51 (file 0.54), ratio 0.45 0.26-0.40 (file 0.26), k = 20 0.49-0.60; the file's phase caveat covers the spread."
     - "Fresh searches: OpenAlex from 2024-06 'functional tic-like behaviors incidence 2023 2024 decline', 'tic disorder incidence trends 2022 2024 primary care electronic health records', 'functional tics after COVID-19 pandemic referrals decreased', 'tics TikTok epidemic waned'; Crossref 'functional tic-like behaviours incidence after pandemic trend'. Opened Pierce 2025, Pringsheim 2025, Ludlow 2026: none gives a post-2022 incidence series. The test remains unrun."
+redteam_r6:
+  date: 2026-12-19
+  auditor: skeptic
+  part: gate 5 red-team round 6, part B
+  verdict: fail
+  reasons:
+  - sentence: The data end in December 2021, so they cannot show the turn this file predicts.
+    section: What is already tested, first paragraph
+    contradicted_by: Jack and colleagues 2023, eClinicalMedicine 57, 101857, full text (open, CC BY; PMC9932691, opened through https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9932691), Results, section 'Incidence rates of tics', first paragraph, and Fig. 1. The paper reports monthly rates. For girls aged 12 to 18 it gives 2.0 per 10,000 person-years in May 2020, 4.5 in June 2020, 11.5 in July 2020, about 20 between September and December 2020, a peak of 24.7 in March 2021, a decline after that, and a rate still above the pre-pandemic level in December 2021. The Discussion repeats that the peak in teenage girls came in March 2021, toward the end of the third national lockdown.
+    why_fail: The source the file cites already shows a turn, and shows it four months before the file's test date. An Unknown is answered by a study recorded in the repository, and the hypothesis is in part already tested.
+  - sentence: 'What it does not rule out: more than half of 2021 fell under the third lockdown or the staged roadmap, and annual rates cannot show in which month 2021 turned. A rise to late 2021 fits both the Jack figures and this hypothesis. A fall that began in the first half of 2021, under restrictions, would refute it.'
+    section: What is already tested, last paragraph
+    contradicted_by: Same full text, same place. Monthly rates are published; the rate peaked in March 2021 and then declined. By the file's own last sentence, the published series counts against the claim that the rate rose over the 12 months before 19 July 2021 and turned down at that date. A rise to late 2021 does not fit the Jack figures.
+    why_fail: A reader relying on this paragraph is told the month of the turn is unknown. It is published.
+  - sentence: (A1) About 500,000 person-years a year for girls aged 12 to 18, so about 41,700 a month. This is back-calculated, not reported
+    section: Proposed test, Power
+    contradicted_by: 'Same full text, Table 2: girls aged 12 to 18 had 628 first records in 480,430 person-years in 2021, and 489 in 473,712 in 2020. The figures are reported.'
+    why_fail: Minor on its own; listed because the fix uses the same table.
+  - sentence: '(A2) Curve: the log rate rises by 3% a month to a peak in mid-January 2022'
+    section: Proposed test, Power
+    contradicted_by: 'Same full text, Results and Fig. 1: peak in March 2021.'
+    why_fail: The central power case assumes a curve the published series already excludes. The file's own Limits line gives 27% confirmation for a peak in April 2021 and 2.6% for January 2021.
+  fix_needed:
+  - 'Librarian: extend jack-2023-tic-incidence-covid from the open full text (PMC9932691). Its Method says ''Full text not read'' and its Key findings are ''All from the abstract''. Add the monthly series for girls aged 12 to 18 (May, June and July 2020, September to December 2020, peak 24.7 in March 2021, decline, still above baseline in December 2021), Table 2 events and person-years, the March 2022 database build, and the authors'' statement that restrictions stayed in place until April 2021 (Introduction).'
+  - 'Theorist: restate or retire the claim. Conditions (1) to (3), a rise up to 19 July 2021 and a bend at that date, are already answered against the file by the published monthly series. Either drop them and keep only what is untested (the level after 2021: condition 4, and views: condition 5), or state a new break date fixed for a reason given in advance and say plainly that the March 2021 peak was known when it was chosen. Rewrite What is already tested, What this rules out, power assumptions A1 and A2 and the Limits line from the full text.'
+  - 'Twins to change with it: frontier/frontier-pandemic-collective-behaviour.md line 224 and frontier/review.md lines 427 and 640 repeat the claim; none mentions the March 2021 peak.'
+  opened:
+  - 'All cited notes read at the places cited: jack-2023-tic-incidence-covid, prime-ministers-office-2021-step-4, institute-for-government-2021-lockdown-timeline, bartholomew-2012-mpi-social-network, martino-2022-functional-tic-registry, hartung-2025-msmi-tic-followup, hull-2021-tics-tiktok, pringsheim-2021-functional-tic-like-behaviors. The file''s sentences match the notes. The defect is in what the Jack note does not hold.'
+  - Jack 2023 full text and Cavanna 2024 review full text (PMC11171709) through NCBI efetch. The review says acute presentations may have peaked during the pandemic and calls for post-pandemic incidence studies; it reports no series.
+  - 'OpenAlex from 2023: eight searches plus title-and-abstract screens of every work mentioning ''functional tic'' (100) or ''tic-like'' (140) for decline, incidence, referral and post-pandemic. No population or clinic series of new cases after 2022 was found; that absence statement holds. Nearest, abstracts only: one UK clinic reports 105 functional-tic patients from April 2020 to March 2023 (doi 10.1111/ene.15867) and 177 from April 2020 to December 2024 (doi 10.36922/an.8525); neither gives a time series.'
+  - Card and ledger grades match.
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 
