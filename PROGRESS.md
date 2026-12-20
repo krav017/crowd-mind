@@ -1,17 +1,23 @@
 # Progress
 
-**Phases 0 to 7 closed. Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.** Phase 8 has not been started.
+**Phases 0 to 7 closed. Phase 8 is in progress (started 2026-12-20).** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
-> **Phase 8: read HANDOFF.md, then synthesis.**
+> **Phase 8, step 1: finish and commit the four tool builds, then run step 2 (the whole-repo sweep).**
 
-State at handoff (2026-12-20):
-- Gate 5 ran 7 red-team rounds. The fail rates were 11%, 11%, 11%, 17%, 17%, 22% and 13.3% (round 7: 4 of 30, `random.seed(20261223)`). The 10% bar was never met.
-- Every failed unit was fixed and re-signed with two keys. Per the owner decision of 2026-12-20, there is no round 8. The defect classes and the residual lines are listed in `HANDOFF.md` (W48 to W57).
-- A script check finds 0 files below `status: verified`.
-- `validate.py` reports 0 errors and `pytest simulations` passes 85 tests. Indexes are rebuilt.
-- The working folder `work/` was deleted at handoff. Its briefs and results remain in the git history at commit b775415.
+Owner order for phase 8 (DECISIONS 2026-12-20). At most 4 agents in parallel; commit and push to `main` after every batch; no new library notes except Dutta 2021.
+
+| step | what | state |
+|---|---|---|
+| 1 | Tools: `tools/wording_check.py` (W45), `tools/twins.py` (W27), `tools/absence_check.py`, plus W1 and W2 in `stats.py` and `validate.py`, and `tools/redteam_sample.py`. Briefs: `work/brief-tool-*.md`. | running: four modeler builds launched 2026-12-20 |
+| 2 | One whole-repo sweep with the three tools. Reports go to `work/wording-report.*`, `work/twins-report.*`, `work/absence-report.*`. Every hit fixed by its owner, skeptic recheck, librarian countersign. Dutta 2021 note (W57) is written in this step. | owed |
+| 3 | Ledger gaps W3 (consistent-minority influence; dual-process theory) and W4 (narrow feed switch-off null): skeptic drafts, librarian countersigns. | owed |
+| 4 | `synthesis/unified-model.md` (theorist, then skeptic) and the final `mind/` pass. | owed |
+| 5 | Full-repo red-team, at most 2 rounds, seeded 20% sample drawn by `tools/redteam_sample.py`, gate at 10% fails. | owed |
+| 6 | Validator, tests, build_index, stats, README, PROGRESS, `FINAL.md`; delete `work/`; push; stop. | owed |
+
+If a session stops mid-step: `git status` shows uncommitted agent edits; any file with a partial, unreviewed edit must be set to `status: draft` before commit; then resume from the first row above that is not "done".
 
 ## Gates
 
