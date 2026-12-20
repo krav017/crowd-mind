@@ -5,9 +5,9 @@ claim: Crowd disasters come from density and design failures, not from stampedin
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
 opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -65,6 +65,27 @@ skeptic_fix_r6z:
     - "Copy check: no run of 7 or more words shared with pp. 5 to 6 of the PDF or the Hsieh abstract."
   grade_check: "Contested still holds. The fix corrects a description of sources only. None of the three databases codes density against behaviour from primary records. Supporting and opposing lists unchanged; no grade_history row."
   countersign: "Status set to draft and reviewer_agent cleared for the librarian to countersign."
+countersign_r6z:
+  date: 2026-12-20
+  agent: librarian
+  answers: "skeptic_fix_r6z (Yang coded from news articles; two of three databases built from news reports)"
+  supersedes: "countersign_r6d, checked line 4 ('Yang: 293 = 246 ... Match') and line 5 (''press-based' ... only partly right for Yang'). Both agreed with the r6y reading that the 47 were sourced from the websites. That reading was wrong: the websites only located those incidents, which were then coded from news articles. The rest of countersign_r6d stands; it is kept as history."
+  opened:
+    - "Yang PDF at https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages by pdfinfo), pp. 5 and 6 extracted and read."
+    - "OpenAlex records by DOI for hsieh-2009, yang-2024 and vanumu-2020 (HTTP 200, 2026-12-20); none marked retracted."
+    - "Vanumu full text at https://collective-dynamics.eu/index.php/cod/article/download/A83/102 (HTTP 200), section 2."
+    - "library/bench/hsieh-2009-human-stampedes-epidemiology.md (Method, Key findings); library/frontier-2020s/yang-2024-crowd-disaster-database.md (Method, Sources; What it changes in the map); library/frontier-2020s/vanumu-2020-human-stampedes-overview.md (Method, Key findings)."
+  checked:
+    - "Yang, PDF p. 5, section 4.1: Factiva, an online news database, is the main source; inclusion rule II requires a report by a well-known news publisher in Chinese or English. p. 6, section 4.1: Wikipedia and the 'working with crowds' site are supplements; their incidents pass the same rules; up to three news articles per disaster were downloaded as the data source; 293 in total, 246 through Factiva (47 of those only in Chinese news) and 47 more through the supplements. p. 6, section 4.2: the news articles' content was coded. The claim's 246, 47, 293 and 'coded all 293 from news articles' all match. Yang note Sources paragraph says the same. Match."
+    - "Hsieh: 215 events; LexisNexis search, then Internet English-language news agencies (OpenAlex abstract). Note Method says the same. 'Built from news reports' fits. Match."
+    - "Vanumu: 137 stampedes from reports, journal publications and search engines (full text, section 2). Note Method says reports, journal papers and web searches. Not called news-based in the claim. Match. Shares 27%, 23%, 21% match the note's Key findings."
+    - "'Two are built from news reports' is right: Hsieh and Yang. Vanumu is correctly left out."
+    - "Minor, not blocking: the r6z checked line paraphrases rule II as 'a major news publisher'; the PDF says well-known. The body text does not use either word."
+    - "Grade contested holds. The fix changes only how sourcing is described. No database rates density against behaviour from primary records; Yang states that no official report was used and that news articles stood in for them. Supporting and opposing lists unchanged; the bar in What would change the grade is unmet."
+    - "7-word check of the whole file against the Yang PDF (all 15 pages and pp. 5 to 6 separately), the Vanumu full text, OpenAlex abstracts for all 18 linked DOIs that serve one, and the helbing-2000 abstract from PubMed (PMID 11028994): 0 shared runs."
+    - "Frontmatter loads under a strict YAML loader with no duplicate keys."
+  advisory: "Not blocking. The hsieh-2009 and yang-2024 notes are status draft while their own corrections are signed. The facts this claim takes from them match the opened PDF and abstract directly, and neither note is in supporting or opposing."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 
