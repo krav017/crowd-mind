@@ -236,6 +236,24 @@ theorist_fix_r7:
     - "What changed, troll-farm bullet (coordinator request, after round 7). Old gist: 'The best direct tests are nulls', with no scope. New gist: scoped to the library's two individual-level Twitter tests, bail-2020 (no substantial change on 6 measures of attitudes and behaviour) and eady-2023 (no meaningful link to change in attitudes, polarization or vote); Dutta and colleagues 2021, doi 10.1145/3449164, named as an outside find with no note, not support (before-and-after behaviour change in contacted users only, no comparison group described, behaviour not attitudes); closing line: the null holds for attitudes and votes, and is contested for on-platform behaviour. Note locations: bail-2020-ira-twitter-attitudes, Key findings and What it changes in the map (librarian_fix_r7); eady-2023-ira-exposure-2016, Key findings. bail-2020 is verified: true; its status is draft pending the skeptic's recheck of librarian_fix_r7."
   rechecked_not_changed:
     - "Unknown bullets on perceived majority, deepfakes, live-platform detection, troll exposure outside Twitter and the United States, and bonded companion bots: each re-read against the notes it cites and the library greps in redteam_r7; no cited note measures an item listed as unmeasured."
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  status_note: 'Held at draft: the file passes, but it links bail-2020-ira-twitter-attitudes and mueller-2019-russian-interference-report, which carry skeptic_fix_r7 edits awaiting a librarian second key. Set verified once both are verified; no further check is needed unless their text changes.'
+  scope: 'every theorist_fix_r7 entry: Shown setting paragraph, Unknown outside-paid bullet (Velez pilot), Unknown behaviour bullet (white-2026), What changed troll-farm bullet'
+  opened:
+  - 'https://arxiv.org/pdf/2611.36730v1 (200, 2,372,130 bytes): main text p. 9 with footnote 9, Materials and Methods (participants, pay), Appendix H and Table A2.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200) and https://api.openalex.org/works/doi:10.1073/pnas.1906420116 (200): Dutta and Bail abstracts.'
+  - library notes velez-2026-stealth-ai-persuasion (Key findings, pilot bullet), white-2026-ai-moral-persuasion (Key findings, pp. 4, 6), bail-2020 (Key findings, What it changes in the map), eady-2023 (Key findings).
+  checked:
+  - 'Velez pilot: 4,423 assigned, 21 to 29 July 2026; prompt applied only when social media came up; participants directed and paid to discuss it; index 0.168 (SE 0.037, N 2,922) live, 0.101 (N 2,504) three weeks later; endline 0.027, not significant, about nine weeks after removal; not preregistered. All match the PDF and the note, and the twins in review.md section 5 and hypothesis-ai-persuasion-edge-fades.'
+  - 'Unknown narrowed correctly: issues other than universal basic income when the task does not force the topic.'
+  - 'White: voucher choice and giving re-measured after one month (note, pp. 4 and 6). Matches.'
+  - 'Troll-farm bullet: library scope, Bail 6 measures of attitudes and behaviour, Eady attitudes, polarization, vote; Dutta named as outside find, not support. Agrees with bail-2020, ruck-2019, review.md item 4 and section 6.'
+  - 'Copied-run check, whole body against the Velez PDF and the Bail and Dutta abstracts: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

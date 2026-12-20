@@ -154,6 +154,21 @@ theorist_fix_r7:
   agent: theorist
   changed:
     - "Unknown, language models, kim-2025 sub-bullet. Old gist: errors strongly shared across more than 350 models, 'most of all among the best models'. New gist: on one leaderboard dataset, when two models both erred, they agreed on the wrong answer 60% of the time; shared architecture and provider raised the overlap; larger, more accurate models shared errors heavily even when their architectures and providers differed; the note does not compare overlap among the most accurate models with the rest. Note location: kim-2025-correlated-llm-errors, Key findings (from the abstract), bullets 1 to 3; Method for the benchmarks and resume-screening scope. Matches the twin in hypothesis-model-ensembles-share-errors, Error overlap bullet (line 145) and Rival explanations (line 173)."
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  status_note: 'Held at draft: the file passes, but it links katsagounos-2021-superforecasting-reality-check, which carries skeptic_fix_r7 edits awaiting a librarian second key. Set verified once it is verified.'
+  scope: theorist_fix_r7, Unknown language-models kim-2025 sub-bullet
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2506.07962 (200): Kim abstract.'
+  - 'https://api.openalex.org/works/doi:10.48550/arxiv.2506.07962 (200): ICML 2025, is_retracted false.'
+  checked:
+  - 'Kim line: more than 350 models, benchmarks and resume screening, 60% agreement on one leaderboard when both err, shared architecture and provider raise overlap, larger and more accurate models share errors across makers; the note makes no ranking of the most accurate models. Matches the abstract, the kim note (now verified) and hypothesis-model-ensembles-share-errors.'
+  - Katsagounos persistence line (195, 14, 38, 2) unchanged and matches the full text.
+  - 'Copied-run check, body against the Kim abstract: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 

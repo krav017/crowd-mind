@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -38,6 +38,20 @@ librarian_fix_r7:
   - location: Replication and critique, last sentence
     old_gist: 'Katsagounos reports a positive training signal from a different team, labelled preliminary.'
     new_gist: 'Katsagounos randomly allocated experts to two arms; extra 20-minute training gave no significant gain in superforecaster or top-forecaster counts; only whole-distribution tests favoured the trained arm; authors call it inconclusive. Matches the fixed Katsagounos note.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Replication and critique, Katsagounos sentence) and the whole note
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): abstract rebuilt; is_retracted false.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): Katsagounos sections 3, 4.3 and 5.'
+  checked:
+  - 'Key findings against the abstract: under one hour, 6 to 11% Brier gain over control, four years, ability and practice largely independent, lower-bound reading, components not isolated. Match.'
+  - 'Katsagounos sentence against the full text: random allocation (section 3), no significant gain in superforecaster or top-forecaster counts (section 4.3, Fig. 3), only the whole-distribution tests favour the trained arm (section 4.3, Fig. 5), inconclusive (section 5). Matches; agrees with the katsagounos note, the mellers-2014 note, the card and exam Q99.'
+  - 'Copied-run check, body against the Chang abstract and the Katsagounos full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 A short debiasing tutorial makes geopolitical forecasts measurably more accurate, and the gain repeats year after year.

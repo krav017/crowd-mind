@@ -488,6 +488,24 @@ theorist_fix_r7:
       reason: "Behaviour caveat from the bail note's librarian_fix_r7, mirrored from the theme file's troll bullet. The bold heading ('no measured attitude shift') stays true."
   links: "Every new link resolves: bail-2020-ira-twitter-attitudes, eady-2023-ira-exposure-2016, shen-2025-forced-selective-propaganda, mass-persuasion-is-easy, troll-farms-shift-opinion, velez-2026-stealth-ai-persuasion. All cited notes have verified: true. bail-2020 is status draft pending the skeptic's recheck of librarian_fix_r7."
   status_change: "verified to draft; reviewer_agent cleared."
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  status_note: 'Held at draft: the file passes, but it links bail-2020-ira-twitter-attitudes, katsagounos-2021-superforecasting-reality-check and mueller-2019-russian-interference-report, which carry skeptic_fix_r7 edits awaiting a librarian second key. Set verified once all three are verified.'
+  scope: 'theorist_fix_r7 only: What changed item 4, section 5 Velez bullet, section 5 Unknown bullet 2, section 6 troll bullet'
+  opened:
+  - 'https://arxiv.org/pdf/2611.36730v1 (200): footnote 9, Appendix H, Table A2.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200) and https://api.openalex.org/works/doi:10.1073/pnas.1906420116 (200): Dutta and Bail abstracts.'
+  - library notes bail-2020, eady-2023, shen-2025-forced-selective-propaganda (Thesis, Key findings), velez-2026 (pilot bullet).
+  checked:
+  - 'Item 4: library scope, Bail and Eady outcomes, Dutta as outside find with searched record; Shen choosers not moved (selector effect -0.054, SE 0.043, not distinguishable from zero). Matches the notes and the theme bullet 1 and troll bullet.'
+  - 'Section 5 Velez pilot: every number and limit matches the PDF and the note; same wording as the theme.'
+  - 'Section 5 Unknown bullet 2: narrowed as in the theme; ends in a searched list.'
+  - 'Section 6 troll bullet: heading says attitude shift, true; Bail measures labelled attitudes and behaviour; Dutta named, not support.'
+  - 'Copied-run check, whole body against the Velez PDF, the Bail and Dutta abstracts and the Katsagounos full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## What changed after 2020, and how to read this file
 

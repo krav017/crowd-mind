@@ -62,6 +62,29 @@ librarian_fix_r7:
     old_gist: 'Not checked whether questions and scoring match the original tournament.'
     new_gist: 'Section 3.1 says the questions were written to match the original difficulty; no item-level comparison made.'
   run_check: 'Whole body (frontmatter excluded) against the Europe PMC abstract and against the PMC7333631 full text, both re-fetched 2026-12-20, lowercase word tokens: no shared run of 6 or more words.'
+skeptic_fix_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: minor
+  second_key_needed: librarian
+  status_note: 'Status kept draft: the skeptic edited the body, so a second key from another agent is needed before verified (two-key rule; recheck brief 2026-12-20).'
+  scope: librarian_fix_r7 (Key findings training bullet, Method, What it changes, Replication and critique) and the whole note
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): Table 1, Table 2, sections 3, 3.1, 4.3 with Fig. 3 to Fig. 5, and 5 read.'
+  checked:
+  - 'librarian_fix_r7 holds: random allocation to two groups (section 3); 195 of 314 engaged, 86 and 109 (section 3, Fig. 3 caption) against 89 in the section 4.3 text; 14 questions of similar difficulty (section 3.1); 40 against 60 minutes of training (Table 2); 1 superforecaster per group, 9 against 7 and 24 against 14, not significant on all four metrics (section 4.3, Fig. 3); stochastic dominance for group B (Fig. 5); RQ2 evidence sufficient only for the whole distribution (end of section 4.3); section 5 calls the training analysis inconclusive.'
+  - 'Twins agree: chang-2016 and mellers-2014 Replication and critique; card Best counter-evidence; exam Q99; ledger forecasting-skill-is-real-and-trainable (not edited).'
+  - 'Copied-run check, body against the abstract and the full text, after the edits: no shared run of 7 words, and none of 6.'
+  - 'Strict YAML loader: no duplicate keys.'
+  changed:
+  - location: Key findings, training bullet, sentence 2
+    old: Section 3 states that the experts were randomly allocated, from an equal split, to two arms
+    new: Section 3 states that the experts were randomly allocated to two arms, and section 4.3 says the initial split was equal
+    why: The equal initial split is stated in section 4.3, not section 3.
+  - location: Key findings, training bullet, near the end
+    old: The only result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5).
+    new: A boxplot shows a slightly better median score in group B, with no test reported (section 4.3, Fig. 4). The only tested result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5).
+    why: Fig. 4 and the bin counts also favour group B descriptively; only the dominance tests are a tested result. Section 4.3 calls the Fig. 4 difference preliminary evidence of slightly better overall performance.
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.
@@ -71,7 +94,7 @@ A forecasting experiment run by a team outside the original project. Per the abs
 
 ## Key findings
 - Consistently accurate forecasters could be identified in a small pool and in a short period.
-- Training. Section 3 states that the experts were randomly allocated, from an equal split, to two arms: group A got the standard training, and group B also got about 20 minutes of extra training. The arms then lost members unevenly. Section 3 and the Fig. 3 caption count the fully engaged forecasters as 86 (A) and 109 (B); the text of section 4.3 gives group A as 89, an internal inconsistency in the paper. The abstract reads this as preliminary evidence that the extra training raised the number of superforecasters found. The full text does not support that reading. Section 4.3 and Fig. 3: each group produced the same number of superforecasters, 1. Group B had more top forecasters in the 10% band (9 against 7) and the 25% band (24 against 14), but the authors state that these gaps are not statistically significant, on all four of their scoring metrics, and conclude that extra training did not necessarily yield more top forecasters. The only result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5). The end of section 4.3 says the training evidence was sufficient only at that whole-distribution level, and section 5 calls the training analysis inconclusive.
+- Training. Section 3 states that the experts were randomly allocated to two arms, and section 4.3 says the initial split was equal: group A got the standard training, and group B also got about 20 minutes of extra training. The arms then lost members unevenly. Section 3 and the Fig. 3 caption count the fully engaged forecasters as 86 (A) and 109 (B); the text of section 4.3 gives group A as 89, an internal inconsistency in the paper. The abstract reads this as preliminary evidence that the extra training raised the number of superforecasters found. The full text does not support that reading. Section 4.3 and Fig. 3: each group produced the same number of superforecasters, 1. Group B had more top forecasters in the 10% band (9 against 7) and the 25% band (24 against 14), but the authors state that these gaps are not statistically significant, on all four of their scoring metrics, and conclude that extra training did not necessarily yield more top forecasters. A boxplot shows a slightly better median score in group B, with no test reported (section 4.3, Fig. 4). The only tested result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5). The end of section 4.3 says the training evidence was sufficient only at that whole-distribution level, and section 5 calls the training analysis inconclusive.
 - The abstract gives no accuracy scores.
 - Added by the skeptic from the full text (PMC7333631, opened at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 on 2026-12-13): 195 of the 314 registered experts stayed fully engaged. There were 14 questions, 6 to identify top forecasters and 8 to confirm them, scored with Brier scores. 2 forecasters were confirmed in the top 2% band. 8, 16 and 38 were confirmed in the top 5%, 10% and 25% bands. No significance test of persistence was found in the text and no preregistration is stated. The elite result rests on 2 people; the 25% band is the broader evidence that early rank carried over.
 - The abstract describes the original project as having more than 5,000 participants and 260 superforecasters.

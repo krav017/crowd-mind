@@ -37,6 +37,25 @@ librarian_fix_r7:
     old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
     new_gist: 'Same facts reworded; no meaning or number changed.'
   run_check: 'Whole body (frontmatter excluded) against the source text named above, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
+skeptic_fix_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: minor
+  second_key_needed: librarian
+  status_note: 'Status kept draft: the skeptic edited the body, so a second key from another agent is needed before verified (two-key rule; recheck brief 2026-12-20).'
+  scope: librarian_fix_r7 (Replication and critique sentence 4, Key findings bullet 3) and the whole note
+  opened:
+  - 'https://www.justice.gov/archives/sco/file/1373816/dl (200, 11,446,227 bytes): Volume I converted to text; printed pp. 14, 15, 25, 26, 28, 29 read (PDF page minus 8).'
+  checked:
+  - As early as 2014 and by early to mid-2016 (p. 14); 470 accounts, 80,000 posts, January 2015 to August 2017, up to 126 million (p. 15); over 3,500 ads, about 100,000 dollars (p. 25); 3,814 Twitter accounts, about 1.4 million notified (p. 15); dozens of rallies, earliest November 2015, few or none to hundreds (p. 29); no evidence any US person knowingly coordinated (p. 14). Match.
+  - Scoped null sentence agrees with bail-2020 and the twins.
+  - 'Copied-run check, body against the converted full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  changed:
+  - location: Key findings, bullet 3, last sentence
+    old: Posts reached at least 29 million people directly.
+    new: Facebook also said the posts reached at least 29 million US persons.
+    why: The report (p. 26) says the posts reached at least 29 million U.S. persons; 'directly' is not on the opened page.
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.
@@ -47,7 +66,7 @@ A criminal investigation by the Special Counsel, dated March 2019. Section II of
 ## Key findings
 - IRA operations aimed at the United States began as early as 2014.
 - By early to mid-2016 the operation backed the Trump campaign and disparaged Clinton.
-- Facebook reported 470 IRA-controlled accounts that posted 80,000 times from January 2015 through August 2017, and estimated a reach of up to 126 million people. Posts reached at least 29 million people directly.
+- Facebook reported 470 IRA-controlled accounts that posted 80,000 times from January 2015 through August 2017, and estimated a reach of up to 126 million people. Facebook also said the posts reached at least 29 million US persons.
 - The IRA bought over 3,500 Facebook advertisements for about 100,000 US dollars.
 - Twitter identified 3,814 IRA accounts and notified about 1.4 million people who may have been in contact with one.
 - The IRA organised dozens of US rallies while posing as US activists. The earliest found was in November 2015. Some drew few or no people, others hundreds.

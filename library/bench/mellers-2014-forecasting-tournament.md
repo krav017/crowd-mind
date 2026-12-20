@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -44,6 +44,20 @@ librarian_fix_r7:
     old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
     new_gist: 'Same facts reworded; no meaning or number changed.'
   run_check: 'Whole body (frontmatter excluded) against the Mellers OpenAlex abstract and the PMC7333631 full text, both fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Replication and critique last sentences, Method sentence 2) and the whole note
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1177/0956797614524255 (200): 13 authors, 2014, is_retracted false; abstract rebuilt.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200): Katsagounos sections 4.3 and 5.'
+  checked:
+  - 'Method and Key findings against the abstract: five groups, 2-year tournament, training, teaming and tracking of the year-1 top 2%, calibration and resolution, best forecasts both years with statistical aggregation. Match; no assignment or sample claim beyond the abstract.'
+  - 'Katsagounos sentences: one superforecaster per arm, 10% and 25% band gaps not significant on any of four metrics (section 4.3, Fig. 3), whole-distribution tests only (Fig. 5), inconclusive (section 5). Match the full text and the twins.'
+  - 'Copied-run check, body against the Mellers abstract and the Katsagounos full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 Forecast accuracy on world events can be raised by three behavioural steps: train people in probability, put them in teams, and group the best performers together.

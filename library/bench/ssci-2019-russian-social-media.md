@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -37,6 +37,19 @@ librarian_fix_r7:
     old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
     new_gist: 'Same facts reworded; no meaning or number changed.'
   run_check: 'Whole body (frontmatter excluded) against the source text named above, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Replication and critique sentence 4, Key findings bullet 4) and the whole note
+  opened:
+  - 'https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf (200, 7,490,823 bytes): converted to text; cover page (116th Congress, 1st Session), pp. 3-8 read.'
+  checked:
+  - 'Numbers at their pages: overtly and almost invariably supportive of Trump (p. 4); African Americans the most targeted, over 66 percent of ads with a race term (p. 6); about 100,000 dollars on ads over two years against about 1.25 million dollars a month (p. 7); over 61,500 Facebook posts, 116,000 Instagram posts, 10.4 million tweets (p. 7); Instagram up 238, Facebook 59, Twitter 52 percent after Election Day (p. 8); unwitting Americans drawn offline (p. 7); two independent working groups, one led with Graphika and Howard (p. 3). Match.'
+  - Scoped null sentence agrees with the twins.
+  - 'Copied-run check, body against the full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.

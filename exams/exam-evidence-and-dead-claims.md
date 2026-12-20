@@ -60,6 +60,21 @@ theorist_fix_r7:
       reason: "Keep the review history true while stopping it from repeating the misreading."
   links: "katsagounos-2021-superforecasting-reality-check resolves and has verified: true (status draft after the librarian's correction). No other link changed."
   status_change: "verified to draft; reviewer_agent cleared; last_checked 2026-12-20."
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  status_note: 'Held at draft: the file passes, but Q99 links katsagounos-2021-superforecasting-reality-check, which carries skeptic_fix_r7 edits awaiting a librarian second key. Set verified once it is verified.'
+  scope: 'theorist_fix_r7 only: review.fixes Q99 annotation (line 23), Q99 model answer, Q99 grading line'
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200): sections 3, 4.3 (Fig. 3, Fig. 5) and 5.'
+  checked:
+  - 'Q99: random assignment to standard or standard plus about 20 minutes (section 3; Table 2 gives 40 against 60 minutes); 1 superforecaster per arm, top-band gaps not significant on all four metrics (section 4.3, Fig. 3); only whole-distribution tests favour the trained arm (Fig. 5); inconclusive (section 5); not preregistered. Matches the full text, the katsagounos note, the card and the ledger claim.'
+  - 'Grading line: the second wrong answer is correctly labelled as the abstract framing.'
+  - Line 23 annotation keeps the dated record and points to the fix.
+  - 'Copied-run check, whole body against the Katsagounos full text: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Purpose
 

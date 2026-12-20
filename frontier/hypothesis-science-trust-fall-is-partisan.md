@@ -135,6 +135,29 @@ second_key_r7:
   items:
     - "Current grade, sentences on the near-tests other than the preprint (skeptic's redteam_r7 addition), read against the notes. kennedy-2026, Key findings: 90% of Democrats and 65% of Republicans, party gap broadly similar since 2021. cologna-2025, Replication and critique: cross-country ranks in doubt after the scalar-invariance reanalysis. gallup-2019, Key findings: 72% worldwide in 2018, one cross-section. These match."
     - "Corrected one clause. Old: 'Democrats back near theirs' (their April 2020 level). tyson-2024, Key findings, gives Democrats at 88%, 'similar to before the pandemic', and gives no Democratic at-least-a-fair-amount figure for April 2020 and no dip and recovery; it gives the April 2020 figure only for Republicans, 85%, against 66% in 2024. New: Republicans still below their April 2020 level and Democrats at a level the 2024 report calls similar to before the pandemic. Grade unchanged; status set to draft for the skeptic's recheck of the one clause."
+skeptic_fix_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: minor
+  second_key_needed: theorist
+  status_note: 'Status kept draft: the skeptic edited the body, so a second key from another agent is needed before verified (two-key rule; recheck brief 2026-12-20).'
+  scope: second_key_r7 correction (Current grade, Democrats clause) and its twins in this file
+  opened:
+  - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200): sections Key findings and Differences in confidence by party.'
+  checked:
+  - 'Corrected clause holds: Democrats 88%, and the page says the share with at least a fair amount of confidence is similar to levels seen prior to the pandemic; Republicans 66%, against 85% in April 2020. The page gives no Democratic dip and recovery at that level.'
+  - 'Copied-run check, body against the Pew page text, after the edits: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  changed:
+  - location: Why it is plausible, United States bullet
+    old: while Democrats returned near their pre-pandemic level
+    new: while Democrats stood at a level the 2024 report calls similar to before the pandemic
+    why: Twin of the corrected Current grade clause; 'returned' implies a dip the page does not report.
+  - location: What would count against it, United States bullet
+    old: Democrats are back near their pre-pandemic level
+    new: Democrats stood at a level the 2024 report calls similar to before the pandemic
+    why: Same twin.
+  out_of_unit: library/frontier-2020s/tyson-2024-trust-scientists-policymaking.md Thesis ('Democrats are back near pre-pandemic levels') and What it changes ('returned to pre-pandemic levels') carry the same implied dip; Key findings line 44 has the page's wording. Librarian to align.
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 
@@ -162,7 +185,7 @@ So the claim tested here is narrower: a party-gap slope in the 2018 to 2025 chan
 
 ## Why it is plausible
 
-- In the United States the lasting loss sits mostly with one party: 34% of Republicans had little or no confidence in 2024, against 14% in April 2020, while Democrats returned near their pre-pandemic level ([[tyson-2024-trust-scientists-policymaking]], section Key findings).
+- In the United States the lasting loss sits mostly with one party: 34% of Republicans had little or no confidence in 2024, against 14% in April 2020, while Democrats stood at a level the 2024 report calls similar to before the pandemic ([[tyson-2024-trust-scientists-policymaking]], section Key findings).
 - Outright rejection of science rose more among people who distrust their government, 3.5 points against 0.9 ([[ireland-2026-science-versus-scientists-trust]], section Key findings). That fits a politicised account of the tail, though not of the main shift.
 - Mechanism. [[source-credibility]] (contested) says a source persuades somewhat more when seen as expert and trustworthy, though the edge is modest. [[identity-leadership-model]] (contested) adds that people follow sources they see as one of us. When scientists become the public face of rules one party opposes, that party's supporters may reclassify them as the other side and lose the in-group favour that [[ingroup-and-outgroup]] (solid) describes; the card finds that bias small and context-bound. Among the claims [[ruggeri-2024-covid-synthesis]] found best supported is that polarization would relate to how well policies worked; that support is an association, not a test.
 
@@ -172,7 +195,7 @@ So the claim tested here is narrower: a party-gap slope in the 2018 to 2025 chan
 - In the preprint's exploratory country tests on the same gap outcome, only excess deaths and electoral democracy were resolved, both only without region terms, and neither survived the six region terms. The 2018 polarisation index was not resolved: 0.83 points per standard deviation (−0.71 to 2.37) ([[ireland-2026-science-versus-scientists-trust]], section Key findings; Table S22, supplement p. 14). If partisan conflict drove the shift, a polarisation index might have shown it. This leans only weakly against the claim. The outcome is the gap, not the scientists item; the index is a general 2018 score, not a party gap over pandemic handling; the interval is wide, so it is not a null; and the seven tests are exploratory, with no correction for running seven related tests (same section).
 - The slope on the party-gap index is not reliably below zero, or it disappears once pre-2020 polarization is controlled.
 - The widest-gap third shows no fall, or the narrowest-gap third falls too.
-- In the United States, the fall would have been as large among supporters of the party that backed the measures. It was not: Democrats are back near their pre-pandemic level ([[tyson-2024-trust-scientists-policymaking]], section Key findings). The US fits so far.
+- In the United States, the fall would have been as large among supporters of the party that backed the measures. It was not: Democrats stood at a level the 2024 report calls similar to before the pandemic ([[tyson-2024-trust-scientists-policymaking]], section Key findings). The US fits so far.
 
 ## Proposed test
 

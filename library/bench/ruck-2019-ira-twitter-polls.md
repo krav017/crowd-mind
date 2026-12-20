@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -51,6 +51,20 @@ librarian_fix_r7:
     new_gist: 'Nulls scoped to the library notes on attitudes and vote; on-platform behaviour flagged as less settled because of the outside find.'
   scope_note: 'The brief described the library nulls as attitudes and vote. Bail 2020 also measured behaviour (its abstract: political attitudes and behaviors), so its outcomes are stated as six attitude and behaviour measures.'
   run_check: 'Whole body (frontmatter excluded) against the Ruck and Dutta OpenAlex abstracts, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Replication and critique last sentences, What it changes in the map) and the whole note
+  opened:
+  - 'https://api.openalex.org/works/doi:10.5210/fm.v24i7.10107 (200): four authors, 2019, is_retracted false; abstract rebuilt.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200) and https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, seven authors, 5(CSCW1) 1-24, 13 April 2021.'
+  checked:
+  - 'Key findings against the abstract: one candidate, re-tweet changes preceding poll changes at a one-week optimum, no reverse prediction, about 25,000 re-tweets per one percent, tweets parallel political events, influence judged plausible. Match.'
+  - 'Library nulls scoped to the two notes with their outcomes (Eady: attitudes, polarization, vote; Bail: six attitude and behaviour measures); Dutta named as an outside find, not support, with the abstract-level limits. Agrees with bail-2020 and the other twins.'
+  - 'Copied-run check, body against the Ruck and Dutta abstracts: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 Week-to-week success of Russian troll tweets came before matching moves in one candidate's poll numbers in 2016, which the authors take as a sign of possible influence.

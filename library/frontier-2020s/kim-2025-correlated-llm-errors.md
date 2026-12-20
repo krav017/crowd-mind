@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -55,6 +55,20 @@ librarian_fix_r7:
     old_gist: 'Over 350 models, two public leaderboards and a resume-screening task (6-word run with the abstract).'
     new_gist: 'Same content reworded: two public leaderboards plus a task in which models screened resumes.'
   run_check: 'Whole body (frontmatter excluded) against the arXiv abstract re-fetched 2026-12-20, lowercase word tokens: no shared run of 7 words; after the Method rewording, no shared run of 6 words.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Key findings bullet 3, Method sentence 1) and the whole note
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2506.07962 (200): abstract re-read; four authors; comment Accepted to ICML 2025.'
+  - 'https://api.openalex.org/works/doi:10.48550/arxiv.2506.07962 (200): ICML 2025 and arXiv locations, is_retracted false, 308 citing works.'
+  checked:
+  - 'Every Key findings bullet against the abstract: 350+ models, two leaderboards and resume screening, 60% agreement when both err, shared architecture and provider, larger and more accurate models share errors across makers, LLM-as-judge and hiring with algorithmic monoculture. All match.'
+  - 'Twins agree: frontier-collective-intelligence-and-forecasting Unknown kim sub-bullet; hypothesis-model-ensembles-share-errors Error overlap bullet and Rival explanations.'
+  - 'Copied-run check, body against the arXiv abstract, lower-case letter-and-digit tokens, quoted spans exempt: no shared run of 7 words, and none of 6.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 Language models from different makers are less different than assumed. When two models are wrong, they are often wrong in the same way, and larger, more accurate models share errors heavily even across makers.

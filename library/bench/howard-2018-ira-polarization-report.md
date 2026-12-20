@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -37,6 +37,19 @@ librarian_fix_r7:
     old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
     new_gist: 'Same facts reworded; no meaning or number changed.'
   run_check: 'Whole body (frontmatter excluded) against the source text named above, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: librarian_fix_r7 (Replication and critique sentence 4, Method sentence 2) and the whole note
+  opened:
+  - 'https://api.openalex.org/works/W2904943091 (200): report, 2018, is_retracted false; abstract rebuilt.'
+  checked:
+  - 'Every Key findings bullet against the abstract: 2013 to 2018 reach of tens of millions; over 30 million sharers 2015 to 2017; Twitter first in 2013, then Facebook, Instagram, YouTube; peaks on political dates and crises; African American boycott and wrong-procedure messages; far-right confrontation; ad peak April 2017; post-election rise. Match.'
+  - Scoped null sentence agrees with bail-2020 (no substantial change on six attitude and behaviour measures) and eady-2023.
+  - 'Copied-run check, body against the abstract: no shared run of 7 words.'
+  - 'Strict YAML loader: no duplicate keys.'
+  fixes: []
 ---
 ## Thesis
 The Internet Research Agency (IRA) ran a multi-year, multi-platform campaign to polarise US voters. Unpaid posts carried further than advertisements, and the campaign grew after 2016 instead of stopping.
