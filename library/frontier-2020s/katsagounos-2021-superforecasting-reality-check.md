@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -85,6 +85,18 @@ skeptic_fix_r7:
     old: The only result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5).
     new: A boxplot shows a slightly better median score in group B, with no test reported (section 4.3, Fig. 4). The only tested result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5).
     why: Fig. 4 and the bin counts also favour group B descriptively; only the dominance tests are a tested result. Section 4.3 calls the Fig. 4 difference preliminary evidence of slightly better overall performance.
+second_key_r7:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  scope: skeptic_fix_r7 (two edits in the Key findings training bullet)
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section headings mapped to positions; sections 3 and 4.3 re-read in full.'
+  checked:
+  - 'Edit 1, locator: the random allocation of experts to groups A and B sits in section 3 (Methodology); the phrase on the equal initial split sits in the first paragraph of section 4.3. The new locators are right.'
+  - 'Edit 2, Fig. 4: section 4.3 says the sAvg_mean median is slightly lower, so better, for group B than group A (-0.437 against -0.252), as is the whole boxplot, and calls this preliminary evidence of slightly better overall performance. No test is attached to the boxplot; the only test results reported for the arms are the non-significant bin counts and the bootstrap stochastic-dominance tests (Fig. 5). "Only tested result" and "no test reported" are accurate.'
+  - 'Copied-run check, body (frontmatter and quoted spans excluded) against the full text, lowercase letter-and-digit tokens: no shared run of 6 or more words.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.

@@ -14,15 +14,33 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 critscan_fix:
   date: 2026-12-14
   found: "The later wave (Pew, 15 January 2026, October 2025 fieldwork) now has a library note, [[kennedy-2026-confidence-scientists-2025-wave]]; this note said it had none and that its 2025 figures were not read."
   changed: "Replication and critique now links the 2025-wave note and gives its headline figures as recorded there (77% overall, Democrats 90%, Republicans 65%, gap similar since 2021). The stale absence claim is removed. Findings unchanged. Status lowered to draft for skeptic re-check."
   resolved: "2026-12-14, skeptic, verdict minor. The 2026 overview and confidence chapter re-opened at pewresearch.org: 5,111 adults, 20 to 26 October 2025; overview says party differences are far wider than before the pandemic, Republicans less confident, Democrats largely unchanged; chapter gives 77% against 76% a year earlier, Democrats 90%, Republicans 65%, both largely unchanged, gap broadly similar since 2021. All match the note and the verified kennedy-2026 note. Fixed in place: three runs shared with the 2024 page (weighting list, real-world problems item, active-role item) reworded; question wording elsewhere kept."
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'Skeptic r7 recheck, out-of-unit finding: Thesis and What it changes implied a Democratic dip that the page does not report.'
+  opened:
+  - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200, 476,624 bytes): section Differences in confidence by party re-read. It says the Democratic share with at least a fair amount of confidence (88%) is similar to levels before the pandemic, and that their great-deal share (40%) is significantly below its peak in the first pandemic year (52% in April 2020, 55% in November 2020). The text gives no claim of a Democratic fall and recovery.'
+  changed:
+  - location: Thesis, last sentence
+    old: 'Democrats are back near pre-pandemic levels; Republicans are well below theirs, though up slightly on 2023.'
+    new: "Democrats' overall confidence is similar to its level before the pandemic; Republicans are well below theirs, though up slightly on 2023."
+    why: '"Back near" implies a dip and a return; the page reports only that the 2024 level is similar to the pre-pandemic one.'
+  - location: What it changes in the map, second bullet
+    old: "Democrats' overall confidence returned to pre-pandemic levels, though their strong confidence fell back from its 2020 peak."
+    new: "Democrats' overall confidence is similar to its level before the pandemic, though their strong confidence is well below its 2020 peak."
+    why: '"Returned" implies a dip; "fell back" kept the same trajectory claim for strong confidence beyond what the page states, so it now states the level gap only (40% against 52% and 55%).'
+  twin: 'frontier/hypothesis-science-trust-fall-is-partisan.md now says "similar to before the pandemic"; this note agrees.'
+  run_check: 'Whole body (frontmatter excluded) against the page text re-fetched 2026-12-20, lowercase letter-and-digit tokens: the two changed sentences share no run of 6 or more words with the page. Runs of 7 or more elsewhere in the body are the survey question wording, section titles and the 2026 report URL, as accepted in earlier reviews.'
+  status_note: 'Status lowered from verified to draft and reviewer_agent cleared: the body changed, so a skeptic recheck is needed.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -30,7 +48,7 @@ review:
     - "skeptic check (work run 2026-12-14 UTC): report page opened at the address in verified_via (HTTP 200). Every figure matches: 9,593 adults, 21 to 27 October 2024, ATP wave 158, online or live telephone, weights including partisan affiliation; 76% (26% and 51%), 73% in October 2023, 87% and 39% in April 2020; Democrats 88%, 40% strong against 52% and 55%; Republicans 66% from 61%, first uptick, 85% in April 2020, 34% against 14% distrust; race gap closed through White Republicans; 34% against 22% by education; 45% good communicators, 9 points below 2019; Republicans 69% to 52%; 51% against 48%, 60% in 2019 and early 2020, 48% in September 2022. The 15 January 2026 report also opened; its confidence chapter has the October 2025 party figures (90% and 65%), which this note leaves out; flagged to the librarian. Shared phrases are the question wording and titles only. Independence group right; kennedy-2023 should carry the same value (librarian)."
 ---
 ## Thesis
-Confidence in scientists in the United States stopped falling in 2024 and edged up. It stays below its April 2020 level. The gap between the parties remains wide. Democrats are back near pre-pandemic levels; Republicans are well below theirs, though up slightly on 2023.
+Confidence in scientists in the United States stopped falling in 2024 and edged up. It stays below its April 2020 level. The gap between the parties remains wide. Democrats' overall confidence is similar to its level before the pandemic; Republicans are well below theirs, though up slightly on 2023.
 
 ## Method
 - Report page opened on 2026-12-13. It returned HTTP 200 at the address above, dated 14 November 2024, by Alec Tyson and Brian Kennedy. The brief named only Pew Research Center; the page names the two authors, so they are listed here.
@@ -57,7 +75,7 @@ As read on the report page (section names in brackets):
 
 ## What it changes in the map
 - The US fall in trust in scientists did not keep deepening after 2023. It flattened and edged up in 2024 but stayed below April 2020.
-- The lasting loss is concentrated among Republicans. Democrats' overall confidence returned to pre-pandemic levels, though their strong confidence fell back from its 2020 peak.
+- The lasting loss is concentrated among Republicans. Democrats' overall confidence is similar to its level before the pandemic, though their strong confidence is well below its 2020 peak.
 - This is US evidence for a party-shaped fall. It cannot show whether the same holds in other countries.
 
 ## Cards that depend on it

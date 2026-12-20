@@ -7,9 +7,9 @@ event_date: 2016
 mechanisms: [propaganda, homophily, social-proof, misinformation-spread, echo-chambers, agenda-setting]
 sources: [mueller-2019-russian-interference-report, ssci-2019-russian-social-media, howard-2018-ira-polarization-report, linvill-2020-troll-factories, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, ruck-2019-ira-twitter-polls, dellavigna-2007-fox-news, adena-2015-radio-nazis, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, mcpherson-2001-birds-of-a-feather, bakshy-2015-ideologically-diverse-news]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -113,6 +113,25 @@ skeptic_fix_r7:
   - Counter-account unchanged (Senate Volume 2 with located findings).
   - 'Copied-run check, whole body after the edits, against the Special Counsel and Senate texts and the Howard, Bail, Dutta and Ruck abstracts: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
+second_key_r7:
+  date: '2026-12-20'
+  agent: analyst
+  verdict: pass
+  scope: The three skeptic_fix_r7 edits (Rival 2 sentence 2, Rival 1 reach figure, Timeline 16 February 2018 bullet). No body text changed by this key.
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.1906420116 (200): Bail abstract rebuilt; is_retracted false.'
+  - 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6955293/fullTextXML (200): Bail full text, read only to test the edit, not cited.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): Dutta abstract rebuilt; is_retracted false.'
+  - 'https://www.justice.gov/archives/sco/file/1373816/dl (200, 11,446,227 bytes): Volume I, printed pp. 15, 26, 174 (PDF pages 23, 34, 182).'
+  - 'https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf (301 to the wp-content copy, 200): full text, for the run check only.'
+  checked:
+  - 'Rival 2: matches the eady-2023 note (Method and Key findings: attitudes, polarization and vote) and the bail-2020 note (Method: attitudes and online behaviour, 1,239 users, late 2017; Key findings: 6 measures of political attitudes and behaviour; one month per the abstract). Agrees with the bail-2020 Dutta paragraph: the library null holds for attitudes, and Dutta reports behaviour change in contacted users. The verdict line (attitudes and vote) is no wider than that.'
+  - 'Rival 2, no vote measure: the abstract gives 6 measures of attitudes and behaviours over one month in late 2017 and says the study cannot tell whether the IRA influenced the 2016 election. The Bail full text confirms it: 4 outcomes from the survey, 2 behavioural outcomes observed on Twitter accounts, and the authors say they could not study voting behaviour. True as written; the abstract locator fits.'
+  - 'Rival 1: p. 26 says the posts reached at least 29 million U.S. persons, according to Facebook; p. 15 gives up to 126 million, 3,814 accounts and about 1.4 million notified. Match. Note for the record: p. 15 footnote 6 quotes Facebook testimony that about 29 million people were served content directly in their News Feeds, so the old wording had a source on p. 15; the new wording follows the main text of p. 26 and is the better attribution. No change.'
+  - 'Timeline, 16 February 2018: p. 174 gives the date, a federal grand jury in the District of Columbia, an indictment of 13 Russian nationals and three Russian entities, the IRA among them. Bullet matches; locator p. 174 is right.'
+  - 'Copied-run check, whole body (quoted spans and wikilinks removed, lower-case letter-and-digit tokens) against Volume I full text, Senate Volume 2 full text, Bail full text and Dutta abstract: no shared run of 7 words. Against p. 174 and p. 26 alone at 5 words: only the agency name and the bare figure.'
+  status_decision: 'At first check bail-2020-ira-twitter-attitudes and mueller-2019-russian-interference-report were draft. Re-checked after build_index and validate: both now verified, reviewer_agent skeptic, each with a librarian second_key_r7 that changed no body text the case relies on. All 13 sources verified, so status draft to verified, reviewer_agent skeptic.'
+  style_note: 'Rival 2 reads measured 6 measures; a plainer form is 6 items. Not changed, to avoid a further edit needing a key.'
 ---
 ## Timeline
 

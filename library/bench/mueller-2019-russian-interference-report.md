@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -56,6 +56,17 @@ skeptic_fix_r7:
     old: Posts reached at least 29 million people directly.
     new: Facebook also said the posts reached at least 29 million US persons.
     why: The report (p. 26) says the posts reached at least 29 million U.S. persons; 'directly' is not on the opened page.
+second_key_r7:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  scope: skeptic_fix_r7 (Key findings bullet 3, last sentence)
+  opened:
+  - 'https://www.justice.gov/archives/sco/file/1373816/dl (200, 11,446,227 bytes): Volume I PDF; PDF pages 33 to 35 converted, printed page numbers 25, 26 and 27 read at the page foot.'
+  checked:
+  - 'Printed p. 26 (PDF page 34): according to Facebook, the IRA-controlled accounts made over 80,000 posts before deactivation in August 2017, and the posts reached at least 29 million U.S. persons and may have reached an estimated 126 million people. "Directly" is not on the page; "Facebook also said" and "at least 29 million US persons" match.'
+  - 'Copied-run check, body against the converted full text: no shared run of 7 words. One 6-word run, the reach figure with its verb ("posts reached at least 29 million"), is a number phrase below the 7-word bar; left as is.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.

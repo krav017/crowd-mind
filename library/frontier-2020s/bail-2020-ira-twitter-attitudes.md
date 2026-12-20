@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -112,6 +112,20 @@ skeptic_fix_r7:
     old: 'Its design limits, as the abstract states them:'
     new: 'Its design limits, as read from the abstract:'
     why: The abstract describes the design; it does not list limits.
+second_key_r7:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  scope: skeptic_fix_r7 (one phrase in What it changes in the map)
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): Dutta et al. abstract rebuilt and read; is_retracted false.'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.1906420116 (200): Bail abstract rebuilt; is_retracted false.'
+  - 'https://arxiv.org/pdf/2008.01273 (200, 5,933,487 bytes): Dutta et al. preprint, Data and Method sections read for context.'
+  checked:
+  - 'Edit, "as read from the abstract": the Dutta abstract states the goal and the before-and-after design and the results; it lists no limits. The new wording, which marks the limits as the reader''s inference from the abstract, is accurate.'
+  - 'Context from the full text, not a change: the preprint uses 12 months before and 12 months after first contact, so "the year on either side" holds; it also has a random baseline of 8,023 uncontacted users compared by KS test, which the abstract does not describe. The note says "no comparison group described", scoped to the abstract, so it stays accurate. Reported to the orchestrator.'
+  - 'Copied-run check, body (frontmatter and quoted spans excluded) against the Bail and Dutta abstracts: no shared run of 6 or more words.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter in late 2017 showed no substantial effect on the political attitudes or behaviour of the American users studied. The trolls mostly reached people who were already polarized.
