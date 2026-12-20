@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, drury-2000-new-social-identities, stott-2008-tackling-hooliganism, stott-2018-normative-dimensions-riot, nassauer-2019-situational-breakdowns, tiratelli-2021-riot-patterns, gorringe-2012-facilitating-ineffective-protest]
 related: [social-identity-model-of-crowds, self-categorization-theory, riot-escalation, policing-legitimacy, mcphail-critique, feedback-loops, sport-crowds, networked-protest]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   indiscriminate policing: "Treating every member of a crowd as dangerous, whatever each person is doing."
   empowerment: "The sense, built by acting together with success, that the group can enforce its own view of what is right."
@@ -19,6 +19,17 @@ review:
   date: 2026-12-13
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-10 (A3325)'
+  opened:
+  - 'Library grep for elaborated social identity and ESIM, 2026-12-20: 14 notes, none typed replication, meta-analysis or large-preregistered.'
+  changes:
+  - 'Grade paragraph: the universal "exists" scoped to the library. Grade unchanged.'
+  run_check: 'Wording-only scope change; no sentence taken from a source.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Crowd conflict develops through interaction between groups: when a powerful out-group, usually police, treats a mixed crowd as one dangerous mass, crowd members come to see themselves as one group opposed to it, and conflict spreads.
@@ -52,7 +63,7 @@ All five come from one research network. Independent work:
 - [[nassauer-2019-situational-breakdowns]]: protests in Germany and the United States, 1960 to 2010. Violence is produced inside the event when routine interaction breaks down.
 - [[tiratelli-2021-riot-patterns]]: 414 British riots, 1800 to 1939. Riots often began with a provocation or a police intervention.
 
-No replication, meta-analysis or preregistered study exists. The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
+No replication, meta-analysis or preregistered study is in the library. The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
 
 ## Best counter-evidence
 - [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That cuts against police strategy as the main lever.

@@ -4,7 +4,7 @@ type: model-card
 title: Engagement ranking
 branch: 7
 grade: contested
-sources: [covington-2016-youtube-recommendations, milli-2025-engagement-divisive-content, piccardi-2025-feed-reranking, guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, hosseinmardi-2021-radical-content-youtube, kleinberg-2023-inconsistent-preferences-engagement, brady-2023-algorithm-mediated-social-learning, bagchi-2024-algorithms-curb-misinformation]
+sources: [covington-2016-youtube-recommendations, milli-2025-engagement-divisive-content, piccardi-2025-feed-reranking, guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, hosseinmardi-2021-radical-content-youtube, kleinberg-2023-inconsistent-preferences-engagement, brady-2023-algorithm-mediated-social-learning, bagchi-2024-algorithms-curb-misinformation, gauthier-2026-x-feed-algorithm, stray-2026-prosocial-ranking-challenge]
 related: [attention-economy, moral-outrage, affective-polarization, echo-chambers, virality-drivers, feedback-loops, digital-emotion-contagion, cumulative-advantage]
 status: draft
 author_agent: theorist
@@ -44,15 +44,26 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0124 (downstream)'
+  - 'Second pass: absence-triage-T3: T3-3 (A3573, A3570)'
   opened:
   - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
   - Note bagchi-2024-algorithms-curb-misinformation read.
+  - 'Second pass: https://api.openalex.org/works/doi:10.1038/s41586-026-10098-2 (200): Gauthier abstract. https://www.nature.com/articles/s41586-026-10098-2 (200, 440,905 bytes): full text; 4,965 in the main sample, 7 weeks and 1 day on average, combined index 0.12 standard deviations (95% interval 0.04 to 0.21), AEARCTR-0011464, no follow-up survey after the treatment phase.'
+  - 'Second pass: https://export.arxiv.org/api/query?id_list=2603.19626 (200): Stray abstract (9,386 users, five rankers, three platforms, 0.03 s.d., 1.5 points). Dates, arms and the shared-author record are from the note (Method; Replication and critique); the arXiv full text was not re-opened.'
+  - 'Second pass: Notes gauthier-2026-x-feed-algorithm and stray-2026-prosocial-ranking-challenge read in full; both verified true, note status draft.'
   changes:
   - 'Meta 2020 feed bullet: added the critique that temporary emergency ranking changes cut misinformation in the ranked feed during the study, so the untrustworthy-content gap may not hold in ordinary periods.'
+  - 'Second pass: Boundary conditions: "not established" replaced. An attitude effect of a deployed ranker is shown once, for issue views only, measured at the end of the trial.'
+  - 'Second pass: Evidence: new bullet for the X feed experiment (issue views moved when the ranked feed was switched on, not when switched off; affective polarization and partisanship unchanged; one platform, one team, not repeated in the library).'
+  - 'Second pass: Best counter-evidence: "small, short and unreplicated" replaced. Small still holds; short no longer holds for reranking as a class (months-long prosocial ranking trial); no independent replication, since that trial shares authors and method with the 10-day study and does not isolate hostile-post demotion.'
+  - 'Second pass: For the skeptic: grade kept at contested (ledger cap). The null on affective polarization from a ranked-against-time-ordered switch now rests on two independent trials on different platforms (guess-2023, gauthier-2026, the second large and preregistered).'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - bagchi-2024-algorithms-curb-misinformation
+  - gauthier-2026-x-feed-algorithm
+  - stray-2026-prosocial-ranking-challenge
+  run_check_second_pass: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against the Gauthier abstract and full text and the Stray abstract: no shared run.'
 ---
 ## Claim
 Feeds ordered by predicted engagement show more emotional and out-group-hostile content than a time-ordered feed would, and this changes exposure strongly while its effect on attitudes is small or undetected.
@@ -70,19 +81,20 @@ Feeds ordered by predicted engagement show more emotional and out-group-hostile 
 - The amplified content depends on the metric. Clicks reward bait. Watch time rewards holding power. Replies reward conflict.
 - Ranking objectives are documented first-hand only for YouTube in 2016. Systems change often.
 - User choice still dominates in places: subscriptions, searches and outside links bypass ranking.
-- The step from exposure to lasting attitude change is not established.
+- The step from exposure to attitude change is shown once for a deployed ranker, and only for issue views; feeling toward the other party did not move. That trial measured attitudes at its end, not later. See Evidence, deployed ranker.
 
 ## Evidence
 - What the system optimizes. YouTube engineers describe a two-stage recommender whose ranking is mostly a function of expected watch time per impression. They moved away from clicks because click ranking promoted videos people opened and abandoned ([[covington-2016-youtube-recommendations]]).
 - What gets amplified. A preregistered audit compared each participant's engagement-ranked Twitter timeline with a time-ordered baseline. Ranking raised emotionally charged posts hostile to the out-group. Users did not prefer the political posts the algorithm chose ([[milli-2025-engagement-divisive-content]]).
 - Political mix. Twitter's own randomized experiment, with a control group of nearly 2 million accounts, found more amplification for the mainstream right than the mainstream left in six of seven countries, and no extra amplification for the extremes ([[huszar-2022-algorithmic-amplification-politics]]).
 - Effect of exposure. A preregistered 10-day field experiment on X with 1,256 participants moved hostile political posts down or up. Out-party feeling shifted by roughly 2 points on a 100-point scale, in opposite directions ([[piccardi-2025-feed-reranking]]). It tests what ranked content does. It does not test engagement ranking as deployed.
+- Effect of a deployed ranker. A preregistered field experiment paid active US users of X to stay on a randomly assigned feed for about 7 weeks in summer 2023; 4,965 completed the final survey. Moving people from the time-ordered feed to the ranked one raised a combined index of policy and current-event views by 0.12 standard deviations (95% interval 0.04 to 0.21), toward conservative positions. Moving people from the ranked feed to the time-ordered one had no detectable effect on these views. Affective polarization and partisanship did not shift under either move ([[gauthier-2026-x-feed-algorithm]], Method and Key findings). It is one platform, one period and one team, and most participants reported their own compliance (same note, Replication and critique). No second platform or team has repeated it in the library.
 - Theory. A formal model shows when optimizing engagement lowers user welfare ([[kleinberg-2023-inconsistent-preferences-engagement]]). A review argues that ranking exploits social-learning biases toward prestigious, in-group, moral and emotional information ([[brady-2023-algorithm-mediated-social-learning]]). Neither reports data.
 
 ## Best counter-evidence
 - A large field experiment on Facebook and Instagram in 2020 replaced the ranked feed with a time-ordered one for 3 months. Time on platform fell substantially. Polarization, knowledge and other attitudes did not change significantly. On Facebook the time-ordered feed showed less uncivil content, but both platforms showed more political content and more content from untrustworthy sources ([[guess-2023-feed-algorithms]]). A critique argues that temporary emergency ranking changes after the election cut misinformation in the ranked feed while the study ran, so the gap in untrustworthy content may not hold in ordinary periods ([[bagchi-2024-algorithms-curb-misinformation]], Key findings; abstract only).
 - A US panel of over 300,000 adults, January 2016 to December 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing mostly followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]], Thesis, Method and Key findings). Limits recorded in the same note (Method; Replication and critique): it is observational, not an experiment; it logged what people watched on desktop browsers in one country, not what was recommended to them; its data stop in December 2019, so they say little about the recommender after that; and finding no systematic effect does not rule out effects on a few users. Two audits recorded in that note point the other way, but they have no source notes, so they are not cited here. A 2022 review that counts this panel's preprint among its 2 of 23 studies that did not implicate the recommender is not separate evidence: by its own account, its only studies of real users are this panel and one other (same note, Replication and critique).
-- The reranking effect is small, short and unreplicated.
+- The reranking effect is small, and no independent team has replicated it in the library. The 10-day study found about 2 points. A longer preregistered trial ran five researcher-built rankers on Facebook, Reddit and X from September 2024 to February 2025. Pooled over the five, the affective polarization index fell 0.03 s.d., which includes 1.5 points on the 100-point thermometer gap ([[stray-2026-prosocial-ranking-challenge]], Method and Key findings). That trial is a preprint and shares authors and its browser-extension method with the 10-day study. It has no time-ordered arm, and its toxic-downranking arm also upranks bridging posts, so it does not isolate the demotion of hostile posts (same note, Replication and critique).
 - The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them.
 
 ## Rival explanations

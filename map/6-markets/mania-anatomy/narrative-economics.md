@@ -28,15 +28,19 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0133 (downstream)'
+  - 'Second pass: absence-triage-T3: T3-10 (A3522)'
   opened:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2100786118 (200): Juul abstract.'
   - Note juul-2021-cascade-size-matching read.
+  - 'Second pass: Note bybee-2023-narrative-asset-pricing, Replication and critique, read: the result concerns priced risk and does not show epidemic spread or a causal effect on prices.'
   changes:
   - 'Best counter-evidence, Vosoughi bullet: the reanalysis is now cited by its own note and worded from it (structural differences almost wholly accounted for by size; the size gap stands).'
+  - 'Second pass: Grade paragraph: "is untested" scoped to the library, with the note location that says the nearest result does not show it. Grade unchanged.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - juul-2021-cascade-size-matching
+  run_check_second_pass: 'Wording-only scope change; no sentence taken from a source.'
 ---
 ## Claim
 Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.
@@ -63,7 +67,7 @@ Evidence exists for step 4. Steps 3 and 5, contagion and causation, have no dire
 - [[andre-2026-narratives-macroeconomy]]: surveys of more than 10,000 United States households and 100 experts during the recent inflation surge. Open answers were coded as causal graphs. Experiments show that narratives shape inflation expectations and how people read new information. Effect sizes not verified. Outcomes are stated expectations, not spending or prices.
 - [[bybee-2023-narrative-asset-pricing]]: topics extracted from Wall Street Journal text, used as risk factors. They beat standard characteristic-based factor models out of sample. Size of the gain not verified.
 
-Grade: contested. The evidence supports two weaker links: a story, once held, moves stated expectations, and news themes relate to priced risk. Each rests on one primary study with no independent replication. The strong claim, that stories spread like epidemics and cause price moves, is untested. No ledger claim covers narratives; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
+Grade: contested. The evidence supports two weaker links: a story, once held, moves stated expectations, and news themes relate to priced risk. Each rests on one primary study with no independent replication. The strong claim, that stories spread like epidemics and cause price moves, is not tested by any note in the library; the news-theme study does not show it ([[bybee-2023-narrative-asset-pricing]], Replication and critique). No ledger claim covers narratives; the nearest, [[bubbles-are-identifiable-in-advance]], is graded contested.
 
 ## Best counter-evidence
 - [[roos-2024-narratives-economics]]: a survey of the field. It finds no theory and no agreed definition of an economic narrative. Only part of the literature treats stories as causes. Topic models measure topics, not narratives.

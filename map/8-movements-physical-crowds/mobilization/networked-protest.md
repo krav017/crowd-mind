@@ -6,10 +6,10 @@ branch: 8
 grade: contested
 sources: [bennett-2012-connective-action, tufekci-2017-twitter-tear-gas, boulianne-2020-twenty-years-digital-media, boulianne-2015-social-media-participation, enikolopov-2020-social-media-protest, larson-2019-networks-protest, gonzalez-bailon-2011-protest-recruitment, hassanpour-2014-media-disruption, manacorda-2020-liberation-technology]
 related: [resource-mobilization, political-opportunity, collective-action-framing, threshold-models, critical-mass, simple-versus-complex-contagion, clustering-and-weak-ties, homophily, informational-cascades, structural-virality, riot-escalation, meme-stocks]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   connective action: Protest organized by people sharing personalized content across media networks, with little formal organization.
   tactical freeze: The inability of a leaderless movement to change tactics or negotiate once the state adapts.
@@ -33,6 +33,17 @@ critscan_fix:
     changed: "Added that corrected spherical distances collapse the first stage (effective F about 0.7) and that the authors' preferred road-distance fix (F 14.41) keeps protest (0.466 to 0.430) and Putin vote (0.152 to 0.100) significant at reduced size, with corrigendum locators."
     why: "enikolopov-2020-social-media-protest corrigendum read in the critique scan."
     resolved: "2026-12-14, skeptic, verdict minor. enikolopov-2020 note re-read; the corrigendum figures in the Evidence bullet match it (58 of 625 cities; effective F about 0.7 from 10.97, Section 1; road-distance F 14.41; protest 0.466 to 0.430 and Putin vote 0.152 to 0.100, both still significant, Section 2, Tables VIII and IX). Grade contested equals the ledger claim social-media-lowers-protest-coordination-costs. Frontmatter parses. Fixed in place: (1) the 4.6% and 19% sentence shared a run of more than 7 words with the 2020 abstract; reworded. (2) Best counter-evidence said the results return with one distance only; the note says keeping one distance or adding noise lifts the effective F to about 8 to 12 and that the road-distance fix gives estimates close to the original; restated with that. (3) the boulianne-2020 sentence shared a 7-word run with the lorenz-spreen-2022 abstract; reworded."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-10 (A3617)'
+  opened:
+  - 'Library grep for fragile and fragility among protest and movement notes, 2026-12-20: four notes, none a test on a systematic sample. Note chenoweth-2020-future-nonviolent-resistance read: an interpretive essay on falling success rates, not a test of the fragility argument.'
+  changes:
+  - 'Best counter-evidence, Tufekci bullet: the universal "has not been tested" scoped to the library. Grade unchanged.'
+  run_check: 'Wording-only scope change; no sentence taken from a source.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 
@@ -71,7 +82,7 @@ The ledger claim [[social-media-lowers-protest-coordination-costs]] is graded co
 - [[hassanpour-2014-media-disruption]]: Egypt cut internet and mobile service during the 2011 uprising. Protest became more dispersed across Cairo. One shutdown, mid-uprising. The measure is dispersion, not total turnout.
 - [[enikolopov-2020-social-media-protest]]: the same network also raised support for the government.
 - The 2023 corrigendum to the same study (DOI 10.3982/ecta20824, open access, text read) shows the instrument is fragile. With the corrected straight-line distances in the original specification, the first stage is no longer significant: the effective F-statistic falls from 10.97 to about 0.7. The authors blame near-collinearity of the two distance controls (correlation 0.98). Keeping one distance, or adding enough noise to one, lifts the effective F to about 8 to 12, and their preferred road-distance fix gives estimates close to the original (corrigendum, Sections 1-2). The only causal estimate on this card depends on that choice of controls, and no outside team has re-run it.
-- [[tufekci-2017-twitter-tear-gas]]: the fragility argument comes from cases the author chose, several of which she attended. It has not been tested on a systematic sample.
+- [[tufekci-2017-twitter-tear-gas]]: the fragility argument comes from cases the author chose, several of which she attended. No note in the library tests it on a systematic sample.
 - No study in the library tests the collective-versus-connective distinction itself.
 
 ## Rival explanations

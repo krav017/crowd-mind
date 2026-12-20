@@ -4,7 +4,7 @@ type: model-card
 title: "Wisdom of crowds and its conditions"
 branch: 5
 grade: contested
-sources: [galton-1907-vox-populi, surowiecki-2004-wisdom-of-crowds, simoiu-2019-wisdom-at-scale, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, farrell-2011-social-influence-letter, almaatouq-2022-initial-estimates, becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, becker-2021-crowd-classification]
+sources: [galton-1907-vox-populi, surowiecki-2004-wisdom-of-crowds, simoiu-2019-wisdom-at-scale, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, farrell-2011-social-influence-letter, almaatouq-2022-initial-estimates, becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, becker-2021-crowd-classification, becker-2019-wisdom-partisan-crowds]
 related: [informational-cascades, reputational-herding, informational-conformity, forecasting-and-calibration, epistemic-vigilance, group-polarization, groupthink, network-degree-and-hubs, cumulative-advantage, sentiment-measures, positioning-and-crowding, analyst-herding]
 status: draft
 author_agent: theorist
@@ -40,15 +40,23 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0085 (downstream)'
+  - 'Second pass: absence-triage-T3: T3-1 (A3503)'
   opened:
   - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (200): Becker 2021 abstract.'
   - Note becker-2021-crowd-classification read.
+  - 'Second pass: https://api.openalex.org/works/doi:10.1073/pnas.1817195116 (200): Becker 2019 abstract (two web experiments, same-party networks, exchange raised accuracy and lowered polarization; no figures). The full text was not reachable today (PMC page served a challenge, PNAS 403, Europe PMC 500), so the 35%, 31%, 4% and group size are as the verified note records them from the PMC full text.'
+  - 'Second pass: Note becker-2019-wisdom-partisan-crowds read in full (large-preregistered, independence_group centola-lab, shared with becker-2017). Ledger claim crowd-wisdom-needs-independence read (contested; it already cites the note).'
   changes:
   - 'Evidence, Becker 2017 bullet: added the limit for yes-or-no votes (exchange enlarges the first majority, so wrong-start groups get more wrong even where the mean improves), with the caveat that the split rests on one team reanalysis with thresholds set after the fact.'
+  - 'Second pass: Evidence: new bullet for the preregistered partisan-crowds experiments (error of the group mean down 35% and 31%; limits: shared direction of bias, anonymous averaged influence).'
+  - 'Second pass: Grade paragraph: "no replication, meta-analysis or large preregistered study" was false against the library. It now names the one large preregistered study, says it is the same lab as the 2017 network study and so no independent leg, and scopes the remaining absence (no replication or meta-analysis of the pooling effect) with a search record.'
+  - 'Second pass: For the skeptic: grade kept at contested. The ledger claim says the benefit side for averaged peer information meets the solid rule while the claim as worded stays contested; this card states the wider claim and is capped by the ledger.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - becker-2021-crowd-classification
+  - becker-2019-wisdom-partisan-crowds
+  run_check_second_pass: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against the Becker 2019 abstract: no shared run. Full text not available for the check.'
 ---
 ## Claim
 The pooled estimate of many people beats the typical individual on factual questions when errors differ in direction, and whether social influence then helps or harms depends on who influences whom and in what order.
@@ -72,10 +80,11 @@ The pooled estimate of many people beats the typical individual on factual quest
 - [[galton-1907-vox-populi]]: 787 separate entries in an ox-weighing contest. The median was 1,207 lb against a true 1,198 lb, 0.8% too high. One contest, so an illustration.
 - [[simoiu-2019-wisdom-at-scale]]: 1,000 questions in 50 domains, 1,707 people, about 510,000 answers (Method). In the control arm the crowd's mean rank against individuals was 66 and 60 per question, numerical and categorical, and 86 and 87 per domain (Key findings). The advantage varied widely by question. Of three randomized displays of earlier answers, only one, the running consensus, lowered crowd rank: to 63 and 57 per question and 81 and 80 per domain, significant in three of the four cells (Key findings, Table 3, pp. 177-178). Showing the three most recent or most confident answers did not differ from control.
 - [[becker-2017-network-dynamics-wisdom]]: online network experiment. Group estimates improved after exchange in decentralised networks. Error tended to grow in centralised ones. A later paper by the same first author marks a limit: when numeric answers are turned into yes-or-no votes, exchange tends to enlarge whichever side led at the start, so a group that begins wrong becomes more wrong even where its mean estimate improves ([[becker-2021-crowd-classification]], Thesis and Key findings). That split rests on a reanalysis by one team, with vote thresholds set after the fact (same note, Replication and critique).
+- [[becker-2019-wisdom-partisan-crowds]]: two preregistered web experiments from the same lab as the study above. Groups of 35 people of one party answered factual questions chosen to draw partisan bias. After a private first answer, each person saw the average answer of four neighbours, twice. The error of the group mean fell 35% on average in the first experiment and 31% in the second. In the second, the error of control groups, who answered three times with no exchange, rose 4%, not a significant change (Method and Key findings). Both parties erred in the same direction on these questions, and influence was an anonymous average with no talk and no central voice (Replication and critique).
 - [[jayles-2017-social-information]]: laboratory experiments in France and Japan. Social information improved collective accuracy, partly by correcting a shared tendency to underestimate.
 - [[navajas-2018-debates]]: live audience, N = 5,180. The average of four discussed group answers beat the average of thousands of first individual answers.
 
-The grade is contested. No replication, meta-analysis or large preregistered study of the effect is in the library. The ledger grades [[crowd-wisdom-needs-independence]] as contested, and a card may not out-grade it.
+The grade is contested. The library holds one large preregistered study, and it covers the influence half only: [[becker-2019-wisdom-partisan-crowds]], above. It comes from the lab behind [[becker-2017-network-dynamics-wisdom]], so it is not an independent leg for that result, and its second experiment is the authors' own repeat of the first. No outside replication of it was found by its note (Replication and critique). No replication or meta-analysis of the basic pooling effect is in the library (searched: library notes typed replication or meta-analysis that mention wisdom of crowds or aggregation, 2026-12-20; none pools or repeats it). The ledger grades [[crowd-wisdom-needs-independence]] as contested, and a card may not out-grade it.
 
 ## Best counter-evidence
 - [[lorenz-2011-social-influence-wisdom]]: 144 participants, five rounds. Seeing others' estimates cut diversity and raised confidence. Collective error did not improve. No direct replication was found. [[farrell-2011-social-influence-letter]] replied that the same data show less diversity, not less accuracy.

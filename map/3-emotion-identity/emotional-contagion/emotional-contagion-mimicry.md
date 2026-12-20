@@ -6,15 +6,26 @@ branch: 3
 grade: contested
 sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others]
 related: [emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, mcdougall-group-emotion, le-bon-group-mind, collective-fear, collective-euphoria, ingroup-and-outgroup, self-categorization-theory, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   primitive emotional contagion: Catching another person's mood by copying their expression without intending to.
   facial feedback: The idea that the state of one's own face shifts one's own feeling.
   matched motor hypothesis: The view that seeing a specific emotional expression triggers the same muscle pattern in the observer.
   valence: Whether a feeling or expression is pleasant or unpleasant.
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-10 (A3396)'
+  opened:
+  - 'Library grep for mimicry among notes that mention a crowd, audience or gathering, 2026-12-20: six notes (two meta-analyses, one multi-lab study, a book, a review, a theory paper), all laboratory or conceptual; none tests mimicry, feedback and convergence together in a crowd.'
+  changes:
+  - 'Mechanism: the universal "has not been tested" scoped to the library. Grade unchanged.'
+  run_check: 'Wording-only scope change; no sentence taken from a source.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People catch each other's moods because they copy faces, voices and postures, and the copied expression feeds back into their own feeling.
@@ -26,7 +37,7 @@ People catch each other's moods because they copy faces, voices and postures, an
 4. B now shows the emotion and becomes a source for others.
 5. In a dense group the chain repeats, and moods converge.
 
-This is the standard three-step chain: mimicry, feedback, convergence. [[hatfield-1994-emotional-contagion]] The whole chain has not been tested in a crowd.
+This is the standard three-step chain: mimicry, feedback, convergence. [[hatfield-1994-emotional-contagion]] No note in the library tests the whole chain in a crowd.
 
 ## Boundary conditions
 - Needs perceptual contact: people must see or hear each other.

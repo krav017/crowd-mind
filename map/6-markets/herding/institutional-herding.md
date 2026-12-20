@@ -4,12 +4,12 @@ type: model-card
 title: Institutional herding
 branch: 6
 grade: contested
-sources: [lakonishok-1992-institutional-trading, wermers-1999-mutual-fund-herding, sias-2004-institutional-herding, choi-2009-industry-herding, dasgupta-2011-trade-persistence, cai-2019-bond-herding, frey-2014-measuring-fund-herding, scharfstein-1990-herd-behavior-investment]
+sources: [lakonishok-1992-institutional-trading, wermers-1999-mutual-fund-herding, sias-2004-institutional-herding, choi-2009-industry-herding, dasgupta-2011-trade-persistence, cai-2019-bond-herding, frey-2014-measuring-fund-herding, scharfstein-1990-herd-behavior-investment, cipriani-2009-herding-professionals]
 related: [reputational-herding, informational-cascades, retail-herding, analyst-herding, positioning-and-crowding, forced-selling, liquidity-cascades, limits-to-arbitrage, payoff-biased-learning]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   same-quarter herding measure: The share of funds on the buy side of a stock in a quarter, compared with the share chance would give.
   cross-quarter herding: Institutional demand for a stock this quarter following institutional demand last quarter.
@@ -23,6 +23,19 @@ review:
     - "Abstracts re-fetched: Cai 2019 and Choi 2009 (EconPapers), Cai working paper and Wermers 1999 (Crossref). 40%, 4 percent over six months, 1975 to 1994 match; 769 funds and 1985 to 1989 are in the verified Lakonishok note."
     - "Fix: the claim and one boundary line said herding is stronger across quarters than within one. The two measures are on different scales and no source compares sizes. Reworded to 'shows more clearly in cross-quarter tests'."
     - "Scharfstein and Stein 1990 is framed as a model that shows possibility, not size. Frey 2014 critique is stated without claiming a bias direction."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: twin of T3-17 (the ledger line A1105 in institutional-herding-is-modest carries the same sentence; this card line was not listed)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1162/jeea.2009.7.1.206 (200): Cipriani and Guarino abstract. Note cipriani-2009-herding-professionals read (typed replication; verified true, note status draft; no sample size in the abstract).'
+  changes:
+  - 'Grade paragraph: the absence scoped to herding in fund holdings or trading data; the one replication in the library, a laboratory market with professionals, is named with its limits. Grade unchanged.'
+  sources_added:
+  - 'cipriani-2009-herding-professionals'
+  run_check: 'Copied-run check, new sentence, 7 words, against the Cipriani abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Professional investors trade the same securities in the same direction, weakly within a quarter in large stocks and more visibly in cross-quarter tests, in small stocks and in corporate bonds; how much of this is imitation is unsettled.
@@ -50,7 +63,7 @@ Professional investors trade the same securities in the same direction, weakly w
 - [[cai-2019-bond-herding]]: herding in United States corporate bonds is well above equity levels. Buy herds are followed by lasting price changes. Sell herds are followed by large drops that reverse.
 - [[scharfstein-1990-herd-behavior-investment]]: the reputation model. It shows the mechanism is possible and gives no size.
 
-Grade: contested. No replication, meta-analysis or preregistered study is in the library. The ledger claim [[institutional-herding-is-modest]] is contested for the same reason: "modest" describes one measure. [[rational-herding-and-fragile-cascades]], also contested, covers the theory.
+Grade: contested. No replication, meta-analysis or preregistered study of herding in fund holdings or trading data is in the library. The one replication held is a laboratory market: financial professionals seldom herded when the price adjusted to orders, and herded more, though less than theory predicts, when they could not tell whether anyone held news ([[cipriani-2009-herding-professionals]], Method and Key findings; abstract only, and the same lab as the student experiment it repeats). The ledger claim [[institutional-herding-is-modest]] is contested for the same reason: "modest" describes one measure. [[rational-herding-and-fragile-cascades]], also contested, covers the theory.
 
 ## Best counter-evidence
 - The two founding studies find little herding in the average stock. Taken at face value, the popular picture of fund managers stampeding is wrong for large equities.

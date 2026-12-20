@@ -6,10 +6,10 @@ branch: 8
 grade: contested
 sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove, liang-2024-seoul-crowd-crush]
 related: [crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, collective-fear, feedback-loops, le-bon-group-mind, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   crowd crush: Death or injury caused by pressure inside a packed crowd, not by people running over others.
   crowd turbulence: Irregular, involuntary mass motion in a very dense crowd, also called a crowd quake.
@@ -24,6 +24,17 @@ review:
     - "replaced the uncited mention of the 2024 Seoul study with a link to liang-2024-seoul-crowd-crush, now a verified note, and added it to sources"
     - "real example: removed 'on one ramp', not traceable to an opened page; kept counterflow, which ma-2013-crowd-quakes reports"
     - "grade contested confirmed: the card cannot out-grade crowd-crushes-come-from-density-not-panic"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-10 (A3603)'
+  opened:
+  - 'Library grep for crowd crush, crowd disaster, stampede and crowd quake, 2026-12-20: among the hits, five reviews and one replication (ma-2013-crowd-quakes, already cited); none typed meta-analysis or large-preregistered.'
+  changes:
+  - 'Evidence, grade bullet: the universal "exists" scoped to the library. Grade unchanged.'
+  run_check: 'Wording-only scope change; no sentence taken from a source.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Most deadly crowd disasters are crushes that start when density in a confined space passes the point where people control their own movement, and fear or flight is at most a late contributor.
@@ -51,7 +62,7 @@ Most deadly crowd disasters are crushes that start when density in a confined sp
 - [[gu-2025-collective-oscillations]]: thousands of people at the San Fermin festival began to move in large orbits from density alone, with no emergency. Similar motion appeared at the onset of Duisburg.
 - [[hillsborough-independent-panel-2012-report]]: an archival review traced the 96 deaths of 1989 to overcrowded fenced pens and failed crowd management.
 - [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications reports a shift in the literature from panic to systemic failure.
-- [[ma-2013-crowd-quakes]] is filed as a conceptual replication of the Mina finding. It supports the narrow physical claim [[dense-crowds-move-collectively-without-intent]], graded solid. It does not test what causes deaths. No meta-analysis or large preregistered study exists. The ledger claims [[crowd-crushes-come-from-density-not-panic]] and [[mass-panic-in-disasters-is-rare]] are both contested. This card cannot grade higher.
+- [[ma-2013-crowd-quakes]] is filed as a conceptual replication of the Mina finding. It supports the narrow physical claim [[dense-crowds-move-collectively-without-intent]], graded solid. It does not test what causes deaths. No meta-analysis or large preregistered study is in the library. The ledger claims [[crowd-crushes-come-from-density-not-panic]] and [[mass-panic-in-disasters-is-rare]] are both contested. This card cannot grade higher.
 
 ## Best counter-evidence
 - The Duisburg witnesses also described people reaching the staircase and the pole at the expense of others.

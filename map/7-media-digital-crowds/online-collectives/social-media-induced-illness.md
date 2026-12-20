@@ -4,12 +4,12 @@ type: model-card
 title: Mass social-media-induced illness
 branch: 7
 grade: contested
-sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network]
+sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network, arbuckle-2022-functional-tic-vs-provisional]
 related: [parasocial-bonds, emotional-contagion-mimicry, prestige-bias, social-proof, simple-versus-complex-contagion, collective-fear, fandoms, engagement-ranking, panic-myth, homophily]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   mass sociogenic illness: real symptoms with no organic cause that spread through a group by social means
   functional tic-like behaviour: sudden tic-like movements or sounds that fit a functional neurological disorder, not Tourette syndrome
@@ -23,6 +23,20 @@ review:
     - "Abstracts of Mueller-Vahl 2022 and Martino 2022 re-fetched. 294 patients, 87% female, 70% peak within 1 month, 66% anxiety, almost 60% exposure and the social-modelling conclusion all match. 14.2 years, 18.8 years, 29 tics per minute, 15 students, eight clinics in five countries match their verified notes."
     - "Fix: the claim said 'from 2020'; the registry window opens in the last quarter of 2019."
     - "Counter-evidence is stated fairly: no control group, about 40% unexposed, self-report after onset, author overlap, the Conelea letter and the follow-up null on screen time."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-5 (A3588)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.12688/f1000research.129252.2 (200): Arbuckle abstract (89 children, median 3.6 months after the first tic, obscene words or gestures in 1 of 89 against over half of published functional cases). Note arbuckle-2022-functional-tic-vs-provisional read in full.'
+  - 'Library grep for tic-like, functional tic and Tourette: 11 notes. The population incidence note jack-2023-tic-incidence-covid read: it holds no exposure data.'
+  changes:
+  - 'Best counter-evidence, first bullet: "No study has a comparison group" was too wide. It is now scoped to exposure (no note compares viewing among affected and unaffected teenagers, with a search record), and the one clinical comparison group in the library is described with its limit. Grade unchanged: the comparison bears on whether the presentation is distinct, not on its cause.'
+  sources_added:
+  - 'arbuckle-2022-functional-tic-vs-provisional'
+  run_check: 'Copied-run check, new sentences, 7 words, against the Arbuckle abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 From late 2019, specialist clinics in several countries saw a real wave of functional tic-like behaviour in young people, and the proposal that it spread through social media content is plausible but not shown.
@@ -53,7 +67,7 @@ Classic outbreaks shared a school or factory. Here the shared place is an audien
 - Registry. Ten centres pooled 294 patients. 87% were female. Severity peaked within 1 month in 70%. Anxiety was present in 66%. Almost 60% reported exposure to tic-related content. The authors name social modelling as the main contributing factor ([[martino-2022-functional-tic-registry]]).
 
 ## Best counter-evidence
-- No study has a comparison group. Without the viewing rate among unaffected teenagers, the exposure figure cannot become a risk.
+- No note in the library compares viewing among affected and unaffected teenagers, so the exposure figure cannot become a risk (searched: the 11 library notes that mention tics or Tourette syndrome, 2026-12-20). The one comparison group held is clinical and says nothing about viewing. It sets published functional cases beside 89 children with ordinary early tics, seen a median of 3.6 months after their first tic: obscene words or gestures had occurred in 1 of the 89, against over half of the functional cases ([[arbuckle-2022-functional-tic-vs-provisional]], Method and Key findings). That supports a distinct presentation, not a cause. Its functional side is drawn from published reports, which favour striking cases (same note, Replication and critique).
 - About 40% of registry patients reported no exposure to tic content.
 - Exposure was self-reported after onset.
 - A letter from Tourette researchers, clinicians and people with tics accepts the wave and rejects the mass-illness label. It says the label went beyond the data and that the wording implies attention seeking ([[conelea-2022-call-for-caution]]).

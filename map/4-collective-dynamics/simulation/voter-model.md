@@ -4,12 +4,12 @@ type: model-card
 title: Voter model
 branch: 4
 grade: contested
-sources: [holley-1975-voter-model, fernandez-gracia-2014-voter-model-voters, sobkowicz-2009-opinion-physics-reality, flache-2017-models-social-influence, windrum-2007-empirical-validation-abm]
+sources: [holley-1975-voter-model, fernandez-gracia-2014-voter-model-voters, sobkowicz-2009-opinion-physics-reality, flache-2017-models-social-influence, windrum-2007-empirical-validation-abm, efferson-2008-conformists-mavericks]
 related: [agent-based-models, bounded-confidence-models, tarde-imitation, conformist-transmission, homophily, committed-minorities, informational-conformity, echo-chambers]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary: {voter model: "a model in which each agent holds one of two states and adopts the state of a randomly chosen neighbour", noisy voter model: "a voter model in which agents sometimes pick a state at random instead of copying", dual process: "a second, simpler random process whose behaviour reveals the long-run behaviour of the first", spatial correlation: "how similar two places are as a function of the distance between them"}
 review:
   verdict: pass
@@ -18,6 +18,20 @@ review:
     - "Grade contested stands. Empirical support is one model-fitting study on aggregate vote shares; no individual-level test, replication or meta-analysis. No ledger claim exists."
     - "Abstracts of Holley and Liggett 1975 and Fernandez-Gracia 2014 re-fetched on OpenAlex; all statements match. The card has no numbers."
     - "Fix: the sentence that a few non-copying agents can dominate the long run had no source in the library. Softened to a pointer to committed-minorities."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-7 (A3464)'
+  opened:
+  - 'https://api.datacite.org/dois/10.5167/uzh-3943 (200): Efferson abstract (repository copy; OpenAlex serves no abstract for the journal DOI). Note efferson-2008-conformists-mavericks read in full. Key findings of mcelreath-2008-payoff-frequency-strategies, morgan-2012-social-learning and muthukrishna-2016-conformist-transmission read: laboratory tests of copying rules, none of the voter rule.'
+  changes:
+  - 'Grade paragraph: "no individual-level test of the copying rule" was too wide. It is now scoped to the voter rule itself, and the nearest laboratory test of frequency copying is named: a mix of majority-followers and people who ignored frequency, so no support for proportional copying. Pointer to the conformist-transmission card for the other laboratory tests. Grade unchanged.'
+  - 'Best counter-evidence, Flache bullet: "no micro test" scoped the same way (no micro test of its own copying rule in the library), with a pointer to the grade paragraph.'
+  sources_added:
+  - 'efferson-2008-conformists-mavericks'
+  run_check: 'Copied-run check, new sentences, 7 words, against the Efferson abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 If people simply copy a randomly chosen contact, opinion drifts with no pull toward truth or majority, and a version with added noise and commuting is consistent with the geography of United States vote shares, though no study shows that individuals actually change votes this way.
@@ -43,13 +57,13 @@ The name is a label chosen by mathematicians. The founding paper makes no claim 
 - [[holley-1975-voter-model]]: pure mathematics, no data. A duality theorem links the copying system to a simpler process and gives a complete account of its long-run behaviour.
 - [[fernandez-gracia-2014-voter-model-voters]]: a model fitted to observational data. Agents copy, sometimes decide at random, and commute on real population and mobility data. The output matches the stationary spread of county vote shares in United States presidential elections. It also matches spatial correlations that fall off logarithmically with distance. The match holds when counties are merged into districts and states.
 
-The support is one model-fitting study on aggregate data. It is not a replication, a meta-analysis or a preregistered study. No individual-level test of the copying rule is in the library. The grade is contested. No ledger claim covers the voter model.
+The support is one model-fitting study on aggregate data. It is not a replication, a meta-analysis or a preregistered study. No individual-level test of the voter rule itself is in the library. The nearest is a laboratory study of copying by frequency: some social learners followed the majority more than its share, as a conformity model predicts, and the rest did not respond to frequency information ([[efferson-2008-conformists-mavericks]], Method and Key findings; the abstract gives no proportions and no sample size). Neither group copied in simple proportion, so that study does not favour the voter rule. Other laboratory tests of copying rules are on the [[conformist-transmission]] card. The grade is contested. No ledger claim covers the voter model.
 
 ## Best counter-evidence
 - The bare model was not the one that fit. Only the version with noise and commuting matched the data ([[fernandez-gracia-2014-voter-model-voters]]). The pure copying rule is at best one ingredient.
 - The fit is to fluctuations and correlations. Other processes could give the same patterns. The study does not observe anyone copying.
 - [[sobkowicz-2009-opinion-physics-reality]]: physics-style opinion models are often studied for their own sake and have weak links to observed behaviour.
-- [[flache-2017-models-social-influence]]: influence models need tests of both their micro assumptions and their macro predictions. The voter model has a partial macro test and no micro test.
+- [[flache-2017-models-social-influence]]: influence models need tests of both their micro assumptions and their macro predictions. The voter model has a partial macro test and, in the library, no micro test of its own copying rule; the nearest laboratory study is in the grade paragraph above.
 - [[windrum-2007-empirical-validation-abm]]: there is no agreed validation method, so "the model fits" has no fixed meaning.
 
 ## Rival explanations

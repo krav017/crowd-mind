@@ -28,15 +28,19 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0230 (downstream)'
+  - 'Second pass: absence-triage-T3: T3-4 (A3512)'
   opened:
   - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
   - Note ardia-2025-revisiting-retail-order-imbalance read.
+  - 'Second pass: https://export.arxiv.org/api/query?id_list=2403.17095 (200): Ardia abstract re-opened. Note ardia-2025-revisiting-retail-order-imbalance read (typed replication; abstract only, no effect sizes).'
   changes:
   - 'Best counter-evidence, Boehmer bullet: added the 2016 to 2021 re-run (signal much weaker under the original method, none for large-cap weekly returns, conclusions depend on the flagging method). Description of evidence only.'
+  - 'Second pass: Grade paragraph: "no replication ... exists in the library" scoped to the clustering; the one replication in the library is named as a rerun of the return-prediction measure that weakened it. Agrees with the Boehmer bullet under Best counter-evidence, added in the first pass. Grade unchanged.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - ardia-2025-revisiting-retail-order-imbalance
+  run_check_second_pass: 'Copied-run check, new sentence, 7 words, against the Ardia abstract: no shared run.'
 ---
 ## Claim
 Small investors buy and sell the same stocks at the same time more often than chance predicts, and this shared flow moves prices where retail investors dominate and arbitrage is costly.
@@ -62,7 +66,7 @@ Small investors buy and sell the same stocks at the same time more often than ch
 - [[eaton-2022-brokerage-outages]]: platform outages as natural experiments. When Robinhood was down, high-retail-interest stocks had smaller order imbalances, more liquidity and lower volatility. Outages at traditional brokers gave the opposite signs. This is the nearest thing to causal evidence, and it concerns market quality, not returns.
 - [[barber-2024-resolving-paradox]]: a long-short strategy on retail order imbalance earned -14.8% a year among heavily retail-traded stocks and 6.6% among other stocks. Same team as the 2009 paper.
 
-Grade: contested. The clustering itself has three teams and two countries behind it. No replication, meta-analysis or preregistered study exists in the library. The price consequence is disputed. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested; [[investor-sentiment-predicts-returns]], also contested, covers the wider sentiment version.
+Grade: contested. The clustering itself has three teams and two countries behind it. No replication, meta-analysis or preregistered study of the clustering is in the library. The one replication held is of a return-prediction result, not of the clustering, and it weakened that result: rerun on 2016 to 2021, retail order imbalance predicted much less, and nothing for the weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The price consequence is disputed. The ledger claim [[retail-attention-herds-predict-poor-returns]] is graded contested; [[investor-sentiment-predicts-returns]], also contested, covers the wider sentiment version.
 
 ## Best counter-evidence
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news.

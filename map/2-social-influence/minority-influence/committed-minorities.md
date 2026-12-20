@@ -4,11 +4,11 @@ type: model-card
 title: Committed minorities and tipping of conventions
 branch: 2
 grade: contested
-sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
+sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule, lucchini-2022-reddit-committed-minorities]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
 review:
@@ -68,6 +68,19 @@ second_key_r6:
     - "everall-2025 note (typed review; Replication and critique, third paragraph): not a formal meta-analysis, no weighted effect sizes, five experimental datasets, and the threshold is the adopter share at take-off, not the size of a committed minority. The record's gloss holds."
     - "So the sentence holds against both notes. Observation, no edit: wood-1994 pools experiments with consistent minorities, so the sentence rests on reading 'committed-minority experiments' as experiments on group tipping; the gloss in the same parenthesis makes that reading explicit."
   verdict: pass
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-9 (A3356)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1098/rsos.211488 (200): Lucchini abstract. Note lucchini-2022-reddit-committed-minorities read in full (verified true, note status draft; shares authors with ashery-2025, passaro-2026, iacopini-2022 and centola-2018, all cited by this card).'
+  changes:
+  - 'How to use it, Markets bullet: "no source tests this in markets" scoped to a threshold test, and the nearest library study is named with its limits (observational, one event, overlapping team, no committed share, posts not trades). It is not counted as support for the threshold claim. Grade unchanged.'
+  sources_added:
+  - 'lucchini-2022-reddit-committed-minorities'
+  run_check: 'Copied-run check, new sentences, 7 words, against the Lucchini abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
@@ -114,7 +127,7 @@ Bahrain, 2011 to 2014. The author of the 3.5% rule records that this campaign re
 
 ## How to use it
 - Marketing and sales: for products whose value lies in matching others, such as standards, formats and shared tools, track the share of users who never revert inside one interacting group. Use real adopters only.
-- Markets: conventions among traders, such as which metric or venue counts, might shift abruptly once enough participants hold to the alternative. No source in the library tests this in markets. This gives no threshold, timing or direction.
+- Markets: conventions among traders, such as which metric or venue counts, might shift abruptly once enough participants hold to the alternative. No source in the library tests a threshold in markets. The nearest is observational and comes from a team that overlaps with this card's sources: commitment on a Reddit forum rose before the first GameStop price surge ([[lucchini-2022-reddit-committed-minorities]], Key findings). It measured no committed share and observed posts, not trades, and the order in time does not show cause (same note, Replication and critique). This gives no threshold, timing or direction.
 - Detection: a block of coordinated accounts or agents that never yields is the manipulation form of this mechanism ([[ashery-2025-llm-conventions]]). In machine simulations, a block placed on hubs needed the smallest share, on the most uneven network about a sixth of what random placement needed ([[passaro-2026-network-llm-tipping]], Key findings), so central accounts are the first place to look. That result is from model-driven agents, not people. Fabricating one is out of scope. See [[synthetic-consensus]].
 
 ## How it fails or backfires

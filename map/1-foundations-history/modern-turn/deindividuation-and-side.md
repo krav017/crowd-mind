@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [festinger-1952-deindividuation, zimbardo-1969-human-choice, reicher-1995-side-model, postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, johnson-1979-valence-of-cues, diener-1976-halloween-deindividuation]
 related: [le-bon-group-mind, what-died-and-why, self-categorization-theory, social-identity-model-of-crowds, mcphail-critique, pile-ons, descriptive-and-injunctive-norms, normative-conformity]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   deindividuation: "Classic idea: in a group, people stop feeling singled out, inner restraints weaken, and impulsive acts follow."
   SIDE: "Social identity model of deindividuation effects: anonymity shifts people to a group identity and its norms."
@@ -21,6 +21,17 @@ review:
   date: 2026-12-13
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-6 (A3324)'
+  opened:
+  - 'https://api.openalex.org/works/W2223832088 (200): Huang and Li abstract (13 articles; no publication-bias test mentioned). Note huang-2016-anonymity-conformity-meta read in full.'
+  changes:
+  - 'Best counter-evidence, last bullet: "No independent update was found" contradicted the card itself, which cites an independent meta-analysis. The bullet now names it, scopes it to online conformity, says its abstract reports no publication-bias test, and keeps only the narrow absence (no re-pooling of the 1998 study set in the library). Figures from the ledger twin that the note does not hold were left out. Grade unchanged.'
+  run_check: 'Copied-run check, new sentences, 7 words, against the Huang abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Anonymity in a group does not remove self-control; it changes which norm controls, so anonymous members follow the local group norm more closely, for better or worse.
@@ -59,7 +70,7 @@ On paper there are two meta-analyses from different first authors. The card stay
 - [[zimbardo-1969-human-choice]]: hooded women students gave longer shocks than students with name tags. The same chapter reports hooded Belgian soldiers giving shorter shocks.
 - [[diener-1976-halloween-deindividuation]]: anonymous children in groups broke a rule most often. Percentages are not verified. No replication was found.
 - [[huang-2016-anonymity-conformity-meta]] also limits SIDE. The effect is small, rests on 13 articles and is absent for two of three kinds of anonymity.
-- The 1998 pooling predates modern bias correction. No independent update was found.
+- The 1998 pooling predates modern bias correction. The one independent pooling in the library that bears on it, [[huang-2016-anonymity-conformity-meta]], covers online conformity only, and its abstract reports no test for publication bias (same note, Replication and critique). No later re-pooling of the 1998 study set is in the library.
 
 ## Rival explanations
 - Loss of restraint: the classic account. It fits the online correlation and the Halloween result. It does not fit the soldiers or the nurse costumes.

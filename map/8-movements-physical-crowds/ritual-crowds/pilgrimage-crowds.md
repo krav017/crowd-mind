@@ -6,10 +6,10 @@ branch: 8
 grade: contested
 sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms]
 related: [collective-effervescence, social-identity-theory, self-categorization-theory, ingroup-and-outgroup, shared-fate, identity-fusion, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, festival-crowds, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   pilgrimage crowd: A mass gathering of people who travel to a sacred site for a shared rite.
   communitas: Victor Turner's term for a spontaneous unity among pilgrims that suspends rank and status.
@@ -25,6 +25,17 @@ review:
   fixes:
     - "How to use it: the forecasting line said not to expect tolerance toward groups never met; the Hajj abstract reports more belief in harmony across religions, so the line was unfair to the cited source. Reworded to low confidence on one study."
     - "Real example: removed 'on a riverbank' and changed 'comparable villagers' to 'people who did not attend'; neither detail is in an opened page."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-10 (A3636)'
+  opened:
+  - 'Library grep for lottery, 2026-12-20: 10 notes; only clingingsmith-2009-impact-hajj concerns a pilgrimage (verified true, note status draft).'
+  changes:
+  - 'Best counter-evidence: the universal "exists" scoped to the library, with a search record. Grade unchanged.'
+  run_check: 'Wording-only scope change; no sentence taken from a source.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious identity, reported well-being and goodwill toward fellow pilgrims, but the best evidence is one natural experiment and one field project, and the same crowds hold rival groups and fatal densities.
@@ -57,7 +68,7 @@ Taking part in a mass pilgrimage tends to strengthen the pilgrim's religious ide
 ## Best counter-evidence
 - [[eade-1991-contesting-the-sacred]] collects ethnographies of Christian shrines, including Lourdes and Jerusalem. Pilgrims, clergy and townspeople bring competing meanings to one site. Unity is not the default. The book was not opened; the note rests on the publisher's description.
 - [[helbing-2007-crowd-disasters]] reads the Mina disaster of 12 January 2006 from video. Flow turned stop-and-go and then turbulent, and people fell. Shared devotion gave no protection.
-- No second lottery study exists. The Hajj result is one country and one cohort.
+- No second lottery study of a pilgrimage is in the library (searched: library notes that mention a lottery, 2026-12-20, 10 notes; [[clingingsmith-2009-impact-hajj]] is the only one on a pilgrimage). The Hajj result is one country and one cohort.
 - In the Indian project pilgrims chose to attend, so pilgrims and controls may differ in ways the design cannot remove.
 - Hajj pilgrims from different regions reported different safety levels.
 

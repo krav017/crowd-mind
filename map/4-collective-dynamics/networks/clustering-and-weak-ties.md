@@ -4,12 +4,12 @@ type: model-card
 title: Clustering and weak ties
 branch: 4
 grade: contested
-sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties]
+sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties, dodds-2003-global-social-search]
 related: [small-world-networks, homophily, network-degree-and-hubs, simple-versus-complex-contagion, diffusion-of-innovations, informational-cascades, echo-chambers, networked-protest, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -20,6 +20,19 @@ review:
     - "fix: the Kim and Fernandez review 'raises two challenges'; the abstract does not say the links are 'assumed, not shown'"
     - "caution: the claim that weak ties as a group carry most new information rests in the ledger on bakshy-2012-social-networks-diffusion, which this card does not cite; the theorist should add it"
 glossary: {clustering: "how often two contacts of the same person are also tied to each other", triadic closure: "the tendency for two people with a shared contact to become tied", weak tie: "a tie with little contact, intimacy or overlap of friends", bridge: "a tie that links groups which otherwise share few or no ties", bandwidth: "the volume of information that flows over one tie", tie strength: "how close a tie is, measured by contact or by shared contacts"}
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T3: T3-8 (A3447)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1126/science.1081058 (200): Dodds abstract (more than 60,000 e-mail users, 18 targets, 13 countries; successful chains used intermediate to weak ties). Note dodds-2003-global-social-search read in full (typed replication of the 1969 small-world experiment).'
+  changes:
+  - 'Evidence, grade bullet: the absence scoped to the weak-tie job result; the one replication in the library, of the small-world search, is named with what it found about tie strength. It is support for weak ties in search, not for jobs. Grade unchanged.'
+  sources_added:
+  - 'dodds-2003-global-social-search'
+  run_check: 'Copied-run check, new sentences, 7 words, against the Dodds abstract: no shared run.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Social networks are made of tight clusters joined by sparser ties, and as a group the weaker ties carry most of the new information between clusters, although one strong tie is usually worth more than one weak tie.
@@ -47,7 +60,7 @@ Social networks are made of tight clusters joined by sparser ties, and as a grou
 - [[kossinets-2009-origins-homophily]]: longitudinal data from one university. New ties were heavily shaped by shared friends and shared settings. The abstract gives no share.
 - [[rajkumar-2022-weak-ties-causal]]: randomized experiments on LinkedIn's recommendation algorithm, more than 20 million people over 5 years. Weaker ties raised job moves up to a point, then returns fell: an inverted U. The abstract gives no effect sizes. One platform; no replication.
 - [[gee-2017-paradox-weak-ties]]: observational Facebook data, almost 17 million ties in 55 countries. More people ended up at a weak tie's employer, because weak ties are numerous.
-- The ledger claim [[weak-ties-carry-novel-opportunities]] is graded contested. No replication, meta-analysis or large preregistered study is in the library. This card is contested too.
+- The ledger claim [[weak-ties-carry-novel-opportunities]] is graded contested. No replication, meta-analysis or large preregistered study of the weak-tie job result is in the library. The one replication held is of the small-world search, not of job moves: in an e-mail experiment with more than 60,000 participants and 18 targets in 13 countries, successful chains ran mainly through ties of intermediate to weak strength ([[dodds-2003-global-social-search]], Method and Key findings; abstract only). This card is contested too.
 
 ## Best counter-evidence
 - Per tie, strong ties win. In every one of the 55 countries, the chance of joining a given friend's employer rose with tie strength ([[gee-2017-paradox-weak-ties]]).
