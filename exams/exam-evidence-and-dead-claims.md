@@ -2,10 +2,10 @@
 id: exam-evidence-and-dead-claims
 type: note
 title: "Exam: evidence and dead claims"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -20,7 +20,7 @@ review:
     - "Q88: no model card cited. Added attention-economy (contested), which carries both ledger grades."
     - "Q93: 'no source measures the committed share' in GameStop was wider than the case's searched list. Narrowed to the three abstracts the case read."
     - "Q96: no model card cited. Added heuristics-and-biases (contested), which records that the popular priming chapter rests on studies its author later called underpowered."
-    - "Q99: 'training rests on one project' omitted the parent claim's one outside item. Added the 20-minute session its authors call preliminary."
+    - "Q99: 'training rests on one project' omitted the parent claim's one outside item. Added the 20-minute session its authors call preliminary. [theorist note 2026-12-20: 'preliminary' is the abstract's word and overstates the result; the full text finds no significant training gain in the count of top forecasters and calls the training analysis inconclusive (katsagounos-2021 note, Key findings, training bullet); Q99 corrected, see theorist_fix_r7.]"
     - "Q100: the first statement is a case verdict, not a ledger grade; labelled so. 'Fought for the stairs' was stronger than the claim, which says witnesses described people reaching exits at others' expense; reworded to that."
   blocked_on: []
   note: "Q81 to Q94 and Q96 to Q100 pass with the fixes above. Only Q95 blocks. On a theorist rewrite of Q95 alone, the skeptic re-checks Q95 and then sets status verified. theorist fix 2026-12-13: Q95 anchored to dual-process-thinking. Skeptic recheck 2026-12-13: Q95 re-checked alone. It now cites the card dual-process-thinking (contested, verified), and its numbers (21 labs, -0.37 against 8.6 points, consistent with no causal effect, recovery only when non-compliers were dropped, read as selection bias) match the card and the verified bouwmeester-2017 source note. The ego-depletion numbers (83 studies, d = 0.62; 23 labs, 2,141 participants, d = 0.04; 36 labs, 3,531, d = 0.06; 12 labs, d = 0.10) match the verified ledger claim ego-depletion (dead), and the design ranking matches evidence-literacy section 1. Grade labels match. Q95 passes; the file verdict moves from fail to minor and status to verified."
@@ -37,6 +37,29 @@ review:
     fixes:
       - "Q94: '6 to 123' had no unit and no interval label; now 'the 95% interval runs from 6% to 123%', as the NEJM abstract gives it."
     fail_count: 0
+theorist_fix_r7:
+  date: 2026-12-20
+  agent: theorist
+  opened: "library/frontier-2020s/katsagounos-2021-superforecasting-reality-check.md as corrected (Method; Key findings, training bullet; What it changes in the map), and the twin ledger/claims/forecasting-skill-is-real-and-trainable.md (skeptic_fix_r7; Why this grade, half two). Read 2026-12-20."
+  changes:
+    - where: "Q99 model answer, half two"
+      old: "'the only outside evidence is a 20-minute session that its authors call preliminary'"
+      new: "The outside test named and linked ([[katsagounos-2021-superforecasting-reality-check]]): supports identifying consistent forecasters; inconclusive on training. Random assignment to standard training or standard plus about 20 minutes (section 3); 1 superforecaster per arm, top-band gaps not significant on any of 4 metrics (section 4.3, Fig. 3); only whole-distribution tests favour the trained arm (section 4.3, Fig. 5); section 5 calls the training analysis inconclusive."
+      reason: "'Preliminary' is the abstract's framing; the corrected note shows the body does not support a training gain in the count it set out to test."
+    - where: "Q99 model answer, last sentence"
+      old: "Vendor needs a preregistered, outside, randomized trial; Katsagounos not placed against that bar."
+      new: "Added: Katsagounos randomized training but was not preregistered, and its top-forecaster count showed no significant gain."
+      reason: "Same misreading would let a reader count it as the trial the vendor needs. Matches the ledger twin's 'What would change the grade' note."
+    - where: "Q99 grading line (Common wrong answer)"
+      old: "One wrong answer only."
+      new: "Second wrong answer added: citing the outside trial as preliminary evidence that 20 minutes of training finds more superforecasters."
+      reason: "Grading line now catches the error the model answer used to make."
+    - where: "review.fixes, Q99 entry (frontmatter, about line 23)"
+      old: "'Added the 20-minute session its authors call preliminary.'"
+      new: "Old text kept as the skeptic's dated record; a bracketed theorist note added that 'preliminary' is the abstract's word, the full text calls the training analysis inconclusive, and Q99 is corrected."
+      reason: "Keep the review history true while stopping it from repeating the misreading."
+  links: "katsagounos-2021-superforecasting-reality-check resolves and has verified: true (status draft after the librarian's correction). No other link changed."
+  status_change: "verified to draft; reviewer_agent cleared; last_checked 2026-12-20."
 ---
 ## Purpose
 
@@ -232,9 +255,9 @@ A vendor sells a one-hour course: "Superforecasters are proven science, so our t
 
 **Model answer**
 
-The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project; the only outside evidence is a 20-minute session that its authors call preliminary. A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions.
+The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project. The only outside test is [[katsagounos-2021-superforecasting-reality-check]]. It supports the claim that consistent forecasters can be identified, but on training it is inconclusive. Its experts were assigned at random to the standard training or to the standard training plus about 20 minutes more (section 3). Each arm produced 1 superforecaster, and the gaps in the top bands were not significant on any of its 4 scoring metrics (section 4.3, Fig. 3). Only tests on the whole score distribution favoured the trained arm (section 4.3, Fig. 5), and the authors call the training analysis inconclusive (section 5). A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions. Katsagounos assigned training at random but was not preregistered, and its count of top forecasters showed no significant gain.
 
-Common wrong answer: "Superforecasters exist, so training creates them."
+Common wrong answer: "Superforecasters exist, so training creates them." Also wrong: "An outside trial gave preliminary evidence that 20 minutes of training finds more superforecasters." That is the abstract's framing; the body reports 1 per arm and calls the training result inconclusive.
 
 ### Q100
 
