@@ -2,9 +2,9 @@
 id: fieldwork
 type: note
 title: "Fieldwork: how crowds are studied on the ground"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -38,6 +38,17 @@ recheck_r6:
     - "https://collective-dynamics.eu/index.php/cod/article/download/A83/102 (HTTP 200, 854,366 bytes): section 2 lists the data sources as reports, journal publications and search engines."
     - "https://api.openalex.org/works/doi:10.17815/cd.2020.83 (HTTP 200): abstract re-read."
   not_changed: "The older review.fixes entry for section 6 still says the Vanumu note says 'mostly reports'. It is a dated history line and was left as written; this block supersedes it."
+modeler_fix_r6z:
+  date: 2026-12-20
+  agent: modeler
+  reverses: "modeler_fix_r6, which misread Yang 2024 as mostly news with 47 incidents from Wikipedia and a crowd-safety website"
+  location: "section 6, paragraph on databases, Yang sentence"
+  old: "[[yang-2024-crowd-disaster-database]], with 293 disasters from 1989 to 2021, is mostly news: 246 incidents came from a Factiva news search and 47 from Wikipedia and a crowd-safety website."
+  new: "So is [[yang-2024-crowd-disaster-database]], with 293 disasters from 1989 to 2021. Yang found 246 of them through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but every incident had to have been reported by a well-known news publisher, and each was coded from up to three news articles."
+  why: "The 47 were found through those websites, not coded from them. Yang inclusion rule II (PDF p. 5) requires news reporting; up to three news articles per disaster were downloaded as the data source (p. 6); section 4.2 (p. 6) codes those articles. So all 293 are coded from news, and the pre-r6 wording 'built from press reports' was right for Yang. Feliciani and Hsieh sentences unchanged. The skeptic's Vanumu wording from recheck_r6 ('reports, journal papers and web searches') is kept as is."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes): p. 5 section 4.1 and rule II read; p. 6 supplementary sources, three-article rule, 246 identified through Factiva and 47 identified through supplementary sources, start of section 4.2 read."
+  status_change: "verified to draft; reviewer_agent cleared pending a new review"
 ---
 # Fieldwork: how crowds are studied on the ground
 
@@ -135,7 +146,7 @@ An inquiry has powers a researcher lacks: it can compel documents.
 
 - [[hillsborough-independent-panel-2012-report]] reviewed documents disclosed by public bodies. It traced the 96 deaths to overcrowded fenced pens and failures at every level. It found no evidence that alcohol played any part. The report corrected an earlier official and press account that blamed supporters. An inquiry can be wrong. Read the latest one.
 
-Databases give counts across many events. [[feliciani-2023-crowd-accident-trends]] is built from press reports, and so is [[hsieh-2009-human-stampedes-epidemiology]], with 215 events from 1980 to 2007. [[yang-2024-crowd-disaster-database]], with 293 disasters from 1989 to 2021, is mostly news: 246 incidents came from a Factiva news search and 47 from Wikipedia and a crowd-safety website. [[vanumu-2020-human-stampedes-overview]] is a compilation drawn from reports, journal papers and web searches. News under-counts old and remote events, and part of any rise over time is better reporting. [[de-almeida-2019-human-stampedes]] notes that news reports are often the only source.
+Databases give counts across many events. [[feliciani-2023-crowd-accident-trends]] is built from press reports, and so is [[hsieh-2009-human-stampedes-epidemiology]], with 215 events from 1980 to 2007. So is [[yang-2024-crowd-disaster-database]], with 293 disasters from 1989 to 2021. Yang found 246 of them through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but every incident had to have been reported by a well-known news publisher, and each was coded from up to three news articles. [[vanumu-2020-human-stampedes-overview]] is a compilation drawn from reports, journal papers and web searches. News under-counts old and remote events, and part of any rise over time is better reporting. [[de-almeida-2019-human-stampedes]] notes that news reports are often the only source.
 
 **Can show:** decisions, warnings, layout, timelines, base rates. **Cannot show:** what crowd members felt, unless testimony is included.
 

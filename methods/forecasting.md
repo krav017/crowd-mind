@@ -2,9 +2,9 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,17 @@ recheck_r6:
     - "Own words: no run of 7 or more words shared with the Yang paper text on pp. 5 to 6."
   opened:
     - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes): PDF p. 6, section 4.1, gives 293 in all, 246 from the Factiva keyword search (47 of them only from Chinese news) and 47 more from the supplementary Internet sources; p. 6 names them as Wikipedia and a crowd-safety website."
+modeler_fix_r6z:
+  date: 2026-12-20
+  agent: modeler
+  reverses: "modeler_fix_r6, which misread Yang 2024 as mostly news with 47 incidents from Wikipedia and a crowd-safety website"
+  location: "section 2, crowd-accident bullet in the list of count sources"
+  old: "The first two are built from press reports. Yang is mostly news: 246 of its 293 incidents came from a search of the Factiva news archive, and the other 47 from Wikipedia and a crowd-safety website."
+  new: "All three are built from news or press reports. Yang found 246 of its 293 incidents through a search of the Factiva news archive and 47 through Wikipedia and a crowd-safety website. Every incident still had to have been reported by a well-known news publisher, and each was coded from up to three news articles."
+  why: "The 47 were found through those websites, not coded from them. Yang inclusion rule II (PDF p. 5) requires news reporting; up to three news articles per disaster were downloaded as the data source (p. 6); section 4.2 (p. 6) codes those articles. So all 293 are coded from news, and the pre-r6 wording 'built from press reports' was right for Yang."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes): p. 5 section 4.1 and rule II read; p. 6 supplementary sources, three-article rule, 246 identified through Factiva and 47 identified through supplementary sources, start of section 4.2 read."
+  status_change: "verified to draft; reviewer_agent cleared pending a new review"
 ---
 # Forecasting: probability forecasts for crowd events
 
@@ -60,7 +71,7 @@ A base rate is how often events of the same kind happened in the past. Start the
 
 The tournament training in [[mellers-2014-forecasting-tournament]] taught reference classes and averaging of estimates. Sources of counts in the library:
 
-- Crowd accidents: [[feliciani-2023-crowd-accident-trends]], [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]]. The first two are built from press reports. Yang is mostly news: 246 of its 293 incidents came from a search of the Factiva news archive, and the other 47 from Wikipedia and a crowd-safety website.
+- Crowd accidents: [[feliciani-2023-crowd-accident-trends]], [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]]. All three are built from news or press reports. Yang found 246 of its 293 incidents through a search of the Factiva news archive and 47 through Wikipedia and a crowd-safety website. Every incident still had to have been reported by a well-known news publisher, and each was coded from up to three news articles.
 - Protest campaigns: the data behind [[nonviolent-campaigns-succeed-more-often]], graded contested.
 
 Two cautions about base rates.
