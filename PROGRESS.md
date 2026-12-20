@@ -1,29 +1,17 @@
 # Progress
 
-**Phases 4 and 7 closed 2026-12-13; phase 5 open (session of 2026-12-14).** Gates 0, 1, 2, 3, 4, 6 and 7 passed. Phase 8 is reserved for a later session.
+**Phases 0 to 7 closed. Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.** Phase 8 has not been started.
 
 ## Next action
 
-> **RESUMED 2026-12-20 under owner decisions (DECISIONS.md, 2026-12-20): scope freeze, round 7 of 30 units as the final round, then step 5 and stop.**
-> - Round 6 (`random.seed(20261222)`) failed 4 of 18. Fix list: `work/gate5/r6-fixlist.md`.
-> - Done before this session: wording batch; sweeps g1, g2, g3 (report only); librarian L1, L2, L3 note extensions (all draft, awaiting the skeptic).
-> - Running (2026-12-20): sweep g4 (report only); librarian L4 (g3 fixes to eight existing notes; brief `work/gate5/librarian-l4.md`); four skeptics signing the 33 draft notes (brief `work/gate5/sign-r6.md`).
-> - Still owed, in order:
->   1. librarian fixes for g4 findings (existing notes only) and second keys on any skeptic substance fails; skeptic signs the L4 and later notes;
->   2. theorist passes T-A to T-E (r6-fixlist F and C3), analyst for the gezi and crypto-cycle cases, skeptic ledger items with librarian countersign; then T-R (review.md);
->   3. skeptic recheck of every changed file; theorist second key on skeptic substance edits; script check that nothing outside `work/` is below verified;
->   4. round 7, `random.seed(20261223)`, 30 units (review.md + 12 frontier files + 17 cited notes), pass at 3 or fewer fails, all fixed; a fail closes gate 5 by owner decision with residual defects, no round 8;
->   5. step 5 of the brief: validator, tests, build_index, README stats; HANDOFF.md from `work/HANDOFF-draft.md`; next action "Phase 8: read HANDOFF.md, then synthesis."; delete `work/`; push to `main`; stop.
+> **Phase 8: read HANDOFF.md, then synthesis.**
 
-Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
-
-**1. Phase 4: gate 4 passed.** All 40 cases on case procedure version 2 and verified. Red-team round 2 (`random.seed(20261214)`): kony-2012, wall-street-crash-1929, capitol-january-6-2021, justine-sacco-2013, ice-bucket-challenge-2014, silicon-valley-bank-run-2023, bitcoin-bubble-2017, world-trade-center-evacuation-2001; all minor, 0 fails (3+4+5+3+3+2+4+5 = 29 mechanical fixes, wording and locators). `CASE_V2_REQUIRED = True`. Non-blocking librarian requests from the case audits go to HANDOFF.md.
-
-**2. Phase 5 (gate 5 open).** Round 1 (seed 20261216) failed 2 of 18. Reopen: all 32 frontier files re-verified against the reopen bar. Round 2 (seed 20261217) failed 2 of 18 (ashery-2025, kakhbod-2023); both fixed with their citing files and rechecked. Round 3 (seed 20261219) failed 2 of 18 (hypothesis-hostile-content-dose, lu-2023-inoculation-meta); both fixed; a critique-and-revision scan of the 190 cited frontier-2020s notes then fixed 14 more notes and their citers. Round 4 (seed 20261220) failed 3 of 18 (review.md section 4 Unknown, hypothesis-superspreader-supply-substitution, allcott-2024-deactivation-2020-election); all three fixed and re-verified. A cross-file absence check (203 absence statements paired with studies recorded in other files, plus the 21 statements that say the library lacks something) found 10 statements wrong, too wide or resting on an unread study; all fixed, with their twin sentences in review.md, the theme files, one card, one case and one ledger claim, and rechecked. hypothesis-forum-fame-dilutes-signal failed two rechecks (test refuted by construction, then a floor set too low) and was re-posed with a 0.40% pre-surge signal precondition; verified. Round 5 (seed 20261221) failed 3 of 18 (review.md sections 2 and 6 Unknown, frontier-generative-ai-and-synthetic-crowds, frontier-feeds-and-polarization); all three are Unknown bullets already answered by studies recorded in library notes or other frontier files (Asimovic 2021 and 2023, Talk2AI, Wang 2026 HICSS, benjamin-2023). Part B found 0 fails and 5 minor fixes. Next: an exhaustive triage of all 96 live absence lines in review.md and the theme files, librarian notes for the round 5 studies, theorist fixes with twins, skeptic recheck, then round 6 with `random.seed(20261222)`; gate at 1 fail or fewer of 18, all fixed.
-
-**3. Phase 7: gate 7 passed.** Trading, sales and marketing manuals verified and rechecked against procedure-2 cases; all five exam files verified (100 questions, every answer cites cards with grades). Red-team 38 of 190 units (seed 20261218): 0 fails (part A 20 questions: 14 pass, 6 minor; part B 18 rows: 16 pass, 2 minor).
-
-**4. Handoff.** HANDOFF.md, then stop. Phase 8 is not to be started in this session.
+State at handoff (2026-12-20):
+- Gate 5 ran 7 red-team rounds. The fail rates were 11%, 11%, 11%, 17%, 17%, 22% and 13.3% (round 7: 4 of 30, `random.seed(20261223)`). The 10% bar was never met.
+- Every failed unit was fixed and re-signed with two keys. Per the owner decision of 2026-12-20, there is no round 8. The defect classes and the residual lines are listed in `HANDOFF.md` (W48 to W57).
+- A script check finds 0 files below `status: verified`.
+- `validate.py` reports 0 errors and `pytest simulations` passes 85 tests. Indexes are rebuilt.
+- The working folder `work/` was deleted at handoff. Its briefs and results remain in the git history at commit b775415.
 
 ## Gates
 
@@ -34,7 +22,7 @@ Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved
 | 2 ledger | every seed claim graded with reasons; grade changes logged | passed 2026-12-13: 70 claims graded and countersigned, 19 grade changes logged |
 | 3 map | 80 verified cards, 8+ per branch, every leaf covered, glossary complete | passed 2026-12-13: 136 verified cards, 12+ per branch; red-team audited 225 files (27 cards, 16 claims, 182 sources), 10 failed (4.4%, under the 10% limit), all 10 fixed in place |
 | 4 cases | 40 verified cases, every mechanism linked | passed 2026-12-13: all 40 cases converted to case procedure version 2 and strictly audited (verdicts pass or minor after at most one fix loop); red-team round 1 (earlier session) failed 2 of 8; round 2 (`random.seed(20261214)`, 8 cases re-audited from scratch, every timeline entry checked at its location) 0 of 8 failed, 29 mechanical fixes made in place; `CASE_V2_REQUIRED = True` in the validator |
-| 5 frontier | 60 verified frontier studies; review passes red-team | open: 335 verified frontier notes; 8 of 32 frontier files verified; `review.md` not written |
+| 5 frontier | 60 verified frontier studies; review passes red-team | closed 2026-12-20 by owner decision with residual defects: 452 verified frontier-2020s notes, 32 frontier files and `review.md` verified; 7 red-team rounds, fail rates 11%, 11%, 11%, 17%, 17%, 22%, 13.3%; every failed unit fixed; no round 8 (DECISIONS 2026-12-20) |
 | 6 models and methods | tests pass; each simulation documents one result | passed 2026-12-13: 85 tests pass, three simulations each with a reviewed surprising result, six methods guides, scoring script, 12 forecasts logged |
 | 7 applications and exams | every application row traces to verified cards; 100 questions | passed 2026-12-13: 3 manuals (90 rows) and 5 exam files (100 questions) skeptic-verified; manuals rechecked against procedure-2 cases (15 fixes, 0 fails); red-team (`random.seed(20261218)`, 38 of 190 units = 20%) 0 fails, 8 mechanical fixes |
 | 8 synthesis | full red-team pass, validator clean, README stats accurate | open |
@@ -45,8 +33,8 @@ Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved
 | type | total | draft | reviewed | verified | target |
 |---|---|---|---|---|---|
 | model-card | 136 | 0 | 0 | 136 | 80 |
-| source-note (core-50 + bench) | 730 | 0 | 0 | 730 | 66 |
-| source-note (frontier-2020s) | 335 | 0 | 0 | 335 | 60 |
+| source-note (core-50 + bench) | 735 | 0 | 0 | 735 | 66 |
+| source-note (frontier-2020s) | 452 | 0 | 0 | 452 | 60 |
 | claim | 80 | 0 | 0 | 80 | 60 |
 | case | 40 | 0 | 0 | 40 | 40 |
 | playbook | 12 | 0 | 0 | 12 | 12 |
@@ -54,12 +42,12 @@ Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved
 | exam question | 100 | 0 | 0 | 0 | 100 |
 | synthesis | 0 | 0 | 0 | 0 | 1 |
 
-source-note (core-50 + bench): 730 with the source itself confirmed (`verified: true`).
+source-note (core-50 + bench): 735 with the source itself confirmed (`verified: true`).
 
-source-note (frontier-2020s): 335 with the source itself confirmed (`verified: true`).
+source-note (frontier-2020s): 452 with the source itself confirmed (`verified: true`).
 
 Cards per branch: 1: 17, 2: 19, 3: 18, 4: 18, 5: 12, 6: 18, 7: 20, 8: 14
-Claim grades: contested: 51, dead: 14, hypothesis: 6, solid: 9
+Claim grades: contested: 52, dead: 14, hypothesis: 6, solid: 8
 Forecasts: 12 logged, 0 resolved
 <!-- STATS:END -->
 
@@ -85,3 +73,4 @@ None. (A first push was rejected for missing GitHub access; fixed by the owner t
 - 2026-12-13: Phase 4 writing finished (workflows `wf_99dee3d6-877`, `wf_7f9eff6b-eea`; 62 agents, 0 errors). 40 case autopsies written by the analyst and signed by the skeptic after in-place fixes; about 150 new source notes for the cases confirmed and skeptic-signed. One source note remains draft pending its check. Gate 4 red-team, phase 5 and phase 7 launched.
 - 2026-12-13: Gate 4 red-team (`wf_d2d87adb-b0c`), 8 cases sampled: 1 pass, 5 minor, 2 fail. Over the one-in-ten limit, so phase 4 reopened under the cross-checking protocol. All defects found were fixed in place the same run. `sec-2003-global-research-settlement` passed its skeptic check (SEC press release 2003-54 re-opened); every library note is now verified.
 - 2026-12-13: Session wrap-up at the owner's request. The orchestrator stopped three running workflows: phase 4 reopen (`wf_2bd543d9-bc0`, 2 of 16 audit batches done, 2 cut off), phase 5 (`wf_9f160950-3ec`, all 8 writers done, 2 of 8 reviews done, 2 cut off), phase 7 (`wf_47d70504-887`, all 8 writers done, 1 of 8 reviews done, 2 cut off). Work cut off: six in-flight skeptic reviews; their files are listed under Next action as still owed. Finding to carry forward: the strict audit failed 6 of the 12 cases it has checked (all fixed in place), so first-pass case verification was too lenient.
+- 2026-12-20: Owner decisions logged: scope freeze, a final round 7 and step 5. Sweep g4 run as report only. Every owed fix applied: r6-fixlist, the g1 to g4 findings and the yang-2024 reversal. Round 7 (`random.seed(20261223)`, 30 units) failed 4 of 30 (13.3%). The four units and their twins were fixed; the rechecks turned up three more twin errors, which were fixed and re-signed. 0 files below verified. Gate 5 closed by owner decision with residual defects. HANDOFF.md written from `work/HANDOFF-draft.md`. `work/` deleted; its contents stay in git at commit b775415.

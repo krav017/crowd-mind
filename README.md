@@ -35,7 +35,27 @@ Every factual claim carries an evidence grade (`solid`, `contested`, `dead`, `hy
 ## Current stats
 
 <!-- STATS:START -->
-Build in progress as of 2026-12-13: phases 0 to 3 and 6 passed their gates; phases 4, 5 and 7 are open; phase 8 not started. Exact counts and open work are in [PROGRESS.md](PROGRESS.md).
+Phases 0 to 7 are closed as of 2026-12-20. Gates 0 to 4, 6 and 7 passed. Gate 5 was closed by owner decision with residual defects: the last red-team round failed 4 of 30 units, against a 10% bar. All failed units were fixed. Weak spots are listed in [HANDOFF.md](HANDOFF.md). Phase 8 (synthesis) has not been started.
+
+| type | total | draft | reviewed | verified | target |
+|---|---|---|---|---|---|
+| model-card | 136 | 0 | 0 | 136 | 80 |
+| source-note (core-50 + bench) | 735 | 0 | 0 | 735 | 66 |
+| source-note (frontier-2020s) | 452 | 0 | 0 | 452 | 60 |
+| claim | 80 | 0 | 0 | 80 | 60 |
+| case | 40 | 0 | 0 | 40 | 40 |
+| playbook | 12 | 0 | 0 | 12 | 12 |
+| simulation | 4 | 0 | 0 | 0 | 3 |
+| exam question | 100 | 0 | 0 | 0 | 100 |
+| synthesis | 0 | 0 | 0 | 0 | 1 |
+
+source-note (core-50 + bench): 735 with the source itself confirmed (`verified: true`).
+
+source-note (frontier-2020s): 452 with the source itself confirmed (`verified: true`).
+
+Cards per branch: 1: 17, 2: 19, 3: 18, 4: 18, 5: 12, 6: 18, 7: 20, 8: 14
+Claim grades: contested: 52, dead: 14, hypothesis: 6, solid: 8
+Forecasts: 12 logged, 0 resolved
 <!-- STATS:END -->
 
 Build status and next action: [PROGRESS.md](PROGRESS.md). Standing rules: [CLAUDE.md](CLAUDE.md). Judgment calls: [DECISIONS.md](DECISIONS.md).
