@@ -42,3 +42,5 @@ Pending follow-ups: pandemic theme :218, :234 science-trust twins (returns file 
 ## T-D (feeds), 2026-12-20: done
 hostility-edge (F1-1 to F1-3; F1-3 Falkenberg caveats rest on the theorist's own full-text read of PMC11564638, no note; F1-4 optional not done), network-level (F2-1 narrowed: Enriquez 2024 and Oswald 2025 named as outside finds; F2-2 narrowed, piccardi note lacks the 7-of-10-day split and the 2.11 estimate; 12-week window and week-12 outcome put inside the hypothesis sentence), feeds theme (items 4, 6, :149, gruning twins, g3 twin, allcott line), engagement-ranking card (item 11).
 Twins for T-R: review.md :407 (23-study review not independent; no automated-accounts claim), :408 optional, :425 (network-level narrowing), :427 (Nextdoor viewed-toxicity), :651 (network-level row: 12-week window).
+
+Recheck T-E2 (skeptic): science-trust verified (minor). Pending: librarian ireland-2026 Method bullet ("five 2018 measures" includes log income per head, which has no year); pandemic theme :239, :255 twins (theorist).
