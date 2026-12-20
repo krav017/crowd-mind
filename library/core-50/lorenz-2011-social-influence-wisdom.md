@@ -14,10 +14,18 @@ access: open
 tier: E
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes farrell-2011-social-influence-letter, becker-2017-network-dynamics-wisdom (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: farrell-2011-social-influence-letter, becker-2017-network-dynamics-wisdom. No fact changed.'
 ---
 ## Thesis
 A crowd's averaged guess is good only while the guesses stay diverse. Letting people see what others estimated, even in a mild form, makes estimates converge. The crowd looks more certain but is no closer to the truth.
@@ -33,7 +41,7 @@ A single laboratory experiment with 144 participants, not preregistered as far a
 - The only number taken from the abstract is the sample size of 144.
 
 ## Replication and critique
-OpenAlex marks the paper as not retracted. No direct replication of this experiment was located. Farrell (2011, PNAS letter, DOI 10.1073/pnas.1109947108, abstract read via OpenAlex) replied that the same data show information sharing helping the individuals in the crowd. Becker, Brackbill and Centola (2017, PNAS, DOI 10.1073/pnas.1615978114) ran network experiments and report that in decentralised networks group estimates became more accurate after exchange, while centralised networks tended to raise error. Almaatouq and colleagues (2020 preprint, DOI 10.31234/osf.io/f5ky3) reanalysed four experimental datasets with 2,885 participants and conclude the result depends on network centralisation interacting with the distribution of initial estimates. The convergence result itself is not what the later papers dispute; the dispute is whether convergence harms group accuracy. So the finding is one side of a live dispute, not a settled law.
+OpenAlex marks the paper as not retracted. No direct replication of this experiment was located. Farrell (2011, PNAS letter, [[farrell-2011-social-influence-letter]]) replied that the same data show information sharing helping the individuals in the crowd. Becker, Brackbill and Centola (2017, [[becker-2017-network-dynamics-wisdom]]) ran network experiments and report that in decentralised networks group estimates became more accurate after exchange, while centralised networks tended to raise error. Almaatouq and colleagues (2020 preprint, DOI 10.31234/osf.io/f5ky3) reanalysed four experimental datasets with 2,885 participants and conclude the result depends on network centralisation interacting with the distribution of initial estimates. The convergence result itself is not what the later papers dispute; the dispute is whether convergence harms group accuracy. So the finding is one side of a live dispute, not a settled law.
 
 ## What it changes in the map
 It is the standard experimental counterweight to [[surowiecki-2004-wisdom-of-crowds]]. The loss of diversity and the rise of unwarranted confidence are the mechanisms to carry forward. The claim that influence always harms crowd accuracy should be graded contested.

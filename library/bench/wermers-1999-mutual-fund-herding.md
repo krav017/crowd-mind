@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,14 @@ review:
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "4 percent over six months and 1975-1994 confirmed in the OpenAlex abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0207 (L-B)'
+  opened:
+  - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
+  changed:
+  - 'Replication and critique: bullet added for the structural critique of the herding measure.'
 ---
 ## Thesis
 Mutual funds herd little in the average stock. They herd much more in small stocks and among growth-oriented funds. Where they herd, prices move in the same direction afterwards and do not snap back within six months.
@@ -44,6 +52,7 @@ The study covers mutual fund trades over 20 years, 1975 to 1994. It measures whe
 - No retraction (OpenAlex record).
 - It confirms the low average found for pension funds in [[lakonishok-1992-institutional-trading]] with a different investor type and a longer sample. The two share a measure, so they share its blind spots.
 - [[dasgupta-2011-trade-persistence]] finds the opposite sign at long horizons: stocks bought persistently over several quarters later underperform. Short-run continuation and long-run reversal can both be true.
+- [[frey-2014-measuring-fund-herding]] shows that the herding measure used here is biased under a simple model of trading, and that the bias varies with features of the data set. Levels of herding from this measure are therefore hard to compare across samples. That note does not hold the direction of the bias.
 - A six-month window cannot rule out later reversal.
 
 ## What it changes in the map

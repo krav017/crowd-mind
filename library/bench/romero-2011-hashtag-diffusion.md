@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0195 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge, Hebert-Dufresne and Allard, abstract read.'
+  changed:
+  - 'Replication and critique: method caution added from the model study of varied transmission rates.'
 ---
 ## Thesis
 Different kinds of content spread by different mechanics. For politically controversial hashtags, each repeated exposure keeps adding to the chance of adoption. For idioms and neologisms, exposures after the first add little.
@@ -34,7 +42,7 @@ Observational study of hashtag adoption on Twitter. The authors built a network 
 - Early-adopter network structure also differed by topic.
 
 ## Replication and critique
-No retraction (OpenAlex). Independent of the lab behind [[centola-2010-online-network-experiment]]. The design is observational, so exposure counts are confounded with homophily and with outside news; [[monsted-2017-twitter-bots]] later addressed this with an experiment. The finding cuts both ways for the claim: reinforcement matters for contentious content, and does not for casual content. [[weng-2013-virality-community]] reaches a compatible split between memes.
+No retraction (OpenAlex). Independent of the lab behind [[centola-2010-online-network-experiment]]. The design is observational, so exposure counts are confounded with homophily and with outside news; [[monsted-2017-twitter-bots]] later addressed this with an experiment. The finding cuts both ways for the claim: reinforcement matters for contentious content, and does not for casual content. [[weng-2013-virality-community]] reaches a compatible split between memes. [[st-onge-2023-nonlinear-bias]] adds a method caution: when transmission rates differ between settings and the analysis ignores this, a simple contagion can look complex. Observational exposure curves like the one here are open to that bias. That paper is a model study and did not reanalyse these data.
 
 ## What it changes in the map
 Sets the boundary condition by content type. Controversial or identity-laden items behave as complex contagions; low-stakes items behave close to simple ones.

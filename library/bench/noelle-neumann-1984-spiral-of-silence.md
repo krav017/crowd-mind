@@ -14,10 +14,18 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes matthes-2018-spiral-silence-meta, glynn-1997-spiral-silence-meta, scheufele-2000-spiral-of-silence-review (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: matthes-2018-spiral-silence-meta, glynn-1997-spiral-silence-meta, scheufele-2000-spiral-of-silence-review. No fact changed.'
 ---
 ## Thesis
 People watch which opinions gain and lose ground. Those who think their view is losing keep quiet, because they fear being isolated. Their silence makes the other side look stronger than it is. The losing side falls silent faster, and the spiral runs on.
@@ -32,9 +40,9 @@ A book built on opinion surveys from the Allensbach institute in West Germany, p
 - No figures from the book were read on an opened page.
 
 ## Replication and critique
-- Meta-analysis: Matthes, Knoll and von Sikorski (2018, DOI 10.1177/0093650217745429) pooled 66 studies with more than 27,000 participants. The link between perceived climate and speaking out was positive but small, r = .10. It was larger, r = .34, when people talked with family, friends or neighbours about obtrusive issues. It was not weaker online. The authors read this as a stronger link than earlier work had found. An r of .10 is still small.
-- An earlier meta-analysis exists: Glynn, Hayes and Shanahan (1997, DOI 10.1086/297808). Its abstract was not available, so no number is given.
-- Scheufele and Moy (2000, DOI 10.1093/ijpor/12.1.3) report inconsistent concepts and measures across studies.
+- Meta-analysis: Matthes, Knoll and von Sikorski (2018, [[matthes-2018-spiral-silence-meta]]) pooled 66 studies with more than 27,000 participants. The link between perceived climate and speaking out was positive but small, r = .10. It was larger, r = .34, when people talked with family, friends or neighbours about obtrusive issues. It was not weaker online. The authors read this as a stronger link than earlier work had found. An r of .10 is still small.
+- An earlier meta-analysis exists: Glynn, Hayes and Shanahan (1997, [[glynn-1997-spiral-silence-meta]]). Its abstract was not available, so no number is given.
+- Scheufele and Moy (2000, [[scheufele-2000-spiral-of-silence-review]]) report inconsistent concepts and measures across studies.
 - Moy, Domke and Stamm (2001, DOI 10.1177/107769900107800102), with 217 adults in a single 1998 survey, found that agreement with family and friends predicted speaking out. Agreement with society at large did not.
 - Author controversy: Wikipedia (https://en.wikipedia.org/wiki/Elisabeth_Noelle-Neumann) reports that Leo Bogart in 1991 criticised her writing for Nazi-era newspapers, and that Christopher Simpson tied the theory to totalitarian ideas. Neither article was opened. This concerns the author's past. It does not settle the empirical claim.
 

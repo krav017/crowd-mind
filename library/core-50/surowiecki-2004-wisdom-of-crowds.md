@@ -14,10 +14,18 @@ access: book
 tier: E
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes becker-2017-network-dynamics-wisdom (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: becker-2017-network-dynamics-wisdom. No fact changed.'
 ---
 ## Thesis
 A large group of ordinary people, pooled the right way, often beats a few experts. This holds for solving problems, spurring innovation, making decisions and predicting events. The title deliberately inverts the old phrase about the madness of crowds.
@@ -34,7 +42,7 @@ These are the book's claims, reported as history of the idea and not as establis
 - No numbers are given here.
 
 ## Replication and critique
-This is popular synthesis, so the test is what later experiments did to its claim. Lorenz and colleagues (2011, [[lorenz-2011-social-influence-wisdom]]) reported from one laboratory experiment that even mild exposure to others' estimates shrinks diversity without reducing collective error. Becker, Brackbill and Centola (2017, PNAS, DOI 10.1073/pnas.1615978114, abstract read via OpenAlex) found the opposite in decentralised networks, where exchange made group estimates more accurate; centralised networks made error more likely. Almaatouq and colleagues (2020 preprint, DOI 10.31234/osf.io/f5ky3, abstract read via OpenAlex) reanalysed four datasets and tie the outcome to network centralisation combined with the spread of first estimates. Net result: the unconditional slogan is not supported; a conditional version is still under test, and the experiments disagree about the conditions.
+This is popular synthesis, so the test is what later experiments did to its claim. Lorenz and colleagues (2011, [[lorenz-2011-social-influence-wisdom]]) reported from one laboratory experiment that even mild exposure to others' estimates shrinks diversity without reducing collective error. Becker, Brackbill and Centola (2017, [[becker-2017-network-dynamics-wisdom]]) found the opposite in decentralised networks, where exchange made group estimates more accurate; centralised networks made error more likely. Almaatouq and colleagues (2020 preprint, DOI 10.31234/osf.io/f5ky3, abstract read via OpenAlex) reanalysed four datasets and tie the outcome to network centralisation combined with the spread of first estimates. Net result: the unconditional slogan is not supported; a conditional version is still under test, and the experiments disagree about the conditions.
 
 ## What it changes in the map
 It is the popular source of the claim, to be described and then graded against experiments. The map should state crowd accuracy as conditional on how estimates are distributed and on who influences whom.

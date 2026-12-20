@@ -17,7 +17,7 @@ independence_group: sunstein-deliberation
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,17 @@ review:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
     - "added to Replication and critique: Strandberg, Himmelroos and Gronlund 2017 (abstract opened at OpenAlex), polarization under free discussion but not under deliberative norms"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0112 (L-B); L-A twin of X0047; Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1177/0192512117692136 (200): Strandberg, Himmelroos and Gronlund, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1017/S0003055423001211 (200): Hobolt, Lawall and Tilley, abstract read; large preregistered experiment, United Kingdom.'
+  - 'library note hobolt-2023-partisan-echo-chambers, Method (724 partisans, 86 groups, from its full-text reading; the PDF was not re-opened today).'
+  changed:
+  - 'Replication and critique: the 2017 Finnish experiment named by DOI is now a link, marked as sharing an author with the 2015 one; the stale no-note sentence was cut.'
+  - 'Replication and critique: sentences added for the preregistered same-party against mixed-group experiment as the closest outside test of free discussion.'
 ---
 ## Thesis
 When people who share a political outlook deliberate together, they come out more extreme and more alike.
@@ -40,7 +51,7 @@ An experiment built on two deliberative exercises: self-identified liberals disc
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction found. This is the deliberation experiment described in [[sunstein-2009-going-to-extremes]] and shares an author with it, so the two are one evidence line. No direct independent replication was found. The closest independent test, [[gronlund-2015-enclave-deliberation]], put like-minded citizens in small groups run under deliberative norms and procedures and found no polarization among the anti-immigration side. A second Finnish experiment, Strandberg, Himmelroos and Grönlund (2017, International Political Science Review, doi 10.1177/0192512117692136, abstract opened via OpenAlex), found that free discussion without rules did polarize like-minded groups and that deliberative norms prevented it. That is partial outside support for this result. No source note exists for it yet. Groups here were homogeneous by design. Mixed groups behave differently, see [[luskin-2002-considered-opinions]] and [[fishkin-2021-america-one-room]].
+No retraction found. This is the deliberation experiment described in [[sunstein-2009-going-to-extremes]] and shares an author with it, so the two are one evidence line. No direct independent replication was found. Three outside experiments test the general claim. [[gronlund-2015-enclave-deliberation]] put like-minded citizens in small groups run under deliberative norms and procedures and found no polarization among the anti-immigration side. [[strandberg-2017-like-minded-deliberation-norms]], a second Finnish experiment that shares an author with the first, found that free discussion without rules did polarize like-minded groups and that deliberative norms prevented it. That is partial outside support for this result. The closest test of free talk by a third team is [[hobolt-2023-partisan-echo-chambers]], a large preregistered experiment in the United Kingdom with 724 partisans in 86 groups (figures per that note). Partisans who discussed a government plan with their own side ended further apart on the policy, and cooler toward the other party, than partisans in mixed groups. It compares group composition and does not repeat this design. Groups here were homogeneous by design. Mixed groups behave differently, see [[luskin-2002-considered-opinions]] and [[fishkin-2021-america-one-room]].
 
 ## What it changes in the map
 Shows the laboratory effect carries to real political topics with adult citizens. The private-statement result argues against a pure conformity reading.

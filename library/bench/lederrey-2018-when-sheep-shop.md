@@ -17,13 +17,20 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1145/3178876.3186160; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-skeptic-ledger-handoffs, librarian item 6 (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 The first rating a product happens to get pulls later ratings toward it, and the pull lasts.
@@ -43,4 +50,4 @@ The OpenAlex record opened on 2026-12-13 carries no retraction flag. It is not r
 It extends the early-signal effect to ratings of a physical consumer product, outside any experimenter's platform. Its weight is below the randomized studies.
 
 ## Cards that depend on it
-Social influence bias in ratings. Herding in online ratings. Cumulative advantage.
+Social influence bias in ratings. Herding in online ratings. Cumulative advantage. As of 2026-12-20 the ledger claim [[social-influence-makes-hits-unpredictable]] cites it; no card does.

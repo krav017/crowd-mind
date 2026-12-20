@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,13 @@ review:
     - "Thesis stated two causal steps (exit signals weakness; mass exit removes ties) as the paper's claim. The abstract gives only social embeddedness and the inverted U. The steps are now marked as an unverified reading."
     - "2006 book confirmed in Crossref search; 'extends the analysis' removed because the book was not opened."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-1-handoffs and fix-skeptic-ledger-handoffs (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 Flight from a repressive state first goes with more protest and then with less. The abstract says the theory rests on social embeddedness. It does not spell out the steps. One possible reading is that some exit signals regime weakness while mass exit removes the ties protest needs. That reading is not in the abstract and is not verified.
@@ -47,4 +54,4 @@ OpenAlex lists no retraction. The unit is the county, so the result says nothing
 It adds exit as a variable in protest forecasts. An analyst should ask how many are leaving and whether those leaving are the connected ones.
 
 ## Cards that depend on it
-Exit, voice and loyalty. Revolutionary cascades. Network erosion.
+Exit, voice and loyalty. Revolutionary cascades. Network erosion. As of 2026-12-20 the cards [[preference-falsification]] and [[critical-mass]], the ledger claim [[preference-falsification-and-sudden-cascades]] and the case [[leipzig-monday-demonstrations-1989]] cite it.

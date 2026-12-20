@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,14 @@ review:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Atwood, Schachner and Mehr 2022 expectancy critique (abstract opened at OpenAlex)"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0063 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1162/opmi_a_00067 (200): Atwood, Schachner and Mehr, abstract read.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the expectancy critique became a link to its note; the stale no-note clause was cut.'
 ---
 ## Thesis
 Across experiments, acting in time with other people makes participants more prosocial, in what they say they feel and in what they do.
@@ -40,7 +48,7 @@ Meta-analysis of 60 published and unpublished experiments. Each set a synchrony 
 - The pooled statistic itself is not in the abstract: not verified.
 
 ## Replication and critique
-No retraction on the record. The experimenter-effect moderator is the key caution: effects were larger under conditions where the experimenter could influence the result. The abstract does not report a publication-bias test. Laboratory pairs and small groups stand in for crowds here. A second meta-analysis, by another team, is [[mogan-2017-synchrony-meta]]; its text was not read. Atwood, Schachner and Mehr 2022 (Open Mind 6, 1-11, doi 10.1162/opmi_a_00067; abstract opened on OpenAlex, no note in the library yet) argue that experimenter and participant expectancy may explain the synchrony effect. They report that most published studies do not control for experimenter bias and that several independent replications with added controls did not find the original effects.
+No retraction on the record. The experimenter-effect moderator is the key caution: effects were larger under conditions where the experimenter could influence the result. The abstract does not report a publication-bias test. Laboratory pairs and small groups stand in for crowds here. A second meta-analysis, by another team, is [[mogan-2017-synchrony-meta]]; its text was not read. [[atwood-2022-expectancy-synchrony]] argues that experimenter and participant expectancy may explain the synchrony effect. It reports that most published studies do not control for experimenter bias and that several independent replications with added controls did not find the original effects.
 
 ## What it changes in the map
 The experimental backbone for the claim: synchrony causes bonding in controlled settings. The step from a tapping task to a ritual crowd is an extrapolation.

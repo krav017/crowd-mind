@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-4 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1038/srep02522 (200): Weng, Menczer and Ahn, abstract read; second and fifth sentences.'
+  changed:
+  - 'Key findings, second bullet: now says diseases, as the abstract does, and records that the abstract itself glosses infectious diseases as simple contagions. The flagged reading holds.'
 ---
 ## Thesis
 Most memes stay trapped inside the community where they start, as complex contagion predicts. The few that go viral cross many communities, as a disease would.
@@ -28,7 +36,7 @@ Observational study of meme diffusion on a social network, using detected commun
 
 ## Key findings
 - Most memes spread like complex contagions, helped by reinforcement and homophily inside dense communities and held back at community borders.
-- A few memes are viral and cross many communities the way simple contagions do.
+- A few viral memes cross many communities the way diseases do. The abstract uses infectious disease as its example of a simple contagion, so reading these memes as simple contagions follows its own gloss.
 - Early community concentration predicts future popularity: the more communities a meme enters early, the more viral it becomes.
 
 ## Replication and critique

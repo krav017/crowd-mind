@@ -14,10 +14,21 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0134 (L-B); L-C (links); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1017/S0003055423001211 (200): Hobolt, Lawall and Tilley, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1177/0192512117692136 (200): Strandberg, Himmelroos and Gronlund, abstract read.'
+  - 'library notes gronlund-2015-enclave-deliberation, isenberg-1986-group-polarization-meta, bail-2018-opposing-views-polarization and schkade-2010-deliberation-extremism (statements and DOIs compared).'
+  changed:
+  - 'Replication and critique: the sentence that no independent replication was found is narrowed to direct replication, and three outside tests of the general claim are linked with what each found.'
+  - 'Replication and critique: the 1986 meta-analysis and the 2018 Twitter experiment named by DOI are now links; the experiment reported in the book is linked to its note.'
 ---
 ## Thesis
 The book argues that when people who already lean the same way talk mainly to each other, the group ends up further out in that direction than its members started. Sunstein uses this group polarization effect to explain political extremism, risky corporate and investment decisions, online outrage, ethnic conflict and terrorism. Isolation of a like-minded group from outside voices, physical or psychological, is the key accelerator.
@@ -33,7 +44,7 @@ A trade book by a legal scholar. It is a synthesis, not a single study. It draws
 - No numbers are recorded; none were read on an opened page.
 
 ## Replication and critique
-No retraction. The underlying laboratory effect is old and has meta-analytic support: Isenberg's 1986 review and meta-analysis of studies from 1974 to 1982 (doi 10.1037/0022-3514.50.6.1141, record opened at https://api.openalex.org/works/doi:10.1037/0022-3514.50.6.1141) assessed both the argument-based and the comparison-based mechanism. OpenAlex truncates that abstract, so no effect size is recorded here. The book's own deliberation experiment is a single study by the author's team; no independent replication of it was found in this check. If the remedy is more exposure to the other side, it is the weak point. Bail and colleagues (2018, PNAS, doi 10.1073/pnas.1804840115, abstract opened via OpenAlex search) paid Twitter users to follow a bot posting opposing views for one month. Republicans ended up markedly more conservative. Democrats moved a little left, and that shift was not statistically significant. So exposure to the other side can backfire. The authors themselves flag important limits, and this is one field experiment on one platform. The step from small discussion groups to whole societies, and the size of online echo chambers, are also disputed in later work that was not opened in this batch.
+No retraction. The underlying laboratory effect is old and has meta-analytic support: [[isenberg-1986-group-polarization-meta]], a review and meta-analysis of studies from 1974 to 1982, assessed both the argument-based and the comparison-based mechanism. OpenAlex truncates that abstract, so no effect size is recorded here. The book's own deliberation experiment, [[schkade-2010-deliberation-extremism]], is a single study by the author's team, and no direct replication of it was found. Three independent tests of the general claim are in the library. [[hobolt-2023-partisan-echo-chambers]], large and preregistered, found that same-party discussion polarized partisans relative to mixed groups. [[gronlund-2015-enclave-deliberation]] found that people with anti-immigrant attitudes became more tolerant in like-minded groups run under deliberative rules. [[strandberg-2017-like-minded-deliberation-norms]], which shares an author with the Grönlund study, found polarization under free discussion and none under deliberative norms. So the effect has outside support for free discussion and is not general. If the remedy is more exposure to the other side, it is the weak point. [[bail-2018-opposing-views-polarization]] paid Twitter users to follow a bot posting opposing views for one month. Republicans ended up markedly more conservative. Democrats moved a little left, and that shift was not statistically significant. So exposure to the other side can backfire. The authors themselves flag important limits, and this is one field experiment on one platform. The step from small discussion groups to whole societies, and the size of online echo chambers, are also disputed in later work that was not opened in this batch.
 
 ## What it changes in the map
 It is the accessible statement of group polarization and its link to enclaves. Treat the small-group effect as well supported. Treat the societal extrapolation and the "more exposure" cure as contested.

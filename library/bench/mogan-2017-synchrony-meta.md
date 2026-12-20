@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: fischer-bulbulia-ritual
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,14 @@ review:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Atwood, Schachner and Mehr 2022 expectancy critique (abstract opened at OpenAlex)"
     - "record-only note: abstract still unobtainable (Semantic Scholar and Europe PMC tried again); must not be cited as support"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0058 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1162/opmi_a_00067 (200): Atwood, Schachner and Mehr, abstract read.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the expectancy critique became a link to its note; the stale no-note clause was cut.'
 ---
 ## Thesis
 A meta-analysis of experiments in which people move or vocalise in time with others. It asks what synchrony does to four kinds of outcome: behaviour, perception, cognition and affect.
@@ -38,7 +46,7 @@ Meta-analysis, as stated in the title. The record was confirmed on Crossref and 
 - Do not cite this note for a number or a direction until someone reads the paper.
 
 ## Replication and critique
-No retraction on the OpenAlex record. An independent meta-analysis of the same literature is [[rennung-2016-synchrony-prosociality-meta]], whose abstract was read. That one reports a medium effect and an experimenter effect, which is a warning for this literature as a whole. Most synchrony experiments use small groups in laboratories, not crowds. Atwood, Schachner and Mehr 2022 (Open Mind 6, 1-11, doi 10.1162/opmi_a_00067; abstract opened on OpenAlex, no note in the library yet) argue that experimenter and participant expectancy may explain the synchrony effect. They report that most published studies do not control for experimenter bias and that several independent replications with added controls did not find the original effects.
+No retraction on the OpenAlex record. An independent meta-analysis of the same literature is [[rennung-2016-synchrony-prosociality-meta]], whose abstract was read. That one reports a medium effect and an experimenter effect, which is a warning for this literature as a whole. Most synchrony experiments use small groups in laboratories, not crowds. [[atwood-2022-expectancy-synchrony]] argues that experimenter and participant expectancy may explain the synchrony effect. It reports that most published studies do not control for experimenter bias and that several independent replications with added controls did not find the original effects.
 
 ## What it changes in the map
 Potentially the pooled estimate the claim needs. At present it only confirms that such an estimate exists.

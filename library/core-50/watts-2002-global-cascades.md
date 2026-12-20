@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes watts-2007-influentials (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: watts-2007-influentials. No fact changed.'
 ---
 ## Thesis
 Very large cascades can start from a tiny shock, and they are rare. Watts explains both facts with one model. People sit on a sparse random network. Each person switches when a large enough share of their own neighbours has switched. Whether a small seed goes global depends on the structure of the network around it.
@@ -34,7 +42,7 @@ A formal model with analysis and simulation. It puts the threshold rule of [[gra
 - More varied thresholds make the system more fragile. A more varied degree distribution makes it more robust.
 
 ## Replication and critique
-OpenAlex flags no retraction. The model is a theory result, so the test is whether it survives changed assumptions. Gleeson and Cahalane (2007, Physical Review E, doi 10.1103/physreve.75.056103; abstract opened via OpenAlex search) solved the average cascade size analytically and showed that the conditions for global cascades depend sensitively on seed size. Watts and Dodds (2007, Journal of Consumer Research, doi 10.1086/518527; abstract opened) used the same family of simulations and found that what mostly drives large cascades is a critical mass of people who are easily influenced, not a few influentials. The main limits are the random-graph assumption, which removes clustering, and fixed thresholds that nobody observes directly. [[centola-2018-how-behavior-spreads]] argues that clustering matters a great deal for threshold spread.
+OpenAlex flags no retraction. The model is a theory result, so the test is whether it survives changed assumptions. Gleeson and Cahalane (2007, Physical Review E, doi 10.1103/physreve.75.056103; abstract opened via OpenAlex search) solved the average cascade size analytically and showed that the conditions for global cascades depend sensitively on seed size. Watts and Dodds (2007, [[watts-2007-influentials]]) used the same family of simulations and found that what mostly drives large cascades is a critical mass of people who are easily influenced, not a few influentials. The main limits are the random-graph assumption, which removes clustering, and fixed thresholds that nobody observes directly. [[centola-2018-how-behavior-spreads]] argues that clustering matters a great deal for threshold spread.
 
 ## What it changes in the map
 It moves tipping from a well-mixed crowd to a network. It gives a mechanism for "same shock, different outcome". It warns that in dense systems a cascade is close to all-or-nothing and that hindsight stories about the trigger are weak.

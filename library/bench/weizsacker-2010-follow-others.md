@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: weizsacker-social-learning
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes ziegelmeyer-2013-weizsacker-comment (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: ziegelmeyer-2013-weizsacker-comment. No fact changed.'
 ---
 ## Thesis
 Laboratory subjects do not herd too much. They herd too little: when the evidence says to follow others against one's own signal, most do not.
@@ -31,7 +39,7 @@ A meta-dataset pooling 13 social learning experiments. For each situation the au
 - The regression test strongly rejects rational expectations.
 
 ## Replication and critique
-Crossref lists no retraction. A published comment by Ziegelmeyer, March and Krügel (2013, American Economic Review, doi 10.1257/aer.103.6.2633; abstract opened on Crossref) re-estimates payoffs using the true information parameters. It confirms the violation of rational expectations but finds the deviations significantly smaller than reported here. The pooled studies are small-stakes urn games. [[kubler-2004-limited-depth-reasoning]] shares an author and is not independent. [[goeree-2007-self-correcting-cascades]] independently finds the same overweighting of private signals. [[ziegelmeyer-2010-fragility-cascades]] finds the reverse stickiness for long cascades.
+Crossref lists no retraction. A published comment, [[ziegelmeyer-2013-weizsacker-comment]], re-estimates payoffs using the true information parameters. It confirms the violation of rational expectations but finds the deviations significantly smaller than reported here. The pooled studies are small-stakes urn games. [[kubler-2004-limited-depth-reasoning]] shares an author and is not independent. [[goeree-2007-self-correcting-cascades]] independently finds the same overweighting of private signals. [[ziegelmeyer-2010-fragility-cascades]] finds the reverse stickiness for long cascades.
 
 ## What it changes in the map
 It is the main opposing and limiting source for the claim that rational people herd on thin information. The model is right that following can be optimal; real people under-follow. Crowd herding in the wild therefore needs more than pure Bayesian updating, such as conformity pressure or payoff links.

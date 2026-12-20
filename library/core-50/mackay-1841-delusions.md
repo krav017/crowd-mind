@@ -14,10 +14,18 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes garber-1989-tulipmania, goldgar-2007-tulipmania (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: garber-1989-tulipmania, goldgar-2007-tulipmania. No fact changed.'
 ---
 ## Thesis
 Whole communities fix on one object and lose their judgment together. They recover slowly and singly. Mackay presents this as a pattern that repeats in money, belief and fashion.
@@ -29,7 +37,7 @@ Popular narrative history by a journalist. Mackay compiled stories from earlier 
 The book tells episodes, it does not test a claim. In the 1852 text the opening chapters cover three financial stories: the Mississippi Scheme, the South-Sea Bubble and the Dutch tulip trade. Later chapters cover alchemists, the crusades, the witch mania and other fads. The implied mechanism is imitation: people buy or believe because others do, and prices or beliefs detach from reasons.
 
 ## Replication and critique
-The tulip chapter has not survived checking. Garber 1989 in the Journal of Political Economy (https://api.openalex.org/works/doi:10.1086/261615) compiled price series for single bulb varieties. He concluded that the high and falling prices of rare bulbs fit normal flower-trade patterns. He left one candidate for a bubble: the final month, when common bulbs shot up and collapsed. Goldgar's archival book Tulipmania, 2007 (DOI 10.7208/chicago/9780226301303.001.0001, seen at https://api.crossref.org/works?query.bibliographic=Goldgar+Tulipmania+Money+Honor+Knowledge+Dutch+Golden+Age&rows=4) attacks the legend, not the bubble. Its publisher abstract accepts that prices did bubble in the 1630s but says the peak and the fall were far less dramatic than the stories claim. The Economic History Review notice of it (https://api.openalex.org/works/doi:10.1111/j.1468-0289.2008.00436_15.x) reports that only a limited set of connected traders took part, not Dutch society as a whole, and that the wider legend grew from satirical pamphlets. The reviewer also notes that modern retellings all lean on the same few older accounts. The opened records do not trace Mackay's sources line by line, so this note claims only that his version matches the legend the archival work rejects. No source in this batch checks his South Sea or Mississippi chapters.
+The tulip chapter has not survived checking. Garber 1989 in the Journal of Political Economy, [[garber-1989-tulipmania]], compiled price series for single bulb varieties. He concluded that the high and falling prices of rare bulbs fit normal flower-trade patterns. He left one candidate for a bubble: the final month, when common bulbs shot up and collapsed. Goldgar's archival book Tulipmania, 2007 ([[goldgar-2007-tulipmania]]) attacks the legend, not the bubble. Its publisher abstract accepts that prices did bubble in the 1630s but says the peak and the fall were far less dramatic than the stories claim. The Economic History Review notice of it (https://api.openalex.org/works/doi:10.1111/j.1468-0289.2008.00436_15.x) reports that only a limited set of connected traders took part, not Dutch society as a whole, and that the wider legend grew from satirical pamphlets. The reviewer also notes that modern retellings all lean on the same few older accounts. The opened records do not trace Mackay's sources line by line, so this note claims only that his version matches the legend the archival work rejects. No source in this batch checks his South Sea or Mississippi chapters.
 
 ## What it changes in the map
 Mackay is a source of case stories and of the phrase, not of evidence. The map grades the popular tulip-mania story as dead in its strong form and holds the South Sea and Mississippi accounts loosely until checked against modern financial history. The book warns analysts that vivid crowd stories are often second-hand.

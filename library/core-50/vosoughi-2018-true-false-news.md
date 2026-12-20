@@ -14,10 +14,10 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -37,6 +37,14 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0135 (L-B, link only); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2100786118 (200): Juul and Ugander, abstract read.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the cascade-size reanalysis is now a link to its note. No fact changed.'
 ---
 ## Thesis
 On Twitter, fact-checked false stories travelled further, faster, deeper and more broadly than fact-checked true stories. The authors attribute the gap to human sharing choices, not to automated accounts.
@@ -52,7 +60,7 @@ Observational study of Twitter rumor cascades from 2006 to 2017. The abstract re
 - Bots sped up true and false stories at the same rate, so the difference comes from people.
 
 ## Replication and critique
-No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The main critique is Juul and Ugander, 2021, PNAS (doi 10.1073/pnas.2100786118, abstract opened at https://api.openalex.org/works?search=Comparing%20information%20diffusion%20mechanisms%20by%20matching%20on%20cascade%20size). They reanalysed the same data and matched cascades on size. The structural differences in depth, breadth and speed then almost vanish. Their reading: false stories are simply more infectious per exposure, and they do not spread by a different mechanism. A scope limit also applies. The sample holds only stories that fact-checkers chose to check, so it describes contested rumors, not all news. This limit is the librarian's reading of the sampling design, not a number from an opened critique.
+No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The main critique is [[juul-2021-cascade-size-matching]]. Its authors reanalysed the same data and matched cascades on size. The structural differences in depth, breadth and speed then almost vanish. Their reading: false stories are simply more infectious per exposure, and they do not spread by a different mechanism. A scope limit also applies. The sample holds only stories that fact-checkers chose to check, so it describes contested rumors, not all news. This limit is the librarian's reading of the sampling design, not a number from an opened critique.
 
 ## What it changes in the map
 It supports the claim that fact-checked falsehoods reach more people than fact-checked truths on Twitter, and that humans drive this. It does not support the stronger claim that lies spread through a special structural pathway. The popular six-times-faster figure was not read on an opened page, so it is not recorded.

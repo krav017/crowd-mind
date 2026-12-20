@@ -14,15 +14,25 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: haslam-reicher
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the Meta-Milgram synthesis (2014) that the note missed, abstract read on OpenAlex"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0194 (L-B); L-A twin of X0044; Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0093927 (200): Haslam, Loughnan and Perry, abstract read; 21 conditions, N = 740, 43.6%, eight factors.'
+  - 'https://api.openalex.org/works/doi:10.1111/bjso.12206 (200): Hollander and Turowetz, abstract read; 91 recordings.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the pooled reanalysis of the Yale conditions is now a link; the stale no-note sentence was cut.'
+  - 'Replication and critique: sentences added for the study of post-session interviews, which goes against the account.'
 ---
 ## Thesis
 Milgram's participants were followers, not order-takers. They went on to the extent that they identified with the experimenter and the scientific cause, and stopped when they identified with the learner.
@@ -38,7 +48,7 @@ A theoretical reinterpretation supported by reanalysis across Milgram's experime
 - The abstract gives no correlation or sample figures.
 
 ## Replication and critique
-No retraction listed. Milgram's variations were not designed to manipulate identification, so the test is after the fact. The paper is by the proponents of the theory; treat it with [[haslam-2012-contesting-conformity]] and [[haslam-2014-nothing-by-mere-authority]] as one group. The prod experiment in the latter is the group's own experimental follow-up. Support from outside the group is indirect: [[packer-2008-systematic-disobedience]] shows refusals follow the learner's appeal, and [[burger-2009-replicating-milgram]] shows the behaviour persists. [[perry-2019-credibility-incredulity]] is a competing account that needs no identification at all. No independent preregistered test of the identification account was found in this search. A synthesis from a different team bears on the variation itself: Haslam (Nick), Loughnan and Perry (2014, PLoS ONE, doi 10.1371/journal.pone.0093927; abstract read at https://api.openalex.org/works/doi:10.1371/journal.pone.0093927) pooled 21 of Milgram's conditions (N = 740). The overall rate of going to the maximum was 43.6%, and eight coded features of the set-up predicted it. No source note yet.
+No retraction listed. Milgram's variations were not designed to manipulate identification, so the test is after the fact. The paper is by the proponents of the theory; treat it with [[haslam-2012-contesting-conformity]] and [[haslam-2014-nothing-by-mere-authority]] as one group. The prod experiment in the latter is the group's own experimental follow-up. Support from outside the group is indirect: [[packer-2008-systematic-disobedience]] shows refusals follow the learner's appeal, and [[burger-2009-replicating-milgram]] shows the behaviour persists. [[perry-2019-credibility-incredulity]] is a competing account that needs no identification at all. No independent preregistered test of the identification account was found in this search. A synthesis from a different team bears on the variation itself: [[haslam-2014-meta-milgram]] (first author Nick Haslam) pooled 21 of Milgram's conditions (N = 740). The overall rate of going to the maximum was 43.6%, and eight coded features of the set-up predicted it. A direct challenge comes from two outside authors: [[hollander-2017-normalizing-trust]] examined 91 archived recordings of the interviews held straight after the sessions. Obedient participants mostly did not give identification with science as their reason, although this account predicts that they would.
 
 ## What it changes in the map
 It states the main rival to the agentic state. It explains the variation across conditions, which the automatic obedience story cannot.

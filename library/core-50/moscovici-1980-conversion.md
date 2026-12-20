@@ -14,10 +14,18 @@ access: paywalled
 tier: C
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes wood-1994-minority-influence-meta-analysis (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: wood-1994-minority-influence-meta-analysis. No fact changed.'
 ---
 ## Thesis
 Moscovici's 1980 proposal, treated here as a historical theory and not as settled fact, is that majorities and minorities change people by two different routes. A majority triggers social comparison: people look at who disagrees with them and go along in public, often without changing what they privately think. A consistent minority triggers validation: people look at the issue itself to work out why the minority holds its view. That closer look can shift private judgment even when nobody admits it in public. Moscovici calls this hidden, delayed shift conversion.
@@ -33,7 +41,7 @@ A theory chapter in an annual review series. It pulls together the author's earl
 - No effect sizes are given here. None were read on an opened page of the chapter.
 
 ## Replication and critique
-No retraction is flagged in OpenAlex (https://api.openalex.org/works/doi:10.1016/s0065-2601(08)60133-1). The strongest test is the meta-analysis by Wood and colleagues (1994, Psychological Bulletin, doi 10.1037/0033-2909.115.3.323), which pooled 97 minority-influence experiments (abstract opened at https://api.openalex.org/works?search=Minority+influence+a+meta-analytic+review+of+social+influence+processes). It found minority impact strongest on measures that were private and only indirectly tied to the message, weaker on direct private measures and on public ones. Consistent minorities did better. That fits the private-over-public pattern Moscovici predicted. It is one meta-analysis, not a preregistered replication. The reviewers read the weak direct effects as people avoiding alignment with a deviant source, which is a normative account rather than a pure dual-process one. Rival single-process models (Latané and Wolf's social impact account, Tanford and Penrod's model) and later elaboration-based models (Martin and Hewstone) are reported to dispute that two distinct processes exist. Those works were not opened in this batch, so that sentence is unverified and must not be cited as support or opposition until source notes exist.
+No retraction is flagged in OpenAlex (https://api.openalex.org/works/doi:10.1016/s0065-2601(08)60133-1). The strongest test is the meta-analysis by Wood and colleagues (1994, [[wood-1994-minority-influence-meta-analysis]]), which pooled 97 minority-influence experiments (abstract opened at https://api.openalex.org/works?search=Minority+influence+a+meta-analytic+review+of+social+influence+processes). It found minority impact strongest on measures that were private and only indirectly tied to the message, weaker on direct private measures and on public ones. Consistent minorities did better. That fits the private-over-public pattern Moscovici predicted. It is one meta-analysis, not a preregistered replication. The reviewers read the weak direct effects as people avoiding alignment with a deviant source, which is a normative account rather than a pure dual-process one. Rival single-process models (Latané and Wolf's social impact account, Tanford and Penrod's model) and later elaboration-based models (Martin and Hewstone) are reported to dispute that two distinct processes exist. Those works were not opened in this batch, so that sentence is unverified and must not be cited as support or opposition until source notes exist.
 
 ## What it changes in the map
 It adds the slow channel of influence. Public headcounts understate what a persistent minority has already moved in private. Grade the two-process mechanism as contested; grade the weaker claim, that consistent minorities shift private and indirect attitudes, as better supported.

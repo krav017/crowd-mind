@@ -14,10 +14,21 @@ access: paywalled
 tier: D
 evidence_type: primary-study
 independence_group: music-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0157, X0223 (L-B); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1145/3479553 (200): Epstein and colleagues, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1111/j.1756-8765.2009.01030.x (200): Salganik and Watts 2009, abstract read; 2,930 participants, 48 songs.'
+  - 'library note epstein-2021-local-trends, Replication and critique (preprint reading: preregistered 1,000, 549 users, 16 worlds; the preprint was not re-opened today).'
+  changed:
+  - 'Replication and critique: sentences added for the same-lab 2009 replication and the independent 2021 replication with images, with its shortfall against the preregistered sample.'
+  - 'Replication and critique: the three studies named by DOI (2008 follow-up, 2019 opinion experiment, 2019 critique) are now links to their notes.'
 ---
 ## Thesis
 Hits are far more successful than average products, yet experts fail to pick them in advance. The paper argues that social influence explains both facts. When people see what others chose, success becomes more unequal and less predictable. Quality sets limits but does not fix the outcome.
@@ -33,7 +44,7 @@ A web experiment known as the Music Lab. The abstract, read at https://api.opena
 - No effect sizes are given in the abstract, so none are recorded here.
 
 ## Replication and critique
-OpenAlex flags no retraction. Follow-up by the same lab: Salganik and Watts (2008, Social Psychology Quarterly, doi 10.1177/019027250807100404; abstract opened) inverted the displayed popularity for 12,207 participants. Most songs kept their false rank, but the best songs recovered over time. This is same-lab evidence and is not independent. Independent conceptual replication: Macy and colleagues (2019, Science Advances, doi 10.1126/sciadv.aax0754; abstract opened) ran two multiple-worlds experiments with 4,581 people on political opinions and again found that influence made outcomes diverge between worlds. Main critique: van de Rijt (2019, American Journal of Sociology, doi 10.1086/702899; abstract opened) reanalysed earlier experiments and ran a longer one. He argues that gaps between popularity and quality usually correct themselves when enough choices accumulate. Other limits: unknown songs, low stakes, one website.
+OpenAlex flags no retraction. Follow-up by the same lab: [[salganik-2008-leading-herd-astray]] inverted the displayed popularity for 12,207 participants. Most songs kept their false rank, but the best songs recovered over time. This is same-lab evidence and is not independent. [[salganik-2009-web-experiments-cultural-markets]] is a same-lab replication with 2,930 new participants and 48 songs; its results were similar. Independent replication in another medium: [[epstein-2021-local-trends]] adapted the design to machine-made images, and its authors report that social signals again gave a winner-take-all, unpredictable market. Per that note's reading of the preprint, the study stopped short of its preregistered sample of 1,000 (549 users, 16 worlds), so it is weak confirmation. Independent conceptual replication: [[macy-2019-opinion-cascades]] ran two multiple-worlds experiments with 4,581 people on political opinions and again found that influence made outcomes diverge between worlds. Main critique: [[van-de-rijt-2019-self-correcting]] reanalysed earlier experiments and ran a longer one. Its author argues that gaps between popularity and quality usually correct themselves when enough choices accumulate. Other limits: unknown songs, low stakes, one website.
 
 ## What it changes in the map
 It is the cleanest experimental support for cumulative advantage in crowds. It justifies forecasting ranges, not winners. It must be held together with the self-correction critique: lock-in of a poor option is possible but not the default.

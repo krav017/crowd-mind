@@ -14,10 +14,18 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0133 (L-B, link only); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1111/joes.12576 (200): Roos and Reccius, abstract read.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the survey of narrative economics is now a link to its note. No fact changed.'
 ---
 ## Thesis
 Popular stories spread through a population the way infections do, and they change what people spend, save and invest. Economists should therefore study which stories are circulating, how fast they spread and how they fade. Booms, slumps and panics are partly the result of the stories current at the time, whether those stories are true or false.
@@ -33,7 +41,7 @@ An argument by historical cases, with epidemic models borrowed from medicine as 
 - No effect sizes are given in the abstract. The claim is about direction and plausibility.
 
 ## Replication and critique
-No retraction is flagged in Crossref or OpenAlex. The main critique is that the programme lacks a theory and firm measurement. Roos and Reccius (2023, Journal of Economic Surveys, doi 10.1111/joes.12576, abstract read at https://api.openalex.org/works?search=Shiller+Narrative+Economics+review) note there is no agreed definition of an economic narrative. They add that only part of the literature treats stories as causes of economic activity, and that topic counts in text do not capture narratives. Cause and effect are also tangled: a story may spread because prices moved, not the other way round. The historical cases are chosen after the fact. No direct test of the epidemic analogy on economic outcomes was found in this search.
+No retraction is flagged in Crossref or OpenAlex. The main critique is that the programme lacks a theory and firm measurement. [[roos-2024-narratives-economics]] (Roos and Reccius, online 2023) notes there is no agreed definition of an economic narrative. Its authors add that only part of the literature treats stories as causes of economic activity, and that topic counts in text do not capture narratives. Cause and effect are also tangled: a story may spread because prices moved, not the other way round. The historical cases are chosen after the fact. No direct test of the epidemic analogy on economic outcomes was found in this search.
 
 ## What it changes in the map
 It links contagion models to markets and macro events and names the unit of analysis: the story. For grading, the idea that stories track and accompany booms is well illustrated. The idea that stories cause booms is not yet established.

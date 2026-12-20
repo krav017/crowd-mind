@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0065 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1086/507856 (200): Bruch and Mare, abstract read; the abstract speaks of high levels of segregation.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation became a link to the note; the stale no-note clause was cut; "segregation" narrowed to "high segregation", as the abstract has it. The correction sentence that follows is unchanged.'
 ---
 ## Thesis
 Strong segregation can emerge from many individual location choices, even when no single person wants it. The pattern at the top does not mirror the motives at the bottom.
@@ -33,7 +41,7 @@ Abstract theory, no field data. The paper has three parts. First, a simulation: 
 - The author says a general theory of tipping "begins to emerge" from the bounded-area analysis.
 
 ## Replication and critique
-No retraction (OpenAlex). The model has been reproduced in simulation many times; that confirms the logic, not the real-world fit. Field tests disagree. [[card-2008-tipping-segregation]] finds tipping-like jumps in white population flows in United States census tracts. [[easterly-2009-racial-tipping-point]] uses similar data and reports that the model's predictions mostly fail. Bruch and Mare (2006, American Journal of Sociology, doi 10.1086/507856; abstract opened on OpenAlex, no note yet) report that segregation in such models needs threshold-shaped preferences, and that survey vignettes show smooth preferences instead. That result was challenged. A published comment by van de Rijt, Siegel and Macy (2009, American Journal of Sociology, doi 10.1086/588795; preprint abstract opened at https://arxiv.org/abs/0801.0719v1) reports that a rebuild of the model found the published results for linear and empirical preferences to be incorrect. In their runs, strong ethnic preferences gave more segregation with linear functions than with thresholds. Do not cite Bruch and Mare 2006 against Schelling without this correction; see [[schelling-1978-micromotives]]. (Critique added by the skeptic on 2026-12-13.)
+No retraction (OpenAlex). The model has been reproduced in simulation many times; that confirms the logic, not the real-world fit. Field tests disagree. [[card-2008-tipping-segregation]] finds tipping-like jumps in white population flows in United States census tracts. [[easterly-2009-racial-tipping-point]] uses similar data and reports that the model's predictions mostly fail. [[bruch-2006-neighborhood-choice]] reports that high segregation in such models needs threshold-shaped preferences, and that survey vignettes show smooth preferences instead. That result was challenged. A published comment by van de Rijt, Siegel and Macy (2009, American Journal of Sociology, doi 10.1086/588795; preprint abstract opened at https://arxiv.org/abs/0801.0719v1) reports that a rebuild of the model found the published results for linear and empirical preferences to be incorrect. In their runs, strong ethnic preferences gave more segregation with linear functions than with thresholds. Do not cite Bruch and Mare 2006 against Schelling without this correction; see [[schelling-1978-micromotives]]. (Critique added by the skeptic on 2026-12-13.)
 
 ## What it changes in the map
 Founding source for Schelling tipping. The same ideas appear in book form in [[schelling-1978-micromotives]]. Treat it as a proof of possibility: mild preferences can yield sharp sorting. Whether real neighbourhoods tip at a point is an empirical question with mixed answers.

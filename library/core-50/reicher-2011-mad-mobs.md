@@ -14,15 +14,23 @@ access: book
 tier: B
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: fail-fixed
   date: 2026-12-13
   redteam:
     - "red-team 2026-12-13: FAIL, fixed in place: the note attributed a list of myths (pure criminality, outside agitators) to a book whose text and description were never opened; attribution removed"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot. No fact changed.'
 ---
 ## Thesis
 The title states the argument: popular accounts of the August 2011 riots in England as the work of mad mobs are myths. Both authors work in the social identity tradition of crowd research, and their later papers on the same riots treat rioting as meaningful group action shaped by relations with the police and by long-standing grievance. The book is taken here to argue the same, but its text was not opened.
@@ -32,8 +40,8 @@ A book published in 2011, the same year as the August riots. Open Library record
 
 ## Key findings
 - Direction only; no numbers from the book are verified.
-- Later peer-reviewed work by the same group reports the fuller analysis. Stott, Drury and Reicher (DOI 10.1093/bjc/azw036) studied Tottenham and Hackney and argue that identity-based crowd dynamics mattered alongside structural causes.
-- Stott and colleagues (DOI 10.1002/ejsp.2376) used police reports, media, video and 41 participant interviews on Haringey. They describe a shift from attacks on police to looting, and a shared anti-police identity that overrode local rivalries.
+- Later peer-reviewed work by the same group reports the fuller analysis. Stott, Drury and Reicher ([[stott-2017-tottenham-hackney-riots]]) studied Tottenham and Hackney and argue that identity-based crowd dynamics mattered alongside structural causes.
+- Stott and colleagues ([[stott-2018-normative-dimensions-riot]]) used police reports, media, video and 41 participant interviews on Haringey. They describe a shift from attacks on police to looting, and a shared anti-police identity that overrode local rivalries.
 
 ## Replication and critique
 A review by P. A. J. Waddington appeared in Policing (DOI 10.1093/police/pas014); I confirmed the record but could not read the text. Newburn and colleagues (DOI 10.1177/1741659016667438) interviewed participants and stress curiosity, excitement, a feeling of impunity and above all alienation. That emphasis on emotion sits in tension with a purely grievance-and-identity reading, though their abstract also reports a sense of empowerment, which the identity account predicts. The book appeared in the year of the riots, before the peer-reviewed analyses cited above (2016 and 2018). I found no retraction or correction. Use the later papers, not the book, as evidence.

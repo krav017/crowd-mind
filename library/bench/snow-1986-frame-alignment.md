@@ -17,7 +17,7 @@ independence_group: snow-frame-alignment
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,12 +27,20 @@ review:
   fixes:
     - "Key findings, second bullet tracked the abstract's sentence too closely; reworded. The one short quote is now in that bullet."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-4 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.2307/2095581 (200): Snow and colleagues, abstract read.'
+  changed:
+  - 'Method: the field research is no longer credited to the authors; the abstract does not say who did it.'
 ---
 ## Thesis
 People join and stay in a movement only when their own way of reading a situation lines up with the movement's reading. The authors call this frame alignment. It links the psychology of participants to the organizational focus of resource mobilization theory.
 
 ## Method
-A conceptual paper that extends Goffman's 1974 frame analysis. The empirical base is the authors' field research on several neighbourhood movements, the peace movement and two religious movements. The cases illustrate the concepts; they do not test them. Abstract read on OpenAlex. Full text not read. The record gives the first page only.
+A conceptual paper that extends Goffman's 1974 frame analysis. The empirical base is field research on several neighbourhood movements, the peace movement and two religious movements; the abstract does not say who carried it out. The cases illustrate the concepts; they do not test them. Abstract read on OpenAlex. Full text not read. The record gives the first page only.
 
 ## Key findings
 - The paper names four alignment processes: the bridging, amplification, extension and transformation of frames.

@@ -17,13 +17,20 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; sample years 1963-2002 and 2002-2023 are in the abstract; no retraction; replication typing is honest, no shared author with the 2006 paper"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-skeptic-ledger-handoffs, librarian item 6 (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 The cross-sectional sentiment effect of [[baker-2006-investor-sentiment]] reproduces in the original data and survives in later data. But a sentiment measure is not a fixed instrument. Its forecasting sign and strength can drift, and the effect needs certain market conditions to appear.
@@ -47,4 +54,4 @@ A replication and extension by a team with no author in common with the original
 It gives the sentiment-index result an independent replication with out-of-sample years. It also adds a limit: a given indicator can lose or flip its meaning, so any sentiment measure needs re-validation by period and by market.
 
 ## Cards that depend on it
-Sentiment measures; investor sentiment and hard-to-value stocks; boundary conditions outside the United States.
+Sentiment measures; investor sentiment and hard-to-value stocks; boundary conditions outside the United States. As of 2026-12-20 the card [[sentiment-measures]] and the ledger claim [[investor-sentiment-predicts-returns]] cite it.

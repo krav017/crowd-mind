@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,13 @@ review:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag. The 5% margin in 22% of parameter space is in the abstract."
     - "Full text opened at Europe PMC (PMC12280932): limits paragraph matches the note."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-1-handoffs (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 Random ties give reach. Clustered ties give reinforcement. When adoption is probabilistic, reach usually wins, so reinforced behaviours often spread as far or farther on random networks.
@@ -45,4 +52,4 @@ No retraction in OpenAlex. Published July 2025; no critique found. It is a model
 Two independent modelling teams now say the clustered-network advantage is a special case. The reinforcement finding and the clustering claim must be graded apart.
 
 ## Cards that depend on it
-Complex contagion. Weak ties and long ties. Network structure and diffusion.
+Complex contagion. Weak ties and long ties. Network structure and diffusion. As of 2026-12-20 the cards [[simple-versus-complex-contagion]], [[small-world-networks]] and [[diffusion-of-innovations]] and the ledger claim [[complex-contagion]] cite it.

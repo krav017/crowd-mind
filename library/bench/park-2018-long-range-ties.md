@@ -17,13 +17,20 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref and OpenAlex; metadata, numbers and wording compared with the opened abstract; abstract-only note, no change needed"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-skeptic-ledger-handoffs, librarian item 6 (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 The ties that span long network distances are not the weak, occasional contacts that theory assumes. Many of them are nearly as strong as ties inside a tight circle of friends.
@@ -43,4 +50,4 @@ No retraction (OpenAlex). No comment or failed replication was found among citin
 It separates two ideas that the weak-ties sentence fuses: reach and weakness. A tie can bridge distant groups and still be strong. Cards should speak of long or bridging ties when structure is meant, and of weak ties only when low contact is meant.
 
 ## Cards that depend on it
-Weak ties and bridges. Complex contagion over long ties, see [[kim-2023-weak-ties-review]].
+Weak ties and bridges. Complex contagion over long ties, see [[kim-2023-weak-ties-review]]. As of 2026-12-20 the card [[clustering-and-weak-ties]] and the ledger claim [[weak-ties-carry-novel-opportunities]] cite it.

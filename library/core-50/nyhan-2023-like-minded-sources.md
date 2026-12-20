@@ -14,10 +14,10 @@ access: open
 tier: G
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -30,6 +30,17 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0124 to X0127, X0130 (L-B, links); L-C (Bagchi line); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2522924122 (200): Freiling and Scheufele, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1126/science.adt2983 (200): Thorp and Vinson, abstract read.'
+  - 'http://export.arxiv.org/api/query?id_list=2409.18393 (200): Bagchi and colleagues, arXiv abstract read.'
+  changed:
+  - 'Replication and critique: the PNAS letter, the Science editorial and the letter on emergency ranking changes are now links to their notes.'
+  - 'Replication and critique: the stale sentence that the third letter was not opened is replaced by what its arXiv abstract says, with the scope that it concerns the companion feed paper.'
 ---
 ## Thesis
 Most of what Facebook users see comes from sources on their own political side. Yet cutting that like-minded content by a third did not make people less polarized.
@@ -45,7 +56,7 @@ Two parts. First, a census-style description of what all active adult US Faceboo
 - The authors describe the null results as precisely estimated.
 
 ## Replication and critique
-No retraction (OpenAlex flag is false). One Author Correction exists (Nature 623, E9, 2023, doi 10.1038/s41586-023-06795-x, text opened via OpenAlex). It removes one mislabelled row from a supplementary table and does not touch the main results. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter by Freiling and Scheufele (doi 10.1073/pnas.2522924122, text opened at https://api.openalex.org/works/doi:10.1073/pnas.2522924122) objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits Bagchi and colleagues with reporting this; their letter was not opened and its DOI is unconfirmed. A 2024 Science editorial by Thorp and Vinson (doi 10.1126/science.adt2983, abstract opened via OpenAlex) revisits the papers. Limits specific to this study: the dose was a one-third cut, not removal; the period was one election campaign; and only individuals were treated, not whole networks. The result sits in tension with [[bail-2021-social-media-prism]], whose Twitter experiment found that exposure to the other side pushed Republicans further right. The designs differ: that study added opposing content on Twitter, this one removed like-minded content on Facebook. Here more cross-cutting exposure did nothing detectable in either direction.
+No retraction (OpenAlex flag is false). One Author Correction exists (Nature 623, E9, 2023, doi 10.1038/s41586-023-06795-x, text opened via OpenAlex). It removes one mislabelled row from a supplementary table and does not touch the main results. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter, [[freiling-2025-industry-control-reply]], objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits [[bagchi-2024-algorithms-curb-misinformation]] with reporting this. That letter, read as an arXiv abstract, is about the companion feed paper [[guess-2023-feed-algorithms]]: it says temporary emergency ranking changes after the election lowered misinformation in that paper's control group, which used the algorithmic feed, and that the paper did not account for them. It does not analyse this study's data. A 2024 Science editorial, [[thorp-2024-context-matters]], revisits the papers. Limits specific to this study: the dose was a one-third cut, not removal; the period was one election campaign; and only individuals were treated, not whole networks. The result sits in tension with [[bail-2021-social-media-prism]], whose Twitter experiment found that exposure to the other side pushed Republicans further right. The designs differ: that study added opposing content on Twitter, this one removed like-minded content on Facebook. Here more cross-cutting exposure did nothing detectable in either direction.
 
 ## What it changes in the map
 It separates two claims that are usually fused. That feeds are dominated by like-minded sources is supported. That this exposure causes polarization, so that reducing it cures it, is not supported at this dose and time scale.

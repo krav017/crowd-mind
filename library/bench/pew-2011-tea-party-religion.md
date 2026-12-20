@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,14 @@ review:
     - "Report page re-fetched: dated 23 February 2011. 41% and 86% (exit polls), 86% and 27% (August 2010), 88% against 56%, 87% against 61%, 42%, 11% and 46% all read on the page."
     - "evidence_type report is right. The note states that polls cover sympathisers, not attendees. Wording is the librarian's own."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'twins-triage-TW2 C4-68 (note-gap: survey date)'
+  opened:
+  - 'https://www.pewresearch.org/religion/2011/02/23/tea-party-and-religion/markdown (200): report page read; the paragraph with footnote 4 credits a September 2010 survey for 88% against 56%, and the next paragraph gives 87% against 61% from the same survey.'
+  changed:
+  - 'Key findings: the two size-of-government bullets now carry their survey date, September 2010.'
 ---
 ## Thesis
 Tea Party supporters were not only fiscal conservatives. They also held conservative views on social issues and drew heavily on white evangelical Protestants, although the movement was not the same thing as the religious right.
@@ -36,8 +44,8 @@ Analysis of Pew Research Center national polls of registered voters taken from A
 All figures read on the report page:
 - Exit polls: Tea Party supporters were 41% of the electorate on 2 November 2010, and 86% of these supporters backed Republican candidates for the House.
 - August 2010: the Tea Party was known to 86% of registered voters, and 27% agreed with it.
-- 88% of supporters preferred smaller government with fewer services, against 56% of all registered voters.
-- 87% of supporters called government almost always wasteful, against 61% of all registered voters.
+- September 2010 survey: among registered voters who sided with the Tea Party, 88% preferred smaller government with fewer services, against 56% of all registered voters.
+- Same September 2010 survey: 87% of supporters called government almost always wasteful, against 61% of all registered voters.
 - On the religious right: 42% of supporters agreed with it, 11% disagreed and 46% had no opinion or had not heard of it.
 - Supporters were also conservative on abortion and same-sex marriage.
 

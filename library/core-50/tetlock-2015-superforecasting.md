@@ -17,7 +17,7 @@ independence_group: tetlock-forecasting
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,12 +28,24 @@ review:
       checks:
         - "Edit checked: independence_group tetlock-forecasting. Open Library search re-fetched: Tetlock and Gardner, first published 2015, work OL18233878W. Shared author with the tournament papers confirmed."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0082, X0225 (L-B); Appendix A'
+  opened:
+  - 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ejor.2020.06.042%22&format=json&resultType=core (200): Katsagounos and colleagues, abstract read; 314 experts, 9 months.'
+  - 'https://api.openalex.org/works/doi:10.1177/09567976241266481 (200): Hauenstein and colleagues, abstract read.'
+  - 'library notes katsagounos-2021-superforecasting-reality-check (training result, full-text reading recorded there), mandel-2014-strategic-intelligence-forecasts (1,514 forecasts), mellers-2014-forecasting-tournament and mellers-2015-superforecasters (DOIs match).'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.1406138111 (200): Mandel and Barnes, abstract read; 1,514 forecasts.'
+  changed:
+  - 'Replication and critique: the sentence that no outside replication or critique had been opened is replaced by three linked notes (a conceptual replication, an item response reanalysis, an archival study of analysts), with the limit that none is a direct replication.'
+  - 'Method: the two tournament papers named by DOI are now links to their notes.'
 ---
 ## Thesis
 Most people, experts included, forecast poorly. A small set of ordinary volunteers forecast world events with consistent accuracy, and their habits can be described and partly taught. Good forecasting is a skill built on method, not on status or secret data.
 
 ## Method
-A trade book reporting the Good Judgment Project, one research group's entry in forecasting tournaments that the US intelligence community sponsored. Volunteers gave probability estimates on geopolitical questions and were scored against outcomes. The book description was read at https://openlibrary.org/works/OL18233878W.json. The underlying peer-reviewed reports were checked through OpenAlex: Mellers et al. 2014 (DOI 10.1177/0956797614524255) and Mellers et al. 2015 (DOI 10.1177/1745691615577794).
+A trade book reporting the Good Judgment Project, one research group's entry in forecasting tournaments that the US intelligence community sponsored. Volunteers gave probability estimates on geopolitical questions and were scored against outcomes. The book description was read at https://openlibrary.org/works/OL18233878W.json. The underlying peer-reviewed reports were checked through OpenAlex: [[mellers-2014-forecasting-tournament]] and [[mellers-2015-superforecasters]].
 
 ## Key findings
 - Habits the book links to accuracy, per its publisher description: gather evidence from many sources, think in probabilities, work in teams, keep score, admit error and update.
@@ -43,7 +55,7 @@ A trade book reporting the Good Judgment Project, one research group's entry in 
 - The 2015 paper attributes their performance to cognitive ability and style, task skills, motivation and an enriched environment.
 
 ## Replication and critique
-No retraction was flagged in the OpenAlex records for the two tournament papers. The main limit is independence: the book and the supporting papers come from the same research group and the same tournament, so they count as one source for grading. The 2014 paper describes five university groups competing, but the superforecaster results come from one of them. The scored questions were geopolitical events; transfer to long horizons, rare events or markets is not shown on the pages opened. The publisher description also says the volunteers beat prediction markets and intelligence analysts with classified access; that is marketing copy, was not traced to a peer-reviewed page here, and must not be cited as a finding. An OpenAlex search by the reviewer on 2026-12-13 for critiques and replications returned only further papers from the same project. No independent replication or published critique was opened; that search stays open, and any claim resting on this source alone is contested at best.
+No retraction was flagged in the OpenAlex records for the two tournament papers. The main limit is independence: the book and the supporting papers come from the same research group and the same tournament, so they count as one source for grading. The 2014 paper describes five university groups competing, but the superforecaster results come from one of them. The scored questions were geopolitical events; transfer to long horizons, rare events or markets is not shown on the pages opened. The publisher description also says the volunteers beat prediction markets and intelligence analysts with classified access; that is marketing copy, was not traced to a peer-reviewed page here, and must not be cited as a finding. An OpenAlex search by the reviewer on 2026-12-13 for critiques and replications returned only further papers from the same project. That search result is out of date. Three later papers by outside authors are in the library. [[katsagounos-2021-superforecasting-reality-check]] is a conceptual replication with a small pool of 314 experts and a 9-month stage for picking out top forecasters; it again found a small top group. Its abstract counts its training arm as preliminary support for training, but that note's full-text reading (section 4.3) found the same number of superforecasters in each arm and no significant gap in top forecasters. [[hauenstein-2024-teams-training]] reanalysed the tournament's first 2 years with an item response model: once extraneous variables were controlled, the teaming and training effects shrank, vanished or in some cases reversed. [[mandel-2014-strategic-intelligence-forecasts]] is an independent archival study of 1,514 forecasts by intelligence analysts; it bears on expert accuracy in general, not on the tournament. No direct replication of the tournament itself is in the library, and any claim resting on this source alone is contested at best.
 
 ## What it changes in the map
 It sets the working standard for the repository's own forecasts: dated, probabilistic, scored. It also suggests that selected forecasters working in teams can outperform unselected ones; a direct comparison with a simple average of a large crowd was not read on an opened page.

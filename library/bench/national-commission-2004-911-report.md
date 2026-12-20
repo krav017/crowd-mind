@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,14 @@ review:
     - "Skeptic addition: the report's caveat about the calming effect of firefighters and possible mob flight is now stated; it is the strongest counter-point inside this source."
     - "2026-12-13 skeptic check of the librarian addition (two-key): govinfo PDF re-opened at printed pp. 287, 288, 289, 317, 318 and endnotes 46-47 on p. 544. The 8:49 directors' exchange, the loosely dated announcement, no written protocol and unknown reason, many stayed and others went back up, the lobby group of 20 with 19 returning and 18 dying, the about 9:02 second announcement, and the section 9.4 assessment with the 12-minute FDNY and PAPD order all traced at the stated pages. NIST 9:00 a.m. at section 6.2.4, p. 98, traced. One mechanical fix: endnote 47 does not give the supervisor's sex; 'he also survived' changed to 'the supervisor also survived'. Verdict: pass with one fix."
 librarian_wording_p8: {date: 2026-12-20, runs: 7, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-3 (W44)'
+  opened:
+  - 'https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf (200): printed p. 289 read; the 9:02 passage has no floor qualifier. The words about conditions on floors are in endnote 202, which is about the earlier advisory.'
+  changed:
+  - 'Key findings, p. 289 bullet: the floor qualifier was cut from the second announcement; the page does not have it.'
 ---
 ## Thesis
 Chapter 9 of the report reconstructs the emergency response in New York. Its verdict on the evacuation: for civilians below the impact zones it succeeded, and it was calm.
@@ -49,7 +57,7 @@ Librarian addition, 2026-12-13: South Tower announcement, located in the opened 
 - p. 288: telling the incident's location matched protocol. The stay-or-return advice matched no written protocol. The Commission does not know why it was given: the deputy director thought to have made it and the complex's fire safety director both died in the collapse.
 - p. 289: the announcement led many South Tower civilians to stay on their floors, and others to turn around and climb back up. Endnote 46 (p. 544) cites civilian interviews and letters to OSHA for both groups.
 - p. 289: security staff from outside the fire safety team gave the same advice in person, both in the upper sky lobby and in the lobby on the ground floor. Endnote 47 (p. 544): a group of 20 who had come down by elevator was told to go back up. Nineteen went back and 18 of them died; the twentieth left on the advice of her supervisor, a member of the group, and the supervisor also survived.
-- p. 289: at about 9:02, under a minute before impact, a second announcement said that, if conditions on their floor warranted, occupants could start to evacuate in an orderly way. It too matched no prewritten instruction.
+- p. 289: at about 9:02, under a minute before impact, a second announcement said that occupants could start to evacuate in an orderly way if conditions warranted. It too matched no prewritten instruction.
 - pp. 317-318 (section 9.4): the Commission names the failure to evacuate the South Tower at once as the most criticized decision of the day. It judges that a firm, prompt order would likely have saved many, but finds the stay advice understandable because nobody foresaw a second plane. Sending people who had reached the lobby back upstairs it finds harder to excuse. The FDNY and Port Authority police ordered the South Tower evacuated no more than 12 minutes after the impact on the North Tower.
 
 ## Replication and critique

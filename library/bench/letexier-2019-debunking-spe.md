@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes haslam-2019-rethinking-cruelty, zimbardo-2020-dehumanizing-environments (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: haslam-2019-rethinking-cruelty, zimbardo-2020-dehumanizing-environments. No fact changed.'
 ---
 ## Thesis
 The Stanford Prison Experiment (SPE) does not show what textbooks say it shows. The guards' cruelty was not a spontaneous effect of being given a role. The study was steered by the experimenters, and its data were gathered in a biased and incomplete way.
@@ -37,8 +45,8 @@ All points below come from the abstract. The full article was not opened.
 ## Replication and critique
 - No retraction or correction of this article (Crossref and OpenAlex records, re-checked 2026-12-13).
 - The article is one historian's reading of an archive, with interviews of 15 participants. It is not a replication and no experiment tests it.
-- Convergent work from a different team: Haslam, Reicher and Van Bavel (2019, DOI 10.1037/amp0000443) used the same archive. They conclude the experimenters urged the guards to act tough, which fits an identity-leadership account and not spontaneous role conformity.
-- Reply: Zimbardo and Haney (2020, DOI 10.1037/amp0000593) defend the study as a demonstration of what dehumanising environments do. They dismiss part of the criticism as personal attack and bad science. The reply is a short comment of three pages. It reports no new data.
+- Convergent work from a different team: Haslam, Reicher and Van Bavel (2019, [[haslam-2019-rethinking-cruelty]]) used the same archive. They conclude the experimenters urged the guards to act tough, which fits an identity-leadership account and not spontaneous role conformity.
+- Reply: Zimbardo and Haney (2020, [[zimbardo-2020-dehumanizing-environments]]) defend the study as a demonstration of what dehumanising environments do. They dismiss part of the criticism as personal attack and bad science. The reply is a short comment of three pages. It reports no new data.
 - The Wikipedia article on the SPE (https://en.wikipedia.org/wiki/Stanford_prison_experiment) says participants interviewed for a later National Geographic documentary largely confirmed Le Texier's claims. The documentary was not checked.
 - Le Texier expanded the case in a book (2024, Investigating the Stanford Prison Experiment, DOI 10.1007/978-3-031-49292-1).
 - Limit: this is historical criticism of one study. It shows the SPE cannot carry the claim. It does not show that situations have no power.

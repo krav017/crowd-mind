@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,14 @@ review:
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "769 funds and 1985-1989 confirmed in the NBER abstract for DOI 10.3386/w3846"
     - "added to Replication and critique: Frey, Herbst and Walter 2014 on the measure (record only, findings not verified)"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 L-C; Appendix A'
+  opened:
+  - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
+  changed:
+  - 'Replication and critique: the sentence that no abstract could be opened is replaced by what the abstract at EconPapers says; the name-and-DOI citation is now a link to the note.'
 ---
 ## Thesis
 Money managers are often accused of moving in herds and chasing past winners, and so of pushing prices around. In pension fund data the authors find little of either, except in small stocks.
@@ -45,7 +53,7 @@ The data are the portfolios, reported each quarter, of 769 pension funds investe
 - This paper introduced the herding measure that later studies reuse. [[wermers-1999-mutual-fund-herding]] applies the same idea to mutual funds over 20 years and again finds little herding in the average stock.
 - [[sias-2004-institutional-herding]] argues that a same-quarter measure misses following across quarters, and finds clear herding with a different test.
 - [[bikhchandani-2000-herd-behavior-financial-markets]] reviews what such measures can and cannot identify. Trading together is not proof of imitation: shared news produces the same pattern.
-- Skeptic addition: later work questions the measure itself. Frey, Herbst and Walter (2014, Journal of International Financial Markets, Institutions and Money 32, 219-239, DOI 10.1016/j.intfin.2014.05.006) propose a structural alternative. The record was confirmed at https://api.openalex.org/works/doi:10.1016/j.intfin.2014.05.006 but no abstract could be opened, so its findings are not verified here. A low reading on this measure is not proof of low herding.
+- Later work questions the measure itself. [[frey-2014-measuring-fund-herding]] proposes a structural alternative and shows, under a simple model of trading, that the traditional measure is biased, with a bias that depends on the data set. That note does not hold the direction of the bias. A low reading on this measure is not proof of low herding.
 
 ## What it changes in the map
 It is the base rate for institutional herding: present, small on average, larger where information is thin. It also undercuts the popular picture of institutions as the main destabilisers.

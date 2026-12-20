@@ -53,6 +53,13 @@ librarian_independence_p8:
   - 'https://api.crossref.org/works/10.1038/s42005-022-00845-y (200): author list read'
   - 'https://api.crossref.org/works/10.1126/science.aas8827 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-2-handoffs (Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.
@@ -73,4 +80,4 @@ No retraction (OpenAlex). This is one event studied after the fact. Timing order
 It links meme stocks to collective-action mechanisms: a committed core, network centrality and growing identity. That makes a meme stock closer to a movement than to a classic information cascade. One case; hold loosely.
 
 ## Cards that depend on it
-Meme stocks. Committed minorities and tipping points.
+Meme stocks. Committed minorities and tipping points. As of 2026-12-20 the cards [[committed-minorities]], [[meme-stocks]] and [[status-seeking]] and the case [[gamestop-2021]] cite it.

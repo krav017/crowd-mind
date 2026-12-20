@@ -66,6 +66,13 @@ review_r6sign:
   - 'Same bullet: the companion-study promise limited to all listed outcomes but the plain count of posts seen, which 1.1.1 does not name.'
   - 'Preregistered against pending bullet: "the retention the registration allowed for" changed to "the registration upper bound of 80% retention", as 1.1.2 states.'
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-2-handoffs, For the librarian (stale Cards line)'
+  opened: []
+  changed:
+  - 'Cards that depend on it: the None-yet line is replaced by the card and claims that cite the note now (checked by grep on 2026-12-20).'
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -111,4 +118,4 @@ From the arXiv abstract, cross-checked in the full text:
 It is the largest and longest test of researcher-built feed rankers to date in the library: about 9,400 people, three platforms, months of exposure. It supports a small dip in affective polarization from prosocial ranking, measured after months of exposure, and it undercuts the idea that such ranking must cost engagement. It does not show large effects, and it does not separate demoting hostility from promoting bridging content.
 
 ## Cards that depend on it
-None yet. Candidates: [[engagement-ranking]]; feeds and polarization in [[frontier-feeds-and-polarization]].
+As of 2026-12-20 the card [[engagement-ranking]] and the ledger claims [[algorithms-drive-polarization]] and [[trust-migration-from-institutions-to-in-groups]] cite it. So do the frontier files, among them [[frontier-feeds-and-polarization]].

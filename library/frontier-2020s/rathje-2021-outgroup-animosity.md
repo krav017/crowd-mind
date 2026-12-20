@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -32,6 +32,14 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes marks-2025-ingroup-solidarity-crises (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: marks-2025-ingroup-solidarity-crises. No fact changed.'
 ---
 ## Thesis
 Posts about the political enemy travel further than posts about one's own side. The authors argue that this gives platforms and posters a perverse reason to produce hostile content.
@@ -48,7 +56,7 @@ Observational analysis of 2,730,215 posts on Facebook and Twitter from news medi
 
 ## Replication and critique
 - No retraction on the OpenAlex record.
-- A later preregistered study of 62,118 posts by 484 partisan accounts found that out-group hostility usually dominates, but in-group solidarity led engagement after the July 2024 crises of each party (Marks et al. 2025, DOI 10.1073/pnas.2512765122, abstract read on OpenAlex). The effect has a boundary.
+- A later preregistered study of 62,118 posts by 484 partisan accounts found that out-group hostility usually dominates, but in-group solidarity led engagement after the July 2024 crises of each party ([[marks-2025-ingroup-solidarity-crises]]). The effect has a boundary.
 - The sample is elite accounts in one country. Ordinary users were not studied.
 - Engagement is correlational here. The study does not separate what users choose from what ranking shows them. That step is in [[milli-2025-engagement-divisive-content]].
 - It extends [[brady-2017-moral-contagion]].

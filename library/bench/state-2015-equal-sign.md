@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0202 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge, Hebert-Dufresne and Allard, abstract read.'
+  changed:
+  - 'Replication and critique: method caution added from the model study of varied transmission rates.'
 ---
 ## Thesis
 A public act of political support on Facebook spread like a threshold process. Most people changed their profile picture only after seeing several friends do so.
@@ -32,7 +40,7 @@ Observational study of Facebook data from March 2013, when users switched their 
 - The abstract gives no threshold values.
 
 ## Replication and critique
-No retraction (OpenAlex). The study is independent of the Centola lab and uses a visible, mildly costly political act, which is closer to the claim than hashtag use. It is observational: friends resemble each other, so homophily and shared exposure to news can produce the same pattern without any reinforcement. The analysis relies on Facebook's internal data. Compare [[ugander-2012-structural-diversity]], also on Facebook, where the number of distinct friend groups mattered more than the number of friends.
+No retraction (OpenAlex). The study is independent of the Centola lab and uses a visible, mildly costly political act, which is closer to the claim than hashtag use. It is observational: friends resemble each other, so homophily and shared exposure to news can produce the same pattern without any reinforcement. The analysis relies on Facebook's internal data. Compare [[ugander-2012-structural-diversity]], also on Facebook, where the number of distinct friend groups mattered more than the number of friends. [[st-onge-2023-nonlinear-bias]] adds a method caution: when transmission rates differ between settings and the analysis ignores this, a simple contagion can look complex. Observational exposure curves like the one here are open to that bias. That paper is a model study and did not reanalyse these data.
 
 ## What it changes in the map
 Field evidence at very large scale that an identity-signalling act needs several adopting contacts. Counts as supporting but confounded evidence.

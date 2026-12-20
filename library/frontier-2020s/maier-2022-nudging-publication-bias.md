@@ -14,16 +14,24 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0240 (L-B, link only); Appendix A'
+  opened:
+  - 'library notes mertens-2021-effectiveness-of-nudging (d = 0.45, more than 200 studies), szaszi-2022-no-large-consistent-nudge-effects and dellavigna-2022-rcts-to-scale (126 trials, 1.4 and 8.7 points); DOIs and figures compared with this note.'
+  changed:
+  - 'Method and Replication and critique: the meta-analysis, the companion letter and the nudge-unit study are now links to their notes. No fact changed.'
 ---
 ## Thesis
 The average nudge effect reported in the largest meta-analysis of nudging mostly disappears once publication bias is corrected. Some individual nudges may still work, because effects vary a lot between studies.
 
 ## Method
-A published letter that reanalyses the dataset of Mertens and colleagues (2021, PNAS, doi 10.1073/pnas.2107346118). That meta-analysis pooled more than 200 studies and reported an average effect of d = 0.45 (Mertens abstract, read at OpenAlex). It later received a publisher correction (doi 10.1073/pnas.2204059119, Crossref listing seen); the letter states that it analyses the corrected dataset. The letter applies robust Bayesian meta-analysis, which averages over selection models and regression-based bias corrections, and reports Bayes factors for the absence of an effect. The record was opened at Crossref. The full open-access text was read at Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9351501/fullTextXML).
+A published letter that reanalyses the dataset of [[mertens-2021-effectiveness-of-nudging]]. That meta-analysis pooled more than 200 studies and reported an average effect of d = 0.45 (Mertens abstract, read at OpenAlex). It later received a publisher correction (doi 10.1073/pnas.2204059119, Crossref listing seen); the letter states that it analyses the corrected dataset. The letter applies robust Bayesian meta-analysis, which averages over selection models and regression-based bias corrections, and reports Bayes factors for the absence of an effect. The record was opened at Crossref. The full open-access text was read at Europe PMC (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9351501/fullTextXML).
 
 ## Key findings
 Numbers are from the letter's text and Table 1.
@@ -34,7 +42,7 @@ Numbers are from the letter's text and Table 1.
 - Heterogeneity is present almost everywhere.
 
 ## Replication and critique
-No retraction is listed. Two other letters criticised the same meta-analysis in the same issue: one by Szaszi and colleagues, and one by Bakdash and Marusich on left-truncated effects. The original authors replied (PNAS, e2202928119, listed in the Europe PMC record; not opened). The title overstates the result: the letter's own text reports undecided evidence overall and stresses heterogeneity. Bias-correction methods also rest on assumptions and can over-correct when studies differ widely. Independent evidence points the same way without relying on those corrections: DellaVigna and Linos (2022, Econometrica, doi 10.3982/ECTA18709, abstract read at OpenAlex) compared 126 trials run by two US nudge units with published academic trials. The average effect was 1.4 percentage points in the nudge units against 8.7 in the journals, and they attribute most of the gap to selective publication and low power. That supports a small, non-zero average effect.
+No retraction is listed. Two other letters criticised the same meta-analysis in the same issue: one by Szaszi and colleagues ([[szaszi-2022-no-large-consistent-nudge-effects]]), and one by Bakdash and Marusich on left-truncated effects. The original authors replied (PNAS, e2202928119, listed in the Europe PMC record; not opened). The title overstates the result: the letter's own text reports undecided evidence overall and stresses heterogeneity. Bias-correction methods also rest on assumptions and can over-correct when studies differ widely. Independent evidence points the same way without relying on those corrections: [[dellavigna-2022-rcts-to-scale]] compared 126 trials run by two US nudge units with published academic trials. The average effect was 1.4 percentage points in the nudge units against 8.7 in the journals, and its authors attribute most of the gap to selective publication and low power. That supports a small, non-zero average effect.
 
 ## What it changes in the map
 It cuts the expected size of a generic nudge from small-to-medium to near zero on average. The useful question becomes which nudge, where, for whom.

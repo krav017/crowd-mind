@@ -14,10 +14,18 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'library notes schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises. No fact changed.'
 ---
 ## Thesis
 A capitalist economy with a developed financial system produces its own instability. Calm periods do not prove the system is safe. They change how firms and banks finance themselves, and that change prepares the next crisis. Government spending and a central bank that lends in a crisis put a floor under the fall, at a price.
@@ -33,8 +41,8 @@ A book of economic theory and policy argument. It reasons from balance sheets an
 
 ## Replication and critique
 - The book was not opened, so whether it contains formal tests is not verified. The Wikipedia article on Minsky (https://en.wikipedia.org/wiki/Hyman_Minsky) says his ideas had little influence on mainstream economics and that mainstream models do not include private debt. That is a tertiary source.
-- Later data fit the direction of the claim. Schularick and Taylor (2012, DOI 10.1257/aer.102.2.1029) studied 14 countries from 1870 to 2008 and found credit growth predicts financial crises. Prediction from credit growth fits Minsky. It does not test his three-class mechanism.
-- Greenwood, Hanson, Shleifer and Sørensen (2022, DOI 10.1111/jofi.13105) use postwar crises across countries. They report a 40% chance of crisis within three years after three years of fast credit and asset price growth, against about 7% in normal times. They name the Kindleberger-Minsky view as the one supported.
+- Later data fit the direction of the claim. Schularick and Taylor (2012, [[schularick-2012-credit-booms-gone-bust]]) studied 14 countries from 1870 to 2008 and found credit growth predicts financial crises. Prediction from credit growth fits Minsky. It does not test his three-class mechanism.
+- Greenwood, Hanson, Shleifer and Sørensen (2022, [[greenwood-2022-predictable-financial-crises]]) use postwar crises across countries. They report a 40% chance of crisis within three years after three years of fast credit and asset price growth, against about 7% in normal times. They name the Kindleberger-Minsky view as the one supported.
 - Palley (2010, DOI 10.14452/mr-061-11-2010-04_2) argues the hypothesis gives only a partial account of the 2007-08 crisis, while granting that the crisis bore out many of his points.
 - Keen (1995, DOI 10.1080/01603477.1995.11490053) built a formal model of the idea. A model is not a test.
 

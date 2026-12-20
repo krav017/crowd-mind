@@ -17,7 +17,7 @@ independence_group: kings-college-london-bombings-survey
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,14 @@ review:
     - "Mechanical fix: the overlap with the Rubin survey is two authors (Rubin, Wessely), not three."
     - "Mechanical fix: the risk-communication point is posed as a question in the abstract; the note stated it as a finding."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-4 (W44)'
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17042122&rettype=abstract&retmode=text (200): Sheppard and colleagues, abstract read.'
+  changed:
+  - 'Key findings, first bullet: the hedge from the abstract was restored.'
 ---
 ## Thesis
 Governments and commentators expect the public to panic after terrorist attacks. The authors argue the record shows otherwise: people adjust their behaviour to lower their own risk, and the adjustment is mostly in proportion to the threat.
@@ -34,7 +42,7 @@ Governments and commentators expect the public to panic after terrorist attacks.
 A narrative review by a King's College London group. It examines five terrorist incidents, conventional and chemical, biological or radiological, and draws on social and natural science work on risk perception. The PubMed abstract does not name the five incidents, so they are not listed here.
 
 ## Key findings
-- After attacks the public is not panic-prone.
+- The five incidents reviewed suggest, in the authors' reading, that the public does not tend to panic after attacks. The abstract states this as what the evidence suggests, not as a settled fact.
 - Behaviour does change. The authors sort the changes into two kinds. Acts of omission include skipping journeys that are not needed. Acts of commission include taking preventive medicine despite side effects.
 - People appear to understand that difference and to choose responses that fit the risk.
 - The abstract ends with a question, not a finding: how fear and anxiety interact with behaviour, and how official risk communication can amplify or dampen perceptions.

@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,14 @@ review:
     - "2026-12-13 red-team re-audit: minor; the word ceremonial is not in the jacket text opened at Open Library; removed. Crossref, OpenAlex and all four cited DOIs re-fetched and match"
     - "2026-12-13 red-team re-audit, second pass: a key-findings bullet on who copies whom was presented as jacket content but is in neither description opened; replaced with what the publisher description says"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0131 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1556/jep.2007.1009 (200): Eriksson, Enquist and Ghirlanda, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for the modelling critique of conformist bias.'
 ---
 ## Thesis
 Culture is part of human biology. It is neither a free-floating layer above individuals nor a mere servant of the genes. Humans evolved a psychology built to acquire, store and transmit complex culture, and that psychology explains both the species' ecological reach and its unusual social systems. Genes and culture evolve together and each alters the other's path.
@@ -40,7 +48,7 @@ These are the authors' theoretical positions as the jacket describes them, not m
 - The book reports no single headline statistic; no numbers are given here.
 
 ## Replication and critique
-A book of theory cannot be replicated or retracted in the usual sense. No retraction notice was found in Crossref. Crossref search returned published reviews, among them Gifford (2008, Journal of Bioeconomics, DOI 10.1007/s10818-008-9031-z) and Sokol (2007, Lide mesta, DOI 10.14712/12128112.3774); their texts were not read, so their verdicts are not reported. A related empirical dispute concerns demographic models of cultural complexity in this tradition: Vaesen and colleagues (2016, DOI 10.1073/pnas.1520288113, abstract read via OpenAlex) say such models fit the archaeological record poorly; Henrich, Boyd and co-authors replied in the same journal (2016, DOI 10.1073/pnas.1610005113, record confirmed in Crossref, text not read). Specific critiques of the book's group-selection arguments are not verified here.
+A book of theory cannot be replicated or retracted in the usual sense. No retraction notice was found in Crossref. Crossref search returned published reviews, among them Gifford (2008, Journal of Bioeconomics, DOI 10.1007/s10818-008-9031-z) and Sokol (2007, Lide mesta, DOI 10.14712/12128112.3774); their texts were not read, so their verdicts are not reported. A related empirical dispute concerns demographic models of cultural complexity in this tradition: Vaesen and colleagues (2016, DOI 10.1073/pnas.1520288113, abstract read via OpenAlex) say such models fit the archaeological record poorly; Henrich, Boyd and co-authors replied in the same journal (2016, DOI 10.1073/pnas.1610005113, record confirmed in Crossref, text not read). One critique of the conformist-bias argument is in the library. [[eriksson-2007-conformist-critique]] presents two models that drop the assumption that every person knows every variant. In them, copying at random does better than copying the majority unless culture changes very slowly. The authors' review of the evidence finds no strong empirical or theoretical case for a general conformist bias. Specific critiques of the book's group-selection arguments are not verified here.
 
 ## What it changes in the map
 It supplies the formal vocabulary for social transmission: biased copying, cultural variants, selection among groups with different norms. Crowd behaviour becomes one fast, visible case of the same copying rules that build traditions over centuries.

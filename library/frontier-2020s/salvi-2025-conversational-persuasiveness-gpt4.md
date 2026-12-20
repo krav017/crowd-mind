@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+shares_authors_with: [liu-2025-llm-incentivized-humans]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,6 +38,17 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-skeptic-ledger-handoffs, librarian item 1'
+  opened:
+  - 'https://api.crossref.org/works/10.1038/s41562-025-02194-6 (200): author list read; first author Francesco Salvi.'
+  - 'http://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read; 40 authors, second is Francesco Salvi.'
+  - 'https://api.openalex.org/works?filter=author.id:A5084817430 (200): one author record lists both works.'
+  changed:
+  - 'Frontmatter: shares_authors_with set to liu-2025-llm-incentivized-humans (one shared author, confirmed on three records).'
+  - 'Replication and critique: one sentence added that the two studies share an author and count as one unit.'
 ---
 ## Thesis
 In short live debates, GPT-4 given basic personal data about its opponent out-persuades a human debater.
@@ -50,7 +62,7 @@ A preregistered experiment, N = 900. Participants held short multi-round debates
 - The interval is wide: the effect is clearly positive but poorly sized.
 
 ## Replication and critique
-An Author Correction appeared on 3 September 2026 (10.1038/s41562-026-02588-0, abstract read at OpenAlex). The original text said personalized GPT-4 beat plain GPT-4 at P = 0.04. That came from a calculation error. The corrected contrast is +48.7%, interval -2.9% to +127.6%, P = 0.07: not significant. The authors now say the study cannot establish that personalization adds anything beyond GPT-4's general ability. The advantage over humans stands. That fits [[hackenburg-2024-llm-microtargeting]], which found no gain from tailoring. Human debaters were ordinary participants, not trained persuaders, and 900 people spread over 12 cells leaves each cell small. The meta-analysis in [[holbling-2025-llm-persuasion-meta-analysis]] finds no overall LLM advantage.
+An Author Correction appeared on 3 September 2026 (10.1038/s41562-026-02588-0, abstract read at OpenAlex). The original text said personalized GPT-4 beat plain GPT-4 at P = 0.04. That came from a calculation error. The corrected contrast is +48.7%, interval -2.9% to +127.6%, P = 0.07: not significant. The authors now say the study cannot establish that personalization adds anything beyond GPT-4's general ability. The advantage over humans stands. That fits [[hackenburg-2024-llm-microtargeting]], which found no gain from tailoring. Human debaters were ordinary participants, not trained persuaders, and 900 people spread over 12 cells leaves each cell small. The meta-analysis in [[holbling-2025-llm-persuasion-meta-analysis]] finds no overall LLM advantage. The first author is also second author of [[liu-2025-llm-incentivized-humans]], so the two studies count as one unit of evidence, not two.
 
 ## What it changes in the map
 It is the headline study behind the idea that AI beats humans in debate. After correction, its safe reading is narrower: one model, with personal data, beat untrained people in one format.

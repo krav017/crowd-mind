@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0056 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.0911303107 (200): Frey, Savage and Torgler, abstract read; Lusitania 18 minutes.'
+  changed:
+  - 'Replication and critique: the name-and-DOI citation of the Titanic and Lusitania study became a link to its note; the stale no-note sentence was cut.'
 ---
 ## Thesis
 Under threat, people typically move toward familiar persons and places instead of fleeing. Mutual aid is common, and flight is the rare case that needs explaining.
@@ -34,7 +42,7 @@ A narrative review of the disaster literature organised around a social attachme
 
 
 ## Replication and critique
-Crossref and OpenAlex show no retraction. The journal ran a commentary on it by a disaster sociologist (Aguirre 2005, doi 10.1521/psyc.2005.68.2.121; confirmed on PubMed as a comment, no abstract available, not opened in full). It rivals the shared-identity account in [[drury-2018-emergency-identity]]: both predict cooperation, but attachment theory locates it in prior bonds, while the identity account says strangers bond through common fate. [[aguirre-2011-station-fire]] finds that close ties predict casualties in a severe fire, which supports the attachment mechanism and shows its cost. Skeptic addition: the review is narrative and does not weigh quantitative counter-evidence. Frey, Savage and Torgler (2010, PNAS, doi 10.1073/pnas.0911303107; abstract opened at https://api.openalex.org/works/doi:10.1073/pnas.0911303107) compared the Titanic and the Lusitania and report that selfish behaviour dominated on the Lusitania, which sank in 18 minutes. That paper has no note yet.
+Crossref and OpenAlex show no retraction. The journal ran a commentary on it by a disaster sociologist (Aguirre 2005, doi 10.1521/psyc.2005.68.2.121; confirmed on PubMed as a comment, no abstract available, not opened in full). It rivals the shared-identity account in [[drury-2018-emergency-identity]]: both predict cooperation, but attachment theory locates it in prior bonds, while the identity account says strangers bond through common fate. [[aguirre-2011-station-fire]] finds that close ties predict casualties in a severe fire, which supports the attachment mechanism and shows its cost. Skeptic addition: the review is narrative and does not weigh quantitative counter-evidence. [[frey-2010-titanic-lusitania]] compared the Titanic and the Lusitania and reports that selfish behaviour dominated on the Lusitania, which sank in 18 minutes.
 
 ## What it changes in the map
 It gives independent agreement that panic is rare and adds a distinct risk: delay and regrouping with family, not wild flight, is what endangers people. It supplies the main rival explanation for emergency cooperation.

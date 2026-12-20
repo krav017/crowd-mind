@@ -14,15 +14,23 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "re-fetched the OpenAlex abstract: metadata, the four problems, the recommendation and the citation count (1,753 on 2026-12-13) confirmed; Banks 2017 record exists, no abstract returned"
-last_checked: 2026-12-13
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0119 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4219 (200): Antonakis and colleagues, abstract read; about 17% and up to 19%.'
+  changed:
+  - 'Replication and critique: two sentences added for the experiments that manipulate a charismatic speech and measure output, with the hedge its authors place on context.'
 ---
 ## Thesis
 Most leadership scholars hold that charismatic-transformational leadership is especially effective. The authors say the research behind that belief cannot support it, and that the concept should be given up.
@@ -40,7 +48,7 @@ All four problems are from the abstract.
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-OpenAlex lists the record as not retracted, with about 1,750 citations. The critique targets organisational survey research, not crowds and not psychoanalysis. Its link to Freud is indirect: charisma research is the main modern heir of the idea that followers are bound by the leader's personal pull. One author's alternative is the group-based account in [[van-knippenberg-2011-embodying]], so the critique is not neutral between theories. Pooled evidence for that alternative is in [[steffens-2021-leader-prototypicality]] and [[barreto-2017-prototypical-leaders]]. A meta-analysis of charismatic leadership by Banks et al. 2017 (DOI 10.1016/j.leaqua.2016.12.003) exists; its abstract could not be opened, so its results are not reported here.
+OpenAlex lists the record as not retracted, with about 1,750 citations. The critique targets organisational survey research, not crowds and not psychoanalysis. Its link to Freud is indirect: charisma research is the main modern heir of the idea that followers are bound by the leader's personal pull. One author's alternative is the group-based account in [[van-knippenberg-2011-embodying]], so the critique is not neutral between theories. Pooled evidence for that alternative is in [[steffens-2021-leader-prototypicality]] and [[barreto-2017-prototypical-leaders]]. [[antonakis-2021-charismatic-speech]] answers the measurement objection with experiments that vary the speech itself and measure what followers then do: output rose by about 17% in a field experiment, and contributions in laboratory public goods games rose by up to 19%. Its authors add that the size of the effect is not constant and seems to turn on the social setting of the speech. A meta-analysis of charismatic leadership by Banks et al. 2017 (DOI 10.1016/j.leaqua.2016.12.003) exists; its abstract could not be opened, so its results are not reported here.
 
 ## What it changes in the map
 It is the strongest critique of leader-centred accounts of followership. For the card on [[freud-1921-group-psychology]], it shows that the modern attempt to measure the leader's personal hold has weak foundations, while identity-based accounts in [[haslam-2020-leadership]] have better measurement.

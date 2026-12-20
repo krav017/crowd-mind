@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the abstract of another library source; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A; wording-flags-4 (unlinked study)'
+  opened:
+  - 'library notes pfander-2025-news-judgements-meta (DOIs match the ones named here; statements compared with each note).'
+  changed:
+  - 'Studies named by DOI or record address are now links to their notes: pfander-2025-news-judgements-meta. No fact changed.'
 ---
 ## Thesis
 People are not gullible. Humans carry evolved filters, which Mercier calls open vigilance, that weigh who is speaking and whether the message fits what they already know. Mass persuasion by preachers, politicians and advertisers therefore mostly fails.
@@ -35,7 +43,7 @@ A synthesis for general readers. The publisher description says it draws on expe
 
 ## Replication and critique
 - No retraction issue. Book reviews exist in Social Forces (DOI 10.1093/sf/soaa040) and the International Journal of Press/Politics (Jungherr, DOI 10.1177/1940161220983777). Only the records were opened, not the full reviews.
-- Related later evidence: Pfänder and Altay (2025, DOI 10.1038/s41562-024-02086-1) published a meta-analysis, preregistered, that pooled 303 effect sizes drawn from 67 articles, with 194,438 participants in 40 countries. True news got higher accuracy ratings than false news did (Cohen's d = 1.12). Their errors leaned toward doubting true news rather than accepting false news (d = 0.32). This fits the book's thesis for news judgements only. Abstract read on Crossref.
+- Related later evidence: Pfänder and Altay (2025, [[pfander-2025-news-judgements-meta]]) published a meta-analysis, preregistered, that pooled 303 effect sizes drawn from 67 articles, with 194,438 participants in 40 countries. True news got higher accuracy ratings than false news did (Cohen's d = 1.12). Their errors leaned toward doubting true news rather than accepting false news (d = 0.32). This fits the book's thesis for news judgements only. Abstract read on Crossref.
 - Limits to hold in mind. Stating a belief and acting on it differ, and the book leans on that gap. Small persuasion effects can still decide close contests. Whether behaviour follows others without belief change is a separate question, covered by the conformity and cascade sources.
 
 ## What it changes in the map
