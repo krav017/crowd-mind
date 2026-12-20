@@ -46,9 +46,17 @@ skeptic_fix_p8:
   grade_effect: none; the grade is unchanged.
   twins: Twin of the Meta-null caveat in ledger/claims/algorithms-drive-polarization.md.
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-20
+    triage:
+    - 'absence-triage-T3: T3-18 (A1092), wording only'
+    changes:
+    - 'Why this grade, first sentence: the universal absence line is scoped to the library.'
+    lists: unchanged.
+    grade_effect: none; hypothesis stands.
 ---
 ## Why this grade
-No study tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.
+No study in the library tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.
 
 Feeds do select on identity signals. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each out-group term raised the odds of a share by 67%, more than emotional or moral wording. [[brady-2017-moral-contagion]] found a similar boost that worked mostly inside one camp. That model is disputed: [[burton-2021-reconsidering-moral-contagion]] reports that it predicts no better than a nonsense model. [[milli-2025-engagement-divisive-content]], a preregistered audit, found that Twitter's engagement ranking pushed up out-group-hostile posts that users did not prefer. [[huszar-2022-algorithmic-amplification-politics]] used a control group of nearly 2 million accounts and showed that ranking changes the political mix. [[gonzalez-bailon-2023-ideological-segregation]] found that segregation of news audiences on Facebook rises from potential exposure to ranked exposure to engagement. [[piccardi-2025-feed-reranking]] showed that reranking hostile posts moves feelings toward the other party by about 2 points on a 100-point scale. [[brady-2023-algorithm-mediated-social-learning]] gives a mechanism but no data.
 

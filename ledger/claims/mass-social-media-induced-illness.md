@@ -26,6 +26,19 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   twins: 'python3 tools/twins.py --slug hartung-2025-msmi-tic-followup: copies in cases/digital/tiktok-tics-2021.md, frontier/hypothesis-tic-wave-recedes-with-restrictions.md, frontier/review.md and frontier/frontier-pandemic-collective-behaviour.md; no other ledger copy.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-20
+    triage:
+    - 'absence-triage-T3: T3-13 (A1125)'
+    opened:
+    - 'library/frontier-2020s/arbuckle-2022-functional-tic-vs-provisional.md, read in full (verified: true, status verified, primary-study, no shared group with the listed notes).'
+    - 'https://api.openalex.org/works/doi:10.12688/f1000research.129252.2 (200): abstract rebuilt; 89 children, median 3.6 months after first tic; coprophenomena in over half of functional cases against 1 of 89; is_retracted false.'
+    changes:
+    - 'Why this grade, comparison paragraph: the absence line is scoped to the listed sources, and the one clinical comparison group in the library is described with its limit (no measure of viewing).'
+    - 'Counter-evidence, Conelea bullet: one sentence says which of its two points the comparison answers.'
+    lists: 'arbuckle-2022 is in neither list. It bears on whether the presentation is distinct, which the body already treats as settled, and says nothing on spread through social media, which is the contested half.'
+    grade_effect: 'none; contested stands. Solid rule re-applied: no listed note is a replication, meta-analysis or large preregistered study (types read from the 7 notes: primary-study, dataset, report, critique).'
+    twins: 'python3 tools/twins.py --slug arbuckle-2022-functional-tic-vs-provisional: copies in map/7-media-digital-crowds/online-collectives/social-media-induced-illness.md, cases/digital/tiktok-tics-2021.md, frontier/frontier-pandemic-collective-behaviour.md and frontier/review.md agree with the note; no other ledger copy.'
 ---
 ## Why this grade
 
@@ -39,12 +52,12 @@ The cause. The support is weaker:
 - In [[martino-2022-functional-tic-registry]] almost 60% of patients reported exposure to tic content. The authors name social modelling as the main contributing factor.
 - [[bartholomew-2012-mpi-social-network]] raised the idea of online spread in 2012. It is an essay on one school outbreak, so it is background.
 
-No source has a comparison group. None gives the rate of the same viewing among unaffected teenagers. Exposure was self-reported after onset. No study is a replication, a meta-analysis or a large preregistered design, and the registry shares authors with the Hannover paper and the viewpoint. The grade cannot be solid.
+No source in the lists has a comparison group. None gives the rate of the same viewing among unaffected teenagers. Exposure was self-reported after onset. One comparison group is in the library, and it is clinical, not about exposure. [[arbuckle-2022-functional-tic-vs-provisional]], a team independent of the Hannover and Calgary groups, set published functional cases beside 89 children with ordinary early tics, seen a median of 3.6 months after the first tic. Obscene words or gestures had occurred in 1 of the 89, against over half of the reported functional cases (note, Method; Key findings; abstract only). That supports a distinct presentation. It did not measure viewing, and its functional cases come from published reports, which favour striking ones (note, Replication and critique). No study is a replication, a meta-analysis or a large preregistered design, and the registry shares authors with the Hannover paper and the viewpoint. The grade cannot be solid.
 
 Counter-evidence, stated fairly:
 - About 40% of registry patients reported no exposure to tic content.
 - [[pringsheim-2021-functional-tic-like-behaviors]] ties the wave to the COVID-19 pandemic. Pandemic stress and isolation are a rival cause. The registry found anxiety disorders in 66% of patients.
-- [[conelea-2022-call-for-caution]] accepts the wave and disputes the mass-illness label. It says the label went beyond the data and questions a clean line between functional tics and Tourette tics.
+- [[conelea-2022-call-for-caution]] accepts the wave and disputes the mass-illness label. It says the label went beyond the data and questions a clean line between functional tics and Tourette tics. The Arbuckle comparison above answers the second point in part. It does not answer the first.
 - [[hartung-2025-msmi-tic-followup]] followed 30 patients from the Hannover clinic a mean of 26.3 months later. Change in daily social media time made no difference to outcome; 19 reported improvement and a further 7 full remission (note, Method; Key findings). It has no control group and is not independent of the Hannover paper.
 
 ## What would change the grade

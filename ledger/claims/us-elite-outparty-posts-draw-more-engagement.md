@@ -5,9 +5,9 @@ claim: Posts by US politicians and partisan accounts that target the other party
 grade: contested
 supporting: [rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, marks-2025-ingroup-solidarity-crises]
 opposing: [kasper-2025-ingroup-outgroup-sharing, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from moral-outgroup-content-spreads-further: Rathje 2021 (2,730,215 posts) is confirmed by an independent, preregistered study of 1,195,844 tweets with a different classifier (Yu 2024); no failed replication on US elite posts was found"}
@@ -66,6 +66,20 @@ countersign_r6b:
     - "Run check: OpenAlex abstracts re-fetched 2026-12-20 for all five DOIs. Script check over the whole file, frontmatter included: no run of 7 or more tokens shared with any of them."
   own_record_fix: "countersign_r6.withheld held the two old sentences and their runs verbatim. Both quotes cut to a paraphrase; the runs are no longer repeated."
   verdict: "signed; status verified"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T3: T3-14 (A1205)'
+  opened:
+  - 'library/frontier-2020s/milli-2025-engagement-divisive-content.md, read in full (verified: true, status verified, primary-study).'
+  - 'https://api.openalex.org/works/doi:10.1093/pnasnexus/pgaf062 (200): abstract rebuilt; preregistered audit against a reverse-chronological baseline; is_retracted false. The 806 users and the 10-plus-10 tweet sample are from the note (Method, full text opened by the skeptic on 2026-12-14), not re-opened today.'
+  changes:
+  - 'Limits, Ranking bullet: the line that no source separates user choice from the feed is scoped to the two studies behind the claim, and the one audit that does separate them, for exposure, is added with its limits.'
+  lists: 'unchanged. milli-2025 is in neither list: it measures what ranking shows, not likes or shares of out-party posts by politicians.'
+  grade_effect: 'none; contested stands. The two independent supporting sources still agree only on shares of US politicians posts, as the second-key review found.'
+  twins: 'python3 tools/twins.py --slug milli-2025-engagement-divisive-content: ledger copies in identity-first-sorting-by-feeds, algorithms-drive-polarization and moral-outgroup-content-spreads-further describe the audit the same way; none carries the old absence line.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -88,7 +102,7 @@ Limits and counter-evidence.
 - Users. [[kasper-2025-ingroup-outgroup-sharing]] ran three experiments, N = 609. US partisans said they would rather share posts favouring their own party. The outcome is stated intention, so it limits the claim to observed engagement; it does not refute it.
 - Measure. The 2021 study counts out-group words, not attacks as such. Only the 2024 study compares attacks with praise directly, and it covers Twitter only.
 - Country. [[martin-gutierrez-2024-in-party-love]] found the reverse at community level in Spain. Nothing here extends beyond the United States.
-- Ranking. No source separates user choice from what the feed shows.
+- Ranking. Neither study behind this claim separates what users choose from what the feed puts in front of them. One audit in the library does so, for exposure and not for engagement. Set against a time-ordered baseline, Twitter's engagement ranking showed 806 US users more emotional posts hostile to the out-group, and the users did not prefer the political posts it picked ([[milli-2025-engagement-divisive-content]], Method; Key findings). It samples each user's own timeline, not politicians' posts as such, and it counts no likes or shares. So ranking can raise what is seen; whether it produces the engagement edge in this claim is not tested by any note in the library.
 
 ## What would change the grade
 

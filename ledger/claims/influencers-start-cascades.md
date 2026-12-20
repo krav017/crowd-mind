@@ -5,10 +5,10 @@ claim: A few special influencers start most cascades
 grade: contested
 supporting: [aral-2012-influential-susceptible, banerjee-2013-diffusion-microfinance, beaman-2021-network-targeting]
 opposing: [watts-2007-influentials, bakshy-2011-everyones-influencer, goel-2016-structural-virality, cha-2010-million-follower-fallacy, kim-2015-network-targeting-trial]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 review:
@@ -20,6 +20,22 @@ review:
     - "red-team 2026-12-13: the file said Beaman 2021 had no note; it has one, now linked and listed as supporting"
     - "red-team 2026-12-13: added the randomized trial kim-2015-network-targeting-trial, already in the library, where seeding the most connected villagers did no better than random seeding; it was missing from the opposing side"
     - "red-team 2026-12-13, minor: the Aral and Walker abstract ties age and marital status to susceptibility, not to influence; sentence corrected"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T3: T3-11 (A1103)'
+  opened:
+  - 'library/bench/kim-2015-network-targeting-trial.md, read in full (verified: true, status verified, evidence_type large-preregistered, group christakis-fowler-honduras).'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25952354&rettype=abstract&retmode=text (200): cluster randomised trial, NCT01672580, 32 villages, 5773 people, endpoint is the share of products redeemed by the whole village; high-degree seeding no better than random for either product.'
+  - 'Frontmatter of all 8 listed notes: evidence_type is primary-study or theory for 7; kim-2015 is the only large-preregistered one; none is a replication or meta-analysis.'
+  changes:
+  - 'Why this grade, Not solid paragraph: the line that no large preregistered study sat on either side contradicted the opposing list. It now says none supports the claim, names the registered trial on the opposing side, and states what that trial measures.'
+  - 'Seeding paragraph: one 8-token run shared with the beaman-2021 abstract reworded; no fact changed.'
+  lists: unchanged.
+  grade_effect: 'none; contested stands. Solid rule re-applied to supporting: three primary studies, no replication, meta-analysis or large preregistered study.'
+  twins: 'python3 tools/twins.py --slug kim-2015-network-targeting-trial: one card, map/4-collective-dynamics/networks/network-degree-and-hubs.md, already calls it a registered cluster randomised trial; no other ledger file cites it.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -31,9 +47,9 @@ Opposition to the strong form. [[watts-2007-influentials]] is simulation only. U
 
 Big accounts matter as broadcasters. That is closer to mass media than to one spark lighting a chain. [[katz-1955-personal-influence]] is the historical origin. Its content was read from a secondary page only, so it is not counted as evidence.
 
-Not solid: no replication, meta-analysis or large preregistered study on either side. Not dead: randomized and field evidence shows that who is seeded matters.
+Not solid: no replication, meta-analysis or large preregistered study supports the claim. The one registered trial in the lists is on the opposing side. [[kim-2015-network-targeting-trial]] is a registered cluster randomised trial in 32 Honduran villages with 5,773 people (note, Method). It compares seeding rules by how much of a product a whole village took up. It does not count who started which chain, so it tests the seeding form of the claim and not the cascade form. It comes from one group and has no independent replication (note, Replication and critique). Not dead: randomized and field evidence shows that who is seeded matters.
 
-Seeding trials are mixed on who the right seeds are. Hinz and colleagues (2011, doi 10.1509/jm.10.0088, abstract opened on OpenAlex, no note yet) found that seeding well-connected people worked best in two small field experiments and in a campaign with more than 200,000 customers. They reached more people but did not persuade better. [[beaman-2021-network-targeting]] found that targeting network-central farmers mattered in a field experiment in 200 villages in Malawi. Against this, [[kim-2015-network-targeting-trial]] randomized seeding rules across villages in Honduras. Seeding the people with the most ties did no better than random seeding for either product tested. Seeding friends named by random villagers did beat random seeding for one product. So who is seeded matters, but the most connected people are not reliably the best seeds.
+Seeding trials are mixed on who the right seeds are. Hinz and colleagues (2011, doi 10.1509/jm.10.0088, abstract opened on OpenAlex, no note yet) found that seeding well-connected people worked best in two small field experiments and in a campaign with more than 200,000 customers. They reached more people but did not persuade better. [[beaman-2021-network-targeting]] found that targeting network-central farmers mattered in a 200-village field experiment in Malawi. Against this, [[kim-2015-network-targeting-trial]] randomized seeding rules across villages in Honduras. Seeding the people with the most ties did no better than random seeding for either product tested. Seeding friends named by random villagers did beat random seeding for one product. So who is seeded matters, but the most connected people are not reliably the best seeds.
 
 ## What would change the grade
 

@@ -5,12 +5,24 @@ claim: Likes and shares teach users to express more moral outrage over time
 grade: contested
 supporting: [brady-2021-social-learning-outrage, lindstrom-2021-reward-learning-social-media]
 opposing: [brady-2023-overperception-outrage]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T3: T3-18 (line beside A1140), wording only'
+  opened:
+  - 'library/frontier-2020s/brady-2021-social-learning-outrage.md, Replication and critique: no independent direct replication found; all outrage-specific evidence from one group.'
+  changes:
+  - 'Why this grade, search paragraph: the universal line on opposing studies is scoped to the dated search.'
+  lists: unchanged.
+  grade_effect: none; contested stands.
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -28,7 +40,7 @@ Counter-evidence and limits, stated fairly:
 - [[brady-2023-overperception-outrage]], from the same lab, shows readers see more outrage than authors report feeling. Part of the apparent rise in outrage is perception.
 - Twitter in the study period is one platform at one time.
 
-My search on OpenAlex (2026-12-13) found no failed replication and no independent replication. No strong opposing study exists. The grade reflects missing confirmation, not known refutation.
+My search on OpenAlex (2026-12-13) found no failed replication and no independent replication. No strong opposing study was found in that search. The grade reflects missing confirmation, not known refutation.
 
 ## What would change the grade
 

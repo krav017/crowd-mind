@@ -5,10 +5,10 @@ claim: "In United States data from 2016 and 2020, a minority of users accounted 
 grade: solid
 supporting: [grinberg-2019-fake-news-twitter, bergeron-boutin-2026-untrustworthy-sources-meta, deverna-2024-superspreaders-low-credibility, guess-2020-untrustworthy-websites, baribi-bartov-2024-supersharers]
 opposing: [moore-2023-untrustworthy-websites-2020]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -17,14 +17,33 @@ review:
     - "second red-team pass: abstracts re-fetched on OpenAlex and PubMed; the Meta, DeVerna and Guess numbers in this file re-read in the PMC and PLOS full texts; no number changed and no retraction found. Three caveats added to Limits: the DeVerna tweet sample is not limited to the United States, the Twitter exposure figure rests on one 2016 study, and the Facebook and Instagram figures rest on one study. Grade unchanged."
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from fake-news-exposure-is-concentrated: three first authors with three separate datasets report a user-share statistic, and one of them is a large preregistered whole-platform study"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T3: T3-12 (A1203)'
+  opened:
+  - 'library/frontier-2020s/dahlke-2026-ai-untrustworthy-websites-2024.md, read in full (verified: true; note status draft after a wording pass; group moore-dahlke-hancock-yougov-pulse, shared with moore-2023 in the opposing list).'
+  - 'https://api.crossref.org/works/10.31234/osf.io/qtdmg_v1 (200) and the PDF https://osf.io/download/jnakm/ (200): 16.5%, 26.1% and 44.3% on printed p. 7; 22.8 to 46.0 with interval 23.4 to 68.6, one-tailed, on p. 8. Text search of the PDF for a top-share statistic (top 1, top 10, account for, gini): none in the main text.'
+  - 'library/frontier-2020s/altay-2026-misinformation-prevalence-review.md, read in full (verified: true, status verified, evidence_type review).'
+  - 'PDF https://osf.io/download/6aad58a2b9bb74b5ddebb275/ (200): abstract p. 1 (median 70% for the top 1%); results section and Figure 5 caption (5 studies give exactly the top 1%, range 37-80%); discussion (video and messaging platforms almost without logged exposure data).'
+  - 'library/frontier-2020s/chen-2023-youtube-subscriptions.md, read in full (verified: true; note status draft after a wording pass).'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10468121 (200): Results, Fig. 2 paragraph: 1.7% (0.0 to 5.6) and 0.6% (0.0 to 4.6) of participants for 80% of time.'
+  changes:
+  - 'What would change the grade, last paragraph: the lines that video platforms and every year after 2020 were untested, and that no meta-analysis exists, are replaced by four dated bullets that say what the library holds for messaging apps, for 2024, for video and for pooling, each with its limit.'
+  - 'Why this grade: two runs of 7 or more tokens shared with the bergeron-boutin-2026 and deverna-2024 full texts reworded (user shares on the two Meta platforms; the tweet sample); no fact changed.'
+  lists: 'unchanged. dahlke-2026 is a 2024 wave, outside the years in the claim sentence, and reports no user share. chen-2023 classes channels by type, not sources by a trust list. altay-2026 summarises primary studies that are already listed. All three are cited in the body only.'
+  grade_effect: 'none; solid stands. Rule re-applied from the note frontmatter on 2026-12-20: five supporting notes, all verified true; deverna-2024 shares no author with the others; bergeron-boutin-2026 is typed large-preregistered; grinberg-2019 and baribi-bartov-2024 are one group. At least two independent units and one large preregistered study.'
+  twins: 'python3 tools/twins.py for the three slugs: copies in frontier/frontier-misinformation-and-correction.md and frontier/review.md already carry the 2024 wave, the review and the YouTube shares; no other ledger file cites dahlke-2026 or altay-2026. ledger/claims/fake-news-exposure-is-concentrated.md line 51 holds for its own measure and was not changed.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
 Parent claim: [[fake-news-exposure-is-concentrated]]
 
-Three teams with separate data report how volume is spread across users. [[grinberg-2019-fake-news-twitter]]: among registered voters on Twitter in 2016, 1% received 80% of exposures and 0.1% produced nearly 80% of shares. [[bergeron-boutin-2026-untrustworthy-sources-meta]]: among all active adult users in 2020, 23% of Facebook users and 11% of Instagram users accounted for 80% of exposure. It is a large preregistered project and meets the rule. [[deverna-2024-superspreaders-low-credibility]]: in a 10% sample of 2020 tweets, removing the top 1,000 accounts, 0.25% of posters, removed 73 to 78% of retweeted low-credibility content. [[guess-2020-untrustworthy-websites]] adds web browsing in 2016: 62% of visits came from the 20% with the most conservative diets. [[baribi-bartov-2024-supersharers]] repeats the Twitter result for 2020 inside the first group.
+Three teams with separate data report how volume is spread across users. [[grinberg-2019-fake-news-twitter]]: among registered voters on Twitter in 2016, 1% received 80% of exposures and 0.1% produced nearly 80% of shares. [[bergeron-boutin-2026-untrustworthy-sources-meta]]: among all active adult users in 2020, 23% of users on Facebook and 11% on Instagram accounted for 80% of exposure. It is a large preregistered project and meets the rule. [[deverna-2024-superspreaders-low-credibility]]: in a 10% sample of 2020 tweets, removing the top 1,000 accounts, 0.25% of posters, removed 73 to 78% of retweeted low-credibility content. [[guess-2020-untrustworthy-websites]] adds web browsing in 2016: 62% of visits came from the 20% with the most conservative diets. [[baribi-bartov-2024-supersharers]] repeats the Twitter result for 2020 inside the first group.
 
-Limits. The skew differs by platform by more than a factor of ten. On Facebook it is a fifth of users, not a fringe. The Meta study shares two co-authors with the browsing study and its data cannot be re-run by outsiders. It also lists the senior author of the 2016 Twitter study among its 30 authors (author list opened at https://api.openalex.org/works/doi:10.1126/sciadv.adz6502 by the reviewer). The first authors and the datasets differ, so the rule is still met, and the Indiana Twitter study shares no author with either. The DeVerna unit is accounts, outlets included, not people. Its tweets are a 10% sample of all public tweets, not limited to accounts in the United States. The Twitter exposure figure rests on one study, [[grinberg-2019-fake-news-twitter]], for 2016; the other Twitter sources measure sharing. The Facebook and Instagram figures rest on one study. A user-share figure for sharing exists for Twitter only; [[guess-2019-fake-news-facebook]] measured sharing on Facebook and its abstract gives no such figure. The Meta paper states that Meta changed its policies during the data period, so its levels describe that period. Sources are defined by lists.
+Limits. The skew differs by platform by more than a factor of ten. On Facebook it is a fifth of users, not a fringe. The Meta study shares two co-authors with the browsing study and its data cannot be re-run by outsiders. It also lists the senior author of the 2016 Twitter study among its 30 authors (author list opened at https://api.openalex.org/works/doi:10.1126/sciadv.adz6502 by the reviewer). The first authors and the datasets differ, so the rule is still met, and the Indiana Twitter study shares no author with either. The DeVerna unit is accounts, outlets included, not people. Its tweets are a one-in-ten sample of public tweets, not limited to accounts in the United States. The Twitter exposure figure rests on one study, [[grinberg-2019-fake-news-twitter]], for 2016; the other Twitter sources measure sharing. The Facebook and Instagram figures rest on one study. A user-share figure for sharing exists for Twitter only; [[guess-2019-fake-news-facebook]] measured sharing on Facebook and its abstract gives no such figure. The Meta paper states that Meta changed its policies during the data period, so its levels describe that period. Sources are defined by lists.
 
 Strongest counter-evidence: [[moore-2023-untrustworthy-websites-2020]] found 26.2% of Americans visited an untrustworthy site at least once in 2020. Concentrated volume does not mean rare contact, and it says nothing about harm.
 
@@ -37,4 +56,11 @@ Down to contested:
 
 The claim must be narrowed further, not downgraded, if data from another country show a flat distribution. It covers the United States only.
 
-Still untested: closed messaging apps, video platforms, and any year after 2020. No meta-analysis exists. A figure for sharing on Facebook or Instagram would let the sentence cover sharing on all three platforms.
+Outside the sentence, as of 2026-12-20:
+
+- Closed messaging apps: no note in the library measures who accounts for the volume there. A systematic review of 443 studies found almost no logged exposure data for video or messaging platforms ([[altay-2026-misinformation-prevalence-review]], Key findings, pp. 11-12).
+- After 2020: the library holds one browsing panel, from the 2024 election. It comes from the team behind the 2020 panel in the opposing list, so it is not an independent leg. Of 1,069 US adults (p. 25), 16.5% visited an untrustworthy site, against 26.1% in the 2020 wave, and the exposed made 46.0 visits on average, up from 22.8 ([[dahlke-2026-ai-untrustworthy-websites-2024]], Key findings, pp. 7-8). The interval on 46.0 runs from 23.4 to 68.6 and the test is one-tailed. The authors read the pattern as heavier use by fewer people. The note records no share of volume held by a top group of users, so the 2024 wave cannot be set beside the user shares in the claim sentence. It is a preprint.
+- Video: the nearest measure sorts channels by type, not by a trust rating of sources. In a 2020 US panel of 1,181 people, 1.7% of participants supplied 80% of the minutes on alternative-channel videos and 0.6% on extremist-channel videos, with intervals of 0.0 to 5.6 and 0.0 to 4.6 ([[chen-2023-youtube-subscriptions]], Key findings; Results, Fig. 2). No note applies a source list to video viewing.
+- Pooling: no pooled meta-analysis is in the library. The systematic review reports study-level medians. Across the 5 studies that state a share for exactly the top 1% of users, the median share of exposure or sharing is 70%, range 37% to 80% ([[altay-2026-misinformation-prevalence-review]], Key findings, pp. 1, 9). 13 of its 19 concentration studies use Twitter/X (p. 4). It is a single-author preprint, and its examples draw on [[grinberg-2019-fake-news-twitter]] and [[guess-2020-untrustworthy-websites]], which are already in this claim (note, Replication and critique). It agrees with the Twitter half of the sentence and adds no independent leg.
+
+A figure for sharing on Facebook or Instagram would let the sentence cover sharing on all three platforms.

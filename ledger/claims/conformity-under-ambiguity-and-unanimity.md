@@ -26,6 +26,20 @@ skeptic_fix_p8:
   grade_effect: none; contested stands. The up test asks for a replication of Sherif read on a primary page plus a study that varies ambiguity; this is neither.
   twins: 'python3 tools/twins.py --slug abrams-1990-self-categorization-influence: copies in map/2-social-influence/conformity/ (informational-conformity, normative-conformity) agree; no other ledger file cites sherif-1936.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-20
+    triage:
+    - 'absence-triage-T3: T3-15 (A1056)'
+    opened:
+    - 'Current body read first: the morning pass had already added the 1990 autokinetic experiment to the ambiguity paragraph.'
+    - 'library/bench/abrams-1990-self-categorization-influence.md, read in full; https://api.openalex.org/works/doi:10.1111/j.2044-8309.1990.tb00892.x (200), abstract rebuilt again: three paradigms, no sample sizes or effect sizes; is_retracted false.'
+    - 'Library grep for autokinetic and Sherif: sherif-1936-social-norms, abrams-1990-self-categorization-influence, abrams-1990-knowing-what-to-think (a second, draft note for the same DOI); the other hits name Sherif in passing.'
+    changes:
+    - 'New search paragraph: the line that no replication of the convergence result could be read is replaced by a scoped absence line with its search, pointing to the one later run of the task.'
+    - 'What would change the grade, first bullet: now asks for an independent direct replication and says the 1990 test does not count.'
+    lists: unchanged; abrams-1990 stays in neither list, for the reason in the morning record.
+    grade_effect: none; contested stands.
+    twins: 'no other ledger file cites sherif-1936-social-norms; the two conformity cards in map/2-social-influence/conformity/ describe the 1990 test the same way.'
 ---
 ## Why this grade
 
@@ -43,14 +57,14 @@ The effect is also not a constant. [[perrin-1981-asch-child-of-time]] saw compli
 
 Last, the word "conform" overstates. About two thirds of critical answers stay independent. [[friend-1990-asch-misinterpretation]] shows that textbooks inflated the yielding story over time.
 
-New search, 2026-12-13. The librarian looked for the missing evidence. The grade stays contested. Ambiguity: the advice-taking meta-analysis [[bailey-2022-weight-of-advice-meta]] and the experiments in [[baron-1996-task-importance]] suggest people lean more on others when unsure. The advice result held only for advisers of neutral quality, in private and with no group present. The Baron result rests on one lab. [[lalancette-1990-asch-fails-again]] made Asch stimuli more ambiguous and saw no conformity. No replication of Sherif's convergence result could be read on a primary page. Unanimity: no abstract is retrievable for the Allen and Levine dissenter studies, and [[bond-2005-group-size-conformity]] does not report on dissenters, so no independent confirming test is in the library. [[capuano-2024-conformity-systematic-review]] confirms the bare effect in 48 articles since 2004 and pools no effect sizes.
+New search, 2026-12-13. The librarian looked for the missing evidence. The grade stays contested. Ambiguity: the advice-taking meta-analysis [[bailey-2022-weight-of-advice-meta]] and the experiments in [[baron-1996-task-importance]] suggest people lean more on others when unsure. The advice result held only for advisers of neutral quality, in private and with no group present. The Baron result rests on one lab. [[lalancette-1990-asch-fails-again]] made Asch stimuli more ambiguous and saw no conformity. No direct replication of Sherif's convergence result is in the library (searched: library grep 2026-12-20 for autokinetic and Sherif; three notes, [[sherif-1936-social-norms]], [[abrams-1990-self-categorization-influence]] and a draft second note for the same 1990 paper). The 1990 run of his task described above is a moderation test by the self-categorization group, read from the abstract, with no effect sizes. Unanimity: no abstract is retrievable for the Allen and Levine dissenter studies, and [[bond-2005-group-size-conformity]] does not report on dissenters, so no independent confirming test is in the library. [[capuano-2024-conformity-systematic-review]] confirms the bare effect in 48 articles since 2004 and pools no effect sizes.
 
 Narrow version graded solid: [[asch-minority-yields-to-wrong-majority]]
 
 ## What would change the grade
 
 Up to solid:
-- A verified source note for a replication of Sherif's convergence result, read on a primary page, plus one study that varies stimulus ambiguity and finds more yielding as ambiguity rises.
+- A verified source note for an independent direct replication of Sherif's convergence result, read on a primary page, plus one study that varies stimulus ambiguity and finds more yielding as ambiguity rises. The 1990 moderation test is neither.
 - A verified test of the unanimity effect by a lab other than Asch's that finds a dissenter cuts yielding.
 - Or split the claim. "A minority of answers yield to a wrong majority" would grade solid today on Asch, Bond and Franzen.
 

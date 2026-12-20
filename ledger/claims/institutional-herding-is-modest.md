@@ -29,6 +29,18 @@ skeptic_fix_p8:
   grade_effect: none; contested stands. The dead test needs a bias toward zero; the note records a bias of unread direction.
   twins: 'python3 tools/twins.py --slug frey-2014-measuring-fund-herding: the copy in map/6-markets/herding/institutional-herding.md agrees; no other ledger file cites wermers-1999 or lakonishok-1992.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-20
+    triage:
+    - 'absence-triage-T3: T3-17 (A1105)'
+    opened:
+    - 'library/bench/cipriani-2009-herding-professionals.md, read in full (verified: true; note status draft; evidence_type replication; group cipriani-guarino-lab).'
+    - 'https://api.openalex.org/works/doi:10.1162/jeea.2009.7.1.206 (200): abstract rebuilt; two treatments, seldom herd when the price adjusts, more herding under event uncertainty but less than theory predicts; no sample size; is_retracted false.'
+    changes:
+    - 'Why not solid: the absence line is scoped to fund trading data, and the one replication held nearby, a laboratory market with professionals, is described with what it does and does not repeat.'
+    lists: 'unchanged. cipriani-2009 is in neither list: it tests herding by professionals in a laboratory market, not the size of herding in institutional holdings.'
+    grade_effect: 'none; contested stands. Solid rule re-applied: the two supporting notes are primary studies that share one measure; neither is a replication, meta-analysis or large preregistered study. Listing the laboratory replication as support would meet the count in name only, because it replicates a different finding.'
+    twins: 'python3 tools/twins.py --slug cipriani-2009-herding-professionals: map/6-markets/herding/institutional-herding.md line 66 already carries the same sentence; ledger/claims/rational-herding-and-fragile-cascades.md describes it as a same-lab replication, which agrees.'
 ---
 ## Why this grade
 
@@ -49,7 +61,7 @@ Against:
 
 Limits on both sides. Trading together is not proof of imitation; shared news gives the same pattern, as [[bikhchandani-2000-herd-behavior-financial-markets]] stresses. The theory in [[scharfstein-1990-herd-behavior-investment]] explains why managers might herd and says nothing about size. The sizes of the herding measures were not read on any opened page.
 
-Why not solid: no replication, meta-analysis or preregistered study is in the library, and the two supporting studies share a measure that later work disputes ([[frey-2014-measuring-fund-herding]], [[sias-2004-institutional-herding]]). Why not dead: both findings are real and uncontradicted on their own terms.
+Why not solid: no replication, meta-analysis or preregistered study of herding in fund trading data is in the library, and the two supporting studies share a measure that later work disputes ([[frey-2014-measuring-fund-herding]], [[sias-2004-institutional-herding]]). The one replication held nearby is a laboratory market. Financial professionals seldom herded when the price adjusted to orders. They herded more, though less than theory predicts, when they could not tell whether an information event had happened ([[cipriani-2009-herding-professionals]], Method; Key findings; abstract only, no sample size). It repeats the same lab's student experiment with a new subject pool. It does not repeat the fund-holdings studies, so it says nothing about the size of herding in real portfolios or about the disputed measure. Why not dead: both findings are real and uncontradicted on their own terms.
 
 ## What would change the grade
 
