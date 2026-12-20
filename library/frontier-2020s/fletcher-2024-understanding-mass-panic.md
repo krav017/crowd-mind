@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,19 @@ review:
     - "evidence_type theory is honest: the abstract describes a conceptual model built from case studies with no stated search or test."
   fixes:
     - "'quarantelli-1954-panic ... find panic rare' overstated that note, whose abstract gives no frequency; reworded."
+redteam_r7:
+  verdict: pass
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1177/19367244241245702 (200): title, Fletcher and Aunger, Journal of Applied Social Science 18(2) 288-308, 2024, is_retracted false, 6 citing works; abstract rebuilt.'
+  - 'https://api.crossref.org/works/10.1177/19367244241245702 (200): same record; no update-to, updated-by or relation; updates filter empty.'
+  - 'https://researchonline.lshtm.ac.uk/id/eprint/4681023/1/Fletcher-etal-2024-Understanding-mass-panic.pdf (200, 21 pages, CC BY; every page has a text layer): Introduction, definitions and Methods read.'
+  - 'Titles of all 5 works citing it on OpenAlex: none is a reply, comment or critique.'
+  checked:
+  - 'Every Key findings bullet matches the abstract. The full text supports the Weak points: cases were found by a library and journal search on mass panic or mass hysteria and compared as case studies (Methods); nine cases are listed in Table 3; there is no quantitative test. The authors themselves set stampedes and physical disasters apart from mass panic, which fits the What it changes scope sentence.'
+  - evidence_type theory and access open are right. No 7-word run shared with the abstract or full text.
+  fixes: 'None. Optional for the librarian: Method could record the full-text search terms and the nine cases.'
 ---
 ## Thesis
 Mass panic is real and can be modelled. It shows up as contagious behaviour such as avoiding social contact, bank withdrawals and panic buying, and it spreads because people copy each other when a crisis is uncertain.

@@ -14,7 +14,7 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -58,6 +58,20 @@ review_r6sign:
     - "Thesis said interaction 'did not measurably change Americans'' attitudes. The abstract reports no evidence of a substantial effect, in Twitter users in late 2017. Narrowed to 'showed no substantial effect on the political attitudes or behaviour of the American users studied', with 'in late 2017'."
     - "Key findings: 'the trolls failed to sow discord' dropped the abstract's hedge ('might have'). Now 'may have sown little discord because they mostly preached to the already convinced'."
     - "What it changes in the map: 'both find nothing' narrowed to 'both find no meaningful effect', matching the two abstracts."
+redteam_r7:
+  verdict: fail
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'https://api.crossref.org/works/10.1073/pnas.1906420116 (200): PNAS 117(1) 243-250; no update-to, updated-by or relation; updates filter empty.'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.1906420116 (200): eight authors, is_retracted false; abstract rebuilt; 1,239 users, 6 measures, one month, late 2017 match.'
+  - Title screen of the 282 works citing it on OpenAlex (first 200 returned) for IRA, troll, Russia and influence terms; abstracts opened for doi 10.1145/3449164, 10.7249/rra704-3, 10.1093/jcmc/zmab022 and 10.1093/joc/jqac037.
+  reasons:
+  - 'What it changes in the map: ''It is one of two independent individual-level tests of troll influence, and both find no meaningful effect.'' No search backs the count, and it is false as stated. Dutta, Hanscom, Zhang and Han 2021 (Proceedings of the ACM on Human-Computer Interaction, CSCW, doi 10.1145/3449164; abstract opened at OpenAlex) compared Twitter users'' behaviour in the year before and after first contact from an IRA account and report statistically significant changes on most measures (tweet count, sentiment, mentions of the two 2016 candidates), larger for users who engaged with the IRA. Bail''s six measures include behaviours, so this is the same kind of outcome. A reader is told every individual-level test is null.'
+  - The same gap weakens 'The opposite reading rests on time-series correlation in [[ruck-2019-ira-twitter-polls]]' in Replication and critique.
+  - 'Fix needed: scope both sentences to the library (''one of two individual-level tests with notes in the library''), and name Dutta 2021 as an outside find, not support, with its design limit (a before-and-after comparison of contacted users, behaviour not attitudes, no randomisation). Twins to check: frontier/frontier-generative-ai-and-synthetic-crowds.md Shown 3 (says attitude, so it holds), ledger/claims/troll-farms-shift-opinion.md, library/bench/mueller-2019-russian-interference-report.md, howard-2018 and ssci-2019 Replication and critique (''Individual-level studies found no ...'').'
+  checked: All other statements match the abstract; no 6-word run shared with the abstract.
+  not_changed: Body not edited.
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter in late 2017 showed no substantial effect on the political attitudes or behaviour of the American users studied. The trolls mostly reached people who were already polarized.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,20 @@ review:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: the replication label is conceptual, not direct"
     - "2026-12-13: sample, question counts and confirmed-forecaster counts added from the full text (PMC7333631); replication type kept as conceptual"
+redteam_r7:
+  verdict: fail
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ejor.2020.06.042%22&format=json&resultType=core (200): title, four authors, EJOR 289(1) 107-117, PMC7333631; abstract read.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): full text read, sections 3, 4.1, 4.3 and 5.'
+  - 'https://api.openalex.org/works/doi:10.1016/j.ejor.2020.06.042 (200) and https://api.crossref.org/works/10.1016/j.ejor.2020.06.042 (200): is_retracted false; no update-to or relation; updates filter empty; 28 citing works, none a reply.'
+  reasons:
+  - 'Key findings, second bullet: ''A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.'' The full text the note cites says otherwise (section 4.3, Fig. 3 and the text after it): each group had the same number of superforecasters, one; group B, with the extra training, had more top forecasters in the 10% bin (9 against 7) and the 25% bin (24 against 14), but the authors state these differences are not statistically significant, for all four metrics, and conclude that more training does not necessarily lead to more top forecasters. Only the stochastic-dominance tests on the whole score distribution favour group B, and section 5 says the RQ2 evidence was sufficient only for the whole distribution. The bullet repeats the abstract''s framing against the body of the paper. Fix: state the equal superforecaster count, the non-significant bin differences and the distribution-level result, each at its section.'
+  - 'Copied wording. Method: ''The abstract reports a starting pool of 314 experts and an identification phase of 9 months.'' It shares the 9-word run ''pool of 314 experts and an identification phase of'' with the abstract. Fix: rewrite in own words.'
+  - 'Twins that repeat the training reading and need the same fix: library/bench/chang-2016-forecasting-training.md line 46 (''reports a positive training signal from a different team, labelled preliminary''); map/5-judgment-uncertainty/forecasting-mimesis/forecasting-and-calibration.md line 61; ledger/claims/forecasting-skill-is-real-and-trainable.md line 14 (grade_history reason).'
+  checked: '195 of 314 fully engaged (64%), 86 and 109 by group, 14 questions (6 and 8), Brier scoring, 2 confirmed in the top 2% and 8, 16 and 38 in the 5%, 10% and 25% bands, more than 5,000 participants and 260 superforecasters: all match the full text. No preregistration found.'
+  not_changed: Body not edited.
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.

@@ -95,6 +95,16 @@ recheck_r6:
     - "Why it is plausible: 'In some of the cinema and university drills' shared a 7-word run with the Forssberg text; now 'In some cinema and university drills'."
   twins:
     - "frontier/review.md line 588: 'staff guidance beating alarms' cites van-der-wal-2021 at abstract level, with no composite-only qualifier and no timed null (T-R)."
+redteam_r7:
+  verdict: pass
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'proulx-1991 (Table 1 times, staff knew of the drill, wrong route), van-der-wal-2021 (odds ratios 0.33, 1.01, 0.38, 0.47; 126 videos, 78 timed, 14 live announcements; 20.0% against 41.9%, 48.8% against 28.2%, 35%), forssberg-2019 (Table 6: 64.4, 44.0 with 891, 32.5 with 880, 46.6 with 62, 65.4 with 84; 14 and 10 drills in Table 3), averill-2005 and drury-2020 notes, at the locations given.'
+  - 'Library grep for evacuation with staff, warden, announcement, public address or instruction: 6 notes, none a staff-against-PA test.'
+  - 'OpenAlex from 2022: evacuation drill staff face-to-face instruction versus voice announcement pre-movement time; fire warden verbal instruction public address comparison evacuation response time experiment. Only the 2025 VR exit-choice study already listed.'
+  checked: 'Power arithmetic re-run: ln(1/0.8) = 0.223; 2 x (1.96 + 0.84)^2 / 0.223^2 = about 315 sigma^2; 16 zones need sigma at most about 0.225. 20% of 64.4 s is about 13 s; the night-club gap is 28.7%. Confirms and Refutes are exact complements; precondition (a) to (e); Searched section; grade hypothesis.'
+  fixes: None.
 ---
 
 Part of [[frontier-crowd-safety-and-dynamics]].

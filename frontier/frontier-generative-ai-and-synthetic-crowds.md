@@ -2,7 +2,7 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -211,6 +211,20 @@ recheck_r6:
     - "No 7-word run shared with the abstracts of the nine notes above (re-fetched 2026-12-20, script check)."
   opened:
     - "OpenAlex works records for doi 10.3758/s13421-019-00948-y, 10.1017/xps.2026.10032, 10.1017/psrm.2025.10040, 10.1038/s41467-021-25953-1, 10.1093/pnasnexus/pgaf325, 10.1038/s41598-026-66242-5, 10.1126/science.aea3884; arXiv API records 2611.36730 and 2608.11794 (all 200)"
+redteam_r7:
+  verdict: fail
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - All 72 body wikilinks resolved by script; every linked library note verified; grade labels beside cards and claims match their files.
+  - Numbers in every Shown, Suspected and Unknown paragraph traced by script to the cited notes; misses were outside finds only (Krishna, Sadasivan, Yang and Menczer, Wittenberg, the 2026 PNAS petition study).
+  - library/frontier-2020s/velez-2026-stealth-ai-persuasion.md, Thesis, Method and Key findings, read in full.
+  - frontier/hypothesis-ai-persuasion-edge-fades.md, What is already tested, Velez bullet (twin).
+  - Library greps for perceived majority or consensus, deepfake, watermark or provenance, and word-bounded troll and bot; no note answers Unknown bullets 1, 2, 3, 6 or 7.
+  reasons:
+  - 'Unknown, bullet ''What happens outside paid, single-issue settings'': ''Still unmeasured in the library: unpaid users; other issues, including salient ones; ...''. The cited note records a second issue. velez-2026-stealth-ai-persuasion, Key findings, ''Pilot with a directed task, not preregistered'' (paper footnote 9; Appendix H, Table A2): 4,423 participants, nine days in July 2026, a prompt that argued social media benefits mental health; 0.168 SD while the prompts were live, 0.101 SD three weeks later, about 0.03 SD and not significant about nine weeks after removal. The twin hypothesis file already records it (hypothesis-ai-persuasion-edge-fades, What is already tested, Velez bullet). A reader would conclude that covert chatbot persuasion has been measured on one issue only, and would miss that the same kind of prompt moved attitudes about five times as much when the task forced the topic.'
+  - 'Fix needed: drop ''other issues'' from the unmeasured list or narrow it to ''salient issues, and other issues outside a directed task'', and record the pilot in this bullet with its limits (paid, directed task, not preregistered) at the note''s location. Check that the Shown setting paragraph and What changed bullet 1 stay true with the pilot named.'
+  not_changed: Nothing in the body was edited; the owner fixes it and a recheck follows.
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

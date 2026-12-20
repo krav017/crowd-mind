@@ -148,6 +148,17 @@ recheck_r6b:
     - "https://api.openalex.org/works/doi:10.1016/j.jretconser.2020.102203 (200; no abstract)"
   fixes:
     - "Searched, Prentice sentence: 'the paper does not say the spending data come from cards' narrowed to 'the paper's text does not say ...'. The body never says cards, but the reference entry for ANZ Research points to a web page under a credit-cards path, so the narrower wording is the one that holds."
+redteam_r7:
+  verdict: pass
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'All cited notes: keane-2021, oconnell-2021, rose-2023, brackley-2025, nagy-2025, bentall-2021, institute-for-government-2021, fletcher-2024, drury-2020, haghani-2019; numbers traced by script and by reading (Keane 19%, 30% day 2, 20% on 13 March, 1 April not significant, a half to two thirds; O''Connell 17,093, 14 March, over 80% and nearly 75%; Brackley 209, 82%, 62, 64% of 125, 10 and 13 March; Bentall 70.3% and 53.3%).'
+  - 'Fletcher 2024 open full text (LSHTM repository PDF, 21 pages, all pages with text): Methods, search on mass panic or mass hysteria, comparative case design, no test; matches the Why it is plausible sentence.'
+  - 'Library grep for panic buying, stockpil, hoard, over-purchas and toilet paper: 8 notes, all already used.'
+  - 'OpenAlex from 2021: panic buying regional lockdown announcement media coverage scanner sales; stockpiling announcement effect versus social media shortage reports purchases COVID-19 regions; panic buying contagion news empty shelves event study grocery. No direct test.'
+  checked: 'Reopen bar met: located near-tests; window (10 days, March and April 2020) in the hypothesis sentence; two numbered one-sided Confirms and Refutes as every other result; five-part not-run precondition; power with labelled assumptions A1 to A4 and a seeded simulation (seed 20261214, 2,000 draws per row); Searched section. Arithmetic: 16 March to 1 April is 17 of 61 days. Grade hypothesis. No 7-word run shared with the Fletcher abstract or full text.'
+  fixes: None.
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

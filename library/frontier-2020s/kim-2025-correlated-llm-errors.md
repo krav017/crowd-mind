@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,6 +29,19 @@ review:
         - "arXiv API re-fetched (HTTPS): four authors, posted 9 June 2025, comment 'Accepted to ICML 2025'. OpenAlex lists ICML 2025. 350+ models, two leaderboards plus resume screening, 60% agreement when both err, shared architecture and provider, LLM-as-judge and hiring: all match the abstract."
       fixes:
         - "Thesis said the most accurate models share errors 'most'. The abstract says larger, more accurate models have highly correlated errors, without ranking them as the most correlated. Reworded."
+redteam_r7:
+  verdict: fail
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'http://export.arxiv.org/api/query?id_list=2506.07962 (200): one version, v1 of 9 June 2025, comment Accepted to ICML 2025, four authors.'
+  - 'https://arxiv.org/abs/2506.07962 (200): submission history shows v1 only.'
+  - 'https://api.openalex.org/works/doi:10.48550/arxiv.2506.07962 (200): ICML, pages 30038-30066, is_retracted false; abstract rebuilt.'
+  - 'Title screen of all 306 works citing it on OpenAlex for comment, reply, critique, replication or correlation: no reply or correction; the human-AI forecasting paper (doi 10.1098/rstb.2024.0456) measures human-model correlation, not model-model, and is already in hypothesis-model-ensembles-share-errors.'
+  reasons:
+  - 'Copied wording. Key findings, third bullet: ''Larger, more accurate models have highly correlated errors even across different architectures and providers.'' It shares the 8-word run ''more accurate models have highly correlated errors, even'' with the abstract (''larger and more accurate models have highly correlated errors, even with distinct architectures and providers''). Fix: rewrite in own words, for example ''The bigger and better models erred alike, even when they came from different makers and designs.'''
+  - All numbers and claims otherwise match the abstract (350+ models, two leaderboards and resume screening, 60% agreement when both err, shared architecture and provider, LLM-as-judge and hiring).
+  not_changed: Body not edited.
 ---
 ## Thesis
 Language models from different makers are less different than assumed. When two models are wrong, they are often wrong in the same way, and larger, more accurate models share errors heavily even across makers.

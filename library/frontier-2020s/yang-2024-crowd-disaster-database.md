@@ -129,6 +129,20 @@ second_key_r6:
   fairness: "Fair. It drops the video footage and the access reason, but neither changes the meaning; the old 'No official inquiry reports were used' was not stated on p. 5."
   wording: "Own words; no run of 7 or more words shared with p. 5."
   verdict: "Agree with the skeptic's edit; no change; status stays verified."
+redteam_r7:
+  verdict: pass
+  date: '2026-12-20'
+  reviewer: skeptic
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653 (200): five authors, IJDRR 111, 104653, 2024, is_retracted false, 14 citing works; abstract rebuilt.'
+  - 'https://api.crossref.org/works/10.1016/j.ijdrr.2024.104653 (200): no update-to or relation; updates filter empty.'
+  - https://publikationen.bibliothek.kit.edu/1000172908/154187255 (200, 5,574,416 bytes, 15 pages; characters per page 1,196 to 6,325, p. 7 the lowest, mostly Fig. 3); text searched with line breaks removed.
+  - 'Titles of the 13 works citing it on OpenAlex: two stampede risk models, no reply, comment or correction.'
+  checked:
+  - 'At location in the PDF: 293 collected, 246 through Factiva with 47 solely from Chinese news, 47 more through supplemental Internet sources, at most three news articles per disaster as the data source (p. 6); 1,758 fields, 112 other, 94.90%, completeness 99% (section 6.1); Cohen kappa re-coding of about 10%; 21% for time, 70%, 80%, 73.68% (6.2.5); below 10 casualties for most, 14% over 50, 58.13% in cluster 6 with fire deaths (6.2.6); 70.83% schools in cluster 4, 7% school overall; cluster 4 non-fatal 50% with the body-mass conjecture; panic only in the literature review; data on request. No attendance or crowd-size field found by search.'
+  - 'Citing files agree with the note on how the database was built: hsieh-2009, feliciani-2023, hypothesis-warning-to-stop-interval, frontier-crowd-safety-and-dynamics Shown 4, methods/forecasting.md, methods/fieldwork.md, review.md line 680.'
+  - No 7-word run shared with the abstract or the PDF text.
+  fixes: None.
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
