@@ -28,3 +28,7 @@ New twins: ledger llms-persuade-as-well-as-humans :38, :82, :176 (chen-2026 reco
 ## T-A (pandemic and misinformation), 2026-12-20: done (science-trust file left for T-E2)
 tic-wave hypothesis restated openly (timing claim withdrawn, answered by Jack's monthly series; kept only the 2024+2025 level and views conditions; new dispersion rule; power 0.84, simulation seed 20261220), fresh-falsehood (Aslett Studies 2 and 3 corrected; new Step 1 reanalysis of posted ratings, power about 0.37, cannot confirm or refute), stockpiling (g2 1.1 to 1.4; Prentice 2020 as outside find), pandemic theme (items 2, 14, g2 twins), misinformation theme (items 3, 12; Lewandowsky figures), misinformation-spread card (item 10), echo-chambers card (:51 and a second run).
 Twins for T-R: review.md :376, :377, :386, :394, :448, :631, :646, :658, :661.
+
+## T-E2 (science-trust), 2026-12-20: done
+hypothesis-science-trust-fall-is-partisan: F5-1 handled (seven Table S22 measures; polarisation 0.83 (-0.71 to 2.37) on the gap outcome; control is the 2018 V-Dem index; regional clustering rival; power unchanged with reason).
+Twins pending: pandemic theme :218 (add exploratory Table S22 tests: 2018 polarisation index unresolved on the gap, 0.83 (-0.71 to 2.37), 0.90 (-0.39 to 2.18) with regions), :234 (general 2018 polarisation index tried on the gap, unresolved); review.md :571, :577, :656 (status).
