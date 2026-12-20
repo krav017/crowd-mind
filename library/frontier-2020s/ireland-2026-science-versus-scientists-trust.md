@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: wellcome-global-monitor
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -88,6 +88,19 @@ review_r6sign:
     - "Party test and Replication and critique edits match the PDF. Own words: the 7-word matches left are item labels, predictor names, the tracker name and number runs (script). No quote added. evidence_type primary-study, access open, independence_group wellcome-global-monitor: right."
   fixes:
     - "Key findings, Table S22 polarisation row: 'V-Dem expert-coded index' cut to 'V-Dem index'. The PDF names the source as V-Dem v2cacamps and nowhere says expert-coded (search for 'expert')."
+librarian_fix_r6l2:
+  date: 2026-12-20
+  agent: librarian
+  trigger: "Coordinator request: the Method meta-regression bullet said five 2018 measures and counted log income per head among them, but that predictor carries no year."
+  opened:
+    - "https://osf.io/download/yfc2k/ (HTTP 200, 1,258,100 bytes; 48-page PDF), re-fetched 2026-12-20. Read Data and methods (printed p. 11, PDF p. 12) and Table S22 (supplement p. 14, PDF p. 43)."
+  page_says:
+    - "Printed p. 11 dates the excess-death, vaccine and four political predictors, the political ones to 2018; income per head comes last in that list and has no year."
+    - "Table S22 dates four rows 2018, all from V-Dem (v2x_polyarchy, v2x_freexp_altinf, v2mecenefm, v2cacamps). The income row is log GDP per head at purchasing-power parity, World Bank via Our World in Data, 94 countries, with no year."
+  changes:
+    - "Method, meta-regression bullet: 'five 2018 measures (..., log income per head)' replaced by four V-Dem measures dated 2018 plus log GDP per head at purchasing-power parity (World Bank via Our World in Data), with the remark that the paper gives no year for it. Predictor count stays seven."
+    - "status verified to draft; reviewer_agent cleared for skeptic signing."
+  grade_effect: "none; no number changed. The Key findings row for log GDP already carried no year."
 ---
 ## Thesis
 Trusting "science" and trusting "scientists" are two different things, and they moved apart across the pandemic. In the average country, strong trust in scientists as people held or rose slightly, while strong trust in science as an enterprise fell. Weighted by population, the fall for science alone is not resolved. A survey that asks only about scientists would miss the loss.
@@ -98,7 +111,7 @@ Records opened on 2026-12-13 and re-opened on 2026-12-14: the Crossref record (p
 - Not peer reviewed. The cover page says on 8 November 2026 it went to the journal Public Understanding of Science for review. Single author, no funding declared. The author states he used generative AI tools to help write code and edit text.
 - Data: public microdata of the Wellcome Global Monitor, fielded by Gallup in 2018, 2020 and 2025, roughly 1,000 respondents aged 15 or older in each country and wave (Data and methods, Data and items).
 - Sample: 108 countries asked in all three waves. China was dropped because it moved to an online non-probability panel in 2025, leaving 107 countries and 330,363 respondents in all (same section).
-- No preregistration is reported, and the OSF record says there is none. The paper labels its country-level meta-regressions as exploratory (printed p. 11; Supplementary Table S22, supplement p. 14). For each country, the change from 2018 to 2025 in the strong-trust gap (science "a lot" minus scientists "a lot") is regressed, one predictor at a time, on seven country measures, each standardised: excess deaths in 2020 and 2021, first-dose vaccine coverage in December 2021, and five 2018 measures (electoral democracy, freedom of expression, freedom from media censorship, political polarisation, log income per head). Random-effects meta-regression, first adjusted for interview-mode path, then also for six regions. Results are under Key findings.
+- No preregistration is reported, and the OSF record says there is none. The paper labels its country-level meta-regressions as exploratory (printed p. 11; Supplementary Table S22, supplement p. 14). For each country, the change from 2018 to 2025 in the strong-trust gap (science "a lot" minus scientists "a lot") is regressed, one predictor at a time, on seven country measures, each standardised: excess deaths in 2020 and 2021, first-dose vaccine coverage in December 2021, four V-Dem measures dated 2018 (electoral democracy, freedom of expression, freedom from media censorship, political polarisation), and log GDP per head at purchasing-power parity from the World Bank via Our World in Data, for which neither the table nor the text gives a year. Random-effects meta-regression, first adjusted for interview-mode path, then also for six regions. Results are under Key findings.
 - Main comparison: 2018 against 2025 in the 95 countries interviewed in the same mode both years (67 face-to-face, 28 telephone). Together they hold about 3.96 billion residents aged 15 or older (section Interview mode).
 - Trust items (printed p. 6, Data and items; Supplementary Table S8, supplement pp. 6 to 7):
   - A battery asked how much the person trusted each of these groups, in this order: (1) neighbours, (2) the national government, (3) "scientists in this country", (4) journalists, (5) doctors and nurses. The four answers ran from "a lot" down to "not at all".

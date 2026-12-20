@@ -5,9 +5,9 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
@@ -39,6 +39,18 @@ countersign_r6:
     - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes or the becker-2021 preprint (script check)."
     - "Frontmatter loads with no duplicate keys."
   verdict: "signed; status verified"
+skeptic_fix_r6c:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "Theorist T-B2 pass corrected the twin text in frontier/hypothesis-exchange-helps-mean-hurts-vote.md and frontier/hypothesis-blind-first-forecast-gain.md. The becker-2021 sentence here blurred the preregistered vote-only experiment with the post hoc numeric reanalysis."
+  opened:
+    - "library/frontier-2020s/becker-2021-crowd-classification.md: Method (vote-only experiment preregistered, 20 subjects a trial, 5 tasks x 3 thresholds x 4 replications = 60, no numbers exchanged; reanalysis of Lorenz 2011, Gurcay 2015 and Becker 2017, thresholds set after the fact at every percentile 1% to 99%, pp. 18-19; no no-exchange comparison in either analysis); Key findings (N = 26 wrong-start groups lost 6.3 points, N = 33 right-start gained 9.3, pp. 15-16; mean improved in 72%, 55%, 68% of trials, pp. 20-21); Replication and critique (one analysing team, centola-lab; split rests on the reanalysis alone)."
+    - "becker-2019, becker-2017, jayles-2017, navajas-2018, gurcay-2015, mercier-2022, lorenz-2011 and almaatouq-2022 notes: body numbers re-read and matched (1,120; 24 networks; 35% and 31%; no registry named; France and Japan; N = 5,180; chat in groups of 8 to 10, individual-level tests; 1,958, 20 to 208, six groups; 144; 2,885 in four data sets)."
+  changes:
+    - "Limits and counter-evidence, becker-2021 sentence. Old: the gain does not carry over to votes; the mean-up, vote-down split from a reanalysis of three data sets with thresholds after the fact and no no-exchange comparison. New: the preregistered vote-only experiment (60 trials of 20; wrong-start groups -6.3 points, right-start +9.3) stated apart from the post hoc reanalysis of the Lorenz 2011, Gurcay 2015 and Becker 2017 data sets, which alone carries the split, with thresholds set after the fact and no no-exchange control in either analysis (note, Method and Key findings, pp. 15-16, 18-19; Replication and critique). Added: the reanalysis found the mean improved in 72%, 55% and 68% of trials (Key findings, pp. 20-21), and one reanalysed set is becker-2017, already in supporting."
+  grade_effect: "none. contested stands: the discussion route still rests on navajas-2018 alone. becker-2021 stays in opposing as a limit on votes, with its scope and its tie to becker-2017 stated."
+  wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
@@ -50,7 +62,7 @@ Support comes from three labs. [[becker-2019-wisdom-partisan-crowds]] is the str
 
 Why contested, not solid. The sentence names two routes. Averaged peer information, the route in Becker 2019, Becker 2017 and Jayles 2017, meets the solid rule: a large preregistered study with an internal replication, plus an unrelated lab. Small-group discussion rests on Navajas 2018 alone: one event, one audience, not preregistered. With Gurcay 2015 removed, that route has no second independent source in the library. A study by a different team, [[mercier-2022-discussion-crowds-wiser]], now has a source note, and it does not fill the gap. Its 1,958 visitors discussed freely in rooms of 20 to 208 people, not in small groups. The error of the group mean fell in all six groups on one numeric question and did not fall on the other, where two groups improved and two got worse. The one gain came where most people shared an underestimate. It shows that large-room discussion did not harm the crowd mean on these two questions; it does not show that small-group discussion usually lowers it. It is not counted as support.
 
-Limits and counter-evidence. The preregistered study and the original finding share one lab, and the paper names no registry. [[lorenz-2011-social-influence-wisdom]], 144 people, saw no gain in collective error. It is older and smaller and has no replication. [[almaatouq-2022-initial-estimates]], a pooled reanalysis of four experiments with 2,885 people, shows the result depends on how first estimates are distributed. So "usually" does not mean "always". [[becker-2021-crowd-classification]] shows the gain does not carry over to votes: the mean can improve while the majority gets worse. That split comes from a reanalysis of three earlier data sets that had no vote; the authors imposed vote thresholds after the fact at every percentile of first answers and ran no comparison without exchange (becker-2021 note, Method, Reanalysis, pp. 18-19; Replication and critique). Opinion questions, and exposure before the first answer, are outside this claim.
+Limits and counter-evidence. The preregistered study and the original finding share one lab, and the paper names no registry. [[lorenz-2011-social-influence-wisdom]], 144 people, saw no gain in collective error. It is older and smaller and has no replication. [[almaatouq-2022-initial-estimates]], a pooled reanalysis of four experiments with 2,885 people, shows the result depends on how first estimates are distributed. So "usually" does not mean "always". [[becker-2021-crowd-classification]] warns that the gain may not carry over to votes, on two kinds of evidence of unequal weight. Its own experiment was preregistered and exchanged votes only, in 60 trials of 20 people. Groups whose first majority was wrong lost 6.3 points of accuracy on average; groups that started right gained 9.3 (becker-2021 note, Method and Key findings, pp. 15-16). No numbers were exchanged, so that experiment cannot show a mean improving while the vote worsens. That split comes from a post hoc reanalysis of three earlier numeric data sets, Lorenz 2011, Gurcay 2015 and Becker 2017, which had no vote. The authors set vote thresholds after the fact at every percentile of first answers, and neither analysis has a no-exchange control (note, Method, Reanalysis, pp. 18-19; Replication and critique). On this claim's own measure the reanalysis leans the other way: the mean improved in 72%, 55% and 68% of trials in the three sets (note, Key findings, pp. 20-21). One of the three sets is [[becker-2017-network-dynamics-wisdom]], already in supporting, and the analysing team shares its lab, so the item is not independent of the support. Opinion questions, and exposure before the first answer, are outside this claim.
 
 ## What would change the grade
 

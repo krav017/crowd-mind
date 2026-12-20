@@ -5,10 +5,10 @@ claim: Crowd averages are accurate only when individual errors are independent; 
 grade: contested
 supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom]
 opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The word 'only' is contradicted by three independent experimental teams that found social influence improved crowd accuracy. The second half is supported under sequential or centralised influence. Lorenz 2011 has no replication."}
@@ -17,12 +17,24 @@ review:
   by: skeptic
   note: "Mechanical update by the author: the grade beside the link to exchange-after-first-estimates-helps changed from solid to contested after that claim's downgrade, and one sentence narrowed to match. This claim's own grade is unchanged. A librarian must re-sign before status returns to verified."
 countersign: {by: librarian, date: 2026-12-13, result: verified, note: "Opened all seven supporting and opposing notes plus becker-2019, da-2020, almaatouq-2020 and almaatouq-2022 cited in the body. Statements and numbers (787 guesses, 1,207 and 1,198 lb; 144; N = 5,180; 35% and 31%; 18% lower group error) match the notes. Three independent labs report gains and two unrelated teams report harm, so real evidence on both sides: contested follows the rule. Farrell 2011 is correctly described as a letter."}
+skeptic_fix_r6c:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "Theorist T-B2 pass corrected frey-2021 twins in frontier/hypothesis-blind-first-forecast-gain.md and frontier/hypothesis-exchange-helps-mean-hurts-vote.md. This claim stated the Frey result without its size limits."
+  opened:
+    - "library/frontier-2020s/frey-2021-sequential-wisdom.md: Method (lab, 192 people, 8 sessions, groups of 10 to 14, pp. 4277-4278; online, groups of 15 and 100, 25 per size per condition, pp. 4279-4280); Key findings (Table 1, p. 4279: 89.5% against 80.0%, Wilcoxon n = 8, p = 0.014; individual 71.2% to 74.0%, p = 0.040. Table 2, p. 4280: groups of 15, 91.5% against 82.0%, p = 0.001; groups of 100, 94.3% against 92.1%, p = 0.823; differences only on harder questions, 6 against 3, pp. 4280-4281; wrong majorities on hard tasks persisted)."
+    - "galton-1907, lorenz-2011, becker-2017, jayles-2017, navajas-2018, farrell-2011, becker-2019, da-2020, almaatouq-2020 and almaatouq-2022 notes: body numbers and descriptions re-read and matched (787 guesses, 1,207 and 1,198 lb; 144; decentralised against centralised; France and Japan; N = 5,180, four group answers; letter; 1,120, 35% and 31%; randomized, blind forecasts gave a better consensus; 18% lower group error; 2,885 in four data sets)."
+  changes:
+    - "Support paragraph, frey-2021 sentence. Old: majorities wrong more often with earlier votes visible; on hard tasks the wrong majority stayed wrong. New: same, plus the gap by setting: significant in the lab (89.5% against 80.0%, Table 1, p. 4279) and in online groups of 15 (91.5% against 82.0%, Table 2, p. 4280); in groups of 100 94.3% against 92.1%, p = 0.823, and only on harder questions, 6 against 3 (pp. 4280-4281); individual accuracy up with social information in the lab and in groups of 100, no significant change in groups of 15 (frey note, Key findings, Tables 1 and 2)."
+  grade_effect: "none. contested stands: 'only' is still contradicted by three labs, and the harm half now reads narrower, since the Frey majority loss fades in groups of 100 outside hard questions."
+  wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
+  status_change: "verified to draft; reviewer_agent cleared; last_checked 2026-12-13 to 2026-12-20, for a librarian countersign."
 ---
 ## Why this grade
 
 The claim has two halves. The first is too strong. The second holds under stated conditions.
 
-Support. [[galton-1907-vox-populi]] is the origin: 787 separate guesses, median 1,207 lb against a true 1,198 lb. It is one contest and an illustration, not a test. [[lorenz-2011-social-influence-wisdom]] had 144 people revise estimates after seeing others. Diversity fell and collective error did not improve. No replication of it was found. [[frey-2021-sequential-wisdom]], a separate team, showed that when people vote in sequence with earlier votes visible, majorities are wrong more often. On hard tasks the wrong majority stayed wrong.
+Support. [[galton-1907-vox-populi]] is the origin: 787 separate guesses, median 1,207 lb against a true 1,198 lb. It is one contest and an illustration, not a test. [[lorenz-2011-social-influence-wisdom]] had 144 people revise estimates after seeing others. Diversity fell and collective error did not improve. No replication of it was found. [[frey-2021-sequential-wisdom]], a separate team, showed that when people vote in sequence with earlier votes visible, majorities are wrong more often. The gap was significant in the lab, 89.5% of group majorities right without visible counts against 80.0% with them (frey note, Key findings, Table 1, p. 4279), and in online groups of 15, 91.5% against 82.0% (Table 2, p. 4280). In online groups of 100 it was 94.3% against 92.1%, not significant (p = 0.823, same table), and it appeared only on harder questions: every group was right on the easier ones, and on the harder ones independent groups did better on 6 questions and influenced groups on 3 (Key findings, pp. 4280-4281). On hard tasks the wrong majority stayed wrong. Individual accuracy, by contrast, rose with social information in the lab (71.2% to 74.0%, p = 0.040) and in groups of 100 (68.6% to 74.7%), and did not change significantly in groups of 15 (70.5% to 71.6%, p = 0.409) (Key findings, Tables 1 and 2).
 
 Counter-evidence. Three teams found influence helping. [[becker-2017-network-dynamics-wisdom]] found group estimates improved after exchange in decentralised networks and worsened in centralised ones. [[jayles-2017-social-information]], in France and Japan, found social information improved collective accuracy. [[navajas-2018-debates]], N = 5,180, found the average of four discussed group answers beat the average of thousands of individual first answers. [[farrell-2011-social-influence-letter]] argues that Lorenz's data show less diversity, not less accuracy. It is a letter, not a study.
 

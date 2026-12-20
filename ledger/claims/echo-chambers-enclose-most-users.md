@@ -29,6 +29,7 @@ countersign_r6:
     - "Frontmatter loads with no duplicate keys."
   advisory: "Not blocking. The skeptic_fix_r6 record repeats the old sentence, so the frontmatter still holds the run the fix removed from the body. It is marked as the old text; a later edit could shorten that record to a paraphrase."
   verdict: "signed; status verified"
+countersign_r6b: "librarian, 2026-12-20: the skeptic_fix_r6 trigger and Old lines are a paraphrase; script check against the Guess 2021 OpenAlex abstract (doi 10.1111/ajps.12589, re-fetched today) finds no shared run of 7 or more tokens anywhere in the file; nothing of substance changed; status verified stands."
 ---
 ## Why this grade
 

@@ -5,9 +5,9 @@ claim: Moral-emotional and outgroup-hostile content spreads further online
 grade: contested
 supporting: [brady-2017-moral-contagion, brady-2025-moral-contagion-replication, rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, milli-2025-engagement-divisive-content, candia-2026-moral-saturation, klinger-2023-campaigns-uglier]
 opposing: [burton-2021-reconsidering-moral-contagion, candia-2026-moral-saturation, martin-gutierrez-2024-in-party-love]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -52,6 +52,16 @@ skeptic_fix_r6b:
     - "Lists. klinger-2023-campaigns-uglier added to supporting and martin-gutierrez-2024-in-party-love added to opposing: both are cited in the body on those sides and both notes are verified."
   grade_effect: "none. contested stands. Klinger adds non-US support of the same sign, but it is not preregistered, does not compare attacks with in-party praise, and is offset by Martin-Gutierrez; the moral-emotional half is unchanged (only a same-lab replication, and an independent re-analysis against it that nobody has settled)."
   status_change: "stays draft; reviewer_agent empty for a librarian countersign."
+countersign_r6b:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "Against the out-group half: the new sentences match klinger-2023-campaigns-uglier (12 countries; attacks on opponents drew more engagement than other posts; independent team; comparison with all other posts, not in-party praise) and kyrychenko-2024-social-identity-ukraine (out-group edge in news-page posts before the 2022 invasion, in-group solidarity edge after; shares van der Linden with rathje-2021; out-group partly a foreign state). The Spanish sentence matches martin-gutierrez-2024-in-party-love. No other per-post non-US out-group test found in library/ (grep), so 'three non-US tests in the library' holds."
+    - "Why not solid: the mixed three-way summary matches the three notes. New search: Kyrychenko 2024 shares one author with Rathje 2021 (van der Linden); Marks 2025 shares two with Kyrychenko 2024 (Kyrychenko, Roozenbeek) and none with Rathje 2021. Author lists in the notes agree."
+    - "Lists: klinger-2023 in supporting and martin-gutierrez-2024 in opposing match their use in the body; all 9 listed notes and the 4 linked only in the body (marks-2025, kyrychenko-2024, kasper-2025, rebasso-2026) are verified true with status verified. Spot-checked numbers (67%, 2,730,215; 1,195,844 and 564; N = 849,266, 27 studies, 5 labs, 1.13 with 1.06 to 1.20; 1,621,147; about 20%) against the notes."
+    - "Grade contested: justified. Klinger adds same-sign non-US support but is not preregistered and does not test attacks against in-party praise; Martin-Gutierrez cuts the other way; the moral-emotional half still has only a same-lab replication against an unsettled independent re-analysis."
+    - "Run check: abstracts re-fetched 2026-12-20 (OpenAlex for 12 DOIs; PubMed 34112981 for burton-2021; publisher page for candia-2026, which has no OpenAlex abstract). Script check over the whole file, frontmatter included: no run of 7 or more tokens shared with any of them."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: centola-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -56,6 +56,17 @@ review_r6sign:
     - "Absence: no no-exchange comparison. Searched the flattened text for control, no exchange, no-exchange, without social, without exchange, no social, independent condition, baseline: no hit describes such a comparison group."
     - "Own words: no run of 7 or more tokens shared with the preprint text apart from the title (script, whole file). No quotation."
     - "evidence_type primary-study, access open (arXiv copy; version of record paywalled and stated as unread), independence_group centola-lab, the same as becker-2017-network-dynamics-wisdom and guilbeault-2018-complex-contagions-review: correct."
+librarian_fix_r6l2:
+  date: 2026-12-20
+  agent: librarian
+  trigger: "Coordinator request: Replication and critique said Gurcay and colleagues 2015 had no library note. That was wrong: gurcay-2015-social-influence-estimation exists, is verified, and carries independence group tetlock-forecasting."
+  opened:
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes), re-fetched 2026-12-20: the reference list gives Gurcay, Mellers and Baron (2015), The power of social influence on estimation accuracy, J. Behav. Decis. Mak. 28(3):250-261. That matches the title, venue, volume, issue and pages of gurcay-2015-social-influence-estimation (DOI 10.1002/bdm.1843), so the note covers the reanalysed data set."
+  changes:
+    - "Replication and critique, second bullet: the plain-text mention with the no-note remark replaced by a link to [[gurcay-2015-social-influence-estimation]], with its lab (Penn, tetlock-forecasting group), which is unrelated to the Becker authors. The count of three data teams, two of them unrelated to the authors, is unchanged."
+    - "The librarian_fix_l5 lines that say Gurcay 2015 has no note (changes, third item; not_confirmed, third item) are kept as the record of that date and are superseded by this block."
+    - "status verified to draft; reviewer_agent cleared for skeptic signing."
+  grade_effect: "none; no finding or number changed."
 ---
 ## Thesis
 Exchange that improves a crowd's numbers can worsen its votes. On yes-or-no questions, influence tends to grow whichever side is already ahead, right or wrong.
@@ -89,7 +100,7 @@ From the 4 March 2021 preprint.
 
 ## Replication and critique
 - No retraction in OpenAlex (2026-12-20) or Crossref. No outside replication found.
-- One analysing team. Becker is first author of [[becker-2017-network-dynamics-wisdom]], whose data are one of the three reanalysed sets, and Becker and Guilbeault co-wrote [[guilbeault-2018-complex-contagions-review]] with Centola; hence the centola-lab group. The numeric data come from three teams: [[lorenz-2011-social-influence-wisdom]] (unrelated to the authors), Gurcay and colleagues 2015 (no library note) and Becker 2017.
+- One analysing team. Becker is first author of [[becker-2017-network-dynamics-wisdom]], whose data are one of the three reanalysed sets, and Becker and Guilbeault co-wrote [[guilbeault-2018-complex-contagions-review]] with Centola; hence the centola-lab group. The numeric data come from three teams: [[lorenz-2011-social-influence-wisdom]] (unrelated to the authors), [[gurcay-2015-social-influence-estimation]] (the Penn group of Mellers and Baron, independence group tetlock-forecasting, also unrelated to the authors) and Becker 2017.
 - The vote-only experiment exchanged no numbers, so it cannot show a mean improving while the vote worsens. That split rests on the reanalysis alone, with thresholds set after the fact, no no-exchange comparison, a fit share and one worked example.
 - Small vote-only sample: 60 groups, 5 questions, thresholds picked by inspection. The preregistered model fitted worse than a simple two-group split.
 - The data deposit named in EC.1 is an OSF review link; the OSF project returned HTTP 401 here. The preprint says materials would move to Harvard Dataverse on publication; not checked.

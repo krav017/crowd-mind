@@ -5,9 +5,9 @@ claim: Posts by US politicians and partisan accounts that target the other party
 grade: contested
 supporting: [rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, marks-2025-ingroup-solidarity-crises]
 opposing: [kasper-2025-ingroup-outgroup-sharing, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from moral-outgroup-content-spreads-further: Rathje 2021 (2,730,215 posts) is confirmed by an independent, preregistered study of 1,195,844 tweets with a different classifier (Yu 2024); no failed replication on US elite posts was found"}
@@ -37,13 +37,13 @@ countersign_r6:
     - "Lists: all 5 notes verified true with status verified. marks-2025 sits on both sides, as the body explains. Grade contested: allowed."
     - "Abstracts re-fetched 2026-12-20 at OpenAlex for rathje-2021 (doi 10.1073/pnas.2024292118) and yu-2024 (doi 10.1007/s11109-022-09850-x)."
   withheld:
-    - line: "Posts about the out-group were shared about twice as often as posts about the in-group."
+    - line: "(paraphrased in countersign_r6b) the Rathje 2021 sentence giving the roughly two-to-one share ratio of out-group to in-group posts"
       location: "Why this grade, Support paragraph, second sentence (body line 39)."
-      problem: "Shares a 9-token run with the Rathje 2021 abstract (twice as often as posts about the in-group)."
+      problem: "Shared a 9-token run with the Rathje 2021 abstract (run not repeated here)."
       fix: "Replace with: Out-group posts drew roughly double the shares of in-group posts."
-    - line: "Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party."
+    - line: "(paraphrased in countersign_r6b) the Yu 2024 sentence saying users liked and shared out-party attacks more than in-party praise"
       location: "Why this grade, Support paragraph, fourth sentence (body line 39)."
-      problem: "Shares a 7-token run with the Yu 2024 abstract (than tweets positive toward the in-party)."
+      problem: "Shared a 7-token run with the Yu 2024 abstract (run not repeated here)."
       fix: "Replace with: Users liked and shared politicians' attacks on the other party more often than their praise of their own."
   verdict: "withheld; status stays draft"
 skeptic_fix_r6b:
@@ -56,6 +56,16 @@ skeptic_fix_r6b:
   run_check: "OpenAlex abstracts re-fetched 2026-12-20 for rathje-2021 (doi 10.1073/pnas.2024292118), yu-2024 (doi 10.1007/s11109-022-09850-x), marks-2025 (doi 10.1073/pnas.2512765122) and martin-gutierrez-2024 (doi 10.1038/s41598-024-65688-9). Script check: the body shares no run of 7 or more tokens with any of them."
   grade_effect: "none. contested stands."
   status_change: "stays draft; reviewer_agent empty for a librarian countersign."
+countersign_r6b:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "Both reworded Support sentences hold against the notes: rathje-2021-outgroup-animosity (Key findings: out-group posts shared about twice as often as in-group posts) and yu-2024-partisanship-social-media (Key findings: audiences liked and shared out-party attacks more than in-party praise). Meaning and number unchanged."
+    - "Rest of the body re-read against rathje-2021, yu-2024 (RQ1 open question, pp. 806-807; H1 rejected, pp. 805, 813), marks-2025 (62,118 posts, 484 accounts, crisis reversal), kasper-2025 (three experiments, N = 609, stated intention) and martin-gutierrez-2024 (community-level reverse in Spain). Every sentence matches."
+    - "Lists: all 5 notes verified true with status verified. Grade contested: justified; the two independent sources agree only on shares of US politicians' posts, and the sentence also covers likes and non-politician partisan accounts."
+    - "Run check: OpenAlex abstracts re-fetched 2026-12-20 for all five DOIs. Script check over the whole file, frontmatter included: no run of 7 or more tokens shared with any of them."
+  own_record_fix: "countersign_r6.withheld held the two old sentences and their runs verbatim. Both quotes cut to a paraphrase; the runs are no longer repeated."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 
