@@ -110,6 +110,17 @@ review_r6sign4:
     - "7-word check of the body and the r6z block against the Feliciani and Yang full texts and the three abstracts: two runs, both inside the quoted Zenodo dataset title; allowed."
   fixes:
     - "Locator: Starting point cited article p. 2, but the soccer and religious-event reviews and the merge into unique accidents sit on article p. 3 (PDF p. 4). Now 'article pp. 2 to 3'."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: minor
+  opened:
+  - 'OpenAlex re-fetched: is_retracted false. Crossref: no corrigendum. Same-author companion (doi 10.1016/j.ssci.2024.106423) and an SSRN preprint version (doi 10.2139/ssrn.4367162) seen.'
+  - 'TU/e repository PDF (CC BY, version of record, 6,159,703 bytes) read: 281 events, more than 800 sources, 71.6% and footnote 2 confirmed. Table 3 (PDF p. 15) and the section on regional trends read for the bias caveats.'
+  - '7-word shingle check: hits only on the quoted dataset title.'
+  fixes:
+  - 'Added the authors'' own language-bias caveat from Table 3 to Replication and critique: places where English is widely used, India and the UK named, may be over-represented. Linked it to the India hot-spot finding.'
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.
@@ -145,7 +156,7 @@ Counts made for this note from the Zenodo file accident_data_numeric.csv (downlo
 - One non-fatal row has 0 injured in the numeric file: row 139, Hungary, 20 August 2006. In the raw file its injured count is given as unknown, so it does not show a breach of the ten-injured rule.
 
 ## Replication and critique
-No retraction on the record. Press reports under-count old and remote events, as the authors say. The paper describes patterns and does not test panic against density. Limits for use as a base rate: the list has a floor (a death, or ten injured), so small injury-only events are absent by design; 24 of 281 rows are non-fatal; figures are the highest reported, which pushes casualty and crowd-size numbers up; and crowd size is missing for about a quarter of rows (73 of 281 by this note's count). The authors judge the list fairly complete for events findable online with English as the main working language (section 2.1). A companion paper by the same authors (doi 10.1016/j.ssci.2024.106423, seen in Crossref search results only) studies the wording of news coverage. [[de-almeida-2019-human-stampedes]] reviews the causal literature.
+No retraction on the record. Press reports under-count old and remote events, as the authors say. The paper describes patterns and does not test panic against density. Limits for use as a base rate: the list has a floor (a death, or ten injured), so small injury-only events are absent by design; 24 of 281 rows are non-fatal; figures are the highest reported, which pushes casualty and crowd-size numbers up; and crowd size is missing for about a quarter of rows (73 of 281 by this note's count). The authors judge the list fairly complete for events findable online with English as the main working language (section 2.1). Their own bias table (Table 3, PDF p. 15 of the TU/e copy, appendix) adds that places where English is widely used may be over-represented in the list, and names India and the UK as examples; they judge the effect limited for recent reports. This bears directly on the India hot-spot finding above: part of India's weight may come from the search language, not only from risk. A companion paper by the same authors (doi 10.1016/j.ssci.2024.106423, seen in Crossref search results only) studies the wording of news coverage. [[de-almeida-2019-human-stampedes]] reviews the causal literature.
 
 ## What it changes in the map
 Supplies base rates. The link to income level and venue type fits a design and management explanation better than a crowd-psychology one, but that is inference. Of the three lists built from news and press reports (with [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]]), it is the only one with a public, openly licensed event file, so counts can be re-run. It can give deaths per accident and deaths per attendee for accidents that happened. It cannot give the chance that a gathering ends in an accident, and it has no clock times.

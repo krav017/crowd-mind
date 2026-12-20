@@ -5,7 +5,7 @@ title: "Hypothesis: demoting posts hostile to the out-party warms out-party feel
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -142,6 +142,19 @@ redteam_r6:
   - 'Searched: added the round 6 searches and the registry re-read.'
   advisory:
   - The registry also plans, after the midline survey, to split the control group at random into one that gets an engagement-altering change (for example page latency) and one that does not (registry 13997, Experimental Design). The file's bullet on hiding after week 6 does not mention it. It bears on how clean the week-12 control group is. Not a defect; for the theorist and the librarian.
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: pass
+  opened:
+  - 'beknazar-yuzbashev-2026 note: 0.121, 0.138 and 0.15; 699, 664 and 1,394; 7.6% and 9.1%; Jaccard 0.83; 7.63, 7.86, 0.07 and 0.03; 44, 15 and 41; the cutoffs. All match.'
+  - stray-2026, brady-2026, gauthier-2026, guess-2023 feed, rathje-2025, jaidka-2026 (1,214; 648; 58 against 918; 14 points), gruning-2026 (12% and 95%), milli-2025 and holliday-2025 read at the places cited. All match.
+  - 'Power recomputed: 3,165.5 per demotion arm and 597.1 controls, 6,930 in all; harm rule s.e. 0.0446, stopping line 0.1378, stop probabilities 0.353, 0.502, 0.608 and 0.041. All match.'
+  - 'OpenAlex from June 2026: no report of the AEARCTR-0013997 political results. Two new near finds opened (arXiv 2606.15901 and a 2026 Scientific Reports feed-design study); neither tests two strengths of one demotion.'
+  - '7-word shingle check: no overlap. Grades match (ingroup-and-outgroup solid; others contested).'
+  fixes:
+  - last_checked moved from 2026-12-19 to 2026-12-20.
 ---
 Part of [[frontier-feeds-and-polarization]].
 

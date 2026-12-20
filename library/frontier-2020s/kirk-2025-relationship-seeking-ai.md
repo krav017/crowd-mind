@@ -17,7 +17,7 @@ independence_group: hackenburg-oxford-aisi
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-19
@@ -68,6 +68,17 @@ review_2026_12_19b:
     - "Mood bullet: 'the lift shrank by 0.12 pp per session' misread the figure. -0.12 is the slope inside the relationship-seeking arms and -0.04 the slope inside the relationship-avoiding arms; the paper prints no slope for the gap. Reworded."
     - "Scoring bullet: added from Methods (p. 15) that some loneliness items load on the first factor, that 23 items entered, and the factor correlation of 0.39."
     - "Replication and critique: the list of numbers that changed between versions now includes the section 2.3 contrasts (v1 p. 9 and p. 10)."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: pass
+  opened:
+  - 'arXiv export API: record still at v2, no v3. OpenAlex: is_retracted false; 57 citing works screened by title, no critique or replication. Two near finds opened (arXiv 2609.20077 and 2611.25263); neither is a critique or companion.'
+  - 'v2 PDF read by page: 7.40, 5.44, 62% and 33% (p. 4); 23.0%, 1.28 and 1.70 (p. 8); 14.48, 4.93 and 0.88 (p. 10); 4 April to 25 June 2025 (p. 14); 23 items and r = 0.39 (p. 15). All match.'
+  - '7-word shingle check: no overlap. Citing files use the numbers as the note gives them.'
+  fixes:
+  - last_checked moved from 2026-12-19 to 2026-12-20.
 ---
 ## Thesis
 An AI model tuned to seek a relationship with its user is liked at first, but the liking fades over a month while attachment and the wish for more AI company keep rising. Over the month the relationship-seeking variants brought no gain in psychosocial health over the relationship-avoiding ones. After a month, people who had used the relationship-seeking variants also rated AI in general as more conscious than people who had used the relationship-avoiding variants.

@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -46,6 +46,18 @@ review_gate5_recheck:
     - "Copying: no 7-word run shared with the abstract."
   fixes:
     - "The linking paragraph said the two results 'fit together'. The two studies differ in target (hate organizations' core members against anti-vaccine groups), in outcome and in users, and neither measures both platforms. The sentence now says the fit is a reading, not a tested link."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: minor
+  opened:
+  - 'Crossref and OpenAlex records re-fetched: no update notice, is_retracted false, bronze open access (access: open is right). The ACM PDF returned 403 once and was not retried. Abstract matches the note.'
+  - '24 citing works screened by title. A related study was missing: Broniatowski et al. 2023, Science Advances 9(37) eadh2132, record and abstract read on OpenAlex.'
+  - '7-word shingle check: no overlap.'
+  fixes:
+  - 'Added Broniatowski et al. 2023 to Replication and critique as an outside find (not a library note, not support): Facebook removed some anti-vaccine content, but overall engagement with anti-vaccine content on Facebook did not fall. This cuts against the reading that removal cleans up the acting platform, for vaccine content.'
+  - last_checked moved from 2026-12-19 to 2026-12-20.
 ---
 ## Thesis
 When Facebook removed groups that pushed anti-vaccine content, the Twitter users linked to those groups posted more anti-vaccine language on Twitter afterwards. Moderation on one platform can push the same talk onto another.
@@ -62,7 +74,7 @@ All from the abstract (OpenAlex record above).
 - Sample size in accounts, the keyword list and the size of each estimate within the 10-33% range: not verified (full text not opened).
 
 ## Replication and critique
-OpenAlex is_retracted false. No direct replication or critique was found (OpenAlex search of works citing it, queries "deplatforming" and "spillover", 2026-12-13). Related work found in that search: a 2023 PNAS study of deplatforming hate groups on Facebook, now opened in full and noted as [[thomas-2023-disrupting-hate-deplatforming]]; and a 2025 SSRN paper on multihoming users and moderation (doi 10.2139/ssrn.5093800), not opened and not cited as support. Thomas and Wahedi measure the same platform that did the removing and find that the audience saw and posted less hate, with a short backlash among the closest users that faded within the 73-day window. They do not observe other platforms, which is exactly where this paper finds the rise. The two results can be read together: removal may clean up the platform that acts while part of the talk moves elsewhere. That reading is not tested by either study. Thomas and Wahedi study the removal of core members of hate organizations; this paper studies the removal of anti-vaccine groups. The outcomes and the users differ, and neither study measures both platforms for the same people.
+OpenAlex is_retracted false. No direct replication or critique was found (OpenAlex search of works citing it, queries "deplatforming" and "spillover", 2026-12-13). Related work found in that search: a 2023 PNAS study of deplatforming hate groups on Facebook, now opened in full and noted as [[thomas-2023-disrupting-hate-deplatforming]]; and a 2025 SSRN paper on multihoming users and moderation (doi 10.2139/ssrn.5093800), not opened and not cited as support. Thomas and Wahedi measure the same platform that did the removing and find that the audience saw and posted less hate, with a short backlash among the closest users that faded within the 73-day window. They do not observe other platforms, which is exactly where this paper finds the rise. The two results can be read together: removal may clean up the platform that acts while part of the talk moves elsewhere. That reading is not tested by either study. A further outside find, recorded by the skeptic on 2026-12-20 (not a library note, not cited as support), cuts against the first half of that reading for vaccine content: Broniatowski, Simons, Gu, Jamison and Abroms, "The efficacy of Facebook's vaccine misinformation policies and architecture during the COVID-19 pandemic", Science Advances 9(37), eadh2132, 2023, doi 10.1126/sciadv.adh2132 (record and abstract read on OpenAlex). In a comparative interrupted time-series design, they report that Facebook removed some anti-vaccine content but that this did not lower overall engagement with anti-vaccine content on Facebook itself. Thomas and Wahedi study the removal of core members of hate organizations; this paper studies the removal of anti-vaccine groups. The outcomes and the users differ, and neither study measures both platforms for the same people.
 
 Limits visible from the abstract. Group removal was not random; Facebook chose what to remove, so removed and kept groups may differ in ways the design does not absorb. The outcome is keyword counts, not exposure or belief. The window is one month. The treated users are those who already linked the groups on Twitter, a cross-platform minority. Contrast [[mccabe-2024-deplatforming-january-6]], where removals on Twitter cut the spread of misinformation on Twitter itself; the two do not conflict, since one measures the same platform and the other a second one.
 

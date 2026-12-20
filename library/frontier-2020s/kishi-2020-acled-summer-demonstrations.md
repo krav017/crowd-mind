@@ -52,6 +52,18 @@ review_r6sign:
     - "Own words: 7-word matches are section headings only (script). No quote. evidence_type report, access open, independence_group empty: right."
   fixes:
     - "Key findings, Scale and violence locator: the 10,600 and about 5% figures sit in the boxed item 'Nationwide Demonstrations' inside the first section, not in the two sections the heading named. Added the box to the locator."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: minor
+  opened:
+  - ACLED report page re-fetched (HTTP 200) and every figure in Key findings found in its text.
+  - 'Citing files read: the BLM case, the frontier theme, frontier/review.md and the police-force hypothesis. Each uses the figures as the report gives them.'
+  - 'The editor''s note links a later companion report; opened at acleddata.com (HTTP 200): Kishi, Stall, Wolfson and Jones, 25 May 2021, with figures in its introduction and Key Findings.'
+  - '7-word shingle check: hits on section headings and report titles only.'
+  fixes:
+  - Added a Replication and critique bullet recording the 25 May 2021 companion report (more than 11,000 events, nearly 3,000 locations, about 94% peaceful, force in 52% of interventions against 26%). Marked as not a library note and not support; each figure must be cited to its own report.
 ---
 ## Thesis
 The Black Lives Matter demonstrations of summer 2020 were very large, spread across the whole country, and mostly free of violence by demonstrators. The public picture of widespread rioting did not match the event data. When authorities did step in, they used force in most cases, and in Portland the arrival of federal agents went with more force and a larger share of violent events.
@@ -87,6 +99,7 @@ Counter-protests (section "A Rising Number of Counter-Protests Turning Violent")
 - Footnote 7 defines a violent demonstration broadly: besides clashes and property damage it covers looting, barricades and burning tyres, and it includes events where police or others may have started the violence. So a rise in the violent share after more police force partly measures the force itself. The Oregon and Portland comparison is a before-and-after on shares, in one state, with no comparison area; the counts behind the shares are not given.
 - An independent project, [[pressman-2022-protests-under-trump]], reports the same direction for 2017 to 2021 (most protests without arrests or injuries); its abstract gives no percentage to compare.
 - The page notes that its visuals were updated after first publication.
+- Later companion report, found by the skeptic on 2026-12-20 through the link in this page's editor's note: Kishi, Stall, Wolfson and Jones, "A Year of Racial Justice Protests: Key Trends in Demonstrations Supporting the BLM Movement", ACLED, 25 May 2021 (opened at https://acleddata.com/report/year-racial-justice-protests-key-trends-demonstrations-supporting-blm-movement, HTTP 200). It uses data the authors say were updated from the start of 2020. Its introduction and Key Findings put the movement at more than 11,000 demonstrations in nearly 3,000 locations, about 94% of them peaceful, and say authorities used force in 52% of the pro-BLM events where they intervened, against 26% for other demonstrations. Same direction as this report; the counts and windows differ, so cite each figure to its own report. Not a library note; recorded here, not cited as support.
 
 ## What it changes in the map
 - It is the numeric base for the autopsy and the main source contesting the "summer of riots" account.

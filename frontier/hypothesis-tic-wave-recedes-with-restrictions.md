@@ -166,6 +166,21 @@ second_key_r6:
     - "Fix 3, decision-rule line in Second restatement: the conditions and windows were in the 2026-12-14 version (theorist_fix_r6, first entry); the ratio rule with phi = max(2, 2015-2019 Pearson dispersion) replaced the interrupted time series on 2026-12-20 (theorist_fix_r6, Proposed test entry), after the monthly series and Table 2 counts were read. The disclosure is correct."
     - "Fix 4, precondition header 'checked before any count after 2021 is opened unless stated; (b) uses the re-extracted 2021 count': consistent with (a) (scripts deposited before any count is opened), (b) (re-extracted 2021 rate against 13.1, band 11.1 to 15.1) and the estimate line (phi fixed before any count after 2021 is opened, from 2015-2019 counts). Holds."
   verdict: "pass: all four skeptic substance edits match jack-2023 and the file's own design. No change made; status stays verified."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: pass
+  opened:
+  - 'Every number read against its note and the full text at PMC9932691 (jack-2023): peak 24.7 per 100,000 in March 2021; 628 cases over 480,430 person-years; restrictions to April 2021. All match.'
+  - 'Power recomputed with my own arithmetic: s.e. 0.0847, power 0.84, 0.36 at the 0.45 alternative, 502 expected cases. All match the file.'
+  - 'Library grep for tic notes: 11 notes, none with incidence data after 2021, so no repo study answers the Unknown. Bartholomew and Martino figures match their notes.'
+  - 'OpenAlex searches for a post-2021 tic incidence series: no direct test. Two near finds opened (a Polish prevalence study and a Danish register study); neither gives a tic incidence series across the restriction period.'
+  - 'Twins agree: frontier theme Open hypotheses, frontier/review.md table row and section 2 Unknown.'
+  - '7-word shingle check against the downloaded full text: no overlap.'
+  - 'Reopen bar: tested section, untested claim, window in the sentence, one-sided Confirms, Refutes as every other result, not-run precondition, power, Searched section. Met.'
+  fixes:
+  - None needed.
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

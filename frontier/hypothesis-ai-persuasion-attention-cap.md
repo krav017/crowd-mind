@@ -100,6 +100,18 @@ second_key_r6:
   items_checked:
     - "recheck_r6 fixed_in_place, Current grade last sentence on Boissin: 'or set an AI label against \"expert\", under which fewer than half wrote as if to a person (Boissin)'. boissin-2025-ai-perceived-human (verified: true, status verified), Method (the second label was the bare word 'expert', called implicitly human by the authors) and Key findings (45% of the expert arm wrote as if to a human, 21% suspected an AI, 34% could not be classed). 'Fewer than half' matches 45%. The sentence agrees with the file's own label bullet and Label-effects rival, which give 45%. Holds."
   verdict: "pass: the one skeptic substance edit matches the boissin note. No change made; status stays verified."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: pass
+  opened:
+  - 'Every cited number read against its note: velez, rauchfleisch, chen, go, boissin, ballot, shen, hackenburg 2024 and 2025, lin, eady, coppock, bail-2020, gonzalez-bailon. All match.'
+  - 'Power recomputed: 0.80, 0.44, 0.64, 0.93, 0.66, 0.55; sample totals 31,500, 12,860 and 17,150. All match.'
+  - 'Outside-find abstracts re-read on OpenAlex: Zoizner, Gilardi, Valenzuela, Skurka. Stated fairly; none is a direct test.'
+  - 'OpenAlex searches for a test of an attention cap on AI persuasion: none found. 7-word shingle check: no overlap. Card grades match.'
+  fixes:
+  - None needed.
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 

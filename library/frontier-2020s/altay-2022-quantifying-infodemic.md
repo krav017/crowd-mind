@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,6 +36,17 @@ redteam_round4:
     - "verified_via was an OpenAlex title search URL; replaced with the Crossref DOI record opened today, verified_on 2026-12-14."
     - "The two share lines repeated the abstract's 7-word runs ('of web traffic and 14.0% of Facebook engagement'); reworded, numbers unchanged."
     - "'No retraction (OpenAlex)' now gives its searched list."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: pass
+  opened:
+  - Crossref and OpenAlex records re-fetched; no update notice, is_retracted false; abstract numbers match Key findings.
+  - '121 citing works screened by title: no critique, replication or reply that changes what the note supports.'
+  - '7-word shingle check against the abstract: no overlap. Citing files use the figures as the note gives them.'
+  fixes:
+  - last_checked moved from 2026-12-14 to 2026-12-20.
 ---
 ## Thesis
 When the pandemic raised demand for news, the extra attention went mostly to trustworthy outlets. Untrustworthy outlets stayed a small part of web traffic and a larger but still minority part of Facebook engagement.

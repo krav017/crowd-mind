@@ -17,12 +17,25 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-14
   notes:
     - "Crossref record re-opened (report, NBER, June 2024, Koont, Santos, Zingales); OpenAlex abstract re-read and matches the Thesis and Key findings; is_retracted false. SSRN versions 4443273, 4874245 and 5393266 confirmed on Crossref, 4891224 on OpenAlex. The 14% to 22% figure and the critique were checked in the Kelly and Rose PDF, p. 29, footnote 90. Fixed in place: two Key findings lines shared 7-word runs with the abstract, reworded."
+redteam_r7:
+  date: '2026-12-20'
+  auditor: skeptic
+  part: gate 5 red-team round 7, part C
+  verdict: minor
+  opened:
+  - 'Crossref record re-fetched (report, NBER, June 2024, no update notice). OpenAlex: is_retracted false, 43 citations, abstract matches the Thesis and Key findings. NBER full text returned 403 and was not retried.'
+  - 'Kelly and Rose PDF footnote 90 re-read: the 14% to 22% figure is there; they call the finding very important, with fewer implications for runs.'
+  - Citing-works screen found a contrary SSRN study, Fascione et al. 2025 (doi 10.2139/ssrn.5388190), abstract read on OpenAlex. A 2026 Economics Letters paper (Rivero Leiva) is theory, not a reply.
+  fixes:
+  - 'Kelly sentence said they call the finding important for deposit pricing; the footnote does not name deposit pricing. Reworded to: a very important finding but one with fewer implications for runs.'
+  - 'Added the Mind the App study to Replication and critique as an outside find (not a library note, not support): in ECB-supervised banks online banking slightly amplified extreme outflows, a mobile app added nothing, and neither moved deposit volatility in calm periods.'
+  - last_checked moved from 2026-12-14 to 2026-12-20.
 ---
 ## Thesis
 Digital banking makes deposits less sticky. When policy rates rise, banks with mobile apps lose deposits faster and must pass more of the rate rise to savers. That shortens the life of the deposit franchise and makes banks less stable.
@@ -42,8 +55,9 @@ Record confirmed on Crossref (report, NBER, June 2024, three authors) and on Ope
 ## Replication and critique
 - No retraction: OpenAlex `is_retracted` is false and Crossref shows no update notice.
 - Working paper, not peer reviewed as of the check date.
-- [[kelly-2025-rushing-to-judgment]] (p. 29, footnote 90) calls the finding important for deposit pricing. They argue it says little about runs: the 2023 runs did not come from banks refusing to raise rates, and deposit betas did not rise above trend after the runs (their reading of Luck and Plosser 2024, not opened here).
+- [[kelly-2025-rushing-to-judgment]] (p. 29, footnote 90) calls it a very important finding but one with fewer implications for runs. They argue: the 2023 runs did not come from banks refusing to raise rates, and deposit betas did not rise above trend after the runs (their reading of Luck and Plosser 2024, not opened here).
 - [[benmelech-2023-branch-density-runs]] reaches a related result with a different proxy for digital banking (branch density).
+- Contrary outside find, recorded by the skeptic on 2026-12-20 (not a library note, not cited as support): Fascione, Jacoubian, Scheubel, Stracca and Wildmann, "Mind the App: Do European Deposits React to Digitalisation?", SSRN 2025, doi 10.2139/ssrn.5388190 (record and abstract read on OpenAlex). In banks supervised by the ECB, they find that online banking slightly amplified extreme deposit outflows, a mobile app added nothing beyond that, and in calm periods neither online banking use nor a mobile app caused deposits to swing more. This is a different market and a different outcome (volatility and tail outflows, not rate pass-through), so it limits how far the US result can be generalized rather than refuting it.
 - The study is about slow outflows driven by rates ("walks"), not about the hour-by-hour panic of a run. It should not be cited as direct evidence on run speed.
 
 ## What it changes in the map
