@@ -6,15 +6,21 @@ branch: 7
 grade: contested
 sources: [covington-2016-youtube-recommendations, milli-2025-engagement-divisive-content, piccardi-2025-feed-reranking, guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, hosseinmardi-2021-radical-content-youtube, kleinberg-2023-inconsistent-preferences-engagement, brady-2023-algorithm-mediated-social-learning]
 related: [attention-economy, moral-outrage, affective-polarization, echo-chambers, virality-drivers, feedback-loops, digital-emotion-contagion, cumulative-advantage]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 glossary:
   engagement ranking: ordering a feed by a model's prediction of clicks, watch time, likes, replies or shares
   reverse-chronological feed: a feed that shows posts newest first with no predictive ordering
   proxy gap: the distance between the behaviour a system optimizes and what the user would choose on reflection
   reranking audit: an outside tool that reorders a user's real feed to test what ranking does
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  scope: "Pass T-D, gate 5 round 6: r6-fixlist item 11, checked against hosseinmardi-2021-radical-content-youtube as extended (verified, status verified, last_checked 2026-12-19). Scope freeze: no new notes."
+  changes:
+    - "Best counter-evidence, Hosseinmardi bullet. Old: 2016 to 2019; viewing followed tastes shown across the web; panel logged what people watched on desktop, not recommendations; no locator. New: January 2016 to December 2019; 'mostly followed' (the note's Thesis wording); locators Method and Key findings; adds the note's recorded limits (observational; desktop, one country; data stop December 2019; no systematic effect does not rule out effects on a few users), the two audits on the other side named as having no notes and not cited, and the Yesilada and Lewandowsky review marked as not separate evidence (all hosseinmardi-2021, Replication and critique). The original sentences matched the note; nothing was wrong, only incomplete."
 ---
 ## Claim
 Feeds ordered by predicted engagement show more emotional and out-group-hostile content than a time-ordered feed would, and this changes exposure strongly while its effect on attitudes is small or undetected.
@@ -43,7 +49,7 @@ Feeds ordered by predicted engagement show more emotional and out-group-hostile 
 
 ## Best counter-evidence
 - A large field experiment on Facebook and Instagram in 2020 replaced the ranked feed with a time-ordered one for 3 months. Time on platform fell substantially. Polarization, knowledge and other attitudes did not change significantly. On Facebook the time-ordered feed showed less uncivil content, but both platforms showed more political content and more content from untrustworthy sources ([[guess-2023-feed-algorithms]]).
-- A panel of more than 300,000 Americans, 2016 to 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]]). The panel logged what people watched on desktop browsers, not what was recommended to them.
+- A panel of more than 300,000 Americans, January 2016 to December 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing mostly followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]], Method and Key findings). Limits recorded in the same note (Replication and critique): it is observational, not an experiment; it logged what people watched on desktop browsers in one country, not what was recommended to them; its data stop in December 2019, so they say little about the recommender after that; and finding no systematic effect does not rule out effects on a few users. Two audits recorded in that note point the other way, but they have no source notes, so they are not cited here. A 2022 review that counts this panel's preprint among its 2 of 23 studies that did not implicate the recommender is not separate evidence: by its own account, its only studies of real users are this panel and one other (same note, Replication and critique).
 - The reranking effect is small, short and unreplicated.
 - The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them.
 

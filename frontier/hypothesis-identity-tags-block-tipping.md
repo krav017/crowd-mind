@@ -126,10 +126,20 @@ Why the claim stands as written, and why it is still open:
   2. The group mean share of humans choosing the minority option over rounds 21 to 30 is lower in the partisan arm than in the neutral arm. One-sided Wilcoxon rank-sum test at alpha 0.05. This guards against a result made only by the 0.5 cut-off.
 - **Refutes:** every other result from a test that meets the precondition, that is, (1) or (2) fails. No rule needs two shares to be equal.
 - **Reported, not decisive:** p_N and p_P with intervals; the 35% arms; spontaneous switches in the 0% arms; the round at which each group first passes 0.5; earnings lost to mismatches; ratings of the minority as confident or uncompromising, the two paths in [[mlakar-2026-consistent-minorities-tipping]]; groups excluded under (b), with their outcomes.
-- **Power.** Assumptions, not sourced results: (A1) p_N = 0.8, set from the pooled 16 of 20 groups that flipped in [[ye-2021-inertia-trend-seeking]] (section Key findings), a count over three bot shares, not a rate at 25%; (A2) smallest effect of interest p_P = 0.20, a label that removes three quarters of tipping, against the boundary p_P = 0.40 that the claim names; (A3) for condition 2 only, a tipped group's window share is uniform between 0.5 and 1, and an untipped group's between 0 and 0.5; (A4) groups are independent. A simulation with 100,000 draws (seed 20261214) gives, at 45 analysable groups per main arm: power 0.84 for conditions 1 and 2 together with precondition (f), at A1 and A2. Sensitivity: 0.59 if p_P = 0.25; 0.32 if p_P = 0.30; 0.63 if p_N = 0.7 and p_P = 0.20. False confirmation at the boundary (p_P = 0.40, p_N = 0.80): 0.04. The preregistration replaces A1 with a pilot value and resizes if the need rises. For comparison, the old plan of 20 groups per cell gave 0.95, 0.66, 0.30 and 0.17 at p_P = 0.10, 0.20, 0.30 and 0.35 with an unadjusted Wald test; the skeptic's figures are reproduced.
-- **Sample:** 54 groups enrolled in each main arm, so 45 stay analysable if up to 17% are lost under (a), (b) or (d). 20 groups in each 35% arm and 10 in each 0% arm. Human seats: 2 × 54 × 15 = 1,620, plus 2 × 20 × 13 = 520, plus 2 × 10 × 20 = 400, so 2,540 adults, before over-recruiting for no-shows. All arms run in the same weeks, assigned at random by session.
+- **Power (rewritten 2026-12-20).** Assumptions, not sourced results:
+  - (A1) p_N = 0.66. This is the measured rate at a 25% committed share with neutral labels: 37 of 56 consistent-arm groups on the main outcome of [[mlakar-2026-consistent-minorities-tipping]] (section Key findings). Low case 0.54, the same arm on the preregistered full-conversion outcome (30 of 56, same section). The Ye count at 25%, 4 of 6 groups ([[ye-2021-inertia-trend-seeking]], section Key findings), fits 0.66 but comes from the same group and counts a switch at any round. Neither design matches this one: groups of 12, not 20; 24 rounds, not 30; a bonus that shrank to zero. This file's outcome, a human majority over rounds 21 to 30, is defined differently from both of Mlakar's, so the true rate may differ either way.
+  - (A2) Smallest effect of interest p_P = 0.20, a label that removes about 70% of tipping at A1. The boundary the claim names is half of p_N, 0.33 at A1.
+  - (A3) For condition 2 only, a tipped group's window share is uniform between 0.5 and 1, and an untipped group's between 0 and 0.5.
+  - (A4) Groups are independent.
+  - Method: Monte Carlo, 20,000 draws per cell, seed 20261220. Condition 1 uses the Agresti-Caffo Wald statistic; condition 2 the rank-sum normal approximation under A3; a draw confirms only if precondition (f) also holds. The script reproduces the plan's earlier figure: 0.84 at p_N 0.8 and p_P 0.20 with 45 groups per arm.
+  - The earlier plan fails at A1. With 45 analysable groups per main arm, power is 0.52 at p_N 0.66 and 0.21 at p_N 0.54, both at p_P 0.20.
+  - New plan: 100 analysable groups per main arm. Power 0.82 at A1 and A2. Sensitivity: 0.45 if p_P = 0.25; 0.999 if p_P = 0.10; 0.36 at p_N 0.54 with p_P 0.20; 0.76 at p_N 0.54 with p_P 0.10. False confirmation at the boundary: 0.046 at p_N 0.66 with p_P 0.33, and 0.044 at p_N 0.54 with p_P 0.27.
+  - Premise risk: precondition (f) holds in 1.00 of draws at p_N 0.66 but in 0.77 at p_N 0.54. If the neutral rate is near Mlakar's preregistered figure, about one run in four ends with the premise failed, not with a test.
+  - The preregistration replaces A1 with a pilot value from the neutral arm and resizes if the need rises.
+  - History: until 2026-12-20, A1 was 0.8, from the pooled 16 of 20 Ye groups over three bot shares. That was not a rate at 25%.
+- **Sample:** 120 groups enrolled in each main arm, so 100 stay analysable if up to 17% are lost under (a), (b) or (d). 20 groups in each 35% arm and 10 in each 0% arm. Human seats: 2 × 120 × 15 = 3,600, plus 2 × 20 × 13 = 520, plus 2 × 10 × 20 = 400, so 4,520 adults, before over-recruiting for no-shows. All arms run in the same weeks, assigned at random by session.
 - **Ethics:** the scripted seats are disclosed at debriefing, with ethics board approval for that deception. No real person is targeted and no real platform is used.
-- **Timeline:** 3 months to build and pilot, 4 months to run, 3 months to analyse.
+- **Timeline:** 3 months to build and pilot, 6 months to run, 3 months to analyse.
 
 ## Rival explanations
 
@@ -147,3 +157,9 @@ Why the claim stands as written, and why it is still open:
 ## Current grade
 
 `hypothesis`. The ledger claim [[committed-minorities-flip-conventions]] is `contested` and covers the neutral case only. No ledger claim grades the identity-label condition.
+
+What each near-test changes:
+
+- [[centola-2018-tipping-points]] shows a threshold near 25% in one naming game, on 10 groups. It sets the share used here. It says nothing about labels.
+- [[ye-2021-inertia-trend-seeking]] and [[mlakar-2026-consistent-minorities-tipping]] are one line of evidence from one group. They give the neutral-arm rate at 25%: 4 of 6 groups in Ye, 37 of 56 (main) or 30 of 56 (preregistered) in Mlakar. That rate lowered A1 and more than doubled the sample. Neither used identity labels, so neither moves the grade.
+- [[ehret-2022-group-identities-tipping]] shows labels blocking a payoff-driven tip, with no planted minority. It makes the claim plausible, not tested.

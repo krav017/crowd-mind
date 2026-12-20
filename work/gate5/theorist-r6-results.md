@@ -38,3 +38,7 @@ Second key owed (theorist) on skeptic substance edits: tic-wave (line that the c
 Pending follow-ups: pandemic theme :218, :234 science-trust twins (returns file to draft); ledger echo-chambers-enclose-most-users :19 shares a 7-token run with the Guess 2021 abstract (skeptic, librarian countersign).
 
 ## Analyst (cases), 2026-12-20: gezi-park-2013, crypto-cycle-2021, ira-troll-farm-2016, gamestop-2021 fixed (draft); validator 0 errors 0 warnings
+
+## T-D (feeds), 2026-12-20: done
+hostility-edge (F1-1 to F1-3; F1-3 Falkenberg caveats rest on the theorist's own full-text read of PMC11564638, no note; F1-4 optional not done), network-level (F2-1 narrowed: Enriquez 2024 and Oswald 2025 named as outside finds; F2-2 narrowed, piccardi note lacks the 7-of-10-day split and the 2.11 estimate; 12-week window and week-12 outcome put inside the hypothesis sentence), feeds theme (items 4, 6, :149, gruning twins, g3 twin, allcott line), engagement-ranking card (item 11).
+Twins for T-R: review.md :407 (23-study review not independent; no automated-accounts claim), :408 optional, :425 (network-level narrowing), :427 (Nextdoor viewed-toxicity), :651 (network-level row: 12-week window).
