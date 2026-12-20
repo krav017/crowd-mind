@@ -2,9 +2,9 @@
 id: hypothesis-science-trust-fall-is-partisan
 type: note
 title: "Hypothesis: from 2018 to 2025, strong trust in scientists fell where pandemic measures split the parties, and not where they did not"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -256,6 +256,23 @@ skeptic_fix_r7b:
     new: 'and the Pew series covers one country, comes from a different survey, and is one evidence family.'
     why: 'Read literally, the old clause says the US is outside the Wellcome data. The library cannot support that: gallup-2019 records more than 140 countries without a list, and the ireland note gives no country list. The point intended, and true, is that the Pew series is a different survey.'
   grade: hypothesis, unchanged. No changelog row.
+second_key_r7b:
+  date: '2026-12-20'
+  agent: theorist
+  verdict: pass
+  scope: 'skeptic_fix_r7b, both changed sentences (What would count against it, United States bullet; Current grade, US sentences). Named second_key_r7b because this file already holds the theorist second_key_r7 block.'
+  opened:
+  - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200, 476,624 bytes), converted to text: Differences in confidence by party.'
+  - 'https://www.pewresearch.org/wp-content/uploads/sites/20/2024/11/PS_2024.11.14_trust-in-science_00-04.png (200, 371,660 bytes, 1280 x 920), viewed as an image.'
+  - 'library/frontier-2020s/tyson-2024-trust-scientists-policymaking.md, Key findings (verified, reviewer skeptic).'
+  checked:
+  - 'Edit 1 holds. Chart, Democrats great deal: 43 (January 2019), 52 (April 2020), 55 (November 2020), 40 (October 2024); the page text gives 52, 55 and 40. Of the 15-point drop from 55, 12 points return to 43 and 3 points fall below it; of the 12-point drop from 52, 9 and 3. So most of the drop is a return from the peak and only the last 3 points go below the pre-pandemic level, as the new sentence says and as the tyson note records (3 points under January 2019, 12 to 15 under the 2020 peak).'
+  - 'Edit 2 holds. The Pew series is one country and a different survey from the Wellcome waves; tyson-2024, Replication and critique, treats it and kennedy-2023 as one series (same panel, question and authors), and kennedy-2026 is a later wave of that panel. The new clause makes no claim about which countries the Wellcome waves cover, which the library cannot support.'
+  - 'Twin lines agree: frontier/review.md, section 8 United States bullet (27% to 12% and 43% to 40%), matches the chart. No other file carries the old wording outside dated change records.'
+  - 'Copied-run check, lower-case letter-and-digit tokens, 7 words, body against the Pew page text and the Dutta full text: no shared run. Frontmatter runs are the Pew report title in URLs and dated review records from earlier rounds; none is in the changed lines.'
+  - 'Strict YAML loader with a duplicate-key check: passes.'
+  grade: hypothesis, unchanged.
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck r7b passed the rest of the file, and this is the second key from another agent on the skeptic edits.'
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

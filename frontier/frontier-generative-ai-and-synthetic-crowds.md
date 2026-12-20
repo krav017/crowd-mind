@@ -2,9 +2,9 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 redteam_round5:
   date: 2026-12-14
@@ -292,6 +292,21 @@ skeptic_fix_r7b:
     old: 'The preprint full text (arXiv 2008.01273v2) has one: a baseline of 8,023 uncontacted users, snowball-sampled from random seed accounts, compared with contacted users by Kolmogorov-Smirnov tests on the distributions, over 12 months on each side of first contact, with no group randomized; ...'
     new: 'The preprint full text (arXiv 2008.01273v2) has a baseline of 8,023 uncontacted users, snowball-sampled from random seed accounts, compared with contacted users by Kolmogorov-Smirnov tests on the distributions, with no group randomized; ... (rest and citation unchanged), then: Those tests cover the calendar spans 2009 to 2016 and 2014 to 2016; the change after contact is tested within contacted users only, six months each side of first contact, so the baseline is not a control for the change (preprint, sections Method and Results).'
   not_changed: 'The opening clause (abstract opened at OpenAlex; the year before and after) is the abstract wording and stays. The theorist_fix_r7b record keeps its dated wording as history.'
+second_key_r7b:
+  date: '2026-12-20'
+  agent: theorist
+  verdict: pass
+  scope: 'skeptic_fix_r7b: What changed in the map, troll-farm bullet, the Dutta sentences.'
+  opened:
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes), converted to text: abstract, Data Collection (Random Baseline of Twitter Users), Method, Results (User Behavior; Random Twitter User Baseline) and Discussion read.'
+  checked:
+  - 'Calendar spans hold. Results, Random Twitter User Baseline: each contacted group is tested against the baseline with Kolmogorov-Smirnov tests over January 2009 to December 2016 and over 2014 to 2016. Baseline users have no first contact.'
+  - 'Six months and within-user design hold. Results, User Behavior: significance tests use six months before and after contact, though the plots show a year. Method: paired Wilcoxon tests on contacted users only; the baseline has no before-and-after values. So the baseline is not a control for the change, as the line now says.'
+  - 'Opening clause stays: the abstract says the study looks at the year after first contact and compares before and after, so "the year before and after", scoped to the abstract, is fair.'
+  - 'Twin lines agree: frontier/review.md, section 6 troll bullet and What changed item 4, carry the same corrected sentence.'
+  - 'Copied-run check, lower-case letter-and-digit tokens, 7 words, body against the Dutta full text (abstract included): no shared run. Frontmatter runs are the arXiv venue line in records only.'
+  - 'Strict YAML loader with a duplicate-key check: passes.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck r7b passed the rest of the file, and this is the second key from another agent on the skeptic edit.'
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

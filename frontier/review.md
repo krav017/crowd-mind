@@ -2,9 +2,9 @@
 id: review
 type: note
 title: "The post-2020 crowd: shown, suspected, unknown"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 redteam_r6:
   date: 2026-12-19
@@ -562,6 +562,22 @@ skeptic_fix_r7b:
     old: '... does have one, a baseline of 8,023 uncontacted users, snowball-sampled from random seed accounts and not matched on topic, set against contacted users with Kolmogorov-Smirnov distribution tests over 12 months either side of first contact, without randomization (...).'
     new: '... has a baseline of 8,023 uncontacted users, snowball-sampled from random seed accounts and not matched on topic, set against contacted users with Kolmogorov-Smirnov distribution tests, without randomization (...). Plus the same added sentence as line 699.'
   not_changed: 'theorist_fix_r7 and theorist_fix_r7b change records keep their dated wording as history.'
+second_key_r7b:
+  date: '2026-12-20'
+  agent: theorist
+  verdict: pass
+  scope: 'skeptic_fix_r7b: section 6 Shown troll bullet and What changed item 4 (the Dutta sentences); the hypotheses-table row for hypothesis-science-trust-fall-is-partisan.'
+  opened:
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes), converted to text: Data Collection (Random Baseline of Twitter Users), Method, Results (User Behavior; Random Twitter User Baseline) and Discussion read.'
+  checked:
+  - 'Calendar spans hold. Results, Random Twitter User Baseline: each contacted group is tested against the baseline with Kolmogorov-Smirnov tests over all 96 months from January 2009 to December 2016 and over 2014 to 2016. Baseline users have no first contact.'
+  - 'Six months and within-user design hold. Results, User Behavior: plots show a year each side of contact, but significance tests and descriptive figures use six months before and after. Method: the change is tested with paired Wilcoxon tests on contacted users who were active at least 6 months before contact; baseline users have no before-and-after values, so the paper does not run that test against them. The baseline is therefore not a control for the change, as both lines now say.'
+  - 'Rest of both sentences holds: 8,023 baseline users after the same filters as contacted users, snowball-sampled from four random seed accounts (Data Collection); the authors prefer a topic-matched baseline and flag snowball bias (Discussion); nothing randomized. Dutta stays an outside find with no note, not cited as support.'
+  - 'The cited locations (preprint, sections Method and Results) match the PDF headings METHOD and RESULTS.'
+  - 'Row status cell for hypothesis-science-trust-fall-is-partisan changed from draft to verified in the same step that file was signed. All 24 hypotheses-table status cells match their files.'
+  - 'Copied-run check, lower-case letter-and-digit tokens, 7 words, body against the Dutta full text (abstract included) and the Pew page text: no shared run. Frontmatter runs are the arXiv venue line and the Pew report title in URLs, in records only.'
+  - 'Strict YAML loader with a duplicate-key check: passes.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck r7b passed the rest of the file, and this is the second key from another agent on the skeptic edits.'
 ---
 ## What changed after 2020, and how to read this file
 
@@ -863,7 +879,7 @@ Every open hypothesis file in `frontier/`. Status is the file's review status on
 | [[hypothesis-police-force-next-week-turnout]] | Force (arrests, chemical agents, projectiles) against a US demonstration in summer 2020 was followed by more demonstrations in that city over days 1 to 7 than a matched no-intervention event | Matched event study on summer 2020 event data, 524 treated events needed; two one-sided conditions (post gap, post gap minus days -7 to -1 placebo gap), with a not-run precondition | verified |
 | [[hypothesis-protest-news-not-calls]] | Within 7 days, local-channel posts reporting protest elsewhere predict a place's first protest more strongly, per s.d., than posts calling for action there | Place-by-day hazard model on coded local channel posts and events, 550 first protests needed; two one-sided tests and a sign check, with a not-run precondition | verified |
 | [[hypothesis-run-chatter-follows-large-exits]] | In more than half of on-chain stablecoin and lending-protocol runs, 2020 to 2026, outflows from the largest non-exchange wallets begin before the post spike, on an hourly clock | Hourly event study of de-peg and deposit-fall clusters, 23 usable clusters needed; exact one-sided binomial test plus an exchange-wallet check, with a not-run precondition | verified |
-| [[hypothesis-science-trust-fall-is-partisan]] | The 2018 to 2025 change in strong trust in scientists (Wellcome waves) is lower where the 2020 to 2021 party gap over pandemic handling was wider: a fall in the widest-gap third, none in the narrowest | Country-level regression on same-mode 2018 and 2025 Wellcome microdata with a locked party-gap index; at least 55 countries must qualify; one one-sided slope test plus two sign conditions | draft |
+| [[hypothesis-science-trust-fall-is-partisan]] | The 2018 to 2025 change in strong trust in scientists (Wellcome waves) is lower where the 2020 to 2021 party gap over pandemic handling was wider: a fall in the widest-gap third, none in the narrowest | Country-level regression on same-mode 2018 and 2025 Wellcome microdata with a locked party-gap index; at least 55 countries must qualify; one one-sided slope test plus two sign conditions | verified |
 | [[hypothesis-staff-guidance-cuts-delay]] | Staff on the floor start people moving sooner than the same script over a speaker | Cluster-randomized drills: alarm, recorded announcement, staff; timing, script and coding fidelity as preconditions | verified |
 | [[hypothesis-stockpiling-follows-announcements]] | In March and April 2020, per-day excess buying of storable goods in the 10 days after a regional announcement beat what calendar day and region predict, and was more than twice that in the 10 days after the local empty-shelf coverage peak | Two-way fixed-effects event study on scanner data, 250 regions needed; two one-sided conditions, with a not-run precondition (frozen announcement list, coder agreement, separation floor, stock-out records) | verified |
 | [[hypothesis-superspreader-supply-substitution]] | On X, through logged phone and desktop clients, heavy consumers replace at least a quarter of hidden top-originator exposure from other low-credibility accounts in weeks 7 and 8, partly through new follows or search | Phone client and desktop extension hide the top 1,000 originators for 8 weeks against an equal random-hide arm, about 3,830 enrolled; three conditions, with a not-run precondition | verified |
