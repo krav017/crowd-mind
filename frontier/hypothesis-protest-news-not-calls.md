@@ -85,6 +85,13 @@ redteam_r7:
     - "Window (7 days) in the Hypothesis sentence; Confirms numbered and one-sided; Refutes every other result; not-run precondition; power assumptions labelled; Searched present; grade hypothesis."
   fixes:
     - "Current grade named only the parent ledger claim; the bar asks it to say what each near-test changes. Added: kadivar-2024 leans against but does not decide (crowd size, not first protest; the report term is a control); castro-2022 supports the 7-day window; the two Belarus studies and the India study bear on rivals and channel only. Grade unchanged."
+second_key_r7:
+  agent: theorist
+  date: '2026-12-20'
+  verdict: pass
+  items:
+    - "Current grade, 'What each near-test changes' (skeptic's redteam_r7 addition), read against each note. kadivar-2024, Key findings: calls for a district-day go with larger same-day protest, p < 0.001 in the three models with the term (Table 1, p. 20); nearby-video term significant at p < 0.05 in one model of four and treated as a control (Table 1, p. 21); outcome is crowd size. Matches 'leans against, does not decide'. castro-2022, Key findings: media reports of police violence not significant at 1 or 3 days, 18.8% at 7 days (pp. 26-27, Table 3); about repression, not protest elsewhere. Matches. grechanaya-2026 (central channels, NEXTA, led rises), mateo-2022 (pre-existing local networks) and miner-2026 (neighbour protest, shared identity held constant): none codes reports against calls. Matches 'rivals and channel only'."
+    - "Parent ledger claim social-media-lowers-protest-coordination-costs is contested and carries the diffusion restatement (What would change the grade, narrowing). No change; status stays verified."
 ---
 Part of [[frontier-movements-and-mobilization]].
 

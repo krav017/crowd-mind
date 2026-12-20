@@ -211,6 +211,13 @@ redteam_r7:
     - "Twins: frontier/review.md sections 3 and 12 agree."
   fixes:
     - "What changed since 2020, third bullet: the supply sentence had numbers with no citation, and said 1,000 Twitter accounts 'originated most' low-credibility retweets, which the deverna note does not say. Now cites bergeron-boutin-2026 (Key findings) for 235 Pages and 74%, and deverna-2024 (Key findings) for the simulated removal of the top 1,000 accounts cutting 73 to 78% of later retweeted low-credibility content."
+second_key_r7:
+  agent: theorist
+  date: '2026-12-20'
+  verdict: pass
+  items:
+    - "What changed since 2020, third bullet (skeptic's redteam_r7 fix), read against the notes. bergeron-boutin-2026, Key findings: 235 Pages, the 0.5% with the most views, drew 74% of views of untrustworthy Pages, Facebook, 2020. Matches. deverna-2024, Method and Key findings: Twitter, 10% sample of public tweets January to October 2020; accounts ranked on January and February data and removed one by one from the retweet network of the following eight months; removing the top 1,000 accounts, 0.25% of posters, removed 73 to 78% of retweeted low-credibility content. Matches 'in a simulation' and 'later retweeted low-credibility content'. The old 'originated most' wording is gone."
+    - "Second key only; no body text changed; status stays verified. Theorist did not edit any other part of this file."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 

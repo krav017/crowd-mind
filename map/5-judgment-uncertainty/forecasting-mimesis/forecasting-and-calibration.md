@@ -6,10 +6,10 @@ branch: 5
 grade: contested
 sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,12 @@ glossary:
   Brier score: "The average squared gap between a stated probability and the outcome coded 1 or 0; lower is better."
   overprecision: "Being too sure that a belief is right: ranges too narrow, probabilities too extreme."
   base rate: "How often events of the same kind happened in the past."
+theorist_fix_r7:
+  date: '2026-12-20'
+  agent: theorist
+  changed:
+    - "Best counter-evidence, training bullet (old line 61). Old gist: the only outside support for training is a 20-minute session whose authors call the result preliminary, read as a positive training effect on identifying superforecasters. New gist: random allocation to two training arms on 14 geopolitical questions (sections 3, 3.1); not preregistered; arms lost members unevenly, 86 against 109 (Fig. 3 caption); 1 superforecaster per arm; 9 against 7 in the 10% band and 24 against 14 in the 25% band, not significant on all four scores (section 4.3, Fig. 3); only the whole score distribution favours the trained arm, by stochastic dominance (section 4.3, Fig. 5); training evidence judged sufficient only at that level (end of section 4). Note location: katsagounos-2021-superforecasting-reality-check, redteam_r7 block (reasons, Key findings second bullet), which records the full-text reading; the note body is being corrected by the librarian. Numbers also checked by the theorist on the full text, https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (opened 2026-12-20): random allocation, Fig. 3 counts, not-significant statement, Fig. 5 stochastic dominance and the RQ2 sentence all found. The section 4.3 text gives 89 for the first arm; the Fig. 3 and Fig. 4 captions give 86; the card uses the caption figure and names it."
+    - "Consistency: matches ledger/claims/forecasting-skill-is-real-and-trainable.md, Why this grade, half two and the 2026-12-13 paragraph (random allocation, not preregistered, uneven arms, null count, distribution-level result). The card has no sentence saying that no outside randomized training trial exists (searched the card for random, randomized and outside); none to correct."
 ---
 ## Claim
 Forecast accuracy can be measured with a scoring rule, some people score well year after year, and credentials alone do not predict who they are; whether short training causes the skill is disputed.
@@ -58,7 +64,7 @@ The ledger grades [[forecasting-skill-is-real-and-trainable]] as contested, and 
 
 ## Best counter-evidence
 - [[hauenstein-2024-teams-training]] reanalysed the first 2 years of the tournament data with item response models. Once extraneous variables were controlled, the training and teaming effects shrank, vanished or reversed. Traits tied to strategic responding also separated superforecasters from others, so what the skill consists of is unclear. No reply from the original authors was found.
-- The only outside support for training is a 20-minute session whose authors call the result preliminary.
+- The only outside test of training is weak, and its headline count is null. In [[katsagounos-2021-superforecasting-reality-check]], experts were assigned at random to the standard training or to the standard training plus a 20-minute session, on 14 geopolitical questions (full text PMC7333631, sections 3 and 3.1). It was not preregistered, and the arms lost members unevenly from an equal split, 86 against 109 by the Fig. 3 caption. Each arm produced 1 superforecaster. The trained arm had more forecasters in the top 10% band (9 against 7) and the top 25% band (24 against 14), but the authors find these gaps not significant on all four of their scores (section 4.3, Fig. 3). The one result for training is that the trained arm's whole score distribution stochastically dominated the other's (section 4.3, Fig. 5), and the authors judge the training evidence sufficient only at that level (end of section 4). The abstract reads more favourably than the body. The ledger claim [[forecasting-skill-is-real-and-trainable]] gives the same reading.
 - In the original project the best forecasters were also moved into elite teams. Person and setting are confounded.
 
 ## Rival explanations

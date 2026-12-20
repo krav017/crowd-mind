@@ -2,7 +2,7 @@
 id: frontier-collective-intelligence-and-forecasting
 type: note
 title: "Frontier review: collective intelligence and forecasting after 2020"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -149,6 +149,11 @@ recheck_r6c:
   opened:
     - "Library note douven-2026-llm-crowds (Key findings); https://api.openalex.org/works/doi:10.1145/3839337 (abstract, for the wording check)"
   fixes: []
+theorist_fix_r7:
+  date: '2026-12-20'
+  agent: theorist
+  changed:
+    - "Unknown, language models, kim-2025 sub-bullet. Old gist: errors strongly shared across more than 350 models, 'most of all among the best models'. New gist: on one leaderboard dataset, when two models both erred, they agreed on the wrong answer 60% of the time; shared architecture and provider raised the overlap; larger, more accurate models shared errors heavily even when their architectures and providers differed; the note does not compare overlap among the most accurate models with the rest. Note location: kim-2025-correlated-llm-errors, Key findings (from the abstract), bullets 1 to 3; Method for the benchmarks and resume-screening scope. Matches the twin in hypothesis-model-ensembles-share-errors, Error overlap bullet (line 145) and Rival explanations (line 173)."
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 
@@ -179,7 +184,7 @@ Scope: crowd estimates, deliberation, forecasting tournaments, prediction market
 - Whether language models forecast as well as human crowds, and whether pooling several models gains what pooling people gains. Six notes now bear on it, with mixed results:
   - [[schoenegger-2024-silicon-crowd]]: the median of 12 models on 31 tournament questions, Brier 0.20, could not be told apart from the tournament's public community median, 0.19, one number per question (Key findings). The figure 925 counts everyone who forecast at least once, and no human member forecasts were used (Method). The pool was not shown to beat its members, and two single models were ahead of both crowds (Key findings).
   - [[karger-2025-forecastbench]]: on 200 questions about events still open, the superforecaster median, Brier 0.096, beat the public median, 0.121, and the best single model entry, 0.122 (Key findings, Table 2). A pooled entry of nine forecasts from three models scored 0.155 to 0.157 on the 1,000-question set, against 0.123 for the best single entry (Key findings, Table 19). Member-level human forecasts and the model forecast sets are public (Key findings, Public data).
-  - [[kim-2025-correlated-llm-errors]]: across more than 350 models on benchmarks, not forecasts, errors were strongly shared, most of all among the best models.
+  - [[kim-2025-correlated-llm-errors]]: across more than 350 models on benchmarks and resume screening, not forecasts, when two models both erred on one leaderboard dataset, they agreed on the wrong answer 60% of the time; shared architecture and shared provider raised the overlap, and larger, more accurate models shared errors heavily even when their architectures and providers differed (Key findings, from the abstract). The note does not say whether overlap is higher among the most accurate models than among the rest.
   - [[douven-2026-llm-crowds]]: on the 94 market questions that resolved after every model's cut-off, the plain mean of 15 models, Brier 0.313, beat the best single model by a small margin read from a figure and not tested; the median, 0.343, did not; learned mixes did better, at 0.241 and 0.264; every single model and every fixed rule scored worse than a constant 0.5, which scores 0.25 (Key findings). Much of the big models' edge on older questions came from having seen the answers. The market stayed more accurate, in a comparison run on the 208-question set, not on the clean questions (Key findings, Market).
   - [[abels-2025-hybrid-human-llm-crowds]]: on a headline classification task, equal-size groups of 2 to 16 people or models were compared. Error agreement was far higher among models, mean Q 0.855 against 0.387 (Key findings, p. 326). Under a plain average at 8 members, accuracy rose about 0.06 for people and about 0.04 for models, by the note's subtraction, and the human line stayed below the model line up to 16 members, read by eye (Key findings, pp. 325-326). Classification, not forecasts; member accuracy not matched, 0.61 for models against 0.55 for people; headlines not dated against training cut-offs (Replication and critique).
   - One near-test has no note, so it is not cited as support. Aitchison and colleagues 2026 (arXiv 2606.29661, abstract read on the arXiv API): on binary Metaculus AI Benchmark questions, many frontier models gave highly correlated forecasts, so more forecasts from similar models added little, and the best ensembles mixed accurate models whose forecasts differed. It reports no human panel.
