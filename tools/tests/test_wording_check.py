@@ -698,3 +698,292 @@ def test_offline_run_writes_both_reports(tmp_path, monkeypatch, capsys):
     assert wc.main(["--folder", str(tmp_path / "library"), "--offline", "--quiet", "--cache",
                     str(cache_dir), "--notes", "plain-1999-book"]) == 0
     assert "notes scanned 1;" in capsys.readouterr().out
+
+
+# ------------------------------------------------------------ cross-source mode
+
+MARKET_TITLE = "Queue Joining Among Shoppers in a Covered Market"
+MARKET = ("We tracked four hundred shoppers in a covered market and recorded when each shopper "
+          "joined the longest queue at a stall. Joining rose when the stall owner shouted prices "
+          "and fell on rainy mornings.")
+MARKET_RUN = "recorded when each shopper joined the longest queue at a stall"
+
+
+def cross_index(*entries, n=7, wanted=None):
+    """entries: (slug, doi, text) or (slug, doi, text, kind, ref_zone, title)."""
+    index = wc.CrossIndex(n, wanted)
+    for slug, doi, text, *rest in entries:
+        kind = rest[0] if rest else "abstract"
+        zone = rest[1] if len(rest) > 1 else None
+        title = rest[2] if len(rest) > 2 else ""
+        index.add(wc.CrossSource(slug, doi, wc.SourceText(kind, "test", f"https://example.org/{slug}/{kind}",
+                                                       text, zone), titles=[title]))
+    return index
+
+
+def target(text, slug="tester-2020-ferry", doi="10.9999/ferry.2020", own=True, links=(),
+           folder="library"):
+    return wc.Target(rel=f"{folder}/{slug}.md", folder=folder, slug=slug, note=wc.read_note_text(text),
+                     doi=doi if own else "", own=own, links=set(links), titles=[TITLE] if own else [])
+
+
+def cross_of(text, index, **kw):
+    t = target(text, **kw)
+    return wc.cross_scan([t], index)[t.rel]
+
+
+def test_note_shingles_never_cross_a_break():
+    toks = ["a", "b", "c", "d", wc.BREAK, "e", "f", "g"]
+    got = wc.note_shingles(toks, 3)
+    assert got == {wc._shingle(["a", "b", "c"]), wc._shingle(["b", "c", "d"]), wc._shingle(["e", "f", "g"])}
+    assert wc.note_shingles(["a", "b"], 3) == set()
+
+
+def test_cross_index_names_the_sources_that_share_a_shingle():
+    index = cross_index(("tester-2020-ferry", "10.9999/ferry.2020", ABSTRACT),
+                        ("buyer-2021-market", "10.9999/market.2021", MARKET))
+    assert index.candidates(wc.tokenize("They " + MARKET_RUN + " every day.")) == {1}
+    assert index.candidates(wc.tokenize("Nothing here is shared with either of the two texts.")) == set()
+    assert index.candidates(wc.tokenize("each shopper joined the longest queue")) == set()  # 6 tokens
+
+
+def test_cross_index_keeps_only_the_wanted_shingles():
+    note = wc.tokenize("They " + MARKET_RUN + " every day.")
+    index = cross_index(("buyer-2021-market", "", MARKET), wanted=wc.note_shingles(note, 7))
+    assert index.shingles_read == len(wc.tokenize(MARKET)) - 6
+    assert len(index.by_shingle) == 5  # the 11-token run holds five 7-token shingles
+    assert index.candidates(note) == {0}
+
+
+def test_cross_hit_names_the_other_source_and_whether_it_is_linked():
+    index = cross_index(("tester-2020-ferry", "10.9999/ferry.2020", ABSTRACT),
+                        ("buyer-2021-market", "10.9999/market.2021", MARKET))
+    body = ("## Replication and critique\nA later team " + MARKET_RUN + " in another town.\n")
+    res = cross_of(note_file(body), index)
+    assert [h["run"] for h in res["hits"]] == [MARKET_RUN]
+    hit = res["hits"][0]
+    assert hit["matched"][0]["source"] == "buyer-2021-market" and hit["matched"][0]["text"] == "abstract"
+    assert hit["section"] == "body: Replication and critique" and hit["class"] == "prose"
+    assert hit["sources_matched"] == 1 and hit["linked"] is False and hit["found_by"] == "tokens"
+    linked = cross_of(note_file(body + "See [[buyer-2021-market]].\n"), index, links={"buyer-2021-market"})
+    assert linked["hits"][0]["linked"] is True
+
+
+def test_cross_mode_leaves_out_the_notes_own_source():
+    index = cross_index(("tester-2020-ferry", "10.9999/ferry.2020", ABSTRACT),
+                        ("buyer-2021-market", "10.9999/market.2021", MARKET))
+    body = "## Key findings\nThe team counted how often each rider copied the seat choice in front.\n"
+    res = cross_of(note_file(body), index)
+    assert res["hits"] == [] and res["exempt"] == []
+    # The same text scanned as a card has no source of its own: the run is a hit.
+    card = cross_of(body, index, slug="seat-copying", own=False, folder="map")
+    assert [h["matched"][0]["source"] for h in card["hits"]] == ["tester-2020-ferry"]
+
+
+def test_a_run_the_own_source_already_covers_is_not_repeated():
+    # A second paper repeats part of the ferry abstract. The plain mode reports that run.
+    review = "As one study put it, the authors counted how often each rider copied the seat choice of others."
+    index = cross_index(("tester-2020-ferry", "10.9999/ferry.2020", ABSTRACT),
+                        ("reader-2022-review", "10.9999/review.2022", review, "fulltext"))
+    body = "## Key findings\nThe team counted how often each rider copied the seat choice of the rider ahead.\n"
+    assert cross_of(note_file(body), index)["hits"] == []
+    # A run that reaches past what the own source holds is new, and is reported.
+    body = "## Key findings\nThe authors counted how often each rider copied the seat choice of others.\n"
+    res = cross_of(note_file(body), index)
+    assert [h["run"] for h in res["hits"]] == \
+        ["the authors counted how often each rider copied the seat choice of others"]
+    assert res["hits"][0]["matched"][0]["source"] == "reader-2022-review"
+
+
+def test_same_doi_or_same_text_under_a_second_slug_is_still_the_own_source():
+    body = "## Key findings\nThe team counted how often each rider copied the seat choice in front.\n"
+    same_doi = cross_index(("tester-2019-ferry-preprint", "10.9999/ferry.2020", ABSTRACT))
+    assert cross_of(note_file(body), same_doi)["hits"] == []
+    same_text = cross_index(("tester-2020-ferry", "10.9999/ferry.2020", ABSTRACT),
+                            ("tester-2019-ferry-preprint", "10.9999/other", ABSTRACT))
+    assert cross_of(note_file(body), same_text)["hits"] == []
+    other_doi = cross_index(("tester-2019-ferry-preprint", "10.9999/other", ABSTRACT))
+    assert len(cross_of(note_file(body), other_doi)["hits"]) == 1
+
+
+def test_cross_mode_removes_quotes_and_breaks_runs_like_the_plain_mode():
+    index = cross_index(("buyer-2021-market", "", MARKET))
+    quoted = '## Thesis\nThe buyers paper says it "' + MARKET_RUN + '" and no more.\n'
+    assert cross_of(note_file(quoted), index)["hits"] == []
+    linked = "## Thesis\nThey recorded when each shopper joined [[buyer-2021-market]] the longest queue at a stall.\n"
+    assert cross_of(note_file(linked), index)["hits"] == []
+
+
+def test_cross_mode_uses_the_same_exempt_classes():
+    paper = ("Body text about harbours and decks. " * 30 + "\nReferences\n"
+             "Grey, T. (2001). Patterns of queue joining under noise in open street stalls. Invented Press.\n")
+    zone = wc.find_reference_zone(paper)
+    index = cross_index(
+        ("buyer-2021-market", "", "Sample sizes were 120 and 340 and 560 and 780 and 910 in the five towns.",
+         "abstract", None, MARKET_TITLE),
+        ("reader-2022-review", "", paper, "fulltext", zone))
+    body = ("## Replication and critique\n"
+            "- Sizes: 120 and 340 and 560 and 780 and 910 in all.\n"
+            "- Compare Queue Joining Among Shoppers in a Covered Market, a later paper.\n"
+            "- Grey wrote on patterns of queue joining under noise in open street stalls.\n")
+    res = cross_of(note_file(body), index)
+    assert res["hits"] == []
+    assert sorted(e["class"] for e in res["exempt"]) == ["numbers", "reference"]
+
+
+def test_a_library_title_is_a_title_run_in_any_file():
+    # The title of one library source appears in the text of another.
+    citing = "Earlier work, Queue Joining Among Shoppers in a Covered Market, found the same pattern in queues."
+    index = cross_index(("reader-2022-review", "", citing))
+    index.add_title(MARKET_TITLE)
+    body = "## Evidence\nThe first study was Queue Joining Among Shoppers in a Covered Market.\n"
+    res = cross_of(body, index, slug="queue-joining", own=False, folder="map")
+    assert res["hits"] == [] and [e["class"] for e in res["exempt"]] == ["title"]
+    assert wc.CrossIndex().titles_near(wc.tokenize(MARKET_TITLE)) == []
+
+
+def test_a_phrase_found_in_many_sources_lists_them_once_each():
+    phrase = "each rider was randomly assigned to one of three decks"
+    entries = [(f"author-20{i:02d}-deck", "", f"In study {i} {phrase} before boarding began.", "fulltext")
+               for i in range(9)]
+    index = cross_index(*entries)
+    res = cross_of(note_file("## Method\nHere " + phrase + " at the gate.\n"), index)
+    hit, = res["hits"]
+    assert hit["sources_matched"] == 9 and len(hit["matched"]) == wc.MATCHED_SHOWN
+    assert "and 3 more sources" in wc._cross_matched(hit)
+
+
+def test_abstract_only_index_still_knows_the_own_full_text():
+    own_full = "Methods. " + ABSTRACT + " We also timed how long every rider waited at the gate before boarding."
+    other_full = "We timed how long every rider waited at the gate before boarding in a second port."
+    index = wc.CrossIndex()
+    index.add(wc.CrossSource("tester-2020-ferry", "10.9999/ferry.2020",
+                             wc.SourceText("fulltext", "test", "https://example.org/own", own_full), shingled=False))
+    index.add(wc.CrossSource("reader-2022-review", "", wc.SourceText("fulltext", "test", "https://example.org/r",
+                                                                      other_full), shingled=False))
+    index.add(wc.CrossSource("buyer-2021-market", "", wc.SourceText("abstract", "test", "https://example.org/b",
+                                                                     MARKET)))
+    body = ("## Method\nThe team timed how long every rider waited at the gate before boarding.\n"
+            "They " + MARKET_RUN + ".\n")
+    res = cross_of(note_file(body), index)
+    assert [h["matched"][0]["source"] for h in res["hits"]] == ["buyer-2021-market"]
+
+
+def test_long_quote_from_another_source_is_listed():
+    index = cross_index(("buyer-2021-market", "", MARKET))
+    long_q = "we tracked four hundred shoppers in a covered market and recorded when each shopper joined the longest queue"
+    body = f'## Evidence\nThe paper says: "{long_q}".\nIt also says "{MARKET_RUN}".\n'
+    res = cross_of(body, index, slug="queue-joining", own=False, folder="map")
+    assert res["hits"] == []
+    q, = res["long_quotes"]
+    assert q["words"] == 18 and q["shared_words"] == 18 and q["matched"]["source"] == "buyer-2021-market"
+
+
+def _lib(tmp_path):
+    """A two-note library and one card under tmp_path/repo, and a cache beside it: the
+    ferry note describes the market paper in that paper's words; the card restates the
+    ferry paper's open full text. Returns (repo, cache folder)."""
+    cache_dir = tmp_path / "cache"
+    tmp_path = tmp_path / "repo"
+    lib = tmp_path / "library" / "bench"
+    lib.mkdir(parents=True)
+    body = ("## Thesis\nRiders imitate the person in front when choosing a seat.\n\n"
+            "## Replication and critique\nA later team " + MARKET_RUN + " in another town.\n")
+    (lib / "tester-2020-ferry.md").write_text(note_file(body), encoding="utf-8")
+    market = note_file("## Thesis\nShoppers join long queues.\n", title=MARKET_TITLE).replace(
+        "tester-2020-ferry", "buyer-2021-market").replace("ferry.2020", "market.2021")
+    (lib / "buyer-2021-market.md").write_text(market, encoding="utf-8")
+    (lib / "README.md").write_text("# bench\n", encoding="utf-8")
+    cards = tmp_path / "map" / "1-foundations"
+    cards.mkdir(parents=True)
+    (cards / "seat-copying.md").write_text(
+        "---\nid: seat-copying\ntype: model-card\ntitle: Seat copying\nsources: [tester-2020-ferry]\n---\n"
+        "## Evidence\nOn the night boat every third rider moved to the row that the crew had filled first.\n"
+        "## Real example\nA plain sentence written for the card alone.\n", encoding="utf-8")
+    cache = wc.Cache(cache_dir / "wording")
+    pdf_url = "https://example.org/ferry.pdf"
+    full = (TITLE + ". Tester and Sample. " + ABSTRACT + " On the night boat every third rider moved to the "
+            "row that the crew had filled first, and the pattern held across all six weeks of counting.")
+    for doi, title, abstract, pdf in (("10.9999/ferry.2020", TITLE, ABSTRACT, pdf_url),
+                                      ("10.9999/market.2021", MARKET_TITLE, MARKET, None)):
+        cache.put("openalex", doi, {"status": 200, "error": "", "data": {
+            "doi": "https://doi.org/" + doi, "title": title, "abstract_inverted_index": _inverted(abstract),
+            "open_access": {"oa_url": None}, "best_oa_location": {"pdf_url": pdf} if pdf else None, "ids": {}}})
+        cache.put("europepmc", doi, {"status": 200, "data": None, "error": ""})
+    cache.put("text", pdf_url, {"url": pdf_url, "final_url": pdf_url, "status": 200, "error": "",
+                                "format": "pdf", "text": full, "pages": 1, "unread_pages": [], "ref_zone": None})
+    return tmp_path, cache_dir
+
+
+def test_offline_cross_run_over_the_library(tmp_path, monkeypatch, capsys):
+    repo, cache_dir = _lib(tmp_path)
+
+    def no_network(self, url):
+        raise AssertionError(f"network call in an offline run: {url}")
+    monkeypatch.setattr(wc.Fetcher, "_once", no_network)
+    report = tmp_path / "out" / "cross"
+    argv = ["--cross", "--offline", "--quiet", "--cache", str(cache_dir), "--library", str(repo / "library"),
+            "--folder", str(repo / "library"), "--report", str(report)]
+    assert wc.main(argv) == 0
+    assert wc.main(argv + ["--strict"]) == 1
+    data = json.loads(report.with_suffix(".json").read_text(encoding="utf-8"))
+    c = data["counts"]
+    assert c["mode"] == "cross" and c["files_scanned"] == 2 and c["library_notes_in_index"] == 2
+    assert c["abstracts_in_index"] == 2 and c["fulltexts_in_index"] == 1
+    assert c["files_with_prose_hits"] == 1 and c["prose_hits"] == 1 and c["prose_hits_abstract"] == 1
+    ferry, = [r for rel, r in data["files"].items() if rel.endswith("tester-2020-ferry.md")]
+    assert ferry["hits"][0]["run"] == MARKET_RUN
+    assert ferry["hits"][0]["matched"][0]["source"] == "buyer-2021-market"
+    md = report.with_suffix(".md").read_text(encoding="utf-8")
+    assert md.splitlines()[2].startswith("- Date: ") and "- Command: `python3 tools/wording_check.py --cross" in md
+    assert "## Counts by folder" in md and "`buyer-2021-market` abstract" in md
+    # The report holds the shared run and nothing else from either source.
+    for leak in ("fell on rainy mornings", "fell when the weather was calm"):
+        assert leak not in md and leak not in report.with_suffix(".json").read_text(encoding="utf-8")
+    # --notes limits the scan, not the index.
+    capsys.readouterr()
+    assert wc.main(argv[:-2] + ["--notes", "buyer-2021-market"]) == 0
+    assert "files scanned 1; source texts in the index 3; files with prose hits 0" in capsys.readouterr().out
+
+
+def test_paths_scan_other_folders_against_every_source_text(tmp_path, monkeypatch):
+    repo, cache_dir = _lib(tmp_path)
+    monkeypatch.setattr(wc, "ROOT", repo)   # relative --paths and folder names resolve here
+    report = tmp_path / "out" / "cross"
+    base = ["--offline", "--quiet", "--cache", str(cache_dir), "--report", str(report)]
+    assert wc.main(base + ["--paths", "library", "map"]) == 0   # --paths implies --cross
+    data = json.loads(report.with_suffix(".json").read_text(encoding="utf-8"))
+    assert data["counts"]["files_scanned"] == 4   # two notes, the folder README, the card
+    assert {k: v["prose_hits"] for k, v in data["by_folder"].items()} == {"library": 1, "map": 1}
+    card = data["files"]["map/1-foundations/seat-copying.md"]
+    hit, = card["hits"]
+    assert hit["run"].startswith("on the night boat every third rider moved to the row")
+    assert hit["matched"][0] == {"text": "fulltext", "via": "pdf", "url": "https://example.org/ferry.pdf",
+                                 "title_confirmed": True, "source": "tester-2020-ferry"}
+    assert hit["linked"] is True and hit["section"] == "body: Evidence"
+    md = report.with_suffix(".md").read_text(encoding="utf-8")
+    assert "| map | 1 | 1 | 1 |" in md and "| library | 3 | 1 | 1 |" in md
+    # With abstracts only in the index the full-text run is not found.
+    assert wc.main(base + ["--paths", "map", "--cross-texts", "abstract"]) == 0
+    data = json.loads(report.with_suffix(".json").read_text(encoding="utf-8"))
+    assert data["counts"]["prose_hits"] == 0 and data["counts"]["fulltexts_in_index"] == 0
+
+
+def test_generated_indexes_and_open_texts_are_left_out(tmp_path, monkeypatch):
+    monkeypatch.setattr(wc, "ROOT", tmp_path)
+    (tmp_path / "library" / "open-texts").mkdir(parents=True)
+    (tmp_path / "library" / "bench").mkdir()
+    (tmp_path / "library" / "open-texts" / "old-book.LICENSE.md").write_text("Public domain.\n", encoding="utf-8")
+    (tmp_path / "library" / "BIBLIOGRAPHY.md").write_text("# Bibliography\n", encoding="utf-8")
+    (tmp_path / "library" / "bench" / "tester-2020-ferry.md").write_text(note_file("## Thesis\nText.\n"),
+                                                                        encoding="utf-8")
+    (tmp_path / "library" / ".pytest_cache").mkdir()
+    (tmp_path / "library" / ".pytest_cache" / "README.md").write_text("cache\n", encoding="utf-8")
+    targets, skipped = wc.collect_targets(["library"], tmp_path / "library", None)
+    assert [t.rel for t in targets] == ["library/bench/tester-2020-ferry.md"]
+    assert targets[0].own and targets[0].doi == "10.9999/ferry.2020" and targets[0].folder == "library"
+    assert skipped == ["library/BIBLIOGRAPHY.md", "library/open-texts/old-book.LICENSE.md"]
+    # Without --paths only source notes are scanned.
+    (tmp_path / "library" / "bench" / "README.md").write_text("# bench\n", encoding="utf-8")
+    targets, _ = wc.collect_targets(None, tmp_path / "library", None)
+    assert [t.slug for t in targets] == ["tester-2020-ferry"]

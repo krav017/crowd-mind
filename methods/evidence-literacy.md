@@ -2,16 +2,28 @@
 id: evidence-literacy
 type: note
 title: "Evidence literacy: how to judge a crowd-psychology study"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "Kahneman was called an originator of the priming findings; the claim file and source note call him the populariser, so the sentence now says so"
     - "all stated grades and numbers traced to the linked claim, card or source note; no other change"
+modeler_fix_p8:
+  date: 2026-12-20
+  agent: modeler
+  location: "section 7, the points after the grade table"
+  why: "The example said the claim loss-aversion is solid for direction only. The ledger lowered that claim from solid to contested on 2026-12-20 (ledger/changelog.md, last row; ledger/claims/loss-aversion.md, grade_history and Why this grade)."
+  changes:
+    - "The wording example is rewritten from the claim file as it stands: the file grades direction only, never the size, and the direction is now contested."
+    - "The sentence that a split often gives one solid half and one dead half had no ledger example behind it. It now names a split the ledger records: forecasting-accuracy-differences-persist (solid) and forecasting-skill-is-real-and-trainable (contested)."
+    - "One point added: meeting the count rule for solid is not enough when real evidence sits on both sides. Three points became four."
+  numbers: "Three teams, two meta-analyses, five balanced studies and the coefficient of about 1.07 are read from ledger/claims/loss-aversion.md, Why this grade. The 2025 re-analysis has no library note; the sentence says so and points to the note that records its abstract."
+  grades_checked: "Every line in methods/ that states a grade beside a linked card or claim was compared with that file's grade field by script (50 lines in six guides). Only this line was stale."
+  status_change: "verified to draft; reviewer_agent cleared pending a new review"
 ---
 # Evidence literacy: how to judge a crowd-psychology study
 
@@ -98,10 +110,11 @@ Ask whether the lab task resembles the crowd you care about.
 | `dead` | the popular form failed replication, was refuted by archives, or has no trace | levels 7 and 8 on one side, levels 1 to 3 against |
 | `hypothesis` | plausible, mostly post-2020, untested | no direct test yet; must name one |
 
-Three points follow.
+Four points follow.
 
 - Independence means different first authors or labs and different data. Two papers on one cohort count once.
-- A grade attaches to the claim as worded. [[loss-aversion]] is solid for direction only, not for "twice as much". Splitting a claim often yields one solid half and one dead half.
+- A grade attaches to the claim as worded. The file for [[loss-aversion]] grades the direction only: a loss moves choices more than an equal gain. It never graded "twice as much". Narrow wording did not protect it: on 2026-12-20 the direction fell from solid to contested. A split can still leave halves with different grades. [[forecasting-accuracy-differences-persist]] is solid. The wider claim it was split from, [[forecasting-skill-is-real-and-trainable]], is contested.
+- Meeting the count rule does not make a claim solid. Three independent teams support the direction in [[loss-aversion]], and two of them ran meta-analyses. The claim is contested because real evidence now sits on both sides. [[zeif-2022-loss-aversion-small-losses]] balanced the task in five studies and found no asymmetry for small amounts. A 2025 re-analysis of the largest pooled dataset put the coefficient near 1.07 where gains and losses were equal in size and unordered. Both tests come from one lab, which is one reason the grade is not lower. The 2025 paper has no note of its own; its abstract is recorded in [[walasek-2024-loss-aversion-meta]].
 - Large samples do not lift a grade alone. [[complex-contagion]] cites a field experiment with about 4 million people and stays contested, because no replication or preregistration exists.
 
 ## 8. Ten-item checklist for auditing a claim

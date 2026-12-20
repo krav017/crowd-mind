@@ -43,19 +43,52 @@ Fetched abstracts and full texts are cached under
 inside the repository: source texts never enter the repo. Reports quote only the
 shared run, cut to 14 tokens.
 
+Cross-source mode (`--cross`, DECISIONS.md 2026-12-20). The plain mode compares a
+note with its own source only. A note about paper A can still describe paper B in
+B's words, and a card, claim or case can restate any source. `--cross` reports the
+prose runs a file shares with a library source other than its own, and names the
+note that source is filed under.
+
+1. Index. One index of 7-token shingles (`--min-run`) over every cached abstract
+   and every cached open full text or page. Full texts are in by default: only the
+   shingles that some scanned file also holds are stored, so about 7 million source
+   shingles cost about 10 s and little memory, and most restated passages sit in a
+   full text, not an abstract. `--cross-texts abstract` leaves them out.
+2. Match. A source that shares a shingle with a file is a candidate. Each candidate
+   is compared with the matcher of the plain mode: same tokeniser, same quote
+   removal, same breaks, same classes. Every library title counts for the `title`
+   class. A run that lies only in another text's reference list is `reference`.
+3. Own source. Texts filed under the note's own slug or DOI, and identical texts
+   filed under another slug, are its own source. A run they cover is not repeated.
+4. `--paths map ledger cases ...` scans every Markdown file under those folders or
+   files (it implies `--cross`). Generated indexes and `library/open-texts/` are
+   left out. The report counts hits by top-level folder.
+5. `linked` says whether the file links the note matched. `sources` counts the
+   library notes whose text holds the run: 3 or more suggests a common phrase.
+6. A quoted span with 15 or more words shared with one other source is listed as a
+   long quote. The one-quote-per-source count is not applied across sources.
+
 Usage:
   python3 tools/wording_check.py --report work/wording-report
   python3 tools/wording_check.py --notes kim-2025-correlated-llm-errors
   python3 tools/wording_check.py --folder library/bench --min-run 6 --offline
+  python3 tools/wording_check.py --offline --cross --report work/wording-cross-report
+  python3 tools/wording_check.py --offline --cross --notes baker-2007-investor-sentiment-stock-market
+  python3 tools/wording_check.py --offline --paths map ledger cases --report work/wording-cross-report
 
 Options: --notes SLUG ..., --folder PATH, --min-run N, --count-also N, --offline,
---refresh, --retry-failed, --report PATH, --strict, --workers N, --cache DIR, --quiet.
-Exit code 0, or 1 with --strict when prose hits exist. A bad cache path exits 2.
+--refresh, --retry-failed, --report PATH, --strict, --workers N, --cache DIR, --quiet,
+--cross, --paths PATH ..., --cross-texts all|abstract, --library PATH.
+Exit code 0, or 1 with --strict when prose hits exist (in cross mode: prose hits or
+long quotes). A bad cache path exits 2.
 
 Limits. A note with no abstract and no open full text is unchecked, not clean. A
 fetched text whose title cannot be confirmed is still compared and is flagged. The
 `reference` class needs a `References` heading the tool can find. Class rules are
-heuristics: read the exempt list as well as the hits.
+heuristics: read the exempt list as well as the hits. Cross mode finds candidates by
+whole tokens, so it misses a run that the other source splits inside a word or
+prints with no spaces; it compares only sources that have a cached text; and a
+shared run there is a lead to read, not proof of copying: short common phrases match.
 """
 from __future__ import annotations
 
@@ -87,7 +120,11 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from validate import FM_RE, ROOT, parse  # noqa: E402
+from validate import CITE_FIELDS, FM_RE, LINK_RE, ROOT, SKIP_DIR_NAMES, parse  # noqa: E402
+
+# Files that tools/build_index.py writes: lists of titles and claims, not prose to check.
+GENERATED = {"INDEX.md", "GLOSSARY.md", "ledger/LEDGER.md", "library/BIBLIOGRAPHY.md",
+             "cases/CASES.md"}
 
 USER_AGENT = "crowd-mind-tools/1.0"
 MAX_BYTES = 40 * 1024 * 1024
@@ -422,6 +459,7 @@ class SourceText:
     title_confirmed: bool | None = None
     pages: int | None = None
     unread_pages: list = field(default_factory=list)
+    slug: str = ""       # cross mode: the library note this text is filed under
 
 
 class SourceIndex:
@@ -620,6 +658,45 @@ def title_confirmed(title: str, authors: list, compact: str) -> bool:
     return hit >= 0.7 * len(words) and bool(surname) and surname in compact
 
 
+def merge_runs(found: list[dict]) -> list[dict]:
+    """Keep the maximal runs. A run that lies inside a kept run adds its source to it.
+    Each item is {"i", "j", "matched": [(source, index, offset)]}."""
+    found.sort(key=lambda r: (r["i"], -r["j"]))
+    kept: list[dict] = []
+    for r in found:
+        for k in kept:
+            if k["i"] <= r["i"] and r["j"] <= k["j"]:
+                if all(m[0] is not r["matched"][0][0] for m in k["matched"]):
+                    k["matched"].append(r["matched"][0])
+                break
+        else:
+            kept.append(r)
+    return kept
+
+
+def run_entry(note: NoteText, r: dict, title_tokens: list[list[str]]) -> dict:
+    """The report entry for one kept run: place, length, class and what it matched."""
+    toks = note.tokens[r["i"]:r["j"] + 1]
+    surf = note.surface[r["i"]:r["j"] + 1]
+    cls = classify(toks, surf, title_tokens, [(s.kind, idx) for s, idx, _ in r["matched"]])
+    s0, idx0, pos0 = r["matched"][0]
+    matched = []
+    for s, _, _ in r["matched"]:
+        m = {"text": s.kind, "via": s.via, "url": s.url, "title_confirmed": s.title_confirmed}
+        if s.slug:
+            m["source"] = s.slug
+        matched.append(m)
+    return {
+        "line": note.lines[r["i"]],
+        "section": note.sections[r["i"]],
+        "tokens": len(toks),
+        "run": display(toks),
+        "class": cls,
+        "matched": matched,
+        "found_by": "tokens" if idx0.token_exact(pos0, toks) else "compact",
+    }
+
+
 def check_text(note: NoteText, sources: list[SourceText], titles: list[str],
                min_run: int = DEFAULT_MIN_RUN, indexes: list | None = None) -> dict:
     """Compare one note with its source texts. Returns {"hits", "exempt", "quotes",
@@ -632,33 +709,10 @@ def check_text(note: NoteText, sources: list[SourceText], titles: list[str],
     for s, idx in indexes:
         for i, j, pos in find_runs(note.tokens, idx, min_run):
             found.append({"i": i, "j": j, "matched": [(s, idx, pos)]})
-    found.sort(key=lambda r: (r["i"], -r["j"]))
-    kept: list[dict] = []
-    for r in found:
-        for k in kept:
-            if k["i"] <= r["i"] and r["j"] <= k["j"]:
-                if all(m[0] is not r["matched"][0][0] for m in k["matched"]):
-                    k["matched"].append(r["matched"][0])
-                break
-        else:
-            kept.append(r)
     hits, exempt = [], []
-    for r in kept:
-        toks = note.tokens[r["i"]:r["j"] + 1]
-        surf = note.surface[r["i"]:r["j"] + 1]
-        cls = classify(toks, surf, title_tokens, [(s.kind, idx) for s, idx, _ in r["matched"]])
-        s0, idx0, pos0 = r["matched"][0]
-        entry = {
-            "line": note.lines[r["i"]],
-            "section": note.sections[r["i"]],
-            "tokens": len(toks),
-            "run": display(toks),
-            "class": cls,
-            "matched": [{"text": s.kind, "via": s.via, "url": s.url,
-                         "title_confirmed": s.title_confirmed} for s, _, _ in r["matched"]],
-            "found_by": "tokens" if idx0.token_exact(pos0, toks) else "compact",
-        }
-        (hits if cls == "prose" else exempt).append(entry)
+    for r in merge_runs(found):
+        entry = run_entry(note, r, title_tokens)
+        (hits if entry["class"] == "prose" else exempt).append(entry)
     # Quote rule.
     quotes = []
     for q in note.quotes:
@@ -1654,22 +1708,449 @@ def render_markdown(results: dict[str, dict], summary: dict, date: str, command:
     return "\n".join(L)
 
 
+# -------------------------------------------------------------------- cross mode
+
+CROSS_SKIP_PREFIXES = ("library/open-texts/",)  # openly licensed full texts, kept on purpose
+TITLE_GRAM = 4        # a library title enters the title test when it shares 4 tokens with a run
+MATCHED_SHOWN = 6     # a run found in many sources lists this many of them
+
+
+@dataclass
+class CrossSource:
+    """One source text in the cross index, with the note it is filed under."""
+    slug: str
+    doi: str
+    src: SourceText
+    titles: list = field(default_factory=list)
+    shingled: bool = True
+    digest: str = ""
+
+
+@dataclass
+class Target:
+    """One file to scan. `own` is true for a source note: texts filed under its slug or
+    its DOI are its own source and belong to the plain mode, not to this one."""
+    rel: str
+    folder: str
+    slug: str
+    note: NoteText
+    doi: str = ""
+    own: bool = False
+    links: set = field(default_factory=set)
+    titles: list = field(default_factory=list)
+
+
+class _Verdict:
+    """What a SourceIndex said about one run, kept after the index is released. It
+    answers the two questions classify() and run_entry() ask of an index."""
+    __slots__ = ("glued", "in_ref", "exact")
+
+    def __init__(self, glued: str, in_ref: bool, exact: bool):
+        self.glued, self.in_ref, self.exact = glued, in_ref, exact
+
+    def in_reference_zone(self, s: str) -> bool:
+        return self.in_ref and s == self.glued
+
+    def token_exact(self, pos: int, tokens: list[str]) -> bool:
+        return self.exact
+
+
+def _shingle(tokens: list[str]) -> int:
+    return hash("\x00".join(tokens))
+
+
+def note_shingles(tokens: list, n: int) -> set[int]:
+    """Every `n`-token shingle of a token stream. No shingle crosses a BREAK."""
+    out: set[int] = set()
+    start = 0
+    for i in range(len(tokens) + 1):
+        if i == len(tokens) or tokens[i] is BREAK:
+            for k in range(start, i - n + 1):
+                out.add(_shingle(tokens[k:k + n]))
+            start = i + 1
+    return out
+
+
+class CrossIndex:
+    """One index of `n`-token shingles over many source texts: shingle -> the sources
+    that hold it. With `wanted` (the shingles of the files to scan) only those are
+    stored, so the index stays small however much full text is read. Source tokens are
+    read after end-of-line hyphenation is undone."""
+
+    def __init__(self, n: int = DEFAULT_MIN_RUN, wanted: set | None = None):
+        self.n = n
+        self.wanted = wanted
+        self.sources: list[CrossSource] = []
+        self.by_shingle: dict[int, list[int]] = {}
+        self.by_slug: dict[str, list[int]] = defaultdict(list)
+        self.by_doi: dict[str, list[int]] = defaultdict(list)
+        self.titles: list[list[str]] = []
+        self.title_grams: dict[int, set[int]] = defaultdict(set)
+        self._seen_titles: set[str] = set()
+        self.shingles_read = 0
+
+    def add(self, cs: CrossSource) -> int:
+        sid = len(self.sources)
+        cs.src.slug = cs.slug
+        toks = tokenize(join_pdf_lines(cs.src.text))
+        cs.digest = hashlib.sha1(" ".join(toks).encode("utf-8")).hexdigest()
+        self.sources.append(cs)
+        self.by_slug[cs.slug].append(sid)
+        if cs.doi:
+            self.by_doi[cs.doi].append(sid)
+        for t in cs.titles:
+            self.add_title(t)
+        if not cs.shingled:
+            return sid
+        n, wanted, table = self.n, self.wanted, self.by_shingle
+        for k in range(len(toks) - n + 1):
+            h = _shingle(toks[k:k + n])
+            if wanted is not None and h not in wanted:
+                continue
+            ids = table.get(h)
+            if ids is None:
+                table[h] = [sid]
+            elif ids[-1] != sid:
+                ids.append(sid)
+        self.shingles_read += max(0, len(toks) - n + 1)
+        return sid
+
+    def add_title(self, title: str) -> None:
+        """A library title: a run that sits inside it is a `title` run, whoever holds it."""
+        toks = tokenize(title or "")
+        key = " ".join(toks)
+        if len(toks) < TITLE_GRAM or key in self._seen_titles:
+            return
+        self._seen_titles.add(key)
+        self.titles.append(toks)
+        for k in range(len(toks) - TITLE_GRAM + 1):
+            self.title_grams[_shingle(toks[k:k + TITLE_GRAM])].add(len(self.titles) - 1)
+
+    def titles_near(self, tokens: list[str]) -> list[list[str]]:
+        ids: set[int] = set()
+        for k in range(len(tokens) - TITLE_GRAM + 1):
+            ids |= self.title_grams.get(_shingle(tokens[k:k + TITLE_GRAM]), set())
+        return [self.titles[i] for i in sorted(ids)]
+
+    def candidates(self, tokens: list) -> set[int]:
+        """The sources that share at least one shingle with this token stream."""
+        out: set[int] = set()
+        for h in note_shingles(tokens, self.n):
+            out.update(self.by_shingle.get(h, ()))
+        return out
+
+
+def cross_scan(targets: list[Target], index: CrossIndex, min_run: int = DEFAULT_MIN_RUN,
+               log=None) -> dict[str, dict]:
+    """For each target, the runs it shares with a source other than its own.
+
+    Candidates come from the shingle index. Each candidate source is then indexed once
+    and compared with find_runs(), the matcher of the plain mode. A source note's own
+    texts are compared too, and a run they already cover is dropped: the plain mode
+    reports it. Returns {rel: {"hits", "exempt", "long_quotes"}}."""
+    work: dict[int, dict[int, dict]] = defaultdict(dict)   # sid -> target number -> what to do
+    for t_no, t in enumerate(targets):
+        own: set[int] = set()
+        if t.own:
+            own.update(index.by_slug.get(t.slug, ()))
+            if t.doi:
+                own.update(index.by_doi.get(t.doi, ()))
+        own_digests = {index.sources[sid].digest for sid in own}
+        cands = index.candidates(t.note.tokens)
+        # The same text filed under a second note is still the note's own source.
+        own.update(sid for sid in cands if index.sources[sid].digest in own_digests)
+        for sid in own:
+            work[sid][t_no] = {"own": True, "prose": True, "quotes": []}
+        for sid in cands - own:
+            work[sid][t_no] = {"own": False, "prose": True, "quotes": []}
+        for q_no, q in enumerate(t.note.quotes):
+            if len(q.tokens) < QUOTE_MAX:
+                continue
+            for sid in index.candidates(q.tokens) - own:
+                work[sid].setdefault(t_no, {"own": False, "prose": False, "quotes": []})[
+                    "quotes"].append(q_no)
+    found: dict[int, list] = defaultdict(list)
+    own_spans: dict[int, list] = defaultdict(list)
+    quote_found: dict[tuple[int, int], dict] = {}
+    for n_done, sid in enumerate(sorted(work), 1):
+        cs = index.sources[sid]
+        idx = SourceIndex(cs.src.text, cs.src.ref_zone)
+        for t_no, todo in work[sid].items():
+            note = targets[t_no].note
+            if todo["prose"]:
+                for i, j, pos in find_runs(note.tokens, idx, min_run):
+                    if todo["own"]:
+                        own_spans[t_no].append((i, j))
+                        continue
+                    toks = note.tokens[i:j + 1]
+                    glued = "".join(toks)
+                    verdict = _Verdict(glued, cs.src.kind != "abstract" and idx.in_reference_zone(glued),
+                                       idx.token_exact(pos, toks))
+                    found[t_no].append({"i": i, "j": j, "matched": [(cs.src, verdict, pos)]})
+            for q_no in todo["quotes"]:
+                q = note.quotes[q_no]
+                runs = find_runs(q.tokens, idx, QUOTE_MIN)
+                covered = set()
+                for i, j, _ in runs:
+                    covered.update(range(i, j + 1))
+                best = quote_found.get((t_no, q_no))
+                if len(covered) < QUOTE_MAX or (best and len(covered) <= best["shared_words"]):
+                    continue
+                i, j, _ = max(runs, key=lambda r: r[1] - r[0])
+                glued = "".join(q.tokens[i:j + 1])
+                if cs.src.kind != "abstract" and idx.in_reference_zone(glued):
+                    continue  # a quoted title that this source lists among its references
+                quote_found[(t_no, q_no)] = {
+                    "line": q.line, "section": q.section, "words": len(q.tokens),
+                    "shared_words": len(covered), "run": display(q.tokens[i:j + 1]),
+                    "matched": {"text": cs.src.kind, "via": cs.src.via, "url": cs.src.url,
+                                "source": cs.slug},
+                    "_span": (i, j)}
+        if log and n_done % 300 == 0:
+            log(f"  compared against {n_done}/{len(work)} source texts")
+    out: dict[str, dict] = {}
+    for t_no, t in enumerate(targets):
+        spans = own_spans.get(t_no, [])
+        own_titles = [tokenize(x) for x in t.titles if x]
+        hits, exempt = [], []
+        for r in merge_runs(found.get(t_no, [])):
+            if any(a <= r["i"] and r["j"] <= b for a, b in spans):
+                continue
+            toks = t.note.tokens[r["i"]:r["j"] + 1]
+            entry = run_entry(t.note, r, own_titles + index.titles_near(toks))
+            seen, shown = set(), []
+            for m in entry["matched"]:
+                key = (m["source"], m["text"])
+                if key not in seen:
+                    seen.add(key)
+                    shown.append(m)
+            slugs = sorted({m["source"] for m in shown})
+            entry["matched"] = shown[:MATCHED_SHOWN]
+            entry["sources_matched"] = len(slugs)
+            entry["linked"] = any(s in t.links for s in slugs)
+            (hits if entry["class"] == "prose" else exempt).append(entry)
+        long_quotes = []
+        for (q_t, q_no), rec in sorted(quote_found.items()):
+            if q_t != t_no:
+                continue
+            q = t.note.quotes[q_no]
+            i, j = rec.pop("_span")
+            cls = classify(q.tokens[i:j + 1], q.surface[i:j + 1],
+                           own_titles + index.titles_near(q.tokens[i:j + 1]), [])
+            if cls == "prose":
+                long_quotes.append(rec)
+        out[t.rel] = {"path": t.rel, "folder": t.folder, "hits": hits, "exempt": exempt,
+                      "long_quotes": long_quotes}
+    return out
+
+
+def _note_links(text: str, meta: dict) -> set[str]:
+    """Slugs a file names: [[wikilinks]] anywhere, and the slugs in its citation lists."""
+    links = {m.strip() for m in LINK_RE.findall(text)}
+    for key in CITE_FIELDS:
+        v = meta.get(key)
+        for item in (v if isinstance(v, list) else [v] if isinstance(v, str) else []):
+            if isinstance(item, str):
+                links.add(item.strip())
+    return links
+
+
+def collect_targets(paths: list[str] | None, folder: Path, slugs: list[str] | None,
+                    oa_titles: dict[str, str] | None = None) -> tuple[list[Target], list[str]]:
+    """The files to scan and the files left out. Without `paths`: the source notes
+    under `folder`. With `paths`: every Markdown file under each path, except generated
+    indexes and the open texts."""
+    oa_titles = oa_titles or {}
+    roots = [(folder, True)]
+    if paths:
+        roots = [(Path(p) if Path(p).is_absolute() else ROOT / p, False) for p in paths]
+    targets, skipped, seen = [], [], set()
+    for root, notes_only in roots:
+        files = [root] if root.is_file() else sorted(root.rglob("*.md"))
+        for p in files:
+            rel = rel_path(p)
+            inside = not Path(rel).is_absolute()
+            below = p.relative_to(root).parts if root.is_dir() else ()
+            if p in seen or any(x in SKIP_DIR_NAMES for x in below):
+                continue
+            seen.add(p)
+            if slugs and p.stem not in slugs:
+                continue
+            if inside and (rel in GENERATED or rel.startswith(CROSS_SKIP_PREFIXES)):
+                skipped.append(rel)
+                continue
+            text = p.read_text(encoding="utf-8")
+            note = parse(p)
+            is_source = note.meta.get("type") == "source-note"
+            if notes_only and not is_source:
+                continue
+            label = rel.split("/")[0] if inside and "/" in rel else \
+                ("(repository root)" if inside else (root.name if root.is_dir() else root.parent.name))
+            t = Target(rel=rel, folder=label, slug=note.slug, note=read_note_text(text),
+                       own=is_source, links=_note_links(text, note.meta))
+            if is_source:
+                t.doi = extract_ids(note.meta)["doi"]
+                t.titles = [str(note.meta.get("title") or ""), oa_titles.get(note.slug, "")]
+            targets.append(t)
+    return targets, skipped
+
+
+def summarise_cross(results: dict[str, dict], index: CrossIndex, fetcher: Fetcher | None,
+                    min_run: int, cross_texts: str, n_library: int, skipped: list[str]) -> dict:
+    vals = list(results.values())
+    hits = [h for r in vals for h in r["hits"]]
+    kinds = Counter(cs.src.kind for cs in index.sources if cs.shingled)
+    counts = {
+        "mode": "cross",
+        "files_scanned": len(vals),
+        "library_notes_in_index": n_library,
+        "source_texts_in_index": sum(kinds.values()),
+        "abstracts_in_index": kinds.get("abstract", 0),
+        "fulltexts_in_index": kinds.get("fulltext", 0),
+        "pages_in_index": kinds.get("page", 0),
+        "notes_with_a_text_in_index": len({cs.slug for cs in index.sources if cs.shingled}),
+        "source_shingles_read": index.shingles_read,
+        "cross_texts": cross_texts,
+        "files_with_prose_hits": sum(1 for r in vals if r["hits"]),
+        "prose_hits": len(hits),
+        "prose_hits_in_body": sum(1 for h in hits if h["section"].startswith("body")),
+        "prose_hits_in_frontmatter": sum(1 for h in hits if h["section"].startswith("frontmatter")),
+        "prose_hits_abstract": sum(1 for h in hits if any(m["text"] == "abstract" for m in h["matched"])),
+        "prose_hits_fulltext_only": sum(
+            1 for h in hits if all(m["text"] != "abstract" for m in h["matched"])),
+        "prose_hits_source_linked": sum(1 for h in hits if h["linked"]),
+        "prose_hits_source_not_linked": sum(1 for h in hits if not h["linked"]),
+        "prose_hits_in_3_or_more_sources": sum(1 for h in hits if h["sources_matched"] >= 3),
+        "exempt_runs": dict(sorted(Counter(e["class"] for r in vals for e in r["exempt"]).items())),
+        "long_quotes": sum(len(r["long_quotes"]) for r in vals),
+        "files_skipped": len(skipped),
+        "min_run": min_run,
+    }
+    by_folder: dict[str, dict] = {}
+    for r in vals:
+        f = by_folder.setdefault(r["folder"], {
+            "files": 0, "files_with_prose_hits": 0, "prose_hits": 0, "prose_hits_in_body": 0,
+            "prose_hits_in_frontmatter": 0, "prose_hits_abstract": 0, "prose_hits_source_linked": 0,
+            "exempt_runs": 0, "long_quotes": 0})
+        f["files"] += 1
+        f["files_with_prose_hits"] += bool(r["hits"])
+        f["prose_hits"] += len(r["hits"])
+        f["prose_hits_in_body"] += sum(1 for h in r["hits"] if h["section"].startswith("body"))
+        f["prose_hits_in_frontmatter"] += sum(
+            1 for h in r["hits"] if h["section"].startswith("frontmatter"))
+        f["prose_hits_abstract"] += sum(
+            1 for h in r["hits"] if any(m["text"] == "abstract" for m in h["matched"]))
+        f["prose_hits_source_linked"] += sum(1 for h in r["hits"] if h["linked"])
+        f["exempt_runs"] += len(r["exempt"])
+        f["long_quotes"] += len(r["long_quotes"])
+    return {"counts": counts, "by_folder": by_folder, "files_skipped": skipped,
+            "hosts_blocked": dict(sorted(fetcher.blocked.items())) if fetcher else {},
+            "requests_by_host": dict(fetcher.calls.most_common()) if fetcher else {}}
+
+
+def _cross_matched(entry: dict) -> str:
+    names = {"abstract": "abstract", "fulltext": "full text", "page": "open page"}
+    matched = entry["matched"] if isinstance(entry["matched"], list) else [entry["matched"]]
+    parts = []
+    for m in matched:
+        flag = "" if m.get("title_confirmed", True) is not False else " (title not confirmed)"
+        parts.append(f"`{m['source']}` {names.get(m['text'], m['text'])}{flag}")
+    more = entry.get("sources_matched", 0) - len({m["source"] for m in matched})
+    if more > 0:
+        parts.append(f"and {more} more sources")
+    return "; ".join(parts)
+
+
+def render_cross_markdown(results: dict[str, dict], summary: dict, date: str, command: str) -> str:
+    c = summary["counts"]
+    L = ["# Wording check, cross-source mode: token runs a file shares with another source", ""]
+    L += [f"- Date: {date}", f"- Command: `{command}`",
+          f"- Minimum run: {c['min_run']} tokens",
+          f"- Files scanned: {c['files_scanned']}",
+          f"- Source texts in the index: {c['source_texts_in_index']} from "
+          f"{c['notes_with_a_text_in_index']} of {c['library_notes_in_index']} library notes "
+          f"(abstracts {c['abstracts_in_index']}, full texts {c['fulltexts_in_index']}, short open "
+          f"pages {c['pages_in_index']}; `--cross-texts {c['cross_texts']}`)",
+          f"- Files with prose hits: {c['files_with_prose_hits']}",
+          f"- Prose hits: {c['prose_hits']} (body {c['prose_hits_in_body']}, frontmatter "
+          f"{c['prose_hits_in_frontmatter']}; shared with an abstract {c['prose_hits_abstract']}, "
+          f"with a full text or page only {c['prose_hits_fulltext_only']})",
+          f"- Prose hits whose matched source the file links: {c['prose_hits_source_linked']}; "
+          f"not linked: {c['prose_hits_source_not_linked']}",
+          f"- Prose hits found in 3 or more sources (likely a common phrase): "
+          f"{c['prose_hits_in_3_or_more_sources']}",
+          "- Exempt runs: " + (", ".join(f"{k} {v}" for k, v in c["exempt_runs"].items()) or "none"),
+          f"- Quoted spans with {QUOTE_MAX} or more words from another source: {c['long_quotes']}",
+          f"- Files left out (generated indexes, open texts): {c['files_skipped']}"]
+    L += ["", "## Counts by folder", "",
+          "| folder | files | files with prose hits | prose hits | in body | in frontmatter | "
+          "shared with an abstract | matched source is linked | exempt runs | long quotes |",
+          "|---|---|---|---|---|---|---|---|---|---|"]
+    for name in sorted(summary["by_folder"]):
+        f = summary["by_folder"][name]
+        L.append(f"| {name} | {f['files']} | {f['files_with_prose_hits']} | {f['prose_hits']} | "
+                 f"{f['prose_hits_in_body']} | {f['prose_hits_in_frontmatter']} | "
+                 f"{f['prose_hits_abstract']} | {f['prose_hits_source_linked']} | "
+                 f"{f['exempt_runs']} | {f['long_quotes']} |")
+    L += ["", "## How to read this",
+          "A hit is a maximal run of consecutive tokens (lower-case letters and digits) that a "
+          "file shares with the abstract or open full text of a library source. For a source "
+          "note, its own source is left out: the plain mode reports those runs, and a run the "
+          "plain mode already finds is not repeated here. `matched` names the library note the "
+          "text is filed under. `linked` says whether the file links that note. A run found in "
+          "3 or more sources is likely a common phrase, not a copy.",
+          "The tokeniser, quote removal, run classes and matcher are those of the plain mode. A "
+          "library title counts as a `title` run in any file. Candidates are found through one "
+          f"index of {c['min_run']}-token shingles, read after end-of-line hyphenation is undone, "
+          "so a run that a source splits inside a word is missed here. Sources with no cached "
+          f"text are not compared. Runs are cut to {DISPLAY_TOKENS} tokens. No source text is "
+          "stored here.", ""]
+    L += ["## Prose hits", ""]
+    any_hit = False
+    for rel in sorted(results):
+        r = results[rel]
+        if not r["hits"]:
+            continue
+        any_hit = True
+        L += [f"### {r['path']} ({len(r['hits'])})", "",
+              "| line | section | tokens | shared run | found by | sources | linked | matched |",
+              "|---|---|---|---|---|---|---|---|"]
+        for h in r["hits"]:
+            L.append(f"| {h['line']} | {_cell(h['section'])} | {h['tokens']} | {_cell(h['run'])} | "
+                     f"{h['found_by']} | {h['sources_matched']} | {'yes' if h['linked'] else 'no'} | "
+                     f"{_cell(_cross_matched(h))} |")
+        L.append("")
+    if not any_hit:
+        L += ["None.", ""]
+    L += ["## Long quotes from another source", "",
+          f"Quoted spans with {QUOTE_MAX} or more words in runs shared with one library source. "
+          "Rule 3 allows one quote per source, under 15 words.", ""]
+    rows = []
+    for rel in sorted(results):
+        for q in results[rel]["long_quotes"]:
+            rows.append(f"| {rel} | {q['line']} | {_cell(q['section'])} | {q['words']} | "
+                        f"{q['shared_words']} | {_cell(q['run'])} | {_cell(_cross_matched(q))} |")
+    if rows:
+        L += ["| file | line | section | quote words | shared words | longest shared run | matched |",
+              "|---|---|---|---|---|---|---|"] + rows
+    else:
+        L.append("None.")
+    L += ["", "## Exempt runs", "",
+          "| file | line | section | class | tokens | shared run | matched |", "|---|---|---|---|---|---|---|"]
+    for rel in sorted(results):
+        for e in results[rel]["exempt"]:
+            L.append(f"| {rel} | {e['line']} | {_cell(e['section'])} | {e['class']} | "
+                     f"{e['tokens']} | {_cell(e['run'])} | {_cell(_cross_matched(e))} |")
+    L += ["", "## Files left out", ""]
+    L += [f"- {p}" for p in summary["files_skipped"]] or ["None."]
+    L.append("")
+    return "\n".join(L)
+
+
 # -------------------------------------------------------------------------- main
 
-def run(args) -> tuple[dict, dict, Fetcher]:
-    cache = Cache(cache_root(args.cache))
-    fetcher = Fetcher(cache, offline=args.offline, refresh=args.refresh,
-                      retry_failed=args.retry_failed)
-    folder = Path(args.folder)
-    if not folder.is_absolute():
-        folder = ROOT / folder
-
-    def log(msg: str) -> None:
-        if not args.quiet:
-            print(msg, file=sys.stderr, flush=True)
-
-    jobs = collect_jobs(folder, args.notes)
-    log(f"{len(jobs)} source notes under {rel_path(folder)}")
+def gather_sources(jobs: list[Job], fetcher: Fetcher, workers: int, log) -> None:
+    """Abstracts and open full texts for every job, from the cache or the network."""
     gather_abstracts(jobs, fetcher, log)
     todo = [j for j in jobs if j.candidates]
     log(f"Full text: {len(todo)} notes have at least one open copy to try")
@@ -1685,9 +2166,67 @@ def run(args) -> tuple[dict, dict, Fetcher]:
         if done % 50 == 0:
             log(f"  full text {done}/{len(todo)}")
 
-    with ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+    with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
         list(pool.map(work, todo))
     fetcher.save_state()
+
+
+def run_cross(args) -> tuple[dict, dict, Fetcher]:
+    """Cross-source mode: every scanned file against every library source text."""
+    cache = Cache(cache_root(args.cache))
+    fetcher = Fetcher(cache, offline=args.offline, refresh=args.refresh,
+                      retry_failed=args.retry_failed)
+
+    def absolute(raw: str) -> Path:
+        return Path(raw) if Path(raw).is_absolute() else ROOT / raw
+
+    def log(msg: str) -> None:
+        if not args.quiet:
+            print(msg, file=sys.stderr, flush=True)
+
+    library = absolute(args.library)
+    jobs = collect_jobs(library, None)
+    log(f"{len(jobs)} source notes under {rel_path(library)} go into the index")
+    gather_sources(jobs, fetcher, args.workers, log)
+    targets, skipped = collect_targets(args.paths, absolute(args.folder), args.notes,
+                                       {j.slug: j.openalex_title for j in jobs})
+    log(f"{len(targets)} files to scan")
+    wanted: set[int] = set()
+    for t in targets:
+        wanted |= note_shingles(t.note.tokens, args.min_run)
+        for q in t.note.quotes:
+            if len(q.tokens) >= QUOTE_MAX:
+                wanted |= note_shingles(q.tokens, args.min_run)
+    index = CrossIndex(args.min_run, wanted)
+    for job in jobs:
+        for t in (job.title, job.openalex_title):
+            index.add_title(t)
+        for s in job.sources:
+            index.add(CrossSource(job.slug, job.ids["doi"], s,
+                                  shingled=args.cross_texts == "all" or s.kind == "abstract"))
+    log(f"index: {len(index.sources)} source texts, {index.shingles_read} shingles read, "
+        f"{len(index.by_shingle)} kept")
+    results = cross_scan(targets, index, args.min_run, log)
+    summary = summarise_cross(results, index, fetcher, args.min_run, args.cross_texts,
+                              len(jobs), skipped)
+    return results, summary, fetcher
+
+
+def run(args) -> tuple[dict, dict, Fetcher]:
+    cache = Cache(cache_root(args.cache))
+    fetcher = Fetcher(cache, offline=args.offline, refresh=args.refresh,
+                      retry_failed=args.retry_failed)
+    folder = Path(args.folder)
+    if not folder.is_absolute():
+        folder = ROOT / folder
+
+    def log(msg: str) -> None:
+        if not args.quiet:
+            print(msg, file=sys.stderr, flush=True)
+
+    jobs = collect_jobs(folder, args.notes)
+    log(f"{len(jobs)} source notes under {rel_path(folder)}")
+    gather_sources(jobs, fetcher, args.workers, log)
     results: dict[str, dict] = {}
     for k, job in enumerate(jobs, 1):
         results[job.slug] = check_job(job, args.min_run, args.count_also)
@@ -1701,6 +2240,18 @@ def build_parser() -> argparse.ArgumentParser:
     ap = argparse.ArgumentParser(description="Find token runs a source note shares with its source.")
     ap.add_argument("--notes", nargs="+", metavar="SLUG", help="check only these notes")
     ap.add_argument("--folder", default="library", help="folder to scan (default: library)")
+    ap.add_argument("--cross", action="store_true",
+                    help="cross-source mode: runs a file shares with a library source other "
+                         "than its own")
+    ap.add_argument("--paths", nargs="+", metavar="PATH",
+                    help="cross-source mode over every Markdown file under these folders or "
+                         "files (implies --cross)")
+    ap.add_argument("--cross-texts", choices=("all", "abstract"), default="all",
+                    help="texts in the cross index: abstracts and open full texts (default) "
+                         "or abstracts only")
+    ap.add_argument("--library", default="library", metavar="PATH",
+                    help="cross-source mode: folder whose source notes fill the index "
+                         "(default: library)")
     ap.add_argument("--min-run", type=int, default=DEFAULT_MIN_RUN, metavar="N",
                     help="shortest run reported (default 7)")
     ap.add_argument("--count-also", type=int, metavar="N",
@@ -1724,14 +2275,41 @@ def main(argv: list[str] | None = None) -> int:
     if args.min_run < 2:
         print("--min-run must be 2 or more", file=sys.stderr)
         return 2
+    cross = args.cross or bool(args.paths)
     try:
-        results, summary, _ = run(args)
+        results, summary, _ = run_cross(args) if cross else run(args)
     except CachePathError as e:
         print(f"error: {e}", file=sys.stderr)
         return 2
     date = _dt.date.today().isoformat()
     command = "python3 tools/wording_check.py " + " ".join(shlex.quote(a) for a in argv)
     c = summary["counts"]
+    if cross:
+        if args.report:
+            base = Path(args.report)
+            if base.suffix in (".md", ".json"):
+                base = base.with_suffix("")
+            if not base.is_absolute():
+                base = ROOT / base
+            base.parent.mkdir(parents=True, exist_ok=True)
+            base.with_suffix(".md").write_text(
+                render_cross_markdown(results, summary, date, command.strip()), encoding="utf-8")
+            payload = {"date": date, "command": command.strip(), **summary, "files": results}
+            base.with_suffix(".json").write_text(
+                json.dumps(payload, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        else:
+            for rel in sorted(results):
+                r = results[rel]
+                for h in r["hits"]:
+                    print(f"{rel}:{h['line']}: [{h['section']}] {h['tokens']} tokens: {h['run']}"
+                          f"  <- {_cross_matched(h)}")
+                for q in r["long_quotes"]:
+                    print(f"{rel}:{q['line']}: long quote, {q['shared_words']} shared words: "
+                          f"{q['run']}  <- {_cross_matched(q)}")
+        print(f"cross-source mode: files scanned {c['files_scanned']}; source texts in the index "
+              f"{c['source_texts_in_index']}; files with prose hits {c['files_with_prose_hits']}; "
+              f"prose hits {c['prose_hits']}; long quotes {c['long_quotes']}")
+        return 1 if args.strict and (c["prose_hits"] or c["long_quotes"]) else 0
     if args.report:
         base = Path(args.report)
         if base.suffix in (".md", ".json"):
