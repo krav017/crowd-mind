@@ -14,9 +14,9 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 redteam_r6:
   date: 2026-12-19
@@ -56,6 +56,23 @@ librarian_fix_l4:
     - "The Internet Appendix (Tables IA.1 to IA.3, Figures IA.2 to IA.5) was not opened."
     - "Wallet attributions in footnote 13 rest on a social-media post the paper cites; not checked."
   wording_check: "Script check against the extracted PDF text: no run of 7 or more words shared outside the title and journal name. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://researchonline.lse.ac.uk/id/eprint/137575/8/1-s2.0-S0304405X26001303-main.pdf (200; 18-page version of record; every page read as text; PDF p. 11, Figures 7 and 8, viewed as an image)"
+    - "https://api.openalex.org/works/doi:10.1016/j.jfineco.2026.104359 (200; W7206213537)"
+    - "https://data.mendeley.com/public-api/datasets/j5d8n7hzdy (200; record only)"
+  checked:
+    - "Record: title, Liu, Makarov, Schoar, Journal of Financial Economics 184, 104359, 2026-09-02, is_retracted false, cited 9 times; journal p. 1 gives received 29 April 2025, accepted 24 August 2026. Journal page n is PDF page n+1, as the note says."
+    - "Method: data section p. 4 (Terra Classic node, genesis snapshots, Flipside, Nansen, own tagging, Ethereum Curve and bridge records, Kaiko 19 exchanges, 228 million transactions, 7.5 million blocks, 3 October 2020 to 15 May 2022, 3.7 million addresses); section 3.1 and Figures 7 to 10 (pp. 9 to 11); section 3.3 (individual addresses, under 100 UST dropped, size by maximum balance, bridges, CEX count and trading intensity, Cox model with time-varying size coefficient, 75% event, footnote 17 on 50% and 95%, losses 6 to 13 May, Tables 2 and 3; pp. 13 to 15). All match."
+    - "Key findings: Wallet A 45 million about 05:00 to Binance, Wallet B 175 million about noon via the bridge, A 30, 18 and 15 million about 17:00, 20:30 and 21:30, last 85 million 21:48 to Curve, 368 million total, other large wallets from noon (p. 9; Fig. 7 p. 10, image consistent); 21:44 pool migration of 150 million, planned, 80 then 250 basis points, 50 for the rest of the day (p. 9); about $2.5 billion, $0.75 late 9 May at the market-value crossing (p. 11); under 2 billion UST in Anchor and under $0.20 by 13 May (p. 3); top 10, 100, 1,000 at 15-20%, 30-40%, about 60% (p. 8); size groups by end of 12 May (p. 13); four peaks, order of peaks, 30 times (pp. 13 to 14); loss regressors and age (pp. 14 to 15); 7.42 billion UST worth $4.65 billion, 5.89 trillion LUNA (p. 12); May 2021 (pp. 15 to 16). All match."
+    - "Internal inconsistencies confirmed: text p. 14 gives 26% and 76%, Table 2 (p. 14) prints 50.61 and 73.82; text p. 15 says 109 addresses, Table 2 gives 212. Footnote 12 (industry reports and social media) and footnote 13 (attribution from a social-media post) match."
+    - "Mendeley record: version 4, DOI 10.17632/j5d8n7hzdy.4, one zip of 97,835,184 bytes created 2026-08-03, MIT code and CC BY 4.0 data, vendor extracts from Kaiko, Flipside and Nansen. Matches."
+    - "evidence_type primary-study, access open (CC BY), independence_group empty: right."
+  fixes:
+    - "Key findings, third bullet: 'fewer than 2 billion UST remained in Anchor and UST' shared a 10-word run with p. 3. Reworded to 'Anchor held under 2 billion UST and the token traded below $0.20'; numbers and page unchanged. After the fix no 7-word run is shared with the PDF text (script); longest prose runs are 6 tokens."
 ---
 ## Thesis
 The May 2022 collapse of the Terra blockchain was a run, produced by three forces acting together: subsidised money creation, transactions that everyone could watch in real time, and holdings concentrated in a few large investors.

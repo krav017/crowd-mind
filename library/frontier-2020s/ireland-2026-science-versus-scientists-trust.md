@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: wellcome-global-monitor
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -71,6 +71,23 @@ librarian_fix_l4:
     - "The archive WGM_trust_code_and_results.zip, including its table R46_B, could not be opened because it is not deposited where the preprint says; its contents are as the cover page lists them."
     - "Whether the archive's country-wave estimates include the scientists item alone by country is not known."
   wording_check: "Script check of the whole body against the extracted PDF: six 7-word matches remain, all labels or numbers (the item label science a lot minus scientists a lot, two predictor names from Table S22, the name of the Oxford tracker, and two runs of figures already in the note). No prose run shared. No quote added."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://osf.io/download/yfc2k/ (200; 48-page PDF, 1,258,100 bytes; PDF pp. 1, 12, 22, 31 and 43 read)"
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/ (200)"
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/files/osfstorage/ (200)"
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/relationships/node/ (200)"
+  checked:
+    - "Record: OSF preprint record gives the title, published 2026-11-09, not withdrawn, prereg links 'no', data links to the UK Data Service and Wellcome only. verified_via returns it."
+    - "Archive claim: the cover (PDF p. 1) and Data and methods (printed p. 11) name WGM_trust_code_and_results.zip with code, run log, country-wave estimates, mode coding and result tables; OSF storage holds one file, the preprint PDF; the node relationship is null. The note's statement that the archive is not deposited where the paper says holds."
+    - "Method meta-regression bullet: seven predictors, change in the science-minus-scientists strong-trust gap, standardised, random-effects, mode path then six regions, labelled exploratory (printed p. 11; Table S22, supplement p. 14 = PDF p. 43). Matches."
+    - "Table S22 rows, both specifications, against PDF p. 43: excess deaths 93, 1.93 (0.50 to 3.35), 1.29 (-0.25 to 2.84); vaccination 87, 1.16 (-0.47 to 2.78), 1.37 (-1.17 to 3.92); electoral democracy 95, 2.14 (0.52 to 3.75), 1.30 (-0.40 to 3.00); expression 95, 1.04 (-0.47 to 2.56), 0.36 (-1.11 to 1.83); censorship 95, 1.39 (-0.27 to 3.05), 0.46 (-1.13 to 2.05); polarisation (V-Dem v2cacamps) 95, 0.83 (-0.71 to 2.37), 0.90 (-0.39 to 2.18); log GDP 94, 0.47 (-1.54 to 2.49), 0.22 (-2.26 to 2.71). Sign convention, unadjusted intervals, no predictor error, and the leave-one-region-out results (-0.98 unresolved; -1.97, -3.51 to -0.44) match the table note. Results summary on printed p. 21 matches."
+    - "Party test and Replication and critique edits match the PDF. Own words: the 7-word matches left are item labels, predictor names, the tracker name and number runs (script). No quote added. evidence_type primary-study, access open, independence_group wellcome-global-monitor: right."
+  fixes:
+    - "Key findings, Table S22 polarisation row: 'V-Dem expert-coded index' cut to 'V-Dem index'. The PDF names the source as V-Dem v2cacamps and nowhere says expert-coded (search for 'expert')."
 ---
 ## Thesis
 Trusting "science" and trusting "scientists" are two different things, and they moved apart across the pandemic. In the average country, strong trust in scientists as people held or rose slightly, while strong trust in science as an enterprise fell. Weighted by population, the fall for science alone is not resolved. A survey that asks only about scientists would miss the loss.

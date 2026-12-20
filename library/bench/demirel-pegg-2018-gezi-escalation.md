@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -42,6 +42,21 @@ librarian_fix_l4:
     - "The 211 and 75 figures: the sentence on p. 14 does not name the averaging unit. The daily counts in Figure 1 (p. 20, read by eye) top out near 75 events a day, so the figures are not daily means; a per-week reading fits but is my inference."
     - "Figure values were read by eye only, at low resolution; no number in this note is taken from a figure."
   wording_check: "Script check against the extracted manuscript text: no run of 7 or more words shared outside the title, tactic names and proper names. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://scholarworks.indianapolis.iu.edu/bitstreams/bec3376f-8d83-4174-a21b-499f6d6d9802/download (500 'service unavailable' twice, then 200; 28-page author manuscript; pp. 1, 6, 7 and 10 to 18 read in full, pp. 20 to 23 captions, endnote 48 on p. 27)"
+    - "https://api.crossref.org/works/10.1080/19448953.2018.1506298 (200)"
+    - "https://api.openalex.org/works/doi:10.1080/19448953.2018.1506298 (200; W2888939455)"
+  checked:
+    - "Record: Crossref gives volume 22, issue 1, pages 138-155, online 2 September 2018, print 2 January 2020; OpenAlex single author, is_retracted false, cited 14 times, repository copy listed. The manuscript cover cites the paper as 2019 and gives the same DOI."
+    - "Method: Cumhuriyet, violent and nonviolent events and government responses, coding fields, 1,416 events, two typologies, daily aggregation (pp. 11 to 12); five strategies with the policing and targeted-arrest definitions, including on-site arrests under policing and dismissals under targeted arrests (pp. 6 to 7); figure titles on pp. 20 to 23 match the four plots named. Descriptive only, no model."
+    - "Key findings: 10 weeks, 79 cities, 2.5 to 3.5 million, 7 deaths, 8,000 injuries, about 5,000 arrests (p. 10); tear gas, water cannon, pepper spray, plastic bullets; little or no counter-mobilisation, crackdown or concession (p. 12); phase one co-movement and backlash (pp. 12 to 13, 15); from 18 June, 211 average over weeks one to three, 75 in week four, 64%, unit not named (p. 14); arrest waves 18 June, 5 July, 8 to 15 July with 48 Taksim Solidarity members, 22 July with 20 in Ankara, lawyers and medics, 81 journalists (p. 14); no escalation from policing after the switch (p. 15); standing man and park forums, 18 to 25 June (pp. 16 to 17); organisational weakness (pp. 13, 17 to 18). All match."
+    - "Replication and critique: endnote 48 (p. 27) says under-reporting is not a serious problem and secondary sources were used to check reporting; no inter-coder or reliability figure in the text (search for reliab, intercoder, kappa). Park clearance is mentioned on p. 16."
+    - "Own words: no 7-word run shared with the manuscript text (script); one 6-token run is a number string. No quote. evidence_type primary-study, access open (repository copy), independence_group empty: right."
+  fixes: []
 ---
 ## Thesis
 A protest campaign rises and falls through the exchange of moves between protesters and government. The timing and type of tactics on each side set the path. At Gezi, harsh crowd policing in the first weeks fed the protests, and a later switch to arresting organisers away from the protest sites went with their decline.

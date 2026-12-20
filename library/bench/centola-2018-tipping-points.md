@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -40,6 +40,21 @@ librarian_fix_l4:
     - "The data file named on p. 8 (ndg.asc.upenn.edu) was not opened."
     - "The exact committed share and population of each of the 10 groups is shown only in Figures 2 and 3 (pp. 10 and 11), which were not read point by point."
   wording_check: "Script check against the extracted manuscript text: no run of 7 or more words shared. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf (200; 24-page accepted manuscript; text of pp. 1, 3 to 6, 8, 9, 12, 13 and 22 read, page lengths counted for all 24)"
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200; W2805301067)"
+  checked:
+    - "Record: OpenAlex gives title, Centola, Becker, Brackbill, Baronchelli, Science 360(6393) 1116-1119, 2018-06-07, is_retracted false; the repository cover (p. 1) carries the same citation and DOI, so verified_via returns the record."
+    - "Method: 194 subjects, 10 groups of 20 to 30, random pairs, partner-only feedback, no knowledge of group size (p. 4); committed shares between 15% and 35% (p. 4); five trials pairing a below-25% group with a same-size group at 25% to 31% (p. 5; p. 12); $0.10 gain or loss per match, floor at zero, one pictured face (p. 13); phase two confederates all typing one name to the end (p. 12); 15 July to 7 October 2015 (p. 12); Penn review board and data URL (p. 8); memory-based best-response model (pp. 3, 5, 13). All match."
+    - "Key findings: about 6% uptake below 25% and reversion (p. 5); majority reached in all five groups at 25% to 31%, 72% to 100% at 25% to 27%, consensus at 31% (p. 5); P = .01 Wilcoxon rank sum and the one-person switch in Trial 1 (p. 5); 21% largest failure and 25% smallest success (Fig. 1 caption p. 9; Fig. S5 caption p. 22); 80% of choices with memory 9 to 13 and a large-N tipping point of 24.3% (p. 5); 25% not universal (p. 6). All match."
+    - "The Mlakar sentence matches that note and the Nature article (25% fixed, 37/56 and 30/56)."
+    - "Baronchelli flag: this note keeps centola-lab and line 70 says iacopini-2022 shares an author with it. The hand rule in DECISIONS.md 2026-12-14 (centola-2018 and any baronchelli-naming-game note never count as two independent sources) is written out in the iacopini-2022 note (librarian_fix centola_2018 entry; Replication and critique) and the ashery-2025 note (Independence from the human work), and the ledger claim committed-minorities-flip-conventions applies it. This note does not restate the rule or name ashery-2025 and passaro-2026; not an error, so no change. Groups unchanged."
+    - "Own words: no 6-word run shared with the extracted manuscript text (script). No quote. evidence_type primary-study, access open (repository copy), independence_group centola-lab: right."
+  fixes: []
 ---
 ## Thesis
 An established convention can be overturned by a committed minority once that minority passes a critical size. Below it, the minority fails; above it, the group tips.

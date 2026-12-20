@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: groningen-social-diffusion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix:
   date: 2026-12-14
@@ -54,6 +54,20 @@ librarian_fix_l4:
     - "The OSF deposit (osf.io/cp7de, view-only link in the Data availability statement) was not opened."
     - "The AsPredicted preregistration (aspredicted.org/9V3_M9Q) was not opened; its content is as the paper describes it."
   wording_check: "Script check against the extracted article text: no run of 7 or more words shared outside proper names, product names and numbers. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://www.nature.com/articles/s41598-026-39481-9 (200; open-access HTML, read in full: Introduction, Results, Discussion, Methods, Data availability, reference list)"
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9 (200; W7131314787)"
+  checked:
+    - "Record: title, four authors, Scientific Reports 16(1) 10322, published 2026-02-24, is_retracted false, cited once. verified_via returns it."
+    - "librarian_fix_l4 Method, at the sections named: 12 seats, Tao and Eta, 24-round cap; £3.20 fixed and up to £1.58 bonus decaying to zero by round 24, part paid by share of past choices of the final product; bots hidden, side with the majority, switch once all humans but one agree; 9+3 and 8+4 (2 fixed, 2 random) arms, 25% average; dropout bots copy the majority; 952 recruited, 126 left, 826 analysed, 112 groups, 56 per arm; 25 April to 13 May 2022; AsPredicted 9V3_M9Q; Groningen FEB review board; mediators one 1-5 item each, group means; Bayesian group-level mediation with bounded priors, re-run with uninformative and highly informative priors; 5 raters, 1 dropped, reliability 0.80, 13 of 41 tipping (11 unanimous, 2 by 3 of 4), 2 split cases counted as not tipping; ref. 7 is the 2024 Mlakar methods paper and ref. 27 is Ye 2021; OSF cp7de. All match."
+    - "Key findings, Results and DV classification task: 37/56 (66%) and 28/56 (50%); beta 0.17 (-0.01 to 0.36); 30/56 (54%), 22/56 (39%), 52/112 (46%); 0.22 (0.07 to 0.38), 0.33 (0.11 to 0.53), indirect 0.07 (0.01 to 0.15); 0.17 (-0.02 to 0.34), -0.33 (-0.52 to -0.16), indirect -0.06 (-0.13 to 0.01); direct 0.15 (-0.03 to 0.33); robustness in Supplement 3. My arithmetic: 37-30 = 7 and 28-22 = 6, sum 13, matches the rater count."
+    - "Replication and critique: 'did not test the roughly 25% share' is gone; the note now says a fixed 25% share was run, which the Minority consistency manipulation section states. Limits (no expulsion, random switchers read as a split minority, novel products) match the Discussion."
+    - "Own words: no 6-word run shared with the extracted article text (script). No quote. evidence_type primary-study, access open, independence_group groningen-social-diffusion (same game platform as ye-2021, all four authors on it): right."
+  fixes: []
 ---
 ## Thesis
 A minority that never gives way sends two signals at once. Holding firm makes it look confident, which helps a group abandon its old convention. Holding firm also makes it look unwilling to bend, which works against tipping. In this experiment the two paths roughly cancelled, leaving a small positive total effect whose interval touches zero.

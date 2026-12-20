@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -44,6 +44,21 @@ librarian_fix_l4:
     - "The OSF projects (osf.io/3wgqr, osf.io/qfbv6) were not opened; their contents are as the paper states."
     - "The 280-day Study 2 supplement and Tables 5 to 7 were not read."
   wording_check: "Script check against the extracted HTML text: no run of 7 or more words shared outside the title, measure names and section names. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://arxiv.org/html/2607.21853v2 (200; read in full: abstract, sections 1 to 6, Data and Ethics, Appendices A to E)"
+    - "https://export.arxiv.org/api/query?id_list=2607.21853 (200)"
+  checked:
+    - "Record: arXiv API gives the title, Grüning and Katsaros, published 2026-07-23, updated 2026-08-06; the HTML header shows v2, cs.HC, CC BY 4.0."
+    - "Method: 100,000 per study, 50k per arm (3.1, Table 1); merger of the two earlier preprints, no new data (note under the abstract); Study 1 waves 10 Aug, 13 Aug, 7 Sep, 30 Sep, 12 Oct 2022, 10,000 per arm per wave, report-plus-model eligibility, enrolment on visiting a thread, twelve measures, 30 days, Appendix A up to 103 and 113 days (4.1); Study 2 four countries, 28 November to 2 December 2023, Perspective at 0.70, notifications suppressed, fifteen measures including mean toxicity viewed, 60 days (5.1); mixed ANOVA, d = .02 at power .95, Bayesian ANOVA on 1,000-user subsamples (3.2). All match."
+    - "Key findings: F(1, 99998) = 101.934 and 12%, one week at the 98th percentile (4.2); Study 1 interactions p .160 to .935 across sessions, consumption and production, Bayes factors for the null (4.2, Tables 3 and 4); Study 2 F = 635.725 (95%) and 603.446 (5.2); toxicity of comments viewed F = 7.779, p = .005, eta squared 4.07e-6, 4.8% against 2.6%, other five p .081 to .954; production p .243 to .985; sessions p = .45 (5.2); four of seven cohorts and the high-visit cohort for posts (Appendix C); no Study 1 heterogeneity (Appendix B). All match."
+    - "Replication and critique: OSF 3wgqr and qfbv6 and Yale approvals (Data and Ethics); Nextdoor role and review terms (Conflicts of interest; Researcher independence); no preregistration in the text (search for preregist, registered: none); Appendix D Bayes factor not computed, p = .909; bridging scores and no attitude measure (6.1). All match."
+    - "Own words: no 7-word run shared with the HTML text (script); longest runs are 6 tokens. No quote. evidence_type primary-study, access open, independence_group empty: right."
+  fixes:
+    - "Method, Study 1: 'Users could switch the filter off per post; fewer than 1% did.' The paper (4.1) says the toggle was used in under 1% of the instances it was shown, not by under 1% of users. Narrowed to 'the switch was used in under 1% of the times it was shown'."
 ---
 ## Thesis
 On the neighbourhood platform Nextdoor, filtering offensive but rule-compliant content cut how often it was seen, in one trial almost to zero, but did not change how users visited, read or posted. The authors conclude that hidden, visibility-only moderation moves exposure, not behaviour.

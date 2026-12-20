@@ -14,9 +14,9 @@ independence_group: bis-crypto-app-data
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -41,6 +41,19 @@ librarian_fix_l4:
     - "The IntoTheBlock series and the Working Paper 1049 spreadsheet named in footnote 1 were not opened."
     - "Graph 1 values were not read point by point; the direction of each line is taken from the text on p. 3."
   wording_check: "Script check against the extracted PDF text: no run of 7 or more words shared outside the title and series name. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://www.bis.org/publications/bulletin-69-crypto-shocks-and-retail-losses.pdf (200; 8-page PDF, every page read as text)"
+    - "https://www.bis.org/publ/bisbull69.htm (200)"
+  checked:
+    - "Record: the PDF cover carries title, four authors, BIS Bulletin No 69, 20 February 2023; ISSN and disclaimer on PDF p. 2. verified_via returns it."
+    - "Method: builds on Auer et al. 2022, WP 1049 (printed p. 1 and footnote 1); Sensor Tower downloads and active users, over 200 apps, 95 countries, August 2015 to mid-December 2022, daily, downloads as the proxy for new users (p. 1); IntoTheBlock daily bitcoin holdings in under 1, 1 to 1,000 and over 1,000 bitcoin bands (pp. 1 to 2); Graph 1 t-5 to t+5 indexed to t-1, Terra 8 May 2022, FTX 7 November 2022, Binance, Coinbase and FTX app users (p. 2); $20,000 download share and $100 monthly simulation (p. 4); Graph 3 Jan 2021 to Jun 2022 adoption against seven-day equity and FCI changes (pp. 4 to 5). All match."
+    - "Key findings: app users jumped after each shock, authors' portfolio reading (p. 3, Graph 1.B); whales cut bitcoin holdings, medium and more so small added, authors infer sales to smaller holders before the steep falls (p. 3, Graph 1.C); two-month lag (p. 3); almost three quarters above $20,000, median loss $431 of $900, over four fifths with a loss, majority in nearly all economies (p. 4); weak link with equity and FCI (p. 4). All match. The asset in the selling result is bitcoin, as the note says."
+    - "Own words: no 7-word run shared with the PDF or the bulletin page (script); longest 6 tokens are a source name list and a date range. No quote. evidence_type report, access open, independence_group bis-crypto-app-data: right."
+  fixes: []
 ---
 ## Thesis
 In the days after each of the two big crypto shocks of 2022, the largest bitcoin wallets shrank while small ones grew, and retail trading apps got busier. Over the longer run most retail app users probably lost money on bitcoin, yet the damage stayed inside the crypto sector.

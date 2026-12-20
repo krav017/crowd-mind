@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -39,6 +39,19 @@ librarian_fix_l4:
     - "The graphs on the page were not read; the page notes its visuals were updated after publication. All figures here are from the text."
     - "The underlying US Crisis Monitor event files were not opened."
   wording_check: "Script check against the extracted page text: no run of 7 or more words shared outside names and titles. No quote."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://acleddata.com/2020/09/03/demonstrations-political-violence-in-america-new-data-for-summer-2020/ (200 after redirect to https://acleddata.com/report/demonstrations-and-political-violence-america-new-data-summer-2020; read in full with footnotes 1 to 11)"
+  checked:
+    - "Record: byline Roudabeh Kishi and Sam Jones, 3 September 2020, editor's note on first publication in September 2020; the ACLED and Bridging Divides Initiative at Princeton partnership is on the page. doi_or_url and verified_via give the address the old URL redirects to."
+    - "Key findings: 25 May; over 7,750 movement events, more than 2,440 places, 50 states and DC; more than 93%; fewer than 220 locations; over 10,600 events and about 5% (Nationwide Demonstrations box); more than 9% against 3%; under 2% (fewer than 30) in July 2019 against 9% (over 170) in July 2020; over 54% where engaged, with tear gas, rubber bullets, pepper spray and batons as examples; over 5% against under 1%; 3 and at least 65 (A Violent Government Response); about 8% before July and nearly 28% after, under 24% and 40% in Portland, over 83% non-violent, under 17% to over 42%, 53% to nearly 62% (Portland, Oregon); over 360 and 43 (counter-protest section). All match."
+    - "Footnote 7 definition (including events possibly started by police), footnote 8 data window (24 May to 22 August 2020) and the updated-visuals note match."
+    - "Own words: 7-word matches are section headings only (script). No quote. evidence_type report, access open, independence_group empty: right."
+  fixes:
+    - "Key findings, Scale and violence locator: the 10,600 and about 5% figures sit in the boxed item 'Nationwide Demonstrations' inside the first section, not in the two sections the heading named. Added the box to the locator."
 ---
 ## Thesis
 The Black Lives Matter demonstrations of summer 2020 were very large, spread across the whole country, and mostly free of violence by demonstrators. The public picture of widespread rioting did not match the event data. When authorities did step in, they used force in most cases, and in Portland the arrival of federal agents went with more force and a larger share of violent events.

@@ -47,3 +47,6 @@ Stale citers:
 - hypothesis-warning-to-stop-interval.md:78 (Yang Time field: ingress or egress with long waiting; casualty level 0 and injury-only incidents included), :81 (Duisburg: closures ordered 15:53 and 15:55, held 4 to 7 minutes: a stop that could not be held), :82 (Yang and Feliciani include non-fatal events: 24 of 281, CC BY dataset), :89 (add closure orders and Gerlach p. 103 judgement: after about 16:31 likely no chance left), :104 (coding rule for an ordered then breached stop).
 - hypothesis-oscillation-onset-warning.md:83 (Gerlach wave onset from 16:30 pp. 82, 103; about 16:36 by the note's arithmetic p. 78; about 16:38 on camera pp. 28, 76; 7 to 15 minutes before peak 16:45-16:50 and pile 16:45-16:49; described from video, not an oscillation index; one event, no controls), :89 point 1 (qualifier).
 - Optional: love-parade case pp. 82 and 103 "from 16:30"; need-to-belong card may add the -2.05 subset.
+
+## S4 (L4 notes), 2026-12-20: 8 of 8 verified (liu, gruning, ireland, kishi minor fixes)
+Extra stale citers: cases/movements/gezi-park-2013.md:56 (locator "p. 1 (abstract); p. 12"); pandemic theme :233 optional (Table S22 V-Dem polarisation unresolved).
