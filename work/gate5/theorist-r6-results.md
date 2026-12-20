@@ -32,3 +32,7 @@ Twins for T-R: review.md :376, :377, :386, :394, :448, :631, :646, :658, :661.
 ## T-E2 (science-trust), 2026-12-20: done
 hypothesis-science-trust-fall-is-partisan: F5-1 handled (seven Table S22 measures; polarisation 0.83 (-0.71 to 2.37) on the gap outcome; control is the 2018 V-Dem index; regional clustering rival; power unchanged with reason).
 Twins pending: pandemic theme :218 (add exploratory Table S22 tests: 2018 polarisation index unresolved on the gap, 0.83 (-0.71 to 2.37), 0.90 (-0.39 to 2.18) with regions), :234 (general 2018 polarisation index tried on the gap, unresolved); review.md :571, :577, :656 (status).
+
+Recheck T-A (skeptic, 2026-12-20): all seven verified (tic-wave, stockpiling, pandemic theme minor; others pass). Power re-run matches (tic 0.839 closed form, 0.844 simulated; fresh-falsehood Step 1 and Step 2).
+Second key owed (theorist) on skeptic substance edits: tic-wave (line that the condition-1 decision rule was written 2026-12-20 after the series was read; precondition header; "did not rise through the 12 months" wording), stockpiling (Prentice description now from the skeptic's re-opening of PMC7414736), attention-cap Current grade Boissin sentence (T-B1 recheck).
+Pending follow-ups: pandemic theme :218, :234 science-trust twins (returns file to draft); ledger echo-chambers-enclose-most-users :19 shares a 7-token run with the Guess 2021 abstract (skeptic, librarian countersign).

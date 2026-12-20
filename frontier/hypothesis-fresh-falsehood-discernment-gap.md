@@ -2,7 +2,7 @@
 id: hypothesis-fresh-falsehood-discernment-gap
 type: note
 title: "Hypothesis: discernment of fresh articles is under half that of the same articles two months later"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -80,6 +80,27 @@ theorist_fix_r6:
     step_1: "Same formula with 33 false articles rated about 30.6 and 29.8 times (1,010 and 982 over 33) and 33 true articles rated about 39.3 and 37.7 times (1,298 and 1,245 over 33): SE about 0.229. With true difference C_A = 1.5 times (r - 0.5), power = normal probability below (-C_A/SE - 1.96): r = 0 gives 0.90, r = 0.25 gives 0.37, r = 0.29 gives 0.28; with 20 or 50 true articles, 0.30 or 0.42 at r = 0.25. Closed-form arithmetic, no simulation."
   twins_outside_pass:
     - "frontier/review.md about line 625 (fresh-versus-old Unknown) and the hypothesis table row; T-R."
+recheck_r6:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6 (r6-fixlist item 3; redteam_r6 reasons 1 and 2 and fix_needed), work/gate5/recheck-r6.md."
+  findings:
+    - "Reason 1 resolved: the Searched sentence now says openly that both studies include true articles (6,046 and 5,908 true beside 2,020 and 1,964 false) and that the earlier wording was wrong."
+    - "Reason 2 resolved: a new tested-section bullet describes Studies 2 and 3 as pre-search ratings of the same true and false articles at two ages in two samples, no contrast reported, computable from posted data; re-scope point 2 and 'No direct test was found' rewritten; what the new study adds is listed."
+    - "fix_needed resolved: Step 1 reanalysis of the posted ratings runs first, with a not-run precondition, the three caveats the red-team named (no preregistration for Study 3; 48 hours and 3 to 5 months; mainstream streams mixed in, handled by restricting to low-quality streams and reporting all), and a fixed rule that it cannot confirm or refute. Twin in frontier-misinformation-and-correction handled there."
+  checked:
+    - "Every changed sentence against aslett-2023-online-search-misinformation (Method; Key findings; Replication and critique; What it changes in the map), godel-2021 and pfander-2025: all verified: true and status verified. 6,046, 2,020, 5,908, 1,964; 1,010 and 982 headcounts; 2,596 and 2,490 low-quality true-news evaluations; 16 March to 28 April 2020; 3 to 5 months (Results 3 to 6); 33 articles; GitHub not opened; Studies 3 to 5 not preregistered: all match."
+    - "Power re-run (own closed-form script). Step 2: per-article variance 0.815, SE 0.1117, power 0.919 at 25%, 0.805 at 29%, 0.766 at 30%. Step 1: SE 0.2294; power 0.905 at r 0, 0.372 at 0.25, 0.279 at 0.29; 0.303 and 0.424 at 0.25 with 20 and 50 true articles. All match the file."
+    - "Reopen bar: located tested section; claim untested (library grep: discernment, 11 notes; fresh, 72 hours or real-time crossed with fact-check, 3 notes: stein-2023, godel-2021, aslett-2023; fresh crossed with discernment and older or months later, 2 notes: godel-2021, aslett-2023; none a within-reader fresh-old contrast); windows (72 hours, 60 to 66 days) in the Hypothesis sentence; Confirms (1) and (2) numbered, (1) one-sided; Refutes is every other result; preconditions for Step 1 and Step 2; power with labelled assumptions; Searched; Current grade says what each near-test changes; grade hypothesis."
+    - "Absence statements touched end in a searched record and are no wider than it."
+    - "Wording: no 7-token run shared with the Aslett abstract (OpenAlex) or full text (PMC10794132), script check of the body."
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10794132 (HTTP 200, full text)"
+    - "https://api.openalex.org/works/doi:10.1038/s41586-023-06883-y (abstract)"
+  fixes: []
+  twins:
+    - "frontier/review.md:625 and :631 (fresh-versus-old Unknown) and :646 (hypothesis row): T-R."
 ---
 Part of [[frontier-misinformation-and-correction]].
 

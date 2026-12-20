@@ -6,7 +6,7 @@ branch: 7
 grade: contested
 sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles]
 related: [homophily, group-polarization, affective-polarization, engagement-ranking, attention-economy, clustering-and-weak-ties, bounded-confidence-models, misinformation-spread, spiral-of-silence-model, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -31,6 +31,22 @@ theorist_fix_r6:
   changed:
     - {where: "Evidence, whole-diets bullet", old: "A small partisan group drove much of the traffic to slanted sites", new: "drove a disproportionate share of the traffic to slanted sites", note: "guess-2021 Key findings (traffic to slanted sites came disproportionately from a small group of partisans)", finding: "S3 stale citer, echo-chambers line 51"}
     - {where: "Evidence, whole-diets bullet", old: "overlapped by nearly 65% in 2015 and roughly 50% in 2016 (7-token run shared with the Guess 2021 abstract, found by the theorist check)", new: "nearly 65% in 2015; a year later the overlap was roughly 50%; numbers unchanged", note: "guess-2021 Key findings", finding: "own 7-word check"}
+recheck_r6:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6 (sign-r6-results S3 stale citer of guess-2021, echo-chambers about line 51, plus the theorist's own 7-word fix), work/gate5/recheck-r6.md."
+  findings:
+    - "S3 resolved: 'drove much of the traffic' is now 'drove a disproportionate share of the traffic to slanted sites', matching guess-2021 Key findings and Thesis."
+    - "Overlap sentence reworded off the abstract; numbers unchanged (nearly 65% in 2015, roughly 50% a year later)."
+  checked:
+    - "Both changed sentences against guess-2021-online-media-diets (Thesis; Key findings); note verified: true and status verified."
+    - "Wording: no 7-token run shared with the Guess 2021 abstract (OpenAlex), script check of the card body."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1111/ajps.12589 (abstract)"
+  fixes: []
+  twins:
+    - "ledger/claims/echo-chambers-enclose-most-users.md:19 shares the 7-token run 'in 2015 and roughly 50% in 2016' with the Guess abstract (skeptic-owned; librarian countersign)."
 ---
 ## Claim
 A small, highly partisan minority does sort itself into like-minded information clusters online, but the popular claim that most users are sealed in by algorithms, and polarized by it, is not supported.

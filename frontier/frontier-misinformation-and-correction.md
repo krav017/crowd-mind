@@ -2,7 +2,7 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -155,6 +155,24 @@ theorist_fix_r6:
     - {where: "What changed, language models bullet", old: "Those comments were written by people, not models (cited to go-2026, Replication and critique)", new: "same point, now cited to lewandowsky-2019 Method (the blog team wrote every comment)", note: "lewandowsky-2019 Method (Who wrote the material)", finding: "coordinator follow-up, 2026-12-20"}
   twins_outside_pass:
     - "frontier/review.md about line 625 (fresh-versus-old Unknown); T-R."
+recheck_r6:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6 (r6-fixlist items 3 twin and 12; sign-r6-results S1a optional Lewandowsky line; T-B1 recheck locator request), work/gate5/recheck-r6.md."
+  findings:
+    - "Item 12 resolved: Unknown, user-level concentration now gives the chen-2023 figures (15.4% and 6.1% watching; 1.7%, 0.0 to 5.6, and 0.6%, 0.0 to 4.6, of participants supplying 80% of minutes) and says the Hosseinmardi note gives no exact share."
+    - "Item 3 twin resolved: Unknown, fresh-versus-old gap describes Aslett Studies 2 and 3 as pre-search ratings of the same true and false articles at two ages in two samples, no contrast reported, computable from posted data."
+    - "S1a and locator request resolved: the Lewandowsky sentence gives 393 readers, ten comments under ten invented names, about 16 points, indirect path only, total effect not significant, and cites lewandowsky-2019 Method for who wrote the comments (not go-2026)."
+  checked:
+    - "Changed sentences against chen-2023-youtube-subscriptions (Key findings), hosseinmardi-2021-radical-content-youtube (Key findings: exact shares not verified), aslett-2023-online-search-misinformation (Method; Key findings; What it changes in the map), lewandowsky-2019-science-by-social-media (Method; Key findings, Table 3 and footnote 4: 16.64 and 15.7 points; Replication and critique): all verified: true and status verified; numbers, intervals and scope match."
+    - "Absence statements touched ('The Hosseinmardi note gives no exact share'; 'none has been reported') sit inside bullets that end in a searched record no wider than the search."
+    - "Wording: no 7-token run shared with the Aslett, Chen or Lewandowsky full texts or abstracts (script check of the body)."
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10794132, id=10468121, id=6823293 (full texts); https://api.openalex.org/works/doi:10.1126/sciadv.add8080 and doi:10.3758/s13421-019-00948-y (abstracts)"
+  fixes: []
+  twins:
+    - "frontier/review.md:625, :631 (fresh-versus-old Unknown): T-R."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 

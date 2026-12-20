@@ -6,7 +6,7 @@ branch: 7
 grade: contested
 sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation]
 related: [conspiracy-belief, prebunking, debunking, epistemic-vigilance, virality-drivers, structural-virality, echo-chambers, engagement-ranking, informational-cascades, propaganda, moral-outrage]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -29,6 +29,20 @@ theorist_fix_r6:
   answers: "r6-fixlist item 10"
   changed:
     - {where: "Evidence, base-rate bullet", old: "Fake news made up 0.15% of Americans' daily media diet (7-token run shared with the Allen 2020 abstract)", new: "In US data, fake news was 0.15% of all daily media consumption; numbers unchanged", note: "allen-2020 Key findings (14.2% of daily media time; 0.15% of the daily media diet)", finding: "item 10 (wording)"}
+recheck_r6:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6 (r6-fixlist item 10), work/gate5/recheck-r6.md."
+  findings:
+    - "Item 10 resolved: the base-rate bullet no longer shares a 7-token run with the Allen 2020 abstract; numbers unchanged (0.15%, at most 14.2%)."
+  checked:
+    - "Changed sentence against allen-2020-fake-news-ecosystem (Key findings: 0.15% of the daily media diet; at most 14.2% of daily media time); note verified: true and status verified; meaning and numbers match."
+    - "Wording: no 7-token run shared with the Allen 2020 abstract (PubMed 32284969), script check of the card body."
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32284969&rettype=abstract&retmode=text"
+  fixes: []
+  twins: []
 ---
 ## Claim
 False content can out-travel true content among fact-checked rumors, but most of it is made, shared and seen by a small, motivated minority, and most readers can tell it from true news.
