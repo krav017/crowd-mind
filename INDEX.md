@@ -52,8 +52,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
-- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
+- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · draft
 
 **norms**
 
@@ -173,7 +173,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **vigilance-wisdom**
 
 - [[epistemic-vigilance]] · Epistemic vigilance · `contested` · verified
-- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · verified
+- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · draft
 
 ### 6-markets (18)
 
@@ -214,7 +214,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · verified
+- [[ai-persuasion]] · AI persuasion · `contested` · draft
 - [[companion-bots]] · Companion bots · `contested` · verified
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
@@ -1667,7 +1667,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hypothesis-stockpiling-follows-announcements]] · Hypothesis: stockpiling spikes followed official announcements, not the sight of other people buying
 - [[hypothesis-superspreader-supply-substitution]] · Hypothesis: heavy consumers on X replace hidden top-originator supply from other low-credibility accounts
 - [[hypothesis-synthetic-majority-perception]] · Hypothesis: planted AI accounts raise the perceived majority more than private opinion, and more with more accounts
-- [[hypothesis-tic-wave-recedes-with-restrictions]] · Hypothesis: the functional tic wave receded when restrictions ended, although tic content stayed online
+- [[hypothesis-tic-wave-recedes-with-restrictions]] · Hypothesis: new tic records in teenage girls fell below half their 2021 level by 2024-2025, although tic content stayed online
 - [[hypothesis-warning-to-stop-interval]] · Hypothesis: the delay from first distress signal to stopping inflow separates fatal from non-fatal crowd incidents better than attendance
 - [[review]] · The post-2020 crowd: shown, suspected, unknown
 

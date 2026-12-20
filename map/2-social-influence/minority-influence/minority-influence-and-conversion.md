@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one]
 related: [committed-minorities, normative-conformity, informational-conformity, preference-falsification, pluralistic-ignorance, elaboration-likelihood-model, source-credibility, social-identity-theory, threshold-models]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 glossary: {conversion: "a private or delayed shift in judgment that the person does not show in public", validation: "examining the issue itself to work out why a dissenting source holds its view", behavioural style: "how a minority acts over time, above all whether it repeats the same position without wavering", indirect measure: "a question on a topic related to the minority's message but not the message itself"}
 review:
   verdict: pass
@@ -20,6 +20,12 @@ review:
     - "Claim: 'almost nobody sides with it in public' overstated the meta-analysis; changed to 'few side'"
     - "Best counter-evidence: the afterimage sentence said the outcome was unverified; replaced with the outcome read in the opened abstract of Martin 1995 (doi 10.1002/ejsp.2420250402), now recorded in the moscovici-1969 note"
     - "How it fails: 'reads as dogmatism and blocks public change' went beyond the source; softened and linked to mlakar-2026"
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  changes:
+    - "Boundary conditions, Mlakar line (g3 F6-1 twin; line 43). Old: consistency reads as confidence and as refusal to compromise. New: adds the design (groups of 12, 25% bot minority) and the net result, 37 of 56 vs 28 of 56, total effect interval touching zero; group tipping, not private opinion. Note mlakar-2026-consistent-minorities-tipping, Method and Key findings."
+    - "How it fails, Mlakar line (line 77): net effect small, cost offset by confidence. Same note, Key findings."
 ---
 ## Claim
 A minority that holds one position consistently can shift what majority members privately think on related questions, even when few side with it in public.
@@ -40,7 +46,7 @@ Step 5, two separate processes, is the disputed part ([[moscovici-1980-conversio
 - Consistency is required. An inconsistent minority had minimal impact in [[moscovici-1969-consistent-minority]].
 - The effect is strongest where the answer is private and only loosely tied to the minority's message. It is weak on direct and public measures ([[wood-1994-minority-influence-meta-analysis]]).
 - Personal stakes can reverse the processing pattern. When a message argues for an outcome that would hurt the recipient, the majority's message gets the careful scrutiny ([[martin-2003-source-status-processing]]).
-- Rigid consistency carries a cost when the goal is public change. It reads as confidence and also as refusal to compromise ([[mlakar-2026-consistent-minorities-tipping]]).
+- Rigid consistency carries a cost when the goal is public change. It reads as confidence and also as refusal to compromise ([[mlakar-2026-consistent-minorities-tipping]], Key findings). In that study, groups of 12 with a 25% bot minority, the two readings roughly cancelled: 37 of 56 groups with a consistent minority tipped against 28 of 56 with an inconsistent one, a total effect whose interval touches zero (same note, Method and Key findings). It measured group tipping in a coordination game, not private opinion.
 
 ## Evidence
 - [[moscovici-1969-consistent-minority]]: a laboratory experiment. Groups of six judged slides that were objectively blue. Two confederates called them green. When the two said green every time, naive participants gave significantly more green answers than a control group. The often-quoted percentages are not verified here.
@@ -74,7 +80,7 @@ The documented event is the 1969 colour experiment itself. Two people who said "
 
 ## How it fails or backfires
 - Wavering undoes the signal of certainty.
-- Rigid repetition can read as refusal to compromise, which impeded group tipping in [[mlakar-2026-consistent-minorities-tipping]].
+- Rigid repetition can read as refusal to compromise, which impeded group tipping in [[mlakar-2026-consistent-minorities-tipping]]. There the cost was offset by a look of confidence, so the net effect of consistency was small (Key findings).
 - An outgroup minority is dismissed unexamined.
 - Private shifts may never surface if public costs stay high.
 

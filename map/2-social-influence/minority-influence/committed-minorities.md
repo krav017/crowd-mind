@@ -4,12 +4,12 @@ type: model-card
 title: Committed minorities and tipping of conventions
 branch: 2
 grade: contested
-sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
+sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-20
 glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
 review:
   verdict: pass
@@ -32,6 +32,15 @@ skeptic_routed_fix:
     changed: "'no planted confederates' was stated as fact; the paper does not say this. Now reads that the paper describes none and a full-text search for 'confederate' and 'deception' found none, as the source note records. The 96% sentence now says the model correctly predicted whether a group would drop a harmful norm, matching the note's Key findings."
     why: "Skeptic-routed: the claim went beyond what the source note supports."
     resolved: "2026-12-14, skeptic: pass, verified. Europe PMC REST fullTextXML for PMC8072257 re-opened (an earlier call returned an HTML error page; the retry returned the JATS article). Full-text search for confederate, deception, planted, robot, automated and programmed found no hits; the only computer mention is that subjects used computer terminals, so the paper describing no planted confederates holds and matches the andreoni-2021 note (Replication and critique). The 96% sentence matches the note Key findings and the full text (Results, Fig. 4 discussion: 23 of 24 societies). No 5-word run shared with the abstract or full text. Frontmatter parses with no duplicate keys."
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  changes:
+    - "Evidence, Centola line (g3 F6-2 twin). Old: minorities above a critical size overturned the convention; roughly 25% from the editor's summary. New: 194 people, 10 groups of 20 to 30, five paired trials; below 25% about 6% switched; 25% to 31% reached a majority in all five; largest failure 21%, smallest success 25%; rests on 10 groups; not universal. Note centola-2018-tipping-points, Method (pp. 4-5), Key findings (pp. 5, 6, 9, 22)."
+    - "Evidence, Mlakar line (g3 F6-1; L4; line 58). Old: an independent group experiment; did not test a 25% share. New: unrelated to Centola's lab but the same group as Ye; fixed 25% share with bots in groups of 12; 37 of 56 vs 28 of 56 (main), 30 of 56 vs 22 of 56 (preregistered); a success rate, not a threshold. Ye per-count 6 of 7, 4 of 6, 6 of 7, with 3 of 7 two-bot groups reversing or splitting. Notes mlakar-2026-consistent-minorities-tipping (Method, Key findings, Replication and critique) and ye-2021-inertia-trend-seeking (Key findings). ye-2021 added to sources."
+    - "Evidence, closing line. Old: one lab carries the human result. New: two research groups, neither repeating the other's design; no meta-analysis in the library (searched record added)."
+    - "Best counter-evidence, Mlakar line (line 66): the confidence path and the net total effect (37 vs 28 of 56, interval touches zero) added. Note mlakar-2026, Key findings."
+    - "How it fails, Mlakar line (line 86): net effect small, cost offset by confidence."
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
@@ -52,18 +61,18 @@ A minority that never abandons a new behaviour can flip an established conventio
 - The minority must interact with the rest. A sealed-off cluster tips nobody.
 
 ## Evidence
-- [[centola-2018-tipping-points]]: an online experiment. Groups settled on a naming convention. Confederates who always used a different name were then added in varying proportions. Minorities above a critical size consistently overturned the convention. The editor's summary puts that size at roughly 25%. The abstract says the size should vary with the setting.
+- [[centola-2018-tipping-points]]: an online experiment. 194 people in 10 groups of 20 to 30 settled on a naming convention. Confederates who always used a different name were then added, in five trials that each paired a group below 25% with a group at 25% to 31% (Method, pp. 4-5). Below 25%, on average 6% of the other players had switched by the last round. From 25% to 31%, the new name reached a majority in all five groups. The largest share that failed was 21% and the smallest that worked was 25% (Key findings, pp. 5, 9, 22). So the roughly 25% figure rests on 10 groups, and the authors say it should not be read as a universal value (Key findings, p. 6).
 - [[xie-2011-committed-minorities]]: a model with no human data. It gives a critical committed fraction of about 10%.
 - [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. The paper describes no planted confederates; a search of its full text for "confederate" and "deception" found none (same note, Replication and critique). A threshold model correctly predicted, in 96% of instances, whether a group would drop a harmful norm. It confirms threshold dynamics but does not replicate the committed-minority design.
-- [[mlakar-2026-consistent-minorities-tipping]]: an independent group experiment on minority consistency and tipping. It did not test a 25% share.
+- [[mlakar-2026-consistent-minorities-tipping]]: a group experiment from a lab unrelated to Centola's. It held a 25% committed share fixed, with 3 bots in groups of 12, two invented product names and up to 24 rounds, in 56 groups per arm (Method). On the main outcome, 37 of 56 groups with a consistent minority tipped (66%), against 28 of 56 with an inconsistent one (50%). On the preregistered outcome, full conversion only, the counts were 30 of 56 (54%) and 22 of 56 (39%) (Key findings). So a 25% share tipped about two groups in three, or one in two on the stricter outcome. A fixed share gives a success rate, not a threshold. It uses the game of [[ye-2021-inertia-trend-seeking]] and shares its authors, so the two are one line of evidence (Replication and critique). In Ye, with 2, 3 or 4 bots of 12, the regular players all chose the alternative at some round in 6 of 7, 4 of 6 and 6 of 7 groups; 3 of the 7 two-bot groups later switched back or ended split (Ye note, Key findings).
 - [[ashery-2025-llm-conventions]]: in a naming game played only by language-model agents, a block of agents that never switched moved a population that agreed on one name onto its own name. The share needed ran from 2% of agents with one model to 67% with another, a share the authors note is not a minority (Key findings, full-text section on tipping points). These are machines, not people, and the paper shares an author, Baronchelli, with the 2018 experiment. A reply, posted as a preprint, argues that the agents' convergence may reflect recall of coordination games from the models' training data, so emergence is not shown; it does not test the tipping result on its own ([[barrie-2025-llm-data-leakage]], Thesis and Replication and critique). This line is context for the mechanism, not support for the human claim.
 
-The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card matches it. One lab carries the human result, with no replication or meta-analysis in the library.
+The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card matches it. Two research groups carry the human result: Centola's lab, which located the threshold in one naming game, and one group whose two bot experiments measured success rates near 25% in another game. Neither repeats the other's design, and the library holds no meta-analysis of committed-minority experiments (searched: library notes cited on this card and their Replication and critique sections, 2026-12-20).
 
 ## Best counter-evidence
 - In [[andreoni-2021-social-tipping]] harmful norms persisted widely. Deviating first cost too much, even when people set that cost themselves. Payoffs did the work, not a fixed share.
 - [[efferson-2019-harmful-traditions]] shows in models that spillovers from a converted seed group range from negligible to decisive, even when conformity drives every choice.
-- [[mlakar-2026-consistent-minorities-tipping]] found that never giving way also made the minority look uncompromising, and that perception impeded tipping.
+- [[mlakar-2026-consistent-minorities-tipping]] found that never giving way also made the minority look uncompromising, and that perception impeded tipping. It also made the minority look confident, which helped. The two paths roughly cancelled: the consistent arm still tipped more groups, 37 against 28 of 56, a total effect whose interval touches zero (Key findings).
 - The reported thresholds disagree: about 10% in one model, roughly 25% in one experiment, and very small or large in [[iacopini-2022-critical-mass-groups]]. Machine agents spread wider still: 2% to 67% across four language models in one study ([[ashery-2025-llm-conventions]], Key findings), and medians of 3% to 35% by network position on the most uneven network in simulations from the same group ([[passaro-2026-network-llm-tipping]], Key findings).
 - The 2018 experiment had minimal stakes, and its confederates could not be worn down. Real members can be.
 
@@ -83,7 +92,7 @@ Bahrain, 2011 to 2014. The author of the 3.5% rule records that this campaign re
 
 ## How it fails or backfires
 - The minority stalls below the critical share and burns out.
-- Rigid consistency can read as refusal to compromise, which impeded tipping in [[mlakar-2026-consistent-minorities-tipping]].
+- Rigid consistency can read as refusal to compromise, which impeded tipping in [[mlakar-2026-consistent-minorities-tipping]]. In that study the cost was offset by a look of confidence, so the net effect was small.
 - The old convention marks identity, so each failed match strengthens it.
 - A fake committed block is exposed and discredits the alternative.
 

@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 glossary:
   post-training: extra training of a language model for one task, here persuasion
   microtargeting: tailoring a message to one person's demographic or political profile
@@ -166,6 +166,11 @@ skeptic_check_2026_12_19d:
     - "'Mostly survey answers' holds: the non-survey outcomes the eight notes record are the donation in Study 4 of hackenburg-2026 and the behaviour outcomes that huang-2023 pools beside perceptions, attitudes and intentions (Method)."
     - "No source note has the word minute. The clause agrees with the ledger claim llms-persuade-as-well-as-humans ('where the notes record it')."
   result: "The clause holds as written. No change to the body. Status stays verified."
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  changes:
+    - "Evidence, what drives it (line about 194; r6 item 1 twin). Old: N = 76,977. New: 76,977 participations by 42,357 different people. Note hackenburg-2025-levers-political-persuasion, Method (p. 30)."
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.
@@ -191,7 +196,7 @@ In text, large language models shift stated attitudes about as much as ordinary 
 - Three preregistered experiments, total N = 4,829. Model-written policy messages beat a neutral control and matched messages by lay writers ([[bai-2025-llm-messages-policy]]).
 - An older meta-analysis of 121 experiments, N = 53,977, found AI sources as persuasive as human sources overall. Most of its studies predate current models ([[huang-2023-ai-persuasion-meta-analysis]]).
 - Live debates, preregistered, N = 900. GPT-4 with personal data was the more persuasive side 64.4% of the time when the two sides differed ([[salvi-2025-conversational-persuasiveness-gpt4]]).
-- What drives it: three experiments, N = 76,977, 19 models. Post-training raised persuasiveness by up to 51% and prompting by up to 27%, both relative gains. Scale and personalization mattered less. Accuracy fell as persuasiveness rose ([[hackenburg-2025-levers-political-persuasion]]).
+- What drives it: three experiments with 76,977 participations by 42,357 different people, 19 models. Post-training raised persuasiveness by up to 51% and prompting by up to 27%, both relative gains. Scale and personalization mattered less. Accuracy fell as persuasiveness rose ([[hackenburg-2025-levers-political-persuasion]]).
 - One month later, in study 1 of that paper only. Straight after treatment, a GPT-4o conversation had moved attitudes 8.80 points against control in the rows the table labels chat 1 and 8.99 in chat 2, and a 200-word static message from the same model 6.05 points. One month later the three figures were 3.17, 3.75 and 3.00 points, each with p < .001 (same note, Key findings; Supplementary Table S1, PDF p. 49). The authors read this as 36% and 42% of the conversation's effect lasting (PDF pp. 5-6). By the same table the static message kept about half of its smaller effect, so the two ended almost level (the note's arithmetic). The conversation's lead over the static message was 2.94 points straight after. Table S3 puts the change in that lead over the month at a fall of 2.84 points. This is the table's interaction estimate: it compares the conversation-minus-static gap at one month with the same gap straight after (95% interval -5.21 to -0.47, p = 0.019; PDF p. 50). On the point estimate about 0.1 points of the lead are left (2.94 minus 2.84, this card's arithmetic). The interval is wide and allows a loss as small as 0.47 points. The table gives no separate estimate or test of the gap at one month. The paper's main text does not draw this contrast out; it is the library note's reading of the table, which the skeptic checked at the table on 2026-12-19. So in this one study part of a conversation's effect lasts a month, and on the point estimate most of its edge over a plain message does not. Limits: one model; no one-month figure for post-trained models, prompt strategies or personalization, so the gains from training and prompting in the bullet above are immediate gains only; the number of people contacted again is not stated, so loss between the waves cannot be judged; participants were debriefed before the follow-up; the outcome is a self-reported attitude; the text does not say the follow-up analysis was preregistered; the note read the accepted manuscript, not the version of record (same note, Method, Key findings and Replication and critique).
 - Against experts: a preprint with four experiments, 6,923 people. AI beat canvassers and champion debaters in text chat. Three experiments have formal registrations; the fourth, the donation study, has only a timestamped plan dated the day its data collection began ([[hackenburg-2026-ai-out-persuades-experts]], Method). In a follow-up that was not preregistered, 5 to 10 months later, AI's effect on attitudes fell from 12.9 to 1.9 points and the human persuaders' from 7.3 to 0.4, so AI's lead shrank from 5.7 to 1.5 points (95% interval 0.5 to 2.4) (same note, Key findings; SI 4.34, Table S64). It is not peer reviewed. All Hackenburg notes come from one lab group and count as one source.
 - The ledger grades [[llms-persuade-as-well-as-humans]] as contested. This card takes the same grade. Parity with lay people is well supported. Superiority and field effects are not. Among this card's sources, durability is measured inside one lab group only: part of a conversation's effect is left at one month, in a study with no human arm, and little of it at 5 to 10 months.

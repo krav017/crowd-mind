@@ -6,15 +6,21 @@ branch: 5
 grade: contested
 sources: [galton-1907-vox-populi, surowiecki-2004-wisdom-of-crowds, simoiu-2019-wisdom-at-scale, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, farrell-2011-social-influence-letter, almaatouq-2022-initial-estimates, becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates]
 related: [informational-cascades, reputational-herding, informational-conformity, forecasting-and-calibration, epistemic-vigilance, group-polarization, groupthink, network-degree-and-hubs, cumulative-advantage, sentiment-measures, positioning-and-crowding, analyst-herding]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 glossary:
   wisdom of crowds: "The finding that a pooled estimate from many people is often closer to the truth than a typical single estimate."
   aggregate: "The single number built from many answers, such as the median or the mean."
   shared bias: "An error that most members make in the same direction, which averaging cannot remove."
   centralised network: "A network in which a few well-connected people have most of the influence."
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  changes:
+    - "Evidence, Simoiu line (g4 F1-1 twin; L5; line 39). Old: nearly 2,000 people, over 500,000 responses; herding in some social-influence conditions; effect sizes not verified. New: 1,707 people, about 510,000 answers; control crowd rank 66 and 60 per question, 86 and 87 per domain; only the consensus display lowered rank (63, 57; 81, 80), significant in three of four cells; other two displays no different. Note simoiu-2019-wisdom-at-scale, Method and Key findings (Table 3, pp. 177-178)."
+    - "Best counter-evidence, Frey line (S5a; line 48). Old: majorities wrong more often even though each individual vote grew more accurate. New: lab and 15-person online groups; 100-person groups only on hard questions; individual accuracy rose in the lab and 100-person groups but not significantly in 15-person groups (p = 0.409). Note frey-2021-sequential-wisdom, Key findings (Tables 1 and 2)."
 ---
 ## Claim
 The pooled estimate of many people beats the typical individual on factual questions when errors differ in direction, and whether social influence then helps or harms depends on who influences whom and in what order.
@@ -36,7 +42,7 @@ The pooled estimate of many people beats the typical individual on factual quest
 
 ## Evidence
 - [[galton-1907-vox-populi]]: 787 separate entries in an ox-weighing contest. The median was 1,207 lb against a true 1,198 lb, 0.8% too high. One contest, so an illustration.
-- [[simoiu-2019-wisdom-at-scale]]: 1,000 questions in 50 domains, nearly 2,000 people, over 500,000 responses. The crowd beat the average individual overall. The advantage varied widely by question. Herding appeared in some social-influence conditions. Effect sizes not verified.
+- [[simoiu-2019-wisdom-at-scale]]: 1,000 questions in 50 domains, 1,707 people, about 510,000 answers (Method). In the control arm the crowd's mean rank against individuals was 66 and 60 per question, numerical and categorical, and 86 and 87 per domain (Key findings). The advantage varied widely by question. Of three randomized displays of earlier answers, only one, the running consensus, lowered crowd rank: to 63 and 57 per question and 81 and 80 per domain, significant in three of the four cells (Key findings, Table 3, pp. 177-178). Showing the three most recent or most confident answers did not differ from control.
 - [[becker-2017-network-dynamics-wisdom]]: online network experiment. Group estimates improved after exchange in decentralised networks. Error tended to grow in centralised ones.
 - [[jayles-2017-social-information]]: laboratory experiments in France and Japan. Social information improved collective accuracy, partly by correcting a shared tendency to underestimate.
 - [[navajas-2018-debates]]: live audience, N = 5,180. The average of four discussed group answers beat the average of thousands of first individual answers.
@@ -45,7 +51,7 @@ The grade is contested. No replication, meta-analysis or large preregistered stu
 
 ## Best counter-evidence
 - [[lorenz-2011-social-influence-wisdom]]: 144 participants, five rounds. Seeing others' estimates cut diversity and raised confidence. Collective error did not improve. No direct replication was found. [[farrell-2011-social-influence-letter]] replied that the same data show less diversity, not less accuracy.
-- [[frey-2021-sequential-wisdom]]: when people chose in sequence with earlier choices visible, majorities were wrong more often, even though each individual vote grew more accurate. On hard tasks a wrong majority stayed wrong.
+- [[frey-2021-sequential-wisdom]]: when people chose in sequence with earlier choices visible, majorities were wrong more often, in the lab and in 15-person online groups. In 100-person groups the overall gap was not significant and appeared only on hard questions, where a wrong majority stayed wrong (Key findings, Tables 1 and 2). Individual votes grew more accurate in the lab and in 100-person groups, but not significantly in 15-person groups (p = 0.409) (same section).
 - The experiments disagree on the conditions, so the rule in step 5 is a reading of mixed results, not a tested law. [[almaatouq-2022-initial-estimates]], a reanalysis of four datasets with 2,885 participants, finds that network shape alone does not predict whether influence helps. The spread of first guesses matters too.
 
 ## Rival explanations
