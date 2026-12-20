@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 critscan_fix:
   date: 2026-12-14
@@ -77,6 +77,23 @@ librarian_fix_r7b:
   consistency: 'Thesis and What it changes now say the strong-trust fall is party-shaped, which the series shows: the Republican great-deal share more than halved since January 2019, the Democratic one is 3 points lower. Third bullet of What it changes (US evidence for a party-shaped fall) unchanged and consistent.'
   run_check: 'Body against the page text re-fetched 2026-12-20, lower-case letter-and-digit tokens: the new text shares no run of 7 words with the page. An 8-word run in a first draft of the What it changes bullet was reworded. Runs of 7 or more elsewhere are older: the survey question wording, a section title, the 2026 report URL, and the scale phrase in the 2025-wave sentence of Replication and critique.'
   status_note: 'Status lowered from verified to draft and reviewer_agent cleared: the body changed, so the skeptic rechecks it.'
+recheck_r7b:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: pass
+  scope: 'librarian_fix_r7b: Thesis end, the new Key findings bullet (party great-deal series), the education bullet, What it changes second bullet.'
+  opened:
+  - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200, 476,624 bytes): Differences in confidence by party; Differences in confidence by education; every use of "significant".'
+  - 'https://www.pewresearch.org/wp-content/uploads/sites/20/2024/11/PS_2024.11.14_trust-in-science_00-04.png (200, 371,660 bytes, 1280 x 920): viewed as an image.'
+  checked:
+  - 'Chart, great deal, Jan 2019 to Oct 2024: Rep/lean Rep 27, 27, 22, 13, 15, 11, 12; Dem/lean Dem 43, 52, 55, 43, 41, 37, 40. All 14 values match. Republican net 82 (Jan 2019) and 85 (Apr 2020), Democratic net 91 (Jan 2019) also match.'
+  - 'Derived statements hold: Republican 12 is 15 points under 27 and less than half of it; flat at 27 in April 2020, then 22 and 13; Democratic 40 is 3 points under 43 and 12 to 15 under 52 and 55.'
+  - 'Significance: the only use of "significantly" on the page is the Democratic 40% against the first-year peak. The note says no test is given for either change since January 2019. Holds.'
+  - 'Education, page text: Democrats 51% against 34% (17 points), Republicans 15% against 11%, called similar; overall 34% against 22%. Match. The page sentence for Democrats says college degree; the section defines the split as four-year graduates, so the note wording is fair.'
+  - 'Thesis and What it changes agree with the series and with each other.'
+  - 'Copied-run check, body against the page text, lower-case letter-and-digit tokens, 7 words: four runs, all old and accepted (question wording, a section title, the 2026 report title in its URL, the scale phrase in the 2025-wave sentence). No run in the r7b text.'
+  - 'Strict YAML loader: no duplicate keys. Links: all 5 resolve; the one draft target is the frontier file that depends on this note, not a cited source.'
+  observation: 'Section labels in brackets are short forms of the page headings (page: Differences in confidence by race and ethnicity, Differences in confidence by education). Unambiguous; not changed.'
 review:
   verdict: pass
   date: 2026-12-13
