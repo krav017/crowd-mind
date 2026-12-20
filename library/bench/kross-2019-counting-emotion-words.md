@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Counting emotion words in posts does not reveal how the writer feels. Studies of emotion on social networks rest on the assumption that it does, and this paper tests that assumption directly.
 
 ## Method
-Two parts. First, data from 4 experience-sampling studies of young adults, who reported their feelings through the day; these reports were compared with the emotion words in the same people's Facebook posts. Second, simulations checked what happens to that relationship as the number of observations grows. Human judges also rated how emotional each post was. Record and abstract read at OpenAlex and Crossref.
+Two parts. First, 4 studies of young adults that used experience sampling: participants reported their feelings through the day, and these reports were compared with the emotion words in the same people's Facebook posts. Second, simulations checked what happens to that relationship as the number of observations grows. Human judges also rated how emotional each post was. Record and abstract read at OpenAlex and Crossref.
 
 ## Key findings
 - Self-reported feelings did not predict emotion-word use on Facebook, and word use did not predict feelings.

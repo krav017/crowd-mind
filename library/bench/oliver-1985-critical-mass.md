@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Collective action usually rests on a small set of people who behave unlike the typical member. What that critical mass does depends on the production function: how added contributions turn into more of the shared good.
@@ -28,7 +29,7 @@ Formal analysis backed by simulations. No field or laboratory data. The authors 
 ## Key findings
 - Decelerating function (each added contribution buys less): a few contributors supply some of the good and the rest free-ride. Surpluses of willing contributors appear.
 - In that case order matters. Total contributions are highest when the least interested give first, which invites strategic waiting.
-- Accelerating function (each added contribution buys more): the critical mass pays the start-up cost and then draws in wide participation.
+- Accelerating function (each added contribution buys more): the start-up cost is paid by the critical mass, which then draws in wide participation.
 - Accelerating cases have a hard feasibility problem at the start. Contracts or conventions are the fitting remedy there.
 
 ## Replication and critique

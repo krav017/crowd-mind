@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: shleifer-noise-trader-program
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "record and abstract re-fetched at OpenAlex; the three predictions match the abstract; the note carries no effect sizes"
     - "added a missing major critique: Elton, Gruber and Busse 1998, abstract opened at OpenAlex"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Closed-end funds often trade below the value of the assets they hold. The authors propose that the gap moves with the mood of individual investors. If so, the discount is a direct trace of noise-trader sentiment in prices.
 
 ## Method
-An empirical test of three predictions from the noise-trader model of [[delong-1990-noise-trader-risk]]. One: discounts on different funds move together. Two: new funds start when existing funds trade at a premium or a small discount. Three: discounts move with the prices of other assets held by the same kind of investor. The authors use US closed-end fund and small-stock data. Only the abstract was read. Sample sizes and periods are not verified.
+An empirical test of three predictions from the noise-trader model of [[delong-1990-noise-trader-risk]]. One: discounts on different funds move together. Two: new funds start when existing funds trade at a premium, or at only a small discount. Three: discounts move with the prices of other assets held by the same kind of investor. The authors use US closed-end fund and small-stock data. Only the abstract was read. Sample sizes and periods are not verified.
 
 ## Key findings
 - The data support all three predictions, according to the abstract.

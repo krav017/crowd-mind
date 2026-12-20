@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "OpenAlex, Crossref and PubMed records re-fetched. R0 1.43 (1.23-1.65), serial interval 2.1 days (median 1), OR 1.63 (1.06-2.50), 8 index cases, 99 participants, five generations all traced to the abstract."
     - "Added the publication date and an unverified flag about the issue type."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The nomination chain of the Ice Bucket Challenge can be measured like an infection. Among famous participants it spread at a moderate rate, and richer people passed it on more.
@@ -34,8 +35,8 @@ A retrospective cohort built from public posts on YouTube, Facebook, Twitter and
 ## Key findings
 All from the opened abstract.
 - Mean reproduction number 1.43 (95% CI 1.23 to 1.65): each participant produced about 1.4 new participants.
-- Mean time from one person's video to the next person's: 2.1 days, median 1 day.
-- Higher net worth predicted transmission: odds ratio 1.63 per tenfold increase (95% CI 1.06 to 2.50), adjusted for age and sex.
+- Mean time from one person's video to the next person's: 2.1 days; the median was 1 day.
+- With age and sex adjusted for, higher net worth predicted transmission: odds ratio 1.63 per tenfold increase (95% CI 1.06 to 2.50).
 - The authors place the spread rate in the range of the 2009 pandemic influenza.
 
 ## Replication and critique

@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   redteam:
     - "2026-12-13 red-team re-audit: minor; a sentence said many campaigns coded as nonviolent included rioting, which the opened abstract does not state; flagged as not read and the two-to-one figure linked to its source note"
     - "2026-12-13 red-team re-audit, second pass: the coding claim was traced to the authors' preprint full text and is now sourced"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Riots and other violence by unarmed civilians are a category of their own. They go with political liberalisation, so what matters for a democracy campaign may be staying unarmed, not staying nonviolent.
 
 ## Method
-Mixed methods, independent of the NAVCO team. An event history analysis of 103 non-democracies from 1990 to 2004. A case study of attacks on police stations in Egypt during the 25 January 2011 uprising. A qualitative review of all 80 democratic transitions between 1980 and 2010. Abstract read on OpenAlex.
+Mixed methods, independent of the NAVCO team. An event history analysis covering 1990 to 2004 in 103 non-democracies. A case study of attacks on police stations in Egypt during the 25 January 2011 uprising. A qualitative review of all 80 democratic transitions between 1980 and 2010. Abstract read on OpenAlex.
 
 ## Key findings
 - Riots are positively associated with political liberalisation in the 103-country panel.

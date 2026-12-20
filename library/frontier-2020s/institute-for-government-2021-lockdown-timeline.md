@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "PDF re-opened at the verified_via URL; every listed date and wording matches the chart, 8 March 2021 is marked planned on the chart, source line reads Institute for Government analysis, creation date 18 February 2021. Report page re-opened: links the timeline, dated 18 February 2021, authors Haddon, Sasse and Tetlow. Limits (think-tank chart, UK and England mixed) stated."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A one-page dated chart of UK government lockdown announcements, legal measures and easings from March 2020 to March 2021, compiled by the Institute for Government, an independent think tank.
@@ -32,7 +33,7 @@ Secondary compilation. The chart credits "Institute for Government analysis" and
 
 ## Key findings
 Dates as printed on the chart (year inferred from the axis: March 2020 to March 2021):
-- 16 March 2020: the Prime Minister tells people to stop non-essential contact and travel.
+- 16 March 2020: the Prime Minister tells people that non-essential travel and contact should stop.
 - 19 March 2020: the Prime Minister says the UK can turn the tide of the virus in 12 weeks.
 - 23 March 2020: the Prime Minister announces the first UK lockdown, ordering people to stay at home.
 - 25 March 2020: Coronavirus Act 2020 gets Royal Assent.
@@ -41,7 +42,7 @@ Dates as printed on the chart (year inferred from the axis: March 2020 to March 
 - 5 November 2020: second national lockdown in England comes into force; it ends on 2 December 2020.
 - 6 January 2021: England enters a third national lockdown.
 - 22 February 2021: the Prime Minister is expected to publish a roadmap for lifting the lockdown.
-- 8 March 2021: planned return to school for primary and secondary pupils in England. The chart marks this as planned; it was drawn before the date.
+- 8 March 2021: a return to school is planned for primary and secondary pupils in England. The chart marks this as planned; it was drawn before the date.
 
 ## Replication and critique
 - A think-tank chart, not an official record. Dates of announcements and legal changes can be checked against legislation.gov.uk and gov.uk; that was not done here.

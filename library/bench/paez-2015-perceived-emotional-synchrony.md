@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Taking part in a physical gathering produces a felt sense of emotional union with the others present. The authors call this perceived emotional synchrony. They argue that it is the step that turns attendance into stronger identity, confidence and social belief, as Durkheim predicted.
@@ -26,7 +27,7 @@ Taking part in a physical gathering produces a felt sense of emotional union wit
 Four studies in volume 108, issue 5, pages 711 to 729: two correlational, one semi-longitudinal and one experimental. The gatherings were folkloric marches and protest demonstrations. Participants reported synchrony, identity, self-esteem, efficacy, affect and social beliefs. Abstract read on OpenAlex. Sample sizes are not in the abstract. Not verified.
 
 ## Key findings
-- Participation went with stronger collective identity, identity fusion and social integration.
+- Participation went with stronger social integration, identity fusion and collective identity.
 - Personal and collective self-esteem, efficacy and positive affect also rose.
 - Perceived emotional synchrony statistically carried these effects.
 - Flow was a separate path, tied mostly to efficacy and self-esteem.

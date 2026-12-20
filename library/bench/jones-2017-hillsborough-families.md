@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "GOV.UK content record and the report PDF re-fetched by the skeptic: commission date, publication date, 122 pages, ISBN, 25 points of learning, inquest dates, the 3.15 pm ruling, the majority verdict and the unanimous answer on supporter behaviour all found on the opened pages. The figure of 97 was found on the GOV.UK page for the December 2023 government response. No change needed."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 For decades the bereaved Hillsborough families met institutions that closed ranks, withheld records and defended themselves with public money. The report asks the state to change how it treats families after any public tragedy.
 
 ## Method
-An independent report commissioned by the Home Secretary on 27 April 2016, the day after the fresh inquests ended. The author chaired the 2012 panel and gathered family testimony in group and one-to-one sessions. Published 1 November 2017, 122 pages, ISBN 9781528600903. The GOV.UK record and the PDF linked from it were opened; the foreword, summary and chapter 2 were read.
+An independent report. The fresh inquests had ended one day before the Home Secretary commissioned it, on 27 April 2016. The author chaired the 2012 panel and gathered family testimony in group and one-to-one sessions. Published 1 November 2017, 122 pages, ISBN 9781528600903. The GOV.UK record and the PDF linked from it were opened; the foreword, summary and chapter 2 were read.
 
 ## Key findings
 All figures below are from the opened PDF.

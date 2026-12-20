@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: pontiff-arbitrage-costs
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record and abstract re-fetched at OpenAlex; 97, 26%, 58% and 32% are in the abstract"
     - "typing ruling: replication accepted. The design re-tests 97 published predictors on data after each original sample. It shares an author with pontiff-1996 and counts as one voice with it"
     - "gap for the librarian: no note yet for Hou, Xue and Zhang 2020 (doi 10.1093/rfs/hhy131) or Jensen, Kelly and Pedersen 2023 (doi 10.1111/jofi.13249), the two sides of the anomaly replication debate"
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Published return predictors mostly survive re-testing on new data, then weaken once investors can read about them. What remains sits in stocks that are costly to arbitrage.
@@ -33,10 +34,10 @@ Published return predictors mostly survive re-testing on new data, then weaken o
 Re-test of 97 published variables that predict the cross-section of stock returns. For each one the authors compare returns in the original sample, in the period after the sample ended but before publication, and after publication. Record and abstract opened at OpenAlex; record also at Crossref. Filed as a replication because the design is an out-of-sample re-test of earlier published findings.
 
 ## Key findings
-- Portfolio returns are 26% lower out of sample and 58% lower after publication.
+- Out of sample, portfolio returns are lower by 26%; after publication they are lower by 58%.
 - The authors treat the 26% as an upper bound on data mining and attribute the further 32% to trading by investors who learned of the predictor.
-- Declines are larger for predictors with higher in-sample returns.
-- Returns are higher for predictor portfolios concentrated in stocks with high idiosyncratic risk and low liquidity.
+- Predictors whose in-sample returns were higher show larger declines.
+- Returns are higher where a predictor portfolio is concentrated in stocks that have low liquidity and high idiosyncratic risk.
 - After publication, a predictor portfolio becomes more correlated with other published predictor portfolios.
 
 ## Replication and critique

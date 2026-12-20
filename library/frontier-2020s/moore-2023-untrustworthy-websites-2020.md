@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: moore-dahlke-hancock-yougov-pulse
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -32,15 +32,16 @@ independence_review:
     - "Shared authors: PubMed PMID 37055575 and Crossref 10.1038/s41562-023-01564-2 list Moore, Dahlke and Hancock; Crossref 10.31234/osf.io/qtdmg_v1 lists Dahlke, Moore and Hancock for dahlke-2026-ai-untrustworthy-websites-2024."
     - "Shared panel: the open preprint (https://osf.io/6bgqh/download) says the 2020 data came from YouGov's Pulse plugin, the same source as 2016. dahlke-2026 (PDF https://osf.io/download/jnakm/, pp. 6, 25) uses YouGov Pulse in 2024 and reuses this paper's 2020 data as its comparison."
     - "Effect: the two notes count as one group for the solid rule. This note's independence from guess-2020-untrustworthy-websites (different team) is unchanged."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The 2016 picture of who visits untrustworthy websites held in 2020, with fewer people exposed and a smaller role for Facebook.
 
 ## Method
-A repeat, for the 2020 election, of the browsing-data design used for 2016 in [[guess-2020-untrustworthy-websites]], by a different team. The abstract reports more than 7.5 million website visits from 1,151 American adults. Record opened on OpenAlex; abstract read on PubMed (PMID 37055575).
+A repeat, for the 2020 election, of the browsing-data design used for 2016 in [[guess-2020-untrustworthy-websites]], by a different team. The abstract reports data from 1,151 American adults, who made more than 7.5 million website visits. Record opened on OpenAlex; abstract read on PubMed (PMID 37055575).
 
 ## Key findings
-- 26.2% of Americans were exposed to untrustworthy websites in 2020 (95% confidence interval 22.5% to 29.8%).
+- In 2020, exposure to untrustworthy websites reached 26.2% of Americans (95% confidence interval 22.5% to 29.8%).
 - The comparable figure for 2016 was 44.3% (95% confidence interval 40.8% to 47.7%).
 - Older adults and conservatives remained the most exposed, at lower rates than in 2016.
 - Facebook played a smaller part in leading people to these sites in 2020.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,12 +26,13 @@ review:
     - "Searched for follow-ups: found the same authors' 1996 two-hurricane extension; no independent replication."
   fixes:
     - "Added the 1996 extension by the same authors to Replication and critique; 'no direct replication' narrowed to 'no independent replication'."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Disasters do not only mobilise support. They also wear it down. Loss of social ties after a disaster is one of the routes by which disaster stress turns into depression.
 
 ## Method
-A prospective panel study. 222 older adults, already part of a statewide panel, were interviewed once before a severe flood and twice after it. Three kinds of support were measured: social embeddedness, perceived support from non-kin and perceived support from kin. Structural equation models (LISREL) tested whether falls in support carried the effect of flood exposure on depression.
+A prospective panel study. 222 older adults, already part of a statewide panel, were interviewed once before a severe flood and twice after it. Three kinds of support were measured: social embeddedness, and perceived support from two sources, kin and non-kin. Structural equation models (LISREL) tested whether falls in support carried the effect of flood exposure on depression.
 
 ## Key findings
 - Flood exposure was followed by declines in social embeddedness and in perceived non-kin support.

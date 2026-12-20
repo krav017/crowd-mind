@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 An economic theory can change the market it describes. Option pricing theory came to fit option prices partly because traders used it and because the market was reshaped around its assumptions.
@@ -26,7 +27,7 @@ An economic theory can change the market it describes. Option pricing theory cam
 A historical case study of the Chicago Board Options Exchange. Record and abstract opened on OpenAlex; details match Crossref (https://api.crossref.org/works/10.1086/374404). The abstract does not list the evidence base, so interview counts and archive sources are not verified here.
 
 ## Key findings
-- Economics helped restore the legitimacy of derivatives, which had been lost in the first half of the 20th century. That made the exchange possible.
+- Economics helped restore the legitimacy of derivatives, which they had lost during the 20th century's first half. That made the exchange possible.
 - The theory's empirical success did not come from finding price patterns that were already there. The market itself shifted toward the conditions the theory assumes, and arbitrageurs traded on it.
 - The authors state that this effect has limits. They add that exchanges are also communities with shared norms that solve collective action problems.
 - The abstract gives no numbers.

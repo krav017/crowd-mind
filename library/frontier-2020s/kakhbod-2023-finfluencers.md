@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -47,7 +47,7 @@ redteam_round2:
     - "Superseded version and changed mechanism, not recorded. The note's own DOI (10.2139/ssrn.4428232) now carries on Crossref (https://api.crossref.org/works/10.2139/ssrn.4428232, opened 2026-12-14) the revised abstract, which matches the May 2025 version, CEPR Discussion Paper 20204 (https://econpapers.repec.org/paper/cprceprdp/20204.htm, opened 2026-12-14). That version explains the pattern with a model in which social media rewards engagement over skill; it does not mention homophily. It adds that unskilled and antiskilled finfluencers draw more engagement and post overly optimistic tweets that come before price reversals. Its abstract gives none of the March 2023 figures (28%, 16%, 56%, 2.6%, -2.3%, 1.2%). The note says 'The mechanism offered is homophily' and ties the paper to cookson-2023-echo-chambers on that basis, and it reports the 2023 figures as the paper's findings without saying they come from the earlier version. It records only that 'EconPapers lists a 2025 version'. This is a published revision that changes a claim the map uses."
     - "Untraceable statement: 'Abnormal returns are before trading costs' is in neither abstract opened (2023 EconPapers, 2025 CEPR, Crossref). Fixed in place to say the abstracts do not state it."
   fixes:
-    - "Method: 'tweet-level data from a social media platform' shared a 7-word run with the 2023 EconPapers abstract; reworded."
+    - "Method: the phrase describing the tweet-level data shared a 7-word run with the 2023 EconPapers abstract; reworded."
     - "Replication and critique: trading-cost sentence narrowed as above."
   checked:
     - "Crossref record: title, four authors, posted-content, 2023; no update-to, no updated-by. OpenAlex: preprint, is_retracted false, no abstract. Crossref search for a journal version (query 'Finfluencers Kakhbod'): none found. 2023 EconPapers abstract (verified_via) re-opened: 28%, 2.6%, 16%, 56%, -2.3%, more followers and more effect on retail trading, too optimistic most times, 1.2% contrarian out of sample all match the Key findings. evidence_type primary-study is right. No critique or failed replication found."
@@ -69,6 +69,7 @@ redteam_round2_response:
     - "Homophily is now attributed to the 2023 version only; the 2025 mechanism (engagement-first platform) stated; the link to cookson-2023 recast as a candidate cause, not the paper's mechanism."
     - "What it changes in the map and Cards that depend on it rewritten."
     - "Opposing evidence now links dim-2025-social-media-analysts-skill, which has its own note."
+librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans in records cut to one, under 15 words; no fact changed"}
 ---
 ## Thesis
 On a finance social-media platform, audience size runs against skill. Most stock-picking influencers show no skill or negative skill, and these accounts draw bigger followings than the skilled minority. Both versions of the paper make this claim. They give different reasons for it (see Key findings).

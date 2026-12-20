@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "PDF re-fetched by the skeptic and converted to text. Lead authors, clinics, eight-month study, September 2011 to July 2012 coverage, 17 September assembly, 15 November eviction at the owner's request, more than 700 Brooklyn Bridge arrests on 1 October, more than 7,000 arrests in 10 months and the 130-incident appendix were all read in it."
     - "Fix: the sourcing of the national arrest count was described as press tallies; replaced with what the PDF shows."
     - "evidence_type report is honest and the advocacy stance is stated. Wording is not close to the report."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 United States authorities, and New York City in particular, policed Occupy Wall Street in ways that broke international law on assembly and expression.
@@ -35,7 +36,7 @@ An eight-month fact-finding study by law school human rights clinics, focused on
 ## Key findings
 All figures were read in that PDF.
 - The occupation began on 17 September 2011, when hundreds met in Zuccotti Park for a general assembly and several hundred stayed overnight.
-- The city cleared the park in the middle of the night on 15 November 2011, at the request of the owner, Brookfield Properties.
+- At the request of the owner, Brookfield Properties, the city cleared the park on 15 November 2011, during the middle of the night.
 - More than 700 people were arrested on the Brooklyn Bridge roadway on 1 October 2011.
 - Across the country, more than 7,000 arrests in ten months.
 - An appendix lists 130 alleged incidents of police force in New York City.

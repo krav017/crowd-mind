@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "record and abstract re-fetched at OpenAlex and Crossref"
     - "typing ruling: stays primary-study. The Crossref reference list shows it cites Hvidkjaer 2008, but the full text could not be opened (SSRN 403), so a rerun of that measure is not confirmed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Small trades in one direction are mostly uninformed pressure. When individuals do this, the stocks they pile into do well for a few months and badly after that.
@@ -36,7 +37,7 @@ Observational study of the Helsinki exchange (Nasdaq OMX Helsinki) using tick-by
 - Over 1 to 3 months, stocks with a high share of signed small trades outperformed.
 - Over 4 to 6 months and 7 to 36 months, small-trade pressure from individuals was negatively related to returns.
 - The same measure for institutions and foreign nominees was unrelated to returns.
-- Large trades by both individuals and institutions did better at medium and long horizons.
+- Large trades did better at medium and long horizons, whether individuals or institutions made them.
 
 ## Replication and critique
 No retraction (OpenAlex, Crossref). The paper tests the small-trade pattern of [[hvidkjaer-2008-small-trades]] in another country, with a different team and with data that identify who traded. It finds the same long-horizon sign. That makes it an out-of-sample test in substance. The abstract does not call itself a replication, so it is filed as a primary study; a reviewer who reads the full text may reclassify it. It has few citations (5 on OpenAlex) and covers one small market. Its short-horizon result agrees with the positive short-run findings in [[kelley-2013-how-wise-are-crowds]] and [[boehmer-2021-tracking-retail]].

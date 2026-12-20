@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: third finding softened; the abstract names implications for Durkheim scholarship and festival studies but does not state support for Durkheim or a design use"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Collective effervescence is cited often and measured rarely. Where it is measured, it turns out to be tied to place: it clusters in space and goes with being inside a dense crowd.
@@ -32,7 +33,7 @@ Survey answers from visitors to a large music festival, joined to geospatial rec
 
 ## Key findings
 - Reported effervescence is strongly clustered by location within the festival.
-- The clearest correlate is the morphological fact of being in a crowd of people.
+- The clearest correlate is the morphological fact that a person is among a crowd of people.
 - The author discusses what the result means for Durkheim scholarship and for festival-event studies. The abstract does not say which way those implications run.
 
 ## Replication and critique

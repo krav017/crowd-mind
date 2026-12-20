@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Crossref and OpenAlex abstract re-fetched; volume 20(9), pages 3140-3160, online 2017-11-29 match. No sample sizes in the abstract and none recorded."
     - "Added one line: the two motives are argued, not reported as results, in the abstract."
     - "Not retracted. No independent replication found."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People join an online firestorm for two reasons: a moral judgment of the offence and a wish for recognition from others. The social context then shapes whether and how they post.
 
 ## Method
-Two parts: an experiment, and a content analysis of user comments. The framing comes from the sociology of moral panics. Abstract read at Crossref and OpenAlex. The abstract gives no sample sizes. Crossref dates the paper online in November 2017 and in print in September 2018.
+Two parts: an experiment, and an analysis of the content of comments written by users. The framing comes from the sociology of moral panics. Abstract read at Crossref and OpenAlex. The abstract gives no sample sizes. Crossref dates the paper online in November 2017 and in print in September 2018.
 
 ## Key findings
 - The two motives in the thesis, moral judgment and wish for recognition, are the authors' argument. The abstract does not report a direct test of them.

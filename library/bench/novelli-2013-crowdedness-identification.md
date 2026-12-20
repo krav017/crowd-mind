@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   checks:
     - "Re-fetched https://api.openalex.org/works/doi:10.1371/journal.pone.0078983 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. n = 48 and n = 112 and both indirect effects are in the abstract."
     - "Evidence type primary-study is honest. Same-lab status is recorded in independence_group reicher-crowd-identity. Small samples and cross-sectional mediation are stated."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Dense crowds are not unpleasant in themselves. People who identify with the crowd feel less crowded, move to its densest part and enjoy it more.
@@ -33,7 +34,7 @@ Two field surveys. One sampled 48 people at a crowded outdoor music event. The o
 
 ## Key findings
 - Music event: stronger identification predicted feeling less crowded, and through that, more positive emotion.
-- Identification also moderated the link between feeling less crowded and positive emotion.
+- Identification also moderated how strongly feeling less crowded was linked to positive emotion.
 - March: stronger identification predicted standing in the central, densest part, and through that, more positive emotion.
 - Positive emotion rose over the course of the march.
 - The authors say the results cannot easily be explained by a fixed need for personal space.

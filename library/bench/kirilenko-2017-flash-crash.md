@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,16 +24,17 @@ review:
   fixes:
     - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
     - "removed two statements about intermediaries' inventory size that are not in the abstract; added a pointer to the Aldrich, Grundfest and Laughlin working paper"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Flash Crash of 6 May 2010 followed the rapid execution of one large automated selling program in E-mini S&P 500 futures. The most active intraday intermediaries traded during the fall the same way they had traded before it.
 
 ## Method
-The authors use audit-trail, transaction-level data for the E-mini contract on 6 May 2010 and the three days before. The data identify accounts, so traders can be sorted by behaviour. The most active intermediaries that carry no formal market-making duty are labelled high-frequency traders. Only the abstract was read.
+The data are transaction-level records from the audit trail of the E-mini contract, for 6 May 2010 and the three days before. The data identify accounts, so traders can be sorted by behaviour. The most active intermediaries that carry no formal market-making duty are labelled high-frequency traders. Only the abstract was read.
 
 ## Key findings
 - The event was a period of large, temporary selling pressure in one futures market.
-- The trading pattern of high-frequency traders did not change when prices fell.
+- When prices fell, high-frequency traders kept the same trading pattern.
 - The abstract gives no price or volume figures, so none are given here.
 
 ## Replication and critique

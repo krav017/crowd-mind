@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,16 +26,17 @@ review:
     - "2017 reply (10.1093/rfs/hhw104) confirmed on Crossref"
     - "no untraced numbers; wording is the note's own"
     - "single observational study, challenged by Adelino 2016: must not support a solid grade alone"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The US mortgage default wave of 2007 grew out of a surge in the supply of credit to neighbourhoods with many subprime borrowers. Lending rose there while incomes fell behind, and the surge tracked the growth of subprime securitization.
 
 ## Method
-An observational study that compares ZIP codes inside the same county. ZIP codes are classed by their share of subprime borrowers as of 1996. Only the abstract was read, on OpenAlex.
+An observational study that compares ZIP codes inside the same county. ZIP codes are classed by how large a share of their borrowers was subprime as of 1996. Only the abstract was read, on OpenAlex.
 
 ## Key findings
 - The 2007 rise in defaults was much sharper in subprime ZIP codes.
-- Before the defaults, these ZIP codes had an unusually large relative growth in mortgage credit.
+- Before the defaults, mortgage credit in these ZIP codes grew by an unusually large amount in relative terms.
 - From 2002 to 2005 credit grew in these areas even though their relative income growth was falling.
 - The credit expansion is closely correlated with more securitization of subprime mortgages.
 - Number of ZIP codes and effect sizes: not read on an opened page. Not verified.

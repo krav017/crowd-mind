@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref. Soros (2013) lead essay DOI confirmed on Crossref. Conceptual paper, typed as a critique."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Soros is right that fallibility and reflexivity matter and that mainstream economics has neglected them. He is wrong about what follows. Reflexivity is not unique to social science and does not call for a separate scientific method.
@@ -31,7 +32,7 @@ Soros is right that fallibility and reflexivity matter and that mainstream econo
 A philosophical commentary in the 2013 special issue on reflexivity. It responds to Soros's lead essay in that issue (Soros 2013, DOI 10.1080/1350178x.2013.859415, record opened via OpenAlex). The author reads Soros against the work of Karl Popper, who taught both men. Only the abstract was read.
 
 ## Key findings
-- The author agrees that economics is an uncertain science and that conventional claims about market efficiency deserve challenge.
+- The author agrees on two points: economics is uncertain as a science, and conventional claims about market efficiency deserve challenge.
 - He traces his disagreements to what he sees as misreadings of Popper on fallibility, reflexivity and scientific method.
 - He argues that Soros's ideas sit closer to Popper's than Soros believes.
 - He argues that reflexivity may also occur outside the social sciences, so it cannot mark a boundary between the two kinds of science.

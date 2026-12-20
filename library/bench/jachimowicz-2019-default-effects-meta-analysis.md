@@ -14,19 +14,20 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Pre-selected options shift choices by a sizeable amount on average, but the effect varies a lot and sometimes reverses.
 
 ## Method
-A literature search and meta-analysis of 58 default studies with a pooled n of 73,675. The authors code each study for domain and for the likely reason the default worked, then test these as moderators. Record and abstract read at Crossref and OpenAlex.
+The authors searched the literature and meta-analysed 58 default studies, with a pooled n of 73,675. They code each study for domain and for the likely reason the default worked, then test these as moderators. Record and abstract read at Crossref and OpenAlex.
 
 ## Key findings
 - Pooled default effect: d = 0.68, 95% confidence interval 0.53 to 0.83.

@@ -14,15 +14,15 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
   date: 2026-12-13
   checks:
-    - "verified_via re-opened on 2026-12-13 (law.go.kr lsInfoR, lsiSeq 282883): header reads 재난 및 안전관리 기본법, 약칭 재난안전법, 시행 2026. 7. 22., 법률 제21313호, 2026. 1. 21. 일부개정. Matches the venue field."
+    - "verified_via re-opened on 2026-12-13 (law.go.kr lsInfoR, lsiSeq 282883): the header gives the Act's full Korean name and its short name, an in-force date of 22 July 2026, and Act No. 21313, a partial amendment of 21 January 2026. Matches the venue field."
     - "Each article read in the Korean text and compared with the note. Article 3, item 1(b) (나. 사회재난) lists 다중운집인파사고 beside fire, collapse, explosion and traffic accidents; amendment dates given for Article 3 as a whole. Article 66-11(1): the proviso puts the plan duty on the local government head with jurisdiction where a festival expected to draw many has no or an unclear organiser, with scale and place weighed and details by decree; paragraph marked 개정 2023. 12. 26. Paragraphs 5 and 6 marked 신설 2023. 12. 26. Article 66-12 marked 본조신설 2025. 4. 1.: survey duty (shall) for decree-designated facilities and places, with the five listed items; emergency inspection (may); safety-measure order where risk is high (may); advice to stop an event or to disperse, with police help (may). Article 74-3(7) marked 신설 2023. 5. 16.; paragraphs 5, 8 and 9 as the note states. All dates and article numbers match."
     - "Translation: the skeptic reads the Korean text well enough to confirm each summary's content, duty-holder, must or may, and date. The English remains an unofficial rendering; an official English translation was not opened."
     - "News report re-opened (view.asiae.co.kr, 20 April 2026): it says events under 1,000 participants fall outside the Act and are left to local ordinances, and that the amendments addressed events with no official organiser. Matches the note's attribution to news only."
@@ -30,6 +30,7 @@ review:
     - "Thesis: 'a general duty to survey crowded places' became 'a duty to survey crowded places designated by decree', as Article 66-12(1) says."
     - "Article 74-3(7): 'where crowding risks a disaster' became 'where crowding has caused, or threatens, a disaster or accident', as the text says."
     - "Method and critique: the request for a Korean reader is replaced by the skeptic's check above."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 After the 2022 Itaewon crush, South Korea wrote crowd crushes into its main disaster law and gave local government heads named duties. The key change for the "no organiser" problem is narrower than often reported: it covers local festivals that are expected to draw many people and have no organiser or an unclear one. A later article adds a duty to survey crowded places designated by decree, and powers to inspect, order fixes, and advise stopping an event or dispersal.

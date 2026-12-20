@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Priming people with the category professor does not raise their trivia scores compared with priming the category soccer hooligan. A coordinated multi-lab test found no difference.
 
 ## Method
-A Registered Replication Report: many labs ran one protocol fixed in advance. Abstract read via OpenAlex; Crossref lists 124 authors. Forty laboratories collected data and 23 met every inclusion criterion. The main analysis pooled those 23 direct replications, total N = 4,493. A supplementary analysis used all 40 labs, N = 6,454. The outcome was performance on a 30-item general knowledge test.
+A Registered Replication Report: many labs ran one protocol fixed in advance. Abstract read via OpenAlex; Crossref lists 124 authors. Forty laboratories collected data and 23 met every inclusion criterion. The main analysis pooled those 23 direct replications, total N = 4,493. A supplementary analysis used all 40 labs, N = 6,454. The outcome was the score on a general knowledge test of 30 items.
 
 ## Key findings
 - The original 1998 paper had reported that professor-primed participants scored 13% better.

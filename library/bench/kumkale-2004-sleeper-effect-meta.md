@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,16 +24,17 @@ review:
   checks:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag."
     - "Abstract opened via OpenAlex: the three moderator findings match. No study count or pooled effect in the abstract; none in the note."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A message tied to a discounting cue, such as a source that lacks credibility, can become more persuasive with time. This sleeper effect is real but appears only under specific conditions.
 
 ## Method
-A meta-analysis of the available judgment and memory data on the sleeper effect. It compares persuasion right after exposure with persuasion later, for people who received a discounting cue. Record and abstract were read via OpenAlex. The abstract gives no count of studies and no pooled effect size, so none are recorded.
+A meta-analysis of sleeper-effect studies, pooling the judgment data and the memory data that were available. It compares persuasion right after exposure with persuasion later, for people who received a discounting cue. Record and abstract were read via OpenAlex. The abstract gives no count of studies and no pooled effect size, so none are recorded.
 
 ## Key findings
 - Persuasion rose over time when both the arguments and the discounting cue had a strong initial impact.
-- The rise was stronger when recipients had more ability or motivation to think about the message.
+- The rise was stronger when recipients were more able or more motivated to think the message through.
 - The rise was stronger when the cue came after the message, not before it.
 
 ## Replication and critique

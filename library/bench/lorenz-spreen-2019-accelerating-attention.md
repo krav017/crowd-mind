@@ -14,24 +14,25 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "replaced an unread-results bullet with the article's own statement that knowledge systems show a much weaker trend; added that peak heights stayed stable"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Popular topics now rise faster and fade faster than before. The authors argue that the cause is supply: more content competes for a fixed amount of public attention, so each topic is used up sooner.
 
 ## Method
-Longitudinal analysis of several data sets in volume 10, article 1759. The article text lists Twitter hashtags (2013 to 2016), Google Books (100 years), movie ticket sales (40 years), citations of scientific papers (25 years), Google Trends (2010 to 2018), Reddit (2010 to 2015) and Wikipedia (2012 to 2017). The Twitter corpus held about 43 billion tweets. For each item the authors measure how steeply attention climbs and falls. A simple model of topics competing for finite attention is fitted. Abstract and article text read on the publisher page.
+Longitudinal analysis of several data sets in volume 10, article 1759. The article text lists Twitter hashtags (2013 to 2016), Google Books (100 years), sales of movie tickets (40 years), citations of scientific papers (25 years), Google Trends (2010 to 2018), Reddit (2010 to 2015) and Wikipedia (2012 to 2017). The Twitter corpus held about 43 billion tweets. For each item the authors measure how steeply attention climbs and falls. A simple model of topics competing for finite attention is fitted. Abstract and article text read on the publisher page.
 
 ## Key findings
-- A hashtag stayed in the hourly top 50 for 17.5 hours on average in 2013 and 11.9 hours in 2016.
+- In 2013 the average hashtag spent 17.5 hours in the hourly top 50; in 2016 it spent 11.9 hours.
 - Across domains, gains and losses of attention grew steeper and peaks grew shorter over time.
 - The model reproduces the data when the rate of content production and consumption rises.
 - The article text says the trend is much weaker in knowledge systems, meaning paper citations and Wikipedia (read by the skeptic on the publisher page). Per-domain numbers were not read. Not verified.

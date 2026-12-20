@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 librarian_fix:
   date: 2026-12-14
@@ -24,7 +24,7 @@ librarian_fix:
   changes:
     - "The first sentence of What it changes in the map now calls -0.36 pooled over 31 studies and every delay and gives -0.37 for the 24 immediate studies. No other text, number or field changed."
   status: "Lowered to draft and reviewer_agent cleared so the skeptic can re-sign."
-  resolved: "2026-12-14, skeptic: pass, verified. Full text re-opened through the Europe PMC REST fullTextXML service (PMC10498317). Table 1, misinformation credibility assessment: main effect -0.36 (k 31); measuring time immediately -0.37 (k 24), one week -0.43 (k 4), two weeks or more -0.19 (k 3, CI -0.34 to -0.04), Q 4.13, P .12. The edited sentence matches; 31 = 24 + 4 + 3. No other text changed. No 7-word run shared with the abstract or full text other than outcome names with their statistics."
+  resolved: "2026-12-14, skeptic: pass, verified. Full text re-opened through the Europe PMC REST fullTextXML service (PMC10498317). Table 1, row for credibility assessment of misinformation: main effect -0.36 (k 31); measuring time immediately -0.37 (k 24), one week -0.43 (k 4), two weeks or more -0.19 (k 3, CI -0.34 to -0.04), Q 4.13, P .12. The edited sentence matches; 31 = 24 + 4 + 3. No other text changed. No 7-word run shared with the abstract or full text other than outcome names with their statistics."
 review:
   verdict: pass
   date: 2026-12-13
@@ -87,6 +87,7 @@ review_r6sign:
     - "Two reworded Key findings lines: d 0.09 (CI 0.03 to 0.16) and d -0.35 (CI -0.79 to 0.09, not significant) match the before-lines and the abstract; labels only changed order."
     - "7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: the only runs of 7 or more are the statistic strings themselves (d, 95% CI and the numbers), exempt as number strings."
     - "evidence_type meta-analysis, access open: right."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.

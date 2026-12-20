@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -28,9 +28,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "The authors analysed engagement with 62,118 posts by 484 US partisan accounts"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The authors took 62,118 posts from 484 US partisan accounts and analysed"
-    - before: "- Out-group hostility is typically the dominant predictor of engagement."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The dominant predictor of engagement is typically out-group hostility."
 review_wording_r6:
   date: 2026-12-19
@@ -38,12 +38,13 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Hostility to the other side usually drives engagement among US partisans. After a crisis hits a party, solidarity with one's own side takes over.
 
 ## Method
-Preregistered observational study. The authors took 62,118 posts from 484 US partisan accounts and analysed engagement with them before and after two events in July 2024: the first assassination attempt on Trump (July 13) and Biden's withdrawal from the campaign (July 21). Posts were scored for in-group solidarity and out-group hostility. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes.
+Preregistered observational study. The authors took 62,118 posts from 484 US partisan accounts and analysed engagement with them before and after two events in July 2024: the first assassination attempt on Trump (July 13) and Biden's withdrawal from the campaign (July 21). Each post was scored on two measures, solidarity with the in-group and hostility to the out-group. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes.
 
 ## Key findings
 - The dominant predictor of engagement is typically out-group hostility.

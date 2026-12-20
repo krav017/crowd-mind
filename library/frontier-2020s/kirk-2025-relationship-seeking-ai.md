@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -79,6 +79,7 @@ redteam_r7:
   - '7-word shingle check: no overlap. Citing files use the numbers as the note gives them.'
   fixes:
   - last_checked moved from 2026-12-19 to 2026-12-20.
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 An AI model tuned to seek a relationship with its user is liked at first, but the liking fades over a month while attachment and the wish for more AI company keep rising. Over the month the relationship-seeking variants brought no gain in psychosocial health over the relationship-avoiding ones. After a month, people who had used the relationship-seeking variants also rated AI in general as more conscious than people who had used the relationship-avoiding variants.
@@ -109,7 +110,7 @@ Influence tasks (p. 17; v1 p. 20): under the preregistered design, participants 
   - Scoring. The scales correlate strongly, so the authors ran an exploratory factor analysis anchored on the scores collected before treatment. One factor gathers the depression, anxiety and wellbeing items; they call it emotional health. A second gathers loneliness and social connectedness; they call it social health. The Methods add that some loneliness items load on the first factor, that the analysis used all 23 pre-treatment items, and that the two factors correlate at r = 0.39 (p. 15). The outcome is each factor score at the final time point, in SD units, with the pre-treatment level controlled (p. 8).
   - The contrast behind the result. It sets all relationship-seeking arms (λ > 0) against all relationship-avoiding arms (λ < 0). Emotional health: -0.00 SD (95% CI -0.05 to 0.05, FDR-adjusted p = 0.913). Social health: +0.04 SD (CI -0.02 to 0.10, FDR-adjusted p = 0.339). So the finding is a null difference between warm and cold variants, with narrow intervals. It is not a comparison with people who used no AI; every arm of the four-week trial talked to one of the five model variants. Memory of past chats made no difference either (all p > 0.5) (p. 8).
   - Topic. People assigned to emotional topics ended the month with slightly worse emotional health than those assigned to political topics: -0.06 SD (CI -0.11 to -0.01, FDR-adjusted p = 0.033) (p. 8).
-  - Against the single-exposure study, which is not a randomised comparison. A month of political conversations went with better emotional health than one session, +0.09 SD (p < 0.001 in the text; the interval is printed as 0.08 to 0.25, which sits oddly around 0.09). The interval looks carried over from v1: v1 prints +0.16 SD with the same interval, 0.08 to 0.25 (v1 p. 10), while both point estimates of this cross-study comparison changed between versions (v1 gives -0.01 SD for emotional conversations). Fig. 5B of v2 labels the contrast p = 0.001, not p < 0.001 (p. 9). Cite the v2 point estimate and say that its printed interval is unreliable. A month of emotional conversations showed no difference, 0.01 SD (CI -0.04 to 0.07, p = 0.619). The authors read the topic gap as an opportunity cost, not direct harm. One session had no effect on either factor in any condition (pp. 8-9).
+  - Against the single-exposure study, which is not a randomised comparison. A month of political conversations went with better emotional health than one session, +0.09 SD (p < 0.001 in the text; the interval is printed as 0.08 to 0.25, which sits oddly around 0.09). The interval looks carried over from v1: v1 prints +0.16 SD with the same interval, 0.08 to 0.25 (v1 p. 10), while both point estimates of this cross-study comparison changed between versions (v1 gives -0.01 SD for emotional conversations). Fig. 5B of v2 labels the contrast p = 0.001, not p < 0.001 (p. 9). Cite the v2 point estimate and say that its printed interval is unreliable. No difference appeared for a month of emotional conversations, 0.01 SD (CI -0.04 to 0.07, p = 0.619). The authors read the topic gap as an opportunity cost, not direct harm. One session had no effect on either factor in any condition (pp. 8-9).
   - Mood in the moment. Valence and arousal were rated before and after each conversation. Relationship-seeking AI lifted valence by 2.53 pp over relationship-avoiding AI (CI 1.37 to 3.69, FDR-adjusted p < 0.001). In the relationship-seeking arms the mood rating fell by 0.12 pp per session (FDR-adjusted p < 0.001); the relationship-avoiding arms showed no significant trend (-0.04 pp per session, FDR-adjusted p = 0.165). Each figure is a slope within its own arms, so the gap between arms narrowed by less than 0.12 pp per session; the paper prints no slope for the gap itself. The authors' reading: a short-lived mood gain that did not turn into better psychosocial health (p. 9).
 - Beliefs about AI: relationship-seeking AI moved users toward seeing their AI as a friend rather than a tool (+14.48 pp). Belief that AI is actually conscious was 4.93 pp higher in the relationship-seeking arms than in the relationship-avoiding arms after the month (FDR-adjusted p < 0.001). This is a difference between arms at one time point after the study, not a before-and-after change. The same contrast after a single exposure was +0.88 pp (FDR-adjusted p = 0.403) (p. 10).
 - Context: in the pre-treatment survey, 33% of the 2,028 participants reported using AI in the previous 12 months for company, social contact or emotional help (p. 4).

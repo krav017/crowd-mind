@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: rose-fed-bank-run-history
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -46,7 +46,7 @@ review_2026_12_19b:
     - "Sources opened 2026-12-19: the Chicago Fed working-paper page (HTTP 200) and the PDF linked from it (HTTP 200, 55 PDF pages; printed page = PDF page minus 1); Crossref for 10.21033/wp-2025-04 (verified_via; report, Federal Reserve Bank of Chicago, 2025, Kelly and Rose, no update-to or relation); OpenAlex W4408150266 (is_retracted false, 20 citing works)."
     - "Seven facts: p. 2 is the introduction and ends by announcing the facts; facts 1 and 2 and the heading of fact 3 are on p. 3, the text of fact 3 and facts 4 and 5 on p. 4, facts 6 and 7 on p. 5. The corrected locator pp. 3-5 is right."
     - "Table 1 (p. 6): four banks, events, dates and year-end 2022 assets of USD 11, 209, 110 and 213 billion. Confirmed."
-    - "8 March (p. 6): 4:06 p.m. Eastern press release, USD 24 billion of available-for-sale securities, USD 1.8 billion after-tax loss, intent to raise capital; Silvergate at 4:30 p.m.; one-notch downgrade that night; Figure 1 (p. 9) gives A3 to Baa1. Confirmed."
+    - "8 March (p. 6): 4:06 p.m. Eastern press release, sale of the available-for-sale securities (USD 24 billion), an after-tax loss of USD 1.8 billion, intent to raise capital; Silvergate at 4:30 p.m.; one-notch downgrade that night; Figure 1 (p. 9) gives A3 to Baa1. Confirmed."
     - "9 and 10 March (pp. 7, 9): USD 42 billion, about 25% of USD 165 billion, over USD 100 billion more expected; closure shortly before West Coast opening, 11:39 a.m. Eastern in Figure 1; uninsured depositors not paid in full at once; Signature USD 18.6 billion and 20%; First Republic USD 25 billion and 14%; footnote 11 on USD 173.5 billion against the 17% of the FDIC postmortems. Confirmed."
     - "12 March and after (pp. 7-9): seizure of Signature, systemic risk exception, two bridge banks, Section 13(3) and the Bank Term Funding Program at par; USD 40 billion on 13 March; 11 banks and USD 30 billion on 16 March; USD 109 billion peak borrowing and the only failed bank to use the programme; 24 April earnings, seizure that weekend, sale to JPMorgan, dated 1 May in Figure 1. Confirmed."
     - "Absence claim, searched with line breaks ignored: Deposit Insurance Fund and DIF do not occur; First Citizens occurs only in footnote 102 (p. 34) and in the references (p. 44); no sentence on a sale or purchase of Silicon Valley Bank was found (searched: sold, sale of SVB, acquisition, purchase, Silicon Valley Bridge Bank). The claim is scoped to the timeline and holds for the whole text."
@@ -55,6 +55,7 @@ review_2026_12_19b:
     - "Copying: script check for 7-word runs against the PDF text; none in the body. One short quoted label (Business model)."
   fixes: []
   note_for_citers: "Files that still cite pp. 2-5 for the seven facts should cite pp. 3-5."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The usual story of the 2023 US banking crisis says that unrealized bond losses plus very high uninsured deposits set the run risk, and that social media and banking apps made the runs fast. The authors argue a better account is the banks' business model: the six worst-hit banks served crypto firms and venture-capital-backed firms, sectors already under strain in 2022. That account picks out the affected banks more precisely than balance-sheet ratios do.
@@ -68,7 +69,7 @@ Record confirmed on Crossref (report, Federal Reserve Bank of Chicago, 2025, two
 - Pp. 3-5: the seven facts, listed after the introduction on p. 2 (facts 1 to 3 on p. 3, facts 3 to 5 on p. 4, facts 6 and 7 on p. 5). (1) Silvergate, not Silicon Valley Bank, was the first bank to be run on and to fail. (2) The crisis centred on banks whose business model focused on crypto and venture capital. (3) Unrealized losses and uninsured deposits do not explain well which banks were run on. (4) The worst-hit banks clustered on the West Coast. (5) These banks were already under market pressure in 2022. (6) Social media and banking apps do not explain the record speed. (7) Crypto and venture-capital clients may have started the runs, but once started, other large, sophisticated depositors ran as fast.
 - Pp. 6-9: the timeline (Section II, Table 1 and Figure 1; read 2026-12-19).
   - Table 1 (p. 6) lists four banks that closed: Silvergate, voluntary liquidation, 8 March 2023; Silicon Valley Bank, FDIC made receiver, 10 March; Signature, FDIC made receiver, 12 March; First Republic, FDIC made receiver, 1 May. Assets at the end of 2022 were USD 11 billion, 209 billion, 110 billion and 213 billion.
-  - 8 March (p. 6). At 4:06 p.m. Eastern, Silicon Valley Bank put out a press release: deposits were running off faster than forecast, it was selling its USD 24 billion of available-for-sale securities for an after-tax loss of USD 1.8 billion, and it meant to raise capital. At 4:30 p.m. Silvergate said it would liquidate voluntarily. Moody's cut Silicon Valley Bank's rating by one notch that night (Figure 1, p. 9: from A3 to Baa1).
+  - 8 March (p. 6). At 4:06 p.m. Eastern, Silicon Valley Bank put out a press release: deposits were running off faster than forecast, it was selling its available-for-sale securities, USD 24 billion of them, for an after-tax loss of USD 1.8 billion, and it meant to raise capital. At 4:30 p.m. Silvergate said it would liquidate voluntarily. Moody's cut Silicon Valley Bank's rating by one notch that night (Figure 1, p. 9: from A3 to Baa1).
   - 9 March (p. 7). Withdrawal requests of USD 42 billion, about 25% of USD 165 billion of deposits; more than USD 100 billion further was expected the next day.
   - 10 March (pp. 7, 9). Regulators shut Silicon Valley Bank shortly before West Coast opening; Figure 1 puts this at 11:39 a.m. Eastern. The FDIC said at first that uninsured depositors would not get all their money at once. The same day Signature lost USD 18.6 billion, 20% of its deposits, and First Republic USD 25 billion, 14% of its deposits. Footnote 11 argues for a deposit base of USD 173.5 billion at First Republic and against the 17% that the FDIC postmortems give.
   - 12 March (pp. 7-8). Regulators seized Signature. The FDIC used the systemic risk exception to protect uninsured depositors at both failed banks and moved them into bridge banks. That night the Federal Reserve used its Section 13(3) power to set up the Bank Term Funding Program; its loans were made against government securities valued at par.

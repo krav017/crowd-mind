@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Pluralistic ignorance means false beliefs, shared by many individuals, about what other people feel, think and do. O'Gorman traces the idea to Floyd H. Allport and his students Daniel Katz and Richard L. Schanck. He argues that the discoverers undervalued their own finding because they looked at individual traits and neglected social structure. He adds that later researchers, unaware of this history, repeat the same misreading.
+Pluralistic ignorance means false beliefs, shared by many individuals, about what other people feel, think and do. O'Gorman traces the idea to Floyd H. Allport, and to Daniel Katz and Richard L. Schanck, who studied under him. He argues that the discoverers undervalued their own finding because they looked at individual traits and neglected social structure. He adds that later researchers, unaware of this history, repeat the same misreading.
 
 ## Method
 A historical review, not a new study. It reconstructs Allport's early interest in the concept, describes how Allport and Katz documented it with data, and reviews Schanck's research that extended their analysis. No pooled numbers are reported in the abstract.

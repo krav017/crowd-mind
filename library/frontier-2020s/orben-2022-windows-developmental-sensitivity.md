@@ -14,22 +14,23 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: orben-przybylski
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-The link between social media use and life satisfaction is not constant across age. It is strongest at particular ages in adolescence, and those ages differ for girls and boys.
+Life satisfaction and social media use are not linked equally strongly at every age. The link is strongest at particular ages in adolescence, and those ages differ for girls and boys.
 
 ## Method
 Analysis of two UK datasets. The cross-sectional part covers 84,011 people aged 10 to 80. The longitudinal part follows 17,409 people aged 10 to 21 and tests whether self-reported social media use predicts life satisfaction one year later, and the reverse. Record and abstract read at Crossref and OpenAlex.
 
 ## Key findings
-- The cross-sectional link between social media use and life satisfaction is most negative in younger adolescents. Sex differences appear only at that stage.
+- Cross-sectionally, social media use is linked most negatively to life satisfaction in younger adolescents. Sex differences appear only at that stage.
 - Higher use predicted lower life satisfaction a year later at ages 11 to 13 for females and 14 to 15 for males, and at 19 for both.
 - Lower life satisfaction also predicted more social media use a year later, at all ages and for both sexes.
 - The abstract gives no effect sizes. Not verified.

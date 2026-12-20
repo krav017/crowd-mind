@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,18 +26,19 @@ review:
     - "one finding reworded away from the abstract's phrasing"
     - "added that the paper shares authors with the Goel and Watts line"
     - "red-team 2026-12-13: author corrected to 'Sharma, Amit' and venue to the proceedings title, both as printed in the Crossref record (https://api.crossref.org/works/10.1145/2872427.2883001)"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Prediction error for success has two sources: too little data or weak models, and randomness built into social spreading. The second source puts a ceiling on how well cascade size can be forecast before it starts.
 
 ## Method
-A stylized model that separates the two sources of error. Then an empirical test: predicting the size of Twitter cascades from information about users, content and past performance. Then simulations of diffusion on a random scale-free network built to resemble Twitter, used to explore the theoretical ceiling. Record and abstract opened on OpenAlex. The abstract gives no sample size.
+A stylized model that separates the two sources of error. Then an empirical test: predicting the size of Twitter cascades from data on users, on content and on past performance. Then simulations of diffusion on a random scale-free network built to resemble Twitter, used to explore the theoretical ceiling. Record and abstract opened on OpenAlex. The abstract gives no sample size.
 
 ## Key findings
 - Even the strongest models accounted for under half of the variance in cascade size.
 - The authors infer that unlimited data would still leave accuracy well below certainty.
 - In simulation, higher accuracy is possible only if items are alike and their quality is known exactly in advance.
-- A small error in estimating quality, or slight variation in quality across items, lowers the ceiling substantially.
+- The ceiling drops substantially if quality is estimated with a small error, or if items differ slightly in quality.
 - The authors judge the realistic ceiling close to what they found in the data.
 
 ## Replication and critique

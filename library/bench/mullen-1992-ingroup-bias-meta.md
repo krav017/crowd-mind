@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People rate and treat their own group more favourably than other groups. The size of this bias depends on how salient the group is and on its status.
 
 ## Method
-A meta-analytic integration of 137 tests of the in-group bias hypothesis, covering both real and artificial laboratory groups. Record and abstract were read via OpenAlex; volume 22, issue 2, pages 103 to 122 via Crossref.
+A meta-analytic integration. It pools 137 tests of the hypothesis of in-group bias, covering both real and artificial laboratory groups. Record and abstract were read via OpenAlex; volume 22, issue 2, pages 103 to 122 via Crossref.
 
 ## Key findings
 - The overall bias was highly significant and of moderate size. The abstract gives no number.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When sell-side analysts issue stock recommendations they cluster near the consensus, and the stock market knows it. Prices react more to a recommendation that moves away from the consensus.
@@ -33,7 +34,7 @@ The authors design a test that uses stock price reactions to recommendation revi
 
 ## Key findings
 - The results support the herding hypothesis for recommendations.
-- Price reactions are stronger when the new recommendation moves away from the consensus than when it moves toward it.
+- Prices react more strongly to a new recommendation that departs from the consensus than to one that moves toward it.
 - Herding is more likely among analysts at larger brokerages, on stocks where recommendations are less dispersed, and among analysts who revise less often.
 - No sample size or reaction size was read on an opened page. Not verified.
 

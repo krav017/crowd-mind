@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,7 +34,7 @@ redteam_r7:
   - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): full text read, sections 3, 4.1, 4.3 and 5.'
   - 'https://api.openalex.org/works/doi:10.1016/j.ejor.2020.06.042 (200) and https://api.crossref.org/works/10.1016/j.ejor.2020.06.042 (200): is_retracted false; no update-to or relation; updates filter empty; 28 citing works, none a reply.'
   reasons:
-  - 'Key findings, second bullet: ''A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.'' The full text the note cites says otherwise (section 4.3, Fig. 3 and the text after it): each group had the same number of superforecasters, one; group B, with the extra training, had more top forecasters in the 10% bin (9 against 7) and the 25% bin (24 against 14), but the authors state these differences are not statistically significant, for all four metrics, and conclude that more training does not necessarily lead to more top forecasters. Only the stochastic-dominance tests on the whole score distribution favour group B, and section 5 says the RQ2 evidence was sufficient only for the whole distribution. The bullet repeats the abstract''s framing against the body of the paper. Fix: state the equal superforecaster count, the non-significant bin differences and the distribution-level result, each at its section.'
+  - 'Key findings, second bullet: ''A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.'' The full text the note cites says otherwise (section 4.3, Fig. 3 and the text after it): each group had the same number of superforecasters, one; group B, with the extra training, had more top forecasters in the 10% bin (9 against 7) and the 25% bin (24 against 14), but the authors state these differences are not statistically significant, for all four metrics, and conclude that extra training need not yield more top forecasters. Only the stochastic-dominance tests on the whole score distribution favour group B, and section 5 says the RQ2 evidence was sufficient only for the whole distribution. The bullet repeats the abstract''s framing against the body of the paper. Fix: state the equal superforecaster count, the non-significant bin differences and the distribution-level result, each at its section.'
   - 'Copied wording. Method: ''The abstract reports a starting pool of 314 experts and an identification phase of 9 months.'' It shares the 9-word run ''pool of 314 experts and an identification phase of'' with the abstract. Fix: rewrite in own words.'
   - 'Twins that repeat the training reading and need the same fix: library/bench/chang-2016-forecasting-training.md line 46 (''reports a positive training signal from a different team, labelled preliminary''); map/5-judgment-uncertainty/forecasting-mimesis/forecasting-and-calibration.md line 61; ledger/claims/forecasting-skill-is-real-and-trainable.md line 14 (grade_history reason).'
   checked: '195 of 314 fully engaged (64%), 86 and 109 by group, 14 questions (6 and 8), Brier scoring, 2 confirmed in the top 2% and 8, 16 and 38 in the 5%, 10% and 25% bands, more than 5,000 participants and 260 superforecasters: all match the full text. No preregistration found.'
@@ -94,9 +94,10 @@ second_key_r7:
   - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section headings mapped to positions; sections 3 and 4.3 re-read in full.'
   checked:
   - 'Edit 1, locator: the random allocation of experts to groups A and B sits in section 3 (Methodology); the phrase on the equal initial split sits in the first paragraph of section 4.3. The new locators are right.'
-  - 'Edit 2, Fig. 4: section 4.3 says the sAvg_mean median is slightly lower, so better, for group B than group A (-0.437 against -0.252), as is the whole boxplot, and calls this preliminary evidence of slightly better overall performance. No test is attached to the boxplot; the only test results reported for the arms are the non-significant bin counts and the bootstrap stochastic-dominance tests (Fig. 5). "Only tested result" and "no test reported" are accurate.'
+  - 'Edit 2, Fig. 4: section 4.3 says the sAvg_mean median of group B is slightly lower, so better, than that of group A (-0.437 against -0.252), as is the whole boxplot, and calls this preliminary evidence of slightly better overall performance. No test is attached to the boxplot; the only test results reported for the arms are the non-significant bin counts and the bootstrap stochastic-dominance tests (Fig. 5). "Only tested result" and "no test reported" are accurate.'
   - 'Copied-run check, body (frontmatter and quoted spans excluded) against the full text, lowercase letter-and-digit tokens: no shared run of 6 or more words.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.

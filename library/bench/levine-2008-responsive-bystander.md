@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 More bystanders do not always mean less help. When bystanders share a group identity with each other or with the victim, larger numbers can increase helping.
@@ -34,7 +35,7 @@ Four experiments crossing group size with social categorization. Study 1 used a 
 - More women present produced more help for a female victim; more men present did not.
 - More out-group bystanders reduced intervention by women and increased it by men.
 - Context-specific norms could push in either direction.
-- The authors conclude the bystander effect is not a generic result of group size.
+- The authors conclude that the bystander effect does not follow generically from group size.
 
 ## Replication and critique
 No retraction listed. The first studies rely on scenarios, which measure intention, not action; only later studies involve presence and real helping. No direct preregistered replication was found in this search. The moderator analysis in [[fischer-2011-bystander-meta-analysis]] points the same way: the effect weakens when bystanders are not strangers. Field video agrees that social ties predict intervention more strongly than bystander numbers ([[liebst-2019-cctv-bystander]]). For the social identity background see [[tajfel-1979-intergroup-conflict]]; for helping among strangers in emergencies see [[drury-2018-emergency-identity]].

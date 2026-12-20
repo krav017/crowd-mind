@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -50,12 +50,13 @@ review_2026_12_19c:
   - Design. The note said the study follows platforms, not people. Only the abstract was read, so this is now limited to what the abstract reports.
   - Fairness. The authors' own hedged reading, that bans can push users toward less regulated platforms, was missing. One sentence added.
   - 'Method: a nine-word run shared with the McCabe abstract (the panel size phrase) reworded.'
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Twitter's mass removal of accounts after the 6 January 2021 attack on the United States Capitol cut the circulation of misinformation on the platform, both from the removed accounts and from those who followed them.
 
 ## Method
-Natural experiment. Twitter abruptly removed 70,000 accounts it classed as misinformation traffickers. The authors follow more than 500,000 active Twitter users, as a panel, before and after. Abstract opened on PubMed (PMID 38840016).
+Natural experiment. Twitter abruptly removed 70,000 accounts it classed as misinformation traffickers. The authors follow a panel of active Twitter users, more than 500,000 of them, before and after. Abstract opened on PubMed (PMID 38840016).
 
 ## Key findings
 - Misinformation sharing fell among the removed accounts' followers as well as from the accounts themselves.

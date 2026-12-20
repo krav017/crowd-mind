@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "82 cases, 30 percent and 50 percent confirmed in the OpenAlex abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When a company trades for less than its stake in a listed subsidiary, an arbitrage seems to exist. In practice the trade is risky and often fails to pay off, which is why such gaps are not closed at once.
@@ -34,7 +35,7 @@ The authors examine 82 situations in which the market value of a parent company 
 ## Key findings
 - In 30 percent of the cases the link between parent and subsidiary was cut before the gap corrected.
 - A specialised arbitrageur's returns would have been 50 percent larger had prices converged along a smooth path.
-- Uncertainty about the distribution of returns and about the nature of the risks limits arbitrage.
+- Arbitrage is limited by two uncertainties: how returns are distributed and what the risks are like.
 
 ## Replication and critique
 - No retraction (OpenAlex record).

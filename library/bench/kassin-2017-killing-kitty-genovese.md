@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The focus on silent bystanders hid other facts of the Genovese case. Police, not reporters, started the bystander narrative. Bystanders in fact caught the killer.
@@ -31,7 +32,7 @@ Archival records and new interviews. Abstract read on OpenAlex. The article's ma
 ## Key findings
 - The case became famous for an alleged 38 bystanders, none of whom called police in time. The abstract uses the word "alleged".
 - Three false confessions from two people, linked to the case, led to wrongful convictions and imprisonment.
-- One of those people was cited by the US Supreme Court in Miranda v. Arizona (1966).
+- The US Supreme Court's Miranda v. Arizona ruling (1966) cites one of those two people.
 - The story of the unresponsive bystander was started by police, in answer to probing questions about one of those confessions.
 - The killer was finally captured because two bystanders intervened.
 

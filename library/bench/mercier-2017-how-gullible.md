@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "reworded two findings that tracked the abstract"
   redteam:
     - "red-team 2026-12-13: counter-evidence sentence overgeneralised across three studies; replaced with what each linked note records"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A long tradition says humans readily accept harmful messages. Mercier argues the opposite. A species that depends on communication should be vigilant, and the evidence shows it is. Mass communication changes minds far less than is commonly believed.
 
 ## Method
-A narrative review. The first part covers experiments on how people evaluate messages: plausibility checks against prior beliefs, trust calibrated to a source's competence and goodwill, and scrutiny of arguments. The second part reviews field evidence from domains usually cited as proof of gullibility: religion, demagoguery, propaganda, political campaigns, advertising, mistaken medical beliefs and rumours. It pools no effect sizes.
+A narrative review. The first part covers experiments on how people evaluate messages: plausibility checks against prior beliefs, trust calibrated to a source's competence and goodwill, and scrutiny of arguments. The second part reviews field evidence from domains usually cited as proof of gullibility: rumours, mistaken medical beliefs, advertising, political campaigns, propaganda, demagoguery and religion. It pools no effect sizes.
 
 ## Key findings
 - People check messages against what they already believe.

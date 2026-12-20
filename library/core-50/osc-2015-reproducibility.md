@@ -14,10 +14,11 @@ access: open
 tier: E
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Nobody had measured how often published psychology findings hold up when repeated. This project measured it directly. The answer was that a large share of results did not reproduce at their original strength.
@@ -28,7 +29,7 @@ A coordinated, many-team replication project with a corporate author; Crossref l
 ## Key findings
 - 97% of the original studies had reported statistically significant results; 36% of the replications did.
 - Replication effect sizes were about half the size of the originals.
-- 47% of original effect sizes fell inside the 95% confidence interval of the replication.
+- 47% of original effect sizes fell inside the replication's 95% confidence interval.
 - 39% were rated by the teams as having replicated.
 - Pooling original and replication data left 68% significant, assuming no bias in the originals.
 - Strength of the original evidence predicted success better than traits of the teams did.

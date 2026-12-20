@@ -14,13 +14,14 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Arguments alone do not reduce prejudice at the doorstep. Conversations in which canvasser and voter exchange personal stories without judgement do, and the change lasts.
@@ -30,7 +31,7 @@ Three preregistered field experiments on attitudes toward unauthorised immigrant
 
 ## Key findings
 - Arguments alone had no effect on exclusionary immigration attitudes.
-- Adding the exchange of narratives reduced exclusionary attitudes for at least four months, d = 0.08.
+- Adding the exchange of narratives lowered exclusionary attitudes, d = 0.08, and the reduction lasted at least four months.
 - Experiments 2 and 3 replicated the result for transphobia, d = 0.08 and d = 0.04.
 - The authors conclude the method can overcome resistance to persuasion on contentious topics.
 

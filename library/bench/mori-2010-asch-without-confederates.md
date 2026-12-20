@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Asch situation can be rebuilt without actors. When the majority is made of sincere participants, conformity appears only in part.
 
 ## Method
-104 Japanese undergraduates, 40 men and 64 women, worked in same-sex groups of four. Polarizing glasses made one member see line lengths differently from the other three, so a real minority faced a real majority. The nine stimulus sets copied Asch's. A questionnaire afterwards found that nobody had noticed the trick. All details are from the abstract returned by OpenAlex.
+104 Japanese students, all undergraduates (64 women, 40 men), worked in groups of four people of the same sex. Polarizing glasses made one member see line lengths differently from the other three, so a real minority faced a real majority. The nine stimulus sets copied Asch's. A questionnaire afterwards found that nobody had noticed the trick. All details are from the abstract returned by OpenAlex.
 
 ## Key findings
 - Minority women conformed to the majority, in line with Asch.

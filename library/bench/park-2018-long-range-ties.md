@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref and OpenAlex; metadata, numbers and wording compared with the opened abstract; abstract-only note, no change needed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The ties that span long network distances are not the weak, occasional contacts that theory assumes. Many of them are nearly as strong as ties inside a tight circle of friends.
 
 ## Method
-Observational network study. The abstract reports 11 population-scale networks on four continents, covering 56 million Twitter users and 58 million mobile phone subscribers. Long-range ties are those that span large network distances. Record and abstract opened on OpenAlex. The full text was not read, so the exact strength measures and the shape of the curve are not recorded here.
+Observational network study. The abstract reports 11 networks at population scale, spread over four continents, covering 58 million subscribers to mobile phone services and 56 million users of Twitter. Long-range ties are those that span large network distances. Record and abstract opened on OpenAlex. The full text was not read, so the exact strength measures and the shape of the curve are not recorded here.
 
 ## Key findings
 - Long-range ties were nearly as strong as ties embedded among mutual friends.

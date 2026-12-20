@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Mechanical fix: 'many' corrected to the report's 'most who were not obstructed'."
     - "Skeptic addition: the report's caveat about the calming effect of firefighters and possible mob flight is now stated; it is the strongest counter-point inside this source."
     - "2026-12-13 skeptic check of the librarian addition (two-key): govinfo PDF re-opened at printed pp. 287, 288, 289, 317, 318 and endnotes 46-47 on p. 544. The 8:49 directors' exchange, the loosely dated announcement, no written protocol and unknown reason, many stayed and others went back up, the lobby group of 20 with 19 returning and 18 dying, the about 9:02 second announcement, and the section 9.4 assessment with the 12-minute FDNY and PAPD order all traced at the stated pages. NIST 9:00 a.m. at section 6.2.4, p. 98, traced. One mechanical fix: endnote 47 does not give the supervisor's sex; 'he also survived' changed to 'the supervisor also survived'. Verdict: pass with one fix."
+librarian_wording_p8: {date: 2026-12-20, runs: 7, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Chapter 9 of the report reconstructs the emergency response in New York. Its verdict on the evacuation: for civilians below the impact zones it succeeded, and it was calm.
@@ -43,13 +44,13 @@ Numbers were read in the opened PDF, chapter 9.
 - The report calls the North Tower descent "relatively calm and orderly". Firefighters climbing the stairs noted the composure of almost all civilians.
 
 Librarian addition, 2026-12-13: South Tower announcement, located in the opened govinfo PDF (chapter 9, section 9.2 "September 11, 2001", and section 9.4 "Analysis"). Page numbers are the printed ones.
-- p. 287: at 8:49 the South Tower's deputy fire safety director told his North Tower counterpart that he would wait to hear from the fire department before ordering an evacuation. The 8:49 time belongs to this exchange between the two directors.
-- pp. 287-288: the report dates the public-address announcement only loosely, to roughly the same moment. It told tenants that the incident was in the other building, that their own building was safe, and that they should stay on or go back to their floors.
+- p. 287: at 8:49 the South Tower's deputy fire safety director told his North Tower counterpart that he would order no evacuation until word came from the fire department. The 8:49 time belongs to this exchange between the two directors.
+- pp. 287-288: the report dates the public-address announcement only loosely, to roughly the same moment. It told tenants that the incident was in the other building and that their own building was safe, and it advised them to stay on or go back to their floors.
 - p. 288: telling the incident's location matched protocol. The stay-or-return advice matched no written protocol. The Commission does not know why it was given: the deputy director thought to have made it and the complex's fire safety director both died in the collapse.
-- p. 289: as a result of the announcement, many South Tower civilians stayed on their floors and others turned around and climbed back up. Endnote 46 (p. 544) cites civilian interviews and letters to OSHA for both groups.
-- p. 289: security staff who were not part of the fire safety team gave the same advice in person, in the ground-floor lobby and in the upper sky lobby. Endnote 47 (p. 544): a group of 20 who had come down by elevator was told to go back up. Nineteen went back and 18 of them died; the twentieth left on the advice of her supervisor, who was in the group, and the supervisor also survived.
-- p. 289: at about 9:02, under a minute before impact, a second announcement said occupants could begin an orderly evacuation if conditions on their floor warranted. It too matched no prewritten instruction.
-- pp. 317-318 (section 9.4): the Commission names the failure to evacuate the South Tower at once as the most criticized decision of the day. It judges that a firm, prompt order would likely have saved many, but finds the stay advice understandable because nobody foresaw a second plane. Sending people who had reached the lobby back upstairs it finds harder to excuse. The FDNY and Port Authority police ordered the South Tower evacuated within 12 minutes of the North Tower impact.
+- p. 289: the announcement led many South Tower civilians to stay on their floors, and others to turn around and climb back up. Endnote 46 (p. 544) cites civilian interviews and letters to OSHA for both groups.
+- p. 289: security staff from outside the fire safety team gave the same advice in person, both in the upper sky lobby and in the lobby on the ground floor. Endnote 47 (p. 544): a group of 20 who had come down by elevator was told to go back up. Nineteen went back and 18 of them died; the twentieth left on the advice of her supervisor, a member of the group, and the supervisor also survived.
+- p. 289: at about 9:02, under a minute before impact, a second announcement said that, if conditions on their floor warranted, occupants could start to evacuate in an orderly way. It too matched no prewritten instruction.
+- pp. 317-318 (section 9.4): the Commission names the failure to evacuate the South Tower at once as the most criticized decision of the day. It judges that a firm, prompt order would likely have saved many, but finds the stay advice understandable because nobody foresaw a second plane. Sending people who had reached the lobby back upstairs it finds harder to excuse. The FDNY and Port Authority police ordered the South Tower evacuated no more than 12 minutes after the impact on the North Tower.
 
 ## Replication and critique
 The collapse time for the North Tower differs by three seconds from the later final figure in [[averill-2005-wtc-occupant-behavior]], and the population estimate was preliminary. The report itself notes poor behaviour by a very few civilians. It says it cannot tell whether, without the firefighters on the stairs, that behaviour could have set off panicked flight. So the report does not rule panic out; it records that it did not happen. The time of the South Tower announcement is uncertain. The Commission ties it loosely to the 8:49 exchange (p. 287). NIST NCSTAR 1-7 puts the first building-wide announcement in WTC 2 at 9:00 a.m., about three minutes before impact (section 6.2.4, p. 98): see [[averill-2005-wtc-occupant-behavior]]. Cite 8:49 only as the time of the directors' exchange, and give the announcement as roughly 8:49 to 9:00. Survey work in [[gershon-2012-wtc-evacuation-study]] adds what testimony cannot: who delayed and why.

@@ -14,27 +14,28 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: ipsos-npr-polls
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-read on the Ipsos page: release dated 30 December 2020, contact and author Mallory Newall. Section 'Detailed Findings': core QAnon statement 47% false, 37% unsure, 17% true; deep state 39%, called another QAnon tenet; 83% concerned and 54% very concerned; 69% accept the result. Section 'About the Study': 21 to 22 December 2020, 1,115 adults online in English with Black and Hispanic oversamples, opt-in, partner and river sample, weights on gender, age, race and ethnicity, region and education, no margin of error for non-probability polls, credibility interval 3.3 points or 4.8 with design effect 1.5. All as stated"
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A poll release. Many Americans were worried about false information at the end of 2020, yet many also could not reject false claims about recent events, including a core QAnon claim.
 
 ## Method
-Read on the opened page, section "About the Study". Ipsos polled 1,115 US adults online in English on 21 and 22 December 2020 for NPR, with oversamples of Black and Hispanic Americans. The sample came from Ipsos's opt-in online panel, partner panels and river sampling, not from a probability frame; it was weighted to Census targets on gender, age, race and ethnicity, region and education. Ipsos gives a credibility interval of plus or minus 3.3 points, or 4.8 points after adjusting for a design effect of 1.5. Part of the poll was a ten-item true-or-false test about past and recent events.
+Read on the opened page, section "About the Study". Ipsos polled 1,115 US adults online in English on 21 and 22 December 2020 for NPR; Black and Hispanic Americans were oversampled. The sample came from Ipsos's opt-in online panel, partner panels and river sampling, not from a probability frame; it was weighted to Census targets on gender, age, race and ethnicity, region and education. Ipsos puts the credibility interval at plus or minus 3.3 points, or 4.8 points after adjusting for a design effect of 1.5. Part of the poll was a ten-item true-or-false test about past and recent events.
 
 ## Key findings
 All figures read on the opened page.
-- A statement that Satan-worshipping elites who run a child sex ring are trying to control US politics and media: 17% said true, 37% were unsure, 47% correctly said false.
+- A statement that elites who worship Satan and run a child sex ring seek to control US politics and media: 17% said true, 37% were unsure, 47% correctly said false.
 - 39% agreed that a deep state was working to undermine President Trump; the page calls this another QAnon tenet.
-- 83% were concerned about the spread of false information; 54% very concerned.
+- The spread of false information concerned 83%; 54% were very concerned.
 - 69% accepted the 2020 election result.
 
 ## Replication and critique

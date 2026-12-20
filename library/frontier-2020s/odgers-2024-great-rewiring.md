@@ -14,13 +14,14 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-The claim that digital technology is rewiring children's brains and causing an epidemic of mental illness is not backed by the science. Blaming social media may also pull attention from the real drivers of poor youth mental health.
+Science does not back the claim that digital technology rewires children's brains and causes an epidemic of mental illness. Blaming social media may also pull attention from the real drivers of poor youth mental health.
 
 ## Method
 A book review of Jonathan Haidt's "The Anxious Generation" (2024) by a developmental psychologist who studies adolescent mental health and technology use. It is expert commentary with references, not a study. The record was opened at Crossref and the review text was read on the Nature page (https://www.nature.com/articles/d41586-024-00902-2).

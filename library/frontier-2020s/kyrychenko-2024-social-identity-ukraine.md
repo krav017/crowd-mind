@@ -14,24 +14,25 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; 1.6 million and 149 thousand are in the abstract; the shared co-author with rathje-2021 is confirmed"
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 In Ukraine, mentions of the out-group went with engagement before the 2022 invasion. After it, posts expressing solidarity with the in-group drew more engagement than hostile ones.
 
 ## Method
-Observational study of Ukrainian social media. The data are 1.6 million posts from Ukrainian news source pages on Facebook and Twitter and a geolocated sample of 149 thousand Ukrainian tweets. Posts were scored for group identity mentions, in-group solidarity and out-group hostility, and related to shares, likes and other reactions before and after the 2022 invasion. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes and does not mention preregistration.
+Observational study of Ukrainian social media. The data have two parts: 1.6 million Facebook and Twitter posts taken from the pages of Ukrainian news sources, and a geolocated sample of Ukrainian tweets, 149 thousand in all. Posts were scored for mentions of group identity, for out-group hostility and for in-group solidarity. The scores were related to engagement (likes, shares and other reactions) in the periods before the 2022 invasion and after it. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no effect sizes and does not mention preregistration.
 
 ## Key findings
-- Before the invasion, out-group mentions in news-page posts were generally more strongly associated with engagement than negative, positive or moral-emotional language.
+- Before the invasion, out-group mentions in news-page posts generally had a stronger association with engagement than did moral-emotional, positive or negative language.
 - After the invasion, identity mentions were less strongly associated with engagement.
 - After the invasion, in-group solidarity posts were strongly related to engagement and out-group hostility posts showed smaller associations.
 - The pattern held in both the news and the non-news data.

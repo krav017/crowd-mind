@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,12 +26,13 @@ review:
     - "Evidence type meta-analysis is honest. Wording is not close to the abstract."
   fixes:
     - "Added the Neuman 2014 two-way-attention finding as a critique of the one-way reading (abstract opened)."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across four decades of studies, the issues that news media stress and the issues the public calls important are linked, and the link is of moderate to large size.
 
 ## Method
-A meta-analysis of empirical agenda-setting studies published from 1972 to 2015. Sixty-seven studies met the inclusion criteria. The authors pooled correlations and used multiple regression to look for moderators. Only the abstract was read; the full text is paywalled.
+A meta-analysis of empirical studies of agenda setting that appeared from 1972 to 2015. Sixty-seven studies met the inclusion criteria. The authors pooled correlations and used multiple regression to look for moderators. Only the abstract was read; the full text is paywalled.
 
 ## Key findings
 - Grand mean effect size across the 67 studies: 0.487, which the authors call moderate.

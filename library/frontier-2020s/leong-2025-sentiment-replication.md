@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; sample years 1963-2002 and 2002-2023 are in the abstract; no retraction; replication typing is honest, no shared author with the 2006 paper"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The cross-sectional sentiment effect of [[baker-2006-investor-sentiment]] reproduces in the original data and survives in later data. But a sentiment measure is not a fixed instrument. Its forecasting sign and strength can drift, and the effect needs certain market conditions to appear.
@@ -33,7 +34,7 @@ A replication and extension by a team with no author in common with the original
 ## Key findings
 - The sentiment effect across stocks is significant in the original sample, 1963 to 2002.
 - It is also significant in the new sample, 2002 to 2023.
-- The predictive strength of sentiment indicators can shift or reverse over time.
+- How strongly sentiment indicators predict is not fixed: over time it can shift or reverse.
 - In China the expected cross-sectional effect disappears when its preconditions fail. The abstract names variance in stock valuations as one such condition.
 
 ## Replication and critique

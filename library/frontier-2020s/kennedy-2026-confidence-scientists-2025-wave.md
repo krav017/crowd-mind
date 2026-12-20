@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -24,6 +24,7 @@ review:
   notes:
     - "skeptic check 2026-12-14: the chapter in verified_via, the report overview and the methodology page re-opened (all HTTP 200, dated 15 January 2026, by Brian Kennedy and Emma Kikuchi). Every figure matches: wave 182, 20 to 26 October 2025, 5,111 of 5,866 sampled, 87% and cumulative 3%, 4,945 online and 166 by telephone, plus or minus 1.7 points, Asian adults and parents oversampled; 77% (28% and 49%), 76% a year earlier, 87% in April 2020, near the December 2021 level; Democrats 90%, Republicans 65%, both largely unchanged; gap broadly similar in every survey since 2021; Republicans down 22 points April 2020 to December 2021, steady since; White Republicans 64% against 85%; 56% against 37% among Democrats by degree; eight groups, falls 2020 to 2023 and no fall since; losing ground up 28 points among Democrats, down 12 to about one-third among Republicans; 84%, 93% and 76% on research investment."
     - "Fixed in place: What it changes said 'after the 2025 cuts to federal science'; the report describes a proposed budget with large science cuts that Congress was working to reject in part, so the sentence now says proposed cuts; 'swapped places' restated as what the report says (Democrats more negative, Republicans less, Democrats now 33 points more likely to say losing ground). Shared phrases with the pages are the Pew question wording and titles. Same panel series as kennedy-2023 and tyson-2024, as stated. No trading advice."
+librarian_wording_p8: {date: 2026-12-20, runs: 5, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 US confidence in scientists held steady between October 2024 and October 2025, at a level close to December 2021 and still below April 2020. The party gap is wide but has barely moved since 2021. The trust loss since the pandemic sits with Republicans.
@@ -36,18 +37,18 @@ US confidence in scientists held steady between October 2024 and October 2025, a
 - Sample: 5,111 US adults from Pew's American Trends Panel, wave 182, surveyed 20 to 26 October 2025. 5,866 panelists were sampled, a survey response rate of 87%. The cumulative response rate, counting recruitment non-response and attrition, is 3% (methodology page).
 - Mode: 4,945 online and 166 by live telephone, in English and Spanish. Asian adults and parents of children under 18 were oversampled and weighted back (methodology page).
 - Margin of sampling error for the full sample: plus or minus 1.7 percentage points. Subgroup margins are in an image table that was not read (methodology page).
-- Question: confidence in scientists to act in the public's best interests, as in the earlier waves in this series.
+- Question: how much confidence respondents have that scientists will serve the public's best interests, as in the earlier waves in this series.
 
 ## Key findings
 All from the chapter "Americans' confidence in scientists" (Key takeaways and the section on confidence since the start of the pandemic, unless noted):
-- 77% have at least a fair amount of confidence: 28% a great deal and 49% a fair amount. A year earlier the figure was 76%. In April 2020 it was 87%.
-- Overall confidence is close to its December 2021 level, after falling during the first two years of the pandemic.
+- 77% have a fair amount of confidence or more: 28% a great deal and 49% a fair amount. A year earlier the figure was 76%. In April 2020 it was 87%.
+- Overall confidence is close to its December 2021 level, after falling through the pandemic's first two years.
 - Democrats and Democratic leaners: 90% at least a fair amount. Republicans and Republican leaners: 65%. Both are largely unchanged from the year before. The chapter says the party gap has been broadly similar in every Pew survey since 2021.
-- Republican confidence fell 22 percentage points between April 2020 and December 2021 and has been fairly steady since.
+- From April 2020 to December 2021 Republican confidence fell 22 percentage points; it has been fairly steady since.
 - White Republicans: 64% at least a fair amount, against 85% in April 2020. White, Black and Hispanic adults now report similar confidence; Asian adults report more (section on race and ethnicity).
 - Strong confidence among Democrats is 56% with a college degree and 37% without. Republicans show no similar education gap (section on education).
 - Scientists rank with the military near the top of eight groups. Business leaders and elected officials rank lowest. Confidence in all eight groups fell between 2020 and 2023 and has held or risen since (section on other groups).
-- From the report overview: the share of Democrats saying the US is losing ground in science rose 28 points since 2023. Among Republicans it fell 12 points, to about one-third. 84% call government investment in research worthwhile: 93% of Democrats and 76% of Republicans.
+- From the report overview: the share of Democrats saying that in science the US is losing ground rose 28 points since 2023. Among Republicans it fell 12 points, to about one-third. 84% call government investment in research worthwhile: 93% of Democrats and 76% of Republicans.
 
 ## Replication and critique
 - A research-centre report, not peer reviewed. No correction notice on the pages opened.

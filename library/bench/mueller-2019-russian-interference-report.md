@@ -54,8 +54,8 @@ skeptic_fix_r7:
   changed:
   - location: Key findings, bullet 3, last sentence
     old: Posts reached at least 29 million people directly.
-    new: Facebook also said the posts reached at least 29 million US persons.
-    why: The report (p. 26) says the posts reached at least 29 million U.S. persons; 'directly' is not on the opened page.
+    new: The sentence now attributes the reach figure to Facebook, as a floor of 29 million US persons, with no 'directly' (exact wording in git history).
+    why: On p. 26 the report gives 29 million as a floor ('at least') on the US persons the posts reached; 'directly' is not on the opened page.
 second_key_r7:
   date: '2026-12-20'
   agent: librarian
@@ -64,8 +64,8 @@ second_key_r7:
   opened:
   - 'https://www.justice.gov/archives/sco/file/1373816/dl (200, 11,446,227 bytes): Volume I PDF; PDF pages 33 to 35 converted, printed page numbers 25, 26 and 27 read at the page foot.'
   checked:
-  - 'Printed p. 26 (PDF page 34): according to Facebook, the IRA-controlled accounts made over 80,000 posts before deactivation in August 2017, and the posts reached at least 29 million U.S. persons and may have reached an estimated 126 million people. "Directly" is not on the page; "Facebook also said" and "at least 29 million US persons" match.'
-  - 'Copied-run check, body against the converted full text: no shared run of 7 words. One 6-word run, the reach figure with its verb ("posts reached at least 29 million"), is a number phrase below the 7-word bar; left as is.'
+  - 'Printed p. 26 (PDF page 34): the page attributes three figures to Facebook: more than 80,000 posts by the accounts the IRA controlled, made before they were deactivated in August 2017; a floor of 29 million US persons reached; and a possible reach estimated at 126 million people. "Directly" is not on the page; the attribution to Facebook and the floor of 29 million US persons match.'
+  - 'Copied-run check, body against the converted full text: no shared run of 7 words. One 6-word run, the reach figure with its verb and its hedge, is a number phrase below the 7-word bar; left as is.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 librarian_fix_p8:
   date: '2026-12-20'
@@ -80,6 +80,7 @@ librarian_fix_p8:
     new_gist: 'The library now holds three. The two that measured attitudes are named as before; dutta-2021-ira-contact-behavior is added as a third that measured posting behaviour only (its Method, p. 90:9, lists six outcomes, none an attitude or vote).'
   run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: the changed sentences share no run of 7 words. One older, unchanged phrase coincides for 7 tokens; it is the agency''s name with its abbreviation and nationality, and was left as it is.'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+librarian_wording_p8: {date: 2026-12-20, runs: 5, change: "reworded runs shared with the source text; quoted source spans cut to at most one; no fact changed"}
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.
@@ -90,7 +91,7 @@ A criminal investigation by the Special Counsel, dated March 2019. Section II of
 ## Key findings
 - IRA operations aimed at the United States began as early as 2014.
 - By early to mid-2016 the operation backed the Trump campaign and disparaged Clinton.
-- Facebook reported 470 IRA-controlled accounts that posted 80,000 times from January 2015 through August 2017, and estimated a reach of up to 126 million people. Facebook also said the posts reached at least 29 million US persons.
+- Facebook reported 470 IRA-controlled accounts that posted 80,000 times from January 2015 through August 2017, and estimated a reach of up to 126 million people. Facebook also put the number of US persons the posts reached at 29 million at least.
 - The IRA bought over 3,500 Facebook advertisements for about 100,000 US dollars.
 - Twitter identified 3,814 IRA accounts and notified about 1.4 million people who may have been in contact with one.
 - The IRA organised dozens of US rallies while posing as US activists. The earliest found was in November 2015. Some drew few or no people, others hundreds.

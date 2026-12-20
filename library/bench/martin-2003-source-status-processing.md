@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at https://api.crossref.org/works/10.1002/ejsp.146 and https://api.openalex.org/works/doi:10.1002/ejsp.146; metadata and both experiments match the opened abstract; online 2002-12-13, print May 2003; no retraction flag"
     - "no changes needed; the note carries no number beyond the count of two experiments"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Conversion theory says minorities make people think hard about the message and majorities do not. This paper says that rule is too simple. Either source can trigger careful processing. Which one does depends on what the message means for the recipient.
@@ -33,7 +34,7 @@ Two laboratory experiments. Each crossed source status (numerical majority or mi
 
 ## Key findings
 - Experiment 1: strong arguments beat weak ones for the minority source, whether the message was for or against the recipient's view. No such gap appeared for the majority source.
-- Experiment 2: when the message argued for a negative personal outcome, only the majority source produced careful processing.
+- Experiment 2: when the outcome the message argued for was negative for the person, only the majority source produced careful processing.
 - When no negative personal outcome was at stake, only the minority source did.
 - The authors name self-interested defensive processing as the moderator.
 

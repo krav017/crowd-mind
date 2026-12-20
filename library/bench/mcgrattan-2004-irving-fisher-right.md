@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Findings match the abstract; no numbers."
     - "The Method sentence listing the inputs (corporate capital, tangible and intangible, tax rates) follows the abstract's order of terms. It is a list of technical terms and was let stand. Librarian: vary it at the next edit."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The popular account says stocks were far too expensive in 1929. This paper says the opposite. Measured against the value of corporate capital, stocks were underpriced even at the peak, as Irving Fisher claimed just before the crash.
@@ -32,7 +33,7 @@ The popular account says stocks were far too expensive in 1929. This paper says 
 The authors use growth theory to estimate what corporate equity should have been worth. The estimate is built from the value of productive corporate capital, tangible and intangible, and from tax rates on corporate income and on distributions to shareholders. They compare this fundamental value with actual market valuations in 1929. Only the abstract was read.
 
 ## Key findings
-- Fisher argued shortly before the crash that fundamentals were strong and the market was undervalued.
+- Shortly before the crash, Fisher argued that the market was undervalued and that fundamentals were strong.
 - The authors' estimate supports Fisher. At the 1929 peak, market value sat below the value the theory predicts.
 - The abstract gives no valuation ratios or capital estimates. Not verified.
 

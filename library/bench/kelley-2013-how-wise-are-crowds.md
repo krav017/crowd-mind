@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "wording moved further from the abstract: first two key findings"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Retail investors' net buying predicts higher stock returns over the following month, with no sign of reversal. Some retail orders carry real information, and others supply liquidity.
@@ -33,8 +34,8 @@ Empirical study of a large database of retail orders that separates aggressive m
 ## Key findings
 - Net retail buying through market orders and through limit orders each went with higher returns in the following month.
 - Those gains did not reverse afterwards.
-- Only aggressive orders predict firm news, including earnings surprises, which suggests they carry new cash-flow information.
-- Only passive net buying follows negative returns, consistent with retail traders providing liquidity and gaining as temporary price moves reverse.
+- Firm news, earnings surprises included, is predicted by aggressive orders alone, which suggests these orders carry new information about cash flows.
+- Negative returns are followed by net buying through passive orders only; this fits retail traders providing liquidity and gaining as temporary price moves reverse.
 - The authors conclude that these actions add to market efficiency.
 
 ## Replication and critique

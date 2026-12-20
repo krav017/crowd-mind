@@ -14,24 +14,25 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1145/3178876.3186160; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The first rating a product happens to get pulls later ratings toward it, and the pull lasts.
 
 ## Method
-A natural experiment, observational. The same beers were matched across two rating sites. The authors compared cases where a beer got a high first rating on one site and a low first rating on the other. This holds product quality roughly constant. Record and abstract opened on OpenAlex.
+A natural experiment, observational. The same beers were matched across two rating sites. The authors compared cases where a beer's first rating was high on one of the sites and low on the other. This holds product quality roughly constant. Record and abstract opened on OpenAlex.
 
 ## Key findings
-- After a very high first rating, the second rating was on average half a standard deviation higher than after a very low first rating for the same beer.
+- After a very high first rating, the second rating averaged half a standard deviation above the second rating that followed a very low first rating for the same beer.
 - The effect was still visible after 20 or more ratings.
 - The abstract gives no count of beers or ratings.
 

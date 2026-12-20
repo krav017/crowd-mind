@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Evidence type primary-study is honest. The cross-sectional limit and the reverse-direction problem are stated."
   fixes:
     - "Thesis: \"the first empirical test\" was not traceable to the abstract; reworded."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 News media may not tell people what to think, but they tell people which issues matter. The amount and placement of coverage teaches readers how much weight to give each issue. It is an early and much-cited empirical test of the idea behind Lippmann's pictures in the head. That it was the first is not stated on the opened page.
@@ -36,7 +37,7 @@ The abstract describes a comparison between what news outlets emphasized during 
 ## Key findings
 - Editors and broadcasters shape political reality by choosing and displaying news.
 - Audiences learn issue importance from the volume and position of coverage.
-- The media may set the agenda of a campaign. The abstract words this as a possibility, not a proven causal effect.
+- A campaign's agenda may be set by the media. The abstract words this as a possibility, not a proven causal effect.
 
 ## Replication and critique
 - No retraction. OpenAlex lists more than 15,000 citations and marks the paper as not retracted.

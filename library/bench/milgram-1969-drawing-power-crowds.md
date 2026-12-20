@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Abstract opened via OpenAlex: stimulus crowd, building, greater proportion with size, Coleman and James model all match. No numbers in the note."
   fixes:
     - "Replication and critique: added Gallup and colleagues 2012 (PNAS), a field repetition that found saturation and a weak effect."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When a group on a city street does the same thing at once, passersby copy it, and the larger the group, the larger the share of passersby who copy. A crowd recruits new members by being seen.
@@ -34,7 +35,7 @@ When a group on a city street does the same thing at once, passersby copy it, an
 A field experiment on a busy city street. A stimulus crowd of varying size stood and looked up at a building. Observers recorded how passersby responded. The record and abstract were read via OpenAlex. The abstract gives no crowd sizes, counts or percentages, so none are recorded here.
 
 ## Key findings
-- A greater proportion of passersby adopted the crowd's behaviour as the stimulus crowd grew.
+- As the stimulus crowd grew, the share of passersby who copied its behaviour rose.
 - The authors read this as contagion: the first group's action serves as a cue that others imitate.
 - They propose adding a contagion assumption to the Coleman and James model of how free-forming groups gain and lose members.
 - Specific percentages were not read and are left out.

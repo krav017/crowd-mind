@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "named the third critical letter"
     - "flagged that the headline d is quoted as 0.43 in the critiques and 0.45 in the indexed abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Nudges work across domains, with a small to medium average effect. Changing the structure of a choice works better than giving information.
@@ -36,7 +37,7 @@ A meta-analysis of choice architecture interventions. It draws on more than 200 
 - Decision-structure nudges, such as defaults, consistently beat information and assistance nudges.
 - Food choices respond most, with effects up to 2.5 times those in other domains.
 - Effects depend little on location or target population.
-- The authors report a moderate publication bias toward positive results.
+- The authors report publication bias that favours positive results and is moderate in size.
 
 ## Replication and critique
 Not retracted. A publisher correction followed (doi 10.1073/pnas.2204059119, read at OpenAlex): the dataset had included four observations from a paper that was later retracted, two erroneous values and several coding errors. Three critical letters appeared in the same journal. The third is Bakdash and Marusich, 'Left-truncated effects and overestimated meta-analytic means' (doi 10.1073/pnas.2203616119, OpenAlex record opened; text not read; no note). The letter by Szaszi and colleagues quotes the headline value as d = 0.43, and the Maier reanalysis also starts from 0.43; the abstract indexed at OpenAlex says 0.45. The correction notice was read only in part, so the reason for the difference is not verified. [[maier-2022-nudging-publication-bias]] finds the average falls to near zero after bias correction. [[szaszi-2022-no-large-consistent-nudge-effects]] calls the headline average implausibly large and stresses heterogeneity. The authors replied (doi 10.1073/pnas.2202928119, Crossref record opened; text not read). Trials run at scale by government units show much smaller effects: [[dellavigna-2022-rcts-to-scale]].

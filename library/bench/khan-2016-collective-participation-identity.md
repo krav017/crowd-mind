@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: magh-mela-project
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Taking part in a large collective event strengthens commitment to the group identity the event expresses. The idea goes back to Durkheim; this study tests it.
 
 ## Method
-Longitudinal questionnaire study at the Magh Mela, a month-long Hindu festival in north India, with pilgrims and comparable people who did not attend. Measures were taken around the event and one month after. Abstract read on OpenAlex. Sample size is not stated there. First published online in March 2015; volume 37, issue 3.
+Longitudinal questionnaire study at the Magh Mela, a Hindu festival in north India that lasts a month, with pilgrims and comparable people who did not attend. Measures were taken around the event and one month after. Abstract read on OpenAlex. Sample size is not stated there. First published online in March 2015; volume 37, issue 3.
 
 ## Key findings
 - One month after the festival, pilgrims showed stronger identification as Hindu. Controls did not.

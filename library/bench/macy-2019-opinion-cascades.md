@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Which party ends up owning which opinion can be an accident of who spoke first. Social influence makes partisan splits both larger and less predictable.
@@ -28,7 +29,7 @@ Two experiments with the multiple-worlds design, n = 4581 in total. Participants
 ## Key findings
 - Partisan divisions were much larger with influence than in control.
 - Bigger divisions went with less predictability.
-- A position taken up by Republicans and opposed by Democrats in one world had the opposite alignment in other worlds.
+- A position that Republicans took up and Democrats opposed in one world had the opposite alignment in other worlds.
 - The abstract gives no effect sizes, so none are recorded here.
 
 ## Replication and critique

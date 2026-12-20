@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: park-groupthink
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When every variable in Janis's model is measured in one study, the model's predictions are mostly not confirmed.
 
 ## Method
-A laboratory study, abstract read via OpenAlex (https://api.openalex.org/works/doi:10.1002/1099-1379(200012)21:8%3C873::aid-job56%3E3.0.co;2-8). It included all 24 variables of the groupthink model. Data came from 64 four-person ad hoc groups. Group discussions were videotaped and content-analysed afterwards.
+A laboratory study, abstract read via OpenAlex (https://api.openalex.org/works/doi:10.1002/1099-1379(200012)21:8%3C873::aid-job56%3E3.0.co;2-8). It included all 24 variables of the groupthink model. The data come from 64 ad hoc groups of four people each. Group discussions were videotaped and content-analysed afterwards.
 
 ## Key findings
 - Janis's predictions about the causal links among the model's four blocks of variables were only partly correct.

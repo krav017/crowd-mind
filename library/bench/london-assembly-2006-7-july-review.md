@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "Volume 1 PDF re-fetched: ISBN, 52 murdered, 700 injured, 8.50 to 9.15 am confusion, power surge and derailment, half hour, two police officers, 4,000 and 946 all traced (paragraphs 2.1 to 2.9, 4.4 to 4.7, 5.18, 5.19)."
     - "Mechanical fix: removed 'no powers to compel evidence'; not found in the opened text. Replaced with the stated limit in paragraph 1.12."
     - "Skeptic addition: the report itself uses the word panicking for fear of fire, and a driver gave instructions in the first Piccadilly carriage. Both cut against a clean reading and are now stated."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 London's emergency plans served the responding services better than the people caught in the attacks. The committee asks for plans rebuilt around individuals, with communication as the central weakness.
@@ -38,7 +39,7 @@ Numbers were read in the opened volume 1 PDF.
 - From 8.50 am to about 9.15 am the picture was chaotic: control staff first suspected power surges and a derailment.
 - Passengers sat in darkness and could not reach drivers; drivers could not reach line control.
 - Survivor testimony from a Piccadilly Line carriage describes about half an hour without official contact. Passengers took charge, tried to calm others and tried to force doors. Two police officers then led them along the track.
-- About 4,000 people were directly caught up; 946 injured people gave police statements. Hundreds left the scenes unrecorded.
+- The attacks directly caught up about 4,000 people; 946 injured people gave police statements. Hundreds left the scenes unrecorded.
 - The foreword says passengers "helped and supported each other".
 
 ## Replication and critique

@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "dates sit close to the abstract's wording; accepted because they are bare facts"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The tulip boom and bust were timed by the planting cycle. Once bulbs were in the ground, nobody could see how many there were or how they were growing. Prices rose in that blind period and fell when sprouts appeared.
@@ -31,8 +32,8 @@ The tulip boom and bust were timed by the planting cycle. Once bulbs were in the
 Economic history. The authors match the dates of the price boom and collapse to the horticultural calendar and to local conditions, using a concept they call sequestered capital: capital whose quantity, use and future yield are hidden from market participants. Abstract read on OpenAlex.
 
 ## Key findings
-- The price boom began in mid November 1636, the time of planting.
-- The collapse came in the first week of February 1637, the time of sprouting, when quantities and condition became visible.
+- Prices started to boom in mid November 1636, the time of planting.
+- The collapse came in February 1637, in its first week, the time of sprouting, when quantities and condition became visible.
 - The collapse started in Haarlem, where temperature and geography favoured early and visible sprouting.
 - The authors call the episode a financial bubble and say their account is richer and simpler than the alternatives.
 

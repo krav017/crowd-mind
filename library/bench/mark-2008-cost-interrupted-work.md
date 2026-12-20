@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (OpenAlex abstract; no numbers in the note)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Interruptions change how people work more than how well they work. People make up the lost time by speeding up, and pay for it in stress.
@@ -34,7 +35,7 @@ An experiment in which participants did a task with and without interruptions, w
 - Whether the interruption matched the task context made no difference.
 - Interrupted tasks were finished in less time, with no loss of quality.
 - Interrupted participants reported more stress, frustration, time pressure and effort.
-- Openness to experience and need for personal structure predicted how costly interruptions were.
+- Two personality measures predicted how costly interruptions were: need for personal structure and openness to experience.
 
 ## Replication and critique
 No correction listed. A short conference paper from one lab, with a lab task. The brief asked for Mark's work on screen switching; her figures on seconds per screen come from other studies and a 2023 book that were not opened here, so no such number is recorded. This paper does not measure attention span and does not show it shrinking. It shows that the environment fragments work.

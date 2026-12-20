@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: tetlock-forecasting
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -74,6 +74,7 @@ review_r6sign:
     - "File counts re-run with python3 -I: public 47,679 records, 500 user ids, 189 question ids, 41 to 63 users per id (mean 49.8), 296 forecasts outside 0 to 1, fields as listed; superforecasters 7,693 records, 40 user ids, 189 ids, 3 to 29 per id (mean 10.5), plus searches and consulted_urls. All match."
     - "Own words: no run of 7 or more tokens shared with the full text apart from the title (script check, whole file)."
     - "evidence_type dataset, independence_group tetlock-forecasting, access open: right."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 To judge machine forecasters fairly, ask only about events that have not yet happened. On such questions the pooled forecast of a group of superforecasters, their median, beat every model entry. The median of a general-public sample scored level with the best model entry.
@@ -89,7 +90,7 @@ Human groups (section 4; Appendices D and I). Each group is scored by the median
 - General public: 500 people recruited through Prolific and Facebook adverts. Each answered 20 random questions from the 200 in a one-hour survey. Every question got 40 or more responses, 49 on average.
 - Superforecasters: 39 people in a 9-day exercise. Each was given 20 random questions and could answer more. About halfway through they moved to a group stage where they could see and discuss one another's forecasts and reasons. Every question got 3 or more forecasts, 8 on average. Their forecasts are therefore not independent.
 
-Model entries (sections 2 and 5.1). Seventeen models were run under six set-ups that vary the prompt and the information given. Some set-ups hand the model what the paper calls a freeze value: for a market question, the market's own crowd forecast on the day the set was built. A seventh entry type is a pooled one, labelled LLM Crowd in the tables: three models (Claude 3.5 Sonnet, Gemini 1.5 Pro and GPT-4o), each run with three prompts written by superforecasters, give nine forecasts per question, pooled three ways (median, geometric mean, geometric mean of log odds).
+Model entries (sections 2 and 5.1). Seventeen models were run under six set-ups that vary the prompt and the information given. Some set-ups hand the model what the paper calls a freeze value: for a market question, the market's own crowd forecast on the day the set was built. A seventh entry type is a pooled one, labelled LLM Crowd in the tables: three models (Claude 3.5 Sonnet, Gemini 1.5 Pro and GPT-4o), each run with three prompts written by superforecasters, give nine forecasts per question, pooled three ways: by the median, by the geometric mean, and by the geometric mean of the log odds.
 
 Scoring (notes to Table 2; section 3.3). Brier score. The overall score is the mean of the data-series score and the market score. Reported results cover four horizons: 7, 30, 90 and 180 days. A market question that has not yet resolved is scored against the platform's community forecast, not against an outcome. A missing model forecast is filled in: with the market's crowd forecast on a market question, with 0.5 on a data-series question.
 

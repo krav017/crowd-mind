@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on OpenAlex and Crossref; 1.85 million trades and 1991 to 1996 match."
     - "Fix: removed 'one United States brokerage' and 'one discount broker'. The abstract does not name the data source."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Individual investors do not trade at random. They buy together and sell together, and this shared buying and selling moves the prices of the stocks they dominate.
 
 ## Method
-The authors use a database of more than 1.85 million retail investor trades from 1991 to 1996. The abstract does not name the data provider. They test whether trades across unrelated households line up in direction. They then test whether a retail buy-sell measure explains why some stocks move together, after allowing for macroeconomic news and analyst forecast revisions. Only the abstract was read.
+The data are retail investor trades, more than 1.85 million of them, from 1991 to 1996. The abstract does not name the data provider. The authors test whether trades across unrelated households line up in direction. They then test whether a retail buy-sell measure explains why some stocks move together, after allowing for macroeconomic news and analyst forecast revisions. Only the abstract was read.
 
 ## Key findings
 - Retail trades are systematically correlated across investors.

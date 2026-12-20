@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People punish selfish acts that did not harm them partly to advertise their own character. Condemning a wrongdoer is a costly signal that the punisher can be trusted.
@@ -27,7 +28,7 @@ A game-theoretic model plus economic game experiments. In the model, people for 
 
 ## Key findings
 - People who punished as third parties were trusted more by others.
-- They also behaved in a more trustworthy way than non-punishers.
+- Punishers were also more trustworthy in their own behaviour than people who did not punish.
 - When a clearer signal was available, the chance to help, people punished less and punishment carried less signal value.
 - Helping was a strong and widely used signal even when punishment was possible.
 

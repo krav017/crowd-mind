@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record and abstract re-fetched at https://api.openalex.org/works/doi:10.1609/icwsm.v16i1.19330 (volume 16, pages 735-746, not retracted); full text re-opened at https://arxiv.org/pdf/2101.08750 and 30,320, 4,961, 4,949, 1.4 million, 546 thousand, 28 October 2017, December 2018, August 2019, November 2019, six tripcode changes in nine months and the five most used tripcodes all found there"
     - "flag strengthened: the December 2018 date for the move to 8chan conflicts with the paper's own statement that a tripcode was active on 8chan from August 2018"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 QAnon can be studied from its source texts, the drops signed Q. The archive of drops is inconsistent across curating sites, and the writing style suggests more than one author.
 
 ## Method
-Measurement study. The authors collected 30,320 drops (4,961 unique) from six aggregation sites, plus the 4chan and 8chan/8kun threads Q posted in, 1.4 million Reddit posts and 546 thousand Voat posts. They measured agreement between sites, style across tripcodes, topics, and spread on Reddit. Abstract opened on OpenAlex; the timeline and counts below were read in the arXiv full text (arxiv.org/pdf/2101.08750).
+Measurement study. The authors drew on six aggregation sites, from which they collected 30,320 drops, 4,961 of them unique; they added the 4chan and 8chan/8kun threads where Q had posted, 1.4 million Reddit posts and 546 thousand Voat posts. They measured agreement between sites, style across tripcodes, topics, and spread on Reddit. Abstract opened on OpenAlex; the timeline and counts below were read in the arXiv full text (arxiv.org/pdf/2101.08750).
 
 ## Key findings
 - First post: 28 October 2017, on 4chan's /pol/ board, by a user claiming high security clearance.

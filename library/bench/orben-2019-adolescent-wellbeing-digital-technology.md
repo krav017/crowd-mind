@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: orben-przybylski
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the authors' published reply to the Twenge critique"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The link between screen use and teenage well-being is negative but tiny. Earlier alarming results depended on which analysis the researcher happened to choose.
@@ -31,8 +32,8 @@ The link between screen use and teenage well-being is negative but tiny. Earlier
 A secondary analysis of three large social surveys, total n = 355,358. The authors use specification curve analysis: they run every defensible combination of measures and controls and report the whole spread of results, not one chosen model. The data are correlational. Record opened at Crossref; abstract read at Europe PMC (PMID 30944443).
 
 ## Key findings
-- The association between digital technology use and adolescent well-being is negative and small.
-- Technology use explains at most 0.4% of the variation in well-being.
+- Digital technology use is associated with adolescent well-being negatively, and the association is small.
+- Technology use accounts for 0.4% of well-being variation at most.
 - The authors judge the effect too small to justify policy change.
 - Flexible analysis of big datasets can make small effects look significant and produce conflicting papers.
 
