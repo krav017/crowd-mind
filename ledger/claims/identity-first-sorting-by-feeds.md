@@ -5,21 +5,31 @@ claim: "Recommendation feeds sort people by identity first and information secon
 grade: hypothesis
 supporting: [milli-2025-engagement-divisive-content, rathje-2021-outgroup-animosity, huszar-2022-algorithmic-amplification-politics, gonzalez-bailon-2023-ideological-segregation, piccardi-2025-feed-reranking, brady-2017-moral-contagion, brady-2023-algorithm-mediated-social-learning]
 opposing: [chen-2023-youtube-subscriptions, guess-2023-feed-algorithms, nyhan-2023-like-minded-sources, guess-2023-reshares]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
+skeptic_fix_r6:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "work/gate5/r6-fixlist.md item 8: 'Identity came first and the feed followed' states a causal order the chen-2023 paper disclaims."
+  changes:
+    - "Why this grade, counter-evidence paragraph. Old: extremist viewing sat with people who already held resentful views and subscribed; identity came first and the feed followed. New: hostile sexism measured in 2018 went with time on alternative and extremist channels (chen-2023 note, Key findings; Results, Correlates of exposure); subscribers to the channel on screen made 54.7% of extremist-channel views (Results, Fig. 1); rabbit-hole events reached 3.0% of participants (Results, Recommendations and YouTube rabbit holes); the order fits but is not shown, because the authors make no causal claim (Discussion, limitation 2)."
+    - "'resentful views' dropped: the note records that racial resentment is not a significant predictor once hostile sexism is in the model (Key findings, Fig. 3)."
+    - "Boundary conditions: 'Marks et al. 2025, OpenAlex URL, no note in the library' replaced by a link to [[marks-2025-ingroup-solidarity-crises]], a verified note for the same DOI (10.1073/pnas.2512765122). Mechanical: the note exists."
+  grade_effect: "none. hypothesis stands; the paper stays in opposing as the strongest evidence that YouTube sorting in 2020 ran through subscriptions and outside links."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 No study tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.
 
 Feeds do select on identity signals. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each out-group term raised the odds of a share by 67%, more than emotional or moral wording. [[brady-2017-moral-contagion]] found a similar boost that worked mostly inside one camp. That model is disputed: [[burton-2021-reconsidering-moral-contagion]] reports that it predicts no better than a nonsense model. [[milli-2025-engagement-divisive-content]], a preregistered audit, found that Twitter's engagement ranking pushed up out-group-hostile posts that users did not prefer. [[huszar-2022-algorithmic-amplification-politics]] used a control group of nearly 2 million accounts and showed that ranking changes the political mix. [[gonzalez-bailon-2023-ideological-segregation]] found that segregation of news audiences on Facebook rises from potential exposure to ranked exposure to engagement. [[piccardi-2025-feed-reranking]] showed that reranking hostile posts moves feelings toward the other party by about 2 points on a 100-point scale. [[brady-2023-algorithm-mediated-social-learning]] gives a mechanism but no data.
 
-The counter-evidence is strong. [[chen-2023-youtube-subscriptions]] (1,181 participants) found that extremist viewing sat with people who already held resentful views and who subscribed. Identity came first and the feed followed. The Meta 2020 experiments removed ranking or reshares for three months, or cut like-minded content by about a third during the campaign. Attitudes did not move: [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]]. These papers share one collaboration, one platform and one election, so they count as one independent source. Huszar also found no extra amplification of the political extremes.
+The counter-evidence is strong. [[chen-2023-youtube-subscriptions]] tracked 1,181 people on YouTube in 2020. Time on alternative and extremist channels went with hostile sexism measured in 2018 (note, Key findings; Results, Correlates of exposure). People subscribed to the channel on screen made 54.7% of extremist-channel views (Results, Fig. 1), and rabbit-hole events reached only 3.0% of participants (Results, Recommendations and YouTube rabbit holes). This fits a path from prior attitude to feed, but it does not establish one: the authors make no causal claim, since YouTube's recommender could have influenced these people in the years before its 2019 redesign (Discussion, limitation 2). The Meta 2020 experiments removed ranking or reshares for three months, or cut like-minded content by about a third during the campaign. Attitudes did not move: [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]]. These papers share one collaboration, one platform and one election, so they count as one independent source. Huszar also found no extra amplification of the political extremes.
 
-Boundary conditions. Rathje studied elite accounts only. A later preregistered study found that in-group solidarity, not hostility, led engagement after the party crises of July 2024 (Marks et al. 2025, https://api.openalex.org/works/doi:10.1073/pnas.2512765122, no note in the library). Amplified exposure is not the same as sorted people. The book [[bail-2021-social-media-prism]] is not counted, because its argument was not confirmed on an opened page.
+Boundary conditions. Rathje studied elite accounts only. A later preregistered study found that in-group solidarity, not hostility, led engagement after the party crises of July 2024 ([[marks-2025-ingroup-solidarity-crises]]). Amplified exposure is not the same as sorted people. The book [[bail-2021-social-media-prism]] is not counted, because its argument was not confirmed on an opened page.
 
 ## What would change the grade
 Proposed test. Create or recruit at least 2,000 new accounts with no follow history. Randomize them to an engagement-ranked feed or a chronological feed for three months. Record, week by week, how exposure and follow graphs cluster by identity markers (party, group terms) and by information markers (topic, source quality).

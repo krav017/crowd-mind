@@ -5,13 +5,24 @@ claim: Moral-emotional and outgroup-hostile content spreads further online
 grade: contested
 supporting: [brady-2017-moral-contagion, brady-2025-moral-contagion-replication, rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, milli-2025-engagement-divisive-content, candia-2026-moral-saturation]
 opposing: [burton-2021-reconsidering-moral-contagion, candia-2026-moral-saturation]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The moral-emotional half has only a same-lab replication, and an independent re-analysis contradicts it on the same test with no adjudication. The out-group half holds for US political elites but a Spanish Twitter study, opened in review, reports the opposite. The claim joins both halves, so the lower grade stands."}
+skeptic_fix_r6:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "work/gate5/r6-fixlist.md item 9: the file leaned on 'preregistered' for yu-2024. The yu-2024 note (Replication and critique; librarian fix of 2026-12-19) records that the engagement test was a registered open question, RQ1, with no predicted direction (pp. 806-807; OSF hn2f5), and that the registered supply hypothesis H1 was rejected (pp. 805, 813)."
+  changes:
+    - "Out-group half paragraph. Old: Yu 2024 'is a preregistered study'. New: a preregistered project whose engagement comparison was RQ1, an open question with no predicted direction (pp. 806-807); H1 on supply rejected (pp. 805, 813); the engagement result is a registered analysis, not a confirmed prediction."
+    - "Why not solid. Old: 'two preregistered studies'. New: preregistered work from more than one team, with the RQ1 status of the Yu engagement test stated."
+    - "Narrow-version line in What would change the grade. Old: 'the preregistered yu-2024'. New: yu-2024 with its engagement test named as a registered open question (RQ1, pp. 806-807)."
+    - "Against the out-group half: 'Martin-Gutierrez and colleagues ..., no note yet' replaced by a link to [[martin-gutierrez-2024-in-party-love]], a verified note for the same DOI (10.1038/s41598-024-65688-9). Mechanical: the note exists, as the New search paragraph already says."
+  grade_effect: "none. contested stands; the change removes a strength the file had claimed for one supporting source."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
@@ -19,9 +30,9 @@ The claim joins two halves. One is close to solid in a narrow form. The other ha
 
 All of this is about an association: among political posts, these kinds of wording go with more shares and engagement. No source shows a causal effect of wording.
 
-Out-group half. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each extra out-group term raised the odds of a share by 67%. [[yu-2024-partisanship-social-media]] is a preregistered study by a different team with a different classifier: 1,195,844 tweets from 564 US politicians. Attacks on the other party drew more likes and shares than praise of one's own. [[milli-2025-engagement-divisive-content]], a third team, found in a preregistered audit that engagement ranking amplified out-group hostile posts. That audit measures what ranking shows, not what users share.
+Out-group half. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each extra out-group term raised the odds of a share by 67%. [[yu-2024-partisanship-social-media]] comes from a different team with a different classifier: 1,195,844 tweets from 564 US politicians. Attacks on the other party drew more likes and shares than praise of one's own. The project was preregistered, but the engagement comparison was a registered research question, RQ1, that set no expected direction (pp. 806-807), while the registered supply hypothesis H1, that politicians post more attacks than praise, was rejected (pp. 805, 813) (yu-2024 note, Replication and critique). So the engagement result is a registered analysis, not a confirmed prediction. [[milli-2025-engagement-divisive-content]], a third team, found in a preregistered audit that engagement ranking amplified out-group hostile posts. That audit measures what ranking shows, not what users share.
 
-Against the out-group half. The Rathje note records a preregistered 2025 study of 62,118 posts by 484 partisan accounts. Out-group hostility usually led, but in-group solidarity led after each party's crisis in July 2024. A 2024 study of Spanish Twitter over four election campaigns from 2015 to 2019 (Martin-Gutierrez and colleagues, Scientific Reports, doi 10.1038/s41598-024-65688-9; abstract opened at https://api.openalex.org/works/doi:10.1038/s41598-024-65688-9, no note yet) reports the reverse pattern. Communities sharing in-party content were retweeted efficiently. Communities marked by out-party hostility were not. Its measure is retweet efficiency of communities, not shares per post, so it is not a direct replication failure. It is the only non-US test opened, and it points the other way.
+Against the out-group half. The Rathje note records a preregistered 2025 study of 62,118 posts by 484 partisan accounts. Out-group hostility usually led, but in-group solidarity led after each party's crisis in July 2024. A 2024 study of Spanish Twitter over four election campaigns from 2015 to 2019 ([[martin-gutierrez-2024-in-party-love]]) reports the reverse pattern. Communities sharing in-party content were retweeted efficiently. Communities marked by out-party hostility were not. Its measure is retweet efficiency of communities, not shares per post, so it is not a direct replication failure. It is the only non-US test opened, and it points the other way.
 
 Moral-emotional half. [[brady-2017-moral-contagion]] reported about 20% more diffusion per moral-emotional word. [[brady-2025-moral-contagion-replication]] is a preregistered replication, N = 849,266, plus a meta-analysis of 27 studies from 5 labs. The pooled ratio is 1.13, interval 1.06 to 1.20. Both papers come from the original lab. [[candia-2026-moral-saturation]], an independent team with 1,621,147 observations on three platforms, found moral relevance went with more engagement in every dataset. It scores moral content with word embeddings, not moral-emotional word counts, so it tests a neighbouring claim. It is a single new study.
 
@@ -29,7 +40,7 @@ Against the moral-emotional half. [[burton-2021-reconsidering-moral-contagion]],
 
 Independence. Brady and Rathje share a lab and count as one voice. Yu, Milli and Candia are three other teams with their own data and methods.
 
-Why not solid. The rule is met on paper: independent teams, one meta-analysis, two preregistered studies. But the only replication of the moral-emotional result is by the lab that produced it, and the one independent test of that model disagrees. The out-group result is confirmed only for US political elites, and the one test opened from another country disagrees. Real evidence on both sides is contested.
+Why not solid. The rule is met on paper: independent teams, one meta-analysis, and preregistered work from more than one team (in Yu 2024 the engagement test was a registered open question, not a registered prediction). But the only replication of the moral-emotional result is by the lab that produced it, and the one independent test of that model disagrees. The out-group result is confirmed only for US political elites, and the one test opened from another country disagrees. Real evidence on both sides is contested.
 
 Known limits. All evidence is observational. Most samples are US political accounts on Twitter.
 
@@ -48,4 +59,4 @@ Down to dead:
 - The independent rerun sides with Burton and colleagues, and non-US tests keep finding no out-group edge.
 - Evidence that the edge comes only from ranking systems and vanishes in chronological feeds.
 
-A narrower claim is close to solid now: "Among US political elites, posts attacking the other party draw more engagement than posts praising one's own." It rests on [[rathje-2021-outgroup-animosity]] and the preregistered [[yu-2024-partisanship-social-media]]. It should get its own claim file.
+A narrower claim is close to solid now: "Among US political elites, posts attacking the other party draw more engagement than posts praising one's own." It rests on [[rathje-2021-outgroup-animosity]] and [[yu-2024-partisanship-social-media]], whose engagement test was a registered open question, RQ1, with no expected direction (pp. 806-807). It should get its own claim file.

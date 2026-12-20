@@ -5,10 +5,10 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
   - {date: 2026-12-13, grade: contested, reason: "gurcay-2015 removed from supporting: its full text tests individual gains (second estimates beat first), not the crowd average. The sentence covers two routes. Averaged peer information meets the solid rule (Becker 2019 preregistered with internal replication; Jayles 2017 independent). Small-group discussion now rests on one study, Navajas 2018, one event. The sentence is wider than the part that meets the rule, so the lower grade stands until a second independent discussion source is noted."}
@@ -21,6 +21,14 @@ review:
 countersign:
   - {by: librarian, date: 2026-12-13, result: verified, note: "Opened all seven supporting and opposing notes plus gurcay-2015. Numbers in the body (1,120 people; 24 networks; 35% and 31%; N = 5,180; 144; 2,885 in four datasets) match the notes. Grade follows the rule: averaged peer information meets solid (Becker 2019 large-preregistered plus independent Jayles 2017), the discussion route rests on Navajas 2018 alone, so the wider sentence stays contested. Stale on signing: the body says Mercier and Claidiere has no source note; mercier-2022-discussion-crowds-wiser now exists (draft). It shows a crowd-mean gain on one of two numeric questions, in large rooms, via a shared underestimate. The librarian reads that as not enough for a second independent confirmation; grade decision left to the skeptic."}
   - {by: librarian, date: 2026-12-13, result: verified, note: "Re-sign after the skeptic replaced the Mercier sentence. Opened mercier-2022-discussion-crowds-wiser and re-fetched its PubMed abstract (PMID 34620497: N = 1958, groups of 22 to 212). Body statements match the note: 1,958 visitors; rooms of 20 to 208 (the HAL manuscript figure, which the note records beside the abstract range); Elevators error of the mean fell in all six groups; World Cup two up, two down; the gain came on a shared underestimate. Re-opened the other seven cited notes plus gurcay-2015: 1,120 people, all 24 networks, 35% and 31% (becker-2019 full-text check); N = 5,180 (navajas-2018); 144 (lorenz-2011); 2,885 in four datasets (almaatouq-2022). Gurcay is correctly described as an individual-level result. Mercier is cited as context, not support, which fits its format. Grade contested follows the rule: the discussion route still rests on Navajas 2018 alone."}
+skeptic_fix_r6:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "Sweep g4 F2-1 and F2-2: the becker-2021-crowd-classification note (status verified, reviewer skeptic, last_checked 2026-12-20) now records that the mean-up, vote-down split rests on a reanalysis with thresholds set after the fact."
+  changes:
+    - "Limits and counter-evidence, becker-2021 sentence. Old: the mean can improve while the majority gets worse. New: same, plus that the split comes from a reanalysis of three data sets with no vote, thresholds imposed after the fact at every percentile, and no no-exchange comparison (becker-2021 note, Method, Reanalysis, pp. 18-19; Replication and critique)."
+  grade_effect: "none. contested stands; becker-2021 stays in opposing, with its scope stated."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
@@ -32,7 +40,7 @@ Support comes from three labs. [[becker-2019-wisdom-partisan-crowds]] is the str
 
 Why contested, not solid. The sentence names two routes. Averaged peer information, the route in Becker 2019, Becker 2017 and Jayles 2017, meets the solid rule: a large preregistered study with an internal replication, plus an unrelated lab. Small-group discussion rests on Navajas 2018 alone: one event, one audience, not preregistered. With Gurcay 2015 removed, that route has no second independent source in the library. A study by a different team, [[mercier-2022-discussion-crowds-wiser]], now has a source note, and it does not fill the gap. Its 1,958 visitors discussed freely in rooms of 20 to 208 people, not in small groups. The error of the group mean fell in all six groups on one numeric question and did not fall on the other, where two groups improved and two got worse. The one gain came where most people shared an underestimate. It shows that large-room discussion did not harm the crowd mean on these two questions; it does not show that small-group discussion usually lowers it. It is not counted as support.
 
-Limits and counter-evidence. The preregistered study and the original finding share one lab, and the paper names no registry. [[lorenz-2011-social-influence-wisdom]], 144 people, saw no gain in collective error. It is older and smaller and has no replication. [[almaatouq-2022-initial-estimates]], a pooled reanalysis of four experiments with 2,885 people, shows the result depends on how first estimates are distributed. So "usually" does not mean "always". [[becker-2021-crowd-classification]] shows the gain does not carry over to votes: the mean can improve while the majority gets worse. Opinion questions, and exposure before the first answer, are outside this claim.
+Limits and counter-evidence. The preregistered study and the original finding share one lab, and the paper names no registry. [[lorenz-2011-social-influence-wisdom]], 144 people, saw no gain in collective error. It is older and smaller and has no replication. [[almaatouq-2022-initial-estimates]], a pooled reanalysis of four experiments with 2,885 people, shows the result depends on how first estimates are distributed. So "usually" does not mean "always". [[becker-2021-crowd-classification]] shows the gain does not carry over to votes: the mean can improve while the majority gets worse. That split comes from a reanalysis of three earlier data sets that had no vote; the authors imposed vote thresholds after the fact at every percentile of first answers and ran no comparison without exchange (becker-2021 note, Method, Reanalysis, pp. 18-19; Replication and critique). Opinion questions, and exposure before the first answer, are outside this claim.
 
 ## What would change the grade
 

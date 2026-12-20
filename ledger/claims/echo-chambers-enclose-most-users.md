@@ -5,18 +5,26 @@ claim: Most people online live in ideological echo chambers
 grade: contested
 supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news]
 opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix_r6:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "Coordinator request: the news-diet sentence shared the 7-token run 'in 2015 and roughly 50% in 2016' with the Guess 2021 abstract (guess-2021-online-media-diets)."
+  changes:
+    - "Why this grade, news-diet paragraph. Old: diets overlapped by nearly 65% in 2015 and roughly 50% in 2016. New: the overlap was nearly 65% in 2015; a year later it was roughly 50%. Same numbers and years; wording only."
+  grade_effect: "none. contested stands."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
 The seed grade stands, and it leans toward dead. The answer depends on what is measured.
 
-Measured as news diet, the claim fails. [[guess-2021-online-media-diets]] tracked Americans' browsing. Most people had moderate diets. Democrats' and Republicans' diets overlapped by nearly 65% in 2015 and roughly 50% in 2016. [[flaxman-2016-filter-bubbles]] studied 50,000 news readers and found most reading was direct visits to mainstream sites. [[eady-2019-political-bubbles]] found 51% overlap in the media accounts followed on Twitter by users at opposite ends. [[dubois-2018-echo-chamber-overstated]], a survey of 2,000 British internet users, found only a small segment at risk. [[ross-arguedas-2022-echo-chambers-review]] cites British estimates of 6 to 8% of the public in partisan online news echo chambers. Eady and Guess share authors, and the review is not peer reviewed.
+Measured as news diet, the claim fails. [[guess-2021-online-media-diets]] tracked Americans' browsing. Most people had moderate diets. The overlap between Democrats' and Republicans' diets was nearly 65% in 2015; a year later it was roughly 50%. [[flaxman-2016-filter-bubbles]] studied 50,000 news readers and found most reading was direct visits to mainstream sites. [[eady-2019-political-bubbles]] found 51% overlap in the media accounts followed on Twitter by users at opposite ends. [[dubois-2018-echo-chamber-overstated]], a survey of 2,000 British internet users, found only a small segment at risk. [[ross-arguedas-2022-echo-chambers-review]] cites British estimates of 6 to 8% of the public in partisan online news echo chambers. Eady and Guess share authors, and the review is not peer reviewed.
 
 Measured inside platforms, there is real support. [[cinelli-2021-echo-chamber-effect]] found like-minded clusters dominated interactions on Facebook and Twitter. Its sample is content on contested topics, not typical users. [[gonzalez-bailon-2023-ideological-segregation]] found high ideological segregation in news on Facebook. [[nyhan-2023-like-minded-sources]] found like-minded sources supply the majority of what Facebook users see. The same study found political news is a small fraction of those exposures, so it sits on both lists. The two Meta papers count as one source. [[bakshy-2015-ideologically-diverse-news]] also cuts both ways: friend networks are homophilous, yet friends still supply cross-cutting content.
 

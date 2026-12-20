@@ -5,10 +5,10 @@ claim: Posts by US politicians and partisan accounts that target the other party
 grade: contested
 supporting: [rathje-2021-outgroup-animosity, yu-2024-partisanship-social-media, marks-2025-ingroup-solidarity-crises]
 opposing: [kasper-2025-ingroup-outgroup-sharing, marks-2025-ingroup-solidarity-crises, martin-gutierrez-2024-in-party-love]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from moral-outgroup-content-spreads-further: Rathje 2021 (2,730,215 posts) is confirmed by an independent, preregistered study of 1,195,844 tweets with a different classifier (Yu 2024); no failed replication on US elite posts was found"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than what the two independent sources share. Partisan accounts appear only in the 2025 study, which is linked to the Rathje group. Likes were measured only by Yu 2024; Rathje 2021 measured shares, retweets and reactions. The two agree only on shares of US politicians' posts."}
@@ -20,6 +20,15 @@ review:
   notes:
     - "all five cited notes opened; abstracts of Rathje 2021 and Yu 2024 re-fetched at OpenAlex, Marks 2025 also; every number in the body is in those abstracts"
     - "a sentence limited to shares of US politicians' posts would meet the solid rule on Rathje 2021 plus Yu 2024"
+skeptic_fix_r6:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "work/gate5/r6-fixlist.md item 9: the body called yu-2024 'the large preregistered leg'. The yu-2024 note (Replication and critique) records that the engagement test was a registered open question, RQ1, with no predicted direction (pp. 806-807; OSF hn2f5), and that the registered supply hypothesis H1 was rejected (pp. 805, 813)."
+  changes:
+    - "Why this grade, Support paragraph. Old: 'the large preregistered leg'. New: 'the large leg', followed by the RQ1 status of the engagement comparison (pp. 806-807), the rejected H1 (pp. 805, 813), and 'a registered analysis, not a confirmed prediction'."
+    - "grade_history entry of 2026-12-13 ('independent, preregistered study') left as written: it records the reason given on that date."
+  grade_effect: "none. contested stands."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
@@ -27,7 +36,7 @@ Parent claim: [[moral-outgroup-content-spreads-further]]
 
 This is an association in engagement data. It is not a causal effect of wording and not a preference of the typical user.
 
-Support. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 Facebook and Twitter posts by news media and members of Congress. Posts about the out-group were shared about twice as often as posts about the in-group. [[yu-2024-partisanship-social-media]] is the large preregistered leg: a different team, a different classifier, 1,195,844 tweets from 564 US politicians. Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party. [[marks-2025-ingroup-solidarity-crises]], preregistered, 62,118 posts by 484 partisan accounts in 2024, found out-group hostility is typically the dominant predictor. It shares co-authors with the Rathje group and adds no independent voice.
+Support. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 Facebook and Twitter posts by news media and members of Congress. Posts about the out-group were shared about twice as often as posts about the in-group. [[yu-2024-partisanship-social-media]] is the large leg: a different team, a different classifier, 1,195,844 tweets from 564 US politicians. Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party. The project was preregistered, but this engagement comparison was a registered research question, RQ1, that set no expected direction (pp. 806-807), while the registered supply hypothesis H1, that politicians post more attacks than praise, was rejected (pp. 805, 813) (yu-2024 note, Replication and critique). It is a registered analysis, not a confirmed prediction. [[marks-2025-ingroup-solidarity-crises]], preregistered, 62,118 posts by 484 partisan accounts in 2024, found out-group hostility is typically the dominant predictor. It shares co-authors with the Rathje group and adds no independent voice.
 
 Second-key review, 2026-12-13. The two independent sources overlap on less than the sentence says.
 

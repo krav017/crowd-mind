@@ -56,3 +56,7 @@ Extra stale citers: forum-fame :200 (add Dim as a second source in the same dire
 
 ## S5a (L5 notes part a), 2026-12-20: 5 of 5 verified (douven, simoiu, kontalexi, frey minor; becker pass)
 Add to fixes: kontalexi-2026 reanalyses the simoiu-2019 data, one line of evidence: collective-intelligence theme :111; blind-first :78, :80. Optional: ledger crowd-wisdom-needs-independence :25 (Frey 100-person groups not significant, 94.3% vs 92.1%, p = 0.823).
+
+## Ledger (skeptic), 2026-12-20: 8 claims fixed, draft, awaiting librarian countersign
+identity-first-sorting-by-feeds, moral-outgroup-content-spreads-further, us-elite-outparty-posts-draw-more-engagement, committed-minorities-flip-conventions (independence recount: supporting 3 units, both lists 4), ai-dialogue-reduces-conspiracy-belief (ballot added; supporting 3 units), llms-persuade-as-well-as-humans (chen-2026 added to both lists; supporting 7 notes in 5 groups, opposing 5 in 4), exchange-after-first-estimates-helps (becker clause), echo-chambers-enclose-most-users (wording). No grade changed.
+Twins: feeds theme :149 (yu-2024 RQ1 caveat; sent to T-D); library meyer-2024 :40 (link ballot-2026 note; librarian). Future scope only: identification-predicts-collective-action-participation :23, pluralistic-ignorance-is-common-and-correctable :31-33 ("no note yet" lines, accurate).
