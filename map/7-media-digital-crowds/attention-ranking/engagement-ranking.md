@@ -6,7 +6,7 @@ branch: 7
 grade: contested
 sources: [covington-2016-youtube-recommendations, milli-2025-engagement-divisive-content, piccardi-2025-feed-reranking, guess-2023-feed-algorithms, huszar-2022-algorithmic-amplification-politics, hosseinmardi-2021-radical-content-youtube, kleinberg-2023-inconsistent-preferences-engagement, brady-2023-algorithm-mediated-social-learning]
 related: [attention-economy, moral-outrage, affective-polarization, echo-chambers, virality-drivers, feedback-loops, digital-emotion-contagion, cumulative-advantage]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -21,6 +21,24 @@ theorist_fix_r6:
   scope: "Pass T-D, gate 5 round 6: r6-fixlist item 11, checked against hosseinmardi-2021-radical-content-youtube as extended (verified, status verified, last_checked 2026-12-19). Scope freeze: no new notes."
   changes:
     - "Best counter-evidence, Hosseinmardi bullet. Old: 2016 to 2019; viewing followed tastes shown across the web; panel logged what people watched on desktop, not recommendations; no locator. New: January 2016 to December 2019; 'mostly followed' (the note's Thesis wording); locators Method and Key findings; adds the note's recorded limits (observational; desktop, one country; data stop December 2019; no systematic effect does not rule out effects on a few users), the two audits on the other side named as having no notes and not cited, and the Yesilada and Lewandowsky review marked as not separate evidence (all hosseinmardi-2021, Replication and critique). The original sentences matched the note; nothing was wrong, only incomplete."
+recheck_r6:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  scope: "Recheck of theorist_fix_r6 (pass T-D) under work/gate5/recheck-r6.md: r6-fixlist item 11 (hosseinmardi-2021 as extended)."
+  checked:
+    - "Best counter-evidence, Hosseinmardi bullet, against hosseinmardi-2021 (verified true, status verified, last_checked 2026-12-19): over 300,000 US panel members, January 2016 to December 2019 (Method); no evidence that recommendations systematically cause far-right viewing (Key findings); viewing mostly follows tastes shown across the web (Thesis); observational, not an experiment (Method); desktop, one country, what was watched not what was recommended, data stop December 2019, no systematic effect does not rule out effects on a few users (Replication and critique); two audits on the other side with no notes; the 23-study review counts the preprint among its 2 and names this panel and one other as its only real-user studies (Replication and critique). Number, scope and direction match. Item 11 resolved."
+    - "Grade contested unchanged and consistent with the ledger claims named. All eight sources verified true and status verified; every wikilink resolves."
+    - "Copying: no 7-word run shared with the Hosseinmardi abstract (OpenAlex), the Piccardi arXiv abstract, the Chen full text or the Yesilada and Lewandowsky PDF after the fix below (script check)."
+    - "Twins: frontier-feeds-and-polarization Shown 4 and frontier-movements-and-mobilization Shown 5 agree. frontier/review.md line 407 (T-R) still describes the review as counter-evidence with many automated accounts."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1073/pnas.2101967118"
+    - "https://export.arxiv.org/api/query?id_list=2411.14652"
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC10468121"
+    - "https://policyreview.info/pdf/policyreview-2022-1-1652.pdf"
+  fixes:
+    - "Locators: 'mostly followed tastes' now cites Thesis, Method and Key findings; 'observational' now cites Method as well as Replication and critique."
+    - "'A panel of more than 300,000 Americans' shared a 7-token run with the PNAS abstract; reworded to 'A US panel of over 300,000 adults'."
 ---
 ## Claim
 Feeds ordered by predicted engagement show more emotional and out-group-hostile content than a time-ordered feed would, and this changes exposure strongly while its effect on attitudes is small or undetected.
@@ -49,7 +67,7 @@ Feeds ordered by predicted engagement show more emotional and out-group-hostile 
 
 ## Best counter-evidence
 - A large field experiment on Facebook and Instagram in 2020 replaced the ranked feed with a time-ordered one for 3 months. Time on platform fell substantially. Polarization, knowledge and other attitudes did not change significantly. On Facebook the time-ordered feed showed less uncivil content, but both platforms showed more political content and more content from untrustworthy sources ([[guess-2023-feed-algorithms]]).
-- A panel of more than 300,000 Americans, January 2016 to December 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing mostly followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]], Method and Key findings). Limits recorded in the same note (Replication and critique): it is observational, not an experiment; it logged what people watched on desktop browsers in one country, not what was recommended to them; its data stop in December 2019, so they say little about the recommender after that; and finding no systematic effect does not rule out effects on a few users. Two audits recorded in that note point the other way, but they have no source notes, so they are not cited here. A 2022 review that counts this panel's preprint among its 2 of 23 studies that did not implicate the recommender is not separate evidence: by its own account, its only studies of real users are this panel and one other (same note, Replication and critique).
+- A US panel of over 300,000 adults, January 2016 to December 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing mostly followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]], Thesis, Method and Key findings). Limits recorded in the same note (Method; Replication and critique): it is observational, not an experiment; it logged what people watched on desktop browsers in one country, not what was recommended to them; its data stop in December 2019, so they say little about the recommender after that; and finding no systematic effect does not rule out effects on a few users. Two audits recorded in that note point the other way, but they have no source notes, so they are not cited here. A 2022 review that counts this panel's preprint among its 2 of 23 studies that did not implicate the recommender is not separate evidence: by its own account, its only studies of real users are this panel and one other (same note, Replication and critique).
 - The reranking effect is small, short and unreplicated.
 - The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them.
 

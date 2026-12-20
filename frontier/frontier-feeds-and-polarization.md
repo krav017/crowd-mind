@@ -2,7 +2,7 @@
 id: frontier-feeds-and-polarization
 type: note
 title: "Frontier review: feeds, ranking and polarization after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -142,6 +142,33 @@ theorist_fix_r6:
     - "Sweep g3 twin (F2-1), Unknown, Network-level effects. Old: every feed experiment found treats individuals. New: no feed experiment found randomizes by cluster or treated share; the Challenge authors' second-order limit (stray-2026, Replication and critique); Enriquez 2024 (abstract at OpenAlex) and Oswald 2025 (PDF at OSF) named as outside finds, not cited as support; searched record adds the Bak-Coleman full text and both records, opened 2026-12-20."
     - "Allcott-2024 locator, Unknown, Behaviour. Old: the 1.6-point interval and the voting-record measure cited to PMC11126999 with 'these two details are not yet in the note'. New: cited to allcott-2024, Key findings (from the full text, Political Participation and Turnout); adds that the text prints no interval for the matched measure."
     - "Open hypotheses: the network-level line now carries the 12-week window and 'two randomly drawn members', matching the restated hypothesis sentence."
+recheck_r6:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  scope: "Recheck of theorist_fix_r6 (pass T-D) under work/gate5/recheck-r6.md: r6-fixlist items 4 and 6, the ledger-pass twin on yu-2024, the gruning-2026 twins (S4), the stray-2026 change (S5b), the sweep g3 network-level twin and the allcott-2024 locator."
+  checked:
+    - "Item 4, Shown 4, against chen-2023 (verified true, status verified) Key findings and Replication and critique, and hosseinmardi-2021 (verified true, status verified) Replication and critique: 1,181 tracked in 2020; 6.1% watched any extremist-channel video; hostile sexism measured in 2018; 54.7% of extremist-channel views by subscribers to the channel; 46.6% of referrals from off the platform; rabbit-hole count a lower bound, no causal claim; two audits with no notes; the 23-study review's 14 include the 2021 report of the Chen panel and its 2 include the Hosseinmardi preprint, and these two panels are its only real-user studies. 'Many used automated accounts' is gone. Match."
+    - "Item 6 and the ledger twin, Shown 5, against yu-2024 (verified true, status verified) Replication and critique: engagement test a registered open question (RQ1, pp. 806-807); registered supply hypothesis H1 rejected (pp. 805, 813); 1,195,844 tweets. rathje-2021: 2,730,215 posts. 'Solid on paper' with the caveat matches the two ledger claims."
+    - "Gruning twins (Suspected; Unknown, hostile engagement edge) against gruning-2026 Key findings 4.2 and 5.2: 100,000 users each; 12% and 95%; sessions and posting unchanged; only viewed-comment toxicity moved, 4.8% against 2.6%, F = 7.779, p = .005. Match."
+    - "Network-level twin against the stray-2026 note and the pages opened for hypothesis-network-level-feed-effects (Enriquez abstract, Oswald PDF pp. 3 and 10, Bak-Coleman html): match. Enriquez and Oswald are named as finds with no notes and not cited as support; no Shown, Suspected or grade sentence rests on them. The absence statement ends in a searched list no wider than the search."
+    - "Allcott-2024 Behaviour bullet against allcott-2024 (verified true, status verified, last_checked 2026-12-20) Key findings: eight prespecified primary outcomes; turnout intervals exclude effects above about 1.6 points either way; validated turnout from state voting records, no interval printed; Trump vote below the preregistered threshold. Match."
+    - "Open hypotheses: the network-level line matches the restated Hypothesis sentence (12 weeks, two randomly drawn members)."
+    - "Every wikilink resolves; every cited library note is verified true and status verified."
+    - "Copying: no 7-word run shared between lines 147 to 203 and the Chen full text (PMC10468121), the Yu PDF, the Yesilada and Lewandowsky PDF, the Gruning and Stray html, the Enriquez abstract, the Oswald PDF, the Bak-Coleman html, or the Hosseinmardi and Piccardi abstracts, after the fix below (script check)."
+    - "Twins outside this file: frontier/review.md line 407 still says the 23-study review found 14 implicating the recommender 'many of them using automated accounts' and sets it beside the audits; line 425 still has the old network-level absence statement. Both are T-R's. frontier-movements-and-mobilization line 164 agrees."
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC10468121"
+    - "https://link.springer.com/content/pdf/10.1007/s11109-022-09850-x.pdf"
+    - "https://policyreview.info/pdf/policyreview-2022-1-1652.pdf"
+    - "https://arxiv.org/html/2607.21853v2"
+    - "https://arxiv.org/html/2603.19626v2"
+    - "https://api.openalex.org/works/doi:10.1093/jeea/jvae011"
+    - "https://osf.io/download/67ea57fbbcc7ffbd7ab2510d/"
+    - "https://arxiv.org/html/2505.09254"
+    - "https://api.openalex.org/works/doi:10.1073/pnas.2101967118"
+  fixes:
+    - "Unknown, Network-level effects: the phrase 'cannot estimate the second-order effects' shared a 7-word run with the Stray full text; reworded to 'has no way to measure'."
 ---
 
 Scope: ranking algorithms, echo chambers, out-group hostility and polarization. Cards used: [[engagement-ranking]] (contested), [[echo-chambers]] (contested), [[affective-polarization]] (contested), [[group-polarization]] (contested), [[homophily]] (contested), [[moral-outrage]] (contested), [[ingroup-and-outgroup]] (solid). Ledger claims: [[algorithms-drive-polarization]] (contested), [[echo-chambers-enclose-most-users]] (contested), [[moral-outgroup-content-spreads-further]] (contested), [[us-elite-outparty-posts-draw-more-engagement]] (contested), [[identity-first-sorting-by-feeds]] (hypothesis).

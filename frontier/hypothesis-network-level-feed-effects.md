@@ -2,7 +2,7 @@
 id: hypothesis-network-level-feed-effects
 type: note
 title: "Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -45,6 +45,30 @@ theorist_fix_r6:
     - "F2-2. Smallest difference of interest. Old: about the whole 10-day individual effect of demotion. New: about the individual effect measured in a preregistered 10-day study, roughly 2 points; the note holds no exact estimate or interval (piccardi-2025, Method and Key findings). The 7-day treatment split, the interval 0.15 to 4.06 and the authors' cluster-randomization limit are not in the piccardi-2025 note, so they are not written (see report)."
     - "F2-2. Feasibility: adds the Challenge authors' statement that their design cannot estimate second-order effects of changing everyone's feed (network and creator responses), which they expect would enlarge the effect (stray-2026, Replication and critique, from the paper's Discussion); no study found ran the extension method by cluster."
     - "Reopen bar upkeep. Hypothesis sentence: the 12-week window of the proposed test and the week-12 outcome are now inside the sentence (claim otherwise unchanged). What is already tested: section locators added for guess-2023-reshares and allcott-2024 (Replication and critique)."
+recheck_r6:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  scope: "Recheck of theorist_fix_r6 (pass T-D) under work/gate5/recheck-r6.md: sweep g3 file 2 (F2-1, F2-2), the reopen bar, and two judgement calls set by the orchestrator."
+  checked:
+    - "F2-1 resolved by narrowing. Enriquez 2024 abstract re-opened at OpenAlex: non-partisan Facebook ads on municipal spending irregularities, Mexico 2018; saturation randomized across municipalities, 20% or 80% of the electorate; the direct effect and the effect in untargeted precincts were greater at 80%; the amplification is driven by more socially connected municipalities. The bullet matches. Oswald 2025: OSF record and 21-page PDF re-opened (p. 21 empty; every other page has text): 520 participants in six private Reddit communities, two incentive, two moderation, two control, 10 June to 5 July 2024 (p. 3); no significant change in affective polarization in either treatment against control (p. 10). Match. Bak-Coleman 2025 arXiv html re-opened: names Stein, Keuschnigg and van de Rijt 2023, Oswald 2025 and Enriquez 2024 as group-level designs, with a footnote to an ongoing teen mental-health trial. The Searched bullet matches."
+    - "F2-2 resolved by narrowing with a stated reason. piccardi-2025 (verified true, status verified): preregistered, 10 days, 1,256 people, roughly 2 points, no exact estimate or interval read. The sentence now says no more than the note. The 7-day split, the 2.11 estimate and the authors' cluster limit are not in the note and are left out under the scope freeze. Feasibility uses the stray-2026 note (Replication and critique), which records the Challenge authors' second-order limit; the Stray html confirms it and says such network effects are expected to be positive."
+    - "Judgement call 1, outside finds. Enriquez, Oswald and Bak-Coleman have no notes. Each sentence is framed as an outside find or a search record and matches its page. Current grade said the Mexican trial 'makes the claim's logic more plausible' and the Reddit trial 'leans against' it: that uses outside finds as support and counter-evidence. Narrowed in place: they now change only the Searched record and do not move the grade. No other claim rests on them."
+    - "Judgement call 2, 12-week window. Proposed test already fixed Duration at 12 weeks, the primary outcome at week 12, power on members with week-12 data, and Confirms and Refutes on D and E100 at week 12. The sentence now names the window the test checks. Treatment, arms, outcome and the per-treated-person comparison are unchanged. Old wording not read from history (no git): the redteam notes and frontier/review.md line 651 give the claim without a window and the test at 12 weeks. It states the window the file already used; it does not change the claim. Pass on this point."
+    - "Reopen bar. Located tested section. Untested: library grep with three term sets, cluster-randomi (alexander-2022, kim-2015, foxcroft-2015, efferson-2019: offline seeding, norm feedback or a model), saturation (no feed experiment), spillover, interference or SUTVA (lee-2025, a mobile-coupon peer design, and non-feed notes); no feed change randomized by cluster or treated share. Window in the Hypothesis sentence. Confirms (1) and (2), one-sided at alpha 0.025; Refutes every other result. Precondition (a) delivery and (b) retention. Power inputs unchanged; re-run: residual variance 14.28 squared = 203.9; Var(D) = 203.9 x (1.95/2600 + 1.05/602) = 0.509; minimum detectable D = 2.80 x 0.713 = 2.00 points. Searched present. Current grade now covers the library experiments and both outside finds. Grade hypothesis."
+    - "Absence statements: What is already tested opening and Feasibility both end in a searched record and are no wider than the Searched section."
+    - "Copying: no 7-word run shared with the Enriquez abstract, the Oswald PDF, the Bak-Coleman html or the Piccardi abstract after the fix below (script check)."
+    - "Twins: frontier-feeds-and-polarization Unknown, Network-level effects, and Open hypotheses agree (same 7-word run fixed there). frontier/review.md line 425 still says every feed experiment found treats individuals, with no outside finds; line 651 gives the claim without the 12-week window. Both are T-R's."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1093/jeea/jvae011"
+    - "https://api.osf.io/v2/preprints/p2jaq_v1/"
+    - "https://osf.io/download/67ea57fbbcc7ffbd7ab2510d/"
+    - "https://arxiv.org/html/2505.09254"
+    - "https://arxiv.org/html/2603.19626v2"
+    - "https://export.arxiv.org/api/query?id_list=2411.14652"
+  fixes:
+    - "Feasibility: the phrase 'cannot estimate the second-order effects' shared a 7-word run with the Stray full text; reworded."
+    - "Current grade: outside finds no longer described as raising plausibility or leaning against the claim; they change only the Searched record. Added one sentence, drawn from What is already tested, that the library's feed experiments treat people one by one and the campus rollout measured mental health, so none moves the grade."
 ---
 Part of [[frontier-feeds-and-polarization]].
 

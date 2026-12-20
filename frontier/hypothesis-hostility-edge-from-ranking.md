@@ -2,7 +2,7 @@
 id: hypothesis-hostility-edge-from-ranking
 type: note
 title: "Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-over-praise engagement edge"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -143,6 +143,26 @@ theorist_fix_r6:
     - "Searched: new theorist bullet of 2026-12-20 recording the note re-reads and the Falkenberg full-text read."
   not_done:
     - "F1-4 (optional, Epstein 2026 sparse-engagement figures): not added. No note; the sweep says no sentence is wrong; scope freeze."
+recheck_r6:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  scope: "Recheck of theorist_fix_r6 (pass T-D) under work/gate5/recheck-r6.md: sweep g3 file 1 (F1-1 to F1-4), the S4 (gruning-2026) and S5b (stray-2026) note changes, and the reopen bar."
+  checked:
+    - "Findings. F1-1 resolved (Nextdoor viewed-toxicity result in the bullet and Current grade). F1-2 resolved (Challenge split preregistered, not reported, promised in a companion study; Current grade says it would bear on the rival 'Users skip what the ranker pushes' only). F1-3 resolved (Falkenberg engagement measure and ranking caveat). F1-4 optional, not done: the sweep says no sentence is wrong; accepted under the scope freeze."
+    - "gruning-2026 (verified true, status verified) Method and Key findings 4.1 to 5.2, and the arXiv html of 2607.21853v2 re-opened: 100,000 users per trial; 12% fewer views of offensive comments (US, 2022) and 95% fewer views of offensive posts (four countries, 2023); no change in sessions or posting; average toxicity of comments viewed fell 4.8% against 2.6%, F(1, 99998) = 7.779, p = .005, eta squared 4.07e-6; the other five Study 2 reading measures and the four Study 1 consumption measures null; preprint, Nextdoor built the filters, no preregistration in the text. Number, sign, unit and scope match."
+    - "stray-2026 (verified true, status verified) Key findings, supplementary text 1.1.1 and 1.5, and the arXiv html of 2603.19626v2 re-opened: engagement rate on toxic posts and on political or civic posts are preregistered secondary outcomes; view events on Facebook were not reliably recorded before September, so view-based measures were not computed; they will appear in a companion study. Match. The paper writes 'before September' with no year; the note supplies 2024 from the study dates."
+    - "Judgement call 1, Falkenberg 2024 (no note). PMC11564638 re-opened through NCBI efetch: likes recorded 10 minutes after a post appeared; all public posts in a 24-hour period from 21 September 2022 (Methods, Data); 66% (Poland) to 78% (United States) of posts had no like at 10 minutes (Results, Fig. 3 text); the Discussion says lower engagement with toxic content may be user-driven or an artifact of down-ranking by Twitter's recommender. Abstract: nine countries; out-group interactions more toxic and lower in engagement. Each sentence matches the page. The bullet sits under What would count against it, says no source note and not cited as support, and no Hypothesis, re-scope, power, design or grade sentence rests on it. Heading now starts 'Outside find:' so the framing is visible at the bullet head."
+    - "Reopen bar. (a) What is already tested: eight library studies, each located. (b) Untested: library grep with three term sets, chronological or time-ordered together with praise (brady-2026, bandy-2023), out-party attack or attack posts (brady-2026, bandy-2023, beknazar-yuzbashev-2026), holdback or holdout together with engagement (bandy-2023); none splits participants' own engagement into attack and praise across feed arms. (c) The Hypothesis sentence holds the 8-week window. (d) Confirms (1) and (2), one-sided at alpha 0.025; Refutes is every other result. (e) Not-run precondition (a) to (d). (f) Power assumptions labelled; no input changed in this fix, so no recompute. (g) Searched present, with a dated theorist bullet. (h) Current grade says what Brady, Nextdoor and the Challenge companion study change. (i) Grade hypothesis."
+    - "Copying: no 7-word run shared between lines 148 to 237 and the Falkenberg full text, the Gruning html, the Stray html or the Piccardi arXiv abstract (script check)."
+    - "Twins: the Nextdoor sentences in frontier-feeds-and-polarization (Suspected, hiding toxic content; Unknown, hostile engagement edge) agree with this file. Falkenberg appears in no other file. frontier/review.md section 2 (Nextdoor line, T-R) not rechecked here."
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC11564638"
+    - "https://arxiv.org/html/2607.21853v2"
+    - "https://arxiv.org/html/2603.19626v2"
+    - "https://export.arxiv.org/api/query?id_list=2411.14652"
+  fixes:
+    - "What would count against it, Falkenberg bullet heading: 'Outside find:' added. Wording only."
 ---
 
 Part of [[frontier-feeds-and-polarization]].
