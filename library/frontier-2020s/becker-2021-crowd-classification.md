@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -67,6 +67,23 @@ librarian_fix_r6l2:
     - "The librarian_fix_l5 lines that say Gurcay 2015 has no note (changes, third item; not_confirmed, third item) are kept as the record of that date and are superseded by this block."
     - "status verified to draft; reviewer_agent cleared for skeptic signing."
   grade_effect: "none; no finding or number changed."
+review_r6sign2:
+  date: 2026-12-20
+  verdict: pass
+  reviewer: skeptic
+  scope: "librarian_fix_r6l2 (Gurcay 2015 link in Replication and critique) and a consistency read of the whole note"
+  opened:
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes; 41 pages, text layer on all, 265 to 3,884 characters a page; pp. 40 and 41 are the low-text interface screenshots already read by eye in review_r6sign). Searched the flattened text for Gurcay and its accented forms."
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (HTTP 200): Becker (UCL), Guilbeault (UC Berkeley), Smith (Northwestern); 68(5) 3949-3965; is_retracted false."
+    - "https://api.openalex.org/works/doi:10.1002/bdm.1843 (HTTP 200): Gurcay, Mellers, Baron, all University of Pennsylvania; 28(3) 250-261; online 2014-11-03; is_retracted false."
+    - "https://api.crossref.org/works/10.1002/bdm.1843 (HTTP 200): same title, journal, volume, issue, pages and three authors; no update-to or relation."
+    - "https://api.openalex.org/works?filter=author.id:A,author.id:B for all nine author pairs (A5016248092, A5036032919, A5010472844 against A5049755852, A5058343329, A5055562401) (HTTP 200): 0 co-authored works for every pair."
+  checked:
+    - "Reference list: exactly one Gurcay entry, Gurcay B, Mellers BA, Baron J (2015), The power of social influence on estimation accuracy, J. Behav. Decis. Mak. 28(3):250-261. Every in-text Gurcay mention (eleven in the flattened text: sections 1.1, 1.2, 4.3, 5.1, 5.2, 6 and the e-companion; the twelfth hit is the reference itself) points to it. It is the paper of gurcay-2015-social-influence-estimation (DOI 10.1002/bdm.1843, same title, journal, volume, issue and pages)."
+    - "Independence: no author overlap between the two papers, and no co-authored work in OpenAlex for any of the nine author pairs. gurcay-2015 carries independence_group tetlock-forecasting with authors Gurcay, Mellers and Baron at Penn; this note carries centola-lab. 'Unrelated to the authors' holds at the level of authorship and lab. Becker 2017 shares Becker and stays counted as the authors' own data, so the count of three data teams, two unrelated, is right."
+    - "Consistency: Method (Gurcay data with chat and visible confidence, preprint pp. 17 and 26) agrees with the gurcay note (online chat in groups of 8 to 10). The librarian_fix_l5 'no note' lines are dated history, superseded by librarian_fix_r6l2 as that block says. Frontmatter, thesis, findings and map section unchanged and still match review_r6sign."
+    - "Own words: 7-word shingle script of the whole file against the preprint text and both OpenAlex abstracts: the only shared runs are the paper's title and the bibliographic string of the Gurcay reference inside librarian_fix_r6l2. No prose run shared. No quotation."
+  fixes: []
 ---
 ## Thesis
 Exchange that improves a crowd's numbers can worsen its votes. On yes-or-no questions, influence tends to grow whichever side is already ahead, right or wrong.
