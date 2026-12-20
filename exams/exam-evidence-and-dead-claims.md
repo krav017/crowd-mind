@@ -2,9 +2,9 @@
 id: exam-evidence-and-dead-claims
 type: note
 title: "Exam: evidence and dead claims"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -90,6 +90,21 @@ skeptic_fix_r7:
     why: Matches the katsagounos-2021 note as countersigned ("only tested result"; an untested Fig. 4 median also favours the trained arm), and the ledger twin forecasting-skill-is-real-and-trainable.
   run_check: 'Whole body against the Katsagounos full text, lower-case letter-and-digit tokens, after the edit: no shared run of 7 words.'
   status_note: 'Kept draft: the skeptic edited the body, so a second key from another agent is needed (two-key rule). Q99 also links forecasting-and-calibration and forecasting-skill-is-real-and-trainable, both draft at this date.'
+second_key_r7:
+  date: '2026-12-20'
+  agent: theorist
+  verdict: pass
+  scope: skeptic_fix_r7 (Q99 model answer, Katsagounos sentence)
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section 4.3 re-read from the Fig. 3 discussion to the end of the section, with the Fig. 4 and Fig. 5 captions.'
+  - 'library/frontier-2020s/katsagounos-2021-superforecasting-reality-check.md (verified: true, status verified): Key findings, training bullet; skeptic_fix_r7 and second_key_r7.'
+  checked:
+  - 'Fig. 4 sentence: section 4.3 gives the sAvg_mean median as slightly lower, so better, for group B than group A (-0.437 against -0.252), and the whole boxplot the same way; the authors call it preliminary evidence of slightly better overall performance. No test is attached to the boxplot. "Slightly better median score for the trained arm, with no test reported" is accurate.'
+  - 'Fig. 5 sentence: the tests the section reports for the arms are the top-band counts (not significant) and the bootstrap stochastic-dominance tests, under which group B outperforms group A on all metrics; the section ends by saying the training evidence was sufficient only for the whole distribution. "The only tested result that favours it is on the whole score distribution" is accurate; in context the preceding sentence already says the top-band gaps were tested and not significant.'
+  - 'Agrees with the katsagounos-2021 note, Key findings training bullet, as countersigned.'
+  - 'Copied-run check, Q99 model answer against the PMC7333631 full text, lower-case letter-and-digit tokens: no shared run of 7 words.'
+  links: 'Q99 links resolve. forecasting-and-calibration is verified. The ledger claim forecasting-skill-is-real-and-trainable is draft for a librarian countersign (edits to grade_effect and half two, no grade change); its grade, contested, matches the label in Q99.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic''s recheck_r7 passed the theorist_fix_r7 lines and this is the second key on the skeptic''s own edit.'
 ---
 ## Purpose
 
