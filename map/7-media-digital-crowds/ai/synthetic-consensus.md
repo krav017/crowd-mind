@@ -6,7 +6,7 @@ branch: 7
 grade: hypothesis
 sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -57,6 +57,13 @@ recheck_r6:
     - "No 7-word run shared with the Lewandowsky abstract (re-fetched 2026-12-20). Detection and defence framing intact; no recipe."
   opened:
     - "https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y (200)"
+theorist_fix_r6b:
+  date: 2026-12-20
+  agent: theorist
+  pass: T-L
+  changes:
+    - {where: "Evidence, Tipping bullet", old: "a committed minority of roughly 25% overturned a convention; one lab", new: "adds the base, 10 groups of 20 to 30 people, and the bracket, largest failure 21% and smallest success 25%; locators added; 'roughly 25%' and 'One lab' kept", note: "centola-2018-tipping-points (verified: true, status verified), Method p. 4; Key findings, Figure 1 caption p. 9", finding: "optional twin of the centola note's librarian fix (sweep g3 F6-2)"}
+  not_changed: "Grade hypothesis; no other sentence touched."
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
@@ -83,7 +90,7 @@ This is a proposed chain. Steps 1 to 3 have evidence. Step 4 has one partial tes
 - The threat model. A policy forum by 22 authors describes agent swarms that join communities and fake agreement ([[schroeder-2026-ai-swarms]]). It reports no experiment. Its claims are forecasts.
 - Supply. In a preregistered survey experiment, GPT-3 articles raised agreement with propaganda theses. With human editing or curation they matched real foreign propaganda under some conditions ([[goldstein-2024-ai-generated-propaganda]]). The final sample was 8,221 US adults, recorded in the note from the full text (Method).
 - Undetectability. A field experiment sent 32,398 emails to 7,132 US state legislators. Offices replied to GPT-3 letters almost as often as to human letters. The gap was 2% ([[kreps-2023-ai-constituent-letters]]).
-- Tipping. In an online naming game, a committed minority of roughly 25% overturned a convention ([[centola-2018-tipping-points]]). The minority were scripted confederates. Stakes were minimal. One lab.
+- Tipping. In an online naming game played in 10 groups of 20 to 30 people, a committed minority of roughly 25% overturned a convention; the largest share that failed was 21% and the smallest that succeeded was 25% ([[centola-2018-tipping-points]], Method, p. 4; Key findings, Figure 1 caption, p. 9). The minority were scripted confederates. Stakes were minimal. One lab.
 - History of the concern. A 2016 review warned that social bots could harm online ecosystems ([[ferrara-2016-rise-social-bots]]). It measured no effect.
 - Partial test. In an online experiment with 1,000 US adults, AI comments under news articles pulled readers toward the campaign's side by +0.29 (independent AI) and +0.27 (coordinated AI) on a 7-point agreement scale, against +0.02 for human comments. Only the coordinated campaign narrowed opinion, cutting its variance by 11.9%, and it won over more readers who started opposed ([[go-2026-coordinated-llm-comments]], Key findings, p. 42366). Detector labels lowered how believable readers found the comments but did not reliably stop the shift (same note, p. 42367). It measured private agreement, not perceived majority share. It did not vary the share of fake accounts. Its human baseline was undirected threads, not a directed human campaign (same note, What it changes in the map; Replication and critique). One conference study, one sitting, no replication.
 - Planted comments and perceived consensus, with human writers. In one online session, 393 US adults read a blog post and then a unanimous thread of ten comments under ten invented names, written by the blog's team ([[lewandowsky-2019-science-by-social-media]], Method). Readers estimated how many of every 100 readers backed the post. Agreeing comments raised that estimate by about 16 points against opposing comments (same note, Key findings, Table 3 and footnote 4). The same comments moved readers' own support for the post less, and did not move climate attitudes in the full sample; the route to attitudes is an indirect path in a mediation model (same note, Key findings). There was no cell without comments, every thread had ten commenters, and readers could not reply (same note, Replication and critique). So step 5 has support for planted accounts written by people, in one sitting, with no dose.

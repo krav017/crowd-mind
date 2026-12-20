@@ -143,6 +143,18 @@ recheck_r6:
     - "https://www.newyorkfed.org/medialibrary/media/research/staff_reports/sr1073.pdf (HTTP 200, 55 pages; pp. 1, 2, 21 read; page 55 empty)"
     - "https://api.openalex.org/works/doi:10.59576/sr.1073 (HTTP 200)"
     - "https://export.arxiv.org/api/query?id_list=2207.13914 and https://arxiv.org/pdf/2207.13914v3 (HTTP 200, 20 pages with text, searched with line breaks removed)"
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  opened:
+    - "https://arxiv.org/html/2612.14298 (HTTP 200; Xiang and colleagues, section IV-C text searched)"
+    - "https://arxiv.org/pdf/2207.13914v3 (HTTP 200; Briola and co-authors full text, searched with line breaks removed)"
+  items_checked:
+    - "Xiang bullet and What would count against it, 'no anomaly in the 72 hours before onset in either episode': the paper sets event comparisons over the 72 hours before and after onset, and says whale-to-exchange net flows showed no pre-onset exceedance within that 72-hour window in either episode. Holds; the other clock figures in the bullet (13.25, 2.50, 11.00, 10.50, 21.75, 9.25, 5.50 hours) match the same section."
+    - "Briola line: liu-2026-terra-luna-run (verified: true, status verified), Replication and critique, records only 61 coins and no herding. The full text adds what the line now says: herding measured as cross-sectional dispersion of returns across 61 coins; hourly buy-sell imbalance from one exchange (Kraken); social-media reports reviewed as narrative sources; the word 'wallet' does not occur. Tracing the absence claim to the full text rather than the note is correct. Holds."
+    - "Event rule, 'The $0.97 line is this design's assumption, not a sourced figure': a framing change that removes any reliance on the outside staff report; Confirms, Refutes and power are unchanged. Holds."
+    - "Near-finds header and the Xiang 'outside find, no note, not support' label: framing only. Holds."
+  verdict: "pass: the skeptic's substance edits match liu-2026 and the outside pages opened. No change made; status stays verified."
 ---
 
 Part of [[frontier-retail-investors-and-social-finance]].

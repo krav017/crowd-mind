@@ -6,10 +6,17 @@ branch: 4
 grade: contested
 sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades]
 related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  answers: "Pass T-L item 3 (optional twin): the Evidence bullet cited Centola from the editor's summary; centola-2018-tipping-points (verified: true, status verified), as extended by the librarian from the accepted manuscript, now holds the counts and the 21%/25% bracket."
+  changed:
+    - {where: "Evidence, centola-2018 bullet", old: "confederates overturned the convention past a critical size; the editor's summary puts it at roughly 25%; the size should vary with the setting", new: "194 people in 10 groups of 20 to 30; below 25%, about 6% switched by the last round and switchers went back; at 25% to 31%, a majority every time; largest failure 21%, smallest success 25%, so the critical size lies between them for this design; authors say 25% is not universal", note: "centola-2018-tipping-points Method (p. 4) and Key findings (p. 5; Figure 1 caption p. 9; p. 6)", finding: "twin of the centola note's librarian fix (sweep g3 F6-2)"}
+  not_changed: "Grade contested. 'roughly 25%' in Why this grade and Best counter-evidence still fits the bracket. No new source."
 glossary: {critical mass: "the set of early contributors whose action makes a collective effort self-sustaining", production function: "the rule that turns added contributions into more of the shared good", accelerating returns: "each added contribution yields more than the one before", decelerating returns: "each added contribution yields less than the one before", start-up cost: "what the first contributors pay before the effort returns anything"}
 ---
 ## Claim
@@ -33,7 +40,7 @@ A collective effort becomes self-sustaining once a core of early contributors pa
 
 ## Evidence
 - [[oliver-1985-critical-mass]]: the founding sociological paper. Formal analysis and simulation, no field or laboratory data. Its abstract gives no share of the population as a threshold.
-- [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention. Confederates who never gave way overturned the convention once they passed a critical size. The editor's summary puts it at roughly 25%. The authors say the size should vary with the setting.
+- [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention, 194 people in 10 groups of 20 to 30 (section Method, p. 4). Confederates who never gave way pushed a new name. In the five groups with a committed share below 25%, few players switched, about 6% by the last round, and those who did later switched back. In the five groups at 25% to 31%, the new name reached a majority every time (section Key findings, p. 5). The largest share that failed was 21% and the smallest that succeeded was 25%, so for this design the critical size lies between them (same section, Figure 1 caption, p. 9). The authors say 25% is not a universal value (same section, p. 6).
 - [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It did not test a fixed share.
 - [[xie-2011-committed-minorities]]: a physics model with no human data. Its critical committed fraction is about 10%.
 

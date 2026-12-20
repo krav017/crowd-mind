@@ -155,6 +155,13 @@ recheck_r6:
     - "Suspected, unyielding minorities: 'each with a hidden 25% minority of bots' is true of the consistent arm only; the inconsistent arm had 4 bots in 12 (2 fixed, 2 random), with average support for the alternative at 25% (mlakar-2026, Method). Narrowed to the average support."
     - "Suspected, forceful policing: the Gezi locator now adds Method, pp. 6-7, where the note defines targeted arrests as away from protest sites."
   opened: "library notes chen-2023-youtube-subscriptions, hosseinmardi-2021-radical-content-youtube, horta-ribeiro-2023-parler-deplatforming, mlakar-2026-consistent-minorities-tipping, kishi-2020-acled-summer-demonstrations, demirel-pegg-2018-gezi-escalation; no outside page needed, every sentence is drawn from those notes."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Suspected, unyielding minorities, 'each with a hidden minority of bots backing the alternative 25% of the time on average': mlakar-2026-consistent-minorities-tipping (verified: true, status verified), Method, two arms: consistent, 3 bots in 12 always picking the alternative (25%); inconsistent, 4 bots in 12, 2 fixed and 2 random, also 25% average support. The old 'hidden 25% minority of bots' fitted the consistent arm only, so the narrowing is right. Counts in the same sentence (37 and 28 of 56; 30 and 22 of 56) and the small total effect with an interval touching zero match Key findings. Holds."
+    - "Suspected, forceful policing, Gezi locator 'Method, pp. 6-7': demirel-pegg-2018-gezi-escalation Method defines targeted arrests as raids away from protest sites. Locator only. Holds."
+  verdict: "pass: the skeptic's substance edit matches mlakar-2026. No change made; status stays verified."
 ---
 
 Scope: protest waves of 2018 to 2021, online mobilization, radicalization, repression and tipping of norms. Cards used, all graded contested: [[networked-protest]], [[political-opportunity]], [[resource-mobilization]], [[collective-action-framing]], [[riot-escalation]], [[policing-legitimacy]], [[elaborated-social-identity-model]], [[identity-leadership-model]], [[critical-mass]], [[committed-minorities]], [[threshold-models]], [[significance-quest]], [[engagement-ranking]]. Ledger claims: [[identification-predicts-collective-action-participation]] (solid), [[social-media-lowers-protest-coordination-costs]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested), [[nonviolent-campaigns-succeed-more-often]] (contested), [[committed-minorities-flip-conventions]] (contested), [[identity-leadership]] (contested), [[the-3-5-percent-rule]] (dead).

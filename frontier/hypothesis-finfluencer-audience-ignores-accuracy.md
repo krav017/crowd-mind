@@ -66,6 +66,13 @@ recheck_r6:
     - "Why it is plausible, third bullet: 'calls were wrong on average' stated as fact; the source says the result suggests opinions are misinformed on average (p. 25). Now 'by the authors' reading'."
     - "Power: the call-level result has user-by-stock fixed effects (cookson-2023 Key findings), so it is a within-user, within-stock contrast; added that qualifier to the sentence that infers an account-level sign."
   opened: "Dim 2025 publisher PDF (cambridge.org, the URL in the dim-2025 note), 200, 35 pages; Cookson 2022 OSF file osf.io/download/5ede831608aad30131440b64, 200, 71 pages; library notes dim-2025, cookson-2023, kakhbod-2023."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Why it is plausible, third bullet, 'calls were, by the authors' reading, wrong on average': cookson-2023-echo-chambers (verified: true, status verified), Key findings, returns bullet (February 2022 version, p. 25; Table 11, p. 56): bullish calls followed by abnormal returns 1.88 points lower at 5 days and 2.48 at 10 days, and the note says the authors read this as opinions being wrong on average. Attributing the reading to the authors matches the note. Holds."
+    - "Power, 'a comparison within the same user and stock': the same note gives day, user-by-stock and stock-by-month fixed effects in Table 11, so the contrast is within each user-stock pair. The sentence still marks the account-level sign as an inference, not a reported value. Holds."
+  verdict: "pass: both skeptic substance edits match cookson-2023. No change made; status stays verified."
 ---
 
 Part of [[frontier-retail-investors-and-social-finance]].

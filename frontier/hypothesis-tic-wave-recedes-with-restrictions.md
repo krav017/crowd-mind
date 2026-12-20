@@ -157,6 +157,15 @@ recheck_r6:
     - "Precondition header: 'checked before monthly counts are opened' conflicted with (b), which needs the 2021 count; now 'before any count after 2021 is opened unless stated; (b) uses the re-extracted 2021 count'."
   twins:
     - "frontier/review.md:661 (hypothesis table row repeats the withdrawn timing claim), :377 and :448 (no March 2021 peak): T-R."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Fix 1, monthly paragraph and 'The rise ran into early 2021, with a dip in January 2021': jack-2023 (verified: true, status verified), Key findings, Fig. 1 read by eye, roughly 9 in January 2021 between the autumn plateau (about 20) and the 24.7 March peak; the note marks it as figure-only and approximate, and so does the file. Holds."
+    - "Fix 2, What this settles, 'did not rise through the 12 months before 19 July 2021 and turn at that date' and 'fell in the four months before that date': jack-2023 Key findings gives 11.5 in July 2020 and, by eye, roughly 15 to 16 in April to June 2021, so the old 'did not rise over the 12 months' was too wide; the peak was March 2021 and the rate was lower in April to June, about four months before 19 July 2021 (prime-ministers-office-2021-step-4, Key findings). Holds."
+    - "Fix 3, decision-rule line in Second restatement: the conditions and windows were in the 2026-12-14 version (theorist_fix_r6, first entry); the ratio rule with phi = max(2, 2015-2019 Pearson dispersion) replaced the interrupted time series on 2026-12-20 (theorist_fix_r6, Proposed test entry), after the monthly series and Table 2 counts were read. The disclosure is correct."
+    - "Fix 4, precondition header 'checked before any count after 2021 is opened unless stated; (b) uses the re-extracted 2021 count': consistent with (a) (scripts deposited before any count is opened), (b) (re-extracted 2021 rate against 13.1, band 11.1 to 15.1) and the estimate line (phi fixed before any count after 2021 is opened, from 2015-2019 counts). Holds."
+  verdict: "pass: all four skeptic substance edits match jack-2023 and the file's own design. No change made; status stays verified."
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

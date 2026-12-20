@@ -138,6 +138,12 @@ recheck_r6:
   fixes:
     - "Open hypotheses, forum-fame line: 'about 0.3% over 21 days' lacked the caveat the hypothesis file and the note carry (stock-level unsigned averages scaling an author-weighted figure); added 'a scale check rather than a measured value'."
   opened: "Dim 2025 publisher PDF (cambridge.org, the URL in the dim-2025 note), 200; library notes dim-2025, cornelli-2023, liu-2026, jin-2026, kakhbod-2023, cipriani-2024."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Open hypotheses, forum-fame line, 'about 0.3% over 21 days by the source's own 5-to-21-day ratio, a scale check rather than a measured value': dim-2025-social-media-analysts-skill (verified: true, status verified), Key findings: one-week alpha of 61 bps for 13% of writers and 6 bps for 87% (about 13 bps share-weighted); Table 1 Panel B, p. 3089, unsigned stock-level means 0.06% at 5 days and 0.13% or 0.14% at 21 days, a ratio of roughly 2 to 2.5 by the note's arithmetic. 13 bps times 2 to 2.5 gives about 0.26% to 0.33%. Because Table 1 is unsigned and stock-level while 13 bps is a signed author-weighted figure, 'scale check' is the right label; it matches hypothesis-forum-fame-dilutes-signal, Current grade. Holds."
+  verdict: "pass: the skeptic's added caveat matches dim-2025 and the hypothesis file. No change made; status stays verified."
 ---
 
 Scope: meme stocks, trading apps, crypto cycles, the March 2023 bank runs, finfluencers and attention-driven trading. Mechanisms and probabilities only; nothing here is an instruction to buy or sell. Cards used, all graded contested: [[meme-stocks]], [[trading-apps]], [[finfluencers]], [[crypto-cycles]], [[retail-herding]], [[attention-driven-trading]], [[short-squeezes]], [[forced-selling]], [[limits-to-arbitrage]], [[echo-chambers]], [[committed-minorities]], [[informational-cascades]], [[panic-myth]]. Ledger claims: [[retail-attention-herds-predict-poor-returns]] (contested), [[limits-to-arbitrage-let-mispricing-persist]] (contested), [[influencers-start-cascades]] (contested). Cases: [[gamestop-2021]], [[silicon-valley-bank-run-2023]], [[crypto-cycle-2021]].

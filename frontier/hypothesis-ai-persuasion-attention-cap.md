@@ -94,6 +94,12 @@ recheck_r6:
     - "https://api.openalex.org/works/doi:10.1017/psrm.2025.10040 (200; not retracted)"
     - "https://api.openalex.org/works/doi:10.1093/pnasnexus/pgaf325, https://api.openalex.org/works/doi:10.1038/s41598-026-66242-5, https://api.openalex.org/works/doi:10.1126/science.aea3884 (200)"
     - "https://export.arxiv.org/api/query?id_list=2611.36730 and id_list=2608.11794 (200)"
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "recheck_r6 fixed_in_place, Current grade last sentence on Boissin: 'or set an AI label against \"expert\", under which fewer than half wrote as if to a person (Boissin)'. boissin-2025-ai-perceived-human (verified: true, status verified), Method (the second label was the bare word 'expert', called implicitly human by the authors) and Key findings (45% of the expert arm wrote as if to a human, 21% suspected an AI, 34% could not be classed). 'Fewer than half' matches 45%. The sentence agrees with the file's own label bullet and Label-effects rival, which give 45%. Holds."
+  verdict: "pass: the one skeptic substance edit matches the boissin note. No change made; status stays verified."
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 

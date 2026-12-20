@@ -69,6 +69,14 @@ recheck_r6:
   fixes:
     - "Feasibility: the phrase 'cannot estimate the second-order effects' shared a 7-word run with the Stray full text; reworded."
     - "Current grade: outside finds no longer described as raising plausibility or leaning against the claim; they change only the Searched record. Added one sentence, drawn from What is already tested, that the library's feed experiments treat people one by one and the campus rollout measured mental health, so none moves the grade."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Current grade narrowing: Enríquez 2024 and Oswald 2025 have no library notes, so they cannot count as support or counter-evidence; the paragraph now says they change only the Searched record and neither moves the grade. Their one-line descriptions (a treated-share design run with ads and votes; six whole Reddit communities, no reliable change in affective polarization) repeat the outside-find bullet in What is already tested and claim nothing beyond it. Correct under the rule that only verified notes are cited as support."
+    - "Added sentence, 'the library's feed experiments under What is already tested all treat people one by one, and the campus rollout of Facebook measured mental health': guess-2023-reshares (Replication and critique: only the treated user lost reshares; friends kept sharing), allcott-2024-deactivation-2020-election (individual random assignment, Method), gauthier-2026-x-feed-algorithm (Method: each user paid to stay on a randomly assigned feed), stray-2026-prosocial-ranking-challenge (Method: each participant randomly assigned to control or one ranker), braghieri-2022-social-media-mental-health (Method: staggered college rollout; outcome student mental health). All verified: true, status verified. Holds."
+    - "Feasibility rewording (wording fix): 'no way to measure what would follow from changing everyone's feed ... expect such second-order effects would make the effect larger' matches stray-2026, which records that the authors cannot estimate second-order effects of changing all users' feeds and expect them to enlarge the effect. No change in substance."
+  verdict: "pass: the skeptic's substance edit in Current grade matches the cited notes and the file's own tested section. No change made; status stays verified."
 ---
 Part of [[frontier-feeds-and-polarization]].
 

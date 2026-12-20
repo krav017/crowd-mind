@@ -74,6 +74,14 @@ recheck_r6:
   opened:
     - "https://acleddata.com/report/demonstrations-and-political-violence-america-new-data-summer-2020 (HTTP 200, full page text)"
     - "https://scholarworks.indianapolis.iu.edu/bitstreams/bec3376f-8d83-4174-a21b-499f6d6d9802/download (HTTP 200 but HTML, not the PDF; not read)"
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items_checked:
+    - "Gezi bullet, 'protest and repression counts moved together' and the split of tools: demirel-pegg-2018-gezi-escalation (verified: true, status verified), Key findings, p. 12 (chief crowd tools tear gas, water cannon, pepper spray and plastic bullets) and pp. 12-13 (phase one counts moved together); Method, pp. 6-7 (policing defined to include arrests or beatings at the site; targeted arrests are raids away from protest sites). The bullet now takes each item from its own page. Holds."
+    - "Sample, pool 'between about 388 and a little over 698': kishi-2020-acled-summer-demonstrations (verified: true, status verified), Key findings: interventions in more than 9% of over 7,750 movement events (9% of 7,750 = 697.5) and force in over 5% (5% of 7,750 = 387.5). Both report figures are minimums, so 698 is a floor for interventions and 'a little over 698' is the right hedge for the upper figure. Holds; the 524 bar and the no-lowering rule are unchanged."
+    - "Searched, 'the first four studies above': six bullets now stand in What is already tested, the first four of which carried the 2026-12-14 hits. Wording. Holds."
+  verdict: "pass: the skeptic's substance edits match demirel-pegg-2018 and kishi-2020. No change made; status stays verified."
 ---
 Part of [[frontier-movements-and-mobilization]].
 

@@ -2,7 +2,7 @@
 id: hypothesis-identity-tags-block-tipping
 type: note
 title: "Hypothesis: within 30 rounds, a 25% committed minority tips a partisan-labelled convention in under half as large a share of groups as a neutral one"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -67,6 +67,26 @@ theorist_fix_r6:
     - "Precondition (e) and Sample: 45 analysable groups per main arm (54 enrolled) raised to 100 analysable (120 enrolled); human seats 2,540 raised to 4,520; run time 4 to 6 months."
     - "Power section rewritten (sweep g3 F6-1). Old A1 p_N = 0.8 from Ye's pooled 16 of 20. New A1 p_N = 0.66, the Mlakar consistent-arm rate at 25% on the main outcome, with 0.54 (preregistered outcome) as the low case. Own simulation, 20,000 draws, seed 20261220, reproduces the old 0.84; old plan at new A1 gives 0.52 (0.21 at 0.54); new plan of 100 groups per arm gives 0.82, with sensitivity and false-confirmation figures. The sweep's 0.52 was used only as a pointer and is matched by the new run."
     - "Current grade: says what Centola, Ye and Mlakar change and do not change."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  checked:
+    - "Findings handled: sweep g3 F6-1 (Mlakar design, counts, A1) and F6-2 (Centola counts), sweep g1 Ye supplement twin. None left open."
+    - "Centola bullet against centola-2018-tipping-points (verified): 194 people, 10 groups of 20 to 30, five paired trials (Method, pp. 4-5; supplement p. 12); about 6% uptake below 25%, majority in all five groups at 25% to 31% (Key findings, p. 5); 21% largest failure and 25% smallest success (Figure 1 caption p. 9, Figure S5 caption p. 22); not universal (p. 6). Match."
+    - "Ye bullet against ye-2021-inertia-trend-seeking (verified): 2, 3 or 4 bots of 12; 16 of 20 regulars all chose the alternative at some round; 6 of 7, 4 of 6, 6 of 7 by bot count (Supplementary Table 1, tallied by the note); 3 stubborn players, all two-bot groups, two switched back and one ended split (Supplementary Note 1, p. 4); same group as Mlakar. Match."
+    - "Mlakar bullet against mlakar-2026-consistent-minorities-tipping (verified): groups of 12, invented names Tao and Eta, 24-round cap, bonus decaying to zero; 3 bots consistent, 4 bots inconsistent at 25% average; 56 groups per arm; preregistered; 37/56 and 28/56 main outcome, 30/56 and 22/56 preregistered full conversion; confidence and uncompromising paths; same game and authors as Ye. Match."
+    - "Power: re-ran /tmp/claude-0/s/111493159849/scratchpad/tb2/power_tags.py (seed 20261220, 20,000 draws). Script matches the stated design and rule: Agresti-Caffo (x+1)/(n+2) Wald on p_P - 0.5 p_N at one-sided 0.05; rank-sum normal approximation under A3; confirmation only if precondition (f) holds. Output: 0.842 at p_N 0.8, p_P 0.20, n 45 (file 0.84); 0.522 and 0.206 at p_N 0.66 and 0.54, n 45 (file 0.52, 0.21); n 100: 0.824 at A1 and A2 (0.82), 0.447 at p_P 0.25 (0.45), 0.999 at 0.10 (0.999), 0.363 at p_N 0.54 (0.36), 0.763 at p_N 0.54 and p_P 0.10 (0.76); false confirmation 0.046 and 0.044 (match); premise (f) 1.000 and 0.765 (file 1.00 and 0.77)."
+    - "Independent check, own script (exact binomial enumeration of condition 1 with precondition f; condition 2 never binds in the run above, joint equals condition 1 with f): 0.841, 0.522, 0.203 at n 45; 0.825, 0.448, 0.999, 0.364, 0.757, 0.047, 0.046 at n 100; premise (f) 0.999 and 0.759. The simulated 0.77 for the premise is 0.76 exactly; both fit about one run in four. No change made: the file reports the simulation, and the reading is unchanged."
+    - "Knock-on figures: 2 x 120 x 15 = 3,600; 2 x 20 x 13 = 520; 2 x 10 x 20 = 400; total 4,520. 120 enrolled with up to 17% lost (20 of 120 is 16.7%) leaves 100, the precondition (e) floor. Precondition (d) allows up to 20% lost per arm; a loss between 17% and 20% passes (d) and fails (e), which ends the run as not run, consistent with the rule. 6 months to run is a planning figure, not a sourced number. A2 removes 70% of tipping at A1 (0.20 of 0.66). Current grade: 45 to 100 analysable groups is more than double."
+    - "Reopen bar: tested section located; untested claim (library grep three term sets, committed minorit with partisan or identity label, tipping with party or identity labels, bots with partisan: only ehret-2022, cited, and two feed studies); window in the Hypothesis sentence; two numbered one-sided Confirms; Refutes every other result; seven-part not-run precondition; power with labelled assumptions, recomputed; Searched section; Current grade says what each near-test changes; grade hypothesis."
+    - "Linked cards and claims: grade labels match (committed-minorities contested, critical-mass contested, ingroup-and-outgroup solid, committed-minorities-flip-conventions contested). All cited source notes verified true and status verified."
+    - "Own words: no 7-token run shared with the OpenAlex abstracts of centola-2018, ye-2021 or mlakar-2026 (script, whole body)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200, abstract)"
+    - "https://api.openalex.org/works/doi:10.1038/s41467-021-25953-1 (200, abstract)"
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9 (200, abstract)"
+    - "Library notes centola-2018-tipping-points, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping at the sections cited"
 ---
 
 Part of [[frontier-movements-and-mobilization]].

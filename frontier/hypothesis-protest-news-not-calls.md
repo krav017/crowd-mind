@@ -62,6 +62,16 @@ recheck_r6:
     - "https://osf.io/ne93f/download (HTTP 200, 37-page PDF, pp. 1, 2, 11 to 13 read; page character counts taken)"
     - "https://export.arxiv.org/api/query?id_list=2602.02640 (HTTP 200, abstract)"
     - "https://api.osf.io/v2/preprints/y93s2_v1/ (HTTP 200, abstract)"
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  opened:
+    - "https://osf.io/ne93f/download (HTTP 200; Jost and colleagues preprint PDF, pp. 11-12 extracted)"
+    - "https://export.arxiv.org/api/query?id_list=2602.02640 (HTTP 200; abstract)"
+  items_checked:
+    - "Precondition (b), 'one call classifier with reported accuracy ... was trained only on consensus-coded posts and reached a precision and a recall of .73, with coder agreement of .74 (Fleiss kappa)': PDF p. 12 says the final model, fine-tuned to detect calls for offline protest in German-language Telegram posts, was trained exclusively on consensus-coded data and gave precision and recall of .73, with Fleiss kappa .74. 'Only' matches 'exclusively'; 'one ... with reported accuracy' is no wider than a search that was not run. Outside find, no note; the 0.80 bar is unchanged and rests on no outside figure. Holds."
+    - "Coding bullet, 'One coding precedent': the arXiv 2602.02640 abstract (Threads, 2024 Bluebird protests in Taiwan, 62,321 posts) uses LLM zero-shot annotation and names calls to action among drivers of virality; it models spread, not onset. The narrowed label and the 'call label only' limit match. Holds."
+  verdict: "pass: both skeptic narrowings match the pages opened. No library note is involved (outside finds only, not support). No change made; status stays verified."
 ---
 Part of [[frontier-movements-and-mobilization]].
 
