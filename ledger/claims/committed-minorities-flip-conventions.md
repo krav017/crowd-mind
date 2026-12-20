@@ -5,9 +5,9 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -33,7 +33,7 @@ review:
       - "Andreoni 2021 full text at https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8072257/fullTextXML (PMC8072257), re-fetched 2026-12-14."
       - "andreoni-2021, centola-2018, xie-2011, iacopini-2022, ashery-2025, passaro-2026, ye-2021, mlakar-2026, everall-2025 and ehret-2022 notes: independence_group and author lists re-read."
     confirmed:
-      - "96% sentence now matches: the abstract says the model correctly predicts in 96% of instances when a society will succeed or fail to abandon a detrimental norm; Results give it as 23 of 24 societies. The claim wording ('whether a group would drop a harmful norm') is faithful."
+      - "96% sentence now matches: per the abstract, the model got right, for 96% of cases, whether a group managed to drop its harmful norm or not; Results give it as 23 of 24 societies. The claim wording ('whether a group would drop a harmful norm') is faithful."
       - "Payment facts match Materials and Methods word for word in substance: paid privately in cash, all 31 periods paid, $0.03 per point, $36.10 mean per subject including a $10 show-up fee. 1,020 participants in 54 societies matches Experimental Conditions (and 54 sessions with 1,020 subjects in Materials and Methods). The andreoni-2021 note records the same, with locations."
       - "Recount right. Groups: centola-2018 centola-lab; iacopini-2022, ashery-2025, passaro-2026 baronchelli-naming-game; ye-2021, mlakar-2026 groningen-social-diffusion; ehret-2022 efferson-vogt-lab; xie-2011, andreoni-2021, everall-2025 blank. Baronchelli is an author on centola-2018, iacopini-2022, ashery-2025 and passaro-2026. Xie, Andreoni and Everall author lists share no name with any other listed note. So supporting has 2 independent units (centola-lab; xie-2011); both lists carry 4 labels but 3 independent units (centola-2018 with iacopini-2022 via Baronchelli; xie-2011; andreoni-2021)."
       - "Contested justified: no replication, meta-analysis or large preregistered study of the 25% figure; centola-2018 and ye-2021 show human groups tipped by minorities well under half; andreoni-2021 shows thresholds move with payoffs (23%, 30% and 43% conditions in the full text). Grade not touched."
@@ -101,6 +101,27 @@ skeptic_fix_r6c:
   grade: "contested kept; no grade_history row because the grade did not change. Reconsidered against the solid rule: two independent human units now exist (centola-lab; groningen-social-diffusion), but neither is a replication or meta-analysis, and the only preregistered study, mlakar-2026, is filed as primary-study, registered a consistency contrast at one fixed share, and so tests no threshold near a quarter. The Groningen data also cut against a quarter as the line: Ye saw switches in 6 of 7 groups with 2 bots of 12 (17%), and Mlakar's inconsistent arm, with 2 of 12 seats (17%, computed here from the note's Method) always on the alternative, fully converted 22 of 56 groups."
   wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6c:
+  date: 2026-12-20
+  agent: librarian
+  opened:
+    - "All nine cited notes re-read in full or at the sections that carry the body's numbers: centola-2018, ye-2021, mlakar-2026, xie-2011, iacopini-2022, andreoni-2021, everall-2025, ashery-2025, ehret-2022."
+    - "DECISIONS.md, 2026-12-14 entry on independence groups (hand rule for centola-2018 against baronchelli-naming-game notes)."
+    - "OpenAlex records for all nine DOIs (HTTP 200, 2026-12-20); abstracts served for eight; ehret-2022 abstract taken from PubMed efetch (PMID 36138223). None is marked retracted."
+  checked:
+    - "Centola locator: the note gives 21% largest failure and 25% smallest success at the Figure 1 caption, p. 9, and the Figure S5 caption, p. 22. The body now cites both. Other Centola figures (194 people, 10 groups of 20 to 30, p. 4; five paired trials, p. 5; about 6% uptake below 25% and a majority in all five at 25% to 31%, p. 5; 25% not universal, p. 6) match the note."
+    - "'One independent human experiment now exists' is gone from the body. The search paragraph now calls ye-2021 with mlakar-2026 a second line of human experiments, independent of Centola's lab only, sharing one group, one game and four authors. Both notes say this in Replication and critique, and both carry groningen-social-diffusion. Mlakar's four authors appear in the ye-2021 author list."
+    - "Mlakar counts match the note's Key findings: 37 of 56 against 28 of 56 on the main outcome, 30 of 56 against 22 of 56 on the preregistered full conversion. 'Between about half and two thirds' fits 30/56 (54%) and 37/56 (66%)."
+    - "Ye counts match the note: 16 of 20 at some round; 6 of 7, 4 of 6, 6 of 7 by bot count (Supplementary Table 1, p. 32); 3 of 7 two-bot groups with one player who never moved, two reverting and one split (Supplementary Note 1, p. 4); no preregistration stated."
+    - "Last line: Centola's lab against the Groningen group, the latter counted once, and the DECISIONS 2026-12-14 hand rule stated correctly (centola-2018 and any baronchelli-naming-game note never count as two). iacopini-2022 and ashery-2025 carry that group and list Baronchelli; neither has human subjects (theory and LLM agents)."
+    - "Other body numbers match their notes: about 10% (xie-2011); 31 periods, $0.03 a point, $36.10 mean with a $10 fee, 1,020 people in 54 societies, 96% (andreoni-2021); 13 papers, 10% to 43%, Referee #3 on 12 October 2024, Ejsing 25% to 40% (everall-2025); 2% to 67% (ashery-2025); partisan labels with equal payoffs (ehret-2022)."
+    - "17% arithmetic: 2 of 12 seats is 16.7%, so 17% is right for both the Ye two-bot level and the Mlakar inconsistent arm (8 people, 2 fixed bots and 2 random bots, per the mlakar note's Method). 22 of 56 is the note's full-conversion count for that arm."
+    - "Independence recount by hand: supporting 4 notes in 3 units (centola-lab; xie-2011; groningen-social-diffusion); both lists 6 notes in 4 units, because iacopini-2022 ties to centola-2018 through Baronchelli. Matches the skeptic."
+    - "Grade contested is justified. Two independent human units exist, but none of the cited sources is a replication or meta-analysis, and the one preregistered study, mlakar-2026, is filed as primary-study, registered a consistency contrast at one fixed share, and reports its registered outcome only as a robustness check. So the solid rule is not met for a quarter as a threshold. Not dead: both human lines saw switches with committed shares under half."
+    - "7-token check of the whole file against the OpenAlex abstracts of all cited notes, the ehret-2022 and mercier-2022 PubMed abstracts and the navajas-2018 arXiv abstract (1703.00045): the skeptic's new text shares no run. One run of the andreoni-2021 abstract sat in this file's countersign_2 block, a librarian block; reworded in place on 2026-12-20 with the meaning unchanged. Re-run after the edit: 0 shared runs."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  advisory: "Not blocking. The grade reason in skeptic_fix_r6c uses the Mlakar inconsistent arm as a case below a quarter. The arithmetic is right, but that arm also held 2 bots that switched at random, which the mlakar note says brought average support for the alternative to 25%. It does not isolate a 17% minority. The Ye two-bot result carries that point alone; a later edit could drop or qualify the Mlakar half of the sentence. The grade does not depend on it."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

@@ -5,9 +5,9 @@ claim: Crowd averages are accurate only when individual errors are independent; 
 grade: contested
 supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom]
 opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -29,6 +29,22 @@ skeptic_fix_r6c:
   grade_effect: "none. contested stands: 'only' is still contradicted by three labs, and the harm half now reads narrower, since the Frey majority loss fades in groups of 100 outside hard questions."
   wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
   status_change: "verified to draft; reviewer_agent cleared; last_checked 2026-12-13 to 2026-12-20, for a librarian countersign."
+countersign_r6c:
+  date: 2026-12-20
+  agent: librarian
+  opened:
+    - "frey-2021-sequential-wisdom note, read in full (verified, reviewer skeptic, last_checked 2026-12-20)."
+    - "galton-1907, lorenz-2011, becker-2017, jayles-2017, navajas-2018, farrell-2011, becker-2019, da-2020, almaatouq-2020 and almaatouq-2022 notes, at the lines that carry the body's numbers and descriptions."
+    - "OpenAlex records for all eleven cited DOIs (HTTP 200, 2026-12-20). Abstracts served for nine; navajas-2018 from its arXiv record 1703.00045 (export.arxiv.org API, HTTP 200); galton-1907 has no abstract anywhere checked. None is marked retracted."
+  checked:
+    - "Frey sentence against the note's Key findings: lab, 89.5% against 80.0% (Table 1, p. 4279); online groups of 15, 91.5% against 82.0% (Table 2, p. 4280); groups of 100, 94.3% against 92.1%, p = 0.823; every 100-person group right on the easier items, with independent groups ahead on 6 hard items and influenced groups on 3 (pp. 4280-4281); individual accuracy 71.2% to 74.0%, p = 0.040 (lab), 68.6% to 74.7% (groups of 100), 70.5% to 71.6%, p = 0.409 (groups of 15). Each figure, test and locator matches. Direction checked: the note lists the independent condition first, so 'rose' and 'did not change significantly' are right."
+    - "Frey independence: the note carries no group, and its two authors share no name with lorenz-2011, galton-1907, da-2020 or the Becker papers, so 'a separate team' holds."
+    - "Other body numbers match their notes: 787 guesses, 1,207 lb against 1,198 lb (galton-1907); 144 (lorenz-2011); decentralised gains and centralised losses (becker-2017); France and Japan (jayles-2017); N = 5,180 and four group answers (navajas-2018); a letter on diversity against accuracy (farrell-2011, evidence_type critique); 1,120, 35% and 31% (becker-2019); randomized field test, blind forecasts giving a better consensus (da-2020); 18% lower group error (almaatouq-2020); 2,885 in four data sets (almaatouq-2022)."
+    - "Grade contested is justified. 'Only when independent' is contradicted by becker-2017 and becker-2019 (one lab, centola-lab), jayles-2017 and navajas-2018: three independent units. The harm half has frey-2021 and da-2020 from unrelated teams but no replication, meta-analysis or large preregistered study, and the Frey majority loss now reads as small-group or hard-item only. Real evidence on both sides, so not solid and not dead."
+    - "Lists: all seven supporting and opposing notes are verified true with status verified."
+    - "7-token check of the whole file against the abstracts above, plus the ehret-2022 and mercier-2022 PubMed abstracts: 0 shared runs."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

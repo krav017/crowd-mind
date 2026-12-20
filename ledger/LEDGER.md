@@ -22,16 +22,16 @@
 | [[bubbles-are-identifiable-in-advance]] | Asset bubbles can be identified before they burst | contested | 5 | 4 | verified | 2026-12-13 |
 | [[bystander-apathy]] | Bystanders in groups do not help | contested | 4 | 3 | verified | 2026-12-13 |
 | [[collective-effervescence-bonds-ritual-crowds]] | Synchronized ritual gatherings raise bonding and wellbeing among participants | contested | 5 | 0 | verified | 2026-12-13 |
-| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 4 | 2 | draft | 2026-12-20 |
+| [[committed-minorities-flip-conventions]] | A committed minority near a quarter of a group can flip an established convention | contested | 4 | 2 | verified | 2026-12-20 |
 | [[complex-contagion]] | Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better | contested | 4 | 3 | verified | 2026-12-13 |
 | [[conformist-and-prestige-biased-learning]] | People copy the majority and the prestigious more than chance or payoff alone would predict | contested | 8 | 3 | verified | 2026-12-13 |
 | [[conformity-under-ambiguity-and-unanimity]] | People conform under ambiguity and under unanimous pressure | contested | 4 | 4 | verified | 2026-12-13 |
 | [[crowd-crushes-come-from-density-not-panic]] | Crowd disasters come from density and design failures, not from stampeding panic | contested | 10 | 2 | verified | 2026-12-13 |
-| [[crowd-wisdom-needs-independence]] | Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge | contested | 3 | 4 | draft | 2026-12-20 |
+| [[crowd-wisdom-needs-independence]] | Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge | contested | 3 | 4 | verified | 2026-12-20 |
 | [[crowds-follow-shared-identity-and-norms]] | Crowds act on shared identity and group norms, not mindlessness | contested | 5 | 2 | verified | 2026-12-13 |
 | [[echo-chambers-enclose-most-users]] | Most people online live in ideological echo chambers | contested | 4 | 7 | verified | 2026-12-20 |
 | [[emotional-contagion-through-feeds]] | Emotions spread from person to person through social media feeds | contested | 4 | 2 | verified | 2026-12-13 |
-| [[exchange-after-first-estimates-helps]] | On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average | contested | 4 | 3 | draft | 2026-12-20 |
+| [[exchange-after-first-estimates-helps]] | On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average | contested | 4 | 3 | verified | 2026-12-20 |
 | [[fake-news-exposure-is-concentrated]] | Exposure to and sharing of fake news is concentrated in a small share of users | contested | 8 | 1 | verified | 2026-12-13 |
 | [[false-news-spreads-faster-than-true]] | False news spreads farther and faster than true news | contested | 1 | 4 | verified | 2026-12-13 |
 | [[forecasting-skill-is-real-and-trainable]] | Some people forecast world events with consistent, trainable accuracy | contested | 6 | 1 | verified | 2026-12-13 |

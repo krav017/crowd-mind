@@ -5,9 +5,9 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
@@ -51,6 +51,25 @@ skeptic_fix_r6c:
   grade_effect: "none. contested stands: the discussion route still rests on navajas-2018 alone. becker-2021 stays in opposing as a limit on votes, with its scope and its tie to becker-2017 stated."
   wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6c:
+  date: 2026-12-20
+  agent: librarian
+  opened:
+    - "becker-2021-crowd-classification note, read in full after the skeptic's review_r6sign2 (status verified, reviewer skeptic, 2026-12-20; findings unchanged since review_r6sign)."
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes; printed page numbers equal PDF pages): 6.3 and 9.3 with N = 26 and N = 33 on p. 15; percentile thresholds on p. 18; 72%, 55% and 68% on p. 21."
+    - "becker-2019, becker-2017, jayles-2017, navajas-2018, gurcay-2015, mercier-2022, lorenz-2011 and almaatouq-2022 notes, at the lines that carry the body's numbers."
+    - "OpenAlex records for all nine cited DOIs (HTTP 200, 2026-12-20). Abstracts served for seven; mercier-2022 from PubMed efetch (PMID 34620497); navajas-2018 from its arXiv record 1703.00045 (export.arxiv.org API, HTTP 200), which the skeptic could not obtain. None is marked retracted."
+  checked:
+    - "Split stated right. Vote-only experiment: preregistered, 20 subjects a trial, 5 tasks x 3 thresholds x 4 replications = 60 trials, no numbers exchanged; wrong-start groups (N = 26) down 6.3 points, right-start (N = 33) up 9.3 (note, Method and Key findings, pp. 15-16). Reanalysis: Lorenz 2011, Gurcay 2015 and Becker 2017 data, no vote in the originals, thresholds set after the fact at every percentile from 1% to 99%, no no-exchange comparison in either analysis (note, Method, pp. 18-19; Replication and critique). All match."
+    - "Mean improved in 72%, 55% and 68% of trials: in the note's Key findings, section 5.2, which the note pages as pp. 19-21; the preprint puts the sentence on p. 21, so the claim's 'pp. 20-21' covers it."
+    - "Independence: becker-2017 is first-authored by Becker and is one of the three reanalysed sets; becker-2021, becker-2017 and becker-2019 all carry centola-lab. The body says becker-2021 is not independent of the support. Right."
+    - "Other body numbers match their notes: 1,120 people, 24 networks, 35% and 31%, no registry named (becker-2019); France and Japan (jayles-2017); N = 5,180 and four group answers (navajas-2018); individual-level tests after chat (gurcay-2015); 1,958 visitors, rooms of 20 to 208, all six Elevators groups, World Cup two up and two down, a shared low start (mercier-2022); 144 (lorenz-2011); 2,885 in four data sets (almaatouq-2022)."
+    - "Grade contested is justified. The averaged-estimate route has becker-2019 (large-preregistered, with an internal replication) plus jayles-2017 from another lab, but the sentence also covers small-group discussion, which rests on navajas-2018 alone; mercier-2022 falls outside both routes. becker-2021 adds a limit on votes, not a new independent unit."
+    - "Lists: all seven supporting and opposing notes are verified true with status verified."
+    - "7-token check of the whole file against the abstracts above: 0 shared runs. Against the becker-2021 preprint text, one run, the list 'in 72%, 55% and 68% of trials', which is numbers and function words only; not counted as copied prose."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  advisory: "Not blocking. The 72%, 55% and 68% figures sit on preprint p. 21; a later edit could give that single page instead of pp. 20-21."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 
