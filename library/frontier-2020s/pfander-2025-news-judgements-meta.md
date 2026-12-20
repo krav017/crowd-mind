@@ -14,17 +14,17 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "It pooled 303 effect sizes from 67 experimental articles in which"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "It pooled 303 effect sizes, taken from 67 experimental articles in which"
-    - before: "- True news was rated more accurate than false news: Cohen's d"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Accuracy ratings were higher for true news than for false news,"
 review_wording_r6:
   date: 2026-12-19
@@ -32,9 +32,10 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Ordinary readers can tell true news from fact-checked false news. When they err, they err toward doubt, not toward belief.
+Ordinary readers can separate true news from false news that has been fact-checked. When they err, they err toward doubt, not toward belief.
 
 ## Method
 A systematic literature review with a preregistered meta-analysis. It pooled 303 effect sizes, taken from 67 experimental articles in which participants rated the accuracy of true headlines and of false headlines that fact-checkers had flagged. The pooled sample is 194,438 participants from 40 countries on 6 continents.

@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Atwood, Schachner and Mehr 2022 expectancy critique (abstract opened at OpenAlex)"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across experiments, acting in time with other people makes participants more prosocial, in what they say they feel and in what they do.
 
 ## Method
-Meta-analysis of 60 published and unpublished experiments. Each compared a synchrony condition with at least one control condition. Synchrony means movements or sensations of two or more people that overlap in time and form. Abstract read on OpenAlex.
+Meta-analysis of 60 published and unpublished experiments. Each set a synchrony condition against one or more control conditions. Synchrony means an overlap, in time and in form, between the movements or sensations of at least two people. Abstract read on OpenAlex.
 
 ## Key findings
 - A medium effect of synchrony on prosociality.

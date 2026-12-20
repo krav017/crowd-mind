@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Panic is a specific, definable behaviour with specific conditions. It is not the general response of people in danger, and earlier ideas about it had no empirical base.
 
 ## Method
-A comparative analysis of particular instances of panic, using field data gathered by the Disaster Team of the National Opinion Research Center together with other documentary sources. The abstract was read on OpenAlex (https://api.openalex.org/works/doi:10.1086/221536). It gives no count of cases or interviews.
+A comparative analysis of particular instances of panic. The field data came from the National Opinion Research Center's Disaster Team and were used together with other documentary sources. The abstract was read on OpenAlex (https://api.openalex.org/works/doi:10.1086/221536). It gives no count of cases or interviews.
 
 ## Key findings
 - Panic is defined narrowly: sharp fear, then loss of self-control, then flight that ignores both other people and reason. It is the opposite of organised group activity.

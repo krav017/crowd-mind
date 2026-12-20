@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: mercier-sperber
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People rely heavily on what others tell them. That reliance exposes them to honest mistakes and to deliberate deception. The authors claim humans carry a set of mental mechanisms that filter incoming messages, so that communication stays worth having despite this risk. They name the set epistemic vigilance.
 
 ## Method
-A theoretical paper. It gathers no new data. It surveys arguments and findings from philosophy, linguistics, cognitive psychology and the social sciences, then shows how the proposed mechanisms would operate in individual thinking and in social life.
+A theoretical paper. It gathers no new data. It surveys arguments and findings from four fields (cognitive psychology, linguistics, philosophy and the social sciences), then shows how the proposed mechanisms would operate in individual thinking and in social life.
 
 ## Key findings
 - The paper is a proposal, not a test. It reports no effect sizes or samples.

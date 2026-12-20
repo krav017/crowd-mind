@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: pontiff-arbitrage-costs
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; the one-quarter figure is in the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Where arbitrage costs more, prices sit further from value. Closed-end funds show it, because the value of what a fund holds is published.
@@ -32,7 +33,7 @@ Observational cross-section of closed-end funds. The gap between a fund's market
 
 ## Key findings
 - The gap is larger for funds whose portfolios are hard to replicate.
-- It is larger for funds that pay smaller dividends, for funds with lower market value, and when interest rates are high.
+- It is larger for funds that pay smaller dividends, for funds with lower market value, and in periods of high interest rates.
 - These factors predict the size of the gap, not whether the fund trades at a discount or a premium.
 - Together they explain about a quarter of the cross-sectional variation in mispricing.
 - The author reads the result as fitting noise-trader models.

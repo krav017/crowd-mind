@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "editors Hogg and Tindale confirmed on the book record https://api.crossref.org/works/10.1002/9780470998458; abstract is section headings only, so the note must not be counted as separate evidence"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A handbook chapter that reviews crowd psychology from the classic models to models that treat the crowd as social and meaningful. It is the standard short statement of the case against the group mind from the social identity school.
 
 ## Method
-Narrative review. The Crossref record confirms title, author, book, pages and year. The only abstract available (OpenAlex) lists the section headings: the challenge of crowd psychology, classic models of the crowd, models of crowd sociality, conclusion. I did not read the full text, so the detailed arguments are not reproduced here.
+Narrative review. The Crossref record confirms title, author, book, pages and year. The only abstract available (OpenAlex) lists four section headings: the challenge that crowd psychology presents, the classic crowd models, the models of crowd sociality, and a conclusion. I did not read the full text, so the detailed arguments are not reproduced here.
 
 ## Key findings
 - The chapter is organised as a contrast between "classic models" and "models of crowd sociality". That structure is read from the record.

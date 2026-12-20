@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "GOV.UK content API re-opened: press release, Prime Minister's Office, No 10, Boris Johnson, first published 12 July 2021 17:47, no later update. Body matches every finding: Step 4 on 19 July, majority of restrictions to end, four tests met, four-week delay, school bubbles end, face coverings expected and recommended, isolation exemption from 16 August, 28,421 cases, 461 admissions, 2,352 in hospital, 1 in 160. The note states it is a plan, not a record. Organisation is listed on the page as 'Prime Minister's Office, No 10'; same body."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The UK government confirmed that England would move to Step 4 of its roadmap out of lockdown on Monday 19 July 2021, ending most COVID-19 restrictions and moving to guidance based on personal responsibility.
@@ -33,8 +34,8 @@ Official press release. Opened through the GOV.UK content API (URL above), which
 ## Key findings
 From the page body:
 - Step 4 goes ahead as planned on Monday 19 July 2021. The page says most covid restrictions will end on that date. It is a statement of plan, published a week ahead.
-- The government's four tests for easing were judged met.
-- Step 4 had been delayed by four weeks so more adults could be vaccinated.
+- The four tests the government had set for easing were judged met.
+- Step 4 had been delayed by four weeks to allow time to vaccinate more adults.
 - After Step 4: no instruction to work from home, school bubbles end from 19 July, and face coverings are expected and recommended in crowded indoor spaces rather than required by law.
 - Self-isolation stays a legal duty for positive cases and contacts. From 16 August, under-18s and double-vaccinated adults who are contacts are exempt.
 - Figures given for England as of 12 July 2021: 28,421 new positive cases, 461 hospital admissions with covid, 2,352 patients in hospital. ONS estimate: 1 in 160 people infected.

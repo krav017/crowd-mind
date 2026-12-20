@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Different kinds of content spread by different mechanics. For politically controversial hashtags, each repeated exposure keeps adding to the chance of adoption. For idioms and neologisms, exposures after the first add little.
@@ -29,7 +30,7 @@ Observational study of hashtag adoption on Twitter. The authors built a network 
 - Topics differ in persistence, not only in stickiness.
 - Political hashtags were especially persistent.
 - Twitter idioms and neologisms were especially non-persistent.
-- The authors describe this as the first large-scale validation of the complex contagion principle.
+- The authors call this the first time the complex contagion principle was validated at large scale.
 - Early-adopter network structure also differed by topic.
 
 ## Replication and critique

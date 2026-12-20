@@ -14,20 +14,21 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The best-known proof of facial feedback did not replicate. In the 1988 study, people holding a pen in the teeth, which forces a smile-like shape, rated cartoons funnier than people holding it in the lips. A coordinated rerun found no such difference.
 
 ## Method
-A Registered Replication Report: 17 laboratories each ran a direct replication of Study 1 of the 1988 paper under one protocol vetted in advance. The results were pooled in a meta-analysis of the difference in funniness ratings between the smile and pout conditions. The record lists 55 authors; the first four are given above. Record and abstract read at Crossref and OpenAlex.
+A Registered Replication Report: 17 laboratories each ran a direct replication of Study 1 of the 1988 paper under one protocol vetted in advance. The results were pooled in a meta-analysis of how funniness ratings differed between the smile condition and the pout condition. The record lists 55 authors; the first four are given above. Record and abstract read at Crossref and OpenAlex.
 
 ## Key findings
-- The original study reported a difference of 0.82 units on a 10-point scale.
-- The pooled replication difference was 0.03 units, with a 95% confidence interval from -0.11 to 0.16.
+- The original study reported a 0.82-unit difference on a scale of 10 points.
+- The pooled replication difference was 0.03 units; the 95% confidence interval ran from -0.11 to 0.16.
 - The interval includes zero and excludes the original estimate.
 
 ## Replication and critique

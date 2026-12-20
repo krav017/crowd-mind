@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -40,7 +40,7 @@ review:
   - verdict: fail
     date: 2026-12-13
     reasons:
-      - "Method misdescribed. The note said the tweet text of each rumor was scored. The paper scores the replies to each cascade's root tweet (Introduction; Materials and methods, Calculation of scores for sentiment and emotions: every reply to a cascade's root tweet is cleaned, split into words and matched to the NRC lexicon; Sentiment: the score measures polarity in replies). The Thesis and the map section read the result as a property of rumor wording, which the study did not measure."
+      - "Method misdescribed. The note said the tweet text of each rumor was scored. The paper scores the replies to each cascade's root tweet (Introduction; Materials and methods, the subsection on how sentiment and emotion scores were calculated: every reply to a cascade's root tweet is cleaned, split into words and matched to the NRC lexicon; Sentiment: the score measures polarity in replies). The Thesis and the map section read the result as a property of rumor wording, which the study did not measure."
       - "The reviewer has corrected the factual description in place (Thesis, Method, Limits, map section) so that readers of this draft are not misled. Because the correction changes what the note claims, it is substantive content written by the reviewer and cannot be verified by the same reviewer. The librarian must re-check the corrected Thesis, Method and 'What it changes in the map' against PMC8608927 and resubmit."
       - "Owner to reconsider: the Limits line comparing with brady-2021-social-learning-outrage should say that this study measures emotion in replies, while outrage studies usually score the post; the two are not direct tests of the same thing."
     checks:
@@ -55,7 +55,7 @@ librarian_update:
   - date: 2026-12-13
     by: librarian
     checks:
-      - "Full text re-opened through NCBI efetch (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8608927). Reviewer's correction confirmed at location: Introduction (sentiment and emotions extracted from replies to rumor cascades); Calculation of scores for sentiment and emotions (every reply to a cascade's root tweet is cleaned, split into words and looked up in the NRC lexicon); Sentiment (score measures polarity in replies); Bipolar emotion pairs (fractions of words in the reply tweets)."
+      - "Full text re-opened through NCBI efetch (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8608927). Reviewer's correction confirmed at location: Introduction (sentiment and emotions extracted from replies to rumor cascades); the subsection on how sentiment and emotion scores were calculated (every reply to a cascade's root tweet is cleaned, split into words and looked up in the NRC lexicon); Sentiment (score measures polarity in replies); Bipolar emotion pairs (fractions of words in the reply tweets)."
       - "Numbers re-read at location and kept: 126,301 cascades, 2,448 rumors, more than 4.5 million retweets, about 3 million users (Data collection); 61.44%, 37.58% and 4.81% relative to true rumors (Results, Analysis of sentiment; the abstract gives the first two without the 'compared to true rumors' frame); five organisations (Introduction) versus six named (Fact-checking); associations only (Discussion, limitations)."
       - "Reverse-timing limit added by the skeptic is supported: the Discussion cites an argument that the tweet comes before the cascade, which applies to a root tweet, not to replies."
     changes:
@@ -63,6 +63,7 @@ librarian_update:
       - "Key findings: the trust, anticipation and anger bullet now says reply words; added the opposite, smaller pattern for surprise, fear and disgust and the null for joy versus sadness (Results, Analysis of emotions); noted that emotions enter as four bipolar pairs."
       - "Replication and critique: Brady comparison rewritten. brady-2017-moral-contagion scores the wording of the shared post; brady-2021-social-learning-outrage scores outrage in users' own posts and studies learning, not spread. Neither measures reply tone, so this paper is not a test of the same thing. Comparison with vosoughi-2018-true-false-news added, which also scored replies."
       - "Resubmitted for skeptic re-sign. Status left at draft: the validator rejects status reviewed with an empty reviewer_agent, and the librarian does not fill the reviewer field. The skeptic sets status and reviewer_agent on re-sign."
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On Twitter, the emotional words in the replies to a fact-checked rumor are associated with how far and how long the rumor spreads, and the pattern differs for false and true rumors. Compared with true rumors, false rumors whose replies use more positive words, or words tied to trust, anticipation or anger, spread further. The scores describe the replies, not the wording of the rumor itself. The paper's abstract and Discussion talk about the language "embedded" in rumors, but the Methods score replies, so the Methods govern how the result is read here.
@@ -70,7 +71,7 @@ On Twitter, the emotional words in the replies to a fact-checked rumor are assoc
 ## Method
 Record opened at Crossref (https://api.crossref.org/works/10.1038/s41598-021-01813-2): three authors, Scientific Reports volume 11, article 22721, 22 November 2021, no update or retraction notice (Crossref lists an open peer review link). OpenAlex (https://api.openalex.org/works/doi:10.1038/s41598-021-01813-2, W3209046546) agrees, is_retracted false. Abstract read on both. Full text read in PubMed Central, PMC8608927, through NCBI efetch (https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8608927) on 2026-12-13.
 
-Design. Observational regression on 126,301 English-language rumor cascades on Twitter from 2006 to 2017, belonging to 2,448 rumors, with more than 4.5 million retweets by about 3 million users, each matched to a fact-check (abstract; Materials and methods, Data collection). The data are the cascade set of [[vosoughi-2018-true-false-news]], used with Twitter's permission (Materials and methods, Data collection). The replies to each cascade's root tweet, not the root tweet itself, were scored for positive or negative sentiment and for eight basic emotions with the NRC emotion lexicon, a dictionary method (Introduction; Materials and methods, Calculation of scores for sentiment and emotions, and Sentiment). The eight emotions entered the models as four opposed pairs, because the eight shares are linearly dependent (Results, Analysis of emotions; Materials and methods, Bipolar emotion pairs). Outcomes were cascade size, lifetime and structural virality.
+Design. Observational regression on 126,301 English-language rumor cascades on Twitter from 2006 to 2017, belonging to 2,448 rumors, with more than 4.5 million retweets by about 3 million users, each matched to a fact-check (abstract; Materials and methods, Data collection). The data are the cascade set of [[vosoughi-2018-true-false-news]], used with Twitter's permission (Materials and methods, Data collection). The replies to each cascade's root tweet, not the root tweet itself, were scored for positive or negative sentiment and for eight basic emotions with the NRC emotion lexicon, a dictionary method (Introduction; Materials and methods, the subsection on how sentiment and emotion scores were calculated, and Sentiment). The eight emotions entered the models as four opposed pairs, because the eight shares are linearly dependent (Results, Analysis of emotions; Materials and methods, Bipolar emotion pairs). Outcomes were cascade size, lifetime and structural virality.
 
 ## Key findings
 - Sentiment and emotion words in the replies are associated with differences between true and false cascades (abstract; Methods for the reply scoring).

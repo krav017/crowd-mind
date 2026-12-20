@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: navco
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,17 +24,18 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "set independence_group to navco: publisher page says the author supervised the NAVCO 3.0 project"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Whether a movement stays nonviolent is not fixed at the start. Repression and concessions both push it toward violence. Inclusive, non-hierarchical organisation helps it hold discipline.
 
 ## Method
-A monograph published in October 2016 by a practitioner institute. It combines quantitative analysis of thousands of nonviolent and violent actions with a comparison of three campaigns from the Color Revolutions. Publisher abstract read on the ICNC page. Full text not read; data sources and estimates are not recorded here.
+A monograph published in October 2016 by a practitioner institute. It pairs quantitative analysis of thousands of actions, both violent and nonviolent, with a comparison of three campaigns from the Color Revolutions. Publisher abstract read on the ICNC page. Full text not read; data sources and estimates are not recorded here.
 
 ## Key findings
 - Repression consistently precedes movement violence.
 - Government concessions also precede it.
-- Campaigns structured in an inclusive and non-hierarchical way keep better discipline.
+- Campaigns keep better discipline when their structure is inclusive and not hierarchical.
 - No numbers appear in the abstract.
 
 ## Replication and critique

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Crossref record and OpenAlex abstract re-fetched; volume 49(1), start page 90, null result on yard signs match."
     - "Fix: removed 'in one election'; the abstract does not say how many elections were analysed."
     - "evidence_type replication is kept because the paper is an attempted replication, but it FAILED. It must never be counted as the replication that lifts a card to solid."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 If people display ties to winners and hide ties to losers, supporters of a winning candidate should keep their yard signs up longer than supporters of a loser. They did not.
 
 ## Method
-A conceptual replication of [[cialdini-1976-basking-reflected-glory]] outside sport. The study analysed displays of yard signs for winning and losing candidates for public office. Abstract read at OpenAlex; record confirmed at Crossref, which lists the start page only. The abstract gives no counts of signs or households.
+A conceptual replication of [[cialdini-1976-basking-reflected-glory]] outside sport. The study analysed displays of yard signs for candidates for public office, both winners and losers. Abstract read at OpenAlex; record confirmed at Crossref, which lists the start page only. The abstract gives no counts of signs or households.
 
 ## Key findings
 - No basking effect appeared in yard sign displays.

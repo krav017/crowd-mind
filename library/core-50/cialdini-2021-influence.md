@@ -14,10 +14,11 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 People facing too much information decide by shortcuts. A small set of cues reliably triggers agreement. These shortcuts usually serve people well, which is why sellers and fundraisers can exploit them. The 2021 edition lists seven: reciprocation, commitment and consistency, social proof, liking, authority, scarcity, and unity.
@@ -36,7 +37,7 @@ A trade book that blends published experiments with field observation. Per the s
 ## Replication and critique
 - It is a synthesis, not a study. Each principle stands or falls on its own evidence.
 - Door-in-the-face: a direct replication of the 1975 study found compliance rates close to the original (Genschow et al., 2021, 10.1037/pspa0000261; abstract read on OpenAlex).
-- Scarcity: a meta-analysis of 416 effect sizes from 131 studies finds that the best scarcity cue depends on the product: demand-based for utilitarian goods, supply-based for experiences, time-based for high-involvement goods. The abstract read on OpenAlex gives no pooled effect size (Barton, Zlatevska and Oppewal, 2022, 10.1016/j.jretai.2022.06.003).
+- Scarcity: a meta-analysis that pooled 416 effect sizes, taken from 131 studies, finds that the best scarcity cue depends on the product: demand-based for utilitarian goods, supply-based for experiences, time-based for high-involvement goods. The abstract read on OpenAlex gives no pooled effect size (Barton, Zlatevska and Oppewal, 2022, 10.1016/j.jretai.2022.06.003).
 - Social proof: a meta-analysis of 297 studies finds descriptive norms act on behaviour more than injunctive norms do (Melnyk et al., 2019, 10.1027/2151-2604/a000352; abstract read on OpenAlex).
 - Social proof does not always beat a plain appeal in the field. A replication of the hotel towel studies in two German hotels (N = 724 and N = 204) found that descriptive-norm messages raised reuse over no message but did no better than a standard environmental message (Bohner and Schlueter, 2014, 10.1371/journal.pone.0104086; abstract read at https://api.openalex.org/works/doi:10.1371/journal.pone.0104086).
 - Authority leans on Milgram, whose interpretation is contested; see [[milgram-1974-obedience]] and [[haslam-2012-contesting-conformity]].

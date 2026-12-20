@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: music-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1111/j.1756-8765.2009.01030.x; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "removed 'same song set and platform': the abstract states 48 songs and a web experiment, not that the songs were the same"
     - "evidence_type replication kept: same-lab replication, shares the music-lab independence_group"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Music Lab result repeats with a different pool of participants.
 
 ## Method
-A web-based multiple-worlds experiment by the original team. 2,930 participants listened to, rated and downloaded 48 songs by little-known bands. The pool differed from the 2006 one in demographics, behaviour and preferences. Record and abstract opened on OpenAlex.
+A web-based multiple-worlds experiment by the original team. It had 2,930 participants, who listened to 48 songs by little-known bands, rated them and downloaded them. The pool differed from the 2006 one in demographics, behaviour and preferences. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - Individual-level and collective-level results were similar to those in [[salganik-2006-music-lab]].

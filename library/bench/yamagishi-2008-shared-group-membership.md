@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People favour in-group members because they expect the group to work as a system of mutual help. Generosity is the entry ticket. Take away the chance of being recognised as a member and the favouritism goes.
 
 ## Method
-A dictator game experiment with two conditions. In the common knowledge condition both parties knew each other's group. In the unilateral condition only the giver knew the recipient's group, and the recipient could not know the giver's. A rival fear-greed model of social identity predicts favouritism in both. The group heuristic model predicts it only under common knowledge. Record and abstract were read via OpenAlex. The abstract gives no sample size.
+A dictator game experiment run under two conditions. Under common knowledge both parties knew each other's group. In the unilateral condition only the giver knew the recipient's group, and the recipient could not know the giver's. A rival fear-greed model of social identity predicts favouritism in both. The group heuristic model predicts it only under common knowledge. Record and abstract were read via OpenAlex. The abstract gives no sample size.
 
 ## Key findings
 - The results supported the group heuristic model.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "added to Replication and critique: Park, Blumenstock and Macy 2018 on strong long-range ties"
   redteam:
     - "2026-12-13 red-team re-audit: minor; the Park 2018 mention said no source note existed, but the note exists; replaced with a wikilink"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Acquaintances matter more than their low intimacy suggests. Close friends tend to know the same people, so their circles overlap. Weak ties overlap less, so they are the links that connect separate groups and carry information and opportunity between them.
@@ -40,7 +41,7 @@ Theoretical argument in network sociology. The abstract states the core premise:
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction (OpenAlex). The idea has been tested at scale, with mixed results. [[rajkumar-2022-weak-ties-causal]] gives experimental support but finds an inverted U, not a straight line. [[gee-2017-strong-ties-job-finding]] and [[gee-2017-paradox-weak-ties]] find that weak ties win only because there are more of them; one strong tie helps more than one weak tie. [[aral-2011-diversity-bandwidth]] shows bridging ties can deliver less novelty because little flows through them. [[kim-2023-weak-ties-review]] questions whether weak ties are in fact bridges. Added by the skeptic: [[park-2018-long-range-ties]] (abstract opened at https://api.openalex.org/works/doi:10.1126/science.aau9735) studied 11 population-scale networks, with 56 million Twitter users and 58 million mobile phone subscribers. Long-range ties were nearly as strong as ties inside a small circle of friends. That challenges the premise that bridges are weak.
+No retraction (OpenAlex). The idea has been tested at scale, with mixed results. [[rajkumar-2022-weak-ties-causal]] gives experimental support but finds an inverted U, not a straight line. [[gee-2017-strong-ties-job-finding]] and [[gee-2017-paradox-weak-ties]] find that weak ties win only because there are more of them; one strong tie helps more than one weak tie. [[aral-2011-diversity-bandwidth]] shows bridging ties can deliver less novelty because little flows through them. [[kim-2023-weak-ties-review]] questions whether weak ties are in fact bridges. Added by the skeptic: [[park-2018-long-range-ties]] (abstract opened at https://api.openalex.org/works/doi:10.1126/science.aau9735) studied 11 population-scale networks; they covered 56 million users of Twitter and 58 million subscribers to mobile phones. Long-range ties were nearly as strong as ties inside a small circle of friends. That challenges the premise that bridges are weak.
 
 ## What it changes in the map
 This is the origin of the weak-tie claim, and it is theory, not proof. The map should cite it for the mechanism and cite later work for the evidence and the limits.

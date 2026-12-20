@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,12 +27,13 @@ review:
       scope: "library sign-off, phase 5"
       checks:
         - "OpenAlex abstract re-fetched (typed editorial, gold open access) and Crossref (journal article, Methods in Psychology, article 100286, December 2026, five authors, no abstract). The paradigm critique, the high-stakes health example, the stage-specific versus system efficacy distinction and the outline of methods all match the abstract. The note says plainly that the full text was not opened."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Most misinformation research shows people short claims or headlines chosen by researchers and asks whether they are true. That design supports strong conclusions about one stage, judging a short claim, but says little about whether people are protected in real, high-stakes decisions.
 
 ## Method
-Conceptual and methodological argument, no new data. The authors set out a multi-stage model of how misinformation is processed and separate two kinds of success: stage-specific efficacy (an intervention improves the outcome measured at one sampled stage) and system efficacy (it improves a real outcome in a setting and time frame where all stages operate together). Abstract read on OpenAlex; Crossref record (https://api.crossref.org/works/10.1016/j.metip.2026.100286) confirms title, authors and venue and has no abstract. OpenAlex types it as an editorial; Crossref as a journal article. Issue date December 2026.
+Conceptual and methodological argument, no new data. The authors set out a multi-stage model of how misinformation is processed and separate two kinds of success: stage-specific efficacy (an intervention improves the outcome measured at one sampled stage) and system efficacy (it improves a real outcome when the setting and the time frame let all stages operate together). Abstract read on OpenAlex; Crossref record (https://api.crossref.org/works/10.1016/j.metip.2026.100286) confirms title, authors and venue and has no abstract. OpenAlex types it as an editorial; Crossref as a journal article. Issue date December 2026.
 
 ## Key findings
 From the abstract.

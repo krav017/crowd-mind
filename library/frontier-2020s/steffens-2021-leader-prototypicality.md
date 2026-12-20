@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: social-identity-leadership
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "corrected the author overlap of the 2024 replication (four of five, not the same five)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Leaders are more effective when followers see them as embodying the group's shared identity. The authors pool the evidence on this leader group prototypicality and test four new hypotheses about when it matters.
@@ -31,7 +32,7 @@ Leaders are more effective when followers see them as embodying the group's shar
 A random-effects meta-analysis with k = 128 and N = 32,834. Outcomes include evaluations of the leader and behavioural measures. Moderators: whether prototypicality is defined as the group's ideal type or its average member, group longevity, formal versus non-formal leadership roles, follower identification with the group, and the leader's group-serving behaviour. Crossref gives online publication in October 2020 and print in February 2021, volume 11, issue 1.
 
 ## Key findings
-- A moderate-to-large effect of prototypicality across evaluative and behavioural outcomes.
+- Prototypicality has a moderate-to-large effect across evaluative and behavioural outcomes.
 - Stronger when prototypicality means the ideal type, not the average member.
 - Stronger in longer-lived groups and for people in formal leadership roles.
 - Not dependent on the prototype setting the group apart from out-groups.

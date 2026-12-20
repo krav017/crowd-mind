@@ -14,21 +14,22 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: navco
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Nonviolent campaigns beat armed ones because more kinds of people can join them. Wide participation makes a campaign harder to crush, more disruptive, and more likely to pull police, soldiers and officials away from the regime.
 
 ## Method
-A book that pairs statistics on resistance campaigns from 1900 to 2006 with country case studies. The Open Library record was opened and gives authors, publisher, first publication year 2011 and a publisher description. The data come from the same campaign dataset as the 2008 article, [[stephan-2008-why-civil-resistance-works]].
+A book that pairs statistics on resistance campaigns, covering 1900 to 2006, with country case studies. The Open Library record was opened and gives authors, publisher, first publication year 2011 and a publisher description. The data come from the same campaign dataset as the 2008 article, [[stephan-2008-why-civil-resistance-works]].
 
 ## Key findings
 - Per the publisher description, nonviolent campaigns in 1900 to 2006 reached their stated goals more than twice as often as violent ones.

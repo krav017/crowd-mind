@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Textbook arbitrage needs no capital and carries no risk. Real arbitrage needs capital, is risky, and is run by a few specialists with other people's money. So arbitrage can fail exactly when prices are furthest from value.
@@ -35,7 +36,7 @@ A theoretical model with no new data. The abstract says arbitrageurs work with o
 - Nearly every real arbitrage trade ties up capital and carries risk.
 - Professional arbitrage is done by a small number of specialised investors using outside capital.
 - When prices move furthest from fundamental value, arbitrage can stop working.
-- The model indicates where market anomalies are likely to appear and why arbitrage does not remove them.
+- The model indicates where market anomalies are likely to show up and gives the reason arbitrage does not remove them.
 - It is a model. The paper reports no effect sizes.
 
 ## Replication and critique

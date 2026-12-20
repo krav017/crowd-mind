@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: psycorona
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -28,14 +28,15 @@ review:
     - "Author list: the note's 98 names match the 98 named Crossref entries, in the same order."
     - "Numbers traced: 63,336 respondents, 116 countries, 19 March to 6 July 2020 (p. 11); longitudinal subsample 8,031 (pp. 11, 18); volunteer, paid-panel and snowball recruitment (p. 11, footnote 2); single 5-point boredom item (p. 12); no invariance test and non-representative samples (p. 31). Abstract findings re-checked against the OpenAlex abstract: supported, with the correction under fixes."
     - "Critique search: titles of the 21 works OpenAlex lists as citing W4324017806 screened for comment, reply, correction and replication; none found. Crossref shows no update."
-    - "evidence_type primary-study is right, and the manuscript confirms the choice: hypotheses were agreed in advance inside the research group but not formally preregistered (p. 11). So this is not a large-preregistered source despite its size."
+    - "evidence_type primary-study is right, and the manuscript confirms the choice: the research group agreed the hypotheses in advance, without a formal preregistration (p. 11). So this is not a large-preregistered source despite its size."
     - "independence_group psycorona is right. No other library note uses PsyCorona data (library grep for PsyCorona; agostini-2021 and kruglanski-2022 share some authors, not the dataset). Any later note on PsyCorona data must take the same group."
     - "Copying: no 7-word run shared with the manuscript or the abstract. No quotation."
     - "Not checked: the journal's typeset version, which is paywalled. Page numbers are those of the accepted manuscript."
   fixes:
-    - "Causal wording removed. Thesis said boredom rose where lockdowns were tighter, and What it changes said tighter rules raised boredom. The paper reports cross-sectional country-level associations, calls them small and not robust to analytic choices, and found stringency significant only in the model with all covariates (p. 17). Both passages now say so."
+    - "Causal wording removed. Thesis said boredom rose where lockdowns were tighter, and What it changes said tighter rules raised boredom. The paper reports cross-sectional country-level associations, calls them small and not stable across analytic choices, and found stringency significant only in the model with all covariates (p. 17). Both passages now say so."
     - "Added that the study was not formally preregistered (p. 11)."
     - "Added the scattered significant paths the authors report and discount: people more bored at baseline avoided crowds slightly less by the eighth wave (b = -.10) but not by the eleventh (p. 21); the authors call the observed effects small and inconsistent (p. 24). The note's 'did not predict' is their overall reading, not a clean zero."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Officials feared that lockdowns would bore people into breaking the rules. In a large cross-national survey from 2020, boredom was slightly higher in countries with stricter lockdowns, a weak association that did not hold in every model. Boredom did not reliably predict people later distancing less.

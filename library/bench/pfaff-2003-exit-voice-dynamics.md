@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,12 +27,13 @@ review:
   fixes:
     - "Thesis stated two causal steps (exit signals weakness; mass exit removes ties) as the paper's claim. The abstract gives only social embeddedness and the inverted U. The steps are now marked as an unverified reading."
     - "2006 book confirmed in Crossref search; 'extends the analysis' removed because the book was not opened."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Flight from a repressive state first goes with more protest and then with less. The abstract says the theory rests on social embeddedness. It does not spell out the steps. One possible reading is that some exit signals regime weakness while mass exit removes the ties protest needs. That reading is not in the abstract and is not verified.
 
 ## Method
-The authors rework Hirschman's exit and voice theory to include social embeddedness. Per the abstract, they use a data set on migration and protest in the East German revolution of 1989-90 and analyse variation across counties. Controls include political loyalty, movement organisation and social and economic conditions. Only the abstract was read; the number of counties is not verified.
+The authors rework Hirschman's exit and voice theory to include social embeddedness. Per the abstract, their data cover migration and protest in East Germany during the revolution of 1989-90, and the analysis is of variation across counties. Controls include political loyalty, movement organisation and social and economic conditions. Only the abstract was read; the number of counties is not verified.
 
 ## Key findings
 - The abstract reports strong support for the reworked model.

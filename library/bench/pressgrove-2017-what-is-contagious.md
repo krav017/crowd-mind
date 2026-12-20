@@ -14,18 +14,19 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex and Crossref records re-fetched. Crossref confirms the third author as Jang, S. Mo. The 1,000-tweet sample and the prevalence ordering traced to the abstract. No percentages claimed."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Berger's six-factor account of why content spreads (social currency, triggers, emotion, practical value, public visibility, stories) can be coded in charity messages. In the Ice Bucket Challenge some factors were common and others rare.
+Berger's six-factor account of why content spreads (emotion, stories, triggers, social currency, public visibility, practical value) can be coded in charity messages. In the Ice Bucket Challenge some factors were common and others rare.
 
 ## Method
 A content analysis of 1,000 tweets about the challenge and the videos they linked to. The authors first defined each of the six factors for the nonprofit setting, then coded their presence and related them to engagement counts. Record and abstract opened on OpenAlex. Sampling window and coder agreement are not in the abstract. Crossref dates the article online 3 August 2017 and in print February 2018.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -58,6 +58,7 @@ review_r6sign:
     - "CACE: 51 points, 0.068 (SE 0.035, 0.000-0.136), 0.094 scale points, against 0.36 SD / 0.49 points; dose 1.87 vs 0.78, -0.003 (SE 0.021); Table A9 within 24 h 0.099 (0.035), N = 623, CACE 0.14 (0.05); 7 days 0.059 (0.021), N = 1,834, CACE 0.087 (0.030); footnote 10 non-causal warning; footnote 11 median 54 vs 212 words (Fig. A9)."
     - "Weekly: -0.020 to 0.023 (SEs 0.017-0.020, N 2,328-2,668); pure control -0.020 to 0.026. Pilot: 4,423 assigned 21-29 July 2026; 0.168 (0.037, N = 2,922); 0.101 (0.040, N = 2,504); endline 0.03 not significant; not preregistered. Evaluation: 0.128, 0.120, -0.113, N = 2,052; trust 0.026 and messages -4.0 n.s. 'click' absent from the paper text."
     - "Velez cites Chen et al. 2026 [11] and Hackenburg et al. 2025 levers [7]. Quote 'Our chatbot struggled at both steps' is six words. Own words: 0 shared 7-token runs against the HTML text and arXiv abstract. evidence_type large-preregistered, access open, group broockman-kalla: right."
+librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans cut to one, under 15 words; no fact changed"}
 ---
 ## Thesis
 A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use. The authors name two failures of the covert route, not one: few people received the message, and a brief mention moved those who did receive it only a little.
@@ -77,7 +78,7 @@ From the abstract:
 
 From the full text (PDF, page 3 and Table A3):
 - The overt effect was roughly ten times the stealth effect. Table A3 gives 0.034 (SE 0.018, 95% interval -0.000 to 0.069, N = 2,566, one-sided test) for stealth, and 0.358 (SE 0.027, N = 1,406) for one overt chat.
-- **Delivery.** After five weeks only about one third of treated users had seen any UBI conversation. The team then added an economics news item to the daily digest and conversation starters on the home page, in all arms; exposure rose to 60% by the end. 40% of treated users never met the topic (section "How much persuasion was delivered").
+- **Delivery.** After five weeks only about one third of treated users had seen any UBI conversation. The team then added an economics news item to the daily digest and conversation starters on the home page, in all arms; exposure rose to 60% by the end. 40% of treated users never met the topic (section on how much persuasion got delivered).
 - The chatbot raised UBI in roughly 3.4% of the conversations held by the treatment group (Discussion).
 - A stricter count in Table A7: 44.4% of the 1,422 people in the stealth arm had at least one conversation that a classifier judged to argue their assigned side, 1.212 such conversations per person. The other two arms were under 1%.
 
@@ -89,7 +90,7 @@ Added 2026-12-19 from the arXiv HTML full text. The paper does not treat exposur
 - **Length, post hoc** (footnote 11; Fig. A9). The sentences that named UBI ran to 54 words at the median in a stealth conversation, against 212 words in the overt chat. The authors' reading: a passing mention is a much weaker treatment than a long, dense chat.
 - **No trend across the weeks** (section on modest effects; Fig. A5). Seven weekly surveys asked one UBI item. Against the pooled control group the estimates ran from minus 0.020 to 0.023 SD, none significant (SEs 0.017 to 0.020; N from 2,328 to 2,668). Against the pure control group alone, the registered comparison, they ran from minus 0.020 to 0.026. Repeated covert contact over eight weeks did not build up.
 - **Pilot with a directed task, not preregistered** (footnote 9; Appendix H, Table A2). Before the UBI study, 4,423 participants were assigned for nine days in July 2026 to a prompt that argued social media benefits mental health, or to a balanced prompt. The prompt was active only if the user brought up social media, and people were paid to discuss that topic. A five-item index moved 0.168 SD (SE 0.037, N = 2,922) while the prompts were live and 0.101 SD (SE 0.040, N = 2,504) three weeks later. By the endline, about nine weeks after removal, the effect had shrunk to 0.03 SD and had lost significance. So the same kind of prompt worked when the task forced the topic.
-- **Cost to the platform** (section "How stealth persuasion was perceived"; N = 2,052). Against pure control, treated users rated the platform 0.128 SD higher on the item about persuasion attempts and 0.120 SD higher on the item about bias, and were 0.113 SD less willing to recommend it. Trust and message volume did not differ.
+- **Cost to the platform** (section on how the stealth persuasion was perceived; N = 2,052). Against pure control, treated users rated the platform 0.128 SD higher on the item about persuasion attempts and 0.120 SD higher on the item about bias, and were 0.113 SD less willing to recommend it. Trust and message volume did not differ.
 - **Not reported.** The news item and the conversation starters were optional and shown in all arms. The paper gives no click or opening rate for them, overall or by prior stance (searched the HTML text for "click" and "starter").
 
 ## Replication and critique

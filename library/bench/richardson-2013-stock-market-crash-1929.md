@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "Essay page re-opened. Authors, the 22 November 2013 date line and every figure traced: 63, 381.17, 3 September 1929, nearly 13 and nearly 12 percent, almost half by mid-November, 41.22 on 8 July 1932, 89 percent, 23 November 1954, 10 percent margin, the 2 February 1929 letter, 6 percent in August, the failed bankers' buying, contraction from summer 1929."
     - "The essay's own endnote 7 says some scholars read the crash as a symptom of the contraction, not a cause. Worth adding by the librarian; not a defect."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Federal Reserve's own history of the 1929 crash. The boom ran on borrowed money. The Fed tried to curb it and split on how. After the crash, the New York Fed's supply of reserves kept New York's commercial banks open.
@@ -37,7 +38,7 @@ All figures were read on the essay page.
 - On Monday 28 October 1929 the Dow fell nearly 13 percent. On Tuesday 29 October it fell nearly 12 percent. By mid-November it had lost almost half its value.
 - The low came on 8 July 1932 at 41.22, 89 percent under the peak. It regained the 1929 high on 23 November 1954.
 - Margin buyers typically put down 10 percent and borrowed the rest.
-- On 2 February 1929 the Board asked reserve banks to refuse credit to banks that lent to speculators. New York's discount rate reached 6 percent in August 1929.
+- On 2 February 1929 the Board asked reserve banks to refuse credit to banks that lent to speculators. In August 1929 the New York discount rate reached 6 percent.
 - In October a group of bankers bought shares publicly to restore confidence. The effort failed.
 - The contraction began in summer 1929, before the crash.
 

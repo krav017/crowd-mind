@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "removed an untraceable figure (about five years of rising prices)"
     - "added to Replication and critique: Harvey and colleagues 2016 on false positives under shifting volatility (abstract opened)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A price series in a bubble grows explosively, and that can be tested. A recursive test can detect the explosive phase and put dates on when it began and when it collapsed.
 
 ## Method
-The authors propose running a right-sided unit root test recursively over an expanding sample, with a supremum version of the statistic, backed by new limit theory for mildly explosive processes. They apply it to the Nasdaq stock index in the 1990s. Only the abstract was read.
+The authors propose running a right-sided unit root test recursively over an expanding sample, with a supremum version of the statistic, backed by limit theory, newly developed, for processes that are mildly explosive. They apply it to the Nasdaq stock index in the 1990s. Only the abstract was read.
 
 ## Key findings
 - The procedure can detect bubbles that collapse periodically, a case where earlier unit root tests were weak.

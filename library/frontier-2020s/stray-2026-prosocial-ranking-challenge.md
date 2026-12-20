@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -53,7 +53,7 @@ review_r6sign:
   - 'https://export.arxiv.org/api/query?id_list=2603.19626 (HTTP 200): version 2, published 2026-03-20, updated 2026-08-18, no journal reference.'
   - 'https://arxiv.org/html/2603.19626v2 (HTTP 200, 645,857 bytes). Read: Discussion passage on first- and second-order effects; supplementary 1.1.1 to 1.1.3, 1.2 opening, 1.5; Methods sentence on installs and baseline surveys.'
   checked:
-  - '1.1.1: engagement rate preregistered as primary, view events on Facebook before September compromised, raw engagement events reported instead; five other engagement-based secondary outcomes (political or civic posts seen, mean toxicity seen, engagement rate with toxicity, engagement rate with political or civic posts, mean toxicity of posts created) deferred to a companion study; the same for heterogeneity by baseline exposure. Two experience outcomes merged into the Neely index; trust reported alone and as the two-item index.'
+  - '1.1.1: engagement rate preregistered as primary, view events on Facebook before September compromised, raw engagement events reported instead; five other engagement-based secondary outcomes (political or civic posts seen, mean toxicity seen, mean toxicity of posts created, and two engagement rates, one with toxicity and one with political or civic posts) deferred to a companion study; the same for heterogeneity by baseline exposure. Two experience outcomes merged into the Neely index; trust reported alone and as the two-item index.'
   - '1.5: preregistered engagement measures listed, including total posts seen; measures that depend on view counts could not be computed.'
   - '1.1.2: 3,739 endline completions, below the preregistered upper bound of 80% retention (about 12,000). 1.1.3: 50-item slate changed, slate sizes by platform (Table S11); nuance and other classifiers removed from the two bridging arms.'
   - '1.2: pooled, per-arm, platform and demographic (race, gender, partisanship) results reported as preregistered; heterogeneity by baseline political and toxic exposure omitted from this draft as under construction.'
@@ -65,6 +65,7 @@ review_r6sign:
   - 'Same bullet: the causal link from the fault to every listed secondary outcome was cut; they are now listed as also not reported. Mean toxicity of posts written does not depend on views, and the text defers it in 1.1.1 without tying it to the fault.'
   - 'Same bullet: the companion-study promise limited to all listed outcomes but the plain count of posts seen, which 1.1.1 does not name.'
   - 'Preregistered against pending bullet: "the retention the registration allowed for" changed to "the registration upper bound of 80% retention", as 1.1.2 states.'
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -89,7 +90,7 @@ Design facts from the full text:
 ## Key findings
 From the arXiv abstract, cross-checked in the full text:
 - Pooled across arms, the preregistered affective polarization index fell by 0.03 s.d. (abstract; the text gives 0.027 s.d.), significant at p < 0.05. The index combines feeling thermometers and comfort with out-party friends.
-- That includes a 1.5-point drop on the 0-100 scale in the gap between in-party and out-party thermometer ratings. In the text, treated users warmed toward the other side and cooled toward their own.
+- That includes a 1.5-point drop on the 0-100 scale in the in-party versus out-party gap in thermometer ratings. In the text, treated users warmed toward the other side and cooled toward their own.
 - Daily active use fell by 0.37 minutes on Facebook and by 0.2 minutes on Reddit, and rose by 0.32 minutes on X (p < 0.01).
 - Reports of negative experiences rose (abstract); the text describes a small drop in an index of positive experiences.
 - No detectable change in well-being, out-group empathy, news knowledge, or views on and backing for partisan violence. The text reports that trust in people in general rose by 1.7 points on a 0-100 scale.

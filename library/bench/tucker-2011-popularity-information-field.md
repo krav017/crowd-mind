@@ -14,24 +14,25 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1287/mnsc.1110.1312; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Popularity information does not only feed the mainstream. It can help niche products more, because the same popularity says more about quality when appeal is narrow.
 
 ## Method
-A field experiment on a website that lists wedding service vendors. Popularity information was introduced, and visits to vendors with narrow and broad appeal were compared. Record and abstract opened on OpenAlex. No sample size or effect size is in the abstract.
+A field experiment on a website listing vendors of wedding services. Popularity information was introduced, and visits to vendors with narrow and broad appeal were compared. Record and abstract opened on OpenAlex. No sample size or effect size is in the abstract.
 
 ## Key findings
-- After popularity information appeared, narrow-appeal vendors got more visits than equally popular broad-appeal vendors.
+- After popularity information appeared, narrow-appeal vendors got more visits than broad-appeal vendors of equal popularity.
 - The authors read this as buyers inferring quality from popularity.
 - No magnitudes are given in the abstract.
 

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "OpenAlex and Crossref re-fetched: Human Relations 38(2), 167-189, 1985. The five errors and the outsider versus participant contrast match the abstract. Not retracted."
     - "Companion paper DOI confirmed in Crossref (Potter and Reicher 1987)."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Classic crowd psychology is popular partly because it sees the crowd the way outsiders do. The theory and the outsider share the same blind spots. People who were in the crowd describe the same event in different terms.
 
 ## Method
-A comparison of two bodies of text. One is traditional crowd theory. The other is everyday accounts of the street disturbances in St Pauls, Bristol, in 1980, given by people outside the crowd and by people in it. The abstract gives no count of accounts. The paywalled full text was not read.
+A comparison of two bodies of text. One is traditional crowd theory. The other is everyday accounts of the 1980 street disturbances in the St Pauls area of Bristol, given by people outside the crowd and by people in it. The abstract gives no count of accounts. The paywalled full text was not read.
 
 ## Key findings
 The abstract names five recurring errors in crowd psychology:

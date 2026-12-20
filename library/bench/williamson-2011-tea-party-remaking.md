@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "OpenAlex record and abstract re-fetched: three authors, 2011, Perspectives on Politics, not retracted. Every finding in the note is in the abstract; no numbers are given and none are claimed."
     - "The strangers-met-at-rallies point was traced in the Madestam manuscript, which quotes the 2011 book. Book DOI resolves on Crossref."
     - "Abstract-level only, one state; the note says so. Wording is not close to the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Tea Party was neither a pure grass-roots revolt nor a pure elite fabrication. It joined three forces: local activists, money from Republican business elites and promotion by conservative media. Together they gave conservatives a fresh label after the 2008 defeat.
@@ -37,7 +38,7 @@ From the abstract, no numbers given there:
 - Activists were mostly white, middle-class conservatives.
 - They were not uniformly against government. They backed programmes seen as earned by contributors like themselves and opposed spending seen as handouts to the undeserving.
 - The movement gained attention while its favourability with the general public stayed flat or fell.
-- In 2010 it reshaped many Republican primaries and raised turnout, with a mixed record in the November general election.
+- In 2010 it reshaped many Republican primaries and raised turnout, but in the general election that November its record was mixed.
 - It pulled the national Republican Party to the right.
 
 ## Replication and critique

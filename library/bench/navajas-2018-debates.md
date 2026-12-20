@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "wording moved further from the abstract: second key finding"
     - "added a later independent study of discussion and crowd accuracy (Mercier and Claidiere 2021), abstract opened on PubMed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Deliberation inside small groups, followed by averaging across groups that stay independent of each other, beats averaging the independent guesses of a much larger crowd.
@@ -37,7 +38,7 @@ Experiment with a live audience of N = 5,180. People answered general-knowledge 
 - The benefit arose with social influence inside groups and independence between groups.
 
 ## Replication and critique
-No retraction (OpenAlex). The result opposes the simple claim that any social influence costs accuracy, and agrees with [[becker-2017-network-dynamics-wisdom]] and [[jayles-2017-social-information]]. It does not abolish the independence condition; it moves it up one level, from individuals to groups. The study used one event and one audience, and questions with known numeric answers. No direct replication was found in this search. A later study by a different team points the same way: Mercier and Claidiere (2021, Cognition, doi 10.1016/j.cognition.2021.104912; abstract read on PubMed, PMID 34620497, no note yet) had N = 1,958 people discuss in large groups of 22 to 212. For factual problems, discussion improved individual answers and either improved the aggregated answer or left it unchanged. Compare [[sunstein-2009-going-to-extremes]], where discussion among like-minded people pushes groups to extremes on matters of opinion; the difference between factual estimation and attitudes may explain the gap.
+No retraction (OpenAlex). The result opposes the simple claim that any social influence costs accuracy, and agrees with [[becker-2017-network-dynamics-wisdom]] and [[jayles-2017-social-information]]. It does not abolish the independence condition; it moves it up one level, from individuals to groups. The study used one event and one audience, and questions with known numeric answers. No direct replication was found in this search. A later study by a different team points the same way: Mercier and Claidiere (2021, Cognition, doi 10.1016/j.cognition.2021.104912; abstract read on PubMed, PMID 34620497, no note yet) had N = 1,958 people discuss in large groups of 22 to 212. On factual problems, individual answers got better after discussion, and the aggregated answer either got better too or stayed the same. Compare [[sunstein-2009-going-to-extremes]], where discussion among like-minded people pushes groups to extremes on matters of opinion; the difference between factual estimation and attitudes may explain the gap.
 
 ## What it changes in the map
 Design rule for crowds: let small groups argue, keep the groups apart, then average. Independence is needed between units of aggregation, not necessarily between every pair of people.

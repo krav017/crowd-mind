@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "Crossref confirms volume 176, article 104218, February 2026, five authors; OpenAlex lists 2025 for online-first"
     - "fix: stray punctuation in Method"
     - "single correlational study with no replication: contested at best"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Twitter made the March 2023 bank runs worse. Banks that were already much discussed on Twitter lost more market value and more deposits, and the effect was strongest where classic run risk was already high.
@@ -44,7 +45,7 @@ An observational study of US banks around the Silicon Valley Bank run, using com
 - No retraction on the Crossref record. No independent replication was found.
 - The design is correlational. Banks with a Twitter-active client base differ in other ways.
 - Most outcomes are stock prices. Deposit data are quarterly, so the direct link from tweets to withdrawals is indirect.
-- [[cipriani-2024-tracing-bank-runs]] finds the runs were driven by large institutional depositors, which limits a story of a retail crowd stampeding online.
+- [[cipriani-2024-tracing-bank-runs]] finds that large institutional depositors drove the runs, which limits a story of a retail crowd stampeding online.
 
 ## What it changes in the map
 It is the first measured test of the claim in [[federal-reserve-2023-svb-review]] that social media fuelled the run. It supports a catalyst role with a modest measured size.

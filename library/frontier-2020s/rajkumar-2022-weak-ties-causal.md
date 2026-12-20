@@ -14,25 +14,26 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Randomly adding weak ties to people's professional networks raises job mobility. The effect is real and causal, but it is not linear and it depends on industry.
 
 ## Method
-Analysis of several large randomized experiments on LinkedIn's connection-recommendation algorithm. The experiments varied how many weak ties people were shown. The abstract reports more than 20 million people over 5 years, about 2 billion new ties and 600,000 new jobs. Tie strength was measured in two ways: interaction intensity and number of mutual connections. Record and abstract opened on OpenAlex. Whether the analysis was preregistered was not stated in the abstract, so the note is filed as a primary study.
+Analysis of several large randomized experiments on LinkedIn's connection-recommendation algorithm. The experiments varied how many weak ties people were shown. The abstract reports more than 20 million people over 5 years; about 2 billion new ties were formed in that time, and 600,000 new jobs. Tie strength was measured in two ways: interaction intensity and number of mutual connections. Record and abstract opened on OpenAlex. Whether the analysis was preregistered was not stated in the abstract, so the note is filed as a primary study.
 
 ## Key findings
 - Weaker ties increased job transmission, up to a point. Beyond it, returns to weakness diminished: an inverted U.
-- Moderately weak ties by mutual connections, and the weakest ties by interaction intensity, produced the most job moves.
+- The most job moves came from ties that were moderately weak when measured by mutual connections, and from the weakest ties when measured by interaction intensity.
 - Weak ties helped more in more digital industries. Strong ties helped more in less digital industries.
 - The abstract gives no effect sizes.
 

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: simon-sturmer-dual-pathway
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. Two field studies, the two movements and the manipulation in Study 2 are in the abstract. No sample sizes there; none recorded."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. No failed replication found among 837 citing works by title search."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 There are two separate routes into collective action. One is a weighing of costs and benefits. The other is seeing oneself as an activist.
 
 ## Method
-Two field studies. Study 1: the older people’s movement in Germany. Study 2: the gay movement in the United States, which also included an experimental manipulation of identification. Outcome: willingness to take part. Abstract read on OpenAlex. Sample sizes are not in the abstract.
+Two field studies. Study 1: the movement of older people in Germany. Study 2: the US gay movement, which also included an experimental manipulation of identification. Outcome: willingness to take part. Abstract read on OpenAlex. Sample sizes are not in the abstract.
 
 ## Key findings
 - Both studies gave the same picture: cost-benefit motives and identification as an activist each predicted willingness, independently.

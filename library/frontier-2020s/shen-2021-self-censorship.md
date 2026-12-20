@@ -14,21 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added two contrary studies (Robinson and Tannenberg 2019; Tannenberg 2021)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 If citizens of authoritarian states hide their views, they should dodge survey questions about the regime more than harmless questions. The authors look for that signature across countries and mostly do not find it.
 
 ## Method
-A cross-national analysis of existing surveys. The authors compare item nonresponse on regime assessment questions with nonresponse on non-sensitive questions. The difference forms a self-censorship index that can be compared across countries, over time and across subgroups. The number of countries and surveys was not in the abstract opened. Crossref gives online publication in March 2020 and print in October 2021, volume 51, issue 4.
+A cross-national analysis of existing surveys. The authors compare item nonresponse on regime assessment questions with nonresponse on non-sensitive questions. The difference forms a self-censorship index. It allows comparison between countries, between subgroups and over time. The number of countries and surveys was not in the abstract opened. Crossref gives online publication in March 2020 and print in October 2021, volume 51, issue 4.
 
 ## Key findings
 - In many authoritarian systems, citizens do not skip regime questions at higher rates than citizens of democracies.

@@ -14,20 +14,21 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   date: 2026-12-13
   fixes:
     - "independence_group set to stanford-feed-reranking (phase 5 reopen): stray-2026-prosocial-ranking-challenge shares Bernstein and Saveski and extends this study's extension method, so the two are one group. Metadata only; no text changed."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text and with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 What a feed ranks high changes how people feel about the other party. Pushing hostile political posts down cools feelings toward opponents. Pushing them up heats those feelings. The effect can be tested without the platform's help.
 
 ## Method
-A preregistered field experiment on X lasting 10 days during the 2024 US presidential campaign, with 1,256 participants. A tool built without platform cooperation reranked each participant's real feed in real time. A large language model scored posts for antidemocratic attitudes and partisan animosity, and the tool moved such posts down or up. The record was opened at Crossref. The abstract was read at arXiv (https://export.arxiv.org/api/query?id_list=2411.14652, version 2), which lists the Science reference, and at OpenAlex. The Science version is the version of record; the preprint is free to read.
+A preregistered field experiment on X lasting 10 days during the 2024 US presidential campaign, with 1,256 participants. A tool built without platform cooperation reranked each participant's real feed in real time. A large language model scored each post for partisan animosity and antidemocratic attitudes; the tool then moved such posts down or up. The record was opened at Crossref. The abstract was read at arXiv (https://export.arxiv.org/api/query?id_list=2411.14652, version 2), which lists the Science reference, and at OpenAlex. The Science version is the version of record; the preprint is free to read.
 
 ## Key findings
 - Less exposure and more exposure each moved out-party feeling by roughly 2 points on a 100-point thermometer, in opposite directions. The preprint abstract says two points; the Science abstract says more than 2. No exact estimate or interval was read.
@@ -35,7 +36,7 @@ A preregistered field experiment on X lasting 10 days during the 2024 US preside
 - The authors read this as causal evidence that exposure to this content changes affective polarization.
 
 ## Replication and critique
-No retraction or correction is listed in the records opened. No independent replication was found. The effect is small and was measured over 10 days in volunteers; whether it lasts is not shown in the abstract. Other feed experiments point elsewhere. A 2026 Nature experiment on X by Gauthier and colleagues (doi 10.1038/s41586-026-10098-2, abstract read at OpenAlex) switched users between algorithmic and chronological feeds for 7 weeks and found no significant change in affective polarization, though opinions shifted. That abstract also notes that earlier experiments switching off the algorithm on Meta platforms found no political effects. The results fit together if what matters is the specific content reranked, not the presence of an algorithm.
+No retraction or correction is listed in the records opened. No independent replication was found. The effect is small and was measured over 10 days in volunteers; whether it lasts is not shown in the abstract. Other feed experiments point elsewhere. A 2026 Nature experiment on X by Gauthier and colleagues (doi 10.1038/s41586-026-10098-2, abstract read at OpenAlex) switched users between algorithmic and chronological feeds for 7 weeks and found no significant change in affective polarization, though opinions shifted. That abstract also notes that earlier experiments on Meta platforms, in which the algorithm was switched off, found no political effects. The results fit together if what matters is the specific content reranked, not the presence of an algorithm.
 
 ## What it changes in the map
 It moves "feeds affect polarization" from assertion to a measured, small, content-specific effect. It also adds a research method: independent audits by client-side reranking.

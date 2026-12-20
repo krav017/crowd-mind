@@ -14,19 +14,20 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cctv-bystander-lindegaard
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The question that matters to a victim is whether anyone will help. In real public conflicts the answer is nearly always yes.
 
 ## Method
-Systematic observation of surveillance camera footage of real public conflicts in the United Kingdom, the Netherlands and South Africa. The abstract reports N = 219 conflicts and calls it the largest systematic study of real-life bystander intervention in such events. Coders recorded whether at least one bystander did something to help and how many people were present. Observational; no manipulation. Abstract read on OpenAlex.
+Systematic observation of surveillance camera footage of real public conflicts in the United Kingdom, the Netherlands and South Africa. The abstract reports N = 219 conflicts and calls it the largest systematic study of intervention by bystanders in such real-life events. Coders recorded whether at least one bystander did something to help and how many people were present. Observational; no manipulation. Abstract read on OpenAlex.
 
 ## Key findings
 - In 9 of 10 conflicts, at least one bystander intervened, and typically several did.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "4 percent over six months and 1975-1994 confirmed in the OpenAlex abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Mutual funds herd little in the average stock. They herd much more in small stocks and among growth-oriented funds. Where they herd, prices move in the same direction afterwards and do not snap back within six months.
@@ -34,7 +35,7 @@ The study covers mutual fund trades over 20 years, 1975 to 1994. It measures whe
 
 ## Key findings
 - Little herding in the average stock.
-- Much higher herding in small stocks and in trades by growth-oriented funds.
+- Herding is much higher in small stocks and where growth-oriented funds trade.
 - Stocks that herds buy beat stocks that herds sell by 4 percent over the next six months.
 - The gap is larger among small stocks.
 - The author reads this as herding that speeds up price adjustment.

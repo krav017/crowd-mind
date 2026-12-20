@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Studies of dynamic norms define and word the message in many different ways, and their results are inconsistent. The authors propose that the wording differences explain part of the inconsistency. They break a dynamic norm message into five elements and test each as a moderator.
@@ -26,7 +27,7 @@ Studies of dynamic norms define and word the message in many different ways, and
 A meta-analysis of 79 studies from 49 articles on dynamic norms and pro-environmental behaviour. The five coded elements are: the reference group, the behaviour that group performs or approves, the direction of change, the subject of change (people or behaviour), and the strength of change (rate and persistence). Total sample size is not given in the abstract and is not verified here.
 
 ## Key findings
-- The overall effect of dynamic norms on pro-environmental behaviour is very small: r = .03 to .10.
+- Dynamic norms shift pro-environmental behaviour very little overall: r = .03 to .10.
 - Messages about general reference groups worked better than messages about specific groups.
 - Proscriptive messages (what to stop or avoid) worked better than prescriptive ones (what to do).
 - Messages that stressed people changing, or people plus behaviour, beat messages about the behaviour alone.

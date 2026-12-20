@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: voigtlander-voth
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,12 +26,13 @@ review:
     - "Critique check: Hoffman and Guinnane 2025 (OpenAlex abstract opened) and the 2022 Voigtlander and Voth reply (title confirmed, no abstract) are both real. The note states the dispute and shares independence_group voigtlander-voth with the 2015 paper."
   fixes:
     - "Critique line: stated where the abstract was read and how the critique is tied to this paper."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Nazi Party did not grow among isolated people. It grew fastest where clubs and associations were thickest. Social networks carried the movement.
 
 ## Method
-Observational study of towns. The authors collected new data on the density of associations in 229 towns and cities in interwar Germany and related it to the speed of entry into the Nazi Party. They also compared federal states with more and less stable governments. Only the abstract was read.
+Observational study of towns. The authors collected new data on the density of associations in interwar Germany, covering 229 towns and cities, and related it to the speed of entry into the Nazi Party. They also compared federal states with more and less stable governments. Only the abstract was read.
 
 ## Key findings
 - Denser associational life went with faster party entry.

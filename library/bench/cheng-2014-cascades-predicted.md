@@ -24,7 +24,7 @@ review:
   fixes:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "platform-employee statement tied to the affiliations on the opened OpenAlex record"
-librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text and with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 The future of a reshare cascade is not hopelessly random. Once part of a cascade has been observed, its further growth can be predicted well.
@@ -42,7 +42,7 @@ A prediction framework applied to Facebook photos: a large sample of the reshare
 - Among independent cascades of one photo, the largest can be predicted even though sizes vary greatly.
 
 ## Replication and critique
-No retraction flag on OpenAlex. The result concerns prediction after a cascade has started. It says little about prediction before posting. [[martin-2016-limits-prediction]] tested that harder question on Twitter and explained less than half of the variance in cascade size. The two results fit together: early momentum is informative, initial conditions are not. The data are private Facebook logs, so outsiders cannot rerun the analysis. One platform and one content type were studied. Two of the five authors are listed with the platform's parent company on the OpenAlex record.
+No retraction flag on OpenAlex. The result concerns prediction after a cascade has started. It says little about prediction before posting. [[martin-2016-limits-prediction]] tested that harder question on Twitter and could explain under half of the variance in the size of cascades. The two results fit together: early momentum is informative, initial conditions are not. The data are private Facebook logs, so outsiders cannot rerun the analysis. One platform and one content type were studied. Two of the five authors are listed with the platform's parent company on the OpenAlex record.
 
 ## What it changes in the map
 Structure is a usable early signal. Early breadth, not early depth, marks cascades that become large. That supports the broadcast picture in [[goel-2016-structural-virality]].

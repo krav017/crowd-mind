@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: snow-frame-alignment
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,15 +26,16 @@ review:
     - "Four processes and the fieldwork base match the abstract. evidence_type theory is honest: the cases illustrate. Critiques linked: the insider critique and the framing meta-analysis."
   fixes:
     - "Key findings, second bullet tracked the abstract's sentence too closely; reworded. The one short quote is now in that bullet."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People join and stay in a movement only when their own way of reading a situation lines up with the movement's reading. The authors call this frame alignment. It links the psychology of participants to the organizational focus of resource mobilization theory.
 
 ## Method
-A conceptual paper that extends Goffman's 1974 frame analysis. The empirical base is the authors' field research on two religious movements, the peace movement and several neighbourhood movements. The cases illustrate the concepts; they do not test them. Abstract read on OpenAlex. Full text not read. The record gives the first page only.
+A conceptual paper that extends Goffman's 1974 frame analysis. The empirical base is the authors' field research on several neighbourhood movements, the peace movement and two religious movements. The cases illustrate the concepts; they do not test them. Abstract read on OpenAlex. Full text not read. The record gives the first page only.
 
 ## Key findings
-- Four alignment processes are named: frame bridging, frame amplification, frame extension and frame transformation.
+- The paper names four alignment processes: the bridging, amplification, extension and transformation of frames.
 - The paper's starting assumption: nobody takes part, at any level of commitment, without some form of alignment. The abstract calls it a "necessary condition".
 - Alignment is treated as something worked out in interaction and kept up over time, not achieved once.
 - No effect sizes: this is theory built from fieldwork.

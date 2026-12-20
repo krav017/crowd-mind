@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "Article re-fetched on nature.com. All money, participant and date figures traced to it."
     - "Added two traced details the note had omitted: spread ran through established fundraising networks, and the donation rates in the 1,500-video analysis."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Three years on, the money raised by the challenge paid for real research results. The fundraising surge itself did not last.
@@ -33,7 +34,7 @@ A journalist's feature in a sponsored but editorially independent Nature supplem
 
 ## Key findings
 All figures are from the opened article, which mostly relays charity and interview sources.
-- The stunt existed before it was tied to ALS. In mid-July 2014 golfer Chris Kennedy did it for ALS. It then travelled through established fundraising networks to Pete Frates in Boston, who had a large social media following and whose supporters made it global. The article says the stunt's exact origins are debated. Pat Quinn linked the two networks.
+- The stunt existed before it was tied to ALS. In mid-July 2014 golfer Chris Kennedy did it for ALS. It then travelled through established fundraising networks and reached Pete Frates in Boston, whose social media following was large and whose supporters made it global. The article says the stunt's exact origins are debated. Pat Quinn linked the two networks.
 - Over 17 million people posted videos. More than 28 million people gave an estimated $220 million worldwide.
 - The ALS Association received $115 million, against $2.8 million in the same period of 2013.
 - Its research grants rose from $6 million to about $19 million a year. It had spent $71.5 million of the money by 2017.

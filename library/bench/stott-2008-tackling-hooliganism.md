@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "removed a between-city comparison that is not in the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The near absence of disorder among England fans at Euro 2004 in Portugal is explained largely by low-profile, non-paramilitary policing in the match cities.
@@ -32,7 +33,7 @@ The near absence of disorder among England fans at Euro 2004 in Portugal is expl
 Two quantitative sources from the 2004 UEFA championship: a structured observational study of police and crowd behaviour, and a questionnaire survey of England fans. Abstract read on OpenAlex. Sample sizes are not given there and are not recorded here.
 
 ## Key findings
-- Disorder among England fans was largely absent. The authors attribute this in large part to the non-paramilitary policing style used in the host cities.
+- Disorder among England fans was largely absent. The authors put this down largely to the style of policing in the host cities, which was not paramilitary.
 - That style went with a non-violent shared identity among fans.
 - Fans who sought violence were pushed to the psychological margin of the fan group.
 - Numbers: not verified, abstract gives none.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sunstein-deliberation
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,15 +24,16 @@ review:
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
     - "added to Replication and critique: Strandberg, Himmelroos and Gronlund 2017 (abstract opened at OpenAlex), polarization under free discussion but not under deliberative norms"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When people who share a political outlook deliberate together, they come out more extreme and more alike.
 
 ## Method
-An experiment with two deliberative exercises, one among self-identified liberals and one among self-identified conservatives. Views were recorded before and after discussion, including anonymous private statements. Record and abstract were read via OpenAlex; volume 22, issue 2-3, pages 227 to 252 via Crossref. An earlier version circulated in 2006 as a working paper titled What Happened on Deliberation Day? (doi 10.2139/ssrn.911646, listed on Crossref). The abstract gives no sample size or topics.
+An experiment built on two deliberative exercises: self-identified liberals discussed in one, self-identified conservatives in the other. Views were recorded before and after discussion, including anonymous private statements. Record and abstract were read via OpenAlex; volume 22, issue 2-3, pages 227 to 252 via Crossref. An earlier version circulated in 2006 as a working paper titled What Happened on Deliberation Day? (doi 10.2139/ssrn.911646, listed on Crossref). The abstract gives no sample size or topics.
 
 ## Key findings
-- Participants' views became more extreme after deliberation.
+- After deliberation, participants held more extreme views than before.
 - Agreement inside each group rose.
 - Diversity of opinion inside each group fell significantly.
 - The shift also showed in anonymous personal statements, so it was not only public conformity.

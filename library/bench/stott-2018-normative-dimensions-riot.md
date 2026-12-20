@@ -14,24 +14,25 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 What counts as acceptable action changes during a riot. A crowd that begins by attacking police can move to looting. The elaborated social identity model can explain the shift through empowerment that builds on itself.
 
 ## Method
-Case study of rioting in the London borough of Haringey in 2011. The authors triangulated police reports, media accounts and videos to rebuild the sequence. They ran a thematic analysis of 41 interview accounts collected from participants soon after the events. Abstract read on OpenAlex. Full text not read.
+Case study of the 2011 rioting in Haringey, a London borough. The authors triangulated videos, media accounts and police reports to rebuild the sequence. They also analysed, by theme, 41 interview accounts collected from participants soon after the events. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
-- Behaviour moved from collective attacks on police targets to looting.
+- Behaviour shifted: first collective attacks on police targets, then looting.
 - Interviewees described a shared anti-police identity that let people set aside local postcode rivalries.
 - That shared identity became the base for action against police and then for acting on older grievances and wants.
 - The authors describe empowerment as a positive feedback loop: one successful act, plus the police seeming unable to respond, made the next act possible.

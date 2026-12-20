@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: pooley-socolow
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,16 +25,17 @@ review:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (journal page, abstract)"
     - "published 2013-08-30 per the journal page; no numbers in the note"
     - "red-team 2026-12-13: venue corrected from 'article 29' to pages 1920-1948, read on the first page of the open PDF at https://ijoc.org/index.php/ijoc/article/download/2117/980; 29 is the page count, not an article number"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The 1940 panic study is remembered wrongly. It is usually cast as a "powerful media" book that later Columbia research overturned. The archives show it belongs to the same research effort that set out to complicate claims of media impact.
 
 ## Method
-Archival history. The authors reconstruct the dispute between Hadley Cantril, the credited author, and Paul Lazarsfeld, then head of the Princeton Radio Research Project, over authorship and credit. The abstract and journal record were read on the journal page; the full text is open but was not read in full.
+Archival history. The authors reconstruct the dispute over authorship and credit that set Hadley Cantril, who is credited as the author, against Paul Lazarsfeld, then head of the Princeton Radio Research Project. The abstract and journal record were read on the journal page; the full text is open but was not read in full.
 
 ## Key findings
 - Cantril and Lazarsfeld fought bitterly over who should get credit for the study.
-- That fight helped cast the book, in the field's memory, as a rival to the later work of Lazarsfeld's Bureau of Applied Social Research.
+- That fight helped cast the book, in the field's memory, as a rival to what the Bureau of Applied Social Research under Lazarsfeld produced later.
 - The authors reject that two-stage story. They read the study as an early part of the Bureau's ten-year campaign to show media effects are conditional.
 - No sample sizes or effect numbers appear in the abstract.
 

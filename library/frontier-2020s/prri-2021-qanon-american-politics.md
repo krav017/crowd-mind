@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: prri-qanon-surveys
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record and every figure re-read on the PRRI page (dated 05.27.2021, PRRI Staff). Tab 'Three Components of the QAnon Conspiracy Movement': core claim 15% agree, 82% disagree (R 23, I 14, D 8); storm 20% and 77% (R 28, I 18, D 14); violence 15% and 85% (R 28, I 13, D 7). Tab 'A Profile of QAnon Believers': believers 14%, doubters 46%, rejecters 40%; believers R 23, I 12, D 7; 18% against 6% by college; 48%, 20% and 5% by most-trusted TV source. Section on other conspiracy theories: 73%, 29% and 7%. Tab 'Survey Methodology and Citations': 8 to 30 March 2021, 5,149 KnowledgePanel plus 476 opt-in, calibration, plus or minus 1.5 points with design effect 1.4. All as stated"
     - "Clifford, Kim and Sullivan 2019 confirmed: Crossref gives the three authors, Public Opinion Quarterly 83(4), 690-722; the OpenAlex abstract says common formats inflate conspiracy-belief estimates against an explicit-choice format, as the note says"
     - "independence: shares the March 2021 survey with prri-2022-persistence-of-qanon (same independence_group); separate panel and format from the Ipsos opt-in poll. Own words; no long quote"
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A survey report, not an argument. It measures agreement with three specific QAnon claims among US adults in March 2021, and links agreement to party, religion and the TV news source a person trusts most.
@@ -32,7 +33,7 @@ A survey report, not an argument. It measures agreement with three specific QAno
 ## Method
 Read on the opened report page (section "Survey Methodology and Citations"). PRRI and IFYC ran the survey online from 8 to 30 March 2021. The sample was 5,149 adults from Ipsos's KnowledgePanel, a panel recruited by address-based sampling, plus 476 adults from opt-in panels added to boost small states. The opt-in cases were calibrated to the probability sample, and the whole sample was weighted to the US population. The page gives a margin of error of plus or minus 1.5 percentage points at 95% confidence, with a design effect of 1.4.
 
-The three items, paraphrased: (1) a group of Satan-worshipping paedophiles who run a global child sex-trafficking ring controls US government, media and finance; (2) a coming storm will sweep away the elites in power and restore the rightful leaders; (3) things are so far off track that true patriots may have to use violence to save the country. Answers ran from completely agree to completely disagree.
+The three items, paraphrased: (1) US government, media and finance are controlled by Satan-worshipping paedophiles running a worldwide ring that traffics children for sex; (2) a storm is coming that will remove the elites now in power and put the rightful leaders back; (3) things are so far off track that true patriots may have to use violence to save the country. Answers ran from completely agree to completely disagree.
 
 ## Key findings
 All figures read on the opened report page, section "Three Components of the QAnon Conspiracy Movement" unless noted.
@@ -41,7 +42,7 @@ All figures read on the opened report page, section "Three Components of the QAn
 - Item 3 (violence): 15% agree, 85% disagree. Republicans 28%, independents 13%, Democrats 7%.
 - Composite, section "A Profile of QAnon Believers": 14% are classed as QAnon believers (completely or mostly agreed with the statements), 46% as doubters (mostly disagreed) and 40% as rejecters (completely disagreed with all three). Believers: Republicans 23%, independents 12%, Democrats 7%.
 - Education: adults without a college degree were three times as likely to be believers as college graduates, 18% against 6%.
-- Media: 48% of those who most trust far-right TV news such as OANN or Newsmax are believers, against 20% of those who most trust Fox News and 5% of those who most trust MSNBC or the broadcast networks.
+- Media: believers make up 48% of people whose most trusted TV news is a far-right outlet such as OANN or Newsmax, against 20% of people who trust Fox News most and 5% of people who trust MSNBC or the broadcast networks most.
 - Section "The Association Between QAnon Beliefs and Other Conspiracy Theories": 73% of believers say the 2020 election was stolen, against 29% of all Americans and 7% of rejecters.
 
 ## Replication and critique

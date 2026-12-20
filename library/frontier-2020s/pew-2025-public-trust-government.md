@@ -14,18 +14,19 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: us-confidence-surveys
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: page re-fetched; the 2024 address redirects to the 2025-12-04 fact sheet, so doi_or_url, verified_via and the sentence about the address were corrected; all six figures confirmed on the page"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-A data series, not an argument. It tracks the share of Americans who say they trust the government in Washington to do what is right always or most of the time, from 1958 to 2025.
+A data series, not an argument. It tracks, from 1958 to 2025, the share of Americans who say the government in Washington can be trusted to do what is right most of the time or always.
 
 ## Method
 A compilation of individual polls from the National Election Studies, Gallup, ABC and Washington Post, CBS and New York Times, CNN and Pew itself. From 1976 the trend line is a moving average of three surveys. The page was opened on 2026-12-13. The older 2024 address redirects to this fact sheet, dated 4 December 2025; its data run to September 2025. From 1976 to February 2025 the line is smoothed; earlier points and the September 2025 point are single polls.
@@ -35,7 +36,7 @@ As read on the page:
 - 1958: 73% trusted the federal government, when the question was first asked.
 - 1964: 77%.
 - By 1980 about a quarter did.
-- Trust reached a three-decade high shortly after the attacks of 11 September 2001, then fell again.
+- Shortly after the attacks of 11 September 2001 trust hit its highest level in three decades, then fell again.
 - Since 2007 the share has never been above 30%.
 - September 2025: 17%, down from 22% the year before.
 

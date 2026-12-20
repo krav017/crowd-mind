@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=9623998&rettype=abstract&retmode=text; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Real networks are neither regular grids nor random graphs. A network can keep tight local clusters and still have short paths between any two nodes. A few random long-range links are enough.
 
 ## Method
-Model plus three empirical checks. The authors start from a regular lattice and rewire links at random, step by step, to move between order and randomness. They track two measures: clustering (how often a node's neighbours are linked to each other) and characteristic path length. They then measure three real networks: the nervous system of the worm C. elegans, the power grid of the western United States, and the film-actor collaboration graph. PubMed record and abstract opened. The abstract gives no numeric values, so none are recorded.
+Model plus three empirical checks. The authors start from a regular lattice and rewire links at random, step by step, to move between order and randomness. They track two measures: clustering (how often a node's neighbours are linked to each other) and characteristic path length. They then measure three real networks: the film-actor collaboration graph, the western United States power grid, and the nervous system of the worm C. elegans. PubMed record and abstract opened. The abstract gives no numeric values, so none are recorded.
 
 ## Key findings
 - A middle zone exists with lattice-like clustering and random-graph-like path lengths.

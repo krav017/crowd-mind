@@ -14,22 +14,23 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Higher-status men have more reproductive success in small-scale societies, and this holds for foragers as much as for farmers and herders. Status striving was therefore under selection well before agriculture.
 
 ## Method
-A phylogenetic multilevel meta-analysis. It pooled 288 statistical associations from 46 studies in 33 nonindustrial societies. Status measures were physical formidability, hunting ability, material wealth and political influence. Outcomes were mating success, wife quality, fertility, offspring mortality and surviving offspring. Abstract read on OpenAlex.
+A phylogenetic multilevel meta-analysis. It pooled 288 statistical associations drawn from 46 studies that cover 33 nonindustrial societies. Status measures were material wealth, political influence, hunting ability and physical formidability. Outcomes were fertility, mating success, wife quality, offspring mortality and surviving offspring. Abstract read on OpenAlex.
 
 ## Key findings
 - Overall effect of status on reproductive success: r = 0.19.
 - This is far below the figure given for nonhuman primates: r = 0.80.
 - The effect did not differ reliably by subsistence type or by status measure.
-- Marriage system mattered. Status went with lower offspring mortality only in polygynous societies (r = -0.08) and with wife quality only in monogamous ones (r = 0.15).
+- Marriage system mattered. Only in polygynous societies did status go with lower offspring mortality (r = -0.08), and only in monogamous ones did it go with wife quality (r = 0.15).
 - Status paid off more through fertility than through offspring well-being.
 
 ## Replication and critique

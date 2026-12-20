@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,16 +24,17 @@ review:
   fixes:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "added the Banerjee and Urminsky 2025 preprint as the main challenge to generality (skeptic search, abstract opened at https://api.openalex.org/works/doi:10.21203/rs.3.rs-7042600/v1)"
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Negative words in a headline cause more people to click on a news story. Positive words cause fewer clicks. The claim is causal because the headlines were randomly assigned.
 
 ## Method
-Analysis of the headline tests that the site Upworthy ran on its own readers. Each test showed different headline versions of one story to random visitors and counted clicks. The abstract reports 22,743 randomized trials, about 105,000 headline variations, about 5.7 million clicks and more than 370 million impressions. Words were scored with emotion dictionaries. Record and abstract opened on OpenAlex; publication date checked on Crossref.
+Analysis of the headline tests that the site Upworthy ran on its own readers. Each test showed different headline versions of one story to random visitors and counted clicks. The abstract reports 22,743 randomized trials, about 105,000 headline variations, more than 370 million impressions and about 5.7 million clicks. Words were scored with emotion dictionaries. Record and abstract opened on OpenAlex; publication date checked on Crossref.
 
 ## Key findings
 - Positive words were slightly more common than negative words in the headlines.
-- For a headline of average length, each extra negative word raised the click-through rate by 2.3%.
+- Each extra negative word raised the click-through rate of an average-length headline by 2.3%.
 - Positive words lowered the click-through rate. The abstract gives no figure for this.
 
 ## Replication and critique

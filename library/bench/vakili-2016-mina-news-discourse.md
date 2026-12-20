@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "Abstract re-fetched on OpenAlex; Crossref record opened. Title, journal, volume, issue and pages match. 24 reports and the impossible date range are in the abstract."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Iranian and Saudi news reports described the same crush with different language patterns. Those patterns can steer how readers assign power and blame.
 
 ## Method
-Text analysis of 24 news reports from the two countries, published in the week after the event. The author applies systemic functional linguistics and critical discourse analysis. Abstract read on OpenAlex. Crossref gives the surname as Vakili Latif and holds an empty second author entry.
+Text analysis of 24 news reports, drawn from the two countries and published in the week after the event. The author applies systemic functional linguistics and critical discourse analysis. Abstract read on OpenAlex. Crossref gives the surname as Vakili Latif and holds an empty second author entry.
 
 ## Key findings
 - The two countries' reports differ in the variation patterns they use.

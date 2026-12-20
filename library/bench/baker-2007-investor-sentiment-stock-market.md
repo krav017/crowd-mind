@@ -25,7 +25,7 @@ review:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "added to Replication and critique: Leong and colleagues 2025 replication and extension of Baker and Wurgler 2006"
-librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text and with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Sentiment means holding views on future cash flows and risk that the available facts do not justify. The authors argue the live question is how to measure it and size its effects, not whether it exists. Their answer is a top-down, market-wide index. Stocks that are hard to value or hard to arbitrage should react most.
@@ -44,7 +44,7 @@ A review essay by the authors of [[baker-2006-investor-sentiment]]. It treats th
 - Same authors and same index as [[baker-2006-investor-sentiment]]. Count the two as one source.
 - [[sibley-2016-information-content-sentiment]] finds most of the index's variation tracks business-cycle and risk variables, and that this part carries the predictive power.
 - [[stambaugh-2012-short-of-it]] and [[baker-2012-global-local-sentiment]] extend the result. [[huang-2015-sentiment-aligned]] rebuilds the index to cut noise.
-- Skeptic addition: Leong, Li, Li, Peng and Xu (Economic Inquiry 64(1), 88-119, online 2025, DOI 10.1111/ecin.13290; abstract opened at https://api.openalex.org/works/doi:10.1111/ecin.13290) replicate the 2006 study. They confirm the cross-sectional effect in the original sample (1963 to 2002) and in a new sample (2002 to 2023). They also report that the strength of sentiment indicators can shift or invert over time, and that the effect is absent in China when its preconditions are not met. It has no note yet.
+- Skeptic addition: Leong, Li, Li, Peng and Xu (Economic Inquiry 64(1), 88-119, online 2025, DOI 10.1111/ecin.13290; abstract opened at https://api.openalex.org/works/doi:10.1111/ecin.13290) replicate the 2006 study. They confirm the cross-sectional effect in the original sample (1963 to 2002) and in a new sample (2002 to 2023). They also report that, over time, sentiment indicators can change in strength or invert, and that the effect is absent in China when its preconditions are not met. It has no note yet.
 
 ## What it changes in the map
 It states the standard account: sentiment plus limits to arbitrage, with the cross-section as the test. It is the authors' own summary, so it adds clarity and no independent evidence.

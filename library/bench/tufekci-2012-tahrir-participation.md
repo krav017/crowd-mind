@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,9 +25,10 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref. Title, authors, volume, issue, pages match. Not retracted; no Crossref update notice."
     - "Fix: a critique sentence said respondents were reached in central Cairo; the abstract does not say where they were recruited. Reworded and marked not verified."
     - "No numbers in the note. Wording is not close to the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Social media, and Facebook above all, gave Egyptians information the regime could not easily control. That information shaped individual choices about joining the Tahrir Square protests, how to get there and whether the protest could win.
+Social media, and Facebook above all, gave Egyptians information that was hard for the regime to control. That information shaped individual choices about joining the Tahrir Square protests, how to get there and whether the protest could win.
 
 ## Method
 A survey of people who took part in the Tahrir Square protests, analysed with controls for other factors. Abstract read on OpenAlex; bibliographic record cross-checked on Crossref. The sample size and sampling procedure are not in the abstract: not verified.

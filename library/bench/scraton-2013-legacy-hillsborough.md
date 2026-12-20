@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "OpenAlex and Crossref records re-fetched: metadata and all six findings match the abstract."
     - "Replaced 'criminologist', which no opened record states, with the affiliation shown on OpenAlex. Panel membership confirmed in the panel report PDF (appendix on the panel's membership and research)."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The official story of Hillsborough was shaped by institutions protecting themselves. Survivors and families told a different story from the start, and full disclosure of documents later proved them right.
@@ -33,7 +34,7 @@ A critical essay by an academic (OpenAlex lists a School of Law affiliation) who
 
 ## Key findings
 From the abstract:
-- 96 Liverpool supporters died in a crush at an FA Cup semi-final in April 1989. Hundreds were injured.
+- In April 1989, 96 Liverpool supporters died in a crush at the semi-final of the FA Cup. Hundreds were injured.
 - A judicial inquiry found serious failures in policing and crowd management.
 - Even so, no criminal prosecution followed and the first inquests returned accidental death.
 - Authorities claimed at once that drunken, violent fans caused the crush.

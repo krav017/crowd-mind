@@ -14,9 +14,9 @@ access: book
 tier: E
 evidence_type: book
 independence_group: tetlock-forecasting
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,12 +27,13 @@ review:
       scope: "library sign-off, phase 5"
       checks:
         - "Edit checked: independence_group tetlock-forecasting. Open Library search re-fetched: Tetlock and Gardner, first published 2015, work OL18233878W. Shared author with the tournament papers confirmed."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Most people, experts included, forecast poorly. A small set of ordinary volunteers forecast world events with consistent accuracy, and their habits can be described and partly taught. Good forecasting is a skill built on method, not on status or secret data.
 
 ## Method
-A trade book reporting the Good Judgment Project, one research group's entry in forecasting tournaments sponsored by the US intelligence community. Volunteers gave probability estimates on geopolitical questions and were scored against outcomes. The book description was read at https://openlibrary.org/works/OL18233878W.json. The underlying peer-reviewed reports were checked through OpenAlex: Mellers et al. 2014 (DOI 10.1177/0956797614524255) and Mellers et al. 2015 (DOI 10.1177/1745691615577794).
+A trade book reporting the Good Judgment Project, one research group's entry in forecasting tournaments that the US intelligence community sponsored. Volunteers gave probability estimates on geopolitical questions and were scored against outcomes. The book description was read at https://openlibrary.org/works/OL18233878W.json. The underlying peer-reviewed reports were checked through OpenAlex: Mellers et al. 2014 (DOI 10.1177/0956797614524255) and Mellers et al. 2015 (DOI 10.1177/1745691615577794).
 
 ## Key findings
 - Habits the book links to accuracy, per its publisher description: gather evidence from many sources, think in probabilities, work in teams, keep score, admit error and update.

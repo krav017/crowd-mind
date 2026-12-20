@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: watts-diffusion-group
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "red-team 2026-12-13: reworded two phrases that tracked the abstract"
     - "added two field experiments the note missed (Hinz et al. 2011; Beaman et al. 2021), abstracts read on OpenAlex"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 Large cascades usually do not depend on a few highly connected influentials. They depend on whether enough easily influenced people are connected to each other.
@@ -38,7 +39,7 @@ Computer simulation, no field data. The authors define the influentials hypothes
 - The abstract reports no numbers.
 
 ## Replication and critique
-No retraction listed. The main limit is the method: a simulation shows what follows from its assumptions, not what happens in markets. Empirical follow-ups point both ways. [[bakshy-2011-everyones-influencer]] and [[goel-2016-structural-virality]], from the same research group, find that seeds with many followers do produce the largest events but that individual success is hard to predict. Independent teams find that who is seeded matters: [[aral-2012-influential-susceptible]] and [[banerjee-2013-diffusion-microfinance]]. [[cha-2010-million-follower-fallacy]] finds that audience size alone is a poor measure of influence. Two field tests without notes yet cut against the simulation. Hinz, Skiera, Barrot and Becker (2011, Journal of Marketing, doi 10.1509/jm.10.0088; abstract read at https://api.openalex.org/works/doi:10.1509/jm.10.0088) compared seeding strategies in two small field experiments and one campaign with more than 200,000 customers. Seeding well-connected people worked best, because they took part more and reached more people, not because they persuaded better. Beaman, BenYishay, Magruder and Mobarak (2021, American Economic Review, doi 10.1257/aer.20200295; abstract read on OpenAlex) ran a field experiment in 200 villages in Malawi and found that targeting central farmers mattered for adoption.
+No retraction listed. The main limit is the method: a simulation shows what follows from its assumptions, not what happens in markets. Empirical follow-ups point both ways. [[bakshy-2011-everyones-influencer]] and [[goel-2016-structural-virality]], from the same research group, find that seeds with many followers do produce the largest events but that individual success is hard to predict. Independent teams find that who is seeded matters: [[aral-2012-influential-susceptible]] and [[banerjee-2013-diffusion-microfinance]]. [[cha-2010-million-follower-fallacy]] finds that audience size alone is a poor measure of influence. Two field tests without notes yet cut against the simulation. Hinz, Skiera, Barrot and Becker (2011, Journal of Marketing, doi 10.1509/jm.10.0088; abstract read at https://api.openalex.org/works/doi:10.1509/jm.10.0088) compared seeding strategies in two small field experiments and one campaign with more than 200,000 customers. Seeding well-connected people worked best, because they took part more and reached more people, not because they persuaded better. Beaman, BenYishay, Magruder and Mobarak (2021, American Economic Review, doi 10.1257/aer.20200295; abstract read on OpenAlex) ran a field experiment across 200 Malawian villages and found that targeting central farmers mattered for adoption.
 
 ## What it changes in the map
 It is the standard theoretical case against the claim that a few special people start most cascades. It moves attention from the seed to the susceptibility of the network.

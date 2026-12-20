@@ -14,10 +14,11 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 People are not gullible. Humans carry evolved filters, which Mercier calls open vigilance, that weigh who is speaking and whether the message fits what they already know. Mass persuasion by preachers, politicians and advertisers therefore mostly fails.
@@ -34,7 +35,7 @@ A synthesis for general readers. The publisher description says it draws on expe
 
 ## Replication and critique
 - No retraction issue. Book reviews exist in Social Forces (DOI 10.1093/sf/soaa040) and the International Journal of Press/Politics (Jungherr, DOI 10.1177/1940161220983777). Only the records were opened, not the full reviews.
-- Related later evidence: Pfänder and Altay (2025, DOI 10.1038/s41562-024-02086-1) published a preregistered meta-analysis of 303 effect sizes from 67 articles, with 194,438 participants in 40 countries. People rated true news as more accurate than false news (Cohen's d = 1.12). Their errors leaned toward doubting true news rather than accepting false news (d = 0.32). This fits the book's thesis for news judgements only. Abstract read on Crossref.
+- Related later evidence: Pfänder and Altay (2025, DOI 10.1038/s41562-024-02086-1) published a meta-analysis, preregistered, that pooled 303 effect sizes drawn from 67 articles, with 194,438 participants in 40 countries. True news got higher accuracy ratings than false news did (Cohen's d = 1.12). Their errors leaned toward doubting true news rather than accepting false news (d = 0.32). This fits the book's thesis for news judgements only. Abstract read on Crossref.
 - Limits to hold in mind. Stating a belief and acting on it differ, and the book leans on that gap. Small persuasion effects can still decide close contests. Whether behaviour follows others without belief change is a separate question, covered by the conformity and cascade sources.
 
 ## What it changes in the map

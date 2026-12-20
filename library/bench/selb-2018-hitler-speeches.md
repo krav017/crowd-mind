@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched on OpenAlex; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Buggle and Vlachos 2022 on the 1896 Bryan tour (abstract opened on OpenAlex), a positive but small speech effect"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 If a demagogue's oratory ever moved voters, Hitler's campaign speeches should show it. They mostly do not.
 
 ## Method
-An observational study. The authors collected data on Hitler's public speeches and matched them to Nazi vote shares at five national elections before the dictatorship, from 1927 to 1933. Speech locations were chosen on purpose, which confounds a simple comparison. The authors use a semi-parametric difference-in-differences design to handle that. The abstract opened gives no counts of speeches or localities.
+An observational study. The authors collected data on Hitler's public speeches and matched them to Nazi vote shares at five national elections before the dictatorship, from 1927 to 1933. Speech locations were chosen on purpose, which confounds a simple comparison. The authors handle that with a difference-in-differences design of the semi-parametric kind. The abstract opened gives no counts of speeches or localities.
 
 ## Key findings
 - The speeches were targeted rationally, but their effect on Nazi vote share was negligible.

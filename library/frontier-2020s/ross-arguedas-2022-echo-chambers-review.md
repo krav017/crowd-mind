@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: Terren and Borge 2021 systematic review"
     - "red-team 2026-12-13: FAIL on wording, fixed in place. Three Key findings bullets tracked the executive summary closely, one with an unquoted run of eight words, on top of the one allowed quote. Bullets rewritten in own words. Numbers (six to eight percent, 19 January 2022) confirmed on the institute page"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Social science evidence shows online echo chambers are much rarer than public debate assumes. Algorithmic selection tends to widen news diets slightly. The link between media use and polarisation is mixed.
@@ -33,7 +34,7 @@ Social science evidence shows online echo chambers are much rarer than public de
 Narrative literature review published as an institute report on 19 January 2022. It covers work on the existence, causes and effects of echo chambers, and on science discussion online. It is not a meta-analysis and is not a journal article. The executive summary was read on the institute's page.
 
 ## Key findings
-- Studies in the United Kingdom estimate that 6 to 8% of the public are in politically partisan online news echo chambers.
+- Studies in the United Kingdom put 6 to 8% of the public inside echo chambers of politically partisan online news.
 - In the United Kingdom, the United States and several other countries, the typical person draws news from a mix of outlets. The share relying on partisan outlets alone is small, often a few percent.
 - Algorithmic selection by search engines and social platforms tends to widen the range of news people see, by a small margin. The filter bubble idea predicts the reverse.
 - Echo chambers that do exist come mostly from choice: a small group of strong partisans opts in.

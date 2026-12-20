@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record-verified only (no abstract reachable on OpenAlex, Crossref, Semantic Scholar or the publisher page); must not be cited for findings or numbers"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 The spiral of silence theory predicts that people who think their opinion has public support are more willing to voice it. This paper pools the survey evidence to measure how strong that link is.
@@ -32,7 +33,7 @@ A meta-analysis of survey studies that relate perceived support for one's own op
 
 ## Key findings
 - Verified only at the level of the record: this is a meta-analysis of spiral of silence surveys published in 1997.
-- The later meta-analysis [[matthes-2018-spiral-silence-meta]] states in its abstract that its own result shows the relationship to be stronger and more robust than previously thought. That wording implies the earlier pooled estimates, of which this paper is the best known, were weaker. The exact 1997 figure is not verified.
+- The later meta-analysis [[matthes-2018-spiral-silence-meta]] states in its abstract that, on its own result, the relationship is more robust and stronger than had been thought before. That wording implies the earlier pooled estimates, of which this paper is the best known, were weaker. The exact 1997 figure is not verified.
 
 ## Replication and critique
 OpenAlex lists no retraction. The paper is itself the classic check on [[noelle-neumann-1984-spiral-of-silence]]. Its design has a known limit that later authors stress: it pools answers to hypothetical questions about willingness to speak, not observed speech. It was updated and partly superseded by [[matthes-2018-spiral-silence-meta]], from a different research group, which included 66 studies and reported r = .10.

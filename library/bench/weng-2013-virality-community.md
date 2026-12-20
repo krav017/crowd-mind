@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Most memes stay trapped inside the community where they start, as complex contagion predicts. The few that go viral cross many communities, as a disease would.
@@ -27,7 +28,7 @@ Observational study of meme diffusion on a social network, using detected commun
 
 ## Key findings
 - Most memes spread like complex contagions, helped by reinforcement and homophily inside dense communities and held back at community borders.
-- A few viral memes spread across many communities like simple contagions.
+- A few memes are viral and cross many communities the way simple contagions do.
 - Early community concentration predicts future popularity: the more communities a meme enters early, the more viral it becomes.
 
 ## Replication and critique

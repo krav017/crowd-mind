@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Journal page re-fetched (200); title, authors, issue and abstract match. No numbers in the note."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Agent-based modellers have no agreed way to check their models against data. The paper maps the problem and compares the main attempts to solve it.
 
 ## Method
-Methodological review, no new data. The authors work from agent-based economics but state that the difficulties apply to every agent-based modeller. They build a taxonomy of the dimensions on which modellers differ when they validate, then discuss three approaches in detail: indirect calibration, the Werker-Brenner approach, and the history-friendly approach. Record and abstract read on the journal page.
+Methodological review, no new data. The authors work from agent-based economics but state that the difficulties apply to every agent-based modeller. They build a taxonomy of the dimensions on which modellers differ when they validate, then discuss three approaches in detail: the history-friendly approach, indirect calibration and the Werker-Brenner approach. Record and abstract read on the journal page.
 
 ## Key findings
 - Validation problems are generic to the method, not special to economics.

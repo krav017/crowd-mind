@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "PDF re-opened at the who.int URL in verified_via: 14,557, 14,411, 304, 1 death outside China, 146 cases outside China, 23 countries, the definition, the six platforms and the named rumour types all found"
     - "joint statement re-opened at https://www.who.int/news/item/23-09-2020-managing-the-covid-19-infodemic-promoting-healthy-behaviours-and-mitigating-the-harm-from-misinformation-and-disinformation: date, nine signing bodies and WHA73.1 confirmed"
     - "'narrowed the term' corrected: the September statement still defines an infodemic as an overabundance of information and adds deliberate attempts to it"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On 2 February 2020 the World Health Organization named an "infodemic" as part of the new coronavirus outbreak: too much information, some true and some false, so that people struggle to find reliable guidance.
 
 ## Method
-Official daily situation report with data as reported by 2 February 2020. It includes a technical section on risk communication. PDF opened on who.int.
+Official daily situation report covering data reported by 2 February 2020. It includes a technical section on risk communication. PDF opened on who.int.
 
 ## Key findings
 - Case counts on that date: 14,557 confirmed worldwide, 14,411 of them in China, with 304 deaths in China and 1 outside it, across 23 countries beyond China.

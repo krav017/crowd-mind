@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-american-trends-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-read on the Pew page: author Carrie Blazina in the page metadata, 16 November 2020. Box 'How we did this': 9,220 American Trends Panel adults, 31 August to 7 September 2020, address-based recruitment, open-ended answers coded by keyword analysis and human coders. Numbered fact 1: 23% to 47% heard a lot or a little, 3% to 9% heard a lot, Democrats 55% against Republicans 39%, and the re-asking caveat. Fact 3: 57% very bad, 17% somewhat bad, 20% good, 6% no answer; Republicans aware 41% good (32 plus 9); Democrats aware 77% very bad. Fact 5: 11 of the 100 most viewed news channels made 80% of QAnon videos, December 2019. All as stated"
     - "the note correctly says this measures awareness and evaluation, not belief"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A short data summary. Awareness of QAnon among US adults roughly doubled during 2020, but few had heard a lot about it, and most who had heard of it judged it bad for the country.
@@ -33,7 +34,7 @@ Read on the opened page, box "How we did this". Pew surveyed 9,220 US adults fro
 
 ## Key findings
 All figures read on the opened page.
-- Heard a lot or a little about QAnon: 23% in February to March 2020, 47% by September 2020.
+- Awareness of QAnon (heard a little or a lot about it): 23% in February to March 2020, 47% by September 2020.
 - Heard a lot: 3% in February, 9% in September.
 - In September, 55% of Democrats and Democratic leaners had heard at least a little, against 39% of Republicans and leaners.
 - Among those who had heard of QAnon: 57% said it was very bad for the country, 17% somewhat bad, 20% somewhat or very good; 6% did not answer.

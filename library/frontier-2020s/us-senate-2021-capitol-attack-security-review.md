@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "PDF re-fetched from rules.senate.gov: 10:30 a.m. estimate of 25,000 to 30,000, 12:53 p.m. first breach, 1:10 p.m. end of speech, 2:13 p.m. recess two minutes after the breach, 5:20 p.m. Guard arrival, 8:00 p.m. secure, four of seven platoons, seven deaths including three officers, two hearings, more than 50 officer statements all found"
     - "page count corrected from 115 to 128 (pdfinfo on the fetched file)"
     - "thesis narrowed: the report says the FBI and DHS issued no threat assessment or bulletin; the Capitol Police did issue its own assessments"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Capitol was breached because warnings were not turned into plans. Neither the FBI nor the Department of Homeland Security issued a threat assessment or bulletin warning of violence, the Capitol Police did not share what they knew, and National Guard help was slowed by unclear authority.
@@ -35,7 +36,7 @@ Joint bipartisan Senate investigation announced two days after the attack. Two p
 ## Key findings
 - By 10:30 a.m. police estimated 25,000 to 30,000 people at the Ellipse.
 - About 12:53 p.m. a group near the Reflecting Pool shoved a bike-rack barrier into officers: the first breach of the outer perimeter. This came before the President's speech ended at 1:10 p.m.
-- The Senate recessed at 2:13 p.m., two minutes after rioters entered the building.
+- The Senate recessed at 2:13 p.m. Rioters had entered the building two minutes earlier.
 - Guard personnel began arriving about 5:20 p.m. The building was declared secure at 8:00 p.m.
 - Only four of seven civil disturbance platoons had protective gear.
 - The report counts seven deaths, three of them law enforcement officers.

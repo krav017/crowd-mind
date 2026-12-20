@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   checks:
     - "Both ministry pages re-fetched (news-2015-09-24-007 and News-2015-09-24-009). Date, 9 am emergency, 700 dead, over 860 injured, over 500 staff, more than 100 teams, the stated possible cause and the promised probe are all on the pages."
     - "Wording compared with the pages: own words, no quote."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Saudi health ministry's first statements on the Mina crush give early casualty estimates and an early official cause: pilgrims may have broken the movement plan. A probe was ordered and its results were promised to the public.
@@ -33,7 +34,7 @@ Official news releases on the ministry website, dated 24 September 2015. Two pag
 
 ## Key findings
 - Date of the crush: 24 September 2015, at Mina (both pages).
-- The minister said a state of emergency was declared at 9 am.
+- The minister gave 9 am as the time a state of emergency was declared.
 - The obituary page reports 700 deaths and over 860 injured, and says the figures may change.
 - The minister said no conclusive victim count existed yet and that Civil Defense would report the final number.
 - More than 500 medical staff and more than 100 medical teams were sent (obituary page).

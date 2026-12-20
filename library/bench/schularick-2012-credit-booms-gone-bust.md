@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -28,6 +28,7 @@ review:
   redteam:
     - "red-team 2026-12-13: record and abstract re-fetched at OpenAlex; 14 countries and 1870-2008 confirmed; Bordo-Meissner and Baron-Verner-Xiong abstracts re-opened and match; one sentence reworded away from the Baron abstract; Minsky-Kindleberger attribution marked as not in the abstract"
     - "red-team 2026-12-13 (second pass): record and abstract re-fetched at OpenAlex; numbers match; a loose phrase about the Greenwood comparison baseline corrected to match that note"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Financial crises are not random accidents. They tend to follow periods of fast credit growth. The link to Minsky and Kindleberger is this repository's reading; the abstract does not name them. Policymakers who watch money and ignore credit miss the main warning sign.
@@ -37,7 +38,7 @@ The authors built a new long-run dataset of money, credit and macroeconomic indi
 
 ## Key findings
 - Credit growth is a strong predictor of financial crises.
-- In the second half of the twentieth century, total credit rose sharply relative to both output and money.
+- Total credit rose sharply relative to both output and money during the twentieth century's second half.
 - Central banks have responded to crises more forcefully over time, yet the output cost of crises has stayed large.
 - The size of the predictive effect and the count of crises were not read on an opened page. Not verified.
 

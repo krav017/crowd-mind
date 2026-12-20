@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: hertwig-description-experience
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,12 +24,13 @@ review:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; 70,000 choices and 6,000 participants match"
     - "the note states that it shares an author with the founding paper"
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Choices made from personal sampling differ in a systematic way from choices made from written odds. The difference is robust, but its size depends on the structure of the choice problem, and most of it comes from people sampling too little.
 
 ## Method
-Meta-analysis restricted to studies that use the sampling paradigm of decisions from experience. The abstract reports more than 70,000 choices by more than 6,000 participants. Record read on Crossref; abstract read on OpenAlex.
+Meta-analysis restricted to decisions-from-experience studies that use the sampling paradigm. The abstract reports more than 70,000 choices by more than 6,000 participants. Record read on Crossref; abstract read on OpenAlex.
 
 ## Key findings
 - A description-experience gap exists across the pooled data. Problem structure is a key moderator.

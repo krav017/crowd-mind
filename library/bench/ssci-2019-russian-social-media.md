@@ -22,7 +22,7 @@ review:
   verdict: pass
   date: 2026-12-13
   fixes:
-    - "PDF re-fetched from the committee address (HTTP 200) and converted to text. Cover reads 116th Congress, 1st Session. Findings section confirms: over 66 percent race-related term; about 100,000 US dollars on advertisements over two years; about 1.25 million US dollars a month; over 61,500 Facebook posts, 116,000 Instagram posts, 10.4 million tweets; post-election rises of 238, 59 and 52 percent."
+    - "PDF re-fetched from the committee address (HTTP 200) and converted to text. Cover reads 116th Congress, 1st Session. Findings section confirms: over 66 percent race-related term; about 100,000 US dollars on advertisements over two years; about 1.25 million US dollars a month; Facebook posts over 61,500, Instagram posts 116,000, tweets 10.4 million; post-election rises of 238, 59 and 52 percent."
     - "The Senate Report 116-290 numbering was not re-opened by the skeptic; it is not used by any case."
 librarian_fix_r7:
   date: '2026-12-20'
@@ -45,7 +45,7 @@ recheck_r7:
   opened:
   - 'https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf (200, 7,490,823 bytes): converted to text; cover page (116th Congress, 1st Session), pp. 3-8 read.'
   checked:
-  - 'Numbers at their pages: overtly and almost invariably supportive of Trump (p. 4); African Americans the most targeted, over 66 percent of ads with a race term (p. 6); about 100,000 dollars on ads over two years against about 1.25 million dollars a month (p. 7); over 61,500 Facebook posts, 116,000 Instagram posts, 10.4 million tweets (p. 7); Instagram up 238, Facebook 59, Twitter 52 percent after Election Day (p. 8); unwitting Americans drawn offline (p. 7); two independent working groups, one led with Graphika and Howard (p. 3). Match.'
+  - 'Numbers at their pages: overtly and almost invariably supportive of Trump (p. 4); African Americans the most targeted, over 66 percent of ads with a race term (p. 6); about 100,000 dollars on ads over two years against about 1.25 million dollars a month (p. 7); Facebook posts over 61,500, Instagram posts 116,000, tweets 10.4 million (p. 7); Instagram up 238, Facebook 59, Twitter 52 percent after Election Day (p. 8); unwitting Americans drawn offline (p. 7); two independent working groups, one led with Graphika and Howard (p. 3). Match.'
   - Scoped null sentence agrees with the twins.
   - 'Copied-run check, body against the full text: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
@@ -63,6 +63,7 @@ librarian_fix_p8:
     new_gist: 'The library now holds three. The two that measured attitudes are named as before; dutta-2021-ira-contact-behavior is added as a third that measured posting behaviour only (its Method, p. 90:9, lists six outcomes, none an attitude or vote).'
   run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: no shared run of 7 words.'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.

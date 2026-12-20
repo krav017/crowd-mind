@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: van-den-bulte-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 An S-shaped adoption curve does not prove that people copy each other. It can also arise when people differ in their readiness or ability to adopt, for example by income. The paper tests both readings against the published record of Bass model fits.
@@ -31,7 +32,7 @@ A meta-analysis of the ratio of the imitation coefficient to the innovation coef
 ## Key findings
 - The ratio is higher in countries with more income inequality. This supports the heterogeneity reading.
 - The ratio varies with all four culture dimensions, and for three of them in the direction the contagion reading predicts.
-- Products with competing standards have a higher ratio, which also fits contagion.
+- The ratio is higher for products with competing standards, which also fits contagion.
 - Culture effects appear only for products without competing standards.
 - Evidence for one specific heterogeneity model disappears once culture is controlled.
 

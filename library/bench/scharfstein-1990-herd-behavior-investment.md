@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Professional managers can copy each other's investment choices and discard their own private information. This is wasteful for society. It is still rational for each manager, because the labour market judges managers partly by whether they agree with their peers.
@@ -28,7 +29,7 @@ A game-theory model. No data. Two kinds of manager exist. Able managers receive 
 ## Key findings
 - A manager who acts alone and fails looks weak. A manager who fails with the crowd shares the blame.
 - So a later mover has a reason to imitate the earlier mover, even against his own signal.
-- The authors apply the model to corporate investment, the stock market and decisions inside firms.
+- The authors apply the model to three areas: the stock market, corporate investment and decisions inside firms.
 - The result needs career concerns and correlated signals among able managers. The paper reports no empirical numbers.
 
 ## Replication and critique

@@ -14,9 +14,9 @@ access: book
 tier: E
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,17 +24,18 @@ review:
   redteam:
     - "2026-12-13 red-team re-audit: minor; the word ceremonial is not in the jacket text opened at Open Library; removed. Crossref, OpenAlex and all four cited DOIs re-fetched and match"
     - "2026-12-13 red-team re-audit, second pass: a key-findings bullet on who copies whom was presented as jacket content but is in neither description opened; replaced with what the publisher description says"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Culture is part of human biology. It is neither a free-floating layer above individuals nor a mere servant of the genes. Humans evolved a psychology built to acquire, store and transmit complex culture, and that psychology explains both the species' ecological reach and its unusual social systems. Genes and culture evolve together and each alters the other's path.
 
 ## Method
-A book-length theoretical synthesis by two founders of cultural evolution theory. It draws on anthropology, political science, sociology and economics, and argues through worked examples such as kayaks, corporations, knots and yams too heavy for one person to carry. The jacket description was read at https://openlibrary.org/works/OL20545660W.json. The Crossref record lists the authors as Richerson then Boyd and gives 2004 as the issue year; Open Library editions show print dates from December 2004 to 2006, and the book is often cited as 2005.
+A book-length theoretical synthesis by two founders of cultural evolution theory. It draws on economics, sociology, political science and anthropology, and argues through worked examples such as kayaks, corporations, knots and yams too heavy for one person to carry. The jacket description was read at https://openlibrary.org/works/OL20545660W.json. The Crossref record lists the authors as Richerson then Boyd and gives 2004 as the issue year; Open Library editions show print dates from December 2004 to 2006, and the book is often cited as 2005.
 
 ## Key findings
 These are the authors' theoretical positions as the jacket describes them, not measured results.
 - Culture is essential to human adaptation, on a par with walking upright.
-- Only a Darwinian theory of cultural evolution can explain human adaptability and the scale of human cooperation (publisher description, read at https://api.openalex.org/works/doi:10.7208/chicago/9780226712130.001.0001). The copying rules themselves are in the book, which was not read.
+- Human adaptability and the scale of human cooperation can be explained only by a theory of cultural evolution built on Darwinian lines (publisher description, read at https://api.openalex.org/works/doi:10.7208/chicago/9780226712130.001.0001). The copying rules themselves are in the book, which was not read.
 - Human behaviour cannot be explained by genes alone or by culture alone; the interaction is the unit to study.
 - The book reports no single headline statistic; no numbers are given here.
 

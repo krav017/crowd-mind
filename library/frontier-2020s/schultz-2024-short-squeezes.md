@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
     - "added the Allen et al. 2025 prevalence figures as a limit on the recall-only base rate; reworded one phrase"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A short squeeze in the strict sense happens when a lender recalls borrowed shares and the short seller cannot find a replacement loan. The position must then be closed early. This is rare for most stocks and common enough to matter for a small group.
@@ -32,9 +33,9 @@ A short squeeze in the strict sense happens when a lender recalls borrowed share
 An empirical study of share recalls and forced closures in the stock lending market, with estimates of what squeezes cost short sellers. Only the abstract was read. It does not state the sample, the dates or the data provider.
 
 ## Key findings
-- For most stocks the probability of a squeeze is very low.
+- A squeeze is very unlikely for most stocks.
 - For the hardest-to-borrow stocks squeezes are not rare.
-- In those stocks the trading costs from squeezes are high and reduce the returns to short selling significantly.
+- In those stocks squeezes carry high trading costs, which significantly lower short-selling returns.
 - Squeezed short sellers also miss significant abnormal returns, because they are forced out before the price falls.
 - The abstract gives no percentages.
 

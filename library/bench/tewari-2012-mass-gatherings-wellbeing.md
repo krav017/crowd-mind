@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: magh-mela-project
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text and with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 A month at a crowded, noisy and physically hard pilgrimage left people feeling better, not worse, compared with similar people who stayed home.
 
 ## Method
-Longitudinal survey with a comparison group at a month-long Hindu festival in north India. 416 pilgrims who stayed the whole month and 127 non-attending controls rated their well-being and symptoms of ill health twice: one month before the gathering and one month after it ended. Abstract read on OpenAlex.
+Longitudinal survey with a comparison group at a Hindu festival in north India that lasts a month. 416 pilgrims who stayed the whole month and 127 non-attending controls rated their well-being and their symptoms of ill health twice: one month before the gathering and one month after it ended. Abstract read on OpenAlex.
 
 ## Key findings
 - Pilgrims reported a rise in well-being over time relative to controls.

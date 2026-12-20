@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: metaculus-resolved-binary
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: pass
@@ -27,9 +27,10 @@ review:
     - "Librarian's own reading checked: 3 / (1 + 2 x 0.77) = 1.18, and the printed variance factor differs from the standard form; the outcome-term simulation re-run with the stated settings gives 0.950, 0.845 and 0.745. Both are labelled as the librarian's reading, not paper results."
     - "Critique search: OpenAlex citing works (cites:W7160324019, 6 works) read by title; none is a reply, replication or critique. No retraction. Grade use: single-author preprint, model side only; cited correctly as near-direct, not as support for a comparison with people."
     - "No 7-word run shared with the abstract or full text other than the paper's title. Own words throughout; one short quoted term."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Three language models from three developers make nearly the same forecasting mistakes on the same questions. The author calls this an "epistemic monoculture" at the model level. He then asks whether the shared model bias has leaked into a human forecasting crowd since ChatGPT launched. On an elite platform he finds no sign of that leak. The human crowd's pre-2022 bias pattern by topic already looked like the models' pattern, which he reads as models inheriting human biases rather than creating new ones.
+Three language models from three developers make nearly the same forecasting mistakes on the same questions. The author calls this an "epistemic monoculture" at the model level. He then asks whether the shared model bias has leaked into a human forecasting crowd since ChatGPT launched. On an elite platform he finds no sign of that leak. The human crowd's pre-2022 bias pattern by topic already looked like the models' pattern, which he reads as the models having inherited biases from humans, not made new ones of their own.
 
 ## Method
 Record opened at the arXiv API (single author, v1 dated 7 April 2026, categories cs.CY and cs.AI, comment "23 pages, 3 figures, 5 tables") and at OpenAlex (https://api.openalex.org/works/doi:10.48550/arXiv.2605.00844: W7160324019, type preprint, CC BY, is_retracted false, no institution listed). Crossref returned "Resource not found" for the arXiv DOI. Full text read in the arXiv PDF (https://arxiv.org/pdf/2605.00844v1). Page numbers below are the printed page numbers of that PDF.

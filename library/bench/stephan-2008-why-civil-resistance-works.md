@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: navco
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 ---
 ## Thesis
 The journal article that preceded the book. It claims that nonviolent campaigns reach their final goals more often than armed ones, even against similar opponents and under repression.
 
 ## Method
-The authors built a dataset of all known major violent and nonviolent resistance campaigns from 1900 to 2006 and compared outcomes. They added case studies from Southeast Asia, where some struggles used both methods at different times. Record and abstract were read at the OpenAlex URL above. The design is observational.
+The authors built a dataset of all known major resistance campaigns, violent and nonviolent, in the years 1900 to 2006 and compared outcomes. They added case studies from Southeast Asia, where some struggles used both methods at different times. Record and abstract were read at the OpenAlex URL above. The design is observational.
 
 ## Key findings
 - Nonviolent campaigns succeeded more often than violent ones in the dataset. The abstract gives no percentages, so none are recorded here.

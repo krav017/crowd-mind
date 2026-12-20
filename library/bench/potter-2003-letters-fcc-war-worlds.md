@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "National Archives page re-fetched by the skeptic; author, issue (Fall 2003, vol. 35 no. 3) and every number in the note (92 stations, four announcements, more than 600 to the FCC, roughly 40 percent supportive, 1,770 and 1,086, 1,450 and 91 percent, 875 calls, three hours, 135 and 100) read on the page"
     - "the page also carries Cantril's interview reasons for belief (it did not sound like a play; prestige of the speakers); not yet in the note, request to the librarian"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The listener mail held in the regulator's own files shows a split public. Many writers demanded punishment. A large minority praised the play and warned against censorship.
@@ -35,7 +36,7 @@ An article by a National Archives education specialist in the agency's magazine.
 - The play aired on CBS on 30 October 1938, carried by 92 stations. CBS made four announcements that it was drama.
 - More than 600 people contacted the FCC. Roughly 40 percent of them supported the broadcast.
 - The main CBS station, WABC, received 1,770 letters; 1,086 were complimentary. The Mercury Theatre received 1,450 letters; 91 percent were positive.
-- The New York Times switchboard counted 875 calls. The Trenton city manager reported police lines tied up for about three hours.
+- 875 calls were counted at the switchboard of the New York Times. The Trenton city manager reported police lines tied up for about three hours.
 - Cantril's team interviewed 135 people, 100 of them chosen because they had been upset.
 
 ## Replication and critique

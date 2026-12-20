@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "OpenAlex record and abstract re-fetched: Nature Communications 13(1), 2600, six authors, not retracted. n = 600, 1,217, 1,866, 710; 6 field and 22 online studies; 5 years: all match."
     - "Fix: reworded the generosity finding, which sat close to the abstract's phrasing."
     - "Correlational field surveys with self-selected attendance; primary-study is honest. Preregistration not claimed."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Secular multi-day festivals often leave people feeling changed. That feeling goes with a wider circle of moral concern, and the link is still visible six months later.
 
 ## Method
-Field surveys at secular multi-day mass gatherings in the United States and United Kingdom: 6 field studies and 22 online follow-up studies across 5 years. Samples: 600 before, 1,217 during, 1,866 within 0-4 weeks after, and 710 six months after. Measures include self-reported transformative experience, feelings of connectedness, the breadth of moral regard, and generosity. Abstract read on OpenAlex. The abstract does not say whether the work was preregistered, so it is not classed as such.
+Field surveys at secular multi-day mass gatherings in the United States and United Kingdom: 6 field studies plus 22 follow-up studies run online, across 5 years. Samples: 600 before, 1,217 during, 1,866 within 0-4 weeks after, and 710 six months after. Measures include self-reported transformative experience, feelings of connectedness, the breadth of moral regard, and generosity. Abstract read on OpenAlex. The abstract does not say whether the work was preregistered, so it is not classed as such.
 
 ## Key findings
 - Self-reported transformative experiences were common and increased with time on site.

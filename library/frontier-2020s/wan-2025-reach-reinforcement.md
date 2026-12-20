@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   checks:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag. The 5% margin in 22% of parameter space is in the abstract."
     - "Full text opened at Europe PMC (PMC12280932): limits paragraph matches the note."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Random ties give reach. Clustered ties give reinforcement. When adoption is probabilistic, reach usually wins, so reinforced behaviours often spread as far or farther on random networks.
@@ -33,7 +34,7 @@ A diffusion model with two tunable parts: a base chance of adopting and a boost 
 
 ## Key findings
 - In most of the parameter space, random networks spread behaviour as far or farther than clustered ones, even when reinforcement raises adoption.
-- Under the most favourable conditions for clustering, clustered networks beat random ones by a 5% margin in only 22% of the parameter space.
+- Under the most favourable conditions for clustering, just 22% of the parameter space had clustered networks beating random ones by a 5% margin.
 - Clustering helps less when adopters stay influential longer, when people have more neighbours, or when more adopting neighbours are needed before reinforcement starts.
 - Clustering mainly helps when adoption is close to deterministic, which the authors call unrepresentative of real social influence.
 

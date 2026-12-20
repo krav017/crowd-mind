@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref. A survey, typed as a review. Five characteristics is in the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Narrative economics lacks a foundation. Research that counts narratives has grown fast, yet the field has no theory and no agreed definition of an economic narrative. Much of what is measured is topics, not narratives.
@@ -32,8 +33,8 @@ A literature survey. The authors review and sort the economics literature on nar
 
 ## Key findings
 - Only part of the literature treats narratives as active drivers of economic activity.
-- The authors define a collective economic narrative by five characteristics. To matter for the economy it must be a sense-making story, arise in a social setting, and suggest action to a social group.
-- They separate such a narrative from a topic and from other kinds of narrative with less economic effect.
+- The authors define a collective economic narrative by five characteristics. To matter for the economy, a narrative has to be a sense-making story, arise in a social setting, and suggest action to a social group.
+- They set such a narrative apart from a topic, and also from other narrative types that have less economic effect.
 - Topic modelling alone cannot identify narratives. Other language-processing methods, and new ones, are needed.
 - The survey reports no pooled effect size. It is not a meta-analysis.
 

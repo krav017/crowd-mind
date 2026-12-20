@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Wide crowd conflict grows out of the exchange between police and crowd. Policing built on the belief that crowds are dangerous can strengthen the people in the crowd who argue for violence.
 
 ## Method
-A principles paper for a police readership. It sets out guidelines and illustrates them with two examples: anti-globalisation protests and the Euro 2004 football championship. No new dataset. Abstract read on OpenAlex.
+A principles paper for a police readership. It sets out guidelines and illustrates them with two examples: protests against globalisation and the football championship Euro 2004. No new dataset. Abstract read on OpenAlex.
 
 ## Key findings
 - Much public order policing still assumes an irrational, dangerous crowd.

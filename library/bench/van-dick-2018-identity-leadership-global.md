@@ -14,19 +14,20 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-leadership
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Identity leadership has four parts that centre on managing a shared sense of "we". The authors test whether a questionnaire for those four parts, the Identity Leadership Inventory, works the same way across cultures and predicts outcomes beyond rival leadership measures.
 
 ## Method
-A cross-sectional survey project with 5,290 participants from more than 20 countries or regions on six continents. The inventory was translated into 13 languages by back-translation. Employees rated their leader on it and on leader-member exchange, transformational leadership and authentic leadership. They also reported identification, trust in the leader, job satisfaction, innovative behaviour, citizenship behaviour and burnout. The author list in this note holds the first ten names from the record; the paper has more authors.
+A cross-sectional survey project with 5,290 participants from more than 20 countries or regions on six continents. The inventory was translated into 13 languages by back-translation. Employees rated their leader on it and on leader-member exchange, transformational leadership and authentic leadership. They also reported burnout, citizenship behaviour, innovative behaviour, job satisfaction, trust in the leader and identification. The author list in this note holds the first ten names from the record; the paper has more authors.
 
 ## Key findings
 - The four dimensions were distinguishable from one another.

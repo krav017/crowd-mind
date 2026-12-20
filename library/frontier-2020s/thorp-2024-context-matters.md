@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "Record re-fetched at Crossref and OpenAlex: Science 385(6716), 1393, two authors, editorial, not retracted. Crossref dates it 2024-09-27, OpenAlex 2024-09-26."
     - "Fixed: the Thesis followed the abstract's closing sentence too closely; rewritten."
     - "Fixed: 'framed the null results as context-bound, not general' went beyond the passage that was read. Only the title supports it."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The journal that published the Meta 2020 election papers returned to them a year later. Its editors say the studies show how hard this kind of research is and call for more of it.
@@ -35,7 +36,7 @@ A one-page editorial in Science, published 27 September 2024. Crossref confirmed
 ## Key findings
 - Science published three papers from the project in July 2023. The team mixed independent academics and Facebook employees.
 - The editorial describes the feed experiment as comparing the default algorithm, built to keep users on the site, with a chronological feed.
-- It reports that the chronological feed cut time on the site but did not substantially change political attitudes.
+- It reports that with the chronological feed users spent less time on the site, while their political attitudes did not change substantially.
 - It notes that the result surprised observers who believed Facebook deepened political division.
 - No sample sizes or effect sizes appear in the passage read.
 

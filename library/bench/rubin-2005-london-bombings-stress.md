@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: kings-college-london-bombings-survey
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "OpenAlex record re-fetched: authors, BMJ 331(7517) 606, dates 18 to 20 July, 1010 respondents, 10%, 31%, 32%, all five odds ratios and 12 (1%) match the abstract. Not retracted."
     - "Follow-up record (10.1192/bjp.bp.106.029785) re-fetched: 574 respondents, 11%, 19% match."
     - "Single cross-sectional survey with 10% completion; correctly not used for a solid grade."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The bombings raised stress and changed travel plans for a large minority of Londoners. They did not create mass demand for professional psychological help.
@@ -36,7 +37,7 @@ A telephone survey of London adults using random digit dialling, run on 18 to 20
 All numbers come from the abstract on the opened OpenAlex record.
 - 31% reported substantial stress.
 - 32% intended to travel less.
-- Higher stress went with trouble reaching family or friends by mobile phone (odds ratio 1.7), with having thought you could have been hurt or killed (3.8), and with being Muslim (4.0).
+- Three things went with higher stress, each shown with its odds ratio: trouble reaching family or friends by mobile phone (1.7), the thought that you could have been hurt or killed (3.8), and being Muslim (4.0).
 - Lower stress went with being white (0.3) and with earlier experience of terrorism (0.6).
 - 12 respondents (1%) felt they needed professional help.
 

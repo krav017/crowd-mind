@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ review:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "evidence_type critique is honest; no numbers recorded"
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The claim that emotion governs risk perception rests on weak evidence. It looks strong only because "affect" is used loosely, to mean any good-bad evaluation. If affect means emotion, as in ordinary speech and most of psychology, it plays a minor part. What drives perceived risk is how severe people judge the consequences to be.
@@ -33,7 +34,7 @@ A critical essay in the Journal of Risk Research that re-reads the evidence offe
 
 ## Key findings
 - Evidence for a dominant role of emotion is weak once the word is used in its usual sense.
-- Judged severity of consequences emerges as a major factor in perceived risk.
+- How severe people judge the consequences to be turns out to be a major factor behind perceived risk.
 - Judging severity is not the same as feeling an emotion, although thinking about severe outcomes can produce emotion.
 - The received view paints the public as irrational and emotion-driven, which the author calls unfortunate and possibly harmful for policy.
 - The abstract gives no numbers.

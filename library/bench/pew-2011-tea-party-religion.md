@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   checks:
     - "Report page re-fetched: dated 23 February 2011. 41% and 86% (exit polls), 86% and 27% (August 2010), 88% against 56%, 87% against 61%, 42%, 11% and 46% all read on the page."
     - "evidence_type report is right. The note states that polls cover sympathisers, not attendees. Wording is the librarian's own."
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Tea Party supporters were not only fiscal conservatives. They also held conservative views on social issues and drew heavily on white evangelical Protestants, although the movement was not the same thing as the religious right.
@@ -33,10 +34,10 @@ Analysis of Pew Research Center national polls of registered voters taken from A
 
 ## Key findings
 All figures read on the report page:
-- Exit polls: Tea Party supporters were 41% of the electorate on 2 November 2010, and 86% of them voted for Republican House candidates.
-- August 2010: 86% of registered voters had heard of the Tea Party and 27% agreed with it.
+- Exit polls: Tea Party supporters were 41% of the electorate on 2 November 2010, and 86% of these supporters backed Republican candidates for the House.
+- August 2010: the Tea Party was known to 86% of registered voters, and 27% agreed with it.
 - 88% of supporters preferred smaller government with fewer services, against 56% of all registered voters.
-- 87% of supporters said government is almost always wasteful, against 61% of all registered voters.
+- 87% of supporters called government almost always wasteful, against 61% of all registered voters.
 - On the religious right: 42% of supporters agreed with it, 11% disagreed and 46% had no opinion or had not heard of it.
 - Supporters were also conservative on abortion and same-sex marriage.
 

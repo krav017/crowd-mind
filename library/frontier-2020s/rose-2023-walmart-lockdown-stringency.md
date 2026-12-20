@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 redteam_round5:
   date: 2026-12-14
@@ -38,6 +38,7 @@ review:
     - "Skeptic check 2026-12-13 (work run 2026-12-14 UTC). Crossref record and OpenAlex abstract re-opened (not retracted, open access, 19 citing works); full text re-read at Europe PMC (PMC10050284, full-text XML). Checked at their locations: Facteus data via SafeGraph, 1 January 2017 to 17 April 2020 (4.1); challenger-bank, payroll and government cards, skew to younger and lower-income (4.1, 7); OxCGRT stringency cut 0, 1-25, 26-50, 51-75, 76+ (3.2, Table 1); three-level nested random-intercept models, linear mixed for spend and negative binomial for counts, natural spline with one knot, ACS covariates, store density, weather anomalies (3.1-3.2, 4.2); 319,788 observations and 230 state-by-stringency groups (Table 2); cases, deaths and perceived threat left out for collinearity (6.1); small pre-announcement rise then fall in in-store transactions, in-store spend with a mid-March peak of similar size (5.1); online take-off in mid-March with the 13 March emergency and early states Idaho, West Virginia, Ohio, Vermont, New Hampshire (5.1); fewer larger trips with commuting or stockpiling as readings (6.1); CARES Act and stimulus (5.1, 6.1); the Fig. 3 and Fig. 4 b labelling slips confirmed. Wording is the note's own; no 7-word run shared with the abstract."
   fixes:
     - "Key findings, stringency models (national): 'Online transactions and spend fell at moderate bands and rose again at the highest' did not match section 5.2. The text reports a steep decline in online transactions across bands, and online spend declining with a level-4 estimate near zero and wide intervals. Reworded to match."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 In the first weeks of the COVID-19 pandemic, Walmart shoppers in the United States made fewer physical trips while keeping in-store spending about level, and moved to online buying across the whole country. How sales tracked lockdown strictness varied a great deal from state to state.
@@ -47,7 +48,7 @@ Record confirmed at Crossref (Applied Geography, volume 154, article 102948, May
 
 - **Data.** Daily counts of transactions and total spend at Walmart stores and Walmart.com, made by Facteus and shared through the SafeGraph COVID-19 Data Consortium, aggregated to the card holder's zip code (section 4.1). The window runs from 1 January 2017 to 17 April 2020 (section 4.1), so the 2020 part covers only the onset, not the whole year.
 - **Who is in the data.** The cards come from online-only "challenger" banks, payroll cards and government benefit cards. The authors say the sample leans to younger and lower-income shoppers and does not represent all Walmart customers (sections 4.1 and 7).
-- **Exposure.** The Oxford COVID-19 Government Response Tracker stringency index by state, 0 to 100, cut into five equal bands: 0, 1-25, 26-50, 51-75, 76-100 (section 3.2, Table 1). This is a level of strictness, not the date of an announcement.
+- **Exposure.** The stringency index of the Oxford COVID-19 Government Response Tracker, by state, 0 to 100, cut into five equal bands: 0, 1-25, 26-50, 51-75, 76-100 (section 3.2, Table 1). This is a level of strictness, not the date of an announcement.
 - **Model.** Three-level random-intercept models: county-days inside state-by-stringency groups inside states. A linear mixed model for spend and a negative binomial mixed model for transaction counts, one model each for in-store and online transactions and spend. Controls: day of year (natural spline), weekend, public holiday, county demographics from the 2019 American Community Survey, Walmart store density, and temperature and rain anomalies (sections 3.1-3.2, 4.2). Each model uses 319,788 observations and 230 state-by-stringency groups (Table 2).
 - Cases, deaths and perceived threat were left out of the models because they moved with stringency early on (section 6.1).
 

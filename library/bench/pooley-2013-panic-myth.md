@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: pooley-socolow
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (Slate page read: 5,000 households, 2 percent, six hospitals, 50,000 dollar suit all confirmed)"
     - "page metadata gives 29 October 2013 03:51 UTC, which is 28 October US Eastern; date kept"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The 1938 broadcast did not cause nationwide hysteria. Newspapers inflated scattered fright into a panic, and a 1940 academic book fixed the story in memory.
@@ -34,7 +35,7 @@ An essay by two media historians for the 75th anniversary. It draws on period ra
 ## Key findings
 - The C.E. Hooper ratings service phoned 5,000 households that night. About 2 percent said they were listening to a play or the Welles programme. None called it a news broadcast.
 - The show ran against a top-rated comedy hour, and several CBS affiliates did not carry it.
-- Researchers checked six New York City hospitals six weeks later. None had a record of a case caused by the broadcast. A rumour of shock cases at a Newark hospital was checked and found false.
+- Six weeks later researchers checked six hospitals in New York City. None had a record of a case caused by the broadcast. A rumour of shock cases at a Newark hospital was checked and found false.
 - No death or suicide was ever verified. One lawsuit for 50,000 dollars was dismissed.
 - Cantril's figure of about 1 million frightened listeners rested on a poll taken six weeks later, after heavy press coverage, and counted being frightened as being panicked.
 - The authors' motive account: newspapers had lost advertising to radio and used the event to paint radio as irresponsible.

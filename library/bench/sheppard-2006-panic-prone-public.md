@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: kings-college-london-bombings-survey
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "PubMed abstract and Crossref record re-fetched: title, four authors, 27(3), 219-245 match. Guillemin commentary confirmed on Crossref, pages 246-249."
     - "Mechanical fix: the overlap with the Rubin survey is two authors (Rubin, Wessely), not three."
     - "Mechanical fix: the risk-communication point is posed as a question in the abstract; the note stated it as a finding."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Governments and commentators expect the public to panic after terrorist attacks. The authors argue the record shows otherwise: people adjust their behaviour to lower their own risk, and the adjustment is mostly in proportion to the threat.
@@ -33,8 +34,8 @@ Governments and commentators expect the public to panic after terrorist attacks.
 A narrative review by a King's College London group. It examines five terrorist incidents, conventional and chemical, biological or radiological, and draws on social and natural science work on risk perception. The PubMed abstract does not name the five incidents, so they are not listed here.
 
 ## Key findings
-- The public is not prone to panic after attacks.
-- Behaviour does change. The authors sort the changes into acts of omission, such as skipping journeys that are not needed, and acts of commission, such as taking preventive medicine despite side effects.
+- After attacks the public is not panic-prone.
+- Behaviour does change. The authors sort the changes into two kinds. Acts of omission include skipping journeys that are not needed. Acts of commission include taking preventive medicine despite side effects.
 - People appear to understand that difference and to choose responses that fit the risk.
 - The abstract ends with a question, not a finding: how fear and anxiety interact with behaviour, and how official risk communication can amplify or dampen perceptions.
 

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "engrossed text re-opened at the govinfo.gov URL in verified_via: date 2 October 2020, the 2017 spread, the FBI assessment, the six cases, the platform removals and the hotline statement all found"
     - "'from 2018 to 2020' removed: the text dates five cases to 2018 or 2019 and gives no date for the sixth"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The United States House of Representatives formally condemned QAnon on 2 October 2020. The resolution records the official view of the movement at that date, including the FBI's threat assessment.
@@ -33,9 +34,9 @@ A simple House resolution, not a study. Its preamble lists findings drawn from t
 
 ## Key findings
 - The text dates QAnon's online spread from 2017.
-- It cites an FBI assessment, held with high confidence, that fringe political conspiracy theories including QAnon very likely motivate some domestic extremists to crime or violence.
+- It cites an FBI assessment, made with high confidence: conspiracy theories on the political fringe, QAnon among them, very likely move some domestic extremists to crime or violence.
 - It lists six criminal cases linked by the accused to QAnon beliefs. Five are dated 2018 or 2019 and one carries no date, among them an armoured vehicle blocking the Hoover Dam bypass bridge in 2018 and a murder charge in New York in 2019.
-- It states that Facebook, Twitter and Google had already removed or blocked QAnon groups and content.
+- It states that QAnon groups and content had already been removed or blocked by Facebook, Twitter and Google.
 - It says followers flooded anti-trafficking hotlines with false reports.
 
 ## Replication and critique
