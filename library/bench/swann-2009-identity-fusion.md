@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: swann-gomez-fusion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record and abstract re-fetched on OpenAlex. Five preliminary studies, three experiments, volume and pages match. No number in the note goes beyond the abstract. Not retracted."
     - "Search for preregistered or registered replications of the 2009 experiments on OpenAlex found none. The note says outcomes are stated willingness, which is the main limit."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Some people feel at one with a group. For them the personal self and the group self work as a single thing. Classic social identity theory says the group self pushes the personal self aside. This paper says that in fused people both stay active and both drive action for the group.

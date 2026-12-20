@@ -6,4 +6,4 @@ No source text is stored here. Reports quote at most the shared run that a check
 
 Delete this folder at the end of phase 8; the contents stay in git history.
 
-Current count: 21
+Current count: 40

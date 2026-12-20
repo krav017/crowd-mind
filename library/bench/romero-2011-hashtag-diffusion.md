@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge, Hebert-Dufresne and Allard, abstract read.'
   changed:
   - 'Replication and critique: method caution added from the model study of varied transmission rates.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New St-Onge sentences checked against the abstract re-fetched at OpenAlex (doi 10.1073/pnas.2312202121): ignored variation in transmission makes a simple contagion look superlinear; a model and inference study with no reanalysis of these data; the caution for observational exposure curves matches that note's own reading.", verdict: pass}
 ---
 ## Thesis
 Different kinds of content spread by different mechanics. For politically controversial hashtags, each repeated exposure keeps adding to the chance of adoption. For idioms and neologisms, exposures after the first add little.

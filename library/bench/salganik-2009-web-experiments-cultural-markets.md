@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: music-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "removed 'same song set and platform': the abstract states 48 songs and a web experiment, not that the songs were the same"
     - "evidence_type replication kept: same-lab replication, shares the music-lab independence_group"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 The Music Lab result repeats with a different pool of participants.

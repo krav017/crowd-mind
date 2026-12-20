@@ -14,9 +14,9 @@ access: book
 tier: B
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: fail-fixed
@@ -31,6 +31,7 @@ librarian_fix_p8:
   - 'library notes stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 The title states the argument: popular accounts of the August 2011 riots in England as the work of mad mobs are myths. Both authors work in the social identity tradition of crowd research, and their later papers on the same riots treat rioting as meaningful group action shaped by relations with the police and by long-standing grievance. The book is taken here to argue the same, but its text was not opened.

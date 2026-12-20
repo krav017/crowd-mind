@@ -14,9 +14,9 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -45,6 +45,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2100786118 (200): Juul and Ugander, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the cascade-size reanalysis is now a link to its note. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 On Twitter, fact-checked false stories travelled further, faster, deeper and more broadly than fact-checked true stories. The authors attribute the gap to human sharing choices, not to automated accounts.

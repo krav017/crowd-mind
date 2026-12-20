@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
   changed:
   - 'Replication and critique: bullet added for the structural critique of the herding measure.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Frey, Herbst and Walter bullet checked against the frey-2014 note (the OpenAlex record for doi 10.1016/j.intfin.2014.05.006 has no abstract): biased under a simple trading model, bias varies with the data set. Fixed in place: the sentence that the frey-2014 note does not hold the direction of the bias was cut, because that note now records it from the working paper (section 2.2.1, p. 7). A cut only; nothing added.", verdict: minor}
 ---
 ## Thesis
 Mutual funds herd little in the average stock. They herd much more in small stocks and among growth-oriented funds. Where they herd, prices move in the same direction afterwards and do not snap back within six months.
@@ -52,7 +53,7 @@ The study covers mutual fund trades over 20 years, 1975 to 1994. It measures whe
 - No retraction (OpenAlex record).
 - It confirms the low average found for pension funds in [[lakonishok-1992-institutional-trading]] with a different investor type and a longer sample. The two share a measure, so they share its blind spots.
 - [[dasgupta-2011-trade-persistence]] finds the opposite sign at long horizons: stocks bought persistently over several quarters later underperform. Short-run continuation and long-run reversal can both be true.
-- [[frey-2014-measuring-fund-herding]] shows that the herding measure used here is biased under a simple model of trading, and that the bias varies with features of the data set. Levels of herding from this measure are therefore hard to compare across samples. That note does not hold the direction of the bias.
+- [[frey-2014-measuring-fund-herding]] shows that the herding measure used here is biased under a simple model of trading, and that the bias varies with features of the data set. Levels of herding from this measure are therefore hard to compare across samples.
 - A six-month window cannot rule out later reversal.
 
 ## What it changes in the map

@@ -14,9 +14,9 @@ access: paywalled
 tier: D
 evidence_type: primary-study
 independence_group: music-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: sentences added for the same-lab 2009 replication and the independent 2021 replication with images, with its shortfall against the preregistered sample.'
   - 'Replication and critique: the three studies named by DOI (2008 follow-up, 2019 opinion experiment, 2019 critique) are now links to their notes.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. New sentences checked against the notes salganik-2009 (same team, 2,930 participants, 48 songs, similar results) and epstein-2021 (independent lab, machine-made images, preregistered 1,000, stopped at 549 users in 16 worlds, per its preprint reading); macy-2019 n = 4581 confirmed in the abstract re-fetched at OpenAlex.", verdict: pass}
 ---
 ## Thesis
 Hits are far more successful than average products, yet experts fail to pick them in advance. The paper argues that social influence explains both facts. When people see what others chose, success becomes more unequal and less predictable. Quality sets limits but does not fix the outcome.

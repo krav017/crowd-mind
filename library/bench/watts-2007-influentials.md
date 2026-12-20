@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: watts-diffusion-group
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'library notes beaman-2021-network-targeting (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Replication and critique: the Malawi field experiment named by DOI is now a link to its note; the sentence that both field tests lack notes now says only the 2011 seeding study has none (searched: library grep for 10.1509/jm.10.0088 and Hinz, no note).'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. beaman-2021 note holds 200 villages and the targeting result. No note for the 2011 seeding study: library grep for Hinz and 10.1509/jm.10.0088 finds only this note.", verdict: pass}
 ---
 ## Thesis
 Large cascades usually do not depend on a few highly connected influentials. They depend on whether enough easily influenced people are connected to each other.

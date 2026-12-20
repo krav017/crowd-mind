@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -32,6 +32,7 @@ librarian_fix_p8:
   opened: []
   changed:
   - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Cards line confirmed by grep today: three cards and the claim complex-contagion cite the note.", verdict: pass}
 ---
 ## Thesis
 Random ties give reach. Clustered ties give reinforcement. When adoption is probabilistic, reach usually wins, so reinforced behaviours often spread as far or farther on random networks.

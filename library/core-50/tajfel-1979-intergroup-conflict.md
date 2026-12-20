@@ -14,9 +14,9 @@ access: book
 tier: B
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes balliet-2014-ingroup-favoritism-meta (d = 0.32, 0.19, 0.42 match) and brown-2000-social-identity-theory (five problem areas match).'
   changed:
   - 'Replication and critique: the meta-analysis and the review named by DOI are now links to their notes. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. d = 0.32 and five problem areas found in the two notes.", verdict: pass}
 ---
 ## Thesis
 Conflict between groups does not need a clash of material interests. The theory holds that part of a person's self-image comes from group membership. People want that image to be positive, so they compare their group with others and look for a favourable difference. This is the founding statement of social identity theory.

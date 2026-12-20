@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: snow-frame-alignment
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.2307/2095581 (200): Snow and colleagues, abstract read.'
   changed:
   - 'Method: the field research is no longer credited to the authors; the abstract does not say who did it.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Method change checked against the abstract re-fetched at OpenAlex (doi 10.2307/2095581): it names the same three kinds of movement as the base of the field research and does not say who did it; four processes unchanged.", verdict: pass}
 ---
 ## Thesis
 People join and stay in a movement only when their own way of reading a situation lines up with the movement's reading. The authors call this frame alignment. It links the psychology of participants to the organizational focus of resource mobilization theory.

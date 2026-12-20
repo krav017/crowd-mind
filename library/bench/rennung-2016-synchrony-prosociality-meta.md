@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1162/opmi_a_00067 (200): Atwood, Schachner and Mehr, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the expectancy critique became a link to its note; the stale no-note clause was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. atwood-2022 note: missing controls for experimenter bias and failed replications with controls match.", verdict: pass}
 ---
 ## Thesis
 Across experiments, acting in time with other people makes participants more prosocial, in what they say they feel and in what they do.

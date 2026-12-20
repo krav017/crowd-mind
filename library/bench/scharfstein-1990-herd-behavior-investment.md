@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Key findings: "apply the model" softened to "discuss how the model could apply", as the abstract has it.'
   - 'Replication and critique: the 2000 review named by DOI is now a link; the stale sentence that it deserves a note was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. Softened sentence checked against the abstract re-fetched at EconPapers: it presents the three areas as applications that are discussed, not as tests.", verdict: pass}
 ---
 ## Thesis
 Professional managers can copy each other's investment choices and discard their own private information. This is wasteful for society. It is still rational for each manager, because the labour market judges managers partly by whether they agree with their peers.

@@ -26,8 +26,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **modern-turn**
 
-- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · verified
-- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · verified
+- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · draft
+- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · draft
 - [[mcphail-critique]] · McPhail's critique of the madding crowd · `contested` · verified
 - [[self-categorization-theory]] · Self-categorization theory · `contested` · verified
 - [[social-identity-model-of-crowds]] · Social identity model of crowd behaviour (SIM) · `contested` · verified
@@ -47,12 +47,12 @@ Map of every note, by branch and by type. Links are file slugs.
 **group-decisions**
 
 - [[bystander-intervention]] · Bystander intervention · `contested` · verified
-- [[group-polarization]] · Group polarization · `contested` · verified
+- [[group-polarization]] · Group polarization · `contested` · draft
 - [[groupthink]] · Groupthink · `contested` · verified
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
 - [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
 
 **norms**
@@ -60,7 +60,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[descriptive-and-injunctive-norms]] · Descriptive and injunctive norms · `contested` · verified
 - [[dynamic-norms]] · Dynamic norms · `contested` · verified
 - [[pluralistic-ignorance]] · Pluralistic ignorance · `contested` · verified
-- [[preference-falsification]] · Preference falsification · `contested` · verified
+- [[preference-falsification]] · Preference falsification · `contested` · draft
 - [[spiral-of-silence-model]] · Spiral of silence · `contested` · verified
 
 **obedience**
@@ -82,14 +82,14 @@ Map of every note, by branch and by type. Links are file slugs.
 
 - [[collective-effervescence]] · Collective effervescence · `contested` · verified
 - [[collective-euphoria]] · Collective euphoria · `hypothesis` · verified
-- [[collective-fear]] · Collective fear · `contested` · verified
+- [[collective-fear]] · Collective fear · `contested` · draft
 - [[moral-outrage]] · Moral outrage · `contested` · verified
 
 **emotional-contagion**
 
 - [[digital-emotion-contagion]] · Digital emotion contagion · `contested` · verified
 - [[emotional-contagion-appraisal]] · Emotional contagion by social appraisal · `contested` · verified
-- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · verified
+- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · draft
 
 **identity**
 
@@ -122,7 +122,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 - [[bass-diffusion-model]] · Bass diffusion model · `contested` · verified
 - [[cumulative-advantage]] · Cumulative advantage · `contested` · verified
-- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · verified
+- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · draft
 
 **feedback**
 
@@ -131,21 +131,21 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **networks**
 
-- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · verified
+- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · draft
 - [[homophily]] · Homophily · `contested` · verified
 - [[network-degree-and-hubs]] · Degree and hubs · `contested` · verified
-- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · verified
-- [[small-world-networks]] · Small-world networks · `solid` · verified
+- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · draft
+- [[small-world-networks]] · Small-world networks · `solid` · draft
 
 **simulation**
 
 - [[agent-based-models]] · Agent-based models · `contested` · verified
 - [[bounded-confidence-models]] · Bounded-confidence models · `contested` · verified
-- [[voter-model]] · Voter model · `contested` · verified
+- [[voter-model]] · Voter model · `contested` · draft
 
 **thresholds-tipping**
 
-- [[critical-mass]] · Critical mass · `contested` · verified
+- [[critical-mass]] · Critical mass · `contested` · draft
 - [[schelling-tipping]] · Schelling tipping · `contested` · verified
 - [[threshold-models]] · Threshold models (Granovetter) · `contested` · verified
 
@@ -173,7 +173,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **vigilance-wisdom**
 
 - [[epistemic-vigilance]] · Epistemic vigilance · `contested` · verified
-- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · verified
+- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · draft
 
 ### 6-markets (18)
 
@@ -181,14 +181,14 @@ Map of every note, by branch and by type. Links are file slugs.
 
 - [[analyst-herding]] · Analyst herding · `contested` · verified
 - [[attention-driven-trading]] · Attention-driven trading · `contested` · verified
-- [[institutional-herding]] · Institutional herding · `contested` · verified
-- [[retail-herding]] · Retail herding · `contested` · verified
+- [[institutional-herding]] · Institutional herding · `contested` · draft
+- [[retail-herding]] · Retail herding · `contested` · draft
 
 **mania-anatomy**
 
 - [[market-reflexivity]] · Reflexivity in markets · `contested` · verified
 - [[minsky-kindleberger-anatomy]] · Minsky-Kindleberger anatomy of a mania · `contested` · verified
-- [[narrative-economics]] · Narrative economics · `contested` · verified
+- [[narrative-economics]] · Narrative economics · `contested` · draft
 
 **microstructure**
 
@@ -207,7 +207,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **sentiment**
 
 - [[limits-to-arbitrage]] · Limits to arbitrage · `contested` · verified
-- [[noise-traders]] · Noise traders · `contested` · verified
+- [[noise-traders]] · Noise traders · `contested` · draft
 - [[sentiment-measures]] · Sentiment measures · `contested` · verified
 
 ### 7-media-digital-crowds (20)
@@ -215,17 +215,17 @@ Map of every note, by branch and by type. Links are file slugs.
 **ai**
 
 - [[ai-persuasion]] · AI persuasion · `contested` · verified
-- [[companion-bots]] · Companion bots · `contested` · verified
-- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
+- [[companion-bots]] · Companion bots · `contested` · draft
+- [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · draft
 
 **attention-ranking**
 
 - [[attention-economy]] · Attention economy · `contested` · verified
-- [[engagement-ranking]] · Engagement ranking · `contested` · verified
+- [[engagement-ranking]] · Engagement ranking · `contested` · draft
 
 **misinformation**
 
-- [[conspiracy-belief]] · Conspiracy belief · `contested` · verified
+- [[conspiracy-belief]] · Conspiracy belief · `contested` · draft
 - [[debunking]] · Debunking and corrections · `solid` · verified
 - [[misinformation-spread]] · Misinformation · `contested` · verified
 - [[prebunking]] · Prebunking · `contested` · verified
@@ -235,7 +235,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[fandoms]] · Fandoms · `contested` · verified
 - [[parasocial-bonds]] · Parasocial bonds · `contested` · verified
 - [[pile-ons]] · Pile-ons · `contested` · verified
-- [[social-media-induced-illness]] · Mass social-media-induced illness · `contested` · verified
+- [[social-media-induced-illness]] · Mass social-media-induced illness · `contested` · draft
 
 **polarization**
 
@@ -257,8 +257,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **crowd-physics**
 
-- [[crowd-crush]] · Crowd crush · `contested` · verified
-- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · verified
+- [[crowd-crush]] · Crowd crush · `contested` · draft
+- [[crowd-density-and-flow]] · Crowd density and flow · `contested` · draft
 - [[crowd-safety-engineering]] · Crowd safety engineering · `contested` · verified
 
 **emergencies**
@@ -269,7 +269,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **mobilization**
 
 - [[collective-action-framing]] · Collective action frames · `contested` · verified
-- [[networked-protest]] · Networked protest · `contested` · verified
+- [[networked-protest]] · Networked protest · `contested` · draft
 - [[political-opportunity]] · Political opportunity · `contested` · verified
 - [[resource-mobilization]] · Resource mobilization · `contested` · verified
 
@@ -281,7 +281,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **ritual-crowds**
 
 - [[festival-crowds]] · Festival crowds · `contested` · verified
-- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · verified
+- [[pilgrimage-crowds]] · Pilgrimage crowds · `contested` · draft
 - [[sport-crowds]] · Sport crowds · `contested` · verified
 
 ## By type
@@ -313,7 +313,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[tell-herding-from-common-information]] · Tell herding from common information
 - [[write-a-forecast]] · Write a forecast
 
-### Claims (80)
+### Claims (83)
 
 - [[ai-dialogue-reduces-conspiracy-belief]] · Conversations with a large language model durably reduce conspiracy beliefs · `contested`
 - [[algorithms-drive-polarization]] · Feed algorithms drive political polarization · `contested`
@@ -331,6 +331,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[complex-contagion]] · Costly or risky behaviours need reinforcement from several contacts, so clustered networks spread them better · `contested`
 - [[conformist-and-prestige-biased-learning]] · People copy the majority and the prestigious more than chance or payoff alone would predict · `contested`
 - [[conformity-under-ambiguity-and-unanimity]] · People conform under ambiguity and under unanimous pressure · `contested`
+- [[consistent-minorities-convert-private-judgment]] · A consistent minority changes what people privately think more than what they say in public · `contested`
 - [[crowd-crushes-come-from-density-not-panic]] · Crowd disasters come from density and design failures, not from stampeding panic · `contested`
 - [[crowd-wisdom-needs-independence]] · Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge · `contested`
 - [[crowds-follow-shared-identity-and-norms]] · Crowds act on shared identity and group norms, not mindlessness · `contested`
@@ -356,7 +357,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[lasting-isolation-residue]] · Lockdown isolation left a lasting residue in the social behaviour of some cohorts · `hypothesis`
 - [[limits-to-arbitrage-let-mispricing-persist]] · Noise-trader risk and limits to arbitrage let mispricing persist · `contested`
 - [[llms-persuade-as-well-as-humans]] · Large language models persuade at least as well as humans · `contested`
-- [[loss-aversion]] · Losses weigh more than equal gains · `solid`
+- [[loss-aversion]] · Losses weigh more than equal gains · `contested`
 - [[mass-formation-psychosis]] · Populations fall into a mass formation psychosis · `dead`
 - [[mass-panic-in-disasters-is-rare]] · Mass panic in disasters is rare; cooperation is the common response · `contested`
 - [[mass-persuasion-is-easy]] · Mass audiences are easily persuaded by propaganda and advertising · `dead`
@@ -387,9 +388,11 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[the-38-genovese-witnesses]] · Thirty-eight witnesses watched Kitty Genovese die and did nothing · `dead`
 - [[the-8-second-attention-span]] · Human attention span has shrunk to 8 seconds, shorter than a goldfish · `dead`
 - [[the-group-mind]] · A crowd has a primitive group mind that replaces individual minds · `dead`
+- [[time-ordered-feed-leaves-affective-polarization-unchanged]] · In two US field experiments (Facebook and Instagram in 2020, X in 2023), moving users from the platform's ranked feed to a time-ordered feed for 7 weeks to 3 months produced no statistically significant change in affective polarization · `solid`
 - [[troll-farms-shift-opinion]] · Foreign troll farms and bot networks measurably shifted voters' opinions · `contested`
 - [[trust-migration-from-institutions-to-in-groups]] · Trust is migrating from institutions to in-groups and peers · `hypothesis`
 - [[tulip-mania-as-economic-catastrophe]] · Tulip mania ruined the Dutch economy · `dead`
+- [[two-systems-fast-and-slow]] · The mind runs on two systems: a fast, automatic one that produces errors and a slow, deliberate one that corrects them · `contested`
 - [[unstructured-like-minded-talk-polarizes]] · Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules · `contested`
 - [[untrustworthy-source-volume-is-concentrated]] · In United States data from 2016 and 2020, a minority of users accounted for most exposure to listed untrustworthy sources: about a fifth or fewer of users on Facebook and Instagram, and 1% or fewer of accounts for exposure and sharing on Twitter · `solid`
 - [[us-elite-outparty-posts-draw-more-engagement]] · Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises · `contested`

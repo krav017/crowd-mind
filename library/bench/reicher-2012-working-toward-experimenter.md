@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: haslam-reicher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -33,6 +33,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the name-and-DOI citation of the pooled reanalysis of the Yale conditions is now a link; the stale no-note sentence was cut.'
   - 'Replication and critique: sentences added for the study of post-session interviews, which goes against the account.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. New Hollander and Turowetz sentences checked against the abstract re-fetched at OpenAlex (doi 10.1111/bjso.12206): 91 archived recordings, interviews straight after the sessions, identification with science was not the usual reason obedient participants gave; both authors are outside the engaged-followership group.", verdict: pass}
 ---
 ## Thesis
 Milgram's participants were followers, not order-takers. They went on to the extent that they identified with the experimenter and the scientific cause, and stopped when they identified with the learner.

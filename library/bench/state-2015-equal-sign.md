@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge, Hebert-Dufresne and Allard, abstract read.'
   changed:
   - 'Replication and critique: method caution added from the model study of varied transmission rates.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New St-Onge sentences checked against the abstract re-fetched at OpenAlex (doi 10.1073/pnas.2312202121): ignored variation in transmission makes a simple contagion look superlinear; a model and inference study with no reanalysis of these data; this note's Method relates adoption to the count of adopting friends, so the exposure-curve caution applies.", verdict: pass}
 ---
 ## Thesis
 A public act of political support on Facebook spread like a threshold process. Most people changed their profile picture only after seeing several friends do so.

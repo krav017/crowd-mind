@@ -14,9 +14,9 @@ access: open
 tier: D
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 librarian_fix_p8:
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'library notes watts-2007-influentials (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: watts-2007-influentials. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. Reworded sentence checked against the Watts and Dodds abstract re-fetched at OpenAlex (doi 10.1086/518527).", verdict: pass}
 ---
 ## Thesis
 Very large cascades can start from a tiny shock, and they are rare. Watts explains both facts with one model. People sit on a sparse random network. Each person switches when a large enough share of their own neighbours has switched. Whether a small seed goes global depends on the structure of the network around it.

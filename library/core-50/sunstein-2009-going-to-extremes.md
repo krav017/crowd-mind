@@ -14,9 +14,9 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the sentence that no independent replication was found is narrowed to direct replication, and three outside tests of the general claim are linked with what each found.'
   - 'Replication and critique: the 1986 meta-analysis and the 2018 Twitter experiment named by DOI are now links; the experiment reported in the book is linked to its note.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. New sentences checked against the notes hobolt-2023 (and its abstract re-fetched at OpenAlex), gronlund-2015 and strandberg-2017: same-party discussion polarized against mixed groups; anti-immigrant participants grew more tolerant under deliberative rules; free discussion polarized and deliberative norms did not; the two Finnish studies share an author.", verdict: pass}
 ---
 ## Thesis
 The book argues that when people who already lean the same way talk mainly to each other, the group ends up further out in that direction than its members started. Sunstein uses this group polarization effect to explain political extremism, risky corporate and investment decisions, online outrage, ethnic conflict and terrorism. Isolation of a like-minded group from outside voices, physical or psychological, is the key accelerator.

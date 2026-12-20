@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: sornette-lppl
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://econpapers.repec.org/article/eeefinana/v_3a30_3ay_3a2013_3ai_3ac_3ap_3a287-297.htm (200): Bree and Joseph, abstract read; 7 of 11 crashes.'
   changed:
   - 'Replication and critique: bullet added for the Bayesian test of the log-periodic model; the 2013 Hang Seng test named by DOI is now a link to its note.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. New Chang and Feigenbaum bullet checked sentence by sentence against the abstract re-fetched at OpenAlex (doi 10.1080/14697680500511017): S&P 500 before October 1987, null model ahead on marginal likelihood without crash probabilities, JLS ahead with them only if classical results are ignored, negligible information on the frequency parameter. Bree bullet unchanged apart from the link.", verdict: pass}
 ---
 ## Thesis
 A crash is not caused by the news of the final days. It is the end point of a bubble built over months or years by traders imitating one another. This cooperative speculation shows up as an accelerating price rise, and the market becomes unstable in the way a physical system does near a critical point.

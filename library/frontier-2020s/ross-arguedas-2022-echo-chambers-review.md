@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.12840/issn.2255-4165.028 (200): Terren and Borge, abstract read; 55 studies.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the systematic review became a link to its note; the stale no-note clause was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. terren-2021 note holds 55 studies.", verdict: pass}
 ---
 ## Thesis
 Social science evidence shows online echo chambers are much rarer than public debate assumes. Algorithmic selection tends to widen news diets slightly. The link between media use and polarisation is mixed.

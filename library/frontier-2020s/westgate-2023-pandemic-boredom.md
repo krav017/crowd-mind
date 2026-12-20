@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: psycorona
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-19
@@ -37,6 +37,7 @@ review:
     - "Added that the study was not formally preregistered (p. 11)."
     - "Added the scattered significant paths the authors report and discount: people more bored at baseline avoided crowds slightly less by the eighth wave (b = -.10) but not by the eleventh (p. 21); the authors call the observed effects small and inconsistent (p. 24). The note's 'did not predict' is their overall reading, not a clean zero."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Officials feared that lockdowns would bore people into breaking the rules. In a large cross-national survey from 2020, boredom was slightly higher in countries with stricter lockdowns, a weak association that did not hold in every model. Boredom did not reliably predict people later distancing less.

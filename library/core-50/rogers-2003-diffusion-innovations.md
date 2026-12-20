@@ -14,9 +14,9 @@ access: book
 tier: D
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes greenhalgh-2004-diffusion-service-organizations (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: greenhalgh-2004-diffusion-service-organizations. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 A new idea, practice or product spreads through a social system over time through communication channels. Adoption is a social process, not a single decision. People adopt at different times, and their timing sorts them into groups. Features of the innovation itself, as people perceive them, shape how fast it spreads.

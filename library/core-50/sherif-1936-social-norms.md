@@ -14,9 +14,9 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1111/j.2044-8309.1990.tb00892.x (200): Abrams and colleagues, abstract read (autokinetic experiment).'
   changed:
   - 'Replication and critique: bullet added for the 1990 rerun of the autokinetic task with a group-membership manipulation.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Abrams bullet checked against the abstract re-fetched at OpenAlex (doi 10.1111/j.2044-8309.1990.tb00892.x): in the autokinetic task confederates moved the norm less the more salient their other-category membership was made; the closing sentence matches the abrams-1990 note and this note's own line on convergence.", verdict: pass}
 ---
 ## Thesis
 Norms are shared frames of reference that people build together. When a situation is unclear, people use each other's judgments to settle what is there. The frame that forms in the group then guides each person, even alone.

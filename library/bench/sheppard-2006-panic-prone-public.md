@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: kings-college-london-bombings-survey
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17042122&rettype=abstract&retmode=text (200): Sheppard and colleagues, abstract read.'
   changed:
   - 'Key findings, first bullet: the hedge from the abstract was restored.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Restored hedge checked against the abstract re-fetched at PubMed (PMID 17042122): five incidents, and the no-panic conclusion is worded as what the evidence suggests; acts of omission and commission as stated.", verdict: pass}
 ---
 ## Thesis
 Governments and commentators expect the public to panic after terrorist attacks. The authors argue the record shows otherwise: people adjust their behaviour to lower their own risk, and the adjustment is mostly in proportion to the threat.

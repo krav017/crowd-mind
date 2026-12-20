@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "page count corrected from 115 to 128 (pdfinfo on the fetched file)"
     - "thesis narrowed: the report says the FBI and DHS issued no threat assessment or bulletin; the Capitol Police did issue its own assessments"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 The Capitol was breached because warnings were not turned into plans. Neither the FBI nor the Department of Homeland Security issued a threat assessment or bulletin warning of violence, the Capitol Police did not share what they knew, and National Guard help was slowed by unclear authority.

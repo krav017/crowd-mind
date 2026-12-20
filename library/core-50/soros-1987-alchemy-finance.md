@@ -14,9 +14,9 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes notturno-2013-soros-popper (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: notturno-2013-soros-popper. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 Market participants act on flawed views, and their actions change the very facts those views are about. Soros calls this two-way loop reflexivity. Prices do not only reflect fundamentals; they also alter them, for example through the credit that rising collateral values unlock. The loop can reinforce itself for a long time, then reverse. Markets therefore tend toward boom and bust, not toward a resting point.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-atp-trust-in-scientists
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 critscan_fix:
   date: 2026-12-14
@@ -100,6 +100,7 @@ review:
   notes:
     - "skeptic check (work run 2026-12-14 UTC): report page opened at the address in verified_via (HTTP 200). Every figure matches: 9,593 adults, 21 to 27 October 2024, ATP wave 158, online or live telephone, weights including partisan affiliation; 76% (26% and 51%), 73% in October 2023, 87% and 39% in April 2020; Democrats 88%, 40% strong against 52% and 55%; Republicans 66% from 61%, first uptick, 85% in April 2020, 34% against 14% distrust; race gap closed through White Republicans; 34% against 22% by education; 45% good communicators, 9 points below 2019; Republicans 69% to 52%; 51% against 48%, 60% in 2019 and early 2020, 48% in September 2022. The 15 January 2026 report also opened; its confidence chapter has the October 2025 party figures (90% and 65%), which this note leaves out; flagged to the librarian. Shared phrases are the question wording and titles only. Independence group right; kennedy-2023 should carry the same value (librarian)."
 librarian_wording_p8: {date: 2026-12-20, runs: 7, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. All percentages and dates in the reworded lines (88%, 40%, 52%, 55%, 15%, 11%, 76%, 77%, 60%, 48%) unchanged; three of the changes sit in stored review records.", verdict: pass}
 ---
 ## Thesis
 Confidence in scientists in the United States stopped falling in 2024 and edged up. It stays below its April 2020 level. The gap between the parties remains wide. Democrats' overall confidence is similar to its level before the pandemic; Republicans are well below theirs, though up slightly on 2023. Strong trust splits the same way. The Republican share with a great deal of confidence fell from 27% in January 2019 to 12% in October 2024, while the Democratic share stood at 40% against 43% in January 2019 (the January 2019 values and the Republican series are read from chart).

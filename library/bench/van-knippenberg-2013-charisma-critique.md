@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +31,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4219 (200): Antonakis and colleagues, abstract read; about 17% and up to 19%.'
   changed:
   - 'Replication and critique: two sentences added for the experiments that manipulate a charismatic speech and measure output, with the hedge its authors place on context.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Antonakis sentences checked against the abstract re-fetched at OpenAlex (doi 10.1287/mnsc.2021.4219): about 17% more output in the field experiment against a standard speech, up to 19% in laboratory public goods games, effect varies with social context; the antonakis-2021 note itself frames the study as an answer to this critique.", verdict: pass}
 ---
 ## Thesis
 Most leadership scholars hold that charismatic-transformational leadership is especially effective. The authors say the research behind that belief cannot support it, and that the concept should be given up.

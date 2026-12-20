@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -73,6 +73,7 @@ librarian_fix_p8:
   opened: []
   changed:
   - 'Cards that depend on it: the None-yet line is replaced by the card and claims that cite the note now (checked by grep on 2026-12-20).'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. The reordered list keeps the same five secondary outcomes. Cards line re-listed by grep today. Fixed in place: the ledger claim time-ordered-feed-leaves-affective-polarization-unchanged, drafted today, also cites the note and was added to the line.", verdict: minor}
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -118,4 +119,4 @@ From the arXiv abstract, cross-checked in the full text:
 It is the largest and longest test of researcher-built feed rankers to date in the library: about 9,400 people, three platforms, months of exposure. It supports a small dip in affective polarization from prosocial ranking, measured after months of exposure, and it undercuts the idea that such ranking must cost engagement. It does not show large effects, and it does not separate demoting hostility from promoting bridging content.
 
 ## Cards that depend on it
-As of 2026-12-20 the card [[engagement-ranking]] and the ledger claims [[algorithms-drive-polarization]] and [[trust-migration-from-institutions-to-in-groups]] cite it. So do the frontier files, among them [[frontier-feeds-and-polarization]].
+As of 2026-12-20 the card [[engagement-ranking]] and the ledger claims [[algorithms-drive-polarization]], [[trust-migration-from-institutions-to-in-groups]] and [[time-ordered-feed-leaves-affective-polarization-unchanged]] cite it. So do the frontier files, among them [[frontier-feeds-and-polarization]].

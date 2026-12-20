@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: robinhood-holdings-2018-2020
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 redteam_round4:
   date: 2026-12-14
   verdict: minor
@@ -32,6 +32,7 @@ redteam_round4:
     - "'No retraction (OpenAlex)' now gives its searched list."
     - "Added one limit: the data are counts of accounts holding each stock, and the portfolio weights by that count (UCLA Anderson Review summary, opened); a 2026 review of Robintrack studies (Wagner, doi 10.61351/mf.v4i4.746, abstract opened at OpenAlex) warns such counts do not show dollar flows."
 librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans in records cut; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Only a stored review record changed: two quoted spans replaced by a pointer.", verdict: pass}
 ---
 ## Thesis
 Robinhood users as a group did not behave like a panicking, self-harming herd. Their aggregate portfolio from mid-2018 to mid-2020 did well.

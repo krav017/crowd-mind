@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1111/ecin.13290 (200): Leong and colleagues, abstract read; samples 1963 to 2002 and 2002 to 2023.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the 2025 replication is now a link to its note; the stale no-note sentence was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. leong-2025 note: samples 1963 to 2002 and 2002 to 2023, shift or reversal over time, China, and no author in common with the original (author lists compared) match.", verdict: pass}
 ---
 ## Thesis
 The Baker-Wurgler sentiment index is not a clean measure of mood. Most of it moves with ordinary business-cycle and risk variables. That ordinary part, not the leftover, is what predicts returns across stocks.

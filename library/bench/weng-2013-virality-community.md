@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1038/srep02522 (200): Weng, Menczer and Ahn, abstract read; second and fifth sentences.'
   changed:
   - 'Key findings, second bullet: now says diseases, as the abstract does, and records that the abstract itself glosses infectious diseases as simple contagions. The flagged reading holds.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Changed bullet checked against the abstract re-fetched at OpenAlex (doi 10.1038/srep02522): the abstract likens the few viral memes that cross many communities to diseases, and it glosses infectious diseases as simple contagions.", verdict: pass}
 ---
 ## Thesis
 Most memes stay trapped inside the community where they start, as complex contagion predicts. The few that go viral cross many communities, as a disease would.

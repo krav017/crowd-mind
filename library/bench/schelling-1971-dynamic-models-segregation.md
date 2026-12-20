@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1086/507856 (200): Bruch and Mare, abstract read; the abstract speaks of high levels of segregation.'
   changed:
   - 'Replication and critique: the name-and-DOI citation became a link to the note; the stale no-note clause was cut; "segregation" narrowed to "high segregation", as the abstract has it. The correction sentence that follows is unchanged.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. Narrowing to high segregation checked against the Bruch and Mare abstract re-fetched at OpenAlex (doi 10.1086/507856): high levels of segregation need a threshold function; vignettes show continuous response.", verdict: pass}
 ---
 ## Thesis
 Strong segregation can emerge from many individual location choices, even when no single person wants it. The pattern at the top does not mirror the motives at the bottom.

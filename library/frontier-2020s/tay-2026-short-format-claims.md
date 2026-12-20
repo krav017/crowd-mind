@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -36,6 +36,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1016/j.metip.2026.100286 (200): Tay and colleagues, abstract read.'
   changed:
   - 'Method: the definition of system efficacy now follows the abstract (a specified outcome, the relevant processes); "real" and "all stages" were a reading added in this note and were cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Changed definition checked against the abstract re-fetched at OpenAlex (doi 10.1016/j.metip.2026.100286): the outcome is a specified one, and the processes are the relevant ones acting together in the setting and time allowed; the abstract has neither real nor all stages.", verdict: pass}
 ---
 ## Thesis
 Most misinformation research shows people short claims or headlines chosen by researchers and asks whether they are true. That design supports strong conclusions about one stage, judging a short claim, but says little about whether people are protected in real, high-stakes decisions.

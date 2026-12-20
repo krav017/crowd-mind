@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-19
@@ -62,6 +62,7 @@ review_2026_12_19b:
     - "Audience split: the note said the two-week window is anchored on the first disruption for everyone and not on each cluster's own removal date. The text says only 'the first disruption' and does not settle which reading is meant; Fig. 1 speaks of the initial disruptions. Narrowed to what the text says."
     - "Panel bullet: 'the six removals are staggered inside the panel' fitted only the 73-day panel. In the 44-day panel the last cluster is never treated, so five removals fall inside it; the footnote to Longer-Term Results says the longer dataset needs the sampled controls as never-treated clusters. Reworded."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 When Facebook removed the core members of hate organizations all at once, the people who had been watching those members saw and posted less hate on average. The users closest to the removed core pushed back at first, but within about two months they too had cut their contact with hate content.

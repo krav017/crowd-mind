@@ -14,9 +14,9 @@ access: paywalled
 tier: B
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'library notes stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 A riot has limits, and the limits have a social pattern. Who joins, what gets attacked and where the action stops all follow from how the crowd defines itself. Theories that treat rioters as isolated individuals who have lost control cannot explain those limits. A social identity account can.

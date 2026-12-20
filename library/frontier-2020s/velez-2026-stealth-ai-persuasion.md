@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -59,6 +59,7 @@ review_r6sign:
     - "Weekly: -0.020 to 0.023 (SEs 0.017-0.020, N 2,328-2,668); pure control -0.020 to 0.026. Pilot: 4,423 assigned 21-29 July 2026; 0.168 (0.037, N = 2,922); 0.101 (0.040, N = 2,504); endline 0.03 not significant; not preregistered. Evaluation: 0.128, 0.120, -0.113, N = 2,052; trust 0.026 and messages -4.0 n.s. 'click' absent from the paper text."
     - "Velez cites Chen et al. 2026 [11] and Hackenburg et al. 2025 levers [7]. Quote 'Our chatbot struggled at both steps' is six words. Own words: 0 shared 7-token runs against the HTML text and arXiv abstract. evidence_type large-preregistered, access open, group broockman-kalla: right."
 librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans cut to one, under 15 words; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Two quoted section titles became plain descriptions; the 40% figure is unchanged.", verdict: pass}
 ---
 ## Thesis
 A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use. The authors name two failures of the covert route, not one: few people received the message, and a brief mention moved those who did receive it only a little.

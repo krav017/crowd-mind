@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Essay page re-opened. Authors, the 22 November 2013 date line and every figure traced: 63, 381.17, 3 September 1929, nearly 13 and nearly 12 percent, almost half by mid-November, 41.22 on 8 July 1932, 89 percent, 23 November 1954, 10 percent margin, the 2 February 1929 letter, 6 percent in August, the failed bankers' buying, contraction from summer 1929."
     - "The essay's own endnote 7 says some scholars read the crash as a symptom of the contraction, not a cause. Worth adding by the librarian; not a defect."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 The Federal Reserve's own history of the 1929 crash. The boom ran on borrowed money. The Fed tried to curb it and split on how. After the crash, the New York Fed's supply of reserves kept New York's commercial banks open.

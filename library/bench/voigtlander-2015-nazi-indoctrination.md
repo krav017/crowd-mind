@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: voigtlander-voth
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Re-fetched https://api.openalex.org/works/doi:10.1073/pnas.1414822112 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Survey years 1996 and 2006, the 2 to 3 times ratio and the pre-1914 district result are in the abstract."
     - "Searched OpenAlex for comments, replies and failed replications of this paper: none found. The published critique of the same authors' persistence papers (Hoffman and Guinnane 2025, abstract opened) is linked through the Satyanath note. Observational limits are stated."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Indoctrination that fills school, youth groups and media for years can leave beliefs that last a lifetime. Germans raised under the Nazi regime still held more anti-Semitic views decades later.

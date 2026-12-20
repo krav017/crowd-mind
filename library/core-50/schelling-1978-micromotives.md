@@ -14,9 +14,9 @@ access: book
 tier: D
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1086/507856 (200): Bruch and Mare, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the 2006 neighbourhood-choice paper became a link to its note. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 The book argues that individual choices that each depend on what others choose add up to group patterns that nobody intended and that often nobody wants. The aggregate cannot be read back as a picture of individual motives. Schelling shows this with a small set of simple models: sorting and mixing, critical mass, tipping, and binary choices with externalities.

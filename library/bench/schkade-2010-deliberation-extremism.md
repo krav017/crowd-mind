@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sunstein-deliberation
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -36,6 +36,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the 2017 Finnish experiment named by DOI is now a link, marked as sharing an author with the 2015 one; the stale no-note sentence was cut.'
   - 'Replication and critique: sentences added for the preregistered same-party against mixed-group experiment as the closest outside test of free discussion.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. strandberg-2017 shares Gronlund with gronlund-2015. Hobolt sentences checked against the abstract re-fetched at OpenAlex (doi 10.1017/S0003055423001211: large, preregistered, United Kingdom, same-party groups raise policy and affective polarization against mixed groups) and against the hobolt-2023 note. Fixed in place: that note puts 658 of the 724 partisans in the 86 discussions (66 had none), so 724 partisans in 86 groups became 724 partisans and 86 discussion groups; no number changed.", verdict: minor}
 ---
 ## Thesis
 When people who share a political outlook deliberate together, they come out more extreme and more alike.
@@ -51,7 +52,7 @@ An experiment built on two deliberative exercises: self-identified liberals disc
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction found. This is the deliberation experiment described in [[sunstein-2009-going-to-extremes]] and shares an author with it, so the two are one evidence line. No direct independent replication was found. Three outside experiments test the general claim. [[gronlund-2015-enclave-deliberation]] put like-minded citizens in small groups run under deliberative norms and procedures and found no polarization among the anti-immigration side. [[strandberg-2017-like-minded-deliberation-norms]], a second Finnish experiment that shares an author with the first, found that free discussion without rules did polarize like-minded groups and that deliberative norms prevented it. That is partial outside support for this result. The closest test of free talk by a third team is [[hobolt-2023-partisan-echo-chambers]], a large preregistered experiment in the United Kingdom with 724 partisans in 86 groups (figures per that note). Partisans who discussed a government plan with their own side ended further apart on the policy, and cooler toward the other party, than partisans in mixed groups. It compares group composition and does not repeat this design. Groups here were homogeneous by design. Mixed groups behave differently, see [[luskin-2002-considered-opinions]] and [[fishkin-2021-america-one-room]].
+No retraction found. This is the deliberation experiment described in [[sunstein-2009-going-to-extremes]] and shares an author with it, so the two are one evidence line. No direct independent replication was found. Three outside experiments test the general claim. [[gronlund-2015-enclave-deliberation]] put like-minded citizens in small groups run under deliberative norms and procedures and found no polarization among the anti-immigration side. [[strandberg-2017-like-minded-deliberation-norms]], a second Finnish experiment that shares an author with the first, found that free discussion without rules did polarize like-minded groups and that deliberative norms prevented it. That is partial outside support for this result. The closest test of free talk by a third team is [[hobolt-2023-partisan-echo-chambers]], a large preregistered experiment in the United Kingdom with 724 partisans and 86 discussion groups (figures per that note). Partisans who discussed a government plan with their own side ended further apart on the policy, and cooler toward the other party, than partisans in mixed groups. It compares group composition and does not repeat this design. Groups here were homogeneous by design. Mixed groups behave differently, see [[luskin-2002-considered-opinions]] and [[fishkin-2021-america-one-room]].
 
 ## What it changes in the map
 Shows the laboratory effect carries to real political topics with adult citizens. The private-statement result argues against a pure conformity reading.

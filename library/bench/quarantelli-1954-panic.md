@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.1207156109 (200): Elinder and Erixson, abstract read; 18 disasters, over 15,000 people.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the maritime-disaster study became a link to its note; the stale no-note clause was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. elinder-2012 note holds 18 disasters and over 15,000 people.", verdict: pass}
 ---
 ## Thesis
 Panic is a specific, definable behaviour with specific conditions. It is not the general response of people in danger, and earlier ideas about it had no empirical base.

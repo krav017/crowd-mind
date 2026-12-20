@@ -14,9 +14,9 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1111/joes.12576 (200): Roos and Reccius, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the survey of narrative economics is now a link to its note. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 ---
 ## Thesis
 Popular stories spread through a population the way infections do, and they change what people spend, save and invest. Economists should therefore study which stories are circulating, how fast they spread and how they fade. Booms, slumps and panics are partly the result of the stories current at the time, whether those stories are true or false.
