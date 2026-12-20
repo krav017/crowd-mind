@@ -53,3 +53,6 @@ Extra stale citers: cases/movements/gezi-park-2013.md:56 (locator "p. 1 (abstrac
 
 ## S5b (L5 notes part b), 2026-12-20: 5 of 5 verified (dim, cookson, desiderio, stray minor)
 Extra stale citers: forum-fame :200 (add Dim as a second source in the same direction, Table 4 p. 3094, whole-sample association); gamestop-2021 case :106 (locator Key findings pp. 3-4; Desiderio dates onset to 13 January after the fact, detection not a rule), :62, :101 optional.
+
+## S5a (L5 notes part a), 2026-12-20: 5 of 5 verified (douven, simoiu, kontalexi, frey minor; becker pass)
+Add to fixes: kontalexi-2026 reanalyses the simoiu-2019 data, one line of evidence: collective-intelligence theme :111; blind-first :78, :80. Optional: ledger crowd-wisdom-needs-independence :25 (Frey 100-person groups not significant, 94.3% vs 92.1%, p = 0.823).

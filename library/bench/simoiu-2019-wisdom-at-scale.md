@@ -14,16 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: simoiu-wisdom-at-scale-dataset
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_l5:
   date: 2026-12-20
   agent: librarian
   answers: "work/gate5/sweep-r6-g4.md F1-1 and F1-2 (Requests): conditions, median display, prediction domains, Table 3, no-rebound result, public data; shared independence group with kontalexi-2026."
   opened:
-    - "https://ojs.aaai.org/index.php/HCOMP/article/download/5271/5123 (HTTP 200, 874,969 bytes, application/pdf): 9 printed pages, pp. 171-179, text layer on every page (5,951 to 11,487 characters per page; the 10th PDF page is empty). Read all of pp. 171-179, including Tables 1 to 3, the captions of Figures 3 to 7 and the data availability statement."
+    - "https://ojs.aaai.org/index.php/HCOMP/article/download/5271/5123 (HTTP 200, 874,969 bytes, application/pdf): 9 printed pages, pp. 171-179, text layer on every page (5,951 to 11,487 characters per page). Read all of pp. 171-179, including Tables 1 to 3, the captions of Figures 3 to 7 and the data availability statement."
     - "https://api.openalex.org/works/doi:10.1609/hcomp.v7i1.5271 (HTTP 200): four authors, volume 7, pp. 171-179, is_retracted false."
     - "https://github.com/stanford-policylab/wisdom-of-crowds and https://api.github.com/repos/stanford-policylab/wisdom-of-crowds: HTTP 403 both; the repository was not read. No workaround tried."
   changes:
@@ -38,6 +38,21 @@ librarian_fix_l5:
     - "Figures 6 and 7 values: not read; only the captions and the text about them were used."
     - "Preregistration: none mentioned in the text read; not searched elsewhere."
   wording_check: "Script check of the whole file against the extracted text of pp. 171-179: no run of 7 or more words shared apart from the title. No quotation used."
+review_r6sign:
+  date: 2026-12-20
+  verdict: minor
+  reviewer: skeptic
+  opened:
+    - "https://api.openalex.org/works/doi:10.1609/hcomp.v7i1.5271 (HTTP 200): title, Simoiu, Sumanth, Mysore, Goel, 2019, HCOMP volume 7, pp. 171-179, is_retracted false."
+    - "https://ojs.aaai.org/index.php/HCOMP/article/download/5271/5123 (HTTP 200, 874,969 bytes, application/pdf): pdfinfo 9 pages, text on all 9 (4,630 to 6,440 characters per page plain, 6,002 to 11,556 with layout). Read pp. 173-179 in full; Table 2 (p. 175) and Table 3 (p. 177) read as extracted text."
+  checked:
+    - "p. 173: up to 1,000 questions in 50 domains of 20. p. 174: about 100 undergraduates drew questions at random; six pilots; 5 of 50 domains ask a chance of a future event, scored 100 or 0; four randomized conditions as described, first three respondents blind; three weeks; $0.40 per domain, bonus 0 to $0.20, average $0.10, about $9 an hour; avatars and timer; English-speaking US respondents only. p. 175: Table 2 Prediction rows are three chance questions, a Rotten Tomatoes rating and an NCAA round; crowd rank method with averaged ties. pp. 175-176: social arms benchmarked to control respondents. p. 176: about 510,000 answers from 1,707 people, more than 100 per question per arm; 66 (s.e. 0.8) and 60 (s.e. 0.6); 86 (s.e. 2.9) and 87 (s.e. 2.2); more than 20 points. p. 177: retail prices 32 points, country population 13 points; Table 3 caption 20 numerical and 30 categorical domains; all sixteen ranks and the eight absolute values (0.22, 0.17, 0.16, 0.19; 0.72, 0.72, 0.71, 0.67) match. p. 178: consensus worse in all four cells, numerical domain-level not significant, other three significant; most recent and most confident not significant; Figure 7 caption and text on no rebound and anchoring despite the shown count. p. 179: data on GitHub."
+    - "Absence: no preregistration word in the text (searched preregist, pre-regist: 0 hits)."
+    - "Own words: no run of 7 or more tokens shared with the extracted text apart from the title, venue name and GitHub address (script, whole file). No quotation."
+    - "evidence_type primary-study, access open, independence_group simoiu-wisdom-at-scale-dataset shared with kontalexi-2026-mean-vs-median: correct."
+  fixes:
+    - "Method, Scoring: 'ranks each person's total over the 20 questions' became 'overall score on the 20 questions'. The paper (p. 176) uses the count correct for categorical domains and the mean question rank for numerical ones, so 'total' was wrong for numerical domains."
+    - "librarian_fix_l5 opened item: cut 'the 10th PDF page is empty'; pdfinfo reports 9 pages."
 ---
 ## Thesis
 Earlier demonstrations of crowd wisdom used different tasks, sample sizes and methods, so nobody could say how far the effect generalises. This study runs one design across many domains to find out, and adds a randomized test of three ways of showing earlier answers.
@@ -49,7 +64,7 @@ Read from the full paper (AAAI open access PDF, pp. 171-179).
 - **Conditions.** Each participant was randomly assigned to one of four arms (p. 174). Control: no information on others. Most recent: the last three answers. Most confident: three earlier answers with the highest self-rated confidence. Consensus: the running median for numerical questions, and the three most frequent choices for categorical ones. In all three social arms the first three respondents saw nothing.
 - **Platform and pay.** Amazon Mechanical Turk, three weeks, United States only. $0.40 per finished domain plus a rank-based bonus of up to $0.20 (average $0.10), about $9 an hour; avatars and a per-question timer added a game element (p. 174).
 - **Sample.** About 510,000 answers from 1,707 people; on average more than 100 people answered each question in each arm (p. 176).
-- **Scoring.** The crowd answer is the median (numerical) or the most chosen option (categorical). Its accuracy is its percentile rank among individual answers, by distance from the truth, ties averaged. A domain-level score ranks each person's total over the 20 questions. Crowds in the social arms are ranked against control respondents (pp. 175-176).
+- **Scoring.** The crowd answer is the median (numerical) or the most chosen option (categorical). Its accuracy is its percentile rank among individual answers, by distance from the truth, ties averaged. A domain-level score ranks each person's overall score on the 20 questions. Crowds in the social arms are ranked against control respondents (pp. 175-176).
 - No preregistration is mentioned in the text.
 
 ## Key findings

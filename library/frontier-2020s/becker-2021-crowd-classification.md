@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -42,6 +42,20 @@ librarian_fix_l5:
     - "The OSF deposit contents (HTTP 401)."
     - "Gurcay, Mellers and Baron 2015 itself: no library note; described only as the preprint describes it."
   wording_check: "Script check of the whole file against the preprint text: no run of 7 or more words shared apart from the title. No quotation used."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  reviewer: skeptic
+  opened:
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (HTTP 200): title, Becker, Guilbeault, Smith, Management Science 68(5) 3949-3965, published 2021-09-02, is_retracted false; open access green via arXiv; publisher version not open."
+    - "https://api.crossref.org/works/10.1287/mnsc.2021.4127 (HTTP 200): same volume, issue and pages; no update or relation."
+    - "https://export.arxiv.org/api/query?id_list=2104.11300 (HTTP 200): one version, 2021-04-22, comment '41 pages incl. title and Appendix', no journal reference."
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes): 41 pages, text on all (183 to 3,578 characters; pp. 40 and 41 are screenshots). Printed page numbers equal PDF page numbers. Read pp. 15-23 and 26, A30, ec33-ec36 and ec39; p. 16 rendered at 110 dpi and Table 1 read by eye."
+  checked:
+    - "p. 15: preregistered; 'Above 60%' example; paid for accuracy; 20 subjects per trial; 5 tasks x 3 thresholds x 4 replications = 60; pilot to estimate switching, simulation preregistered; N = 26, -6.3 points, P < 0.02; N = 33, +9.3 points, P < 0.001; split group omitted. p. 16 Table 1: 27/0/6, 4/17/5, split 0/1/0; 81% and 7.8 points; 100% and 12.4 points; 21% against 13% revised, P < 0.001. p. 17: 53% wrong majority to 74%; three reanalysed data sets; Gurcay chat and confidence. pp. 18-19: thresholds at every percentile 1 to 99 of pre-discussion answers. p. 19: 79% (2%), 76% (1%), 84% (2%). pp. 20-21: 21% of answers between first median and final mean; mean improved in 72%, 55%, 68% of trials; condition met in over 50% of trials; calories example (600 cut, truth 729, 74% to 84%, mean 435 to 466). pp. 22-23 and 26: recommend independent votes, against voting for accuracy; p. 26 chat data comparable, problem statistical. A30: OSF review link, Harvard Dataverse on publication. ec33-ec34: two revisions, one question per subject, five tasks, 150 pilot answers, thresholds by inspection after percentile targeting proved imprecise. ec35: coding error in the preregistered Figure 2 script; R-squared 0.41 and 0.25. ec36: pilot 9 conditions, 50 each, 450. ec39 Table A1: 74% to 82% at 0.05 and 0.10 steps."
+    - "Absence: no no-exchange comparison. Searched the flattened text for control, no exchange, no-exchange, without social, without exchange, no social, independent condition, baseline: no hit describes such a comparison group."
+    - "Own words: no run of 7 or more tokens shared with the preprint text apart from the title (script, whole file). No quotation."
+    - "evidence_type primary-study, access open (arXiv copy; version of record paywalled and stated as unread), independence_group centola-lab, the same as becker-2017-network-dynamics-wisdom and guilbeault-2018-complex-contagions-review: correct."
 ---
 ## Thesis
 Exchange that improves a crowd's numbers can worsen its votes. On yes-or-no questions, influence tends to grow whichever side is already ahead, right or wrong.
