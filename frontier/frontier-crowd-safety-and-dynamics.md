@@ -2,7 +2,7 @@
 id: frontier-crowd-safety-and-dynamics
 type: note
 title: "Frontier review: crowd safety and crowd dynamics after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -153,6 +153,21 @@ theorist_fix_r6z:
   changes:
     - "Shown 4, databases. Old (r6y): 'Hsieh's and Feliciani's from news and media searches, Yang's mostly from a news archive search, with Wikipedia and a crowd-safety website supplying 47 of its 293 events'. New: Hsieh's, Feliciani's and Yang's from news and media reports, with a parenthesis that Yang found 47 of its 293 events through Wikipedia and a crowd-safety website but coded every event from news articles. Vanumu's wording unchanged. Notes yang-2024-crowd-disaster-database, Method (Definition and Sources), pp. 5 to 6; hsieh-2009-human-stampedes-epidemiology, Method; feliciani-2023-crowd-accident-trends, Method."
   unchanged: "frontier/review.md and library notes not touched (out of this brief). The recheck_r6y point that hsieh-2009, feliciani-2023 and yang-2024 are draft still blocks verification of this file."
+recheck_r6z:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6z (Shown 4, databases sentence), answering recheck_r6y."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, p. 7 at 1,977 read by eye as an image): rule II (p. 5); supplemental sources, same rules, up to three news articles per disaster as the data source, 246 through Factiva and 47 through the supplemental sources (p. 6); section 4.2 codes the news articles (p. 6); Fig. 3 (p. 7). Read with line breaks removed, then searched with spaces and hyphens removed."
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages): section 2.1, article pp. 2 to 3, starting point in existing lists including a Wikipedia page."
+    - "https://api.openalex.org/works/doi:10.1097/dmp.0b013e3181c5b4ba (HTTP 200): LexisNexis, then Internet English-language news agencies."
+    - "Notes hsieh-2009-human-stampedes-epidemiology, feliciani-2023-crowd-accident-trends and yang-2024-crowd-disaster-database (signed verified today, review_r6sign4) and vanumu-2020-human-stampedes-overview (verified)."
+  checked:
+    - "Shown 4: Hsieh's, Feliciani's and Yang's from news and media reports; Yang found 47 of 293 through Wikipedia and a crowd-safety website and coded every event from news articles (Yang note, Method; Yang pp. 5 to 7). Vanumu's wording unchanged and matches its note. Counts 215, 137, 293, 24 of 281 match the notes. The defect recheck_r6y named is gone."
+    - "The recheck_r6 line 'every linked library note verified: true and status verified' holds again: all 61 body wikilinks resolve, and every linked note, card and claim is status verified once hypothesis-warning-to-stop-interval (signed today) is counted. Script check run after signing."
+    - "Wording agrees with the other six r6z files. 7-word check of the body and the r6z block against the Yang and Feliciani full texts and the three abstracts: no shared run."
+  fixes: []
 ---
 
 Scope: crowd physics, crushes, density sensing, evacuation, safety engineering and crowd policing since 2020. Cards used: [[crowd-crush]] (contested), [[crowd-density-and-flow]] (contested), [[crowd-safety-engineering]] (contested), [[panic-myth]] (contested), [[collective-resilience]] (contested), [[policing-legitimacy]] (contested), [[riot-escalation]] (contested), [[elaborated-social-identity-model]] (contested), [[agent-based-models]] (contested), [[bystander-intervention]] (contested). Ledger claims: [[dense-crowds-move-collectively-without-intent]] (solid), [[crowd-crushes-come-from-density-not-panic]] (contested), [[mass-panic-in-disasters-is-rare]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested). Cases: [[itaewon-crush-2022]], [[astroworld-2021]], [[love-parade-2010]].

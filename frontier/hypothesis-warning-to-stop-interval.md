@@ -2,7 +2,7 @@
 id: hypothesis-warning-to-stop-interval
 type: note
 title: "Hypothesis: the delay from first distress signal to stopping inflow separates fatal from non-fatal crowd incidents better than attendance"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -138,6 +138,24 @@ theorist_fix_r6z:
     - "Why the claim is still open. Old (r6y): 'Feliciani's built from press reports and Yang's mostly from news'. New: 'Feliciani's and Yang's, both built from news reports'. Notes feliciani-2023-crowd-accident-trends (title, Method) and yang-2024, Method, pp. 5 to 6."
     - "Current grade. Old (r6y): 'The two report-based databases, Feliciani's from press reports and Yang's mostly from news'. New: 'The two news-based databases, Feliciani's and Yang's, both built from news reports'. Same notes and locations."
   unchanged: "The redteam block's dated 2026-12-13 entry, as restored by the skeptic, is not touched. The Sample sentence (all three lists built from press or other public reports) and precondition (a) stand. Feliciani also began its list from existing lists, a Wikipedia page among them (recheck_r6y, article p. 2), so neither database is less news-based than the other."
+recheck_r6z:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6z (What is already tested, Yang bullet; Why the claim is still open; Current grade), answering recheck_r6y; reopen bar and precondition (a) re-confirmed."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, p. 7 at 1,977 read by eye as an image): rule II (p. 5); supplemental sources, same rules, up to three news articles per disaster as the data source, 246 through Factiva and 47 through the supplemental sources (p. 6); section 4.2 codes the news articles (p. 6); Fig. 3 (p. 7). Read with line breaks removed, then searched with spaces and hyphens removed."
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages): section 2.1, article pp. 2 to 3, starting point in existing lists including a Wikipedia page."
+    - "Notes yang-2024-crowd-disaster-database, feliciani-2023-crowd-accident-trends and hsieh-2009-human-stampedes-epidemiology, all signed verified today (review_r6sign4)."
+  checked:
+    - "Yang bullet: news-based; every event reported by a well-known news publisher (p. 5); up to three news articles per event as its data source (p. 6); 246 found by Factiva and 47 through Wikipedia and a crowd-safety website (p. 6); all 293 coded from news articles (section 4.2, p. 6; Fig. 3, p. 7). Matches the Yang note, Method, Definition and Sources. Rest of the bullet (injury-only, level 0, cluster 4 half non-fatal, Time field, about one event in five, no attendance field, list on request) unchanged and still matches the note."
+    - "Why the claim is still open and Current grade: 'Feliciani's and Yang's, both built from news reports' matches both notes; the contrast recheck_r6y failed is gone. The absence 'neither records a clock time or any interval' still ends in its searched list, no wider than the three notes' Method and Key findings."
+    - "Reopen bar holds: located tested section; Hypothesis sentence and its since-2000 window unchanged; Confirms (1) and (2) numbered and one-sided at alpha 0.05, Refutes every other result; not-run precondition (a) to (d) present; power inputs unchanged, so 0.995, 0.80, 0.80, 0.64, 0.40 and 0.34 stand without recomputation; Searched section present; Current grade says what each near-test changes; grade hypothesis."
+    - "Precondition (a) unchanged: at least 60 cases and 60 controls, each with both times from a primary record, not from news alone. It still binds every event drawn from Yang, Feliciani or Edelmann, as the Sample sentence says, since all three lists rest on press or other public reports."
+    - "Still untested: library grep with three term sets (delay, response time or minutes with crush or stampede; near miss or non-fatal; show-stop or stopped inflow). Hits: choi-2025, edelmann-2026, gerlach-2021, house-oversight-2021, alnabulsi-2014, ventre-1981, feliciani-2023, yang-2024, chowhan-2026, elliott-1993, drury-2015, ammon-1999, texas-task-force-2022, bol-2018 (off topic). None relates a warning-to-stop delay to deaths across incidents."
+    - "All 16 wikilinks resolve; every linked note and card is status verified once this file and its parent frontier-crowd-safety-and-dynamics are signed today."
+    - "Wording agrees with the other six r6z files. 7-word check of the body and the r6z block against the Yang and Feliciani full texts and the Yang, Feliciani and Hsieh abstracts: no shared run."
+  fixes: []
 ---
 
 Part of [[frontier-crowd-safety-and-dynamics]].

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -75,6 +75,21 @@ librarian_fix_r6z:
       new_gist: "Three databases built from news and press reports; Yang found 47 incidents through Wikipedia and a crowd-safety website but coded every incident from news articles."
       location: "What it changes in the map, last sentences"
   wording_check: "Script check: no run of 7 or more tokens in the body or this block shared with the Yang PDF text or the Hsieh abstract, outside titles."
+review_r6sign4:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: pass
+  scope: "Sign of librarian_fix_r6z (What it changes in the map, last sentences), answering review_r6sign3."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1097/dmp.0b013e3181c5b4ba (HTTP 200): abstract rebuilt; is_retracted false. Objective: news reports and the Internet are the needed sources; Methods: a LexisNexis search, then searches of Internet-based English-language news agencies. 215 events, 7,069 deaths in 213 events, at least 14,078 injuries in 179 events, as the note says."
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages by pdfinfo). Characters counted per page: 4,710; 6,718; 6,540; 6,536; 3,841; 3,979; 1,977; 3,701; 4,044; 4,158; 3,051; 5,064; 3,601; 6,108; 6,091. P. 7 (1,977 characters, mostly Fig. 3) rendered at 110 dpi and read by eye. Pp. 5 to 7 read with line breaks removed, then searched with spaces and hyphens removed."
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages by pdfinfo; article page = PDF page minus 1). Characters counted per page; lowest are p. 1 (2,259, cover sheet), p. 9 (2,493) and p. 17 (1,222); none bears on section 2.1. Section 2.1 (PDF pp. 3 to 4) read with line breaks removed, then searched with spaces and hyphens removed; the two-column layout splits 'a Wikipedia page' across columns, so p. 3 was read by eye in reading order."
+  checked:
+    - "'Three databases from different teams that are built from news and press reports': true of Hsieh (abstract), Feliciani (title and abstract, press and media reports) and Yang (rule II, p. 5; news articles coded, p. 6)."
+    - "'Yang found 47 of its 293 incidents through Wikipedia and a crowd-safety website, but coded every incident from news articles': Yang p. 6 and Fig. 3, p. 7. Match."
+    - "Wording agrees with the other six r6z files."
+    - "7-word check of the body and the r6z block against the Hsieh abstract and the Yang and Feliciani full texts: no shared run."
+  fixes: []
 ---
 ## Thesis
 Deadly crowd incidents can be studied like a disease: counted from news sources and regressed on setting. Place and setting predict the death toll.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -103,6 +103,24 @@ librarian_fix_r6z:
       new_gist: "246 were found by the Factiva search; the other 47 were found through the supplementary sources; all passed the same rules and were coded from up to three news articles (p. 6; Fig. 3, p. 7)."
       location: "Method, Sources paragraph"
   wording_check: "Script check: no run of 7 or more tokens in the body or this block shared with the PDF text or the OpenAlex abstract, outside the title and venue."
+review_r6sign4:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: minor
+  scope: "Sign of librarian_fix_r6z (Method, Sources paragraph; What it changes in the map, first sentences), answering review_r6sign3."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages by pdfinfo). Characters counted per page: 4,710; 6,718; 6,540; 6,536; 3,841; 3,979; 1,977; 3,701; 4,044; 4,158; 3,051; 5,064; 3,601; 6,108; 6,091. P. 7 (1,977 characters, mostly Fig. 3) rendered at 110 dpi and read by eye. Pp. 5 to 7 read with line breaks removed, then searched with spaces and hyphens removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653, doi:10.1016/j.ssci.2023.106174 and doi:10.1097/dmp.0b013e3181c5b4ba (all HTTP 200): abstracts rebuilt; is_retracted false for all three."
+  checked:
+    - "Rule II, p. 5: a well-known news publisher reported the incident in Chinese or English. Factiva named the main data source, p. 5. P. 6: Wikipedia and the 'working with crowds' site are the two supplemental sources; incidents from all sources filtered by the same rules; at most three news articles per disaster downloaded, depending on availability, as the data source; 293 collected; 246 identified through Factiva, 47 of those solely from Chinese news; 47 more identified through the supplemental sources. Section 4.2, p. 6: the content of the news articles is what was coded. Fig. 3, p. 7, read by eye: both search routes feed the list, then article download, then coding of the articles. Every number and verb in the two changed places matches."
+    - "Third database built from news, after Hsieh and Feliciani: matches the Hsieh abstract (news reports, LexisNexis then English-language news agencies) and the Feliciani title and abstract (press and media reports)."
+    - "Wording agrees with the other six r6z files: all three databases built from news or press reports; Yang found 246 by Factiva and 47 through Wikipedia and a crowd-safety website, and coded every incident from news articles."
+    - "7-word check of the body and the r6z block against the full Yang and Feliciani PDF text and the three abstracts: no shared run."
+  fixes:
+    - "Locator typo: 'Sources (sections 4.1, ...)' now 'Sources (section 4.1, ...)'."
+    - "Narrowed: 'No official inquiry reports were used.' The paper does not say this in those words; p. 5 calls an official report the ideal source and says news articles were used in its place. Sentence now says that, located at p. 5."
+    - "Locator: What it changes in the map cited section 4.1 only for a sentence that also rests on coding (section 4.2) and the flowchart; now 'sections 4.1 and 4.2, pp. 5 to 6; Fig. 3, p. 7'."
+  not_checked: "Appendix A codebook and the supplementary file, as the note already says."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
@@ -112,7 +130,7 @@ The authors built a database with written inclusion rules and a codebook, drawin
 
 Definition (section 4.1, p. 5). A crowd disaster is an incident where people are hurt or killed because of the high density of the people around them. Injury-only events are therefore inside the definition. Three inclusion rules follow: the incident happened between 1 January 1989 and 31 December 2021; a well-known news publisher reported it in Chinese or English; and people were injured or died from crowd force.
 
-Sources (sections 4.1, pp. 5 to 6). A keyword search of the Factiva news archive in English and Chinese, then Wikipedia and a crowd-safety website as supplements. Of the 293 incidents, 246 were found by the Factiva search, 47 of those only in Chinese-language news; the other 47 were found through the supplementary sources. However it was found, each incident had to pass the same three rules, and up to three news articles per incident were then downloaded and coded (p. 6; flowchart in Fig. 3, p. 7). No official inquiry reports were used.
+Sources (section 4.1, pp. 5 to 6). A keyword search of the Factiva news archive in English and Chinese, then Wikipedia and a crowd-safety website as supplements. Of the 293 incidents, 246 were found by the Factiva search, 47 of those only in Chinese-language news; the other 47 were found through the supplementary sources. However it was found, each incident had to pass the same three rules, and up to three news articles per incident were then downloaded and coded (p. 6; flowchart in Fig. 3, p. 7). The authors call an official report the ideal source but used news articles in its place (p. 5).
 
 Coding (section 4.2, pp. 6 to 8). Six characteristics per incident:
 - Social scenario: seven types (sports event, performance, religion, jostle, organised event, nightclub, school).
@@ -141,7 +159,7 @@ Full text read on 2026-12-19 in the open copy at the KIT repository (https://pub
 No retraction on the record. Four of the five authors are at Imperial College London and one is at the Karlsruhe Institute of Technology (p. 1), outside the groups already cited. This is the nearest match found to the systematic coding of many disasters that the grading note asks for. It does not close the gap, for reasons now checked in the full text: the source is news, at most three articles per event, not primary records; the output is a typology, not a rating of density against behaviour; no ranking of causes is reported; and density is built into the definition, so the database cannot test whether density caused harm. The word panic appears only in the literature review, where the authors say media use it for the high-desired-velocity case; it is not a coded field. The time field was identifiable in about one event in five. Coder agreement was checked on about 30 incidents, and it was lowest (80%) for physical space. A 2025 study in Frontiers in Public Health coded 209 overcrowding cases by organisational pattern (doi 10.3389/fpubh.2025.1555735, abstract read on OpenAlex); it also clusters and does not rank causes.
 
 ## What it changes in the map
-Third independent database built from news, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. All 293 incidents were coded from news articles. The Factiva search found 246 of them and Wikipedia and a crowd-safety website found the other 47, but every one still needed coverage by a well-known news outlet (section 4.1, pp. 5 to 6). Shows the field is converging on systematic coding. No pooled test of panic against density yet. Unlike the Feliciani list it admits injury-only events with no lower bound on injuries, and it has a casualty level of zero deaths. It has no crowd-size field and no clock times, so it cannot give a fatality rate per attendee or a warning interval. The event list is not public.
+Third independent database built from news, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. All 293 incidents were coded from news articles. The Factiva search found 246 of them and Wikipedia and a crowd-safety website found the other 47, but every one still needed coverage by a well-known news outlet (sections 4.1 and 4.2, pp. 5 to 6; Fig. 3, p. 7). Shows the field is converging on systematic coding. No pooled test of panic against density yet. Unlike the Feliciani list it admits injury-only events with no lower bound on injuries, and it has a casualty level of zero deaths. It has no crowd-size field and no clock times, so it cannot give a fatality rate per attendee or a warning interval. The event list is not public.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters. Forecasting crowd risk.

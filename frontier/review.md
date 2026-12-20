@@ -2,7 +2,7 @@
 id: review
 type: note
 title: "The post-2020 crowd: shown, suspected, unknown"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -427,6 +427,25 @@ recheck_r6:
     - "OpenAlex works API (https://api.openalex.org/works/doi:<DOI>) for 227 cited DOIs; Crossref (https://api.crossref.org/works/<DOI>) and arXiv API (http://export.arxiv.org/api/query?id_list=<id>) for 19 more; Europe PMC search API for keane-2021, brady-2026, ehret-2022, moore-2023, loomba-2021."
     - "Library notes cited in every changed line (Method, Key findings, Replication and critique, frontmatter), the eight theme files and all 24 hypothesis files as on disk at 17:30 UTC."
     - "No source PDF re-opened: no figure in a changed line was in doubt against its note; the one mismatch (matched-records turnout interval) was settled by the note's own full-text lines."
+recheck_r6b:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: minor
+  scope: "Release of the recheck_r6 dependency hold (coordinator follow-on, 2026-12-20). The five held files were signed today by the skeptic: yang-2024-crowd-disaster-database, feliciani-2023-crowd-accident-trends and hsieh-2009-human-stampedes-epidemiology (review_r6sign4), frontier-crowd-safety-and-dynamics and hypothesis-warning-to-stop-interval (recheck_r6z)."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages): Yang rule II (p. 5), supplemental sources, three-article rule, 246 and 47 (p. 6), section 4.2 (p. 6), Fig. 3 (p. 7, read by eye)."
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages): section 2.1, article pp. 2 to 3."
+    - "OpenAlex abstracts for the Yang, Feliciani and Hsieh DOIs (HTTP 200; none retracted)."
+    - "The five signed files and the frontmatter status of all 24 hypothesis files, after signing."
+  checked:
+    - "Section 9 Shown, 'Crowd accidents are now counted' (body, about line 661 before this block): 'four databases from separate teams, built from news archives and other secondary reports' matches the corrected notes (Hsieh, Feliciani and Yang built from news or press reports; Vanumu from reports, journal papers and web searches). Religious gatherings and poorer countries (Hsieh, Vanumu, Feliciani Key findings), better reporting (Feliciani), Yang zero-death level, Feliciani 24 of 281 non-fatal, no clock time in either, with its searched record: all match the signed notes and the theme file's Shown 4. No text change needed."
+    - "Hypothesis table: script check of all 24 rows against each file's frontmatter status; 24 rows, 24 files, none missing; all 24 status verified after today's signing."
+    - "Every body wikilink (343 unique) resolves to a file with status verified, and every linked source note has verified: true (script check after the edits). No file outside work/ other than this one is below verified."
+    - "Grep outside work/ for 'mostly news', 'mainly news', 'wholly news' and 47 incidents 'from Wikipedia': hits only in dated r6y history blocks and in the r6z blocks that reverse them; no body sentence."
+  fixes:
+    - "Hypothesis table status line: '23 are verified and 1, [[hypothesis-warning-to-stop-interval]], is draft ...' now 'all 24 are verified', noting that the warning file was reopened and signed again on 2026-12-20."
+    - "Hypothesis table, warning-to-stop-interval row: status cell draft now verified."
+  substance_edits: "None. Two status cells brought in line with the files' frontmatter."
 ---
 ## What changed after 2020, and how to read this file
 
@@ -707,7 +726,7 @@ Coverage is thin. The theme files hold one level, one cross-national change and 
 
 ## Hypothesis table
 
-Every open hypothesis file in `frontier/`. Status is the file's review status on 2026-12-20: 23 are verified and 1, [[hypothesis-warning-to-stop-interval]], is draft, reopened on 2026-12-20 for a wording fix on how the crowd-accident databases were built (status lines of all 24 files read again by the skeptic at 17:30 UTC on 2026-12-20).
+Every open hypothesis file in `frontier/`. Status is the file's review status on 2026-12-20: all 24 are verified. [[hypothesis-warning-to-stop-interval]] was reopened on 2026-12-20 for a wording fix on how the crowd-accident databases were built and signed again the same day (status lines of all 24 files read again by the skeptic after that signing, 2026-12-20).
 
 | hypothesis | one line | decisive test | status |
 |---|---|---|---|
@@ -734,7 +753,7 @@ Every open hypothesis file in `frontier/`. Status is the file's review status on
 | [[hypothesis-superspreader-supply-substitution]] | On X, through logged phone and desktop clients, heavy consumers replace at least a quarter of hidden top-originator exposure from other low-credibility accounts in weeks 7 and 8, partly through new follows or search | Phone client and desktop extension hide the top 1,000 originators for 8 weeks against an equal random-hide arm, about 3,830 enrolled; three conditions, with a not-run precondition | verified |
 | [[hypothesis-synthetic-majority-perception]] | After two weeks, undisclosed AI persona accounts raise the perceived majority more with 7 accounts than 2 at equal post volume, and more than private agreement | Consented, debriefed experiment in 120 closed forums: none, 2 or 7 persona accounts | verified |
 | [[hypothesis-tic-wave-recedes-with-restrictions]] | Restated 2026-12-20: in English primary care, the 2024-2025 rate of first-recorded tics in girls aged 12 to 18 is under half the 2021 rate, while yearly UK views of tic-tagged video in 2024 and 2025 are at least four fifths of 2021; no break date | Comparison of annual rates in re-extracted primary-care data with yearly view counts; two conditions, both must hold, with a not-run precondition (frozen re-extraction, 2021 rate reproduced within 15% of 13.1, stable denominator, view data from one source); the monthly series and the old 19 July 2021 model are reported only | verified |
-| [[hypothesis-warning-to-stop-interval]] | Minutes from first distress signal to stopped inflow separate fatal from non-fatal incidents better than attendance | Blind case-control coding of 60 fatal incidents and 60 near misses; AUC of delay against attendance | draft |
+| [[hypothesis-warning-to-stop-interval]] | Minutes from first distress signal to stopped inflow separate fatal from non-fatal incidents better than attendance | Blind case-control coding of 60 fatal incidents and 60 near misses; AUC of delay against attendance | verified |
 
 ## What changed in the map
 

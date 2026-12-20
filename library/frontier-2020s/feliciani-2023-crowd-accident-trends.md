@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_r6s:
   date: 2026-12-19
@@ -93,6 +93,23 @@ librarian_fix_r6z:
       new_gist: "Method, new Starting point paragraph: the list began from existing accident lists, a Wikipedia page among them, plus topic reviews; merged, then each accident checked; many of the 800-plus sources are internet pages (section 2.1, article pp. 2 to 3)."
       location: "Method, before the Inclusion rule paragraph"
   wording_check: "Script check: no run of 7 or more tokens in the body or this block shared with the Feliciani PDF text, the Yang PDF text or the OpenAlex abstract, outside titles."
+review_r6sign4:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: minor
+  scope: "Sign of librarian_fix_r6z (Method, new Starting point paragraph; What it changes in the map, third sentence), answering review_r6sign3."
+  opened:
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages by pdfinfo; article page = PDF page minus 1). Characters counted per page; lowest are p. 1 (2,259, cover sheet), p. 9 (2,493) and p. 17 (1,222); none bears on section 2.1. Section 2.1 (PDF pp. 3 to 4) read with line breaks removed, then searched with spaces and hyphens removed; the two-column layout splits 'a Wikipedia page' across columns, so p. 3 was read by eye in reading order."
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages by pdfinfo). Characters counted per page: 4,710; 6,718; 6,540; 6,536; 3,841; 3,979; 1,977; 3,701; 4,044; 4,158; 3,051; 5,064; 3,601; 6,108; 6,091. P. 7 (1,977 characters, mostly Fig. 3) rendered at 110 dpi and read by eye. Pp. 5 to 7 read with line breaks removed, then searched with spaces and hyphens removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653, doi:10.1016/j.ssci.2023.106174 and doi:10.1097/dmp.0b013e3181c5b4ba (all HTTP 200): abstracts rebuilt; is_retracted false for all three."
+  checked:
+    - "Starting point, against section 2.1: the starting point is lists that already exist; a Wikipedia page is one, and topic lists exist (article p. 2); works reviewing soccer tragedies and accidents at religious events in India; the lists were compared to make an initial set of unique accidents (article p. 3); then each accident was looked up to test it against the inclusion criteria (article p. 3); 281 events, more than 800 sources, many of them internet pages (article p. 3). Every clause matches."
+    - "'Of the three lists built from news and press reports': fits the title (an analysis of press reports) and the abstract (press and media reports); the Starting point paragraph states the Wikipedia start, so the label is not wider than the note."
+    - "Parenthesis on Yang's 47 dropped, as review_r6sign3 asked. Public-file claim unchanged and true (Zenodo CC BY 4.0, checked in review_r6sign; Yang data on request, Yang p. 14)."
+    - "Wording agrees with the other six r6z files."
+    - "7-word check of the body and the r6z block against the Feliciani and Yang full texts and the three abstracts: two runs, both inside the quoted Zenodo dataset title; allowed."
+  fixes:
+    - "Locator: Starting point cited article p. 2, but the soccer and religious-event reviews and the merge into unique accidents sit on article p. 3 (PDF p. 4). Now 'article pp. 2 to 3'."
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.
@@ -100,7 +117,7 @@ Crowd accidents are frequent worldwide and can be counted. A press-based databas
 ## Method
 The authors built a database of crowd accidents from press and media reports over 120 years. They analyse frequency over time, casualties per accident, geography and purpose of gathering.
 
-Starting point (section 2.1, article p. 2). The authors first gathered accident lists that already existed, a Wikipedia page among them, plus topic lists such as reviews of soccer disasters and of accidents at religious events in India. They merged these into one set of distinct accidents, then looked up details on each one to test it against the inclusion rule. Many of the more than 800 sources used are internet pages (article p. 3).
+Starting point (section 2.1, article pp. 2 to 3). The authors first gathered accident lists that already existed, a Wikipedia page among them, plus topic lists such as reviews of soccer disasters and of accidents at religious events in India. They merged these into one set of distinct accidents, then looked up details on each one to test it against the inclusion rule. Many of the more than 800 sources used are internet pages (article p. 3).
 
 Inclusion rule (section 2.1, article p. 3). An event counts when the deaths or injuries were in the end caused by the crowd itself, whoever was to blame. Excluded: events with no link to crowd movement; events where people were hurt by weapons; events where the evidence shows every victim died from fire or smoke; and events with no deaths and fewer than ten injured. So an injury-only event is included when at least ten people were hurt. Overcrowding with a structural failure stays in. Where sources disagree the highest reported figure is used for deaths, injuries and crowd size, and injuries count whether treated in hospital or on site.
 

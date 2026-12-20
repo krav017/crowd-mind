@@ -2,9 +2,9 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -45,6 +45,19 @@ modeler_fix_r6z:
   opened:
     - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes): p. 5 section 4.1 and rule II read; p. 6 supplementary sources, three-article rule, 246 identified through Factiva and 47 identified through supplementary sources, start of section 4.2 read."
   status_change: "verified to draft; reviewer_agent cleared pending a new review"
+recheck_r6z:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of modeler_fix_r6z (section 2, crowd-accident bullet)."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, p. 7 at 1,977 read by eye as an image): rule II (p. 5); supplemental sources, same rules, up to three news articles per disaster as the data source, 246 through Factiva and 47 through the supplemental sources (p. 6); section 4.2 codes the news articles (p. 6); Fig. 3 (p. 7). Read with line breaks removed, then searched with spaces and hyphens removed."
+    - "Notes feliciani-2023-crowd-accident-trends, hsieh-2009-human-stampedes-epidemiology and yang-2024-crowd-disaster-database, all signed verified today (review_r6sign4)."
+  checked:
+    - "'All three are built from news or press reports': Hsieh abstract (news reports, LexisNexis then news agencies), Feliciani title and abstract (press and media reports), Yang rule II (p. 5) and coded news articles (p. 6). 246 through Factiva and 47 through Wikipedia and a crowd-safety website (p. 6); 246 + 47 = 293. Well-known news publisher (rule II, p. 5); up to three news articles per incident as data source (p. 6); coded (section 4.2, p. 6)."
+    - "The earlier recheck_r6 lines that passed 'mostly news' are superseded history; this block replaces them."
+    - "All 32 body wikilinks resolve to status verified files after today's signing. Wording agrees with the other six r6z files. 7-word check of the body and the r6z block against the Yang full text and the three abstracts: no shared run."
+  fixes: []
 ---
 # Forecasting: probability forecasts for crowd events
 
