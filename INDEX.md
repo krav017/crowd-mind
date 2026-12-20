@@ -1680,8 +1680,11 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[networks]] · Networks: the concepts, the measures and the usual errors
 - [[simulation]] · Simulation: what agent-based models can and cannot show
 
-### Simulations (0)
+### Simulations (3)
 
+- `simulations/cascade/` · cascade: the informational cascade model · reviewed
+- `simulations/contagion/` · contagion: simple versus complex contagion on a rewired ring · reviewed
+- `simulations/threshold/` · threshold: Granovetter's threshold model · reviewed
 
 ### Forecasts (2)
 

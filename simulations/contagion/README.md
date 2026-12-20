@@ -1,3 +1,13 @@
+---
+type: simulation
+title: contagion
+status: reviewed
+author_agent: modeler
+reviewer_agent: skeptic
+reviewed_on: 2026-12-13
+review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` is on record."
+last_checked: 2026-12-20
+---
 # contagion: simple versus complex contagion on a rewired ring
 
 ## Purpose

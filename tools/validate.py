@@ -10,10 +10,22 @@ Fails (exit 1) on:
   - a `solid` claim or card with fewer than two verified independent sources,
     or with no replication / meta-analysis / large preregistered study among them
   - a note marked `reviewed` or `verified` without a different reviewer
+  - a duplicate YAML key in frontmatter, at any depth
+  - a `shares_authors_with` entry that is not a source-note slug
   - a case mechanism that is not an existing model card
   - a `procedure: 2` case that breaks case procedure version 2 (cases/README.md):
     a Timeline bullet or who-moved-first citation without a locator, an absence
     claim without `(searched: ...)`, or no located `## Strongest counter-account`
+
+Warns on:
+  - a `status: verified` file that links or cites a source note, card, claim or
+    case whose status is below verified (a librarian edit can drop a note to draft)
+  - a grade written after a link that differs from the linked note's grade
+
+Independence: source notes joined by the same `independence_group`, by the same
+first author where no group is set, or by a `shares_authors_with` link (either
+direction, transitive across the whole library) count as one independent unit.
+The solid rule counts units, not labels.
 
 Usage: python3 tools/validate.py [--quiet]
 Other tools import the helpers below (load_notes, Note, ROOT).
@@ -176,6 +188,63 @@ CODE_RE = re.compile(r"`[^`\n]*`")
 HEAD_RE = re.compile(r"^##\s+(.+?)\s*$", re.M)
 
 
+class DuplicateKeyError(yaml.YAMLError):
+    """A mapping in the frontmatter repeats a key."""
+
+
+class UniqueKeyLoader(yaml.SafeLoader):
+    """SafeLoader that raises DuplicateKeyError on a repeated mapping key, at any depth.
+    Plain YAML loaders keep the last value and say nothing."""
+
+    def construct_mapping(self, node, deep=False):
+        seen = set()
+        for key_node, _ in node.value:
+            if key_node.tag == "tag:yaml.org,2002:merge":
+                continue
+            key = self.construct_object(key_node, deep=True)
+            try:
+                dup = key in seen
+            except TypeError:  # unhashable key: the base loader reports it
+                continue
+            if dup:
+                raise DuplicateKeyError(
+                    f"duplicate key `{key}` at frontmatter line {key_node.start_mark.line + 1}")
+            seen.add(key)
+        return super().construct_mapping(node, deep=deep)
+
+
+def duplicate_keys(fm_text: str) -> list[str]:
+    """Every duplicate mapping key in a YAML text, as `key (frontmatter line N)`.
+    Empty when the text has none or does not parse (bad YAML is reported elsewhere)."""
+    try:
+        root = yaml.compose(fm_text, Loader=yaml.SafeLoader)
+    except yaml.YAMLError:
+        return []
+    out: list[str] = []
+    done: set[int] = set()
+
+    def walk(node) -> None:
+        if node is None or id(node) in done:
+            return
+        done.add(id(node))
+        if isinstance(node, yaml.MappingNode):
+            seen = set()
+            for k, v in node.value:
+                if isinstance(k, yaml.ScalarNode) and k.tag != "tag:yaml.org,2002:merge":
+                    key = (k.tag, k.value)
+                    if key in seen:
+                        out.append(f"{k.value} (frontmatter line {k.start_mark.line + 1})")
+                    seen.add(key)
+                walk(k)
+                walk(v)
+        elif isinstance(node, yaml.SequenceNode):
+            for v in node.value:
+                walk(v)
+
+    walk(root)
+    return out
+
+
 @dataclass
 class Note:
     path: Path
@@ -184,6 +253,7 @@ class Note:
     body: str = ""
     has_fm: bool = False
     fm_error: str = ""
+    dup_keys: list = field(default_factory=list)
 
     @property
     def rel(self) -> str:
@@ -252,7 +322,13 @@ def parse(path: Path) -> Note:
         note.has_fm = True
         note.body = m.group(2)
         try:
-            meta = yaml.safe_load(m.group(1))
+            try:
+                meta = yaml.load(m.group(1), Loader=UniqueKeyLoader)
+            except DuplicateKeyError:
+                # Keep the plain loader's reading (last value wins) so other tools still
+                # see the note; validate() reports every duplicate as an error.
+                note.dup_keys = duplicate_keys(m.group(1))
+                meta = yaml.safe_load(m.group(1))
             if isinstance(meta, dict):
                 note.meta = meta
             else:
@@ -281,20 +357,98 @@ def first_author(meta: dict) -> str:
     return a.split(",")[0].strip() if "," in a else a.split()[-1]
 
 
-def independent_groups(sources: list[dict]) -> int:
-    """Number of distinct evidence groups: sources sharing a first author count once.
-    A source may set `independence_group` to override (e.g. one dataset, many papers)."""
-    return len({str(s.get("independence_group") or first_author(s) or id(s)) for s in sources})
+def independence_units(metas: list[dict]) -> list[str]:
+    """One unit label per source, in the order given. Two sources get the same label
+    when they are joined by any chain of:
+      - the same `independence_group`;
+      - the same first author, for sources that set no group;
+      - a `shares_authors_with: [<source slugs>]` entry, read in either direction.
+    The join is transitive. A link between two notes therefore merges their whole
+    groups: if A (group g1) lists B (group g2), every g1 and g2 note is one unit.
+    That is the cautious reading; record a link only for a real shared author."""
+    parent: dict[str, str] = {}
+
+    def find(x: str) -> str:
+        parent.setdefault(x, x)
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a: str, b: str) -> None:
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[max(ra, rb)] = min(ra, rb)
+
+    nodes = []
+    for i, s in enumerate(metas):
+        me = f"s:{s['id']}" if s.get("id") else f"anon:{i}:{id(s)}"
+        nodes.append(me)
+        key = s.get("independence_group") or first_author(s)
+        if key:
+            union(me, f"k:{key}")
+        else:
+            find(me)
+        for other in as_list(s.get("shares_authors_with")):
+            union(me, f"s:{other}")
+    return [find(n) for n in nodes]
+
+
+def independent_groups(sources: list[dict], universe: list[dict] | None = None) -> int:
+    """Number of independent evidence units among `sources` (see independence_units).
+    Pass `universe` (the frontmatter of every source note) so that a chain of
+    `shares_authors_with` links running through notes outside `sources` still joins them."""
+    if universe is None:
+        return len(set(independence_units(sources)))
+    place = {id(u): i for i, u in enumerate(universe)}
+    pool = list(universe)
+    for s in sources:
+        if id(s) not in place:
+            place[id(s)] = len(pool)
+            pool.append(s)
+    units = independence_units(pool)
+    return len({units[place[id(s)]] for s in sources})
 
 
 def check_solid(label: str, src_slugs: list[str], sources: dict[str, Note]) -> list[str]:
     errs = []
     ok = [sources[s].meta for s in src_slugs if s in sources and sources[s].meta.get("verified") is True]
-    if independent_groups(ok) < 2:
-        errs.append(f"{label}: grade solid needs >=2 verified independent sources, has {independent_groups(ok)}")
+    units = independent_groups(ok, [n.meta for n in sources.values()])
+    if units < 2:
+        errs.append(f"{label}: grade solid needs >=2 verified independent sources, has {units}")
     if not any(m.get("evidence_type") in STRONG_EVIDENCE for m in ok):
         errs.append(f"{label}: grade solid needs one replication, meta-analysis or large-preregistered source")
     return errs
+
+
+REVIEWED_TYPES = ("source-note", "model-card", "claim", "case")
+CITE_FIELDS = ("sources", "supporting", "opposing", "mechanisms", "related", "shares_authors_with")
+
+
+def below_verified_links(notes: list[Note], by_slug: dict[str, Note]) -> list[str]:
+    """Warnings for every `status: verified` file that links (in its body) or cites
+    (in a frontmatter list) a source note, card, claim or case below `verified`."""
+    out: list[str] = []
+    for n in notes:
+        if n.fm_error or n.meta.get("status") != "verified":
+            continue
+        if n.rel.startswith(".claude/") or n.path.name in NO_LINK_CHECK:
+            continue
+        targets = list(n.links())
+        for f in CITE_FIELDS:
+            targets += [str(t) for t in as_list(n.meta.get(f))]
+        seen: set[str] = set()
+        for t in targets:
+            if t in seen or t == n.slug or t not in by_slug:
+                continue
+            seen.add(t)
+            other = by_slug[t]
+            if other.expected_type not in REVIEWED_TYPES:
+                continue
+            st = other.meta.get("status") or "draft"
+            if st != "verified":
+                out.append(f"{n.rel}: verified file links [[{t}]] ({other.rel}), whose status is `{st}`")
+    return out
 
 
 def validate() -> tuple[list[str], list[str]]:
@@ -334,6 +488,8 @@ def validate() -> tuple[list[str], list[str]]:
         if n.fm_error:
             E(f"{rel}: {n.fm_error}")
             continue
+        for d in n.dup_keys:
+            E(f"{rel}: duplicate frontmatter key {d}")
         if n.path.name not in NO_LINK_CHECK and not rel.startswith(".claude/"):
             for link in n.links():
                 if link not in by_slug:
@@ -397,8 +553,14 @@ def validate() -> tuple[list[str], list[str]]:
                 E(f"{rel}: access must be one of {sorted(ACCESS)}")
             if meta.get("evidence_type") not in EVIDENCE_TYPES:
                 E(f"{rel}: evidence_type must be one of {sorted(EVIDENCE_TYPES)}")
-            for c in n.section("Cards that depend on it").splitlines():
-                pass  # links there are checked by the generic link check
+            shared = meta.get("shares_authors_with")
+            if shared is not None and not isinstance(shared, list):
+                E(f"{rel}: `shares_authors_with` must be a list of source-note slugs")
+            for s in as_list(shared):
+                if s not in sources:
+                    E(f"{rel}: `shares_authors_with` names `{s}`, which is not a source note in library/")
+                elif s == n.slug:
+                    E(f"{rel}: `shares_authors_with` names the note itself")
             continue
 
         cite_fields = {"model-card": ["sources"], "claim": ["supporting", "opposing"], "case": ["sources"]}.get(et, [])
@@ -457,6 +619,8 @@ def validate() -> tuple[list[str], list[str]]:
             elif status == "verified":
                 msg = f"{rel}: verified case not yet audited under case procedure version 2"
                 (errors if CASE_V2_REQUIRED else warnings).append(msg)
+
+    warnings.extend(below_verified_links(notes, by_slug))
 
     # A grade written right after a link to a graded note must match that note's grade.
     graded = {s: n.meta.get("grade") for s, n in by_slug.items() if n.meta.get("grade") in GRADES}

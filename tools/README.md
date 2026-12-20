@@ -19,4 +19,4 @@ Requires Python 3.10+ and PyYAML. `score_forecasts.py` uses the standard library
 
 Python scripts. Shared helpers live in `validate.py`.
 
-Current count: 4
+Current count: 6

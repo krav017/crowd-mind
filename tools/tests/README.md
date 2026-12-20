@@ -12,4 +12,4 @@ python3 -m pytest tools simulations -q
 
 `test_<tool>.py`, pytest style, seeded where randomness is used.
 
-Current count: 0
+Current count: 1
