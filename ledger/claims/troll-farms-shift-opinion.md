@@ -5,9 +5,9 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -56,6 +56,22 @@ countersign_r7:
   - 'Every supporting and opposing note is status verified on 2026-12-20: ruck-2019-ira-twitter-polls, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central. Also linked in the body and verified: ferrara-2016-rise-social-bots, monsted-2017-twitter-bots, schroeder-2026-ai-swarms.'
   - 'Grade: contested stands. Dutta measures on-platform behaviour, not opinion or vote, without randomization.'
   status_change: 'draft to verified; reviewer_agent librarian (second key on the skeptic edits).'
+ledger_edit_r7b:
+  date: '2026-12-20'
+  agent: skeptic
+  trigger: 'Skeptic recheck r7b of frontier/review.md and frontier-generative-ai-and-synthetic-crowds (Dutta lines), out-of-unit finding on this claim; coordinator request to apply the same correction here.'
+  opened:
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes; header arXiv:2008.01273v2, 15 Feb 2021): converted to text. Data Collection, Random Baseline of Twitter Users: four American seed accounts found by generating random user ids, then snowball sampling through follower lists; 8,023 users kept after the same filters as contacted users. Method: 12-month periods before and after first IRA contact; Wilcoxon tests for before against after; the baseline has no before-and-after values, so it enters only through Kolmogorov-Smirnov tests. Results, User Behavior: significance tests use only six months before and after contact. Results, Random Twitter User Baseline: each contacted group tested against the baseline over all months January 2009 to December 2016 and over 2014 to 2016. Discussion: snowball sampling from four seeds may add bias; a topic-matched baseline would compare better. No randomized assignment.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): abstract rebuilt; is_retracted false.'
+  changes:
+  - location: Why this grade, Dutta outside find, last two sentences
+    old: 'The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection and Method) sets a 12-month window on each side of first contact and compares contacted users with a random baseline of 8,023 uncontacted Twitter users through distribution (Kolmogorov-Smirnov) tests. So it has a comparison group, but no group was randomized.'
+    new: 'The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection, Method and Results) tests the change after contact within contacted users only, on six months each side of first contact. It also has a baseline of 8,023 uncontacted Twitter users, snowball-sampled from four randomly found seed accounts, but compares it with contacted users on levels over calendar spans (January 2009 to December 2016, and 2014 to 2016) through distribution (Kolmogorov-Smirnov) tests. So the baseline is no control for the change after contact, and nothing was randomized.'
+    why: '"Has a comparison group" read as a control for the change after contact. The baseline test compares levels over calendar spans, and the change is tested within users only. Same correction as frontier/review.md and frontier-generative-ai-and-synthetic-crowds (skeptic_fix_r7b).'
+  consistency_with_ledger_edit_r7: 'ledger_edit_r7 (changes, Dutta outside find: "a comparison group but no randomization"; why: "a non-randomized baseline") and its note_on_skeptic_fix_r7 ("adds a non-randomized random-user baseline") are superseded on one point: the baseline exists and is not randomized, which still holds, but it is not a comparison group for the change after contact. The 12-month windows there are the Method windows; the tests use six months. Kept unchanged as dated records; this block is the current reading. countersign_r7 checked list is also a dated record and its fairness note (snowball sampling, topic-matched baseline preferred) agrees with this edit. skeptic_fix_r7 grade_effect ("a before-and-after comparison of contacted users with no randomization") agrees with the corrected reading.'
+  grade_effect: none; contested stands. Dutta measures on-platform behaviour, not opinion or vote, and now reads as weaker evidence of a contact effect, not stronger. No changelog row.
+  run_check: 'Changed sentences against the Dutta full text and abstract, lower-case letter-and-digit tokens: no shared run of 7 words.'
+  status_change: 'verified to draft; reviewer_agent cleared for librarian countersign.'
 ---
 ## Why this grade
 
@@ -75,7 +91,7 @@ Not evidence of opinion change: [[ferrara-2016-rise-social-bots]] is a review th
 
 Why not dead. The nulls cover one platform, direct exposure and survey samples that cannot detect very small effects. Facebook and Instagram, indirect routes through news coverage, and elections outside the United States are untested in these sources. Bail and colleagues say their data cannot settle 2016. The general claim is unproven, not refuted. Narrowed to Twitter exposure in 2016, it is close to dead.
 
-No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). Outside find, not in the library and not support: Dutta, Hanscom, Zhang, Han and colleagues (2021, CSCW, doi 10.1145/3449164; abstract opened on OpenAlex 2026-12-20) compared Twitter users' behaviour in the year before and after first contact from an IRA account. They report significant changes on most measures, such as tweet count, sentiment and mentions of the two 2016 candidates, and larger changes for users who engaged with the IRA. The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection and Method) sets a 12-month window on each side of first contact and compares contacted users with a random baseline of 8,023 uncontacted Twitter users through distribution (Kolmogorov-Smirnov) tests. So it has a comparison group, but no group was randomized. What it measures is behaviour, not opinion.
+No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). Outside find, not in the library and not support: Dutta, Hanscom, Zhang, Han and colleagues (2021, CSCW, doi 10.1145/3449164; abstract opened on OpenAlex 2026-12-20) compared Twitter users' behaviour in the year before and after first contact from an IRA account. They report significant changes on most measures, such as tweet count, sentiment and mentions of the two 2016 candidates, and larger changes for users who engaged with the IRA. The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection, Method and Results) tests the change after contact within contacted users only, on six months each side of first contact. It also has a baseline of 8,023 uncontacted Twitter users, snowball-sampled from four randomly found seed accounts, but compares it with contacted users on levels over calendar spans (January 2009 to December 2016, and 2014 to 2016) through distribution (Kolmogorov-Smirnov) tests. So the baseline is no control for the change after contact, and nothing was randomized. What it measures is behaviour, not opinion.
 
 ## What would change the grade
 
