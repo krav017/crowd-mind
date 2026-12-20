@@ -2,7 +2,7 @@
 id: frontier-collective-intelligence-and-forecasting
 type: note
 title: "Frontier review: collective intelligence and forecasting after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -136,6 +136,19 @@ theorist_fix_r6c:
     - {where: "Unknown, prediction markets", old: "and the market beat the models", new: "and the market beat the models on the 208-question set; that comparison was not run on the clean questions", note: "douven-2026-llm-crowds Key findings, Market bullet", finding: "r6c item 2, same defect in the same file"}
   twins_outside_pass:
     - "frontier/review.md:648 already carries the 208-question scope in both places; no action. frontier/hypothesis-model-ensembles-share-errors.md:147 matches."
+recheck_r6c:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6c (douven market comparison scoped to the 208-question set, Unknown, prediction markets and Unknown, language models)."
+  checked:
+    - "Both changed sentences against douven-2026-llm-crowds, Key findings, Market bullet (section 3.5, Table 6): the comparison uses all 208 questions, not the 94-question clean subset; closing price 0.098 against 0.266 for the model mean. Both sentences now carry that scope. Note verified: true and status verified."
+    - "No other sentence in the body states the market comparison (grep of the body for douven, market beat and market stayed). Twins agree: frontier/review.md section 10 Unknown and hypothesis-model-ensembles-share-errors."
+    - "All body wikilinks resolve; every linked library note verified: true and status verified."
+    - "Own words: 7-word shingle check of body lines 160 to 175 against the fetched abstracts of every cited note that serves one: no shared run."
+  opened:
+    - "Library note douven-2026-llm-crowds (Key findings); https://api.openalex.org/works/doi:10.1145/3839337 (abstract, for the wording check)"
+  fixes: []
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 

@@ -2,7 +2,7 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -184,6 +184,22 @@ theorist_fix_r6c:
   bin_check: "Kept in Shown. Three teams with no shared author and separate independence groups (penn-css-nielsen-panel; none; meta-2020-election). The redteam block in this file (Shown bins checked) ruled the item meets the bin rule. Under a stricter reading of the review.md Shown rule (each of two teams must bring replicated or large preregistered evidence) only bergeron-boutin qualifies and the item would sit under Suspected. Not moved; reported to the orchestrator."
   twins_outside_pass:
     - "frontier/review.md:669 gives the reason as 'none a replication, a meta-analysis or a large preregistered study'; bergeron-boutin-2026 is typed large-preregistered and its note keeps that type. Reason wording should match this file; T-R."
+recheck_r6c:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6c (Shown, Average exposure is low: grade label, Meta median with link and locator, contested reason), with a ruling on its bin, requested by the coordinator so that one agent rules on this file and frontier/review.md together."
+  checked:
+    - "Numbers against the notes: 0.15% (allen-2020-fake-news-ecosystem, Key findings); 2.3% of web visits and 14.0% of Facebook engagement, four countries, 2017 to 2021 (altay-2022-quantifying-infodemic, Key findings); 1.1% of the median Facebook user's feed in 2020 (bergeron-boutin-2026-untrustworthy-sources-meta, Key findings). All match. All three notes verified: true and status verified."
+    - "Independence: author lists share no name; independence_group penn-css-nielsen-panel (allen-2020), none (altay-2022), meta-2020-election (bergeron-boutin-2026). Three independent teams."
+    - "Reason: bergeron-boutin-2026 is typed large-preregistered and the sentence says so. Its 1.1% is a descriptive median, not a preregistered test of a level; the three studies measure different quantities (time share, visit and engagement share, feed share) on different source lists; altay-2022 itself shows the level moves with the measure (2.3% against 14.0%). The lower grade stands: contested is justified."
+    - "Bin ruling: stays in Shown, labelled contested. The Shown rule in frontier/review.md ('replicated evidence, or large preregistered evidence, from at least two independent teams') is applied across this file and review.md as agreement by at least two independent teams, with evidence strength carried by the grade label: the panic-buying and tic-wave items (pandemic theme, review section 1), the warnings and witness items (review section 9), the protest-violence and communication-technology items (review section 11) all sit in Shown labelled contested on two or more independent primary studies. Three independent teams agreeing on direction meets that reading. A stricter reading (each of two teams bringing replicated or large preregistered evidence) would move all of those items, not this one alone; it is not applied. The same ruling is applied in frontier/review.md section 12."
+    - "All body wikilinks resolve; every linked library note verified: true and status verified."
+    - "Own words: 7-word shingle check of body lines 190 to 200 against OpenAlex, Crossref or Europe PMC abstracts of every cited note that serves one: no shared run."
+  opened:
+    - "OpenAlex abstracts: https://api.openalex.org/works/doi:10.1126/sciadv.aay3539, https://api.openalex.org/works/doi:10.51685/jqd.2022.020, https://api.openalex.org/works/doi:10.1126/sciadv.adz6502 (wording check)"
+    - "Library notes allen-2020-fake-news-ecosystem, altay-2022-quantifying-infodemic, bergeron-boutin-2026-untrustworthy-sources-meta (Key findings, Method, Replication and critique, frontmatter)"
+  fixes: []
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 
