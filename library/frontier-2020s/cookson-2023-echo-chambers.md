@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -65,6 +65,26 @@ librarian_fix_l5:
   not_confirmed:
     - "Whether the published version prints the same figures (paywalled, not read)."
   wording_check: "Script check of the whole file against the February 2022 text: no run of 7 or more words shared. No quotation added."
+review_r6sign:
+  date: '2026-12-20'
+  verdict: minor
+  reviewer: skeptic
+  scope: librarian_fix_l5 (February 2022 working-paper figures)
+  opened:
+  - https://osf.io/download/5ede831608aad30131440b64/ (HTTP 200 after redirect to the OSF file store; Echo_public_Feb2022.pdf; 541,695 bytes; 71 pages, text on all; dated February 14, 2022 on the cover; printed page = PDF page minus 1).
+  - 'https://api.openalex.org/works/doi:10.1093/rfs/hhac058 (HTTP 200): is_retracted false; OSF file listed as submittedVersion, publisher copy not open.'
+  - 'https://api.crossref.org/works/10.1093/rfs/hhac058 (HTTP 200): RFS 36(2) 450-500, online 17 August 2022, abstract present.'
+  - 'Publisher article page academic.oup.com: HTTP 403, not worked around.'
+  checked:
+  - 'Version: the note labels every added figure as the 14 February 2022 version and says the published text was not read. Published abstract (Crossref and OpenAlex) and working-paper abstract give the same figures and claims (400,000 users, five times, 62 and 24, 50 days, professionals, trading users, lower ex post returns); nothing on the record opened contradicts the added material.'
+  - 'p. 6: January 2013 to June 2020. p. 7: tagged messages only, symbols with at least 2,000 messages, users who ever post over 1,000 messages a day dropped, single-symbol messages; about 33.4 million messages, nearly 400,000 users, 1,208 symbols. p. 1: 14.3 million follower connections.'
+  - 'Table 1, p. 46: 395,474 users, Professional 14,997; 33,386,587 messages, 27,090,113 bullish, 6,296,474 bearish; 1,208 symbols; 14,423,982 user-symbol-sentiment days; 2,738 days.'
+  - 'p. 25 and Table 11, p. 56: -1.88 (5-day, t+2 to t+6) and -2.48 (10-day); no reversal (Figure 6); misinformed on average; interaction 0.97 and main effect -2.33 in column 2; intermediate 0.66 and professional 1.12 positive, novice -0.00 against the no-experience base; 2,670,753 observations at 5 days, 2,640,068 at 10 days; day, user-by-stock and stock-by-month fixed effects plus stock-level controls. Footnote 15, p. 25: over-reaction to old or under-reaction to new information not distinguished.'
+  - 'Own words: no run of 7 or more words shared with the working paper or the abstract after one fix (see fixes). No quotation.'
+  - 'evidence_type primary-study, access open (submitted version open), independence_group empty: right; cookson-2024-social-signal shares the first author, which the tools already treat as one group.'
+  fixes:
+  - 'Method, filter line: "at least 2,000 such messages" changed to "2,000 or more messages"; the paper does not say the count is of tagged messages, and the old wording shared a 7-token run with p. 7.'
+  - 'Key findings, returns bullet: "stock, day, user-by-stock and stock-by-month controls" changed to "stock-level controls and day, user-by-stock and stock-by-month fixed effects", as Table 11 and p. 24 state; "about 2.67 million user-stock-day observations" limited to "in the 5-day test" (the 10-day test has 2,640,068).'
 ---
 ## Thesis
 Investors build their own echo chambers. On an investor social network, people follow voices that agree with their position, and those who do so earn less.
@@ -73,7 +93,7 @@ Investors build their own echo chambers. On an investor social network, people f
 Observational study of about 400,000 users of the investor network StockTwits. Users declare themselves bullish or bearish on a stock. The authors track whom each user then follows, which messages reach them over 50-day windows, and how beliefs relate to later returns and trading volume. Record and abstract opened via OpenAlex; issue and pages confirmed on Crossref. Published online in August 2022, in print in 2023.
 
 Added 2026-12-20 from the working-paper version dated 14 February 2022 (OSF file, the open copy OpenAlex lists as the submitted version; the published text was not read):
-- Data run from January 2013 to June 2020 (p. 6). Only messages the user tagged bullish or bearish are kept, on symbols with at least 2,000 such messages, single-symbol messages only, and users who ever posted over 1,000 messages in a day are dropped (p. 7).
+- Data run from January 2013 to June 2020 (p. 6). Only messages the user tagged bullish or bearish are kept, on symbols with 2,000 or more messages, single-symbol messages only, and users who ever posted over 1,000 messages in a day are dropped (p. 7).
 - Sizes (Table 1, p. 46): 395,474 users, of whom 14,997 call themselves professional; 33,386,587 tagged messages, 27,090,113 bullish and 6,296,474 bearish; 1,208 symbols; 14,423,982 user-symbol-sentiment days over 2,738 days. The introduction counts 14.3 million follow links (p. 1).
 
 ## Key findings
@@ -82,7 +102,7 @@ Added 2026-12-20 from the working-paper version dated 14 February 2022 (OSF file
 - The pattern appears among professional investors too.
 - It is strongest among users who trade on their beliefs.
 - Beliefs formed this way go with lower later returns, more separated information and more trading volume.
-- **Returns after a call** (February 2022 version, p. 25; Table 11, p. 56). A bullish declaration is followed by abnormal returns 1.88 percentage points lower than a bearish one over the next 5 trading days (days t+2 to t+6), and 2.48 points lower over 10 days, with stock, day, user-by-stock and stock-by-month controls; about 2.67 million user-stock-day observations. The gap does not reverse at longer windows. The authors read this as StockTwits opinions being wrong on average.
+- **Returns after a call** (February 2022 version, p. 25; Table 11, p. 56). A bullish declaration is followed by abnormal returns 1.88 percentage points lower than a bearish one over the next 5 trading days (days t+2 to t+6), and 2.48 points lower over 10 days, with stock-level controls and day, user-by-stock and stock-by-month fixed effects; about 2.67 million user-stock-day observations in the 5-day test. The gap does not reverse at longer windows. The authors read this as StockTwits opinions being wrong on average.
 - In the same table the gap is larger where a user's feed was less varied (a positive interaction with the spread of signals received; 2.33 points at 5 days for a feed with no spread). Users who call themselves intermediate or professional show a smaller gap than users who give no experience; novices do not differ.
 - Footnote 15 (p. 25): the test cannot tell over-reaction to old news from under-reaction to new news.
 

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -35,6 +35,20 @@ librarian_fix_l5:
   not_confirmed:
     - "Whether Jin's engagement measure is comparable to Dim's activity span: the Jin full text is unread."
   wording_check: "Script check of the new sentence against the Dim PDF text: no run of 7 or more words shared."
+review_r6sign:
+  date: '2026-12-20'
+  verdict: pass
+  reviewer: skeptic
+  scope: librarian_fix_l5 (one sentence on the Dim tenure result)
+  opened:
+  - 'https://api.crossref.org/works/10.2139/ssrn.6804820 (HTTP 200): title, Jin, Kartapanis, Twedt, 2026, abstract present.'
+  - 'https://api.openalex.org/works/doi:10.2139/ssrn.6804820 (HTTP 200): same title, authors and year; is_retracted false.'
+  - 'The open Cambridge PDF of dim-2025-social-media-analysts-skill (HTTP 200): Table 4 Panel B p. 3094, p. 3095, Table A1 p. 3112.'
+  checked:
+  - 'New sentence: above-median SA Experience authors high type 8.37% against 20.23% below (rounded to 8% and 20%), Table 4 p. 3094; measure is years between first and last publication (Table A1); computed over the whole sample. Direction agrees with the Jin abstract (return signal in newer users). The sentence limits the match to direction.'
+  - Jin full text not opened (SSRN not retried); nothing about Jin changed.
+  - 'Own words: no run of 7 or more words shared with the Dim PDF or the Jin abstract.'
+  - 'evidence_type primary-study, access open, independence_group empty: right.'
 ---
 ## Thesis
 On a financial forum, staying longer does not make users better contributors. On Seeking Alpha, users who engage more write more negative, more confrontational and less informative comments, and the return signal in comment sentiment comes from the newer users.

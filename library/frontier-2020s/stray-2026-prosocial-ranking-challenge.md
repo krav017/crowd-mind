@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -44,6 +44,27 @@ librarian_fix_l5:
     - "The AEA registry entry (socialscienceregistry.org trial 14274) was not opened; the preregistered outcome list is as the paper states it."
     - "The companion study: no title, date or record found in the text; not searched for elsewhere (scope freeze)."
   wording_check: "Script check of the whole file against the arXiv HTML text: no run of 7 or more words shared apart from the title and the arm names. No quotation added."
+review_r6sign:
+  date: '2026-12-20'
+  verdict: minor
+  reviewer: skeptic
+  scope: librarian_fix_l5 (preregistered outcomes not reported; preregistered against pending; second-order effects)
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2603.19626 (HTTP 200): version 2, published 2026-03-20, updated 2026-08-18, no journal reference.'
+  - 'https://arxiv.org/html/2603.19626v2 (HTTP 200, 645,857 bytes). Read: Discussion passage on first- and second-order effects; supplementary 1.1.1 to 1.1.3, 1.2 opening, 1.5; Methods sentence on installs and baseline surveys.'
+  checked:
+  - '1.1.1: engagement rate preregistered as primary, view events on Facebook before September compromised, raw engagement events reported instead; five other engagement-based secondary outcomes (political or civic posts seen, mean toxicity seen, engagement rate with toxicity, engagement rate with political or civic posts, mean toxicity of posts created) deferred to a companion study; the same for heterogeneity by baseline exposure. Two experience outcomes merged into the Neely index; trust reported alone and as the two-item index.'
+  - '1.5: preregistered engagement measures listed, including total posts seen; measures that depend on view counts could not be computed.'
+  - '1.1.2: 3,739 endline completions, below the preregistered upper bound of 80% retention (about 12,000). 1.1.3: 50-item slate changed, slate sizes by platform (Table S11); nuance and other classifiers removed from the two bridging arms.'
+  - '1.2: pooled, per-arm, platform and demographic (race, gender, partisanship) results reported as preregistered; heterogeneity by baseline political and toxic exposure omitted from this draft as under construction.'
+  - 'Discussion: first-order effects only; second-order effects of changing all users feeds not estimable; network effects expected positive; creator incentives possibly larger.'
+  - 'Own words: only the arm names are shared with the text (exempt). No quotation.'
+  - 'evidence_type large-preregistered, access open, independence_group stanford-feed-reranking: right.'
+  fixes:
+  - 'Preregistered outcomes bullet: "views were not logged" narrowed to "views were not reliably logged" (the text says the logging was compromised); "any measure divided by posts seen" changed to "measures that depend on view counts" (1.5 wording, own words).'
+  - 'Same bullet: the causal link from the fault to every listed secondary outcome was cut; they are now listed as also not reported. Mean toxicity of posts written does not depend on views, and the text defers it in 1.1.1 without tying it to the fault.'
+  - 'Same bullet: the companion-study promise limited to all listed outcomes but the plain count of posts seen, which 1.1.1 does not name.'
+  - 'Preregistered against pending bullet: "the retention the registration allowed for" changed to "the registration upper bound of 80% retention", as 1.1.2 states.'
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -73,7 +94,7 @@ From the arXiv abstract, cross-checked in the full text:
 - Reports of negative experiences rose (abstract); the text describes a small drop in an index of positive experiences.
 - No detectable change in well-being, out-group empathy, news knowledge, or views on and backing for partisan violence. The text reports that trust in people in general rose by 1.7 points on a 0-100 scale.
 - By arm: only Uprank Bridging, Downrank Toxic and Add News reduced polarization significantly on their own. Uprank Bridging alone did not. The text adds that the two bridging arms could not be told apart statistically.
-- **Preregistered outcomes not reported** (supplementary text 1.1.1 and 1.5). A software fault meant views were not logged on Facebook before September 2024, so any measure divided by posts seen could not be computed. That removed the preregistered engagement rate, which the authors replace with a raw count of engagement events, and several preregistered secondary outcomes: posts seen, political or civic posts seen, the mean toxicity of what was shown, the engagement rate on toxic posts, the engagement rate on political or civic posts, and the toxicity of posts people wrote. The paper says these will appear in a companion study. Engagement by post type is therefore not yet reported.
+- **Preregistered outcomes not reported** (supplementary text 1.1.1 and 1.5). A software fault meant views were not reliably logged on Facebook before September 2024, so measures that depend on view counts could not be computed. That removed the preregistered engagement rate, which the authors replace with a raw count of engagement events. Several preregistered secondary outcomes are also not reported: posts seen, political or civic posts seen, the mean toxicity of what was shown, the engagement rate on toxic posts, the engagement rate on political or civic posts, and the toxicity of posts people wrote. The paper says all of these but the plain count of posts seen will appear in a companion study. Engagement by post type is therefore not yet reported.
 - Authors' benchmark: the 1.5-point change is close to the 2.1 points they cite for [[piccardi-2025-feed-reranking]], and they set it against US affective polarization growing by roughly 0.6 points a year.
 
 ## Replication and critique
@@ -81,7 +102,7 @@ From the arXiv abstract, cross-checked in the full text:
 - Effects are small. The pooled estimate mixes five different rankers, and individual arms are less certain.
 - Endline response was 3,739 of 9,386, so many outcome estimates rest on a subset. Desktop-only users on Chrome, recruited through panels, more Democratic than the US public.
 - Independence: Michael Bernstein and Martin Saveski are authors here and on [[piccardi-2025-feed-reranking]], and the extension extends that study's method. The two are not independent tests of feed reranking. Guess, Tucker and Wojcieszak are also authors of the Meta 2020 election studies, such as [[guess-2023-feed-algorithms]]; the data differ. George Beknazar-Yuzbashev, Kylan Rutherford and Mateusz Stalinski are also authors here. Beknazar-Yuzbashev and Stalinski are authors of [[beknazar-yuzbashev-2025-toxic-content-engagement]], and all three of [[beknazar-yuzbashev-2026-toxicity-mental-health]]; both are desktop browser-extension field experiments that hide toxic content. Where those notes are counted beside this one on toxicity or ranking, they share authors and method and are not fully independent.
-- **Preregistered against pending** (supplementary text 1.1 to 1.2). Reported as preregistered: the pooled and per-arm effects, platform and demographic splits (party, gender, race), and the survey outcomes, with two changes the authors list: two experience outcomes merged into one index, and trust reported both alone and as the preregistered two-item index. Changed in practice: the 50-item reranking slate (slate sizes varied by platform) and some classifiers dropped from the two bridging arms. Pending: the view-based engagement outcomes above, and the preregistered splits by baseline exposure to political and toxic content, which the draft says are still being built. Endline response (3,739) fell well short of the retention the registration allowed for (about 12,000).
+- **Preregistered against pending** (supplementary text 1.1 to 1.2). Reported as preregistered: the pooled and per-arm effects, platform and demographic splits (party, gender, race), and the survey outcomes, with two changes the authors list: two experience outcomes merged into one index, and trust reported both alone and as the preregistered two-item index. Changed in practice: the 50-item reranking slate (slate sizes varied by platform) and some classifiers dropped from the two bridging arms. Pending: the view-based engagement outcomes above, and the preregistered splits by baseline exposure to political and toxic content, which the draft says are still being built. Endline response (3,739) fell well short of the registration's upper bound of 80% retention (about 12,000).
 - Scope of the design: it estimates the effect on the people whose feeds changed. The authors say it cannot estimate second-order effects of changing everyone's feed on a platform, such as network and creator responses, which they expect would enlarge the effect (Discussion).
 - There is no time-ordered arm. The toxic-downranking arm is bundled with bridging upranking, so demotion of hostile posts alone was not tested.
 

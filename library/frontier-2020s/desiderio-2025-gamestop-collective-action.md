@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_change: "2026-12-13: removed the claim that lucchini-2022 is an independent comparison; it shares Aiello and Alessandretti; status lowered from verified to reviewed until the skeptic re-checks the change."
 review:
@@ -49,6 +49,23 @@ librarian_fix_l5:
   not_confirmed:
     - "Supplementary Materials, Section 5 (p values per window): not opened."
   wording_check: "Script check of the whole file against the PDF text: no run of 7 or more words shared in the body. No quotation used."
+review_r6sign:
+  date: '2026-12-20'
+  verdict: minor
+  reviewer: skeptic
+  scope: librarian_fix_l5 (phase dates, 0.47, about 12 days)
+  opened:
+  - 'https://api.crossref.org/works/10.1038/s44260-025-00029-z (HTTP 200): title, Desiderio, Aiello, Cimini, Alessandretti; npj Complexity 2(1); 3 February 2025.'
+  - 'verified_via OpenAlex search URL (HTTP 200): returns this work; is_retracted false; abstract read.'
+  - 'https://www.nature.com/articles/s44260-025-00029-z.pdf (HTTP 200, 852,556 bytes, application/pdf; 9 pages, 3.5k to 9.0k characters per page, none near-empty). Read: pp. 2-4 (Granger set-up, three phases), Figure 1 and Figure 2 captions.'
+  checked:
+  - 'pp. 2-3: Granger pairs drawn from trading volume and Reddit and Twitter activity (no price); hourly values in market hours; 15-day windows; lag of 1 hour (Figure 2a).'
+  - 'p. 3: before 13 January no significant link (p > 0.1) for any pair. 13 January: Reddit-to-volume index 0.47 (p < 0.05), size effects up to 1.5, about three times the reverse direction. p. 4: significant while declining for about 12 days; 27 January (Musk tweet) not significant, size effects vanish, Reddit then leads Twitter; a larger crowd joined after 27 January, with citations to other work.'
+  - 'Thesis narrowed to about two weeks, 13 to 27 January: matches pp. 3-4.'
+  - 'Own words: no run of 7 or more words shared with the PDF or the abstract. No quotation.'
+  - 'evidence_type primary-study, access open, independence_group reddit-gamestop-shared-authors: right.'
+  fixes:
+  - 'Key findings: label "From the abstract:" added above the first five bullets, so the abstract wording "a few weeks" is not read as the full-text span (about two weeks, below). No content changed.'
 ---
 ## Thesis
 Reddit discussion led GameStop trading volume for about two weeks before the January 2021 peak (13 to 27 January, by the full text). That lead faded once the forum became widely visible through Twitter.
@@ -57,6 +74,7 @@ Reddit discussion led GameStop trading volume for about two weeks before the Jan
 The authors apply high-resolution statistical time-series tools to Reddit activity, Twitter visibility and market data. They also track posts in which users show their own positions and treat the total as the community's collective stake. Abstract first read at OpenAlex; metadata checked at Crossref. Full text read on 2026-12-20 in the open publisher PDF (https://www.nature.com/articles/s44260-025-00029-z.pdf), Results pp. 3-4. For the lead-lag test the authors use hourly values during market hours, fit Granger models in rolling 15-day windows, and report a Granger index for a one-hour lag (p. 3).
 
 ## Key findings
+From the abstract:
 - Rising Reddit discussion anticipated high trading volume.
 - A few weeks before the event, the effect appeared abruptly.
 - It weakened after the community gained wide visibility on Twitter.

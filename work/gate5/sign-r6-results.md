@@ -50,3 +50,6 @@ Stale citers:
 
 ## S4 (L4 notes), 2026-12-20: 8 of 8 verified (liu, gruning, ireland, kishi minor fixes)
 Extra stale citers: cases/movements/gezi-park-2013.md:56 (locator "p. 1 (abstract); p. 12"); pandemic theme :233 optional (Table S22 V-Dem polarisation unresolved).
+
+## S5b (L5 notes part b), 2026-12-20: 5 of 5 verified (dim, cookson, desiderio, stray minor)
+Extra stale citers: forum-fame :200 (add Dim as a second source in the same direction, Table 4 p. 3094, whole-sample association); gamestop-2021 case :106 (locator Key findings pp. 3-4; Desiderio dates onset to 13 January after the fact, detection not a rule), :62, :101 optional.
