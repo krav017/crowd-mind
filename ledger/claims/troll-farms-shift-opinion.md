@@ -5,9 +5,9 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -72,6 +72,23 @@ ledger_edit_r7b:
   grade_effect: none; contested stands. Dutta measures on-platform behaviour, not opinion or vote, and now reads as weaker evidence of a contact effect, not stronger. No changelog row.
   run_check: 'Changed sentences against the Dutta full text and abstract, lower-case letter-and-digit tokens: no shared run of 7 words.'
   status_change: 'verified to draft; reviewer_agent cleared for librarian countersign.'
+countersign_r7b:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  opened:
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): header arXiv:2008.01273v2, 15 Feb 2021; Proc. ACM Hum.-Comput. Interact. 5, CSCW1, Article 90. Converted to text; sections Data Collection, Method, Results (User Behavior; Random Twitter User Baseline) and Discussion (Limitations) read.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): abstract rebuilt (134 words); is_retracted false.'
+  checked:
+  - 'Change after contact, within contacted users, six months each side: Method uses Wilcoxon paired tests on before against after for contacted users only; Results, User Behavior says plots show a year each side but significance tests, means and medians use only six months before and after contact. Matches.'
+  - 'Baseline of 8,023 uncontacted users, snowball-sampled from four randomly found seeds: Data Collection, Random Baseline of Twitter Users generates random user ids until four American accounts created in 2014 or earlier are found, grows a sample of over three million names by following follower lists, shuffles it, filters the first 10,000, and keeps 8,023. Method says these users had no IRA contact. Matches.'
+  - 'Compared on levels over calendar spans with KS tests: Method says the baseline has no before-and-after values, so KS tests replace Wilcoxon; Results, Random Twitter User Baseline tests each contacted group against the baseline over all 96 months from January 2009 to December 2016 and over 2014 to 2016. Matches. "Levels" is a fair plain-word gloss for comparing the distributions of the monthly metrics.'
+  - 'Conclusion: the baseline enters no test of the change after contact, and no step assigns users to groups at random, so "no control for the change after contact, and nothing was randomized" holds. The authors also state their intent is correlation, not causality, and that a topic-matched baseline would compare better.'
+  - 'Run check, lower-case letter-and-digit tokens: the body shares no 7-word run with the Dutta full text or the rebuilt abstract; the rewritten passage alone shares none. The only frontmatter runs shared with the full text are the journal name and citation header (bibliographic data).'
+  - 'Strict YAML load with a duplicate-key constructor: passes, 16 top-level keys, none repeated.'
+  - 'Every supporting and opposing note is status verified, verified true: ruck-2019-ira-twitter-polls, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central. Body-linked notes ferrara-2016-rise-social-bots, monsted-2017-twitter-bots and schroeder-2026-ai-swarms also verified.'
+  - 'Grade: contested stands. Dutta measures on-platform behaviour, not opinion or vote.'
+  status_change: 'draft to verified; reviewer_agent librarian (second key on ledger_edit_r7b).'
 ---
 ## Why this grade
 
