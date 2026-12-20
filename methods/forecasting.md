@@ -2,10 +2,10 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -17,6 +17,13 @@ review:
     - "section 9 compared with tools/score_forecasts.py: seven columns, ten bins and the 0.25 baseline match the code"
   fixes:
     - "2026-12-13 skeptic recheck (file owned by the modeler, author_agent unchanged): section 7 said exchange-after-first-estimates-helps is graded solid. The ledger claim is contested. Label corrected to contested, and the sentence now states the claim's split: averaged peer estimates keep strong support (Becker 2019 preregistered with internal replication, plus Jayles 2017), while small-group discussion rests on Navajas 2018 alone. Mechanical fix; no other grade in the file changed (script check of every grade label against its card or claim)."
+modeler_fix_r6:
+  date: 2026-12-20
+  agent: modeler
+  location: "section 2, list of crowd-accident count sources"
+  old: "All three crowd-accident databases, Yang 2024 included, were said to be built from press reports."
+  new: "Feliciani 2023 and Hsieh 2009 stay press-based. Yang 2024 is now described as mostly news: 246 of 293 incidents from the Factiva search, 47 from Wikipedia and a crowd-safety website."
+  note_location: "library/frontier-2020s/yang-2024-crowd-disaster-database.md, Method, Sources paragraph (paper sections 4.1, pp. 5 to 6)"
 ---
 # Forecasting: probability forecasts for crowd events
 
@@ -43,7 +50,7 @@ A base rate is how often events of the same kind happened in the past. Start the
 
 The tournament training in [[mellers-2014-forecasting-tournament]] taught reference classes and averaging of estimates. Sources of counts in the library:
 
-- Crowd accidents: [[feliciani-2023-crowd-accident-trends]], [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]]. All are built from press reports.
+- Crowd accidents: [[feliciani-2023-crowd-accident-trends]], [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]]. The first two are built from press reports. Yang is mostly news: 246 of its 293 incidents came from a search of the Factiva news archive, and the other 47 from Wikipedia and a crowd-safety website.
 - Protest campaigns: the data behind [[nonviolent-campaigns-succeed-more-often]], graded contested.
 
 Two cautions about base rates.

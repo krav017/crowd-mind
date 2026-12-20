@@ -2,10 +2,10 @@
 id: fieldwork
 type: note
 title: "Fieldwork: how crowds are studied on the ground"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -16,6 +16,13 @@ review:
     - "section 1: 'field and archival work' removed from the mcphail-1983 description; the red-team pass removed that phrase from the source note because the abstract does not support it"
     - "section 4: stott-1998 and reicher-1984 were implied to be ethnography; their notes record no data sources, now stated"
     - "section 6: vanumu-2020 was listed as a press-report database; its note says sources are mostly reports, now worded so"
+modeler_fix_r6:
+  date: 2026-12-20
+  agent: modeler
+  location: "section 6, paragraph on databases"
+  old: "All four databases, Yang 2024 included, were said to be built from press reports."
+  new: "One sentence split into four. Feliciani 2023 and Hsieh 2009 stay press-based. Yang 2024 is described as mostly news: 246 of 293 incidents from the Factiva search, 47 from Wikipedia and a crowd-safety website. Vanumu 2020 keeps its own wording and is no longer under the press-report heading. The figures 215 events 1980 to 2007 (Hsieh) and 293 disasters 1989 to 2021 (Yang) are unchanged and match their notes."
+  note_location: "library/frontier-2020s/yang-2024-crowd-disaster-database.md, Method, Sources paragraph (paper sections 4.1, pp. 5 to 6); Hsieh figures in library/bench/hsieh-2009-human-stampedes-epidemiology.md, Key findings"
 ---
 # Fieldwork: how crowds are studied on the ground
 
@@ -113,7 +120,7 @@ An inquiry has powers a researcher lacks: it can compel documents.
 
 - [[hillsborough-independent-panel-2012-report]] reviewed documents disclosed by public bodies. It traced the 96 deaths to overcrowded fenced pens and failures at every level. It found no evidence that alcohol played any part. The report corrected an earlier official and press account that blamed supporters. An inquiry can be wrong. Read the latest one.
 
-Databases built from press reports give counts across many events: [[feliciani-2023-crowd-accident-trends]], [[hsieh-2009-human-stampedes-epidemiology]] with 215 events from 1980 to 2007, [[yang-2024-crowd-disaster-database]] with 293 disasters from 1989 to 2021, and [[vanumu-2020-human-stampedes-overview]], a compilation drawn mostly from reports. News under-counts old and remote events, and part of any rise over time is better reporting. [[de-almeida-2019-human-stampedes]] notes that news reports are often the only source.
+Databases give counts across many events. [[feliciani-2023-crowd-accident-trends]] is built from press reports, and so is [[hsieh-2009-human-stampedes-epidemiology]], with 215 events from 1980 to 2007. [[yang-2024-crowd-disaster-database]], with 293 disasters from 1989 to 2021, is mostly news: 246 incidents came from a Factiva news search and 47 from Wikipedia and a crowd-safety website. [[vanumu-2020-human-stampedes-overview]] is a compilation drawn mostly from reports. News under-counts old and remote events, and part of any rise over time is better reporting. [[de-almeida-2019-human-stampedes]] notes that news reports are often the only source.
 
 **Can show:** decisions, warnings, layout, timelines, base rates. **Cannot show:** what crowd members felt, unless testimony is included.
 
