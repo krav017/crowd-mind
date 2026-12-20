@@ -66,3 +66,25 @@ Withheld, skeptic to fix then librarian countersign:
 - moral-outgroup-content-spreads-further :35 "It is the only non-US test opened, and it points the other way" (false: klinger-2023 and kyrychenko-2024 are verified non-US tests); :43 same error in "Why not solid".
 - us-elite-outparty-posts-draw-more-engagement :39 two sentences share 7+ word runs with the Rathje 2021 and Yu 2024 abstracts.
 meyer-2024 note: Ballot link added (draft, skeptic to sign). Optional: echo-chambers-enclose-most-users skeptic_fix_r6 "Old:" line repeats the run.
+
+## Recheck T-D (2026-12-20): 4 of 4 verified
+- hostility-edge, network-level, feeds theme, engagement-ranking: all pass (minor). Skeptic substance edit: network-level Current grade narrowed so it no longer leans on outside finds (Enríquez, Oswald). Needs a theorist second key.
+- review.md twins for T-R: :407 (23-study review "many using automated accounts"), :425 (old network-level absence sentence), :651 (no 12-week window), section 2 Nextdoor line.
+- Librarian wording note (optional): the stray-2026 note says "before September 2024"; the paper says "before September".
+
+## Recheck cases (2026-12-20): 4 of 4 verified
+- gezi, crypto-cycle, ira-troll-farm, gamestop: minor fixes in place. Two false absence claims cut (Gezi clearance date, Bitcoin peak).
+- Optional librarian requests, NOT done under the freeze (no need; the cases are narrowed): the Demirel-Pegg p. 16 clearance date; the Cornelli p. 2 November 2021 peak of $69,000. Listed in HANDOFF.
+- Twins: police-force :81 ("rose together" should read "moved closely together"; arrests and beatings are not among the p. 12 tools), sent to the T-E part 1 recheck. review.md :458 (Cornelli balances by wallet size), sent to T-R.
+
+## Recheck T-E part 2 (2026-12-20): 4 of 4 verified
+- finfluencer, forum-fame, movements theme, retail theme: minor. Power re-runs match.
+- Skeptic narrowings that need a theorist second key: finfluencer "by the authors' reading" plus Cookson within user and stock; movements theme "hidden 25% minority of bots" narrowed to the consistent arm, average 25%; retail theme 0.3% caveat.
+- T-R twins: review.md :407, :467 (Dim popularity 15.4% vs 9.7%), :469 (Jin and Dim tenure 8.37% vs 20.23%), :645 (forum-fame row 0.3% scale point, stale recheck date).
+
+## Recheck T-E part 1 (2026-12-20): 3 of 3 verified
+- protest-news, police-force, run-chatter: minor. Outside finds confirmed; no rule rests on one.
+- Skeptic substance edits that need a theorist second key: police-force pool bound (698 is a floor), the Gezi tools line; protest-news precondition (b) narrowing; run-chatter Briola trace and the $0.97 assumption.
+## Librarian (2026-12-20)
+- moral-outgroup and us-elite claims: countersigned and verified. echo-chambers: countersign_r6b note.
+- becker-2021 (Gurcay link) and ireland-2026 (Method): fixed, draft, need skeptic signing.
