@@ -6,7 +6,7 @@ branch: 5
 grade: contested
 sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -58,6 +58,21 @@ skeptic_fix_r7:
     old: improved Brier scores by 6 to 11% over control across 4 years.
     new: gave Brier scores 6 to 11% better than control across 4 years.
     why: Shared the 7-token run 'brier scores by 6 to 11 over' with the Chang abstract (pre-existing).
+second_key_r7:
+  date: '2026-12-20'
+  agent: theorist
+  verdict: pass
+  scope: skeptic_fix_r7 (two edits)
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes), re-fetched 2026-12-20: section 4.3 with Fig. 3, Fig. 4 and Fig. 5.'
+  - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): Chang abstract rebuilt from the inverted index.'
+  checked:
+  - 'Edit 1, "the one tested result": section 4.3 gives the Fig. 4 boxplot (median -0.437 against -0.252, better for group B) as preliminary evidence with no test attached, and says the bin gaps are not statistically significant on all four metrics. The only test favouring group B is the bootstrap stochastic-dominance set (Fig. 5). The wording holds and matches the katsagounos-2021 note (Key findings, training bullet, "only tested result"), now verified after the librarian second key of 2026-12-20, and the ledger claim forecasting-skill-is-real-and-trainable (distribution-level result).'
+  - 'Edit 2, Chang bullet: the abstract says the under-one-hour module improved accuracy (Brier scores) by 6 to 11% over control in a four-year series. "Gave Brier scores 6 to 11% better than control across 4 years" keeps that meaning (lower Brier is better). Agrees with the chang-2016 note (Key findings) and the collective-intelligence theme (6 to 11% better Brier scores).'
+  - 'Copied-run check, body (frontmatter and quoted spans excluded) against the Katsagounos full text and the Chang abstract, lower-case letter-and-digit tokens: no shared run of 7 words, and none of 6.'
+  - 'Every slug in sources is verified: true and status verified on 2026-12-20, katsagounos-2021 included.'
+  out_of_unit: 'ledger/claims/forecasting-skill-is-real-and-trainable.md, Why this grade, half two, still has the old wording "improved Brier scores by 6 to 11% over control", the 7-token run this edit removed from the card. Skeptic-owned; not edited.'
+  status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 ---
 ## Claim
 Forecast accuracy can be measured with a scoring rule, some people score well year after year, and credentials alone do not predict who they are; whether short training causes the skill is disputed.
