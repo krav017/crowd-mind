@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -55,6 +55,20 @@ review_r6sign:
   fixes:
     - "Key findings, follower bullet: the search record said 'the one hit, p. 3082'. The PDF text has a second hit, p. 3103 ('incentive to attract followers', in the herding discussion), missed where the word breaks across lines. Record corrected to 'hits on pp. 3082 and 3103'. The claim that no Table A1 variable counts followers still holds (Table A1 re-read)."
     - "librarian_fix_r6s, confirmed, Table A1 line: an 8-token run shared with Table A1 reworded; meaning unchanged."
+librarian_fix_l5:
+  date: 2026-12-20
+  agent: librarian
+  answers: "work/gate5/sweep-r6-g4.md F4-1 and F4-2 (Requests): SA Experience (tenure) result in Table 4 Panel B; section IV.A high-skill share over time; Table 1 Panels A and B; reason for 5-day returns."
+  opened:
+    - "The open Cambridge PDF named in Method (HTTP 200, 604,931 bytes, application/pdf; 35 pages, printed 3081-3115, 2.8k to 8.1k characters per page, none near-empty). Read: Table 1 and text, p. 3089; p. 3090 with footnote 9; section IV.A with Figure 1 caption, p. 3093; Table 4 and equation 4, p. 3094; p. 3095; Table A1 (SA Experience row), Table A2 (SA Experience row)."
+  changes:
+    - "Key findings: new block with Table 1 Panels A and B (belief shares, 236,250 statements, stock-level 5- and 21-day abnormal returns and their standard deviations), footnote 9 reason for 5-day returns, section IV.A high-skill share by half-period, and the SA Experience result with its definition and summary values."
+    - "status verified to draft; reviewer_agent cleared (substance added)."
+  computed_by_note: "Ratio of 21-day to 5-day mean stock-level abnormal return: 0.0013 / 0.0006 = about 2.2 (CAPM) and 0.0014 / 0.0006 = about 2.3 (three-factor); with four-decimal rounding the ratio could lie between about 2 and 2.5. Stated as this note's arithmetic."
+  not_confirmed:
+    - "Figure 1 bars were not read by eye; the 8%, 13%, 0.57% and 0.68% are from the text on p. 3093."
+    - "Negative signs in Table 1 Panel B minimum and lower percentiles are lost in text extraction; only the mean and SD rows are used."
+  wording_check: "Script check of the whole file against the PDF text: no run of 7 or more words shared. No quotation added."
 ---
 ## Thesis
 Amateur stock writers on social media are not all noise. Just over half have real skill, a small top group earns sizable short-run returns, and skill goes with specialising in a firm or an industry.
@@ -83,6 +97,14 @@ From the full text, section IV.B (Table 4, Panel B, p. 3094; text, p. 3095):
 - Followers are not measured. No variable in Table A1 counts followers (searched: PDF text for follower; hits on pp. 3082 and 3103).
 - Design of that table: one characteristic at a time, split at the cross-sectional median, among authors with 5 or more belief statements. Each characteristic is computed over the whole sample period, the same period over which skill is estimated. So the result is an association, not a test of whether earlier popularity predicts later skill.
 - The author reads it as readers engaging more with skilled writers (p. 3084).
+
+Added 2026-12-20 from the full text (Table 1, p. 3089; pp. 3090, 3093-3095; Tables A1 and A2):
+- **Belief mix** (Table 1, Panel A). 236,250 belief statements, half stated by authors (117,271) and half inferred by the model (118,979). 81% are bullish, 16% bearish and 4% neutral; stated and inferred beliefs have similar shares.
+- **Size of the average signal** (Table 1, Panel B). Time-series averages of stock-level abnormal returns after belief statements, not signed by the direction of the call: 0.06% over the next 5 trading days and 0.13% (CAPM) or 0.14% (three-factor) over 21 days. The standard deviation is about 6.4% (CAPM) or 6.3% (three-factor) at 5 days and about 12.0% or 11.8% at 21 days. By this note's arithmetic, the 21-day mean is roughly 2 to 2.5 times the 5-day mean, not 4 times.
+- **Why 5 days** (p. 3090, footnote 9). Skill is measured on 5-day three-factor abnormal returns, signed by the call, for comparison with work on professional analysts and because later news may move longer-horizon returns.
+- **More skilled authors arrived later** (section IV.A, p. 3093). Re-estimated on each half of the sample, the high-skill share rose from 8% (2005-2012, 1,444 authors) to 13% (2013-2019, 3,090 authors), and their average 5-day abnormal return from 0.57% to 0.68%.
+- **Tenure** (Table 4, Panel B, p. 3094; p. 3095). Authors above the median for time on Seeking Alpha were less often high-skill: 8.37% against 20.23% (0.0837 and 0.2023 in the table), with mean ability 0.0010 against 0.0015; both gaps significant at the 5% level on the same one-sided bootstrap test. The author reads this as about a 12-point lower chance of being high-skill, and takes it, with section IV.A, as skilled people joining as the site grew rather than authors learning.
+- **What tenure measures** (Table A1, p. 3112; Table A2, p. 3113). Years between an author's first and last article on the site: mean 2.811, median 1.956. It is an activity span over the whole sample, not a join date, split at the median one trait at a time; an association, not a causal test.
 
 ## Replication and critique
 - No retraction (OpenAlex is_retracted false). No replication or direct critique found among 39 citing works in OpenAlex (searched 2026-12-13).

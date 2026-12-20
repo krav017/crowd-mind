@@ -14,15 +14,27 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Crossref record re-opened: title, three authors, 2026, SSRN; abstract read in the record. Every finding matches the abstract; no numbers claimed beyond it, and the note says so. Survivorship caveat fair."
+librarian_fix_l5:
+  date: 2026-12-20
+  agent: librarian
+  answers: "work/gate5/sweep-r6-g4.md F4-1 twin (Requests): one line pointing to the Dim tenure result."
+  opened:
+    - "The open Cambridge PDF of dim-2025-social-media-analysts-skill (HTTP 200): Table 4 Panel B, p. 3094; p. 3095; Table A1, p. 3112. The Jin full text was not re-tried (SSRN returned 403 on 2026-12-13 and to sweep g4)."
+  changes:
+    - "Replication and critique: the Dim bullet now adds Dim's tenure result and its limits. Nothing about Jin itself changed."
+    - "status verified to draft; reviewer_agent cleared."
+  not_confirmed:
+    - "Whether Jin's engagement measure is comparable to Dim's activity span: the Jin full text is unread."
+  wording_check: "Script check of the new sentence against the Dim PDF text: no run of 7 or more words shared."
 ---
 ## Thesis
 On a financial forum, staying longer does not make users better contributors. On Seeking Alpha, users who engage more write more negative, more confrontational and less informative comments, and the return signal in comment sentiment comes from the newer users.
@@ -42,7 +54,7 @@ From the abstract only:
 ## Replication and critique
 - Working paper, not peer reviewed. No retraction notice; no citing works in OpenAlex as of 2026-12-13.
 - Observational. Users who stay long may differ from those who leave (survivorship), so "engagement changes behaviour" and "a certain kind of user stays" are both open readings from the abstract alone.
-- It covers comments, not the long-form articles studied in [[dim-2025-social-media-analysts-skill]] on the same platform.
+- It covers comments, not the long-form articles studied in [[dim-2025-social-media-analysts-skill]] on the same platform. Dim reports a result in the same direction for article authors: those above the median for years active on Seeking Alpha were less often in the high-skill group (8% against 20%; Table 4, p. 3094). That is a whole-sample association with a different measure (span between first and last article), so it agrees with this paper in direction only.
 - It runs against a simple tenure reading of [[cookson-2024-social-signal]] and [[bradley-2024-wallstreetbets-research]], where the post-GameStop loss of signal was linked to newcomers. The settings differ: no single surge of new users here, comments rather than posts or research reports.
 
 ## What it changes in the map

@@ -14,33 +14,75 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: centola-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Crossref and OpenAlex re-fetched: metadata and dates match; no retraction flag. All findings are in the abstract; no numbers used."
+librarian_fix_l5:
+  date: 2026-12-20
+  agent: librarian
+  answers: "work/gate5/sweep-r6-g4.md F2-1 and F2-2 (Requests): design and numbers from the preprint; the three reanalysed datasets; after-the-fact thresholds; no no-exchange control; the chat data (p. 26); deposit."
+  opened:
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes): preprint marked forthcoming in Management Science, last updated 4 March 2021; 41 PDF pages, text layer on all; pp. 40 and 41 (under 600 characters) are interface screenshots. Read pp. 1-27, e-companion pp. A30, ec33-ec39. Page 16 rendered and read by eye for Table 1 (counts are an image)."
+    - "https://export.arxiv.org/api/query?id_list=2104.11300 (HTTP 200): one version, 22 April 2021, comment '41 pages incl. title and Appendix'; no journal reference."
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (HTTP 200): published 2 September 2021, is_retracted false; publisher version and UCL Discovery copy marked not open; arXiv copy marked submitted version."
+    - "https://api.osf.io/v2/nodes/nj2tz/ (HTTP 401, authentication required): the deposit named in EC.1 is not public without the review link; not opened further."
+  changes:
+    - "Method: vote-only experiment (preregistered, 60 trials of 20, 5 tasks x 3 thresholds x 4 replications, thresholds chosen by inspection from 150 pilot answers) and the reanalysis (three named data sets, thresholds set after the fact at every percentile, no no-exchange comparison)."
+    - "Key findings: 6.3 and 9.3 points, Table 1 counts, 81% and 7.8 points, 100% and 12.4 points, revision rates, 47% to 74% example; fit 79%, 76%, 84%; mean improved in 72%, 55%, 68%; over 50%; 21% of answers between median and mean; calorie example; chat data comparable (p. 26)."
+    - "Replication and critique: three data teams, two with library notes; Gurcay 2015 has no note; preregistration figure coding error; version caveat."
+    - "status verified to draft; reviewer_agent cleared."
+  not_confirmed:
+    - "The Management Science version of record (paywalled); differences from the 4 March 2021 preprint are unknown."
+    - "The OSF deposit contents (HTTP 401)."
+    - "Gurcay, Mellers and Baron 2015 itself: no library note; described only as the preprint describes it."
+  wording_check: "Script check of the whole file against the preprint text: no run of 7 or more words shared apart from the title. No quotation used."
 ---
 ## Thesis
-Exchange that improves a crowd's numbers can worsen its votes. On yes-or-no questions, influence grows whichever side is already ahead, right or wrong.
+Exchange that improves a crowd's numbers can worsen its votes. On yes-or-no questions, influence tends to grow whichever side is already ahead, right or wrong.
 
 ## Method
-One new dataset plus a reanalysis of three earlier datasets. Two kinds of exchange were studied: people share only their votes, or people exchange numeric estimates and then vote. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1287/mnsc.2021.4127. OpenAlex dates online release September 2021; the issue is May 2022. Sample sizes and effect sizes are not in the abstract, so none are given here.
+Read from the arXiv preprint marked forthcoming in Management Science, last updated 4 March 2021 (https://arxiv.org/pdf/2104.11300). The version of record (Management Science 68(5), 3949-3965; record checked on OpenAlex and Crossref) is paywalled and was not read; page numbers below are the preprint's.
+
+**New experiment: votes only** (section 4.1, p. 15; EC.4, pp. ec33-ec35).
+- Preregistered. Mechanical Turk subjects saw a numeric question with two answer options either side of a threshold (for example, above or below 60%) and were paid for accuracy.
+- A trial was 20 subjects on one question. After an independent answer, each saw the list of others' choices and a vote tally, and could revise twice. No numbers were exchanged.
+- 5 tasks (candies in a jar, calories in a dessert, an employment share, attitudes to technology, Coca-Cola's market value) x 3 thresholds x 4 replications = 60 trials. Each subject answered one question.
+- Thresholds were first aimed at set percentiles of 150 pilot answers per question; this proved imprecise, so they were chosen by inspecting the answer spread, aiming for majority right, majority wrong and an even split (p. ec34).
+- A pilot of 450 subjects (9 levels of agreement from 10 simulated peers, 50 per level) estimated how often people switch, to calibrate a model whose predictions were preregistered (EC.5).
+
+**Reanalysis: numbers exchanged, then a vote imagined** (section 5.1, pp. 17-19).
+- Three published data sets in which people gave a number, saw others' numbers and revised: Lorenz and colleagues 2011, Gurcay, Mellers and Baron 2015, and Becker, Brackbill and Centola 2017. In the Gurcay data people could also chat freely and see each other's confidence.
+- These data have no decision threshold. The authors set one after the fact at every percentile from 1% to 99% of each trial's first answers, scored the imagined vote before and after exchange, and checked each trial-threshold pair against their model's prediction (pp. 18-19).
+- Neither analysis compares groups that exchanged with groups that answered twice without seeing others (searched the preprint for control, no exchange, without social).
 
 ## Key findings
-- For binary choices, social influence most likely increases the majority's vote share whatever its accuracy.
-- Groups that start out wrong become more wrong after exchange, while looking more united.
-- When people trade numeric estimates before voting, the vote can get less accurate even as the average estimate gets more accurate.
-- The authors advise against voting when the goal is accuracy.
+From the 4 March 2021 preprint.
+- **Votes only** (section 4.2, pp. 15-16). Groups whose first majority was wrong (N = 26) lost 6.3 points of accuracy on average (P < 0.02); groups that started right (N = 33) gained 9.3 points (P < 0.001). One evenly split group was dropped from this test.
+- Table 1 (p. 16, read from the rendered page): started right, 27 improved, 0 worsened, 6 unchanged; started wrong, 4 improved, 17 worsened, 5 unchanged; the split group worsened. Among wrong-start groups that moved, 81% got worse, by 7.8 points on average; every right-start group that moved got better, by 12.4 points.
+- Revision (p. 16): 21% of initially wrong and 13% of initially right individuals changed their answer (P < 0.001). That link between being wrong and switching was not enough to make the vote more accurate.
+- Example (p. 17): a trial that began 53% wrong ended 74% wrong after exchange.
+- Model fit (EC.4.3, pp. ec35-ec36): R-squared 0.41 for a simple right-start against wrong-start split, 0.25 for the preregistered model; the authors note a coding error found in review in the script behind the preregistered figure, with both versions deposited (EC.4.2).
+- **Reanalysis** (section 5.2, pp. 19-21). The model's prediction matched on average 79%, 76% and 84% of trial-threshold pairs in the Lorenz, Gurcay and Becker 2017 data (standard errors 1 to 2 points); coarser threshold steps gave 74% to 82% (Table A1, p. ec39). The mean estimate improved in 72% (Lorenz), 55% (Gurcay) and 68% (Becker 2017) of trials. The condition behind the case of a better mean with a worse vote held in over 50% of trials across the three sets. 21% of all answers fell between the group's first median and final mean, the only zone where the model expects the majority to shrink.
+- Worked example (p. 21), Becker 2017 data, calories with truth 729: with a cut at 600, 74% would first have voted wrongly for "fewer", rising to 84% after exchange, while the mean moved from 435 to 466, toward the truth.
+- **Chat** (p. 26). The Gurcay data, with free discussion and shared confidence, gave outcomes comparable to the two sets without chat. The authors read the problem as statistical rather than behavioural, so they expect behavioural fixes to help little with numeric exchange.
+- The authors advise against voting when accuracy is the aim, and suggest independent votes where a vote is required (pp. 22-23, 26).
 
 ## Replication and critique
-No retraction in OpenAlex or Crossref. No outside replication found. Becker is first author of [[becker-2017-network-dynamics-wisdom]], and Becker and Guilbeault co-wrote [[guilbeault-2018-complex-contagions-review]] with Centola. The abstract does not name the three reanalysed datasets. For both reasons the note is grouped with that lab. The result fits [[frey-2021-sequential-wisdom]], an unrelated team that found wrong majorities stay wrong on hard items when votes are visible. It also limits [[becker-2019-wisdom-partisan-crowds]]: a better mean does not guarantee a better majority.
+- No retraction in OpenAlex (2026-12-20) or Crossref. No outside replication found.
+- One analysing team. Becker is first author of [[becker-2017-network-dynamics-wisdom]], whose data are one of the three reanalysed sets, and Becker and Guilbeault co-wrote [[guilbeault-2018-complex-contagions-review]] with Centola; hence the centola-lab group. The numeric data come from three teams: [[lorenz-2011-social-influence-wisdom]] (unrelated to the authors), Gurcay and colleagues 2015 (no library note) and Becker 2017.
+- The vote-only experiment exchanged no numbers, so it cannot show a mean improving while the vote worsens. That split rests on the reanalysis alone, with thresholds set after the fact, no no-exchange comparison, a fit share and one worked example.
+- Small vote-only sample: 60 groups, 5 questions, thresholds picked by inspection. The preregistered model fitted worse than a simple two-group split.
+- The data deposit named in EC.1 is an OSF review link; the OSF project returned HTTP 401 here. The preprint says materials would move to Harvard Dataverse on publication; not checked.
+- Fits [[frey-2021-sequential-wisdom]], an unrelated team that found wrong majorities stay wrong on hard items when votes are visible. Limits [[becker-2019-wisdom-partisan-crowds]]: a better mean does not guarantee a better majority.
 
 ## What it changes in the map
-The benefit of exchange is specific to averaged numeric estimates. For votes and classifications, influence amplifies the first majority.
+The benefit of exchange is specific to averaged numeric estimates. For votes, influence tends to amplify the first majority: shown directly for vote-only exchange in one preregistered experiment, and inferred for numeric exchange from three reanalysed data sets, including one with chat.
 
 ## Cards that depend on it
 Wisdom of crowds. Majority amplification. Voting and group decisions.

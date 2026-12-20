@@ -64,6 +64,7 @@ review_r6sign:
   fixed_in_place:
     - "Key findings, line 'A minority of \"explorers\" tried the alternative early' changed to 'Some players, whom the paper calls \"explorers\", tried the alternative early'. The paper classes 85 of 138 regular players (Results) and 74 of 119 (Methods, parametrisation) as explorers, a majority; the quantifier was false and is cut. Pre-dates the r6s fix."
     - "Replication and critique: 'should share its independence group' changed to 'shares its independence group'; mlakar-2026 frontmatter already carries groningen-social-diffusion."
+librarian_countersign_l5: "2026-12-20, librarian: confirmed the skeptic's in-place fix against https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8481279 (HTTP 200): Results classes 85 explorers and 53 non-explorers among 138 regular players; Methods (parametrisation) classes 74 and 45 among the 119 in 16 trials; explorers are a majority, so 'Some players' is right and 'A minority' was wrong. No other change; status left verified."
 ---
 ## Thesis
 Two habits of individuals shape how a convention flips. Inertia keeps people on their current choice and delays take-off. Trend-seeking makes people follow a visible shift, so the flip is explosive once it starts.

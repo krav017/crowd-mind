@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-14
@@ -50,6 +50,21 @@ redteam_round4:
     - "No 7-word run shared with the abstract."
   fixes:
     - "The 'No independent replication on another platform' line had no searched list. Added the searches run on 2026-12-14 and two Chinese-forum echo-chamber papers (doi 10.1016/j.frl.2026.110006; SSRN 10.2139/ssrn.5625050) whose abstracts no index serves, marked not assessed. A 2025 master's thesis that reuses the paper's StockTwits measures (handle 10400.14/53698) is not an independent replication and is not listed."
+librarian_fix_l5:
+  date: 2026-12-20
+  agent: librarian
+  answers: "work/gate5/sweep-r6-g4.md F3-2 (Requests): the 5- and 10-day return result after bullish tags and the data sizes, from a named version."
+  opened:
+    - "https://osf.io/download/5ede831608aad30131440b64/ (HTTP 200 after redirect to the OSF file store; file name Echo_public_Feb2022.pdf; 541,695 bytes; 71 PDF pages, text layer on all, printed page = PDF page minus 1). Dated 14 February 2022 on the cover. Read: abstract; p. 1; pp. 6-7 (data); pp. 24-25 (return tests, footnote 15); Table 1, p. 46; Table 11, p. 56."
+    - "https://api.openalex.org/works/doi:10.1093/rfs/hhac058 (HTTP 200): is_retracted false; lists the OSF file as the submitted version and the publisher copy as not open."
+  version_note: "Working-paper version of 14 February 2022, not the Review of Financial Studies text; numbers may differ in print."
+  changes:
+    - "Method: sample period, filters and data sizes from the February 2022 version."
+    - "Key findings: the 5- and 10-day abnormal-return result after bullish declarations, its echo-chamber interaction and the self-declared experience terms."
+    - "status verified to draft; reviewer_agent cleared."
+  not_confirmed:
+    - "Whether the published version prints the same figures (paywalled, not read)."
+  wording_check: "Script check of the whole file against the February 2022 text: no run of 7 or more words shared. No quotation added."
 ---
 ## Thesis
 Investors build their own echo chambers. On an investor social network, people follow voices that agree with their position, and those who do so earn less.
@@ -57,12 +72,19 @@ Investors build their own echo chambers. On an investor social network, people f
 ## Method
 Observational study of about 400,000 users of the investor network StockTwits. Users declare themselves bullish or bearish on a stock. The authors track whom each user then follows, which messages reach them over 50-day windows, and how beliefs relate to later returns and trading volume. Record and abstract opened via OpenAlex; issue and pages confirmed on Crossref. Published online in August 2022, in print in 2023.
 
+Added 2026-12-20 from the working-paper version dated 14 February 2022 (OSF file, the open copy OpenAlex lists as the submitted version; the published text was not read):
+- Data run from January 2013 to June 2020 (p. 6). Only messages the user tagged bullish or bearish are kept, on symbols with at least 2,000 such messages, single-symbol messages only, and users who ever posted over 1,000 messages in a day are dropped (p. 7).
+- Sizes (Table 1, p. 46): 395,474 users, of whom 14,997 call themselves professional; 33,386,587 tagged messages, 27,090,113 bullish and 6,296,474 bearish; 1,208 symbols; 14,423,982 user-symbol-sentiment days over 2,738 days. The introduction counts 14.3 million follow links (p. 1).
+
 ## Key findings
 - A self-declared bull is five times more likely than a bear to follow a user who is bullish on the same stock.
 - In a matched 50-day window, a bull's feed carries 62 extra bullish posts and 24 fewer bearish posts than a bear's.
 - The pattern appears among professional investors too.
 - It is strongest among users who trade on their beliefs.
 - Beliefs formed this way go with lower later returns, more separated information and more trading volume.
+- **Returns after a call** (February 2022 version, p. 25; Table 11, p. 56). A bullish declaration is followed by abnormal returns 1.88 percentage points lower than a bearish one over the next 5 trading days (days t+2 to t+6), and 2.48 points lower over 10 days, with stock, day, user-by-stock and stock-by-month controls; about 2.67 million user-stock-day observations. The gap does not reverse at longer windows. The authors read this as StockTwits opinions being wrong on average.
+- In the same table the gap is larger where a user's feed was less varied (a positive interaction with the spread of signals received; 2.33 points at 5 days for a feed with no spread). Users who call themselves intermediate or professional show a smaller gap than users who give no experience; novices do not differ.
+- Footnote 15 (p. 25): the test cannot tell over-reaction to old news from under-reaction to new news.
 
 ## Replication and critique
 No retraction or correction (searched: OpenAlex `is_retracted` field and Crossref update relations for the DOI, 2026-12-14). No independent replication on another platform was found (searched: OpenAlex titles of works citing the paper for comment, reply, critique, replication, reexamination, erratum and echo chambers; OpenAlex searches "echo chambers investor social network", "selective exposure investors social media stock" and "investor echo chambers Reddit WallStreetBets", 2026-12-14). Two later studies of echo chambers on Chinese investor forums (doi 10.1016/j.frl.2026.110006 and SSRN doi 10.2139/ssrn.5625050) have no abstract on OpenAlex or Crossref and were not assessed. Follow choices are observed, not assigned, so the study shows selective exposure and its correlates, not that exposure causes the losses. Self-declared sentiment may differ from actual holdings. Work on political echo chambers urges caution about scale: [[ross-arguedas-2022-echo-chambers-review]] concludes they are rarer than claimed, and [[nyhan-2023-like-minded-sources]] found like-minded exposure common but not polarizing. Investor networks may differ because users arrive with money at stake.

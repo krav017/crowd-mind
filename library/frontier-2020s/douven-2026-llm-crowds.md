@@ -46,15 +46,35 @@ librarian_fix_r6s:
     - "Section 3.4: weights follow error decorrelation (rs = +0.482), not accuracy rank (rs = -0.075)."
   corrections_to_the_old_note:
     - "Thesis said that on clean questions models still trail the prediction market. The market comparison uses all 208 questions with the market read at each model's cut-off, not the clean subset."
-    - "Thesis said a crowd of models can be wiser than any single model. That holds for the two learned mixes only."
+    - "Thesis said a crowd of models can be wiser than any single model. On the 94 clean questions that holds for the two learned mixes and also for the plain arithmetic mean, by a small margin read from Figure 1; it does not hold for the median, the geometric mean or the harmonic mean. (Item corrected by librarian_fix_l5 on 2026-12-20; it first said the two learned mixes only.)"
     - "Replication and critique said the abstract does not give the train and test split. The full text does: 160 older questions for fitting, 94 clean ones for scoring."
   derived_by_this_note:
     - "Mean of the fifteen Table 2 scores: 5.136 / 15 = 0.342; gap to the pooled 0.266 is 0.076, or 22%. Matches the sweep's figure of near 0.22, which is a share, not Brier points."
     - "The comparison with 0.25 is this note's; the paper does not make it."
   not_confirmed:
-    - "Single-model Brier scores on the 94 clean questions: shown only in Figure 1; no numbers in the text."
+    - "Single-model Brier scores on the 94 clean questions: the text prints none. They were read from Figure 1 by librarian_fix_l5 on 2026-12-20 (see that block); the readings are approximate and are labelled as figure readings in the body. (Item corrected on 2026-12-20; it first left Figure 1 unread.)"
     - "Whether the ACM version of record differs from arXiv version 2. The arXiv API summary words two abstract sentences differently from the version 2 HTML abstract (outperformed against achieved lower Brier scores; match against perform comparably); the figures are the same."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+librarian_fix_l5:
+  date: 2026-12-20
+  agent: librarian
+  answers: "review_r6sign fail (skeptic, 2026-12-20) and work/gate5/sign-r6-results.md S1b: Thesis, Key findings bullet 2, What it changes, corrections_to_the_old_note item 2, not_confirmed item 1."
+  opened:
+    - "https://arxiv.org/html/2607.18269v2 (HTTP 200, 263,413 bytes): Figure 1 caption (94 clean items, sorted by Brier score, 95% bootstrap brackets for single models and fixed rules, none for learned mixes); section 3.1 median sentence (0.343, behind the arithmetic mean 0.313, ahead of the geometric and harmonic means); section 4.1."
+    - "https://arxiv.org/html/2607.18269v2/aggregation_results_final.svg (HTTP 200, 91,731 bytes): Figure 1, rendered with headless Chrome at 1,800 px wide and read by eye. Bar tops were also converted to the axis scale from the SVG coordinates; that conversion returns the four printed values (0.241, 0.264, 0.313, 0.343) to three decimals, so the other bars are read with the same scale."
+  figure_readings:
+    - "Single models, best to worst (approximate): Claude Sonnet 0.33, Claude Haiku 0.34, GPT-5.2 0.34, Gemini Flash 0.34, DeepSeek 0.35, LLaMA 3.1 0.35, Gemma 2 0.35, Gemini Pro 0.35, Claude Opus 0.37, GPT-5.4 0.37, Mistral 7B 0.38, Phi-4 0.39, GPT-5.4 Mini 0.40, Gemini FL 0.41, Qwen 2.5 0.42."
+    - "Fixed rules: arithmetic mean 0.313 (printed), median 0.343 (printed), geometric or log-odds mean about 0.36, harmonic mean about 0.39. Dashed best-individual line about 0.33; dotted arithmetic-mean line 0.313."
+    - "The arithmetic mean's bracket (about 0.26 to 0.37) overlaps Claude Sonnet's (about 0.25 to 0.40)."
+  changes:
+    - "Thesis: the plain mean also beat every single model on the clean set (small, untested margin, read from Figure 1); the median did not; learned mixes did better still."
+    - "Key findings bullet 2: Figure 1 readings added, labelled as read by eye, with the overlap of intervals and the lack of a test."
+    - "What it changes in the map: 'not from equal-weight averaging' replaced; all singles and all four fixed rules scored worse than 0.25."
+    - "librarian_fix_r6s: corrections item 2 and not_confirmed item 1 corrected in place, each marked as corrected."
+  not_confirmed:
+    - "Exact single-model clean-set scores: not printed; readings above are from the figure, accurate to about 0.01."
+    - "ACM version of record: not re-opened (HTTP 403 on 2026-12-19); figure taken from arXiv version 2."
+  wording_check: "Script check of the changed sentences against the v2 text: no run of 7 or more words shared. No quotation added."
 review_r6sign:
   date: 2026-12-20
   verdict: fail
@@ -80,7 +100,7 @@ review_r6sign:
     - "Correct the second corrections_to_the_old_note item and the first not_confirmed item to match."
 ---
 ## Thesis
-A learned, weighted mix of language models can forecast better than any single model in the pool. A plain average or median did not manage that on questions no model could have seen resolved. Much of the apparent edge of large cloud models over small local ones disappears on those clean questions, which points to answers seen in training. Read at each model's own cut-off date, the prediction market still beat every model.
+A learned, weighted mix of language models can forecast better than any single model in the pool. On the 94 questions no model could have seen resolved, the plain mean of 15 models (0.313) also scored better than every single model, though only by a small margin that the paper does not test; the median (0.343) did not. The single-model comparison is read from Figure 1, which prints no single-model numbers. The learned mixes scored better than the plain mean. Much of the apparent edge of large cloud models over small local ones disappears on those clean questions, which points to answers seen in training. Read at each model's own cut-off date, the prediction market still beat every model.
 
 ## Method
 Fifteen language models gave probabilities on 254 binary questions taken from Manifold Markets, a play-money prediction market (section 2.1).
@@ -98,7 +118,7 @@ Version read. arXiv version 2 (https://arxiv.org/html/2607.18269v2, dated 22 Jul
 ## Key findings
 From arXiv version 2 unless marked.
 - The clean subset, 94 questions (section 3.1). Logistic regression scored 0.241 and the neural network 0.264. The arithmetic mean of all 15 models scored 0.313 and the median 0.343.
-- The paper states that both learned mixes scored better than every single model and every fixed rule on those 94 questions (section 4.1). Single-model scores on the clean subset are shown only in Figure 1, without printed numbers.
+- The paper states that both learned mixes scored better than every single model and every fixed rule on those 94 questions (section 4.1). Single-model scores on the clean subset appear only as bars in Figure 1, with no printed numbers. Read from that figure by eye (bars sorted by score, 95% bootstrap intervals for single models and fixed rules): the best single model is Claude Sonnet 4.6, at about 0.33, marked by a dashed line; the plain mean's dotted line at 0.313 sits below it, so the plain mean beat every single model, by roughly 0.01 to 0.02; the two intervals overlap, and the text gives no test of this gap. The median (0.343) sits behind Claude Sonnet, Claude Haiku and GPT-5.2. The geometric mean (about 0.36) and the harmonic mean (about 0.39) sit further back. Every single model sits above about 0.32, and the worst, Qwen 2.5, near 0.42.
 - Tests against the arithmetic mean (section 3.1). Neural network: better on 62 of 94 questions, sign test p = .002, permutation test p = .049. Logistic regression: a 23% lower mean score, permutation test p = .002, but better on only 46 of 94 questions, sign test p = .837. Its edge sits in a few questions.
 - This note's comparison, not the paper's: a constant answer of 0.5 scores 0.25 on the Brier scale. On the clean questions the plain mean (0.313), the median (0.343) and the neural network (0.264) all scored worse than that, and the logistic regression (0.241) only just better. The paper does not draw this comparison (searched: version 2 text for 0.25, chance, uninform).
 - The first set, 208 questions (Table 2; section 3.5). Single models ranged from 0.273 (Claude Sonnet 4.6) to 0.413 (Mistral 7B). The arithmetic mean of all 15 scored 0.266. Outcomes of most of these questions predate some models' cut-offs.
@@ -119,7 +139,7 @@ From arXiv version 2 unless marked.
 - Agrees with [[karger-2025-forecastbench]] (different team) that leakage must be removed before models are scored. Qualifies [[schoenegger-2024-silicon-crowd]]: the author argues the two do not conflict, because a tournament's one-shot median is a lower bar than a live market in which traders react to each other (section 4.4).
 
 ## What it changes in the map
-On clean questions the gain from pooling models came from learned weights that exploit differences in error patterns, not from equal-weight averaging: the plain mean and median of 15 models did worse than a constant 0.5. Published model-versus-human comparisons on past questions should be discounted for leakage. A live prediction market stayed far ahead of the models.
+On clean questions a plain equal-weight mean of 15 models still beat every single model, but only by a small margin read from Figure 1 and not tested in the paper; the median did not beat the best single model. The larger gain came from learned weights that exploit differences in error patterns. Every single model, and all four fixed pooling rules, scored worse than a constant 0.5 would (0.25), by this note's comparison. Published model-versus-human comparisons on past questions should be discounted for leakage. A live prediction market stayed far ahead of the models.
 
 ## Cards that depend on it
 Wisdom of crowds. Prediction markets. Forecasting and calibration. Frontier file hypothesis-model-ensembles-share-errors.

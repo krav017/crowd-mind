@@ -47,7 +47,7 @@ The Black Lives Matter demonstrations of summer 2020 were very large, spread acr
 Event dataset built by ACLED with the Bridging Divides Initiative at Princeton. Coders log each demonstration from media and partner reports. The report, dated 3 September 2020 and now served at a new address on acleddata.com, was read in full on 2026-12-20. All figures below are from its text. Locations are section headings, since the page has no page numbers. Data run from 24 May to 22 August 2020 (footnote 8).
 
 ## Key findings
-Scale and violence (sections "Black Lives Matter: Racism and Police Violence" and "An Overwhelmingly Peaceful Movement"):
+Scale and violence (sections "Black Lives Matter: Racism and Police Violence", with its box "Nationwide Demonstrations", and "An Overwhelmingly Peaceful Movement"):
 - George Floyd was killed in Minneapolis on 25 May 2020.
 - From 26 May to 22 August, ACLED logged over 7,750 demonstrations tied to the movement, in more than 2,440 places, across all 50 states and Washington, DC.
 - In more than 93% of these, demonstrators did no violence or property destruction. Violent events were confined to fewer than 220 locations.

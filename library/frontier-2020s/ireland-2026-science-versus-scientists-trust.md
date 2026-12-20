@@ -124,7 +124,7 @@ All from the opened preprint; ranges are 95% intervals.
   - Electoral democracy, 2018 (95): 2.14 (0.52 to 3.75); with regions 1.30 (−0.40 to 3.00).
   - Freedom of expression and alternative information, 2018 (95): 1.04 (−0.47 to 2.56); with regions 0.36 (−1.11 to 1.83).
   - Freedom from government media censorship, 2018 (95): 1.39 (−0.27 to 3.05); with regions 0.46 (−1.13 to 2.05).
-  - Political polarisation, 2018, V-Dem expert-coded index (95): 0.83 (−0.71 to 2.37); with regions 0.90 (−0.39 to 2.18).
+  - Political polarisation, 2018, V-Dem index (95): 0.83 (−0.71 to 2.37); with regions 0.90 (−0.39 to 2.18).
   - Log GDP per head at purchasing-power parity (94): 0.47 (−1.54 to 2.49); with regions 0.22 (−2.26 to 2.71).
   - Only excess deaths and electoral democracy were resolved, and neither survived the region terms. Polarisation was not resolved either way; its interval is wide, so this is not evidence of no effect.
   - The table note says the intervals are not corrected for testing seven correlated predictors and ignore error in the predictors. Dropping regions one at a time moved some estimates: leaving out the Middle East and North Africa region, the democracy estimate was unresolved and the expression estimate turned negative, −1.97 (−3.51 to −0.44).
