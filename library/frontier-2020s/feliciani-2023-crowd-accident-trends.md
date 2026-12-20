@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 librarian_fix_r6s:
   date: 2026-12-19
@@ -50,6 +50,16 @@ review_r6sign:
     - "Inclusion rule, exclusions, 281 events, more than 800 sources, fields, highest value used and the English-coverage caveat read at article p. 3. Section 3.1 (article p. 5): ratio definitions, the authors' refusal to conclude events got safer, 71.6% with footnote 2 limiting it to fatal events; the librarian's correction of the sweep is right."
     - "CSV recount: 281 rows, years 1902 to 2019, 257 fatal and 24 non-fatal, 184 of 257 = 71.6%, crowd size given for 193 fatal and 15 non-fatal, 73 missing; row for Hungary 2006-08-20 has 0 injured, raw Unknown mapped to 0 by number_conversion.csv; 13 columns."
     - "Own words: no 7-word run shared outside titles. evidence_type dataset, access open (accepted manuscript at TU/e, data CC BY 4.0): right."
+librarian_fix_r6y:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Coordinator brief r6y: Yang 2024 wrongly called press-based"
+  basis: "Source split read in yang-2024-crowd-disaster-database, Method, Sources paragraph (paper section 4.1, pp. 5 to 6). The claim about the public event file is unchanged."
+  changes:
+    - old_gist: "The only one of the three press-based lists with a public, openly licensed event file."
+      new_gist: "The only one of three wholly or mainly news-based lists with a public, openly licensed event file; Yang's list is mainly news, with 47 of 293 incidents from Wikipedia and a crowd-safety website."
+      location: "What it changes in the map, third sentence (body line 89 before this fix)"
+  wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.
@@ -86,7 +96,7 @@ Counts made for this note from the Zenodo file accident_data_numeric.csv (downlo
 No retraction on the record. Press reports under-count old and remote events, as the authors say. The paper describes patterns and does not test panic against density. Limits for use as a base rate: the list has a floor (a death, or ten injured), so small injury-only events are absent by design; 24 of 281 rows are non-fatal; figures are the highest reported, which pushes casualty and crowd-size numbers up; and crowd size is missing for about a quarter of rows (73 of 281 by this note's count). The authors judge the list fairly complete for events findable online with English as the main working language (section 2.1). A companion paper by the same authors (doi 10.1016/j.ssci.2024.106423, seen in Crossref search results only) studies the wording of news coverage. [[de-almeida-2019-human-stampedes]] reviews the causal literature.
 
 ## What it changes in the map
-Supplies base rates. The link to income level and venue type fits a design and management explanation better than a crowd-psychology one, but that is inference. It is the only one of the three press-based lists with a public, openly licensed event file, so counts can be re-run. It can give deaths per accident and deaths per attendee for accidents that happened. It cannot give the chance that a gathering ends in an accident, and it has no clock times.
+Supplies base rates. The link to income level and venue type fits a design and management explanation better than a crowd-psychology one, but that is inference. Of the three lists built wholly or mainly from news (with [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]], whose 293 incidents include 47 from Wikipedia and a crowd-safety website), it is the only one with a public, openly licensed event file, so counts can be re-run. It can give deaths per accident and deaths per attendee for accidents that happened. It cannot give the chance that a gathering ends in an accident, and it has no clock times.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters. Forecasting crowd risk.

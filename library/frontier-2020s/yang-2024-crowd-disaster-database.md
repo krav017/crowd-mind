@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -62,6 +62,16 @@ review_r6sign:
     - "Fixed in place 3 (narrowing): Each field can also take other, no or unknown now reads Fields can also take; the paper adds No to causal-factor fields and Unknown to scenario fields only (p. 6)."
     - "Own words: no 7-word run shared outside the title, venue and a quoted before-string. evidence_type dataset (database paper), access open via the KIT repository: right."
     - "Not opened: the codebook in Appendix A beyond the pages cited."
+librarian_fix_r6y:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Coordinator brief r6y: Yang 2024 wrongly called press-based"
+  basis: "The note's own Method, Sources paragraph (section 4.1, pp. 5 to 6), which the skeptic checked at p. 6 on 2026-12-20, gives the 246 and 47 split; the old label contradicted it."
+  changes:
+    - old_gist: "Third independent press-based database, after Hsieh 2009 and Feliciani 2023."
+      new_gist: "Third independent database resting mainly on news; 246 of 293 incidents from the Factiva search, 47 from Wikipedia and a crowd-safety website."
+      location: "What it changes in the map, first sentence (body line 103 before this fix)"
+  wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
@@ -100,7 +110,7 @@ Full text read on 2026-12-19 in the open copy at the KIT repository (https://pub
 No retraction on the record. Four of the five authors are at Imperial College London and one is at the Karlsruhe Institute of Technology (p. 1), outside the groups already cited. This is the nearest match found to the systematic coding of many disasters that the grading note asks for. It does not close the gap, for reasons now checked in the full text: the source is news, at most three articles per event, not primary records; the output is a typology, not a rating of density against behaviour; no ranking of causes is reported; and density is built into the definition, so the database cannot test whether density caused harm. The word panic appears only in the literature review, where the authors say media use it for the high-desired-velocity case; it is not a coded field. The time field was identifiable in about one event in five. Coder agreement was checked on about 30 incidents, and it was lowest (80%) for physical space. A 2025 study in Frontiers in Public Health coded 209 overcrowding cases by organisational pattern (doi 10.3389/fpubh.2025.1555735, abstract read on OpenAlex); it also clusters and does not rank causes.
 
 ## What it changes in the map
-Third independent press-based database, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. Shows the field is converging on systematic coding. No pooled test of panic against density yet. Unlike the Feliciani list it admits injury-only events with no lower bound on injuries, and it has a casualty level of zero deaths. It has no crowd-size field and no clock times, so it cannot give a fatality rate per attendee or a warning interval. The event list is not public.
+Third independent database resting mainly on news, after [[hsieh-2009-human-stampedes-epidemiology]] and [[feliciani-2023-crowd-accident-trends]]. It is not wholly news-based: 246 of its 293 incidents came from the Factiva news search, and the other 47 from Wikipedia and a crowd-safety website (section 4.1, pp. 5 to 6). Shows the field is converging on systematic coding. No pooled test of panic against density yet. Unlike the Feliciani list it admits injury-only events with no lower bound on injuries, and it has a casualty level of zero deaths. It has no crowd-size field and no clock times, so it cannot give a fatality rate per attendee or a warning interval. The event list is not public.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters. Forecasting crowd risk.

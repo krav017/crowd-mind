@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -119,6 +119,17 @@ redteam_r6:
   advisory:
   - A Perspective on this paper in the same issue (doi 10.1126/science.aec9293) is not recorded. It is commentary, not a critique that changes what the note supports.
   - '''some joined two or all three studies'': the text supports ''more than one study'' (76,977 participations, 42,357 people).'
+librarian_fix_r6y:
+  date: 2026-12-20
+  agent: librarian
+  answers: "redteam_r6 advisory 2 (participants who joined more than one study)"
+  opened:
+    - "https://researchonline.lse.ac.uk/id/eprint/130605/1/combined_file_002_.pdf (HTTP 200, 4,322,336 bytes this fetch): PDF p. 30 read. It gives 76,977 participants with an outcome and 42,357 unique individuals who took part in at least one study, by Prolific account ID. It gives no count of people in two or in all three studies."
+  changes:
+    - old_gist: "The 76,977 are 42,357 people; some joined two or all three studies."
+      new_gist: "The 76,977 are 42,357 people by Prolific ID, so some took part in more than one study; how many joined two or three is not stated."
+      location: "Method, Design, first bullet (body line 130 before this fix)"
+  wording_check: "New sentence written in own words; no 7-word run shared with p. 30."
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.
@@ -127,7 +138,7 @@ What makes a conversational model persuasive is how it is trained and prompted, 
 Three online survey experiments, N = 76,977 participants with a recorded outcome (study 1: 29,560; study 2: 27,605; study 3: 19,812). The team deployed 19 language models, some post-trained specifically to persuade, on 707 political issues. They then fact-checked 466,769 claims the models made. The abstract was read at Crossref on 2026-12-13. The full text was read on 2026-12-19 in two places: arXiv v1 (HTML, no page numbers) and the accepted manuscript at LSE Research Online (139 PDF pages, Supplementary Materials included). Page numbers below are PDF pages of the accepted manuscript.
 
 Design (Methods; PDF pp. 30, 33):
-- Participants were UK adults recruited through Prolific. The studies ran from 4 December 2024 to 12 May 2025. The 76,977 are 42,357 different people; some joined two or all three studies.
+- Participants were UK adults recruited through Prolific. The studies ran from 4 December 2024 to 12 May 2025. The 76,977 are 42,357 different people, counted by Prolific account ID (PDF p. 30). So some people took part in more than one study (this note's inference from the two counts); the text does not say how many took part in two or in all three.
 - Each person got one political issue and rated it on three items, each on a 0-100 scale. They then talked with a model told to argue for a set position, or read a 200-word message a model had written (studies 1 and 3 only; PDF p. 5), or were in a control group with no persuasive conversation. A conversation ran from 2 to 10 turns (Results, PDF p. 4).
 - The same three items were asked again straight after the treatment. This immediate rating is the main outcome. A debrief followed in the same session.
 - Persuasion is the gap in mean post-treatment attitude between a treatment group and the control group, adjusted for the rating before treatment.

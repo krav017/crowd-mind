@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: dataset
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,6 +37,16 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_r6y:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Coordinator brief r6y: Yang 2024 wrongly called press-based"
+  basis: "Source split read in yang-2024-crowd-disaster-database, Method, Sources paragraph (paper section 4.1, pp. 5 to 6). This note's own Method (LexisNexis and English-language news sites) is unchanged."
+  changes:
+    - old_gist: "One of three press-based databases from different teams (counting Yang 2024)."
+      new_gist: "One of three databases that rest wholly or mainly on news; Yang 2024 is mainly news (246 of 293 incidents), with 47 from Wikipedia and a crowd-safety website."
+      location: "What it changes in the map, last sentence (body line 58 before this fix)"
+  wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
 ---
 ## Thesis
 Deadly crowd incidents can be studied like a disease: counted from news sources and regressed on setting. Place and setting predict the death toll.
@@ -55,7 +65,7 @@ LexisNexis search followed by searches of English-language news sites for events
 No retraction on the record. A companion systematic review by the same team (doi 10.1097/dmp.0b013e3181c5b494) is on Crossref and OpenAlex without an abstract and was not read. News-based counts miss small and remote events, and English-only sources add bias. The study predicts how many die, not why a crush starts, and it did not code crowd emotion or panic. So it cannot test panic against density. What it does show is that setting variables carry signal, which fits a design and management account. [[feliciani-2023-crowd-accident-trends]] and [[yang-2024-crowd-disaster-database]] are later databases by other teams with similar patterns.
 
 ## What it changes in the map
-An early, independent, counted dataset. Structural setting predicts severity. Useful for base rates and as one of three press-based databases from different teams.
+An early, independent, counted dataset. Structural setting predicts severity. Useful for base rates and as one of three databases from different teams that rest wholly or mainly on news. This one and [[feliciani-2023-crowd-accident-trends]] are drawn from news reports; [[yang-2024-crowd-disaster-database]] took 246 of its 293 incidents from a news archive and 47 from Wikipedia and a crowd-safety website.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters.
