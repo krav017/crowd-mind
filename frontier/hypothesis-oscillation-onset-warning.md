@@ -2,10 +2,10 @@
 id: hypothesis-oscillation-onset-warning
 type: note
 title: "Hypothesis: a frozen oscillation detector fires at least 5 minutes before the first fall in over half of crush incidents and in under a quarter of dense safe crowds"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -64,6 +64,20 @@ recheck_r5:
     - "Own OpenAlex search of 2026-12-19 found no new test; recorded as a new Searched bullet. All 11 wikilinks resolve; the 5 linked source notes are verified."
   fixes:
     - "Searched: one bullet added for this recheck's OpenAlex search. No other line changed."
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  scope: "Theorist pass T-C (work/gate5/theorist-r6.md): sweep work/gate5/sweep-r6-g2.md finding 4.1; stale lines named in work/gate5/sign-r6-results.md section S2. Written from the gerlach-2021 note as signed on 2026-12-20."
+  changes:
+    - "What is already tested, Duisburg bullet (finding 4.1). Old title and text: 'The Duisburg record shows no lead at the peak ... When the waves first began is not in the note.' New: onset dated three ways (16:30, pp. 82, 103; about 16:36 by the note's arithmetic, p. 78; about 16:38 on camera, pp. 28, 76); widest 16:45 to 16:50, pile 16:45 to 16:49 (pp. 28, 76); waves 7 to 15 minutes before the earliest pile time by this file's arithmetic; described by eye from video, no oscillation index; one event, no controls; condition (1) met in part for one event. Note gerlach-2021-loveparade-ursachen, Key findings. Matches cases/physical/love-parade-2010.md (16:38, p. 28; pile 16:45 to 16:49). The 'shows no lead' sentence in the 2026-12-13 review block is superseded by this change and left in place as history."
+    - "Why the claim is still open, point 1 (finding 4.1). Old: 'The one lead reported on real disaster footage (Chang 2026) is seconds'. New: two leads on record, opposite ways: seconds for a density-and-spacing index at Meron and Seoul (abstract only), 7 to 15 minutes for waves seen on video at Duisburg; neither is a test."
+    - "Why it is plausible: new bullet, Duisburg waves visible minutes before the pile, one event, judged by eye. Note gerlach-2021, Key findings, pp. 28, 76, 82, 103."
+    - "What would count against it: new bullet, east-entry waves from 15:54 pushing fence panels over, 22 injured at the two entries together, nobody killed there; a detector there fires about 50 minutes before the ramp pile (this file's arithmetic); counts against condition (2). Note gerlach-2021, Key findings, pp. 25, 41, 73."
+    - "Current grade: added what the near finds change (none moves the grade; Duisburg gives a possible lead and a possible false alarm in one event). Grade stays hypothesis; Hypothesis sentence, test design and power unchanged, so no recomputation."
+  not_done:
+    - "Sweep design point on gu-2025 (public plot data and code; Duisburg as tuning or test data in precondition (d)): the gu-2025 note does not record the data or code deposit (searched the note for zenodo, code, video); scope freeze, not applied."
+  twins_outside_pass:
+    - "None found: frontier/review.md and frontier-crowd-safety-and-dynamics.md hold no 'no lead' statement (sweep grep). cases/physical/love-parade-2010.md already agrees."
 ---
 
 Part of [[frontier-crowd-safety-and-dynamics]].
@@ -80,13 +94,13 @@ No study found tests oscillation onset as a warning against incident-free contro
 
 - **The motion exists and was seen at a disaster's onset, after the fact.** A festival crowd of more than 5,000 people swung in large orbits in four separate years with no emergency, and the same team found the motion at the onset of the Duisburg disaster and proposes a way to anticipate it ([[gu-2025-collective-oscillations]], sections Method and Key findings). The Duisburg check is by the same team, so it is not an outside replication (same note, section Replication and critique). No lead time and no incident-free comparison set are reported.
 - **A pressure index judged useful after the fact.** On Duisburg footage, an earlier team judged that crowd pressure, built from velocity and density, worked as a warning indicator ([[ma-2013-crowd-quakes]], section Key findings). One event, no controls, no lead time.
-- **The Duisburg record shows no lead at the peak.** Wave motion on the lower east ramp peaked between 16:45 and 16:50, and the pile of fallen people formed between 16:45 and 16:49 ([[gerlach-2021-loveparade-ursachen]], section Key findings). The windows overlap. When the waves first began is not in the note.
+- **The Duisburg record dates visible waves minutes before the pile, judged from video after the fact.** The court expert's report dates the start of waves on the lower east ramp three ways: from 16:30 (pp. 82, 103), about 16:36 by the note's own arithmetic from p. 78, and about 16:38 on camera (pp. 28, 76). The waves were widest at about 16:45 to 16:50, and the pile of fallen people formed between 16:45 and 16:49 (pp. 28, 76) ([[gerlach-2021-loveparade-ursachen]], section Key findings). So the first visible waves came 7 to 15 minutes before the earliest pile time, depending on which onset is used (this file's arithmetic: 16:38 and 16:30 against 16:45). The waves were described by eye from video, not measured by an oscillation index. It is one event, with no frozen detector and no incident-free controls, so condition (1) is met in part for one event only.
 - **Density and pressure warnings fail inside the bottleneck, in a simulation.** A full-scale model of the Itaewon alley compared five indicators over 25 runs: density and pressure measures reached AUC 0.92 in the open approaches and 0.74 in the narrow corridor, where about three-quarters of corridor cells were already dangerous at incident loading ([[kim-2026-itaewon-early-warning-index]], section Key findings). One event, simulated, no real sensor data, no oscillation measure (same note, section Replication and critique).
 - **Nearest finds without a library note, abstracts read at OpenAlex on 2026-12-13, so not cited as support.** (1) Chang 2026, ICACT, doi 10.23919/icact68090.2026.11431437: a CCTV index built from estimated density and the spacing between neighbours was run after the fact on real footage of the 2021 Meron and 2022 Seoul crushes. The abstract says the index climbed steeply in the final seconds before each collapse and reports no earlier rise. (2) Chang, Jung and Park 2024, doi 10.18517/ijaseit.14.1.19764: 50 videos of 35 incidents were sorted into three risk classes, and the authors test whether real-time detection is feasible. Neither paper measures oscillation, uses incident-free controls or reports a lead in minutes.
 
 Why the claim is still open, and what the near finds change:
 
-1. The one lead reported on real disaster footage (Chang 2026) is seconds, not minutes, for a density-and-spacing index on two events. If oscillation behaves like density, a 5-minute lead will fail. That is the main reason to expect a refutation, and the test is built so that it can deliver one.
+1. Two leads on real disaster footage are on record, and they point opposite ways. A density-and-spacing index rose only in the final seconds at Meron and Seoul (Chang 2026, abstract only, no note). At Duisburg, waves seen by eye on video came 7 to 15 minutes before the pile (see the Duisburg bullet above). Neither is a test: one comes from an abstract, the other from one event judged after the fact with no index. If oscillation behaves like density, a 5-minute lead will fail. That is the main reason to expect a refutation, and the test is built so that it can deliver one.
 2. Oscillation is a different signal from density: [[gu-2025-collective-oscillations]] found it in a crowd that never reached an incident. It may start earlier than the final compression, or it may be as common in safe crowds as in fatal ones. Nothing found measures either.
 3. Every test so far is after the fact on one or two events. None has incident-free controls, so none can estimate a false-alarm rate.
 
@@ -95,12 +109,14 @@ So the claim tested here is narrow: a frozen oscillation detector, a 5-minute le
 ## Why it is plausible
 
 - The motion arises from density alone, without intent or emergency ([[gu-2025-collective-oscillations]]), so it could precede the final compression that kills.
+- At Duisburg, waves on the ramp were visible on video minutes before the pile ([[gerlach-2021-loveparade-ursachen]], section Key findings, pp. 28, 76, 82, 103; see What is already tested). One event, judged by eye after the fact.
 - Card logic: [[crowd-crush]] (contested) puts involuntary motion before the fall. [[crowd-density-and-flow]] (contested) describes the state changes. [[crowd-safety-engineering]] (contested) asks for live monitoring but cites no tested signal.
 
 ## What would count against it
 
 - The detector fires within the last 5 minutes before the first fall, or not at all. The signal would then be real but too late, as the density index was at Meron and Seoul (Chang 2026, record only).
 - The detector fires often in dense crowds that end without incident. The Pamplona crowd already oscillated in four years with no incident ([[gu-2025-collective-oscillations]]). Pamplona is excluded from the test sets because it is the source of the detector, not because it fits.
+- The same Duisburg report records waves well before the ramp crush, at a place where nobody died. On the east-entry camera, waves recurred in the inflow from 15:54, at times pushing fence panels over; 22 people were injured at the two entries together, some perhaps from the crush in front of them ([[gerlach-2021-loveparade-ursachen]], section Key findings, pp. 25, 41, 73). A detector watching that entry would have fired about 50 minutes before the ramp pile (this file's arithmetic, 15:54 to 16:45). Scored by place, that is an alarm with no fatal outcome, which counts against condition (2).
 - Injuries occur in dense crowds with no measurable oscillation beforehand.
 - If oscillation behaves like density and pressure in the Itaewon simulation, any signal read inside the bottleneck comes too late, and warning must come from the approaches ([[kim-2026-itaewon-early-warning-index]], section What it changes in the map).
 
@@ -138,3 +154,5 @@ Searched for a prospective or blind test of oscillation onset, or of any crowd v
 ## Current grade
 
 `hypothesis`. The ledger claim [[dense-crowds-move-collectively-without-intent]] is `solid` for the existence of the motion only. It states that no density threshold is part of the claim and that the link from the motion to deaths is inferred, not measured. It does not address warning use. [[crowd-crushes-come-from-density-not-panic]] is `contested`.
+
+What the near finds change: none tests the claim, so none moves the grade. The Duisburg wave times show a lead of minutes at one event, judged by eye; together with the waves at the east entry, they show both a possible lead and a possible false alarm in the same event. The Itaewon simulation and the Meron and Seoul index point toward signals that come too late inside a bottleneck.
