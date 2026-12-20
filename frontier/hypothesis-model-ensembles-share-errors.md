@@ -116,6 +116,14 @@ recheck_r6:
     - "Douven bullet: 'The market stayed more accurate.' scoped to its test set: 'in a comparison run on the 208-question set, not on the clean questions (same section)'. The note says the market comparison used all 208 questions (Key findings, Market). Narrowing."
     - "Abels bullet: 'Read by eye from Figure 2A' moved after the stall clause; the stall beyond about 4 members is stated in the text (p. 326), only the human-below-model reading is by eye. Locator."
     - "Power, D = 0 sentence: 'confirms falsely in at most 2.5% of runs by design' changed to 'confirms falsely in about 2.5% of runs, the nominal level, if the bootstrap interval keeps its stated coverage; condition (2) can only lower that rate'. A bootstrap interval holds its level only approximately, so 'at most' was too strong. Narrowing; listed for theorist second key."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items:
+    - "Power, D = 0 sentence, as changed in recheck_r6 fixed_in_place: checked against the decision rule in Proposed test. Confirms (1) is stated as a one-sided test at alpha 0.025 whose rule is that the lower bound of the 95% interval is above zero. At true D = 0, that lower bound exceeds zero only when the interval misses on its lower side, which for an equal-tailed 95% interval at its nominal level happens in about 2.5% of runs. So 'about 2.5%, the nominal level, if the interval keeps its stated coverage' follows; 'at most' did not, since a bootstrap interval holds its level only approximately."
+    - "'Condition (2) can only lower that rate' follows: Confirms needs both (1) and (2), and the chance that both hold cannot exceed the chance that (1) holds."
+    - "Note, no edit: the 2.5% reading assumes the interval is equal-tailed, which the file implies by equating the 95% lower bound with a one-sided test at 0.025; a 95% coverage figure alone would bound the lower miss only at 5%."
+  verdict: pass
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].

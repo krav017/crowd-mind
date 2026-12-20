@@ -59,6 +59,15 @@ recheck_r6:
     - "Library notes centola-2018, ye-2021, mlakar-2026, everall-2025, wood-1994"
   fixed_in_place:
     - "Evidence, closing paragraph, searched record: added the skeptic's library grep (notes that mention committed minorities, committed shares or tipping points with meta-analysis: wood-1994, a meta-analysis of individual answers; everall-2025, a review its note says is not a formal meta-analysis; two primary studies), so the absence is no wider than its search. Search record only; claim unchanged."
+second_key_r6:
+  date: 2026-12-20
+  agent: theorist
+  items:
+    - "Evidence, closing paragraph, 'the library holds no meta-analysis of committed-minority experiments' with the widened search record: re-ran the library grep (notes naming committed minorities, committed shares or tipping points, and meta-analysis): four hits, wood-1994-minority-influence-meta-analysis, everall-2025-pareto-tipping, moscovici-1969-consistent-minority and mlakar-2026-consistent-minorities-tipping, the last two typed primary-study. The record's count matches."
+    - "wood-1994 note (Method, Key findings): a meta-analysis of 97 minority-influence experiments comparing public, private-direct and private-indirect measures of the people influenced; no group convention or tipping outcome. The mlakar-2026 note says the same in its own words (wood-1994 measured individual answers, not group tipping). The record's gloss holds."
+    - "everall-2025 note (typed review; Replication and critique, third paragraph): not a formal meta-analysis, no weighted effect sizes, five experimental datasets, and the threshold is the adopter share at take-off, not the size of a committed minority. The record's gloss holds."
+    - "So the sentence holds against both notes. Observation, no edit: wood-1994 pools experiments with consistent minorities, so the sentence rests on reading 'committed-minority experiments' as experiments on group tipping; the gloss in the same parenthesis makes that reading explicit."
+  verdict: pass
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
