@@ -64,6 +64,21 @@ redteam_r7:
   - '7-word shingle check: hits on section headings and report titles only.'
   fixes:
   - Added a Replication and critique bullet recording the 25 May 2021 companion report (more than 11,000 events, nearly 3,000 locations, about 94% peaceful, force in 52% of interventions against 26%). Marked as not a library note and not support; each figure must be cited to its own report.
+second_key_r7:
+  agent: librarian
+  date: '2026-12-20'
+  scope: 'Second key on the redteam_r7 addition (Replication and critique, last bullet: the 25 May 2021 companion report).'
+  opened:
+  - 'https://acleddata.com/report/year-racial-justice-protests-key-trends-demonstrations-supporting-blm-movement (HTTP 200, 203,797 bytes): text extracted and read.'
+  items:
+  - 'Title, date and authors: A Year of Racial Justice Protests: Key Trends in Demonstrations Supporting the BLM Movement; 25 May 2021; Roudabeh Kishi, Hampton Stall, Aaron Wolfson, Sam Jones. Match.'
+  - 'More than 11,000 BLM-linked demonstrations in nearly 3,000 distinct locations: in the Executive Summary and the introduction. Match.'
+  - 'About 94% peaceful (6% with reported violence or destruction): Key Findings and the section on demonstrations and disinformation. Match.'
+  - 'Force in 52% of interventions on pro-BLM events against 26% for all other demonstrations: Key Findings and the government-response section. Match.'
+  - 'Data updated from the start of 2020: introduction; footnote 1 gives the window as January 2020 through April 2021. The bullet''s caution that windows differ from the 2020 report is right.'
+  - 'Marked as not a library note and not support: right. Wording: no run of 7 or more words shared with the 2021 page text outside an organization name in Method (not part of the addition).'
+  verdict: pass
+  corrected: none
 ---
 ## Thesis
 The Black Lives Matter demonstrations of summer 2020 were very large, spread across the whole country, and mostly free of violence by demonstrators. The public picture of widespread rioting did not match the event data. When authorities did step in, they used force in most cases, and in Portland the arrival of federal agents went with more force and a larger share of violent events.

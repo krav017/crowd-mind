@@ -121,6 +121,19 @@ redteam_r7:
   - '7-word shingle check: hits only on the quoted dataset title.'
   fixes:
   - 'Added the authors'' own language-bias caveat from Table 3 to Replication and critique: places where English is widely used, India and the UK named, may be over-represented. Linked it to the India hot-spot finding.'
+second_key_r7:
+  agent: librarian
+  date: '2026-12-20'
+  scope: 'Second key on the redteam_r7 addition (Replication and critique: the Table 3 language-bias caveat and its link to the India finding).'
+  opened:
+  - 'https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages by pdfinfo): PDF p. 15 (printed article p. 14) read, Table 3, last row.'
+  items:
+  - 'Table 3 is on PDF p. 15, as the note says. Its last row: English was the main working language, so accidents in English-speaking areas are possibly over-reported, with India and the UK given as places where English is commonly used. Match.'
+  - 'The authors'' countermeasure in the same row: searches also in Chinese and partly in other languages, plus English-language state press agencies; they judge that language should play a limited role for recent reports. The note''s limited-for-recent-reports clause matches.'
+  - 'The link to the India hot-spot finding is marked as a possibility (may), which fits: the authors themselves name India in this row.'
+  - 'Wording: no run of 7 or more words shared with the PDF text.'
+  verdict: pass
+  corrected: none
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.

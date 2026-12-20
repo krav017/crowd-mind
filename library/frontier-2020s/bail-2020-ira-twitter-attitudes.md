@@ -16,7 +16,7 @@ evidence_type: primary-study
 independence_group: 
 status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -72,6 +72,23 @@ redteam_r7:
   - 'Fix needed: scope both sentences to the library (''one of two individual-level tests with notes in the library''), and name Dutta 2021 as an outside find, not support, with its design limit (a before-and-after comparison of contacted users, behaviour not attitudes, no randomisation). Twins to check: frontier/frontier-generative-ai-and-synthetic-crowds.md Shown 3 (says attitude, so it holds), ledger/claims/troll-farms-shift-opinion.md, library/bench/mueller-2019-russian-interference-report.md, howard-2018 and ssci-2019 Replication and critique (''Individual-level studies found no ...'').'
   checked: All other statements match the abstract; no 6-word run shared with the abstract.
   not_changed: Body not edited.
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): title, seven authors, Proceedings of the ACM on Human-Computer Interaction, 2021; abstract rebuilt and read; is_retracted false.'
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): volume 5, issue CSCW1, pages 1-24, published 13 April 2021, seven authors.'
+  - 'https://api.openalex.org/works?filter=cites:W2991581987&search=Internet%20Research%20Agency&per-page=50 (200): 198 citing works; first 50 titles screened.'
+  - 'https://api.openalex.org/works?filter=cites:W2991581987&search=Reddit%20propaganda%20opinions&per-page=3 (200): abstracts of W3117097858 and W3092826416 read.'
+  changed:
+  - location: What it changes in the map, first sentence
+    old_gist: 'One of two independent individual-level tests of troll influence; both find no meaningful effect.'
+    new_gist: 'Scoped to the library (two tests with notes, this and eady-2023, both null). Dutta et al. 2021 CSCW named as an outside find with no note and not support: before-and-after behaviour change in contacted users, larger for those who engaged; limits per its abstract (contacted users only, no comparison group described, behaviour not attitude). Searched record added.'
+  - location: Replication and critique, last sentence
+    old_gist: 'The opposite reading rests on time-series correlation in ruck-2019.'
+    new_gist: 'Scoped to the library notes; points to the outside find in What it changes in the map.'
+  run_check: 'Whole body (frontmatter excluded) against the Bail abstract (OpenAlex, re-fetched 2026-12-20) and the Dutta abstract (OpenAlex), lowercase word tokens: no shared run of 6 or more words.'
+  author_count: 'The brief named Dutta, Hanscom, Zhang and Han; the OpenAlex and Crossref records list seven authors (also Lehman, Lv, Mishra). The record wins; all seven named.'
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter in late 2017 showed no substantial effect on the political attitudes or behaviour of the American users studied. The trolls mostly reached people who were already polarized.
@@ -85,10 +102,10 @@ A longitudinal panel of 1,239 Twitter users, Republicans and Democrats, surveyed
 - The authors' reading: the trolls may have sown little discord because they mostly preached to the already convinced.
 
 ## Replication and critique
-No correction listed at Crossref (update filter checked 2026-12-13). The authors state the key limit themselves: the data are from late 2017, so the study cannot say whether the IRA influenced the 2016 election. It is observational, covers one platform and one month, and counts direct interaction, not passive exposure. [[eady-2023-ira-exposure-2016]], by a different team with 2016 data, reaches the same null. The opposite reading rests on time-series correlation in [[ruck-2019-ira-twitter-polls]].
+No correction listed at Crossref (update filter checked 2026-12-13). The authors state the key limit themselves: the data are from late 2017, so the study cannot say whether the IRA influenced the 2016 election. It is observational, covers one platform and one month, and counts direct interaction, not passive exposure. [[eady-2023-ira-exposure-2016]], by a different team with 2016 data, reaches the same null. Among the notes in this library, the opposite reading rests on time-series correlation in [[ruck-2019-ira-twitter-polls]]. Outside the library, an individual-level study of contacted users reports behaviour change (Dutta and colleagues 2021, no note; see What it changes in the map).
 
 ## What it changes in the map
-It is one of two independent individual-level tests of troll influence, and both find no meaningful effect. It also supplies the mechanism for the null: selective exposure concentrates foreign content on strong partisans.
+Within this library it is one of two individual-level tests of troll influence that have notes, with [[eady-2023-ira-exposure-2016]], and both report no meaningful effect. Outside find, no note, not cited as support: Dutta, Hanscom, Zhang, Han, Lehman, Lv and Mishra 2021, Proceedings of the ACM on Human-Computer Interaction 5(CSCW1), doi 10.1145/3449164. Per its OpenAlex abstract, it compared the Twitter behaviour of users over the year on either side of the moment an IRA account first reached them, and reports statistically significant changes on most measures (how much they tweeted, the tone of their tweets, and how often and in what tone they named the two 2016 candidates), larger among users who engaged with the IRA. Its design limits, as the abstract states them: a before-and-after comparison of contacted users only, with no comparison group described, and outcomes that are behaviour on the platform, not attitudes. So the library's null holds for attitudes; for behaviour it is contested by a study the library has not reviewed. (searched: OpenAlex works citing this paper, filter cites:W2991581987 with search 'Internet Research Agency', 198 hits, first 50 titles screened on 2026-12-20; abstracts opened for doi 10.1145/3449164, for a 2020 Georgetown thesis on Reddit, OpenAlex W3117097858, which reports a pro-Trump shift in comment sentiment against a synthetic control, and for a RAND report, OpenAlex W3092826416, an experiment on reactions to the propaganda; none of the three has a note.) It also supplies the mechanism for the null: selective exposure concentrates foreign content on strong partisans.
 
 ## Cards that depend on it
 Troll farms and opinion change. Selective exposure. Minimal effects of political persuasion, see [[kalla-2018-minimal-persuasive-effects]].

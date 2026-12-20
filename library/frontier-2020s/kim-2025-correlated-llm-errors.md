@@ -16,7 +16,7 @@ evidence_type: primary-study
 independence_group:
 status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -42,18 +42,31 @@ redteam_r7:
   - 'Copied wording. Key findings, third bullet: ''Larger, more accurate models have highly correlated errors even across different architectures and providers.'' It shares the 8-word run ''more accurate models have highly correlated errors, even'' with the abstract (''larger and more accurate models have highly correlated errors, even with distinct architectures and providers''). Fix: rewrite in own words, for example ''The bigger and better models erred alike, even when they came from different makers and designs.'''
   - All numbers and claims otherwise match the abstract (350+ models, two leaderboards and resume screening, 60% agreement when both err, shared architecture and provider, LLM-as-judge and hiring).
   not_changed: Body not edited.
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'http://export.arxiv.org/api/query?id_list=2506.07962 (200): abstract re-read.'
+  changed:
+  - location: Key findings, third bullet
+    old_gist: 'Larger, more accurate models share errors across architectures and providers, worded with an 8-word run from the abstract.'
+    new_gist: 'Same finding in own words: bigger, better-scoring models tended to make the same mistakes, even across companies and designs.'
+  - location: Method, first sentence
+    old_gist: 'Over 350 models, two public leaderboards and a resume-screening task (6-word run with the abstract).'
+    new_gist: 'Same content reworded: two public leaderboards plus a task in which models screened resumes.'
+  run_check: 'Whole body (frontmatter excluded) against the arXiv abstract re-fetched 2026-12-20, lowercase word tokens: no shared run of 7 words; after the Method rewording, no shared run of 6 words.'
 ---
 ## Thesis
 Language models from different makers are less different than assumed. When two models are wrong, they are often wrong in the same way, and larger, more accurate models share errors heavily even across makers.
 
 ## Method
-Large-scale comparison of more than 350 language models, using two public leaderboards and a resume-screening task. The authors measured how often pairs of models agree when both err, and what predicts that agreement (shared architecture, shared provider, accuracy). They then traced the effect on two uses: models judging other models, and hiring. Abstract read on the arXiv API record above, first posted 9 June 2025. OpenAlex lists it under ICML 2025 (DOI 10.48550/arxiv.2506.07962).
+Large-scale comparison of more than 350 language models, drawing on two public leaderboards plus a task in which models screened resumes. The authors measured how often pairs of models agree when both err, and what predicts that agreement (shared architecture, shared provider, accuracy). They then traced the effect on two uses: models judging other models, and hiring. Abstract read on the arXiv API record above, first posted 9 June 2025. OpenAlex lists it under ICML 2025 (DOI 10.48550/arxiv.2506.07962).
 
 ## Key findings
 From the abstract.
 - On one leaderboard dataset, two models that both erred gave the same wrong answer 60% of the time.
 - Shared architecture and shared provider raise error correlation.
-- Larger, more accurate models have highly correlated errors even across different architectures and providers.
+- The bigger, better-scoring models tended to make the same mistakes as each other, even when they came from different companies and used different designs.
 - In hiring, this produces the uniform outcomes predicted by theory on algorithmic monoculture.
 
 ## Replication and critique

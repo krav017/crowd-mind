@@ -16,7 +16,7 @@ evidence_type: replication
 independence_group: 
 status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -39,25 +39,48 @@ redteam_r7:
   - 'Twins that repeat the training reading and need the same fix: library/bench/chang-2016-forecasting-training.md line 46 (''reports a positive training signal from a different team, labelled preliminary''); map/5-judgment-uncertainty/forecasting-mimesis/forecasting-and-calibration.md line 61; ledger/claims/forecasting-skill-is-real-and-trainable.md line 14 (grade_history reason).'
   checked: '195 of 314 fully engaged (64%), 86 and 109 by group, 14 questions (6 and 8), Brier scoring, 2 confirmed in the top 2% and 8, 16 and 38 in the 5%, 10% and 25% bands, more than 5,000 participants and 260 superforecasters: all match the full text. No preregistration found.'
   not_changed: Body not edited.
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): full text re-read, section 4.3 with Fig. 3 to Fig. 5, and section 5.'
+  - 'https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.ejor.2020.06.042%22&format=json&resultType=core (200): abstract re-read.'
+  changed:
+  - location: Key findings, second bullet
+    old_gist: 'Extra 20-minute training was associated with more superforecasters; the authors call it preliminary.'
+    new_gist: 'Abstract framing named, then corrected from the full text: 1 superforecaster per group; more top forecasters in group B at the 10% band (9 vs 7) and 25% band (24 vs 14), not significant on all four metrics (section 4.3, Fig. 3); only whole-distribution stochastic-dominance tests favour group B (section 4.3, Fig. 5); section 5 calls the training analysis inconclusive.'
+  - location: Method, second sentence
+    old_gist: 'Starting pool of 314 experts and 9-month identification phase, worded with a 9-word run from the abstract.'
+    new_gist: 'Same facts reworded: 314 experts signed up; the stage that picked out top forecasters ran 9 months.'
+  - location: Method, third sentence, and Key findings, second bullet (opening)
+    old_gist: 'Some participants received about 20 minutes of extra training; group sizes 86 and 109.'
+    new_gist: 'Confirmed in the full text and added: random allocation to two arms from an equal split (section 3); 14 geopolitical questions (section 3.1); no preregistration stated; uneven attrition, 86 and 109 (section 3, Fig. 3 caption), against 89 for group A in the section 4.3 text, recorded as an inconsistency.'
+  - location: What it changes in the map, last sentence
+    old_gist: 'Trainability has a preliminary outside confirmation.'
+    new_gist: 'Trainability has no outside confirmation at the level of top-forecaster counts; only a whole-distribution shift. Made stale by the Key findings fix.'
+  - location: Replication and critique, fourth sentence
+    old_gist: 'Not checked whether questions and scoring match the original tournament.'
+    new_gist: 'Section 3.1 says the questions were written to match the original difficulty; no item-level comparison made.'
+  run_check: 'Whole body (frontmatter excluded) against the Europe PMC abstract and against the PMC7333631 full text, both re-fetched 2026-12-20, lowercase word tokens: no shared run of 6 or more words.'
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.
 
 ## Method
-A forecasting experiment run by a team outside the original project. The abstract reports a starting pool of 314 experts and an identification phase of 9 months. Some participants received about 20 minutes of extra training. Record opened on OpenAlex, which dates online publication to July 2020; abstract read on Europe PMC.
+A forecasting experiment run by a team outside the original project. Per the abstract, 314 experts signed up at the start, and the stage used to pick out top forecasters ran for 9 months. Participants were randomly split into two training arms, one of which received about 20 minutes of extra training (section 3). There were 14 geopolitical questions, written by the authors to be of similar difficulty to the original tournament's (section 3.1). No preregistration is stated in the full text. Record opened on OpenAlex, which dates online publication to July 2020; abstract read on Europe PMC.
 
 ## Key findings
 - Consistently accurate forecasters could be identified in a small pool and in a short period.
-- A 20-minute training session was associated with more superforecasters being identified. The authors call this evidence preliminary.
+- Training. Section 3 states that the experts were randomly allocated, from an equal split, to two arms: group A got the standard training, and group B also got about 20 minutes of extra training. The arms then lost members unevenly. Section 3 and the Fig. 3 caption count the fully engaged forecasters as 86 (A) and 109 (B); the text of section 4.3 gives group A as 89, an internal inconsistency in the paper. The abstract reads this as preliminary evidence that the extra training raised the number of superforecasters found. The full text does not support that reading. Section 4.3 and Fig. 3: each group produced the same number of superforecasters, 1. Group B had more top forecasters in the 10% band (9 against 7) and the 25% band (24 against 14), but the authors state that these gaps are not statistically significant, on all four of their scoring metrics, and conclude that extra training did not necessarily yield more top forecasters. The only result favouring group B is a set of bootstrap stochastic-dominance tests on the whole score distribution (section 4.3, Fig. 5). The end of section 4.3 says the training evidence was sufficient only at that whole-distribution level, and section 5 calls the training analysis inconclusive.
 - The abstract gives no accuracy scores.
 - Added by the skeptic from the full text (PMC7333631, opened at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 on 2026-12-13): 195 of the 314 registered experts stayed fully engaged. There were 14 questions, 6 to identify top forecasters and 8 to confirm them, scored with Brier scores. 2 forecasters were confirmed in the top 2% band. 8, 16 and 38 were confirmed in the top 5%, 10% and 25% bands. No significance test of persistence was found in the text and no preregistration is stated. The elite result rests on 2 people; the 25% band is the broader evidence that early rank carried over.
 - The abstract describes the original project as having more than 5,000 participants and 260 superforecasters.
 
 ## Replication and critique
-No retraction (OpenAlex). This is the only independent test of the superforecasting hypothesis found in this search. Limits: one study, a small pool, 9 months, and no accuracy numbers in the abstract. It was not checked whether the questions and scoring match the original tournament in [[mellers-2015-superforecasters]]. The training result is weaker than the identification result and faces the critique in [[hauenstein-2024-teams-training]]. Added by the skeptic: the replication label is kept because an outside team ran a new test of the same hypothesis. It is a conceptual replication in a different setting, not a direct one, and the abstract shows no accuracy scores. A search of works citing [[hauenstein-2024-teams-training]] on OpenAlex found no reply that bears on this study.
+No retraction (OpenAlex). This is the only independent test of the superforecasting hypothesis found in this search. Limits: one study, a small pool, 9 months, and no accuracy numbers in the abstract. The authors say they wrote their questions to match the difficulty of the original tournament's (section 3.1); no item-level comparison with [[mellers-2015-superforecasters]] was made here. The training result is weaker than the identification result and faces the critique in [[hauenstein-2024-teams-training]]. Added by the skeptic: the replication label is kept because an outside team ran a new test of the same hypothesis. It is a conceptual replication in a different setting, not a direct one, and the abstract shows no accuracy scores. A search of works citing [[hauenstein-2024-teams-training]] on OpenAlex found no reply that bears on this study.
 
 ## What it changes in the map
-It lets the claim rest on more than one lab. The existence of consistent forecasters now has an outside confirmation; trainability has only a preliminary one.
+It lets the claim rest on more than one lab. The existence of consistent forecasters now has an outside confirmation. Trainability does not: extra training produced no significant gain in the count of superforecasters or top forecasters, only a shift in the whole score distribution.
 
 ## Cards that depend on it
 Forecasting skill and calibration, see [[tetlock-2015-superforecasting]].

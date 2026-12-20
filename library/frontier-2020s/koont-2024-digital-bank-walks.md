@@ -36,6 +36,20 @@ redteam_r7:
   - 'Kelly sentence said they call the finding important for deposit pricing; the footnote does not name deposit pricing. Reworded to: a very important finding but one with fewer implications for runs.'
   - 'Added the Mind the App study to Replication and critique as an outside find (not a library note, not support): in ECB-supervised banks online banking slightly amplified extreme outflows, a mobile app added nothing, and neither moved deposit volatility in calm periods.'
   - last_checked moved from 2026-12-14 to 2026-12-20.
+second_key_r7:
+  agent: librarian
+  date: '2026-12-20'
+  scope: 'Second key on the two redteam_r7 additions: the Kelly and Rose wording (Replication and critique, third bullet) and the Fascione et al. 2025 outside find (fifth bullet).'
+  opened:
+  - 'https://www.chicagofed.org/publications/working-papers/2025/2025-04 (HTTP 200) and the PDF it links, https://www.chicagofed.org/-/media/publications/working-papers/2025/wp2025-04.pdf?sc_lang=en (HTTP 200, 1,265,375 bytes): footnote 90 found on PDF p. 30, printed p. 29.'
+  - 'https://api.openalex.org/works/doi:10.2139/ssrn.5388190 (HTTP 200): title, five authors, SSRN Electronic Journal 2025, preprint, is_retracted false; abstract rebuilt and read.'
+  items:
+  - 'Footnote 90, printed p. 29: Kelly and Rose call the Koont finding very important and say it has fewer implications for how bank runs behave; they add that the 2023 runs did not come from banks unwilling to raise deposit rates and that deposit betas did not rise above trend after the runs, citing Luck and Plosser 2024. The 14% to 22% figure for a digital bank with brokerage is there. The note matches. Deposit pricing is not named in the footnote, so the redteam_r7 reword was right.'
+  - 'Wording flag, not a correction: the note''s phrase shares a 5-word run with the footnote (a very important finding but) and is close to it in structure, unquoted. Under the 7-word line, but a future copy check may flag it; quote marks or a looser paraphrase would close it.'
+  - 'Fascione, Jacoubian, Scheubel, Stracca and Wildmann, Mind the App: Do European Deposits React to Digitalisation?, SSRN 2025, doi 10.2139/ssrn.5388190: names and title match. Abstract: in large ECB-supervised banks, more online banking use gives a small amplification of extreme outflows (deposits-at-risk, quantile regressions); a mobile app adds no further effect; neither has a causal effect on deposit volatility in normal times. The note matches. The abstract says large banks; the note says banks supervised by the ECB, which is not wrong. The abstract also says social media matter only in idiosyncratic cases; the note omits that, which is fine.'
+  - 'Marked as not a library note and not support: right. No run of 6 or more words shared with the Fascione abstract.'
+  verdict: pass
+  corrected: none
 ---
 ## Thesis
 Digital banking makes deposits less sticky. When policy rates rise, banks with mobile apps lose deposits faster and must pass more of the rate rise to savers. That shortens the life of the deposit franchise and makes banks less stable.

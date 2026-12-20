@@ -58,6 +58,21 @@ redteam_r7:
   fixes:
   - 'Added Broniatowski et al. 2023 to Replication and critique as an outside find (not a library note, not support): Facebook removed some anti-vaccine content, but overall engagement with anti-vaccine content on Facebook did not fall. This cuts against the reading that removal cleans up the acting platform, for vaccine content.'
   - last_checked moved from 2026-12-19 to 2026-12-20.
+second_key_r7:
+  agent: librarian
+  date: '2026-12-20'
+  scope: 'Second key on the redteam_r7 addition (Replication and critique: Broniatowski et al. 2023 as an outside find).'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1126/sciadv.adh2132 (HTTP 200): title, five authors, Science Advances 2023, is_retracted false; abstract rebuilt and read.'
+  - 'https://api.crossref.org/works/10.1126/sciadv.adh2132 (HTTP 200): volume 9, issue 37, article eadh2132, published 15 September 2023; no update-to or relation.'
+  items:
+  - 'Authors Broniatowski, Simons, Gu, Jamison, Abroms; title; Science Advances 9(37) eadh2132; 2023; doi: all match.'
+  - 'Comparative interrupted time-series design; Facebook removed some anti-vaccine content; no decrease observed in overall engagement with anti-vaccine content: matches the abstract. The note says removal did not lower engagement; the abstract says no decrease was observed. Same meaning at abstract level.'
+  - 'The abstract also reports that pro-vaccine content was removed and that remaining anti-vaccine content grew more misinformative, more polarized and more visible in newsfeeds. Not in the note; omission is not an error.'
+  - 'Contrast with thomas-2023 (target, outcome and users differ; neither measures both platforms): fair.'
+  - 'Marked as not a library note and not support: right. Wording: one 6-word run with the abstract, the design name (comparative interrupted time-series design); a technical term.'
+  verdict: pass
+  corrected: none
 ---
 ## Thesis
 When Facebook removed groups that pushed anti-vaccine content, the Twitter users linked to those groups posted more anti-vaccine language on Twitter afterwards. Moderation on one platform can push the same talk onto another.

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: tetlock-forecasting
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,6 +29,15 @@ review:
       scope: "library sign-off, phase 5"
       checks:
         - "Edit checked: independence_group tetlock-forecasting. Crossref author list re-fetched: Chang, Chen, Mellers, Tetlock. Shared author confirmed."
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200): Katsagounos full text, sections 3, 3.1, 4.3 and 5, re-read for this twin.'
+  changed:
+  - location: Replication and critique, last sentence
+    old_gist: 'Katsagounos reports a positive training signal from a different team, labelled preliminary.'
+    new_gist: 'Katsagounos randomly allocated experts to two arms; extra 20-minute training gave no significant gain in superforecaster or top-forecaster counts; only whole-distribution tests favoured the trained arm; authors call it inconclusive. Matches the fixed Katsagounos note.'
 ---
 ## Thesis
 A short debiasing tutorial makes geopolitical forecasts measurably more accurate, and the gain repeats year after year.
@@ -43,7 +52,7 @@ Analysis of a 4-year series of forecasting tournaments sponsored by the United S
 - Which part of the module did the work was not isolated.
 
 ## Replication and critique
-No retraction (OpenAlex). Same lab and tournament as [[mellers-2014-forecasting-tournament]], so it is a within-project repeat, not an independent replication. [[hauenstein-2024-teams-training]] reanalysed the first 2 years and found the training effect weakened or reversed once extraneous variables were controlled. [[katsagounos-2021-superforecasting-reality-check]] reports a positive training signal from a different team, labelled preliminary.
+No retraction (OpenAlex). Same lab and tournament as [[mellers-2014-forecasting-tournament]], so it is a within-project repeat, not an independent replication. [[hauenstein-2024-teams-training]] reanalysed the first 2 years and found the training effect weakened or reversed once extraneous variables were controlled. [[katsagounos-2021-superforecasting-reality-check]], a different team that randomly allocated experts to two training arms, found that about 20 minutes of extra training gave no significant gain in the number of superforecasters or top forecasters; only tests on the whole score distribution favoured the trained arm, and the authors call the training analysis inconclusive.
 
 ## What it changes in the map
 It gives the only verified effect size for forecasting training in the library. The size is modest. Read it with the 2024 reanalysis beside it.
