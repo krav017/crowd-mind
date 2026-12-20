@@ -2,7 +2,7 @@
 id: hypothesis-ai-persuasion-attention-cap
 type: note
 title: "Hypothesis: voluntary attention cuts the two-day effect of a labelled AI message by more than half"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -78,6 +78,22 @@ theorist_fix_r6:
   not_done:
     - "F1-5 (Skurka appendix selection rates 27%, 25%, 26%; chooser-only analysis): not done. No library note holds the appendix; scope freeze forbids a new note, and the sweep figures are pointers, not sources. The file's existing Skurka description, which the sweep found to hold, is unchanged."
   hypothesis_status: "The hypothesis sentence is unchanged and still untested: no study found measures an offered, AI-labelled feed item against forced reading at two days."
+recheck_r6:
+  date: 2026-12-20
+  verdict: minor
+  agent: skeptic
+  checked:
+    - "Findings: F1-1 (Velez bullet names reach and the weak effect on those reached; complier 0.068 against 0.36 in the tested section and the threshold section), F1-2 (98% of the unlabelled Rauchfleisch arm and the feed caveat in the label bullet and the Label-effects rival; logged 3.4 against 3.0 messages under intent disclosure, marked exploratory), F1-3 (Chen bullet with 8,253 viewers, 102 and 73 chats, about 1.2% and 0.9%; Searched 2026-12-13 corrected; threshold section names two exposure figures; self-label 0.00 and 0.018 with the told-in-advance limit), F1-4 (Shen three-group design with a logged choice; 0.171, 0.460, -0.054; 56% and about -0.03; limits; threshold and counter-evidence sections), S1a Boissin ('expert', 45%) and Ballot (87 excluded), r6-fixlist item 1 (76,977 participations by 42,357 people): all resolved. F1-5 (Skurka appendix) not done with a stated reason: no library note holds the appendix (library grep for skurka and the DOI re-run 2026-12-20: 0 hits); the file gives no appendix figure and keeps the abstract-level description the sweep found to hold. Accepted under the scope freeze."
+    - "Every changed sentence checked at its cited place in the note: velez-2026 (Thesis; Key findings, Delivery, complier estimate, Not reported), rauchfleisch-2026 (Key findings, SI C.4, logged engagement; Replication and critique, Feeds and The choice to engage), chen-2026 (Method pp. 8-11; Key findings p. 6 and field arms pp. 9-10; Replication and critique), shen-2025 (Method pp. 952-953, 956; Key findings p. 957, Table A7, selector share; Replication and critique), boissin-2025 (Key findings), ballot-2026 (Key findings, exclusion of doubters), hackenburg-2025-levers (Method, p. 30). Number, sign, unit, scope and direction match. Arithmetic re-run: 73 / 8,253 = 0.88%, 102 / 8,253 = 1.24%, 0.068 / 0.36 = 0.19, -0.054 x 0.562 = -0.030. All seven notes verified: true and status: verified."
+    - "Reopen bar holds: located tested section; Hypothesis sentence carries the two-day window; Confirms (1) one-sided, Refutes every other result from a run that meets the precondition; not-run precondition (a) to (c); power with labelled assumptions, inputs unchanged, so not recomputed; the added sentence (a true ratio below one third makes D = F(R - 0.5) more negative and raises power) is correct; Searched present; Current grade says what each near-test changes; grade hypothesis. Library grep for a direct test, three term sets (self-select, optional, offered or choice arm with language model, chatbot, LLM or GPT; two days or 48 hours with an AI label or disclosure; forced exposure or made to read): only velez-2026, chen-2026 and shen-2025 touch it, all placed; no direct test."
+    - "No 7-word run shared with the Velez, Rauchfleisch, Chen, Shen, Boissin, Ballot or Hackenburg levers abstracts (re-fetched 2026-12-20, script check)."
+  fixed_in_place:
+    - "Current grade, last sentence: 'The label nulls (Rauchfleisch, Chen, Boissin) come from people who knew or were told the partner was an AI' was wrong for Boissin, whose other label was 'expert' and whose arms were told AI or expert. Now: people who knew or were told it was an AI (Rauchfleisch, Chen), or an AI label set against 'expert', under which fewer than half wrote as if to a person (Boissin). Matches the boissin note, Key findings, and the file's own label bullet."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1017/xps.2026.10032 (200; N = 10,417, matches the note's 5,150 + 5,267; not retracted)"
+    - "https://api.openalex.org/works/doi:10.1017/psrm.2025.10040 (200; not retracted)"
+    - "https://api.openalex.org/works/doi:10.1093/pnasnexus/pgaf325, https://api.openalex.org/works/doi:10.1038/s41598-026-66242-5, https://api.openalex.org/works/doi:10.1126/science.aea3884 (200)"
+    - "https://export.arxiv.org/api/query?id_list=2611.36730 and id_list=2608.11794 (200)"
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]].
 
@@ -178,4 +194,4 @@ Theorist, round 6 fix, 2026-12-20. No new search was run (scope freeze). The lib
 
 `hypothesis`. No ledger claim grades it. [[llms-persuade-as-well-as-humans]] (`contested`) concerns forced-exposure settings only. [[velez-2026-stealth-ai-persuasion]] supports the direction for covert persuasion; it does not test this hypothesis.
 
-What each near-test changes: none moves the grade. [[chen-2026-persuasion-risks-framework]] gives a logged uptake of about 1% for an offered AI chat, with no attitude outcome; it makes low uptake for an optional AI item more likely, but the ratio is not measured. [[shen-2025-forced-selective-propaganda]] measured the forced-against-offered contrast for human-made propaganda in one session and found the offered group moved by about nothing despite uptake above one half; it supports the direction for non-AI content and shows that uptake alone does not set the ratio. The Velez complier estimate shows that a covert mention is weak even when it arrives, which is why the test holds the message fixed across arms. The label nulls (Rauchfleisch, Chen, Boissin) come from people who knew or were told the partner was an AI, so arm 3 is still needed.
+What each near-test changes: none moves the grade. [[chen-2026-persuasion-risks-framework]] gives a logged uptake of about 1% for an offered AI chat, with no attitude outcome; it makes low uptake for an optional AI item more likely, but the ratio is not measured. [[shen-2025-forced-selective-propaganda]] measured the forced-against-offered contrast for human-made propaganda in one session and found the offered group moved by about nothing despite uptake above one half; it supports the direction for non-AI content and shows that uptake alone does not set the ratio. The Velez complier estimate shows that a covert mention is weak even when it arrives, which is why the test holds the message fixed across arms. The label nulls come from people who knew or were told the partner was an AI (Rauchfleisch, Chen), or set an AI label against "expert", under which fewer than half wrote as if to a person (Boissin), so arm 3 is still needed.

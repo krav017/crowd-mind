@@ -2,7 +2,7 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -200,6 +200,17 @@ theorist_fix_r6:
     - "What changed, production-cost bullet (F1-1 twin): 'it seldom happened' kept and the weak effect on those reached added; 'effect in use is that power times the rate' replaced by 'depends on both; the two need not multiply simply', citing the Shen choosers who were not moved (shen note Key findings)."
     - "What changed, machine-label bullet (F1-2 twin): added the 98% and the authors' feed caveat; comment labels marked as the case where readers may not know the source."
     - "What changed, count-of-voices bullet (F3-1 twin): 'Human-written comments already shift perceived consensus' became planted comments written by people, about 16 points between opposed threads in one sitting; the untested step narrowed to AI-written accounts."
+recheck_r6:
+  date: 2026-12-20
+  verdict: pass
+  agent: skeptic
+  checked:
+    - "Twins of F1-1, F1-2, F3-1, F3-3, S1a and r6-fixlist item 1, all resolved: Shown setting paragraph (Velez two failures; complier 0.068 s.d., about a fifth); Shown false-claims bullet (76,977 participations by 42,357 people); Suspected Rauchfleisch bullet (98%, feed caveat; Chen self-label 0.00 and 0.018, told in advance); Suspected Ye bullet (6/7, 4/6, 6/7, no rise; 3 of 7 two-bot switches did not last); Suspected AI-dialogue bullet (Boissin 'expert', 45%; Ballot 13.76 and 7.88 points, d 0.87 and 0.63, 87 excluded); Unknown first bullet (Lewandowsky design and 16 points; topic narrowed to AI-written accounts and dose); Unknown outside-paid bullet (Velez complier; Chen about 0.9%, no attitude; search parenthetical corrected); What changed, production cost (Shen choosers not moved, selector effect -0.054 not distinguishable from zero), machine label (98%, feed caveat; Go labels on comments), count of voices (16 points; untested step narrowed to AI-written accounts)."
+    - "Each changed sentence checked at the note place cited: velez-2026, rauchfleisch-2026, chen-2026 (Key findings p. 6, pp. 9-10; Method p. 11), ye-2021 (Key findings, Supplementary Table 1), boissin-2025 and ballot-2026 (Key findings), lewandowsky-2019 (Method; Key findings, Table 3, footnote 4; Replication and critique), shen-2025 (Key findings), hackenburg-2025-levers (Method). Number, sign, unit, scope and direction match. All cited notes verified: true and status: verified."
+    - "Absence statements touched (Unknown first and outside-paid bullets; count-of-voices bullet) end in a search record and are no wider than it. The 'Supply is not the limit' bullet (the topic rarely came up) is true of reach and makes no claim that reach was the only cut; left as is."
+    - "No 7-word run shared with the abstracts of the nine notes above (re-fetched 2026-12-20, script check)."
+  opened:
+    - "OpenAlex works records for doi 10.3758/s13421-019-00948-y, 10.1017/xps.2026.10032, 10.1017/psrm.2025.10040, 10.1038/s41467-021-25953-1, 10.1093/pnasnexus/pgaf325, 10.1038/s41598-026-66242-5, 10.1126/science.aea3884; arXiv API records 2611.36730 and 2608.11794 (all 200)"
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

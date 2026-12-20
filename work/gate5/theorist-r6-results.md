@@ -21,3 +21,6 @@ Twins for T-R: review.md :490 (76,977 participations by 42,357 people), :494 (Ve
 For T-B2: identity-tags :72, :118. For the skeptic: ledger committed-minorities-flip-conventions :75; ledger ai-dialogue-reduces-conspiracy-belief lines 7 and 26 (ballot-2026 now has a verified note). Optional: misinformation theme :198; map ai-persuasion card :194 (76,977 participations by 42,357 people).
 
 Recheck T-C (skeptic, 2026-12-20): all four verified, minor narrowing fixes in place (staff guidance "significantly linked"; "expert reconstruction" for the 16:30 date; Chang 2026 wording; searched records). No fails.
+
+Recheck T-B1 (skeptic, 2026-12-20): all five verified (three minor fixes: attention-cap Current grade on Boissin; edge-fades Chen sentence narrowed; synthetic-majority Ye phrase). Power arithmetic re-run and correct; skeptic's own joint-power run (seed 20261220) about 0.83 at 10 points, 0.63 at 8, in the block only.
+New twins: ledger llms-persuade-as-well-as-humans :38, :82, :176 (chen-2026 records a delayed model-vs-human measure: chatbot 0.363 then 0.206, human video 0.349 then 0.196 at five weeks, p. 6; skeptic, librarian countersign); misinformation theme :198 (locator: cite lewandowsky-2019 Method, not go-2026; T-A); edge-fades Current grade advisory.

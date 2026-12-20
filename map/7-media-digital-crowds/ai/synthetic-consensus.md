@@ -6,7 +6,7 @@ branch: 7
 grade: hypothesis
 sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -47,6 +47,16 @@ theorist_fix_r6:
     - "Evidence, Lewandowsky bullet (sweep g1 F3-1 twin; sign-r6-results S1a, line 71): 'The comments were written by people ([[go-2026-coordinated-llm-comments]], Replication and critique) and not presented as fake; the note gives no effect sizes' replaced from the verified lewandowsky-2019 note: 393 adults, one session, a unanimous thread of ten comments under ten invented names written by the blog's team (Method); about 16 points on the perceived share out of every 100 readers (Key findings, Table 3, footnote 4); own support moved less; no total effect on climate attitudes, only an indirect path (Key findings); no control cell, ten commenters every time, no reply (Replication and critique). The misplaced go-2026 locator was removed."
     - "Evidence, absence bullet: narrowed to AI-written accounts and to the number or share of fake accounts, since planted accounts written by people have moved a perceived share. Grade unchanged: hypothesis."
   not_in_scope: "HANDOFF weak spot W23 not touched, per the pass brief."
+recheck_r6:
+  date: 2026-12-20
+  verdict: pass
+  agent: skeptic
+  checked:
+    - "F3-1 twin resolved. Evidence, Lewandowsky bullet: 393 US adults, one session, a unanimous thread of ten comments under ten invented names written by the blog's team (note Method); readers' estimate out of every 100 readers moved about 16 points between agreeing and opposing threads (Key findings, Table 3, footnote 4: 16.64 and 15.7); own support moved less; no effect on climate attitudes in the full sample, an indirect path only (Key findings, Mediation); no no-comment cell, ten commenters, no reply (Replication and critique). The misplaced go-2026 locator for 'written by people' is gone. lewandowsky-2019 is verified: true, status: verified, and in sources."
+    - "Absence bullet narrowed to AI-written accounts and to the number or share of fake accounts; it ends in '(searched: ...)' naming the ten cited notes and the Searched section of hypothesis-synthetic-majority-perception (2026-12-13 to 2026-12-19), which exists and covers that. Go 2026 (AI-written) has no perceived-majority result and no account-share dose, so the bullet holds. Mechanism lead ('Steps 5 to 7, as stated for AI accounts, are untested in people') agrees. Grade hypothesis stands: no cited source measures perceived majority under AI-written accounts."
+    - "No 7-word run shared with the Lewandowsky abstract (re-fetched 2026-12-20). Detection and defence framing intact; no recipe."
+  opened:
+    - "https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y (200)"
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
