@@ -6,7 +6,7 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -171,6 +171,17 @@ theorist_fix_r6:
   agent: theorist
   changes:
     - "Evidence, what drives it (line about 194; r6 item 1 twin). Old: N = 76,977. New: 76,977 participations by 42,357 different people. Note hackenburg-2025-levers-political-persuasion, Method (p. 30)."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  checked:
+    - "Change checked: Evidence, what drives it: '76,977 participations by 42,357 different people, 19 models' against hackenburg-2025-levers-political-persuasion (verified), Method (p. 30: 76,977 with an outcome as 29,560 + 27,605 + 19,812; 42,357 unique people). 51% and 27% are relative gains (note, Replication and critique). Match."
+    - "All eight sources verified true and status verified. Grade unchanged."
+    - "Own words: no 7-token run shared with the OpenAlex abstract of hackenburg-2025 (script, whole body)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1126/science.aea3884 (200)"
+    - "Library note hackenburg-2025-levers-political-persuasion"
 ---
 ## Claim
 In text, large language models shift stated attitudes about as much as ordinary human persuaders, mainly by delivering many relevant arguments fast.

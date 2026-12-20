@@ -2,7 +2,7 @@
 id: frontier-collective-intelligence-and-forecasting
 type: note
 title: "Frontier review: collective intelligence and forecasting after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -106,6 +106,27 @@ theorist_fix_r6:
     - "Unknown, hybrid crowds (line 131): Abels moved out of the no-note list."
     - "What changed since 2020, aggregate bullet: the mean-up, vote-down split marked as one team's after-the-fact reanalysis of three data sets (g4 F2-1 twin)."
     - "Unknown, blind first entry (line 132; g4 F1-1, F1-2): Simoiu and Kontalexi described as one data set with chance-of-event questions; event-domain lean against a blind-first gain stated."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  checked:
+    - "Scope: the theorist_fix_r6 lines (Suspected, seeing others, passive exchange, machine forecasts; Unknown, prediction markets, language models, hybrid crowds, blind first entry; What changed, aggregate bullet) checked against files 1 to 4 of this recheck and their notes."
+    - "Seeing others (Suspected): Frey lab and 15-person groups, 100-person only on hard questions; Simoiu consensus display only, four Table 3 cells, three significant; Kontalexi 399 tasks, copying 0.17 to 0.64, 9 of 20 domains, one data set; event domains +0.08, +0.13, +0.04 by eye. Mirrors hypothesis-blind-first-forecast-gain after the fixes below."
+    - "Passive exchange (Suspected): 60 groups of 20, -6.3 and +9.3 (pp. 15-16); post hoc reanalysis of three data sets, no no-exchange control, fit 76% to 84% (pp. 17-21); Burdea 0.22 to 0.44 and 0.92 to 0.83, exploratory; chat data comparable (p. 26). Mirrors hypothesis-exchange-helps-mean-hurts-vote and becker-2021-crowd-classification (verified at signing)."
+    - "Hybrid (Suspected): Schoenegger plain average of community median and model forecast beat updated model forecasts, exploratory (note Key findings); Abels mixed groups best under learned per-category weights, behind model-only groups under the plain average (0.641 against 0.652, Table 1). Match."
+    - "Prediction markets (Unknown): re-ran the case-insensitive library grep for 'prediction market': douven-2026, karger-2025, schoenegger-2024, surowiecki-2004, tetlock-2015. Matches the record."
+    - "Language models (Unknown): six notes (schoenegger, karger, kim, douven, abels, spiro). Schoenegger 0.20, 0.19, 925, no member data; ForecastBench 0.096, 0.121, 0.122 (Table 2), 0.155 to 0.157 against 0.123 (Table 19), public member data; Douven 0.313, 0.343, 0.241, 0.264, all worse than 0.25; Abels Q 0.855 and 0.387, gains 0.06 and 0.04, human line below model line to 16 by eye. Mirror hypothesis-model-ensembles-share-errors. Absence at the end of the bullet is scoped to its search list and names Abels as nearest."
+    - "Blind first entry (Unknown) and What changed (aggregate bullet: one team's after-the-fact reanalysis of three data sets) agree with files 3 and 4. Open hypotheses lines match the three hypothesis sentences."
+    - "All cited source notes verified true and status verified, becker-2021 included after its review_r6sign2. Card and ledger grade labels match their files."
+    - "Own words: no 7-token run shared with the abstracts fetched for this recheck (13 sources) or the Kontalexi HTML text (script, whole body)."
+  opened:
+    - "https://arxiv.org/html/2612.17048v1 (200; Table 1)"
+    - "OpenAlex abstracts for the DOIs listed in the recheck_r6 blocks of the four hypothesis files (200)"
+    - "Library notes cited in the changed lines"
+  fixed_in_place:
+    - "Suspected, seeing others: 'the three chance-of-event domains copied least' changed to 'were among the five lowest-copying' (Kontalexi Table 1). Narrowing."
+    - "Suspected, seeing others: 'reanalyses the numerical half of the same data' changed to 'reanalyses the 20 numerical domains of the same data'; Simoiu had 20 numerical and 30 categorical domains (simoiu note, Method). Wording."
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 

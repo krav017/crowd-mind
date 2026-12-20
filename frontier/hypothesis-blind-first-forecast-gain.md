@@ -2,7 +2,7 @@
 id: hypothesis-blind-first-forecast-gain
 type: note
 title: "Hypothesis: blind first forecasts improve the consensus outside earnings"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -71,6 +71,33 @@ theorist_fix_r6:
     - "What would count against it: new bullet naming the Simoiu event-domain point estimates as existing evidence on the Refutes side."
     - "Proposed test (g4 F1-3): new Step 1, a preregistered reanalysis of the 60 Simoiu chance-of-event questions (consensus against control, paired by question), reported, not decisive, with reasons it cannot serve as the test; its s.d. feeds the main power once computed. Main platform test unchanged, so its power is not recomputed; Step 1 power given at three assumed s.d. values (normal approximation, my arithmetic)."
     - "Current grade: says what the Simoiu-Kontalexi data set changes."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  checked:
+    - "Findings handled: sweep g4 F1-1 (Simoiu display and forecast domains), F1-2 (Kontalexi is Simoiu's data; copying; event domains), F1-3 (Step 1 reanalysis), F1-4 (Frey online by group size). None left open."
+    - "Lead: seven notes (da-2020, frey-2021, stein-2023, simoiu-2019, kontalexi-2026, markou-2025, becker-2019), five lines (Frey with Stein; Simoiu with Kontalexi, both notes in independence group simoiu-wisdom-at-scale-dataset). Right."
+    - "Frey bullet against frey-2021-sequential-wisdom (verified): 89.5% against 80.0% lab (Table 1, p. 4279); 91.5% against 82.0% in 15-person groups; 94.3% against 92.1%, p = 0.823 in 100-person groups (Table 2, p. 4280); differences only on harder questions (pp. 4280-4281). Match."
+    - "Simoiu and Kontalexi bullet against simoiu-2019-wisdom-at-scale and kontalexi-2026-mean-vs-median (both verified): four arms, consensus showed running median or top three (p. 174); consensus below control in all four Table 3 cells (63, 57; 81, 80 against 66, 60; 86, 87), three significant (p. 178); other two displays not different; no rebound (p. 178); three chance-of-event domains resolving in 2017; 20 numerical domains, 399 tasks, 99,662 answers; copying 0.17 to 0.64 (Table 1); better than control in 9 of 20; loss grows with copying; data stated public on GitHub; preprint; mean result a proof. Match."
+    - "Kontalexi Table 1 re-opened on arXiv HTML v1: Oscar 0.17 (1), Amazon 0.19 (2), Calories 0.20 (3), Business 0.20 (4), Political 0.21 (5). The event domains are ranks 1, 4 and 5, so 'copied least' was false; the note's 'three of the five lowest-copying domains' is right. Fixed in place (see below). Respondents per question in the event domains 110 to 115 control and 130 to 145 median arm, inside the file's 100 to 145."
+    - "Figure 7 re-opened as an image and read by eye: domain 1 about +0.08, domain 4 about +0.13, domain 5 about +0.04, all above zero. Match."
+    - "Step 1 power recomputed (normal approximation, one-sided 0.05, D1 = 0.03, 60 paired questions): 0.7514, 0.4619, 0.3146 at s.d. 0.10, 0.15, 0.20. The file printed 0.32 for 0.3146; corrected to 0.31 (see below). Main-test figures unchanged and not affected by Step 1."
+    - "Step 1 caveats (not a platform, people randomized, game-like pay, no thread, first three blind, 2017 dates) match the Simoiu note Method and Replication and critique; repository unopened is stated, and Step 1 is reported only, so it cannot confirm or refute."
+    - "Reopen bar: tested section located; untested (library grep three term sets, blind with forecasting platform; community median or forecast with hid or blind; randomi with Metaculus or Good Judgment: no hit apart from spiro-2026, model forecasts only); window in the Hypothesis sentence; Confirms numbered, one-sided; Refutes every other result; precondition (a) to (c); power labelled; Searched; Current grade says what the Simoiu-Kontalexi data change; grade hypothesis."
+    - "Linked claims and cards: crowd-wisdom-needs-independence contested, exchange-after-first-estimates-helps contested, informational-cascades, wisdom-of-crowds and analyst-herding contested; labels match."
+    - "Own words: no 7-token run shared with the OpenAlex abstracts of simoiu-2019 and frey-2021, the arXiv abstract of kontalexi-2026 or the Kontalexi HTML text (script, whole body)."
+  opened:
+    - "https://arxiv.org/html/2612.17048v1 (200; Table 1 read)"
+    - "https://arxiv.org/html/2612.17048v1/media/WOC_error_per_c.png (200; Figure 7 read by eye)"
+    - "https://api.openalex.org/works/doi:10.1609/hcomp.v7i1.5271 (200, abstract)"
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2020.3713 (200, abstract)"
+    - "https://export.arxiv.org/api/query?id_list=2612.17048 (200, abstract)"
+    - "Library notes simoiu-2019-wisdom-at-scale, kontalexi-2026-mean-vs-median, frey-2021-sequential-wisdom at the sections cited"
+  fixed_in_place:
+    - "Simoiu-Kontalexi bullet: 'The three event domains copied least' changed to 'were among the five lowest-copying domains' (Kontalexi Table 1: Amazon prices 0.19 and Calories 0.20 rank below or level with two event domains). Narrowing."
+    - "Re-scope point 1: 'the chance-of-event domains copied least' changed to 'were among the five lowest-copying'. Same reason."
+    - "Proposed test, Step 1 power: '0.32 at 0.20' changed to '0.31 at 0.20' (0.3146 rounds to 0.31). Arithmetic."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].

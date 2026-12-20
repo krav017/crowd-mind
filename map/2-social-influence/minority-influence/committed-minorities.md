@@ -6,7 +6,7 @@ branch: 2
 grade: contested
 sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -41,6 +41,24 @@ theorist_fix_r6:
     - "Evidence, closing line. Old: one lab carries the human result. New: two research groups, neither repeating the other's design; no meta-analysis in the library (searched record added)."
     - "Best counter-evidence, Mlakar line (line 66): the confidence path and the net total effect (37 vs 28 of 56, interval touches zero) added. Note mlakar-2026, Key findings."
     - "How it fails, Mlakar line (line 86): net effect small, cost offset by confidence."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  checked:
+    - "Findings handled: sweep g3 F6-1 and F6-2 twins (card lines 58, 66, 86 of the old text). Grade contested unchanged and equal to the ledger claim committed-minorities-flip-conventions (contested). ye-2021-inertia-trend-seeking added to sources; verified true, status verified, cited in the body."
+    - "Centola line against centola-2018-tipping-points: 194 people, 10 groups of 20 to 30, five paired trials (pp. 4-5); 6% below 25%; majority in all five at 25% to 31%; 21% and 25% (pp. 5, 9, 22); not universal (p. 6). Match."
+    - "Mlakar line against mlakar-2026-consistent-minorities-tipping: lab unrelated to Centola's; 3 bots of 12 at 25% fixed; invented names; 24 rounds; 56 per arm; 37/56 and 28/56; 30/56 and 22/56; success rate, not threshold; same game and authors as Ye. Ye counts 6 of 7, 4 of 6, 6 of 7; 3 of 7 two-bot groups switched back or ended split (ye note, Key findings). Match."
+    - "Best counter-evidence and How it fails, Mlakar: confidence path helped, uncompromising path hurt, total effect 0.17 (-0.01 to 0.36), interval touching zero. Match."
+    - "Closing paragraph: two research groups, neither repeating the other's design. Absence 'no meta-analysis of committed-minority experiments' was wider than its search (cited notes only); the search record was extended (see below) and the statement holds."
+    - "Own words: no 7-token run shared with the OpenAlex abstracts of centola-2018, ye-2021 and mlakar-2026 (script, whole body)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200)"
+    - "https://api.openalex.org/works/doi:10.1038/s41467-021-25953-1 (200)"
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9 (200)"
+    - "Library notes centola-2018, ye-2021, mlakar-2026, everall-2025, wood-1994"
+  fixed_in_place:
+    - "Evidence, closing paragraph, searched record: added the skeptic's library grep (notes that mention committed minorities, committed shares or tipping points with meta-analysis: wood-1994, a meta-analysis of individual answers; everall-2025, a review its note says is not a formal meta-analysis; two primary studies), so the absence is no wider than its search. Search record only; claim unchanged."
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.

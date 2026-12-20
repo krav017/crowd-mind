@@ -2,7 +2,7 @@
 id: hypothesis-exchange-helps-mean-hurts-vote
 type: note
 title: "Hypothesis: the same exchange improves the crowd mean and worsens a wrong majority"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -52,6 +52,26 @@ theorist_fix_r6:
     - "Rival 'Persuasion, not position' (g4 F2-2; line 101): chat data comparable to no-chat data added as evidence against."
     - "Frey bullet (line 60, twin of blind-first F1-4): lab and 15-person online groups; 100-person groups not significant overall, only on hard questions. Note frey-2021-sequential-wisdom, Key findings."
     - "Power (g4 F2-3, optional): reference sentence, the 6.3-point vote-only loss, named as context only; inputs unchanged, so power is not recomputed."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  checked:
+    - "Findings handled: sweep g4 F2-1 (Becker 2021 design, independence, counts), F2-2 (chat data set), F2-3 (optional power reference, added as context only), F2-4 (Kontalexi wording), Frey twin of F1-4. None left open."
+    - "Becker bullet against becker-2021-crowd-classification (status verified at the time of signing, after review_r6sign2): preregistered vote-only experiment, 60 trials of 20, 5 by 3 by 4, thresholds chosen by inspecting pilot answers (Method, pp. 15, ec33-ec35); N = 26 lost 6.3 points (P < 0.02), N = 33 gained 9.3 (P < 0.001) (Key findings, pp. 15-16); no numbers exchanged (Replication and critique); reanalysis of Lorenz 2011, Gurcay 2015 and Becker 2017 with thresholds at every percentile 1% to 99%, no no-exchange comparison (Method, pp. 17-19); fits 79%, 76%, 84%; mean improved 72%, 55%, 68%; condition in over 50% of trials (pp. 19-21); calorie example 74% to 84% with the mean moving toward the truth (p. 21); no outside replication. Match."
+    - "Point 1 against gurcay-2015-social-influence-estimation (verified; chat in groups of 8 to 10, Method) and becker-2021 (chat data comparable, p. 26; fit 76% against 79% and 84%, p. 19). Match. Point 3, Why it is plausible (76% to 84%), rival 'Persuasion, not position' and Current grade agree with the note."
+    - "Frey bullet against frey-2021-sequential-wisdom Key findings (Tables 1 and 2). Match. Kontalexi bullet against kontalexi-2026-mean-vs-median: 399 tasks of one earlier experiment; worse than control on average (appendix A.5) and mostly where many copied; better in 9 of 20 domains. Match."
+    - "Power: the 6.3-point vote-only loss is named as context only and the inputs are unchanged, so the earlier figures stand (not re-run). Lead count: eight works (becker-2021, becker-2019, Isch and Centola without a note, burdea-2025, stein-2023, frey-2021, kontalexi-2026, markou-2025), seven with notes. Right."
+    - "Reopen bar: tested section located; untested (library grep three term sets, wrong majorit; threshold with numeric estimate; majority with neighbour: only becker-2021, burdea-2025, frey-2021, asch-1956 and bond-1996, none an outside test with fixed thresholds and a no-exchange control); window in the Hypothesis sentence; two numbered one-sided Confirms; Refutes every other result; precondition (a) to (c); power labelled; Searched; Current grade; grade hypothesis."
+    - "Own words: no 7-token run shared with the OpenAlex abstracts of becker-2021, gurcay-2015 and frey-2021 or the arXiv abstract of kontalexi-2026 (script, whole body)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (200, abstract)"
+    - "https://api.openalex.org/works/doi:10.1002/bdm.1843 (200, abstract)"
+    - "https://api.openalex.org/works/doi:10.1287/mnsc.2020.3713 (200, abstract)"
+    - "https://export.arxiv.org/api/query?id_list=2612.17048 (200, abstract)"
+    - "Library notes becker-2021-crowd-classification, gurcay-2015-social-influence-estimation, frey-2021-sequential-wisdom, kontalexi-2026-mean-vs-median at the sections cited"
+  fixed_in_place:
+    - "Kontalexi bullet: 'Its display is a running mean in a sequence with no private first answer' changed to 'The display in its mean result is a running mean ...'. Kontalexi's data showed a running median; only its proof concerns a shown mean. Wording."
 ---
 
 Part of [[frontier-collective-intelligence-and-forecasting]].

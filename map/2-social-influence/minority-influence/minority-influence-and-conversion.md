@@ -6,7 +6,7 @@ branch: 2
 grade: contested
 sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one]
 related: [committed-minorities, normative-conformity, informational-conformity, preference-falsification, pluralistic-ignorance, elaboration-likelihood-model, source-credibility, social-identity-theory, threshold-models]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -26,6 +26,18 @@ theorist_fix_r6:
   changes:
     - "Boundary conditions, Mlakar line (g3 F6-1 twin; line 43). Old: consistency reads as confidence and as refusal to compromise. New: adds the design (groups of 12, 25% bot minority) and the net result, 37 of 56 vs 28 of 56, total effect interval touching zero; group tipping, not private opinion. Note mlakar-2026-consistent-minorities-tipping, Method and Key findings."
     - "How it fails, Mlakar line (line 77): net effect small, cost offset by confidence. Same note, Key findings."
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  checked:
+    - "Findings handled: sweep g3 F6-1 twins (old lines 43 and 77)."
+    - "Boundary conditions, Mlakar line, against mlakar-2026-consistent-minorities-tipping: groups of 12, 25% bot minority (Method); confidence and uncompromising readings roughly cancel (Thesis, Key findings); 37/56 against 28/56; total effect interval touches zero (0.17, -0.01 to 0.36); group tipping in a coordination game, not private opinion. Match. How it fails line: net effect small, cost offset by confidence. Match."
+    - "All six sources verified true and status verified. Grade contested unchanged."
+    - "Own words: no 7-token run shared with the OpenAlex abstract of mlakar-2026 (script, whole body)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9 (200)"
+    - "Library note mlakar-2026-consistent-minorities-tipping"
 ---
 ## Claim
 A minority that holds one position consistently can shift what majority members privately think on related questions, even when few side with it in public.
