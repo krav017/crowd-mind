@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -31,6 +31,7 @@ librarian_fix_p8:
   opened: []
   changed:
   - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Cards line: citing files re-listed by grep today and compared with the names given. Outside library/ the card sentiment-measures and the ledger claim investor-sentiment-predicts-returns cite it.", verdict: pass}
 ---
 ## Thesis
 The cross-sectional sentiment effect of [[baker-2006-investor-sentiment]] reproduces in the original data and survives in later data. But a sentiment measure is not a fixed instrument. Its forecasting sign and strength can drift, and the effect needs certain market conditions to appear.

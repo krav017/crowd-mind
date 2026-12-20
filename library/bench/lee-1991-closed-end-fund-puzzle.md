@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: shleifer-noise-trader-program
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record and abstract re-fetched at OpenAlex; the three predictions match the abstract; the note carries no effect sizes"
     - "added a missing major critique: Elton, Gruber and Busse 1998, abstract opened at OpenAlex"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Closed-end funds often trade below the value of the assets they hold. The authors propose that the gap moves with the mood of individual investors. If so, the discount is a direct trace of noise-trader sentiment in prices.

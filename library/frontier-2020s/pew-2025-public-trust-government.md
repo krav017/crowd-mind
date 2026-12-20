@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: us-confidence-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: page re-fetched; the 2024 address redirects to the 2025-12-04 fact sheet, so doi_or_url, verified_via and the sentence about the address were corrected; all six figures confirmed on the page"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A data series, not an argument. It tracks, from 1958 to 2025, the share of Americans who say the government in Washington can be trusted to do what is right most of the time or always.

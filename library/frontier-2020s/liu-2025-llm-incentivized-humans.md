@@ -15,9 +15,9 @@ tier: frontier
 evidence_type: primary-study
 independence_group: liu-2025-incentivized-persuasion
 shares_authors_with: [hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2025-scaling-diminishing-returns]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 redteam_round5:
   date: 2026-12-14
@@ -49,6 +49,7 @@ librarian_independence_p8:
   - 'https://export.arxiv.org/api/query?id_list=2606.16475 (200): author list read'
   - 'https://api.crossref.org/works/10.1073/pnas.2413443122 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line: frontmatter only, body unchanged. shares_authors_with checked today: Hewitt and Tappin are on the arXiv author lists of 2505.09662 and 2606.16475 and on the Crossref list of doi 10.1126/science.aea3884; Tappin is on doi 10.1073/pnas.2413443122. The new independence_group keeps this note apart from two unrelated notes whose first author shares the surname. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A language model can out-persuade people who are paid to persuade, but the advantage depends on the model, on whether the push is toward truth or falsehood, and it fades with repeated contact.

@@ -14,14 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: latane-darley
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits The one reworded sentence reports what fischer-2011 says of this review; meaning unchanged.", verdict: pass}
 ---
 ## Thesis
 Ten years of replications show that the presence of others reliably inhibits individual helping, with a few conditions that weaken or remove the effect.

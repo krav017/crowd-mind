@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes mertens-2021-effectiveness-of-nudging (d = 0.45, more than 200 studies), szaszi-2022-no-large-consistent-nudge-effects and dellavigna-2022-rcts-to-scale (126 trials, 1.4 and 8.7 points); DOIs and figures compared with this note.'
   changed:
   - 'Method and Replication and critique: the meta-analysis, the companion letter and the nudge-unit study are now links to their notes. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1073/pnas.2107346118 and 10.3982/ECTA18709; the new link for the companion letter points at the note for PNAS e2200732119. Figures 0.45, 126, 1.4 and 8.7 unchanged. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The average nudge effect reported in the largest meta-analysis of nudging mostly disappears once publication bias is corrected. Some individual nudges may still work, because effects vary a lot between studies.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 critscan_fix:
   date: 2026-12-14
   found: "PNAS letter exchange read in full at Europe PMC (PMC11513910, PMC11513937). Teeny and Matz (doi 10.1073/pnas.2418005121), two authors of this paper, cite it as evidence for AI-enhanced personalization. The Hackenburg and Margetts reply (doi 10.1073/pnas.2418817121) names this paper among studies that, unlike theirs, did not measure attitude change directly in a large randomized experiment with many targeting attributes."
@@ -29,6 +29,7 @@ review:
   notes:
     - "Record re-opened 2026-12-13 at Crossref (Scientific Reports 14, 4692, six authors) and OpenAlex abstract: four studies, seven sub-studies, N = 1,788, matched beat unmatched across domains and profile types from a short prompt, no effect sizes. All match. Critique search: a PNAS exchange on measuring personalized persuasion exists (Teeny and Matz letter; Hackenburg and Margetts reply, 10.1073/pnas.2418817121); it concerns the Hackenburg 2024 study, not a failure of this one. Librarian may add it under Replication and critique."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A chatbot given a one-line description of a target trait writes messages that persuade people with that trait better than generic messages. That makes psychological targeting cheap to scale.

@@ -14,9 +14,9 @@ access: paywalled
 tier: C
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes wood-1994-minority-influence-meta-analysis (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: wood-1994-minority-influence-meta-analysis. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1037/0033-2909.115.3.323. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Moscovici's 1980 proposal, treated here as a historical theory and not as settled fact, is that majorities and minorities change people by two different routes. A majority triggers social comparison: people look at who disagrees with them and go along in public, often without changing what they privately think. A consistent minority triggers validation: people look at the issue itself to work out why the minority holds its view. That closer look can shift private judgment even when nobody admits it in public. Moscovici calls this hidden, delayed shift conversion.

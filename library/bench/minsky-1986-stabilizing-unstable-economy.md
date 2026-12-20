@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1257/aer.102.2.1029 and 10.1111/jofi.13105. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A capitalist economy with a developed financial system produces its own instability. Calm periods do not prove the system is safe. They change how firms and banks finance themselves, and that change prepares the next crisis. Government spending and a central bank that lends in a crisis put a floor under the fall, at a price.

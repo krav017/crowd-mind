@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -81,6 +81,7 @@ librarian_fix_p8:
   run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: the changed sentences share no run of 7 words. One older, unchanged phrase coincides for 7 tokens; it is the agency''s name with its abbreviation and nationality, and was left as it is.'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 librarian_wording_p8: {date: 2026-12-20, runs: 5, change: "reworded runs shared with the source text; quoted source spans cut to at most one; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Reach sentence: attribution to Facebook, 29 million and the floor kept. New sentence on dutta-2021-ira-contact-behavior checked against that note and the cached OpenAlex abstract of doi 10.1145/3449164: outcomes are tweet counts, tweet sentiment and candidate mentions, no attitude or vote measure. Reworded r7 records say what they said before.", verdict: pass}
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.

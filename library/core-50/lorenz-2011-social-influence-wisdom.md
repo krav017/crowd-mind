@@ -14,9 +14,9 @@ access: open
 tier: E
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes farrell-2011-social-influence-letter, becker-2017-network-dynamics-wisdom (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: farrell-2011-social-influence-letter, becker-2017-network-dynamics-wisdom. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1073/pnas.1109947108 and 10.1073/pnas.1615978114. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A crowd's averaged guess is good only while the guesses stay diverse. Letting people see what others estimated, even in a mild form, makes estimates converge. The crowd looks more certain but is no closer to the truth.

@@ -14,9 +14,9 @@ access: open
 tier: G
 evidence_type: large-preregistered
 independence_group: meta-2020-election
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_r6:
   date: 2026-12-19
@@ -41,6 +41,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the PNAS letter, the Science editorial and the letter on emergency ranking changes are now links to their notes.'
   - 'Replication and critique: the stale sentence that the third letter was not opened is replaced by what its arXiv abstract says, with the scope that it concerns the companion feed paper.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Three new links point at the PNAS reply (2025), the Science editorial (2024) and the arXiv letter, described as what they are. New sentences on bagchi-2024-algorithms-curb-misinformation checked against the cached arXiv abstract of 2409.18393: it concerns the companion feed paper, emergency ranking changes after the election, less misinformation in the control group on the algorithmic feed, not accounted for in that paper. A stored old wording was replaced by a pointer. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Most of what Facebook users see comes from sources on their own political side. Yet cutting that like-minded content by a third did not make people less polarized.

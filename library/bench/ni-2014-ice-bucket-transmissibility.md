@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "OpenAlex, Crossref and PubMed records re-fetched. R0 1.43 (1.23-1.65), serial interval 2.1 days (median 1), OR 1.63 (1.06-2.50), 8 index cases, 99 participants, five generations all traced to the abstract."
     - "Added the publication date and an unverified flag about the issue type."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The nomination chain of the Ice Bucket Challenge can be measured like an infection. Among famous participants it spread at a moderate rate, and richer people passed it on more.

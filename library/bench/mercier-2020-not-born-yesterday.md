@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 librarian_fix_p8:
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'library notes pfander-2025-news-judgements-meta (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: pfander-2025-news-judgements-meta. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1038/s41562-024-02086-1; 303, 67, 194,438, 40, d 1.12 and d 0.32 unchanged.", verdict: pass}
 ---
 ## Thesis
 People are not gullible. Humans carry evolved filters, which Mercier calls open vigilance, that weigh who is speaking and whether the message fits what they already know. Mass persuasion by preachers, politicians and advertisers therefore mostly fails.

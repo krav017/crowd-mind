@@ -14,9 +14,9 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes milgram-1963-behavioral-study, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, haslam-2014-nothing-by-mere-authority, perry-2019-credibility-incredulity (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: milgram-1963-behavioral-study, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, haslam-2014-nothing-by-mere-authority, perry-2019-credibility-incredulity. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1037/h0040525, 10.1037/a0010932, 10.1177/1948550617693060, 10.1111/josi.12072 and 10.1177/0190272519861952. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Ordinary adults will harm a stranger when a legitimate-looking authority tells them to. Milgram explains this with the agentic state: the person comes to see himself as a tool of the authority and hands over responsibility.

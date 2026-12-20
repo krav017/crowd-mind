@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hannover-tourette-clinic
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -44,6 +44,7 @@ librarian_fix_p8:
   - 'library notes conelea-2022-call-for-caution, martino-2022-functional-tic-registry and hartung-2025-msmi-tic-followup (DOIs and figures compared with this note: 294 patients, 87% female, close to 60%; 30 patients, about 26 months).'
   changed:
   - 'Replication and critique: the letter, the registry study and the follow-up named by DOI are now links to their notes. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1093/brain/awac028, 10.1111/ene.15611 and 10.1002/mdc3.70384; 294, 87%, almost 60%, 30 patients and about 26 months unchanged. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A wave of tic-like behaviour among German teenagers was not Tourette syndrome. The authors call it the first mass sociogenic illness spread only through social media, with no shared physical place. They propose the name "mass social media-induced illness".

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: pooley-socolow
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "published 2013-08-30 per the journal page; no numbers in the note"
     - "red-team 2026-12-13: venue corrected from 'article 29' to pages 1920-1948, read on the first page of the open PDF at https://ijoc.org/index.php/ijoc/article/download/2117/980; 29 is the page count, not an article number"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The 1940 panic study is remembered wrongly. It is usually cast as a "powerful media" book that later Columbia research overturned. The archives show it belongs to the same research effort that set out to complicate claims of media impact.

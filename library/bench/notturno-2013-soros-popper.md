@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1080/1350178x.2013.859412 (200): Notturno, opening text read.'
   changed:
   - 'Key findings, first bullet: the stated agreement is now the two points the opening text gives; market efficiency is recorded as credit to Soros for asking, not as agreement.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Corrected first finding checked against the cached OpenAlex text of doi 10.1080/1350178x.2013.859412: agreement is stated on two points; on market efficiency the text gives credit for questioning and no stated agreement. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Soros is right that fallibility and reflexivity matter and that mainstream economics has neglected them. He is wrong about what follows. Reflexivity is not unique to social science and does not call for a separate scientific method.

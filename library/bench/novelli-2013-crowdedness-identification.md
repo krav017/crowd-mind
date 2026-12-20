@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Re-fetched https://api.openalex.org/works/doi:10.1371/journal.pone.0078983 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. n = 48 and n = 112 and both indirect effects are in the abstract."
     - "Evidence type primary-study is honest. Same-lab status is recorded in independence_group reicher-crowd-identity. Small samples and cross-sectional mediation are stated."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Dense crowds are not unpleasant in themselves. People who identify with the crowd feel less crowded, move to its densest part and enjoy it more.

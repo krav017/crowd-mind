@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: prri-qanon-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Clifford, Kim and Sullivan 2019 confirmed: Crossref gives the three authors, Public Opinion Quarterly 83(4), 690-722; the OpenAlex abstract says common formats inflate conspiracy-belief estimates against an explicit-choice format, as the note says"
     - "independence: shares the March 2021 survey with prri-2022-persistence-of-qanon (same independence_group); separate panel and format from the Ipsos opt-in poll. Own words; no long quote"
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A survey report, not an argument. It measures agreement with three specific QAnon claims among US adults in March 2021, and links agreement to party, religion and the TV news source a person trusts most.

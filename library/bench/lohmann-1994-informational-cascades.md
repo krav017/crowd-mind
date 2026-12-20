@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1086/378342 (200): Pfaff and Kim, abstract read; counties, 1989 to 1990, inverted U.'
   changed:
   - 'Replication and critique: sentences added for the exit-voice study as a rival driver of the 1989 protests. The triage wording on broken local ties was not used; the note says the abstract does not state that step.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Added sentences on pfaff-2003-exit-voice-dynamics checked against that note and the cached OpenAlex abstract of doi 10.1086/378342: county level, 1989-90, inverted U between emigration and protest; the abstract gives no reason for the bend, as the note says. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The Leipzig Monday demonstrations worked as an informational cascade. Each protest made public some hidden information about how bad the East German regime was. Once that information was common, the regime could not survive.

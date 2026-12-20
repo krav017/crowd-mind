@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -36,6 +36,7 @@ librarian_fix_p8:
   - 'Replication and critique: the line that the coding scheme is not described now says what the methodology page gives and leaves out.'
   - 'Cards that depend on it: the None-yet line now names the case that cites the note.'
   - 'Not added, out of scope for this pass: the first-two-days tone shares on the report page (open librarian request in twins-triage-TW1).'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. New Method and critique sentences checked on the methodology page, fetched today (200): 814 adults, 9 to 11 March 2012, 4.0 points, more than 5.4 million tweets, 5 to 12 March, keyword search, software trained by a researcher, no error rate given. Cards line: outside library/ only the case kony-2012 cites it. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The Kony 2012 video reached young American adults mainly through social media, and older adults mainly through television, newspapers and radio.

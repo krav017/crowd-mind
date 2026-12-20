@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: fischer-bulbulia-ritual
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1162/opmi_a_00067 (200): Atwood, Schachner and Mehr, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the expectancy critique became a link to its note; the stale no-note clause was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1162/opmi_a_00067; cached OpenAlex abstract read and the two statements about it hold. The cut no-note clause was stale. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A meta-analysis of experiments in which people move or vocalise in time with others. It asks what synchrony does to four kinds of outcome: behaviour, perception, cognition and affect.

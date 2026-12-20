@@ -14,9 +14,9 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes reicher-1984-st-pauls, mcphail-1991-madding-crowd (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: reicher-1984-st-pauls, mcphail-1991-madding-crowd. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1002/ejsp.2420140102 and 10.4324/9781315133270. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 A person inside a crowd stops acting as an individual. Le Bon says the crowd forms one collective mind that is impulsive, credulous and easy to lead. This is history, not settled fact.

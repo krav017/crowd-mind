@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: moore-dahlke-hancock-yougov-pulse
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,7 @@ independence_review:
     - "Shared panel: the open preprint (https://osf.io/6bgqh/download) says the 2020 data came from YouGov's Pulse plugin, the same source as 2016. dahlke-2026 (PDF https://osf.io/download/jnakm/, pp. 6, 25) uses YouGov Pulse in 2024 and reuses this paper's 2020 data as its comparison."
     - "Effect: the two notes count as one group for the solid rule. This note's independence from guess-2020-untrustworthy-websites (different team) is unchanged."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The 2016 picture of who visits untrustworthy websites held in 2020, with fewer people exposed and a smaller role for Facebook.

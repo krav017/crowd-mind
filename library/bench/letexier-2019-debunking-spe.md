@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes haslam-2019-rethinking-cruelty, zimbardo-2020-dehumanizing-environments (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: haslam-2019-rethinking-cruelty, zimbardo-2020-dehumanizing-environments. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1037/amp0000443 and 10.1037/amp0000593. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The Stanford Prison Experiment (SPE) does not show what textbooks say it shows. The guards' cruelty was not a spontaneous effect of being given a role. The study was steered by the experimenters, and its data were gathered in a biased and incomplete way.

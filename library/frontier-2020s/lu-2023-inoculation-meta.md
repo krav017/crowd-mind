@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix:
   date: 2026-12-14
@@ -88,6 +88,7 @@ review_r6sign:
     - "7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: the only runs of 7 or more are the statistic strings themselves (d, 95% CI and the numbers), exempt as number strings."
     - "evidence_type meta-analysis, access open: right."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line: one locator phrase in a stored 2026-12-14 record reworded, figures in it unchanged; body unchanged. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.

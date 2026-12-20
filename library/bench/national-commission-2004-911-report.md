@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'https://www.govinfo.gov/content/pkg/GPO-911REPORT/pdf/GPO-911REPORT.pdf (200): printed p. 289 read; the 9:02 passage has no floor qualifier. The words about conditions on floors are in endnote 202, which is about the earlier advisory.'
   changed:
   - 'Key findings, p. 289 bullet: the floor qualifier was cut from the second announcement; the page does not have it.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits The seven reworded bullets were compared with the cached govinfo PDF text at printed pp. 287 to 289. Fix confirmed there: the passage on the announcement at about 9:02 carries no floor qualifier.", verdict: pass}
 ---
 ## Thesis
 Chapter 9 of the report reconstructs the emergency response in New York. Its verdict on the evacuation: for civilians below the impact zones it succeeded, and it was calm.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1145/3178876.3186160 (200): Lederrey and West, abstract read.'
   changed:
   - 'Replication and critique: two sentences added on persistence, one field experiment that found quick correction and one natural experiment that found a lasting first-rating effect.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Two added sentences checked against the cached OpenAlex abstracts of doi 10.1287/mnsc.2015.2258 (experiment in a video-on-demand market with paid films, randomized per its title and open text; little lasting bias, quick return to true rank) and doi 10.1145/3178876.3186160 (observational natural experiment, two beer-rating sites, effect seen after 20 or more ratings). wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 One arbitrary early vote shifts the later rating of online content, and the shift is lopsided: a push upward sticks, a push downward is mostly corrected.

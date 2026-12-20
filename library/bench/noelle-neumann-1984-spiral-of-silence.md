@@ -14,9 +14,9 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'library notes matthes-2018-spiral-silence-meta, glynn-1997-spiral-silence-meta, scheufele-2000-spiral-of-silence-review (DOIs match the ones named here; statements compared with each note).'
   changed:
   - 'Studies named by DOI or record address are now links to their notes: matthes-2018-spiral-silence-meta, glynn-1997-spiral-silence-meta, scheufele-2000-spiral-of-silence-review. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1177/0093650217745429, 10.1086/297808 and 10.1093/ijpor/12.1.3. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 People watch which opinions gain and lose ground. Those who think their view is losing keep quiet, because they fear being isolated. Their silence makes the other side look stronger than it is. The losing side falls silent faster, and the spiral runs on.

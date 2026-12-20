@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: pontiff-arbitrage-costs
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1093/rfs/hhy131 (200): Hou, Xue and Zhang, abstract read; 65% of 452, 82% at 2.78.'
   changed:
   - 'Replication and critique: sentences added for the large anomaly replication as the rival reading of post-publication decay.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Figures 26%, 58%, 32% and 97 unchanged. Added sentences on hou-2020-replicating-anomalies checked against the cached OpenAlex abstract of doi 10.1093/rfs/hhy131: 65% of 452 at 1.96, 82% at 2.78, microcaps down-weighted. Advisory, not a defect: the hou note also records two papers on the other side (no notes yet); this note presents hou as one reading only.", verdict: pass}
 ---
 ## Thesis
 Published return predictors mostly survive re-testing on new data, then weaken once investors can read about them. What remains sits in stocks that are costly to arbitrage.

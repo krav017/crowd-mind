@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "GOV.UK content API re-opened: press release, Prime Minister's Office, No 10, Boris Johnson, first published 12 July 2021 17:47, no later update. Body matches every finding: Step 4 on 19 July, majority of restrictions to end, four tests met, four-week delay, school bubbles end, face coverings expected and recommended, isolation exemption from 16 August, 28,421 cases, 461 admissions, 2,352 in hospital, 1 in 160. The note states it is a plan, not a record. Organisation is listed on the page as 'Prime Minister's Office, No 10'; same body."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The UK government confirmed that England would move to Step 4 of its roadmap out of lockdown on Monday 19 July 2021, ending most COVID-19 restrictions and moving to guidance based on personal responsibility.

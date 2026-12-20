@@ -15,9 +15,9 @@ tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
 shares_authors_with: [ashery-2025-llm-conventions, passaro-2026-network-llm-tipping, iacopini-2022-critical-mass-groups, centola-2018-tipping-points]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 previous_review:
   verdict: pass
@@ -60,6 +60,7 @@ librarian_fix_p8:
   opened: []
   changed:
   - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line: frontmatter and the Cards line. shares_authors_with checked today at Crossref and arXiv: Aiello and Baronchelli on doi 10.1098/rsos.211488, doi 10.1126/sciadv.adu9368 and arXiv 2610.31165; Baronchelli on doi 10.1038/s42005-022-00845-y and doi 10.1126/science.aas8827. Cards line: citing files re-listed by grep today and compared with the names given. The three cards and the case named do cite it; two frontier files also cite it and are not cards. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.

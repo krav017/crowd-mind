@@ -34,6 +34,15 @@ librarian_fix_p8:
   - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
   changed:
   - 'Replication and critique: the sentence that no abstract could be opened is replaced by what the abstract at EconPapers says; the name-and-DOI citation is now a link to the note.'
+skeptic_resign_p8:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: fail
+  checked: "git diff ebc3b01 read line by line. Rewritten sentence on frey-2014-measuring-fund-herding checked against the EconPapers abstract, fetched today (200), and against that note as it stands today. wording_check offline: 0 prose hits, 0 quote-rule hits"
+  reasons:
+    - "The first new sentence passes: structural alternative, bias shown under a simple trading model, bias depends on the data. All in the EconPapers abstract."
+    - "The second new sentence fails: it says the linked note does not hold the direction of the bias. Since today's edit that note does hold it: Key findings give a downward bias from the authors' 2012 working paper, section 2.2.1, p. 7. The skeptic opened that PDF today (University of Stirling repository, 200) and read p. 7: the expected value of the traditional measure sits below the true herding parameter unless the trades in a stock-quarter are very many."
+    - "Correction for the librarian: replace that sentence with the direction as the frey-2014 note records it, with its locator (working-paper version, section 2.2.1, p. 7; size in real samples not read), or cut the sentence. Start from the opened page, not from this record (W55)."
 ---
 ## Thesis
 Money managers are often accused of moving in herds and chasing past winners, and so of pushing prices around. In pension fund data the authors find little of either, except in small stocks.

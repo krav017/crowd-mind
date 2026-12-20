@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Mechanical fix: removed 'no powers to compel evidence'; not found in the opened text. Replaced with the stated limit in paragraph 1.12."
     - "Skeptic addition: the report itself uses the word panicking for fear of fire, and a driver gave instructions in the first Piccadilly carriage. Both cut against a clean reading and are now stated."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 London's emergency plans served the responding services better than the people caught in the attacks. The committee asks for plans rebuilt around individuals, with communication as the central weakness.

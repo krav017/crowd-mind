@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -35,6 +35,7 @@ librarian_fix_p8:
   opened: []
   changed:
   - 'Cards that depend on it: the files that cite the note now are named (checked by grep on 2026-12-20). No fact changed.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Cards line: citing files re-listed by grep today and compared with the names given. Outside library/: cards preference-falsification and critical-mass, the ledger claim preference-falsification-and-sudden-cascades and the case leipzig-monday-demonstrations-1989.", verdict: pass}
 ---
 ## Thesis
 Flight from a repressive state first goes with more protest and then with less. The abstract says the theory rests on social embeddedness. It does not spell out the steps. One possible reading is that some exit signals regime weakness while mass exit removes the ties protest needs. That reading is not in the abstract and is not verified.

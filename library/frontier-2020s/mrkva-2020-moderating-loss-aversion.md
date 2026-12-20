@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1002/jcpy.1156 (200): Mrkva and colleagues, abstract read; last sentence.'
   changed:
   - 'Key findings, last bullet: "reject" softened to the hedge the abstract uses.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits N 17,720 unchanged. Softened last finding checked against the last sentence of the cached OpenAlex abstract of doi 10.1002/jcpy.1156: the authors say their results cast doubt on the claims and do not say more.", verdict: pass}
 ---
 ## Thesis
 Loss aversion is real but not constant. It shrinks with knowledge and experience and grows with age, which fits the view that people construct preferences on the spot when they know little.

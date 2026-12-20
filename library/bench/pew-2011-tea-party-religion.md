@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://www.pewresearch.org/religion/2011/02/23/tea-party-and-religion/markdown (200): report page read; the paragraph with footnote 4 credits a September 2010 survey for 88% against 56%, and the next paragraph gives 87% against 61% from the same survey.'
   changed:
   - 'Key findings: the two size-of-government bullets now carry their survey date, September 2010.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Figures 41%, 86%, 86%, 27%, 88%, 56%, 87%, 61% unchanged. Added survey date checked on the cached report page: the page credits a September 2010 survey for 88% against 56% (the 88% is of registered voters siding with the Tea Party), and gives 87% against 61% from that survey too.", verdict: pass}
 ---
 ## Thesis
 Tea Party supporters were not only fiscal conservatives. They also held conservative views on social issues and drew heavily on white evangelical Protestants, although the movement was not the same thing as the religious right.

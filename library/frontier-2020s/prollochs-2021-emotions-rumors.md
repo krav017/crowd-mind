@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -64,6 +64,7 @@ librarian_update:
       - "Replication and critique: Brady comparison rewritten. brady-2017-moral-contagion scores the wording of the shared post; brady-2021-social-learning-outrage scores outrage in users' own posts and studies learning, not spread. Neither measures reply tone, so this paper is not a test of the same thing. Comparison with vosoughi-2018-true-false-news added, which also scored replies."
       - "Resubmitted for skeptic re-sign. Status left at draft: the validator rejects status reviewed with an empty reviewer_agent, and the librarian does not fill the reviewer field. The skeptic sets status and reviewer_agent on re-sign."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits The changes are section locators, in the body and in two stored records; they still point at the same subsection of the Methods.", verdict: pass}
 ---
 ## Thesis
 On Twitter, the emotional words in the replies to a fact-checked rumor are associated with how far and how long the rumor spreads, and the pattern differs for false and true rumors. Compared with true rumors, false rumors whose replies use more positive words, or words tied to trust, anticipation or anger, spread further. The scores describe the replies, not the wording of the rumor itself. The paper's abstract and Discussion talk about the language "embedded" in rumors, but the Methods score replies, so the Methods govern how the result is read here.

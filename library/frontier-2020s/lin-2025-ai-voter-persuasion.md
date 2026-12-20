@@ -15,9 +15,9 @@ tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
 shares_authors_with: [hackenburg-2025-levers-political-persuasion]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -68,6 +68,7 @@ librarian_independence_p8:
   - 'https://api.crossref.org/works/10.1038/s41586-025-09771-9 (200): author list read'
   - 'https://api.crossref.org/works/10.1126/science.aea3884 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line: frontmatter only, body unchanged. shares_authors_with checked at Crossref today: Lin and Rand are on the author lists of doi 10.1038/s41586-025-09771-9 and doi 10.1126/science.aea3884. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Chatting with an AI that backs one of the two front-runners shifts stated candidate preference in real national elections, by more than video ads usually do. The models mostly persuade with facts and evidence, but not all of those facts are true, and models arguing for right-leaning candidates made more false claims.

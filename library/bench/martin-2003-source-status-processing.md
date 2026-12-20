@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched at https://api.crossref.org/works/10.1002/ejsp.146 and https://api.openalex.org/works/doi:10.1002/ejsp.146; metadata and both experiments match the opened abstract; online 2002-12-13, print May 2003; no retraction flag"
     - "no changes needed; the note carries no number beyond the count of two experiments"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Conversion theory says minorities make people think hard about the message and majorities do not. This paper says that rule is too simple. Either source can trigger careful processing. Which one does depends on what the message means for the recipient.

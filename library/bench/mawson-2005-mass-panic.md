@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.0911303107 (200): Frey, Savage and Torgler, abstract read; Lusitania 18 minutes.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the Titanic and Lusitania study became a link to its note; the stale no-note sentence was cut.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1073/pnas.0911303107; cached OpenAlex abstract read: the 18-minute sinking and the selfish-behaviour finding for the Lusitania are there. The cut no-note sentence was stale. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Under threat, people typically move toward familiar persons and places instead of fleeing. Mutual aid is common, and flight is the rare case that needs explaining.

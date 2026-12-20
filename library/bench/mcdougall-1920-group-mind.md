@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "re-opened the Internet Archive text: Putnam 1920 title page, the quoted phrase, sympathetic induction, the panic passage and the five conditions all confirmed; Open Library editions list a 1920 University Press edition"
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 McDougall starts from a paradox. Joining a crowd lowers a person's thinking and conduct, yet only life in groups makes people fully human. His answer is organisation. An unorganised crowd is emotional and impulsive. A group that is organised, for example an army or a nation, can think and act at a higher level than its average member does.

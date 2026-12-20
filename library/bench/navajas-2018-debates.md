@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'library note mercier-2022-discussion-crowds-wiser, Key findings (per-question result from its full-text reading; the manuscript was not re-opened today).'
   changed:
   - 'Replication and critique: the name-and-DOI citation became a link; the stale no-note clause was cut; "points the same way" narrowed to "partly", with the per-question result from the note.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1016/j.cognition.2021.104912. Narrowing to 'partly' checked against the cached Europe PMC abstract (N 1,958, groups of 22 to 212, factual problems) and the Key findings of mercier-2022-discussion-crowds-wiser (Elevators all six groups; World Cup two better, two worse).", verdict: pass}
 ---
 ## Thesis
 Deliberation inside small groups, followed by averaging across groups that stay independent of each other, beats averaging the independent guesses of a much larger crowd.

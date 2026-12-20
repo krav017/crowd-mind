@@ -14,20 +14,21 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Minor fix in place: a rewording said the assistant 'ran' the unpublished study; the abstract says only that the study is by him and unpublished, so the sentence now says that. No substance changed.", verdict: minor}
 ---
 ## Thesis
 Many of Milgram's participants doubted that the shocks were real, and the doubters were the ones who went furthest. Belief in the learner's pain made people defy.
 
 ## Method
-Archival reanalysis. The source is a study that Taketo Murata, Milgram's assistant, ran and never published. It related participants' belief that the learner was really being hurt to the shock level they chose. Crossref dates the article to August 2019 online; it sits in volume 83, issue 1. Abstract read on OpenAlex.
+Archival reanalysis. The source is a study by Taketo Murata, who was Milgram's assistant; it was not published. It related participants' belief that the learner was really being hurt to the shock level they chose. Crossref dates the article to August 2019 online; it sits in volume 83, issue 1. Abstract read on OpenAlex.
 
 ## Key findings
 - In 18 of 23 variations, participants who fully believed they were causing pain gave lower mean shocks than those who did not fully believe.

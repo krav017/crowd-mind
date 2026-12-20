@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.2224/sbp.1990.18.1.7 (200): Lalancette and Standing, abstract read.'
   changed:
   - 'Replication and critique: the name-and-DOI citation of the second failed replication became a link to its note; the stale no-note clause was cut. The Usto 2019 pointer has no note and stays as it was.'
+skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.2224/sbp.1990.18.1.7; the linked note is typed replication and the sentence about it is unchanged. The cut no-note clause was stale. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 ---
 ## Thesis
 Asch-type yielding is not a human constant. It reflects the United States of the 1950s and the personal cost of dissent in a given setting.
