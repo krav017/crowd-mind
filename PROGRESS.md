@@ -4,21 +4,16 @@
 
 ## Next action
 
-> **RESUMED 2026-12-19, gate 5 still open. Live state (update as steps finish):**
-> - **Round 6 (`random.seed(20261222)`) FAILED: 4 of 18** (review.md section 2 Unknown; hypothesis-tic-wave-recedes-with-restrictions; hypothesis-fresh-falsehood-discernment-gap; chen-2023-youtube-subscriptions). Fix list: `work/gate5/r6-fixlist.md`.
-> - Class sweeps ordered after round 6:
->   - wording: 112 runs of 7+ words shared with abstracts broken in 75 frontier-cited notes (done by the librarian; skeptic re-sign running; diffs in `work/gate5/wording-r6-diff.md`);
->   - unread open full texts behind hypothesis files (`work/gate5/sweep-r6-fulltext.md`): group g1 done, material findings in 3 of 4 files (`work/gate5/sweep-r6-g1.md`); g2 running; g3 and g4 not started.
-> - Running now: sweep g2 (skeptic); skeptic W (re-sign 75 reworded notes + hartgerink-2015); skeptic E (sign chen-2023, jack-2023, aslett-2023, hosseinmardi-2021, allen-2020, ashery-2025 after `librarian_fix_r6`); librarian L1 (g1 notes: lewandowsky-2019, ye-2021, velez-2026, rauchfleisch-2026, ballot-2026, boissin-2025; new notes Chen and Kalla 2026, Shen 2025; key `librarian_fix_r6s`).
+> **RESUMED 2026-12-20 under owner decisions (DECISIONS.md, 2026-12-20): scope freeze, round 7 of 30 units as the final round, then step 5 and stop.**
+> - Round 6 (`random.seed(20261222)`) failed 4 of 18. Fix list: `work/gate5/r6-fixlist.md`.
+> - Done before this session: wording batch; sweeps g1, g2, g3 (report only); librarian L1, L2, L3 note extensions (all draft, awaiting the skeptic).
+> - Running (2026-12-20): sweep g4 (report only); librarian L4 (g3 fixes to eight existing notes; brief `work/gate5/librarian-l4.md`); four skeptics signing the 33 draft notes (brief `work/gate5/sign-r6.md`).
 > - Still owed, in order:
->   1. librarian L2: schoenegger-2024, karger-2025-forecastbench, douven-2026 from full text; new note Abels and Lenaerts 2025; dim-2025 popularity result; allcott-2024 turnout details;
->   2. sweep g3 (hostility-edge-from-ranking, network-level-feed-effects, protest-news-not-calls, police-force-next-week-turnout, science-trust-fall-is-partisan, identity-tags-block-tipping, run-chatter-follows-large-exits) and g4 (blind-first-forecast-gain, exchange-helps-mean-hurts-vote, finfluencer-audience-ignores-accuracy, forum-fame-dilutes-signal); librarian fixes for their findings;
->   3. skeptic signs every librarian-changed note;
->   4. theorist: everything in `work/gate5/r6-fixlist.md` plus every sweep finding (line-level fixes and twins are listed in each sweep report);
->   5. skeptic, then librarian countersign: ledger claims identity-first-sorting-by-feeds, moral-outgroup-content-spreads-further, us-elite-outparty-posts-draw-more-engagement, committed-minorities-flip-conventions (lines named in the fix list and sweep g1);
->   6. skeptic recheck of every changed frontier file, card and claim; script check that nothing outside `work/` is below `status: verified`;
->   7. round 7 with `random.seed(20261223)`, same draw method (at most 1 fail of 18, all fixed);
->   8. step 5 of the brief: HANDOFF.md from `work/HANDOFF-draft.md`, next action "Phase 8: read HANDOFF.md, then synthesis.", delete `work/`, push, stop.
+>   1. librarian fixes for g4 findings (existing notes only) and second keys on any skeptic substance fails; skeptic signs the L4 and later notes;
+>   2. theorist passes T-A to T-E (r6-fixlist F and C3), analyst for the gezi and crypto-cycle cases, skeptic ledger items with librarian countersign; then T-R (review.md);
+>   3. skeptic recheck of every changed file; theorist second key on skeptic substance edits; script check that nothing outside `work/` is below verified;
+>   4. round 7, `random.seed(20261223)`, 30 units (review.md + 12 frontier files + 17 cited notes), pass at 3 or fewer fails, all fixed; a fail closes gate 5 by owner decision with residual defects, no round 8;
+>   5. step 5 of the brief: validator, tests, build_index, README stats; HANDOFF.md from `work/HANDOFF-draft.md`; next action "Phase 8: read HANDOFF.md, then synthesis."; delete `work/`; push to `main`; stop.
 
 Session of 2026-12-13 (second): finishing phases 4, 5 and 7; phase 8 is reserved for a later session. Live state:
 

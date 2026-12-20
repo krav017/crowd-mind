@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,9 +44,24 @@ librarian_wording_r6b:
   changed:
     - before: "overlapped by nearly 65% in 2015 and roughly 50% in 2016."
       after: "overlapped by nearly 65% in 2015. In 2016 the overlap was roughly 50%."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://api.openalex.org/works?search=%28Almost%29%20Everything%20in%20Moderation%3A%20New%20Evidence%20on%20Americans%27%20Online%20Media%20Diets&per-page=1 (200)"
+    - "https://api.openalex.org/works/doi:10.1111/ajps.12589 (200)"
+    - "https://api.crossref.org/works/10.1111/ajps.12589 (200)"
+  checked:
+    - "Record: the verified_via OpenAlex search returns this work first (DOI 10.1111/ajps.12589); OpenAlex by DOI and Crossref match title, single author, AJPS 65(4), 1007-1022, online 19 February 2021; is_retracted false; closed access, so paywalled is right."
+    - "Reworded overlap line (r6b): nearly 65% in 2015, roughly 50% in 2016, same as before-line and abstract. Two reworded r6 lines: same meaning."
+    - "Held run from review_wording_r6 (7 tokens in the overlap bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest are two 6-token runs."
+    - "evidence_type primary-study: right."
+  fixes:
+    - "Thesis said the small partisan group generates 'much of' the traffic to slanted sites; the abstract says a disproportionate amount. Changed to 'a disproportionate share of'."
 ---
 ## Thesis
-Most Americans, left and right, read a fairly centrist mix of online news. Echo chambers exist for a small group of partisans, who generate much of the traffic to slanted sites.
+Most Americans, left and right, read a fairly centrist mix of online news. Echo chambers exist for a small group of partisans, who generate a disproportionate share of the traffic to slanted sites.
 
 ## Method
 Behavioural data on Americans' web browsing in 2015 and 2016, validated by the author. He computed a slant score for each person's media diet and used machine classification to pick out political news articles. Record and abstract opened on OpenAlex. Panel sizes are not in the abstract.

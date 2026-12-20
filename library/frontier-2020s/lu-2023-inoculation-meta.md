@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_fix:
   date: 2026-12-14
   reason: "What it changes in the map described the pooled misinformation-credibility estimate (d -0.36) as an effect 'right after the intervention'. In Table 1 of the full text (PMC10498317, re-opened through the PMC OAI service on 2026-12-14) -0.36 is the main effect over 31 studies and all delays (24 immediate, 4 at one week, 3 at two weeks or more). The immediate-only figure is -0.37 (k 24)."
@@ -75,6 +75,18 @@ librarian_wording_r6b:
       after: "- Intention to share real information: d = 0.09, 95% CI 0.03 to 0.16."
     - before: "- Misinformation sharing intention: d = -0.35, 95% CI -0.79 to 0.09, not significant."
       after: "- Intention to share misinformation: d = -0.35, 95% CI -0.79 to 0.09, not significant."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works/doi:10.2196/49255 (200)"
+    - "https://api.crossref.org/works/10.2196/49255 (200)"
+  checked:
+    - "Record: OpenAlex (verified_via) and Crossref match title, five authors, JMIR 25, e49255, 29 August 2023; is_retracted false; no update-to."
+    - "Two reworded Key findings lines: d 0.09 (CI 0.03 to 0.16) and d -0.35 (CI -0.79 to 0.09, not significant) match the before-lines and the abstract; labels only changed order."
+    - "7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: the only runs of 7 or more are the statistic strings themselves (d, 95% CI and the numbers), exempt as number strings."
+    - "evidence_type meta-analysis, access open: right."
 ---
 ## Thesis
 Across 42 studies, inoculation lowered how credible people found false items. It also raised discernment, but discernment here is a difference score: the mean rating of real items minus the mean rating of false items (Introduction, PMC10498317; definition added to Data Extraction by the 2025 correction). That measure is disputed, because it can show a gain when people have only shifted how readily they call anything true or false ([[higham-2024-difference-scores-discernment]]). A 2025 letter also reports inclusion, extraction and coding errors that reach most of the pooled analyses. The effect on intention to share misinformation was not significant.

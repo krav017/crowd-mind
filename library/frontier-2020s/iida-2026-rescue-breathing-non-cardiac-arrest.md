@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -37,6 +37,18 @@ librarian_wording_r6b:
   changed:
     - before: "- 154,137 patients. 20,124 (13.1%) received CPR with rescue breaths; 134,013 (86.9%) received compression-only CPR."
       after: "- 154,137 patients. CPR with rescue breaths went to 20,124 of them (13.1%); 134,013 (86.9%) received compression-only CPR."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works/doi:10.1016/j.resuscitation.2026.111332 (200)"
+    - "https://api.crossref.org/works/10.1016/j.resuscitation.2026.111332 (200)"
+  checked:
+    - "Record: Crossref (verified_via) and OpenAlex match title, six authors, Resuscitation 228, article 111332, issue November 2026, online 25 September 2026; is_retracted false; no update-to; CC BY 4.0 licence listed, so access open is right."
+    - "Reworded line (librarian_wording_r6b): same numbers (154,137; 20,124, 13.1%; 134,013, 86.9%), same scope and meaning as the before-line and the abstract's Results."
+    - "7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest shared runs are the two risk-ratio strings (6 tokens)."
+    - "evidence_type primary-study, access open, no independence_group: right."
 ---
 ## Thesis
 When the heart stops for a reason other than heart disease, bystander CPR that includes rescue breaths goes with slightly better 30-day outcomes than chest compressions alone. The gap is largest in children and in drowning, and smaller in asphyxia.

@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: lazer-twitter-voter-panel
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -49,6 +49,19 @@ librarian_wording_r6b:
   changed:
     - before: "- 1% of individuals accounted for 80% of exposures to fake news sources."
       after: "- 80% of exposures to fake news sources fell on 1% of individuals."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works?search=Fake%20news%20on%20Twitter%20during%20the%202016%20U.S.%20presidential%20election&per-page=1 (200)"
+    - "https://api.openalex.org/works/doi:10.1126/science.aau2706 (200)"
+    - "https://api.crossref.org/works/10.1126/science.aau2706 (200)"
+  checked:
+    - "Record: the verified_via OpenAlex search returns this work first (DOI 10.1126/science.aau2706); OpenAlex by DOI and Crossref match title, five authors, Science 363(6425), 374-378, January 2019; is_retracted false; closed access, so paywalled is right."
+    - "Reworded first Key findings line (r6b): 80% of exposures on 1% of individuals, as in the before-line and the abstract. Four reworded r6 lines: same meaning."
+    - "Held run from review_wording_r6 (7 tokens in the 1% and 80% bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens."
+    - "evidence_type primary-study, independence_group lazer-twitter-voter-panel: right."
 ---
 ## Thesis
 Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.

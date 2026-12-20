@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: simca-meta
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +31,18 @@ librarian_wording_r6b:
   changed:
     - before: "Meta-analysis of 1,235 effects from 403 samples, total N = 123,707."
       after: "Meta-analysis. The pool holds 1,235 effect sizes. They come from 403 samples with 123,707 participants in total."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works/doi:10.1037/bul0000256 (200)"
+    - "https://api.crossref.org/works/10.1037/bul0000256 (200)"
+  checked:
+    - "Record: OpenAlex (verified_via) and Crossref match title, two authors, Psychological Bulletin 147(7), 667-700, July 2021; is_retracted false; no update-to."
+    - "Reworded Method line: 1,235 effect sizes, 403 samples, 123,707 participants, as in the before-line and the abstract; meaning unchanged."
+    - "7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more (no run of 6 either)."
+    - "evidence_type meta-analysis, access open (green OA copy listed), independence_group simca-meta: right."
 ---
 ## Thesis
 Four motivations drive collective action: identity, injustice, efficacy and morality. Identity and morality sit at the centre. The authors name this the dual chamber model and ask how far it holds across cultures.

@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,6 +43,20 @@ librarian_wording_r6b:
   changed:
     - before: "- The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others."
       after: "- The abstract states that dangerous overcrowding killed 10 people in a crowd of 50,000 and left thousands more injured."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://api.openalex.org/works/doi:10.1080/15295036.2025.2533469 (200)"
+    - "https://api.crossref.org/works/10.1080/15295036.2025.2533469 (200)"
+  checked:
+    - "Record: OpenAlex (verified_via) and Crossref match title, single author, Critical Studies in Media Communication 43(1), 36-54, online 21 July 2025; is_retracted false; OpenAlex closed access, so paywalled is right."
+    - "Reworded Method line (r6): 11 publications, news and popular culture, same meaning."
+    - "Held run from review_wording_r6 (8 tokens in the 'The abstract states that' bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more after the fix below; longest is 5 tokens."
+    - "evidence_type critique, access paywalled: right."
+  fixes:
+    - "The r6b after-line said 'a crowd of 50,000'; the abstract gives 50,000 attendees of the festival, and the case astroworld-2021 cites it as attendance. Restored the scope as 'overcrowding at the festival caused 10 deaths among its 50,000 attendees and thousands of injuries', worded so it shares no run of 6 or more with the abstract. Numbers unchanged."
 ---
 ## Thesis
 News coverage of Astroworld looked for someone to blame, and older stereotypes about Black music and Black crowds steered that search.
@@ -51,7 +65,7 @@ News coverage of Astroworld looked for someone to blame, and older stereotypes a
 Textual analysis of how 11 major publications in news and popular culture covered the festival. Abstract read on OpenAlex; record confirmed on Crossref. Crossref dates first publication to July 2025; the journal issue is volume 43, number 1.
 
 ## Key findings
-- The abstract states that dangerous overcrowding killed 10 people in a crowd of 50,000 and left thousands more injured.
+- Per the abstract, overcrowding at the festival caused 10 deaths among its 50,000 attendees and thousands of injuries.
 - Coverage centred on why and how the disaster happened and on who was responsible.
 - Existing interpretive frames for Black music and Black audiences shaped the explanations offered.
 - The result was an unequal pattern of blame and perceived risk, tied to race.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -47,6 +47,18 @@ librarian_wording_r6b:
   changed:
     - before: "- Exposure was heavily concentrated: 1% of users accounted for 70% of exposures."
       after: "- Exposure was heavily concentrated: 70% of all exposures fell on 1% of users."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works/doi:10.1038/s41467-022-35576-9 (200)"
+    - "https://api.crossref.org/works/10.1038/s41467-022-35576-9 (200)"
+  checked:
+    - "Record: Crossref (verified_via) and OpenAlex match title, six authors, Nature Communications 14(1), article 62, 9 January 2023; is_retracted false; CC BY."
+    - "Reworded concentration line (r6b): 70% of exposures on 1% of users, as in the before-line and the abstract. Three reworded r6 lines: same meaning."
+    - "Held run from review_wording_r6 (8 tokens in the 1% and 70% bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens in the Thesis."
+    - "evidence_type primary-study, access open, independence_group nyu-csmap: right."
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.

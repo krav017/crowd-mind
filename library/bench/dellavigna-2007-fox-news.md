@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,6 +43,20 @@ librarian_wording_r6b:
   changed:
     - before: "- Republicans gained 0.4 to 0.7 percentage points in towns that carried Fox News."
       after: "- In towns that carried Fox News the Republican gain was between 0.4 and 0.7 percentage points."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.openalex.org/works/doi:10.1162/qjec.122.3.1187 (200)"
+    - "https://api.crossref.org/works/10.1162/qjec.122.3.1187 (200)"
+    - "https://api.openalex.org/works/doi:10.1257/aer.20160812 (200)"
+  checked:
+    - "Record: OpenAlex (verified_via) and Crossref match title, two authors, QJE 122(3), 1187-1234, 2007; is_retracted false; closed access, so paywalled is right."
+    - "Reworded Key findings line (r6b): 0.4 to 0.7 percentage points in towns that carried Fox News, as in the before-line and the abstract. Reworded Thesis line (r6): same meaning."
+    - "Held run from review_wording_r6 (10 tokens in the 0.4 to 0.7 bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is the 6-token date span in Method."
+    - "Martin and Yurukoglu figures (0.3 points, 2.5 more minutes a week) re-checked on their OpenAlex abstract: match."
+    - "evidence_type primary-study: right."
 ---
 ## Thesis
 A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.

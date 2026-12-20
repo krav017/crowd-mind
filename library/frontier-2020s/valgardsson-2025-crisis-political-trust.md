@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -37,6 +37,20 @@ librarian_wording_r6b:
   changed:
     - before: "It combines 3,377 surveys run by 50 projects in 143 countries between 1958 and 2019."
       after: "It combines 3,377 surveys from 50 survey projects. They cover 143 countries and the years 1958 to 2019."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://api.openalex.org/works/doi:10.1017/s0007123424000498 (200)"
+    - "https://api.crossref.org/works/10.1017/s0007123424000498 (200)"
+  checked:
+    - "Record: OpenAlex (verified_via) and Crossref match title, seven authors, British Journal of Political Science 55, e15, online 12 February 2025; is_retracted false; CC BY 4.0."
+    - "Reworded Method line (r6b): 3,377 surveys, 50 projects, 143 countries, 1958 to 2019, as in the before-line and the abstract. Reworded Key findings line (r6): same meaning."
+    - "Held run from review_wording_r6 (10 tokens of counts and years in Method) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens in the first Key findings bullet."
+    - "evidence_type primary-study, access open: right."
+  fixes:
+    - "What it changes in the map named parliaments, parties and governments as the falling institutions. The abstract names no institutions, and Key findings says so. Narrowed to 'trust in representative institutions is falling; trust in implementing institutions is not'."
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.
@@ -58,7 +72,7 @@ A pooled analysis of survey data in volume 55, article e15. It combines 3,377 su
 - A separate global survey finds trust in scientists is moderately high: [[cologna-2025-trust-scientists-68-countries]].
 
 ## What it changes in the map
-It is the strongest single source for grading the trust claim. The claim as popularly stated is too broad. The supported version is narrower: trust in parliaments, parties and governments is falling; trust in bodies that carry out policy is not. The paper has no measure of trust in peers or in-groups, so the migration half stays untested.
+It is the strongest single source for grading the trust claim. The claim as popularly stated is too broad. The supported version is narrower: trust in representative institutions is falling; trust in implementing institutions is not. The paper has no measure of trust in peers or in-groups, so the migration half stays untested.
 
 ## Cards that depend on it
 Institutional trust; legitimacy; trust migration; crisis-of-democracy narrative.
