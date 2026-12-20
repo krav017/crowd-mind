@@ -446,6 +446,20 @@ recheck_r6b:
     - "Hypothesis table status line: '23 are verified and 1, [[hypothesis-warning-to-stop-interval]], is draft ...' now 'all 24 are verified', noting that the warning file was reopened and signed again on 2026-12-20."
     - "Hypothesis table, warning-to-stop-interval row: status cell draft now verified."
   substance_edits: "None. Two status cells brought in line with the files' frontmatter."
+redteam_r7:
+  date: 2026-12-20
+  verdict: pass
+  auditor: skeptic
+  scope: "Red-team round 7, part A, unit 1: full audit of the body (lines after the frontmatter): every Unknown and absence statement, every number, and the hypothesis table against the 24 hypothesis files."
+  opened:
+    - "Every wikilinked note in the body, by script: each number on each body line searched in the notes linked on that line. All present except dates, DOIs and 11,360 in the attention-cap row, which is 5,680 + 2,840 + 2,840 from that file's Sample section; the sum is right."
+    - "All 24 hypothesis files: each table row's one-line claim and decisive test read against the file's Hypothesis and Proposed test sections (arms, splits, completers, thresholds, numbers of one-sided conditions, preconditions). All 24 match; all 24 files and rows read status verified on 2026-12-20."
+    - "Library grep for each Unknown and absence statement in sections 1 to 12, with post-2020 terms (lasting mark, announcement windows in panic buying, identity adherence, vaccination uptake, cluster-level feed experiments, hostility edge, non-US attitude outcomes, short-video attention, exposed against unaffected teens, who bought and influencer reach, AI behaviour, perceived majority, watermarks, synchrony, trust in friends, forecast horizons, riots, community notes, accuracy prompts, randomized misinformation behaviour). No note answers any of them; the nearest notes (nagy-2025, bentall-2021, ireland-2026, gruning-2026, tay-2026, carrillo, petherick, tetlock-2005, tiratelli, wolf-2025) were read at their findings and do not."
+    - "OpenAlex, from 2025: community notes and belief in a field test (no field belief test found); protest reports against calls (only Yeaton 2025, already recorded); partisan gap and change in trust in scientists across countries (none)."
+  fixes: []
+  notes:
+    - "Twins in my other units checked against this file: the misinformation theme (sections 3 and 12), the hostility-edge, protest-news and science-trust hypotheses (rows 756, 762, 764 and section 8 lines 679 to 685 (line numbers after this block was added)). They agree; the section 8 lines already carry the Table S22 polarisation result."
+    - "No 7-word run found in the lines re-read against the abstracts fetched for my library units."
 ---
 ## What changed after 2020, and how to read this file
 

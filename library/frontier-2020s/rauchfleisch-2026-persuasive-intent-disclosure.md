@@ -54,6 +54,17 @@ review_r6sign:
     - "C.4: 98% control and 99% T1 and T2 chose AI chatbot; recall 97.8% (483/494), 79.1% (393/497); 29.5% (150/509) of controls recalled a label never shown."
     - "Results: T1-control 0.06, 90% CI -1.97 to 2.08, bound 3.7 (d = 0.15), p TOST .002; T2-T1 -6.83 (-9.26 to -4.40); T2-control -6.77 (-9.19 to -4.36), d = 0.25; negative for all 60 issues; 3.4 vs 3.0 messages and more time (main text, as the fix block says); persuasion knowledge b = 0.71 on 7 points; anger n.s. Table S14 complier -8.57 (SE 1.73), not preregistered."
     - "Caveats on feeds, choice to engage, package, one prompt on one model, repetition, deployer honesty all found in the discussion. Own words: 0 shared 7-token runs. evidence_type primary-study, access open: right."
+redteam_r7:
+  date: 2026-12-20
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "arXiv export API for the record: version 1 only; the v2 abstract page returns 404, so no revision exists."
+    - "arXiv HTML full text (with maths alt text): every Key findings number checked at its place: 98% and 99%; 97.8% (483 of 494), 79.1% (393 of 497), 29.5% (150 of 509); 0.06 (-1.97 to 2.08) with bounds of 3.7 points, d = 0.15, TOST p = .002; -6.83 (-9.26 to -4.40) and -6.77 (-9.19 to -4.36), d = 0.25; all 60 issues; 3.4 against 3.0; -8.57 (SE 1.73); b = 0.71; fielded 26 to 31 July 2026 on Prolific; arms of 509, 494 and 497. All match."
+    - "OpenAlex search for replies, comments or replications of the preprint: none found."
+  checked:
+    - "evidence_type, access open and independence_group fit. 7-word shingle check against the full text: no shared run. Citing files consistent: frontier/review.md:607; frontier/hypothesis-synthetic-majority-perception.md:120; frontier/frontier-generative-ai-and-synthetic-crowds.md:247 and :277; frontier/hypothesis-ai-persuasion-attention-cap.md:128, :165, :184; boissin-2025, go-2026 and chen-2026 notes, which describe the label result the same way (line numbers on 2026-12-20; other auditors were editing those files)."
+  fixes: []
 ---
 ## Thesis
 In a direct chat, a prominent label saying the partner is an AI did not change how much the chatbot persuaded. Adding a statement of what the chatbot was trying to do cut its effect by about half. The first result has a narrow reach: almost everyone in the unlabelled arm already took the partner for an AI, so the label told them nothing new.

@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -28,9 +28,21 @@ review:
     - "Close wording: no 7-word run shared with the abstract."
   fixes:
     - "Thesis said 'students'; the abstract says young adults at a university. Changed to match."
+redteam_r7:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.1177/14789299251323741 (three authors; Political Studies Review 24(1), 113-125; online 15 March 2025; no update-to or relation records)."
+    - "https://api.openalex.org/works/doi:10.1177/14789299251323741 (not retracted; closed access; 17 citing works, titles screened, no reply, comment or critique found)."
+    - "Abstract text read on the OpenAlex record; 7-word shingle check of the body against it: no shared run."
+  checked:
+    - "evidence_type primary-study, access paywalled and no independence_group fit the record. Citing sentences at frontier/review.md:554 and frontier/frontier-feeds-and-polarization.md:209 say 'seemingly no attitude change' and 'abstract only', which match."
+  fixes:
+    - "Thesis and What it changes said flatly that viewing did not move attitudes; the abstract hedges ('seemingly no effect'). Both sentences now carry the hedge."
 ---
 ## Thesis
-In a field experiment with young adults at one large US public university, watching political influencers on TikTok made participants feel worse but did not move their political attitudes.
+In a field experiment with young adults at one large US public university, watching political influencers on TikTok made participants feel worse; the authors report seemingly no effect on their political attitudes.
 
 ## Method
 Record opened at Crossref (https://api.crossref.org/works/10.1177/14789299251323741): three authors, Political Studies Review 24(1), pages 113-125, published online 15 March 2025, no update or retraction notice. Year set to 2025, the online date, which OpenAlex also uses. OpenAlex (https://api.openalex.org/works/doi:10.1177/14789299251323741, W4408479419) lists the same authors, is_retracted false, closed access. The abstract was read on both. Full text not opened (paywalled).
@@ -50,7 +62,7 @@ OpenAlex is_retracted false. No replication or critique found (OpenAlex search o
 Limits visible from the abstract. One campus sample of young adults; the title flags the results as early. A null on attitudes in a short study with an unstated sample size may reflect low power; this cannot be checked without the full text. The emotion result is a self-report.
 
 ## What it changes in the map
-It adds a small TikTok data point to the pattern seen on Facebook and Instagram: feed content can change how people feel in the moment while leaving political attitudes flat over the study window. Weight it lightly until sample size and design are checked.
+It adds a small TikTok data point to the pattern seen on Facebook and Instagram: feed content can change how people feel in the moment while, in this early report, seemingly leaving political attitudes flat over the study window. Weight it lightly until sample size and design are checked.
 
 ## Cards that depend on it
 None yet. Candidate card: [[affective-polarization]]. Related ledger claim: [[emotional-contagion-through-feeds]].

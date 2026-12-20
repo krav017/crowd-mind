@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,19 @@ redteam_round2:
   notes:
     - "Gate 5 red-team round 2, part A (seed 20261217), from scratch. Crossref (10.12688/f1000research.129252.2): four authors, F1000Research 11:1566, 2023-04-17, update-to new_version of .1, has-review relation, CC BY 4.0. OpenAlex (verified_via): same, is_retracted false. Abstract re-read: referral centre, 89 children, median 3.6 months, nearly all later chronic, coprophenomena in over half of FND-tic reports vs 1 of 89, six features with PPV over 90% at a 50% prior. All match."
     - "evidence_type primary-study is right (comparison of new cohort data with pooled published reports). Critique search: all 8 OpenAlex citing works read by title; none is a comment or failed replication. Nearest: Cavanna and colleagues 2025 (doi 10.3390/brainsci15050435), 63 Tourette patients with added functional tic-like behaviours, which confirms red flags such as coprolalia and shows the two can co-occur, the overlap the note already names via conelea-2022. A later paper by the same team (doi 10.1016/j.comppsych.2024.152510) describes the same 89-child cohort as fewer than half from clinical sources; the note quotes no recruitment source, so no fix. No 7-word run shared with the abstract; no quote. No change."
+redteam_r7:
+  date: 2026-12-20
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.12688/f1000research.129252.1 and .2: version 1 (22 December 2022) and version 2 (17 April 2023, update-to version 1); no version 3. Crossref peer-review records: version 1, one approved and one approved with reservations; version 2, two approved."
+    - "https://api.openalex.org/works/doi:10.12688/f1000research.129252.2 (not retracted; 8 citing works screened by title; no critique or reply)."
+    - "Abstract: 89 patients; 3.6 months; 1 of 89; over half; six features with positive predictive value above 90% at a 50% prior. All match the note."
+  checked:
+    - "evidence_type, access open and independence_group fit. 7-word shingle check against the abstract: no shared run. Citing sentences consistent: cases/digital/tiktok-tics-2021.md, frontier/review.md:484, the pandemic theme line 254."
+  fixes: []
+  notes:
+    - "The version 2 peer-review status (two approved) is not stated in the note; it changes nothing the note supports."
 ---
 ## Thesis
 Some authors doubted that the new wave of sudden tic-like illness in teenagers differs from ordinary early tic disorder. This study tests that doubt and rejects it: the two look very different at the same stage of illness.

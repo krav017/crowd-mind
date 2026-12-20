@@ -72,6 +72,19 @@ second_key_r6:
     - "Precondition (b), 'one call classifier with reported accuracy ... was trained only on consensus-coded posts and reached a precision and a recall of .73, with coder agreement of .74 (Fleiss kappa)': PDF p. 12 says the final model, fine-tuned to detect calls for offline protest in German-language Telegram posts, was trained exclusively on consensus-coded data and gave precision and recall of .73, with Fleiss kappa .74. 'Only' matches 'exclusively'; 'one ... with reported accuracy' is no wider than a search that was not run. Outside find, no note; the 0.80 bar is unchanged and rests on no outside figure. Holds."
     - "Coding bullet, 'One coding precedent': the arXiv 2602.02640 abstract (Threads, 2024 Bluebird protests in Taiwan, 62,321 posts) uses LLM zero-shot annotation and names calls to action among drivers of virality; it models spread, not onset. The narrowed label and the 'call label only' limit match. Holds."
   verdict: "pass: both skeptic narrowings match the pages opened. No library note is involved (outside finds only, not support). No change made; status stays verified."
+redteam_r7:
+  date: 2026-12-20
+  verdict: minor
+  auditor: skeptic
+  scope: "Red-team round 7, part A, unit 4: reopen bar from scratch."
+  opened:
+    - "Near-test numbers against the notes at their locators: kadivar-2024 (41,183 posts, Section 4 pp. 12-15; 216 protest days, 96 districts, p. 16; p < 0.001, Table 1, p. 20; about 31 extra protesters; nearby-video term p < 0.05 in one model, p. 21) and castro-2022 (18.8% at 7 days, pp. 26-27, Table 3). Match. grechanaya-2026, mateo-2022 and miner-2026 read at the stated sections."
+    - "Power arithmetic recomputed: 2.67/N and 8/N; 232.6 and 549.6; 1,283 and 1,374 at r = 0.8; 0.98 for the subset. All match the file."
+    - "Library grep for notes coding calls to action or mobilising messages: kadivar-2024 and bak-coleman-2021 (a review); neither codes reports against calls. OpenAlex, from 2025 and from June 2025, two queries on reports of protest elsewhere against calls and Telegram hazard models of onset: no direct test; only Yeaton 2025, already recorded."
+  checked:
+    - "Window (7 days) in the Hypothesis sentence; Confirms numbered and one-sided; Refutes every other result; not-run precondition; power assumptions labelled; Searched present; grade hypothesis."
+  fixes:
+    - "Current grade named only the parent ledger claim; the bar asks it to say what each near-test changes. Added: kadivar-2024 leans against but does not decide (crowd size, not first protest; the report term is a control); castro-2022 supports the 7-day window; the two Belarus studies and the India study bear on rivals and channel only. Grade unchanged."
 ---
 Part of [[frontier-movements-and-mobilization]].
 
@@ -146,4 +159,4 @@ Searched for a study that codes protest posts as reports or calls and compares b
 
 ## Current grade
 
-`hypothesis`. The parent ledger claim [[social-media-lowers-protest-coordination-costs]] is contested. It records that the Chinese study finds news of events elsewhere doing the work and the Russian study finds coordination, and it suggests restating the claim as diffusion if spread keeps appearing without higher turnout. No ledger claim grades the channel itself.
+`hypothesis`. The parent ledger claim [[social-media-lowers-protest-coordination-costs]] is contested. It records that the Chinese study finds news of events elsewhere doing the work and the Russian study finds coordination, and it suggests restating the claim as diffusion if spread keeps appearing without higher turnout. No ledger claim grades the channel itself. What each near-test changes: the Iran study leans against the claim, because calls went with larger same-day crowds while the nearby-video term, treated as a control, was weak ([[kadivar-2024-online-calls-iran]], Key findings, Table 1, pp. 20-21); it does not decide it, because its outcome is crowd size, not first protest, and its report term is not posts reaching the place. The Chile result supports the 7-day window but is about news of repression, not protest elsewhere ([[castro-2022-deterrence-or-defiance]], Key findings, Table 3). The two Belarus studies and the India study bear on the rivals and on who posted or how near the protest was, not on reports against calls ([[grechanaya-2026-belarus-telegram-leaders]]; [[mateo-2022-belarus-pre-existing-networks]]; [[miner-2026-farmers-protest-diffusion]]). None codes posts as reports or calls, so the grade stays `hypothesis`.

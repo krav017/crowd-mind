@@ -17,12 +17,23 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-14
   notes:
     - "Re-opened 2026-12-14: Crossref (Nature Communications 15, 7629, 2 September 2024, six authors, no update relation), OpenAlex abstract (five preregistered experiments, N = 2,215, is_retracted false) and the publisher full text: 57%, 64%, 69%, 81%, 85% and 86% by format; 86%, 83% and 72% in Experiment 2; 2,215 recruited and 41,313 unrecruited; base-rate effects 7.2 and 5.8 points; 27.2 points on fakes in Experiment 3. Diel 2024 abstract re-opened at OpenAlex (56 papers, pooled detection not significantly above chance). Critique search: none. No 7-word run shared with the abstract."
+redteam_r7:
+  date: 2026-12-20
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.1038/s41467-024-51998-z (six authors; Nature Communications 15, 7629; 2 September 2024; no update-to or correction record)."
+    - "https://api.openalex.org/works/doi:10.1038/s41467-024-51998-z (not retracted; citing works screened by title; no reply or critique found; later independent work points the same way)."
+    - "PMC11368926 full text (NCBI efetch): 2,215 participants, 41,313 responses; group sizes 501, 302, 1,006, 206, 200; accuracy 57%, 64%, 69%, 81%, 85%, 86%; 86%, 83% and 72% in Experiment 2; 7.2 and 5.8; 27.2 for fabricated video with audio; AsPredicted preregistration; Prolific. All match the note."
+  checked:
+    - "evidence_type, access open and independence_group fit. 7-word shingle check against the full text: no shared run. The pointer at frontier/review.md:632 to the Diel 2024 text figure, 52.00% (37.42 to 65.88), matches that abstract, re-opened."
+  fixes: []
 ---
 ## Thesis
 People are better at telling a real political speech from a fake one when they can hear and see it than when they only read the words. Detection rests more on how a speech sounds and looks than on what it says. Fakes voiced by a strong text-to-speech system are harder to catch than the same fakes voiced by a human actor. Changing the share of fakes, without telling people, did not change overall accuracy.

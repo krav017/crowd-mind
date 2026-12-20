@@ -17,12 +17,25 @@ independence_group: hannover-tourette-clinic
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: the Conelea critique was described from its title only; its two concrete objections, readable on the OpenAlex record, are now stated. Registry and follow-up numbers re-confirmed"
+redteam_r7:
+  date: 2026-12-20
+  verdict: pass
+  auditor: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.1093/brain/awab316 (four authors; Brain 145(2), 476-480; online 23 August 2021; CC BY-NC; no update-to)."
+    - "Crossref for the Conelea letter 10.1093/brain/awac028 (nine authors, Brain 145(4), e18-e20) and the reply 10.1093/brain/awac029 (e21-e23). Martino 10.1111/ene.15611 (Müller-Vahl and Fremer among authors, as the note says) and Hartung 10.1002/mdc3.70384 abstracts re-read; figures match."
+    - "OpenAlex: not retracted; 145 citing works screened by title; only the known exchange and critiques."
+    - "Open full texts read, which the note did not use: the article (PMC9014744) and the reply (PMC9129092). Neither contradicts a sentence in the note. The article gives no patient count, so the note's 'no patient count is given here' stands."
+  checked:
+    - "evidence_type primary-study, access open, independence_group hannover-tourette-clinic fit. 7-word shingle check against the abstract and the full text: no shared run."
+  fixes: []
+  librarian_request: "Read both open texts and add, with locators: the channel launched 21 February 2019 and the first clinic patient came about 3 months later, in May 2019; all patients said they watched the videos before or during symptom onset; the authors rule out pandemic worsening of pre-existing Tourette syndrome and call lockdown social media use a possible reinforcing factor. From the reply: 32 patients analysed, with about equal numbers of each sex, against the roughly 9 to 1 female share reported elsewhere; an added Tourette diagnosis in 47% (unpublished data); maintaining factors in 97%."
 ---
 ## Thesis
 A wave of tic-like behaviour among German teenagers was not Tourette syndrome. The authors call it the first mass sociogenic illness spread only through social media, with no shared physical place. They propose the name "mass social media-induced illness".
