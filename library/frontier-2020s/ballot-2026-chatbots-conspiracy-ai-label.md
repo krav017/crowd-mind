@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -40,6 +40,19 @@ librarian_fix_r6s:
     - "Figure 3 (participant flow) is an image; the split of the 554 across the three arms and the arm of each excluded person were not read. Supplementary tables not opened."
     - "The OSF registration was not opened."
   wording_check: "Script check of the body and this block against the PMC full text and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.crossref.org/works/10.1038/s41598-026-66242-5 (HTTP 200): title, four authors, Scientific Reports 16, 25692, online 17 Aug 2026; no update notice."
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-66242-5 (HTTP 200): W7160496334, not retracted."
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13482579 (HTTP 200): Results, Discussion limits, Methods (design, participants and recruitment, procedure), data availability."
+  checked:
+    - "OSF preregistration (osf.io/yf6qs); Qualtrics; US and UK Prolific, filters for deception studies, chatbot experience and negative COVID-19 vaccine attitude; 876 recruited, 754 completed, 554 final, target 546; midpoint and summary screen-outs; three rounds with Claude Sonnet 4.0; human-like rewrite in both arms; three cover identities, backstories, delays, spelling mistakes, office hours; admit-if-asked instruction; doubters replaced."
+    - "Source attribution: 13.76 (d = 0.87), 5.88 larger than AI label (95% CI 2.58-9.17 in size, d = 0.30); n = 87 doubters excluded; no difference in prior belief, age, education; gender differed; effect held with gender controlled. Conversion: 12% vs under 1%, NNT 9."
+    - "Limits: third limitation on the screen-out; demographics and prior confidence only; process measures after the chat; less polite rewrite, judged unlikely to matter given Boissin."
+    - "Own words: 0 shared 7-token runs against PMC text and OpenAlex abstract. evidence_type primary-study, access open (CC BY): right."
 ---
 ## Thesis
 Debating a COVID-19 conspiracy theory with a language model lowers belief in it. The effect is larger when people think the partner is human, so the machine label is not what makes it work. The human-label result comes from people who did not voice doubt about the label; those who did were excluded.

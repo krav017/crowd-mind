@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -42,6 +42,18 @@ librarian_fix_r6s:
     - "The time spent in the conversation by arm is stated in words only; no figure was found for it."
   sweep_figures: "All F1-2 figures were found. One locator differs: the message counts (3.4 against 3.0) are in the main text, last paragraph of the results section on intent disclosure, not in SI C.7."
   wording_check: "Script check of the body and this block against the arXiv HTML full text: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://export.arxiv.org/api/query?id_list=2611.36730,2608.11794,2505.00036 (HTTP 200): 2608.11794 v1 of 12 Aug 2026 is the only version; two authors."
+    - "https://arxiv.org/html/2608.11794v1 (HTTP 200): main text, discussion and limitations, data availability, SI A to C incl. B.3, C.4, C.6 (Table S11), C.7 (Table S14)."
+  checked:
+    - "Prolific UK, quotas for sex, age, party; fielded 26-31 July 2026; n = 509, 494, 497; two to six rounds, two required; gpt-5.6-terra via own server that never received the condition (B.3); framed as outreach from a campaign; Hackenburg prompt; 60 issues chosen for relatively strong effects; OSF preregistration and data links named."
+    - "C.4: 98% control and 99% T1 and T2 chose AI chatbot; recall 97.8% (483/494), 79.1% (393/497); 29.5% (150/509) of controls recalled a label never shown."
+    - "Results: T1-control 0.06, 90% CI -1.97 to 2.08, bound 3.7 (d = 0.15), p TOST .002; T2-T1 -6.83 (-9.26 to -4.40); T2-control -6.77 (-9.19 to -4.36), d = 0.25; negative for all 60 issues; 3.4 vs 3.0 messages and more time (main text, as the fix block says); persuasion knowledge b = 0.71 on 7 points; anger n.s. Table S14 complier -8.57 (SE 1.73), not preregistered."
+    - "Caveats on feeds, choice to engage, package, one prompt on one model, repetition, deployer honesty all found in the discussion. Own words: 0 shared 7-token runs. evidence_type primary-study, access open: right."
 ---
 ## Thesis
 In a direct chat, a prominent label saying the partner is an AI did not change how much the chatbot persuaded. Adding a statement of what the chatbot was trying to do cut its effect by about half. The first result has a narrow reach: almost everyone in the unlabelled arm already took the partner for an AI, so the label told them nothing new.

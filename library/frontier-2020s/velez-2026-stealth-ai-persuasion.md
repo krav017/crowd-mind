@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -45,6 +45,19 @@ librarian_fix_r6s:
     - "Figures A2 to A9 were read through their captions only."
   sweep_figures: "All F1-1 and E2-1 figures were found at the places named."
   wording_check: "Script check of the body and this block against the arXiv HTML full text: no shared run of 7 or more tokens. The one quote has six words."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://export.arxiv.org/api/query?id_list=2611.36730,2608.11794,2505.00036 (HTTP 200): 2611.36730 v1 of 26 Nov 2026 is the only version; three authors."
+    - "https://arxiv.org/html/2611.36730v1 (HTTP 200): main text, footnotes 9-11, Materials and Methods incl. payment, pre-registration and deviations, Tables A7 and A9, Appendix H with Table A2, bibliography."
+  checked:
+    - "Registration 6 August 2026 after randomization (4 August) and before outcomes; six deviations; deviation 1 (digest story 9 Sept, starters 16 Sept); deviation 3 check run about eleven hours after the endline opened, ratio 2.40 (1.93-2.97)."
+    - "Delivery: one-third after five weeks, 60% total, 40% never; 3.4% of treatment conversations (Discussion); Table A7: 0.444 of 1,422, 1.212 per person, other arms 0.009 and 0.008."
+    - "CACE: 51 points, 0.068 (SE 0.035, 0.000-0.136), 0.094 scale points, against 0.36 SD / 0.49 points; dose 1.87 vs 0.78, -0.003 (SE 0.021); Table A9 within 24 h 0.099 (0.035), N = 623, CACE 0.14 (0.05); 7 days 0.059 (0.021), N = 1,834, CACE 0.087 (0.030); footnote 10 non-causal warning; footnote 11 median 54 vs 212 words (Fig. A9)."
+    - "Weekly: -0.020 to 0.023 (SEs 0.017-0.020, N 2,328-2,668); pure control -0.020 to 0.026. Pilot: 4,423 assigned 21-29 July 2026; 0.168 (0.037, N = 2,922); 0.101 (0.040, N = 2,504); endline 0.03 not significant; not preregistered. Evaluation: 0.128, 0.120, -0.113, N = 2,052; trust 0.026 and messages -4.0 n.s. 'click' absent from the paper text."
+    - "Velez cites Chen et al. 2026 [11] and Hackenburg et al. 2025 levers [7]. Quote 'Our chatbot struggled at both steps' is six words. Own words: 0 shared 7-token runs against the HTML text and arXiv abstract. evidence_type large-preregistered, access open, group broockman-kalla: right."
 ---
 ## Thesis
 A chatbot that quietly argues one side, inside ordinary daily use, barely moves opinion. The same chatbot moves opinion a lot when people are put into one openly persuasive chat. Survey experiments therefore measure what a chatbot can do once a persuasive talk happens, not how often such talks happen in real use. The authors name two failures of the covert route, not one: few people received the message, and a brief mention moved those who did receive it only a little.

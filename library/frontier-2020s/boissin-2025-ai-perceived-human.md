@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -41,6 +41,18 @@ librarian_fix_r6s:
     - "Supplementary Information not opened: the coding rule behind the 45%, 21% and 34% and the interface details are there."
     - "The OSF data deposit and the preregistration were not opened."
   wording_check: "Script check of the body and this block against the PMC full text and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.crossref.org/works/10.1093/pnasnexus/pgaf325 (HTTP 200): title, five authors, PNAS Nexus 4(11), pgaf325; no update notice."
+    - "https://api.openalex.org/works/doi:10.1093/pnasnexus/pgaf325 (HTTP 200): W4415222261, not retracted."
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12578366 (HTTP 200): whole brief report incl. Materials and methods and data statement."
+  checked:
+    - "Preregistered, N = 955; GPT-4o; two-round chat; 0-100 confidence before and after; 'expert' called implicitly human; interface built to keep a human partner plausible; Lucid 8,274 recruited, 1,997 completed; exclusions; 506 and 449; attrition 47.50% vs 42.69%; null holds under no-effect imputation; OSF doi 10.17605/OSF.IO/WYVXF."
+    - "Results: all ps > 0.25; 10 points (11.81%) vs 5 points (5.96%), b = 5.11 (2.75-7.48); post hoc Bayes factor; 45%, 21%, 34% in the expert arm; null holds controlling for or dropping AI suspecters; post-treatment caveat stated by authors; lexical diversity lower in AI arm, no difference in syntax, epistemic markers or argument connectives. No follow-up reported."
+    - "Three of five authors (Costello, Rand, Pennycook) are the costello-2024 authors. Own words: 0 shared 7-token runs. evidence_type, access, group pennycook-rand-ai-dialogues: right."
 ---
 ## Thesis
 The belief drop after a debunking chat did not depend on telling people the speaker was an AI. The authors conclude that the content of the message does the work, not the label on the messenger. The test is weaker than the title suggests: the other label was "expert", and under it fewer than half of participants wrote as if their partner was a person.

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: lewandowsky-bristol
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -55,6 +55,25 @@ librarian_fix_r6s:
     - "The GitHub repository with data and stimuli was not opened; only the link in the article was read."
     - "The sweep wrote that the research team wrote the stimuli. The article says the Skeptical Science blog team created them and that co-author Cook prepared them; the note follows the article."
   wording_check: "Script check of the body and this block against the PMC full text and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.crossref.org/works/10.3758/s13421-019-00948-y (HTTP 200): title, four authors, Memory & Cognition 47(8), 1445-1456; updated-by correction 10.3758/s13421-019-00965-x of 2019-08-01."
+    - "https://api.crossref.org/works/10.3758/s13421-019-00965-x (HTTP 200): correction, 48(1), 171."
+    - "https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y (HTTP 200): W2951296833, not retracted, 173 citing works."
+    - "https://api.openalex.org/works?filter=cites:W2951296833,title.search:replication|comments (HTTP 200): one hit, a comment on Constantino et al. 2022."
+    - "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:31372845 (HTTP 200): correction text, Fig. 1 intervals and lines omitted in production."
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6823293 (HTTP 200): full text incl. Methods, Tables 1-3, Results, SEM, Discussion, Appendix A, footnotes 1-4, Author Note."
+  checked:
+    - "Methods: Skeptical Science team created posts and comments; ten unique fictitious identities per thread; uniform threads; civility; Table 1 word counts 888 and 989-999; three comprehension items; no reading time limit; Author Note says J.C. prepared stimuli; GitHub link."
+    - "Sample: Qualtrics 2014, 400 contracted, 403 records, 10 dropped, 393 (198 men, 195 women, mean age 46), cells 91-102, 183 careful readers at 100-1,800 s. No preregistration term in the text."
+    - "Table 3 means (47.8, 63.5, 64.7, 48.1; 3.10, 3.46, 3.44, 3.05); F(1,389) = 50.44, eta .115; F = 10.75, eta .027; AGW F = 14.28 and 1.59; careful readers F(1,179) = 6.58; SciCons F(1,388) = 12.96 and 4.56 with Bayes reversal; Unaffected M = 3.02."
+    - "SEM: reflected reader consensus; no direct comment effect; indirect b = .09, p = .001; 7.7%; footnote 4: 16.64 points, .74 SD, .13 scale points. Computed 15.7, 0.36 and 0.39 re-derived."
+    - "Discussion open questions on dissent and hidden base rates; self-report limit. Own words: 0 shared 7-token runs in body against PMC text and OpenAlex abstract. evidence_type primary-study, access open (CC BY), group lewandowsky-bristol: right."
+  notes:
+    - "The librarian_wording_r6 'before' entry records removed text that shares a 9-token run with the abstract. It is a change record, not note text; left as is."
 ---
 ## Thesis
 Comments under a blog post change how many other readers a person thinks agree with the post. They also change how much the person backs the post. In the full sample the comments did not move climate attitudes directly. The paper's route from comments to climate attitudes is a small indirect path through perceived reader agreement, estimated in a mediation model.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: broockman-kalla
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_fix_r6s:
   date: 2026-12-19
   agent: librarian
@@ -40,6 +40,21 @@ librarian_fix_r6s:
     - "OSF preregistrations and the Dataverse replication set (doi 10.7910/DVN/TGKINF) not opened."
     - "The sweep gave Study 1 as N = 5,198; that is the arXiv figure. The version of record prints 5,150."
   wording_check: "Script check of the body and this block against the version-of-record text, the arXiv HTML and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.crossref.org/works/10.1017/xps.2026.10032 (HTTP 200): title, six authors, JEPS pp. 1-14, online 4 June 2026, no volume, CC BY 4.0, no update notice."
+    - "https://api.openalex.org/works/doi:10.1017/xps.2026.10032 (HTTP 200): W7163591993, gold OA, not retracted."
+    - "https://api.openalex.org/works?filter=cites:W7163591993 (HTTP 200): 23 works, titles screened; none a replication or critique by title."
+    - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/AB0627A88FEBF023094B8A373F64ECA2/S2052263026100323a.pdf/div-class-title-a-framework-to-assess-the-persuasion-risks-large-language-model-chatbots-pose-to-democratic-societies-div.pdf (HTTP 200): 14 pages, all with text; read pp. 1-13."
+    - "https://arxiv.org/html/2505.00036v1 and https://export.arxiv.org/api/query?id_list=2611.36730,2608.11794,2505.00036 (HTTP 200): v1 of 29 April 2025, only version."
+  checked:
+    - "p. 1 badges; pp. 4-5 Study 1: N = 5,150, four arms, Claude 3.5 Sonnet as human and as AI, canvassing-based prompts, median 4 turns 98.5 words and 5 turns 258 words, 3-minute teacher video, three-item index, 3,412 at five weeks, OSF link; p. 6: 0.363 (0.027), 0.206 (0.032), 0.349 (0.031), 0.196 (0.038), p = 0.601 and 0.758; self-label 0.00 (0.033) and 0.018 (0.038), Table A.6."
+    - "pp. 6-7 Study 2: N = 5,267, three issues, 30-60 s ads, Claude 3.7 Sonnet, one item, 0.059 (0.025, p = 0.018) continuous, 0.001 (0.010, p = 0.896) binary. p. 8: about 13 and 5 points. pp. 8-9: 12 experts, median 14%, minimum 1%, $50 per 1,000, $100 per vote, 42 million and 21,000."
+    - "pp. 9-10: $199.74, 53 conversations, $0.05, $3.77, $75; $96.35, $168, 102 and 73, $2.59, $52; Prolific $2.39, $48 at 5 points; 110,000 and 5,500; 8,253 saw the paid ad; 130 million, 1.1 million, 57,000; footnote 7 upper bound. pp. 11-12 limitations as listed. p. 13 Dataverse doi. Computed 0.57, 0.56, 0.9%, 1.2% re-derived."
+    - "arXiv v1: N = 5,198; 55 conversations; $3.68 and $74; $2.64 and $53, as the note records. Own words: 0 shared 7-token runs outside titles. Velez cites this paper [11]. evidence_type large-preregistered fits the two registered experiments of about 5,200 each; group broockman-kalla matches the linked notes; access open."
 ---
 ## Thesis
 To judge the persuasion risk of chatbots, count two steps: whether a message reaches a person, and whether it then moves them. When exposure is forced, a chat with a language model shifts policy attitudes about as much as a human-made video or campaign ad, right away and five weeks later. Reaching people is the hard step. Paid adverts that invited people to chat produced few conversations. The authors conclude that chatbots do not yet give a clearly larger capacity for mass persuasion than existing campaign methods.

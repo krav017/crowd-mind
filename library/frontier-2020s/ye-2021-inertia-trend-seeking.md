@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: groningen-social-diffusion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -47,6 +47,23 @@ librarian_fix_r6s:
     - "Which four trials were left out of model fitting: the table marks them in red, which the extracted text does not show."
     - "Supplementary Figure 2 (the per-trial curves) was not read by eye."
   wording_check: "Script check of the body and this block against the PMC full text, the supplement and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://api.crossref.org/works/10.1038/s41467-021-25953-1 (HTTP 200): title, seven authors, Nature Communications 12, 5698; no update notice."
+    - "https://api.openalex.org/works/doi:10.1038/s41467-021-25953-1 (HTTP 200): W3197526462, not retracted."
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8481279 (HTTP 200): Results (experiment), Methods (game, bots, reward, data cleaning, parametrisation)."
+    - "https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-021-25953-1/MediaObjects/41467_2021_25953_MOESM1_ESM.pdf (HTTP 200): 35 pages, text layer on all; read Supplementary Note 1 (pp. 3-4) and Supplementary Table 1 (p. 32)."
+  checked:
+    - "Main text: 180 recruits, 8-10 per group, 32 dropouts, 148 played; 2, 3 or 4 bots (17, 25, 33%) for 12 seats; 16 of 20 full diffusion at some point; 15 explosive; 3 delayed; 99 players (67%) y <= 0.046; 36% and 31%; 4 trials removed, 119 regulars in 16 trials; robustness check with all 20 (Supplementary Fig. 4)."
+    - "Supplementary Note 1: dropout bots copy the majority and pick the status quo on a tie; 32 dropouts; 3 stubborn players; 2 of 3 trials reversed, the third ended about 50-50."
+    - "Supplementary Table 1 re-tallied by row: 2 bots 6 of 7, 3 bots 4 of 6, 4 bots 6 of 7; non-diffusion trials 1, 2 (3 bots), 12 (4 bots: 3 dropouts, 2 missed), 20 (2 bots: 10 regular, 0 dropout); stubborn in trials 14, 16, 18; humans per group 5 to 10; column sums 148 and 32. 3 of 7 two-bot groups ending on the alternative follows."
+    - "Own words: 0 shared 7-token runs against PMC text, supplement and OpenAlex abstract. evidence_type, access and group (same value as mlakar-2026) right."
+  fixed_in_place:
+    - "Key findings, line 'A minority of \"explorers\" tried the alternative early' changed to 'Some players, whom the paper calls \"explorers\", tried the alternative early'. The paper classes 85 of 138 regular players (Results) and 74 of 119 (Methods, parametrisation) as explorers, a majority; the quantifier was false and is cut. Pre-dates the r6s fix."
+    - "Replication and critique: 'should share its independence group' changed to 'shares its independence group'; mlakar-2026 frontmatter already carries groningen-social-diffusion."
 ---
 ## Thesis
 Two habits of individuals shape how a convention flips. Inertia keeps people on their current choice and delays take-off. Trend-seeking makes people follow a visible shift, so the flip is explosive once it starts.
@@ -63,7 +80,7 @@ Added 2026-12-19 from the full text (PMC8481279 through NCBI efetch) and the Sup
 ## Key findings
 - In 16 of 20 groups the regular players all moved to the alternative at some point. In 15 of those the switch was explosive (Results). This is not the same as the group ending on the alternative: see the bullet on stubborn players.
 - Three groups showed a long delay before a rapid switch. Some groups never switched, including one shown with a 25% bot minority.
-- 99 of 148 players (67%) almost never switched. A minority of "explorers" tried the alternative early.
+- 99 of 148 players (67%) almost never switched. Some players, whom the paper calls "explorers", tried the alternative early.
 - Choosing a strategy in the previous round raised the chance of choosing it again by 36%. A trend in the rest of the group raised the chance of following it by 31%.
 - **Outcomes by number of committed bots** (Supplementary Table 1, PDF p. 32; the table lists each trial, and the totals here are counted by this note). 2 bots of 12 (17%): diffusion in 6 of 7 groups. 3 bots (25%): 4 of 6. 4 bots (33%): 6 of 7. Total 16 of 20. The rate does not rise with the number of bots. With 6 or 7 groups per level, the data cannot separate the three levels.
 - **The four groups without diffusion** (same table): two with 3 bots, one with 4 bots and one with 2 bots. The 4-bot group had three dropouts and two people who missed many rounds. The 2-bot group had ten humans and no dropout.
@@ -71,7 +88,7 @@ Added 2026-12-19 from the full text (PMC8481279 through NCBI efetch) and the Sup
 - In the fitted model, diffusion is assured above a 25% committed share, and can still happen below it if enough people are trend-sensitive.
 
 ## Replication and critique
-No retraction in OpenAlex. No replication or critique found. The human sample is small: 20 groups of 8 to 10 recruits, with 5 to 10 humans actually playing in each (Supplementary Table 1). The committed players were bots, not people, and dropouts were replaced by majority-copying bots. The paper was built to fit a model, not to estimate a threshold. Its supplement gives the outcome of every trial, but with 6 or 7 groups per bot level the rates per share (6 of 7, 4 of 6, 6 of 7) are too coarse to locate a tipping point, and three of the 2-bot successes did not last. It is from a lab unrelated to [[centola-2018-tipping-points]], used real money and a different game, and still saw committed minorities of 17% to 33% start a full switch among regular players in most groups. [[mlakar-2026-consistent-minorities-tipping]] comes from the same group and should share its independence group. Compare [[andreoni-2021-social-tipping]], where costly deviation blocked change.
+No retraction in OpenAlex. No replication or critique found. The human sample is small: 20 groups of 8 to 10 recruits, with 5 to 10 humans actually playing in each (Supplementary Table 1). The committed players were bots, not people, and dropouts were replaced by majority-copying bots. The paper was built to fit a model, not to estimate a threshold. Its supplement gives the outcome of every trial, but with 6 or 7 groups per bot level the rates per share (6 of 7, 4 of 6, 6 of 7) are too coarse to locate a tipping point, and three of the 2-bot successes did not last. It is from a lab unrelated to [[centola-2018-tipping-points]], used real money and a different game, and still saw committed minorities of 17% to 33% start a full switch among regular players in most groups. [[mlakar-2026-consistent-minorities-tipping]] comes from the same group and shares its independence group. Compare [[andreoni-2021-social-tipping]], where costly deviation blocked change.
 
 ## What it changes in the map
 It is the first independent human experiment in which committed minorities overturn an established convention. It supports "a committed minority well under half can flip a convention" and shows that the flip is not guaranteed at 25%: 4 of 6 groups at that level. It also shows that one human who never moves can undo a switch that bots started.

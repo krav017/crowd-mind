@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_fix_r6s:
   date: 2026-12-19
   agent: librarian
@@ -42,6 +42,24 @@ librarian_fix_r6s:
   independence_note: "Left empty. The author is first author of shen-2021-self-censorship, which has no group either; the two papers use different data and questions. If the library wants them grouped, both notes need the same value."
   evidence_type_note: "primary-study chosen although the experiments are preregistered and pooled N is 5,165: the headline result is the reverse of the registered hypothesis and rests on ratio estimates. A reviewer may prefer large-preregistered."
   wording_check: "Script check of the body and this block against the version-of-record text, the appendix, the README and the OpenAlex abstract: no shared run of 7 or more tokens."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: minor
+  opened:
+    - "https://api.crossref.org/works/10.1017/psrm.2025.10040 (HTTP 200): title, one author, PSRM 14(3), 946-966, online 15 Aug 2025, print July 2026, CC BY-NC-SA 4.0, no update notice."
+    - "https://api.openalex.org/works/doi:10.1017/psrm.2025.10040 (HTTP 200): W4413382505, not retracted, 2 citing works."
+    - "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/32E2A545BFF5132B3DCAB4E2114447AF/S204984702510040Xa.pdf/div-class-title-the-effects-of-forced-versus-selective-exposure-to-propaganda-in-china-div.pdf (HTTP 200): 21 pages with text; read pp. 946-964 for the cited places."
+    - "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS204984702510040X/resource/name/S204984702510040Xsup001.pdf (HTTP 200): 24 pages; read A.2.1, Tables A1, A7, A8, A9, A14."
+    - "https://dataverse.harvard.edu/api/datasets/:persistentId/?persistentId=doi:10.7910/DVN/E3LCFC (HTTP 200): CC0 1.0, 14 files. https://dataverse.harvard.edu/api/access/datafile/11765627 and .../11765624 (HTTP 303 then 200): Combined.R and README read as text."
+  checked:
+    - "Footnote 1 EGAP; footnote 2 reverse hypothesis not registered; p. 951 H1; pp. 952-953 Gaines-Kuklinski three groups, formulas, footnote 3, firm, registered members, one survey per person, 2019-2021; p. 953 two-plus-one sentence and Figure 2 caption 'Two News'; A.2.1 false screen-out threat, withdrawn, and the two-title prompt."
+    - "Table 1 (p. 955) topics and controls; p. 956: about 800 per survey, 8 of 12 items in PCA; Table A1: 830, 833, 875, 911, 825, 891, N 5165, age share 0.818. p. 957: 0.171, 0.460 (p < 0.01), -0.054, gap 0.514. Table A7: SEs 0.028, 0.056, 0.043; forced 0.152-0.230 in five surveys and 0.004 in S6; non-selector 0.278-1.506 all significant; selector -0.294*** to 0.163; S3 1.506 (0.391)."
+    - "Combined.R comments lines 117, 264, 337: 1,220, 1,254, 1,512, 1,179; 2,691 in choice; share 0.562; identity 0.562 x -0.054 + 0.438 x 0.460 = 0.171 holds. Table A8 pooled signs (female -, age<=30 -, income -, CCP +, interest +, news +). Table A9 combined: 0.395 (0.060) vs -0.069; 0.334 vs 0.170. Table A14: 0.471/0.319, 0.496/0.292, S3-S6 n.s. pp. 960-961 falsification; p. 963 repetition and attention 'mixed'."
+    - "Own words: 0 shared 7-token runs outside the title. evidence_type primary-study is defensible (registered, but headline reverses H1); access open; group empty as stated."
+  fixed_in_place:
+    - "Method, Sample locator '(p. 956; appendix Table A1)' changed to '(pp. 952-953, 956; appendix Table A1)': the 2019-2021 span, the firm, registered members and one survey per person are on pp. 952-953."
+    - "Replication and critique, Ratio estimates: 'Where the dividing share is small the estimate swings:' changed to 'Such estimates can swing widely:'. The per-survey selector share is not printed and was not read, so the claim that Survey 3 had a small dividing share was not traceable; the cut keeps only the printed 1.506 (SE 0.391)."
 ---
 ## Thesis
 In six survey experiments in China, a state propaganda article raised pro-regime attitudes when people were made to read it. The whole gain came from the kind of person who, given a choice, picks a different article. People who chose the propaganda article were not moved by it. The author's explanation is rationalisation: a reader who has no choice persuades themselves that the reading was worth it.
@@ -53,7 +71,7 @@ Version of record and online appendix read on 2026-12-19. Page numbers are the j
 - **The menu.** The prompt shown to the choice group, as given in appendix A.2.1, says the titles of two articles follow and asks the reader to pick one. The caption of Figure 2 also speaks of two. One sentence on p. 953 describes two propaganda titles and one other. This note cannot settle the count; either way the menu was short.
 - **Selectors and non-selectors.** A selector is someone who picks the propaganda article when offered the choice; a non-selector picks the other one. The label comes from the logged choice, not from a stated preference, which footnote 3 rejects as unreliable. The choice is seen only in the self-selection group. So the two effects are worked out at group level (p. 952): the selector effect is the self-selection group's mean minus the forced-control mean, divided by the share who chose propaganda; the non-selector effect is the forced-propaganda mean minus the self-selection mean, divided by one minus that share.
 - **How "forced" was made** (appendix A.2.1). People in the forced groups were told to read with care, that they would have to summarise the article, and that a wrong summary would screen them out. That threat was false and was withdrawn at the end. The choice group got no such warning. So the forced arms differ from the choice arm by a threat and a task as well as by the lack of choice.
-- **Sample** (p. 956; appendix Table A1). Six online surveys run between 2019 and 2021 by a Chinese survey firm among its registered members, each person in one survey only. Sizes: 830, 833, 875, 911, 825 and 891, or 5,165 pooled. About 82% were aged 30 or under. The author says the samples are not nationally representative.
+- **Sample** (pp. 952-953, 956; appendix Table A1). Six online surveys run between 2019 and 2021 by a Chinese survey firm among its registered members, each person in one survey only. Sizes: 830, 833, 875, 911, 825 and 891, or 5,165 pooled. About 82% were aged 30 or under. The author says the samples are not nationally representative.
 - **Articles** (Table 1, p. 955). Three state-media propaganda pieces, each used in two surveys: on United States sanctions against Chinese and Hong Kong officials, on postponing Hong Kong's elections, and on a campaign against food waste. Controls: a science story about Venus in surveys 1 to 3, and stories from commercial outlets in surveys 4 to 6.
 - **Outcome and timing** (pp. 953, 956). Pro-regime attitudes: the first principal component of 8 of 12 survey items on trust, satisfaction and related views. It was measured in the same session, straight after reading. One exposure, no follow-up.
 - **Registration** (footnotes 1 and 2). The experiments were registered on EGAP. The registered first hypothesis said propaganda would work less well on non-selectors. The result is the reverse, and the author notes that the reverse hypothesis was not registered.
@@ -81,7 +99,7 @@ No correction or retraction: Crossref shows no update notice and OpenAlex marks 
 
 Limits, from the full text and appendix:
 
-- **Ratio estimates.** The selector and non-selector effects are group differences divided by a share. They are not observed for any person. Where the dividing share is small the estimate swings: the non-selector effect in Survey 3 is 1.506 with a standard error of 0.391 (Table A7).
+- **Ratio estimates.** The selector and non-selector effects are group differences divided by a share. They are not observed for any person. Such estimates can swing widely: the non-selector effect in Survey 3 is 1.506 with a standard error of 0.391 (Table A7).
 - **More than choice differs.** The forced arms carried a false threat of being screened out and a summary task (appendix A.2.1), and forced readers read more accurately in two surveys (Table A14). Closer reading, not lost freedom, may explain part of the larger effect. The author calls the attention evidence mixed (p. 963).
 - **Against the registered hypothesis.** The main result reverses the registered prediction (footnote 2).
 - **Honest answers.** Respondents in China may overstate regime support. The author argues against this at length (pp. 960-961) but cannot rule it out.

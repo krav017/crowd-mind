@@ -24,3 +24,14 @@ Stale citers (theorist):
 - frontier-collective-intelligence-and-forecasting.md:125, 126, 128, Abels sub-bullet ("Neither has a human panel of equal size" false for Abels); advisory searches at 119, 123.
 - Dim popularity omission: frontier-retail-investors-and-social-finance.md:145; review.md:467; hypothesis-finfluencer-audience-ignores-accuracy.md:64, 90 ("disputes the premise, not the claim" no longer holds).
 - frontier-feeds-and-polarization.md:171 "(these two details are not yet in the note)" now false; cite allcott-2024 Key findings.
+
+## S1a (L1 notes), 2026-12-20: 8 of 8 verified
+lewandowsky-2019, ye-2021, velez-2026, rauchfleisch-2026, ballot-2026, boissin-2025, chen-2026 (new), shen-2025 (new). In-place fixes: ye "A minority of explorers" -> "Some players, whom the paper calls explorers" (85 of 138 regular players; librarian second key requested in L5), ye independence wording; shen locator pp. 952-953, 956; shen "swing" line narrowed.
+Stale citers (theorist unless noted):
+- Lewandowsky (ten fictitious identities per thread; N = 393; about 16 points on a 0-100 perceived-share item; indirect path only, no total effect on attitudes): hypothesis-synthetic-majority-perception.md:86, 96, 142; review.md:534; frontier-generative-ai-and-synthetic-crowds.md:223; map/7-media-digital-crowds/ai/synthetic-consensus.md:71; frontier-misinformation-and-correction.md:198 optional.
+- Ye (by bot count 6/7, 4/6, 6/7; regulars all switched at some point in 16 of 20; 3 of 7 two-bot groups later reversed or split): hypothesis-identity-tags-block-tipping.md:72, 118 (A1: rate at 25% is 4 of 6); hypothesis-synthetic-majority-perception.md:88; review.md:520; frontier-generative-ai-and-synthetic-crowds.md:215; ledger committed-minorities-flip-conventions.md:75 (skeptic).
+- Velez (two failures, reception and acceptance; complier estimate 0.068 against 0.36 overt): review.md:494; frontier-generative-ai-and-synthetic-crowds.md:194, 227, 233; hypothesis-ai-persuasion-attention-cap.md:67.
+- Rauchfleisch (98% of the unlabelled arm took the partner for an AI; authors say it does not reach feeds): review.md:499; hypothesis-synthetic-majority-perception.md:89; frontier-generative-ai-and-synthetic-crowds.md:206, 236; hypothesis-ai-persuasion-attention-cap.md:68, 123.
+- Boissin (label was "expert"; 45% of that arm wrote as if to a human) / Ballot (87 doubters excluded): frontier-generative-ai-and-synthetic-crowds.md:217; review.md:500; hypothesis-ai-persuasion-attention-cap.md:68, 123.
+- Chen 2026 (paid Meta ad: 73 two-statement chats among 8,253 viewers, about 0.9%): hypothesis-ai-persuasion-attention-cap.md:132 false.
+- Shen 2025 (self-selection arm logged; selector share 56%; effect over all offered about -0.03 against forced 0.171): hypothesis-ai-persuasion-attention-cap.md:70, 75 false; :83 may cite the note.
