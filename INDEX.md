@@ -52,8 +52,8 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
-- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · draft
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
+- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
 
 **norms**
 
@@ -173,7 +173,7 @@ Map of every note, by branch and by type. Links are file slugs.
 **vigilance-wisdom**
 
 - [[epistemic-vigilance]] · Epistemic vigilance · `contested` · verified
-- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · draft
+- [[wisdom-of-crowds]] · Wisdom of crowds and its conditions · `contested` · verified
 
 ### 6-markets (18)
 
@@ -214,7 +214,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **ai**
 
-- [[ai-persuasion]] · AI persuasion · `contested` · draft
+- [[ai-persuasion]] · AI persuasion · `contested` · verified
 - [[companion-bots]] · Companion bots · `contested` · verified
 - [[synthetic-consensus]] · Synthetic consensus · `hypothesis` · verified
 
