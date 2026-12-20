@@ -5,9 +5,9 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -40,6 +40,22 @@ ledger_edit_r7:
   grade_effect: none; contested stands. No changelog row.
   run_check: 'Changed sentences against the Monsted abstract and the Dutta full text, lower-case letter-and-digit tokens: no shared run of 7 words.'
   status_note: Kept draft for the librarian countersign.
+countersign_r7:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0184148 (200): Monsted 2017 abstract rebuilt, is_retracted false.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta full text, header arXiv 2008.01273v2, 15 Feb 2021, Proc. ACM Hum.-Comput. Interact. 5, CSCW1, Article 90; sections Data Collection and Method, the random-baseline part of Results, and the limitations paragraph of Discussion read.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): Dutta record, seven authors, 2021, is_retracted false.'
+  checked:
+  - 'Monsted line: the abstract describes a controlled Twitter experiment with social bots making coordinated attempts to spread information, and finds complex contagion fits better. "Coordinated bots can spread a piece of information on Twitter" matches; no hashtag in the abstract.'
+  - 'Dutta design: Method sets time zero at first IRA contact and takes the 12-month period before and the 12-month period after (31-day months); Wilcoxon tests for before against after. Data Collection, Random Baseline of Twitter Users: 8,023 users kept after the same filters as the contacted users; Method says these users had no IRA contact, so they have no before-and-after values, and the comparison uses Kolmogorov-Smirnov tests at the 0.05 level. No step assigns users to groups at random. "12-month window on each side", "random baseline of 8,023 uncontacted Twitter users", "KS tests" and "no group was randomized" all match.'
+  - 'Fairness note, not a defect: the baseline is random in the authors'' sense. It was grown by snowball sampling from four randomly found seed accounts, then shuffled, and the Discussion says a baseline of uncontacted users on similar topics would compare better and that snowball sampling may add bias. The claim''s wording follows the authors'' label and its conclusion (behaviour, not opinion) does not depend on this.'
+  - 'Run check, body only, lower-case letter-and-digit tokens: no 7-word run with the Monsted abstract, the Dutta abstract or the Dutta full text.'
+  - 'Every supporting and opposing note is status verified on 2026-12-20: ruck-2019-ira-twitter-polls, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central. Also linked in the body and verified: ferrara-2016-rise-social-bots, monsted-2017-twitter-bots, schroeder-2026-ai-swarms.'
+  - 'Grade: contested stands. Dutta measures on-platform behaviour, not opinion or vote, without randomization.'
+  status_change: 'draft to verified; reviewer_agent librarian (second key on the skeptic edits).'
 ---
 ## Why this grade
 

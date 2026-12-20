@@ -5,9 +5,9 @@ claim: Some people forecast world events with consistent, trainable accuracy
 grade: contested
 supporting: [tetlock-2015-superforecasting, mellers-2014-forecasting-tournament, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts]
 opposing: [hauenstein-2024-teams-training]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -47,6 +47,23 @@ ledger_edit_r7:
   grade_effect: none; contested stands. No changelog row.
   run_check: 'Body against the Chang abstract and the Katsagounos full text, lower-case letter-and-digit tokens, after the edits: no shared run of 7 words.'
   status_note: Kept draft for the librarian countersign.
+countersign_r7:
+  date: '2026-12-20'
+  agent: librarian
+  verdict: pass
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): Katsagounos full text; sections 3, 3.1, 4.1, 4.3 and 5 and the abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1016/j.ejor.2020.06.042 (200): Katsagounos record, is_retracted false.'
+  - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): Chang 2016 abstract rebuilt, is_retracted false.'
+  checked:
+  - 'ledger_edit_r7 grade_effect: section 4.3 gives the Fig. 4 sAvg_mean median as slightly lower (better) for group B, -0.437 against -0.252, called preliminary evidence, with no test attached; Fig. 5 reports the bootstrap stochastic-dominance tests; the last paragraph of section 4 says RQ2 evidence was sufficient only for the whole distribution. "Only tested positive result" plus "untested Fig. 4 median" is accurate.'
+  - 'Half two, Katsagounos sentences: random allocation to two arms (section 3); 40 against 60 minutes of training, so 20 extra minutes (section 3.3, Table 2); 1 superforecaster per group, 9 against 7 (10% band) and 24 against 14 (25% band), not significant on all four metrics (section 4.3, Fig. 3). The abstract says 20 minutes of training can positively influence the number of superforecasters; the body does not support that, as the claim says. All match.'
+  - 'Half two, Chang sentence: the abstract says under one hour of training improved Brier-score accuracy by 6 to 11% over control in a four-year series. "Gave Brier scores 6 to 11% better than control across 4 years" matches.'
+  - 'Half one and the 2026-12-13 paragraph: 314 registered, 195 fully engaged (86 and 109), 14 questions, 2 confirmed in the 2% band and 38 in the 25% band (section 3, Table 1, section 4.1). No preregistration stated anywhere in the text. All match.'
+  - 'Run check, body only, lower-case letter-and-digit tokens: no 7-word run with the Chang abstract or the Katsagounos full text. Frontmatter change records quote the old wording and the opened abstract, as in earlier rounds.'
+  - 'Every supporting and opposing note is status verified on 2026-12-20: tetlock-2015-superforecasting, mellers-2014-forecasting-tournament, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, hauenstein-2024-teams-training. Also linked in the body and verified: himmelstein-2021-forecasting-forecaster-accuracy, tetlock-2005-expert-political-judgment, and the claim forecasting-accuracy-differences-persist.'
+  - 'Grade: contested stands. Under the solid rule the training half has one project, a weakening reanalysis and one unregistered outside trial with a null headline count.'
+  status_change: 'draft to verified; reviewer_agent librarian (second key on the skeptic edits).'
 ---
 ## Why this grade
 
