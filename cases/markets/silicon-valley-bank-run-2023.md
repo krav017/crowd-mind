@@ -7,10 +7,10 @@ event_date: 2023-03-10
 mechanisms: [reflexivity, threshold-models, network-degree-and-hubs, homophily, liquidity-cascades, panic-myth]
 sources: [federal-reserve-2023-svb-review, jiang-2024-bank-fragility-2023, cookson-2026-social-media-bank-run, cipriani-2024-tracing-bank-runs, brunnermeier-2009-market-funding-liquidity, kelly-2025-rushing-to-judgment, benmelech-2023-branch-density-runs, fed-oig-2023-svb-material-loss-review]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 analyst_fix:
   date: 2026-12-19
   agent: analyst
@@ -221,6 +221,18 @@ review_gate5_recheck_c:
   - Pages 48-51 of the Inspector General report rest on the skeptic's reading by eye. A librarian should open them as images and countersign.
   - The source note fed-oig-2023-svb-material-loss-review is left in draft today for the same countersign (see its review_2026_12_19c). Every location this case cites in that note was checked in the report itself and holds, so this case does not depend on the open lines.
   not_used: Appendix B of the Inspector General report (p. 48) says the Inspector General's findings reinforce the Board's own review. The case does not say this. It would support the line that the audit is an account from inside the Federal Reserve; the analyst may add it once the note is countersigned.
+analyst_fix_p8:
+  date: '2026-12-20'
+  agent: analyst
+  triage: 'HANDOFF.md W35, loose locator.'
+  opened:
+  - 'library note federal-reserve-2023-svb-review, Key findings and the review_2026_12_19c record.'
+  - 'https://www.federalreserve.gov/publications/files/svb-review-20230428.pdf (200, 4,079,524 bytes): converted to text; printed page = PDF page minus 14. Roughly 85 percent of the deposit base is on printed p. 4 only. Over 100 billion dollars more expected on 10 March is on pp. 4 and 24; telling supervisors is on p. 24.'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-20.'
+  - 'Timeline, 9 to 10 March: one sentence split in two. The expected outflow keeps pp. 4, 24; the 85% share is now cited to p. 4 alone.'
+  not_done: 'The other W35 item stays open: the SEC 8-K was not opened, so 21 against 24 billion dollars remains attributed to each report.'
+  for_librarian: 'federal-reserve-2023-svb-review, Key findings: the 85% sentence carries (pp. 4, 24); the figure is on p. 4 only.'
 ---
 ## Timeline
 
@@ -235,7 +247,7 @@ Page numbers for [[kelly-2025-rushing-to-judgment]] (Kelly and Rose) are the pri
 - End of 2022. Per the Fed review, about 94% of the bank's deposits were uninsured, against 41% at large peer banks ([[federal-reserve-2023-svb-review]], pp. 21, 23, table 1).
 - 8 March 2023. Per the Fed review, the bank announced that it had sold 21 billion dollars of securities at a 1.8 billion dollar after-tax loss and planned to raise 2.25 billion dollars in capital ([[federal-reserve-2023-svb-review]], pp. 4, 23). The same day, per the review, it noted that two rating agencies were weighing negative actions, and another bank, Silvergate, announced a wind-down that further affected depositor sentiment ([[federal-reserve-2023-svb-review]], p. 24). Kelly and Rose time the bank's press release at 4:06 p.m. Eastern and Silvergate's at 4:30 p.m., and describe the sale as the bank's 24 billion dollars of available-for-sale securities, with the same 1.8 billion dollar after-tax loss ([[kelly-2025-rushing-to-judgment]], p. 6). The two reports differ on the size of the sale: 21 billion dollars in the review, 24 billion in Kelly and Rose.
 - 9 March 2023. Per the Fed review, depositors withdrew over 40 billion dollars ([[federal-reserve-2023-svb-review]], pp. 4, 24). Kelly and Rose give 42 billion dollars of withdrawal requests, about 25% of 165 billion dollars of deposits ([[kelly-2025-rushing-to-judgment]], p. 7). The Fed Inspector General's report gives about 42 billion dollars, almost 25 percent of about 166 billion dollars of total deposits; it calls the sum withdrawal requests on p. 9, says customers withdrew it on p. 15, and calls it a run on deposits of that size on p. 29 ([[fed-oig-2023-svb-material-loss-review]], pp. 9-10, 15, 29). The payments study also puts the day's loss at 25% of deposits ([[cipriani-2024-tracing-bank-runs]], p. 1 of the June 2026 revision).
-- 9 to 10 March 2023. Per the Fed review, management told supervisors it expected over 100 billion dollars more to leave on 10 March; with the 9 March outflow that was roughly 85% of the deposit base ([[federal-reserve-2023-svb-review]], pp. 4, 24).
+- 9 to 10 March 2023. Per the Fed review, management told supervisors it expected over 100 billion dollars more to leave on 10 March ([[federal-reserve-2023-svb-review]], pp. 4, 24). Per the review, the 9 March outflow and the expected 10 March outflow together came to roughly 85% of the deposit base ([[federal-reserve-2023-svb-review]], p. 4).
 - 10 March 2023. Per the Fed review, the California Department of Financial Protection and Innovation closed the bank that morning and appointed the FDIC as receiver ([[federal-reserve-2023-svb-review]], p. 24). The payments study puts the FDIC's announcement of the closure just before 12 p.m. Eastern, with press reports from 11:39 a.m. ([[cipriani-2024-tracing-bank-runs]], p. 24 and footnote 22 of the June 2026 revision). The timeline in Kelly and Rose gives 11:39 a.m. Eastern ([[kelly-2025-rushing-to-judgment]], p. 9, figure 1).
 - 9 to 14 March 2023. Per the June 2026 revision of the payments study, 22 of the 624 banks in its sample were run on during the study's run days of 9 to 14 March, and 602 were not ([[cipriani-2024-tracing-bank-runs]], tables 6 and 7, pp. 27-29 of the June 2026 revision). Per the same revision, five banks were run on Friday 10 March and 19 on Monday 13 March, some of them on more than one day ([[cipriani-2024-tracing-bank-runs]], p. 11 of the June 2026 revision). Per the abstract of the May 2024 version, 22 is more than the two banks that failed and fewer than the number of banks with large stock-price falls ([[cipriani-2024-tracing-bank-runs]], abstract of the May 2024 Staff Report 1104). The abstract of the September 2024 version calls 22 ten times the two failures ([[cipriani-2024-tracing-bank-runs]], abstract of the September 2024 version).
 - 17 March 2023. Per the Fed review, the holding company filed for bankruptcy ([[federal-reserve-2023-svb-review]], p. 1, note 2).

@@ -2,10 +2,10 @@
 id: crowd-patterns-in-sales
 type: note
 title: "Crowd patterns in sales: a field manual"
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -58,6 +58,15 @@ review:
         - "Row 24 (inoculation-theory; no case): pass. Booster, blanket distrust, distrusted sender and the out-of-scope line are on the card."
       fixes: []
       result: "7 rows checked: 7 pass, 0 minor, 0 fail. Grades of all linked cards and ledger claims equal their current files; all are status verified; the one cited case (Leipzig) carries procedure: 2. No fabricated proof, impersonation or targeting outside detection; no wording close to a source."
+analyst_fix_p8:
+  date: '2026-12-20'
+  agent: analyst
+  triage: 'work/fix-skeptic-ledger-handoffs.md, For the analyst, item 1 (ledger claim loss-aversion regraded solid to contested on 2026-12-20; absence-triage-T1 S-B).'
+  opened:
+  - 'ledger/claims/loss-aversion.md: grade contested, grade_history entry of 2026-12-20, Why this grade read in full. Card loss-aversion-model: contested.'
+  changes:
+  - 'Frontmatter: status to draft; reviewer_agent cleared; last_checked 2026-12-20.'
+  - 'Section 5 ledger line: the loss-aversion label changed from solid to contested, to match the ledger. The two table rows that lean on loss framing already cite loss-aversion-model as contested; no row text changed.'
 ---
 # Crowd patterns in sales: a field manual
 
@@ -121,7 +130,7 @@ Playbooks: [[seed-adoption-of-a-costly-behaviour]], [[tell-herding-from-common-i
 
 ## 5. Loss framing and objection cascades
 
-Ledger claims: [[loss-aversion]] (`solid` for direction only; the card [[loss-aversion-model]] is `contested`), [[rational-herding-and-fragile-cascades]] (`contested`).
+Ledger claims: [[loss-aversion]] (`contested` since 2026-12-20, and the grade covers direction only; the card [[loss-aversion-model]] is also `contested`), [[rational-herding-and-fragile-cascades]] (`contested`).
 
 | Crowd pattern (what you observe) | Mechanism (card + grade) | Move | How it fails or backfires | Seen in (case) |
 |---|---|---|---|---|
