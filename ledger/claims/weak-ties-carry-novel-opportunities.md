@@ -4,14 +4,29 @@ type: claim
 claim: Weak ties deliver more novel information and job opportunities than strong ties
 grade: contested
 supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion]
-opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review]
-status: verified
+opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review, park-2018-long-range-ties]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "No replication, meta-analysis or large preregistered study is in the library. The claim holds for weak ties as a group and fails tie for tie: two Facebook studies and one field experiment find a single strong tie worth more than a single weak tie. The one causal test finds an inverted U and an industry limit."}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0050 (S-A)'
+  opened:
+  - 'library/bench/park-2018-long-range-ties.md, read in full (verified: true; status draft for a wording fix).'
+  - 'https://api.openalex.org/works/doi:10.1126/science.aau9735 (200): abstract rebuilt; 11 networks, 56 million Twitter users, 58 million phone subscribers, long-range ties nearly as strong; is_retracted false.'
+  changes:
+  - 'Why this grade: the stale has-no-source-note sentence is deleted; the new-search paragraph already cites the note and now adds what the study does not test.'
+  - 'What would change the grade: the Park mention is linked to the note.'
+  lists: 'park-2018-long-range-ties added to opposing: it undercuts the premise that bridging ties are weak. It tests neither jobs nor novelty, which the body states.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug park-2018-long-range-ties: the copy in map/4-collective-dynamics/networks/clustering-and-weak-ties.md agrees; no other ledger copy.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -27,8 +42,7 @@ The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized e
 
 Solid needs a replication, a meta-analysis or a large preregistered study. None is in the library.
 
-One relevant study has no source note. Park, Blumenstock and Macy (2018, Science) found long-range ties nearly as strong as close ones in 11 large networks (abstract opened at https://api.openalex.org/works/doi:10.1126/science.aau9735).
-New search, 2026-12-13. No replication of the LinkedIn experiment, no meta-analysis and no large preregistered study was found, so no narrow version reaches solid. Three notes were added, all read as abstracts. [[park-2018-long-range-ties]] finds long-range ties nearly as strong as embedded ones in 11 networks. [[jahani-2023-long-ties-prosperity]] finds that stronger long ties go with better economic outcomes on Facebook; it is correlational. Both say the useful property is bridging, not weakness. [[greenberg-2016-weak-ties-mba-job-search]] is mixed: network offers paid 16 to 17% less than offers from formal search, but offers through weak ties were accepted more often. The per-tie reading weakens further. The grade stays contested.
+New search, 2026-12-13. No replication of the LinkedIn experiment, no meta-analysis and no large preregistered study was found, so no narrow version reaches solid. Three notes were added, all read as abstracts. [[park-2018-long-range-ties]] finds long-range ties nearly as strong as embedded ones in 11 networks of phone and Twitter users; it tests neither jobs nor novelty of information (note, Key findings; Replication and critique). [[jahani-2023-long-ties-prosperity]] finds that stronger long ties go with better economic outcomes on Facebook; it is correlational. Both say the useful property is bridging, not weakness. [[greenberg-2016-weak-ties-mba-job-search]] is mixed: network offers paid 16 to 17% less than offers from formal search, but offers through weak ties were accepted more often. The per-tie reading weakens further. The grade stays contested.
 
 ## What would change the grade
 
@@ -38,6 +52,6 @@ Up to solid, for the narrow claim "weak ties as a group carry most novel informa
 
 The per-tie reading would move toward dead if:
 - A second causal study again finds a strong tie beats a weak tie one for one.
-- New work confirms that bridging ties are often strong, as Park and colleagues report.
+- New work confirms that bridging ties are often strong, as [[park-2018-long-range-ties]] reports.
 
 The grade would stay contested if a replication finds the inverted U but with a different peak. The shape would then be real and the popular sentence still too simple.

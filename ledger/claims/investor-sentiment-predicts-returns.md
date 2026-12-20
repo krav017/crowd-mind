@@ -3,14 +3,31 @@ id: investor-sentiment-predicts-returns
 type: claim
 claim: High investor sentiment predicts low subsequent returns for hard-to-value stocks
 grade: contested
-supporting: [baker-2006-investor-sentiment, baker-2007-investor-sentiment-stock-market, baker-2012-global-local-sentiment, stambaugh-2012-short-of-it, huang-2015-sentiment-aligned, gric-2023-sentiment-meta-analysis]
+supporting: [baker-2006-investor-sentiment, baker-2007-investor-sentiment-stock-market, baker-2012-global-local-sentiment, stambaugh-2012-short-of-it, huang-2015-sentiment-aligned, gric-2023-sentiment-meta-analysis, leong-2025-sentiment-replication]
 opposing: [sibley-2016-information-content-sentiment]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: S-B investor-sentiment-predicts-returns (line 33)'
+  - 'task item 2: re-read of the grade test against leong-2025'
+  opened:
+  - 'library/frontier-2020s/leong-2025-sentiment-replication.md, read in full (verified: true, evidence_type replication; status draft for a wording fix).'
+  - library/bench/sibley-2016-information-content-sentiment.md, Replication and critique.
+  - 'https://api.openalex.org/works/doi:10.1111/ecin.13290 (200): abstract rebuilt; original sample 1963 to 2002 and new sample 2002 to 2023 confirmed, strength can shift or invert, effect absent in China when conditions fail; is_retracted false.'
+  changes:
+  - 'Why this grade, last paragraph: the stale not-in-the-library line now cites the note and says what the replication does and does not settle.'
+  - 'What would change the grade: a dated re-read added under the up-to-solid test; first half met, second half not met.'
+  lists: 'leong-2025-sentiment-replication added to supporting: it confirms the main effect in old and new samples. Its drift and China findings are limits and are stated in the body.'
+  grade_effect: none; contested stands. The up-to-solid test has two parts and only the first is met. The risk reading in sibley-2016 is still unanswered.
+  twins: 'python3 tools/twins.py --slug leong-2025-sentiment-replication: the copy in map/6-markets/sentiment/sentiment-measures.md agrees; no other ledger copy.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -30,10 +47,12 @@ Against:
 
 Why not solid: every supporting test of the cross-sectional claim uses one index or its proxies. The only meta-analysis covers a different measure and a different outcome. The rival risk reading is unanswered in the library.
 
-Not in the library: Leong and colleagues, Economic Inquiry, online 2025, a replication of the 2006 study. Its abstract confirms the effect in the original sample and in 2002 to 2023, reports that the strength of sentiment measures can change or reverse over time, and finds the effect absent in China when its preconditions are not met. Opened at https://api.openalex.org/works/doi:10.1111/ecin.13290.
+[[leong-2025-sentiment-replication]] is a replication of the 2006 study by a team that shares no author with it. It confirms the cross-sectional effect in the original sample, 1963 to 2002, and in a new one, 2002 to 2023. It also reports that how well sentiment measures forecast can drift or flip sign over the years, and that in China the effect disappears when its preconditions fail (note, Method; Key findings; abstract only, so no coefficients). So the return pattern now has an outside replication with later years. The replication does not answer the risk reading: a confirmed pattern can still reflect the business cycle and not mood (note, Replication and critique).
 
 ## What would change the grade
 
 Up to solid: a verified note for the Leong replication, plus a test that separates mood from the business cycle. For example, the residual of the index after removing cycle variables, or a survey measure, predicts returns of hard-to-value stocks out of sample.
+
+Re-read on 2026-12-20. The first half is met: [[leong-2025-sentiment-replication]] exists and is verified. The second half is not. No note in the library holds a test that separates mood from the cycle for hard-to-value stocks (searched: the leong-2025, sibley-2016, gric-2023, huang-2015 and stambaugh-2012 notes, Key findings and Replication and critique). The grade stays contested.
 
 Down to dead: independent out-of-sample tests in which the cross-sectional pattern vanishes after 2006, or a demonstration that the index does no better than randomly generated persistent series across the full set of tests.

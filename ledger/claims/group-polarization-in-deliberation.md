@@ -3,30 +3,50 @@ id: group-polarization-in-deliberation
 type: claim
 claim: Like-minded groups move to more extreme positions after discussion
 grade: contested
-supporting: [sunstein-2009-going-to-extremes, schkade-2010-deliberation-extremism, isenberg-1986-group-polarization-meta]
+supporting: [sunstein-2009-going-to-extremes, schkade-2010-deliberation-extremism, isenberg-1986-group-polarization-meta, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms]
 opposing: [gronlund-2015-enclave-deliberation, fishkin-2021-america-one-room, luskin-2002-considered-opinions]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "the only meta-analysis could not be read past a cut-off abstract and the founding review has no readable abstract, so verified support is one experiment from one team, with an independent experiment against"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0047 (S-A)'
+  - 'work/fix-theorist-1-handoffs.md: group-polarization card grade paragraph (twin statements in this claim)'
+  opened:
+  - 'library/bench/strandberg-2017-like-minded-deliberation-norms.md and library/frontier-2020s/hobolt-2023-partisan-echo-chambers.md, read in full (both verified: true).'
+  - 'ledger/claims/unstructured-like-minded-talk-polarizes.md: lists and grade history read.'
+  - 'https://api.openalex.org/works/doi:10.1177/0192512117692136 (200): abstract rebuilt; two enclaves, random assignment to norms or no norms, polarization under free talk only; is_retracted false.'
+  - 'https://api.openalex.org/works/doi:10.1017/S0003055423001211 (200): abstract rebuilt; large preregistered experiment, same-party against mixed groups; is_retracted false.'
+  changes:
+  - 'Why this grade: the stale no-source-note paragraph on the 2017 Finnish experiment now cites the note and states its independence (one group with gronlund-2015, independent of schkade-2010).'
+  - 'Why this grade, second paragraph: the sentence that the count fails is dated to the first pass.'
+  - 'New search paragraph: one passage added saying the count is now met for free discussion and why the grade still does not move.'
+  - 'What would change the grade, back up to solid: the Finnish-note bullet is marked met for free discussion, and the missing piece (a conditioned sentence or evidence under rules) is named.'
+  lists: hobolt-2023-partisan-echo-chambers and strandberg-2017-like-minded-deliberation-norms added to supporting, as in the narrow claim. The body has counted both as support since 2026-12-13.
+  grade_effect: none; contested stands. The count rule is met for free discussion, but the sentence as worded has no condition and gronlund-2015 and the norms arm of strandberg-2017 run against it.
+  twins: 'python3 tools/twins.py --slug strandberg-2017-like-minded-deliberation-norms: copies in ledger/claims/unstructured-like-minded-talk-polarizes.md and map/2-social-influence/group-decisions/group-polarization.md agree with the note.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
 Downgraded from solid. The effect is probably real for free discussion. The verified record in this library does not yet meet the bar.
 
-Solid needs two independent verified sources, one a meta-analysis or replication whose finding was read. That fails here. [[isenberg-1986-group-polarization-meta]] is the only meta-analysis. Its abstract is cut off mid-sentence on the one record that holds it. The opened part confirms the topic, the two candidate mechanisms and a count of 21 sources. It does not state a result. [[myers-1976-group-polarization]], the founding review, has no abstract on any record opened. Its content is not verified.
+Solid needs two independent verified sources, one a meta-analysis or replication whose finding was read. At the first pass on 2026-12-13 that failed here; the later search below changed the count but not the grade. [[isenberg-1986-group-polarization-meta]] is the only meta-analysis. Its abstract is cut off mid-sentence on the one record that holds it. The opened part confirms the topic, the two candidate mechanisms and a count of 21 sources. It does not state a result. [[myers-1976-group-polarization]], the founding review, has no abstract on any record opened. Its content is not verified.
 
 What was read: [[schkade-2010-deliberation-extremism]] put self-identified liberals and conservatives in separate groups. Views became more extreme and more alike after discussion, in anonymous statements too. [[sunstein-2009-going-to-extremes]] describes the same experiment and shares an author. They are one evidence line.
 
 The independent test went the other way. In [[gronlund-2015-enclave-deliberation]] people with anti-immigrant attitudes became more tolerant in like-minded groups run under deliberative rules. [[fishkin-2021-america-one-room]] found large depolarization among more than 500 voters, but in mixed groups, so it marks a limit and does not contradict the claim. [[luskin-2002-considered-opinions]] shows opinion change through learning in mixed groups. Its abstract reports no polarization test.
 
-One paper with no source note bridges the two sides: Strandberg, Himmelroos and Gronlund (2017, International Political Science Review, doi 10.1177/0192512117692136, abstract opened at OpenAlex). Like-minded groups polarized under free discussion and did not under deliberative norms. If confirmed in a note, it is outside support for the claim and names its boundary.
+One paper bridges the two sides: [[strandberg-2017-like-minded-deliberation-norms]]. Like-minded groups polarized under free discussion and did not under deliberative norms (note, Key findings; abstract only, with no sample or effect size). It shares an author, Grönlund, with [[gronlund-2015-enclave-deliberation]] and counts with it as one group; it is independent of [[schkade-2010-deliberation-extremism]] (note, Replication and critique). It supports the claim for free discussion and names its boundary.
 
 Working reading: unstructured talk among the like-minded tends to polarize. Rules, facilitation and mixed membership can cancel or reverse it.
-New search, 2026-12-13. Two notes were added. [[hobolt-2023-partisan-echo-chambers]] is a preregistered experiment with 724 partisans in England: same-party discussion polarized policy views and feelings relative to mixed discussion. [[strandberg-2017-like-minded-deliberation-norms]] now has a note: free talk polarized like-minded groups and deliberative norms prevented it. The Isenberg pooled effect could still not be opened. The parent stays contested: as stated it has no condition, and the Finnish work shows that like-minded groups under deliberative rules do not move to the extreme.
+New search, 2026-12-13. Two notes were added. [[hobolt-2023-partisan-echo-chambers]] is a preregistered experiment with 724 partisans in England: same-party discussion polarized policy views and feelings relative to mixed discussion. [[strandberg-2017-like-minded-deliberation-norms]] now has a note: free talk polarized like-minded groups and deliberative norms prevented it. The Isenberg pooled effect could still not be opened. Re-read on 2026-12-20: on a count of sources the rule for solid is now met for free discussion, with three experiments from three teams and one of them large and preregistered. The parent stays contested all the same: as stated it has no condition, and the Finnish work shows that like-minded groups under deliberative rules do not move to the extreme. That is real evidence on both sides of the sentence as worded.
 
 Narrow version, graded solid by the skeptic and lowered to contested at second-key review: [[unstructured-like-minded-talk-polarizes]]
 
@@ -34,7 +54,8 @@ Narrow version, graded solid by the skeptic and lowered to contested at second-k
 
 Back up to solid:
 - A source note that reads the full abstract or text of the Isenberg meta-analysis and records its pooled effect.
-- Plus a verified note for the 2017 Finnish experiment, or another independent replication of polarization in like-minded groups.
+- Plus a verified note for the 2017 Finnish experiment, or another independent replication of polarization in like-minded groups. The Finnish note now exists and [[hobolt-2023-partisan-echo-chambers]] is an independent preregistered test, so this point is met for free discussion only.
+- And a reworded sentence that carries the condition, or evidence that like-minded groups under deliberative rules polarize too. The narrow, conditioned version is [[unstructured-like-minded-talk-polarizes]], itself contested.
 - A modern meta-analysis with a publication-bias check would do the same job alone with the Schkade experiment.
 
 Down to dead:

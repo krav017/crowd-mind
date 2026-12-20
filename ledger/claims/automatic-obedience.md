@@ -4,11 +4,11 @@ type: claim
 claim: People obey authority automatically
 grade: contested
 supporting: [milgram-1974-obedience, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015]
-opposing: [haslam-2012-contesting-conformity, haslam-2014-nothing-by-mere-authority, reicher-2012-working-toward-experimenter, packer-2008-systematic-disobedience, perry-2019-credibility-incredulity]
-status: verified
+opposing: [haslam-2012-contesting-conformity, haslam-2014-nothing-by-mere-authority, reicher-2012-working-toward-experimenter, packer-2008-systematic-disobedience, perry-2019-credibility-incredulity, haslam-2014-meta-milgram]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 review:
@@ -17,6 +17,25 @@ review:
   fixes:
     - "reworded two phrases that sat close to the Burger and Dolinski abstracts"
     - "made clear that the 2014 synthesis is by Nick Haslam, not S. Alexander Haslam, and added its moderator finding"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0044 (S-A)'
+  - 'absence-triage-T1: X0194 (L-B downstream, Hollander)'
+  opened:
+  - 'library/bench/haslam-2014-meta-milgram.md, read in full (verified: true; independence_group milgram-yale-data).'
+  - 'library/bench/hollander-2017-normalizing-trust.md, read in full (verified: true; status draft for a wording fix).'
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0093927 (200): abstract rebuilt; 23 conditions, 21 kept, N = 740, 43.6%, eight factors match; is_retracted false.'
+  - 'https://api.openalex.org/works/doi:10.1111/bjso.12206 (200): abstract rebuilt; 91 recordings, four accounts for continuing, identification with science not the usual account; is_retracted false.'
+  changes:
+  - 'Why this grade, last paragraph: the stale no-note line now cites haslam-2014-meta-milgram, with the limits the note records (one laboratory, shared author with perry-2019, no direction per factor).'
+  - 'Evidence against automatic obedience: one passage added after the Reicher sentence, on the Hollander and Turowetz critique of the identification reading.'
+  - 'What would change the grade, down to dead: the two bullets are marked as a joint test; the second is marked met and the first not met, with the reason the grade does not move.'
+  lists: 'haslam-2014-meta-milgram added to opposing: a pooled rate under one half and eight predictors run against a reflex. hollander-2017-normalizing-trust is in neither list: it tests the rival reading, not the claim.'
+  grade_effect: 'none; contested stands. Decision stated in the body: the dead test needs both bullets and the prod replication is still missing.'
+  twins: 'python3 tools/twins.py --slug haslam-2014-meta-milgram and --slug hollander-2017-normalizing-trust: copies in map/2-social-influence/obedience/ (obedience-to-authority, engaged-followership) agree; no other ledger copy.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -24,19 +43,21 @@ The behaviour is real. The word "automatically" has no support.
 
 Support for the behaviour. In the first published version of [[milgram-1974-obedience]], 26 of 40 participants went to 450 volts. [[burger-2009-replicating-milgram]] ran 70 adults up to 150 volts in 2006 and found rates a little below Milgram's. [[dolinski-2017-electric-shock-2015]] used the same shortened procedure and found rates about as high as in the original studies. These are two independent partial replications. Both stop early, so behaviour at high voltage is inferred. Neither tests why people continue. [[blass-1999-milgram-paradigm]] is a review whose findings were not read, so it is history of the debate and not counted.
 
-Evidence against automatic obedience. [[haslam-2012-contesting-conformity]] reports that rates across about 30 variants ran from 0% to nearly 100%, and that most participants in the whole series did not go to the end. A reflex would not vary like that. [[packer-2008-systematic-disobedience]] found that refusals in eight of Milgram's experiments peaked at 150 volts, where the learner first asks to leave. [[haslam-2014-nothing-by-mere-authority]] found that order-like prods lowered continuation and appeals to science raised it. [[reicher-2012-working-toward-experimenter]] reads the variation as identification with the experimenter or the learner. [[perry-2019-credibility-incredulity]] used Milgram's archive. In 18 of 23 variations, full believers gave lower shocks than doubters.
+Evidence against automatic obedience. [[haslam-2012-contesting-conformity]] reports that rates across about 30 variants ran from 0% to nearly 100%, and that most participants in the whole series did not go to the end. A reflex would not vary like that. [[packer-2008-systematic-disobedience]] found that refusals in eight of Milgram's experiments peaked at 150 volts, where the learner first asks to leave. [[haslam-2014-nothing-by-mere-authority]] found that order-like prods lowered continuation and appeals to science raised it. [[reicher-2012-working-toward-experimenter]] reads the variation as identification with the experimenter or the learner. That reading has its own critic. [[hollander-2017-normalizing-trust]], by authors outside both camps, examined 91 archived recordings of the interviews held right after the sessions. Obedient participants mostly did not explain themselves by identification with science, which is what the identification reading predicts they would say. Many described the situation as harmless and trusted the experimenter (note, Key findings; abstract only). The accounts were several and varied, so this weakens the identification reading without restoring a reflex. [[perry-2019-credibility-incredulity]] used Milgram's archive. In 18 of 23 variations, full believers gave lower shocks than doubters.
 
 Limits of the opposition. The three Haslam and Reicher papers are one group. Their experiment used an analogue task with adjectives, not shocks. Packer and Perry reuse Milgram's own records. Perry's belief measure may reflect answers given after the fact.
 
 Not solid: nothing tests automaticity and finds it. Not dead: the rival accounts are not independently replicated either, and high compliance in the baseline condition holds.
 
-A synthesis without a note yet, from a team outside the Haslam and Reicher group: Nick Haslam, Loughnan and Perry (2014, doi 10.1371/journal.pone.0093927, abstract opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0093927) pooled 21 conditions (N = 740). The overall rate of going to the maximum was 43.6%. Eight features of the set-up predicted the rate, among them how directive the experimenter was.
+A synthesis from a team outside the Haslam and Reicher group, [[haslam-2014-meta-milgram]], pooled the 21 of Milgram's 23 conditions (N = 740) in which obedience meant going to the maximum voltage. The overall rate was 43.6%. Eight coded features of the set-up predicted the rate, among them how directive the experimenter was; the abstract gives no direction or size for each (note, Method; Key findings). Its first author is Nick Haslam, not S. Alexander Haslam. It reuses Milgram's own records and shares the author Gina Perry with [[perry-2019-credibility-incredulity]], so it is a second look at one laboratory's data, not new data (note, Replication and critique).
 
 ## What would change the grade
 
-Down to dead:
-- An independent, preregistered replication of the prod experiment in a shock-style procedure showing again that direct orders reduce compliance.
-- A source note for the 21-condition synthesis, confirming that fewer than half of participants went to the maximum across conditions.
+Down to dead, both needed:
+- An independent, preregistered replication of the prod experiment in a shock-style procedure showing again that direct orders reduce compliance. Not met.
+- A source note for the 21-condition synthesis, confirming that fewer than half of participants went to the maximum across conditions. Met on 2026-12-20: [[haslam-2014-meta-milgram]] records 43.6%.
+
+The second point alone does not move the grade. The 43.6% was read from the abstract when the grade was set, and it leaves both reasons under "not dead" standing: the rival accounts still lack an independent replication, and one of them now has a published critic.
 
 Up toward solid, for a narrower claim only (most people continue in the baseline procedure when a scientist asks):
 - A third independent replication with a belief check that excludes doubters and still finds high rates.

@@ -3,11 +3,11 @@ id: echo-chambers-enclose-most-users
 type: claim
 claim: Most people online live in ideological echo chambers
 grade: contested
-supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news]
-opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources]
-status: verified
+supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news, terren-2021-echo-chambers-systematic-review]
+opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources, terren-2021-echo-chambers-systematic-review]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -30,6 +30,20 @@ countersign_r6:
   advisory: "Not blocking. The skeptic_fix_r6 record repeats the old sentence, so the frontmatter still holds the run the fix removed from the body. It is marked as the old text; a later edit could shorten that record to a paraphrase."
   verdict: "signed; status verified"
 countersign_r6b: "librarian, 2026-12-20: the skeptic_fix_r6 trigger and Old lines are a paraphrase; script check against the Guess 2021 OpenAlex abstract (doi 10.1111/ajps.12589, re-fetched today) finds no shared run of 7 or more tokens anywhere in the file; nothing of substance changed; status verified stands."
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0046 (S-A)'
+  opened:
+  - 'library/frontier-2020s/terren-2021-echo-chambers-systematic-review.md, read in full (verified: true, evidence_type review).'
+  - 'https://api.openalex.org/works/doi:10.12840/issn.2255-4165.028 (200): abstract rebuilt; 55 studies, trace data against self-reports match; is_retracted false.'
+  changes:
+  - 'Why this grade, last paragraph: the stale without-a-source-note line now cites the note, with its limits (classification only, search ended before 2023, the Guess 2021 exception).'
+  lists: 'terren-2021-echo-chambers-systematic-review added to supporting and to opposing, as bakshy-2015 and nyhan-2023 already are: it reports results on both sides, split by method. It gives no share of users enclosed.'
+  grade_effect: none; contested stands. The down-to-dead test asks for a review that puts the enclosed share under half on trace data too; this review does not.
+  twins: 'python3 tools/twins.py --slug terren-2021-echo-chambers-systematic-review: copies in map/7-media-digital-crowds/polarization/echo-chambers.md, frontier/frontier-feeds-and-polarization.md and frontier/review.md agree; no other ledger copy.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -41,7 +55,7 @@ Measured inside platforms, there is real support. [[cinelli-2021-echo-chamber-ef
 
 So a majority of feed content can be like-minded while few people are sealed off from other views. "Echo chamber" in the popular sense means the second. No verified source shows that for most users.
 
-A systematic review without a source note fits this split. Terren and Borge (2021) reviewed 55 studies: those finding clear echo chambers all used digital trace data, and those finding none all used self-reports (abstract opened at https://api.openalex.org/works/doi:10.12840/issn.2255-4165.028).
+A systematic review fits this split. [[terren-2021-echo-chambers-systematic-review]] classified 55 studies: those finding clear echo chambers all used digital trace data, and those finding none all used self-reports (note, Key findings; abstract only). It sorts studies by method and pools no effect, and its search ended before the 2023 Facebook studies. The split is a tendency, not a law: [[guess-2021-online-media-diets]] used tracking data and still found moderate, overlapping diets (note, Replication and critique). The review sits on both lists, because its trace-data half favours the claim and its self-report half does not.
 
 ## What would change the grade
 

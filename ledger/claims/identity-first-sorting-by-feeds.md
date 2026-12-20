@@ -5,9 +5,9 @@ claim: "Recommendation feeds sort people by identity first and information secon
 grade: hypothesis
 supporting: [milli-2025-engagement-divisive-content, rathje-2021-outgroup-animosity, huszar-2022-algorithmic-amplification-politics, gonzalez-bailon-2023-ideological-segregation, piccardi-2025-feed-reranking, brady-2017-moral-contagion, brady-2023-algorithm-mediated-social-learning]
 opposing: [chen-2023-youtube-subscriptions, guess-2023-feed-algorithms, nyhan-2023-like-minded-sources, guess-2023-reshares]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
@@ -32,13 +32,27 @@ countersign_r6:
     - "Wording: no 7-token run shared between the body or skeptic_fix_r6 and the OpenAlex abstracts of the cited notes, or the chen-2023 full text (script check)."
     - "Frontmatter loads with no duplicate keys."
   verdict: "signed; status verified"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0124 block (L-B downstream, optional caveat; twin of the Meta-null line in algorithms-drive-polarization)'
+  opened:
+  - 'library/frontier-2020s/freiling-2025-industry-control-reply.md, read in full (verified: true).'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2522924122 (200): abstract rebuilt; is_retracted false.'
+  changes:
+  - 'Why this grade, counter-evidence paragraph: one caveat sentence added after the Meta 2020 null.'
+  lists: unchanged; the letter is in neither list.
+  grade_effect: none; the grade is unchanged.
+  twins: Twin of the Meta-null caveat in ledger/claims/algorithms-drive-polarization.md.
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 No study tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.
 
 Feeds do select on identity signals. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 posts. Each out-group term raised the odds of a share by 67%, more than emotional or moral wording. [[brady-2017-moral-contagion]] found a similar boost that worked mostly inside one camp. That model is disputed: [[burton-2021-reconsidering-moral-contagion]] reports that it predicts no better than a nonsense model. [[milli-2025-engagement-divisive-content]], a preregistered audit, found that Twitter's engagement ranking pushed up out-group-hostile posts that users did not prefer. [[huszar-2022-algorithmic-amplification-politics]] used a control group of nearly 2 million accounts and showed that ranking changes the political mix. [[gonzalez-bailon-2023-ideological-segregation]] found that segregation of news audiences on Facebook rises from potential exposure to ranked exposure to engagement. [[piccardi-2025-feed-reranking]] showed that reranking hostile posts moves feelings toward the other party by about 2 points on a 100-point scale. [[brady-2023-algorithm-mediated-social-learning]] gives a mechanism but no data.
 
-The counter-evidence is strong. [[chen-2023-youtube-subscriptions]] tracked 1,181 people on YouTube in 2020. Time on alternative and extremist channels went with hostile sexism measured in 2018 (note, Key findings; Results, Correlates of exposure). People subscribed to the channel on screen made 54.7% of extremist-channel views (Results, Fig. 1), and rabbit-hole events reached only 3.0% of participants (Results, Recommendations and YouTube rabbit holes). This fits a path from prior attitude to feed, but it does not establish one: the authors make no causal claim, since YouTube's recommender could have influenced these people in the years before its 2019 redesign (Discussion, limitation 2). The Meta 2020 experiments removed ranking or reshares for three months, or cut like-minded content by about a third during the campaign. Attitudes did not move: [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]]. These papers share one collaboration, one platform and one election, so they count as one independent source. Huszar also found no extra amplification of the political extremes.
+The counter-evidence is strong. [[chen-2023-youtube-subscriptions]] tracked 1,181 people on YouTube in 2020. Time on alternative and extremist channels went with hostile sexism measured in 2018 (note, Key findings; Results, Correlates of exposure). People subscribed to the channel on screen made 54.7% of extremist-channel views (Results, Fig. 1), and rabbit-hole events reached only 3.0% of participants (Results, Recommendations and YouTube rabbit holes). This fits a path from prior attitude to feed, but it does not establish one: the authors make no causal claim, since YouTube's recommender could have influenced these people in the years before its 2019 redesign (Discussion, limitation 2). The Meta 2020 experiments removed ranking or reshares for three months, or cut like-minded content by about a third during the campaign. Attitudes did not move: [[guess-2023-feed-algorithms]], [[guess-2023-reshares]], [[nyhan-2023-like-minded-sources]]. These papers share one collaboration, one platform and one election, so they count as one independent source. A published letter objects that they relied on Meta's own classifiers and that Meta changed its ranking in an emergency during the study window, so the null may not describe the usual feed ([[freiling-2025-industry-control-reply]], Key findings; argument, not new data). Huszar also found no extra amplification of the political extremes.
 
 Boundary conditions. Rathje studied elite accounts only. A later preregistered study found that in-group solidarity, not hostility, led engagement after the party crises of July 2024 ([[marks-2025-ingroup-solidarity-crises]]). Amplified exposure is not the same as sorted people. The book [[bail-2021-social-media-prism]] is not counted, because its argument was not confirmed on an opened page.
 

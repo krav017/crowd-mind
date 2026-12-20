@@ -5,13 +5,27 @@ claim: People conform under ambiguity and under unanimous pressure
 grade: contested
 supporting: [asch-1956-minority-of-one, bond-1996-culture-conformity, franzen-2023-asch-replication, sherif-1936-social-norms]
 opposing: [perrin-1981-asch-child-of-time, lalancette-1990-asch-fails-again, friend-1990-asch-misinterpretation, mori-2010-asch-without-confederates]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The bare Asch effect is replicated, but the two conditions the claim names are not: the ambiguity half rests on a Sherif note built from a secondary description, and unanimity made almost no difference in Mori 2010. Two failed replications exist. Independence is the modal response."}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0132 (L-B downstream, Abrams and colleagues)'
+  opened:
+  - 'library/bench/abrams-1990-self-categorization-influence.md, read in full (verified: true, status verified).'
+  - 'https://api.openalex.org/works/doi:10.1111/j.2044-8309.1990.tb00892.x (200): abstract rebuilt; three paradigms; in the autokinetic task confederates shape the norm less as their different category is made salient; is_retracted false.'
+  changes:
+  - 'Why this grade, ambiguity paragraph: the 1990 autokinetic experiment added as a later use of the task that qualifies the mechanism.'
+  lists: 'abrams-1990-self-categorization-influence is in neither list: it shows influence in an ambiguous task and also that ambiguity alone does not set its size.'
+  grade_effect: none; contested stands. The up test asks for a replication of Sherif read on a primary page plus a study that varies ambiguity; this is neither.
+  twins: 'python3 tools/twins.py --slug abrams-1990-self-categorization-influence: copies in map/2-social-influence/conformity/ (informational-conformity, normative-conformity) agree; no other ledger file cites sherif-1936.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -21,7 +35,7 @@ The core: some people give a wrong answer to match a wrong majority. [[asch-1956
 
 The claim as stated says more. It names ambiguity and unanimity as the conditions. Neither is confirmed here.
 
-Ambiguity rests on [[sherif-1936-social-norms]]. That note was written from a catalogue record and a secondary description. It says itself that a verified modern replication is needed. [[lalancette-1990-asch-fails-again]] made the Asch stimuli more ambiguous and observed no conformity.
+Ambiguity rests on [[sherif-1936-social-norms]]. That note was written from a catalogue record and a secondary description. It says itself that a verified modern replication is needed. One later use of the same task is in the library. [[abrams-1990-self-categorization-influence]] ran the autokinetic task with a group manipulation: the more the confederates were marked as members of another category, the less they shaped the emerging norm (note, Key findings; abstract only, with no sample size). That is not a replication of Sherif's convergence result. It qualifies the mechanism: in an ambiguous task, others' answers pulled less when the others were seen as an out-group, so ambiguity alone does not set the pull. The paper comes from the self-categorization group testing its own theory, and no direct replication of it was located (note, Replication and critique). [[lalancette-1990-asch-fails-again]] made the Asch stimuli more ambiguous and observed no conformity.
 
 Unanimity: [[mori-2010-asch-without-confederates]] used sincere majorities and found almost the same conformity whether the majority was unanimous or not. Women conformed. Men did not.
 

@@ -3,11 +3,11 @@ id: crowd-wisdom-needs-independence
 type: claim
 claim: Crowd averages are accurate only when individual errors are independent; social influence can shrink the edge
 grade: contested
-supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom]
-opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter]
-status: verified
+supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, simoiu-2019-wisdom-at-scale, becker-2021-crowd-classification]
+opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter, becker-2021-crowd-classification]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -45,6 +45,26 @@ countersign_r6c:
     - "7-token check of the whole file against the abstracts above, plus the ehret-2022 and mercier-2022 PubMed abstracts: 0 shared runs."
     - "Frontmatter loads under a strict loader with no duplicate keys."
   verdict: "signed; status verified"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0151 (L-B downstream, Simoiu)'
+  - 'absence-triage-T1: X0085 (L-B downstream, Becker 2021)'
+  - 'work/fix-theorist-1-handoffs.md: Becker 2017 line'
+  opened:
+  - 'library/bench/simoiu-2019-wisdom-at-scale.md and library/frontier-2020s/becker-2021-crowd-classification.md, read in full (both verified: true, status verified).'
+  - 'ledger/claims/exchange-after-first-estimates-helps.md, Limits and counter-evidence: its becker-2021 passage read for agreement.'
+  - 'https://api.openalex.org/works/doi:10.1609/hcomp.v7i1.5271 (200): abstract rebuilt; 1,000 questions, 50 domains, over 500,000 responses, social influence lowering crowd performance in some instances; is_retracted false.'
+  - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (200): abstract rebuilt; majority vote share grows whatever its accuracy; votes-only data and a reanalysis of three earlier data sets; is_retracted false.'
+  changes:
+  - 'Support: one paragraph added on simoiu-2019 (sample, four arms, Table 3 ranks, the consensus display result, the unreconciled absolute-error figures).'
+  - 'Counter-evidence, Becker 2017 sentence: the becker-2021 limit added (6.3 and 9.3 points in the vote-only experiment; the mean-against-vote split rests on a same-team reanalysis).'
+  - 'Summary sentence and new-search paragraph: counts of teams on the harm side updated from two to three, one for a single display.'
+  lists: 'simoiu-2019-wisdom-at-scale added to supporting. becker-2021-crowd-classification added to supporting and to opposing: wrong-start groups got worse with influence, right-start groups got better. It is centola-lab, one unit with becker-2017.'
+  grade_effect: none; contested stands. The harm half gains a third primary study and still has no replication, meta-analysis or large preregistered study; "only" is still contradicted by three labs.
+  twins: 'python3 tools/twins.py --slug simoiu-2019-wisdom-at-scale and --slug becker-2021-crowd-classification: copies in map/5-judgment-uncertainty/vigilance-wisdom/wisdom-of-crowds.md, the frontier collective-intelligence files and ledger/claims/exchange-after-first-estimates-helps.md agree on the figures used here.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -52,15 +72,17 @@ The claim has two halves. The first is too strong. The second holds under stated
 
 Support. [[galton-1907-vox-populi]] is the origin: 787 separate guesses, median 1,207 lb against a true 1,198 lb. It is one contest and an illustration, not a test. [[lorenz-2011-social-influence-wisdom]] had 144 people revise estimates after seeing others. Diversity fell and collective error did not improve. No replication of it was found. [[frey-2021-sequential-wisdom]], a separate team, showed that when people vote in sequence with earlier votes visible, majorities are wrong more often. The gap was significant in the lab, 89.5% of group majorities right without visible counts against 80.0% with them (frey note, Key findings, Table 1, p. 4279), and in online groups of 15, 91.5% against 82.0% (Table 2, p. 4280). In online groups of 100 it was 94.3% against 92.1%, not significant (p = 0.823, same table), and it appeared only on harder questions: every group was right on the easier ones, and on the harder ones independent groups did better on 6 questions and influenced groups on 3 (Key findings, pp. 4280-4281). On hard tasks the wrong majority stayed wrong. Individual accuracy, by contrast, rose with social information in the lab (71.2% to 74.0%, p = 0.040) and in groups of 100 (68.6% to 74.7%), and did not change significantly in groups of 15 (70.5% to 71.6%, p = 0.409) (Key findings, Tables 1 and 2).
 
-Counter-evidence. Three teams found influence helping. [[becker-2017-network-dynamics-wisdom]] found group estimates improved after exchange in decentralised networks and worsened in centralised ones. [[jayles-2017-social-information]], in France and Japan, found social information improved collective accuracy. [[navajas-2018-debates]], N = 5,180, found the average of four discussed group answers beat the average of thousands of individual first answers. [[farrell-2011-social-influence-letter]] argues that Lorenz's data show less diversity, not less accuracy. It is a letter, not a study.
+[[simoiu-2019-wisdom-at-scale]], a third unrelated team, is the largest test in the library: 1,000 questions in 50 domains and about 510,000 answers from 1,707 people, each randomly assigned to answer blind or to see one of three displays of earlier answers (simoiu note, Method, pp. 173 to 176). Blind, the crowd answer ranked at the 66th percentile of individual answers on numerical questions and the 60th on categorical ones (Key findings, Table 3, p. 177). A running consensus lowered the crowd's rank in all four cells of that table, significantly in three, and questions that started badly under it did not recover (Key findings, p. 178). Showing the last three answers, or the three most confident, made no significant difference. So one display out of three hurt and two did no harm. The same table prints a lower absolute error on numerical questions under the consensus display, 0.19 against 0.22, which the paper does not reconcile with the fall in rank. It is a conference paper and states no preregistration.
+
+Counter-evidence. Three teams found influence helping. [[becker-2017-network-dynamics-wisdom]] found group estimates improved after exchange in decentralised networks and worsened in centralised ones. A later paper by the same first author marks a limit: [[becker-2021-crowd-classification]]. In its preregistered vote-only experiment, 60 trials of 20 people, groups whose first majority was wrong lost 6.3 points of accuracy and groups that started right gained 9.3 (becker-2021 note, Key findings, preprint pp. 15-16). So exchange tends to enlarge whichever side leads at the start. The further point, that a vote can worsen while the mean estimate improves, rests on a reanalysis by the same team of three earlier data sets, the 2017 one among them, with vote thresholds set after the fact (note, Replication and critique). Same lab as the 2017 paper; not independent of it. [[jayles-2017-social-information]], in France and Japan, found social information improved collective accuracy. [[navajas-2018-debates]], N = 5,180, found the average of four discussed group answers beat the average of thousands of individual first answers. [[farrell-2011-social-influence-letter]] argues that Lorenz's data show less diversity, not less accuracy. It is a letter, not a study.
 
 These results fit one rule. Influence helps when it follows an independent first judgment and is spread evenly. It hurts when early movers or a few central voices dominate. Independence still matters in Navajas, one level up: the groups stayed independent of each other.
 
-So "only when errors are independent" is contradicted by experiments from three labs. "Social influence can shrink the edge" is supported by two. Real evidence on both sides is contested. The claim as worded should not be cited as fact.
+So "only when errors are independent" is contradicted by experiments from three labs. "Social influence can shrink the edge" is supported by three teams in the first paragraphs above, one of them for a single display only. Real evidence on both sides is contested. The claim as worded should not be cited as fact.
 
 Boundary: all these tasks have known numeric or factual answers. Opinion questions may behave differently.
 
-New search, 2026-12-13. The benefit side, for averaged peer information, meets the solid rule; the separate narrow claim also covers small-group discussion and is contested (see below). [[becker-2019-wisdom-partisan-crowds]] is preregistered, has 1,120 people and repeats its own design; the error of the group mean fell 35% and 31%. Unrelated labs agree. The harm side does not meet the rule. [[da-2020-harnessing-wisdom-crowds]] adds a randomized field experiment in which forecasts made without sight of others gave a more accurate consensus. With [[frey-2021-sequential-wisdom]] that makes two unrelated teams for "exposure before the first answer hurts the aggregate". Neither is a replication, a meta-analysis or a large preregistered study, so that half stays contested. The rewording suggested below should not include "centralised influence lowers accuracy". [[almaatouq-2020-adaptive-networks]] found that networks which rewire toward accurate members had 18% lower group error than fixed ones. [[almaatouq-2022-initial-estimates]] found that the effect of network shape depends on how first estimates are distributed. The claim as worded still fails on "only". The grade stays contested.
+New search, 2026-12-13. The benefit side, for averaged peer information, meets the solid rule; the separate narrow claim also covers small-group discussion and is contested (see below). [[becker-2019-wisdom-partisan-crowds]] is preregistered, has 1,120 people and repeats its own design; the error of the group mean fell 35% and 31%. Unrelated labs agree. The harm side does not meet the rule. [[da-2020-harnessing-wisdom-crowds]] adds a randomized field experiment in which forecasts made without sight of others gave a more accurate consensus. With [[frey-2021-sequential-wisdom]] that makes two unrelated teams for "exposure before the first answer hurts the aggregate", and [[simoiu-2019-wisdom-at-scale]] adds a third for one display. None is a replication, a meta-analysis or a large preregistered study, so that half stays contested. The rewording suggested below should not include "centralised influence lowers accuracy". [[almaatouq-2020-adaptive-networks]] found that networks which rewire toward accurate members had 18% lower group error than fixed ones. [[almaatouq-2022-initial-estimates]] found that the effect of network shape depends on how first estimates are distributed. The claim as worded still fails on "only". The grade stays contested.
 
 Narrow version: [[exchange-after-first-estimates-helps]], `contested` since its 2026-12-13 re-check (the discussion route rests on one study).
 

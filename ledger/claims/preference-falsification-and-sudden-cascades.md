@@ -5,12 +5,27 @@ claim: Hidden private preferences make regimes look stable until a sudden cascad
 grade: contested
 supporting: [kuran-1995-private-truths, kuran-1991-now-out-of-never, lohmann-1994-informational-cascades, jiang-2016-lying-or-believing, granovetter-1978-threshold]
 opposing: [blair-2020-sensitivity-bias, frye-2017-putin-popularity, shen-2021-self-censorship]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0107 (L-B downstream, Pfaff and Kim)'
+  - 'work/fix-theorist-1-handoffs.md: Lohmann line'
+  opened:
+  - 'library/bench/pfaff-2003-exit-voice-dynamics.md, read in full (verified: true; status draft for a wording fix).'
+  - 'https://api.openalex.org/works/doi:10.1086/378342 (200): abstract rebuilt; county-level variation in exit and voice, East Germany 1989 to 1990, inverted-U relation between emigration and protest; is_retracted false.'
+  changes:
+  - 'Why this grade, Lohmann paragraph: exit added as a second rival mechanism for the Leipzig cascade.'
+  lists: 'pfaff-2003-exit-voice-dynamics is in neither list: it offers a rival cause for one cascade and measures no hidden preferences.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug pfaff-2003-exit-voice-dynamics: copies in map/2-social-influence/norms/preference-falsification.md, map/4-collective-dynamics/thresholds-tipping/critical-mass.md and cases/movements/leipzig-monday-demonstrations-1989.md agree; no other ledger file cites lohmann-1994.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -18,7 +33,7 @@ The mechanism is coherent. The measurements disagree. No source in the library m
 
 The theory is in [[kuran-1991-now-out-of-never]] and [[kuran-1995-private-truths]]. They are one author and count as one source. The threshold logic is from [[granovetter-1978-threshold]]. These supply a model and a reading of 1989. They do not test it. A theory that predicts surprise is also hard to refute.
 
-[[lohmann-1994-informational-cascades]] documents a real cascade: 42 Monday demonstrations in Leipzig. It supports the "sudden cascade" part with a rival mechanism. In her account protests reveal information about the regime. They do not unmask fixed preferences.
+[[lohmann-1994-informational-cascades]] documents a real cascade: 42 Monday demonstrations in Leipzig. It supports the "sudden cascade" part with a rival mechanism. In her account protests reveal information about the regime. They do not unmask fixed preferences. A second rival is exit. [[pfaff-2003-exit-voice-dynamics]] analysed migration and protest across East German counties in 1989 and 1990 and reports an inverted U: protest rose with emigration up to a point and fell beyond it (note, Key findings; abstract only, with no coefficients; counties, not people). On that account the wave of people leaving, and not only hidden preferences or revealed information, drove the marches.
 
 [[jiang-2016-lying-or-believing]] is the one direct measurement in the library. After a 2006 purge in Shanghai, expressed support rose while an indirect measure of actual support fell. It is one event in one city.
 

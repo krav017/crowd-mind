@@ -5,9 +5,9 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -89,6 +89,21 @@ countersign_r7b:
   - 'Every supporting and opposing note is status verified, verified true: ruck-2019-ira-twitter-polls, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central. Body-linked notes ferrara-2016-rise-social-bots, monsted-2017-twitter-bots and schroeder-2026-ai-swarms also verified.'
   - 'Grade: contested stands. Dutta measures on-platform behaviour, not opinion or vote.'
   status_change: 'draft to verified; reviewer_agent librarian (second key on ledger_edit_r7b).'
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'work/dutta-twins.md, section 2: ledger/claims/troll-farms-shift-opinion.md line 111 (absence-triage-T1 X0049)'
+  opened:
+  - 'library/frontier-2020s/dutta-2021-ira-contact-behavior.md, read in full (verified: true; status draft, new in phase 8). Page locators are the note''s, from arXiv 2008.01273v2.'
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): abstract rebuilt; before-and-after behaviour of contacted users, tweet count, sentiment and candidate mentions; is_retracted false.'
+  changes:
+  - 'Why this grade, last paragraph: the outside-find wording is replaced by a citation of the new note. Stated from the note: who the users were, six posting outcomes and no attitude or vote outcome, the within-user test on six months each side, the 8,023-user baseline compared on calendar-span levels only, and that the authors claim no cause.'
+  - The searched list on the absence sentence now names the dutta-2021 note.
+  lists: 'dutta-2021-ira-contact-behavior is in neither supporting nor opposing: the claim is about opinion and vote, and the study has posting outcomes only and no causal design.'
+  grade_effect: none; contested stands. The down-to-dead and up-to-solid tests both ask for attitude or vote outcomes, which this study lacks.
+  twins: 'python3 tools/twins.py --slug dutta-2021-ira-contact-behavior: copies in frontier/review.md, frontier/frontier-generative-ai-and-synthetic-crowds.md, map/7-media-digital-crowds/ai/synthetic-consensus.md and the library; no other ledger copy. The case cases/digital/ira-troll-farm-2016.md is the analyst''s.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -108,7 +123,7 @@ Not evidence of opinion change: [[ferrara-2016-rise-social-bots]] is a review th
 
 Why not dead. The nulls cover one platform, direct exposure and survey samples that cannot detect very small effects. Facebook and Instagram, indirect routes through news coverage, and elections outside the United States are untested in these sources. Bail and colleagues say their data cannot settle 2016. The general claim is unproven, not refuted. Narrowed to Twitter exposure in 2016, it is close to dead.
 
-No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). Outside find, not in the library and not support: Dutta, Hanscom, Zhang, Han and colleagues (2021, CSCW, doi 10.1145/3449164; abstract opened on OpenAlex 2026-12-20) compared Twitter users' behaviour in the year before and after first contact from an IRA account. They report significant changes on most measures, such as tweet count, sentiment and mentions of the two 2016 candidates, and larger changes for users who engaged with the IRA. The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection, Method and Results) tests the change after contact within contacted users only, on six months each side of first contact. It also has a baseline of 8,023 uncontacted Twitter users, snowball-sampled from four randomly found seed accounts, but compares it with contacted users on levels over calendar spans (January 2009 to December 2016, and 2014 to 2016) through distribution (Kolmogorov-Smirnov) tests. So the baseline is no control for the change after contact, and nothing was randomized. What it measures is behaviour, not opinion.
+No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, dutta-2021-ira-contact-behavior, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). One individual-level study in the library reports a change in posting. [[dutta-2021-ira-contact-behavior]] took Twitter users whom IRA accounts had retweeted, replied to and mentioned: 1,839 with under 5,000 followers and 3,056 with 5,000 or more, as its Table 1 prints them (note, Method; p. 90:8). It has six outcomes, all about posting: tweet count, overall sentiment, tags of each of the two 2016 candidates, and the sentiment of each set of tagged tweets. It has no attitude or vote outcome (Method; p. 90:9). From the six months before first contact to the six months after, tweets and candidate tags rose in all four of its groups, and overall sentiment moved by 0.008 at most on a scale from -1 to 1 (Key findings; pp. 90:11 to 90:13). That change is tested inside the contacted groups only. The baseline of 8,023 users has no contact date. It is compared with the contacted groups on monthly levels over two calendar spans, January 2009 to December 2016 and 2014 to 2016 (Method; pp. 90:8, 90:9 and 90:17). So the baseline is no control for the change after contact, and nothing was randomized. The authors say they do not claim cause and effect (Replication and critique; Limitations, p. 90:21). The note is listed under neither supporting nor opposing: this claim is about opinion and vote, and the study measures neither.
 
 ## What would change the grade
 

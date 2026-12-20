@@ -5,13 +5,27 @@ claim: Visible popularity makes cultural hits more unequal and less predictable
 grade: contested
 supporting: [salganik-2006-music-lab, salganik-2008-leading-herd-astray, macy-2019-opinion-cascades, epstein-2021-local-trends, muchnik-2013-social-influence-bias, van-de-rijt-2014-success-breeds-success]
 opposing: [van-de-rijt-2019-self-correcting]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The only source typed as a replication, Epstein 2021, counted 549 voters in 16 worlds and stopped short of its preregistered 1,000. That meets the downgrade condition this file set. The other independent multiple-worlds study uses political opinions, not cultural products, and the self-correction critique stands unanswered."}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0093 (L-B downstream, Lederrey and West)'
+  opened:
+  - 'library/bench/lederrey-2018-when-sheep-shop.md and library/bench/godinho-de-matos-2016-culling-the-herd.md, read in full (both verified: true).'
+  - 'https://api.openalex.org/works/doi:10.1145/3178876.3186160 (200): abstract rebuilt; same product on two rating sites, half a standard deviation on the second rating, long-lasting effect; is_retracted false.'
+  changes:
+  - 'New search paragraph, early-signal half: the conflicting persistence result added after the quick-correction sentence.'
+  lists: 'lederrey-2018-when-sheep-shop is in neither list, like the other notes of that paragraph: it bears on how long an early signal lasts, not on inequality or unpredictability across worlds.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug lederrey-2018-when-sheep-shop: no copy outside the note. No other ledger file cites godinho-de-matos-2016 or muchnik-2013.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -32,7 +46,7 @@ Counter-evidence and limits:
 - Larger seeded advantages gave little extra gain in van de Rijt 2014. Its authors read that as a more modest role for cumulative advantage than earlier work assumed.
 - No source is a large preregistered study.
 
-New search, 2026-12-13. The grade stays contested and no narrow version reaches solid. Unpredictability half: [[fox-2021-academic-literature-market]] is a second small independent multiple-worlds test, with 215 users in 4 worlds, and it is an unreviewed preprint. [[salganik-2009-web-experiments-cultural-markets]] replicates with 2,930 participants but is the same lab. [[abeliuk-2017-taming-unpredictability]] shows unpredictability depends on the ranking policy. Early-signal half: [[cai-2009-observational-learning-restaurant]] and [[godinho-de-matos-2016-culling-the-herd]] add randomized field evidence for a short-run effect, and the second finds quick correction for known, costly films. [[glenski-2017-rating-effects-reddit]] was proposed as the replication of Muchnik. It is not one: a random up-vote raised Reddit posts by 11.02% on average but did nothing for comments, the item type Muchnik treated. No meta-analysis of popularity-signal experiments was found. [[tucker-2011-popularity-information-field]] and [[krumme-2012-quantifying-social-influence]] qualify the inequality half.
+New search, 2026-12-13. The grade stays contested and no narrow version reaches solid. Unpredictability half: [[fox-2021-academic-literature-market]] is a second small independent multiple-worlds test, with 215 users in 4 worlds, and it is an unreviewed preprint. [[salganik-2009-web-experiments-cultural-markets]] replicates with 2,930 participants but is the same lab. [[abeliuk-2017-taming-unpredictability]] shows unpredictability depends on the ranking policy. Early-signal half: [[cai-2009-observational-learning-restaurant]] and [[godinho-de-matos-2016-culling-the-herd]] add randomized field evidence for a short-run effect, and the second finds quick correction for known, costly films. On how long an early signal lasts, the library holds a conflicting result. [[lederrey-2018-when-sheep-shop]] matched the same beers across two rating sites. After a very high first rating the second rating averaged half a standard deviation above the one that followed a very low first rating, and the effect was still visible after 20 or more ratings (note, Key findings; abstract only, with no count of beers). It is observational, so it weighs less than the randomized film study. The settings also differ: free ratings of beers there, paid and well-known films here. [[glenski-2017-rating-effects-reddit]] was proposed as the replication of Muchnik. It is not one: a random up-vote raised Reddit posts by 11.02% on average but did nothing for comments, the item type Muchnik treated. No meta-analysis of popularity-signal experiments was found. [[tucker-2011-popularity-information-field]] and [[krumme-2012-quantifying-social-influence]] qualify the inequality half.
 
 ## What would change the grade
 

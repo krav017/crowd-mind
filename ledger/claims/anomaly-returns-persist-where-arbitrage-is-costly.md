@@ -4,11 +4,11 @@ type: claim
 claim: Published stock-return anomalies do not vanish once known; they shrink after publication in the United States, persist in other markets, and what remains sits in stocks that are costly to trade or short
 grade: contested
 supporting: [mclean-2016-academic-research-predictability, jacobs-2020-anomalies-across-globe, muravyev-2025-anomalies-short-sale-costs, pontiff-1996-costly-arbitrage, chu-2020-causal-limits-arbitrage]
-opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble]
-status: verified
+opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble, hou-2020-replicating-anomalies]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from limits-to-arbitrage-let-mispricing-persist: a 97-predictor out-of-sample re-test, an independent 39-market repeat that its authors call a meta-analysis, and a third team's 162-anomaly borrow-fee study agree; no failed replication of the narrow statement was found"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than its sources. Persistence outside the United States rests on one study, which reports no reliable decline and gives no return figures. The 2025 fee study finds nothing left once borrow fees are paid, so 'do not vanish' holds only before costs. The costly-stock pattern has two independent primary findings and no repeat of either."}
@@ -20,6 +20,20 @@ review:
   notes:
     - "all seven cited notes opened; abstracts of McLean and Pontiff 2016 (OpenAlex) and Jacobs and Mueller 2020 (EconPapers) re-fetched, Muravyev 2025 also; every number in the body is in those abstracts or in a verified note"
     - "a sentence limited to the US post-publication decline would meet the solid rule: two independent teams, both re-tests"
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0042 (S-A)'
+  opened:
+  - 'library/bench/hou-2020-replicating-anomalies.md, read in full (verified: true, evidence_type replication).'
+  - 'https://api.openalex.org/works/doi:10.1093/rfs/hhy131 (200): abstract rebuilt; 65%, 452, 96%, 1.96, 2.78 and 82% match; is_retracted false.'
+  changes:
+  - 'Why this grade, limits paragraph: the stale name-and-DOI citation marked as having no note now cites the library note, with its three failure rates and the two-readings caveat from the note.'
+  lists: 'hou-2020-replicating-anomalies added to opposing: it disputes that most published anomalies are real. It does not dispute where surviving returns sit.'
+  grade_effect: none; contested stands. The claim was already graded on its weakest part.
+  twins: 'python3 tools/twins.py --slug hou-2020-replicating-anomalies: one other copy, map/6-markets/sentiment/limits-to-arbitrage.md, which agrees. The second ledger copy is in limits-to-arbitrage-let-mispricing-persist, fixed in the same pass.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -39,7 +53,7 @@ The joined sentence takes the grade of its weakest part: contested.
 
 [[pontiff-1996-costly-arbitrage]] shows the same logic in closed-end funds but shares an author with the 2016 paper.
 
-Limits and counter-evidence. The 39-market study infers arbitrage barriers; it does not measure them. The one causal test, [[chu-2020-causal-limits-arbitrage]], uses the Regulation SHO pilot. [[heath-2023-reusing-natural-experiments]] found that about one in ten significant results from that pilot survive multiple-testing correction, and does not say whether this one does. So "anomalies weaken when shorting gets easier" is left out of the claim. [[battalio-2006-options-bubble]] found cheap synthetic shorting for internet stocks in one episode. Rival reading: Hou, Xue and Zhang 2020 (doi 10.1093/rfs/hhy131, abstract opened, no note) report that 65% of 452 anomalies fail a standard test. That disputes how many anomalies are real, not where surviving returns sit.
+Limits and counter-evidence. The 39-market study infers arbitrage barriers; it does not measure them. The one causal test, [[chu-2020-causal-limits-arbitrage]], uses the Regulation SHO pilot. [[heath-2023-reusing-natural-experiments]] found that about one in ten significant results from that pilot survive multiple-testing correction, and does not say whether this one does. So "anomalies weaken when shorting gets easier" is left out of the claim. [[battalio-2006-options-bubble]] found cheap synthetic shorting for internet stocks in one episode. Rival reading: [[hou-2020-replicating-anomalies]] rebuilt 452 published anomalies with microcaps down-weighted. 65% failed a t-value of 1.96, 96% in the trading-frictions category, and 82% failed the stricter 2.78 (note, Key findings; abstract only). That disputes how many anomalies are real, not where surviving returns sit. Down-weighting microcaps also takes out the stocks that are hardest to arbitrage, so the failures fit two readings: data mining, or mispricing held in hard-to-trade stocks (note, Replication and critique). The note records two later papers, without notes of their own, that find most anomalies do replicate; they are outside finds and carry no weight here.
 
 The claim does not show that noise traders create these returns, and it does not rule out unmeasured risk. It describes a mechanism, not a trading rule.
 

@@ -4,14 +4,28 @@ type: claim
 claim: Rational people can herd on thin information, and the resulting cascades are fragile
 grade: contested
 supporting: [bikhchandani-1992-informational-cascades, banerjee-1992-herd-behavior, anderson-1997-cascades-laboratory, hung-2001-cascades-replication, goeree-2007-self-correcting-cascades]
-opposing: [weizsacker-2010-follow-others, kubler-2004-limited-depth-reasoning, ziegelmeyer-2010-fragility-cascades, goeree-2007-self-correcting-cascades]
-status: verified
+opposing: [weizsacker-2010-follow-others, kubler-2004-limited-depth-reasoning, ziegelmeyer-2010-fragility-cascades, goeree-2007-self-correcting-cascades, drehmann-2005-herding-contrarian-internet]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Herding in the lab is replicated, but a 13-experiment meta-dataset shows subjects under-follow, and the fragility half has direct evidence on both sides (Goeree 2007 for, Ziegelmeyer 2010 against)."}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0048 (S-A)'
+  opened:
+  - 'library/bench/drehmann-2005-herding-contrarian-internet.md, read in full (verified: true; status draft for a wording fix).'
+  - 'https://api.openalex.org/works/doi:10.1257/000282805775014317 (200): abstract rebuilt; more than 6,400 subjects, flexible price prevents herding, contrarian behaviour distorts prices; is_retracted false.'
+  changes:
+  - 'Why this grade, price-limit paragraph: the stale no-note citation now links the note; the contrarian finding is added from the note. The new-search paragraph already linked the note and is unchanged.'
+  lists: 'drehmann-2005-herding-contrarian-internet added to opposing: with a flexible price the herding in part two did not appear. cipriani-2005-herd-behavior-laboratory-market reports the same boundary and stays linked in the body only; the librarian may ask for it in the list too.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug drehmann-2005-herding-contrarian-internet: copies in ledger/claims/lab-cascades-form-but-subjects-under-follow.md and map/4-collective-dynamics/cascades-herding/informational-cascades.md agree.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -25,7 +39,7 @@ Part three: cascades are fragile. [[goeree-2007-self-correcting-cascades]] suppo
 
 Two halves, real evidence on both sides of each. That is contested.
 
-One more limit. All these tasks lack prices. Drehmann, Oechssler and Roider (2005, doi 10.1257/000282805775014317, abstract opened at https://api.openalex.org/works/doi:10.1257/000282805775014317, no note yet) ran more than 6,400 subjects and found that a flexible market price prevented herding.
+One more limit. All these tasks lack prices. [[drehmann-2005-herding-contrarian-internet]] ran more than 6,400 subjects in an internet experiment and found that a flexible market price prevented herding; contrarian trading then distorted prices instead (note, Key findings; abstract only).
 
 New search, 2026-12-13. The grade stays contested. [[noth-2002-cascades-overconfidence]] adds a third lab that observed cascades, and [[ziegelmeyer-2013-weizsacker-comment]] now has a note: under-following is confirmed and smaller than first estimated. The fragility half gained nothing. [[bikhchandani-2024-cascades-social-learning]] is a theory review by the original authors and pools no break rates. [[celen-2004-cascades-vs-herds]] and [[alevy-2007-cascades-market-professionals]] give no cascade rates in their abstracts. The price boundary is now a two-lab result: [[drehmann-2005-herding-contrarian-internet]] and [[cipriani-2005-herd-behavior-laboratory-market]]. It was not split off as solid. Its only replication, [[cipriani-2009-herding-professionals]], is same-lab and shows herding returning in part under event uncertainty.
 

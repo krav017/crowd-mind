@@ -4,13 +4,28 @@ type: claim
 claim: Synchronized ritual gatherings raise bonding and wellbeing among participants
 grade: contested
 supporting: [paez-2015-perceived-emotional-synchrony, pizarro-2022-collective-effervescence-meta, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, rennung-2016-synchrony-prosociality-meta]
-opposing: []
-status: verified
+opposing: [atwood-2022-expectancy-synchrony]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0045 (S-A), both lines'
+  opened:
+  - 'library/frontier-2020s/atwood-2022-expectancy-synchrony.md, read in full (verified: true, evidence_type critique).'
+  - 'https://api.openalex.org/works/doi:10.1162/opmi_a_00067 (200): abstract rebuilt; review of controls, failed replications with added controls, preregistered expectancy experiment match; is_retracted false.'
+  changes:
+  - 'Why this grade, counter-evidence paragraph: the stale not-in-the-library line now cites the note and states what the paper does and does not show.'
+  - 'What would change the grade: the closing request for a note is deleted; the note exists.'
+  lists: 'atwood-2022-expectancy-synchrony added to opposing (the list was empty): it is the main challenge to the experimental leg.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug atwood-2022-expectancy-synchrony: copies in map/3-emotion-identity/collective-emotion/collective-effervescence.md and map/8-movements-physical-crowds/ritual-crowds/festival-crowds.md agree; no other ledger copy.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 
@@ -26,7 +41,7 @@ Experimental evidence:
 
 - [[rennung-2016-synchrony-prosociality-meta]] pools 60 experiments and finds a medium effect of synchrony on prosociality. It is independent of the field teams. The effect is moderated by experimenter effects. The settings are pairs and small groups, not crowds.
 
-Counter-evidence, not in the library: Atwood, Schachner and Mehr, 2022, Open Mind. They report that most synchrony studies do not control for experimenter bias, and that several independent replications with added controls did not find the original effects. Their preregistered experiment shows participants expect the published results without doing any synchrony. Opened at https://api.openalex.org/works/doi:10.1162/opmi_a_00067.
+Counter-evidence: [[atwood-2022-expectancy-synchrony]]. Its review found that most published synchrony studies lack adequate controls for experimenter bias, and that several outside attempts to replicate with such controls added did not recover the original effects; the abstract neither names nor counts them. In its preregistered experiment, people who never moved in synchrony expected the published pattern, nulls included (note, Key findings; Replication and critique; abstract only). It shows that the existing designs cannot rule out expectancy. It does not show that synchrony has no effect.
 
 Not counted: [[mogan-2017-synchrony-meta]] and [[xygalatas-2013-extreme-rituals]], whose results were not read. [[durkheim-1912-elementary-forms]] is the origin of the idea and is history, not evidence.
 
@@ -37,5 +52,3 @@ Why not solid: on paper there are independent sources and a meta-analysis. But t
 Up to solid: a preregistered field study at a real gathering with a comparison group, behavioural measures of bonding and blind coding, repeated by a second team. Or lab replications with blinded experimenters that still find the synchrony effect.
 
 Down: blinded, preregistered replications that find no synchrony effect, plus field studies where the well-being gain vanishes after matching attendees to controls on prior religiosity and health.
-
-A library note for Atwood 2022 should be added and listed under opposing.

@@ -5,10 +5,10 @@ claim: "Feed algorithms drive political polarization"
 grade: contested
 supporting: [piccardi-2025-feed-reranking, stray-2026-prosocial-ranking-challenge, levy-2021-social-media-news-polarization, milli-2025-engagement-divisive-content, allcott-2020-welfare-effects-social-media, lorenz-spreen-2022-digital-media-democracy]
 opposing: [guess-2023-feed-algorithms, guess-2023-reshares, nyhan-2023-like-minded-sources, allcott-2024-deactivation-2020-election, gauthier-2026-x-feed-algorithm, boxell-2017-internet-use-polarization, boxell-2024-cross-country-affective-polarization, bail-2018-opposing-views-polarization, bail-2021-social-media-prism, huszar-2022-algorithmic-amplification-politics, asimovic-2021-facebook-deactivation-bosnia, asimovic-2023-deactivation-replication-cyprus]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "re-checked after the Gauthier 2026 note was added: affective-polarization null on X goes to opposing; its one-way issue shift is a move toward conservative positions, not a measured widening between parties; the Prosocial Ranking Challenge goes to supporting but shares a group with Piccardi 2025, so support is still one line of evidence; grade unchanged"}
@@ -66,6 +66,20 @@ countersign_4:
     - "Frontmatter parsed with a loader that rejects duplicate keys: none."
   advisory:
     - "Not blocking. The body says both trials test the whole platform for one week. For Cyprus the note lists the length of deactivation as not verified, because the abstract says only that the same design was used. The authors' codebook (opened above) words the endline items around the seven days, which supports one week. The Cyprus note should record this at its next edit; the claim text needs no change."
+skeptic_fix_p8:
+  date: 2026-12-20
+  agent: skeptic
+  triage:
+  - 'absence-triage-T1: X0124 to X0127, X0130, X0212 to X0214 (L-B downstream, link the 2025 letter)'
+  opened:
+  - 'library/frontier-2020s/freiling-2025-industry-control-reply.md, read in full (verified: true, evidence_type critique); bagchi-2024-algorithms-curb-misinformation flags read (verified: true).'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2522924122 (200): abstract rebuilt; reliance on platform classifiers, emergency measures during data collection, not referenced in the original papers; is_retracted false.'
+  changes:
+  - 'Limits of the main opposing group: the unnamed 2025 letter is cited by its note, with what kind of evidence it is and where its ranking-change point comes from.'
+  lists: 'freiling-2025-industry-control-reply and bagchi-2024-algorithms-curb-misinformation are in neither list: they weaken the main opposing group and do not show that ranking polarizes.'
+  grade_effect: none; contested stands.
+  twins: 'python3 tools/twins.py --slug freiling-2025-industry-control-reply: copies in cases/digital/meta-election-studies-2020.md and three frontier files agree. The Meta null in ledger/claims/identity-first-sorting-by-feeds.md carried no caveat and is fixed in this pass.'
+  status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
 ---
 ## Why this grade
 Direct tests of ranking disagree.
@@ -82,7 +96,7 @@ A second team tested the feed on X. [[gauthier-2026-x-feed-algorithm]] analysed 
 
 A months-long reranking test now exists too. [[stray-2026-prosocial-ranking-challenge]], a preprint, randomly assigned desktop users on three platforms to the platform feed or one of five researcher-built rankers from September 2024 to February 2025. Of 17,095 who installed the extension, 9,386 kept it for at least a week and form the analysed sample. Pooled over rankers, affective polarization fell by 0.03 s.d. It compares bridging-oriented rankers with the platforms' own feeds, so it bears on the claim in the same direction as Piccardi. It shares authors and method with [[piccardi-2025-feed-reranking]], so the two count as one line of evidence. It is listed as supporting but adds no independent support.
 
-Limits of the main opposing group. Science published two errata for [[guess-2023-feed-algorithms]]; their text was not opened, so what they change is not verified. A 2025 PNAS letter recorded in that note objects that the studies relied on Meta's own classifiers and that Meta made emergency ranking changes during the study window. The control feed may therefore not be the usual algorithm.
+Limits of the main opposing group. Science published two errata for [[guess-2023-feed-algorithms]]; their text was not opened, so what they change is not verified. [[freiling-2025-industry-control-reply]], a 2025 letter in PNAS, objects that the studies relied on Meta's own classifiers and that Meta made emergency ranking changes while the studies were in the field, which none of the papers mentioned (note, Key findings). The control feed may therefore not be the usual algorithm. The letter is argument, not new data, and one side of an exchange; the letter it answers was not read (note, Replication and critique). The ranking-change point comes from [[bagchi-2024-algorithms-curb-misinformation]] (note, Replication and critique).
 
 Deactivation outside the United States. [[asimovic-2021-facebook-deactivation-bosnia]] randomly assigned Facebook users in Bosnia and Herzegovina to leave Facebook for one week in July 2019, around the Srebrenica remembrance, or to keep using it; 353 completed the endline survey. Those who left came out with lower regard for the ethnic outgroup, by 0.24 SD on the main index (note, Key findings). So staying on the platform went with warmer, not colder, feeling toward the other group. The drop sat in towns with little ethnic diversity, a split that was not preregistered. The same team's preregistered rerun in Cyprus, [[asimovic-2023-deactivation-replication-cyprus]], could not reject a zero main effect. An interaction with offline-network diversity, in the Bosnian direction, appeared only in its 2021 subsample (note, Key findings). That note rests on the abstract alone, so the width of the Cyprus interval, and whether it could have detected a 0.24 SD effect, is unknown. Both trials are listed as opposing. They test the whole platform for one week, not ranking, so they bear on the broad claim that platforms polarize, not on feed ranking. They come from one team and count as one group. One author, Tucker, also co-chaired the outside academic team of the Meta 2020 project (Bosnia note, 2026 correction): the two groups share a person, not data.
 
