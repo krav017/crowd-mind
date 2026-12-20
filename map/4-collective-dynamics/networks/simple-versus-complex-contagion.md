@@ -4,12 +4,12 @@ type: model-card
 title: Simple versus complex contagion
 branch: 4
 grade: contested
-sources: [centola-2007-complex-contagions, centola-2010-online-network-experiment, eckles-2024-long-ties, ugander-2012-structural-diversity, guilbeault-2018-complex-contagions-review, monsted-2017-twitter-bots, weng-2013-virality-community, state-2015-equal-sign]
+sources: [centola-2007-complex-contagions, centola-2010-online-network-experiment, eckles-2024-long-ties, ugander-2012-structural-diversity, guilbeault-2018-complex-contagions-review, monsted-2017-twitter-bots, weng-2013-virality-community, state-2015-equal-sign, lee-2025-complex-contagion-field-experiment, wan-2025-reach-reinforcement, st-onge-2023-nonlinear-bias]
 related: [threshold-models, critical-mass, clustering-and-weak-ties, small-world-networks, network-degree-and-hubs, homophily, social-proof, diffusion-of-innovations, structural-virality, virality-drivers, networked-protest, synthetic-consensus, informational-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,6 +19,28 @@ review:
     - "no failed replication or retraction of centola-2010 found; the strongest challenge, eckles-2024, is stated fairly"
     - "detection guidance on coordinated fake accounts is defensive only"
 glossary: {simple contagion: "spread in which one contact with one source can be enough", complex contagion: "spread in which a person adopts only after exposure to several sources", wide bridge: "a link between two groups made of many ties, not one", social reinforcement: "the added push from seeing a second, third or fourth source adopt", structural diversity: "the number of separate, unconnected groups among a person's adopting contacts"}
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0088, X0089; X0195, X0202 (optional method caution)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan abstract.'
+  - 'https://api.openalex.org/works/doi:10.15195/v12.a28 (200): Lee abstract.'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge abstract.'
+  - Notes wan-2025-reach-reinforcement and lee-2025-complex-contagion-field-experiment read.
+  changes:
+  - 'Evidence: added the Lee field experiment (about 4 million focal people; two encouraged friends add more than two single exposures; tests reinforcement, not the network step).'
+  - 'Best counter-evidence: added the Wan model (random networks reach at least as far in most conditions; clustered lead of 5% or more in 22% of the parameter space under the kindest conditions).'
+  - 'Boundary conditions: one clause citing the Wan model beside the Eckles model.'
+  - 'Rival explanations: "two experiments" is now "three experiments"; added a measurement-artefact rival for observational exposure curves (St-Onge model).'
+  - 'Grade unchanged: contested. The network step still has one experiment from one lab.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - lee-2025-complex-contagion-field-experiment
+  - wan-2025-reach-reinforcement
+  - st-onge-2023-nonlinear-bias
 ---
 ## Claim
 Information and disease can pass on a single contact, while costly or contested behaviour is said to need several sources, which would make clustered networks better than shortcut-rich ones for spreading it; the first half has support, the network half rests mainly on one lab.
@@ -33,7 +55,7 @@ Information and disease can pass on a single contact, while costly or contested 
 7. Predicted result: reinforced behaviour spreads further in clustered networks. It also tends to stay inside communities.
 
 ## Boundary conditions
-- The network prediction needs strict thresholds. If people sometimes adopt after one exposure, even rarely, shortcuts speed spread again ([[eckles-2024-long-ties]]).
+- The network prediction needs strict thresholds. If people sometimes adopt after one exposure, even rarely, shortcuts speed spread again ([[eckles-2024-long-ties]]). A later model of probabilistic adoption reaches the same verdict for reach ([[wan-2025-reach-reinforcement]]).
 - Content matters. Most memes stayed inside their community. The few viral ones crossed communities as a disease would ([[weng-2013-virality-community]]).
 - Variety of sources can matter more than their number ([[ugander-2012-structural-diversity]]).
 
@@ -41,18 +63,21 @@ Information and disease can pass on a single contact, while costly or contested 
 - [[centola-2007-complex-contagions]]: model and simulation. No human data. Source of the terms.
 - [[centola-2010-online-network-experiment]]: controlled online experiment. People were placed in built communities, either clustered or random, of matching size and degree. A health behaviour spread further and faster in the clustered ones. Adoption was much more likely after several neighbours signalled it. Sample sizes are not verified.
 - [[monsted-2017-twitter-bots]]: field experiment by an unrelated group. Coordinated bots controlled how many sources reached a user. A complex contagion model fitted sharing better than a simple one. It tests the reinforcement step, not the network step, and sharing is cheap.
+- [[lee-2025-complex-contagion-field-experiment]]: randomized field experiment at a mobile carrier, about 4 million focal people, by a group unrelated to the originating lab. People were randomly exposed to one or to two friends who had been encouraged to share a coupon for free mobile data. Two exposed friends produced more adoption than two separate single exposures would predict. It tests the reinforcement step at scale. It does not compare clustered with random networks, and a free coupon is cheap.
 - [[guilbeault-2018-complex-contagions-review]]: narrative review from the originating lab. An index of studies, not independent confirmation.
 - The ledger claim [[complex-contagion]] is graded contested. Reinforcement has support from several teams. The clustered-versus-random network result has one experiment from one lab and no replication. This card is contested for the same reason.
 
 ## Best counter-evidence
 - [[eckles-2024-long-ties]]: mathematical analysis and simulation. A small chance of adopting below threshold is enough for random rewiring to speed a threshold contagion. It offers no new behavioural data.
+- [[wan-2025-reach-reinforcement]]: model and simulation, no human data, from the group behind the Lee field experiment. When adoption is probabilistic, random networks carry a behaviour at least as far as clustered ones in most of the conditions modelled, even with reinforcement. Under the conditions kindest to clustering, clustered networks led by 5% or more in 22% of the parameter space.
 - [[ugander-2012-structural-diversity]]: observational data on joining Facebook. The chance of joining tracked the number of separate clusters among a person's contacts. With that held fixed, more contacts on the site usually went with a lower chance of joining. That is the opposite of redundancy helping.
 - [[weng-2013-virality-community]]: the items that reached the largest audiences were those that did not need reinforcement.
 
 ## Rival explanations
-- Selection, not influence. Friends are alike. A person with five adopting friends was probably more inclined to adopt before any of them did. Exposure counts in observational data mix [[homophily]] with reinforcement. The two experiments avoid this; the observational studies do not.
+- Selection, not influence. Friends are alike. A person with five adopting friends was probably more inclined to adopt before any of them did. Exposure counts in observational data mix [[homophily]] with reinforcement. The three experiments avoid this; the observational studies do not.
 - Independent people responding to the same signal. A news event reaches a whole community at once. Members adopt in the same week and appear to reinforce each other.
 - Information, not pressure. A signal from a new social circle may simply carry more new evidence. That fits the structural-diversity result.
+- Measurement artefact. A modelling paper shows that when transmission rates differ between settings and the analysis ignores this, a simple contagion produces the rising exposure curve of a complex one ([[st-onge-2023-nonlinear-bias]]). Observational exposure counts are open to that bias; the randomized experiments are not.
 
 ## Real example
 In March 2013 about 3 million Facebook users changed their profile picture to an equals sign in support of same-sex marriage. A study of the platform's data found that most adopters had seen several friends change first, and a model with thresholds that differ between people reproduced the adoption curve ([[state-2015-equal-sign]]). The act was public and mildly costly. The data are observational, so like-minded friends and shared news can produce the same pattern.

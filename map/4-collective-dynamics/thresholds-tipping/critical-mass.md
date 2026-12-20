@@ -4,11 +4,11 @@ type: model-card
 title: Critical mass
 branch: 4
 grade: contested
-sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades]
+sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades, pfaff-2003-exit-voice-dynamics]
 related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 theorist_fix_r6:
   date: 2026-12-20
@@ -33,6 +33,20 @@ recheck_r6:
     - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200; abstract; is_retracted false)"
   fixes:
     - "Evidence, centola-2018 bullet: 'about 6% by the last round' changed to 'on average 6% of the other players by the last round'. The 6% is an average over the five low groups and its base is the non-committed players (note, Key findings; manuscript p. 5); the old wording left both unstated."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0107 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1086/378342 (200): Pfaff abstract.'
+  - Note pfaff-2003-exit-voice-dynamics read.
+  changes:
+  - 'Real example, Leipzig: added exit as a second rival (county-level inverted U between emigration and protest; abstract only).'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - pfaff-2003-exit-voice-dynamics
 ---
 ## Claim
 A collective effort becomes self-sustaining once a core of early contributors passes a critical size, but that size depends on payoffs and on who the contributors are, so no fixed share of a population holds.
@@ -74,7 +88,7 @@ Two independent experiments show that tipping past a critical point occurs. Neit
 - **Organisation.** Resources, leaders and prior networks produce the growth. See [[resource-mobilization]].
 
 ## Real example
-Leipzig, 1989 to 1991. A case study covers 42 Monday demonstrations in five protest cycles ([[lohmann-1994-informational-cascades]]). Turnout grew, the regime's position collapsed, and turnout later dwindled. The case is often told as a critical mass story. The study itself argues for the information rival: the size of each march told the wider public something hidden about the regime. The same note lists Soviet non-intervention and the opening of the Hungarian border as outside causes a turnout series cannot rule out.
+Leipzig, 1989 to 1991. A case study covers 42 Monday demonstrations in five protest cycles ([[lohmann-1994-informational-cascades]]). Turnout grew, the regime's position collapsed, and turnout later dwindled. The case is often told as a critical mass story. The study itself argues for the information rival: the size of each march told the wider public something hidden about the regime. The same note lists Soviet non-intervention and the opening of the Hungarian border as outside causes a turnout series cannot rule out. A county-level study of East Germany in 1989 and 1990 adds a second rival, exit: protest rose with emigration up to a point and fell beyond it ([[pfaff-2003-exit-voice-dynamics]], Key findings; abstract only).
 
 ## How to use it
 - Analysis: first ask whether returns accelerate or decelerate. Only the first kind can take off.

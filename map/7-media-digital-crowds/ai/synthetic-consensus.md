@@ -4,11 +4,11 @@ type: model-card
 title: Synthetic consensus
 branch: 7
 grade: hypothesis
-sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
+sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points, dutta-2021-ira-contact-behavior]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 glossary:
   synthetic consensus: an appearance of wide agreement produced by AI accounts that pose as separate people
@@ -79,6 +79,22 @@ recheck_r6b:
     - "https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf (200; accepted manuscript)"
     - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200; abstract)"
   fixes: []
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - dutta-twins section 2, related line
+  opened:
+  - library/frontier-2020s/dutta-2021-ira-contact-behavior.md, read in full (Thesis, Method, Key findings, Replication and critique).
+  - 'https://api.openalex.org/works/doi:10.1145/3449164 (200): abstract. https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): full text converted to text, used for the copied-run check.'
+  - Note bail-2020-ira-twitter-attitudes, Thesis and Key findings.
+  changes:
+  - 'Best counter-evidence, first bullet: "left no trace" narrowed to no measured trace on attitudes; the Bail measures labelled as attitudes and behaviour; one sentence added on the Dutta posting result with its limits (within contacted users, no calendar control, no attitude or vote measure).'
+  - 'Evidence, last bullet: the search record now says "the ten notes cited before 2026-12-20", because the source list has eleven.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - dutta-2021-ira-contact-behavior
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
@@ -109,10 +125,10 @@ This is a proposed chain. Steps 1 to 3 have evidence. Step 4 has one partial tes
 - History of the concern. A 2016 review warned that social bots could harm online ecosystems ([[ferrara-2016-rise-social-bots]]). It measured no effect.
 - Partial test. In an online experiment with 1,000 US adults, AI comments under news articles pulled readers toward the campaign's side by +0.29 (independent AI) and +0.27 (coordinated AI) on a 7-point agreement scale, against +0.02 for human comments. Only the coordinated campaign narrowed opinion, cutting its variance by 11.9%, and it won over more readers who started opposed ([[go-2026-coordinated-llm-comments]], Key findings, p. 42366). Detector labels lowered how believable readers found the comments but did not reliably stop the shift (same note, p. 42367). It measured private agreement, not perceived majority share. It did not vary the share of fake accounts. Its human baseline was undirected threads, not a directed human campaign (same note, What it changes in the map; Replication and critique). One conference study, one sitting, no replication.
 - Planted comments and perceived consensus, with human writers. In one online session, 393 US adults read a blog post and then a unanimous thread of ten comments under ten invented names, written by the blog's team ([[lewandowsky-2019-science-by-social-media]], Method). Readers estimated how many of every 100 readers backed the post. Agreeing comments raised that estimate by about 16 points against opposing comments (same note, Key findings, Table 3 and footnote 4). The same comments moved readers' own support for the post less, and did not move climate attitudes in the full sample; the route to attitudes is an indirect path in a mediation model (same note, Key findings). There was no cell without comments, every thread had ten commenters, and readers could not reply (same note, Replication and critique). So step 5 has support for planted accounts written by people, in one sitting, with no dose.
-- No cited source tests whether AI-written accounts change what people think the majority believes, or whether any change grows with the number or share of fake accounts (searched: the ten cited notes, and the library and database searches of 2026-12-13 to 2026-12-19 recorded in [[hypothesis-synthetic-majority-perception]], section Searched). Hence the grade: hypothesis.
+- No cited source tests whether AI-written accounts change what people think the majority believes, or whether any change grows with the number or share of fake accounts (searched: the ten notes cited before 2026-12-20, and the library and database searches of 2026-12-13 to 2026-12-19 recorded in [[hypothesis-synthetic-majority-perception]], section Searched). Hence the grade: hypothesis.
 
 ## Best counter-evidence
-- A real human-run operation left no trace. A panel of 1,239 US Twitter users showed no substantial change on 6 measures after contact with Russian troll accounts. The trolls mostly reached people already polarized ([[bail-2020-ira-twitter-attitudes]]). The ledger grades [[troll-farms-shift-opinion]] as contested, near the bottom.
+- A real human-run operation left no measured trace on attitudes. A panel of 1,239 US Twitter users showed no substantial change on 6 measures of political attitudes and behaviour after interaction with Russian troll accounts. The trolls mostly reached people already polarized ([[bail-2020-ira-twitter-attitudes]]). Posting is a separate outcome: among users whom the troll accounts had retweeted, replied to and mentioned, tweets and candidate tags rose after first contact, in a before-and-after comparison inside contacted users with no control for the election calendar and no attitude or vote measure ([[dutta-2021-ira-contact-behavior]], Method and Key findings). The ledger grades [[troll-farms-shift-opinion]] as contested, near the bottom.
 - Bots lack reach. In two contentious events, verified accounts were far more visible and central than bots ([[gonzalez-bailon-2021-bots-less-central]]). Bots did outdraw ordinary users.
 - Supply is not the limit. A critique argues that attention and demand cap the effect of more and better content ([[simon-2023-misinformation-reloaded]]). It addresses misinformation supply, not fake majorities, and has no new data.
 - A reply rate is a weak outcome. Offices send form answers. Equal replies do not show that votes moved.

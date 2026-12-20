@@ -2,9 +2,9 @@
 id: hypothesis-hostile-content-dose
 type: note
 title: "Hypothesis: demoting posts hostile to the out-party warms out-party feeling at 26 weeks, more at full than at half dose"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -155,6 +155,18 @@ redteam_r7:
   - '7-word shingle check: no overlap. Grades match (ingroup-and-outgroup solid; others contested).'
   fixes:
   - last_checked moved from 2026-12-19 to 2026-12-20.
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0124 (downstream)'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
+  - Note bagchi-2024-algorithms-curb-misinformation read.
+  changes:
+  - 'What is already tested, item 6, and the Facebook bullet under the rivals: added the critique that the ranked arm ran under temporary emergency ranking changes, so the untrustworthy-content gap may not hold in ordinary periods.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
 ---
 Part of [[frontier-feeds-and-polarization]].
 
@@ -182,7 +194,7 @@ Eight field experiments bear on this claim. None settles it. Item 2 cites [[bekn
 3. **Demotion bundled with bridging, months.** The Prosocial Ranking Challenge assigned 9,386 desktop users of Facebook, Reddit and X to the platform feed or one of five researcher-built rankers, September 2024 to February 2025 ([[stray-2026-prosocial-ranking-challenge]], section Method). Pooled over rankers, the preregistered affective polarization index fell by 0.03 s.d. (0.027 in the text), and the in-party minus out-party thermometer gap narrowed by 1.5 points ([[stray-2026-prosocial-ranking-challenge]], section Key findings). Alone, only two arms were significant: the one that promoted bridging posts and demoted toxic ones, and the one that added news. Bridging promotion without demotion was not significant, yet the two bridging arms could not be told apart (same note, section Key findings). It is a preprint. It shares authors and method with the Piccardi study, so the two count as one line of evidence, not two ([[stray-2026-prosocial-ranking-challenge]], section Replication and critique). Three of its authors also wrote the toxicity-hiding trial in item 2 ([[beknazar-yuzbashev-2026-toxicity-mental-health]], section Replication and critique).
 4. **Demotion bundled with promotion, Bluesky, 8 weeks.** In a Nature registered report, 2,000 US partisans on Bluesky were randomized to an engagement-ranked feed, a time-ordered feed, or a feed that demoted toxic posts and posts by very heavy posters while promoting constructive posts, over 8 weeks around the 2024 election ([[brady-2026-redesigning-algorithms-norms]], section Method). The engagement-ranked feed raised perceived partisan animosity; the redesigned feed served less toxic content than the engagement-ranked one and was enjoyed about as much ([[brady-2026-redesigning-algorithms-norms]], section Key findings). Its survey outcomes are perceived norms and perceived animosity between the parties; the note records no out-party thermometer (same note, section Method). Demotion and promotion come in one feed, at one strength.
 5. **Ranking switched on or off, X, 7 weeks.** In a preregistered experiment, 4,965 active X users stayed on the ranked or the time-ordered feed for about 7 weeks in 2023 ([[gauthier-2026-x-feed-algorithm]], section Method). Affective polarization did not move in either direction; the text calls these precisely estimated nulls. Switching the ranked feed on moved issue views toward conservative positions by about 0.11 to 0.12 s.d.; switching it off had no comparable effect ([[gauthier-2026-x-feed-algorithm]], section Key findings). The feed content it records is slant and source type; engagement is not split by hostile and friendly posts (same note, section Key findings).
-6. **Ranking switched off, Facebook and Instagram, 3 months.** A time-ordered feed in the 2020 election left affective polarization unchanged. On Facebook it also cut uncivil content and slurs, while it raised political content and content from untrustworthy sources ([[guess-2023-feed-algorithms]], section Key findings).
+6. **Ranking switched off, Facebook and Instagram, 3 months.** A time-ordered feed in the 2020 election left affective polarization unchanged. On Facebook it also cut uncivil content and slurs, while it raised political content and content from untrustworthy sources ([[guess-2023-feed-algorithms]], section Key findings). A critique argues that temporary emergency ranking changes after the election cut misinformation in the ranked feed while the study ran, so the gap in untrustworthy content may not hold in ordinary periods ([[bagchi-2024-algorithms-curb-misinformation]], Key findings; abstract only).
 7. **Accounts unfollowed, X, one month, with follow-ups to 11 months.** Paying users to unfollow 112 hyperpartisan accounts for a month warmed out-party feeling (beta 0.14) in a preregistered experiment with 1,133 analysed participants; exploratory analyses found the effect at one and six months after treatment ended, not at 11 ([[rathje-2025-unfollowing-hyperpartisan-influencers]], sections Method and Key findings). It changes whom people follow, at one strength, not how a feed ranks posts (same note, section Replication and critique).
 8. **Elite posts hidden, X, about 4 weeks, two nested breadths.** In a preprint, US X users read their live timeline through a custom phone client. One arm hid posts written by a list of political elites; a second also hid posts that mentioned them; control saw the feed unfiltered ([[jaidka-2026-elite-effect]], section Method). 1,214 people completed the baseline survey, and roughly half finished the endline after about four weeks (same note, sections Method and Replication and critique). The share of viewed partisan posts fell by about 14 points in both arms (same note, section Key findings). Affective polarization was a secondary outcome and showed no significant change (same note, section Key findings, Results 2.4). Why it is a near-test and not a test: it hid posts by who wrote them or was named in them, whatever their tone, so hostile and friendly elite posts went together; the two arms differ in breadth, a median of 58 against 918 political posts filtered per person, and the wider arm adds a different set of posts, not more of one target, with the number of posts hidden not held equal; no arm hid a matched number of random posts; and the horizon is about a month. The null on affective polarization comes from a sample that was young and mostly left of centre. The control and treated arms were recruited at different times, so the 5 November 2024 election fell inside the treatment window of the later-recruited treated users but not of most controls; only people with at least 7 active days were invited to the endline; and the paper departs from its registration, whose stated aim centred on affective polarization (same note, sections Method and Replication and critique). The note records that the paper's endline counts by arm do not reconcile, so none is used here.
 
@@ -215,7 +227,7 @@ So the claim tested here is: a dose-response at two strengths, for demotion aime
 
 - The full-dose arm does not beat the untouched feed at 26 weeks. The 10-day effect would then be a short-run one.
 - The half-dose and full-dose arms do equally well with the same number of posts moved. A general change to the feed, not the dose of hostile posts, would then be doing the work.
-- The Facebook result already leans this way: a time-ordered feed cut uncivil content and moved no attitude in 3 months ([[guess-2023-feed-algorithms]], section Key findings). That cut came mixed with more political and untrustworthy content, so it is not a clean dose test.
+- The Facebook result already leans this way: a time-ordered feed cut uncivil content and moved no attitude in 3 months ([[guess-2023-feed-algorithms]], section Key findings). That cut came mixed with more political and untrustworthy content, so it is not a clean dose test. The untrustworthy-content part of the mix is itself disputed: a critique says the ranked arm ran under temporary emergency ranking changes ([[bagchi-2024-algorithms-curb-misinformation]], Key findings; abstract only).
 - If AEARCTR-0013997 reports no change in affective polarization at 6 or 12 weeks, the prior for this claim weakens. It would not refute it, since that trial hides rude and alienating posts aimed at any target, at one strength per rule, with the arms pooled.
 - Hiding toxic content worsened anxiety and depression symptoms, in the registered analysis as well as the paper's preferred one (item 2). If demotion makes people feel worse, it may also make them colder, not warmer.
 - The effect vanishes within two weeks after the extension is switched off, the decay reported for survey treatments in [[holliday-2025-depolarization-hard]]. This is reported, not part of the decision rule: it would mark the effect as one that needs continued exposure.

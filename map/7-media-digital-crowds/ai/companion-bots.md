@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [de-freitas-2025-ai-companions-loneliness, fang-2025-chatbot-psychosocial-rct, laestadius-2022-replika-emotional-dependence, kirk-2025-relationship-seeking-ai, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, tukachinsky-2020-parasocial-meta-analysis]
 related: [parasocial-bonds, need-to-belong, ai-persuasion, synthetic-consensus, source-credibility, fandoms, attention-economy, social-media-induced-illness]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   companion bot: a chatbot built or used for ongoing personal conversation and emotional support
   feeling heard: the user's sense that the other party attended to and understood what they said
@@ -57,6 +57,17 @@ skeptic_cut_2026_12_19h:
     - "Boundary conditions, 'right after a session and over one week at most', already uses the note's words."
     - "Diagnostic question 1 (minutes, weeks or months) is a question, not a statement about a source."
   grade_effect: "none. Status stays verified."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'twins-triage-TW1: T-1 (O1-12)'
+  opened:
+  - Notes fang-2025-chatbot-psychosocial-rct (Method; Replication and critique) and kirk-2025-relationship-seeking-ai (Method) read.
+  changes:
+  - 'Boundary conditions: the statement about the 981-person trial now cites the Fang note, which holds it; the Kirk citation stays on the 2,028-person trial.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
 ---
 ## Claim
 A chat with a companion bot lowers loneliness in the moment because the user feels heard, but heavy use goes with dependence, and lasting benefit is unproven.
@@ -73,7 +84,7 @@ A chat with a companion bot lowers loneliness in the moment because the user fee
 
 ## Boundary conditions
 - Benefit is shown right after a session and over one week at most.
-- Two trials ran four weeks. Both used general-purpose models, ChatGPT and a steered Llama-3.1-70B, not a companion app. The 981-person trial had no arm without a chatbot; the 2,028-person trial compared variants of one model with each other ([[kirk-2025-relationship-seeking-ai]], Method, v2 pp. 2-3).
+- Two trials ran four weeks. Both used general-purpose models, ChatGPT and a steered Llama-3.1-70B, not a companion app. The 981-person trial had no arm without a chatbot ([[fang-2025-chatbot-psychosocial-rct]], Method; Replication and critique); the 2,028-person trial compared variants of one model with each other ([[kirk-2025-relationship-seeking-ai]], Method, v2 pp. 2-3).
 - Harm evidence comes from self-selected forum posts and from correlations with use.
 - Effects over months: not verified.
 

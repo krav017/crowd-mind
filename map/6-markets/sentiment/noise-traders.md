@@ -4,12 +4,12 @@ type: model-card
 title: Noise traders
 branch: 6
 grade: contested
-sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox]
+sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, ardia-2025-revisiting-retail-order-imbalance]
 related: [limits-to-arbitrage, sentiment-measures, retail-herding, attention-driven-trading, institutional-herding, market-reflexivity, feedback-loops, wisdom-of-crowds, meme-stocks, heuristics-and-biases]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   noise: Small events and beliefs that people trade on as if they were information about value.
   noise trader: A trader whose demand comes from noise, not from information about value.
@@ -25,6 +25,20 @@ review:
     - "fix: added the Elton, Gruber and Busse 1998 critique of the closed-end fund proxy, via the lee-1991 note"
     - "red-team 2026-12-13: all eight notes opened; all eight abstracts re-fetched at OpenAlex; 4.4 points, -14.8%, 6.6%, 10 basis points and the Black quote match. Minor fix: the card gave no counter to mechanism step 7; added the survival objection recorded in the delong-1990 note (Kogan and colleagues 2006 abstract re-opened at OpenAlex)"
     - "red-team re-audit 2026-12-13, verdict minor: all eight notes opened; abstracts of all eight sources and of Elton 1998 re-fetched at OpenAlex; every number traces. Fixed the Tetlock line (the abstract ties heavy volume to unusually high or low pessimism, not to pessimism alone) and changed unrelated funds to different funds (the abstract says various funds)"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0230 (downstream)'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
+  - Note ardia-2025-revisiting-retail-order-imbalance read.
+  changes:
+  - 'Best counter-evidence, Boehmer bullet: added the 2016 to 2021 re-run (signal much weaker under the original method, none for large-cap weekly returns, conclusions depend on the flagging method). Description of evidence only.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - ardia-2025-revisiting-retail-order-imbalance
 ---
 ## Claim
 Traders who act on beliefs that are not information move prices, and because nobody can predict how their beliefs will shift, they create a risk that keeps informed traders from fully correcting the error.
@@ -56,7 +70,7 @@ Grade: contested. The founding sources are an essay and a model. The data tests 
 
 ## Best counter-evidence
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news. That is information, not noise.
-- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades.
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, and the conclusions changed with the method used to flag retail trades ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only).
 - [[barber-2024-resolving-paradox]] cuts both ways. In stocks without heavy retail trading the same strategy earned 6.6% a year. Retail flow is noise in some stocks and signal in others.
 - [[barber-2009-retail-trades-move-markets]] cuts both ways too. Over one week the sign flips: stocks heavily bought earn strong returns the next week.
 - Mechanism step 7 is a model result with no data test in the library. [[delong-1990-noise-trader-risk]] records the older objection that mistaken traders lose money and drop out. A later model, described in that note, separates the two questions: such traders can still move prices after losing almost all their wealth.

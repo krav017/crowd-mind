@@ -4,12 +4,12 @@ type: model-card
 title: Diffusion of innovations (Rogers)
 branch: 4
 grade: contested
-sources: [rogers-2003-diffusion-innovations, greenhalgh-2004-diffusion-service-organizations, van-den-bulte-2001-medical-innovation-revisited, van-den-bulte-2004-contagion-income-heterogeneity, banerjee-2013-diffusion-microfinance, centola-2010-online-network-experiment, watts-2007-influentials, aral-2009-influence-homophily]
+sources: [rogers-2003-diffusion-innovations, greenhalgh-2004-diffusion-service-organizations, van-den-bulte-2001-medical-innovation-revisited, van-den-bulte-2004-contagion-income-heterogeneity, banerjee-2013-diffusion-microfinance, centola-2010-online-network-experiment, watts-2007-influentials, aral-2009-influence-homophily, wan-2025-reach-reinforcement]
 related: [bass-diffusion-model, cumulative-advantage, threshold-models, critical-mass, simple-versus-complex-contagion, network-degree-and-hubs, homophily, social-proof, tarde-imitation, informational-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary: {adopter categories: "five labels for people sorted by how early they adopt, from innovators to laggards", S-curve: "cumulative adoption over time that starts slowly, speeds up, then levels off", perceived attributes: "features of an innovation as potential adopters see them, such as relative advantage", opinion leader: "a person whose example or advice others in a system follow more than average", pro-innovation bias: "the assumption that an innovation should be adopted by everyone"}
 review:
   verdict: pass
@@ -17,6 +17,20 @@ review:
   fixes:
     - "removed 'antibiotic' and 'four towns in the 1950s', not in an opened page"
     - "qualified the tetracycline reanalysis as a single observational reanalysis"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0089 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan abstract.'
+  - Note wan-2025-reach-reinforcement read.
+  changes:
+  - 'Evidence, Centola 2010 bullet: added the later model that limits the clustered-network result when adoption is probabilistic; pointer to the contagion card.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - wan-2025-reach-reinforcement
 ---
 ## Claim
 New ideas and products spread through a social system over time along an S-shaped curve, with people adopting at different moments, but the framework's causal story that interpersonal influence from opinion leaders drives the curve is only partly supported.
@@ -44,7 +58,7 @@ The categories are cut-points on a continuous distribution of adoption times. Th
 - [[greenhalgh-2004-diffusion-service-organizations]]: a systematic narrative review for health service organizations. It proposes a model and lists gaps. It pools no effect sizes and does not test the adopter categories.
 - [[van-den-bulte-2004-contagion-income-heterogeneity]]: a meta-analysis of published Bass model fits. Variation in the fitted parameters across countries and products supports contagion in part and heterogeneity in part.
 - [[banerjee-2013-diffusion-microfinance]]: a field study in 43 villages in India. The network centrality of the first informed people predicted later take-up. Participants were seven times as likely as non-participants to pass the news on. Seeding was not randomized.
-- [[centola-2010-online-network-experiment]]: a controlled online experiment. A health behaviour spread further and faster in clustered networks than in random ones.
+- [[centola-2010-online-network-experiment]]: a controlled online experiment. A health behaviour spread further and faster in clustered networks than in random ones. A later model disputes how general this is: when adoption is probabilistic, random networks carry a behaviour at least as far as clustered ones in most of the conditions modelled, even with reinforcement ([[wan-2025-reach-reinforcement]]). No human data in that model. See [[simple-versus-complex-contagion]].
 
 No meta-analysis or preregistered test of the adopter categories or of the perceived attributes is in the library. The one meta-analysis concerns Bass parameters and gives a mixed result. The grade is therefore contested. The related ledger claims [[influencers-start-cascades]] and [[complex-contagion]] are both graded contested.
 

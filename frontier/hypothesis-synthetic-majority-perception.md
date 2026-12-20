@@ -2,9 +2,9 @@
 id: hypothesis-synthetic-majority-perception
 type: note
 title: "Hypothesis: planted AI accounts raise the perceived majority more than private opinion, and more with more accounts"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 redteam_r6:
   date: 2026-12-19
@@ -102,6 +102,17 @@ recheck_r6:
     - "https://api.openalex.org/works/doi:10.3758/s13421-019-00948-y (200; abstract: perceived reader consensus lower when comments reject the post; not retracted)"
     - "https://api.openalex.org/works/doi:10.1038/s41467-021-25953-1 (200)"
     - "https://export.arxiv.org/api/query?id_list=2608.11794 (200)"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'twins-triage-TW2: C5-28, C5-29 (wording)'
+  opened:
+  - 'Note lewandowsky-2019-science-by-social-media, Key findings: perceived reader agreement, partial eta squared .115; own support, .027.'
+  changes:
+  - 'What is already tested, planted-comments bullet: figures reordered and labelled so that .027 reads as own support and .115 as the perceived share. No number changed.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
 ---
 Part of [[frontier-generative-ai-and-synthetic-crowds]]. It sizes a risk for defence.
 
@@ -114,7 +125,7 @@ In closed online forums where 20 consenting members discuss a low-stakes local i
 Five experiments come near this claim. None measures the perceived majority while varying the number of planted accounts.
 
 - **Planted AI comments, one session, private opinion.** 1,000 US adults read news comment sections written by humans, by independently generated AI, or by a coordinated AI campaign, with detector labels shown or hidden ([[go-2026-coordinated-llm-comments]], section Method, pp. 42363-42364). AI comments moved agreement toward the campaign by +0.29 and +0.27 on a 7-point scale against +0.02 for human comments; coordination did not raise the average effect but won over more initial opponents and cut the variance of opinion by 11.9% (same note, section Key findings, p. 42366). Labels lowered believability yet left the overall rate of campaign-direction change almost flat, from 33.2% to 32.7% (same note, section Key findings, p. 42367). It leaves three things open. It reports no perceived-majority result: two items on alignment with majority opinion appear in the questionnaire, but the note found no results for them (same note, section Key findings; the items are listed at pp. 42385-42386). It does not vary the share of fake accounts; both AI arms drew on 400-account persona pools (same note, section Method, p. 42363). It is one session of reading, not weeks of discussion (same note, section Replication and critique, p. 42370).
-- **Planted comments written by people, perceived share measured.** In one online session, 393 US adults read a blog post and then a unanimous thread of ten comments under ten invented names, written by the blog's team; the design crossed the stance of the post with the stance of the thread ([[lewandowsky-2019-science-by-social-media]], section Method). Readers estimated how many of every 100 readers backed the post, on a 0-100 slider. Comments that agreed with the post raised that estimate by about 16 points against comments that opposed it (same note, Key findings, Table 3 and footnote 4). The same comments moved the reader's own support for the post less, by partial eta squared .115 against .027 on different scales, and did not move climate attitudes in the full sample; the route to attitudes is an indirect path in a mediation model (same note, Key findings). There was no cell without comments, so the 16 points is a gap between two opposed threads, not a gap against control. The number of commenters was fixed at ten, and readers could not reply (same note, Replication and critique).
+- **Planted comments written by people, perceived share measured.** In one online session, 393 US adults read a blog post and then a unanimous thread of ten comments under ten invented names, written by the blog's team; the design crossed the stance of the post with the stance of the thread ([[lewandowsky-2019-science-by-social-media]], section Method). Readers estimated how many of every 100 readers backed the post, on a 0-100 slider. Comments that agreed with the post raised that estimate by about 16 points against comments that opposed it (same note, Key findings, Table 3 and footnote 4). The same comments moved the reader's own support for the post less: partial eta squared .027 for own support against .115 for the perceived share, on different scales. They did not move climate attitudes in the full sample; the route to attitudes is an indirect path in a mediation model (same note, Key findings). There was no cell without comments, so the 16 points is a gap between two opposed threads, not a gap against control. The number of commenters was fixed at ten, and readers could not reply (same note, Replication and critique).
 - **Covert AI, eight weeks, one-to-one.** A chatbot that argued against the user's prior view whenever an opening came up moved attitudes 0.034 s.d. in 3,160 voters ([[velez-2026-stealth-ai-persuasion]], sections Method and Key findings). There was no group and no measure of perceived majority.
 - **Bots in a convention game.** Bot minorities of 17%, 25% and 33% held the alternative choice in groups of 12 ([[ye-2021-inertia-trend-seeking]], section Method). In 16 of 20 groups the regular players all chose the alternative at some round: 6 of 7 groups with 2 bots, 4 of 6 with 3 bots and 6 of 7 with 4 bots, with no rise as the number of bots grew (same note, Key findings, Supplementary Table 1, PDF p. 32). In 3 of the 7 two-bot groups the switch did not last (same note, Key findings). The outcome is a paid choice, not an opinion or an estimate of others' opinion.
 - **AI label alone.** A note that the partner was an AI left a chatbot's attitude shift at 13.1 points against 12.6 with no note ([[rauchfleisch-2026-persuasive-intent-disclosure]], section Key findings). But 98% of the unlabelled arm already took the partner for an AI, so the label told them nothing new, and the authors say the result does not reach feeds where the source is unknown (same note, Key findings, SI C.4; Replication and critique). It does not bear on personas that pass as members. One short chat, no group.

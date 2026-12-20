@@ -4,12 +4,12 @@ type: model-card
 title: Group polarization
 branch: 2
 grade: contested
-sources: [moscovici-1969-group-polarizer, myers-1976-group-polarization, isenberg-1986-group-polarization-meta, schkade-2010-deliberation-extremism, sunstein-2009-going-to-extremes, sieber-2019-processing-effort, gronlund-2015-enclave-deliberation, luskin-2022-deliberative-distortions]
+sources: [moscovici-1969-group-polarizer, myers-1976-group-polarization, isenberg-1986-group-polarization-meta, schkade-2010-deliberation-extremism, sunstein-2009-going-to-extremes, sieber-2019-processing-effort, gronlund-2015-enclave-deliberation, luskin-2022-deliberative-distortions, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms]
 related: [echo-chambers, affective-polarization, informational-conformity, normative-conformity, homophily, groupthink, bounded-confidence-models, informational-cascades, elaboration-likelihood-model, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   group polarization: After discussion, a group's average position sits further out in the direction its members already leaned.
   risky shift: The older name for the same pattern when the topic is a choice about risk.
@@ -27,6 +27,25 @@ review:
     - "Mechanism step 5: 'agreement raises confidence' is marked unverified in the Sunstein note; flagged as such and the homogenization half sourced to Schkade."
     - "Boundary conditions: 'moderators and balanced briefings remove it' is not on any opened page; narrowed to what the Gronlund abstract supports."
     - "Evidence: 'reproduce the shift' for Sieber 2019 went beyond the abstract; reworded. 'Field experiment' for Schkade changed to 'Deliberation experiment', the abstract's term."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0112 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1017/S0003055423001211 (200): Hobolt abstract.'
+  - 'https://api.openalex.org/works/doi:10.1177/0192512117692136 (200): Strandberg abstract.'
+  - Notes hobolt-2023-partisan-echo-chambers (full-text figures), strandberg-2017-like-minded-deliberation-norms and gronlund-2015-enclave-deliberation read. Ledger claims group-polarization-in-deliberation and unstructured-like-minded-talk-polarizes read (both contested).
+  changes:
+  - 'Evidence: added the preregistered England experiment (724 partisans, 86 group discussions; policy gap more than 1 point on 0 to 10; dislike of the other party about 5 points on -100 to +100; same-party groups +1.97, mixed groups -3.2) and the Finnish free-talk-against-norms experiment.'
+  - 'Boundary conditions: mixed-group and deliberative-norm bullets now cite those two notes.'
+  - 'Grade paragraph: the sentences "one experiment from one team" and "no modern preregistered replication" were no longer true against the library and are replaced: three experiments from three teams for free discussion, none a direct replication, effect not general. Grade unchanged: contested, matching both ledger claims.'
+  - 'For the skeptic: the grade is kept. The narrow free-talk claim was lowered to contested at second key; this card states the wider claim.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - hobolt-2023-partisan-echo-chambers
+  - strandberg-2017-like-minded-deliberation-norms
 ---
 ## Claim
 Free discussion among people who already lean the same way tends to move the group further in that direction, but rules, facilitation and mixed membership can cancel or reverse the shift.
@@ -40,8 +59,8 @@ Free discussion among people who already lean the same way tends to move the gro
 6. The group mean ends further out than the mean of the members' starting views.
 
 ## Boundary conditions
-- It needs a like-minded starting composition. Mixed groups behave differently.
-- It appears in free talk. Deliberative norms and procedures can cancel it. [[gronlund-2015-enclave-deliberation]] Which design features do the work was not read on an opened page.
+- It needs a like-minded starting composition. Mixed groups behave differently: in one preregistered experiment, dislike of the other party fell in mixed groups and rose in same-party groups. [[hobolt-2023-partisan-echo-chambers]]
+- It appears in free talk. Deliberative norms and procedures can cancel it. [[gronlund-2015-enclave-deliberation]] In one randomized design, like-minded groups polarized under free discussion and did not under deliberative norms. [[strandberg-2017-like-minded-deliberation-norms]] Which design features do the work was not read on an opened page.
 - Isolation from outside voices is described as the accelerator. [[sunstein-2009-going-to-extremes]]
 - The step from one small group to a whole society is an extrapolation, not a finding.
 
@@ -51,8 +70,10 @@ Free discussion among people who already lean the same way tends to move the gro
 - Meta-analysis: effect sizes from 21 sources, studies from 1974 to 1982, organised around the social comparison and persuasive arguments accounts. The pooled effect sizes were not read on an opened page, so none is given here. [[isenberg-1986-group-polarization-meta]]
 - Deliberation experiment: self-identified liberals and conservatives deliberated in separate groups. Views became more extreme, agreement inside groups rose and diversity of opinion fell. The shift also appeared in anonymous private statements. No effect sizes verified. [[schkade-2010-deliberation-extremism]]
 - Modern laboratory work: three experiments tie each mechanism to processing effort. Two gave individuals information about a group; one used real discussion. The abstract gives no size for the basic shift. One laboratory, no independent replication found. [[sieber-2019-processing-effort]]
+- Large preregistered experiment in England: 724 Labour and Conservative partisans, 86 group discussions on Zoom, 30 minutes on a government immigration and asylum plan, with a facilitator who stayed in the background and no deliberative rules. People were randomly placed with 6 to 8 fellow partisans or in a group balanced between the parties. Relative to mixed groups, same-party discussion widened the gap between the parties on the policy by more than 1 point on a 0 to 10 scale and raised dislike of the other party by about 5 points on a scale from -100 to +100. Part of that gap is mixed groups moving together: same-party groups rose 1.97 points and mixed groups fell 3.2. One country, one issue, one meeting; persistence not tested. [[hobolt-2023-partisan-echo-chambers]]
+- Free talk against rules in one design: participants were sorted into two like-minded enclaves by their attitude to a linguistic minority, then randomly assigned to discuss with or without deliberative norms. Free discussion polarized the groups; groups under norms did not polarize. The abstract gives no sample size and no effect sizes. The team shares an author with the Gronlund study below, so the two count as one group; it is independent of the Schkade experiment. [[strandberg-2017-like-minded-deliberation-norms]]
 
-Grade: contested, matching the ledger claim [[group-polarization-in-deliberation]]. The only meta-analysis could not be read past a truncated abstract. The verified support is one experiment from one team plus one laboratory's mechanism study. No modern preregistered replication of the basic effect was found.
+Grade: contested, matching the ledger claim [[group-polarization-in-deliberation]]. The only meta-analysis could not be read past a truncated abstract. For free discussion the read support is three experiments from three teams, one of them large and preregistered, plus one laboratory's mechanism study. None directly replicates another. The preregistered one compares same-party with mixed groups, and part of its gap is mixed groups depolarizing. Under deliberative rules, like-minded groups did not polarize. So the effect holds for free discussion and is not general. The ledger grades the narrow free-talk version separately, also contested: [[unstructured-like-minded-talk-polarizes]].
 
 ## Best counter-evidence
 - 2,601 group-issue pairs from 21 Deliberative Polls: no routine polarization. The faint pattern ran toward slight moderation. The size of any distortion depended on the design of the deliberation. The authors created the method, so this is not an independent evaluation. [[luskin-2022-deliberative-distortions]]

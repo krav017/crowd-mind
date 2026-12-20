@@ -4,12 +4,12 @@ type: model-card
 title: Crowd density and flow
 branch: 8
 grade: contested
-sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together]
+sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together, ma-2013-crowd-quakes]
 related: [crowd-crush, crowd-safety-engineering, panic-myth, collective-resilience, agent-based-models, feedback-loops, pilgrimage-crowds, festival-crowds, sport-crowds, social-identity-model-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   density: Number of people per square metre of floor.
   flow: Number of people passing a line per metre of width per second.
@@ -23,6 +23,20 @@ review:
     - "removed 'toward the Jamarat bridge' from the real example: not in the cited note or the opened abstract of helbing-2007-crowd-disasters"
     - "added pastor-2015-faster-is-slower to the faster-is-slower sentence and to sources, so the support side is stated fairly"
     - "grade contested confirmed: the two single-file studies share an author and a lab, and the curve did not transfer"
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0181 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1088/1742-5468/2013/02/p02028 (200): Ma abstract.'
+  - Note ma-2013-crowd-quakes read, including the dispute over periodic or turbulent motion.
+  changes:
+  - 'Evidence, Mina bullet: "This is one event" replaced. A second team measured a second event (Love Parade 2010) and found turbulent features and a usable pressure indicator; the periodic-or-turbulent dispute is stated.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - ma-2013-crowd-quakes
 ---
 ## Claim
 As a crowd gets denser, each person walks slower, so the number of people a route can carry first rises with density and then falls, but the exact curve differs between populations and settings.
@@ -43,7 +57,7 @@ As a crowd gets denser, each person walks slower, so the number of people a rout
 ## Evidence
 - History: [[fruin-1971-pedestrian-planning]] is the founding handbook of capacity design. Only its catalogue record was checked, so no figure from it is used.
 - [[seyfried-2005-fundamental-diagram]]: a laboratory experiment with people walking in single file. Speed was linear in the inverse of density. The single-file curve matched earlier curves for movement in a plane between 1 and 5 persons per square metre.
-- [[helbing-2007-crowd-disasters]]: video of the 2006 Mina disaster showed two sudden transitions, from smooth to stop-and-go flow and then to turbulent flow. This is one event.
+- [[helbing-2007-crowd-disasters]]: video of the 2006 Mina disaster showed two sudden transitions, from smooth to stop-and-go flow and then to turbulent flow. A second team measured a second event: video taken just before the 2010 Love Parade disaster showed turbulent features in a jammed counterflow, and crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]). So the pattern rests on two events and two teams. Whether the Love Parade motion was turbulent or periodic is disputed (same note, Replication and critique).
 - [[gu-2025-collective-oscillations]]: thousands of packed people at the San Fermin festival began to swing in large slow orbits with no leader. A different lab, and no emergency.
 - [[templeton-2018-walking-together]]: 280 tracked trajectories. A group primed to share an identity walked slower and closer together than an ordinary crowd.
 - No meta-analysis or large preregistered study is in the library. The related ledger claim, [[crowd-crushes-come-from-density-not-panic]], is graded contested. This card takes the same grade.

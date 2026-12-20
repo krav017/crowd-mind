@@ -4,12 +4,12 @@ type: model-card
 title: Preference falsification
 branch: 2
 grade: contested
-sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity]
+sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity, pfaff-2003-exit-voice-dynamics]
 related: [pluralistic-ignorance, spiral-of-silence-model, threshold-models, informational-cascades, critical-mass, normative-conformity, reputational-herding, networked-protest, political-opportunity]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -21,6 +21,20 @@ glossary:
   private preference: What a person would choose in a secret ballot.
   public preference: What a person says or shows in front of others.
   list experiment: A survey design in which respondents report only how many listed items they agree with, hiding their answer on the sensitive item.
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0107 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1086/378342 (200): Pfaff abstract.'
+  - Note pfaff-2003-exit-voice-dynamics read.
+  changes:
+  - 'Rival explanations: added exit as a second rival for the Leipzig marches (county-level inverted U between emigration and protest; abstract only). Evidence, Leipzig bullet: one pointer sentence.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - pfaff-2003-exit-voice-dynamics
 ---
 ## Claim
 Where open dissent is costly, people state public preferences that differ from their private ones, which can make an arrangement look stable until a few defections trigger a fast public reversal; how large the hidden gap usually is remains disputed.
@@ -44,7 +58,7 @@ The threshold logic comes from [[granovetter-1978-threshold]]. See [[threshold-m
 ## Evidence
 - Theory: a threshold model of public expression with a reading of the 1989 East European revolutions. It presents no new quantitative data. Article and book count as one source. [[kuran-1991-now-out-of-never]] [[kuran-1995-private-truths]]
 - Direct measurement: a national Chinese survey was in the field in 2006 when a political purge hit Shanghai. Among Shanghai respondents, expressed support rose sharply after the purge. An indirect measure of actual support fell by a similar amount. One event, one city. [[jiang-2016-lying-or-believing]]
-- A documented cascade: 42 Monday demonstrations in Leipzig between 1989 and 1991. Turnout dynamics fit a process in which protest size carries information. This supports the sudden shift but with a different mechanism. [[lohmann-1994-informational-cascades]]
+- A documented cascade: 42 Monday demonstrations in Leipzig between 1989 and 1991. Turnout dynamics fit a process in which protest size carries information. This supports the sudden shift but with a different mechanism. [[lohmann-1994-informational-cascades]] A second rival for the same marches is exit; see Rival explanations.
 
 Grade: contested, matching the ledger claim [[preference-falsification-and-sudden-cascades]]. The supporting side has no replication or meta-analysis. No source measured hidden preferences first and then watched a cascade arrive.
 
@@ -56,6 +70,7 @@ Grade: contested, matching the ledger claim [[preference-falsification-and-sudde
 
 ## Rival explanations
 - Information, not unmasking. In the Leipzig account, protests reveal facts about the regime and people update their beliefs. Preferences change. They were not fixed and hidden. See [[informational-cascades]].
+- Exit, not unmasking. Across East German counties in 1989 and 1990, protest rose with emigration up to a point and fell beyond it, an inverted U. That makes the emigration wave a driver of protest in its own right, which an information-only account does not cover. Abstract only; the unit is the county, not the person. [[pfaff-2003-exit-voice-dynamics]]
 - Independent people responding to the same signal. An external shock, such as a patron state withdrawing its backing, lowers the cost for everyone at once. Each person acts on the shock, not on the sight of others.
 - Sincere support. Measured approval is mostly real, and the regime falls for other reasons: elite splits, fiscal crisis or loss of coercive capacity.
 - Selection, not influence. Early protesters are a self-selected set with low costs or strong grievances. Rising turnout may reflect new kinds of people becoming able to attend, not earlier marchers persuading them.

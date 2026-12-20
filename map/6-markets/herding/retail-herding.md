@@ -4,12 +4,12 @@ type: model-card
 title: Retail herding
 branch: 6
 grade: contested
-sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd]
+sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd, ardia-2025-revisiting-retail-order-imbalance]
 related: [attention-driven-trading, institutional-herding, noise-traders, limits-to-arbitrage, sentiment-measures, trading-apps, meme-stocks, informational-cascades, social-proof, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   order imbalance: Buy volume minus sell volume in a stock, scaled by total volume.
   correlated trading: Many unrelated accounts ending up on the same side of the same stock in the same period.
@@ -23,6 +23,20 @@ review:
     - "Abstracts re-fetched: Kumar and Lee 2006, Dorn 2008, Barber 2009, Barber 2024, Kelley 2013, Boehmer 2021 (OpenAlex or Crossref) and Eaton 2022 (EconPapers). 1.85 million trades, 4.4 percentage points, -14.8%, 6.6% and about 10 basis points all match."
     - "Fix: removed 'at one United States discount broker' from the Kumar line. The abstract does not name the data source."
     - "Counter-evidence is fair: Kelley, Boehmer and Welch are stated at full strength, and the Boehmer mis-signing critique is in its note. OpenAlex search found no retraction or failed replication."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0230 (downstream)'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
+  - Note ardia-2025-revisiting-retail-order-imbalance read.
+  changes:
+  - 'Best counter-evidence, Boehmer bullet: added the 2016 to 2021 re-run (signal much weaker under the original method, none for large-cap weekly returns, conclusions depend on the flagging method). Description of evidence only.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - ardia-2025-revisiting-retail-order-imbalance
 ---
 ## Claim
 Small investors buy and sell the same stocks at the same time more often than chance predicts, and this shared flow moves prices where retail investors dominate and arbitrage is costly.
@@ -52,7 +66,7 @@ Grade: contested. The clustering itself has three teams and two countries behind
 
 ## Best counter-evidence
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news.
-- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them.
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, and the conclusions changed with the method used to flag retail trades ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only).
 - [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 was well timed. Users added to holdings in the March 2020 fall.
 
 These sources do not deny the clustering. They deny that the cluster is uninformed or self-harming on average.

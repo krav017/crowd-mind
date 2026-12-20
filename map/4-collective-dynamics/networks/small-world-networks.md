@@ -4,12 +4,12 @@ type: model-card
 title: Small-world networks
 branch: 4
 grade: solid
-sources: [travers-1969-small-world-experiment, watts-1998-small-world-networks, dodds-2003-global-social-search, backstrom-2011-four-degrees, easley-2010-networks-crowds-markets, centola-2007-complex-contagions]
+sources: [travers-1969-small-world-experiment, watts-1998-small-world-networks, dodds-2003-global-social-search, backstrom-2011-four-degrees, easley-2010-networks-crowds-markets, centola-2007-complex-contagions, centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment, eckles-2024-long-ties, wan-2025-reach-reinforcement]
 related: [clustering-and-weak-ties, network-degree-and-hubs, simple-versus-complex-contagion, homophily, informational-cascades, structural-virality, agent-based-models, liquidity-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,25 @@ review:
     - "red-team 2 2026-12-13 (minor, fixed in place): all six notes opened; abstracts of travers-1969, dodds-2003 and centola-2007 (OpenAlex), watts-1998 (PubMed) and backstrom-2011 (arXiv) re-fetched and every number matches; no retraction flags. Fixes: the Claim stated tight clustering and paths between almost any two people as fact, which the card's own grade line says are not solid, so it now states typical short paths only; two unsourced lines in How it fails (one distant contact is seldom enough; poorly connected people sit far from the core) are now tied to the model or reduced to what an average can show"
     - "caution: the Kleinfeld 2002 critique has a confirmed record (doi 10.1007/bf02717530) but no abstract and no note; no ledger claim on six degrees exists"
 glossary: {small-world network: "a network with tight local clusters and short paths between almost any two nodes", path length: "the smallest number of ties that links two nodes", long-range tie: "a tie between nodes that would otherwise be many steps apart", navigability: "whether people can find a short path using only local knowledge", attrition: "chains that stop because someone does not pass the message on"}
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0088, X0089 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan abstract.'
+  - 'https://api.openalex.org/works/doi:10.15195/v12.a28 (200): Lee abstract.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=38649461 (200): Eckles abstract. It is a model with simulations, not field data.'
+  - Notes centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment and wan-2025-reach-reinforcement read.
+  changes:
+  - 'How it fails, costly-behaviour bullet: "no field data here test it" replaced by what the library holds: one online experiment in built networks, one field experiment on reinforcement that does not compare tie types, and two later models that reverse the prediction. The triage listed eckles-2024 as field data; its abstract shows a model, and the sentence says so.'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - centola-2010-online-network-experiment
+  - lee-2025-complex-contagion-field-experiment
+  - eckles-2024-long-ties
+  - wan-2025-reach-reinforcement
 ---
 ## Claim
 In the large human networks measured so far, the typical path between two people is only a few steps long; the model explains this by a few long-range ties added to tight local clusters, and finding those short paths is a separate and much less reliable matter.
@@ -74,7 +93,7 @@ In the e-mail experiment, volunteers around the world were each given one of 18 
 
 ## How it fails or backfires
 - Planning on "six degrees" as if every chain completes. Most do not.
-- Assuming shortcuts speed up costly behaviour. A model predicts that one distant contact is not enough ([[centola-2007-complex-contagions]]); no field data here test it.
+- Assuming shortcuts speed up costly behaviour. A model predicts that one distant contact is not enough ([[centola-2007-complex-contagions]]). The evidence with people is thin and split. One online experiment in built networks found that a health behaviour reached more people, sooner, in clustered networks than in matched random ones ([[centola-2010-online-network-experiment]]). One large field experiment found that two encouraged friends add more than two separate single exposures would; it did not compare long ties with clustered ones ([[lee-2025-complex-contagion-field-experiment]]). Two later models reverse the prediction once adoption has a chance element ([[eckles-2024-long-ties]], [[wan-2025-reach-reinforcement]]). See [[simple-versus-complex-contagion]].
 - Treating average distance as each person's distance. An average says nothing about the people farthest from the core.
 
 ## Diagnostic questions

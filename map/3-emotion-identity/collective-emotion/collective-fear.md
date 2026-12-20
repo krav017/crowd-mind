@@ -4,12 +4,12 @@ type: model-card
 title: Collective fear
 branch: 3
 grade: contested
-sources: [slovic-1987-perception-of-risk, tannenbaum-2015-fear-appeals-meta, gigerenzer-2004-dread-risk, quarantelli-1954-panic, mawson-2005-mass-panic, drury-2018-emergency-identity, haghani-2019-panic-irrationality-herding, garcia-2019-collective-emotions-paris]
+sources: [slovic-1987-perception-of-risk, tannenbaum-2015-fear-appeals-meta, gigerenzer-2004-dread-risk, quarantelli-1954-panic, mawson-2005-mass-panic, drury-2018-emergency-identity, haghani-2019-panic-irrationality-herding, garcia-2019-collective-emotions-paris, dezecache-2021-mass-shooting]
 related: [panic-myth, collective-resilience, shared-fate, affect-heuristic, emotional-contagion-appraisal, digital-emotion-contagion, crowd-crush, forced-selling, liquidity-cascades, inoculation-theory]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,19 @@ glossary:
   fear appeal: A message that tries to change behaviour by raising fear of a threat.
   efficacy statement: The part of a warning that tells people what they can do and that it will work.
   panic flight: Fearful flight with loss of self-control that ignores other people.
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0123 (optional)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0260392 (200): Dezecache abstract.'
+  changes:
+  - 'Mechanism step 6: one sentence added. Physical constraints share the explanation with shared identity (32 survivor interviews, one attack).'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - dezecache-2021-mass-shooting
 ---
 ## Claim
 When many people fear the same threat, the usual results are avoidance, protective action and seeking out familiar others, not wild flight, and the size of the fear follows how the hazard is perceived, not its death toll.
@@ -34,7 +47,7 @@ When many people fear the same threat, the usual results are avoidance, protecti
 3. Fear pushes toward action. If a doable protective step is on offer, people tend to take it. [[tannenbaum-2015-fear-appeals-meta]]
 4. If no step is offered, people avoid the feared thing. The substitute can carry its own risk. [[gigerenzer-2004-dread-risk]]
 5. In immediate danger, people move toward familiar persons and places and often help each other. [[mawson-2005-mass-panic]]
-6. A threat that hits everyone can create a sense of common fate and a shared identity among strangers. [[drury-2018-emergency-identity]]
+6. A threat that hits everyone can create a sense of common fate and a shared identity among strangers. [[drury-2018-emergency-identity]] Physical constraints share the explanation: in interviews with 32 survivors of one attack, supportive acts were reported more often where people could not get out and had little protection. [[dezecache-2021-mass-shooting]]
 7. Panic flight needs three things together: a belief that escape routes are closing, a sense that the group is powerless, and a feeling of being alone. [[quarantelli-1954-panic]]
 
 ## Boundary conditions

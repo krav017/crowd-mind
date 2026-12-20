@@ -4,12 +4,12 @@ type: model-card
 title: Narrative economics
 branch: 6
 grade: contested
-sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news]
+sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news, juul-2021-cascade-size-matching]
 related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, attention-driven-trading, virality-drivers, structural-virality, simple-versus-complex-contagion, framing-effects, agenda-setting, collective-action-framing, finfluencers, meme-stocks, crypto-cycles, misinformation-spread]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 glossary:
   economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
   topic: A cluster of words that appear together in text. It shows what is discussed, not what people conclude.
@@ -23,6 +23,20 @@ review:
     - Grade contested stands. Each supporting link rests on one primary study without independent replication, and the contagion claim is untested.
     - No fixes needed.
     - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) The Shiller 2015 bullet stated the price-story loop without the caveat in the source note that the book was not opened. Caveat added. (2) The real example described an experimental design (giving people a narrative) that the opened abstract does not state. Reworded to what the abstract says. Abstracts of Andre 2026, Bybee 2023, Roos 2024, Shiller 2017, Goel 2016 and Vosoughi 2018 re-fetched; all other statements match. Ledger grades cited in the card confirmed."
+theorist_fix_p8:
+  date: '2026-12-20'
+  agent: theorist
+  triage:
+  - 'absence-triage-T1: X0133 (downstream)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2100786118 (200): Juul abstract.'
+  - Note juul-2021-cascade-size-matching read.
+  changes:
+  - 'Best counter-evidence, Vosoughi bullet: the reanalysis is now cited by its own note and worded from it (structural differences almost wholly accounted for by size; the size gap stands).'
+  run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
+  status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
+  sources_added:
+  - juul-2021-cascade-size-matching
 ---
 ## Claim
 Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.
@@ -56,7 +70,7 @@ Grade: contested. The evidence supports two weaker links: a story, once held, mo
 - Reverse causality. A story may spread because prices moved. The historical cases are chosen after the fact, when the winning story is known.
 - The news-topic result is about priced risk. News may report risks investors already price. That is information, not contagion.
 - [[goel-2016-structural-virality]]: across a billion diffusion events on Twitter, structural virality was typically low. Popularity came mostly from the largest broadcast. That undercuts the person-to-person epidemic picture. The related ledger claims [[influencers-start-cascades]] and [[false-news-spreads-faster-than-true]] are both graded contested.
-- [[vosoughi-2018-true-false-news]]: false stories out-travelled true ones on Twitter, so reach does not track truth. A reanalysis recorded in that note found the structural differences nearly vanish once cascades are matched on size.
+- [[vosoughi-2018-true-false-news]]: false stories out-travelled true ones on Twitter, so reach does not track truth. A reanalysis found that the structural differences between false and true cascades are almost wholly accounted for by false cascades being larger; the size gap itself stands ([[juul-2021-cascade-size-matching]], Key findings; Replication and critique).
 
 ## Rival explanations
 - Independent people responding to the same signal. Prices at the shop rise. Each household sees it and expects more inflation. The shared story is a by-product.
