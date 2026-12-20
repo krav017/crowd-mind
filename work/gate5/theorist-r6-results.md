@@ -36,3 +36,5 @@ Twins pending: pandemic theme :218 (add exploratory Table S22 tests: 2018 polari
 Recheck T-A (skeptic, 2026-12-20): all seven verified (tic-wave, stockpiling, pandemic theme minor; others pass). Power re-run matches (tic 0.839 closed form, 0.844 simulated; fresh-falsehood Step 1 and Step 2).
 Second key owed (theorist) on skeptic substance edits: tic-wave (line that the condition-1 decision rule was written 2026-12-20 after the series was read; precondition header; "did not rise through the 12 months" wording), stockpiling (Prentice description now from the skeptic's re-opening of PMC7414736), attention-cap Current grade Boissin sentence (T-B1 recheck).
 Pending follow-ups: pandemic theme :218, :234 science-trust twins (returns file to draft); ledger echo-chambers-enclose-most-users :19 shares a 7-token run with the Guess 2021 abstract (skeptic, librarian countersign).
+
+## Analyst (cases), 2026-12-20: gezi-park-2013, crypto-cycle-2021, ira-troll-farm-2016, gamestop-2021 fixed (draft); validator 0 errors 0 warnings

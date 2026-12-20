@@ -7,10 +7,10 @@ event_date: 2016
 mechanisms: [propaganda, homophily, social-proof, misinformation-spread, echo-chambers, agenda-setting]
 sources: [mueller-2019-russian-interference-report, ssci-2019-russian-social-media, howard-2018-ira-polarization-report, linvill-2020-troll-factories, eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, ruck-2019-ira-twitter-polls, dellavigna-2007-fox-news, adena-2015-radio-nazis, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, mcpherson-2001-birds-of-a-feather, bakshy-2015-ideologically-diverse-news]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -43,6 +43,14 @@ review:
     - "Fixed, absence claim wider than its search: 'Neither the Eady nor the Bail study measures trust' rested on Bail's abstract only; narrowed to Eady's full text and Bail's abstract."
     - "Fixed, searched lists missing relevant opened sources (no claim changed after checking each added source): relay order (+Senate pp. 3-8), Facebook and Instagram individual-level tests (+Special Counsel section II, +Senate pp. 3-8), fake-peer effects (+Howard, Linvill, Ruck abstracts), Facebook cross-partisan reach (+Special Counsel section II), issue salience (+Eady full text, Bail abstract, Special Counsel section II; Eady measures issue positions, not salience), untested routes (+Ruck, Linvill abstracts), Facebook and Instagram effect size (+Special Counsel section II)."
     - "Counter-account checked: the Senate committee volume is the strongest official account, cited at real pages, with disagreement and agreement stated; now fairer after the p. 4 and p. 6 fix."
+analyst_fix_r6:
+  date: 2026-12-20
+  agent: analyst
+  why: "Skeptic wording list S3 (work/gate5/sign-r6-results.md): the propaganda paragraph said nobody on Twitter measurably moved, which is wider than the eady-2023 and bail-2020 notes (no evidence of a meaningful or a substantial effect)."
+  notes_read: "eady-2023-ira-exposure-2016 and bail-2020-ira-twitter-attitudes, Thesis and Key findings, on 2026-12-20. No web page opened."
+  changes:
+    - "Frontmatter: status verified to draft; reviewer_agent cleared until the skeptic re-checks (earlier reviews stay in the review block); last_checked 2026-12-20."
+    - "Mechanisms that fired, propaganda paragraph (line 80 after this block): 'On Twitter nobody measurably moved, inclined or not' replaced by 'neither study found a meaningful change, inclined or not', with each study's own wording and locator (eady note, Key findings: no evidence exposure was meaningfully related to change in attitudes, polarization or voting, abstract; bail note, Key findings: no evidence of a substantial change on any of 6 measures, abstract), and a clause that neither rules out effects too small to detect. Nothing else in the body changed."
 ---
 ## Timeline
 
@@ -69,7 +77,7 @@ Real US users moved second, by sharing. Per the Oxford report, over 30 million u
 
 ## Mechanisms that fired
 
-**[[propaganda]]** (`contested`). The card says propaganda coordinates people who already lean its way and rarely converts others. Evidence here: per Eady and colleagues, exposure landed on strong Republican identifiers, and exposure showed no meaningful link with change in attitudes, polarization or vote ([[eady-2023-ira-exposure-2016]], abstract). If the card holds, the uninclined should not move. On Twitter nobody measurably moved, inclined or not, so the data fit the card without separating it from a plain null. The coordination half of the card has only the rallies as evidence ([[mueller-2019-russian-interference-report]], p. 29). Facebook and Instagram were not tested at the individual level in the sources read (searched: [[eady-2023-ira-exposure-2016]], sections, full text read; [[bail-2020-ira-twitter-attitudes]], abstract; [[howard-2018-ira-polarization-report]], abstract; [[mueller-2019-russian-interference-report]], section II of Volume I; [[ssci-2019-russian-social-media]], pp. 3-8, findings).
+**[[propaganda]]** (`contested`). The card says propaganda coordinates people who already lean its way and rarely converts others. Evidence here: per Eady and colleagues, exposure landed on strong Republican identifiers, and exposure showed no meaningful link with change in attitudes, polarization or vote ([[eady-2023-ira-exposure-2016]], abstract). If the card holds, the uninclined should not move. On Twitter neither study found a meaningful change, inclined or not: Eady and colleagues found no meaningful link with attitudes, polarization or vote ([[eady-2023-ira-exposure-2016]], abstract), and Bail and colleagues found no substantial change on any of 6 measures ([[bail-2020-ira-twitter-attitudes]], abstract). So the data fit the card without separating it from a plain null, and neither rules out effects too small to detect. The coordination half of the card has only the rallies as evidence ([[mueller-2019-russian-interference-report]], p. 29). Facebook and Instagram were not tested at the individual level in the sources read (searched: [[eady-2023-ira-exposure-2016]], sections, full text read; [[bail-2020-ira-twitter-attitudes]], abstract; [[howard-2018-ira-polarization-report]], abstract; [[mueller-2019-russian-interference-report]], section II of Volume I; [[ssci-2019-russian-social-media]], pp. 3-8, findings).
 
 **[[homophily]]** (`contested`). Per Bail and colleagues, interaction with IRA accounts was most common among users with ideologically uniform networks, high political interest and heavy Twitter use ([[bail-2020-ira-twitter-attitudes]], abstract). That is a late-2017 finding about direct interaction. If selection also operated in 2016, exposure should be very uneven. Eady and colleagues found that it was: 1% of users accounted for 70% of potential exposures ([[eady-2023-ira-exposure-2016]], abstract). The audience mostly selected itself through whom it followed. Both studies are observational.
 
