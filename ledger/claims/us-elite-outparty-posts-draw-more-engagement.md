@@ -29,6 +29,23 @@ skeptic_fix_r6:
     - "grade_history entry of 2026-12-13 ('independent, preregistered study') left as written: it records the reason given on that date."
   grade_effect: "none. contested stands."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "The skeptic_fix_r6 change holds: the yu-2024 note records RQ1 as an open registered question (pp. 806-807) and H1 rejected (pp. 805, 813); 'the large leg' plus that scope is right."
+    - "Lists: all 5 notes verified true with status verified. marks-2025 sits on both sides, as the body explains. Grade contested: allowed."
+    - "Abstracts re-fetched 2026-12-20 at OpenAlex for rathje-2021 (doi 10.1073/pnas.2024292118) and yu-2024 (doi 10.1007/s11109-022-09850-x)."
+  withheld:
+    - line: "Posts about the out-group were shared about twice as often as posts about the in-group."
+      location: "Why this grade, Support paragraph, second sentence (body line 39)."
+      problem: "Shares a 9-token run with the Rathje 2021 abstract (twice as often as posts about the in-group)."
+      fix: "Replace with: Out-group posts drew roughly double the shares of in-group posts."
+    - line: "Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party."
+      location: "Why this grade, Support paragraph, fourth sentence (body line 39)."
+      problem: "Shares a 7-token run with the Yu 2024 abstract (than tweets positive toward the in-party)."
+      fix: "Replace with: Users liked and shared politicians' attacks on the other party more often than their praise of their own."
+  verdict: "withheld; status stays draft"
 ---
 ## Why this grade
 

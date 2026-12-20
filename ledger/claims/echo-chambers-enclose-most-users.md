@@ -5,9 +5,9 @@ claim: Most people online live in ideological echo chambers
 grade: contested
 supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news]
 opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -19,6 +19,16 @@ skeptic_fix_r6:
     - "Why this grade, news-diet paragraph. Old: diets overlapped by nearly 65% in 2015 and roughly 50% in 2016. New: the overlap was nearly 65% in 2015; a year later it was roughly 50%. Same numbers and years; wording only."
   grade_effect: "none. contested stands."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "News-diet sentence against guess-2021-online-media-diets and its OpenAlex abstract (re-fetched 2026-12-20): nearly 65% overlap in 2015, roughly 50% in 2016. Numbers, years and direction match. The body sentence now shares no 7-token run with the abstract."
+    - "Lists: all 9 notes verified true with status verified. Grade contested: allowed."
+    - "Wording: body clean against the OpenAlex abstracts of every cited note (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  advisory: "Not blocking. The skeptic_fix_r6 record repeats the old sentence, so the frontmatter still holds the run the fix removed from the body. It is marked as the old text; a later edit could shorten that record to a paraphrase."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

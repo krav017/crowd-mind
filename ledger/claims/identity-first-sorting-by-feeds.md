@@ -5,9 +5,9 @@ claim: "Recommendation feeds sort people by identity first and information secon
 grade: hypothesis
 supporting: [milli-2025-engagement-divisive-content, rathje-2021-outgroup-animosity, huszar-2022-algorithmic-amplification-politics, gonzalez-bailon-2023-ideological-segregation, piccardi-2025-feed-reranking, brady-2017-moral-contagion, brady-2023-algorithm-mediated-social-learning]
 opposing: [chen-2023-youtube-subscriptions, guess-2023-feed-algorithms, nyhan-2023-like-minded-sources, guess-2023-reshares]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
@@ -21,6 +21,17 @@ skeptic_fix_r6:
     - "Boundary conditions: 'Marks et al. 2025, OpenAlex URL, no note in the library' replaced by a link to [[marks-2025-ingroup-solidarity-crises]], a verified note for the same DOI (10.1073/pnas.2512765122). Mechanical: the note exists."
   grade_effect: "none. hypothesis stands; the paper stays in opposing as the strongest evidence that YouTube sorting in 2020 ran through subscriptions and outside links."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "chen-2023 paragraph against the chen-2023-youtube-subscriptions note and the full text (PMC10468121 through NCBI efetch, re-opened 2026-12-20): 1,181 tracked in 2020; hostile sexism of 2018 goes with time on alternative and extremist channels, racial resentment not significant once hostile sexism is in the model (Results, Correlates of exposure); 54.7% of extremist-channel views by subscribers to the channel on screen (Fig. 1); rabbit-hole events for 3.0% of participants (Recommendations and YouTube rabbit holes); no causal claim, recommender may have acted before the 2019 change (Discussion, limitation 2). Number, scope, direction and locators all match."
+    - "Boundary line: marks-2025-ingroup-solidarity-crises exists, verified, DOI 10.1073/pnas.2512765122; preregistered, 62,118 posts, solidarity led after the July 2024 crises (note, Method and Key findings)."
+    - "Lists: 7 supporting and 4 opposing notes, all verified true with status verified."
+    - "Grade hypothesis: allowed; no source tests the claim as stated, and a proposed test is given."
+    - "Wording: no 7-token run shared between the body or skeptic_fix_r6 and the OpenAlex abstracts of the cited notes, or the chen-2023 full text (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 No study tests the claim as stated. No source compares sorting by identity with sorting by information on the same users. The evidence is nearby, and it points both ways.

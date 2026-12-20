@@ -23,6 +23,23 @@ skeptic_fix_r6:
     - "Against the out-group half: 'Martin-Gutierrez and colleagues ..., no note yet' replaced by a link to [[martin-gutierrez-2024-in-party-love]], a verified note for the same DOI (10.1038/s41598-024-65688-9). Mechanical: the note exists, as the New search paragraph already says."
   grade_effect: "none. contested stands; the change removes a strength the file had claimed for one supporting source."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "All four skeptic_fix_r6 changes hold. The yu-2024 note (Replication and critique) records RQ1 as an open registered question with no direction (pp. 806-807; OSF hn2f5) and H1 rejected (pp. 805, 813); the three edited sentences say that. martin-gutierrez-2024-in-party-love exists, verified, DOI 10.1038/s41598-024-65688-9."
+    - "Lists: all 8 notes verified true with status verified. Grade contested: allowed."
+    - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes (script check)."
+  withheld:
+    - line: "It is the only non-US test opened, and it points the other way."
+      location: "Why this grade, paragraph 'Against the out-group half', last sentence (body line 35)."
+      problem: "Wrong against the library and against this file's own New search paragraph. klinger-2023-campaigns-uglier (verified) finds more engagement for negative campaigning by parties in 12 European countries, and kyrychenko-2024-social-identity-ukraine (verified) finds an out-group edge in Ukraine before the 2022 invasion and an in-group edge after it. The New search paragraph already says non-US evidence is mixed."
+      fix: "Replace with: It is one of three non-US tests in the library and the only one that points the other way. [[klinger-2023-campaigns-uglier]] found more engagement for attacks on opponents in party posts from 12 European countries, and [[kyrychenko-2024-social-identity-ukraine]], linked to the Rathje group, found an out-group edge in Ukraine before the 2022 invasion that gave way to in-group solidarity after it."
+    - line: "The out-group result is confirmed only for US political elites, and the one test opened from another country disagrees."
+      location: "Why this grade, paragraph 'Why not solid', fourth sentence (body line 43)."
+      problem: "Same error: three non-US tests are in the library and linked in this file, and they do not all disagree."
+      fix: "Replace with: The out-group result per post is confirmed only for US political elites; the three non-US tests in the library are mixed (one agrees, one disagrees, one agrees before a crisis and reverses after it)."
+  verdict: "withheld; status stays draft"
 ---
 ## Why this grade
 

@@ -5,9 +5,9 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
@@ -29,6 +29,16 @@ skeptic_fix_r6:
     - "Limits and counter-evidence, becker-2021 sentence. Old: the mean can improve while the majority gets worse. New: same, plus that the split comes from a reanalysis of three data sets with no vote, thresholds imposed after the fact at every percentile, and no no-exchange comparison (becker-2021 note, Method, Reanalysis, pp. 18-19; Replication and critique)."
   grade_effect: "none. contested stands; becker-2021 stays in opposing, with its scope stated."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "becker-2021 sentence against becker-2021-crowd-classification and the arXiv preprint 2104.11300 (re-opened 2026-12-20): reanalysis of three published data sets with no decision threshold; thresholds set after the fact at every percentile from 1% to 99% of first answers (pp. 18-19); no comparison with groups that did not exchange (note, Method and Replication and critique). Match."
+    - "Independence by hand: becker-2019, becker-2017 and becker-2021 are centola-lab; jayles-2017 and navajas-2018 share no surname with them or each other. Supporting: 3 units. Right."
+    - "Lists: all 7 notes verified true with status verified. Grade contested: allowed; the discussion route rests on one study."
+    - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes or the becker-2021 preprint (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

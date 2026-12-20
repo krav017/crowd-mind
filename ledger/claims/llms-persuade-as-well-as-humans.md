@@ -5,9 +5,9 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts, chen-2026-persuasion-risks-framework]
 opposing: [holbling-2025-llm-persuasion-meta-analysis, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns, chen-2026-persuasion-risks-framework]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -181,6 +181,18 @@ skeptic_fix_r6:
   independence: "Supporting 7 notes in 5 groups (was 6 in 4). Opposing 5 notes in 4 groups (was 4 in 3). chen-2026 carries independence_group broockman-kalla, shared in the library with velez-2026 and the Kalla and Broockman canvassing notes, none of which is linked here."
   grade_effect: "none. contested stands. Chen adds a second large preregistered team and a lasting five-week parity, which strengthens the count case for solid; but its human side is recorded material, its own Study 2 puts a human-made advert ahead on one coding, and the other three reasons (small, heterogeneous meta-analysis that may pool the primary studies; expert benchmark in one unreviewed preprint; short timing elsewhere) still hold."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "Chen bullet, Durability and counter-evidence sentences against chen-2026-persuasion-risks-framework and the version of record (Cambridge PDF, re-opened 2026-12-20): Study 1 N = 5,150, Claude 3.5 Sonnet, 3-minute teacher video, 5-point index; 0.363 (0.027) and 0.349 (0.031) at once, 0.206 (0.032) and 0.196 (0.038) at five weeks; 3,412 at follow-up; p = 0.601 and 0.758 (pp. 5-6). Study 2 N = 5,267, three issues, advert 0.059 more on the continuous item (0.025, p = 0.018), 0.001 on the binary (p = 0.896) (p. 7). Participants told in advance of an AI partner (p. 11). Five-week measure is part of the preregistered Study 1 design (p. 5). Match."
+    - "Computed figures: 0.206 / 0.032 = 6.4 and 0.196 / 0.038 = 5.2 standard errors, so 'about six and five' holds."
+    - "Independence by hand: Chen, Kalla, Le, Nakamura-Sakai, Sekhon and Wang (Ruixiao) share no surname with the nine other linked notes except Wang on huang-2023, who is Sai Wang, a different person. Supporting 7 notes in 5 groups; opposing 5 notes in 4 groups. Bai and Chen share no author with either meta-analysis. Right."
+    - "Absence sentence recount: 73 notes in library/core-50, bench and frontier-2020s match the stated regex; 10 linked here, 63 others. Right."
+    - "Lists: all notes verified true with status verified. Grade contested: allowed; the solid count can be met on paper, and the file states why the lower grade stands."
+    - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes or the Chen full text (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

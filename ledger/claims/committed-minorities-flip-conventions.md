@@ -5,9 +5,9 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -70,6 +70,19 @@ skeptic_fix_r6:
   independence: "Recounted by hand on 2026-12-20 per DECISIONS.md 2026-12-14. Groups: centola-2018 centola-lab; iacopini-2022 baronchelli-naming-game; ye-2021 and mlakar-2026 groningen-social-diffusion; xie-2011 and andreoni-2021 blank. Author lists re-read in the notes: Baronchelli is on centola-2018 and iacopini-2022, so those two are one unit; no Ye or Mlakar author is on centola-2018, iacopini-2022, xie-2011 or andreoni-2021. Supporting: 4 notes, 3 independent units (centola-lab; xie-2011; groningen-social-diffusion). Opposing: 2 notes, 2 units (iacopini-2022, tied to centola-2018; andreoni-2021). Both lists: 6 notes, 5 group labels, 4 independent units. Before this fix: supporting 2 units, both lists 3 units."
   grade: "contested kept. Not solid: the 25% figure has no replication or meta-analysis. mlakar-2026 is preregistered, but its registered contrast was consistent against inconsistent at one fixed share, so it tests no threshold; its library evidence_type is primary-study; and it shares its game and authors with ye-2021. The ye-2021 counts by share do not rise with the share. Not dead: both lines show human groups that switched with committed minorities well under half."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "centola-2018 paragraph against the note and the accepted manuscript (openaccess.city.ac.uk, eprint 20031, re-opened 2026-12-20): 194 people, 10 groups of 20 to 30 (p. 4); five paired trials, below 25% against 25% to 31% (p. 5); about 6% uptake below 25%, majority in every group at 25% to 31% (p. 5); 21% largest failure, 25% smallest success (Figure 1 caption); 25% not universal (p. 6). All match."
+    - "mlakar-2026 paragraph against the note and the article at nature.com (re-opened 2026-12-20): 3 bots of 12 at 25%, held fixed; 37/56 against 28/56 on the main outcome; 30/56 against 22/56 on the preregistered full conversion; confidence path positive, uncompromising path negative; cannot place a threshold. All four authors are on ye-2021 (author lists compared). Match."
+    - "ye-2021 sentences against the note and PMC8481279 (NCBI efetch, re-opened 2026-12-20): 2, 3 or 4 bots of 12; 16 of 20 diffused; 6 of 7, 4 of 6, 6 of 7 by bot count (Supplementary Table 1, as recorded in the note); 3 of 7 two-bot groups with a stubborn player, two switched back, one split. Match."
+    - "Independence by hand, DECISIONS.md 2026-12-14 rule applied: centola-2018 and iacopini-2022 share Baronchelli and count as one. No Ye or Mlakar author is on centola-2018, xie-2011, iacopini-2022 or andreoni-2021. Supporting 4 notes, 3 units; both lists 6 notes, 4 units. The skeptic's count is right."
+    - "Lists: all 6 notes verified true with status verified. ye-2021 and mlakar-2026 are fair supporting entries: the body uses both as human evidence of switches started by minorities under half."
+    - "Grade contested: allowed. No source is a replication, meta-analysis or large preregistered study of the 25% figure; mlakar-2026 is preregistered but filed as primary-study and tests one fixed share."
+    - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes, the centola manuscript, the mlakar article or the ye full text (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

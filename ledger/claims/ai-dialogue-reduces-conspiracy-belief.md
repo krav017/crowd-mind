@@ -5,9 +5,9 @@ claim: Conversations with a large language model durably reduce conspiracy belie
 grade: contested
 supporting: [costello-2024-ai-conspiracy-dialogues, boissin-2025-ai-perceived-human, costello-2025-just-the-facts, costello-2026-unfolding-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label]
 opposing: [costello-2026-unfolding-conspiracies, meyer-2024-street-epistemologist-chatbot, costello-2026-llm-bunking-conspiracies]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -25,6 +25,17 @@ skeptic_fix_r6:
   independence: "Supporting now 6 notes in 3 independent units: pennycook-rand-ai-dialogues (costello-2024, boissin-2025, costello-2025, costello-2026-unfolding); meyer-2024 (blank group); ballot-2026 (blank group). Author lists re-read in the notes: Ballot, van de Sande, Schraffenberger and Schmid share no name with the Costello, Pennycook and Rand notes or with Meyer, Enders, Klofstad, Stoler and Uscinski. Before: 2 units. Opposing unchanged: 2 units."
   grade_effect: "none. contested stands. The added unit backs the immediate drop only; no independent source measures belief weeks or months later, so 'durably' still rests on one lab."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6:
+  date: 2026-12-20
+  agent: librarian
+  checked:
+    - "Ballot sentences against ballot-2026-chatbots-conspiracy-ai-label and PMC13482579 (NCBI efetch, re-opened 2026-12-20): preregistered (OSF); 554 final, US and UK, vaccine-sceptical (Method, Recruitment, Sample flow); 7.88 points d = 0.63 and 13.76 points d = 0.87 against control (Key findings, abstract); outcome right after the chat (Replication and critique); 87 doubters of the human label excluded, a loss only that arm could suffer (Key findings; Replication and critique). Match."
+    - "Boissin sentence against boissin-2025-ai-perceived-human: other label 'expert', called implicitly human (Method, Label); 45% of that arm wrote as if to a person (Key findings). Match."
+    - "Independence by hand: Ballot, van de Sande, Schraffenberger and Schmid share no surname with the Costello, Pennycook, Rand or Boissin notes or with Meyer, Enders, Klofstad, Stoler and Uscinski. Supporting 6 notes in 3 units; opposing 3 notes in 2 units. Right."
+    - "Lists: all notes verified true with status verified. Grade contested: allowed; the immediate drop has independent backing, durability rests on one lab, and no source is filed as a replication by another lab, a meta-analysis or a large preregistered study."
+    - "Wording: no 7-token run shared with the OpenAlex abstracts of the cited notes or the Ballot full text (script check)."
+    - "Frontmatter loads with no duplicate keys."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 
