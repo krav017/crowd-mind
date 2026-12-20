@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "Hansard page re-fetched (HC Deb 3 April 1980, vol 982, cc659-68). Crowd of 200 to 300, 21 police and 9 public injured, 21 arrests, midnight, withdrawal and the not-a-race-riot remark all read on the page."
     - "Single police-sourced account; the note says so."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 This is the first official account of the St Pauls disturbance, given to Parliament the morning after. It is the police version, relayed by the Home Secretary. It fixes the official timeline and the first numbers.
 
 ## Method
-An oral ministerial statement, then questions. The facts come from one source: the overnight report of the chief constable of Avon and Somerset. No one from the crowd was heard.
+An oral ministerial statement, then questions. The facts come from one source: the overnight report from Avon and Somerset's chief constable. No one from the crowd was heard.
 
 ## Key findings
 All figures were read on the Hansard page in `verified_via`.

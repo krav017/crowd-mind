@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: navarra-pedestrian-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -34,6 +34,7 @@ review:
       scope: "library sign-off, phase 5"
       checks:
         - "Edited paragraph checked against the echeverria-huarte-2026 full text: reference 9 is this paper, cited as showing similar numbers and sizes of clockwise and counterclockwise regions in a very dense crowd. OpenAlex re-fetched: Zuriguel is an author of both, so the 'not independent labs' statement and the navarra-pedestrian-lab group are right."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A confined crowd of thousands, once dense enough, starts to swing in large slow orbits on its own. No one leads it and no one intends it. The motion follows from mechanics.
@@ -44,7 +45,7 @@ Measurement of the motion of thousands of densely packed people at the San Ferm√
 ## Key findings
 - Dense crowds organised into large oscillators that moved hundreds of people in orbits, without outside guidance.
 - A model with a particular friction-like force reproduces the transition to these oscillations and the measurements.
-- Similar motion appeared at the onset of the Love Parade disaster.
+- Similar motion was seen as the Love Parade disaster began.
 - The authors propose a way to anticipate the onset.
 
 ## Replication and critique

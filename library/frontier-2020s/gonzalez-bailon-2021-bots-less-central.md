@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -35,6 +35,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 During mass political mobilizations, bots are not the central voices. Verified accounts, including news outlets, are far more visible.
@@ -43,7 +44,7 @@ During mass political mobilizations, bots are not the central voices. Verified a
 Observational network study of two contentious political events in two countries and periods. The authors combined millions of posts from a microblogging platform with web-tracking data. Network analysis, language processing and machine learning were used to map how content spread, what it said and who sent it. Visibility of bots was compared with mainstream news outlets, verified accounts and ordinary human accounts. Abstracts read at Crossref and OpenAlex.
 
 ## Key findings
-- Verified accounts were significantly more visible and central than unverified bots.
+- Compared with unverified bots, verified accounts had significantly more visibility and centrality.
 - Bots did attract more attention than ordinary human accounts.
 - Social media and the wider web differ a lot in which news sources dominate.
 - The authors say the results cast doubt on the impact of bot activity on coverage of these events.

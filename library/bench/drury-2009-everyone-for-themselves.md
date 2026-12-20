@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Record re-fetched on OpenAlex and Crossref: title, authors, year, volume, issue and pages match. No retraction. 21 survivors and 11 emergencies are in the abstract."
     - "Fixed: the claim of no inferential statistics was not on the opened page; replaced with what the abstract says about the analysis."
     - "OpenAlex search on 2026-12-13 found no failed replication or direct critique of this paper."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Two older accounts explain behaviour in emergencies: mass panic, or the strength of ties people had before the event. The paper tests a third. A shared identity raises solidarity and lowers selfish, panic-like behaviour, and that identity can be created by the emergency itself among strangers.
 
 ## Method
-Interviews with 21 survivors of 11 emergencies. The authors compared survivors who identified strongly with the crowd against those who identified weakly. Analysis was qualitative, with descriptive counts. Details are from the abstract returned by OpenAlex.
+The data are interviews: 21 survivors, from 11 emergencies in all. The authors compared survivors who identified strongly with the crowd against those who identified weakly. Analysis was qualitative, with descriptive counts. Details are from the abstract returned by OpenAlex.
 
 ## Key findings
 - The authors judge both claims broadly supported: more reported solidarity and less panic behaviour among high identifiers, and identity arising from the shared threat.

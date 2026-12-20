@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On Twitter, liberals and conservatives follow overlapping sets of media accounts, and many users follow no media at all. Bubbles are partial, and they are not symmetric.
@@ -32,7 +33,7 @@ A representative survey of Americans linked to respondents' public Twitter accou
 
 ## Key findings
 - More than a third of respondents followed no media sources.
-- Among those who did, the ideological distributions of accounts followed by users at opposite ends overlapped by 51%.
+- Among those who did, users at opposite ends followed accounts whose ideological distributions overlapped by 51%.
 - Conservatives were more likely to follow left-leaning media and political accounts than liberals were to follow right-leaning ones.
 - The authors suggest these choices are tempered by habits of watching news online.
 

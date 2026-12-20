@@ -14,26 +14,27 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: gee-facebook-jobs
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across many societies, more people end up working where a weak tie works, yet each strong tie is individually more likely to lead to a job. Weak ties win on count, not on strength.
 
 ## Method
-Cross-country observational study using de-identified Facebook data. The abstract reports almost 17 million social ties in 55 countries, analysed with one dataset and one method. The outcome is going to work at a friend's employer. Record and abstract opened on OpenAlex, which dates online publication to December 2016; the volume is 133.
+Cross-country observational study using de-identified Facebook data. The abstract reports data on nearly 17 million social ties across 55 countries, analysed with one dataset and one method. The outcome is going to work at a friend's employer. Record and abstract opened on OpenAlex, which dates online publication to December 2016; the volume is 133.
 
 ## Key findings
 - In every country studied, the chance of joining a given friend's employer rose with tie strength.
 - More jobs still came via weak ties, because people have many more of them.
-- The added value of a strong tie varied a lot between countries.
+- How much extra a strong tie was worth varied a lot between countries.
 - Strong ties mattered more where income inequality was higher.
 
 ## Replication and critique

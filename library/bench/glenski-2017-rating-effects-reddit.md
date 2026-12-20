@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1145/2963104; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "evidence_type changed from replication to primary-study: the full text (https://arxiv.org/pdf/1606.06140v1) presents the work as a new design that differs from Muchnik on four points, and on comments, the item type Muchnik treated, the positive vote had no effect"
     - "added the two sample sizes and the platform name, read in the arXiv full text"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A single random vote on a social news item changes where its score ends up.
@@ -33,7 +34,7 @@ A single random vote on a social news item changes where its score ends up.
 Two large in vivo experiments on a social news platform. Posts and comments received a small random rating treatment, up or down, and their later ratings were compared with untreated controls. Record and abstract opened on OpenAlex. The full text on arXiv (https://arxiv.org/pdf/1606.06140v1, opened by the skeptic on 2026-12-13) names the platform as Reddit and gives the sizes: 93,019 posts in the first experiment and 128,316 comments in the second.
 
 ## Key findings
-- Positive treatment on posts raised the final rating by 11.02% on average.
+- On posts, positive treatment produced an average rise of 11.02% in the final rating.
 - Positive treatment on comments showed no herding effect.
 - Negative treatment lowered final ratings: by 5.15% for posts and 37.4% for comments.
 - Treated posts were 24.6% more likely to reach a rating of 2,000 or more. Comments given the negative treatment were 46.6% less likely to.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-social-identity-crowds
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "OpenAlex record and abstract re-fetched: EJSP 45(4), 533-547, three authors, not retracted. N = 48 survey and N = 20 interviews match."
     - "Flag for librarian: this note's independence_group is sussex-social-identity-crowds while novelli-2013-crowdedness-identification, named in the text as the same lab, carries reicher-crowd-identity. Treat both groups as one voice when grading."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 At a dangerously overcrowded music event, the crowd was part of the safety system. People who identified with the crowd expected help, trusted others and felt safe, and the crowd organised itself.
@@ -32,7 +33,7 @@ At a dangerously overcrowded music event, the crowd was part of the safety syste
 Two studies of one outdoor music event described as a near disaster. Study 1 is a questionnaire survey of attendees, N = 48. Study 2 is a qualitative analysis of 20 interviews plus archive material from the time, covering both participants and crowd safety professionals. Abstract read on OpenAlex.
 
 ## Key findings
-- Identification with the crowd predicted feeling safe.
+- Feeling safe was predicted by how strongly a person identified with the crowd.
 - The link ran both directly and through two expectations: that others would help, and that others could be trusted to handle an emergency.
 - Safety professionals talked about mass panic in a more qualified way than earlier studies had found.
 - Some professionals stressed crowd disorder. Participants and other professionals said self-organisation in the crowd prevented disaster.

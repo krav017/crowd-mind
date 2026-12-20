@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "2026-12-13: concentration figure, diet share and sample size added from the full text (PMC7239673)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Visits to dubious news websites in 2016 were a small part of the average person's information diet. A subset of Americans with strong tastes for congenial content did most of the visiting.
@@ -35,7 +36,7 @@ Survey responses combined with web-traffic data from the 2016 United States pres
 - Supporters of Donald Trump were the most likely to visit these websites.
 - The websites were often reached through Facebook.
 - They made up a small share of information diets on average.
-- Consumption was concentrated in a subset of people with strong preferences for pro-attitudinal information.
+- Consumption was concentrated in a subset of people who strongly prefer pro-attitudinal information.
 - The abstract gives no percentages.
 - Added by the skeptic from the full text (author manuscript, PMC7239673, opened at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7239673 on 2026-12-13): 62% of visits to untrustworthy websites came from the 20% of people with the most conservative information diets. Untrustworthy sites were about 6% of the online news diet. The information-diet analysis covers 2,016 panel members.
 

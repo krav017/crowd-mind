@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: indiana-osome
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Automated accounts that imitate people are now sophisticated and can damage online ecosystems and society. Detecting them is a research priority.
@@ -32,7 +33,7 @@ A review article for a computing audience by the Indiana University group that b
 
 ## Key findings
 - The summary calls social bots sophisticated and sometimes menacing.
-- It asserts that their presence can endanger online ecosystems and society.
+- It asserts that such bots, by being present, can put online ecosystems and society in danger.
 - No prevalence figures or effect estimates were read, so none are given.
 
 ## Replication and critique

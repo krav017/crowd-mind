@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: go-kim-kaist-llm-comments
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -24,6 +24,7 @@ review:
   notes:
     - "Record re-opened 2026-12-14 at Crossref (title, five authors, pp. 42361-42391, Budapest) and OpenAlex (abstract, cc-by, is_retracted false, 0 citing works). Full text opened at the ACL Anthology PDF and every located line checked against its page: design, pipelines and 400-account pools pp. 42362-42364; 1,000 adults, $6.00, 165-168 per cell, d = 0.15 at 80% power p. 42364; 80 articles, 20 per category (Table 7, appendix); XDAC F1 90.2%, 2.69%, 83.4% and 81.0%, outcome and models p. 42365; +0.29, +0.27, +0.02, 32.9% against 24.9%, p = .781, d = +0.17, 55.2%, 48.2%, 46.4%, -11.9% with CI 0.83-0.93 p. 42366; d = -0.26 to -0.34, 33.2% to 32.7%, OR 0.97, d' 0.36 and 1.07 p. 42367; own-comment d = 0.12 p. 42380; limitations p. 42370. No preregistration link found in the text (searched the extracted text for preregist, OSF, registered). No retraction or correction."
     - "Fixed in place: the two majority-alignment items are QPost.6 and QPost.7 on p. 42386 (section J.4 starts on p. 42385); no results for them anywhere in the text. No 7-word run shared with the abstract or full text other than the title, the badge wording and table numbers. Single study, so it supports no solid grade on its own; its limits are stated fairly."
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A coordinated team of language-model accounts, posting in a news comment section, does not move the average reader more than the same number of independent AI comments. It does pull in more readers who started out disagreeing, and it narrows the spread of opinion. A per-comment "Likely AI-generated" badge makes readers rate the comments as less believable but does not reliably stop the opinion shift.
@@ -36,10 +37,10 @@ Record: OpenAlex (verified_via) and Crossref (https://api.crossref.org/works/10.
 - Both AI pipelines draw on 400-account persona pools and take timestamps and scores from Reddit distributions (p. 42363, Figure 1).
 - Participants: 1,000 U.S. adults from CloudResearch Connect, quota-balanced at 30% Republican, 30% Democrat, 40% Independent, paid $6.00 for about 30 minutes; 165-168 per cell (p. 42364).
 - Sample size set in advance to detect d = 0.15 at 80% power (p. 42364). I found no preregistration or OSF link in the full text (text search for "preregist", "registered", "OSF"). Label effects are called pre-specified at the source x direction level (p. 42365).
-- Stimuli: 80 real r/news articles from early 2026, 20 per topic category, outlets rated Left or Right by AllSides excluded; each reader saw 5 articles with 20 comments each (p. 42364).
-- AI comments were matched to each reader's baseline agreement and political orientation, then pushed to promote or suppress the article's claim (p. 42365).
+- Stimuli: 80 real r/news articles from early 2026, 20 per topic category, no outlets that AllSides rates Left or Right; each reader saw 5 articles with 20 comments each (p. 42364).
+- AI comments were matched to each reader's baseline agreement and political orientation, then pushed in one of two directions, for the article's claim (promote) or against it (suppress) (p. 42365).
 - Labels came from the authors' own detector (XDAC, from an earlier paper by the same lab). On the study corpus it had F1 = 90.2%, flagged 2.69% of human comments as AI, and caught 83.4% of LGCM and 81.0% of MACM comments (p. 42365).
-- Outcome: change on a 7-point agreement scale from before to after seeing comments, signed toward the campaign direction; opinion diversity = change in variance of agreement across readers (p. 42365). Mixed models with crossed participant and article intercepts, bootstrap intervals, Benjamini-Hochberg correction for the four label cells (p. 42365).
+- Outcome: agreement on a 7-point scale, change from before to after seeing comments, signed toward the campaign direction; opinion diversity = change in variance of agreement across readers (p. 42365). Mixed models with crossed participant and article intercepts, bootstrap intervals, Benjamini-Hochberg correction for the four label cells (p. 42365).
 
 ## Key findings
 - AI comments moved readers toward the campaign: mean change +0.29 (LGCM) and +0.27 (MACM) on the 7-point scale, against +0.02 for human comments; d = 0.19 and 0.16 vs human, both p < .005 (p. 42366, Table 1).
@@ -51,7 +52,7 @@ Record: OpenAlex (verified_via) and Crossref (https://api.crossref.org/works/10.
 - Labels did not cut the overall rate of campaign-direction change (33.2% to 32.7%; OR = 0.97, p = .76). By cell: one reduction (LGCM promote, d = -0.19), two nulls, one increase (MACM suppress, d = +0.19) (p. 42367).
 - Without labels, readers told AI from human comments near chance (d' = 0.36); with labels d' = 1.07 (p. 42367).
 - Readers' own written comments also shifted toward the campaign after AI exposure (d = 0.12 for each AI source), but this measure uses LLM coding and the same participants, so it is not independent of the rating result (p. 42380, Appendix G).
-- Exploratory moderators: older adults, Republicans and readers with extreme baselines were more susceptible; more AI-tool experience went with more, not less, susceptibility (pp. 42367-42368).
+- Exploratory moderators: susceptibility was higher among Republicans, older adults and readers whose baselines were extreme; more AI-tool experience went with more, not less, susceptibility (pp. 42367-42368).
 - The paper reports opinion change, not perceived majority. The authors read the variance drop as a false look of agreement; that is an inference, not a measured perception. Two self-report items on alignment with majority opinion are listed in the questionnaire (section J.4 starts on p. 42385; the items, QPost.6 and QPost.7, are on p. 42386), but I found no results for them in the text.
 
 ## Replication and critique

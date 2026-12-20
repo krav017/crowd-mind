@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. 494 records, 16 reviews and all eight correlations are in the abstract."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. One later meta-analysis of collective gatherings cites it; no critique found."
     - "evidence_type review is right: it reports numbers pooled by others."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Pulling together this century’s meta-analyses and systematic reviews gives a consistent list of what predicts joining collective behaviour. It also shows that the old picture of crowds as uniform, excited and panic-prone is not supported.
 
 ## Method
-A review of reviews. Searches of Web of Science, Scopus, ProQuest, ScienceDirect, Wiley, EBSCO and JSTOR for 1969 to 2022 returned 494 records; 16 meta-analyses and systematic reviews were kept. The authors report the pooled correlations those sources give. Abstract read on OpenAlex.
+A review of reviews. Searches of Web of Science, Scopus, ProQuest, ScienceDirect, Wiley, EBSCO and JSTOR for 1969 to 2022 returned 494 records, of which the authors kept 16 (systematic reviews and meta-analyses). The authors report the pooled correlations those sources give. Abstract read on OpenAlex.
 
 ## Key findings
 - Studies contradict the ideas that collective behaviour shows unanimity of belief, identification and action, general excitement, or mass panic and riot after catastrophes.

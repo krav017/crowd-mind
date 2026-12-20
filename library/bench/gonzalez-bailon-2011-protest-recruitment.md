@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Recruitment to the Spanish protests of May 2011 can be traced on Twitter. It shows social influence and complex contagion: people join after several of their contacts have joined.
@@ -26,7 +27,7 @@ Recruitment to the Spanish protests of May 2011 can be traced on Twitter. It sho
 Observational network study of Twitter activity during the Spanish mobilisations of May 2011. The authors time each user's first protest message against the activity of the accounts that user follows, and locate early participants and cascade seeds in the network. Abstract read on OpenAlex. Sample size is not stated there.
 
 ## Key findings
-- Evidence of social influence and complex contagion in recruitment.
+- The recruitment patterns give evidence for social influence and for complex contagion.
 - Early participants have no typical network position.
 - Users who seeded large message cascades tend to be more central.
 - The authors present this as an empirical test of threshold models of collective action.

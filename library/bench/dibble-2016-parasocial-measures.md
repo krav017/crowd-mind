@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Crossref record and OpenAlex abstract re-fetched. N = 383, volume 42(1), pages 21-44, online 2015-03-17 match. Wording is the note's own. Not retracted."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Research mixes up two things: the felt back-and-forth with a media figure during viewing, and the lasting bond with that figure. The standard scale does not measure the first.
@@ -32,7 +33,7 @@ A conceptual clarification plus one experiment. 383 participants watched a short
 
 ## Key findings
 - The newer scale tracked the manipulation of direct address. It captured the within-viewing sense of mutual awareness.
-- The older scale appeared to capture short-term or long-term liking, or something else.
+- What the older scale appeared to capture was liking, short-term or long-term, or some other thing.
 - The authors tell researchers to pick the measure that fits the concept they mean.
 - The abstract reports no effect sizes.
 

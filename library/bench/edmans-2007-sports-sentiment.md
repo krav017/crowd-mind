@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A sudden shift in national mood moves stock prices. International sports results change mood without changing company fundamentals, so they isolate the mood effect.
@@ -27,9 +28,9 @@ Event study across countries. National stock index returns on the day after inte
 
 ## Key findings
 - Markets fall after national soccer losses.
-- A loss in the World Cup elimination stage is followed by a next-day abnormal return of -49 basis points.
+- After an elimination-stage loss at the World Cup, the next day's abnormal return is -49 basis points.
 - The loss effect is larger for small stocks and for more important games.
-- A loss effect also appears after international cricket, rugby and basketball games.
+- Losses in international rugby, cricket and basketball matches show the effect too.
 - The abstract reports an effect of losses only. It reports no matching rise after wins.
 
 ## Replication and critique

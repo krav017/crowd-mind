@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: columbia-wtc-evacuation-study
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "OpenAlex record re-fetched: four authors, Fire and Materials 36(5-6), 481-500, online 2011-02-10, 1444 evacuees, 87% in under two hours and the three factor levels match the abstract. Not retracted."
     - "Qualitative-phase paper (10.1017/S1049023X0000460X) and the Sherman regression paper (10.1016/j.firesaf.2011.07.001) confirmed on OpenAlex and Crossref."
     - "The abstract gives no effect sizes or directions; the note states none."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The evacuation of the two towers largely worked, but individual exit times varied widely and building engineering alone does not explain the spread. Personal, organizational and structural factors each sped people up or slowed them down.
@@ -35,7 +36,7 @@ A survey of 1444 people who evacuated WTC Towers 1 and 2, run by public health r
 ## Key findings
 From the abstract on the opened OpenAlex record.
 - An estimated 87% of all occupants of the two towers got out in under two hours.
-- Individual factors: sociodemographic and job variables, health, sensory cues, perceived risk, delaying activities, and following a group or an emergent leader.
+- Individual factors: sociodemographic and job variables, health, sensory cues, perceived risk, delaying activities, and going along with a group or with a leader who emerged.
 - Organizational factors: the workplace's preparedness and safety climate.
 - Structural factors: blocked routes, poor signage, congestion and failed communication systems.
 

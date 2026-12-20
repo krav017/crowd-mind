@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - Record and abstract re-fetched on OpenAlex and Crossref. The 40% and 7% figures are in the abstract.
     - Fixed the description of Goetzmann, Manninen and Tyler (2026). Their abstract reports replicating the industry run-up findings out of sample, not a weakening.
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Financial crises can be forecast in probability terms. When credit and asset prices have both grown fast, a crisis in the next few years becomes far more likely. The authors read this as support for the Kindleberger-Minsky boom-bust credit cycle.
 
 ## Method
-The paper uses historical data on financial crises around the world after the Second World War. It sorts country-years by credit growth and asset-price growth over the prior three years, separately for non-financial businesses and for households, and measures how often a crisis follows. Only the abstract was read.
+The paper uses historical data on financial crises around the world after the Second World War. It sorts country-years by how fast credit and asset prices grew in the three preceding years, separately for non-financial businesses and for households, and measures how often a crisis follows. Only the abstract was read.
 
 ## Key findings
 - Rapid growth in both credit and asset prices over three years is followed by a crisis within the next three years with about 40% probability.

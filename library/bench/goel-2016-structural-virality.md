@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: watts-diffusion-group
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Most popular content gets big through large broadcasts, not through long person-to-person chains. Popularity and virality are different things.
@@ -31,7 +32,7 @@ The authors define structural virality, a measure that runs from one large broad
 ## Key findings
 - Popular events grew by broadcast, by viral spread, and by nearly every mix of the two.
 - Structural virality was typically low, and stayed low whatever the size of the event.
-- Popularity was therefore driven mostly by the size of the largest broadcast.
+- So what mostly drove popularity was how big the largest single broadcast was.
 - The simple contagion model matched several findings but not the observed diversity of structures.
 
 ## Replication and critique

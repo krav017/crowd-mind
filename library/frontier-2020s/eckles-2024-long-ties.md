@@ -14,19 +14,20 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The result that clustered networks beat random ones for threshold contagions is fragile. If people sometimes adopt below their threshold, even rarely, long ties speed spread again, as they do for diseases.
 
 ## Method
-Mathematical analysis and simulation. The authors study spread over ring lattices with rewired edges, under a threshold model with a small probability of adoption below threshold. They check the result in simulations on empirical networks and under variations: partial rewiring, reversible adoption and higher-dimensional lattices. No human experiment. Record confirmed in Crossref; abstract read on PubMed (PMID 38649461).
+Mathematical analysis and simulation. The authors study spread over ring lattices with rewired edges, under a threshold model in which a node below its threshold can still adopt, with small probability. They check the result in simulations on empirical networks and under variations: partial rewiring, reversible adoption and higher-dimensional lattices. No human experiment. Record confirmed in Crossref; abstract read on PubMed (PMID 38649461).
 
 ## Key findings
-- A small probability of below-threshold adoption is enough for random rewiring to accelerate a threshold contagion.
+- Letting nodes adopt below threshold with only a small probability is enough for random rewiring to speed up a threshold contagion.
 - The conclusion held in simulations on empirical networks.
 - It also held with partial but frequent enough rewiring, with adoption that is reversible but rarely reversed, and in high-dimensional lattices.
 - The abstract gives no numerical thresholds.

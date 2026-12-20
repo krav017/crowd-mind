@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Cascades in the laboratory are real and replicable, and their frequency depends on what the institution rewards.
 
 ## Method
-A laboratory experiment by a different lab from the original. Agents received private signals about which of two states had been drawn and announced decisions in public in random order. Three payment rules were compared: pay for being right individually (the Anderson and Holt set-up), pay when the majority is right, and pay more for matching the majority than for being right. The abstract was read on OpenAlex (https://api.openalex.org/works/doi:10.1257/aer.91.5.1508).
+A laboratory experiment by a different lab from the original. One of two states was drawn. Each agent got a private signal about the draw, and agents announced decisions in public in random order. Three payment rules were compared: pay for being right individually (the Anderson and Holt set-up), pay when the majority is right, and pay more for matching the majority than for being right. The abstract was read on OpenAlex (https://api.openalex.org/works/doi:10.1257/aer.91.5.1508).
 
 ## Key findings
 - Individual reward: the cascades reported by [[anderson-1997-cascades-laboratory]] were replicated.

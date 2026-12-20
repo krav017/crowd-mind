@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "added the result of a full-text check on the 2022 working-paper version (Federal Reserve IFDP 1339)"
   notes:
     - "record and abstract re-fetched at OpenAlex"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When many papers mine the same natural experiment for different outcomes, some will find effects by chance. Results from heavily reused settings need a stricter test.
 
 ## Method
-Simulations built on real data show the multiple-testing problem that arises from reuse. The authors then give guidance for difference-in-differences, instrumental-variable and regression-discontinuity designs, and apply it to two much-used settings: state business combination laws and the Regulation SHO pilot. Abstract read through an OpenAlex title search; the journal record was then opened at OpenAlex by DOI. The abstract gives no counts of papers or of failed results.
+Simulations built on real data show the multiple-testing problem that arises from reuse. The authors then give guidance for difference-in-differences, instrumental-variable and regression-discontinuity designs, and apply it to two much-used settings: the Regulation SHO pilot and state laws on business combinations. Abstract read through an OpenAlex title search; the journal record was then opened at OpenAlex by DOI. The abstract gives no counts of papers or of failed results.
 
 ## Key findings
 - Reuse of one experiment across outcomes creates a multiple hypothesis testing problem.

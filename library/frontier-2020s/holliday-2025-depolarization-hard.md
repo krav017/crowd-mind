@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: westwood-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Short interventions can lower hostility toward the other party, but the drop is small and fades fast. They are tools for testing mechanisms, not a scalable cure for affective polarization.
@@ -26,7 +27,7 @@ Short interventions can lower hostility toward the other party, but the drop is 
 Two parts. First, a meta-analysis of 77 treatments drawn from 25 published studies. Second, two large experiments by the authors that test whether combining several treatments in one session, or repeating them over time as boosters, makes the effect larger or longer. Record read at Crossref; abstract read there and at https://api.openalex.org/works/doi:10.1073/pnas.2508827122. The abstract does not give the sample sizes of the two experiments.
 
 ## Key findings
-- Average treatment effect on animosity: 5.4 points on a 101-point scale.
+- Average treatment effect on animosity, measured on a scale of 101 points: 5.4 points.
 - The effect decays within two weeks.
 - Stacking several treatments in one sitting did not produce a substantially larger or more durable reduction.
 - Repeating treatments over time did not either.

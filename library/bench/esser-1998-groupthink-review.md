@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "reworded two bullets that sat too close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 After 25 years, groupthink remains a useful source of research ideas, though the body of evidence testing it is small.
 
 ## Method
-A narrative review in a special issue marking 25 years of the theory. The Crossref record and the abstract at Europe PMC were opened. It covers two kinds of work: analyses of historical cases of poor group decisions, and laboratory tests. It compares the two and lists open theoretical and method questions. The abstract reports no counts.
+A narrative review in a special issue marking 25 years of the theory. The Crossref record and the abstract at Europe PMC were opened. It covers two kinds of work: case analyses of historical group decisions that went badly, and laboratory tests. It compares the two and lists open theoretical and method questions. The abstract reports no counts.
 
 ## Key findings
 - The author's verdict: groupthink research has been, and still is, a rich source of research ideas.

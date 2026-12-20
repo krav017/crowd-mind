@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-social-identity-crowds
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. N = 1240 is in the abstract. Crossref gives online 2015-08-31, print March 2016."
     - "The 21 interviews mentioned are in the verified note drury-2009-everyone-for-themselves."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. No failed replication found."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 After a large earthquake, people who felt at one with other survivors, and who saw others helping, gave more help themselves.
 
 ## Method
-Cross-sectional survey of 1240 adults affected by the 2010 Chile earthquake. Measures: disaster exposure, common fate, identification with other survivors, support observed, support expected, support given, collective efficacy. Path analysis. Abstract read on OpenAlex. Published online in 2015; the issue is dated 2016.
+Cross-sectional survey after the 2010 earthquake in Chile; the sample was 1240 adults whom it had affected. Measures: disaster exposure, common fate, identification with other survivors, support observed, support expected, support given, collective efficacy. Path analysis. Abstract read on OpenAlex. Published online in 2015; the issue is dated 2016.
 
 ## Key findings
 - Giving emotional support was associated with identification with other survivors.

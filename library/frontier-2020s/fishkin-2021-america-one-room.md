@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: deliberative-polling
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,12 +26,13 @@ review:
   redteam:
     - "2026-12-13 red-team re-audit: minor; mixed group composition was stated as fact but is not in the opened abstract; marked as inferred. Volume, issue and pages added to venue from Crossref"
     - "2026-12-13 red-team re-audit, second pass: open-access article PDF opened; random assignment to moderated small groups, vetted briefings, 526 deliberators and a control group of 844 read there and recorded; two phrases close to the abstract reworded"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Structured deliberation among a national cross-section of voters reduces polarization. That is the opposite of what a group polarization reading of political talk would predict.
 
 ## Method
-A national field experiment in the United States. A stratified random sample of 526 registered voters met for a long weekend and discussed five policy areas. They were randomly assigned to moderated small groups and given briefing materials vetted for balance. A control group of 844 answered essentially the same questions before and after without deliberating. Record and abstract were read via OpenAlex; volume 115, issue 4, pages 1464 to 1481 via Crossref. The design details and the two counts were read in the open-access article PDF at cambridge.org (location listed by OpenAlex).
+A national field experiment in the United States. The 526 participants, registered voters drawn as a stratified random sample, met for a long weekend and discussed five policy areas. Assignment to small groups was random, each group had a moderator, and participants got briefing materials vetted for balance. A control group of 844 answered essentially the same questions before and after without deliberating. Record and abstract were read via OpenAlex; volume 115, issue 4, pages 1464 to 1481 via Crossref. The design details and the two counts were read in the open-access article PDF at cambridge.org (location listed by OpenAlex).
 
 ## Key findings
 - Policy attitudes of those who deliberated moved a long way toward each other across party lines.

@@ -14,21 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref and OpenAlex; every number re-read in the PLOS article XML; no change needed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A very small set of Twitter accounts starts most of the low-credibility content that gets reshared. These accounts can be picked out months ahead with simple measures of past behaviour.
 
 ## Method
-Observational study by the Indiana University group. The data are a 10% sample of all public tweets from January to October 2020. The authors kept every tweet linking to one of 738 low-credibility sources on a list compiled by fact-checkers: 2,397,388 tweets from 448,103 users. Accounts were ranked on January and February data, then removed one by one from the retweet network of the next eight months to see how much low-credibility resharing disappeared. Record and abstract opened on OpenAlex; the full article was read on the publisher page.
+Observational study by the Indiana University group. The data are a 10% sample drawn from all public tweets, January to October 2020. The authors kept every tweet linking to one of 738 low-credibility sources on a list compiled by fact-checkers: 2,397,388 tweets from 448,103 users. Accounts were ranked on January and February data, then removed one by one from the retweet network of the next eight months to see how much low-credibility resharing disappeared. Record and abstract opened on OpenAlex; the full article was read on the publisher page.
 
 ## Key findings
 - Removing the 10 top-ranked accounts removed about 34% of retweeted low-credibility content in the following eight months. The authors put these 10 at 0.003% of active accounts.

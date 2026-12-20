@@ -14,16 +14,17 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Moods pass from person to person. The authors call the basic form primitive emotional contagion. People copy the faces, voices and postures of those around them without intending to. Feedback from the copied expression then shifts their own feeling toward the other person's.
 
 ## Method
-A book-length review, not a single study. The publisher abstract says it draws evidence from social and developmental psychology, history, cross-cultural psychology, experimental psychology and psychopathology. Record note: Crossref dates the online record 24 September 1993; Open Library dates the print edition 1994 (Library of Congress number 93003921). The same authors published a short article with the same title in Current Directions in Psychological Science in 1993 (DOI 10.1111/1467-8721.ep10770953).
+A book-length review, not a single study. The publisher abstract says it draws evidence from several fields: history, psychopathology, and the social, developmental, cross-cultural and experimental branches of psychology. Record note: Crossref dates the online record 24 September 1993; Open Library dates the print edition 1994 (Library of Congress number 93003921). The same authors published a short article with the same title in Current Directions in Psychological Science in 1993 (DOI 10.1111/1467-8721.ep10770953).
 
 ## Key findings
 - Contagion is proposed as a chain of three steps: mimicry, bodily feedback, convergence of feeling.

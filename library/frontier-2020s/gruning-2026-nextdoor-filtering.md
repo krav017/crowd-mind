@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -58,7 +58,8 @@ review_r6sign:
     - "Replication and critique: OSF 3wgqr and qfbv6 and Yale approvals (Data and Ethics); Nextdoor role and review terms (Conflicts of interest; Researcher independence); no preregistration in the text (search for preregist, registered: none); Appendix D Bayes factor not computed, p = .909; bridging scores and no attitude measure (6.1). All match."
     - "Own words: no 7-word run shared with the HTML text (script); longest runs are 6 tokens. No quote. evidence_type primary-study, access open, independence_group empty: right."
   fixes:
-    - "Method, Study 1: 'Users could switch the filter off per post; fewer than 1% did.' The paper (4.1) says the toggle was used in under 1% of the instances it was shown, not by under 1% of users. Narrowed to 'the switch was used in under 1% of the times it was shown'."
+    - "Method, Study 1: 'Users could switch the filter off per post; fewer than 1% did.' The paper (4.1) gives the under-1% figure per showing of the toggle, not per user. Narrowed to 'the switch was used in under 1% of the times it was shown'."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On the neighbourhood platform Nextdoor, filtering offensive but rule-compliant content cut how often it was seen, in one trial almost to zero, but did not change how users visited, read or posted. The authors conclude that hidden, visibility-only moderation moves exposure, not behaviour.

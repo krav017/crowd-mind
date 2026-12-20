@@ -14,17 +14,18 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 redteam_round5:
   date: 2026-12-14
   verdict: minor
   auditor: skeptic
-  checked: "Crossref (American Psychologist 77(5), 660-677, July 2022, nine authors, no update-to or updated-by; has-preprint 10.31234/osf.io/wjx5v) and OpenAlex (W4229451984, is_retracted false, hybrid open access) re-opened. Every number checked against the OpenAlex abstract: PROSPERO registration, search to 5 December 2021, 6,850 records, 34 studies (23 longitudinal, 9 pseudo-longitudinal, 2 both), 215,026 participants, ROBINS-I, random effects, 45,734 longitudinal, 19 studies SMD 0.27 (0.14 to 0.40), 8 studies logOR 0.33 (0.04 to 0.62), I-squared 98% and 96%, robustness to bias, design and baseline timing. evidence_type meta-analysis right. Critique search: OpenAlex works citing the DOI (713 records, titles scanned for comment, reply, correction, erratum, reanalysis) and Crossref updates filter: none. No 7-word run shared with the abstract. buecker-2021 and sun-2023 statements match those notes. Citing files grepped: all match the note, but see the twin flag in the round report (need-to-belong card)."
+  checked: "Crossref (American Psychologist 77(5), 660-677, July 2022, nine authors, no update-to or updated-by; has-preprint 10.31234/osf.io/wjx5v) and OpenAlex (W4229451984, is_retracted false, hybrid open access) re-opened. Every number checked against the OpenAlex abstract: PROSPERO registration, search to 5 December 2021, 6,850 records, 34 studies included (longitudinal 23, pseudo-longitudinal 9, both designs 2), 215,026 participants, ROBINS-I, random effects, 45,734 longitudinal, 19 studies SMD 0.27 (0.14 to 0.40), 8 studies logOR 0.33 (0.04 to 0.62), I-squared 98% and 96%, robustness to bias, design and baseline timing. evidence_type meta-analysis right. Critique search: OpenAlex works citing the DOI (713 records, titles scanned for comment, reply, correction, erratum, reanalysis) and Crossref updates filter: none. No 7-word run shared with the abstract. buecker-2021 and sun-2023 statements match those notes. Citing files grepped: all match the note, but see the twin flag in the round report (need-to-belong card)."
   fixes:
     - "Thesis said the pooled studies measured 'the same people or matched samples'. Pseudo-longitudinal studies compare separate samples; the abstract does not say they were matched. Reworded to 'comparable samples drawn at both times'."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Loneliness rose during the pandemic compared with before it, but only by a small amount on average. The authors base this on studies that measured loneliness before and during the pandemic, either in the same people or in comparable samples drawn at both times.

@@ -14,26 +14,27 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People use many media at once. Those interested in politics and those with varied media diets tend to escape echo chambers, so only a small part of the population is at risk.
 
 ## Method
-Nationally representative survey of 2,000 adult internet users in the United Kingdom. Being in an echo chamber was measured with five different variables and related to political interest and media diversity. Record and abstract opened on OpenAlex.
+Nationally representative survey in the United Kingdom of 2,000 adults who use the internet. Being in an echo chamber was measured with five different variables and related to political interest and media diversity. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - Higher political interest went with less echo chamber exposure.
 - More diverse media use went with less echo chamber exposure.
-- Only a small segment of the population is likely to be in an echo chamber.
+- The share of the population likely to be in an echo chamber is small.
 - The authors argue that studies of a single platform, or with narrow measures, misstate the problem.
 - The abstract gives no percentage for that small segment.
 

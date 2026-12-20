@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record re-fetched for both DOIs; metadata and abstract match. No effect sizes claimed. The note correctly limits itself to the abstract and flags the unread identification strategy."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Exposure to the Ice Bucket Challenge raised giving, volunteering and trust in the United Kingdom, but almost all of the rise was gone within a year.
@@ -34,7 +35,7 @@ An analysis of UK longitudinal data. The authors estimate the causal effect of e
 From the opened abstract.
 - Exposure raised the probability of donating money.
 - It raised the amount given among people who give at most 100 pounds.
-- It raised the probability of volunteering and the level of trust in other people.
+- Volunteering became more probable, and the level of trust in other people rose.
 - All effects but one lasted less than one year. The exception is the amount given by small donors.
 - The authors read this as support for the view that social media campaigns have short-lived effects.
 

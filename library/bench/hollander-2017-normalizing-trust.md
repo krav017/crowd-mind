@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: hollander-turowetz
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "re-fetched the OpenAlex record: 91 recordings, four accounts for continuing and three for stopping match the abstract"
     - "added the Haslam and Reicher 2018 rejoinder, the strongest reply to this critique"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Participants who went on in Milgram's experiments did not explain themselves by loyalty to science. They treated the situation as harmless and trusted that the experimenter would not let anyone be hurt. Several processes, not one, produced the obedient outcome.
@@ -35,7 +36,7 @@ Qualitative analysis of archive audio from an ethnomethodological standpoint. Th
 - Four recurring accounts for continuing were found. Each was used more often by obedient than by defiant participants.
 - Three accounts for stopping were found among defiant participants.
 - Many accounts normalised the situation as benign, though uncomfortable.
-- Obedient participants did not tend to explain themselves by identifying with science, which the engaged followership model would predict.
+- Identification with science was not how obedient participants tended to explain themselves, although the engaged followership model would predict that it was.
 - Their justifications were varied and not fully consistent with one another.
 
 ## Replication and critique

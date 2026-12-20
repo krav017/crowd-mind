@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; the -0.60% monthly gap is in the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Stocks whose trading is dominated by speculative retail investors are priced too high and earn low returns afterwards.
@@ -32,7 +33,7 @@ Observational study of US stocks. The authors measure the retail trading proport
 
 ## Key findings
 - Stocks with a high retail trading proportion have strong lottery features and draw investors with a strong taste for gambling.
-- These stocks earn significantly negative alpha.
+- Their alpha is negative, and significantly so.
 - The average monthly return gap between the top and bottom retail-trading quintiles is -0.60%.
 - The gap is wider for lottery-like stocks and for firms located where gambling propensity is higher.
 

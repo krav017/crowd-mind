@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Fear of a rare catastrophic event can kill more people than the event. After the attacks of 11 September 2001, Americans who avoided flying and drove instead faced a higher everyday risk.
@@ -27,7 +28,7 @@ Analysis of United States Department of Transportation data for the 3 months aft
 
 ## Key findings
 - The analysis suggests road deaths rose in the 3 months after the attacks.
-- The author estimates that the extra road deaths exceeded the number of passengers killed on the four hijacked flights.
+- The author estimates that the extra road deaths exceeded the passenger death toll of the four hijacked flights.
 - He concludes that telling the public about dread-risk psychology could save lives.
 
 ## Replication and critique

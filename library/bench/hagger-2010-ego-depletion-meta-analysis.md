@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: hagger-ego-depletion
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added pooled d = 0.62 with its traceable source, and the Carter and McCullough 2014 bias reanalysis"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Pooling the published experiments, self-control exertion reliably weakens later self-control. The authors saw this as early support for the strength model.
@@ -31,7 +32,7 @@ Pooling the published experiments, self-control exertion reliably weakens later 
 A meta-analysis of 83 studies, abstract read via OpenAlex. It tested the depletion effect on task performance, related outcomes such as effort and fatigue, rival explanations, and moderators. The abstract does not give the pooled effect size, so it is not recorded here.
 
 ## Key findings
-- A significant pooled effect of depletion on self-control task performance.
+- Depletion had a significant pooled effect on performance in self-control tasks.
 - Significant effects on effort, perceived difficulty, negative mood, subjective fatigue and blood glucose.
 - Little variation across types of task or across labs.
 - Moderators included length of the depleting task and the gap between tasks.

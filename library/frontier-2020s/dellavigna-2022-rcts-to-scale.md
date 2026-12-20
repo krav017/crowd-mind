@@ -14,13 +14,14 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Nudges tested at scale by government units still work, but the effect is about one sixth of what academic journals report.
@@ -31,7 +32,7 @@ The authors collect every trial run by two of the largest US nudge units: 126 ra
 ## Key findings
 - Academic journals: average effect of 8.7 percentage points on take-up, a 33.4% increase over control.
 - Nudge units: 1.4 percentage points, an 8.0% increase, still highly statistically significant.
-- Selective publication, made worse by low statistical power, explains about 70% of the gap.
+- About 70% of the gap is explained by selective publication, which low statistical power makes worse.
 - Differences in the kind of nudge explain most of the rest.
 
 ## Replication and critique

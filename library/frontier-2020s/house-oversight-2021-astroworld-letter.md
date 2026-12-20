@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "Committee page re-fetched and read: 22 December 2021, five members, ten killed, hundreds injured, 50,000, 9:00 p.m., twenty minutes, 9:38 p.m., 10:10 p.m., 7 and 12 January 2022 all traced."
     - "The timeline is second-hand (press reports and a police log), as the note says. The barricade concern is a relayed attendee statement, not a finding."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Five members of Congress from both parties opened an inquiry into whether the promoter, Live Nation, took adequate steps to protect the Astroworld audience.
@@ -36,7 +37,7 @@ All items were read on the committee page.
 - Date of the event: 5 November 2021. Ten people killed and hundreds injured. Attendance given as 50,000.
 - The headline performer took the stage around 21:00. About twenty minutes later, medical staff answered the first injury reports.
 - A police activity log shows that by 21:38 police and firefighters were responding to a mass casualty event.
-- The concert continued until Live Nation stopped it at about 22:10.
+- Live Nation stopped it at about 22:10; the concert went on until then.
 - Cited concerns: inexperienced or ill-equipped security and medical staff, barricades that made escape hard, and ignored warning signs.
 - The members asked for answers by 7 January 2022 and a briefing on 12 January 2022.
 

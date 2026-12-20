@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "PDF re-fetched: HC 1087, 11 May 2006, times, sites, 56 dead including bombers, per-site deaths 8, 7, 27, 14 and injuries 171, 163, over 340, over 110 all traced."
     - "Mechanical fix: removed the 2010 to 2011 inquest dates and the public-inquiry campaign sentence; neither is in the opened PDF. The inquiry point is now attributed to the London Assembly review, paragraph 1.12."
     - "Mechanical fix: the report does list response lesson areas (21 July entry), so the thesis no longer says it ignores the response."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 This is the UK government's narrative of the 7 July 2005 attacks. It fixes the timeline and casualty counts and then describes the four bombers and how they prepared. It lists areas of lessons for the response in a few lines. It does not assess passenger behaviour.
@@ -34,8 +35,8 @@ A narrative written by officials from police, intelligence and forensic material
 
 ## Key findings
 All numbers below were read in the opened PDF (paragraphs 2 and 3).
-- About 08.50: three near-simultaneous explosions on Underground trains, between Liverpool Street and Aldgate, just outside Edgware Road, and between King's Cross and Russell Square.
-- 09.47: a fourth explosion on the upper deck of a number 30 bus in Tavistock Square.
+- About 08.50: three near-simultaneous explosions on Underground trains. One was between Liverpool Street and Aldgate, one just outside Edgware Road, and one on the stretch from King's Cross to Russell Square.
+- 09.47: the fourth explosion, on the top deck of a number 30 bus in Tavistock Square.
 - Deaths including the bomber: 8 at Aldgate, 7 at Edgware Road, 27 on the Piccadilly Line, 14 on the bus. Total 56 including the four bombers; more than 700 injured.
 - Injured by site: 171, 163, over 340, over 110.
 - The first minutes brought conflicting reports of power surges, explosions and suspect packages.

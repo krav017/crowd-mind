@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record and abstract re-opened: authors, journal, volume, pages match. Not retracted. Every finding, including the five-fold rise and March 2000, is in the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Institutions, not small investors, were the main buyers of technology stocks on the way up. When prices turned in March 2000, institutions sold broadly and individuals bought more.
@@ -32,9 +33,9 @@ The authors classify trading in technology stocks by investor type: hedge funds,
 
 ## Key findings
 From the abstract:
-- Technology stocks rose more than five-fold from 1997 to March 2000.
+- Between 1997 and March 2000, technology stocks gained more than five-fold.
 - Over that rise, institutions bought more of the new supply of technology shares than individuals did.
-- Hedge funds were the most aggressive buyers. Independent investment advisors and mutual funds, net of flows, put in the most capital.
+- The most aggressive buyers were hedge funds. The most capital came from mutual funds and independent investment advisors, both net of flows.
 - The reversal in March 2000 came with a broad institutional sell-off.
 - Individuals, especially discount brokerage clients, bought faster as prices fell.
 - The authors read this as support for a model in which rational traders ride a bubble until they sell together.

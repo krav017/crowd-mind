@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: us-confidence-surveys
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 This is a data series, not an argument. Since 1973 Gallup has asked Americans how much confidence they have in a list of institutions. The page shows every yearly result.
 
 ## Method
-A repeated national poll in the United States. Respondents rate each institution as a great deal, quite a lot, some or very little. The usual headline figure adds the first two answers. The page was opened on 2026-12-13 and showed results up to 2026. Sample sizes and field dates are not on the trend page. Not verified.
+A repeated national poll in the United States. Respondents rate their confidence in each institution on four steps: "a great deal, quite a lot, some or very little". The usual headline figure adds the first two answers. The page was opened on 2026-12-13 and showed results up to 2026. Sample sizes and field dates are not on the trend page. Not verified.
 
 ## Key findings
 Share with a great deal or quite a lot of confidence, as read on the page:

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -83,13 +83,14 @@ review_r6sign_l5:
   - 'Ratio arithmetic: 0.0013/0.0006 = 2.2 and 0.0014/0.0006 = 2.3; four-decimal rounding allows about 1.9 to 2.6, which the note calls roughly 2 to 2.5 and labels its own arithmetic. Accepted as roughly.'
   - 'Footnote 9, p. 3090: 5-day ABR for comparability with professional-analyst work and because longer horizons may reflect later developments; window t+1 to t+6, three-factor, signed by call.'
   - 'Section IV.A, p. 3093: high-type share 8% (2005-2012) to 13% (2013-2019); average ABR 0.57% to 0.68%; 1,444 and 3,090 authors (Figure 1 caption); 5-day ABRs.'
-  - 'Table 4 Panel B, p. 3094, SA Experience: piH 0.2023 below and 0.0837 above the median, two asterisks; Mean 0.0015 and 0.0010, two asterisks; one-sided bootstrap, 1,000 replications. p. 3095: 12-percentage-point lower probability; read as skilled people joining as the platform grew. p. 3094: characteristics computed over the entire sample period.'
+  - 'Table 4 Panel B, p. 3094, SA Experience: piH 0.2023 below and 0.0837 above the median, two asterisks; Mean 0.0015 and 0.0010, two asterisks; one-sided bootstrap, 1,000 replications. p. 3095: 12-percentage-point lower probability; read as skilled people joining as the platform grew. p. 3094: the characteristics are computed across the whole sample period.'
   - 'Table A1, p. 3112: SA Experience is years between first and last publication. Table A2, p. 3113: mean 2.811, median 1.956.'
   - Follower hits on pp. 3082 and 3103 only; no follower variable in Table A1.
   - 'Own words: no run of 7 or more words shared with the PDF or abstract in the body (title exempt). No quotation.'
   - 'evidence_type primary-study, access open, independence_group empty (single first author, no shared lab in the library): right.'
   fixes:
   - 'Key findings, Table 1 Panel B bullet heading: "Size of the average signal" narrowed to "Average stock return after a statement". The figures are unsigned stock-level returns, not a signed signal; numbers unchanged.'
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Amateur stock writers on social media are not all noise. Just over half have real skill, a small top group earns sizable short-run returns, and skill goes with specialising in a firm or an industry.

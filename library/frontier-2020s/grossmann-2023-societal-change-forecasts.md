@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -31,6 +31,7 @@ review:
       scope: "library sign-off, phase 5"
       checks:
         - "Edited reproduction paragraph checked against the I4R report and response PDFs (Zenodo record 24893775, opened 2026-12-13): about 20 hours against 12, file-structure problems, two dat_long.csv versions, broad preregistration match, 101 of 726 (13.9%), response dated 6 December 2025 with the package-update and heuristic-forecast points. All match. Abstract re-fetched: 86/359, 120/546, 802 lay people unchanged."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Social scientists, as a group, do not forecast change in society better than simple statistical rules or lay people do. Being an expert in the field is not enough. What helps is narrow domain expertise, simple models and the use of past data.
@@ -41,7 +42,7 @@ Two forecasting tournaments. Teams of social scientists received historical tren
 ## Key findings
 - On average, scientists' forecasts were no more accurate than the simple statistical benchmarks.
 - They were also no more accurate than the aggregate of the lay sample.
-- Teams did better when they had expertise in the specific domain, were interdisciplinary, used simpler models and grounded forecasts in prior data.
+- Four things went with better team forecasts: expertise in the specific domain, an interdisciplinary team, simpler models, and forecasts grounded in prior data.
 - The abstract reports no effect sizes, so none are recorded here.
 
 ## Replication and critique

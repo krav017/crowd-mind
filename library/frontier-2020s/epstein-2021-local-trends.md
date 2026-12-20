@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Music Lab result holds for images as well as songs. Social signals produce an unequal, unpredictable market, and they also let separate local trends grow.
@@ -26,7 +27,7 @@ The Music Lab result holds for images as well as songs. Social signals produce a
 An online experiment that adapts the Music Lab design. Participants discovered and curated AI-generated hybrid animal images. The platform randomly assigned whether people could see what others had done and how that information was displayed. Details are from the abstract returned by OpenAlex, which gives no sample size.
 
 ## Key findings
-- The authors report a successful replication: social influence led to an unpredictable, winner-take-all market.
+- The authors report a successful replication: under social influence the market became winner-take-all and unpredictable.
 - New result: social influence also let local trends emerge that departed from the overall status quo and were more diverse.
 - No effect sizes appear in the abstract, so none are recorded here.
 

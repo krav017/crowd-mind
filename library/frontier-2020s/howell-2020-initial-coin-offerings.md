@@ -14,9 +14,9 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,12 +27,13 @@ review:
   fixes:
     - "Reworded the three-part success finding, which tracked the abstract's phrasing."
     - "Removed 'even at the peak': the abstract gives no timing split."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Token sales were a real financing channel, not only a mania. Which issuers survived and grew can be predicted from what they disclosed and committed to before the sale.
 
 ## Method
-Archival study of token sales. The abstract opened on OpenAlex reports a sample of more than 1,500 offerings that together raised 12.9 billion US dollars. Outcomes are real ones: later employment at the issuer and whether the venture failed. An instrumental-variables design tests the effect of a token being listed on an exchange. Crossref gives online publication on 11 November 2019 and print in September 2020.
+Archival study of token sales. The abstract opened on OpenAlex reports that the sample holds over 1,500 offerings, which together raised 12.9 billion US dollars. Outcomes are real ones: later employment at the issuer and whether the venture failed. An instrumental-variables design tests the effect of a token being listed on an exchange. Crossref gives online publication on 11 November 2019 and print in September 2020.
 
 ## Key findings
 - Issuers did better when they disclosed more, bound themselves to the project in ways outsiders could believe, and showed markers of quality.

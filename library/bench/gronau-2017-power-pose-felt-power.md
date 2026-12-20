@@ -14,25 +14,26 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: crsp-power-pose-special-issue
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across preregistered studies, expansive poses do make people report feeling more powerful. The evidence is weaker among people who have not heard of power posing.
 
 ## Method
-A Bayesian meta-analysis of six preregistered studies from one journal special issue, abstract read via OpenAlex. Using only preregistered studies removes publication bias as a worry. The outcome was self-reported felt power only. The model averaged over fixed-effect and random-effects versions, with default and informed priors. The abstract gives no pooled effect size or participant count.
+A Bayesian meta-analysis. It pools six studies, all preregistered and all from one journal special issue. Abstract read via OpenAlex. Using only preregistered studies removes publication bias as a worry. The outcome was self-reported felt power only. The model averaged over fixed-effect and random-effects versions, with default and informed priors. The abstract gives no pooled effect size or participant count.
 
 ## Key findings
-- Very strong evidence for an effect of posing on felt power.
-- Only moderate evidence when the sample is limited to participants unfamiliar with the effect.
+- The evidence that posing affects felt power is very strong.
+- Among participants who did not already know of the effect, the evidence is only moderate.
 - The paper does not analyse hormones or behaviour.
 
 ## Replication and critique

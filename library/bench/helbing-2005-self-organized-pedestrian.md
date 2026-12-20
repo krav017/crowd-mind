@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: helbing-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (OpenAlex)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The shape of a walkway changes how a crowd organises itself, so geometry is a safety tool. Experiments plus calibrated simulation can tell designers which shapes keep flow smooth and pressure low.
@@ -32,7 +33,7 @@ Video-recorded experiments on pedestrian flow in corridors, at bottlenecks and a
 
 ## Key findings
 - Geometry affects not only capacity but also the distribution of time gaps between walkers, which the authors read as a sign of self-organisation.
-- Suitably placed obstacles can stabilise flow patterns and make them more fluid.
+- Flow patterns can become more stable and more fluid when obstacles are suitably placed.
 - Crossing flows can be improved by using the stripes that crossing streams form on their own.
 - Wider egress routes in stadiums, theatres and lecture halls are recommended, to cut waiting at the back and shock waves driven by impatience.
 - Zigzag layouts and columns are proposed to lower pressure in a crowd the authors call panicking.

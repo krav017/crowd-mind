@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: golec-cichocka-collective-narcissism
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,16 +25,17 @@ review:
     - "Record and abstract re-fetched on OpenAlex. Five studies, volume, pages and every finding match. Not retracted."
     - "Added: the founding author's 2022 meta-analytic review, opened on OpenAlex. No independent meta-analysis was found."
     - "Holtzman 2024 (Collabra, DOI 10.1525/collabra.117048) was opened and left out: it criticises a different measure, not this scale."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Some people hold an inflated belief in their group's greatness and are emotionally invested in it. The paper names this collective narcissism. It claims that this, not narcissism about the self, explains hostility toward other groups.
 
 ## Method
-Five studies introduce and validate a scale. They relate it to individual narcissism, collective self-esteem, implicit group esteem, perceived threat, forgiveness and support for military aggression, with controls for social dominance orientation, right-wing authoritarianism and blind patriotism. Record and abstract were read via OpenAlex; volume and pages were confirmed via Crossref. The abstract does not give sample sizes.
+Five studies introduce and validate a scale. They relate it to individual narcissism, collective self-esteem, implicit group esteem, perceived threat, forgiveness and support for military aggression, with three control traits: social dominance orientation, blind patriotism and right-wing authoritarianism. Record and abstract were read via OpenAlex; volume and pages were confirmed via Crossref. The abstract does not give sample sizes.
 
 ## Key findings
 - Collective narcissism predicted intergroup aggressiveness. Individual narcissism did not.
-- It went with high private collective self-esteem, low public collective self-esteem and low implicit group esteem.
+- It went with collective self-esteem that was high in private and low in public, and with low implicit group esteem.
 - It predicted perceived outgroup threat, unwillingness to forgive, and preference for military aggression beyond the three control traits.
 - Perceived threat and perceived insult to the ingroup carried the link to aggressiveness.
 - The abstract gives no effect sizes.

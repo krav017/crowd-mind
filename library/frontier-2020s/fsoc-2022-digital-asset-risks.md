@@ -14,9 +14,9 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   checks:
     - "Skeptic re-downloaded the Treasury PDF and extracted the text. Traced: about 200 billion dollars in April 2020; nearly 3 trillion in November 2021, about 1 percent of global financial assets; about 900 billion by July 2022; TerraUSD third largest, over 18 billion; Luna 41 billion in early April 2022; Anchor over 17 billion by one data source; 9 May fall below peg, then nearly zero; Tether low of 0.94 dollars on 11 May, 83 to 74 billion by 18 May; Celsius and Voyager froze withdrawals and filed for bankruptcy."
     - "The report itself marks these as reported, second-hand figures and says the proximate cause of the Terra collapse is uncertain; the note carries both caveats. evidence_type report is right."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Crypto markets in 2022 were too small and too weakly linked to banks to threaten the wider system, but inside the sector the same old weaknesses were present: runs, leverage and tight interconnection.
@@ -34,7 +35,7 @@ An official report by the council of US financial regulators. The PDF was opened
 ## Key findings
 All figures are from the opened PDF.
 - Total market value was about 200 billion US dollars in April 2020, peaked near 3 trillion in November 2021 (about 1% of global financial assets), and fell to about 900 billion by July 2022.
-- Entering May 2022, TerraUSD was the third largest stablecoin, above 18 billion dollars. Luna had a reported value of 41 billion in early April 2022.
+- At the start of May 2022, TerraUSD ranked third among stablecoins by size, above 18 billion dollars. Luna had a reported value of 41 billion in early April 2022.
 - The Anchor protocol held more than 17 billion dollars by early May 2022, by one data source.
 - On 9 May 2022 TerraUSD fell well below its peg, then to nearly zero within days.
 - Tether traded as low as 0.94 dollars on 11 May; its value fell from roughly 83 billion to about 74 billion by 18 May.

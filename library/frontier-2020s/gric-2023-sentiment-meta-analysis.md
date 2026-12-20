@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "1311 estimates and 30 studies confirmed in the EconPapers abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across the published literature, higher sentiment is followed by lower stock returns. The effect is real but smaller than the typical paper reports, because of publication bias.
 
 ## Method
-A meta-analysis. The authors collected 1311 point estimates from 30 primary studies that relate survey-based sentiment to later stock returns. They ran linear and non-linear tests for publication bias, estimated the effect net of bias, and used Bayesian model averaging to explain why estimates differ. Only the abstract was read.
+A meta-analysis. The authors drew on 30 primary studies that relate survey-based sentiment to later stock returns and took 1311 point estimates from them. They ran linear and non-linear tests for publication bias, estimated the effect net of bias, and used Bayesian model averaging to explain why estimates differ. Only the abstract was read.
 
 ## Key findings
 - The bias-corrected effect of improved sentiment on later returns is negative and not negligible.

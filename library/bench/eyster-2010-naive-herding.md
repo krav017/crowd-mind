@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The rational cascade model assumes each person works out how much of a predecessor's choice is copied. This paper drops that assumption. People instead read every earlier action as if it showed only that person's own private signal. The result is herding that is worse than the rational kind.
@@ -28,8 +29,8 @@ Theory paper. The authors define naive inference in a social-learning model and 
 ## Key findings
 - Naive herders count the first movers' signals many times over. Each later copier's action carries those same signals again, and the naive observer treats it as fresh evidence.
 - The authors name this "social confirmation bias".
-- Naive herders settle on a wrong action with positive probability, even in rich-information settings where rational players never do.
-- They become fully confident even when wrong.
+- Naive herders settle on a wrong action with positive probability. This holds even when information is rich enough that rational players would never do so.
+- Being wrong does not stop them from becoming fully confident.
 - Watching others can therefore leave them worse off on average.
 
 ## Replication and critique

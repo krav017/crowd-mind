@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1257/000282805775014317; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "skeptic addition: Park and Sgroi found herding in a priced laboratory market under some signal structures"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 When a price moves with the order flow, people stop herding. A different error appears: some trade against the crowd.
 
 ## Method
-An internet experiment built to test the Avery and Zemsky theory of cascades in financial markets. Subjects decided in sequence with private signals. More than 6,400 people took part, among them 267 consultants from an international consulting firm. Record and abstract opened on OpenAlex.
+An internet experiment built to test the Avery and Zemsky theory of cascades in financial markets. Subjects decided in sequence with private signals. More than 6,400 people took part; 267 of them were consultants at an international consulting firm. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - A flexible market price prevented herding.

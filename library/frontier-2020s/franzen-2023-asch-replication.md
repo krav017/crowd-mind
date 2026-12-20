@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The Asch line-judgment effect still exists seventy years on. It survives when correct answers are paid, and it extends from line lengths to political opinions.
 
 ## Method
-A laboratory replication of the original design: five confederates and one naive subject per group, N = 210. A randomized arm paid subjects for correct line judgments. A further task confronted subjects with political statements. The authors also measured intelligence, self-esteem, need for social approval and the Big Five.
+A laboratory replication of the original design: five confederates and one naive subject per group, N = 210. A randomized arm paid subjects for correct line judgments. A further task confronted subjects with political statements. The authors also measured four kinds of trait: self-esteem, intelligence, the Big Five, and how much a person needs social approval.
 
 ## Key findings
 - Standard line task: 33% error rate, which the authors call a replication of Asch.

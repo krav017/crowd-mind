@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -30,7 +30,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "A population-based experiment with a pre-test and post-test."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "A population-based experiment that used a pre-test and a post-test."
 review_wording_r6:
   date: 2026-12-19
@@ -38,6 +38,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Like-minded discussion does not have to polarize. With deliberative norms and procedures in place, people in a like-minded group can move toward moderation.
@@ -47,7 +48,7 @@ A population-based experiment that used a pre-test and a post-test. A survey ide
 
 ## Key findings
 - People with anti-immigrant attitudes became more tolerant even in like-minded groups.
-- Learning was similar in like-minded and mixed groups.
+- Mixed groups and like-minded groups learned about as much as each other.
 - The authors conclude that deliberative norms can soften the harmful effects of like-minded discussion.
 - No effect sizes are given in the abstract.
 

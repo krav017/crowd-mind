@@ -14,18 +14,19 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on OpenAlex and Crossref. Horizons, order-type split and both return results match. No numbers to trace."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Retail clients of one German broker make similar speculative bets. They end up on the same side of the market in a given stock, and this shared pressure shows in later returns.
+Retail clients of one German broker make similar speculative bets. In any one stock they end up buying together or selling together, and this shared pressure shows in later returns.
 
 ## Method
 The authors study the trades of a German broker's clients. They measure how often clients are net buyers or net sellers of the same stock over a day, a week, a month and a quarter. They separate market orders from limit orders. Only the abstract was read; sample size and years were not read on an opened page.
@@ -33,8 +34,8 @@ The authors study the trades of a German broker's clients. They measure how ofte
 ## Key findings
 - Clients cluster on one side of a stock at every horizon tested, from one day to one quarter.
 - Liquidity effects, short-sale limits and limit orders being hit by the same price move do not fully explain the clustering.
-- Correlated market orders are followed by returns in the same direction. The authors read this as lasting speculative price pressure.
-- Correlated limit orders also predict returns, in line with payment for supplying liquidity.
+- Correlated market orders are followed by returns in the same direction. The authors read this as speculative pressure on prices that lasts.
+- Limit orders that are correlated predict returns too, in line with payment for supplying liquidity.
 - No effect sizes were read. Not verified.
 
 ## Replication and critique

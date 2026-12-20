@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched on OpenAlex; metadata, numbers and wording compared with the opened record"
     - "no change needed; r = 0.31 and r = 0.49 match the abstract; the Fuller 1996 record and abstract were also opened and fit the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Charismatic leadership is linked to better outcomes, but the published literature overstates the link. The effect shrinks when the leader and the outcome are not rated by the same people.
@@ -32,9 +33,9 @@ Charismatic leadership is linked to better outcomes, but the published literatur
 A meta-analysis of studies relating charismatic leadership style to five outcomes: leader effectiveness, subordinate performance, satisfaction, effort and commitment. Moderators include the level of analysis (individual or group) and whether common-method variance was controlled. The abstract opened does not give the number of studies or the total sample.
 
 ## Key findings
-- The link between charisma and leader effectiveness is much weaker than usually reported once effectiveness is measured at the individual level and common-method variance is controlled.
-- Subordinate performance measured at the individual level: r = 0.31.
-- Performance measured at the group level: r = 0.49, described as robust across studies.
+- Once effectiveness is scored for individuals and common-method variance is controlled, charisma relates to leader effectiveness far less strongly than usually reported.
+- With subordinate performance scored for individuals, r = 0.31.
+- With performance scored for groups, r = 0.49, described as robust across studies.
 - The authors read this as charisma raising group performance more than individual performance.
 - For subordinate effort and job satisfaction, correlations fell when more than one measurement method was used, and estimates did not converge on a stable value.
 

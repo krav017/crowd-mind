@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -29,6 +29,7 @@ review:
   redteam:
     - "red-team 2026-12-13: record re-fetched at OpenAlex and Crossref; 12 companies, 1980-2002 and almost 10% confirmed; two bullets reworded because they still ran verbatim with the abstract"
     - "red-team 2026-12-13 (second pass): record and abstract re-fetched at OpenAlex and Crossref; numbers match; flagged that the Froot 1999 records opened do not list the co-author the note names"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.
@@ -37,7 +38,7 @@ Twin shares of a dual-listed company are claims on the same cash flows, yet thei
 The authors study 12 dual-listed companies from 1980 to 2002. They test simple trading rules that exploit departures from the theoretical price parity. Returns are measured net of market risk, trading costs and the margin a trader must post. Record note: OpenAlex lists the source under the journal's former name, European Finance Review; Crossref gives Review of Finance. Only the abstract was read.
 
 ## Key findings
-- Simple rules yield abnormal returns of up to almost 10% a year after the adjustments.
+- After the adjustments, simple rules earn abnormal returns as high as nearly 10% a year.
 - Arbitrageurs cannot know when prices will converge.
 - The gap between the twin prices swings a lot.
 - The trade's returns swing widely for reasons specific to each pair, and big losses are frequent.

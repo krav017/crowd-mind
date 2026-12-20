@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The trading restrictions of 28 January 2021 came from a collateral shortfall at thinly capitalised retail brokers, above all Robinhood.
@@ -27,9 +28,9 @@ Majority staff of the House Committee on Financial Services ran three hearings a
 
 ## Key findings
 - At about 5:11 a.m. EST on 28 January 2021 Robinhood's clearing broker received a deposit requirement of about $3.7 billion. About $700 million was already on deposit.
-- The two largest parts were a value-at-risk charge of $1.3 billion and an excess capital premium charge of $2.2 billion. Robinhood had not modelled the second charge.
+- The two largest parts were $1.3 billion for value at risk and $2.2 billion for the excess capital premium. Robinhood had not modelled the second charge.
 - The clearing corporation waived $9.7 billion of collateral requirements across members that day. Without the waiver Robinhood would have defaulted on its obligation.
-- GME held by Robinhood customers fell from $2.6 billion before the restrictions to $1.2 billion the next day.
+- GME held by Robinhood customers stood at $2.6 billion before the restrictions and at $1.2 billion one day later.
 
 ## Replication and critique
 No retraction. The report was issued by one party's staff, so its judgments on conduct are contested. Its facts on margin agree with [[sec-2021-gamestop-staff-report]], which also traces restrictions to clearing margin calls. It contests the popular claim that hedge funds ordered the buying halt. The mechanism matches the margin loop in [[brunnermeier-2009-market-funding-liquidity]].

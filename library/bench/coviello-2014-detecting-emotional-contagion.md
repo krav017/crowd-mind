@@ -14,13 +14,14 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: facebook-emotion-2014
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Rain changes what people post, and that change shows up in the posts of their friends in other cities where it is not raining. Emotional expression spreads through an online network.
@@ -30,7 +31,7 @@ An observational study that uses weather as a natural experiment. Using data fro
 
 ## Key findings
 - Rainfall directly changes the emotional content of status messages.
-- It also changes the status messages of friends in other, dry cities.
+- The effect carries over to friends who live in cities where it is not raining: their status messages change too.
 - For each person affected directly, about one to two further people are affected.
 
 ## Replication and critique

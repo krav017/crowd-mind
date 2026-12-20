@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; a citing-works search found no failed replication"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A textbook arbitrage relation in currency markets has been broken for years. The gap is large, lasting and tied to limits on bank balance sheets.
@@ -31,10 +32,10 @@ A textbook arbitrage relation in currency markets has been broken for years. The
 Observational study of covered interest rate parity for major currencies. The authors measure deviations, test whether credit risk or transaction costs account for them, and examine contracts that cross quarter-end reporting dates for banks. Record and abstract opened at OpenAlex; record also at Crossref. The abstract gives no sample period or sizes of the deviations.
 
 ## Key findings
-- Deviations imply large, persistent and systematic arbitrage opportunities in one of the world's largest asset markets.
+- The deviations imply arbitrage opportunities that are large, lasting and systematic, and they sit in what is among the world's biggest asset markets.
 - Credit risk and transaction costs do not explain them.
 - Deviations are especially strong for forward contracts that sit on bank balance sheets at quarter end, which points to a causal role for banking regulation.
-- Deviations are correlated with other fixed-income spreads and with nominal interest rates.
+- The deviations correlate with nominal interest rates and with other fixed-income spreads.
 
 ## Replication and critique
 No retraction (OpenAlex, Crossref). Heavily cited (853 on OpenAlex). No failed replication was found in this search; follow-up work was not opened. The mechanism here is regulatory balance-sheet cost on intermediaries, which matches the capital-limit channel in [[shleifer-1997-limits-of-arbitrage]] and the survey in [[gromb-2010-limits-of-arbitrage]]. Noise traders play no part in the abstract's account, which points to bank regulation.

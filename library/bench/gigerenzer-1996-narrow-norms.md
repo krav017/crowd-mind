@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ review:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "Chandrashekar 2021 abstract re-opened on Crossref: N = 1,032, Linda effect held, James profile did not replicate; matches the note"
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The heuristics-and-biases programme rests on two weak points. It judges answers against statistical norms that are too narrow, and it explains errors with heuristics so loosely defined that they can account for any result. Research should build precise process models that say when an illusion appears and when it goes away.
@@ -33,7 +34,7 @@ A short theoretical reply in Psychological Review to a 1996 article by Kahneman 
 
 ## Key findings
 - Labels such as representativeness and availability are post hoc: the reply says they explain "everything and nothing".
-- Gigerenzer rejects the summary of his position as a claim that frequency formats remove every illusion. He says his models predict when frequency judgments are valid and when they are not.
+- Gigerenzer rejects the summary of his position as a claim that frequency formats remove every illusion. He says his models predict the conditions under which a frequency judgment is valid and those under which it is not.
 - The useful question is not how often an illusion disappears but why and under what conditions.
 - He frames the dispute as one about research strategy, not about single results.
 

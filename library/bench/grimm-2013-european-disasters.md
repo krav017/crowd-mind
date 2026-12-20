@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "Record and abstract re-fetched on OpenAlex: title, authors, year, volume and pages match; no retraction flag. Crossref gives online 2013-12-10 and print January 2014; the note states both (print date added in the red-team pass of 2026-12-13; the earlier text gave only the online year)."
     - "Seven countries and five event types are in the abstract. No interviewee count is given there, and none is recorded."
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. Nothing found."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Survivors of very different disasters describe similar responses. Most often these were adaptive and not selfish.
@@ -37,7 +38,7 @@ Part of the European multi-centre BeSeCu project. Group and one-to-one interview
 - Responses were more alike across event types than the events themselves.
 - The most common responses were adaptive and non-selfish.
 - Several factors during the event related to later post-traumatic stress.
-- Time since the event had only a small effect on recall.
+- How long ago the event took place had only a small effect on recall.
 
 ## Replication and critique
 No retraction on the record. The team (Greifswald, Greenwich and a Czech institute, per OpenAlex) is outside the Sussex identity group and outside United States disaster sociology, so it is a further independent line. Limits: qualitative content analysis, no reported rates, and self-report by people who lived, which can flatter the teller. The abstract does not define panic or count it. Agrees with [[dezecache-2021-mass-shooting]] and [[drury-2009-everyone-for-themselves]] on the direction.

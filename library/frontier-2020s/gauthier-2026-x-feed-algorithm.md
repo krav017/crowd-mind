@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -26,7 +26,8 @@ review:
     - "Full text re-opened at nature.com. Every design fact and number checked at its place: 13,265 contacted, 6,043 pre-survey, 4,965 main sample; 76% and 24% starting feeds; 7 weeks and 1 day (s.d. 3 days); 85.38% and 89.15% compliance, 784 extension users; AEARCTR-0011464; engagement 0.14 s.d. (CI 0.03 to 0.25) on and -0.06 (P = 0.081) off; 0.11, 0.08 and 0.12 s.d. policy, Trump-investigation and pro-Kremlin effects; combined index 0.12 (CI 0.04 to 0.21); precisely estimated nulls on partisanship and affective polarization with exact figures in Supplementary Table 2.16; 2.5, 15.5 (58.1%) and 5.9 points feed content; 3.7 (P = 0.025) and 2.3 (P = 0.061) points following; owner preferences and mid-study algorithm changes as stated limits. All match."
     - "No correction or matters-arising reply found. Independent of the Meta 2020 group (no shared author) and of piccardi-2025."
   fixes:
-    - "One 8-word run matched the full text (switching the algorithm on and switching it off). Reworded in Method."
+    - "One 8-word run matched the full text (the phrase naming the two switches, algorithm on and algorithm off). Reworded in Method."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Turning on X's ranked feed moved users' views on current political issues to the right within seven weeks. Turning it off did not move them back. Neither switch changed affective polarization or party identity. The authors trace the one-way effect to the accounts people began to follow while on the ranked feed.

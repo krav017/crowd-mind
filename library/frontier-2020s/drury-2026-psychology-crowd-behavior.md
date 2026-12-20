@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: reicher-drury-social-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (OpenAlex abstract; Crossref: volume 77, pages 339-364, 20 January 2026)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Crowd behaviour is explained by shared social identity, not by loss of self. The evidence base for this view has grown sharply in 20 years and now shapes policy.
@@ -33,7 +34,7 @@ A review article in a leading review journal, by a crowd psychologist at the Uni
 ## Key findings
 - Block one: behaviour in dense crowds, heightened emotion, health at mass gatherings, and events that strengthen group identity.
 - Block two: behaviour in emergencies, and how models of the crowd have changed emergency planning and response.
-- Block three: psychological change through collective action, public order policing, and social influence in crowds.
+- Block three covers three topics: social influence in crowds, public order policing, and psychological change through collective action.
 - The growth of practical applications is offered as evidence that the approach works outside theory.
 - The abstract reports no pooled effect sizes.
 

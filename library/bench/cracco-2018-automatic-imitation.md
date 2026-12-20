@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ review:
     - "re-fetched the OpenAlex abstract: 161 studies, 226 experiments, gz = 0.95, CI 0.88 to 1.02 and all moderator statements confirmed; Genschow 2017 abstract opened and confirmed"
     - "red-team 2026-12-13: abstract re-fetched, all figures confirmed; removed the statement that tasks were mostly finger or hand movements, which is not in the opened abstract"
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People copy observed movements without meaning to. Watching a movement speeds up making the same movement and slows down making a different one. The paper pools the evidence for this effect and tests what strengthens or weakens it.
@@ -35,7 +36,7 @@ A meta-analysis. The abstract reports 161 studies containing 226 experiments. Th
 All figures are from the abstract.
 - Overall effect size gz = 0.95, 95% confidence interval 0.88 to 1.02.
 - The effect is described as flexible and largely automatic. It is driven by the match of movement and body part, and also by spatial position.
-- It is stronger in forced-choice tasks than in simple response tasks, for human than for non-human agents, and for goalless than for goal-directed actions.
+- Three contrasts moderate it. It is stronger when the task is forced-choice (against simple response), when the agent is human (against non-human), and when the action has no goal (against goal-directed).
 - Beliefs about whether the agent is alive, motion profile and visual perspective did not change it.
 - No evidence linked automatic imitation to empathy or to autism.
 

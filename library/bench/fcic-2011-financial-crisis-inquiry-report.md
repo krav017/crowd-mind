@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,12 +27,13 @@ review:
     - "fix: derivatives and rating agencies were described with one phrase; reworded to match the report's two separate conclusions; source of the vote stated in Method"
     - "no dollar figures in the note; none added"
     - "skeptic 2026-12-13, second key on the librarian's dated list in Method: re-downloaded the govinfo PDF; PDF page 4 (title leaf) says the report was submitted by the commission pursuant to Public Law 111-21, January 2011, with no day; PDF page 2 says the printing includes the errata found on the FCIC website as of February 25, 2011; re-fetched the govinfo detail record (Date Issued February 25, 2011; dateIssued 25 Feb. 2011; origDateIssued 2011-02-25). The list states each date at the place given and keeps submission apart from issue. Status verified stands."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.
 
 ## Method
-A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. The govinfo record says it reviewed millions of pages of documents, interviewed more than 700 witnesses and held 19 days of public hearings.
+A statutory commission of ten members, created by the Fraud Enforcement and Recovery Act signed on 20 May 2009. According to the govinfo record, its work comprised 19 days of public hearings, interviews with over 700 witnesses, and a review of documents running to millions of pages.
 
 Dates, kept apart because they mean different things:
 - Submitted: January 2011. The title page of the report PDF (PDF page 4, the unnumbered title leaf) says the Commission submitted the report under Public Law 111-21 in January 2011. It gives the month only, no day.

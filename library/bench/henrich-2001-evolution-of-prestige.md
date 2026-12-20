@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Prestige is a by-product of social learning. People evolved to pick out skilled models and copy them. To get close to those models they offer deference. The visible pattern of deference then tells newcomers whom to copy.
@@ -31,7 +32,7 @@ Prestige is a by-product of social learning. People evolved to pick out skilled 
 Evolutionary theory paper. The authors build an argument they call the information goods theory and check its predictions against published findings from several social sciences. They ran no new experiment. Record and abstract read on PubMed (PMID 11384884); the record was also returned by OpenAlex.
 
 ## Key findings
-- Learners rank potential models and copy the most successful.
+- Learners rank the people they could learn from and copy whoever is most successful.
 - Learners pay for access with deference, which gives skilled people status without force.
 - Because deference is visible, people come to prefer models who look generally popular.
 - Prestige, which is freely given, is distinct from dominance, which rests on force or threat.

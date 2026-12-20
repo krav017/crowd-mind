@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "marked the 'widening gap is not proof' point as this note's inference, since the abstract states only that the term has multiple meanings"
     - "narrowed the scope sentence to what the abstract lists"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Cumulative advantage is a general mechanism of inequality, not only a fact about scientific careers. It applies to any process over time in which a good relative position becomes a resource that produces further relative gains. But sociologists use the term in several different senses, and these must be kept apart.
+Cumulative advantage is a general mechanism of inequality, not only a fact about scientific careers. It applies to any process over time in which being well placed relative to others turns into a resource, and that resource yields more relative gains. But sociologists use the term in several different senses, and these must be kept apart.
 
 ## Method
-A narrative review of theory and empirical work, read here through the abstract in the Crossref record. It sorts the meanings of the term, sets out the mechanisms proposed to generate it, and surveys evidence in education, careers and related life-course processes. It is not a meta-analysis and pools no effect sizes.
+A narrative review of theory and empirical work, read here through the abstract in the Crossref record. It sorts the meanings of the term, sets out the mechanisms proposed to generate it, and surveys evidence on education, on careers and on related processes over the life course. It is not a meta-analysis and pools no effect sizes.
 
 ## Key findings
 - The concept began with Merton's work on science and has spread to careers, schooling and family generations.

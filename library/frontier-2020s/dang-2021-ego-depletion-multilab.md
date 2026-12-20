@@ -14,18 +14,19 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-With a Stroop task as the depleting task and an antisaccade task as the outcome, a multi-lab replication finds a small but real depletion effect.
+A multi-lab replication finds a small but real depletion effect when depletion is induced with a Stroop task and measured on an antisaccade task.
 
 ## Method
 A preregistered multi-lab replication of one earlier preregistered experiment, abstract read via OpenAlex. Crossref lists 36 authors and an online date of April 2020; the issue is dated January 2021. Twelve laboratories in several countries took part, with 1,775 participants.

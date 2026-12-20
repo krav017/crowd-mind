@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Record and abstract re-fetched on OpenAlex (https://api.openalex.org/works/doi:10.1002/ejsp.2146). N = 1240, authors, volume, pages and every finding match. Not retracted."
     - "Fix: the claim to be the largest quantitative test was not traceable; limited to this library."
     - "Added: one independent longitudinal study of perceived shared fate (Guevara Beltran 2024), opened on OpenAlex. Librarian should give it a note."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Disaster survivors help each other because the disaster itself makes them one group. Exposure to the event creates a sense of common fate. Common fate creates identification with other survivors. Identification, plus seeing others help, drives giving help.
 
 ## Method
-A cross-sectional survey of 1240 adults affected by the 2010 Chile earthquake. It measured disaster exposure, common fate, identification with other survivors, observed support, expected support, support given and collective efficacy. Record and abstract were read via Crossref. The article was published online in 2015 and in print in March 2016.
+A cross-sectional survey of 1240 adults who had been affected by the earthquake in Chile in 2010. It measured disaster exposure, common fate, identification with other survivors, observed support, expected support, support given and collective efficacy. Record and abstract were read via Crossref. The article was published online in 2015 and in print in March 2016.
 
 ## Key findings
 - Giving emotional support was linked to identification with other survivors.

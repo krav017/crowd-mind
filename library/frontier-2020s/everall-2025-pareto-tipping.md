@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 critscan_fix:
   date: 2026-12-14
@@ -30,12 +30,13 @@ review:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag."
     - "Publisher full text opened: 33 plus 27 studies, nine modelling and five experimental datasets, 86 results from 13 papers, 59 tipping events, 24%, 27% (abstract) and 28% (main text), 21% over all results, 36% and 56%, and the 10% to 43% band all found."
     - "evidence_type review stands: no weighted effect sizes, so not a meta-analysis."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across models and experiments on norm diffusion, rapid take-off tends to start when about a quarter of a susceptible population has adopted. The range is wide, and tipping is possible, not assured.
 
 ## Method
-Literature review with a pooled comparison of published trajectories. The search found 33 studies, and 27 more came from reference lists. For the quantitative part the authors gathered nine modelling datasets and five experimental datasets. For each adoption curve they took the adopter share at the point of fastest acceleration as the tipping threshold. The full open-access text was opened. Authors and pages cross-checked at https://api.crossref.org/works/10.5194/esd-16-189-2025.
+Literature review with a pooled comparison of published trajectories. The search found 33 studies, and 27 more came from reference lists. For the quantitative part the authors gathered datasets of two kinds: nine from models and five from experiments. For each adoption curve they took the adopter share at the point of fastest acceleration as the tipping threshold. The full open-access text was opened. Authors and pages cross-checked at https://api.crossref.org/works/10.5194/esd-16-189-2025.
 
 ## Key findings
 - The pooled figure covers 86 model and empirical results from 13 papers; 59 of them count as tipping events, meaning more than 50% finally adopted.

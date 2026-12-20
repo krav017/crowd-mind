@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   redteam:
     - "red-team 2026-12-13: record and abstract re-fetched at Crossref and OpenAlex; metadata and findings match; an unsupported superlative (broadest modern stocktake) and a claim about thin evidence that the abstract does not make were reworded"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Spreading and sustaining an innovation inside service organizations depends on more than the traits of the innovation and of individual adopters. The review offers a compact, evidence-based model of diffusion in health service organizations and lists what is still unknown.
 
 ## Method
-A systematic review of a wide, mixed literature on how innovations in health service delivery and organization spread. The abstract in the Crossref record stresses two aims: content, meaning how diffusion in organizations is defined and measured, and process, meaning a search and synthesis method that others can reproduce. The abstract does not report the number of sources included.
+A systematic review of a wide, mixed literature on the spread of innovations in how health services are delivered and organized. The abstract in the Crossref record stresses two aims: content, meaning how diffusion in organizations is defined and measured, and process, meaning a search and synthesis method that others can reproduce. The abstract does not report the number of sources included.
 
 ## Key findings
 - The authors propose one parsimonious model for diffusion in health service organizations.

@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -31,7 +31,8 @@ review:
     - "Citing works re-run: OpenAlex cites:W7128497740 returns 15; titles screened, none a replication or critique. Hu and Leung abstract re-read (AI moderator on r/WallStreetBets, October 2024) and Nadeem and Kamran abstract re-read (investor attitudes survey): both described correctly. Wang and Yang 2026 Crossref record re-opened: no abstract, as stated."
     - "No 7-word run shared with the abstract. evidence_type primary-study is right for an observational working paper."
   fixes:
-    - "Thesis: 'it goes with better information in prices' went beyond the abstract, which reports return-predicting sentiment, more informative retail order flow and lower spreads. Reworded to those three items."
+    - "Thesis: 'it goes with better information in prices' went beyond the abstract, which reports three things: sentiment that predicts returns, retail order flow that is more informative, and lower spreads. Reworded to those three items."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Text written with help from generative AI does not push investor crowds in one direction. Its link to market outcomes depends on the platform. On a site built around long-form analysis it goes with post sentiment that predicts returns, more informative retail order flow and narrower bid-ask spreads. On a meme-trading forum it goes with emotional, self-reinforcing sentiment and more speculative trading.

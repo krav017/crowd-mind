@@ -14,16 +14,17 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: garber-tulips
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Calling an episode a bubble or a mania is often a way to skip the work of explaining it. The three most famous early bubbles have explanations based on market fundamentals.
 
 ## Method
-Book-length economic history covering the Dutch tulip episode (1634-1637), the Mississippi Bubble (1719-1720) and the South Sea Bubble (1720). Publisher abstract read on OpenAlex; Crossref confirms the MIT Press monograph. Full text not read. An article version appeared in the Journal of Economic Perspectives in 1990 (DOI 10.1257/jep.4.2.35).
+Book-length economic history of three episodes: Dutch tulips in 1634-1637, the Mississippi Bubble in 1719-1720, and the South Sea Bubble in 1720. Publisher abstract read on OpenAlex; Crossref confirms the MIT Press monograph. Full text not read. An article version appeared in the Journal of Economic Perspectives in 1990 (DOI 10.1257/jep.4.2.35).
 
 ## Key findings
 - The tulips get the most pages, because they are the case people today find hardest to see as rational.

@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record re-fetched; metadata matches. Every figure traced to the returned text. Percentages are the author's unsourced estimates and the note says so. No retraction flag."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Kony 2012 spread a simplified picture of child soldiering that fits existing myths. Policy built on that picture soothes audiences and achieves little. Attention won by simplification also fades fast.
@@ -32,7 +33,7 @@ A legal scholar's critical essay, drawing on his 2012 book on child soldiers in 
 
 ## Key findings
 Figures are the author's, read in the text opened on OpenAlex.
-- The video shows young, abducted, armed African boys. The author states that about 40% of child soldiers worldwide are in Africa, about 40% are girls, most are adolescents, and about two-thirds show some initiative in joining.
+- The video shows young, abducted, armed African boys. The author states that Africa accounts for about 40% of the world's child soldiers, that about 40% are girls, that most are adolescents, and that about two-thirds show some initiative in joining.
 - Most child soldiers leave armed groups by escape, not by outside rescue.
 - The International Criminal Court cannot try anyone under 18, yet recruiting is a war crime only below age 15. That leaves a gap for recruits aged 15 to 17.
 - Arresting one commander does not touch the drivers: arms trade, poverty, state alliances, resource looting. Amnesties in Uganda weakened the Lord's Resistance Army by drawing fighters out.

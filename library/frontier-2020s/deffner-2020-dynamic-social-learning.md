@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,15 +26,16 @@ review:
     - "evidence_type primary-study is honest: preregistered but not large."
     - "Wording checked against the abstract by 5-word overlap; only short technical phrases match."
     - "Added by skeptic: null conformity result of Watson et al. 2021. Note for the orchestrator: McElreath also leads mcelreath-2008-payoff-frequency-strategies, so this note is not independent of the efferson-richerson-lab group."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 How much people lean on others, and whom they copy, shifts with the kind of change they face. Moving to a new place calls for copying the locals. A change in the world that hits everyone calls for less of it.
 
 ## Method
-Preregistered laboratory experiment with 237 mostly German participants, per the abstract. Unlike earlier fixed-group designs, the groups had migration between them, members with different amounts of experience, and optimal behaviour that varied both across places and over time. The authors fitted multi-level computational learning models with time-varying parameters, backed by simulation. Record and abstract opened on OpenAlex. With 237 people it is preregistered but not large, so it is filed as a primary study.
+A laboratory experiment, preregistered, with 237 participants who were mostly German, per the abstract. Unlike earlier fixed-group designs, the groups had migration between them, members with different amounts of experience, and optimal behaviour that varied both across places and over time. The authors fitted multi-level computational learning models with time-varying parameters, backed by simulation. Record and abstract opened on OpenAlex. With 237 people it is preregistered but not large, so it is filed as a primary study.
 
 ## Key findings
-- Participants relied more on conformist social learning after a spatial change than after a temporal one, as theory predicted.
+- As theory predicted, a spatial change pushed participants toward conformist social learning more than a temporal change did.
 - After either kind of change they weighted more experienced group members more heavily.
 - Social learning rates fell quickly in the rounds after migration.
 - Even so, people stayed conformist toward the behaviour typical of their group.

@@ -14,19 +14,20 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Emotional contagion on social media can be detected without manipulating anyone's feed. The authors compare what Twitter users saw before posting with the tone of what they then posted.
 
 ## Method
-Observational study in volume 10, issue 11, article e0142390. A random sample of Twitter users was followed for one week in September 2014. The authors scored the emotional valence of tweets each user was exposed to before each of the user's own tweets. A null model was built to discount some confounds. Abstract read on OpenAlex. The number of users is not in the abstract. Not verified.
+Observational study in volume 10, issue 11, article e0142390. A random sample of Twitter users was followed for one week in September 2014. For each of a user's own tweets, the authors scored the emotional valence of what that user had been exposed to beforehand. A null model was built to discount some confounds. Abstract read on OpenAlex. The number of users is not in the abstract. Not verified.
 
 ## Key findings
-- Negative posts followed exposure to 4.34% more negative content than baseline.
+- Before posting something negative, users had been exposed to negative content at 4.34% above baseline.
 - Positive posts followed exposure to 4.50% more positive content than baseline.
 - Average valence of exposure and of response were linearly related.
 - Users split into highly and scarcely susceptible groups.

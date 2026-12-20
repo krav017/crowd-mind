@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Google search volume for a stock is a direct measure of retail investor attention. A jump in searches is followed by a short price rise and then a reversal.
 
 ## Method
-Empirical study of Russell 3000 stocks from 2004 to 2008. The authors use Google's Search Volume Index for each stock, compare it with older attention proxies, and relate changes in it to later returns and to the returns of initial public offerings. Record and abstract opened via OpenAlex.
+Empirical study covering 2004 to 2008; the sample is the stocks in the Russell 3000. The authors use Google's Search Volume Index for each stock, compare it with older attention proxies, and relate changes in it to later returns and to the returns of initial public offerings. Record and abstract opened via OpenAlex.
 
 ## Key findings
 - Search volume is correlated with existing attention proxies but is distinct from them, and it registers attention sooner.

@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Social media is not a reasonably safe product for children and adolescents. The harm reaches so many users that it shows up in population statistics. The authors also argue that the fast uptake of always-on social media in the early 2010s helped cause the rise in adolescent mental illness seen in many Western countries by the mid 2010s.
@@ -26,8 +27,8 @@ Social media is not a reasonably safe product for children and adolescents. The 
 An advocacy-style evidence review, written as a legal brief with "exhibits". It splits the debate into a product safety question and a historical trends question. It lines up seven kinds of evidence: surveys of young people; surveys of parents, teachers and clinicians; internal company documents; cross-sectional studies; longitudinal studies; reduction experiments; natural experiments. The DOI is the one printed on the chapter page. The chapter page was opened and its key insights, outline and parts of the text were read. The DOI is not registered at Crossref; OpenAlex returns a record for it with the same title and year (https://api.openalex.org/works/doi:10.18724/WHR-G490-BG86).
 
 ## Key findings
-- The authors rate the evidence for direct harms, such as sextortion and cyberbullying, as overwhelming.
-- They rate the evidence for indirect harms, such as depression and anxiety, as compelling.
+- The authors rate as overwhelming the evidence for direct harms; sextortion and cyberbullying are their examples.
+- They rate as compelling the evidence for indirect harms; depression and anxiety are their examples.
 - They say null results often turn positive when restricted to girls, heavy users and internalising symptoms.
 - They cite a figure of nearly five hours of social media per day for the average US teenager.
 - They answer both of their questions against social media.

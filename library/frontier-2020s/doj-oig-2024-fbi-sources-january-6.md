@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "PDF re-fetched from oig.justice.gov (88 pages): no undercover employees, 26 sources, 3 tasked, 4 inside the Capitol, 13 more in the restricted area, 5 known to headquarters or the Washington office, no canvass, inauguration-only collection product, over 1,500 charged, review announced 15 January 2021 and paused in spring 2022 all found"
     - "no change to the text; the report's wording is that none of the 17 'has been prosecuted to date'"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The FBI did not plant agents in the crowd or direct sources to provoke the attack. It did miss a basic step: it never asked its field offices to canvass sources about threats to the 6 January certification.
@@ -32,7 +33,7 @@ The FBI did not plant agents in the crowd or direct sources to provoke the attac
 Inspector General review of FBI records and testimony. Announced 15 January 2021, paused in spring 2022 to avoid interfering with prosecutions, published December 2024. The 88-page PDF was opened on oig.justice.gov; figures below come from its summary of findings.
 
 ## Key findings
-- No evidence of FBI undercover employees in the protest crowds or at the Capitol.
+- No evidence that any FBI undercover employee was at the Capitol or among the protest crowds.
 - 26 confidential human sources were in Washington in connection with the events. Three had been tasked to report on specific domestic terrorism subjects.
 - 4 sources entered the Capitol and 13 more entered the restricted grounds. None was authorised to do so, and none was told to encourage illegal acts.
 - The Washington Field Office knew in advance of only 5 of the 26.

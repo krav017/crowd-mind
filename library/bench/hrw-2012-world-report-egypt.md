@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "HRW chapter page re-fetched by the skeptic. 25 January start, 28 January marches in three cities, 846 deaths (health ministry), 2-3 February attack with at least eight gunshot deaths, 11 February resignation, more than 12,000 military referrals and the 3 August trial date were all read on the page."
     - "evidence_type report is honest: NGO monitoring, not an inquiry. No correction found. Wording is not close to the page."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The 2011 uprising removed Mubarak but did not improve human rights protection in Egypt. The military council that replaced him kept the emergency machinery and used force and military courts against civilians.
@@ -37,7 +38,7 @@ All figures below were read on that page.
 - The Ministry of Health counted 846 deaths in the January and February protests, most of them on 28 and 29 January.
 - On 2 and 3 February plainclothes men, some on camels and horses, attacked Tahrir Square. Several hundred were injured and at least eight died of gunshot wounds.
 - Mubarak resigned on 11 February. The Supreme Council of the Armed Forces took full powers two days later.
-- The council sent more than 12,000 civilians to military tribunals from January 2011 onward.
+- From January 2011 onward the council sent civilians to military tribunals: more than 12,000 of them.
 - The trial of Mubarak and his interior minister opened on 3 August 2011.
 
 ## Replication and critique

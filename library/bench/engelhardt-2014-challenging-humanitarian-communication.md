@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "OpenAlex record re-fetched; metadata and abstract match. The note contains no numbers and correctly marks results as not verified. No retraction flag."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Kony 2012 put moral pressure on viewers who were also critical of it. The study asks whether being critical of the video or its makers reduced a viewer's felt duty to act for distant victims.
@@ -33,7 +34,7 @@ An online survey of people who had seen the video, read against the theory of me
 ## Key findings
 From the abstract only.
 - The video was released in March 2012 by the US group Invisible Children and was described at the time as the fastest-spreading online video.
-- It drew heavy criticism from bloggers, journalists, academics and the public while it spread.
+- While it spread, it was heavily criticised by academics, journalists, bloggers and the public.
 - The authors separate several kinds of criticism and test how far each weakened personal moral responsibility. The abstract does not report the direction or size of those results: not verified.
 
 ## Replication and critique

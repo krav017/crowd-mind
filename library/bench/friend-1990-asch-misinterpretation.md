@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Asch designed and read his study at least as much as a demonstration of independence as of conformity. Textbooks turned it into a story about yielding.
 
 ## Method
-A content analysis of 99 accounts of the Asch study in social psychology textbooks published between 1953 and 1984. The authors checked each account against what Asch reported and intended. The count and the period come from the abstract in the Crossref record.
+A content analysis of 99 accounts of the Asch study, taken from textbooks of social psychology that appeared between 1953 and 1984. The authors checked each account against what Asch reported and intended. The count and the period come from the abstract in the Crossref record.
 
 ## Key findings
 - Textbook authors often distorted the findings.

@@ -14,19 +14,20 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The bystander effect is real on average but moderate, and it shrinks or disappears when the emergency is clearly dangerous.
 
 ## Method
-Quantitative meta-analysis of the bystander literature from the 1960s to 2010, with tests of moderators. The abstract reports a fixed-effects model on data from more than 7,700 participants and 105 independent effect sizes. Abstract read on OpenAlex.
+Quantitative meta-analysis of bystander research from the 1960s up to 2010, with tests of moderators. The abstract reports a fixed-effects model fitted to 105 independent effect sizes from more than 7,700 participants. Abstract read on OpenAlex.
 
 ## Key findings
 - Overall effect size g = -0.35: individuals help less when others are present.

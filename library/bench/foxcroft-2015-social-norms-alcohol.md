@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "reworded the conclusion line away from the abstract's phrasing"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Students overestimate how much their peers drink. The review asks whether correcting that belief with accurate norm information reduces drinking and alcohol problems. Its answer is that the benefit is too small to matter.
@@ -33,7 +34,7 @@ A Cochrane systematic review and meta-analysis of randomised and cluster-randomi
 ## Key findings
 At four or more months:
 - Binge drinking: standardised mean difference (SMD) -0.06, about 2.7% fewer binge drinkers.
-- Drinking quantity: SMD -0.08, about 0.9 fewer drinks per week from a baseline of 13.7.
+- Drinking quantity: SMD -0.08, about 0.9 fewer drinks per week, where the baseline was 13.7.
 - Alcohol problems, individual face-to-face feedback: SMD -0.14. No effect for web or mailed feedback.
 - Drinking frequency: SMD -0.11 for web feedback and -0.21 for individual face-to-face feedback.
 - No effects for group sessions or marketing campaigns on frequency.

@@ -14,13 +14,14 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: framingham-christakis-fowler
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Happiness clusters in social networks and, the authors argue, passes from person to person through close ties that are also close in space.
@@ -32,7 +33,7 @@ Longitudinal network analysis of the Framingham Heart Study. The abstract report
 - Happy and unhappy people formed visible clusters, with association out to three degrees of separation.
 - People with many happy contacts, and people central in the network, were more likely to become happy later.
 - A friend living within a mile who became happy raised the probability of being happy by 25% (95% CI 1% to 57%).
-- Coresident spouses: 8% (0.2% to 16%). Siblings within a mile: 14% (1% to 28%). Next-door neighbours: 34% (7% to 70%).
+- For other ties the figures are 8% (0.2% to 16%) for a coresident spouse, 14% (1% to 28%) for a sibling within a mile, and 34% (7% to 70%) for a neighbour next door.
 - Coworkers showed no effect. The association faded with time and distance.
 
 ## Replication and critique
