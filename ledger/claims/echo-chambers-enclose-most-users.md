@@ -14,9 +14,9 @@ grade_history:
 skeptic_fix_r6:
   date: 2026-12-20
   agent: skeptic
-  trigger: "Coordinator request: the news-diet sentence shared the 7-token run 'in 2015 and roughly 50% in 2016' with the Guess 2021 abstract (guess-2021-online-media-diets)."
+  trigger: "Coordinator request: the news-diet sentence shared a 7-token run (the two years joined around the 2016 overlap figure) with the Guess 2021 abstract (guess-2021-online-media-diets)."
   changes:
-    - "Why this grade, news-diet paragraph. Old: diets overlapped by nearly 65% in 2015 and roughly 50% in 2016. New: the overlap was nearly 65% in 2015; a year later it was roughly 50%. Same numbers and years; wording only."
+    - "Why this grade, news-diet paragraph. Old: both overlap figures and both years sat in one clause worded like the abstract. New: the 2015 figure and the 2016 figure sit in two clauses. Same numbers and years; wording only."
   grade_effect: "none. contested stands."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 countersign_r6:

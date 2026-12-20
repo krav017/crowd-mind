@@ -46,7 +46,7 @@
 | [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 7 | 5 | verified | 2026-12-20 |
 | [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 3 | verified | 2026-12-13 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 4 | 2 | verified | 2026-12-13 |
-| [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 6 | 2 | draft | 2026-12-20 |
+| [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 7 | 3 | draft | 2026-12-20 |
 | [[network-contagion-of-obesity-and-happiness]] | Obesity and happiness spread through friendship networks | contested | 3 | 5 | verified | 2026-12-13 |
 | [[nonviolent-campaigns-succeed-more-often]] | Nonviolent resistance campaigns succeed about twice as often as violent ones | contested | 4 | 6 | verified | 2026-12-13 |
 | [[nudges-reliably-change-behaviour]] | Nudges reliably change behaviour | contested | 3 | 3 | verified | 2026-12-13 |

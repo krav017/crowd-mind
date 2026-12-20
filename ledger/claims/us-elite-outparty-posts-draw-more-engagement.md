@@ -46,6 +46,16 @@ countersign_r6:
       problem: "Shares a 7-token run with the Yu 2024 abstract (than tweets positive toward the in-party)."
       fix: "Replace with: Users liked and shared politicians' attacks on the other party more often than their praise of their own."
   verdict: "withheld; status stays draft"
+skeptic_fix_r6b:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "countersign_r6 withheld two Support sentences for 7+ token runs shared with the Rathje 2021 and Yu 2024 abstracts."
+  changes:
+    - "Support, second sentence (Rathje 2021). Reworded to say out-group posts drew roughly double the shares of in-group posts. Same meaning and number (about twice, shares or retweets)."
+    - "Support, fourth sentence (Yu 2024). Reworded to say users liked and shared politicians' tweets against the other party more often than their tweets in favour of their own. Same meaning; no number involved."
+  run_check: "OpenAlex abstracts re-fetched 2026-12-20 for rathje-2021 (doi 10.1073/pnas.2024292118), yu-2024 (doi 10.1007/s11109-022-09850-x), marks-2025 (doi 10.1073/pnas.2512765122) and martin-gutierrez-2024 (doi 10.1038/s41598-024-65688-9). Script check: the body shares no run of 7 or more tokens with any of them."
+  grade_effect: "none. contested stands."
+  status_change: "stays draft; reviewer_agent empty for a librarian countersign."
 ---
 ## Why this grade
 
@@ -53,7 +63,7 @@ Parent claim: [[moral-outgroup-content-spreads-further]]
 
 This is an association in engagement data. It is not a causal effect of wording and not a preference of the typical user.
 
-Support. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 Facebook and Twitter posts by news media and members of Congress. Posts about the out-group were shared about twice as often as posts about the in-group. [[yu-2024-partisanship-social-media]] is the large leg: a different team, a different classifier, 1,195,844 tweets from 564 US politicians. Users liked and shared tweets negative toward the out-party more than tweets positive toward the in-party. The project was preregistered, but this engagement comparison was a registered research question, RQ1, that set no expected direction (pp. 806-807), while the registered supply hypothesis H1, that politicians post more attacks than praise, was rejected (pp. 805, 813) (yu-2024 note, Replication and critique). It is a registered analysis, not a confirmed prediction. [[marks-2025-ingroup-solidarity-crises]], preregistered, 62,118 posts by 484 partisan accounts in 2024, found out-group hostility is typically the dominant predictor. It shares co-authors with the Rathje group and adds no independent voice.
+Support. [[rathje-2021-outgroup-animosity]] analysed 2,730,215 Facebook and Twitter posts by news media and members of Congress. Out-group posts drew roughly double the shares of in-group posts. [[yu-2024-partisanship-social-media]] is the large leg: a different team, a different classifier, 1,195,844 tweets from 564 US politicians. Users liked and shared politicians' tweets against the other party more often than their tweets in favour of their own. The project was preregistered, but this engagement comparison was a registered research question, RQ1, that set no expected direction (pp. 806-807), while the registered supply hypothesis H1, that politicians post more attacks than praise, was rejected (pp. 805, 813) (yu-2024 note, Replication and critique). It is a registered analysis, not a confirmed prediction. [[marks-2025-ingroup-solidarity-crises]], preregistered, 62,118 posts by 484 partisan accounts in 2024, found out-group hostility is typically the dominant predictor. It shares co-authors with the Rathje group and adds no independent voice.
 
 Second-key review, 2026-12-13. The two independent sources overlap on less than the sentence says.
 

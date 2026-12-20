@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -38,6 +38,21 @@ librarian_fix_r6l:
     - "status set to draft and reviewer_agent cleared for a skeptic signature."
   not_changed: "Thesis, Method and Key findings untouched. The 2026-12-13 review entry that mentions the OpenAlex abstract is left as the record of that date."
   wording_check: "The new sentences share no 7-token run with the Ballot abstract at OpenAlex or the Ballot full text PMC13482579 (script check)."
+review_r6sign:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  opened:
+    - "https://api.crossref.org/works/10.37016/mr-2020-164 (HTTP 200): title, five authors Meyer, Enders, Klofstad, Stoler, Uscinski; HKS Misinformation Review; 2024-12-12; no update notice."
+    - "https://api.openalex.org/works/doi:10.37016/mr-2020-164 (HTTP 200): W4405232690, not retracted; abstract matches Thesis and Key findings."
+    - "https://api.crossref.org/works/10.1038/s41598-026-66242-5 (HTTP 200): Ballot, van de Sande, Schraffenberger, Schmid; Scientific Reports; 2026-08-17; no update notice."
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-66242-5 (HTTP 200): W7160496334, not retracted."
+    - "ballot-2026-chatbots-conspiracy-ai-label note (status verified): Method, Key findings, Replication and critique."
+  checked:
+    - "librarian_fix_r6l change only: the link resolves to a verified note. No shared authors between Ballot, this team and Costello, Pennycook, Rand (author lists compared). Preregistered (OSF), final sample 554, negative COVID-19 vaccine attitude, US and UK: ballot Method. Larger fall than control under both labels: ballot Key findings (7.88 and 13.76 points). Outcome measured right after the chat, no follow-up recorded: ballot Replication and critique."
+    - "Own words: no 7-token run shared with the Meyer or Ballot OpenAlex abstracts (script check). No quote added; the one existing quote is two words."
+    - "evidence_type primary-study, access open, independence_group empty: right."
+    - "Citing sentences (frontier, map, ledger): map conspiracy-belief.md:55 and ledger ai-dialogue-reduces-conspiracy-belief.md:46,50 cite the reflection result and missing durability; the change leaves them true. None stale."
 ---
 ## Thesis
 Prompting believers to reflect on how uncertain their belief is can weaken it. A chatbot can deliver that prompt, but so can a plain reflection task.
