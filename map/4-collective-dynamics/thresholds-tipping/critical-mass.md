@@ -6,7 +6,7 @@ branch: 4
 grade: contested
 sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades]
 related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -18,6 +18,21 @@ theorist_fix_r6:
     - {where: "Evidence, centola-2018 bullet", old: "confederates overturned the convention past a critical size; the editor's summary puts it at roughly 25%; the size should vary with the setting", new: "194 people in 10 groups of 20 to 30; below 25%, about 6% switched by the last round and switchers went back; at 25% to 31%, a majority every time; largest failure 21%, smallest success 25%, so the critical size lies between them for this design; authors say 25% is not universal", note: "centola-2018-tipping-points Method (p. 4) and Key findings (p. 5; Figure 1 caption p. 9; p. 6)", finding: "twin of the centola note's librarian fix (sweep g3 F6-2)"}
   not_changed: "Grade contested. 'roughly 25%' in Why this grade and Best counter-evidence still fits the bracket. No new source."
 glossary: {critical mass: "the set of early contributors whose action makes a collective effort self-sustaining", production function: "the rule that turns added contributions into more of the shared good", accelerating returns: "each added contribution yields more than the one before", decelerating returns: "each added contribution yields less than the one before", start-up cost: "what the first contributors pay before the effort returns anything"}
+recheck_r6:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: minor
+  scope: "Skeptic recheck of theorist_fix_r6 (pass T-L item 3: Evidence, centola-2018 bullet), work/gate5/recheck-r6.md."
+  checked:
+    - "centola-2018-tipping-points (library/bench; verified: true, status verified): Method p. 4, 194 people, 10 groups of 20 to 30; Key findings p. 5, on average 6% of the non-committed players used the new name by the last round below 25%, converts went back, majority in every group at 25% to 31%; Figure 1 caption p. 9, largest failure 21%, smallest success 25%; p. 6, 25% not universal. Each matches the card's sentence and locator."
+    - "Accepted manuscript re-opened and read at PDF pp. 4, 5, 6 and 9: 194 subjects, 10 groups of 20 to 30 (p. 4); 'on average only 6% of the non-committed population' by the final round, converts reverted, majority in all groups at 25% to 31% (p. 5); 25% 'not expected to be a universal value' (p. 6); dashed lines at 21% and 25% (p. 9). OpenAlex: not retracted."
+    - "Twins agree: ledger/claims/committed-minorities-flip-conventions.md:128 and map/2-social-influence/minority-influence/committed-minorities.md:82 give 194, 10 groups of 20 to 30, about or on average 6%, majority every time at 25% to 31%, 21%/25%, not universal. Grade contested matches the ledger claim."
+    - "Wording: 7-word shingle check of the body against the OpenAlex abstract and the manuscript text: 0 shared."
+  opened:
+    - "https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf (200; accepted manuscript)"
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200; abstract; is_retracted false)"
+  fixes:
+    - "Evidence, centola-2018 bullet: 'about 6% by the last round' changed to 'on average 6% of the other players by the last round'. The 6% is an average over the five low groups and its base is the non-committed players (note, Key findings; manuscript p. 5); the old wording left both unstated."
 ---
 ## Claim
 A collective effort becomes self-sustaining once a core of early contributors passes a critical size, but that size depends on payoffs and on who the contributors are, so no fixed share of a population holds.
@@ -40,7 +55,7 @@ A collective effort becomes self-sustaining once a core of early contributors pa
 
 ## Evidence
 - [[oliver-1985-critical-mass]]: the founding sociological paper. Formal analysis and simulation, no field or laboratory data. Its abstract gives no share of the population as a threshold.
-- [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention, 194 people in 10 groups of 20 to 30 (section Method, p. 4). Confederates who never gave way pushed a new name. In the five groups with a committed share below 25%, few players switched, about 6% by the last round, and those who did later switched back. In the five groups at 25% to 31%, the new name reached a majority every time (section Key findings, p. 5). The largest share that failed was 21% and the smallest that succeeded was 25%, so for this design the critical size lies between them (same section, Figure 1 caption, p. 9). The authors say 25% is not a universal value (same section, p. 6).
+- [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention, 194 people in 10 groups of 20 to 30 (section Method, p. 4). Confederates who never gave way pushed a new name. In the five groups with a committed share below 25%, few players switched, on average 6% of the other players by the last round, and those who did later switched back. In the five groups at 25% to 31%, the new name reached a majority every time (section Key findings, p. 5). The largest share that failed was 21% and the smallest that succeeded was 25%, so for this design the critical size lies between them (same section, Figure 1 caption, p. 9). The authors say 25% is not a universal value (same section, p. 6).
 - [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It did not test a fixed share.
 - [[xie-2011-committed-minorities]]: a physics model with no human data. Its critical committed fraction is about 10%.
 

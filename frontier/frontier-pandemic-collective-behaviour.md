@@ -2,7 +2,7 @@
 id: frontier-pandemic-collective-behaviour
 type: note
 title: "Frontier review: collective behaviour in the COVID-19 pandemic"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -226,6 +226,24 @@ second_key_r6:
     - "recheck_r6 fix 2, Suspected heading 'short bursts of panic searches'. Holds: keane-2021 measures a Google search index, not purchases (Method; Replication and critique)."
     - "recheck_r6 fix 3, 'what households spent on staples and on household supplies peaked on 14 March 2020'. Holds: oconnell-2021 Key findings gives the 14 March peak for those two groups and says total grocery spending peaked about two weeks before lockdown (appendix figure, not opened)."
   verdict: "pass: all three skeptic substance edits match their notes. File is draft only because of theorist_fix_r6b above."
+recheck_r6b:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6b (pass T-L item 1: Suspected 95-country trust item and Unknown party-splits item, Table S22 polarisation run), work/gate5/recheck-r6.md. second_key_r6 needs no action."
+  findings:
+    - "recheck_r6 twin of hypothesis-science-trust-fall-is-partisan resolved: both items now give the exploratory Table S22 polarisation run on the gap outcome, 0.83 (-0.71 to 2.37) and 0.90 (-0.39 to 2.18) with six region terms, unresolved and not a null; 'no party variable' kept."
+    - "No trace of the old 'five 2018 measures' wording: the theme names only the polarisation predictor, dated 2018, which Table S22 dates 2018."
+  checked:
+    - "ireland-2026-science-versus-scientists-trust (verified: true, status verified, signed review_r6sign2 today after the librarian's Method fix): Key findings polarisation row 'Political polarisation, 2018, V-Dem index (95): 0.83 (-0.71 to 2.37); with regions 0.90 (-0.39 to 2.18)'; Table S22 at supplement p. 14; unit points of the gap per standard deviation; positive sign means smaller relative loss for science; exploratory; outcome is the gap only; Replication and critique 'no party variable' and 'a 2018 country polarisation index the nearest country-level one'. Number, sign, unit, scope and direction match at both places."
+    - "PDF p. 43 re-read: polarisation row (V-Dem v2cacamps, 95 countries) 0.83 [-0.71, 2.37], 0.90 [-0.39, 2.18]; column 'Plus six regions'. Whole-text search for polaris/polariz: only the methods list (printed p. 11), the results summary (printed p. 21) and Table S22, so 'tried only on the change in the gap' holds."
+    - "Twin frontier/hypothesis-science-trust-fall-is-partisan.md (:129, :137, :139, :152, :174) gives the same figures and the four-V-Dem-plus-undated-GDP list; no disagreement."
+    - "Unknown item ends in '(searched: ...)'. Re-ran the library grep for V-Dem, polarisation index or polarization index: three notes (ireland-2026, rathje-2025, stray-2026), as recorded; the hypothesis file's Searched section does list OpenAlex, Crossref and arXiv queries. The claim ('the question stays open') is no wider than the search."
+    - "Wording: 7-word shingle check of the body against the OpenAlex abstract (0 shared) and the PDF text (2 shared: 'countries interviewed in the same mode in', a sample-definition label already accepted in the redteam block, and 'the change in strong trust in scientists', a variable label in the Open hypotheses restatement). No prose run shared."
+  opened:
+    - "https://api.openalex.org/works/doi:10.31235/osf.io/sbgjq_v1 (200; abstract)"
+    - "https://osf.io/download/yfc2k/ (200 after redirect; 48-page PDF, 1,258,100 bytes; PDF p. 43 and whole-text search)"
+  fixes: []
 ---
 Scope: compliance, norms, panic buying, shared identity, trust, vaccination and socially spread illness, 2020 onward. Cards used: [[descriptive-and-injunctive-norms]] (contested), [[source-credibility]] (contested), [[identity-leadership-model]] (contested), [[shared-fate]] (contested), [[collective-resilience]] (contested), [[panic-myth]] (contested), [[collective-fear]] (contested), [[informational-cascades]] (contested), [[social-media-induced-illness]] (contested), [[need-to-belong]] (contested), [[conspiracy-belief]] (contested), [[collective-narcissism]] (contested), [[sport-crowds]] (contested), [[le-bon-group-mind]] (dead). Rumour and news exposure are covered in [[frontier-misinformation-and-correction]]. Cases: [[tiktok-tics-2021]], [[covid-infodemic-2020]].
 

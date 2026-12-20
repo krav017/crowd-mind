@@ -6,7 +6,7 @@ branch: 7
 grade: hypothesis
 sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -64,6 +64,21 @@ theorist_fix_r6b:
   changes:
     - {where: "Evidence, Tipping bullet", old: "a committed minority of roughly 25% overturned a convention; one lab", new: "adds the base, 10 groups of 20 to 30 people, and the bracket, largest failure 21% and smallest success 25%; locators added; 'roughly 25%' and 'One lab' kept", note: "centola-2018-tipping-points (verified: true, status verified), Method p. 4; Key findings, Figure 1 caption p. 9", finding: "optional twin of the centola note's librarian fix (sweep g3 F6-2)"}
   not_changed: "Grade hypothesis; no other sentence touched."
+recheck_r6b:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: pass
+  scope: "Skeptic recheck of theorist_fix_r6b (pass T-L: Evidence, Tipping bullet), work/gate5/recheck-r6.md."
+  checked:
+    - "Tipping bullet against centola-2018-tipping-points (verified: true, status verified): 10 groups of 20 to 30 people (Method, p. 4); largest failure 21%, smallest success 25% (Key findings, Figure 1 caption, p. 9); confederates who never gave way (Method); 10-cent stakes (Method, p. 13, and Replication and critique); one lab (Replication and critique). Number, scope and direction match; locators correct."
+    - "Accepted manuscript re-read at PDF pp. 4 and 9: 10 groups of 20 to 30; dashed lines at 21% (largest unsuccessful) and 25% (smallest successful)."
+    - "Twins agree: ledger/claims/committed-minorities-flip-conventions.md:128, map/2-social-influence/minority-influence/committed-minorities.md:82, map/4-collective-dynamics/thresholds-tipping/critical-mass.md Evidence bullet."
+    - "Wording: 7-word shingle check of the bullet against the OpenAlex abstract and manuscript text, and of the whole body against the abstract: 0 shared."
+    - "Grade hypothesis unaffected: the bullet supports step 6 for scripted human confederates only."
+  opened:
+    - "https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf (200; accepted manuscript)"
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (200; abstract)"
+  fixes: []
 ---
 ## Claim
 Coordinated AI accounts that pose as separate people could make a minority view look like the majority view, and real people would then adjust what they say and believe.
