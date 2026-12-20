@@ -14,16 +14,29 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "PDF re-fetched from the committee address (HTTP 200) and converted to text. Cover reads 116th Congress, 1st Session. Findings section confirms: over 66 percent race-related term; about 100,000 US dollars on advertisements over two years; about 1.25 million US dollars a month; over 61,500 Facebook posts, 116,000 Instagram posts, 10.4 million tweets; post-election rises of 238, 59 and 52 percent."
     - "The Senate Report 116-290 numbering was not re-opened by the skeptic; it is not used by any case."
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'https://www.intelligence.senate.gov/sites/default/files/documents/Report_Volume2.pdf (200, 7,490,823 bytes): Volume 2 PDF; no abstract, so the run check used the converted full text.'
+  changed:
+  - location: Replication and critique, fourth sentence
+    old_gist: 'Individual-level studies found no detectable attitude change (eady-2023, bail-2020).'
+    new_gist: 'Scoped to the library: the two individual-level studies with notes here (eady-2023, bail-2020). Outside find Dutta et al. 2021 (doi 10.1145/3449164) reports behaviour change, not attitude change, and is recorded in ruck-2019 and bail-2020; this sentence is about attitudes, so it holds once scoped.'
+  - location: Key findings, fourth bullet
+    old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
+    new_gist: 'Same facts reworded; no meaning or number changed.'
+  run_check: 'Whole body (frontmatter excluded) against the source text named above, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
 ---
 ## Thesis
 A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.
@@ -35,12 +48,12 @@ A committee inquiry. It used data that Facebook, Twitter and Google handed to th
 - IRA activity was overtly and almost always supportive of Trump and harmful to Clinton.
 - No single group was targeted more than African Americans. Over 66 percent of IRA Facebook advertisements contained a race-related term.
 - Paid advertising was a small part. The IRA spent about 100,000 US dollars on advertisements over two years, against running costs of about 1.25 million US dollars a month.
-- Unpaid content dominated: over 61,500 Facebook posts, 116,000 Instagram posts and 10.4 million tweets.
+- Unpaid content dominated. Facebook posts numbered over 61,500, Instagram posts 116,000, and tweets 10.4 million.
 - Activity rose after Election Day 2016: Instagram up 238 percent, Facebook 59 percent, Twitter 52 percent.
 - The IRA drew unwitting Americans into offline activity.
 
 ## Replication and critique
-No retraction. The report measures output and engagement. It does not estimate any effect on votes. It leans on data chosen and supplied by the platforms. Individual-level studies found no detectable attitude change: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. See also [[mueller-2019-russian-interference-report]].
+No retraction. The report measures output and engagement. It does not estimate any effect on votes. It leans on data chosen and supplied by the platforms. The two individual-level studies with notes in this library found no detectable attitude change: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. See also [[mueller-2019-russian-interference-report]].
 
 ## What it changes in the map
 It moves attention from advertisements to unpaid posting, and from election day to a longer campaign that continued afterwards.

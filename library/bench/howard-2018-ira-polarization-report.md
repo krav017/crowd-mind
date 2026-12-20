@@ -14,22 +14,35 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "Repository page and OpenAlex record W2904943091 re-fetched. Five authors, title, 2018 report type and 2019 posting date confirmed. Every Key findings line is in the abstract."
     - "Fixed: 'a stated aim' overstated the abstract, which gives the authors' reading of the design, not an IRA statement."
+librarian_fix_r7:
+  date: '2026-12-20'
+  agent: librarian
+  opened:
+  - 'https://api.openalex.org/works/W2904943091 (200): abstract rebuilt and read.'
+  changed:
+  - location: Replication and critique, fourth sentence
+    old_gist: 'Individual-level tests found no attitude effect (eady-2023, bail-2020).'
+    new_gist: 'Scoped to the library: the two individual-level studies with notes here (eady-2023, bail-2020). Outside find Dutta et al. 2021 (doi 10.1145/3449164) reports behaviour change, not attitude change, and is recorded in ruck-2019 and bail-2020; this sentence is about attitudes, so it holds once scoped.'
+  - location: Method, second sentence
+    old_gist: 'Pre-existing wording shared a run of 7 or more words with the source text.'
+    new_gist: 'Same facts reworded; no meaning or number changed.'
+  run_check: 'Whole body (frontmatter excluded) against the source text named above, fetched 2026-12-20, lowercase word tokens: no shared run of 7 or more words.'
 ---
 ## Thesis
 The Internet Research Agency (IRA) ran a multi-year, multi-platform campaign to polarise US voters. Unpaid posts carried further than advertisements, and the campaign grew after 2016 instead of stopping.
 
 ## Method
-A descriptive report by researchers at Oxford and Graphika. It analyses the account data that social media firms gave to the Senate Select Committee on Intelligence. OpenAlex dates it 2018 and types it as a report. The repository page opened here gives a 2019 posting date. The abstract was read on that page and at OpenAlex. No DOI was found.
+A descriptive report by researchers at Oxford and Graphika. It analyses the account data that the Senate Select Committee on Intelligence received from social media firms. OpenAlex dates it 2018 and types it as a report. The repository page opened here gives a 2019 posting date. The abstract was read on that page and at OpenAlex. No DOI was found.
 
 ## Key findings
 - Between 2013 and 2018 the IRA campaigns on Facebook, Instagram and Twitter reached tens of millions of US users.
@@ -40,7 +53,7 @@ A descriptive report by researchers at Oxford and Graphika. It analyses the acco
 - Facebook advertisement volume peaked in April 2017. Posting on Instagram and Facebook rose after the election.
 
 ## Replication and critique
-No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. Individual-level tests found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. The committee's own volume is [[ssci-2019-russian-social-media]].
+No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. The two individual-level tests with notes in this library found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. The committee's own volume is [[ssci-2019-russian-social-media]].
 
 ## What it changes in the map
 It supplies the descriptive base: platforms, order of entry, target groups. It shows that, on the authors' reading, the campaign was designed to suppress votes as well as to persuade.
