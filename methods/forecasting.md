@@ -2,9 +2,9 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -24,6 +24,16 @@ modeler_fix_r6:
   old: "All three crowd-accident databases, Yang 2024 included, were said to be built from press reports."
   new: "Feliciani 2023 and Hsieh 2009 stay press-based. Yang 2024 is now described as mostly news: 246 of 293 incidents from the Factiva search, 47 from Wikipedia and a crowd-safety website."
   note_location: "library/frontier-2020s/yang-2024-crowd-disaster-database.md, Method, Sources paragraph (paper sections 4.1, pp. 5 to 6)"
+recheck_r6:
+  date: 2026-12-20
+  agent: skeptic
+  verdict: pass
+  checked:
+    - "Section 2, crowd-accident bullet (line 53), both changed sentences. Feliciani: note Thesis and Method say press and media reports. Hsieh: note Method says a LexisNexis search then English-language news sites. Yang: 293 incidents, 246 from the Factiva search, 47 from Wikipedia and a crowd-safety website, matches the note's Method, Sources paragraph and the paper. 246 + 47 = 293."
+    - "Cited notes feliciani-2023-crowd-accident-trends, hsieh-2009-human-stampedes-epidemiology and yang-2024-crowd-disaster-database are verified: true and status: verified."
+    - "Own words: no run of 7 or more words shared with the Yang paper text on pp. 5 to 6."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes): PDF p. 6, section 4.1, gives 293 in all, 246 from the Factiva keyword search (47 of them only from Chinese news) and 47 more from the supplementary Internet sources; p. 6 names them as Wikipedia and a crowd-safety website."
 ---
 # Forecasting: probability forecasts for crowd events
 

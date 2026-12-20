@@ -5,9 +5,9 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -98,7 +98,7 @@ skeptic_fix_r6c:
     - "Same paragraph, mlakar sentence. Old: same group, no independent unit. New: same, with its counts named (37/56 against 28/56; 30/56 against 22/56 preregistered) so the reader sees which result is the registered one (mlakar note, Key findings)."
     - "Last line. Old: 'two independent lines', unnamed. New: Centola's lab against the Groningen group, the latter counted as one; the DECISIONS.md 2026-12-14 hand rule stated, so no Baronchelli naming-game note counts apart from centola-2018."
   independence: "Unchanged from skeptic_fix_r6 and recounted by hand: supporting 4 notes, 3 units (centola-lab; xie-2011; groningen-social-diffusion); both lists 6 notes, 4 units (iacopini-2022 tied to centola-2018 through Baronchelli)."
-  grade: "contested kept; no grade_history row because the grade did not change. Reconsidered against the solid rule: two independent human units now exist (centola-lab; groningen-social-diffusion), but neither is a replication or meta-analysis, and the only preregistered study, mlakar-2026, is filed as primary-study, registered a consistency contrast at one fixed share, and so tests no threshold near a quarter. The Groningen data also cut against a quarter as the line: Ye saw switches in 6 of 7 groups with 2 bots of 12 (17%), and Mlakar's inconsistent arm, with 2 of 12 seats (17%, computed here from the note's Method) always on the alternative, fully converted 22 of 56 groups."
+  grade: "contested kept; no grade_history row because the grade did not change. Reconsidered against the solid rule: two independent human units now exist (centola-lab; groningen-social-diffusion), but neither is a replication or meta-analysis, and the only preregistered study, mlakar-2026, is filed as primary-study, registered a consistency contrast at one fixed share, and so tests no threshold near a quarter. The Ye data also cut against a quarter as the line: Ye saw switches in 6 of 7 groups with 2 bots of 12 (17%). Mlakar's inconsistent arm is not a 17% case: besides 2 fixed bots it held 2 that switched at random, so average support for the alternative was 25% (mlakar note, Method)."
   wording_check: "7-token script check of the body and this block against OpenAlex abstracts (re-fetched 2026-12-20) of every cited note, with PubMed abstracts for ehret-2022 (PMID 36138223) and mercier-2022 (PMID 34620497); 0 shared runs of 7 tokens. No abstract was served for navajas-2018 (OpenAlex, Crossref, Semantic Scholar) or galton-1907 (OpenAlex); not checked against those two. None of the 23 records is marked retracted."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 countersign_r6c:
@@ -122,6 +122,16 @@ countersign_r6c:
     - "Frontmatter loads under a strict loader with no duplicate keys."
   advisory: "Not blocking. The grade reason in skeptic_fix_r6c uses the Mlakar inconsistent arm as a case below a quarter. The arithmetic is right, but that arm also held 2 bots that switched at random, which the mlakar note says brought average support for the alternative to 25%. It does not isolate a 17% minority. The Ye two-bot result carries that point alone; a later edit could drop or qualify the Mlakar half of the sentence. The grade does not depend on it."
   verdict: "signed; status verified"
+skeptic_fix_r6d:
+  date: 2026-12-20
+  agent: skeptic
+  trigger: "Librarian advisory in countersign_r6c: the Mlakar inconsistent arm does not isolate a 17% minority."
+  location: "skeptic_fix_r6c, grade reason, last sentence"
+  before: "The Groningen data also cut against a quarter as the line: Ye saw switches in 6 of 7 groups with 2 bots of 12 (17%), and Mlakar's inconsistent arm, with 2 of 12 seats (17%, computed here from the note's Method) always on the alternative, fully converted 22 of 56 groups."
+  after: "The Ye data also cut against a quarter as the line: Ye saw switches in 6 of 7 groups with 2 bots of 12 (17%). Mlakar's inconsistent arm is not a 17% case: besides 2 fixed bots it held 2 that switched at random, so average support for the alternative was 25% (mlakar note, Method)."
+  checked: "mlakar-2026 note, Method (Two arms): inconsistent arm of 8 people and 4 bots, 2 always on the alternative and 2 switching at random, average support 25%. Ye counts (6 of 7 two-bot groups) unchanged from the ye-2021 note. The body never used the Mlakar arm as a 17% case (searched the body for 17%, inconsistent, 2 of 12)."
+  grade: "contested unchanged; the grade reason did not rest on the Mlakar half. No grade_history row."
+  status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
 ---
 ## Why this grade
 
