@@ -14,10 +14,31 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
+review_r6sign:
+  date: 2026-12-20
+  verdict: minor
+  reviewer: skeptic
+  scope: "new note written 2026-12-19, checked in full"
+  opened:
+    - "https://api.crossref.org/works/10.24963/ijcai.2025/37 (HTTP 200): title, Abels and Lenaerts, IJCAI-25 proceedings, pages 321-329, September 2025, no update relation."
+    - "https://api.openalex.org/works/doi:10.24963/ijcai.2025/37 (HTTP 200): is_retracted false, 2025-09-01, cited_by_count 15; the 15 citing titles listed through the OpenAlex cites filter (HTTP 200): no comment, reply or replication."
+    - "https://www.ijcai.org/proceedings/2025/0037.pdf (HTTP 200, 1,172,347 bytes, 9 pages, printed 321 to 329, 6.5k to 9.8k characters per page): pages 321 to 327 read as text; page 327 also rendered at 200 and 400 dpi and Figure 2 read by eye; references on pp. 328 to 329."
+    - "https://arxiv.org/html/2505.12349v1 (HTTP 200, 252,737 bytes): main text and supplement searched."
+  checked:
+    - "Task, earlier experiment and its arXiv id (p. 322; reference list), five-point scale mapped to 0 to 1 in steps of 0.25, 4-shot prompts, balanced set, accuracy (p. 323); 7 developers (p. 323), pool of 18 models and groups of 2 to 16, MMLU selection marked +, Q-statistic Equation 2, three pooling rules, cross-validated weights footnote 1, code footnote 2 (p. 324); 40 participants in Figure 1C (p. 326)."
+    - "Table 1 (p. 325): human 0.550; 18 model rows, 0.554 to 0.721, mean 0.611 by my arithmetic; average rows 0.652, 0.611, 0.641, 0.654, 0.678; WeightedAverage 0.703, 0.671, 0.704; ExpertiseTree 0.701, 0.749, 0.777, 0.752, 0.813; groups of 8 per the table note."
+    - "p. 326: Q 0.387 (0.33), 0.855 (0.08), 0.548 (0.31), mixed called significantly lower with no test statistic; 0.55 to 0.611 and 0.61 to 0.652; simple LLM averages stagnate beyond size 4; small LLM groups beat human groups under local weights, large human groups do better; MMLU picks beyond the first few lower accuracy; aggregate biased on altered gender headlines though a minority of models are; antonym prompts (fake, false, altered) lower accuracy. p. 325: all but one model significant on genuine ethnicity headlines. p. 327: hybrid crowds without significant biases; Limitations on one data set and model versions."
+    - "Figure 2A read by eye: the human simple-average line runs from about 0.57 to about 0.63 and the LLM simple-average line from about 0.63 to about 0.66; the human line stays below at every size up to 16. The note's statement is right; the sweep's 'large human groups overtake' applies to the locally weighted rule only."
+    - "Absence claim on leakage: PDF text (line breaks joined) and arXiv v1 text searched for cutoff, cut-off, memor, leak, contamin: no hit. Holds."
+    - "No sample size for the human data in either text (searched: participants, respondents, headlines). Holds."
+    - "Own words: no run of 7 or more tokens shared with the PDF or arXiv text apart from the title and venue (script check, whole file)."
+    - "evidence_type primary-study, access open, empty independence_group: right."
+  fixes:
+    - "Replication and critique, last bullet: cut 'and [[douven-2026-llm-crowds]]' from the clause 'where pooled models gained little from unweighted rules'. Douven Figure 1 shows the plain mean of 15 models below the best single model on the 94 clean questions, and on the 208 set the mean beats the average member by about 22% (douven note's own arithmetic), so 'gained little' was false for Douven."
 ---
 ## Thesis
 Language models tend to be right and wrong on the same items far more than people are. So a plain average of models gains little and keeps their shared biases. Groups that mix people with models, pooled with weights that depend on the kind of item, were the most accurate and the least biased.
@@ -58,7 +79,7 @@ Sources opened on 2026-12-19, each with HTTP 200. Record: Crossref (above) and O
 - The human side is reused data from the authors' own earlier study. This paper gives no sample size for it.
 - The best pooling rule is the authors' own method, and its weights are learned on labelled headlines. This note's caution: a live forecasting setting has no labels in advance to learn such weights from.
 - Group results for sizes other than 8 are given only as curves.
-- Fits [[kim-2025-correlated-llm-errors]], which also finds model errors strongly correlated, and bears on [[schoenegger-2024-silicon-crowd]] and [[douven-2026-llm-crowds]], where pooled models gained little from unweighted rules.
+- Fits [[kim-2025-correlated-llm-errors]], which also finds model errors strongly correlated, and bears on [[schoenegger-2024-silicon-crowd]], where pooled models gained little from unweighted rules.
 
 ## What it changes in the map
 It is the nearest published side-by-side of human and model groups at equal size. Error agreement was much higher among models (mean Q of 0.855 against 0.387), and the gain from a plain average was smaller for models. It does not settle the forecasting question: the task is classification, the items are not after training cut-offs, and member accuracy differs between the two pools.

@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -55,6 +55,29 @@ librarian_fix_r6s:
     - "Single-model Brier scores on the 94 clean questions: shown only in Figure 1; no numbers in the text."
     - "Whether the ACM version of record differs from arXiv version 2. The arXiv API summary words two abstract sentences differently from the version 2 HTML abstract (outperformed against achieved lower Brier scores; match against perform comparably); the figures are the same."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+review_r6sign:
+  date: 2026-12-20
+  verdict: fail
+  reviewer: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.1145/3839337 (HTTP 200): title, Douven, ACM Transactions on Social Computing 9(3) 1-18, 7 September 2026, CC BY 4.0, no update relation."
+    - "https://api.openalex.org/works/doi:10.1145/3839337 (HTTP 200): is_retracted false."
+    - "https://export.arxiv.org/api/query?id_list=2607.18269 (HTTP 200): one author, published 2026-05-26, updated 2026-07-22."
+    - "https://arxiv.org/html/2607.18269v2 (HTTP 200, 263,413 bytes): abstract, sections 1 to 4.5, Tables 1 to 6, footnotes 6 to 9, acknowledgments, supplementary-materials statement."
+    - "https://arxiv.org/html/2607.18269v2/aggregation_results_final.svg (HTTP 200, 91,731 bytes): Figure 1, rendered with headless Chrome and read by eye."
+  checked:
+    - "Confirmed at their places: section 2.1 (June 2024 to March 2026, 75 traders, 208 with 107 and 101, cut-off August 2025, 1 September 2025, 48 plus 46, 94 with 44 and 50, 254, 160 for training); Table 1 (5 local, 10 cloud, March 2023 to August 2025); section 2.3 and Box 1 (no search; 12 of 3,120 and 4 of 1,410 unusable); section 2.4 (four fixed rules, MLP and logistic regression fitted on 160 and scored on 94); section 2.8 and footnote 7 (two market baselines, about 55 markets, 26%); section 3.1 (0.241, 0.264, 0.313, 0.343; 62 of 94, p = .002, permutation p = .049; 23%, permutation p = .002, 46 of 94, p = .837); Table 2 (0.273 to 0.413); Table 3 and footnote 8 (0.345 and 0.254, 35.8%; 0.340 and 0.312, 8.9%; median 33.6% and 3.1%; 13.4%); section 3.2 and Table 4 (+0.05 to +0.26, rho 0.532); section 3.3 (0.231 on 203, 0.265, 0.243); section 3.4 (+0.482, -0.075, nine negative weights); section 3.5 and Table 6 (0.098, 0.266, 1.61 to 2.64, mean 1.95, 2.01); section 4.1; section 4.4; section 4.5; acknowledgments thank two referees and an associate editor; OSF repository named."
+    - "Note arithmetic: the fifteen Table 2 scores sum to 5.136, mean 0.342, gap to 0.266 is 0.076, 22%. Match. Absence search for 0.25, chance, uninform in the v2 text: no hit. Holds."
+    - "Own words: no run of 7 or more tokens shared with the v2 text apart from the title (script check, whole file)."
+  reasons:
+    - "Thesis, second sentence: 'A plain average or median did not manage that on questions no model could have seen resolved.' False for the plain average. Figure 1 (94 clean items, bars sorted by Brier score) puts the arithmetic mean third, after the two learned mixes and before every single model; its dotted line (0.313) sits below the dashed 'best individual' line (Claude Sonnet 4.6, read by eye at about 0.33). The median (0.343) does sit behind several single models. The text does not print single-model clean scores, so the fix must say the comparison is read from Figure 1."
+    - "librarian_fix_r6s, corrections_to_the_old_note, second item ('holds for the two learned mixes only') and not_confirmed, first item (single-model clean scores 'shown only in Figure 1'): Figure 1 was not read. It shows the plain mean also below every single model, and every single model above 0.32, so worse than a constant 0.5 (0.25) on the clean set."
+    - "What it changes in the map: 'the gain from pooling models came from learned weights ... not from equal-weight averaging' is one-sided for the same reason. The plain mean beat the best single model on the clean set, by a margin read from the figure of about 0.01 to 0.02 that the paper does not test."
+  fix_for_librarian:
+    - "Thesis: state that on the 94 clean questions the plain mean of 15 models (0.313) scored better than every single model and the median (0.343) did not, read from Figure 1 (no printed single-model numbers); the learned mixes scored better still."
+    - "Key findings, second bullet: add the Figure 1 reading: plain mean below the best single model (Claude Sonnet 4.6, about 0.33 by eye); every single model above about 0.32 on the clean set, worse than 0.25; median behind Claude Sonnet, Claude Haiku and GPT-5.2."
+    - "What it changes in the map: replace 'not from equal-weight averaging' with what the figure shows: the plain mean beat every single model by a small, untested margin; the learned mixes gained more; all single models and both simple rules scored worse than a constant 0.5."
+    - "Correct the second corrections_to_the_old_note item and the first not_confirmed item to match."
 ---
 ## Thesis
 A learned, weighted mix of language models can forecast better than any single model in the pool. A plain average or median did not manage that on questions no model could have seen resolved. Much of the apparent edge of large cloud models over small local ones disappears on those clean questions, which points to answers seen in training. Read at each model's own cut-off date, the prediction market still beat every model.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,13 +32,29 @@ librarian_fix_r6s:
   confirmed:
     - "Table 4, Panel B, p. 3094, Popularity columns: high-type share 0.0965 below the median and 0.1538 above it, marked with two asterisks; the table note defines two asterisks as 5% on a one-sided test, bootstrap with 1,000 replications. Mean 0.0012 and 0.0015, three asterisks."
     - "Text, p. 3095: more popular authors, meaning those who get more comments, are more likely to be high type. Text, p. 3084: the author's reading that people engage more with skilled authors."
-    - "Table A1, p. 3112: popularity is the average number of comments on each belief statement within 2 days of publication. Table A2, p. 3113: mean 16.236, median 9.357."
+    - "Table A1, p. 3112: popularity is the mean comment count per belief statement in the 2 days after it is published. Table A2, p. 3113: mean 16.236, median 9.357."
     - "Follower search: one hit, followership, p. 3082, in the description of the platform's pay scheme; following other users is named as a platform feature on p. 3087. No follower variable in Table A1."
   change: "Key findings: one block of five bullets added after the section II.A block. One older bullet in the section II.A block reworded because it shared a run of 8 tokens with the full text (280,514 articles and 7.3 million comments became 280,514 articles, with 7.3 million comments on them); no figure changed. No other line changed."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
   changed:
     - before: "- Articles pass an editorial check before publication.\n"
       after: "- Articles pass an editorial check before publication.\n\nFrom the full text, section IV.B (Table 4, Panel B, p. 3094; text, p. 3095):\n- Popularity goes with skill. Among authors above the median for popularity, 15.4% are of the high-skill type; among those below it, 9.7% (0.1538 and 0.0965 in the table). The difference is significant at the 5% level on a one-sided bootstrap test. The model-implied mean ability is also higher for the popular half, 0.0015 against 0.0012 (significant at the 1% level, one-sided).\n- How popularity is defined (Table A1, p. 3112): the average number of comments that an author's belief statements drew in the 2 days after publication. It is a count of comments per article. The median author drew about 9 (9.357; Table A2, p. 3113).\n- Followers are not measured. No variable in Table A1 counts followers (searched: PDF text for follower; the one hit, p. 3082, describes how the platform pays authors).\n- Design of that table: one characteristic at a time, split at the cross-sectional median, among authors with 5 or more belief statements. Each characteristic is computed over the whole sample period, the same period over which skill is estimated. So the result is an association, not a test of whether earlier popularity predicts later skill.\n- The author reads it as readers engaging more with skilled writers (p. 3084).\n"
+review_r6sign:
+  date: 2026-12-20
+  verdict: minor
+  reviewer: skeptic
+  opened:
+    - "https://api.crossref.org/works/10.1017/S0022109024000930 (HTTP 200): title, Dim, JFQA 60(7) 3081-3115, online 3 January 2025, CC BY 4.0, no update relation."
+    - "The open publisher PDF named in Method (HTTP 200, 604,931 bytes, 35 pages, printed 3081 to 3115; 1.8k to 6.0k characters per page, none near-empty). Read: pp. 3093 to 3095 with Table 4, p. 3084, p. 3087, p. 3103, Table A1 pp. 3111 to 3112, Table A2 p. 3113; whole text searched for follower with line breaks and hyphens joined."
+  checked:
+    - "Table 4 Panel B, p. 3094, Popularity: piH 0.0965 and 0.1538 with two asterisks; Mean 0.0012 and 0.0015 with three; table note: one-sided test, bootstrap with 1,000 replications; sample of authors with at least 5 belief statements; split at the cross-sectional median (equation 4, p. 3094); each characteristic measured across the full sample window (p. 3094)."
+    - "p. 3095: more popular authors, those receiving more comments, more likely high type. p. 3084: popular authors more likely high type, read as individuals engaging more with skilled authors. Table A1, p. 3112: popularity is the average comment count per belief statement within 2 days. Table A2, p. 3113: mean 16.236, median 9.357."
+    - "Section II.A block and abstract bullets unchanged from the signed 2026-12-13 version, apart from the reworded article-count sentence; numbers unchanged."
+    - "Own words: no run of 7 or more tokens shared with the PDF in the body. One 8-token run sat in the librarian_fix_r6s confirmed list; reworded (see fixes)."
+    - "evidence_type primary-study, access open, empty independence_group: right."
+  fixes:
+    - "Key findings, follower bullet: the search record said 'the one hit, p. 3082'. The PDF text has a second hit, p. 3103 ('incentive to attract followers', in the herding discussion), missed where the word breaks across lines. Record corrected to 'hits on pp. 3082 and 3103'. The claim that no Table A1 variable counts followers still holds (Table A1 re-read)."
+    - "librarian_fix_r6s, confirmed, Table A1 line: an 8-token run shared with Table A1 reworded; meaning unchanged."
 ---
 ## Thesis
 Amateur stock writers on social media are not all noise. Just over half have real skill, a small top group earns sizable short-run returns, and skill goes with specialising in a firm or an industry.
@@ -64,7 +80,7 @@ From the full text, section II.A:
 From the full text, section IV.B (Table 4, Panel B, p. 3094; text, p. 3095):
 - Popularity goes with skill. Among authors above the median for popularity, 15.4% are of the high-skill type; among those below it, 9.7% (0.1538 and 0.0965 in the table). The difference is significant at the 5% level on a one-sided bootstrap test. The model-implied mean ability is also higher for the popular half, 0.0015 against 0.0012 (significant at the 1% level, one-sided).
 - How popularity is defined (Table A1, p. 3112): the average number of comments that an author's belief statements drew in the 2 days after publication. It is a count of comments per article. The median author drew about 9 (9.357; Table A2, p. 3113).
-- Followers are not measured. No variable in Table A1 counts followers (searched: PDF text for follower; the one hit, p. 3082, describes how the platform pays authors).
+- Followers are not measured. No variable in Table A1 counts followers (searched: PDF text for follower; hits on pp. 3082 and 3103).
 - Design of that table: one characteristic at a time, split at the cross-sectional median, among authors with 5 or more belief statements. Each characteristic is computed over the whole sample period, the same period over which skill is estimated. So the result is an association, not a test of whether earlier popularity predicts later skill.
 - The author reads it as readers engaging more with skilled writers (p. 3084).
 

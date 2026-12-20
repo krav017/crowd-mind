@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: tetlock-forecasting
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -55,6 +55,25 @@ librarian_fix_r6s:
     - "Why the files hold 189 question ids and 40 superforecaster ids against the paper's 200 questions and 39 people."
     - "Which LLM Crowd row uses which pooling rule: Table 19 does not label them."
   status_change: "verified to draft; reviewer_agent cleared for a skeptic re-check."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  reviewer: skeptic
+  opened:
+    - "https://export.arxiv.org/api/query?id_list=2409.19839 (HTTP 200): seven authors in order, published 2024-09-30, updated 2025-02-28."
+    - "https://api.openalex.org/works/doi:10.48550/arxiv.2409.19839 (HTTP 200): International Conference on Learning Representations listed as a location, 2025, is_retracted false."
+    - "https://arxiv.org/html/2409.19839v5 (HTTP 200, 819,103 bytes): abstract, sections 1 to 8, Appendices A, B.2, D, E, G, I, Tables 2, 3, 16, 17, 19, 20."
+    - "https://www.forecastbench.org/datasets/ (HTTP 200): links the GitHub dataset repository, the two 2024-07-21 individual human files, the Hugging Face mirror, the 1.3 GB and 91 MB downloads; footer CC BY-SA 4.0."
+    - "Superforecaster file from raw.githubusercontent.com (HTTP 200, 4,595,808 bytes) and from the Hugging Face mirror (HTTP 200, same SHA-256 66382a5f...5629af). Public file: GitHub raw returned the 133-byte LFS pointer (oid 4b366108...c2b1fd, size 23,526,935); Hugging Face copy HTTP 200, 23,526,935 bytes, SHA-256 equal to the oid."
+    - "The two Appendix I URLs on www.forecastbench.org (HTTP 404 each)."
+  checked:
+    - "Sections 3.2, 3.3, 4.1, 4.2, 5.1, 5.2: 1,000 questions, 500 combination; 200-question human set, no combination questions; 8 horizons 7 days to 10 years; sets built 10 days ahead, model teams 24 hours; market questions scored against the platform crowd until resolved; missing forecasts filled with the crowd forecast or 0.5; each group scored by its median; 500 public via Prolific and Facebook, 20 random questions, at least 40 and on average 49 per question; 39 superforecasters, 9 days, group stage about halfway, at least 3 and on average 8 per question; 17 models, six set-ups, freeze values; LLM ensemble of GPT-4o, Claude 3.5 Sonnet and Gemini 1.5 Pro, three superforecaster prompts, nine forecasts, three pooling rules."
+    - "Table 2 (N = 422, 76, 498): 0.118, 0.074, 0.096 [0.076, 0.116]; 0.153, 0.089, 0.121 [0.101, 0.141]; Claude 3.5 Sonnet freeze values scratchpad 0.138, 0.107, 0.122 [0.099, 0.146]; all p < 0.001; notes 1 and 4. Section 5.2: 0.136 without freeze values; r = -0.68, p = 0.003. Table 20 text: 0.076, 0.096, GPT-4o 0.130."
+    - "Table 19 (N = 6,389): three LLM Crowd rows 0.155, 0.157, 0.157 (data 0.242 to 0.244, market 0.068 to 0.071), unlabelled by rule; best entry 0.123; member rows Gemini 1.5 Pro superforecaster 1 at 0.159, Claude 3.5 Sonnet superforecaster 2 at 0.159, GPT-4o superforecaster 3 at 0.168 (market 0.124 to 0.131, data 0.186 to 0.211); last row 0.171. Sections 5.2 and 6 do not discuss the pooled rows."
+    - "Appendix E: Table 16 0.207, 0.214, 0.178; Table 17 median and trimmed mean 0.197, geometric means 0.194. Appendix A: CC BY-SA 4.0 data, MIT code. Appendix G: questions treated as independent. Appendix I: medians, individual forecasts forthcoming, 2024-07-21 file names. Abstract: super-human on many benchmarks."
+    - "File counts re-run with python3 -I: public 47,679 records, 500 user ids, 189 question ids, 41 to 63 users per id (mean 49.8), 296 forecasts outside 0 to 1, fields as listed; superforecasters 7,693 records, 40 user ids, 189 ids, 3 to 29 per id (mean 10.5), plus searches and consulted_urls. All match."
+    - "Own words: no run of 7 or more tokens shared with the full text apart from the title (script check, whole file)."
+    - "evidence_type dataset, independence_group tetlock-forecasting, access open: right."
 ---
 ## Thesis
 To judge machine forecasters fairly, ask only about events that have not yet happened. On such questions the pooled forecast of a group of superforecasters, their median, beat every model entry. The median of a general-public sample scored level with the best model entry.
