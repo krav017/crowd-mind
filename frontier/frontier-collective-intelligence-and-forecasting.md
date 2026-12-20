@@ -2,7 +2,7 @@
 id: frontier-collective-intelligence-and-forecasting
 type: note
 title: "Frontier review: collective intelligence and forecasting after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -169,6 +169,7 @@ recheck_r7:
   - 'Copied-run check, body against the Kim abstract: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+  signed_2026_12_20: 'Hold released. katsagounos-2021-superforecasting-reality-check is status verified with a librarian second_key_r7 block. Its second-key edits ("only tested result", the Fig. 4 sentence, the section 4.3 locator) sit in the training bullet; this file cites Katsagounos only for persistence (195 engaged, 14 questions, 38 in the top 25% band, 2 in the top 2% band), which is unchanged, and makes no Katsagounos training claim. Status set to verified, reviewer_agent skeptic. The linked ledger claim forecasting-skill-is-real-and-trainable is draft for a librarian countersign; its grade, contested, is unchanged and matches the label here.'
 ---
 Scope: crowd estimates, deliberation, forecasting tournaments, prediction markets, human-AI crowds and model ensembles. Market material describes mechanisms only. Cards used: [[wisdom-of-crowds]] (contested), [[forecasting-and-calibration]] (contested), [[informational-cascades]] (contested), [[group-polarization]] (contested), [[informational-conformity]] (contested), [[analyst-herding]] (contested), [[network-degree-and-hubs]] (contested), [[epistemic-vigilance]] (contested), [[committed-minorities]] (contested), [[synthetic-consensus]] (hypothesis).
 

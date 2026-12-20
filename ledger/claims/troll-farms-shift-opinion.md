@@ -21,6 +21,25 @@ skeptic_fix_r7:
   grade_effect: "none. Dutta measures tweet volume, sentiment and candidate mentions, not opinions, in a before-and-after comparison of contacted users with no randomization, read as an abstract only. It is not support for opinion change. contested stands."
   checked: "https://api.openalex.org/works/doi:10.1145/3449164 (200) opened 2026-12-20: title, seven authors, 2021, PACM HCI; abstract rebuilt; is_retracted false. bail-2020-ira-twitter-attitudes note re-read: 6 measures of political attitudes and behaviour. No sentence in this file said that only two individual-level tests exist; 'The two attitude studies' (Eady, Bail) is a count of the library's attitude studies and is kept."
   status_change: "verified to draft; reviewer_agent cleared for librarian countersign"
+ledger_edit_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  trigger: 'Librarian request on countersigning bail-2020 (Monsted wording), and coordinator request to scope any no-comparison-group reading of Dutta.'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0184148 (200): Monsted abstract rebuilt. Social bots deployed to carry out coordinated attempts at spreading information on Twitter; the word hashtag does not appear.'
+  - 'https://arxiv.org/pdf/2008.01273 (200, 5,933,487 bytes; v2, 15 Feb 2021, header Proc. ACM Hum.-Comput. Interact. Vol. 5, CSCW1, Article 90): converted to text. Section Data Collection, Random Baseline of Twitter Users: 8,023 random users kept after the same filters. Section Method: the 12-month periods before and after each user''s first IRA contact; Wilcoxon tests for before against after; Kolmogorov-Smirnov tests against the baseline, which has no before-and-after values. No randomized assignment.'
+  changes:
+  - location: Why this grade, Not evidence of opinion change
+    old: '[[monsted-2017-twitter-bots]] shows bots can spread a hashtag.'
+    new: '[[monsted-2017-twitter-bots]] shows coordinated bots can spread a piece of information on Twitter.'
+    why: The Monsted abstract has no hashtag.
+  - location: Why this grade, Dutta outside find
+    added: Two sentences on the full-text design (12-month windows, random baseline of 8,023 uncontacted users, KS tests; a comparison group but no randomization). The closing sentence, 'That is behaviour, not opinion, from a before-and-after design without randomization', shortened to 'What it measures is behaviour, not opinion.'
+    why: The body did not say Dutta lacks a comparison group, but the paragraph read as abstract-only. The full text has a non-randomized baseline; stating it keeps the outside find fair.
+  note_on_skeptic_fix_r7: 'grade_effect there says "a before-and-after comparison of contacted users with no randomization, read as an abstract only". Kept as the dated record; the full text has now been read and adds a non-randomized random-user baseline. The grade reasoning does not change: the outcomes are on-platform behaviour, not opinion.'
+  grade_effect: none; contested stands. No changelog row.
+  run_check: 'Changed sentences against the Monsted abstract and the Dutta full text, lower-case letter-and-digit tokens: no shared run of 7 words.'
+  status_note: Kept draft for the librarian countersign.
 ---
 ## Why this grade
 
@@ -36,11 +55,11 @@ The two attitude studies come from different teams with different data and perio
 For the claim:
 - [[ruck-2019-ira-twitter-polls]] found that weekly re-tweets of troll content came one week before moves in one candidate's polls. About 25,000 extra re-tweets predicted a one percent rise. This is a time-series correlation on aggregate data. Campaign events could drive both series; the authors note the tweets tracked major political events.
 
-Not evidence of opinion change: [[ferrara-2016-rise-social-bots]] is a review that raises alarm about capability. [[monsted-2017-twitter-bots]] shows bots can spread a hashtag. [[schroeder-2026-ai-swarms]] is a forecast about future AI swarms.
+Not evidence of opinion change: [[ferrara-2016-rise-social-bots]] is a review that raises alarm about capability. [[monsted-2017-twitter-bots]] shows coordinated bots can spread a piece of information on Twitter. [[schroeder-2026-ai-swarms]] is a forecast about future AI swarms.
 
 Why not dead. The nulls cover one platform, direct exposure and survey samples that cannot detect very small effects. Facebook and Instagram, indirect routes through news coverage, and elections outside the United States are untested in these sources. Bail and colleagues say their data cannot settle 2016. The general claim is unproven, not refuted. Narrowed to Twitter exposure in 2016, it is close to dead.
 
-No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). Outside find, not in the library and not support: Dutta, Hanscom, Zhang, Han and colleagues (2021, CSCW, doi 10.1145/3449164; abstract opened on OpenAlex 2026-12-20) compared Twitter users' behaviour in the year before and after first contact from an IRA account. They report significant changes on most measures, such as tweet count, sentiment and mentions of the two 2016 candidates, and larger changes for users who engaged with the IRA. That is behaviour, not opinion, from a before-and-after design without randomization.
+No individual-level study in the library reports a measurable shift in attitudes or vote (searched: OpenAlex, 2026-12-13; the notes eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ruck-2019-ira-twitter-polls). Outside find, not in the library and not support: Dutta, Hanscom, Zhang, Han and colleagues (2021, CSCW, doi 10.1145/3449164; abstract opened on OpenAlex 2026-12-20) compared Twitter users' behaviour in the year before and after first contact from an IRA account. They report significant changes on most measures, such as tweet count, sentiment and mentions of the two 2016 candidates, and larger changes for users who engaged with the IRA. The full text (arXiv 2008.01273v2, which carries the CSCW1 Article 90 header; sections Data Collection and Method) sets a 12-month window on each side of first contact and compares contacted users with a random baseline of 8,023 uncontacted Twitter users through distribution (Kolmogorov-Smirnov) tests. So it has a comparison group, but no group was randomized. What it measures is behaviour, not opinion.
 
 ## What would change the grade
 

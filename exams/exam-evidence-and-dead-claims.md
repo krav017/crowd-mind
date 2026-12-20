@@ -75,6 +75,21 @@ recheck_r7:
   - 'Copied-run check, whole body against the Katsagounos full text: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+  update_2026_12_20: 'Second pass, after the librarian countersigned katsagounos-2021 (second_key_r7, now verified). Q99 said only whole-distribution tests favoured the trained arm; the note now says "only tested result" and adds the untested Fig. 4 median. Q99 aligned; see skeptic_fix_r7. File kept draft for a second key.'
+skeptic_fix_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: minor
+  second_key_needed: theorist
+  opened:
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section 4.3 re-read. Fig. 4: the sAvg_mean median is slightly lower, so better, for group B (-0.437 against -0.252); the authors call it preliminary evidence; no test is attached. Fig. 5: stochastic-dominance tests. Section 5: training analysis inconclusive.'
+  changed:
+  - location: Q99 model answer, Katsagounos sentence
+    old: Only tests on the whole score distribution favoured the trained arm (section 4.3, Fig. 5), and the authors call the training analysis inconclusive (section 5).
+    new: A boxplot shows a slightly better median score for the trained arm, with no test reported (section 4.3, Fig. 4). The only tested result that favours it is on the whole score distribution (section 4.3, Fig. 5), and the authors call the training analysis inconclusive (section 5).
+    why: Matches the katsagounos-2021 note as countersigned ("only tested result"; an untested Fig. 4 median also favours the trained arm), and the ledger twin forecasting-skill-is-real-and-trainable.
+  run_check: 'Whole body against the Katsagounos full text, lower-case letter-and-digit tokens, after the edit: no shared run of 7 words.'
+  status_note: 'Kept draft: the skeptic edited the body, so a second key from another agent is needed (two-key rule). Q99 also links forecasting-and-calibration and forecasting-skill-is-real-and-trainable, both draft at this date.'
 ---
 ## Purpose
 
@@ -270,7 +285,7 @@ A vendor sells a one-hour course: "Superforecasters are proven science, so our t
 
 **Model answer**
 
-The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project. The only outside test is [[katsagounos-2021-superforecasting-reality-check]]. It supports the claim that consistent forecasters can be identified, but on training it is inconclusive. Its experts were assigned at random to the standard training or to the standard training plus about 20 minutes more (section 3). Each arm produced 1 superforecaster, and the gaps in the top bands were not significant on any of its 4 scoring metrics (section 4.3, Fig. 3). Only tests on the whole score distribution favoured the trained arm (section 4.3, Fig. 5), and the authors call the training analysis inconclusive (section 5). A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions. Katsagounos assigned training at random but was not preregistered, and its count of top forecasters showed no significant gain.
+The parent claim [[forecasting-skill-is-real-and-trainable]] is `contested`, and so is the card [[forecasting-and-calibration]]. Half one, persistence, was split off as [[forecasting-accuracy-differences-persist]] (`solid`). Three teams with three sets of forecasters found that early accuracy predicts later accuracy. The stability is moderate, and nothing shows a fixed elite. Half two, training, rests on one project. The only outside test is [[katsagounos-2021-superforecasting-reality-check]]. It supports the claim that consistent forecasters can be identified, but on training it is inconclusive. Its experts were assigned at random to the standard training or to the standard training plus about 20 minutes more (section 3). Each arm produced 1 superforecaster, and the gaps in the top bands were not significant on any of its 4 scoring metrics (section 4.3, Fig. 3). A boxplot shows a slightly better median score for the trained arm, with no test reported (section 4.3, Fig. 4). The only tested result that favours it is on the whole score distribution (section 4.3, Fig. 5), and the authors call the training analysis inconclusive (section 5). A 2024 reanalysis of that project's own data found the training and teaming gains shrank, vanished or reversed once extra variables were controlled. No reply was found. In that project the best forecasters were also moved into elite teams, so person and setting are confounded. The vendor needs a preregistered trial by an outside team that randomly assigns training and scores resolved questions. Katsagounos assigned training at random but was not preregistered, and its count of top forecasters showed no significant gain.
 
 Common wrong answer: "Superforecasters exist, so training creates them." Also wrong: "An outside trial gave preliminary evidence that 20 minutes of training finds more superforecasters." That is the abstract's framing; the body reports 1 per arm and calls the training result inconclusive.
 

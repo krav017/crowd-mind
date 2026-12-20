@@ -185,6 +185,23 @@ theorist_fix_r7:
   run_check: 'Changed lines against the Pew page text, lower-case letter-and-digit tokens: no shared run of 7 words (see report).'
   status_note: 'Kept draft: the theorist edited the body, so the skeptic must recheck these four lines. tyson-2024 is also at draft (librarian_fix_r7, second key pending).'
   twins_to_check: 'frontier/review.md row for this hypothesis shows status verified; the file is draft. review.md:726 and frontier-pandemic-collective-behaviour.md:274 speak of the top-two measure and need no change.'
+recheck_r7:
+  date: '2026-12-20'
+  agent: skeptic
+  verdict: fail
+  scope: 'theorist_fix_r7, the four US lines: What is already tested (United States bullet, last sentences), Why it is plausible (United States bullet), What would count against it (United States bullet), Current grade (US sentence).'
+  opened:
+  - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200, 476,624 bytes): text of Key findings, Trends in trust in scientists, Differences in confidence by party, Differences in confidence by education.'
+  - 'https://www.pewresearch.org/wp-content/uploads/sites/20/2024/11/PS_2024.11.14_trust-in-science_00-04.png (200): the chart in section Differences in confidence by party, titled "Confidence in scientists remains higher among Democrats than Republicans", read as an image. It gives the great-deal share by party at seven waves. Republicans: 27% (January 2019), 27% (April 2020), 22% (November 2020), 13% (December 2021), 15% (September 2022), 11% (October 2023), 12% (October 2024). Democrats: 43%, 52%, 55%, 43%, 41%, 37%, 40%.'
+  - 'https://www.pewresearch.org/wp-content/uploads/sites/20/2024/11/PS_2024.11.14_trust-in-science_00-01.png (200): the overall chart; great deal 35% in January 2019, 39% in April 2020, 26% in October 2024.'
+  holds:
+  - 'Democrats 88% at least a fair amount, similar to before the pandemic; great deal 40% in 2024 against 52% in April 2020 and 55% in November 2020; Republicans 66%, against 85% in April 2020; 34% against 14% with little or no confidence. All on the page text.'
+  reasons:
+  - 'Absence claims wider than the source. "The report gives Democrats only" (What is already tested; Current grade), "the report gives no Republican or pre-pandemic figure for strong trust" (Why it is plausible) and "the report gives no Republican figure to set against it" (What would count against it) are false. The party chart on the same page gives Republican and Democratic great-deal shares from January 2019, before the pandemic, to October 2024. The page text also gives a Republican strong-confidence figure by education (15% with a four-year degree, 11% without; section Differences in confidence by education).'
+  - 'Conclusion reversed by the missing figures. From January 2019 to October 2024 the great-deal share fell 15 points among Republicans (27% to 12%) and 3 points among Democrats (43% to 40%). On strong trust, the outcome this hypothesis tests, the US series also fits a party-shaped fall. "On strong trust it is open" and "below their 2020 level" (Democrats only) do not state the report fairly; the April 2020 figure is an early-pandemic peak, not a pre-pandemic baseline.'
+  - 'Not a mechanical fix: the corrected lines need figures that the cited note, tyson-2024-trust-scientists-policymaking, does not yet record. The file cites that note at Key findings, so the figures must be in the note first.'
+  route: '(1) Librarian: add the party chart great-deal series (January 2019 and October 2024 at least, with April and November 2020) to tyson-2024 Key findings, citing the chart in section Differences in confidence by party; skeptic rechecks. (2) Theorist: rewrite the four lines so the US fits a party-shaped fall on both the top-two and the strong-trust measure, still one country and one evidence family; drop the three absence clauses. (3) Skeptic rechecks. Grade hypothesis is not affected: one country cannot test the cross-country slope.'
+  status_note: 'Kept draft. frontier/review.md line 811 shows this file as verified; that row is wrong until this file is verified.'
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

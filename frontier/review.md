@@ -506,6 +506,7 @@ recheck_r7:
   - 'Copied-run check, whole body against the Velez PDF, the Bail and Dutta abstracts and the Katsagounos full text: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+  update_2026_12_20: 'Not signed; stays draft. The three source notes are now verified and the lines this file cites from them still agree (Katsagounos only as an outside replication of persistence, line 751; Mueller up to 126 million; Bail 1,239 users and 6 measures). Two other defects block it. (1) Line 811, hypotheses table: the row for hypothesis-science-trust-fall-is-partisan shows verified, but that file is draft and failed its recheck_r7 on 2026-12-20. (2) Lines 671 and 824 say Dutta and colleagues 2021 has "no comparison group described" without saying that only the abstract was read; the full text (arXiv 2008.01273v2, sections Data Collection and Method) compares contacted users with a random baseline of 8,023 uncontacted users by Kolmogorov-Smirnov tests, with no randomization. Owner: theorist. On both fixes the skeptic rechecks these lines only.'
 ---
 ## What changed after 2020, and how to read this file
 

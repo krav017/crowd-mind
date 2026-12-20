@@ -2,7 +2,7 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: draft
+status: verified
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -254,6 +254,7 @@ recheck_r7:
   - 'Copied-run check, whole body against the Velez PDF and the Bail and Dutta abstracts: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+  signed_2026_12_20: 'Hold released. bail-2020-ira-twitter-attitudes and mueller-2019-russian-interference-report are status verified with librarian second_key_r7 blocks. Their second-key edits ("as read from the abstract"; "29 million US persons") touch no line this file relies on: the file cites Bail for 1,239 users and no substantial change on 6 measures, and Mueller for 470 accounts, 80,000 posts and up to 126 million reached, all unchanged in both notes. The Dutta sentence in What changed is scoped by its own clause, abstract opened at OpenAlex. Status set to verified, reviewer_agent skeptic. The linked ledger claim troll-farms-shift-opinion is draft for a librarian countersign; its grade, contested, is unchanged and matches the label here.'
 ---
 Scope: language-model persuasion, bots, troll farms, faked majorities, AI agents in groups. Manipulation is covered for detection and defence only. Cards used: [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis), [[companion-bots]] (contested), [[propaganda]] (contested), [[social-proof]] (contested), [[spiral-of-silence-model]] (contested), [[pluralistic-ignorance]] (contested), [[committed-minorities]] (contested), [[critical-mass]] (contested), [[simple-versus-complex-contagion]] (contested), [[epistemic-vigilance]] (contested), [[source-credibility]] (contested), [[conspiracy-belief]] (contested), [[inoculation-theory]] (contested).
 

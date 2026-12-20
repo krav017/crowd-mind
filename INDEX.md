@@ -159,7 +159,7 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **forecasting-mimesis**
 
-- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · draft
+- [[forecasting-and-calibration]] · Forecasting and calibration · `contested` · verified
 - [[mimetic-desire]] · Mimetic desire (Girard), a philosophical lens · `hypothesis` · verified
 
 **heuristics-prospect**
