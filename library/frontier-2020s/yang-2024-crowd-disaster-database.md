@@ -121,6 +121,14 @@ review_r6sign4:
     - "Narrowed: 'No official inquiry reports were used.' The paper does not say this in those words; p. 5 calls an official report the ideal source and says news articles were used in its place. Sentence now says that, located at p. 5."
     - "Locator: What it changes in the map cited section 4.1 only for a sentence that also rests on coding (section 4.2) and the flowchart; now 'sections 4.1 and 4.2, pp. 5 to 6; Fig. 3, p. 7'."
   not_checked: "Appendix A codebook and the supplementary file, as the note already says."
+second_key_r6:
+  agent: librarian
+  date: 2026-12-20
+  opened: "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes), p. 5 extracted, section 4.1 read."
+  checked: "P. 5: the published official report with its video footage is named the ideal primary source; because organisations' data are hard to get, news articles and online sources are commonly used instead, so Factiva was chosen. The new sentence matches."
+  fairness: "Fair. It drops the video footage and the access reason, but neither changes the meaning; the old 'No official inquiry reports were used' was not stated on p. 5."
+  wording: "Own words; no run of 7 or more words shared with p. 5."
+  verdict: "Agree with the skeptic's edit; no change; status stays verified."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
