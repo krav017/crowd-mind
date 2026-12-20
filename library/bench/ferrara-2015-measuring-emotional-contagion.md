@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0169 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1037/emo0000416 (200): Kross and colleagues, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for the Kross 2019 test of emotion-word counts against self-reported feeling, with its limit (Facebook, word counts; not the scorer used in this study).'
 ---
 ## Thesis
 Emotional contagion on social media can be detected without manipulating anyone's feed. The authors compare what Twitter users saw before posting with the tone of what they then posted.
@@ -37,7 +45,7 @@ Observational study in volume 10, issue 11, article e0142390. A random sample of
 - No retraction on the OpenAlex record.
 - It points the same way as the randomized Facebook experiment [[kramer-2014-facebook-emotional-contagion]], with a different platform, team and design. It is a conceptual follow-up, not a direct replication.
 - The design is observational. Shared events and homophily can produce the same pattern, the central worry in [[goldenberg-2020-digital-emotion-contagion]].
-- Sentiment scoring of short texts is noisy and measures expression, not feeling.
+- Sentiment scoring of short texts is noisy and measures expression, not feeling. [[kross-2019-counting-emotion-words]] tested a close relative of this measure, counts of emotion words in Facebook posts. In 4 experience-sampling studies those counts did not predict how people said they felt, while judges' ratings of the same posts did. The test was not run on Twitter or on the scoring method used here, so it is a caution and not a refutation.
 
 ## What it changes in the map
 It adds a second, independent data point that expressed emotion online tracks prior exposure. The shifts are a few percent. That size matters for the parasocial-crowd claim: small average contagion in feeds is not the same as the intense synchrony reported in physical gatherings by [[paez-2015-perceived-emotional-synchrony]].

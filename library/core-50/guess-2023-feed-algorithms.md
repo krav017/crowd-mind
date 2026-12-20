@@ -14,10 +14,21 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0124 to X0127, X0130, X0212 to X0214 (L-B); L-C; Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2522924122 (200): Freiling and Scheufele, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1126/science.adt2983 (200): Thorp and Vinson, abstract read.'
+  - 'https://export.arxiv.org/api/query?id_list=2409.18393 (200): Bagchi and colleagues, abstract read; journal reference Science eLetter 26 Sep 2024.'
+  changed:
+  - 'Replication and critique: the Freiling and Scheufele letter, the Thorp and Vinson editorial and the Bagchi letter are now linked to their notes.'
+  - 'Replication and critique: the stale sentence that the Bagchi letter was not opened is replaced by what its arXiv abstract says (emergency ranking changes cut misinformation in the algorithmic control group).'
 ---
 ## Thesis
 Swapping the ranking algorithm for a plain newest-first feed changes what people see and how long they stay. It does not move their political attitudes over three months.
@@ -32,7 +43,7 @@ A field experiment on Facebook and Instagram during the 2020 US election, run by
 - Issue polarization, affective polarization, political knowledge and other key attitudes did not change significantly.
 
 ## Replication and critique
-No retraction (OpenAlex flag is false). Corrections exist: Science published two errata for this paper, on 2024-12-05 (doi 10.1126/science.adu8261) and 2026-03-19 (doi 10.1126/science.aeh2575). Both records were opened at Crossref and PubMed by the skeptic; the erratum texts could not be opened (science.org blocks scripts), so what they change is not verified. The abstract read here is the one currently served by OpenAlex. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter by Freiling and Scheufele (doi 10.1073/pnas.2522924122, text opened at https://api.openalex.org/works/doi:10.1073/pnas.2522924122) objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits Bagchi and colleagues with reporting this; their letter was not opened and its DOI is unconfirmed. A 2024 Science editorial by Thorp and Vinson (doi 10.1126/science.adt2983, abstract opened via OpenAlex) revisits the papers. For this paper the ranking point matters most: the default algorithm that the control group saw may itself have been an unusually cautious version. A null over 3 months in one election also says nothing about effects that build over years or about a whole network switching at once.
+No retraction (OpenAlex flag is false). Corrections exist: Science published two errata for this paper, on 2024-12-05 (doi 10.1126/science.adu8261) and 2026-03-19 (doi 10.1126/science.aeh2575). Both records were opened at Crossref and PubMed by the skeptic; the erratum texts could not be opened (science.org blocks scripts), so what they change is not verified. The abstract read here is the one currently served by OpenAlex. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter, [[freiling-2025-industry-control-reply]], objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits [[bagchi-2024-algorithms-curb-misinformation]] with reporting this. That letter, read as an arXiv abstract, says temporary emergency ranking changes after the election cut misinformation in the control group, which used the algorithmic feed, and that the feed paper did not account for them. A 2024 Science editorial, [[thorp-2024-context-matters]], revisits the papers. For this paper the ranking point matters most: the default algorithm that the control group saw may itself have been an unusually cautious version. A null over 3 months in one election also says nothing about effects that build over years or about a whole network switching at once.
 
 ## What it changes in the map
 It weakens the claim that feed ranking, by itself, drives short-run polarization of individuals. It confirms that ranking strongly shapes attention and exposure. Exposure effects are large; attitude effects were not detected.

@@ -14,10 +14,18 @@ access: paywalled
 tier: C
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 A lone person facing a unanimous group that gives an obviously wrong answer is under real pressure. Some people give in on some trials. Most answers stay correct. Asch framed the work as a study of independence as much as of yielding.
@@ -35,9 +43,9 @@ Laboratory experiment. Small groups of male college students judged which of thr
 
 ## Replication and critique
 - No retraction (OpenAlex is_retracted: false).
-- The basic effect replicates. [[bond-1996-culture-conformity]] pooled 133 Asch-type studies. Franzen and Mader (2023, PLoS ONE, 10.1371/journal.pone.0294325; abstract read at https://api.openalex.org/works?search=Asch+conformity+replication+Franzen+Mader) ran a replication with N = 210 and found a 33% error rate, falling to 25% when correct answers were paid.
-- Failed replication: Perrin and Spencer (1981, 10.1111/j.2044-8309.1981.tb00533.x; abstract read at https://api.openalex.org/works/doi:10.1111/j.2044-8309.1981.tb00533.x) repeated the procedure with British students and saw compliance on 1 of 396 critical trials. Asch-level yielding returned in samples where defying the majority was costly, such as youths on probation facing probation officers. The effect depends on time, place and stakes.
-- Friend, Rafferty and Bramel (1990, 10.1002/ejsp.2420200104) reviewed 99 textbook accounts and found that they overstate conformity and understate independence, increasingly over time.
+- The basic effect replicates. [[bond-1996-culture-conformity]] pooled 133 Asch-type studies. [[franzen-2023-asch-replication]] ran a replication with N = 210 and found a 33% error rate, falling to 25% when correct answers were paid.
+- Failed replication: [[perrin-1981-asch-child-of-time]] repeated the procedure with British students and saw compliance on 1 of 396 critical trials. Asch-level yielding returned in samples where defying the majority was costly, such as youths on probation facing probation officers. The effect depends on time, place and stakes.
+- [[friend-1990-asch-misinterpretation]] reviewed 99 textbook accounts and found that they overstate conformity and understate independence, increasingly over time.
 - Limits: students, a trivial task, strangers, public answers. Bond and Smith report that conformity in US studies fell after the 1950s.
 
 ## What it changes in the map

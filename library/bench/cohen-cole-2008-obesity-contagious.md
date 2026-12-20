@@ -14,13 +14,21 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: add-health-cohen-cole-fletcher
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0091 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1002/sim.5408 (200): Christakis and Fowler, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for the 2013 review by the original authors and defence, marked as same-team.'
 ---
 ## Thesis
 The obesity contagion estimate does not survive standard controls for shared context. Friends gain weight together because they share surroundings, not because weight spreads.
@@ -35,7 +43,7 @@ A short replication note. The authors reran the model from [[christakis-2007-spr
 - The abstract reports no numbers, so none are recorded here.
 
 ## Replication and critique
-No retraction listed. PubMed links a published comment in the same issue: Fowler and Christakis, doi 10.1016/j.jhealeco.2008.07.001, a response to this paper and to Trogdon, Nonnemaker and Pais. I confirmed that record on Crossref but did not read the reply. Crossref also lists an SSRN rejoinder by Cohen-Cole and Fletcher (10.2139/ssrn.1262249), not opened. The replication uses a different population from the Framingham cohort, so a null here does not strictly refute the original. [[vanderweele-2011-sensitivity-contagion]] found the Framingham obesity estimate reasonably robust to hidden confounding. The dispute is therefore unresolved, with real evidence on both sides. Companion placebo test: [[cohen-cole-2008-implausible-network-effects]].
+No retraction listed. PubMed links a published comment in the same issue: Fowler and Christakis, doi 10.1016/j.jhealeco.2008.07.001, a response to this paper and to Trogdon, Nonnemaker and Pais. I confirmed that record on Crossref but did not read the reply. Crossref also lists an SSRN rejoinder by Cohen-Cole and Fletcher (10.2139/ssrn.1262249), not opened. The replication uses a different population from the Framingham cohort, so a null here does not strictly refute the original. [[vanderweele-2011-sensitivity-contagion]] found the Framingham obesity estimate reasonably robust to hidden confounding. The original authors reviewed and defended their programme in [[christakis-2013-social-contagion-theory]]. It is the same team, not independent evidence. It grants that current methods for causal inference from network data have known limits that often cannot be avoided. The dispute is therefore unresolved, with real evidence on both sides. Companion placebo test: [[cohen-cole-2008-implausible-network-effects]].
 
 ## What it changes in the map
 It is the closest thing to a failed independent replication of obesity contagion. It keeps the claim at contested and names shared environment as the main rival.

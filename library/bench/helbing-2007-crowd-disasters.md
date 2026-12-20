@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: helbing-crowd-physics
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0181 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1088/1742-5468/2013/02/p02028 (200): Ma and colleagues, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for Ma 2013, an independent video analysis of the Love Parade crowd; "One event" narrowed to this paper.'
 ---
 ## Thesis
 A deadly crowd crush can be read from video as a physical process. Flow passes from smooth to stop-and-go to a turbulent state, and the turbulent state is what kills.
@@ -33,7 +41,7 @@ Analysis of video recordings of the crowd disaster at Mina, near Makkah, during 
 - The findings fed into organisational changes for the next Hajj, which the authors report as safe.
 
 ## Replication and critique
-No retraction on the record. One event. The same group's earlier model, [[helbing-2000-escape-panic]], assumed panic-driven pushing; this paper uses the phrase crowd panic in its opening but locates the cause in density and flow. [[helbing-2012-love-parade]] finds the same turbulence in Duisburg. [[sieben-2023-love-parade-eyewitnesses]] supports the mechanism from witness statements, from a different lab.
+No retraction on the record. This paper analyses one event. The same group's earlier model, [[helbing-2000-escape-panic]], assumed panic-driven pushing; this paper uses the phrase crowd panic in its opening but locates the cause in density and flow. [[helbing-2012-love-parade]] finds the same turbulence in Duisburg. [[ma-2013-crowd-quakes]], from a different team, analysed video recorded just before the Love Parade disaster. It found features of turbulent flow in the dense crowd and reports that crowd pressure, which combines speed and density, was a good indicator of danger. That is a second event, analysed by a second team. [[sieben-2023-love-parade-eyewitnesses]] supports the mechanism from witness statements, from a different lab.
 
 ## What it changes in the map
 Gives the density account its physical signature. Danger can be seen building in the flow before anyone behaves in a way that could be called panic.

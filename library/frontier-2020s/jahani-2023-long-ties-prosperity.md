@@ -17,13 +17,21 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref and OpenAlex; metadata, numbers and wording compared with the opened abstract; abstract-only note, no change needed"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-3 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2211062120 (200): abstract read; such areas tend to have higher income and mobility.'
+  changed:
+  - 'Key findings: the hedge in the abstract ("tend to") is restored.'
 ---
 ## Thesis
 People with more long ties, meaning contacts with whom they share no mutual friends, are better off. The advantage comes from the structural diversity of those ties, not from their being weak.
@@ -32,7 +40,7 @@ People with more long ties, meaning contacts with whom they share no mutual frie
 Observational study of a network built from interactions on Facebook in the United States. The authors relate the share of long ties to income and mobility of places and to individual proxies of prosperity. They then compare people who did and did not go through events such as moving between states, changing high school or attending college out of state. Record and abstract opened on OpenAlex. The full text was not read; the abstract gives no sample size and no effect sizes.
 
 ## Key findings
-- Areas where a larger fraction of ties were long ties had higher income and higher economic mobility.
+- Areas where a larger fraction of ties were long ties tended to have higher income and higher economic mobility.
 - People who had more long ties lived in richer places and scored higher on prosperity proxies such as the number of internet devices used and donations made.
 - Stronger long ties, with more interaction, went with better outcomes than weaker long ties.
 - People who had migrated between states, switched high schools or studied out of state had more long ties many years later.

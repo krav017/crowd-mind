@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,12 +25,20 @@ review:
     - "OpenAlex and Crossref records re-fetched: dissertation, Carleton University, 2008; the three findings match the abstract."
     - "Added one sentence: the abstract ties the Riverfront reconstruction to the third demonstration but reports no result specific to it."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-2 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.22215/etd/2008-06602 (200): abstract read; it names the event by band and venue and gives no year.'
+  changed:
+  - 'Method: the year 1979 is cut; no opened page behind this note gives it.'
 ---
 ## Thesis
 Crowd simulations that model only physics miss what people know, intend and tell each other. Putting simple human behaviours inside a microscopic movement model reproduces how crushes build.
 
 ## Method
-A doctoral thesis in computer simulation. It extends an existing agent-based crowd model with three behaviours: voluntary pushing with a force and injury measure, spreading of spatial information, and communication from the front of a crowd to the back. A reconstruction of the 1979 crush at Riverfront Coliseum forms part of the third demonstration. The abstract does not say what the reconstruction itself found. The abstract was read on OpenAlex; Crossref lists the work as a Carleton University dissertation. The full text was not read.
+A doctoral thesis in computer simulation. It extends an existing agent-based crowd model with three behaviours: voluntary pushing with a force and injury measure, spreading of spatial information, and communication from the front of a crowd to the back. The third demonstration includes a rebuilt version of the crush at a Who concert at Riverfront Coliseum. The abstract gives no year for that event. The abstract does not say what the reconstruction itself found. The abstract was read on OpenAlex; Crossref lists the work as a Carleton University dissertation. The full text was not read.
 
 ## Key findings
 From the abstract; no numbers are given there.

@@ -14,10 +14,18 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 A tight, friendly decision group can value agreement more than accuracy. Members stop testing the plan, silence their doubts and shut out outside views. The result is a bad decision made by able people.
@@ -33,9 +41,9 @@ Historical case studies of United States policy decisions, read through small-gr
 
 ## Replication and critique
 - Aldag and Fuller (1993, DOI 10.1037/0033-2909.113.3.533) reviewed the research. Their abstract says it gives no convincing support for the validity of the phenomenon, or for the claim that groupthink traits cause bad outcomes.
-- Park (1990, DOI 10.1002/bdm.3960030402) reviewed the empirical work. The abstract says tests were few and had measurement problems. Wikipedia (https://en.wikipedia.org/wiki/Groupthink) reports from the full paper that Park counted 16 empirical studies, found partial support, and found no study with a main effect of cohesion. Those details were read on Wikipedia only.
-- Tetlock and colleagues (1992, DOI 10.1037/0022-3514.63.3.403) coded 10 historical decision episodes. Per the abstract, Janis's sorting of episodes held up, but his causal model did not. Cohesion and stress did not predict symptoms. Faults in structure and procedure did.
-- Two 25-year reviews exist: Esser (1998, DOI 10.1006/obhd.1998.2758) and Turner and Pratkanis (1998, DOI 10.1006/obhd.1998.2756). Abstracts were not available in the records opened.
+- [[park-1990-groupthink-review]] reviewed the empirical work. The abstract says tests were few and had measurement problems. Wikipedia (https://en.wikipedia.org/wiki/Groupthink) reports from the full paper that Park counted 16 empirical studies, found partial support, and found no study with a main effect of cohesion. Those details were read on Wikipedia only.
+- [[tetlock-1992-groupthink-test]] coded 10 historical decision episodes. Per the abstract, Janis's sorting of episodes held up, but his causal model did not. Cohesion and stress did not predict symptoms. Faults in structure and procedure did.
+- Two 25-year reviews exist: [[esser-1998-groupthink-review]] and [[turner-1998-groupthink-25-years]]. Abstracts were not available in the records opened.
 - No retraction applies. The pattern across reviews: the full causal chain is not supported, and cohesion is the weakest link. Leader behaviour and closed procedures fare better.
 
 ## What it changes in the map

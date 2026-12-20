@@ -17,11 +17,19 @@ independence_group: framingham-christakis-fowler
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0092 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1002/sim.5408 (200): Christakis and Fowler, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for the 2013 review by the same authors and defence, marked as same-team.'
 ---
 ## Thesis
 Happiness clusters in social networks and, the authors argue, passes from person to person through close ties that are also close in space.
@@ -37,7 +45,7 @@ Longitudinal network analysis of the Framingham Heart Study. The abstract report
 - Coworkers showed no effect. The association faded with time and distance.
 
 ## Replication and critique
-No retraction is listed. Every interval above has a lower bound near zero, so the estimates are fragile. The same BMJ issue carried [[cohen-cole-2008-implausible-network-effects]], which used the method to find network effects in acne and height. [[lyons-2011-evidence-poor-medicine]] names the happiness paper among those whose conclusions do not follow from the statistics. [[vanderweele-2011-sensitivity-contagion]] judged the happiness result less robust to hidden confounding than the obesity result. [[shalizi-2011-homophily-contagion]] applies in full. Experimental work on emotion spread online ([[kramer-2014-facebook-emotional-contagion]]) finds a shift in the emotional wording of posts, which is not the same as felt happiness. This note and the obesity note share one dataset and one team; they are not independent confirmations of each other.
+No retraction is listed. Every interval above has a lower bound near zero, so the estimates are fragile. The same BMJ issue carried [[cohen-cole-2008-implausible-network-effects]], which used the method to find network effects in acne and height. [[lyons-2011-evidence-poor-medicine]] names the happiness paper among those whose conclusions do not follow from the statistics. [[vanderweele-2011-sensitivity-contagion]] judged the happiness result less robust to hidden confounding than the obesity result. [[shalizi-2011-homophily-contagion]] applies in full. The original authors reviewed and defended their programme in [[christakis-2013-social-contagion-theory]]. It is the same team, not independent evidence. It grants that current methods for causal inference from network data have known limits that often cannot be avoided. Experimental work on emotion spread online ([[kramer-2014-facebook-emotional-contagion]]) finds a shift in the emotional wording of posts, which is not the same as felt happiness. This note and the obesity note share one dataset and one team; they are not independent confirmations of each other.
 
 ## What it changes in the map
 Happiness contagion in offline friendship networks is a single-cohort observational claim. Treat clustering as established and causal spread as contested.

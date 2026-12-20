@@ -14,16 +14,24 @@ access: book
 tier: D
 evidence_type: book
 independence_group: centola-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Behaviours do not spread like diseases. A virus or a piece of news needs one contact. A costly, risky or contested behaviour often needs confirmation from several contacts before a person adopts it. Centola calls the second kind a complex contagion. The network features that speed up a virus, mainly long weak ties, can slow such behaviour down. Clustered networks with overlapping ties carry it better.
 
 ## Method
-A book that gathers more than a decade of the author's own work: formal models, simulations and web-based network experiments. The record was confirmed at Crossref. The publisher description was read at https://openlibrary.org/works/OL20186992W.json. The abstracts of two underlying papers were read through OpenAlex: Centola and Macy (2007, doi 10.1086/521848) and Centola (2010, Science, doi 10.1126/science.1185231).
+A book that gathers more than a decade of the author's own work: formal models, simulations and web-based network experiments. The record was confirmed at Crossref. The publisher description was read at https://openlibrary.org/works/OL20186992W.json. The abstracts of two underlying papers were read through OpenAlex: [[centola-2007-complex-contagions]] and [[centola-2010-online-network-experiment]].
 
 ## Key findings
 - In the 2007 model, long ties can impede spread as adoption thresholds rise. What matters is the width of the bridge between groups, not only its length.
@@ -32,7 +40,7 @@ A book that gathers more than a decade of the author's own work: formal models, 
 - No numbers are recorded here, because none were read on the opened pages.
 
 ## Replication and critique
-No retraction is flagged for the book or the two papers. The core experiments come from one lab, so they share an independence group. Critiques, with abstracts opened through OpenAlex unless stated: Eckles, Mossel, Rahimian and Sen (2024, Nature Human Behaviour, doi 10.1038/s41562-024-01865-0; abstract read at http://export.arxiv.org/abs/1810.03579) show that a little noise in adoption, meaning occasional adoption below threshold, reverses the result, so random long ties speed up threshold contagion. Aral and Nicolaides (2017, Nature Communications, doi 10.1038/ncomms14753) found exercise contagion in about 1.1 million runners that fitted embeddedness and structural diversity theories but not complex contagion. Ugander and colleagues (2012, PNAS, doi 10.1073/pnas.1116502109) argue that the count of adopting contacts is the wrong predictor on Facebook. A 2020 Nature Physics paper by Hébert-Dufresne and colleagues (doi 10.1038/s41567-020-0791-2) claims that interacting simple contagions mimic social reinforcement; its abstract was not available, so this rests on the title only.
+No retraction is flagged for the book or the two papers. The core experiments come from one lab, so they share an independence group. Critiques, with abstracts opened through OpenAlex unless stated: [[eckles-2024-long-ties]] shows that a little noise in adoption, meaning occasional adoption below threshold, reverses the result, so random long ties speed up threshold contagion. [[aral-2017-exercise-contagion]] found exercise contagion in about 1.1 million runners that fitted embeddedness and structural diversity theories but not complex contagion. [[ugander-2012-structural-diversity]] argues that the count of adopting contacts is the wrong predictor on Facebook. A 2020 Nature Physics paper by Hébert-Dufresne and colleagues (doi 10.1038/s41567-020-0791-2) claims that interacting simple contagions mimic social reinforcement; its abstract was not available, so this rests on the title only.
 
 ## What it changes in the map
 It splits contagion into two kinds and makes the analyst ask which kind is in play. The claim that reinforcement from several contacts raises adoption is fairly well supported. The claim that clustering beats long ties is contested.

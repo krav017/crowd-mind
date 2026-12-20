@@ -17,13 +17,22 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0080, X0231 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0255346 (200): Brand, Mesoudi and Morgan, abstract read; n = 397.'
+  - 'https://api.openalex.org/works/doi:10.1007/s11229-020-02565-8 (200): Chellappoo, abstract read.'
+  changed:
+  - 'Replication and critique: "No replication was found" narrowed to independent replication; the same-lab extension (Brand 2021) and the Chellappoo critique added.'
 ---
 ## Thesis
 People copy the prestigious when prestige is a useful stand-in for success and when they cannot see success directly. Prestige copying is a fallback, used flexibly.
@@ -38,7 +47,7 @@ Online experiment with 269 participants, per the abstract. Participants answered
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction (OpenAlex). This is one of the few direct tests of [[henrich-2001-evolution-of-prestige]]. It shares an author with [[jimenez-2019-prestige-bias-review]], so it is not fully independent of that review. One online quiz task with 269 people is a narrow base. It shows prestige cues are used; it does not show that prestige outweighs payoff information when both are present. No replication was found.
+No retraction (OpenAlex). This is one of the few direct tests of [[henrich-2001-evolution-of-prestige]]. It shares an author with [[jimenez-2019-prestige-bias-review]], so it is not fully independent of that review. One online quiz task with 269 people is a narrow base. It shows prestige cues are used; it does not show that prestige outweighs payoff information when both are present. No independent replication was found. The same lab extended the task in [[brand-2021-domain-specific-prestige]] (n = 397): people preferred prestige earned on the same quiz topic and fell back on general prestige when no same-topic cue was on offer. [[chellappoo-2020-rethinking-prestige]] is a conceptual critique. It doubts that the evidence favours a prestige bias over plain goal-directed copying, and it questions how prestige is defined in the experiments.
 
 ## What it changes in the map
 It supports a conditional version of prestige bias. The map should say people copy the often-copied when better evidence of skill is missing.

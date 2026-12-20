@@ -14,10 +14,10 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: meta-2020-election
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -30,6 +30,17 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0124 to X0127, X0130, X0212 to X0214 (L-B); L-C; Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2522924122 (200): Freiling and Scheufele, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1126/science.adt2983 (200): Thorp and Vinson, abstract read.'
+  - 'https://export.arxiv.org/api/query?id_list=2409.18393 (200): Bagchi and colleagues, abstract read; journal reference Science eLetter 26 Sep 2024.'
+  changed:
+  - 'Replication and critique: the Freiling and Scheufele letter, the Thorp and Vinson editorial and the Bagchi letter are now linked to their notes.'
+  - 'Replication and critique: the stale sentence that the Bagchi letter was not opened is replaced by what its arXiv abstract says (emergency ranking changes cut misinformation in the algorithmic control group).'
 ---
 ## Thesis
 The reshare button is a strong pipe for political news, including low-quality news. Closing that pipe for a user changes exposure and knowledge but leaves political attitudes where they were.
@@ -44,7 +55,7 @@ A Facebook field experiment during the 2020 US election. A random set of consent
 - Political polarization and individual political attitudes did not change significantly.
 
 ## Replication and critique
-No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The companion feed-algorithm paper has two errata; see [[guess-2023-feed-algorithms]]. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter by Freiling and Scheufele (doi 10.1073/pnas.2522924122, text opened at https://api.openalex.org/works/doi:10.1073/pnas.2522924122) objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits Bagchi and colleagues with reporting this; their letter was not opened and its DOI is unconfirmed. A 2024 Science editorial by Thorp and Vinson (doi 10.1126/science.adt2983, abstract opened via OpenAlex) revisits the papers. A design limit is specific to this study. Only the treated user lost reshares; friends and the wider network kept sharing. The experiment therefore cannot show what would happen if resharing were removed for everyone, which is the real policy question.
+No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The companion feed-algorithm paper has two errata; see [[guess-2023-feed-algorithms]]. The four Meta 2020 papers share one collaboration, one platform and one election, so they count as one independent source. Three criticisms were found. Wagner's commissioned commentary in Science (doi 10.1126/science.adi2430, record opened via OpenAlex) is titled Independence by permission; only its record was opened, so its argument is not summarized here. A 2025 PNAS letter, [[freiling-2025-industry-control-reply]], objects that the team relied on Meta's internal classifiers, which outsiders cannot audit, and that Meta ran emergency "break glass" ranking changes during the study window that the papers did not mention. It credits [[bagchi-2024-algorithms-curb-misinformation]] with reporting this. That letter, read as an arXiv abstract, says temporary emergency ranking changes after the election cut misinformation in the control group, which used the algorithmic feed, and that the feed paper did not account for them. A 2024 Science editorial, [[thorp-2024-context-matters]], revisits the papers. A design limit is specific to this study. Only the treated user lost reshares; friends and the wider network kept sharing. The experiment therefore cannot show what would happen if resharing were removed for everyone, which is the real policy question.
 
 ## What it changes in the map
 Resharing is the main viral channel for political content, so it belongs in any cascade model of a platform. But lower exposure to viral political content did not shift beliefs within 3 months. It also has a cost: people knew less news.

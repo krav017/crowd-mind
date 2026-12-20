@@ -14,10 +14,18 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 The famous story of the Dutch tulip craze is mostly legend. Prices for bulbs did rise and fall in the 1630s. But the peak and the collapse were far less dramatic than the popular account says. The episode mattered to the Dutch because it shook ideas about honour, trust and value, not because it ruined the country.
@@ -33,7 +41,7 @@ Archival history. The publisher abstract (OpenAlex W4252842391) says the book re
 
 ## Replication and critique
 - No retraction (OpenAlex record).
-- Independent support from economics: Garber (1989, "Tulipmania", DOI 10.1086/261615) compiled bulb price series and concluded that most of the episode was not obvious madness. Only the last month, when common bulbs rose fast and crashed, remains a possible bubble. His book (2000, DOI 10.7551/mitpress/2958.001.0001) extends the argument.
+- Independent support from economics: [[garber-1989-tulipmania]] compiled bulb price series and concluded that most of the episode was not obvious madness. Only the last month, when common bulbs rose fast and crashed, remains a possible bubble. Garber's book, [[garber-2000-famous-first-bubbles]], extends the argument.
 - Garber's market-fundamentals reading is itself disputed. A review of his book in the OpenAlex record (W3146743439) summarises his thesis sceptically.
 - Scholarly reviews of Goldgar exist. Jonker (2008, DOI 10.1111/j.1468-0289.2008.00436_15.x) calls the book a radical reinterpretation and finds its case convincing (opening of the review, OpenAlex record). Neri (2008, DOI 10.1111/j.1477-4658.2008.00537.x) and Petram (2009, DOI 10.18352/bmgn-lchr.6973) were not opened.
 - Goldgar does not deny a bubble. The publisher abstract accepts that tulip prices were a speculative bubble in the 1630s. The dispute is over its size and its damage.

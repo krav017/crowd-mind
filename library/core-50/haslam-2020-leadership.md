@@ -14,10 +14,18 @@ access: book
 tier: B
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 The book argues that leadership is not a property of the leader alone. It is a relation between leaders and followers who see themselves as one group. A leader gains influence by working with a shared sense of "us". The publisher abstract names four tasks: to create, represent, advance and embed that shared identity.
@@ -30,10 +38,10 @@ A research monograph that synthesises about three decades of work by the authors
 - Effective leaders are seen to stand for the group and to act in its interest.
 - Leaders also actively shape what the group identity means and build structures that make it real.
 - No numbers are verified from the book itself.
-- Supporting numbers come from a separate meta-analysis by Steffens and colleagues (DOI 10.1177/2041386620962569): k = 128, N = 32,834, and a moderate-to-large effect of leader group prototypicality on evaluative and behavioural outcomes. The effect was stronger when followers identified more with the group.
+- Supporting numbers come from a separate meta-analysis, [[steffens-2021-leader-prototypicality]]: k = 128, N = 32,834, and a moderate-to-large effect of leader group prototypicality on evaluative and behavioural outcomes. The effect was stronger when followers identified more with the group.
 
 ## Replication and critique
-No retraction is listed (https://api.openalex.org/works/doi:10.4324/9781351108232). The key meta-analysis shares authors with the book (Platow, Haslam), so it is not an independent test. A separate meta-analysis by Barreto and Hogg (DOI 10.1080/15534510.2017.1316771) covers similar ground: 35 independent studies, N = 6,678, overall r = .49. Hogg originated the social identity theory of leadership, so this is a different lab but not a neutral one. The effect was larger in correlational studies (r = .60) than in experiments (r = .35). That gap fits a reverse-causation worry in survey data: liked leaders may come to be seen as typical. I found no retraction or failed replication in OpenAlex searches run on 2026-12-13, and no large preregistered test. The same framework explains harmful leaders as well as good ones, so it is a tool, not an endorsement.
+No retraction is listed (https://api.openalex.org/works/doi:10.4324/9781351108232). The key meta-analysis shares authors with the book (Platow, Haslam), so it is not an independent test. A separate meta-analysis, [[barreto-2017-prototypical-leaders]], covers similar ground: 35 independent studies, N = 6,678, overall r = .49. Hogg originated the social identity theory of leadership, so this is a different lab but not a neutral one. The effect was larger in correlational studies (r = .60) than in experiments (r = .35). That gap fits a reverse-causation worry in survey data: liked leaders may come to be seen as typical. I found no retraction or failed replication in OpenAlex searches run on 2026-12-13, and no large preregistered test. The same framework explains harmful leaders as well as good ones, so it is a tool, not an endorsement.
 
 ## What it changes in the map
 It gives crowd leadership a mechanism: nobody leads a crowd from outside its identity. It links [[tajfel-1979-intergroup-conflict]] to influence, mobilisation and messaging.

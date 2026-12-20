@@ -14,15 +14,26 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Crossref record re-opened (FMPM 40(2), 273-306, three authors, online 18 September 2025, print June 2026). arXiv abstract page 2403.17095 re-opened (submitted 25 March 2024, links SSRN 10.2139/ssrn.4703056): weaker predictive power in 2016-2021, no large-cap weekly prediction, long-short no longer profitable, QMP agrees in 2010-2015 and disagrees after. All match. evidence_type replication fits."
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0230, second fix (L-B); fix-theorist-1-handoffs, For the librarian'
+  opened:
+  - 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11408-025-00487-4?fields=title,abstract (200): Ardia and colleagues, published abstract read. link.springer.com returned a bot-check page (200, 3,038 bytes) and was not read.'
+  changed:
+  - 'Key findings: the direction of the 2016-2021 disagreement is now stated from the published abstract (the quote-midpoint method is the more supportive one), and the bid-ask spread explanation is added.'
+  - 'Method: the page that served the published abstract is recorded.'
+  - 'Cards that depend on it: now names the two cards that cite the note.'
+  - 'Key findings, first bullet: reworded to remove a 7-word run shared with the published abstract; no fact changed.'
 ---
 ## Thesis
 The finding that retail order imbalance predicts next-week stock returns is fragile. It weakens in a later sample and depends on how retail trades are identified and signed.
@@ -30,14 +41,15 @@ The finding that retail order imbalance predicts next-week stock returns is frag
 ## Method
 A re-examination of [[boehmer-2021-tracking-retail]]. First, the authors rerun the original 2010-2015 analysis on 2016-2021 data. Second, they replace the original rule for flagging and signing retail trades with the quote-midpoint method and compare conclusions in both periods.
 
-Sources opened: Crossref record above (title, three authors, volume 40, issue 2, pages 273-306; online 18 September 2025, print issue June 2026). Abstract read on the arXiv page of the preprint, https://arxiv.org/abs/2403.17095 (version 1, 25 March 2024; the arXiv page links SSRN doi 10.2139/ssrn.4703056). The arXiv API returned a rate-limit error; the abstract page itself loaded. Full text not read.
+Sources opened: Crossref record above (title, three authors, volume 40, issue 2, pages 273-306; online 18 September 2025, print issue June 2026). Abstract read on the arXiv page of the preprint, https://arxiv.org/abs/2403.17095 (version 1, 25 March 2024; the arXiv page links SSRN doi 10.2139/ssrn.4703056). The arXiv API returned a rate-limit error; the abstract page itself loaded. The abstract of the published article was read on 2026-12-20 through the Semantic Scholar record (https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11408-025-00487-4?fields=title,abstract); the Springer page returned a bot check to scripts here. Full text not read.
 
 ## Key findings
-From the arXiv abstract:
-- In 2016-2021 the predictive power of retail order imbalance weakens markedly.
+From the arXiv abstract and, where marked, the published abstract:
+- In 2016-2021 retail order imbalance predicts returns much less well than in 2010-2015.
 - Past imbalance no longer predicts weekly returns of large-cap stocks.
 - A long-short strategy sorted on past imbalance is no longer profitable in the later period.
-- With the quote-midpoint method, results match the original paper in 2010-2015, but the two methods disagree in 2016-2021.
+- With the quote-midpoint method, the conclusions for 2010-2015 do not change materially. In 2016-2021 the two methods disagree, and the quote-midpoint method is the one that backs the original results more strongly (published abstract).
+- The authors trace most of the gap between the methods to bid-ask spreads, which were wider on average in the later period (published abstract).
 - Effect sizes and sample counts: not verified.
 
 ## Replication and critique
@@ -49,4 +61,4 @@ From the arXiv abstract:
 Any card that uses retail order imbalance as a measure of what the retail crowd is doing should state the sample period and the signing method, and treat post-2016 results as uncertain. Describes evidence; not advice.
 
 ## Cards that depend on it
-None yet. Measuring retail order flow; retail herding.
+[[retail-herding]] and [[noise-traders]] cite it as of 2026-12-20. Measuring retail order flow.

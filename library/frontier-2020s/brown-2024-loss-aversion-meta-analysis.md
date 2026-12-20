@@ -17,13 +17,21 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the lower competing meta-analytic estimate (Walasek, Mullett and Stewart 2024), abstract opened via OpenAlex"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0069 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1016/j.joep.2024.102740 (200): Walasek and colleagues, abstract read; pooled 1.31, 95% interval 1.10 to 1.53.'
+  changed:
+  - 'Replication and critique: the Walasek 2024 meta-analysis is now linked to its note; the stale no-note clause is cut. Figures re-read on the abstract; unchanged.'
 ---
 ## Thesis
 Across the published literature, estimated loss aversion coefficients centre close to 2. On average, a loss counts roughly twice as much as an equal gain in the studies that have tried to measure it.
@@ -38,7 +46,7 @@ Meta-analysis of loss aversion coefficients reported from 1992 to 2017. The abst
 - The abstract does not report a publication-bias correction; that detail is not verified here.
 
 ## Replication and critique
-OpenAlex shows no retraction. The result conflicts in emphasis with [[gal-2018-loss-of-loss-aversion]] and [[yechiam-2019-acceptable-losses]], who argue that the asymmetry is not general. The gap may be partly about stakes: [[zeif-2022-loss-aversion-small-losses]] finds no asymmetry for small amounts once gains and losses are presented symmetrically, and a moderate one at 100 dollars. A pooled mean near 2 can coexist with a coefficient near 1 for small stakes. A second meta-analysis gives a much lower number. Walasek, Mullett and Stewart (2024, Journal of Economic Psychology, doi 10.1016/j.joep.2024.102740; abstract opened at https://api.openalex.org/works?search=meta-analysis%20of%20loss%20aversion%20in%20risky%20contexts, no note yet) refitted prospect theory to the few usable datasets of choices between mixed gambles. They report a pooled coefficient of 1.31, 95% interval 1.10 to 1.53, and call much of the data poor. Both pooled values are above 1; they disagree on size. The meta-analysis pools estimates that were mostly obtained with a parametric model that assumes loss aversion exists, so it measures its size given the model more than it tests its existence.
+OpenAlex shows no retraction. The result conflicts in emphasis with [[gal-2018-loss-of-loss-aversion]] and [[yechiam-2019-acceptable-losses]], who argue that the asymmetry is not general. The gap may be partly about stakes: [[zeif-2022-loss-aversion-small-losses]] finds no asymmetry for small amounts once gains and losses are presented symmetrically, and a moderate one at 100 dollars. A pooled mean near 2 can coexist with a coefficient near 1 for small stakes. A second meta-analysis gives a much lower number. [[walasek-2024-loss-aversion-meta]] refitted prospect theory to the few usable datasets of choices between mixed gambles. It reports a pooled coefficient of 1.31, 95% interval 1.10 to 1.53, and calls much of the data poor. Both pooled values are above 1; they disagree on size. The meta-analysis pools estimates that were mostly obtained with a parametric model that assumes loss aversion exists, so it measures its size given the model more than it tests its existence.
 
 ## What it changes in the map
 This is the best single number for the claim: about 2, interval 1.8 to 2.1, from 150 articles. It is the meta-analytic leg needed for a solid grade. Keep the boundary condition attached: stake size and task design move the coefficient.

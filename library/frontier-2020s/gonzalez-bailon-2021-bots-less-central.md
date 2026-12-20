@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-19
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,6 +36,15 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-2 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2013443118 (200): abstract read.'
+  - 'https://api.crossref.org/works/10.1073/pnas.2013443118 (200): significance statement read.'
+  changed:
+  - 'Key findings: the comparison with unverified bots is now stated for visibility only, as in the abstract; centrality is attributed to the significance statement and the title.'
 ---
 ## Thesis
 During mass political mobilizations, bots are not the central voices. Verified accounts, including news outlets, are far more visible.
@@ -44,7 +53,7 @@ During mass political mobilizations, bots are not the central voices. Verified a
 Observational network study of two contentious political events in two countries and periods. The authors combined millions of posts from a microblogging platform with web-tracking data. Network analysis, language processing and machine learning were used to map how content spread, what it said and who sent it. Visibility of bots was compared with mainstream news outlets, verified accounts and ordinary human accounts. Abstracts read at Crossref and OpenAlex.
 
 ## Key findings
-- Compared with unverified bots, verified accounts had significantly more visibility and centrality.
+- Verified accounts were significantly more visible than unverified bots (abstract). The significance statement adds that verified accounts were significantly more central, without naming bots in that sentence; the title ranks bots below verified accounts on centrality.
 - Bots did attract more attention than ordinary human accounts.
 - Social media and the wider web differ a lot in which news sources dominate.
 - The authors say the results cast doubt on the impact of bot activity on coverage of these events.

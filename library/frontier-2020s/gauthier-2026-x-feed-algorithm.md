@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -28,6 +28,14 @@ review:
   fixes:
     - "One 8-word run matched the full text (the phrase naming the two switches, algorithm on and algorithm off). Reworded in Method."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-2-handoffs, For the librarian (stale Cards line)'
+  opened:
+  - 'No page: repository check only (grep for the slug in map, ledger and frontier on 2026-12-20).'
+  changed:
+  - 'Cards that depend on it: the line that no card cites the note is replaced by the files that cite it now.'
 ---
 ## Thesis
 Turning on X's ranked feed moved users' views on current political issues to the right within seven weeks. Turning it off did not move them back. Neither switch changed affective polarization or party identity. The authors trace the one-way effect to the accounts people began to follow while on the ranked feed.
@@ -65,4 +73,4 @@ From the abstract and the full text (results section):
 It is the first independent test of a platform's own ranked feed against a time-ordered feed on X, and it gives a second platform for the null on affective polarization. It shows that issue attitudes can move even when affective polarization does not, and that an on switch and an off switch need not be mirror images. For feed hypotheses, the time-ordered arm has now been run on X for seven weeks, with no change in affective polarization.
 
 ## Cards that depend on it
-None yet. Candidates: [[engagement-ranking]]; feeds and polarization in [[frontier-feeds-and-polarization]].
+As of 2026-12-20 the card [[engagement-ranking]], the ledger claim [[algorithms-drive-polarization]] and the theme file [[frontier-feeds-and-polarization]] cite it.

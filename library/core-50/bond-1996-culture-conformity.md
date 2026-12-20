@@ -17,8 +17,16 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text and with the abstract of another library source; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A; wording-flags-4 (unlinked study)'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Conformity in the Asch line task is not a fixed human constant. Its size depends on when and where the study was run. It is larger in collectivist cultures and has shrunk in the United States since the 1950s.
@@ -37,10 +45,10 @@ Meta-analysis. The authors collected studies that used an Asch-type line judgmen
 - No retraction (OpenAlex is_retracted: false).
 - Culture scores are country averages. The analysis cannot say that collectivist individuals conform more, only that studies from such countries show larger effects.
 - Samples are mostly students, and study procedures differ between countries, so culture is confounded with method.
-- Single studies swing far from the pooled pattern in both directions. Perrin and Spencer (1981, 10.1111/j.2044-8309.1981.tb00533.x; abstract read on OpenAlex) found compliance on 1 of 396 critical trials among British students.
-- The time trend is correlational. Later direct replications still find sizeable conformity: Franzen and Mader (2023, 10.1371/journal.pone.0294325) report a 33% error rate in a Swiss sample.
-- A later systematic review of conformity research since 2004 (Capuano and Chekroun, 2024, 10.5334/irsp.874; abstract read on OpenAlex) confirms conformity across contexts and calls for new meta-analyses and replications.
-- Bond followed up on majority size with a meta-analysis that covered 125 studies of the Asch type (2005, 10.1177/1368430205056464; abstract read at https://api.openalex.org/works/doi:10.1177/1368430205056464). The link between group size and conformity differed between public and private answers, so no single curve fits.
+- Single studies swing far from the pooled pattern in both directions. [[perrin-1981-asch-child-of-time]] found compliance on 1 of 396 critical trials among British students.
+- The time trend is correlational. Later direct replications still find sizeable conformity: [[franzen-2023-asch-replication]] reports a 33% error rate in a Swiss sample.
+- A later systematic review of conformity research since 2004 ([[capuano-2024-conformity-systematic-review]]) confirms conformity across contexts and calls for new meta-analyses and replications.
+- Bond followed up on majority size with a meta-analysis that covered 125 studies of the Asch type ([[bond-2005-group-size-conformity]]). The link between group size and conformity differed between public and private answers, so no single curve fits.
 
 ## What it changes in the map
 This is the meta-analytic key for the Asch effect. With [[asch-1956-minority-of-one]] and a modern replication it can support a solid grade for the bare claim that unanimous majorities shift public answers. It also sets the boundary: expect smaller effects in individualist settings and in later decades.

@@ -26,6 +26,14 @@ opened:
   - 'https://api.openalex.org/works?filter=cites:W3047455070 (200): 27 citing works, titles screened; abstracts opened for doi 10.1145/3487351.3492718 and doi 10.37016/mr-2020-217.'
 run_check: 'Body, lower-case letter-and-digit tokens, quoted span removed, against the arXiv v2 full text (line-break hyphens rejoined) and the OpenAlex abstract: no shared run of 7 words.'
 note_on_scope: 'Owner rule for phase 8 allows this one new library note (HANDOFF.md W57).'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'fix-theorist-1-handoffs, For the librarian (stale Cards line)'
+  opened:
+  - 'No page: repository check only (grep for the slug in map, ledger, cases and frontier on 2026-12-20).'
+  changed:
+  - 'Cards that depend on it: the line that no card cites the note is replaced by the files that cite it now.'
 ---
 ## Thesis
 Twitter users whom Internet Research Agency (IRA) accounts had retweeted, replied to and mentioned posted more, and named the two 2016 candidates more, in the months after first contact than in the months before. The authors present this as a correlation and say the study cannot show that contact caused the change (p. 90:4; Limitations, p. 90:21).
@@ -81,4 +89,4 @@ Net: the two nulls on attitudes and vote stand untouched. On posting behaviour t
 It is the library's only individual-level study of on-platform behaviour after troll contact, and it narrows what the nulls cover. The safe statement is: no measured shift in attitudes or vote; a before-and-after rise in posting and candidate mentions among heavily contacted users, causally uninterpreted. It also supplies a design lesson for any contact or exposure study: a baseline helps only if it is compared on change around the same dates.
 
 ## Cards that depend on it
-None cites it yet. Candidates: [[propaganda]], [[synthetic-consensus]], and the ledger claim [[troll-farms-shift-opinion]].
+As of 2026-12-20 the card [[synthetic-consensus]], the ledger claim [[troll-farms-shift-opinion]] and the case [[ira-troll-farm-2016]] cite it. Candidate: [[propaganda]].

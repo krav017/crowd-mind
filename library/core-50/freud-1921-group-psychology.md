@@ -14,10 +14,18 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 A group holds together through emotional ties. Each member puts the same leader in the place of his own ideal, and the members then identify with one another. This is history, not settled fact.
@@ -29,7 +37,7 @@ Theoretical essay. Freud starts from a long summary of [[lebon-1895-crowd]] and 
 These are propositions, not results. Freud accepts Le Bon's description of the crowd but rejects suggestion as an explanation, because it explains nothing by itself. He replaces it with libidinal bonds. Two ties matter: the tie of each member to the leader, and the tie between members that follows from it. Panic appears when the emotional ties that hold the group together give way, with the military group as his main example. He compares the follower's state to being in love and to hypnosis. He ends with the speculation that the group revives a primal horde ruled by a father.
 
 ## Replication and critique
-There is nothing to retract and nothing that was ever tested in Freud's own terms. The libido and primal-horde claims have no empirical support and are not used in current crowd research. The idea that shared identification binds a group did survive in a different form. Hogg's social identity theory of leadership (https://api.openalex.org/works/doi:10.1207/s15327957pspr0503_1) explains leader influence by group prototypes and reviews empirical support, with no appeal to libido. Reicher 1984 (https://api.openalex.org/works/doi:10.1002/ejsp.2420140102) rejects the individualistic theories of the crowd that Freud's essay belongs to. A Routledge volume of psychoanalytic commentary exists (record at https://api.openalex.org/works/doi:10.4324/9780429477935); it is interpretation, not test.
+There is nothing to retract and nothing that was ever tested in Freud's own terms. The libido and primal-horde claims have no empirical support and are not used in current crowd research. The idea that shared identification binds a group did survive in a different form. Hogg's social identity theory of leadership, [[hogg-2001-social-identity-leadership]], explains leader influence by group prototypes and reviews empirical support, with no appeal to libido. [[reicher-1984-st-pauls]] rejects the individualistic theories of the crowd that Freud's essay belongs to. A Routledge volume of psychoanalytic commentary exists (record at https://api.openalex.org/works/doi:10.4324/9780429477935); it is interpretation, not test.
 
 ## What it changes in the map
 It marks the step from "the crowd is hypnotised" to "the crowd is bound by identification". The map keeps the second idea only in its social identity form and grades the Freudian mechanism dead.

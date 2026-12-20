@@ -14,10 +14,18 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 The book argues that people often state preferences in public that differ from what they hold in private, because open dissent carries social costs. Kuran calls this preference falsification. Because everyone sees only the public statements, a society can look solidly behind a policy, regime or norm that most members privately dislike. The same mechanism makes sudden reversals possible: once a few people defect, others learn they are not alone and the public picture flips fast.
@@ -34,7 +42,7 @@ A book-length theory with historical illustrations. It combines a formal thresho
 - No numbers recorded; the argument is qualitative and model-based.
 
 ## Replication and critique
-No retraction. This is a theory, so the question is measurement. Jiang and Yang (2016, Comparative Political Studies, doi 10.1177/0010414015626450; abstract opened via OpenAlex search) used a political purge in Shanghai that coincided with a national survey. Expressed support rose after the purge while a measure of actual support fell, which they read as direct evidence of falsification. Against the strong version, Shen and Truex (2020, British Journal of Political Science, doi 10.1017/S0007123419000735; abstract opened at https://api.openalex.org/works/doi:10.1017/s0007123419000735) built a self-censorship index from item nonresponse. In many authoritarian systems citizens skipped regime questions no more than citizens of democracies did. That casts doubt on the idea that people under autocracy are widely faking support. A standing objection is that the theory is hard to falsify: hidden preferences are invoked after a surprise, rarely measured before it.
+No retraction. This is a theory, so the question is measurement. [[jiang-2016-lying-or-believing]] used a political purge in Shanghai that coincided with a national survey. Expressed support rose after the purge while a measure of actual support fell, which they read as direct evidence of falsification. Against the strong version, [[shen-2021-self-censorship]] built a self-censorship index from item nonresponse. In many authoritarian systems citizens skipped regime questions no more than citizens of democracies did. That casts doubt on the idea that people under autocracy are widely faking support. A standing objection is that the theory is hard to falsify: hidden preferences are invoked after a surprise, rarely measured before it.
 
 ## What it changes in the map
 It separates the visible crowd from the latent crowd. Forecasts built on public statements need a discount where dissent is costly. Grade the existence of preference falsification as supported in specific settings; grade its prevalence as contested.

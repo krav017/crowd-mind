@@ -14,10 +14,18 @@ access: book
 tier: A
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Mass movements of every kind draw the same sort of recruit: a frustrated person who wants to escape a self he finds spoiled. Because the motive is the same, religious, nationalist and revolutionary movements are interchangeable to the convert.
@@ -29,7 +37,7 @@ A book of aphoristic argument by an author from a working-class background. Hoff
 These are claims, not findings. The summary rests on catalogue and encyclopedia descriptions, not on the text itself; check it against the book before a card quotes a detail. Hoffer says the recruit is drawn less by doctrine than by the chance to lose himself in a cause. He lists groups he thinks are prone to join, including the newly poor, misfits and the bored. He says movements hold members by hatred of a common enemy, by self-sacrifice and by united action. He separates the roles of the fault-finding writer, the fanatic and the practical organiser.
 
 ## Replication and critique
-No retraction applies. The frustration account lost ground in sociology. McCarthy and Zald 1977 (https://api.openalex.org/works/doi:10.1086/226464) questioned the assumed close link between grievance or frustration and movement activity, and moved attention to resources and organisation. Psychology kept a narrower version. The meta-analysis by Smith and colleagues (https://api.openalex.org/works/doi:10.1177/1088868311430825) covers 210 studies and 186,073 respondents. It reports that relative deprivation often predicts outcomes poorly and unevenly. The link gets stronger when the measure captures felt injustice, when it sits at the same level, group or individual, as the outcome, and when the measure is of better quality. That supports group-level resentment as a driver. It does not support Hoffer's portrait of the self-hating individual. I found no direct test of the interchangeability claim. The Wikipedia article on the book (https://en.wikipedia.org/wiki/The_True_Believer) says scholars have challenged it with cases of stable group identities that did not swap for others; that is a tertiary source and the challenges themselves were not opened.
+No retraction applies. The frustration account lost ground in sociology. [[mccarthy-1977-resource-mobilization]] questioned the assumed close link between grievance or frustration and movement activity, and moved attention to resources and organisation. Psychology kept a narrower version. The meta-analysis by Smith and colleagues (https://api.openalex.org/works/doi:10.1177/1088868311430825) covers 210 studies and 186,073 respondents. It reports that relative deprivation often predicts outcomes poorly and unevenly. The link gets stronger when the measure captures felt injustice, when it sits at the same level, group or individual, as the outcome, and when the measure is of better quality. That supports group-level resentment as a driver. It does not support Hoffer's portrait of the self-hating individual. I found no direct test of the interchangeability claim. The Wikipedia article on the book (https://en.wikipedia.org/wiki/The_True_Believer) says scholars have challenged it with cases of stable group identities that did not swap for others; that is a tertiary source and the challenges themselves were not opened.
 
 ## What it changes in the map
 Hoffer is a source of hypotheses for branch 8, not of evidence. The map treats "movements recruit the frustrated" as contested and prefers the measured constructs: group relative deprivation, identity and organisational resources.

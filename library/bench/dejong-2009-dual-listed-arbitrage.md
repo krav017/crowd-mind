@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -30,6 +30,14 @@ review:
     - "red-team 2026-12-13: record re-fetched at OpenAlex and Crossref; 12 companies, 1980-2002 and almost 10% confirmed; two bullets reworded because they still ran verbatim with the abstract"
     - "red-team 2026-12-13 (second pass): record and abstract re-fetched at OpenAlex and Crossref; numbers match; flagged that the Froot 1999 records opened do not list the co-author the note names"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 L-C; Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.3386/w6572 (200): Froot and Dabora, working-paper abstract read; both authors listed.'
+  changed:
+  - 'Replication and critique: the Froot and Dabora study is now linked to its note and its main result is stated from the working-paper abstract; three stale sentences (abstract not opened, second author unconfirmed, no note) are cut.'
 ---
 ## Thesis
 Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.
@@ -46,7 +54,7 @@ The authors study 12 dual-listed companies from 1980 to 2002. They test simple t
 
 ## Replication and critique
 - No retraction (OpenAlex record).
-- It extends the twin-share evidence of Froot and Dabora (1999, Journal of Financial Economics, DOI 10.1016/s0304-405x(99)00020-3). The skeptic confirmed that record at OpenAlex but could not open its abstract, so its result is not restated here. The OpenAlex and Crossref records list Froot only; the second author name is not on an opened record. That paper has no note yet. This is an extension to more companies by a different team, not a formal replication.
+- It extends the twin-share evidence of [[froot-1999-location-of-trade]]: each twin tends to gain against its pair when the market where it trades most goes up. This is an extension to more companies by a different team, not a formal replication.
 - It agrees with [[mitchell-2002-limited-arbitrage]] from a separate setting and separate authors.
 - Tax and ownership differences between the twins could explain part of a gap. The abstract does not say how much.
 - Twelve companies is a small sample.

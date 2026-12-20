@@ -14,10 +14,18 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: brady-van-bavel-moral-contagion
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Political messages that use moral-emotional words get shared more. The authors call this moral contagion. The boost works mostly inside an ideological camp and weakly across camps.
@@ -32,8 +40,8 @@ Observational study of Twitter messages on three polarizing issues. The abstract
 
 ## Replication and critique
 No retraction or correction (Crossref `updated-by` is empty). The finding has one strong critique and one large replication.
-- Critique: Burton, Cruz and Hahn, 2021, Nature Human Behaviour (doi 10.1038/s41562-021-01133-5, abstract opened at https://www.nature.com/articles/s41562-021-01133-5). Using out-of-sample prediction, model comparison and specification curves, they report that the moral contagion model did no better than an implausible nonsense model, which they call XYZ contagion.
-- Replication: Brady, Rathje, Globig and Van Bavel, 2025, PNAS Nexus (doi 10.1093/pnasnexus/pgaf327, abstract opened via OpenAlex search). A preregistered direct replication with N = 849,266 gave an incidence rate ratio of 1.17. A meta-analysis of 27 studies from 5 labs, N = 4,821,006, gave 1.13 with a 95% interval of 1.06 to 1.20. So the pooled effect is positive but smaller than the original 1.20. The same paper reports that moral contagion beats the XYZ model. This replication comes from the original lab, so it is not an independent confirmation, and its verdict on the XYZ model directly contradicts Burton and colleagues. Treat that dispute as open.
+- Critique: [[burton-2021-reconsidering-moral-contagion]]. Using out-of-sample prediction, model comparison and specification curves, the authors report that the moral contagion model did no better than an implausible nonsense model, which they call XYZ contagion.
+- Replication: [[brady-2025-moral-contagion-replication]], by Brady, Rathje, Globig and Van Bavel. A preregistered direct replication with N = 849,266 gave an incidence rate ratio of 1.17. A meta-analysis of 27 studies from 5 labs, N = 4,821,006, gave 1.13 with a 95% interval of 1.06 to 1.20. So the pooled effect is positive but smaller than the original 1.20. The same paper reports that moral contagion beats the XYZ model. This replication comes from the original lab, so it is not an independent confirmation, and its verdict on the XYZ model directly contradicts Burton and colleagues. Treat that dispute as open.
 - Moderators: Wang and Inbar, 2022 (doi 10.1037/xge0001247, abstract opened via OpenAlex) find the boost for political elites holds for negative moral language only, and is stronger for liberal than for conservative elites. Brady and colleagues, 2019 (doi 10.1037/xge0000532) extend the effect to 286,255 messages by US federal politicians and report the opposite asymmetry: conservative elites gained more. The two elite studies disagree on which side benefits.
 
 ## What it changes in the map

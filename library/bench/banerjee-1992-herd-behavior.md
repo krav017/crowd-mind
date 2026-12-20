@@ -14,10 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0052 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1257/000282805775014317 (200): Drehmann and colleagues, abstract read; flexible price prevented herding.'
+  changed:
+  - 'Replication and critique: the Drehmann 2005 study is now linked to its note; the stale no-note clause is cut. No fact changed.'
 ---
 ## Thesis
 People who choose in sequence and can see earlier choices will rationally copy them, because earlier choosers may know something. The result is herding, and the herd wastes information.
@@ -31,7 +39,7 @@ A formal model, no data. Each decision maker has possibly useful private informa
 - The paper is purely theoretical. It reports no sample and no effect size.
 
 ## Replication and critique
-Crossref and OpenAlex show no retraction. The model appeared in the same year as [[bikhchandani-1992-informational-cascades]], which reaches the same core result independently and adds the point that such herds are fragile. Laboratory tests followed: [[anderson-1997-cascades-laboratory]] found cascades forming, while [[weizsacker-2010-follow-others]] and [[goeree-2007-self-correcting-cascades]] show that real subjects lean on their own signal more than the model's agents do. Theory proves that herding can be rational; it does not show how often it is. Skeptic addition: the model has fixed costs of acting and no price. An internet experiment with a flexible market price (Drehmann, Oechssler and Roider 2005, doi 10.1257/000282805775014317; abstract opened on OpenAlex, no note yet) found that the price prevented herding.
+Crossref and OpenAlex show no retraction. The model appeared in the same year as [[bikhchandani-1992-informational-cascades]], which reaches the same core result independently and adds the point that such herds are fragile. Laboratory tests followed: [[anderson-1997-cascades-laboratory]] found cascades forming, while [[weizsacker-2010-follow-others]] and [[goeree-2007-self-correcting-cascades]] show that real subjects lean on their own signal more than the model's agents do. Theory proves that herding can be rational; it does not show how often it is. Skeptic addition: the model has fixed costs of acting and no price. An internet experiment with a flexible market price, [[drehmann-2005-herding-contrarian-internet]], found that the price prevented herding.
 
 ## What it changes in the map
 It is one of the two founding proofs that herding needs no irrationality. It lets the map separate rational copying from conformity pressure and from reputational herding as in [[scharfstein-1990-herd-behavior-investment]].

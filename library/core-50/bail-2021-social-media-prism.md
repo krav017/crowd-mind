@@ -14,16 +14,24 @@ access: book
 tier: G
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Confirmed on an opened page: the book argues that the common echo-chamber and filter-bubble stories about social media miss the mark, and it offers a prism metaphor in their place (title and the Social Forces review). Not confirmed on an opened page: the usual summary of the prism argument, which says that platforms bend how users present themselves and see others, that people use them to build identity and win status, that extremists gain most, and that moderates go quiet. The book, the publisher page and Open Library's description could not be opened, so treat that summary as reported, not verified.
 
 ## Method
-A trade book by a sociologist who directs Duke University's Polarization Lab. It combines the author's own field experiment, interviews with users, and a review of computational social science. The record was opened at Crossref (2021 edition, ISBN 9780691216508) and cross-checked on Open Library. The book itself was not opened. The skeptic also tried the publisher page (403) and Open Library (no description) on 2026-12-13. The content summary below rests on the abstract of a review in Social Forces by Jones and Rogers (doi 10.1093/sf/soab074, opened via OpenAlex search) and on the abstract of the core experiment, Bail and colleagues, 2018, PNAS (doi 10.1073/pnas.1804840115, opened via OpenAlex).
+A trade book by a sociologist who directs Duke University's Polarization Lab. It combines the author's own field experiment, interviews with users, and a review of computational social science. The record was opened at Crossref (2021 edition, ISBN 9780691216508) and cross-checked on Open Library. The book itself was not opened. The skeptic also tried the publisher page (403) and Open Library (no description) on 2026-12-13. The content summary below rests on the abstract of a review in Social Forces by Jones and Rogers (doi 10.1093/sf/soab074, opened via OpenAlex search) and on the abstract of the core experiment, [[bail-2018-opposing-views-polarization]] (doi 10.1073/pnas.1804840115, opened via OpenAlex).
 
 ## Key findings
 - The core experiment (the 2018 PNAS paper, by Bail and nine co-authors) paid Democrats and Republicans who use Twitter at least three times a week to follow, for one month, a bot that posted views from the other side.

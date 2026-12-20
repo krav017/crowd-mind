@@ -17,8 +17,21 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0097, X0178, X0179 (L-B); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1177/1745691616674458 (200): Wagenmakers and colleagues, abstract read; 17 replications, 0.03 units, interval -0.11 to 0.16, original 0.82.'
+  - 'https://api.openalex.org/works/doi:10.1111/j.1751-9004.2011.00365.x (200): Parkinson, abstract read.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=25891260&rettype=abstract&retmode=text (200): Dezecache, Jacob and Grezes, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1177/1088868312472607 (200): Hess and Fischer, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1038/s41562-022-01458-9 (200): Coles and colleagues, record read; no abstract served.'
+  changed:
+  - 'Replication and critique: bullets added for the 17-lab registered replication of the pen-in-mouth study (Wagenmakers 2016), the Parkinson 2011 review and the Dezecache 2015 opinion article.'
+  - 'Replication and critique: the Many Smiles study and the Hess and Fischer review are now linked to their notes.'
 ---
 ## Thesis
 Moods pass from person to person. The authors call the basic form primitive emotional contagion. People copy the faces, voices and postures of those around them without intending to. Feedback from the copied expression then shifts their own feeling toward the other person's.
@@ -34,8 +47,10 @@ A book-length review, not a single study. The publisher abstract says it draws e
 
 ## Replication and critique
 - No retraction. OpenAlex lists the record as not retracted (https://api.openalex.org/works/doi:10.1017/cbo9781139174138).
-- The feedback step rests on the facial feedback hypothesis, which has a mixed record. The Many Smiles Collaboration (Coles et al., 2022, DOI 10.1038/s41562-022-01458-9) ran a preregistered test with 3,878 participants in 19 countries. Mimicking and posing a smile raised reported happiness. The pen-in-mouth method gave inconclusive results (PubMed 36266452).
-- Hess and Fischer (2013, DOI 10.1177/1088868312472607) argue that evidence supports mimicry of pleasant versus unpleasant tone only, not of specific emotions, and that mimicry depends on context and on the relation between the two people.
+- The feedback step rests on the facial feedback hypothesis, which has a mixed record. The Many Smiles Collaboration, [[coles-2022-many-smiles]], ran a preregistered test with 3,878 participants in 19 countries. Mimicking and posing a smile raised reported happiness. The pen-in-mouth method gave inconclusive results (PubMed 36266452).
+- Before that, [[wagenmakers-2016-facial-feedback-rrr]] pooled 17 direct replications of the original pen-in-mouth study. The smile and pout conditions differed by 0.03 units of rated funniness (95% interval -0.11 to 0.16), against 0.82 in the original.
+- [[hess-2013-emotional-mimicry-social-regulation]] argues that evidence supports mimicry of pleasant versus unpleasant tone only, not of specific emotions, and that mimicry depends on context and on the relation between the two people.
+- [[parkinson-2011-interpersonal-emotion-transfer]] reviews the evidence and concludes that the passing of emotion between people does not seem to hinge directly on mimicry; it sets social appraisal beside contagion as a second route. [[dezecache-2015-contagion-limits]], a short opinion article, probes the limits of the contagion model from the view that emotional expressions are communication.
 - Mimicry and felt convergence are often measured separately, so the full causal chain remains weakly tested.
 
 ## What it changes in the map

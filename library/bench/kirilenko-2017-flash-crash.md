@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,15 @@ review:
     - "record re-fetched at OpenAlex or Crossref; metadata, findings and wording compared with the opened abstract; no retraction flag"
     - "removed two statements about intermediaries' inventory size that are not in the abstract; added a pointer to the Aldrich, Grundfest and Laughlin working paper"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0054 (L-A); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1287/mnsc.2018.3040 (200): Menkveld and Yueshen, abstract read.'
+  changed:
+  - 'Replication and critique: the Menkveld and Yueshen study is now linked to its note; the stale no-note clause is cut. The sentence now keeps the two abstract statements apart (arbitrage breakdown; the seller left with local liquidity).'
+  - 'The Aldrich pointer has no note and stays as it was.'
 ---
 ## Thesis
 The Flash Crash of 6 May 2010 followed the rapid execution of one large automated selling program in E-mini S&P 500 futures. The most active intraday intermediaries traded during the fall the same way they had traded before it.
@@ -41,7 +50,7 @@ The data are transaction-level records from the audit trail of the E-mini contra
 - No retraction (OpenAlex record).
 - This is a single event over four trading days. It cannot show how often such episodes happen.
 - [[brogaard-2018-hft-extreme-price-movements]] studies many extreme moves in stocks and finds that fast traders supply liquidity in isolated moves and demand it when several stocks move together.
-- A different reading exists. Menkveld and Yueshen (Management Science, 2019, DOI 10.1287/mnsc.2018.3040; abstract opened at OpenAlex, no note yet) give suggestive evidence that a breakdown of cross-market arbitrage made the large seller depend on one venue's liquidity.
+- A different reading exists. [[menkveld-2019-flash-crash-fragmented]] gives suggestive evidence that arbitrage between venues broke down, and shows that a large seller in one venue then depends on that venue's liquidity alone.
 - Aldrich, Grundfest and Laughlin (SSRN working paper, 2016, DOI 10.2139/ssrn.2721922; record opened at OpenAlex, no abstract available, no note yet) offer a competing reconstruction of the day. Its content was not read, so it is listed only as a pointer.
 - The paper does not test the margin loop in [[brunnermeier-2009-market-funding-liquidity]]. Intraday intermediaries are not the leveraged position holders that model describes.
 

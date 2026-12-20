@@ -102,6 +102,14 @@ librarian_independence_p8:
   - 'https://export.arxiv.org/api/query?id_list=2606.16475 (200): author list read'
   - 'https://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0070 (L-A)'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2604.03202 (200): Caffier and colleagues, abstract read; N = 658 and 642.'
+  changed:
+  - 'Replication and critique: the Caffier 2026 preprint is now linked to its note; the stale no-note clause is cut; the human writer groups are stated from the Method section of that note.'
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.
@@ -162,7 +170,7 @@ Follow-up survey, not preregistered (Methods, Follow-up survey; SI 4.34):
   - Return rates in Studies 1 to 3 did not differ by condition. In Study 4 they did: control 66%, AI 73%, canvassers 76% (Table S67). Weighting and Lee bounds left the Study 4 difference near zero.
   - The follow-up was added after the fact. Treat it as exploratory.
 - The team overlaps with [[hackenburg-2025-levers-political-persuasion]] and [[hackenburg-2025-scaling-diminishing-returns]], so these are one lab group. The pooled estimate in [[holbling-2025-llm-persuasion-meta-analysis]] found parity, not superiority, mostly against lay humans. [[simon-2023-misinformation-reloaded]] gives the case that persuasion in a study overstates effects in the field.
-- Added earlier by the skeptic: a separate team reports two preregistered experiments (N = 658 and N = 642) in which model-written donation appeals drew larger gifts than human-written ones, with small absolute differences (arXiv 2604.03202, abstract opened at OpenAlex, preprint, no note). Its human writers are not described as experts, so it does not replicate this paper.
+- Added earlier by the skeptic: a separate team reports two preregistered experiments (N = 658 and N = 642) in which model-written donation appeals drew larger gifts than human-written ones, with small absolute differences ([[caffier-2026-llm-donation-appeals]], a preprint). Per that note's Method, its human writers were 16 graduate students trained in behavioural science in the first study and lay online workers in the second. Neither group matches the expert persuaders tested here, so it does not replicate this paper.
 
 ## What it changes in the map
 - It is a large preregistered test against experts, the gap named in the ledger claim on model versus human persuasion. It supports superiority in text dialogue at the moment of the conversation.

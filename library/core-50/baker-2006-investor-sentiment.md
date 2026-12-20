@@ -14,10 +14,21 @@ access: paywalled
 tier: F
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0209, X0210 (L-B); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1111/ecin.13290 (200): Leong and colleagues, abstract read; samples 1963 to 2002 and 2002 to 2023.'
+  - 'https://api.openalex.org/works/doi:10.1093/rfs/hhu080 (200): Huang and colleagues, abstract read.'
+  - 'No page for Sibley 2016: OpenAlex and Crossref serve no abstract; its sentences were already in this note and are unchanged.'
+  changed:
+  - 'Replication and critique: sentences added for the Leong 2025 replication and extension.'
+  - 'Replication and critique: the Sibley 2016 and Huang 2015 studies are now linked to their notes.'
 ---
 ## Thesis
 Waves of investor optimism and pessimism do not hit all stocks equally. They move most the stocks that are hard to value and hard to arbitrage. So market-wide sentiment should predict which kinds of stocks do well or badly afterwards.
@@ -33,7 +44,7 @@ An empirical study of United States stock returns. The authors measure sentiment
 - The abstract gives directions only. No effect sizes are quoted here.
 
 ## Replication and critique
-No retraction is flagged in OpenAlex. The paper is very widely cited and its index became a standard tool. Two lines of follow-up matter. First, a rival reading. Sibley, Wang, Xing and Zhang (Journal of Banking and Finance, doi 10.1016/j.jbankfin.2015.10.001; preprint abstract read at https://api.crossref.org/works/10.2139/ssrn.2176348) report that about 63% of the variation in the index is explained by business-cycle and risk variables. In their split of the index, the forecasting power sits in that part. The leftover part forecasts little. On that reading the index measures economic conditions, not crowd mood. Second, a refinement. Huang, Jiang, Tu and Zhou (Review of Financial Studies, doi 10.1093/rfs/hhu080; abstract read via OpenAlex search) strip a common noise component from the same proxies. Their index forecasts the whole market better than earlier sentiment indices, both inside and outside the fitting sample. They read the result as biased beliefs about future cash flows, which supports the mood reading. Both papers use United States data and overlapping proxies, so they are not independent samples.
+No retraction is flagged in OpenAlex. The paper is very widely cited and its index became a standard tool. Three lines of follow-up matter. First, a rival reading. [[sibley-2016-information-content-sentiment]] (preprint abstract read at https://api.crossref.org/works/10.2139/ssrn.2176348) reports that about 63% of the variation in the index is explained by business-cycle and risk variables. In the authors' split of the index, the forecasting power sits in that part. The leftover part forecasts little. On that reading the index measures economic conditions, not crowd mood. Second, a refinement. [[huang-2015-sentiment-aligned]] strips a common noise component from the same proxies. The new index forecasts the whole market better than earlier sentiment indices, both inside and outside the fitting sample. The authors read the result as biased beliefs about future cash flows, which supports the mood reading. Both papers use United States data and overlapping proxies, so they are not independent samples. Third, a replication. [[leong-2025-sentiment-replication]], by a team with no author in common with this paper, confirms the cross-sectional effect in the original sample, 1963 to 2002, and in a new one, 2002 to 2023. It also reports that the forecasting power of sentiment measures can shift or reverse as the years pass, and that the expected effect is absent in China when its preconditions are not met. The replication confirms the return pattern. It does not settle whether the index measures mood or the business cycle.
 
 ## What it changes in the map
 It turns sentiment from a loose word into a measured variable with a testable cross-sectional prediction. The direction of the result is well supported. The interpretation, mood versus risk, stays contested.

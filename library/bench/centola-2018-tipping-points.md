@@ -69,6 +69,14 @@ librarian_independence_p8:
   - 'https://export.arxiv.org/api/query?id_list=2610.31165 (200): author list read'
   - 'https://api.crossref.org/works/10.1098/rsos.211488 (200): author list read'
   status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0090 (L-B)'
+  opened:
+  - 'No page: OpenAlex and Crossref serve no abstract for Efferson 2019 (10.1038/s41562-019-0768-2) or Ehret 2022 (10.1038/s41562-022-01440-5); both sentences are written from the two verified notes.'
+  changed:
+  - 'Replication and critique: one bullet added linking Efferson 2019 (model: spillovers can be small) and Ehret 2022 (identity labels blocked tipping), written from those notes.'
 ---
 ## Thesis
 An established convention can be overturned by a committed minority once that minority passes a critical size. Below it, the minority fails; above it, the group tips.
@@ -97,6 +105,7 @@ Online experiment with an artificial naming convention. Source: the accepted man
 - Stakes were small: 10 cents per interaction, an incentive only to match a partner, and confederates who never gave way.
 - I found no independent human replication of the naming-game threshold. [[mlakar-2026-consistent-minorities-tipping]], from another lab, ran a 25% committed share with bots in groups of 12 in a different coordination game. It held the share fixed, so it reports a tipping rate at 25% (37 of 56 groups on its main outcome, 30 of 56 on its preregistered outcome, consistent arm) rather than a threshold. It is not a replication of this result.
 - Models disagree on the number: [[xie-2011-committed-minorities]] predicts about 10%, and [[iacopini-2022-critical-mass-groups]], which shares an author with this paper, shows the critical size can be very small or large depending on group interactions and willingness to change. An independent laboratory test of tipping with real payoffs, [[andreoni-2021-social-tipping]], confirms threshold dynamics but finds that harmful norms often persist.
+- Two notes bound the reach of the result without replicating it. [[efferson-2019-harmful-traditions]] argues from models that ordinary differences between people can sharply limit spillovers, so converting a seed group can do anything from very little to tipping the whole population. [[ehret-2022-group-identities-tipping]], an experiment that shares two authors with it, found that groups whose choices carried partisan labels stayed stuck after an intervention while neutrally labelled groups moved to the new norm.
 
 ## What it changes in the map
 Experimental proof that a tipping point exists in one coordination task. The figure of a quarter is a result for this design and these 10 groups, not a constant. One lab, so contested at best for the number.

@@ -14,10 +14,18 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Experiments that change people's social media use do not show a reliable effect on mental health. So they cannot carry the causal claim that cutting social media time would improve adolescent mental health.
@@ -31,7 +39,7 @@ A single-author meta-analysis of experiments, with a review of their design weak
 - The author concluded that the effect was not statistically different from zero.
 
 ## Replication and critique
-A publisher correction exists (doi 10.1037/ppm0000586, Crossref record opened; its content was not read). Thrul, Devkota and colleagues reanalysed the posted data (doi 10.1037/ppm0000574, abstract read at OpenAlex). They dropped seven studies that were not reduction or abstinence interventions. Interventions shorter than one week made mental health worse (d = -0.175); those of one week or more improved it (d = 0.156). Haidt and Rausch add that mixing short and long studies, and broad and clinical outcomes, hides an effect. On the other side, a preregistered meta-analysis of abstinence studies (Scientific Reports, doi 10.1038/s41598-025-90984-3, 10 studies, N = 4,674) found no significant effect on affect or life satisfaction and no effect of duration. An SSRN commentary by Rausch and Haidt (doi 10.2139/ssrn.5224958, authorship confirmed at OpenAlex) argues the paper should not inform the debate; its text was not opened, and it comes from the same critics as the chapter above. The experimental evidence is still disputed.
+A publisher correction exists (doi 10.1037/ppm0000586, Crossref record opened; its content was not read). [[thrul-2025-reanalysis-abstinence-length]] reanalysed the posted data. They dropped seven studies that were not reduction or abstinence interventions. Interventions shorter than one week made mental health worse (d = -0.175); those of one week or more improved it (d = 0.156). Haidt and Rausch add that mixing short and long studies, and broad and clinical outcomes, hides an effect. On the other side, a preregistered meta-analysis of abstinence studies, [[lemahieu-2025-social-media-abstinence]] (10 studies, N = 4,674), found no significant effect on affect or life satisfaction and no effect of duration. An SSRN commentary by Rausch and Haidt (doi 10.2139/ssrn.5224958, authorship confirmed at OpenAlex) argues the paper should not inform the debate; its text was not opened, and it comes from the same critics as the chapter above. The experimental evidence is still disputed.
 
 ## What it changes in the map
 It shows that the answer from experiments depends on which studies are pooled and how long they ran. Grade the causal claim as contested, and note the under-one-week reversal.

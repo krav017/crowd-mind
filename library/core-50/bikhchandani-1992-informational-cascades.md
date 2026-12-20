@@ -14,10 +14,18 @@ access: open
 tier: D
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 The model shows that people who decide in sequence, each with a private signal and a view of earlier choices, can rationally stop using their own information. Once the visible choices of predecessors outweigh any single private signal, copying is optimal. From then on actions carry no new information, so the whole group can lock onto the same choice, right or wrong. The authors argue this explains both local conformity and why mass behaviour is fragile.
@@ -33,7 +41,7 @@ A formal Bayesian model of sequential choice. No experiment or field data. Each 
 - No numbers recorded from the paper. These are results of a model, not observations of real crowds.
 
 ## Replication and critique
-No retraction is flagged. Laboratory tests support the basic effect and qualify the rationality assumption. Anderson and Holt (1997, American Economic Review; abstract opened via an OpenAlex title search, no DOI shown in that record) had subjects guess in turn which of two urns their private draws came from. When the first guesses agreed, later subjects usually followed them, as the model says a rational player should. Weizsäcker (2010, American Economic Review, doi 10.1257/aer.100.5.2340; abstract opened via OpenAlex search) pooled 13 social-learning experiments. In the cases where copying others against one's own signal paid better, most players still did not copy. On average they went against their signal only when the odds that it was wrong exceeded 2 to 1. So real people overweight private information, and cascades are shorter and less complete than the model predicts. Çelen and Kariv (2004, doi 10.1257/0002828041464461) separate true cascades from mere herding by eliciting beliefs. Banerjee's 1992 herding model is an independent parallel derivation; it was not opened in this batch.
+No retraction is flagged. Laboratory tests support the basic effect and qualify the rationality assumption. Anderson and Holt (1997, American Economic Review; abstract opened via an OpenAlex title search, no DOI shown in that record) had subjects guess in turn which of two urns their private draws came from. When the first guesses agreed, later subjects usually followed them, as the model says a rational player should. [[weizsacker-2010-follow-others]] pooled 13 social-learning experiments. In the cases where copying others against one's own signal paid better, most players still did not copy. On average they went against their signal only when the odds that it was wrong exceeded 2 to 1. So real people overweight private information, and cascades are shorter and less complete than the model predicts. [[celen-2004-cascades-vs-herds]] separates true cascades from mere herding by eliciting beliefs. Banerjee's 1992 herding model is an independent parallel derivation; it was not opened in this batch.
 
 ## What it changes in the map
 It gives the informational route to herding, distinct from the payoff route in [[granovetter-1978-threshold]] and the reputational route in [[kuran-1995-private-truths]]. It predicts that uniform behaviour can be shallow and easy to reverse. Grade the mechanism as supported in the lab; grade its use as an explanation of specific market or fashion episodes as contested.

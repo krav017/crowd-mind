@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 critscan_fix:
   date: 2026-12-14
   found: "Published PNAS letter exchange, both read in full at Europe PMC. Teeny and Matz, 'We need to understand when not if generative AI can enhance personalized persuasion', PNAS 121(43) e2418005121, doi 10.1073/pnas.2418005121 (PMC11513910): a reanalysis of this paper's data finds the personalization manipulation check weak (two-thirds of comparisons non-significant, all small), and argues demographic traits are shallow targets. Hackenburg and Margetts, 'Reply to Teeny and Matz', PNAS 121(43) e2418817121, doi 10.1073/pnas.2418817121 (PMC11513937): the authors accept that personalization was only marginally perceptible and say the paper does not conclude that tailoring cannot work; they call the result a lower bound for current models."
@@ -28,6 +28,14 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Messages written by GPT-4 shift political attitudes. In this test, tailoring them to the reader's demographic and political profile added no measurable persuasion. Readers barely noticed the tailoring, so the null speaks to this form of tailoring with one model and one prompt, not to tailoring in general.
@@ -42,7 +50,7 @@ A preregistered randomized controlled experiment, n = 8,587. A purpose-built web
 - The authors released the dataset as GPTarget2024.
 
 ## Replication and critique
-No correction or retraction (searched: Crossref update relations and OpenAlex `is_retracted` field for the DOI, 2026-12-14). The study has no human-written comparison, so it does not test whether models match humans. It tests single static messages, not dialogue. A different team reported a targeting advantage for AI-written ads matched to personality (Simchon and colleagues, PNAS Nexus 2024, 10.1093/pnasnexus/pgae035; abstract read at OpenAlex). So the tailoring question is contested. The corrected result in [[salvi-2025-conversational-persuasiveness-gpt4]] sides with this paper.
+No correction or retraction (searched: Crossref update relations and OpenAlex `is_retracted` field for the DOI, 2026-12-14). The study has no human-written comparison, so it does not test whether models match humans. It tests single static messages, not dialogue. A different team reported a targeting advantage for AI-written ads matched to personality ([[simchon-2024-ai-political-microtargeting]]). So the tailoring question is contested. The corrected result in [[salvi-2025-conversational-persuasiveness-gpt4]] sides with this paper.
 
 Published exchange (both letters read in full at Europe PMC, PMC11513910 and PMC11513937):
 - Teeny and Matz, PNAS 121(43), e2418005121, 17 October 2024, doi 10.1073/pnas.2418005121. Matz leads one of the teams that found a matching gain, [[matz-2024-generative-ai-personalized-persuasion]]. They reanalysed this paper's data on the manipulation check, where participants rated how personalized a message felt. Across one to nine targeted traits, two-thirds of the comparisons were not significant and all effects were small (their Fig. 1). They argue the prompt told GPT-4 to hide the targeting, which may have removed most of it. They also argue that demographic traits are shallow targets compared with personality or moral values.

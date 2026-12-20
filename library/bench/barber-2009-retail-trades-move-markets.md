@@ -17,8 +17,16 @@ independence_group: barber-odean-lab
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-1 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1093/rfs/hhn035 (200): abstract read; the 4.4-point result is stated for small-trade order imbalance.'
+  changed:
+  - 'Key findings: the 4.4-point result is now stated for small-trade order imbalance, the proxy the abstract uses, with the proxy step named.'
 ---
 ## Thesis
 Individual investors herd, and their combined buying and selling predicts returns. The direction depends on the horizon: up over the next week, down over the next year.
@@ -29,7 +37,7 @@ Empirical study of transaction data in which each trade is classed as initiated 
 ## Key findings
 - Small-trade order imbalance tracks the imbalance measured from retail broker data.
 - Individual investors herd.
-- Measured annually, stocks that individuals bought heavily did worse over the following year than stocks they sold heavily; the gap was 4.4 percentage points.
+- Measured annually, stocks heavily bought in small trades did worse over the following year than stocks heavily sold in small trades; the gap was 4.4 percentage points. Small-trade order imbalance is the paper's stand-in for the trading of individuals.
 - Measured weekly, the sign flips: stocks heavily bought earned strong returns the next week and stocks heavily sold earned poor returns.
 
 ## Replication and critique

@@ -17,8 +17,16 @@ independence_group: centola-lab
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0088 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan and colleagues, abstract read; 5% margin in 22% of the parameter space.'
+  changed:
+  - 'Replication and critique: sentences added for the Wan 2025 model (random networks do as well or better in most of the parameter space).'
 ---
 ## Thesis
 Weak, long ties move information fast, but that advantage does not carry over to contagions that need confirmation from more than one source. For those, long ties can slow or block spread.
@@ -33,7 +41,7 @@ Formal model and computer simulation. The authors take small-world networks and 
 - As examples the abstract names unproven technologies, avant-garde fashions and social movements that carry high risk.
 
 ## Replication and critique
-No retraction (OpenAlex). The model was tested experimentally in [[centola-2010-online-network-experiment]] and reviewed after ten years in [[guilbeault-2018-complex-contagions-review]]. The main theoretical challenge is [[eckles-2024-long-ties]]: if people adopt below threshold with even a small probability, random rewiring speeds spread again. The result therefore depends on thresholds being strict. The paper builds on [[granovetter-1978-threshold]] and on the cascade model in [[watts-2002-global-cascades]].
+No retraction (OpenAlex). The model was tested experimentally in [[centola-2010-online-network-experiment]] and reviewed after ten years in [[guilbeault-2018-complex-contagions-review]]. The main theoretical challenge is [[eckles-2024-long-ties]]: if people adopt below threshold with even a small probability, random rewiring speeds spread again. The result therefore depends on thresholds being strict. [[wan-2025-reach-reinforcement]] is a second theoretical challenge. Once adoption is a matter of probability, random networks spread a behaviour as far as clustered ones, or farther, in most cases, even with reinforcement. Under the conditions kindest to clustering, clustered networks lead by 5% or more in just 22% of the parameter space. The paper builds on [[granovetter-1978-threshold]] and on the cascade model in [[watts-2002-global-cascades]].
 
 ## What it changes in the map
 Source of the terms complex contagion and wide bridge. Use it for the mechanism, not as evidence that real behaviours follow strict thresholds.

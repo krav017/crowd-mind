@@ -14,10 +14,18 @@ access: open
 tier: bench
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 People who see emotion expressed on digital media start to express more similar emotion themselves. The authors name this digital emotion contagion. Its special feature is the platform in the middle. The abstract says platforms have a motive to intensify the emotions of their users.
@@ -33,7 +41,7 @@ A narrative review in volume 24, issue 4, pages 316 to 328. It defines contagion
 
 ## Replication and critique
 - No retraction found (OpenAlex record, https://api.openalex.org/works/doi:10.1016/j.tics.2020.01.009).
-- The best known experiment in this literature is the Facebook News Feed study by Kramer, Guillory and Hancock (2014, DOI 10.1073/pnas.1320040111), with 689,003 users according to its significance statement. Reducing positive posts in the feed led users to post fewer positive and more negative words, and the reverse. The journal attached an Editorial Expression of Concern about consent (DOI 10.1073/pnas.1412469111). The study measures word use in posts, not felt emotion.
+- The best known experiment in this literature is the Facebook News Feed study, [[kramer-2014-facebook-emotional-contagion]], with 689,003 users according to its significance statement. Reducing positive posts in the feed led users to post fewer positive and more negative words, and the reverse. The journal attached an Editorial Expression of Concern about consent, [[verma-2014-expression-of-concern-kramer]]. The study measures word use in posts, not felt emotion.
 - The review itself is the main critique of the field: it says measurement of real transfer remains unsettled.
 - Offline groundwork: [[hatfield-1994-emotional-contagion]].
 

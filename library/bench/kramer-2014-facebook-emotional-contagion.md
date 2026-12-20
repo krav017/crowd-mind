@@ -14,15 +14,27 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: facebook-emotion-2014
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the Panger 2016 design critique to Replication and critique"
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0055 (L-A), X0185 to X0188 (L-B); Appendix A'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1080/1369118X.2015.1093525 (200): Panger, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1037/emo0000416 (200): Kross and colleagues, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1177/1747016115599568 (200): Flick, abstract read.'
+  - 'https://api.openalex.org/works/doi:10.1073/pnas.1412469111 (200): Verma, record read; no abstract served.'
+  changed:
+  - 'Replication and critique: the Panger critique, the Expression of Concern and the Flick ethics critique are now linked to their notes; the stale no-note sentence is cut.'
+  - 'Replication and critique: one bullet added for the Kross 2019 test of emotion-word counts against self-reported feeling (4 experience-sampling studies).'
 ---
 ## Thesis
 Emotion can pass between people through text in a feed, with no face-to-face contact and no nonverbal cues. The authors present this as experimental proof of emotional contagion at network scale.
@@ -37,9 +49,10 @@ A field experiment on Facebook, in volume 111, issue 24, pages 8788 to 8790. The
 - The abstract reports no effect size. Not verified.
 
 ## Replication and critique
-- Not retracted. The journal published an Editorial Expression of Concern about consent (DOI 10.1073/pnas.1412469111), as recorded in [[goldenberg-2020-digital-emotion-contagion]].
+- Not retracted. The journal published an Editorial Expression of Concern about consent, [[verma-2014-expression-of-concern-kramer]], also recorded in [[goldenberg-2020-digital-emotion-contagion]]. [[flick-2015-informed-consent-facebook]] is an ethics critique: it argues that oversight was too thin and that the users never gave informed consent.
 - The outcome is word counts in posts. It does not measure felt emotion.
-- A published critique argues that the design was too weak to settle whether Facebook use affects well-being (Panger 2016, DOI 10.1080/1369118X.2015.1093525, abstract read on OpenAlex by the skeptic). It has no note in the library.
+- [[kross-2019-counting-emotion-words]] tested the measure this study relies on. In 4 experience-sampling studies, how people said they felt did not predict the emotion words in their Facebook posts, and the words did not predict the feelings. Judges' ratings of the same posts did track the feelings. A change in word counts is therefore weak evidence of a change in feeling.
+- A published critique argues that the design was too weak to settle whether Facebook use affects well-being ([[panger-2015-reassessing-facebook-experiment]]).
 - An observational Twitter study found a pattern in the same direction: [[ferrara-2015-measuring-emotional-contagion]].
 - The review [[goldenberg-2020-digital-emotion-contagion]] treats measurement of real emotional transfer online as unsettled.
 

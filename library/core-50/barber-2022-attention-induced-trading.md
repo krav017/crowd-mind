@@ -14,10 +14,18 @@ access: paywalled
 tier: F
 evidence_type: primary-study
 independence_group: robinhood-holdings-2018-2020
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 A trading app that makes buying effortless and shows users what is moving concentrates retail buying on the stocks that grab attention. That herd buying pushes prices up briefly, and the buyers then lose as prices fall back.
@@ -33,7 +41,7 @@ An observational study using data on how many Robinhood users held each stock. T
 - For each day's most-bought stocks, the abnormal return over the next 20 days averages -4.7%.
 
 ## Replication and critique
-No retraction is flagged in OpenAlex. The main counterweight is Welch (2022, Journal of Finance, doi 10.1111/jofi.13128; abstract read at https://api.openalex.org/works?search=wisdom+of+the+Robinhood+crowd). Using Robinhood holdings from mid-2018 to mid-2020, he finds that the pooled Robinhood portfolio was well timed and beat its benchmark, and that users added to holdings in the March 2020 fall instead of panicking. The two results can both hold. Barber and co-authors look at extreme herding days; Welch looks at the whole crowd portfolio. Both rest on the same kind of holdings data from one broker and one short period, so they are not independent samples. The data count holders, not money, and the samples in these papers stop in mid-2020. Whether the effect holds for other apps, countries or periods is open. A 2026 SSRN working paper (Venkatesan, doi 10.2139/ssrn.6921699) uses 57 stocks from May 2018 to August 2020. A stock's change in popularity against its own history does not predict next-week returns. Stocks in the top 5% of daily popularity change lag the rest by about 0.95 percentage points over the next week. The sample is small and the paper is not peer reviewed.
+No retraction is flagged in OpenAlex. The main counterweight is [[welch-2022-robinhood-crowd]]. Using Robinhood holdings from mid-2018 to mid-2020, Welch finds that the pooled Robinhood portfolio was well timed and beat its benchmark, and that users added to holdings in the March 2020 fall instead of panicking. The two results can both hold. Barber and co-authors look at extreme herding days; Welch looks at the whole crowd portfolio. Both rest on the same kind of holdings data from one broker and one short period, so they are not independent samples. The data count holders, not money, and the samples in these papers stop in mid-2020. Whether the effect holds for other apps, countries or periods is open. A 2026 SSRN working paper (Venkatesan, doi 10.2139/ssrn.6921699) uses 57 stocks from May 2018 to August 2020. A stock's change in popularity against its own history does not predict next-week returns. Stocks in the top 5% of daily popularity change lag the rest by about 0.95 percentage points over the next week. The sample is small and the paper is not peer reviewed.
 
 ## What it changes in the map
 It is direct modern evidence that interface design steers crowd attention in markets and that concentrated attention buying is followed by reversal. It also sets a boundary: the retail crowd as a whole was not foolish in this period. Hold as a single strong study.

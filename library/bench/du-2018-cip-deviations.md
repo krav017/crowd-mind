@@ -17,13 +17,21 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; a citing-works search found no failed replication"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'wording-flags-2 (W44)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1111/jofi.12620 (200): abstract read; the correlations "appear" significant.'
+  changed:
+  - 'Key findings: the hedge in the abstract on the correlations is restored.'
 ---
 ## Thesis
 A textbook arbitrage relation in currency markets has been broken for years. The gap is large, lasting and tied to limits on bank balance sheets.
@@ -35,7 +43,7 @@ Observational study of covered interest rate parity for major currencies. The au
 - The deviations imply arbitrage opportunities that are large, lasting and systematic, and they sit in what is among the world's biggest asset markets.
 - Credit risk and transaction costs do not explain them.
 - Deviations are especially strong for forward contracts that sit on bank balance sheets at quarter end, which points to a causal role for banking regulation.
-- The deviations correlate with nominal interest rates and with other fixed-income spreads.
+- The deviations also appear to be significantly correlated with nominal interest rates and with other fixed-income spreads.
 
 ## Replication and critique
 No retraction (OpenAlex, Crossref). Heavily cited (853 on OpenAlex). No failed replication was found in this search; follow-up work was not opened. The mechanism here is regulatory balance-sheet cost on intermediaries, which matches the capital-limit channel in [[shleifer-1997-limits-of-arbitrage]] and the survey in [[gromb-2010-limits-of-arbitrage]]. Noise traders play no part in the abstract's account, which points to bank regulation.

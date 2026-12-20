@@ -14,10 +14,18 @@ access: open
 tier: C
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 Appendix A'
+  opened:
+  - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
+  changed:
+  - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
 ---
 ## Thesis
 Milgram's obedience studies and Zimbardo's Stanford Prison Experiment do not show that people slide into tyranny through blind conformity. People follow a harmful authority when they identify with it and believe its cause is right. Harm comes from engaged followers, not passive ones.
@@ -34,10 +42,10 @@ An open-access essay that reviews evidence. It draws on three bodies of work: hi
 
 ## Replication and critique
 - No retraction (OpenAlex is_retracted: false).
-- Supporting evidence from the same group: an experimental analogue found that continuation rose with appeals to science and fell with order-like prods (Haslam, Reicher and Birney, 2014, 10.1111/josi.12072; abstract read on OpenAlex). This shares authors, so it is not independent.
-- Partly independent support: Perry et al. (2019, 10.1177/0190272519861952) used Milgram's archive to show that belief in the shocks tracked defiance. That undermines the classic reading but points to scepticism, not identification, as the cause.
-- Independent archival support on Stanford: Le Texier (2019, 10.1037/amp0000401; abstract read at https://api.openalex.org/works/doi:10.1037/amp0000401) used the study's archives and interviews with 15 participants. He reports that guards got precise instructions on how to treat prisoners and that data collection was biased and incomplete.
-- Counterweight: partial replications still find high continuation rates (Burger, 2009, 10.1037/a0010932), so the behaviour is real even if its meaning is disputed.
+- Supporting evidence from the same group: an experimental analogue found that continuation rose with appeals to science and fell with order-like prods ([[haslam-2014-nothing-by-mere-authority]]). This shares authors, so it is not independent.
+- Partly independent support: [[perry-2019-credibility-incredulity]] used Milgram's archive to show that belief in the shocks tracked defiance. That undermines the classic reading but points to scepticism, not identification, as the cause.
+- Independent archival support on Stanford: [[letexier-2019-debunking-spe]] used the study's archives and interviews with 15 participants. He reports that guards got precise instructions on how to treat prisoners and that data collection was biased and incomplete.
+- Counterweight: partial replications still find high continuation rates ([[burger-2009-replicating-milgram]]), so the behaviour is real even if its meaning is disputed.
 - The essay is an argument by interested parties. Engaged followership has mostly been tested by its own authors.
 
 ## What it changes in the map

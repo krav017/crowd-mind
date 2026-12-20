@@ -17,11 +17,19 @@ independence_group: facebook-emotion-2014
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  triage: 'absence-triage-T1 X0166 (L-B)'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1037/emo0000416 (200): Kross and colleagues, abstract read.'
+  changed:
+  - 'Replication and critique: sentences added for the Kross 2019 test of emotion-word counts against self-reported feeling (4 experience-sampling studies).'
 ---
 ## Thesis
 Rain changes what people post, and that change shows up in the posts of their friends in other cities where it is not raining. Emotional expression spreads through an online network.
@@ -35,7 +43,7 @@ An observational study that uses weather as a natural experiment. Using data fro
 - For each person affected directly, about one to two further people are affected.
 
 ## Replication and critique
-No retraction on the OpenAlex record. The design answers the homophily objection better than plain correlation, but it needs rain to affect friends only through the user's posts. Phone calls, messages and shared news about the weather are other routes. The outcome is emotional words in posts, not felt emotion. One author, Kramer, also led the randomized feed experiment [[kramer-2014-facebook-emotional-contagion]], and both use Facebook's internal data, so the two are filed in one independence group. Evidence from other teams and platforms: [[ferrara-2015-measuring-emotional-contagion]] and [[rosenbusch-2019-emotion-transfer-youtube]]. The review [[goldenberg-2020-digital-emotion-contagion]] treats the measurement of felt emotion online as open.
+No retraction on the OpenAlex record. The design answers the homophily objection better than plain correlation, but it needs rain to affect friends only through the user's posts. Phone calls, messages and shared news about the weather are other routes. The outcome is emotional words in posts, not felt emotion. [[kross-2019-counting-emotion-words]] tested the measure this study relies on. In 4 experience-sampling studies, how people said they felt did not predict the emotion words in their Facebook posts, and the words did not predict the feelings. Judges' ratings of the same posts did track the feelings. A change in word counts is therefore weak evidence of a change in feeling. One author, Kramer, also led the randomized feed experiment [[kramer-2014-facebook-emotional-contagion]], and both use Facebook's internal data, so the two are filed in one independence group. Evidence from other teams and platforms: [[ferrara-2015-measuring-emotional-contagion]] and [[rosenbusch-2019-emotion-transfer-youtube]]. The review [[goldenberg-2020-digital-emotion-contagion]] treats the measurement of felt emotion online as open.
 
 ## What it changes in the map
 It adds a second identification strategy for contagion of expressed emotion on Facebook, with a spillover estimate. It is not independent of the Kramer experiment.
