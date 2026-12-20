@@ -63,6 +63,18 @@ review_r6sign3:
     - "7-word check of the body and the r6y block against the Hsieh and Yang abstracts and the Yang PDF: no shared run."
   reasons:
     - "What it changes in the map, last two sentences: 'This one and [[feliciani-2023-crowd-accident-trends]] are drawn from news reports; [[yang-2024-crowd-disaster-database]] took 246 of its 293 incidents from a news archive and 47 from Wikipedia and a crowd-safety website.' The contrast is not in the sources. Yang coded all 293 from news articles and found 47 through the websites (Yang p. 6); Feliciani also started from existing lists including a Wikipedia page (Feliciani article p. 2). Fix: describe all three as built from news reports, or, if the split is kept, say Yang found 47 incidents through Wikipedia and a crowd-safety website and coded every incident from news articles. Coordinate with the twins listed in the Yang note's review_r6sign3."
+librarian_fix_r6z:
+  date: 2026-12-20
+  agent: librarian
+  answers: "review_r6sign3 (skeptic, fail on librarian_fix_r6y)"
+  reverses: "librarian_fix_r6y set Yang apart as only mainly news-based. That misread how Yang found incidents as what Yang coded them from. The r6y block is kept above as history."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages): pp. 5 to 7 read; rule II (p. 5) requires news coverage; p. 6 and Fig. 3 (p. 7) show every incident coded from up to three downloaded news articles, with 246 identified through Factiva and 47 through Wikipedia and a crowd-safety website."
+  changes:
+    - old_gist: "Three databases that rest wholly or mainly on news; Hsieh and Feliciani drawn from news; Yang took 246 from a news archive and 47 from Wikipedia and a crowd-safety website."
+      new_gist: "Three databases built from news and press reports; Yang found 47 incidents through Wikipedia and a crowd-safety website but coded every incident from news articles."
+      location: "What it changes in the map, last sentences"
+  wording_check: "Script check: no run of 7 or more tokens in the body or this block shared with the Yang PDF text or the Hsieh abstract, outside titles."
 ---
 ## Thesis
 Deadly crowd incidents can be studied like a disease: counted from news sources and regressed on setting. Place and setting predict the death toll.
@@ -81,7 +93,7 @@ LexisNexis search followed by searches of English-language news sites for events
 No retraction on the record. A companion systematic review by the same team (doi 10.1097/dmp.0b013e3181c5b494) is on Crossref and OpenAlex without an abstract and was not read. News-based counts miss small and remote events, and English-only sources add bias. The study predicts how many die, not why a crush starts, and it did not code crowd emotion or panic. So it cannot test panic against density. What it does show is that setting variables carry signal, which fits a design and management account. [[feliciani-2023-crowd-accident-trends]] and [[yang-2024-crowd-disaster-database]] are later databases by other teams with similar patterns.
 
 ## What it changes in the map
-An early, independent, counted dataset. Structural setting predicts severity. Useful for base rates and as one of three databases from different teams that rest wholly or mainly on news. This one and [[feliciani-2023-crowd-accident-trends]] are drawn from news reports; [[yang-2024-crowd-disaster-database]] took 246 of its 293 incidents from a news archive and 47 from Wikipedia and a crowd-safety website.
+An early, independent, counted dataset. Structural setting predicts severity. Useful for base rates and as one of three databases from different teams that are built from news and press reports, with [[feliciani-2023-crowd-accident-trends]] and [[yang-2024-crowd-disaster-database]]. Yang found 47 of its 293 incidents through Wikipedia and a crowd-safety website, but coded every incident from news articles.
 
 ## Cards that depend on it
 Crowd crushes from density. Base rates of crowd disasters.
