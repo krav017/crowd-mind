@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: wellcome-global-monitor
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -53,6 +53,24 @@ skeptic_fulltext_review:
     - "Sample: 108 countries in all three waves, 107 after dropping China. Reworded."
     - "Mode: the 2020-peak argument holds only under the author's common-effect assumption, and the switch-to-telephone estimate alone was unresolved (Table 2). Added; 'mode artefact' replaced. The map line now limits the 6-point mode effect to the science item."
     - "Locators added for the 3.7-point population estimate (printed p. 12) and the cross-section limit (printed p. 13). Added that no preregistration is reported and that the paper's meta-regressions are labelled exploratory."
+librarian_fix_l4:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Sweep g3 finding F5-1 (work/gate5/sweep-r6-g3.md, file 5): add Supplementary Table S22 (seven country-level moderators, outcome definition); drop 'this note reports none of them'; say whether the supplementary archive is deposited and what it holds."
+  opened:
+    - "https://osf.io/download/yfc2k/ (HTTP 200 after redirect to OSF storage; 48-page PDF, 1,258,100 bytes). Read: cover page (PDF p. 1), Data and methods paragraph on the meta-regressions (printed p. 11, PDF p. 12), Results paragraph on Table S22 (printed p. 21, PDF p. 22), list of supplementary tables (PDF p. 31), Table S22 with its note (supplement p. 14, PDF p. 43)."
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/ (HTTP 200): version 1, published 2026-11-09; data links list only the UK Data Service record for the 2018 survey and the Wellcome report page; preregistration links: no; no linked OSF project."
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/files/osfstorage/ (HTTP 200): one file, the preprint PDF (Ireland_2026_trust_in_science_and_scientists_preprint.pdf). No zip."
+    - "https://api.osf.io/v2/preprints/sbgjq_v1/relationships/node/ (HTTP 200): data null, so no supplemental project is attached."
+    - "https://api.openalex.org/works/doi:10.31235/osf.io/sbgjq_v1 (HTTP 200; W7225630454, is_retracted false, 0 citations)."
+  changes:
+    - "Method: the meta-regression bullet now names the seven predictors, the outcome and the model, with locations; 'this note reports none of them' removed."
+    - "Key findings: Table S22 added with all seven rows, both specifications, and the table note."
+    - "Replication and critique: the code and results archive is named on the cover and in Data and methods but was not found on OSF as of 2026-12-20."
+  not_confirmed:
+    - "The archive WGM_trust_code_and_results.zip, including its table R46_B, could not be opened because it is not deposited where the preprint says; its contents are as the cover page lists them."
+    - "Whether the archive's country-wave estimates include the scientists item alone by country is not known."
+  wording_check: "Script check of the whole body against the extracted PDF: six 7-word matches remain, all labels or numbers (the item label science a lot minus scientists a lot, two predictor names from Table S22, the name of the Oxford tracker, and two runs of figures already in the note). No prose run shared. No quote added."
 ---
 ## Thesis
 Trusting "science" and trusting "scientists" are two different things, and they moved apart across the pandemic. In the average country, strong trust in scientists as people held or rose slightly, while strong trust in science as an enterprise fell. Weighted by population, the fall for science alone is not resolved. A survey that asks only about scientists would miss the loss.
@@ -63,7 +81,7 @@ Records opened on 2026-12-13 and re-opened on 2026-12-14: the Crossref record (p
 - Not peer reviewed. The cover page says on 8 November 2026 it went to the journal Public Understanding of Science for review. Single author, no funding declared. The author states he used generative AI tools to help write code and edit text.
 - Data: public microdata of the Wellcome Global Monitor, fielded by Gallup in 2018, 2020 and 2025, roughly 1,000 respondents aged 15 or older in each country and wave (Data and methods, Data and items).
 - Sample: 108 countries asked in all three waves. China was dropped because it moved to an online non-probability panel in 2025, leaving 107 countries and 330,363 respondents in all (same section).
-- No preregistration is reported. The paper itself labels its country-level meta-regressions as exploratory (printed p. 11; Table S22); this note reports none of them.
+- No preregistration is reported, and the OSF record says there is none. The paper labels its country-level meta-regressions as exploratory (printed p. 11; Supplementary Table S22, supplement p. 14). For each country, the change from 2018 to 2025 in the strong-trust gap (science "a lot" minus scientists "a lot") is regressed, one predictor at a time, on seven country measures, each standardised: excess deaths in 2020 and 2021, first-dose vaccine coverage in December 2021, and five 2018 measures (electoral democracy, freedom of expression, freedom from media censorship, political polarisation, log income per head). Random-effects meta-regression, first adjusted for interview-mode path, then also for six regions. Results are under Key findings.
 - Main comparison: 2018 against 2025 in the 95 countries interviewed in the same mode both years (67 face-to-face, 28 telephone). Together they hold about 3.96 billion residents aged 15 or older (section Interview mode).
 - Trust items (printed p. 6, Data and items; Supplementary Table S8, supplement pp. 6 to 7):
   - A battery asked how much the person trusted each of these groups, in this order: (1) neighbours, (2) the national government, (3) "scientists in this country", (4) journalists, (5) doctors and nurses. The four answers ran from "a lot" down to "not at all".
@@ -100,6 +118,17 @@ All from the opened preprint; ranges are 95% intervals.
 - The narrowing of the gap was about equal in people with and without trust in their national government: 4.9 against 4.7 points (Results, Who shifted).
 - Outright rejection of science grew more among government distrusters: 3.5 points against 0.9 points, a difference of 2.6 (1.7 to 3.5) (Results, Who shifted).
 - The shift was largest in sub-Saharan Africa, the Middle East and North Africa, and Latin America. In Asia it was not resolved (same section).
+- Country-level moderators (Supplementary Table S22, supplement p. 14; summary in Results, printed p. 21). Change in the gap in percentage points per standard deviation of the predictor, 95% intervals, first with mode-path adjustment, then with six region terms added. A positive value means science lost less ground relative to scientists where the predictor was higher.
+  - Excess deaths per 100,000, 2020 and 2021 (93 countries): 1.93 (0.50 to 3.35); with regions 1.29 (−0.25 to 2.84).
+  - First-dose vaccine coverage, December 2021 (87): 1.16 (−0.47 to 2.78); with regions 1.37 (−1.17 to 3.92).
+  - Electoral democracy, 2018 (95): 2.14 (0.52 to 3.75); with regions 1.30 (−0.40 to 3.00).
+  - Freedom of expression and alternative information, 2018 (95): 1.04 (−0.47 to 2.56); with regions 0.36 (−1.11 to 1.83).
+  - Freedom from government media censorship, 2018 (95): 1.39 (−0.27 to 3.05); with regions 0.46 (−1.13 to 2.05).
+  - Political polarisation, 2018, V-Dem expert-coded index (95): 0.83 (−0.71 to 2.37); with regions 0.90 (−0.39 to 2.18).
+  - Log GDP per head at purchasing-power parity (94): 0.47 (−1.54 to 2.49); with regions 0.22 (−2.26 to 2.71).
+  - Only excess deaths and electoral democracy were resolved, and neither survived the region terms. Polarisation was not resolved either way; its interval is wide, so this is not evidence of no effect.
+  - The table note says the intervals are not corrected for testing seven correlated predictors and ignore error in the predictors. Dropping regions one at a time moved some estimates: leaving out the Middle East and North Africa region, the democracy estimate was unresolved and the expression estimate turned negative, −1.97 (−3.51 to −0.44).
+  - The outcome is the gap between the two items, not the scientists item or the science item alone.
 - In 2025, people whose strong trust went to scientists rather than to science were 3.4 points less likely to say they wanted recommended vaccines at once. The author flags this as an association only (Results, Does the distinction matter?).
 
 ## Replication and critique
@@ -113,7 +142,8 @@ All from the opened preprint; ranges are 95% intervals.
   - Each outcome is a single item.
   - Countries vary widely: the spread (standard deviation) of true changes across countries is 6.2 points, a figure given for the change in the gap between the two items (Results, Who shifted).
   - The data are repeated cross-sections, not a panel (printed p. 13).
-- Party test: the paper never measures party support or a party gap in reactions to pandemic measures. Trust in the national government is the nearest proxy. It therefore tests the cross-national change, not a partisan moderator.
+- Code and results archive: the cover page and Data and methods (printed p. 11) say that a separate zip file, WGM_trust_code_and_results.zip, said to sit next to the preprint, holds the analysis code, the run log, estimates per country and wave, the coding of interview mode, and all result tables. On 2026-12-20 the OSF preprint storage held only the PDF and no project was linked, so the archive is not publicly deposited where the paper says. The survey data themselves are public through the UK Data Service (2018) and Wellcome (2020 and 2025).
+- Party test: the paper never measures party support or a party gap in reactions to pandemic measures. Trust in the national government is the nearest individual proxy, and a 2018 country polarisation index the nearest country-level one (Table S22; unresolved on the gap outcome). It therefore tests the cross-national change, not a partisan moderator.
 - US-only series that ask only about scientists are a different outcome: [[kennedy-2023-trust-scientists-decline]], [[tyson-2024-trust-scientists-policymaking]].
 - Cross-sectional level of trust in scientists across 68 countries: [[cologna-2025-trust-scientists-68-countries]].
 

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -29,30 +29,56 @@ review:
     - "Close wording: no 7-word run shared with the abstract."
   fixes:
     - "Removed an unsourced comparison: the note said, under 'Limits, from the abstract', that Nextdoor carries less political content than X or Facebook. The abstract says only that it is a local platform. Narrowed."
+librarian_fix_l4:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Sweep g3 finding F1-1 (work/gate5/sweep-r6-g3.md, file 1): re-read the note from the arXiv HTML; add the viewed-toxicity result and the OSF deposit. The brief also asks for 'the two unreported outcomes'; in the g3 report that request (F1-2) belongs to stray-2026-prosocial-ranking-challenge, which is outside this brief. Here the note records what this paper itself leaves unreported or uncomputed."
+  opened:
+    - "https://arxiv.org/html/2607.21853v2 (HTTP 200; CC BY 4.0). Read in full: abstract, sections 1 to 6, Data and Ethics, Appendices A to E. Tables 5 to 7 (Study 2 means, ANOVA, Bayes factors) are images in the HTML and were not read; their key values are taken from the text of section 5.2 and Appendix E."
+    - "https://export.arxiv.org/api/query?id_list=2607.21853 (HTTP 200): version 2, published 2026-07-23, updated 2026-08-06, comment '9 pages, 3 figures, 7 tables', no DOI or journal reference."
+  changes:
+    - "Method rewritten from sections 3 to 5: design table, eligibility rules, rollout dates, populations, measure counts, windows, analysis model, power statement."
+    - "Key findings: added the one Study 2 consumption measure that moved (average toxicity of comments viewed), the size of the manipulation-check effects, and the subgroup results."
+    - "Replication and critique: the earlier preprints are now confirmed as the two studies by the paper's own note; OSF deposits, ethics approval, the Nextdoor collaboration and review terms, and no reported preregistration added; items the paper did not report or compute listed."
+  not_confirmed:
+    - "The OSF projects (osf.io/3wgqr, osf.io/qfbv6) were not opened; their contents are as the paper states."
+    - "The 280-day Study 2 supplement and Tables 5 to 7 were not read."
+  wording_check: "Script check against the extracted HTML text: no run of 7 or more words shared outside the title, measure names and section names. No quote."
 ---
 ## Thesis
-On the neighbourhood platform Nextdoor, filtering offensive but rule-compliant content cut how often it was seen, sometimes almost to zero, but did not change how users visited, read or posted.
+On the neighbourhood platform Nextdoor, filtering offensive but rule-compliant content cut how often it was seen, in one trial almost to zero, but did not change how users visited, read or posted. The authors conclude that hidden, visibility-only moderation moves exposure, not behaviour.
 
 ## Method
-Two randomized controlled trials run on the platform, each with about 100,000 users. Study 1 (2022): a filter triggered by user reports, applied to comments in post threads. Study 2 (2023 to 2024): posts and comments were scored by Google Jigsaw's Perspective API when created, and high scorers were filtered from the newsfeed. The abstract says the two trials differed in content type, filtering mechanism, classifier and country.
-
-Sources opened on 2026-12-13. Record and abstract: arXiv API (verified_via), entry 2607.21853v2, first posted 23 July 2026, updated 6 August 2026, categories cs.HC and cs.SI, 9 pages, 3 figures, 7 tables. No DOI or journal reference listed. The full text was not opened, so the countries, outcome definitions, confidence intervals and preregistration status are not verified.
+Source: arXiv HTML of version 2, read in full on 2026-12-20. Section names below are the paper's.
+- Two randomized controlled trials run inside Nextdoor, each with 100,000 users, half assigned to test and half to control (3.1, Table 1). The paper says it merges and replaces two earlier preprints, one per study, with no new data (note under the abstract).
+- Study 1 (4.1): United States, staggered rollout in five waves starting 10 August, 13 August, 7 September, 30 September and 12 October 2022; 10,000 users sampled per arm per wave. A comment was hidden in post threads only after at least one member reported it as hurtful or harmful and a Nextdoor model predicting moderator removal scored it above a threshold. Users could switch the filter off per post; fewer than 1% did. Enrolment came on visiting a thread with an eligible comment. Twelve measures; 30 days before and after enrolment (Appendix A reruns it on up to 103 days pre and 113 post).
+- Study 2 (5.1): English-language members in the United States, Canada, the United Kingdom and Australia, enrolled on any visit from 28 November to 2 December 2023. Posts and comments were scored at creation with the Perspective API toxicity attribute; content at 0.70 or above was hidden from the test group's newsfeed and its notifications were suppressed. Fifteen measures, among them the mean Perspective score of posts viewed and of comments viewed; 60 days before and after enrolment.
+- Analysis (3.2): two-way mixed ANOVA, condition by time, with the interaction as the effect. The authors state that with alpha .05 and power of at least .95, effects as small as d = .02 are detectable. Each test is paired with a Bayesian ANOVA on random subsamples of 1,000 users.
 
 ## Key findings
-From the abstract only.
-- Study 1: views of offensive comments fell by a modest 12%. None of eleven further measures of platform behaviour changed significantly.
-- Study 2: views of offensive posts fell by 95%. None of thirteen further measures changed significantly.
-- Across both trials, filtering did not alter platform visits, content consumption or content production.
+- Study 1 filter check: views of comments flagged as offensive fell 12% against control (F(1, 99998) = 101.9; 4.2). The authors blame the report-first rule: at the 98th percentile a comment took a week to be filtered.
+- Study 1, eleven other measures (sessions, four consumption and six production measures): no significant interaction, p from .160 to .935; Bayes factors favoured no effect (4.2, Tables 3 and 4). The full-window rerun in Appendix A gave the same pattern.
+- Study 2 manipulation check: views of offensive posts fell 95% against control (F = 635.7); views of offensive comments also fell (F = 603.4) (5.2).
+- Study 2 consumption: one of six measures moved. The average toxicity of comments users viewed fell more in the test group, by 4.8% against 2.6% from before to after enrolment (F = 7.779, p = .005, eta squared about 4 in a million). The other five, including posts, comments and ads viewed, did not (p from .081 to .954) (5.2).
+- Study 2 production and sessions: no significant interaction for any of six production measures (p from .243 to .985), including offensive posts and comments created; none for sessions (p = .45) (5.2).
+- Subgroups: in Study 2 the toxicity of comments viewed fell in four of seven cohorts, and heavy prior visitors also saw slightly less toxic posts; no cohort showed a shift in visits, reading or posting (Appendix C). Study 1 subgroups showed no clear differences (Appendix B).
 
 ## Replication and critique
-Preprint, not peer reviewed as of 2026-12-13. No retraction or reply found (arXiv record; OpenAlex search by title, 2026-12-13). The trials ran inside the platform's own systems, so outsiders cannot re-run them; the authors' affiliations and data-access terms were not read. The same OpenAlex search shows earlier single-trial preprints by the same authors: Katsaros, Grüning and Lou 2024 (PsyArXiv doi 10.31234/osf.io/nxuqy) and Grüning and Katsaros 2025 (PsyArXiv doi 10.31234/osf.io/5dy97_v2), titles and author lists only. They are probably earlier reports of Study 1 and Study 2; not confirmed, and not independent of this paper.
-
-Limits, from the abstract. Nextdoor is a local platform; the abstract does not say how much political content it carries, so any comparison with X or Facebook on that point is untested here. The outcomes are platform behaviour; no attitude, polarization or well-being outcome is reported in the abstract. Null results across many outcomes need confidence intervals, not read here, before they can be called precise.
-
-Tension to note: [[beknazar-yuzbashev-2025-toxic-content-engagement]] found that hiding toxic content on Facebook, Twitter and YouTube lowered engagement. Platform, classifier, threshold, sample and design differ, so the two results do not directly conflict, but they do not agree on whether toxicity drives engagement.
+- Preprint, not peer reviewed as of 2026-12-20; no DOI or journal reference on the arXiv record. No retraction or reply found (arXiv record; OpenAlex title search in an earlier check).
+- Data and code: two OSF projects, one per study (osf.io/3wgqr and osf.io/qfbv6; Data and Ethics). Not opened. Yale's review board approved both studies (Data and Ethics).
+- Independence: Nextdoor built the filters and supplied de-identified data. The authors say they kept control of analysis and publication and that Nextdoor checked the manuscript only for facts about the platform and for confidential data (Conflicts of interest; Researcher independence). The trials cannot be re-run by outsiders.
+- No preregistration is mentioned anywhere in the text.
+- What the paper does not report or compute:
+  - The Bayes factor for one Study 2 measure, viewed posts the user reported, was not computed because the measure is too sparse; its frequentist test showed no effect (Appendix D).
+  - Perspective's newer bridging scores were not used, because they covered too little of the observation window (6.1).
+  - No attitude, well-being or perception outcome was measured (6.1).
+- Interval estimates for the interactions are not given in the text; the figures show daily means with 95% intervals.
+- Limits from the paper: both filters were hidden from users; the measures track volume more than quality; subgroup checks were not exhaustive (6.1).
+- The same authors' earlier single-study preprints (PsyArXiv doi 10.31234/osf.io/nxuqy and 10.31234/osf.io/5dy97_v1) are now confirmed by the paper itself as reports of Study 1 and Study 2. They are not independent of this paper.
+- Tension to note: [[beknazar-yuzbashev-2025-toxic-content-engagement]] found that hiding toxic content on Facebook, Twitter and YouTube lowered engagement. Platform, classifier, threshold, sample and design differ, so the two results do not directly conflict, but they do not agree on whether toxicity drives engagement.
 
 ## What it changes in the map
-It is the largest field test found of content filtering, and it finds visibility moved without behaviour moving. That weakens the idea that offensive content is a main driver of engagement on every platform. It does not test political attitudes.
+It is the largest field test found of content filtering. Exposure to offensive content fell; activity and offensive posting did not, and the content people read became only slightly less toxic. That weakens the idea that offensive content is a main driver of engagement on every platform. It does not test political attitudes.
 
 ## Cards that depend on it
 [[engagement-ranking]], [[moral-outrage]].

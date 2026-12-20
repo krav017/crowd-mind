@@ -6,7 +6,7 @@ authors: ["Cornelli, Giulio", "Doerr, Sebastian", "Frost, Jon", "Gambacorta, Leo
 year: 2023
 venue: "BIS Bulletin 69, Bank for International Settlements"
 doi_or_url: https://www.bis.org/publ/bisbull69.htm
-verified_via: https://www.bis.org/publ/bisbull69.htm
+verified_via: https://www.bis.org/publications/bulletin-69-crypto-shocks-and-retail-losses.pdf
 access: open
 tier: frontier
 evidence_type: report
@@ -14,10 +14,10 @@ independence_group: bis-crypto-app-data
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,30 +26,56 @@ review:
     - "The 40% and 73-81% figures belong to Working Paper 1049, a different publication with an added first author. The note attributes them correctly. Anyone citing them should name the working paper. The bulletin PDF was not read."
   fixes:
     - "Softened the claim that both publications use the same data: plausible, but not stated on either opened page."
+librarian_fix_l4:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Sweep g3 finding F7-2 (work/gate5/sweep-r6-g3.md, file 7): read the bulletin PDF; fix Method and Key findings so the selling result is described as daily on-chain bitcoin balances by wallet size, not app use and not the stressed token."
+  opened:
+    - "https://www.bis.org/publications/bulletin-69-crypto-shocks-and-retail-losses.pdf (HTTP 200). 8-page PDF (the sweep report's 9 counted an empty trailing break): p. 1 cover, p. 2 disclaimer and series page, pp. 3 to 7 the bulletin (printed pages 1 to 5), p. 8 the list of earlier issues (printed page 6). Every page read as text; graphs read from their titles, axis labels, legends and notes. Locations below use the printed page numbers."
+  changes:
+    - "verified_via now names the PDF, which carries title, four authors, date (20 February 2023), series and number on its cover."
+    - "Method: two data sources and what each measures; daily grain; the five-day window either side of each shock; the dates the graph uses for each shock; the bulletin's own statement that it builds on the Working Paper 1049 database."
+    - "Key findings: the selling result is now bitcoin balances by wallet size, not app users; app data are tied to trading activity; added the loss simulation figures from p. 4."
+    - "Replication and critique: replaced the old caveat ('app use is a proxy for holdings'), which mixed the two data sources."
+  not_confirmed:
+    - "The IntoTheBlock series and the Working Paper 1049 spreadsheet named in footnote 1 were not opened."
+    - "Graph 1 values were not read point by point; the direction of each line is taken from the text on p. 3."
+  wording_check: "Script check against the extracted PDF text: no run of 7 or more words shared outside the title and series name. No quote."
 ---
 ## Thesis
-After each of the two big shocks of 2022, large holders sold and small retail users bought. Most retail users lost money, yet the damage stayed inside the crypto sector.
+In the days after each of the two big crypto shocks of 2022, the largest bitcoin wallets shrank while small ones grew, and retail trading apps got busier. Over the longer run most retail app users probably lost money on bitcoin, yet the damage stayed inside the crypto sector.
 
 ## Method
-A central-bank research bulletin dated 20 February 2023. The publication page with its key takeaways was opened on the BIS site; the eight-page PDF was not read. The data are a new set on retail use of major crypto trading platforms from August 2015 to December 2022. BIS Working Paper 1049 by Auer, Cornelli, Doerr, Frost and Gambacorta, whose page was also opened, uses a database of crypto exchange app use with the same four co-authors. Neither opened page states that the two data sets are identical.
+A central-bank research bulletin, BIS Bulletin No 69, dated 20 February 2023; the PDF was read in full. Page numbers are the bulletin's own.
+- It says it builds on the database of BIS Working Paper 1049 by Auer, Cornelli, Doerr, Frost and Gambacorta (p. 1, text and footnote 1).
+- Source 1, app data (p. 1): daily downloads and active users, from the Apple and Google stores, for over 200 apps of crypto exchanges, from the analytics firm Sensor Tower, for 95 countries, August 2015 to mid-December 2022. Downloads serve as the proxy for new users.
+- Source 2, ledger data (pp. 1 to 2): daily on-chain bitcoin holdings by address balance, from the analytics firm IntoTheBlock, in three bands: under 1 bitcoin (small), 1 to 1,000 (medium), over 1,000 (large).
+- Shock windows (Graph 1, p. 2): five days before to five days after each episode, indexed to the day before. The graph dates the Terra episode to 8 May 2022 and the FTX episode to 7 November 2022.
+- Graph 1.B uses daily active users of three exchange apps (Binance, Coinbase, FTX). Graph 1.C uses the bitcoin held in each balance band.
+- Losses (pp. 3 to 4): the share of downloads made when bitcoin was above $20,000, and simulations in which every new user puts $100 into bitcoin in the first download month and again each month.
+- Spillover (p. 4; Graph 3, p. 5): country-level crypto app use from January 2021 to June 2022 plotted against the seven-day change in local equity prices and in a financial-conditions index after each shock.
 
 ## Key findings
-From the bulletin page:
-- Trading rose sharply after the Terra/Luna collapse and after the FTX bankruptcy.
-- In both episodes large, sophisticated investors sold while smaller retail investors bought.
-- A majority of app users in nearly all economies lost money on their bitcoin holdings.
-- The turmoil had little visible effect on wider financial conditions.
+- Trading: daily active users of the three exchange apps jumped after news of each shock broke (p. 3; Graph 1.B). The authors read this as users moving out of the tokens under stress into other crypto assets; that reading is theirs, not a measured flow.
+- Selling: in the days after both shocks, bitcoin held in wallets above 1,000 bitcoin fell, while bitcoin held in medium wallets, and still more in small wallets, rose (p. 3; Graph 1.C). The authors infer that larger holders sold to smaller ones ahead of the steepest price falls.
+- The asset in that result is bitcoin, not the Terra tokens or the FTX token that were under stress.
+- Entry follows price: rises in user numbers lagged rises in the bitcoin price by about two months on average (p. 3; Graph 2.A).
+- Losses: almost three quarters of users downloaded an app when bitcoin was above $20,000. In the monthly-purchase simulation the median investor was down $431 of $900 invested by December 2022, and more than 80% of users ended with a loss (p. 4; Graph 2.B). In nearly all economies a majority of users probably lost money.
+- Spillover: across countries, crypto app use showed at most a weak link with equity or financial-conditions changes after either shock (p. 4; Graph 3, p. 5).
 
-From the Working Paper 1049 page:
-- The data cover 95 countries at daily frequency for 2015-22.
-- A rising Bitcoin price is followed by entry of new users; about 40% of them are men under 35.
-- An estimated 73-81% of retail investors likely lost money on their initial investment.
+From the Working Paper 1049 page (opened in an earlier check):
+- An estimated 73% to 81% of retail investors likely lost money on their initial investment.
+- About 40% of new users after a price rise are men under 35.
 
 ## Replication and critique
-The working-paper page calls its loss figure a back-of-the-envelope estimate. It rests on app use and prices, not on account records. App use is a proxy for holdings. The views are the authors', not the institution's. No independent replication was searched for.
+- Not peer reviewed; the views are the authors', not the institution's (PDF p. 2).
+- The two results rest on two different data sets. The selling result uses ledger balances, which measure holdings directly at daily grain but cannot say who owns an address. The bulletin does not say whether exchange or custody wallets were removed from the large band. App data measure activity, not holdings.
+- The selling result concerns bitcoin in a ten-day window around each shock. It does not show who left UST, LUNA or FTX, and it has no post or news series.
+- The loss figures come from assumptions: a purchase on the day of download, or $100 a month. The working-paper page calls its loss figure a rough estimate.
+- No independent replication was searched for in this pass.
 
 ## What it changes in the map
-It shows who was on each side during the falls. Retail users bought into the shocks while large holders left, which matches the first-mover pattern in [[liu-2026-terra-luna-run]]. It also supports price-chasing entry as the adoption mechanism.
+It shows who held more and who held less bitcoin around each fall: the largest wallets shrank and small ones grew, which fits the first-mover pattern in [[liu-2026-terra-luna-run]]. It is weaker evidence on that pattern than Liu, because the asset is not the one under stress and wallet size is not investor type. It also supports price-chasing entry as the adoption mechanism.
 
 ## Cards that depend on it
 None yet. Candidate use: the 2020-2022 crypto case, and cards on feedback trading.

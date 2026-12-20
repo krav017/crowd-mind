@@ -7,40 +7,70 @@ year: 2018
 venue: "Science, 360(6393), 1116-1119"
 doi_or_url: 10.1126/science.aas8827
 verified: true
-verified_via: https://api.openalex.org/works/doi:10.1126/science.aas8827
+verified_via: https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf
 verified_on: 2026-12-13
 unverified_reason:
 access: open
 tier: bench
 evidence_type: primary-study
 independence_group: centola-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added an independent 2026 group experiment on consistent minorities (Mlakar et al.), abstract opened via OpenAlex"
+librarian_fix_l4:
+  date: 2026-12-20
+  agent: librarian
+  answers: "Sweep g3 finding F6-2, with the F6-1 twin on this note (work/gate5/sweep-r6-g3.md, file 6): add group sizes, counts and pages from the open accepted manuscript; set verified_via to the repository copy; correct the Mlakar 2026 sentence."
+  opened:
+    - "https://openaccess.city.ac.uk/id/eprint/20031/1/CM_CRO_Version.pdf (HTTP 200; City St George's repository, accepted version, 24-page PDF; the sweep report's 25 pages counted an empty trailing break). Text read on pp. 1 to 17 and 20 to 24; pp. 18 and 19 (screenshots, Figures S1 and S2) viewed as images. Page numbers below are PDF pages; p. 1 is the repository cover."
+    - "https://api.openalex.org/works/doi:10.1126/science.aas8827 (HTTP 200; W2805301067, published 2018-06-07, is_retracted false)."
+  changes:
+    - "verified_via now names the repository copy, which was opened in full and carries the full citation (p. 1). The OpenAlex record was re-opened the same day and still confirms title, authors, venue and DOI."
+    - "Method: subject count, group count and sizes, trial structure, pay per interaction, study dates, data location, with pages."
+    - "Key findings: below-threshold uptake, above-threshold result, uptake range, the 21% and 25% bracket, test result, the authors' warning that 25% is not universal, with pages."
+    - "Replication and critique: the Mlakar 2026 sentence now cites its note and says it did run a 25% share; 'no note yet' and 'did not test a 25% share' removed."
+  not_confirmed:
+    - "The Science version of record was not opened; the accepted manuscript may differ from it, as its cover page warns."
+    - "The data file named on p. 8 (ndg.asc.upenn.edu) was not opened."
+    - "The exact committed share and population of each of the 10 groups is shown only in Figures 2 and 3 (pp. 10 and 11), which were not read point by point."
+  wording_check: "Script check against the extracted manuscript text: no run of 7 or more words shared. No quote."
 ---
 ## Thesis
 An established convention can be overturned by a committed minority once that minority passes a critical size. Below it, the minority fails; above it, the group tips.
 
 ## Method
-Online laboratory experiment with an artificial convention. Groups of participants were paired repeatedly and rewarded only for coordinating on a name, until one name became the convention. Confederates who always used a different name were then added in varying proportions. Record and abstract opened via OpenAlex. The editor's summary, read in the Semantic Scholar record (https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.aas8827?fields=title,abstract,tldr), gives the threshold. Group sizes and number of groups were not on an opened page.
+Online experiment with an artificial naming convention. Source: the accepted manuscript in the City St George's repository; page numbers are PDF pages, p. 1 being the repository cover.
+- Subjects: 194 people recruited on the web, randomly placed in 10 independent online groups of 20 to 30 people (p. 4).
+- Task: in each interaction two members of a group were paired at random and each typed a name for the same pictured face. A match paid $0.10 and a mismatch took $0.10 away, with total winnings floored at zero (p. 13). Players saw only their own and their partner's answer, and did not know the group size (p. 4).
+- Phase one: groups played until a shared name took hold. Phase two: confederates, unknown to the players, all began typing one other name and kept doing so to the end (pp. 4 and 12).
+- Committed shares across the 10 groups lay between 15% and 35% (p. 4). The study ran as five trials. Each trial paired two groups of the same size, one with a committed share below 25% and one with a share from 25% to 31% (p. 5; supplement, p. 12).
+- Trials ran from 15 July to 7 October 2015 (p. 12). Penn's review board approved the study (p. 8). The data were posted on the lab's site (p. 8).
+- The authors fitted a memory-based model of choice to the observed play and compared its predicted tipping point with the results (pp. 3, 5, 13).
 
 ## Key findings
-- Minorities that reached critical mass consistently overturned the established behaviour.
-- The editor's summary puts the tipping size at roughly 25% of the group.
-- The authors state that the required size should vary with identifiable features of the setting.
-- The observed dynamics matched the predictions of critical mass theory.
+- In the five groups with a committed share below 25%, few players converted, and those who did later went back. On average 6% of the non-committed players used the new name by the last round (p. 5).
+- In the five groups with 25% to 31%, the new name reached a majority within the observation window in every case. Groups at 25% to 27% reached 72% to 100% uptake; the group at 31% reached full consensus (p. 5).
+- The difference between the two sets of groups was significant on a rank-sum test (P = .01, p. 5). In one trial, adding a single committed member turned failure into success (p. 5).
+- The largest committed share that failed was 21% and the smallest that succeeded was 25% (Figure 1 caption, p. 9; Figure S5 caption, p. 22).
+- The fitted model correctly predicted 80% of players' choices with a memory of about 9 to 13 interactions, and puts the tipping point near 24% for large populations (p. 5).
+- The authors state that 25% should not be read as a universal value, and that other settings or parameters can give other thresholds (p. 6).
+- The editor's summary, seen earlier in the Semantic Scholar record (https://api.semanticscholar.org/graph/v1/paper/DOI:10.1126/science.aas8827?fields=title,abstract,tldr), gives the threshold as roughly a quarter of the group.
 
 ## Replication and critique
-No retraction (OpenAlex). I found no independent human replication of the naming-game result. One independent group experiment on minorities and tipping exists and has no note yet: Mlakar, Bolderdijk, Risselada and Fennis (2026, Scientific Reports, doi 10.1038/s41598-026-39481-9; abstract opened at https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9). It reports that a minority that never gives way is seen as confident, which helped tipping, and as uncompromising, which hindered it. It did not test a 25% share. The stakes were minimal: the only incentive was to coordinate, and the minority were confederates who never gave way. Models disagree on the number: [[xie-2011-committed-minorities]] predicts about 10%, and [[iacopini-2022-critical-mass-groups]], which shares an author with this paper, shows the critical size can be very small or large depending on group interactions and willingness to change. An independent laboratory test of tipping with real payoffs, [[andreoni-2021-social-tipping]], confirms threshold dynamics but finds that harmful norms often persist.
+- No retraction (OpenAlex W2805301067, re-opened 2026-12-20).
+- The "about 25%" result rests on 10 groups: five below the line and five above it, with the decisive shares bracketed between 21% and 25%. One lab, one task.
+- Stakes were small: 10 cents per interaction, an incentive only to match a partner, and confederates who never gave way.
+- I found no independent human replication of the naming-game threshold. [[mlakar-2026-consistent-minorities-tipping]], from another lab, ran a 25% committed share with bots in groups of 12 in a different coordination game. It held the share fixed, so it reports a tipping rate at 25% (37 of 56 groups on its main outcome, 30 of 56 on its preregistered outcome, consistent arm) rather than a threshold. It is not a replication of this result.
+- Models disagree on the number: [[xie-2011-committed-minorities]] predicts about 10%, and [[iacopini-2022-critical-mass-groups]], which shares an author with this paper, shows the critical size can be very small or large depending on group interactions and willingness to change. An independent laboratory test of tipping with real payoffs, [[andreoni-2021-social-tipping]], confirms threshold dynamics but finds that harmful norms often persist.
 
 ## What it changes in the map
-Experimental proof that a tipping point exists in one coordination task. The figure of a quarter is a result for this design, not a constant. One lab, so contested at best for the number.
+Experimental proof that a tipping point exists in one coordination task. The figure of a quarter is a result for this design and these 10 groups, not a constant. One lab, so contested at best for the number.
 
 ## Cards that depend on it
 Committed minorities. Critical mass. Convention change. Movement strategy. Astroturfing detection.
