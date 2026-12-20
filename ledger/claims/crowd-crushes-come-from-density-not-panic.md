@@ -5,9 +5,9 @@ claim: Crowd disasters come from density and design failures, not from stampedin
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
 opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -49,6 +49,22 @@ countersign_r6d:
     - "Frontmatter loads under a strict loader with no duplicate keys."
   advisory: "Not blocking. The hsieh-2009 and yang-2024 notes are status draft today, awaiting review of their own librarian_fix_r6y wording. The facts this claim takes from them (Hsieh Method; Yang Sources paragraph, which the skeptic checked at PDF p. 6 in review_r6sign) were not touched by that fix, and neither note is in supporting or opposing."
   verdict: "signed; status verified"
+skeptic_fix_r6z:
+  date: 2026-12-20
+  agent: skeptic
+  location: "Why this grade, paragraph starting Follow-up search, 2026-12-13; the database sentences that skeptic_fix_r6y wrote"
+  before: "Three event databases from other teams now have notes. Hsieh has 215 events from a LexisNexis search and English-language news sites. Vanumu has 137, drawn from reports, journal papers and web searches. Yang has 293: 246 from a Factiva news search and 47 from Wikipedia and a crowd-safety website."
+  after: "Three event databases from other teams now have notes. Two are built from news reports. Hsieh has 215 events from a LexisNexis search and English-language news sites. Yang has 293. It found 246 through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but it coded all 293 from news articles. Vanumu has 137, drawn from reports, journal papers and web searches."
+  reason: "skeptic_fix_r6y read the 47 as sourced from the websites. The websites only located those incidents. Every incident had to pass rule II, coverage by a well-known news publisher, and the coded data for each is up to three news articles. So Yang, like Hsieh, is built from news reports. Vanumu wording unchanged."
+  checked:
+    - "Yang PDF re-opened at https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes), text extracted per page. p. 5, section 4.1: Factiva named the main data source; inclusion rule II requires that a major news publisher covered the incident, in English or Chinese. p. 6, section 4.1: incidents from Wikipedia and the crowd-safety website were filtered by the same inclusion rules, and up to three news articles per disaster were downloaded as the data source; 293 total, 246 through Factiva (47 of them only in Chinese news), 47 more through the supplemental sources. p. 6, section 4.2: the content of the news articles is what was coded."
+    - "Small correction to the brief: the three-articles sentence sits at the end of section 4.1 on p. 6, not in 4.2; section 4.2 on the same page states that the news articles' content was coded. Substance agrees with the brief."
+    - "Hsieh: OpenAlex abstract re-opened at https://api.openalex.org/works/doi:10.1097/dmp.0b013e3181c5b4ba (HTTP 200): LexisNexis search then Internet English-language news agencies; 215 events. 'Built from news reports' fits."
+    - "Yang note (library/frontier-2020s/yang-2024-crowd-disaster-database.md, Method, Sources) already says up to three news articles per incident were the data source; the new wording agrees with it."
+    - "The countersign_r6d line that matched the r6y Yang wording is superseded by this fix; it is kept as history."
+    - "Copy check: no run of 7 or more words shared with pp. 5 to 6 of the PDF or the Hsieh abstract."
+  grade_check: "Contested still holds. The fix corrects a description of sources only. None of the three databases codes density against behaviour from primary records. Supporting and opposing lists unchanged; no grade_history row."
+  countersign: "Status set to draft and reviewer_agent cleared for the librarian to countersign."
 ---
 ## Why this grade
 
@@ -76,7 +92,7 @@ Why not solid: every supporting note is a case study, a review or a report. None
 
 [[feliciani-2023-crowd-accident-trends]] gives base rates. It does not test the claim.
 
-Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three event databases from other teams now have notes. [[hsieh-2009-human-stampedes-epidemiology]] has 215 events from a LexisNexis search and English-language news sites. [[vanumu-2020-human-stampedes-overview]] has 137, drawn from reports, journal papers and web searches. [[yang-2024-crowd-disaster-database]] has 293: 246 from a Factiva news search and 47 from Wikipedia and a crowd-safety website. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. In [[liang-2024-seoul-crowd-crush]] the panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
+Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three event databases from other teams now have notes. Two are built from news reports. [[hsieh-2009-human-stampedes-epidemiology]] has 215 events from a LexisNexis search and English-language news sites. [[yang-2024-crowd-disaster-database]] has 293. It found 246 through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but it coded all 293 from news articles. [[vanumu-2020-human-stampedes-overview]] has 137, drawn from reports, journal papers and web searches. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. In [[liang-2024-seoul-crowd-crush]] the panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
 
 Narrow version graded solid: [[dense-crowds-move-collectively-without-intent]]
 
