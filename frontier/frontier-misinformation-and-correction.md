@@ -2,7 +2,7 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-20
@@ -173,6 +173,17 @@ recheck_r6:
   fixes: []
   twins:
     - "frontier/review.md:625, :631 (fresh-versus-old Unknown): T-R."
+theorist_fix_r6c:
+  date: 2026-12-20
+  agent: theorist
+  answers: "Orchestrator r6c pass: Shown 'Average exposure is low' had no grade label (twin frontier/review.md:398 and :669 label it contested)"
+  changed:
+    - {where: "Shown, average exposure heading", old: "no grade label", new: "(contested)", note: "grade rule in CLAUDE.md; allen-2020-fake-news-ecosystem, altay-2022-quantifying-infodemic, bergeron-boutin-2026-untrustworthy-sources-meta (frontmatter evidence_type and independence_group)", finding: "r6c item 1"}
+    - {where: "Shown, average exposure, Meta sentence", old: "The Meta study gives a median of 1.1% of what Facebook users saw (no link)", new: "1.1% of the median Facebook user's feed in 2020, linked to the note", note: "bergeron-boutin-2026-untrustworthy-sources-meta Key findings, first bullet; Method (2020)", finding: "r6c item 1, locator"}
+    - {where: "Shown, average exposure, reason", old: "none", new: "Contested by the grade rule: three independent teams agree on direction but measure different things on different source lists, none repeats another's design, the one large preregistered study adds a descriptive median from one platform owner's data, and the 14.0% Facebook engagement share far exceeds the 2.3% web share", note: "altay-2022-quantifying-infodemic Key findings and Replication and critique; allen-2020-fake-news-ecosystem Method and Replication and critique; bergeron-boutin-2026-untrustworthy-sources-meta Method and Replication and critique", finding: "r6c item 1, reason"}
+  bin_check: "Kept in Shown. Three teams with no shared author and separate independence groups (penn-css-nielsen-panel; none; meta-2020-election). The redteam block in this file (Shown bins checked) ruled the item meets the bin rule. Under a stricter reading of the review.md Shown rule (each of two teams must bring replicated or large preregistered evidence) only bergeron-boutin qualifies and the item would sit under Suspected. Not moved; reported to the orchestrator."
+  twins_outside_pass:
+    - "frontier/review.md:669 gives the reason as 'none a replication, a meta-analysis or a large preregistered study'; bergeron-boutin-2026 is typed large-preregistered and its note keeps that type. Reason wording should match this file; T-R."
 ---
 Scope: spread of false and low-quality content since 2020, superspreaders, corrections, community fact-checks, inoculation and the COVID-19 "infodemic". Cards used: [[misinformation-spread]] (contested), [[debunking]] (solid), [[prebunking]] (contested), [[conspiracy-belief]] (contested), [[epistemic-vigilance]] (contested), [[structural-virality]] (contested), [[engagement-ranking]] (contested), [[ai-persuasion]] (contested), [[synthetic-consensus]] (hypothesis).
 
@@ -180,7 +191,7 @@ Scope: spread of false and low-quality content since 2020, superspreaders, corre
 
 **Volume is concentrated in a minority of users.** Ledger: [[untrustworthy-source-volume-is-concentrated]] (solid). Three teams, three datasets, all United States. [[grinberg-2019-fake-news-twitter]]: 1% of matched voters received 80% of exposures on Twitter in 2016. [[bergeron-boutin-2026-untrustworthy-sources-meta]], preregistered, all active adult users: 23% of Facebook users and 11% of Instagram users carried 80% of exposure in 2020. [[deverna-2024-superspreaders-low-credibility]]: the top 1,000 accounts, 0.25% of posters, originated 73 to 78% of retweeted low-credibility content. The skew differs by platform by more than a factor of ten. The broad wording, "a small share of users", stays contested: [[fake-news-exposure-is-concentrated]].
 
-**Average exposure is low.** [[allen-2020-fake-news-ecosystem]]: fake news was 0.15% of the American daily media diet. [[altay-2022-quantifying-infodemic]], four countries, 2017 to 2021: untrustworthy outlets drew 2.3% of visits on the web and 14.0% of engagement on Facebook. The Meta study gives a median of 1.1% of what Facebook users saw. All three define falsehood by source lists.
+**Average exposure is low (contested).** [[allen-2020-fake-news-ecosystem]]: fake news was 0.15% of the American daily media diet. [[altay-2022-quantifying-infodemic]], four countries, 2017 to 2021: untrustworthy outlets drew 2.3% of visits on the web and 14.0% of engagement on Facebook. For the median Facebook user in 2020, such sources made up 1.1% of the feed ([[bergeron-boutin-2026-untrustworthy-sources-meta]], Key findings). All three define falsehood by source lists. Contested by the grade rule. The three teams are independent and agree on the direction, but each measures a different thing on its own source list: share of media time, share of outlet visits and engagement, and the median user's feed share. None repeats another's design. The one large preregistered study adds a descriptive median from one platform owner's data. In Altay's data, untrustworthy outlets' 14.0% share of Facebook engagement far exceeds their 2.3% share of web visits, so the answer moves with the measure ([[altay-2022-quantifying-infodemic]], Replication and critique).
 
 **Contact is common even though volume is concentrated.** [[moore-2023-untrustworthy-websites-2020]], an independent replication with 1,151 adults of the 2016 browsing design in [[guess-2020-untrustworthy-websites]]: 26.2% visited an untrustworthy site at least once in 2020, down from 44.3% in 2016. The same team's 2024 wave, which is not independent, puts the share at 16.5% (95% CI 13.7% to 19.4%), with more visits per exposed person ([[dahlke-2026-ai-untrustworthy-websites-2024]], Key findings, pp. 7-8; it gives the 2020 share as 26.1%). Older adults and conservatives were most exposed in 2020. The same groups shared the most fake news on Facebook in [[guess-2019-fake-news-facebook]], which measured sharing, not exposure.
 
