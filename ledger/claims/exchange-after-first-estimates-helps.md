@@ -5,9 +5,9 @@ claim: On numeric questions with a true answer, exchanging estimates after a pri
 grade: contested
 supporting: [becker-2019-wisdom-partisan-crowds, jayles-2017-social-information, navajas-2018-debates, becker-2017-network-dynamics-wisdom]
 opposing: [lorenz-2011-social-influence-wisdom, almaatouq-2022-initial-estimates, becker-2021-crowd-classification]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from crowd-wisdom-needs-independence: a preregistered study of 1,120 people with an internal replication (Becker 2019) plus the same result from unrelated labs (Jayles 2017, Navajas 2018); no failed replication of the narrow statement was found"}
@@ -80,6 +80,21 @@ skeptic_fix_r6d:
   opened: "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes): the sentence with 72%, 55% and 68% is on PDF p. 21; p. 20 does not hold it."
   grade: "unchanged; locator only. No grade_history row."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6d:
+  date: 2026-12-20
+  agent: librarian
+  answers: "skeptic_fix_r6d (locator for 72%, 55% and 68% narrowed to p. 21)"
+  opened:
+    - "https://arxiv.org/pdf/2104.11300 (HTTP 200, 1,114,437 bytes, re-downloaded 2026-12-20). PDF p. 21, printed page 21: the sentence giving 72%, 55% and 68% for the Lorenz, Gurcay and Becker data. PDF p. 20 holds none of the three figures."
+    - "library/frontier-2020s/becker-2021-crowd-classification.md, Key findings (Reanalysis) and review lines."
+    - "OpenAlex records by DOI for all nine linked notes (HTTP 200, 2026-12-20); none marked retracted. Abstracts served for seven; mercier-2022 from PubMed efetch (PMID 34620497); navajas-2018 from arXiv 1703.00045 (export.arxiv.org)."
+  checked:
+    - "Locator p. 21 is right for all three figures. The note pages its Reanalysis bullet as pp. 19-21 and its review as pp. 20-21; both ranges contain p. 21, so the claim's single page does not contradict the note."
+    - "Body otherwise unchanged; grade contested holds, since the small-group discussion route still rests on navajas-2018 alone."
+    - "7-token check of the whole file against all abstracts above: 0 shared runs. Against the preprint text: one run, 'in 72%, 55% and 68% of trials', numbers and function words only; not counted as copied prose."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  advisory: "Not blocking. The becker-2021 note could narrow its own locator for the three figures to p. 21 at its next edit."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

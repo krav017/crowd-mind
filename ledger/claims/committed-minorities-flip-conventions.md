@@ -5,9 +5,9 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -132,6 +132,24 @@ skeptic_fix_r6d:
   checked: "mlakar-2026 note, Method (Two arms): inconsistent arm of 8 people and 4 bots, 2 always on the alternative and 2 switching at random, average support 25%. Ye counts (6 of 7 two-bot groups) unchanged from the ye-2021 note. The body never used the Mlakar arm as a 17% case (searched the body for 17%, inconsistent, 2 of 12)."
   grade: "contested unchanged; the grade reason did not rest on the Mlakar half. No grade_history row."
   status_change: "verified to draft; reviewer_agent cleared for a librarian countersign."
+countersign_r6d:
+  date: 2026-12-20
+  agent: librarian
+  answers: "skeptic_fix_r6d (Mlakar inconsistent arm no longer used as a 17% case)"
+  opened:
+    - "library/frontier-2020s/mlakar-2026-consistent-minorities-tipping.md, Method (Two arms) and Key findings."
+    - "library/frontier-2020s/ye-2021-inertia-trend-seeking.md, Method and Key findings (Outcomes by number of committed bots; Stubborn players)."
+    - "OpenAlex records by DOI for all nine linked notes (HTTP 200, 2026-12-20); none marked retracted. Abstracts served for eight; ehret-2022 from PubMed efetch (PMID 36138223)."
+  checked:
+    - "Mlakar: the inconsistent arm had 8 people and 4 bots, 2 always on the alternative and 2 switching at random, for average support of 25% (note, Method). The new sentence says exactly this and no longer treats the arm as 17%. Match."
+    - "Ye: 2 bots of 12 is 17%; diffusion in 6 of 7 such groups (note, Key findings, Supplementary Table 1, p. 32). The sentence now rests on Ye alone. Match."
+    - "Body unchanged; it never used the Mlakar arm as a 17% case (searched the body for 17%, inconsistent, 2 of 12)."
+    - "The 17% line in countersign_r6c above (Mlakar arm) is superseded by this fix."
+    - "Grade contested holds: no replication, meta-analysis or large preregistered study of the 25% figure; the one preregistered study tests one fixed share. Not dead: both human lines saw switches with committed shares under half."
+    - "7-token check of the whole file against all abstracts above: 0 shared runs."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  advisory: "Not blocking. Ye's 6 of 7 counts groups that switched at some round. Per the ye-2021 note, 3 of those 7 two-bot groups had a stubborn player; two reverted and one ended split, so 3 of 7 ended on the alternative. The body says so. A later edit of the grade reason could add 'at some round' so the 17% point is not read as lasting change."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 

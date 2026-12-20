@@ -5,9 +5,9 @@ claim: Crowd disasters come from density and design failures, not from stampedin
 grade: contested
 supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
 opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-20
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -32,6 +32,23 @@ skeptic_fix_r6y:
     - "Rest of the sentence pair unchanged: Vanumu shares 27%, 23%, 21% match its note's Key findings."
   grade_check: "Contested still holds. The change only describes where each database's events came from. None of the three rates density against behaviour from primary records, so the bar for solid in What would change the grade is unmet; nothing in the edit adds or removes support. No grade_history row, since the grade did not change."
   countersign: "Status set to draft and reviewer_agent cleared for the librarian to countersign."
+countersign_r6d:
+  date: 2026-12-20
+  agent: librarian
+  answers: "skeptic_fix_r6y (three event databases, sourcing per database)"
+  opened:
+    - "library/bench/hsieh-2009-human-stampedes-epidemiology.md, Method and Key findings; library/frontier-2020s/vanumu-2020-human-stampedes-overview.md, Method and Key findings; library/frontier-2020s/yang-2024-crowd-disaster-database.md, Method (Sources) and Key findings."
+    - "OpenAlex records by DOI for all 20 linked notes with a DOI (HTTP 200, 2026-12-20); none marked retracted. Abstracts served for 18; helbing-2000 taken from PubMed efetch (PMID 11028994); hillsborough-independent-panel-2012-report has no DOI and was not checked."
+  checked:
+    - "Hsieh: 215 events from a LexisNexis search followed by English-language news sites, as the note's Method says; the OpenAlex abstract describes the same two steps. Match."
+    - "Vanumu: 137 incidents from reports, journal papers and web searches (note, Method, from the full text). Shares 27%, 23% and 21% match Key findings. Match."
+    - "Yang: 293 = 246 from the Factiva search + 47 from Wikipedia and a crowd-safety website (note, Method, Sources, section 4.1, pp. 5 to 6); the abstract names Factiva as main source with supplemental internet sources. Match. 'Factiva news search' is fair: the note records Factiva as a news archive."
+    - "'Event databases' fits all three; 'press-based' would have been wrong for Vanumu and only partly right for Yang."
+    - "Grade contested holds. The edit changes only the description of where events came from. No database rates density against behaviour from primary records, supporting and opposing lists are unchanged, and the bar in What would change the grade is still unmet."
+    - "7-token check of the whole file against all abstracts above: 0 shared runs."
+    - "Frontmatter loads under a strict loader with no duplicate keys."
+  advisory: "Not blocking. The hsieh-2009 and yang-2024 notes are status draft today, awaiting review of their own librarian_fix_r6y wording. The facts this claim takes from them (Hsieh Method; Yang Sources paragraph, which the skeptic checked at PDF p. 6 in review_r6sign) were not touched by that fix, and neither note is in supporting or opposing."
+  verdict: "signed; status verified"
 ---
 ## Why this grade
 
