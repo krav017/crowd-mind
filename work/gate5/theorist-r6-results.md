@@ -44,3 +44,7 @@ hostility-edge (F1-1 to F1-3; F1-3 Falkenberg caveats rest on the theorist's own
 Twins for T-R: review.md :407 (23-study review not independent; no automated-accounts claim), :408 optional, :425 (network-level narrowing), :427 (Nextdoor viewed-toxicity), :651 (network-level row: 12-week window).
 
 Recheck T-E2 (skeptic): science-trust verified (minor). Pending: librarian ireland-2026 Method bullet ("five 2018 measures" includes log income per head, which has no year); pandemic theme :239, :255 twins (theorist).
+
+## T-E (movements and finance), 2026-12-20: done
+protest-news (F3-1 from OSF ne93f p. 12 read by the theorist; F3-2 narrowed; F3-3), police-force (F4-1 Gezi both halves; F4-2 pool about 388 to 698; Oregon/Portland), run-chatter (F7-1 to F7-4; Xiang and Anadu revision figures from pages the theorist opened, outside finds; Briola outside find), finfluencer (item 5; F3-2 power alternative at -0.3, seed 20261220), forum-fame (F4-1, F4-2: design value about 0.3% below the 0.40% floor; runs most likely end at precondition (d); power recomputed; F4-3), movements theme (items 4, 13, g3 twin, kishi), retail theme (Cornelli, Dim popularity and tenure, Terra timeline).
+Twins for T-R: review.md :407, :458, :467, :469, :480, :614 optional; hypothesis table rows :644, :645, :653, :654, :655 (status; :645 0.3% scale point).
