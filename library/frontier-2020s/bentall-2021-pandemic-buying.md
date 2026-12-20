@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -40,6 +40,17 @@ librarian_fix_r6s:
   sweep_figures: "All figures the sweep gives for this paper were found at the stated places."
   quote: "One quote, two words: the time frame of the buying question."
   wording_check: "No run of 7 or more tokens shared with the full text or its abstract (script check on the body, quoted span removed, and on this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0246339&type=manuscript (HTTP 200 after redirect, 221,041 bytes)"
+    - "https://api.crossref.org/works/10.1371/journal.pone.0246339 (HTTP 200): 17 authors, PLOS ONE 16(1), 2021-01-27"
+    - "https://api.openalex.org/works/doi:10.1371/journal.pone.0246339 (HTTP 200): not retracted"
+  checked:
+    - "Every Key-findings number read in the full text: 70.3% (UK) and 53.3% (Ireland) for the most common response; 23.6% and 9.1%; fieldwork 23 to 28 March and 31 March to 5 April 2020; 52 and 31 days; quota variables; nine items on a 1 to 5 scale over recent weeks; higher in Ireland on all items, significant except tinned food; 36% and 34% as given in the abstract; expected scarcity not measured directly."
+    - "Side note for the librarian, not a defect: the Discussion's multi-group model gives 36% (UK) and 32% (Ireland), against 34% for Ireland in the abstract. The note attributes 34% to the abstract, which is correct."
+    - "Own words: no 7-word run shared outside the title. evidence_type primary-study, access open: right."
 ---
 ## Thesis
 Over-buying in a crisis follows from cues that signal future scarcity and from traits that make people notice those cues. Most people did not over-buy; those who did fit a model drawn from animal foraging.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -53,6 +53,18 @@ librarian_fix_r6s:
     - "Online appendix not opened: Fig. A.2 (total grocery spending), Table A.4 (the 76% and 90% decomposition figures are quoted from the main text, which cites that table) and Fig. A.4."
   sweep_figures: "All figures the sweep gives for this paper were found at the stated sections."
   wording_check: "No run of 7 or more tokens shared with the full text or its abstract (script check on the body and on this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8209877&retmode=xml (HTTP 200, 100,124 bytes)"
+    - "https://api.crossref.org/works/10.1111/1475-5890.12271 (HTTP 200): Fiscal Studies 42(2) 249-264, three authors, June 2021"
+    - "https://api.openalex.org/works/doi:10.1111/1475-5890.12271 (HTTP 200): not retracted"
+  checked:
+    - "Every Key-findings number read at its section, figure caption or footnote in the PMC full text: 17,093 households, 1 January 2019 to 9 August 2020, Great Britain; 138 categories, 30 above 25% carrying 70% and 53% of the extra spending; 70% of the rise from more households buying, 27 of 30 categories, 5 to 15% more per purchase; 76% and 90% as the text cites Table A.4; 14 March peak over 80% (staples) and nearly 75% (household supplies), rise from end of February; total grocery peak two weeks before lockdown (Fig. A.2 as cited); AB 54% against E 33%, and 31 against 18, 27 against 18; Sainsbury 18 March and Tesco 19 March (footnote 17); two-unit cap 44 to 34 and 66 to 55, stated as an upper bound; policy dates 30 January, 23 February, 9 March, 3 March, 23 March, 11 May; footnotes 2, 9 and 13."
+    - "Absence statement re-run on the full text: no 16 March, no guidance, no social distancing; announc occurs once, in the Fig. 1 caption. Holds."
+    - "Own words: no 7-word run shared with the abstract or the full text outside the title and a quoted before-string in librarian_wording_r6. evidence_type primary-study, access open, no independence_group: right."
+    - "Online appendix (Tables A.1 to A.4, Figs A.1 to A.4) not opened; the note marks figures taken from the text that cites it."
 ---
 ## Thesis
 The UK pre-lockdown buying spike came mostly from many more households buying storable goods, not from a few households buying huge amounts. Per-transaction limits therefore do little to prevent empty shelves.

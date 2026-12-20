@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: loveparade-court-record
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,6 +43,16 @@ librarian_fix_r6s:
   sweep_figures: "Found as stated: closures, holds of 4 and 7 minutes, inflow counts, 22 injured, pile time, wave statements on pp. 28, 76, 78, 82 and 103, east-entry waves on pp. 25 and 73. Not reproduced as worded: (1) the east entry was opened six times in all, the first at 15:57 (p. 38), not six more times after 15:57; (2) 16:36 is a subtraction, not a time printed on p. 78; (3) the 16:30 tipping statement is on pp. 27, 39, 73 and 76, not on one page only."
   quote: "Two short tokens in quotation marks are the page-header form and the search word; no sentence of the report is quoted."
   wording_check: "English paraphrase of a German text; script check finds no run of 7 or more tokens shared with the extracted PDF text (body and this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://www.svpt.uni-wuppertal.de/fileadmin/bauing/svpt/Loveparade_2010/Loveparade_Aufarbeitung_Gerlach.pdf (HTTP 200, 5,136,630 bytes, 124 pages; printed page = PDF page minus 4, confirmed at PDF 9 = S. 5)"
+  checked:
+    - "Every Key-findings item read at its printed page: pp. 1 and 29 (21 dead, at least 652 injured); p. 13 (107,000 to 118,000 by 17:10, 290,000 expected, peak about 16:45); p. 20 (15:30 proposal, 15:33 and 15:46 radio, closures 15:53 and 15:55, about 10-minute plan); p. 21 (cordons 15:50, about 15:56, after 16:00, closed both ways 16:12); p. 22 (west entry 16:02 to 16:55, no checks 16:17 to 16:46, fence 16:31 to 16:40, east-entry six intervals); p. 24 (16:55 and 17:10); p. 25; p. 27 (16:15, 16:20, 16:24, climbing 16:23 and 16:26, mood about 16:30); p. 28 (16:30 to 17:10, waves from about 16:38, peak 16:45 to 16:50, pile 16:45 to 16:49, 584 injured, clearing 16:48, 17:00, 17:02, 17:16); pp. 37 to 41 (order, 16,000 and 8,700, holds of 7 and 4 minutes, 22 injured); pp. 73, 76 to 78, 82; p. 103 (waves from 16:30, about 16:31 point, tentative earlier wording, police at the mast); p. 104 (four cordons); pp. 114 to 116."
+    - "Image-only PDF pages 34 to 38 (printed 30 to 34, 8 characters each) and other low-text pages (PDF 1, 12, 18, 21, 27, 52, 63, 66, 84, 85) noted; no cited figure rests on them."
+    - "Search with line breaks and hyphens removed: Panik 0 hits, as the note states."
+    - "Own words: no 7-word run shared with the German text (translation) or the title outside the title. evidence_type report, access open, independence_group loveparade-court-record: right."
 ---
 ## Thesis
 The court-appointed expert concludes that uncoordinated flow control, in a site unfit for the event concept, caused the deaths. The police cordon alone does not explain them.

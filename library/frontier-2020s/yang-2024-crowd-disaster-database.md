@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -49,6 +49,19 @@ librarian_fix_r6s:
     - "The completeness score is read as 99% from section 6.1.2; the event list itself was not available to check any count."
   sweep_figures: "All figures the sweep gives for this paper were found at the stated sections."
   wording_check: "No run of 7 or more tokens shared with the PDF text or the abstract (script check on the body and on this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: minor
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages)"
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653 (HTTP 200): IJDRR 111, 104653, not retracted"
+  checked:
+    - "Checked at location: definition and inclusion rules I to III (p. 5); 246, 47 and 47 sources and at most three news articles (p. 6); category lists, 17 subcategories, Time meaning ingress or egress with long waiting, casualty bands 0, 1 to 10, 11 to 50, over 50 (pp. 6 to 8); 1,758 fields, 112 other, 94.90%, completeness 99% (p. 9); Table 3 (p. 10); Table 4 cluster sizes 25, 24, 24, 24, 50, 43, 25, 19, 59; sections 6.2.1 to 6.2.6 figures 7%, 70.83%, 21%, 70%, 80%, 73.68%, 14%, 58.13%, 50%; data on request (p. 14)."
+    - "Fixed in place 1 (wrong definition): Key findings said consistency was the share of fields not coded other. Section 5.1.1 (p. 8) weights other fields at 0.2; the plain share would be 1,646 of 1,758, about 93.6%. Sentence now gives the 112 other fields and points to the formula. Arithmetic check: (0.2 x 112 + 1,646) / 1,758 = 94.9%."
+    - "Fixed in place 2 (locator): the re-coding procedure is in section 5.1.3, p. 9, not section 6.1.3, p. 10; locator now names both. About 10% of the database cut to about 10% in the paper's words, since the paper does not say 10% of what; drawn at random added from p. 9."
+    - "Fixed in place 3 (narrowing): Each field can also take other, no or unknown now reads Fields can also take; the paper adds No to causal-factor fields and Unknown to scenario fields only (p. 6)."
+    - "Own words: no 7-word run shared outside the title, venue and a quoted before-string. evidence_type dataset (database paper), access open via the KIT repository: right."
+    - "Not opened: the codebook in Appendix A beyond the pages cited."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.
@@ -67,15 +80,15 @@ Coding (section 4.2, pp. 6 to 8). Six characteristics per incident:
 - Physical space: three types (staircase and escalators, entrance and exit, bridge and tunnel), each split by low or high desired velocity and by flow direction, 17 subcategories in all.
 - Time: two values, ingress and egress, both standing for long waiting. This field does not record a clock time, a date or a duration.
 - Casualty: four levels (0; 1 to 10; 11 to 50; over 50).
-Each field can also take "other", "no" or "unknown". There is no field for attendance or crowd size (searched the PDF for: attendance, crowd size).
+Fields can also take "other", "no" or "unknown". There is no field for attendance or crowd size (searched the PDF for: attendance, crowd size).
 
 Full text read on 2026-12-19 in the open copy at the KIT repository (https://publikationen.bibliothek.kit.edu/1000172908/154187255, 15 pages, page numbers here are PDF pages). The codebook (Appendix A, supplementary file) was not opened. Abstract also read on OpenAlex.
 
 ## Key findings
 - 293 crowd disasters, dated 1989 to 2021.
 - Nine clusters, each treated as a distinct type of disaster. Cluster sizes (Table 4, p. 10): cluster 1 has 25 incidents, clusters 2, 3 and 4 have 24 each, cluster 5 has 50, cluster 6 has 43, cluster 7 has 25, cluster 8 has 19 and cluster 9 has 59. They add up to 293 (this note's sum).
-- Data quality (section 6.1, pp. 9 to 10). 1,758 data fields were tested. Consistency, the share of fields not coded "other", is 94.90%. Completeness is given as 99%.
-- Coder agreement (section 6.1.3 and Table 3, p. 10). Each of two coders re-coded 15 incidents drawn from the other's set, about 10% of the database. Agreement was 100% on social scenario and on casualty. Physical environment: 96.67%, kappa 0.951. Information: 90%, kappa 0.876. Physical space: 80%, kappa 0.758. Time: 96.67%, kappa 0.870.
+- Data quality (section 6.1, pp. 9 to 10). 1,758 data fields were tested. 112 fields were coded "other". Consistency is 94.90%, by a formula that gives "other" fields a weight of 0.2 (formula in section 5.1.1, p. 8). Completeness is given as 99%.
+- Coder agreement (sections 5.1.3 and 6.1.3, Table 3; pp. 9 to 10). Each of two coders re-coded 15 incidents drawn at random from the other's set, about 10% in the paper's words. Agreement was 100% on social scenario and on casualty. Physical environment: 96.67%, kappa 0.951. Information: 90%, kappa 0.876. Physical space: 80%, kappa 0.758. Time: 96.67%, kappa 0.870.
 - What Time codes and how often it was found (section 6.2.5, p. 12). Time means whether people had been waiting long at ingress or egress. It was identified in only 21% of the database. Ingress marks 70% of cluster 1 and 80% of cluster 7; egress marks 73.68% of cluster 8.
 - Casualties (section 6.2.6, p. 12). Most disasters fall below 10 casualties. 14% exceed 50 deaths. In cluster 6, 58.13% exceed 50, and the authors note that many of those victims died from fire, which the news sources do not let them separate.
 - The type with the highest non-fatal share is cluster 4, at 50% (section 6.2.6). Cluster 4 is the school type: schools are 70.83% of it (section 6.2.1, p. 10), and its typical physical space is a staircase or escalator at high desired velocity (section 6.2.3, p. 11). The authors suggest, without data, that children's lower body mass explains the lower death rate.

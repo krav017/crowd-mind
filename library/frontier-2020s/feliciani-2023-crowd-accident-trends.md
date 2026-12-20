@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_fix_r6s:
   date: 2026-12-19
   agent: librarian
@@ -38,6 +38,18 @@ librarian_fix_r6s:
     - "How injury-only events enter the fatality-ratio analysis is not stated in the text read."
   sweep_figures: "The sweep's count of 257 fatal and 24 non-fatal rows is confirmed. Not reproduced as worded: the sweep ties footnote 2 to the fatality ratio; in the PDF it is attached to the sentence on the share of accidents with more injured than killed."
   wording_check: "No run of 7 or more tokens shared with the PDF text, the abstract or the Zenodo description (script check on the body, quoted title removed, and on this block). The CSV column names are data."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes this fetch; the note records 6,159,965; 17 pages, article page = PDF page + 1)"
+    - "https://zenodo.org/api/records/7523480 (HTTP 200): List of crowd accidents from 1900 to 2019, 2023-01-11, CC BY 4.0, four files"
+    - "https://zenodo.org/api/records/7523480/files/accident_data_numeric.csv/content (HTTP 200, 27,334 bytes); accident_data_raw.csv (HTTP 200, 28,359 bytes); number_conversion.csv (HTTP 200, 128 bytes)"
+    - "https://api.openalex.org/works/doi:10.1016/j.ssci.2023.106174 (HTTP 200): Safety Science 164, 106174, not retracted"
+  checked:
+    - "Inclusion rule, exclusions, 281 events, more than 800 sources, fields, highest value used and the English-coverage caveat read at article p. 3. Section 3.1 (article p. 5): ratio definitions, the authors' refusal to conclude events got safer, 71.6% with footnote 2 limiting it to fatal events; the librarian's correction of the sweep is right."
+    - "CSV recount: 281 rows, years 1902 to 2019, 257 fatal and 24 non-fatal, 184 of 257 = 71.6%, crowd size given for 193 fatal and 15 non-fatal, 73 missing; row for Hungary 2006-08-20 has 0 injured, raw Unknown mapped to 0 by number_conversion.csv; 13 columns."
+    - "Own words: no 7-word run shared outside titles. evidence_type dataset, access open (accepted manuscript at TU/e, data CC BY 4.0): right."
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.

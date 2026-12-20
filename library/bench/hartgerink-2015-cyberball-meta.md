@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 librarian_fix_2026_12_19:
   date: 2026-12-19
   agent: librarian
@@ -120,6 +120,18 @@ librarian_fix_2026_12_19c:
       after: "The Discussion, second paragraph, repeats -1.36 and -.76. One secondary analysis gives a higher figure: d = -2.05 (95% CI -2.44 to -1.65) in a subset of 19 typical Cyberball studies. Typical means three players, 30 throws, a game shorter than five minutes, and only immediate measures of fundamental needs (Results, Secondary analyses, Homogeneity, first paragraph).\n"
     - before: "- The first measure and the last one were each open to moderation.\n"
       after: "- The first measure and the last one were each open to moderation. That is how the abstract and the Discussion, second paragraph, put it. The Results are less even: the pooled interaction was -0.46 (95% CI -0.64 to -0.28, k = 52) on the first measure, and on the last measure its intercept was -0.20 (95% CI -0.402 to 0.002, p = .052, k = 46), which reached significance only once three outliers were removed (Results, Primary analyses, Moderation of ostracism, Hypothesis 2, first two paragraphs).\n"
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4449005&retmode=xml (HTTP 200, 223,974 bytes)"
+    - "https://api.openalex.org/works/doi:10.1371/journal.pone.0127002 (HTTP 200): PLoS ONE 10(5) e0127002, not retracted"
+    - "https://api.openalex.org/works/doi:10.1111/j.1745-6924.2009.01158.x (HTTP 200): Gerber and Wheeler abstract, mood d -0.50 and self-esteem d -0.70"
+  checked:
+    - "Subset line added in librarian_fix_2026_12_19c checked at the Results: 19 homogeneous studies, I-squared 83%, d -2.05 [-2.44, -1.65], three players, 30 throws, under 5 minutes, immediate fundamental-needs measure. Matches."
+    - "Whole note rechecked: hypothesis 1, -1.36 [-1.54, -1.18], k 120; last-measure intercept -0.76 [-0.91, -0.61], k 95; 4.85 minutes; about -0.73 [-0.86, -0.59]; hypothesis 2, -0.46 [-0.64, -0.28], k 52; -0.20, p .052 [-0.402, 0.002], k 46; outliers removed -0.32, p .029; Discussion ranges; abstract d above 1.4 in size, N 11,869, tenuous."
+    - "This check clears the open items of review_2026_12_19h and review_2026_12_19i."
+    - "Own words: no 7-word run shared outside the title and a number string. evidence_type meta-analysis, access open: right."
 ---
 ## Thesis
 Being left out of a simple ball-tossing game hurts, the hurt is large, and it appears across many versions of the game and many kinds of people. The claim that the first reaction cannot be moderated is weaker than its authors proposed.

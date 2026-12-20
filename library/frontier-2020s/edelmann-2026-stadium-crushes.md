@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: dataset
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -55,6 +55,17 @@ librarian_fix_r6s:
   sweep_figures: "All figures the sweep gives for this paper were found."
   quote: "One quote, three words: the version label on the PDF."
   wording_check: "No run of 7 or more tokens shared with the PDF text or the abstract (script check on the body, quoted span removed, and on this block). The sentence on GDP and facility age had already been reworded by another librarian and passes."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://www.nature.com/articles/s41598-026-78422-4_reference.pdf (HTTP 200, 2,248,079 bytes, 20 pages)"
+    - "https://api.openalex.org/works/doi:10.1038/s41598-026-78422-4 (HTTP 200): abstract read, not retracted"
+  checked:
+    - "Checked at PDF page: p. 4 inclusion rule (at least one death, pure fire or structural failure excluded, two independent reports), 44 (65.7%) and 23 (34.3%) with a capacity proxy; p. 7 Y1 to Y3, 44 countries, 1,470 deaths, 4,672 injured; p. 10 adjusted severity 25.06 against 4.81, medians about 3.9 and 3.0; p. 14 sixth limitation (fatal events only); p. 16 data dictionary holds Date only, delayed gate opening inside the Blockage definition; p. 17 Figshare DOI; p. 19 reference 65."
+    - "Absence statement re-run: no hits for minutes, response time, time of day or warning. Holds."
+    - "Own words: no 7-word run shared outside the title and a quoted before-string. evidence_type dataset, access open: right."
+    - "Not opened: the Figshare deposit and the Heliyon paper behind reference 65."
 ---
 ## Thesis
 Fatal stadium crushes cluster in poorer countries, but national wealth and stadium age do not predict how deadly a crush is. Operational factors, such as conflict and blocked escape routes, were significant in some model specifications but not in all.

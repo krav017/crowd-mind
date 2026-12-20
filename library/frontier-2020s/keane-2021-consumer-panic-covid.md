@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -38,6 +38,17 @@ librarian_fix_r6s:
     - "Figure images (Figs 1 to 9) and the online appendix (MMC S1) not opened; statements about figures rest on the text and captions."
   sweep_figures: "All figures the sweep gives for this paper were found at the stated places. One detail added that the sweep does not give: section 2.1 prints 31 April and T = 122."
   wording_check: "No run of 7 or more tokens shared with the full text or its abstract (script check on the body and on this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7447232&retmode=xml (HTTP 200, 228,828 bytes)"
+    - "https://api.openalex.org/works/doi:10.1016/j.jeconom.2020.07.045 (HTTP 200): published 2020-08-25, not retracted; abstract field empty"
+    - "https://api.crossref.org/works/10.1016/j.jeconom.2020.07.045 (HTTP 429 on first try, HTTP 200 on retry): Journal of Econometrics 220(1) 86-105, January 2021"
+  checked:
+    - "Every Key-findings item read in the PMC full text: ten search terms in 23 languages, five panic terms; index scoring of schools, gatherings (over 500 or 50 to 500) and movement, half points, range 0 to 5, dated at announcement; model in section 3.4 with two lags, day-of-week dummies, WLS, N 54, T 119, and the paper's own April 31st and T 122 slip; average index 0.40 to 2.80 on 11 March; Fig. 5 country lists; UK peak before domestic restrictions and footnote 20; Australia 1.3 to 7.9; France 1.75 on 16 March; Italy peak 22 March; impulse responses 19%, 30% on day 2, 20% on 13 March, none on 1 April; 13% in the domestic-only model; Sims test 6.907 in Model 1; Table 3 Model 2 coefficients, standard errors and R-squared 0.404; cases 8% and 23%; fit half to two-thirds; footnote 21; section 4.6 robustness."
+    - "Own words: no 7-word run shared with the abstract or full text outside the title. evidence_type primary-study, access open (free copy at PMC), no independence_group: right."
+    - "Supplementary material (MMC S1) not opened; the note does not cite it."
 ---
 ## Thesis
 Panic buying in early 2020 tracked both the spread of the virus and government announcements, at home and abroad. Announced internal restrictions (school closures, bans on gatherings, limits on movement) set off short bursts of panic that faded within about a week to ten days. In several countries, the United Kingdom among them, panic peaked before the domestic announcements came.

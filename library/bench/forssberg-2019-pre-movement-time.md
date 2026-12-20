@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: dataset
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -46,6 +46,17 @@ librarian_fix_r6s:
     - "The paper gives no reason for 40 against 46 experiments, 1,954 against 1,949 cinema points, or the smaller n in Table 6."
   sweep_figures: "Table 3 values and the limitations paragraph found as the sweep describes. The three count mismatches are additions by this note, not sweep figures."
   wording_check: "No run of 7 or more tokens shared with the PDF text or the abstract (script check on the body and on this block). Three matches are left on purpose because they are data, not prose: the Swedish title of reference 28, the data-set web address, and the fitted parameter values from Figures 7 and 9."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://link.springer.com/content/pdf/10.1007/s10694-019-00881-1.pdf (HTTP 200, 1,403,585 bytes, 23 pages; printed p. 2491 is PDF page 1)"
+    - "https://api.openalex.org/works/doi:10.1007/s10694-019-00881-1 (HTTP 200): Fire Technology 55(6) 2491-2513, not retracted"
+  checked:
+    - "Table 3 (printed p. 2500): every row of observations and experiments matches; sums 2,486 and 46, and 1,949 and 30, recomputed; text says 40 experiments; footnote a on the staff message read. Table 6 (printed p. 2502): every mean, s.d., n, range and fitted distribution matches. Method (p. 2498) lists six occupancies. p. 2500: no cue but the alarm. p. 2507: people who left camera view were not counted. p. 2508: sitting back down seen in some cinema and university drills. p. 2509: two night-club drills, groups under 100 except cinemas, restaurant meals paid. p. 2511: Lund data deposit. Fig. 9 values 40.5 and 5.8."
+    - "PDF pages 13 to 15 hold 313, 344 and 528 characters (figures only) and were read by eye."
+    - "Own words: no 7-word run shared outside the title and a URL. evidence_type dataset (pooled re-analysis of drill video), access open: right."
+    - "Not opened: the Lund spreadsheet and reference 28; the note does not rest a number on either."
 ---
 ## Thesis
 The delay before people start to leave a building after an alarm is often the largest part of evacuation time. It is not one number: it follows a skewed distribution, with most people reacting within a short window and a long tail of people who linger.

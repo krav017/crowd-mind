@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,6 +44,15 @@ librarian_fix_r6s:
     - "Fig. 1 (distribution of response times) is an image and was not read; the note gives no response-time distribution."
   sweep_figures: "All figures the sweep gives for this paper were found at the stated tables."
   wording_check: "No run of 7 or more tokens shared with the full text or its abstract (script check on the body and on this block)."
+review_r6sign:
+  date: 2026-12-20
+  verdict: pass
+  opened:
+    - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=10620751&retmode=xml (HTTP 200, 109,944 bytes)"
+    - "https://api.openalex.org/works/doi:10.1016/j.ssci.2020.105121 (HTTP 200): Safety Science 136, 105121, four authors, not retracted"
+  checked:
+    - "Tables 1 to 3 and Appendix Tables 4 to 6 compared cell by cell with the note: all match. 54 plus 72 videos, 107 incidents; 83%, 12% and 5%; 78 of 126 with a timed response, 32 delayed; gamma 0.76; 20% subset double-coded, 91% agreement, kappa 0.81; communication codes and three limitations as stated; the Lovreglio comparison figures 0.68, 0.87, 1.68 and 27.97."
+    - "Own words: no 7-word run shared outside the title. The phrase fastest and most effective loosely restates the abstract and is acceptable as a paraphrase. evidence_type primary-study, access open: right."
 ---
 ## Thesis
 Video of real evacuations shows what people do that raises risk and which kinds of communication go with less of it. The behaviours coded are filming, running and slow response; the paper's advice is to back alarms with staff who direct people.
