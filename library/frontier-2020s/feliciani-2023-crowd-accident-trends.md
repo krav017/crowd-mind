@@ -60,6 +60,23 @@ librarian_fix_r6y:
       new_gist: "The only one of three wholly or mainly news-based lists with a public, openly licensed event file; Yang's list is mainly news, with 47 of 293 incidents from Wikipedia and a crowd-safety website."
       location: "What it changes in the map, third sentence (body line 89 before this fix)"
   wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
+review_r6sign3:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: fail
+  scope: "Sign of librarian_fix_r6y (What it changes in the map, third sentence). Public-file claim checked as unchanged."
+  opened:
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes, 17 pages; characters counted per page, last page blank): section 2.1, article pp. 2 to 3 (PDF pp. 3 to 4), read with line breaks removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ssci.2023.106174 (HTTP 200): abstract rebuilt (press and media reports, 1900 to 2019); is_retracted false."
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, none near-empty except the blank last page): p. 5 (inclusion rule II, every incident reported by a well-known news publisher in Chinese or English; Factiva chosen as the main data source) and p. 6 (sections 4.1 and 4.2) read with line breaks removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653 (HTTP 200): abstract rebuilt; Factiva named as the main data source, with supplemental Internet sources; is_retracted false."
+  checked:
+    - "What the paper says (p. 6): incidents found through Wikipedia and the crowd-safety website were filtered by the same inclusion rules, which require news reporting (rule II, p. 5); each disaster then had up to three news articles downloaded, and these articles are what was coded; 246 incidents were identified through the Factiva keyword search (47 of them solely from Chinese news) and 47 more were identified through the supplemental Internet sources; section 4.2 codes what those articles report. So the 246/47 split is about how incidents were found, not what they were coded from. All 293 are coded from news articles."
+    - "Feliciani's own process (article p. 2): the starting point was existing lists of crowd accidents, a Wikipedia page among them, plus books and reviews of soccer and Indian religious events; each accident was then checked and documented from sources, more than 800 in all, many of them internet pages (article p. 3). The note's Method gives press and media reports only (abstract level) and does not record the Wikipedia starting point."
+    - "Public-file claim unchanged and still true: Feliciani's Zenodo file is CC BY 4.0 (checked in review_r6sign); Yang's data are on request (Yang p. 14); the Hsieh note records no public file."
+    - "7-word check of the body and the r6y block against the abstract and the PDF: two runs, both inside the quoted Zenodo dataset title; allowed."
+  reasons:
+    - "What it changes in the map, third sentence: '(with [[hsieh-2009-human-stampedes-epidemiology]] and [[yang-2024-crowd-disaster-database]], whose 293 incidents include 47 from Wikipedia and a crowd-safety website)'. Misattributes Yang's data source: the 47 were found through those sites and coded from news articles (Yang p. 6). It also sets Yang apart for using Wikipedia when this list itself started from a Wikipedia page (article p. 2). Fix: drop the parenthesis on Yang's 47, or say Yang found 47 incidents through Wikipedia and a crowd-safety website and coded all from news; add to Method that the list started from existing lists, a Wikipedia page among them (section 2.1, article p. 2). Coordinate with the twins listed in the Yang note's review_r6sign3."
 ---
 ## Thesis
 Crowd accidents are frequent worldwide and can be counted. A press-based database for 1900 to 2019 shows where, when and at what kind of gathering they happen.

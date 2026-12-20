@@ -72,6 +72,21 @@ librarian_fix_r6y:
       new_gist: "Third independent database resting mainly on news; 246 of 293 incidents from the Factiva search, 47 from Wikipedia and a crowd-safety website."
       location: "What it changes in the map, first sentence (body line 103 before this fix)"
   wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
+review_r6sign3:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: fail
+  scope: "Sign of librarian_fix_r6y (What it changes in the map, first sentences)."
+  opened:
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, none near-empty except the blank last page): p. 5 (inclusion rule II, every incident reported by a well-known news publisher in Chinese or English; Factiva chosen as the main data source) and p. 6 (sections 4.1 and 4.2) read with line breaks removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653 (HTTP 200): abstract rebuilt; Factiva named as the main data source, with supplemental Internet sources; is_retracted false."
+  checked:
+    - "What the paper says (p. 6): incidents found through Wikipedia and the crowd-safety website were filtered by the same inclusion rules, which require news reporting (rule II, p. 5); each disaster then had up to three news articles downloaded, and these articles are what was coded; 246 incidents were identified through the Factiva keyword search (47 of them solely from Chinese news) and 47 more were identified through the supplemental Internet sources; section 4.2 codes what those articles report. So the 246/47 split is about how incidents were found, not what they were coded from. All 293 are coded from news articles."
+    - "7-word check of the body and the r6y block against the abstract and the full PDF text: no shared run."
+  reasons:
+    - "What it changes in the map, first two sentences: 'It is not wholly news-based: 246 of its 293 incidents came from the Factiva news search, and the other 47 from Wikipedia and a crowd-safety website (section 4.1, pp. 5 to 6).' False at the cited location. P. 6 says the 47 were identified through the supplemental sources, and every incident was then coded from up to three news articles; rule II (p. 5) requires news reporting. The old label, press-based, was right about the coded data. Fix: say the database is built from news articles; 246 incidents were found by the Factiva search and 47 through Wikipedia and a crowd-safety website, all of them coded from news (pp. 5 to 6). Drop 'It is not wholly news-based' and 'resting mainly on news'."
+    - "Method, Sources paragraph: 'the other 47 came from the supplementary sources' reads as data source. Paper verb is identified. Fix: 'were found through'."
+    - "The brief r6y premise (Yang wrongly called press-based) does not hold at pp. 5 to 6. Coordinate one wording with the twins: hsieh-2009 What it changes in the map, feliciani-2023 What it changes in the map, frontier/hypothesis-warning-to-stop-interval.md (What is already tested, Yang bullet; Why the claim is still open; Current grade), frontier/frontier-crowd-safety-and-dynamics.md (Shown 4), methods/forecasting.md (section 2, crowd-accident bullet), methods/fieldwork.md (section 6, database paragraph), ledger/claims/crowd-crushes-come-from-density-not-panic.md (the after-string of its Yang edit)."
 ---
 ## Thesis
 Crowd disasters fall into a small number of recurring types, each a combination of setting and crowd-movement features. Knowing the type tells an organiser which causes to target.

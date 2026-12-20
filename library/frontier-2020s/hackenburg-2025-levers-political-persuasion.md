@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -130,6 +130,19 @@ librarian_fix_r6y:
       new_gist: "The 76,977 are 42,357 people by Prolific ID, so some took part in more than one study; how many joined two or three is not stated."
       location: "Method, Design, first bullet (body line 130 before this fix)"
   wording_check: "New sentence written in own words; no 7-word run shared with p. 30."
+review_r6sign3:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: minor
+  scope: "Sign of librarian_fix_r6y (Method, Design, first bullet: 42,357 people by Prolific ID; repeat participation marked as inference; no count of people in two or three studies)."
+  opened:
+    - "https://researchonline.lse.ac.uk/id/eprint/130605/1/combined_file_002_.pdf (HTTP 200, 4,322,336 bytes, 139 PDF pages). Characters counted per page; the four near-empty pages (38, 47, 89, 108) read by eye: a section title, the study dates, two figure captions. PDF p. 30 read: 76,977 participants with non-missing outcomes (29,560; 27,605; 19,812) and 42,357 unique individuals who took part in at least one of the three studies, by Prolific account IDs."
+    - "https://api.openalex.org/works/doi:10.1126/science.aea3884 (HTTP 200): abstract rebuilt; is_retracted false; N = 76,977 in the abstract."
+  checked:
+    - "Inference holds: 42,357 unique people against at least 76,977 participations means some joined more than one study. The text gives no count of people in two or in all three studies: whole PDF searched with line breaks removed, then with spaces and hyphens removed (terms in the body's searched list). Hits for two studies (p. 30, the previous two studies) and both studies (p. 33, studies 1 and 3) are about design."
+    - "7-word check of the body and the r6y block against the OpenAlex abstract and the full PDF text: no shared run."
+  fixes:
+    - "Narrowed: 'The 76,977 are 42,357 different people' equated the two counts; p. 30 gives 42,357 as unique individuals in at least one study, not as the head count behind the 76,977 with an outcome. Reworded to the paper's scope. Absence statement now ends in a searched list."
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.
@@ -138,7 +151,7 @@ What makes a conversational model persuasive is how it is trained and prompted, 
 Three online survey experiments, N = 76,977 participants with a recorded outcome (study 1: 29,560; study 2: 27,605; study 3: 19,812). The team deployed 19 language models, some post-trained specifically to persuade, on 707 political issues. They then fact-checked 466,769 claims the models made. The abstract was read at Crossref on 2026-12-13. The full text was read on 2026-12-19 in two places: arXiv v1 (HTML, no page numbers) and the accepted manuscript at LSE Research Online (139 PDF pages, Supplementary Materials included). Page numbers below are PDF pages of the accepted manuscript.
 
 Design (Methods; PDF pp. 30, 33):
-- Participants were UK adults recruited through Prolific. The studies ran from 4 December 2024 to 12 May 2025. The 76,977 are 42,357 different people, counted by Prolific account ID (PDF p. 30). So some people took part in more than one study (this note's inference from the two counts); the text does not say how many took part in two or in all three.
+- Participants were UK adults recruited through Prolific. The studies ran from 4 December 2024 to 12 May 2025. Against the 76,977 participants with an outcome, the paper counts 42,357 unique individuals who took part in at least one of the three studies, by Prolific account ID (PDF p. 30). So some people took part in more than one study (this note's inference from the two counts); the text does not say how many took part in two or in all three (searched 2026-12-20: all 139 PDF pages as text with line breaks, then spaces and hyphens, removed, for unique individual, unique participant, more than one study, multiple studies, two studies, both studies, all three studies, took part in, overlap, repeat participation, returning, previously participated; the only overlap figure is the p. 30 count; 'two studies' (p. 30) and 'both studies' (p. 33) concern study design, not repeat participants).
 - Each person got one political issue and rated it on three items, each on a 0-100 scale. They then talked with a model told to argue for a set position, or read a 200-word message a model had written (studies 1 and 3 only; PDF p. 5), or were in a control group with no persuasive conversation. A conversation ran from 2 to 10 turns (Results, PDF p. 4).
 - The same three items were asked again straight after the treatment. This immediate rating is the main outcome. A debrief followed in the same session.
 - Persuasion is the gap in mean post-treatment attitude between a treatment group and the control group, adjusted for the rating before treatment.

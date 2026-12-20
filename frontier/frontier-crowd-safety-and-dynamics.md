@@ -130,6 +130,22 @@ recheck_r6:
     - "Shown 4: the touched absence 'Neither records a clock time' now ends in a searched record (both notes' Method, Key findings and What it changes in the map)."
   twins:
     - "frontier/review.md line 588 (staff guidance at abstract level) and line 586 (databases without the injury-only point): T-R."
+recheck_r6y:
+  date: 2026-12-20
+  auditor: skeptic
+  verdict: fail
+  scope: "Skeptic recheck of theorist_fix_r6y (Shown 4, databases sentence) and of how Hsieh, Feliciani, Yang and Vanumu are described there against their notes."
+  opened:
+    - "Yang paper, pp. 5 to 6 (KIT PDF, HTTP 200, 5,574,416 bytes, re-read with line breaks removed): rule II requires every incident to be reported by a well-known news publisher; incidents found through Wikipedia and the crowd-safety website passed the same rules; up to three news articles per disaster were the data source; 246 incidents were identified through the Factiva search and 47 through the supplemental Internet sources; section 4.2 codes the news articles. The 246/47 split is how incidents were found. All 293 are coded from news. The abstract (OpenAlex, HTTP 200) names Factiva the main data source with supplemental Internet sources."
+    - "Feliciani paper, section 2.1, article p. 2 (TU/e PDF, HTTP 200, 6,159,703 bytes): the list started from existing lists, a Wikipedia page among them, plus books and reviews; more than 800 sources, many internet pages (article p. 3)."
+    - "Hsieh abstract, https://api.openalex.org/works/doi:10.1097/dmp.0b013e3181c5b4ba (HTTP 200): a LexisNexis search, then searches of Internet-based English-language news agencies."
+    - "Notes: hsieh-2009-human-stampedes-epidemiology (Method), feliciani-2023-crowd-accident-trends (Thesis, Method), yang-2024-crowd-disaster-database (Method, Sources), vanumu-2020-human-stampedes-overview (Method: reports, journal papers and web searches; status verified)."
+  checked:
+    - "Hsieh 'from news and media searches': matches the note and the abstract. Vanumu 'from reports, journal papers and web searches': matches its note (verified). Feliciani 'from news and media searches': matches its note's Method and the abstract (press and media reports); the note does not record that the list started from existing lists including a Wikipedia page (article p. 2), which is now a librarian request on that note. Counts 215, 137 and 293 match the notes. 'All built from news archives and other secondary reports' holds for all four."
+    - "7-word check of the body and the r6y block against the Yang, Feliciani and Hsieh abstracts and the Yang and Feliciani full texts: no shared run."
+  reasons:
+    - "Shown 4: 'Yang's mostly from a news archive search, with Wikipedia and a crowd-safety website supplying 47 of its 293 events (its note, Method, pp. 5 to 6)'. The sites supplied the discovery of 47 events, not their data: every event was coded from news articles and had to be reported by a news publisher (Yang pp. 5 to 6). Set beside 'Hsieh's and Feliciani's from news and media searches', it implies Yang is less news-based than Feliciani, which also began from a Wikipedia page. Fix: put Yang with Hsieh and Feliciani as built from news reports, or say Yang found 47 events through Wikipedia and a crowd-safety website and coded all 293 from news."
+    - "The recheck_r6 line 'every linked library note verified: true and status verified' no longer holds: hsieh-2009, feliciani-2023 and yang-2024 are draft (review_r6sign3, fail). This file cannot be verified until they are re-signed."
 ---
 
 Scope: crowd physics, crushes, density sensing, evacuation, safety engineering and crowd policing since 2020. Cards used: [[crowd-crush]] (contested), [[crowd-density-and-flow]] (contested), [[crowd-safety-engineering]] (contested), [[panic-myth]] (contested), [[collective-resilience]] (contested), [[policing-legitimacy]] (contested), [[riot-escalation]] (contested), [[elaborated-social-identity-model]] (contested), [[agent-based-models]] (contested), [[bystander-intervention]] (contested). Ledger claims: [[dense-crowds-move-collectively-without-intent]] (solid), [[crowd-crushes-come-from-density-not-panic]] (contested), [[mass-panic-in-disasters-is-rare]] (contested), [[indiscriminate-policing-escalates-crowd-conflict]] (contested). Cases: [[itaewon-crush-2022]], [[astroworld-2021]], [[love-parade-2010]].

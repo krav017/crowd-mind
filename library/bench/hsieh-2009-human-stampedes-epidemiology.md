@@ -47,6 +47,22 @@ librarian_fix_r6y:
       new_gist: "One of three databases that rest wholly or mainly on news; Yang 2024 is mainly news (246 of 293 incidents), with 47 from Wikipedia and a crowd-safety website."
       location: "What it changes in the map, last sentence (body line 58 before this fix)"
   wording_check: "New text written in own words; numbers only from the Yang note's Sources paragraph."
+review_r6sign3:
+  date: 2026-12-20
+  reviewer: skeptic
+  verdict: fail
+  scope: "Sign of librarian_fix_r6y (What it changes in the map, last sentences)."
+  opened:
+    - "https://api.openalex.org/works/doi:10.1097/dmp.0b013e3181c5b4ba (HTTP 200): abstract rebuilt; is_retracted false. Hsieh's own source description: a LexisNexis search followed by sequential searches of several Internet-based English-language news agencies (Methods); the Objective says news reports and the Internet are the needed sources. The note's Method (LexisNexis, then English-language news sites) matches. Full text paywalled, not opened."
+    - "https://publikationen.bibliothek.kit.edu/1000172908/154187255 (HTTP 200, 5,574,416 bytes, 15 pages; characters counted per page, none near-empty except the blank last page): p. 5 (inclusion rule II, every incident reported by a well-known news publisher in Chinese or English; Factiva chosen as the main data source) and p. 6 (sections 4.1 and 4.2) read with line breaks removed."
+    - "https://api.openalex.org/works/doi:10.1016/j.ijdrr.2024.104653 (HTTP 200): abstract rebuilt; Factiva named as the main data source, with supplemental Internet sources; is_retracted false."
+    - "https://pure.tue.nl/ws/files/297287670/1_s2.0_S0925753523001169_main.pdf (HTTP 200, 6,159,703 bytes): section 2.1, article p. 2 (PDF p. 3): the list started from existing lists of crowd accidents, a Wikipedia page among them, plus books and reviews; details were then sought from more than 800 sources, many of them internet pages (article p. 3)."
+  checked:
+    - "What the paper says (p. 6): incidents found through Wikipedia and the crowd-safety website were filtered by the same inclusion rules, which require news reporting (rule II, p. 5); each disaster then had up to three news articles downloaded, and these articles are what was coded; 246 incidents were identified through the Factiva keyword search (47 of them solely from Chinese news) and 47 more were identified through the supplemental Internet sources; section 4.2 codes what those articles report. So the 246/47 split is about how incidents were found, not what they were coded from. All 293 are coded from news articles."
+    - "'Rest wholly or mainly on news' is true of all three. Hsieh described as news-based: matches its abstract."
+    - "7-word check of the body and the r6y block against the Hsieh and Yang abstracts and the Yang PDF: no shared run."
+  reasons:
+    - "What it changes in the map, last two sentences: 'This one and [[feliciani-2023-crowd-accident-trends]] are drawn from news reports; [[yang-2024-crowd-disaster-database]] took 246 of its 293 incidents from a news archive and 47 from Wikipedia and a crowd-safety website.' The contrast is not in the sources. Yang coded all 293 from news articles and found 47 through the websites (Yang p. 6); Feliciani also started from existing lists including a Wikipedia page (Feliciani article p. 2). Fix: describe all three as built from news reports, or, if the split is kept, say Yang found 47 incidents through Wikipedia and a crowd-safety website and coded every incident from news articles. Coordinate with the twins listed in the Yang note's review_r6sign3."
 ---
 ## Thesis
 Deadly crowd incidents can be studied like a disease: counted from news sources and regressed on setting. Place and setting predict the death toll.
