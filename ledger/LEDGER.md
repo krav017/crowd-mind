@@ -34,7 +34,7 @@
 | [[exchange-after-first-estimates-helps]] | On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average | contested | 4 | 3 | verified | 2026-12-20 |
 | [[fake-news-exposure-is-concentrated]] | Exposure to and sharing of fake news is concentrated in a small share of users | contested | 8 | 1 | verified | 2026-12-13 |
 | [[false-news-spreads-faster-than-true]] | False news spreads farther and faster than true news | contested | 1 | 4 | verified | 2026-12-13 |
-| [[forecasting-skill-is-real-and-trainable]] | Some people forecast world events with consistent, trainable accuracy | contested | 6 | 1 | verified | 2026-12-13 |
+| [[forecasting-skill-is-real-and-trainable]] | Some people forecast world events with consistent, trainable accuracy | contested | 6 | 1 | draft | 2026-12-20 |
 | [[group-polarization-in-deliberation]] | Like-minded groups move to more extreme positions after discussion | contested | 3 | 3 | verified | 2026-12-13 |
 | [[groupthink-causes-fiascos]] | Cohesive groups fall into groupthink and this causes policy fiascos | contested | 2 | 5 | verified | 2026-12-13 |
 | [[identity-leadership]] | Leaders gain influence by being seen as prototypical of the group and advancing its interests | contested | 4 | 0 | verified | 2026-12-13 |
@@ -61,7 +61,7 @@
 | [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | verified | 2026-12-14 |
 | [[social-proof-messaging-effects]] | Social-proof messages reliably shift behaviour | contested | 7 | 4 | verified | 2026-12-13 |
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 1 | verified | 2026-12-13 |
-| [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-13 |
+| [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | draft | 2026-12-20 |
 | [[unstructured-like-minded-talk-polarizes]] | Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules | contested | 3 | 1 | verified | 2026-12-13 |
 | [[us-elite-outparty-posts-draw-more-engagement]] | Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises | contested | 3 | 3 | verified | 2026-12-20 |
 | [[weak-ties-carry-novel-opportunities]] | Weak ties deliver more novel information and job opportunities than strong ties | contested | 3 | 4 | verified | 2026-12-13 |
