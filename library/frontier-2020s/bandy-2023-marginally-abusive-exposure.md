@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: twitter-timelines-holdback
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -36,6 +36,7 @@ redteam_round2:
     - "evidence_type primary-study is right (randomized platform holdback, not preregistered). OpenAlex citing works (10) and letter, erratum and retraction filters: no critique, comment or replication."
   fixes:
     - "Method, RQ1 data: 'account with at least one impression on an English' shared a 7-word run with the full text (p. 27); reworded. No 7-word run with the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 
@@ -48,7 +49,7 @@ Insults and targeted cursing that break no platform rule ("marginally abusive" c
 - An impression counts when at least half of a tweet is on screen for at least 0.5 seconds (Methods, Data, p. 26).
 - Classifier: a BERT model fine-tuned on human-labelled tweets, the same model used in an earlier Twitter prompt-before-posting study (Methods, p. 26). Only English-language tweets are scored. Categories include calls to cost someone their job, targeted cursing, and claims of mental or moral inferiority (Table 1, p. 26).
 - Classifier validation on a disjoint set of 56,003 tweets from February 2022, each labelled by five annotators: 98% overall accuracy, but precision 52% and recall 25% (Methods, p. 26). On a 65,711-tweet November 2021 subset, 75% of flagged tweets were called toxic by at least one annotator (p. 26).
-- RQ1 data (descriptive): all accounts that registered one or more impressions of English tweets in November 2021, over 200 million accounts and 188 billion impressions (Table 2 and Data, pp. 26-27).
+- RQ1 data (descriptive): all accounts that registered one or more impressions of English tweets in November 2021: 188 billion impressions spread over more than 200 million accounts (Table 2 and Data, pp. 26-27).
 - RQ2 data (experimental): Twitter's long-running "timelines quality holdback". A random set of accounts is kept on a reverse-chronological feed. In November 2021 this held 630,000 reverse-chronological accounts (842 million impressions) and 13 million ranked accounts (24 billion impressions) (Table 2 and Data, p. 27). This is the same experiment used by [[huszar-2022-algorithmic-amplification-politics]].
 - The reverse-chronological arm sees only followed accounts and their retweets. The ranked arm adds out-of-network "recommended" tweets and includes some models meant to demote marginal content, mainly from out-of-network accounts (Data, p. 27). Randomization is per account, and ranked users may switch to chronological, which the authors say is rare (p. 27).
 - Metrics: marginal impression rate (marginal English impressions divided by all English impressions), volume, Gini coefficient and top 1% share. Confidence intervals by bootstrap, 1,000 iterations, 99% level (Metrics, p. 27; figure captions, pp. 28-29).

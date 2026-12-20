@@ -14,24 +14,25 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "the Barber, Huang, Jorion, Odean and Schwarz 2024 validation study was opened and its error rates recorded"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Retail buying and selling can be identified from public US trade data, and stocks that retail investors buy on balance outperform those they sell over the next week.
 
 ## Method
-The authors propose a simple way to flag marketable retail purchases and sales in recent, publicly available US equity transactions data. They then test whether the resulting retail order imbalance predicts stock returns and decompose the predictive power into candidate sources. Record and abstract opened via OpenAlex. Sample period is not in the abstract.
+The authors propose a simple way to flag marketable retail purchases and sales in US equity transactions data that are recent and open to the public. They then test whether the resulting retail order imbalance predicts stock returns and decompose the predictive power into candidate sources. Record and abstract opened via OpenAlex. Sample period is not in the abstract.
 
 ## Key findings
-- Stocks with net retail buying outperformed stocks with net retail selling by about 10 basis points over the following week.
+- Over the following week, stocks with net retail buying outperformed stocks with net retail selling by about 10 basis points.
 - Less than half of that predictive power comes from persistence in order flow.
 - The remainder is not explained by contrarian trading, used as a proxy for liquidity provision, or by public news sentiment.
 - The authors call the evidence that retail orders hold private firm-level information suggestive only.

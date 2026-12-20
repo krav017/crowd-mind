@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref (10.1093/restud/rdag014). More than 10,000 households and 100 experts are in the published abstract. The news-consumption experiment is in the working-paper abstract (SSRN 4506321, read on Semantic Scholar), which reports more than 8,000 households. Zenodo DOI confirmed on DataCite."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The stories households tell to explain inflation can be measured directly, and those stories change what households expect. This gives narrative economics a causal test at the level of individual beliefs.
@@ -33,7 +34,7 @@ Surveys during the recent inflation surge, with more than 10,000 United States h
 ## Key findings
 - Household narratives vary widely and are coarser than expert narratives.
 - Households stress supply-side causes more than demand-side causes, and often give politically charged explanations.
-- Narratives shape how households form inflation expectations and how they read new information, as shown by experiments.
+- Experiments show that narratives shape two things: the way households arrive at their inflation expectations, and the way they read new information.
 - The 2022 working-paper abstract adds that an experiment varying news consumption shows the media to be an important source of narratives.
 - Effect sizes were not read on an opened page. Not verified.
 

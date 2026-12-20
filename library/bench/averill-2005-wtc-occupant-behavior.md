@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: nist-wtc-investigation
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
     - "Skeptic addition: many WTC 2 survivors cited the 9:00 a.m. announcement as a constraint. This is counter-evidence to 'the message lost' and is now in the note."
     - "The thesis line 'delay, not flight' is the librarian's reading; the report documents delay and does not rank it against flight."
     - "2026-12-13 skeptic check of the librarian addition (two-key): nvlpubs PDF re-opened at printed pp. 94-95, 98, 105, 109-110, 115-117, 148, 168, with section numbers checked against the contents list. The 86% to 91% range and its footnote (plus or minus 5 points), table 6-14 (n=363; 26, 21, 17, 11%), table 8-1 (87% begun, 41% out), 8 of 66 staying (five leaders or wardens), the 9:00 and 9:02 announcements, the concourse route with escalators off and the human chain toward Borders, and the section 11.4 conclusion all traced. One mechanical fix: the statement that remaining WTC 1 evacuees had to leave outdoors is on p. 117, not p. 115; locator corrected. Verdict: pass with one fix."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Most occupants below the impact floors got out of the towers. Delay, not flight, was the behavioural problem.
@@ -38,7 +39,7 @@ The federal investigation's evacuation study. Sources: 803 telephone interviews 
 Numbers were read in the abstract and executive summary of the opened PDF (a scan; digits checked against context).
 - About 8,900 people were in WTC 1 and 8,540 in WTC 2 at 8:46:30 a.m. Of roughly 17,400 occupants, 2,146 to 2,163 died.
 - WTC 2 fell at 9:58:59 a.m., WTC 1 at 10:28:22 a.m.
-- Nobody above floor 91 of WTC 1 escaped. Median time to start leaving WTC 1 was 3 minutes from the ground floor to floor 76 and 5 minutes on floors 77 to 91.
+- Nobody above floor 91 of WTC 1 escaped. Median time to start leaving WTC 1 was 3 minutes for people between the ground floor and floor 76, and 5 minutes on floors 77 to 91.
 - Over 90% of WTC 2 survivors began leaving in the 16 minutes before their tower was hit, despite an announcement near 9:00 a.m. telling people to return to their offices.
 - Delay was predicted by floor, by environmental cues and by seeking more information, which the report calls milling.
 - Help from co-workers and responders, and glow-in-the-dark stair markings, were the aids named most often.

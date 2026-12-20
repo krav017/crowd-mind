@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "platform-employee statement tied to the affiliations on the opened OpenAlex record"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The future of a reshare cascade is not hopelessly random. Once part of a cascade has been observed, its further growth can be predicted well.
 
 ## Method
-A prediction framework applied to a large sample of photo reshare cascades on Facebook. The task is framed as: given the first reshares, will the cascade keep growing? Feature groups cover content, the original poster, timing and tree structure. The authors also compare separate cascades of the same photo. Record and abstract opened on OpenAlex. The abstract gives no sample size or accuracy figure.
+A prediction framework applied to Facebook photos: a large sample of the reshare cascades they produced. The task is framed as: given the first reshares, will the cascade keep growing? Feature groups cover content, the original poster, timing and tree structure. The authors also compare separate cascades of the same photo. Record and abstract opened on OpenAlex. The abstract gives no sample size or accuracy figure.
 
 ## Key findings
 - Prediction of continued growth performs strongly.

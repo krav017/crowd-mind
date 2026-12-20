@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: haslam-reicher
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "re-fetched the OpenAlex record: four studies, three preregistered, Study 3 non-replication and the Study 4 pattern match the abstract"
     - "added the missing Study 4 rating and an unread 2026 lead from another team"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 If people follow harmful instructions because they identify with science, they should follow further when the study looks more like real science. The paper tests this prediction of the engaged followership model.
@@ -32,7 +33,7 @@ If people follow harmful instructions because they identify with science, they s
 Four studies, three of them preregistered. In Studies 1 to 3, participants were told the work advanced either a hard science (neuroscience) or a soft science (social science). They then did an online analogue of the Milgram task. The outcome was the number of trials completed. Study 4 was cross-sectional. The abstract gives no sample sizes. First published online in November 2022; the print issue is dated 2023. Abstract read on OpenAlex.
 
 ## Key findings
-- Studies 1 and 2: people in the neuroscience condition completed more trials than people in the social science condition.
+- Studies 1 and 2: more trials were completed by people assigned to the neuroscience condition than by those assigned to the social science condition.
 - Study 3 did not reproduce the effect. The authors suggest the timing, late 2020, when social science was prominent in the COVID-19 response.
 - Study 4: people who saw the study as more typical of science rated it more worthwhile, felt they made a wider contribution, disliked the task less, felt happier to have taken part and trusted the researchers more. These ratings indirectly predicted more followership.
 

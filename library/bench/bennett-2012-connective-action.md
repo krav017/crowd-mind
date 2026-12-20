@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice. OpenAlex marks it open access."
     - "evidence_type theory is honest: a typology from cases. No numbers. Main limit (Tufekci 2017) and the Boulianne syntheses are linked. Wording is not close to the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Large protests of the early 2010s, such as the Arab Spring, the indignados in Spain and Occupy Wall Street, do not all run on the classic logic of collective action. Some run on a second logic, which the authors call connective action: people share personalized content across media networks, and the communication itself does the organizing.
 
 ## Method
-A theoretical article that draws on recent protest cases as illustrations. It contrasts two logics and builds three ideal types of large-scale action network. No new quantitative data. Abstract read on OpenAlex. Full text not read.
+A theoretical article that draws on recent protest cases as illustrations. It contrasts two logics and builds a typology of large-scale action networks made of three ideal types. No new quantitative data. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - Collective action logic depends on high organizational resources and on forming a collective identity. Adding digital media to it does not change its core dynamics.

@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Significance tests and correlations are poorly suited to huge, noisy social media datasets. Applied to moral contagion, stricter checks show the model predicts sharing no better than a nonsense alternative.
@@ -27,7 +28,7 @@ Re-analysis and critique. The authors probe the finding of [[brady-2017-moral-co
 
 ## Key findings
 - The moral contagion model performed no better than the XYZ contagion model.
-- The authors conclude that purely correlational evidence from large observational datasets carries serious risks.
+- The authors conclude that serious risks attach to evidence that is purely correlational and drawn from large observational datasets.
 - They frame the case as a warning for psychology's wider turn to big data.
 - The abstract gives no numerical estimates.
 

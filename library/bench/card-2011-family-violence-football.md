@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,18 +25,19 @@ review:
     - "OpenAlex record and abstract re-fetched: QJE 126(1), 103-143, two authors, not retracted. Upset loss defined as favoured by four or more points, 10% rise, null for close losses and upset wins, end-of-game window, no halftime updating: all match."
     - "Fix: added Kirby, Francis and O'Flaherty 2013 as a second non-US study that does not show a loss-only pattern (abstract opened)."
     - "Single quasi-experiment with one direct challenge on mechanism: supports contested at best."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A sports result is an emotional shock delivered to a whole city at once. When the shock is a loss the fans did not expect, some of them turn violent at home. The harm of sport crowds is not confined to the stadium.
 
 ## Method
-Archival quasi-experiment. Police reports of violent incidents on Sundays in the professional American football season are matched to the local team's result. The pregame betting point spread measures what fans expected, so a result can be classed as expected or as an upset. Models control for the spread and for the size of the local television audience. Abstract read on OpenAlex. The number of incidents and police agencies is not stated there.
+Archival quasi-experiment. Violent incidents that police reported on Sundays in the professional American football season are matched to the local team's result. The pregame betting point spread measures what fans expected, so a result can be classed as expected or as an upset. Models control for the spread and for the size of the local television audience. Abstract read on OpenAlex. The number of incidents and police agencies is not stated there.
 
 ## Key findings
 - An upset loss, a defeat when the home team was favoured by four or more points, raised at-home violence by men against wives and girlfriends by about 10%.
 - A loss in a game expected to be close had a small, non-significant effect.
 - An upset win did little. Losses hurt more than wins help.
-- The rise sat in a narrow window near the end of the game and was larger for more important games.
+- The rise was larger for more important games, and it sat in a narrow time window close to the game's end.
 - The halftime score did not reset expectations.
 
 ## Replication and critique

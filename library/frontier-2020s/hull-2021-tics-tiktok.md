@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The authors conclude that social media may contribute to the spread"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The authors conclude that social media may play a part in"
 review_wording_r6:
   date: 2026-12-19

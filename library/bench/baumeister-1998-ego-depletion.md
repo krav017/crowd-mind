@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Choice, self-control and active effort draw on one shared inner supply. Using it on one task leaves less for the next task.
@@ -31,8 +32,8 @@ Choice, self-control and active effort draw on one shared inner supply. Using it
 Four laboratory experiments, as described in the abstract read via OpenAlex. Each used two tasks in a row: a first task that did or did not demand self-control or choice, then a second task that measured persistence, performance or passivity. The abstract gives no sample sizes.
 
 ## Key findings
-- Experiment 1: people who made themselves eat radishes while chocolates sat in view gave up sooner on unsolvable puzzles than people who had not resisted food.
-- Experiment 2: making a meaningful personal choice also cut later persistence.
+- Experiment 1: faced with unsolvable puzzles, people who made themselves eat radishes while chocolates sat in view gave up sooner than those who had not resisted food.
+- Experiment 2: later persistence also fell after people made a personal choice that was meaningful.
 - Experiment 3: suppressing emotion was followed by worse anagram performance.
 - Experiment 4: a demanding first task made people more passive afterwards.
 - Effect sizes and sample sizes: not verified.

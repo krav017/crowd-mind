@@ -22,7 +22,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Participants watched a video on a shared screen together with pre-recorded partners,"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Participants watched a video together with pre-recorded partners on a shared screen,"
 review_wording_r6:
   date: 2026-12-19

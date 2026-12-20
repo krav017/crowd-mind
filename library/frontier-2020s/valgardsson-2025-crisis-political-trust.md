@@ -22,7 +22,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Trust in implementing institutions has been stable or rising."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- For implementing institutions, trust has been stable or rising."
 review_wording_r6:
   date: 2026-12-19
@@ -35,7 +35,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "It combines 3,377 surveys run by 50 projects in 143 countries between 1958 and 2019."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "It combines 3,377 surveys from 50 survey projects. They cover 143 countries and the years 1958 to 2019."
 review_r6sign:
   date: 2026-12-20

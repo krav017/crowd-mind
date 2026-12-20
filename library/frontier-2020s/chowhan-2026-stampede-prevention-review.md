@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -41,6 +41,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 No single measure prevents deaths in dense crowds. The authors argue that layered measures (layout, entry control, monitoring, trained staff, public messages) work better together than alone. They also say the evidence for any of this is thin and mostly comes from simulations and case descriptions.
@@ -52,7 +53,7 @@ Sources opened on 2026-12-13. Record and abstract: Crossref (above), Public Heal
 
 ## Key findings
 - Flow of records (Results, Study Selection, pp. 4-5): 833 records, 815 after duplicates, 391 reports sought. 366 of those 391 were not retrieved, mostly for lack of full text (178) or no reply from authors (95). 25 were assessed and 13 included.
-- The 13 studies (p. 5): 10 from Asia and the Middle East, 2 from the US, 1 from the UK. Three simulation studies, two experimental or quasi-experimental, three retrospective observational analyses or reviews, five descriptive case studies or field evaluations. No randomized trials.
+- The 13 studies (p. 5): 10 from Asia and the Middle East, 2 from the US, 1 from the UK. Five were descriptive case studies or evaluations in the field, three were simulation studies, two were experimental or quasi-experimental, and three were retrospective observational analyses or reviews. No randomized trials.
 - Quality (p. 5): 3 high, 4 moderate, 6 low. Under ROBINS-I, 1 of 7 was at low risk of bias, 2 moderate, 4 serious (p. 7).
 - Outcomes were mostly proxies: crowd density, evacuation time, near misses. Injury rates or actual stampedes were reported in a minority of studies (p. 5).
 - Combined measures were linked to better crowd-flow indicators in most studies. Simulation studies gave 30% to 40% lower peak density and 20% to 35% shorter bottleneck duration under optimized management (Results of Narrative Synthesis, pp. 7-8). These are model outputs, not field measurements.

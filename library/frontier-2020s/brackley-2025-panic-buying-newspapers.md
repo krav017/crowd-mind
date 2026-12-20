@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "skeptic check (work run 2026-12-14 UTC): Crossref record and the PLOS article XML opened. Every figure matches the text: 788 hits, 209 articles; 179 found online (85%), 125 with photos; Mirror 35%, Mail 19%, Sun 19%, Independent 12%, Guardian 11%, Metro 3%; left-leaning 46%; 96% March-April, 82% March; 18 to 21 March, 62 articles, against 16 to 22 March in the abstract; 89% sensational (Independent 84%, Mirror 88%); 68% negative, 2% positive, 20% mixed, 9% neutral; empty shelves 64%, queues 40%, 91% of empty-shelf images in popular and mid-market titles; industry 62%, experts 30%, political 27%; themes 88%, 79%, 74%, 72%, 70%, 41%; pleas 46%, no-shortage 27%, stockpile advice 7% (Sun 10 March, Mail 13 March 2020), contradictory advice 7%; one coder, no intercoder reliability; no firm conclusion on media effects. Shared 7-word runs are theme labels with figures and the affiliation only. No retraction; two citing works, no critique."
     - "Skeptic check 2026-12-13 (work run 2026-12-14 UTC). Crossref record and OpenAlex abstract re-opened (not retracted); full text re-read from the PLOS article XML. Checked at their locations: 788 hits to 209 articles, 1 March to 31 July 2020 (Reporting trends); Table 3 counts 73, 40, 39, 25, 24 and shares 35%, 19%, 19%, 12%, 11%; left-leaning 46%; 96% in March and April, 82% in March; peak 18-21 March with 62 articles in the results against 16-22 March in the abstract; spikes tied to statements by Vallance, Hancock and Eustice and other events (Fig. 2 text); 179 articles (85%) found online, 125 with relevant photos; empty shelves 64%; 89% sensational, 68% negative; industry voices 62%, political 27%; tensions 46%, 27%, 7%, 7%; Sun stockpile checklist 10 March 2020 and Daily Mail guide 13 March 2020; one coder, no intercoder reliability; authors cannot draw firm conclusions on media effects (Limitations). Wording is the note's own; no 7-word run shared with the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 English newspapers in spring 2020 covered panic buying in a sensational and mostly negative way and illustrated it heavily with empty shelves. Supermarkets, not government, were the main voice, and the coverage sent mixed messages. The authors argue this may have fed public anxiety, but their design cannot show effects on behaviour.
@@ -42,7 +43,7 @@ Record confirmed at Crossref (PLOS ONE, volume 20, e0315142, published 12 Februa
 - **Tone (section Sentiment analysis and sensationalism).** 89% of articles used sensational language, at similar rates in quality and popular titles (Independent 84%, Daily Mirror 88%). 68% were negative, 2% positive, 20% mixed, 9% neutral.
 - **Images (section Imagery trends).** Empty shelves in 64% and queues in 40% of the image subset; 91% of empty-shelf images were in popular and mid-market titles.
 - **Voices (section Stakeholder voices).** Industry sources in 62% of articles, experts 30%, political sources 27%, consumers over a third.
-- **Themes (section Thematic analysis).** Supermarkets 88%, food supply or access 79%, food policy 74%, individual behaviour 72%, socio-economic impacts 70%, drivers of panic buying 41%.
+- **Themes (section Thematic analysis).** 88% supermarkets, 79% food supply or access, 74% food policy, 72% individual behaviour, 70% socio-economic impacts, 41% drivers of panic buying.
 - **Contradictions (section Tensions and contradictions).** 46% of articles carried pleas to stop panic buying; 27% said there was no food shortage, often beside empty-shelf photos. 7% advised readers what to stockpile: the Sun ran a stockpile checklist on 10 March 2020 and the Daily Mail a stockpiling guide on 13 March 2020. The same papers later blamed stockpilers. 7% reported contradictory government advice, including a Public Health England suggestion to hold two weeks of food.
 
 ## Replication and critique

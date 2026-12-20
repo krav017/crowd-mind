@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: us-confidence-surveys
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: added the military exception for Democrats, the accountability explanation and the authors' hedge on the inequality story, all from the re-fetched abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Confidence in most American institutions has fallen sharply over fifty years, and what remains has split by party. The authors treat the decline and the partisan split as two sides of one process.
@@ -32,8 +33,8 @@ A review of long-run survey series on confidence in institutions in the United S
 
 ## Key findings
 - Confidence fell for most institutions. The military and science are the stated exceptions.
-- Republicans trust business, police, religion and the military much more than Democrats do.
-- Democrats trust labour, the press, science, higher education and public schools much more than Republicans do.
+- Four institutions get much more trust from Republicans than from Democrats: the military, religion, police and business.
+- Five get much more trust from Democrats than from Republicans: public schools, higher education, science, the press and labour.
 - Each side's confidence fell in the institutions the other side favours. One exception: Democrats' confidence in the military did not fall.
 - The authors also put part of the decline down to discontent with how accountable, competent and responsive institutions are.
 - They suggest, without claiming proof, that the pattern may come from political polarization fed by rising income inequality and segregation.

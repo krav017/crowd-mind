@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -29,6 +29,7 @@ review:
     - "evidence_type changed from review to meta-analysis on the strength of the opened working-paper text."
     - "Added the pooled estimate, labelled as from the working-paper version."
     - "Added Hager et al. 2019 as counter-evidence in Replication and critique."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People exposed to war violence tend to cooperate more with those around them afterwards. Shared lethal threat leaves a legacy of local participation and prosocial behaviour, not only damage.
@@ -37,7 +38,7 @@ People exposed to war violence tend to cooperate more with those around them aft
 A synthesis and reanalysis of a body of work from economics, political science and anthropology. The abstract describes nearly 20 studies, using surveys and behavioural experiments, drawn from more than 40 countries. The authors pool and re-examine the results and weigh rival explanations. The abstract does not use the word meta-analysis. The full text of the working-paper version (HiCN Working Paper 224, July 2016, opened at https://www.hicn.org/wp-content/uploads/2012/06/HiCN-WP-224.pdf) does: the authors run a fixed-effects and a random-effects meta-analysis on the original data of 16 studies. The published journal text was not opened, so the numbers below are from the working paper.
 
 ## Key findings
-- Across the studies, personal exposure to war violence goes with more cooperation at the local level, including community participation.
+- Across the studies, personal exposure to war violence goes with more local-level cooperation, community participation included.
 - The pattern is described as strong and persistent.
 - There are signs that the gain is strongest toward the in-group. The authors flag this as tentative.
 - Working-paper version: war exposure goes with a rise of 0.07 to 0.08 standard deviations in a summary index of cooperative and prosocial behaviour, significant at p < 0.01 in both models. The authors call the size moderate.

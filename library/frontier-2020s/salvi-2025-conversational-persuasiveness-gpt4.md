@@ -27,9 +27,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "topic of low, medium or high opinion strength."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "topic whose opinion strength was low, medium or high."
-    - before: "... in the odds of higher post-debate agreement, 95% confidence interval +26.0% to"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... in the odds that post-debate agreement was higher, with a 95% confidence"
 review_wording_r6:
   date: 2026-12-19

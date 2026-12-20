@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,9 +24,10 @@ review:
   fixes:
     - "red-team: abstract re-fetched on PubMed (PMID 37543440); 27(10), 947-960 and all findings match"
     - "red-team: marked the definition of functional misalignment as a gloss that is not in the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-People learn from others with built-in biases toward prestigious, in-group, moral and emotional information. The authors shorten this to PRIME information. Their claim is that engagement algorithms exploit these biases, so PRIME content gets amplified beyond its usefulness.
+People learn from others with built-in biases toward information that is prestigious, comes from the in-group, or is moral or emotional. The authors shorten this to PRIME information. Their claim is that engagement algorithms exploit these biases, so PRIME content gets amplified beyond its usefulness.
 
 ## Method
 A review and framework paper in volume 27, issue 10, pages 947 to 960. It reports no new data. It joins work on social learning with work on ranking systems and proposes the idea of functional misalignment. The abstract does not define the term. Read here as: biases that helped learning in small groups mislead in an algorithmic feed. That gloss is not from the opened page. Abstract read on Europe PMC and PubMed (PMID 37543440).

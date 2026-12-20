@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "removed 'one city' and 'period of legal change' (not on the opened page); added the second reproduction record"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A norm can persist because people misjudge each other. Most young married Saudi men privately approve of women working outside the home, but they think other men like them approve much less. Telling them the truth changes what they and their wives do.
@@ -33,7 +34,7 @@ A field experiment with young married men in Saudi Arabia, plus a second recruit
 ## Key findings
 - The large majority of men privately supported women working outside the home and substantially underestimated support among similar men.
 - Men whose beliefs were corrected were more willing to help their wives look for work.
-- Months later their wives were more likely to have applied and interviewed for a job outside the home.
+- Months later, their wives were more likely to have applied for work outside the home and to have interviewed for it.
 - Women told about actual support switched from an at-home temporary job to a better-paid version outside the home.
 - No effect sizes were read on the opened page.
 

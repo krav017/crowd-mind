@@ -14,13 +14,14 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Who hears first matters. The network position of the first informed people in a village predicts how far a new product spreads.
@@ -30,7 +31,7 @@ Field study in 43 villages in India. Six months before a microfinance institutio
 
 ## Key findings
 - The centrality of the first informed people significantly helped predict eventual adoption.
-- A participant was seven times as likely to inform another household as a non-participant.
+- A participant's likelihood of informing another household was seven times that of a non-participant.
 - Non-participants still accounted for about one-third of eventual informedness and participation, because there are many more of them.
 - Once information passing was accounted for, a neighbour's participation did not significantly change a household's decision.
 - The authors' new measures, communication and diffusion centrality, outperformed standard centrality measures.

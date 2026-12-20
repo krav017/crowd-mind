@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "red-team: record and abstract re-fetched on Crossref and OpenAlex; metadata and findings match"
     - "red-team: added the published reply by Haney and Zimbardo 2009, which the note had missed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The people who answer an advert for a study of prison life are not a random draw. They lean towards traits tied to abuse. So the Stanford result may reflect who volunteered as well as the situation.
@@ -32,7 +33,7 @@ The people who answer an advert for a study of prison life are not a random draw
 Recruitment experiment. Students were recruited with a newspaper advert almost identical to the Stanford one, or with the same advert minus the words about prison life. Volunteers from both adverts completed personality measures. Abstract read on OpenAlex. The number of volunteers is not in the abstract.
 
 ## Key findings
-- Five traits linked to abuse were reliably stronger among people who answered the prison-life advert: aggressiveness, authoritarianism, Machiavellianism, narcissism and social dominance.
+- Five traits linked to abuse were reliably stronger among people who answered the prison-life advert: social dominance, narcissism, Machiavellianism, authoritarianism and aggressiveness.
 - The same group was weaker on two traits that work against abuse: empathy and altruism.
 - The authors admit they cannot show that this is what happened at Stanford in 1971.
 - They favour a person-by-situation reading over strict situationism.

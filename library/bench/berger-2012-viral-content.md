@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Emotion drives sharing, and arousal matters more than whether the emotion is pleasant. Content that activates people spreads. Content that deactivates them does not.
 
 ## Method
-Two parts. First, an observational study of all New York Times articles published over a three-month period, coded for emotion and matched to sharing. Controls covered how surprising, interesting and useful each article was, and how prominently the paper displayed it. Second, experiments that manipulated specific emotions to test cause. Volume 49, issue 2, pages 192 to 205. An SSRN working paper precedes it (DOI 10.2139/ssrn.1528077; OpenAlex merges that DOI into the journal record, Crossref does not hold it).
+Two parts. First, an observational study of every article the New York Times published during three months, coded for emotion and matched to sharing. Controls covered how surprising, interesting and useful each article was, and how prominently the paper displayed it. Second, experiments that manipulated specific emotions to test cause. Volume 49, issue 2, pages 192 to 205. An SSRN working paper precedes it (DOI 10.2139/ssrn.1528077; OpenAlex merges that DOI into the journal record, Crossref does not hold it).
 
 ## Key findings
 - Positive articles were shared more than negative ones.

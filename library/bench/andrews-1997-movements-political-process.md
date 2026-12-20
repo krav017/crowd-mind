@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,12 +26,13 @@ review:
     - "Period, four outcomes, white counter-strategies and the central but complex role of local movements are in the abstract. No numbers. The note says plainly that the abstract does not name Freedom Summer."
   fixes:
     - "2001 article confirmed in Crossref search; DOI added."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Local movement organisation, not a single season of protest, explains later Black political gains in Mississippi. Movements matter long after their peak, and opponents' counter-moves shape how much they matter.
 
 ## Method
-Per the abstract, a study of Mississippi from the mobilisation of the early 1960s through the early 1980s. Andrews relates local movement activity to four outcomes: Black voter registration, votes for Black candidates in statewide races, the number of Black candidates in the late 1960s and early 1970s, and the number of Black elected officials. White strategies to defeat or blunt the movement are part of the analysis. Only the abstract was read; the unit of analysis and sample size are not verified.
+Per the abstract, a study of Mississippi that starts with the mobilisation of the early 1960s and runs to the early 1980s. Andrews relates local movement activity to four outcomes: Black voter registration, votes for Black candidates in statewide races, how many Black officials were elected, and the number of Black candidates during the late 1960s and the early 1970s. White strategies to defeat or blunt the movement are part of the analysis. Only the abstract was read; the unit of analysis and sample size are not verified.
 
 ## Key findings
 - Local movements kept a central role in changing local politics well after the movement's peak.

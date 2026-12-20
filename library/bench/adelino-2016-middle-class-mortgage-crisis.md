@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record and abstract re-fetched on OpenAlex: authors, volume, issue, pages match; every finding is in the abstract; not retracted"
     - "the three follow-up DOIs resolve on Crossref with the stated authors"
     - "no untraced numbers; wording is the note's own"
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The US mortgage crisis was not mainly a story of poor and subprime borrowers. Borrowing rose at every income level and credit score, and better-off, higher-score borrowers took a sharply larger share of the defaults.
@@ -33,9 +34,9 @@ The US mortgage crisis was not mainly a story of poor and subprime borrowers. Bo
 An observational study of US mortgage originations and delinquencies before 2007 and during the crisis, split by borrower income and FICO credit score. Only the abstract was read, on OpenAlex.
 
 ## Key findings
-- Mortgage originations grew for borrowers across all income levels and all credit-score bands.
+- Mortgage originations grew at every income level and in every credit-score band of borrowers.
 - At the individual level, mortgage growth stayed positively related to income growth through the pre-2007 period.
-- Middle-income, high-income and prime borrowers all sharply raised their share of delinquencies in the crisis.
+- In the crisis, the share of delinquencies rose sharply for three groups: prime borrowers, middle-income borrowers and high-income borrowers.
 - The authors read this as a demand-side story: buyers and lenders alike trusted rising house values, and defaults followed when prices fell.
 - Sample sizes and shares: not read on an opened page. Not verified.
 

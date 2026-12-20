@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record and abstract re-fetched on OpenAlex: authors, volume, issue, pages, 2004 to 2006 and mid-level managers match; not retracted"
     - "fix: a claim about the 'tone' of the FCIC report was not traceable; replaced with the conclusion the report actually lists"
     - "no untraced numbers; single study, contested at best"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People who built mortgage securities did not behave as if they knew a housing bubble was under way. Their own home purchases in 2004 to 2006 show no sign of foresight.
@@ -37,7 +38,7 @@ An observational study of the personal home transactions of mid-level managers i
 - The average insider was not cautious in personal home transactions either.
 - Their behaviour shows no awareness of trouble in the wider housing market.
 - Some groups of securitization staff raised their own housing exposure especially aggressively in this period.
-- The authors argue that the incentives-based view of the crisis needs to be widened to include beliefs.
+- The authors argue that a view of the crisis built on incentives needs to be widened to include beliefs.
 - Sample size and effect sizes: not read on an opened page. Not verified.
 
 ## Replication and critique

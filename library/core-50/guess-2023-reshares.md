@@ -22,7 +22,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "A field experiment on Facebook during the 2020 US election."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "A Facebook field experiment during the 2020 US election."
 review_wording_r6:
   date: 2026-12-19

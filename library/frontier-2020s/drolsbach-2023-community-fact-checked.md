@@ -27,9 +27,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "The authors took community fact-checks from Twitter's Birdwatch pilot, matched them to"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The authors took community fact-checks written in the Birdwatch pilot on Twitter,"
-    - before: "- Misleading posts were estimated to receive 36.62% fewer retweets than not-misleading"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The estimate is that misleading posts received 36.62% fewer retweets than"
 review_wording_r6:
   date: 2026-12-19

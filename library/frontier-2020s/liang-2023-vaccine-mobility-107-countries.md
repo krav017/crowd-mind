@@ -32,7 +32,7 @@ librarian_wording_r6:
       after: "- Data: World Development Indicators, Our World in Data, Oxford COVID-19 Government"
     - before: "in four location types: retail and recreation, transit stations, grocery stores and"
       after: "in four location types: workplaces, retail and recreation, transit stations, and grocery"
-    - before: "- The rise was larger in lower-income countries, up to 7.9 points"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- In lower-income countries the rise was larger, up to 7.9 points"
 review_wording_r6:
   date: 2026-12-19

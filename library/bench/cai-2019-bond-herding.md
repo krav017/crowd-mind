@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Journal abstract read on EconPapers; working paper abstract read on Crossref (10.17016/feds.2016.091). Each finding is in one of the two abstracts and the note says which."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Institutions herd far more in United States corporate bonds than in stocks. Herds of sellers are stronger than herds of buyers and distort prices for a time.
@@ -31,7 +32,7 @@ Institutions herd far more in United States corporate bonds than in stocks. Herd
 The authors measure how strongly institutional investors trade the same corporate bonds in the same direction, within a quarter and across adjacent quarters. They then track bond prices after buy herds and sell herds. The published abstract and the abstract of the 2016 Federal Reserve working paper (doi 10.17016/feds.2016.091) were read. Sample size and years were not read on an opened page.
 
 ## Key findings
-- Herding in corporate bonds is substantially higher than the levels reported for equities.
+- Corporate bonds show substantially more herding than the levels reported for equities.
 - Sell herding is stronger and lasts longer than buy herding.
 - Buy herds are followed by lasting price changes, which fits price discovery.
 - Sell herds are followed by large price drops that later reverse.

@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Individual investors herd, and their combined buying and selling predicts returns. The direction depends on the horizon: up over the next week, down over the next year.
@@ -28,7 +29,7 @@ Empirical study of transaction data in which each trade is classed as initiated 
 ## Key findings
 - Small-trade order imbalance tracks the imbalance measured from retail broker data.
 - Individual investors herd.
-- Measured annually, stocks heavily bought by individuals underperformed stocks heavily sold by 4.4 percentage points over the following year.
+- Measured annually, stocks that individuals bought heavily did worse over the following year than stocks they sold heavily; the gap was 4.4 percentage points.
 - Measured weekly, the sign flips: stocks heavily bought earned strong returns the next week and stocks heavily sold earned poor returns.
 
 ## Replication and critique

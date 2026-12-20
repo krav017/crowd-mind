@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted. No Crossref update notice."
     - "The count of 138 experiments is in the Amsalem and Zoizner abstract. Druckman 2001 (DOI 10.1111/0022-3816.00100) opened on OpenAlex: two laboratory experiments on source credibility as a limit on framing, as the note says."
     - "Caution: the 2020 meta-analysis probably pools this paper, so the two are not fully independent tests of the competition result."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Most framing experiments show people one frame. Real debates carry opposing frames at once. Under competition, framing still works, but the strong argument wins, not the loud one.
 
 ## Method
-The authors first classify the competitive settings a policy debate can have, by which frames are present and how often each is repeated. They then state a theory of how audience, message and setting interact. They test it with experiments on adults and college students, using two issues: managing urban growth and the right of an extremist group to hold a rally. Only the abstract was read. Sample sizes and effect sizes were not on the opened page: not verified.
+The authors first classify the competitive settings a policy debate can have, by which frames are present and how often each is repeated. They then state a theory of how audience, message and setting interact. They test it with experiments on adults and college students, using two issues: how to manage urban growth, and whether an extremist group has the right to hold a rally. Only the abstract was read. Sample sizes and effect sizes were not on the opened page: not verified.
 
 ## Key findings
 - The size of a framing effect depends more on the quality of the frame than on how often it is repeated.

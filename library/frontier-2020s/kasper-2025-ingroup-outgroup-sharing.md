@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The authors name polarised politicians and their followers, malign actors and"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The authors name malign actors, ranking algorithms, and polarised politicians with"
 review_wording_r6:
   date: 2026-12-19

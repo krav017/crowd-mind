@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Abstract re-fetched on OpenAlex: two studies, crossover of incentives by difficulty matches. Franzen figures (33%, 25%) match the verified Franzen note. Search for replications or retraction found none. No edits."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 How much a correct answer matters changes conformity, and the direction of the change depends on how hard the task is. Stakes cut yielding on easy judgments and raise it on hard ones.
@@ -32,7 +33,7 @@ Two experiments used a modified Asch setting in which confederates gave wrong an
 
 ## Key findings
 - Easy task: incentives for accuracy reduced the influence of the wrong confederates (Study 1).
-- Hard task: the reverse. Participants followed the wrong confederate norm more when incentives were high (Studies 1 and 2).
+- Hard task: the reverse. In Studies 1 and 2, high incentives made participants follow the wrong confederate norm more.
 - The abstract gives no rates or effect sizes. None are recorded here.
 
 ## Replication and critique

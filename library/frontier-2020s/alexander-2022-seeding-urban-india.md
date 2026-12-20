@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: christakis-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag. 2,491 women, 50 buildings and 20% are in the abstract."
     - "Full text opened at Europe PMC (PMC9335263): Table 2 coefficients 0.0129, 0.0269 and 0.0379 round to the note's figures; OSF preregistration of the analysis plan is stated; exogeneity caveat confirmed."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Simple seeding rules that need no full network map can raise adoption of a health product. Treating a person together with a friend works through influence and through reinforcement.
 
 ## Method
-Cluster-randomized field trial. The team mapped ties among 2,491 women in 50 residential buildings in Mumbai. Buildings were randomized to four arms: target 20% of women at random, target friends of randomly chosen women, target pairs made of a random woman and a friend, or no targeting. The outcome was uptake of iron-fortified salt against anemia. The analysis plan was preregistered on OSF, as stated in the full text opened at Europe PMC (PMC9335263). Record and abstract opened via OpenAlex.
+Cluster-randomized field trial. In Mumbai, the team mapped ties among the women living in 50 residential buildings, 2,491 women in all. Buildings were randomized to four arms: target 20% of women at random, target friends of randomly chosen women, target pairs made of a random woman and a friend, or no targeting. The outcome was uptake of iron-fortified salt against anemia. The analysis plan was preregistered on OSF, as stated in the full text opened at Europe PMC (PMC9335263). Record and abstract opened via OpenAlex.
 
 ## Key findings
 - Friend targeting and pair targeting both enhanced adoption of the salt.

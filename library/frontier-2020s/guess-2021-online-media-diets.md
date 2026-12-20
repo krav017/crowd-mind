@@ -42,7 +42,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "overlapped by nearly 65% in 2015 and roughly 50% in 2016."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "overlapped by nearly 65% in 2015. In 2016 the overlap was roughly 50%."
 review_r6sign:
   date: 2026-12-20

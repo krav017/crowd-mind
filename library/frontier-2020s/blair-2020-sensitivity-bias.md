@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "removed the unsourced statement that most pooled studies come from democracies; added a China list experiment that exceeds the typical bias"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People sometimes hide the truth in surveys because they fear judgement or punishment. The authors ask how large that bias really is across topics, and when a researcher should worry about it.
@@ -31,7 +32,7 @@ People sometimes hide the truth in surveys because they fear judgement or punish
 Three parts. A theory of sensitivity bias built on who the respondent thinks is watching and what that audience wants to hear. An analysis of the trade-off between direct questions, which may be biased, and indirect methods, which are noisier. A meta-analysis of published and unpublished list experiments across about 30 years, each compared with a direct question on the same topic. The number of studies was not in the abstract opened.
 
 ## Key findings
-- Sensitivity biases are typically smaller than 10 percentage points.
+- The typical sensitivity bias is under 10 percentage points.
 - In some domains the bias is approximately zero.
 - Indirect methods cost precision, so they pay off only when expected bias is large.
 - No domain-level figures were read on the opened page.

@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "OpenAlex and Crossref re-fetched: Criminology 51(2), 251-285, 2013. Near-home, hubs, Thames and 24-hour repeat findings match the abstract. Not retracted."
     - "Davies et al. DOI 10.1038/srep01303 confirmed in Crossref."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Rioters choose where to offend in patterned ways. The old view held that riot decisions were irrational and belonged to a collective mind. This study tests that view against theories built for everyday urban crime, and against contagion.
@@ -36,7 +37,7 @@ Police data on all riot-related incidents detected in London in August 2011. The
 - Three families of theory gained support: crime pattern theory, social disorganisation theory and contagion. Crime pattern theory did best.
 - Rioters tended to offend near home.
 - They favoured areas with routine activity nodes and transport hubs.
-- They were less likely to cross the River Thames.
+- Crossing the River Thames was something they were less likely to do.
 - Areas that had seen rioting in the previous 24 hours were more likely to be picked again.
 - The abstract reports directions of effects, not effect sizes.
 

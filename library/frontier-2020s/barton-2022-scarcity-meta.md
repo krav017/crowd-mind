@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag."
     - "Abstract opened via OpenAlex: 416 effect sizes, 131 studies and the three cue-by-product findings match. No pooled effect size in the abstract; none in the note."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Scarcity cues raise purchase intentions on average, but which cue works depends on the product. There is no single scarcity effect.
 
 ## Method
-A meta-analysis of 416 effect sizes from 131 studies of scarcity cues and consumer purchase intentions. Cues were sorted into three types: demand-based (many others bought it), supply-based (few units made) and time-based (offer ends soon). Record and abstract were read via OpenAlex. The abstract gives no pooled effect size and does not say how publication bias was handled.
+A meta-analysis of scarcity cues and consumer purchase intentions. It covers 131 studies that yield 416 effect sizes. Cues were sorted into three types: demand-based (many others bought it), supply-based (few units made) and time-based (offer ends soon). Record and abstract were read via OpenAlex. The abstract gives no pooled effect size and does not say how publication bias was handled.
 
 ## Key findings
 - Cues that signal a product is or may become unavailable generally raise its perceived value and purchase intention.

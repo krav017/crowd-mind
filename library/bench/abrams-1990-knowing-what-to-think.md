@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Social influence depends on who the source is. People take others as a guide to reality, and feel pressure to comply, only when they see those others as members of their own category. This sets self-categorization against the older split between normative and informational influence.
@@ -31,7 +32,7 @@ Social influence depends on who the source is. People take others as a guide to 
 Three laboratory experiments, each reusing a classic paradigm: Sherif's autokinetic norm formation, Asch's line judgments, and group polarization through discussion. Category membership of the influence source was varied. Abstract read on OpenAlex. Full text not read, so sample sizes are not verified.
 
 ## Key findings
-- Autokinetic paradigm: confederates shaped the emerging norm less as their membership of a different category became more salient.
+- Autokinetic paradigm: the more salient it was made that the confederates belonged to a different category, the less they shaped the emerging norm.
 - Asch paradigm: being observed produced pressure when the observers were in-group, not when they were out-group. Private responding lowered in-group influence and raised out-group influence.
 - Self-reports: in-group confederates who disagreed created more uncertainty than out-group ones.
 - Polarization paradigm: making a category split inside a discussion group salient blocked convergence between the subgroups.

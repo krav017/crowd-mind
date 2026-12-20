@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "The pool holds 346 effect sizes from 129 independent datasets with 17,296"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The pool holds 346 effect sizes, drawn from 129 independent datasets, with"
 review_wording_r6:
   date: 2026-12-19

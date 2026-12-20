@@ -22,7 +22,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "which include affective polarization, ideological extremity, candidate evaluations and belief in false"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "which include belief in false claims, candidate evaluations, ideological extremity and affective"
 review_wording_r6:
   date: 2026-12-19

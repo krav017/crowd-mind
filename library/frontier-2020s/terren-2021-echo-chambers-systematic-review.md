@@ -22,7 +22,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Every study that found clear evidence of echo chambers used digital"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Every study reporting clear evidence of echo chambers used digital trace"
 review_wording_r6:
   date: 2026-12-19

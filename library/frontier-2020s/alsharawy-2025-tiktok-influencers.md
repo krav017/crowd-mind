@@ -14,16 +14,16 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
   checks:
     - "Record re-fetched at Crossref (3 authors, Political Studies Review 24(1) 113-125, online 15 March 2025, print February 2026, no update notice) and OpenAlex (W4408479419, is_retracted false, closed access). Full text not opened; the note limits findings to the abstract and lists what is not verified."
-    - "Every finding checked against the abstract: field experiment at a large American public university; more negative emotional affect; seemingly no effect on political attitudes; early results; call for further studies."
+    - "Every finding checked against the abstract: a field experiment run at one large public university in the US; more negative emotional affect; seemingly no effect on political attitudes; early results; call for further studies."
     - "Retraction and comment search: 15 citing works in OpenAlex screened by title; no comment, reply or replication."
     - "Close wording: no 7-word run shared with the abstract."
   fixes:
@@ -40,6 +40,7 @@ redteam_r7:
     - "evidence_type primary-study, access paywalled and no independence_group fit the record. Citing sentences at frontier/review.md:554 and frontier/frontier-feeds-and-polarization.md:209 say 'seemingly no attitude change' and 'abstract only', which match."
   fixes:
     - "Thesis and What it changes said flatly that viewing did not move attitudes; the abstract hedges ('seemingly no effect'). Both sentences now carry the hedge."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 In a field experiment with young adults at one large US public university, watching political influencers on TikTok made participants feel worse; the authors report seemingly no effect on their political attitudes.

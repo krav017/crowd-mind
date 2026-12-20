@@ -14,24 +14,25 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: removed two time claims that are not in the opened abstract (within weeks; first months of 2020); 53 studies, N = 4,823, volume, issue and pages confirmed"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Early research on pandemic loneliness was mostly too weak to show change. Where change could be measured, the answer depended on when the comparison point was taken.
 
 ## Method
-Two parts, in volume 26, issue 4, pages 272 to 284. First, a systematic review of 53 studies on loneliness and social isolation in the early pandemic. Second, a daily diary study of 4,823 people who rated the quality and quantity of their social relationships against the time before the pandemic. Abstract read on OpenAlex.
+Two parts, in volume 26, issue 4, pages 272 to 284. First, a systematic review of 53 studies from the early pandemic that examined social isolation and loneliness. Second, a daily diary study of 4,823 people who rated the quality and quantity of their social relationships against the time before the pandemic. Abstract read on OpenAlex.
 
 ## Key findings
-- Most of the reviewed quantitative studies were cross-sectional.
+- Cross-sectional designs made up most of the reviewed quantitative studies.
 - The few longitudinal studies mostly found more loneliness when the baseline lay months or years back.
 - Studies with a baseline days or weeks before the pandemic found stable or even falling loneliness.
 - In the diary data, relationship quality was rated worse than before. That rating worsened slightly for two weeks, then levelled off.

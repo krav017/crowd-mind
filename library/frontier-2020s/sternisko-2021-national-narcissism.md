@@ -30,7 +30,7 @@ librarian_wording_r6:
   changed:
     - before: "Two national surveys in the United States and the United Kingdom, with"
       after: "Two national surveys in the United Kingdom and the United States, with"
-    - before: "... health behaviours and less support for public-health policies."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... health behaviours and with less support for public-health policies."
 review_wording_r6:
   date: 2026-12-19

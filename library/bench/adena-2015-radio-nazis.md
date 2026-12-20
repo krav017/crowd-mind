@@ -14,25 +14,26 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "reworded three findings that tracked the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Radio shaped support for the Nazis in both directions. Pro-government broadcasts under the Weimar Republic slowed Nazi growth. After the Nazis took control of radio, broadcasts helped them. The effect on anti-Semitic acts depended on what listeners already believed.
 
 ## Method
-An observational historical study of Germany in the 1920s and 1930s. The authors relate local access to radio to changes in Nazi vote share, party membership, anti-Semitic acts and denunciations of Jews. They compare periods in which the political slant of radio content differed. The details of how radio access is measured were not in the abstract opened.
+An observational historical study of Germany in the 1920s and 1930s. The authors relate local access to radio to changes in Nazi vote share and party membership, to denunciations of Jews, and to anti-Semitic acts. They compare periods in which the political slant of radio content differed. The details of how radio access is measured were not in the abstract opened.
 
 ## Key findings
 - During the democratic period, areas with radio access saw slower growth in Nazi popularity while radio carried pro-government news.
-- The effect reversed in the campaign for the last competitive election, after Hitler became chancellor and radio turned pro-Nazi.
+- Once Hitler had become chancellor and radio had turned pro-Nazi, the effect reversed; this happened during campaigning for the final competitive election.
 - While the dictatorship was being consolidated, radio helped the party recruit members.
 - Once Nazi rule was established, broadcasts were followed by more anti-Semitic acts and more denunciations of Jews by ordinary people.
 - Nazi radio moved people most in places with a long record of anti-Semitism. In places with little such history it pushed the other way.

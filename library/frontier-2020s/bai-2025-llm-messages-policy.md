@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: pass
@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Policies included polarized ones: an assault weapons ban, a carbon tax and"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Policies included polarized ones: a carbon tax, paid parental leave and an"
 review_wording_r6:
   date: 2026-12-19
@@ -35,12 +35,13 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Openly available language models can write policy messages that change attitudes about as much as messages written by ordinary people.
 
 ## Method
-Three preregistered experiments, total N = 4,829. Participants read a persuasive message written by a model, a persuasive message written by a lay human, or a neutral control message. Policies included polarized ones: a carbon tax, paid parental leave and an assault weapons ban. Participants also rated how they perceived the author. Abstract read at Crossref.
+The paper reports three experiments, all preregistered, with 4,829 people in total. Each participant read one of three texts: a persuasive message from a model, a persuasive message that a lay human wrote, or a neutral control message. Policies included polarized ones: a carbon tax, paid parental leave and an assault weapons ban. Participants also rated how they perceived the author. Abstract read at Crossref.
 
 ## Key findings
 - Model-written messages produced more attitude change than the neutral control.

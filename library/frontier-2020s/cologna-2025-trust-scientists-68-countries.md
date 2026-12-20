@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 critscan_fix:
   date: 2026-12-14
   found: "Reanalysis preprint by Yang and Ma, 'Reconsidering Global Comparisons of Scientist Trustworthiness' (PsyArXiv, doi 10.31234/osf.io/xc6t7_v2, 2026), abstract read at https://api.openalex.org/works/doi:10.31234/osf.io/xc6t7_v2. Using the shared data, it finds no scalar invariance, country ranks that change for 62 of 68 countries under alignment, and non-robust links with populist attitudes and social dominance orientation."
   changed: "Added the reanalysis to Replication and critique; qualified the between-country finding in Key findings and the map paragraph; absence claims given searched lists. Status lowered to draft for skeptic re-check."
-  resolved: "2026-12-14, skeptic, verdict minor. Yang and Ma abstract re-opened at OpenAlex (W7125588728, preprint, PsyArXiv, posted 2026-01-24, two authors, not retracted); every reanalysis statement in the note matches it (metric and scalar invariance not met, weighted observed means, four paths, competence and openness admissible on the pooled weighted path, 62 of 68 ranks changed, populism and SDO links near zero or non-robust, attitudes toward science held). Weight check: the preprint is labelled unreviewed, and the original 2025 article itself states only configural invariance (Results, trust in scientists across the world; full text opened at nature.com), so the caution on country ranks now rests first on the peer-reviewed article and only second on the preprint. No reply found (OpenAlex title search; one citing work, a same-lab scale paper). Fixed in place: added the original article's own invariance caveat; map paragraph re-weighted toward it; two runs shared with the 2025 abstract reworded; retraction line given a searched list."
+  resolved: "2026-12-14, skeptic, verdict minor. Yang and Ma abstract re-opened at OpenAlex (W7125588728, preprint, PsyArXiv, posted 2026-01-24, two authors, not retracted); every reanalysis statement in the note matches it (metric and scalar invariance not met, weighted observed means, four paths, competence and openness admissible on the pooled weighted path, 62 of 68 ranks changed, populism and SDO links near zero or non-robust, attitudes toward science held). Weight check: the preprint is labelled unreviewed, and the original 2025 article itself states only configural invariance (Results, the section on trust in scientists worldwide; full text opened at nature.com), so the caution on country ranks now rests first on the peer-reviewed article and only second on the preprint. No reply found (OpenAlex title search; one citing work, a same-lab scale paper). Fixed in place: added the original article's own invariance caveat; map paragraph re-weighted toward it; two runs shared with the 2025 abstract reworded; retraction line given a searched list."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Public worry about a collapse of trust in science is not matched by survey data. In most of the countries surveyed, a majority trusts scientists and wants them to play a larger part in society and policy.

@@ -14,21 +14,22 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 People copy the prestigious when prestige is a useful stand-in for success and when they cannot see success directly. Prestige copying is a fallback, used flexibly.
 
 ## Method
-Online experiment with 269 participants, per the abstract. Participants answered a general-knowledge quiz and could copy each other in real time. Prestige was the number of times a person had already been copied. It arose from participants' own behaviour; nothing was faked or manipulated. Record and abstract opened on OpenAlex.
+Online experiment with 269 participants, per the abstract. Participants answered a general-knowledge quiz, and copying one another was possible in real time. Prestige was the number of times a person had already been copied. It arose from participants' own behaviour; nothing was faked or manipulated. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - Participants used the prestige cue when it indirectly signalled success.

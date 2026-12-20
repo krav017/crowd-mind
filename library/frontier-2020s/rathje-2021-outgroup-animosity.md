@@ -22,9 +22,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... as often as posts about the in-group."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... as often as those about the in-group."
-    - before: "- Out-group language was about 4.8 times as strong a predictor as"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- As a predictor, out-group language had about 4.8 times the strength"
 review_wording_r6:
   date: 2026-12-19

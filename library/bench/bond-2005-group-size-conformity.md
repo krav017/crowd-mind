@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Abstract re-fetched on OpenAlex: 125 studies, the public/private and Asch/Crutchfield moderators match. The normative/informational reading is the author's argument, and the note says so. No edits."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 There is no single curve linking majority size to conformity. The shape depends on which influence process is at work. Formal models that assume one function for all settings are wrong on this point.
 
 ## Method
-A review of theory followed by a meta-analysis of 125 Asch-type conformity studies. Moderators tested include public versus private responding and the Asch face-to-face procedure versus the Crutchfield booth procedure, where participants see the majority's answers indirectly. All details are from the abstract returned by OpenAlex.
+A review of theory, then a meta-analysis that pools 125 conformity studies of the Asch type. Moderators tested include public versus private responding and the Asch face-to-face procedure versus the Crutchfield booth procedure, where participants see the majority's answers indirectly. All details are from the abstract returned by OpenAlex.
 
 ## Key findings
 - The size-conformity relation differs between public and private responses.

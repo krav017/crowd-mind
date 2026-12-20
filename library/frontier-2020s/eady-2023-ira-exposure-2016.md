@@ -27,11 +27,11 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Longitudinal survey data from US respondents, linked to the content of their"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Longitudinal survey data on US respondents, joined to the content of their"
-    - before: "- Content from domestic news media and politicians far outweighed the Russian"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Domestic content, from news media and politicians, far outweighed the Russian"
-    - before: "- No evidence of a meaningful relationship between exposure and change in"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The authors found no evidence that exposure was meaningfully related to"
 review_wording_r6:
   date: 2026-12-19
@@ -45,7 +45,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "- Exposure was heavily concentrated: 1% of users accounted for 70% of exposures."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Exposure was heavily concentrated: 70% of all exposures fell on 1% of users."
 review_r6sign:
   date: 2026-12-20

@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Towns where Fox News entered the cable line-up by 2000 moved toward"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Towns whose cable line-up gained Fox News by 2000 moved toward the"
 review_wording_r6:
   date: 2026-12-19
@@ -41,7 +41,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "- Republicans gained 0.4 to 0.7 percentage points in towns that carried Fox News."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- In towns that carried Fox News the Republican gain was between 0.4 and 0.7 percentage points."
 review_r6sign:
   date: 2026-12-20

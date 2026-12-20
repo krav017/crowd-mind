@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,16 +24,17 @@ review:
   checks:
     - "Re-fetched https://api.openalex.org/works/doi:10.1086/690951 on 2026-12-13: title, authors, year, venue, volume and pages match; not retracted. Reform dates 2004 to 2010, the staggered rollout, the attitude results and \"mixed\" behaviour evidence are in the abstract. No sample size is given, and the note gives none."
     - "Searched OpenAlex for a failed replication or critique: none found. Evidence type primary-study is honest."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A state can shift the political attitudes of students by rewriting school textbooks. The shift shows up in stated views more clearly than in behaviour.
 
 ## Method
-A natural experiment. China introduced a new high-school curriculum between 2004 and 2010, province by province. The staggered rollout lets the authors compare students who studied under the old and new textbooks. They read government documents to find the intended aims, traced the matching textbook changes, and ran their own survey of students. Only the abstract was read; the sample size is not verified.
+A natural experiment. China introduced a new high-school curriculum between 2004 and 2010, province by province. The staggered rollout lets the authors compare students taught from the old textbooks with students taught from the new ones. They read government documents to find the intended aims, traced the matching textbook changes, and ran their own survey of students. Only the abstract was read; the sample size is not verified.
 
 ## Key findings
 - The reform often succeeded in shaping attitudes in the direction the government wanted.
-- Students under the new curriculum held more positive views of China's governance.
+- Students under the new curriculum viewed China's governance more positively.
 - Their views on democracy changed, and they became more sceptical of free markets.
 - Evidence on behaviour was mixed.
 

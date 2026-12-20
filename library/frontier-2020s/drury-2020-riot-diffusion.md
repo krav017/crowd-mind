@@ -28,9 +28,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Comparison of rioting in three locations during the August 2011 disorders in"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Comparison of three riot locations in the England disorders of August 2011."
-    - before: "- For some participants earlier rioting was highly self-relevant, and shared identity"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- For some participants the earlier rioting had high self-relevance, and they"
 review_wording_r6:
   date: 2026-12-19

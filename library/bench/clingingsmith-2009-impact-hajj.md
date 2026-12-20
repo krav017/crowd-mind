@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   notes:
     - "OpenAlex record and abstract re-fetched: QJE 124(3), 1133-1170, three authors, not retracted. Lottery design and every listed finding match. No numbers claimed."
     - "No replication with a second lottery and no retraction or published refutation found on OpenAlex. One natural experiment: supports contested at best."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Going on the Hajj changes what pilgrims believe and do. It binds them to global Islamic practice and makes them more tolerant, including toward non-Muslims.
@@ -33,7 +34,7 @@ Natural experiment. Pakistan allocated Hajj visas by lottery. The authors compar
 
 ## Key findings
 - Pilgrims observed global practices such as prayer and fasting more, and local practices such as amulets and dowry less.
-- Belief in equality and harmony among ethnic groups and Islamic sects rose.
+- Pilgrims' belief in equality and in harmony rose, both across ethnic groups and across Islamic sects.
 - Attitudes toward women became more favourable, including support for female education and employment.
 - Unity among Muslims did not come with hostility to outsiders. Belief in peace and in harmony across religions rose.
 - The authors attribute the change to mixing with pilgrims from around the world, not to a new social role back home.

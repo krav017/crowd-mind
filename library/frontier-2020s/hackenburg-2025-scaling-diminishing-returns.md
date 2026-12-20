@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "The team generated 720 persuasive messages on 10 US political issues from"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The team used 24 language models, which span several orders of magnitude"
 review_wording_r6:
   date: 2026-12-19

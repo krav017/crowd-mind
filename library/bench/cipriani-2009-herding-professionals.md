@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: cipriani-guarino-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1162/jeea.2009.7.1.206; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "evidence_type replication kept: it is a same-lab replication with a new subject pool; the independence_group stops it counting as an independent source"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Financial professionals behave like students in a priced laboratory market: they seldom herd, and herd less than theory allows when herding becomes possible.
 
 ## Method
-A laboratory financial market run with financial market professionals. A strategy-like method recorded each subject's decision for every possible private signal, so herding is observed directly. Two treatments: one where the price adjusts so that herding should never occur, and one where uncertainty about whether an information event happened makes herding possible. Record and abstract opened on OpenAlex. No sample size is in the abstract.
+A laboratory financial market run with financial market professionals. A strategy-like method recorded each subject's decision for every possible private signal, so herding is observed directly. Two treatments. In the first the price adjusts, so in theory no herding should ever occur. In the second, uncertainty about whether an information event happened makes herding possible. Record and abstract opened on OpenAlex. No sample size is in the abstract.
 
 ## Key findings
 - Price-adjusting treatment: subjects seldom herded, as in the earlier student experiments.

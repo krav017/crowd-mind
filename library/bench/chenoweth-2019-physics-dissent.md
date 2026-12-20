@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Movements can win with modest shares of the population if they pack their actions closely in time. The authors borrow the physics formula: momentum equals mass times velocity.
 
 ## Method
-Panel data on African countries from 1990 to 2014. Mass is the number of participants. Velocity is the number of protest events in a week. The outcome is irregular exit of the national leader. Several estimation methods are used. The record was confirmed on Crossref and OpenAlex; the abstract was read in the CORE record at the URL above.
+Panel data on African countries from 1990 to 2014. Mass is the number of participants. Velocity is the weekly count of protest events. The outcome is irregular exit of the national leader. Several estimation methods are used. The record was confirmed on Crossref and OpenAlex; the abstract was read in the CORE record at the URL above.
 
 ## Key findings
 - Momentum, the product of participation and event frequency, is associated with leaders leaving office.

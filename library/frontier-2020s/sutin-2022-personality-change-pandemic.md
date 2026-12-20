@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "had fallen by about one-tenth of a standard deviation."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "had fallen by about a tenth of a standard deviation."
 review_wording_r6:
   date: 2026-12-19

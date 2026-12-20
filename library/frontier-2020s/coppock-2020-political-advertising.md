@@ -27,9 +27,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Average effects of persuasive messages are small. A common defence"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Persuasive messages have small effects on average. A common defence"
-    - before: "receiver (partisanship), content (attack or promotional) and context (battleground state or not,"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "receiver (partisanship), content (promotional or attack) and context (battleground state or not,"
 review_wording_r6:
   date: 2026-12-19

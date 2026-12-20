@@ -14,20 +14,21 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Moral language helps a post up to a point. Posts with moral relevance get more engagement, but posts in which moral words are packed too densely get less.
 
 ## Method
-Observational study of 1,621,147 observations across 13 socio-political topics on three platforms: Twitter (n = 530,104), Reddit (n = 1,048,653) and 8chan (n = 42,390). Moral content was scored with word embeddings matched against an expert-validated moral dictionary. Two measures were separated: moral loading, a post's overall moral relevance, and moral density, how concentrated moral content is across its words. Negative-binomial models related both to engagement. Record confirmed in Crossref and OpenAlex; abstract read on the publisher page.
+Observational study covering 13 socio-political topics and three platforms, with 1,621,147 observations in total: Twitter (n = 530,104), Reddit (n = 1,048,653) and 8chan (n = 42,390). Moral content was scored with word embeddings matched against an expert-validated moral dictionary. Two measures were separated. Moral loading is the overall moral relevance of a post. Moral density is how concentrated moral content is across its words. Negative-binomial models related both to engagement. Record confirmed in Crossref and OpenAlex; abstract read on the publisher page.
 
 ## Key findings
-- Moral loading was positively associated with engagement in every dataset, with coefficients from 1.12 to 9.07.
-- Holding loading fixed, moral density was negatively associated with engagement, with coefficients from -4.71 to -0.40.
+- In every dataset, engagement rose with moral loading: the association was positive, with coefficients from 1.12 to 9.07.
+- Holding loading fixed, engagement fell with moral density: the association was negative, with coefficients from -4.71 to -0.40.
 - Engagement peaked at a density of 0.30 and was lower below that point (2.28-fold) and above it (2.78-fold).
 
 ## Replication and critique

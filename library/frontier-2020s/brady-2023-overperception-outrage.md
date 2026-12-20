@@ -14,15 +14,16 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: brady-crockett-outrage
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Readers see more outrage in political posts than the authors felt. That misreading scales up into inflated beliefs about how hostile the other side is.
@@ -32,7 +33,7 @@ A Twitter field survey asked authors of political posts, in real time, how outra
 
 ## Key findings
 - Observers systematically inferred more intense outrage than authors reported.
-- The gap was larger for people who spend more time on social media to learn about politics.
+- The gap grew with the amount of time a person spends on social media in order to learn about politics.
 - In experiments, overperceiving individual outrage caused overperception of collective outrage.
 - It also inflated beliefs about hostile communication norms, affective polarization and ideological extremity.
 

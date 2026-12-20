@@ -27,9 +27,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... with methods that control for joint cascade statistics: the true and false"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... with methods that apply controls for joint cascade statistics: the true and"
-    - before: "- For videos, images, news and petitions, structural differences remain after size"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Among videos, images, news and petitions, the structural differences remain after"
 review_wording_r6:
   date: 2026-12-19

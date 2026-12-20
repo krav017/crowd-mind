@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Wanting status is a basic human motive, not a by-product of wanting to belong. Status here means respect, admiration and deference that others give freely. It is set apart from power, money and belonging.
@@ -26,7 +27,7 @@ Wanting status is a basic human motive, not a by-product of wanting to belong. S
 A narrative review across several literatures, built as a test of one hypothesis. It applies the same kind of criteria that [[baumeister-1995-need-to-belong]] used for belonging: effects on well-being and health, goal-directed effort, reaction to threat, independence from other motives, and universality. No pooled effect size. Only the abstract was read.
 
 ## Key findings
-- Well-being, self-esteem, and mental and physical health track the status others grant a person.
+- A person's self-esteem, well-being, and health (both physical and mental) track the status others grant them.
 - People watch status dynamics closely, try to look valuable, choose settings where they rank higher, and react strongly to status threats.
 - The motive does not reduce to the need to belong.
 - It appears across cultures, genders, ages and personality types.

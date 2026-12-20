@@ -14,21 +14,22 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: bhw-cascade-theory
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1257/jel.20241472; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Thirty years on, the cascade model still organises the field: learning from others can pool information well, or block it and leave mass behaviour fragile.
 
 ## Method
-A review of the theory of information cascades and social learning and of its applications over about 30 years, by three of the original authors and a fourth. Record and abstract opened on OpenAlex.
+A review of about 30 years of theory on information cascades and social learning, together with its applications, by three of the original authors and a fourth. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - Observation of others can aggregate information efficiently.

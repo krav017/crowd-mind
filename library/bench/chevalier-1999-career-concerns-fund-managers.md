@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Young mutual fund managers face a harsher job market than older ones. A bad year costs them their post more often. That gives them a reason to stay close to what other funds hold. The paper tests whether their portfolios show it.
 
 ## Method
-Observational study of the labor market for United States mutual fund managers, using data from 1992 to 1994 (abstract). The authors relate manager exits to past performance by manager age. They then compare the portfolios of younger and older managers on unsystematic risk and on how conventional the portfolio is. The abstract does not describe the measures. The number of managers and funds was not read. Not verified.
+Observational study of the labor market for managers of United States mutual funds; the data run from 1992 to 1994 (abstract). The authors relate manager exits to past performance by manager age. They then compare the portfolios of younger and older managers on unsystematic risk and on how conventional the portfolio is. The abstract does not describe the measures. The number of managers and funds was not read. Not verified.
 
 ## Key findings
 - Loss of the job depends more strongly on performance for younger managers.

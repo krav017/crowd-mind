@@ -14,10 +14,11 @@ access: open
 tier: G
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Human collective behavior now runs on communication technology that nobody designed for the health of the whole system. The authors say the functional effects of this change are poorly understood. They argue the field should work as a "crisis discipline", like medicine, conservation and climate science: give regulators usable guidance before the science is complete.
@@ -39,4 +40,4 @@ OpenAlex and Crossref show no retraction or correction (checked 2026-12-13). A p
 It supplies the systems frame for the digital branch: a crowd is an information-processing network, and changing the network's size, speed and wiring can change what the crowd does. It also justifies acting under uncertainty, which the map must balance against the weak causal evidence in the platform experiments.
 
 ## Cards that depend on it
-Collective behavior as a complex adaptive system; algorithmic amplification; network structure and information flow; crisis-discipline stance on platform governance; frontier note on stewardship of online crowds.
+The complex-adaptive-system view of collective behavior; algorithmic amplification; network structure and information flow; crisis-discipline stance on platform governance; frontier note on stewardship of online crowds.

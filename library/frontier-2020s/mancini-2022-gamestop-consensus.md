@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "The authors state that the model cannot be validated with available data."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The authors state that available data cannot validate the model."
 review_wording_r6:
   date: 2026-12-19

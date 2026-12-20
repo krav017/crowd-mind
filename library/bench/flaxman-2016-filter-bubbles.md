@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The vast majority of online news consumption was direct visits to"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Direct visits to the home pages of favoured, typically mainstream, outlets"
 review_wording_r6:
   date: 2026-12-19

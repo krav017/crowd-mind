@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
     - "red-team 2026-12-13: two findings reworded away from the abstract's phrasing; no change of content"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Attachment to one's own group and hostility to other groups are separate things. Most discrimination comes from giving one's own side better treatment, not from wanting to hurt outsiders.
@@ -34,7 +35,7 @@ A narrative review of cross-cultural research and laboratory experiments, plus t
 ## Key findings
 - How strongly people identify with their own group does not predict how badly they think of other groups.
 - A large part of bias and discrimination comes from favouring one's own side, not from direct hostility to outsiders.
-- The usual assumption that in-group love and out-group hate rise together is not supported.
+- The usual assumption is that love of the in-group and hate of the out-group rise together; it is not supported.
 - To explain prejudice, start with the functions the in-group serves for its members.
 - No numbers are reported in the abstract.
 

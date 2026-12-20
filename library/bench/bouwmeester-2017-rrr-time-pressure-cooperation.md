@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: large-preregistered
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,9 +24,10 @@ review:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; 21 replications, -0.37, 8.6, 65.9%, 7.5%, 10.37 and 15.31 match; 56 authors as on Crossref"
     - "fix: added the Rand 2016 meta-analysis as the strongest evidence against the null reading; abstract opened by the skeptic"
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-A well-known 2012 study reported that people give more to a group project when forced to decide fast than when forced to wait. That fit the idea that intuition favours cooperation and deliberation favours self-interest. This multi-lab replication finds no causal effect of time pressure on cooperation.
+A well-known 2012 study reported that people give more to a group project when forced to decide fast than when forced to wait. That fit the idea that intuition favours cooperation and deliberation favours self-interest. This multi-lab replication finds that time pressure has no causal effect on cooperation.
 
 ## Method
 Registered Replication Report. It combines 21 separate preregistered replications of the key conditions of Study 7 in the 2012 article: an anonymous four-person economic game, with random assignment to time pressure or forced delay. Record and abstract read on Crossref; the abstract is also on OpenAlex.

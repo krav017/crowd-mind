@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "Red-team re-audit 2026-12-13: OpenAlex and Crossref re-fetched. Metadata match (Crossref online date 2005-10-28, print 2006). All findings are in the abstract. Minor fix: three finding bullets shadowed the abstract's sentence structure; reworded."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On average, analysts put too much weight on their own private information when forecasting earnings, not too little. That is the opposite of herding. The pattern follows incentives more than psychological bias.
 
 ## Method
-The authors compare the weight analysts place on private information with the weight that would make forecasts most accurate. They use a regression method and a probability-based method. They then test how the misweighting varies with the direction of the forecast and with the costs and benefits of deviating. Record note: Crossref dates online publication to October 2005; volume 19, issue 1 is the 2006 volume. Only the abstract was read.
+The authors compare the weight analysts place on private information with the weight that would make forecasts most accurate. They use two methods, one built on regression and one built on probabilities. They then test how the misweighting varies with the direction of the forecast and with the costs and benefits of deviating. Record note: Crossref dates online publication to October 2005; volume 19, issue 1 is the 2006 volume. Only the abstract was read.
 
 ## Key findings
 - Analysts overweight private information on average.

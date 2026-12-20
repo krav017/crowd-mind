@@ -29,7 +29,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Russian television raised average support for parties and candidates with a"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Russian television raised average support for candidates and parties whose agenda"
 review_wording_r6:
   date: 2026-12-19

@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- No evidence that interaction with IRA accounts substantially changed any of"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The authors found no evidence of a substantial change, from interaction"
 review_wording_r6:
   date: 2026-12-19
@@ -40,7 +40,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "A longitudinal panel of 1,239 Republican and Democratic Twitter users surveyed in late 2017."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "A longitudinal panel of 1,239 Twitter users, Republicans and Democrats, surveyed in late 2017."
 review_r6sign:
   date: 2026-12-20

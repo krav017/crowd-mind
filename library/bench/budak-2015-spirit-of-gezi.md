@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "OpenAlex record and abstract re-fetched: two authors, 2015, Sociological Science, open, not retracted. 'Over 30,000 Twitter users' is in the abstract; selection dominating is the authors' own conclusion."
     - "No replication found; the note says so. Wording is not close to the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Observers of Gezi reported new solidarity between groups that had been indifferent or hostile to each other. Two processes could produce that picture. Taking part may have changed people, or the people who took part may have been more open already. Both happened, and selection was the larger part.
 
 ## Method
-An after-the-fact panel of more than 30,000 Twitter users in Turkey. The authors measured each user's support for the main opposition parties before, during and after the 2013 protests and compared participants with non-participants. Abstract read through OpenAlex; effect sizes were not read and are not verified.
+An after-the-fact panel of more than 30,000 Twitter users in Turkey. For three periods (before the 2013 protests, during them and afterwards), the authors measured each user's support for the main opposition parties, and they compared participants with non-participants. Abstract read through OpenAlex; effect sizes were not read and are not verified.
 
 ## Key findings
 - Users did change. On average they became more supportive of opposition parties other than their own.

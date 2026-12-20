@@ -29,7 +29,7 @@ librarian_wording_r6:
   changed:
     - before: "- Five layers are named: regulation and policy, planning and risk assessment,"
       after: "- Five layers are named: incident response, community preparedness, operational control, planning"
-    - before: "... Vision Zero target: deaths and severe injuries in crowded spaces brought to"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... Vision Zero target: bring crowded-space deaths and severe injuries to zero by"
 review_wording_r6:
   date: 2026-12-19

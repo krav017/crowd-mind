@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Information does not spread like a virus, and the word helped create"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Information does not spread the way a virus does, and the word"
 review_wording_r6:
   date: 2026-12-19

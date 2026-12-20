@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: boulianne-meta
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,19 +24,20 @@ review:
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice."
     - "36 studies, more than 80% positive, half significant, weaker in panel data, minimal impact on campaign participation: all match the abstract. evidence_type meta-analysis follows the abstract's label; the note says it counts signs and significance. Same author as the 2020 synthesis: one source for grading."
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 After the Arab Spring and the Obama campaigns, many assumed social media transform political participation. The pooled research shows a positive relationship, but not clear proof that it is causal or large.
 
 ## Method
-A meta-analysis of 36 studies on social media use and participation in civic and political life. It tallies the direction and statistical significance of the reported coefficients and compares study designs. Abstract read on OpenAlex. Full text not read.
+A meta-analysis of 36 studies that link social media use to taking part in civic life and in political life. It tallies the direction and statistical significance of the reported coefficients and compares study designs. Abstract read on OpenAlex. Full text not read.
 
 ## Key findings
 - More than 80% of coefficients were positive.
-- Only half of the coefficients were statistically significant.
+- Statistical significance was reached by only half of the coefficients.
 - Studies using panel data were less likely to report positive and significant coefficients than cross-sectional surveys.
-- Social media use appeared to have minimal impact on participation in election campaigns.
-- The author leaves open whether the relationship is causal and transformative.
+- For participation in election campaigns, the impact of social media use appeared minimal.
+- The author leaves two questions open: is the relationship causal, and is it transformative?
 - Pooled effect size: not verified, the abstract gives none.
 
 ## Replication and critique

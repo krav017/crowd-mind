@@ -34,9 +34,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "though the authors warn of high risk of bias in many studies."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "though the authors warn that many studies carry a high risk of"
-    - before: "- The authors report high risk of bias in many studies and"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The authors report substantial heterogeneity and, in many studies, a high"
 review_wording_r6:
   date: 2026-12-19

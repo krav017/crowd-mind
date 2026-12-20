@@ -30,7 +30,7 @@ librarian_wording_r6:
   changed:
     - before: "It has paid less attention to how riots spread, how they end"
       after: "It has paid less attention to the spread of riots, to how"
-    - before: "- It proposes a life-cycle model of riots that covers spread, ending"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- It proposes a model of the riot life cycle that covers"
 review_wording_r6:
   date: 2026-12-19

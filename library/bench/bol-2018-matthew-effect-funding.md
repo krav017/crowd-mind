@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: van-de-rijt-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "added the major counter-finding of Wang, Jones and Wang 2019, abstract opened on OpenAlex"
     - "added program scale, the 180,000 euro figure and the null result on grant-enabled achievements from the OpenAlex abstract"
     - "changed 'stopped applying' to 'applied less often' to match the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 An early grant causes later funding success, even between applicants of nearly equal rated quality. Part of the gap comes from the losers dropping out of later competitions.
 
 ## Method
-A comparison around a funding threshold in a large academic grant program. Applicants whose review scores fell just above the cutoff are compared with applicants just below it. Because the scores are almost identical, the two groups should differ mainly in having won or lost. This is a natural experiment, not a randomized trial. The significance statement in the Crossref record is the main source; it does not name the program or give the sample size. The authors' abstract on OpenAlex (https://api.openalex.org/works/doi:10.1073/pnas.1719557115, opened by the skeptic on 2026-12-13) adds that the data are all review scores and funding decisions for proposals by recent PhDs in a 2 billion euro granting program. It still gives no count of applicants.
+A comparison around a funding threshold in a large academic grant program. Applicants whose review scores fell just above the cutoff are compared with applicants just below it. Because the scores are almost identical, the two groups should differ mainly in having won or lost. This is a natural experiment, not a randomized trial. The significance statement in the Crossref record is the main source; it does not name the program or give the sample size. The authors' abstract on OpenAlex (https://api.openalex.org/works/doi:10.1073/pnas.1719557115, opened by the skeptic on 2026-12-13) adds that the data are all review scores and funding decisions for proposals that recent PhDs submitted to a granting program worth 2 billion euros. It still gives no count of applicants.
 
 ## Key findings
 - Narrow winners gathered more than twice as much funding over the following 8 years as narrow losers.

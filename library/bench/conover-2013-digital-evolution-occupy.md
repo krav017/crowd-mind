@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref. Metadata match. Not retracted. Gold open access."
     - "Fix: the critique said the sample was defined by hashtags and keywords, which the abstract does not state. Traced to the open full text: hashtags only. Sample counts read there were added to Method."
     - "Wording is not close to the abstract."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 On Twitter, Occupy Wall Street did not pull in a broad new public. It engaged people who were already tightly linked and already interested in politics and protest, and their attention to Occupy faded.
@@ -36,7 +37,7 @@ A large Twitter sample covering fifteen months, starting three months before the
 - Participants formed a highly interconnected set of users.
 - Before the movement began, these users already showed interest in domestic politics and in social movements abroad.
 - They were very vocal in the first months after the movement started.
-- Over the rest of the study period they appear to have lost interest in Occupy-related communication.
+- Over the rest of the study period their interest in communication about Occupy appears to have been lost.
 - Effect sizes: none in the abstract. Sample counts are in Method.
 
 ## Replication and critique

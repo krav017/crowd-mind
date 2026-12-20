@@ -32,7 +32,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Simulated average crowd pressure peaked at 1,063 N/m, maximum 1,961 N/m."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Simulated crowd pressure: the average peaked at 1,063 N/m, maximum 1,961"
 review_wording_r6:
   date: 2026-12-19

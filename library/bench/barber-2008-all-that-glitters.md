@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Individual investors are net buyers of stocks that grab attention. Attention decides which stocks a person considers; preference only picks among those.
@@ -26,7 +27,7 @@ Individual investors are net buyers of stocks that grab attention. Attention dec
 Empirical study of investor trading records. The authors test whether individuals buy more than they sell on days when a stock is in the news, has unusually high trading volume or has an extreme one-day return, and compare individual with institutional investors. Record and abstract opened via OpenAlex; Crossref gives online publication in December 2007 and print in April 2008. Data sources and sample sizes are not in the abstract.
 
 ## Key findings
-- Individuals were net buyers of stocks in the news, stocks with high abnormal volume and stocks with extreme one-day returns.
+- Individuals were net buyers of three kinds of stock: those in the news, those with high abnormal volume, and those whose one-day returns were extreme.
 - The explanation offered is a search problem: thousands of stocks can be bought, but most people sell only what they already own, so attention shapes buying far more than selling.
 - The abstract reports the buying pattern. It gives no figure for later returns.
 

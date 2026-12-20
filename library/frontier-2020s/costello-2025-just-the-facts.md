@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
     - "red-team 2026-12-13: added that the expression of concern on the 2024 paper was later rescinded"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The follow-up asks why AI debunking works. The answer offered: the model supplies relevant, well-reasoned counterevidence. Rapport, storytelling and empathy add little.
 
 ## Method
-A preprint, not peer reviewed in the record opened. The Crossref abstract for version 4 (dated November 2026) describes two experiments with US adults recruited online, total N = 2,193. Possible causes were removed one at a time: disclosure of the persuasive goal, a debate framing, an instruction to inform instead of persuade, half-length replies, a different belief measure, and a single tailored message in place of a dialogue. One arm told the model to persuade without facts or arguments. The OpenAlex record holds an earlier version describing one experiment with eight arms and N = 1,297. OpenAlex dates the work 2025.
+A preprint, not peer reviewed in the record opened. The Crossref abstract for version 4 (dated November 2026) describes two experiments, total N = 2,193, run with adults in the US who were recruited online. Possible causes were removed one at a time: disclosure of the persuasive goal, a debate framing, an instruction to inform instead of persuade, half-length replies, a different belief measure, and a single tailored message in place of a dialogue. One arm told the model to persuade without facts or arguments. The OpenAlex record holds an earlier version describing one experiment with eight arms and N = 1,297. OpenAlex dates the work 2025.
 
 ## Key findings
 - The debunking effect survived every manipulation except one.

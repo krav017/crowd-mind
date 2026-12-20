@@ -29,9 +29,9 @@ librarian_wording_r6:
   changed:
     - before: "... the fake news shared on Twitter by a panel of hundreds of"
       after: "... the fake news that a Twitter panel of hundreds of thousands shared."
-    - before: "- 2,107 voters accounted for 80% of the fake news shared by"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- 2,107 voters accounted for 80% of all fake news that the"
-    - before: "- These supersharers reached 5.2% of registered voters on the platform."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- These supersharers reached 5.2% of the platform's registered voters."
 review_wording_r6:
   date: 2026-12-19

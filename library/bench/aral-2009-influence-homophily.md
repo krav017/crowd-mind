@@ -14,19 +14,20 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Much of what looks like contagion in network data is homophily. Matching similar users over time removes most of the apparent peer effect.
 
 ## Method
-Observational study with a dynamic matched-sample design. The data cover a global instant messaging network of 27.4 million users and the day-by-day adoption of a mobile service application, plus behavioural, demographic and geographic records. Users with adopter friends were matched to similar users without them. Abstract read on OpenAlex.
+Observational study with a dynamic matched-sample design. The data cover 27.4 million users of an instant messaging network that spans the globe. They record, day by day, who adopted a mobile service application, and add behavioural, demographic and geographic records. Users with adopter friends were matched to similar users without them. Abstract read on OpenAlex.
 
 ## Key findings
 - Earlier methods overestimated peer influence on adoption in this network by 300% to 700%.

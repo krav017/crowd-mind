@@ -14,26 +14,27 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added the lower competing meta-analytic estimate (Walasek, Mullett and Stewart 2024), abstract opened via OpenAlex"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Across the published literature, estimated loss aversion coefficients centre close to 2. On average, a loss counts roughly twice as much as an equal gain in the studies that have tried to measure it.
 
 ## Method
-Meta-analysis of loss aversion coefficients reported from 1992 to 2017. The abstract reports 607 estimates drawn from 150 articles in economics, psychology, neuroscience and other fields. The authors also coded features of each study design and tested whether they predict the size of the estimate. Record and abstract opened via OpenAlex.
+Meta-analysis of loss aversion coefficients reported from 1992 to 2017. The abstract reports 607 estimates; they come from 150 articles spread over economics, psychology, neuroscience and other fields. The authors also coded features of each study design and tested whether they predict the size of the estimate. Record and abstract opened via OpenAlex.
 
 ## Key findings
 - Mean loss aversion coefficient: 1.955.
 - 95% probability interval for the true mean: 1.820 to 2.102.
-- Few coded design features were substantially correlated with differences in the mean estimates.
+- Differences in mean estimates showed a substantial correlation with only a few of the coded design features.
 - The abstract does not report a publication-bias correction; that detail is not verified here.
 
 ## Replication and critique

@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Household scanner data on fast-moving consumer goods in the United Kingdom during"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "United Kingdom household scanner data on fast-moving consumer goods during the first"
     - before: "- Most of the extra demand came from more households than usual"
       after: "- Most of the extra demand came because more households than usual"

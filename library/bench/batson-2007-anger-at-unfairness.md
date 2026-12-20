@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
-Much of what is called moral outrage is something else. Anger at a broken moral standard should be separated from personal anger at being harmed and from empathic anger at seeing someone you care about harmed. When the three are separated, pure moral outrage is hard to find.
+Much of what is called moral outrage is something else. Anger at a broken moral standard should be separated from two other kinds: personal anger, felt when one is harmed oneself, and empathic anger, felt on seeing someone you care about harmed. When the three are separated, pure moral outrage is hard to find.
 
 ## Method
-A preliminary experiment and a main experiment. Each varied who was treated unfairly: the participant, another person for whom empathy had been induced, or another person without induced empathy. Participants rated unfairness and anger. Abstract read on OpenAlex.
+Two experiments, one preliminary and one main. Each varied who was treated unfairly: the participant, another person for whom empathy had been induced, or another person without induced empathy. Participants rated unfairness and anger. Abstract read on OpenAlex.
 
 ## Key findings
 - Unfair treatment of a stranger was judged as unfair as unfair treatment of oneself.

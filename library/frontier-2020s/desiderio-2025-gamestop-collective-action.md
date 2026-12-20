@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The effect appeared abruptly a few weeks before the event."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- A few weeks before the event, the effect appeared abruptly."
 review_wording_r6:
   date: 2026-12-19

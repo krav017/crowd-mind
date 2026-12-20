@@ -14,13 +14,14 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: watts-diffusion-group
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Past influence and follower count predict cascade size on average, but not for any single user or link. Paying many ordinary users can beat paying a few stars.
@@ -31,7 +32,7 @@ Observational study of Twitter. The abstract reports 1.6 million users and 74 mi
 ## Key findings
 - The largest cascades tended to come from users with many followers and a record of past influence.
 - Content rated more interesting or more positive spread more.
-- Predictions of which particular user or URL would produce a large cascade were unreliable.
+- It was not possible to predict reliably which specific URL or user would produce a large cascade.
 - Reliable word-of-mouth therefore needs many seeds, to capture average effects.
 - Under a wide range of cost assumptions, ordinary users with average or below-average influence were the most cost-effective seeds.
 

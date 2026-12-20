@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: large-preregistered
 independence_group: brady-lab-algorithm-norms
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-14
 review:
   verdict: minor
@@ -25,6 +25,7 @@ review:
     - "skeptic check 2026-12-14: Crossref record re-fetched (title, 11 authors, Nature 655(8124) 942-956, published 2026-05-27, no update relation). nature.com article page opened: abstract, received 30 November 2023, accepted 13 April 2026, Stage 1 accepted in principle 17 September 2024 at osf.io/c9a3m; main text behind a paywall, as the note says. SI (241 pages), SI Guide (7 pages) and Peer Review File (71 pages) downloaded from static-content.springer.com and every locator opened: SI p. 10, 11, 49, 58, 61, 62, 63, 74, 123, 129, 131, 153, 154, 185-186, 188-193, 206-207, 208; PRF p. 2, 8, 24, 27, 47-48, 50, 55-56, 62, 67; SI Guide pp. 2-3. Every number matches (2,000; 1,834; 1,475, 80.4%; 19.7%, 17.2%, 21.8%; chi-square 4.122, p = .127; 359 and 166; 63% against 75%; 62%, 82%, 76%, 80%, ICC 0.88; about 6 million posts; 15.8% against 10.0%; 5.19, 4.78, 4.15, 4.05, 3.75, 1.28, 3.42, 3.93 with their p-values; 0.51, 4.39, 1.56 with p-values; 50-70% and 100-175%; b = -0.76, SE 1.29, p = .555). OpenAlex citing works: 16, as stated. Figshare Stage 1 protocol (record at api.figshare.com, file md5 matches) opened at PDF p. 11, 31, 46."
     - "Fixed in place: the sentence on Bluesky's left lean and early adopters had no locator; it now cites PRF p. 15 and p. 24 and SI p. 100. Two phrases close to the PRF wording reworded (post-treatment conditioning; early or infrequent users). The open SI 8.2 question is given a likely reconciliation, labelled as the skeptic's reading: the 8.2 effects are on the share of engagements, the main-text null on whether any engagement occurred."
     - "Grade-relevant: evidence_type large-preregistered is right for a Registered Report with 2,000 randomized. Independence group distinct from brady-2023 notes, with the caution stated. No retraction or comment found (Crossref, OpenAlex). Own words apart from titles, numbers and list items; no trading advice."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A feed that ranks posts by predicted engagement fills people's feeds with more political, moralized, emotional and toxic posts than a time-ordered feed. It also shifts what they think others find acceptable and how much they think the parties dislike each other. In this study it did not detectably change what users themselves chose to like, repost or reply to. A redesigned ranking that demotes toxic posts and very heavy posters cut that content without making the feed less enjoyable.
@@ -33,7 +34,7 @@ A feed that ranks posts by predicted engagement fills people's feeds with more p
 Locators used below. "Abstract" is the abstract on the nature.com article page (journal p. 942). "SI p. N" is page N of the Supplementary Information PDF (241 pages) as counted by the PDF reader. "PRF p. N" is page N of the Peer Review File PDF (71 pages). The main text is behind a paywall and was not read; where the note gives main-text content, it comes from author rebuttal passages in the Peer Review File that quote the revised manuscript.
 
 - Records opened on 2026-12-14: Crossref (in verified_via) and OpenAlex (`https://api.openalex.org/works/doi:10.1038/s41586-026-10536-1`) for the bibliographic data. The nature.com article page (`https://www.nature.com/articles/s41586-026-10536-1`) for the abstract and dates. The open Supplementary Information, Supplementary Information Guide and Peer Review File, linked from that page at static-content.springer.com (files MOESM1, MOESM3 and MOESM4).
-- Format: a Nature Registered Report. The Stage 1 protocol was accepted in principle on 17 September 2024 and is at osf.io/c9a3m (article page). Received 30 November 2023, accepted 13 April 2026, published 27 May 2026 (article page).
+- Format: a Nature Registered Report. In-principle acceptance of the Stage 1 protocol came on 17 September 2024; the protocol is at osf.io/c9a3m (article page). Received 30 November 2023, accepted 13 April 2026, published 27 May 2026 (article page).
 - Platform: Bluesky. The authors built their own custom feeds, so they controlled every ranking feature. Participants were defaulted into their assigned feed and told to use only that feed; feed viewing was tracked (SI p. 49, section 2.2).
 - Arms: three, not two. Engagement-based (EB), reverse-chronological (RC), and a "diversified extremity" (DE) feed (Abstract; Extended Data Table 2 caption). DE scores civic posts by engagement but demotes toxic posts and posts by "super posters", and promotes constructive posts (SI p. 63, section 4.2). A super poster is anyone posting more than 5 times in 24 hours, about the top 1% (SI p. 61, section 3.3.4). DE feeds were split 50:50 between in-network and out-of-network posts (SI p. 62, section 3.6).
 - Sample: 2,000 people enrolled and were randomized (Abstract). Eligibility was US citizen, Democrat or Republican, and an active Bluesky user logging in at least weekly (SI p. 131, section 7.1). Of the 2,000, 1,834 ever logged into a study feed, and 1,475 (80.4%) of those completed. Attrition was 19.7% in EB, 17.2% in DE and 21.8% in RC; a chi-square test found no significant difference (chi-square 4.122, 2 df, p = .127) (SI p. 131, section 7.1, Table S40).

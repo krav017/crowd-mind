@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The broadcasts had a significant effect on participation in killings by"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Participation in killings, by militias and by ordinary civilians, was significantly"
 review_wording_r6:
   date: 2026-12-19

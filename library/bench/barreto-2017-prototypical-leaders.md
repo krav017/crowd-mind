@@ -14,23 +14,24 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The social identity theory of leadership says leaders who are typical of their group are judged more favourably than less typical ones. The authors measure how much of leader evaluation this explains across 20 years of studies.
 
 ## Method
-A meta-analysis of 35 independent studies with N = 6,678. The effect measure is the correlation between leader group prototypicality and evaluation of the leader. Moderators: research method (correlational or experimental) and type of evaluation (trust or effectiveness).
+The meta-analysis pools 35 independent studies, N = 6,678. The effect measure is the correlation between leader group prototypicality and evaluation of the leader. Moderators: research method (correlational or experimental) and type of evaluation (trust or effectiveness).
 
 ## Key findings
 - Overall effect r = .49, described as large.
-- Prototypicality accounted for 24% of variance in leader evaluation.
+- Of the variance in how leaders were evaluated, 24% was accounted for by prototypicality.
 - Correlational studies: r = .60. Experiments: r = .35.
 - Leader trust: r = .63. Leader effectiveness: r = .43.
 

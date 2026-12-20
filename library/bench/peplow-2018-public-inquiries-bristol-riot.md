@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "More militant groups and the black youth who had been on the"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The more militant groups did not, and nor did the black youth"
 review_wording_r6:
   date: 2026-12-19

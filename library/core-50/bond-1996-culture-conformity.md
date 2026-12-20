@@ -14,10 +14,11 @@ access: paywalled
 tier: C
 evidence_type: meta-analysis
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Conformity in the Asch line task is not a fixed human constant. Its size depends on when and where the study was run. It is larger in collectivist cultures and has shrunk in the United States since the 1950s.
@@ -28,7 +29,7 @@ Meta-analysis. The authors collected studies that used an Asch-type line judgmen
 ## Key findings
 - The Asch effect appears across the pooled studies, so the original result is not a one-off.
 - In US studies, conformity declined from the 1950s onward.
-- All three culture measures were significantly related to conformity. Collectivist countries tended to conform more than individualist ones.
+- Conformity was significantly related to all three culture measures. It tended to be higher in collectivist countries than in individualist ones.
 - The authors conclude that work on social influence must treat culture as a core variable.
 - Pooled effect sizes and moderator coefficients are in the full text, which was not opened. They are not verified here.
 

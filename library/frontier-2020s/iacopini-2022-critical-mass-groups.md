@@ -35,7 +35,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... very small when individuals have a limited propensity to change their views."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... very small when individuals' propensity to change their views is limited."
 review_wording_r6:
   date: 2026-12-19

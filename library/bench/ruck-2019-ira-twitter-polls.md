@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- About every 25,000 extra IRA re-tweets predicted a one percent rise"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- A one percent rise in that candidate's polls was predicted by"
 review_wording_r6:
   date: 2026-12-19

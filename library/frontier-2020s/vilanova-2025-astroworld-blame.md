@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Textual analysis of the festival's coverage in 11 major news and popular"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Textual analysis of how 11 major publications in news and popular culture"
 review_wording_r6:
   date: 2026-12-19
@@ -41,7 +41,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "- The abstract states that dangerous overcrowding killed 10 of 50,000 attendees and injured thousands of others."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The abstract states that dangerous overcrowding killed 10 people in a crowd of 50,000 and left thousands more injured."
 review_r6sign:
   date: 2026-12-20

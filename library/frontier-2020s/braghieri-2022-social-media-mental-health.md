@@ -25,7 +25,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The rollout of Facebook at a college had a negative effect"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Student mental health was negatively affected when Facebook was rolled out"
 review_wording_r6:
   date: 2026-12-19

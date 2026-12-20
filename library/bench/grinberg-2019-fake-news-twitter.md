@@ -27,13 +27,13 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... nearly 80% of fake news sources shared."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... nearly 80% of the shares of fake news sources."
-    - before: "... news sources were conservative-leaning, older and heavy consumers of political news."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... news sources were older, conservative-leaning and heavy consumers of political news."
-    - before: "- A cluster of fake news sources shared an audience on the"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- One cluster of fake news sources had a shared audience on"
-    - before: "- Across the political spectrum, most political news exposure still came from"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Mainstream media still supplied most political news exposure, for people across"
 review_wording_r6:
   date: 2026-12-19
@@ -47,7 +47,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "- 1% of individuals accounted for 80% of exposures to fake news sources."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- 80% of exposures to fake news sources fell on 1% of individuals."
 review_r6sign:
   date: 2026-12-20

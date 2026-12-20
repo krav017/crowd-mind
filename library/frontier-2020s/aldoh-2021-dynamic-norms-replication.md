@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The dynamic norm effect had little published testing outside the United States. This paper reports a direct replication of [[sparkman-2017-dynamic-norms]] in Britain. It asks whether telling people that a minority behaviour is growing raises their motivation to eat less meat.
 
 ## Method
-A double-blind online experiment with British adults aged 18 to 79, after pilot work with 197 people. Three conditions: dynamic norm (n = 276), static norm (n = 284) and no norm (n = 286). Outcomes were interest in reducing meat consumption, attitudes, intentions and expectations of doing so. All outcomes are self-reports, not observed food choices.
+A double-blind online experiment with British adults aged 18 to 79, after pilot work with 197 people. Participants were split across three arms: 276 saw a dynamic norm, 284 a static norm and 286 no norm. Outcomes were interest in reducing meat consumption, attitudes, intentions and expectations of doing so. All outcomes are self-reports, not observed food choices.
 
 ## Key findings
 - The dynamic norm message had no effect on any of the outcomes.

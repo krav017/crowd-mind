@@ -28,13 +28,13 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... parties in 12 countries during the 2014 and 2019 European Parliament election"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... parties in 12 countries, from the European Parliament election campaigns of 2014"
-    - before: "Posts were coded for negative emotion, negative campaigning, dramatization and populist content,"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Posts were coded for populist content, dramatization, negative campaigning and negative emotion,"
-    - before: "- Negative emotion, negative campaigning, dramatization and populist content all rose from"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Dramatization, populist content, negative emotion and negative campaigning all rose from"
-    - before: "- Populist content drew more reactions in 2014 but not in 2019."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- In 2014, though not in 2019, populist content drew more reactions."
 review_wording_r6:
   date: 2026-12-19

@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The VPIN order-flow toxicity measure did not warn of the Flash Crash. It mostly reflects trading volume and volatility, and its behaviour depends on how trades are classified as buys or sells.
 
 ## Method
-This is a reply in a published exchange. Andersen and Bondarenko review their earlier tests on tick data for S&P 500 futures and answer a rejoinder by Easley, Lopez de Prado and O'Hara. Only the abstract was read, at OpenAlex. Metadata were checked at Crossref.
+This is a reply in a published exchange. Andersen and Bondarenko review the tests they ran earlier, which used tick-level S&P 500 futures data, and answer a rejoinder by Easley, Lopez de Prado and O'Hara. Only the abstract was read, at OpenAlex. Metadata were checked at Crossref.
 
 ## Key findings
 - VPIN is correlated with volume and volatility by construction.

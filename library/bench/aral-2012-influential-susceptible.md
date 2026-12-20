@@ -14,21 +14,22 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: record re-fetched on Crossref and OpenAlex. Added the mismatch between the authors' abstract (1.3 million users, on OpenAlex) and the editor's summary deposited at Crossref (12 million users)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Influence and susceptibility are separate, measurable traits. Some people really are more influential, and they sit together in the network.
 
 ## Method
-A randomized field experiment on Facebook. The authors randomized inside the live network so that influence could be estimated without the biases of observational contagion estimates. The abstract does not describe the manipulation in detail. The abstract reports a representative sample of 1.3 million users. Outcome: adoption of the product by peers. No preregistration is mentioned in the record. Abstract read on OpenAlex. The Crossref record carries a different text, an editor's summary. It gives the sample as 12 million users and describes the age and sex results differently from the authors' abstract. This note follows the authors' abstract; the full text was not opened to settle the difference.
+A randomized field experiment on Facebook. The authors randomized inside the live network so that influence could be estimated without the biases of observational contagion estimates. The abstract does not describe the manipulation in detail. The abstract gives the sample as 1.3 million users and calls it representative. Outcome: adoption of the product by peers. No preregistration is mentioned in the record. Abstract read on OpenAlex. The Crossref record carries a different text, an editor's summary. It gives the sample as 12 million users and describes the age and sex results differently from the authors' abstract. This note follows the authors' abstract; the full text was not opened to settle the difference.
 
 ## Key findings
 - Younger users were more susceptible than older users.

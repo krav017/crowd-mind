@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: minor
@@ -77,7 +77,7 @@ review_r6sign:
   - 'Publisher article page academic.oup.com: HTTP 403, not worked around.'
   checked:
   - 'Version: the note labels every added figure as the 14 February 2022 version and says the published text was not read. Published abstract (Crossref and OpenAlex) and working-paper abstract give the same figures and claims (400,000 users, five times, 62 and 24, 50 days, professionals, trading users, lower ex post returns); nothing on the record opened contradicts the added material.'
-  - 'p. 6: January 2013 to June 2020. p. 7: tagged messages only, symbols with at least 2,000 messages, users who ever post over 1,000 messages a day dropped, single-symbol messages; about 33.4 million messages, nearly 400,000 users, 1,208 symbols. p. 1: 14.3 million follower connections.'
+  - 'p. 6: January 2013 to June 2020. p. 7: tagged messages only, symbols that have 2,000 or more messages, users who ever post over 1,000 messages a day dropped, single-symbol messages; about 33.4 million messages, nearly 400,000 users, 1,208 symbols. p. 1: 14.3 million follower connections.'
   - 'Table 1, p. 46: 395,474 users, Professional 14,997; 33,386,587 messages, 27,090,113 bullish, 6,296,474 bearish; 1,208 symbols; 14,423,982 user-symbol-sentiment days; 2,738 days.'
   - 'p. 25 and Table 11, p. 56: -1.88 (5-day, t+2 to t+6) and -2.48 (10-day); no reversal (Figure 6); misinformed on average; interaction 0.97 and main effect -2.33 in column 2; intermediate 0.66 and professional 1.12 positive, novice -0.00 against the no-experience base; 2,670,753 observations at 5 days, 2,640,068 at 10 days; day, user-by-stock and stock-by-month fixed effects plus stock-level controls. Footnote 15, p. 25: over-reaction to old or under-reaction to new information not distinguished.'
   - 'Own words: no run of 7 or more words shared with the working paper or the abstract after one fix (see fixes). No quotation.'
@@ -85,6 +85,7 @@ review_r6sign:
   fixes:
   - 'Method, filter line: "at least 2,000 such messages" changed to "2,000 or more messages"; the paper does not say the count is of tagged messages, and the old wording shared a 7-token run with p. 7.'
   - 'Key findings, returns bullet: "stock, day, user-by-stock and stock-by-month controls" changed to "stock-level controls and day, user-by-stock and stock-by-month fixed effects", as Table 11 and p. 24 state; "about 2.67 million user-stock-day observations" limited to "in the 5-day test" (the 10-day test has 2,640,068).'
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Investors build their own echo chambers. On an investor social network, people follow voices that agree with their position, and those who do so earn less.

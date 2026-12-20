@@ -29,7 +29,7 @@ librarian_wording_r6:
   changed:
     - before: "The authors call this the social identity model of collective action (SIMCA)."
       after: "The authors call this SIMCA, the social identity model of collective action."
-    - before: "... stronger effects than non-affective injustice and non-politicized identity."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... stronger effects than their non-affective and non-politicized counterparts."
 review_wording_r6:
   date: 2026-12-19

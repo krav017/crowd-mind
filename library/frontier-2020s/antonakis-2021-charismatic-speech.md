@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: antonakis-lausanne
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "record re-fetched on OpenAlex; metadata, numbers and wording compared with the opened record"
     - "corrected Replication and critique: the note said no independent replication exists; added Meslec 2020 (one failed and one successful attempt) and Ernst 2021 (preregistered, five countries), abstracts opened on Semantic Scholar"
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Charisma can be defined as a style of speech and tested by experiment. A charismatic speech makes people work harder at a cost to themselves, with no change in pay.
@@ -34,8 +35,8 @@ One field experiment and a series of laboratory experiments. In the field, tempo
 ## Key findings
 - Field: workers given the charismatic speech produced about 17% more than workers given the standard speech.
 - The effect was statistically significant and similar in size to the effect of strong financial incentives.
-- Laboratory: speeches with more charismatic elements raised public good contributions by up to 19%.
-- The effect was not constant. The authors report that it varied with the social context in which the speech was given.
+- Laboratory: speeches with more charismatic elements raised contributions to a public good, by as much as 19%.
+- The effect was not constant. The authors report that it varied with the social context of the speech.
 
 ## Replication and critique
 OpenAlex lists no retraction. Two later tests exist; neither has a library note yet. Meslec and colleagues (2020, The Leadership Quarterly, DOI 10.1016/j.leaqua.2020.101423) ran two replication attempts of the field experiment from its earlier working-paper version. With video speeches and 118 participants they found no charisma effect. With 274 participants and a task where workers shared the charity's culture they found a positive effect. Ernst and colleagues (2021, The Leadership Quarterly, DOI 10.1016/j.leaqua.2021.101541) ran preregistered experiments in five countries and pooled them with earlier ones: Cohen's d = 0.52 for performance in person (k = 4), d = 0.21 overall (k = 10), and d = 0.01 in virtual settings (k = 6). Both abstracts were read on the Semantic Scholar API (https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.leaqua.2020.101423 and the same path for the second DOI). So the effect has partial independent support in person and none online. The laboratory result is "up to" 19% and context-dependent, so the average effect is smaller and less certain than the headline. The outcome is short-run effort on one task, not lasting loyalty or votes. It answers the measurement critique in [[van-knippenberg-2013-charisma-critique]] and the design critique in [[antonakis-2010-causal-claims]] by manipulating speech. Observational evidence against large effects of a charismatic orator on mass voting is in [[selb-2018-hitler-speeches]].

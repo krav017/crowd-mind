@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,6 +24,7 @@ review:
   fixes:
     - "reworded a finding that tracked the abstract"
     - "added two later correction tests (same-team positive, independent null)"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Support for climate action is broad across the world, and people in most countries do not know it. They systematically underrate how willing their fellow citizens are to act.
@@ -32,7 +33,7 @@ Support for climate action is broad across the world, and people in most countri
 A representative survey in 125 countries with nearly 130,000 respondents. People reported their own willingness to give 1% of income to fight climate change, their endorsement of pro-climate norms, and their demand for political action. They also estimated the share of fellow citizens willing to contribute. Actual and perceived shares were compared. The design is cross-sectional and descriptive.
 
 ## Key findings
-- 69% of the global population said they would contribute 1% of their personal income.
+- Asked about contributing 1% of personal income, 69% of the global population said they would.
 - 86% endorsed pro-climate social norms.
 - 89% wanted more political action.
 - Willingness to contribute was especially high in countries more vulnerable to climate change.

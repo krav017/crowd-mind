@@ -14,15 +14,16 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A replication and extension of the hotel towel experiments. In German hotels, descriptive norm signs did not beat the ordinary environmental sign.
@@ -33,7 +34,7 @@ Two field studies in two hotels in Germany, with 724 and 204 observations. Bathr
 ## Key findings
 - Reuse was high overall.
 - Both the standard sign and the norm signs raised reuse above the no-message baseline.
-- Norm signs were not more effective than the standard sign.
+- The norm signs did not beat the standard sign on effectiveness.
 - Effects of reference-group proximity were inconsistent across the two studies.
 
 ## Replication and critique

@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Comparative observational analysis of more than 100 million pieces of content on"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Comparative observational analysis. The data are over 100 million pieces of content"
 review_wording_r6:
   date: 2026-12-19

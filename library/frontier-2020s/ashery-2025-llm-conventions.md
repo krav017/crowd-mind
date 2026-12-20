@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: baronchelli-naming-game
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 review:
   verdict: minor
@@ -92,6 +92,7 @@ review_r6_fix:
   fixes: []
   advisory:
     - "The count in the reply-search bullet (23 and 22) is dated 2026-12-14; the cites filter returns 30 on 2026-12-19, with the same result."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 In a naming game played only by language-model agents, each population settled on one shared name with no central control. The population as a whole also favoured some names that single agents, tested alone, did not favour. A block of agents that never switched could then move the population to a new name. The authors read this as emergent convention formation. A reply posted as an arXiv preprint, version 1 only and with no journal version ([[barrie-2025-llm-data-leakage]]), argues that the same output is what one would see if the models were recalling known results about coordination games from their training data, so emergence is not shown. Read the results as the observed behaviour of these models under this prompt, not as proof that machine conventions form the way human ones do.
@@ -99,7 +100,7 @@ In a naming game played only by language-model agents, each population settled o
 ## Method
 Populations of LLM agents played pairwise rounds of the naming game. Each agent saw a short record of its own recent rounds and picked a name. A match scored points for both players and a mismatch cost points. The study had three stages: conventions forming from empty memory, a test for collective bias, and the addition of committed agents that always pushed an alternative name. No human participants.
 
-Design details read in the full text (Europe PMC, PMC12077490, Results and figure captions): 24 agents per population by default, a pool of 10 names, a memory of the last 5 rounds, and four models (Llama-2-70b-Chat, Llama-3-70B-Instruct, Llama-3.1-70B-Instruct and Claude-3.5-Sonnet). The bias figure rests on 40 runs for each Llama-3 model, 27 for the Claude model and 20 for Llama-2. The committed-minority runs used a pool of 2 names and 24 agents (48 for Llama-3-70B-Instruct), with every agent starting in agreement on one name (Fig. 3 caption).
+Design details read in the full text (Europe PMC, PMC12077490, Results and figure captions): 24 agents per population by default, a pool of 10 names, a memory of the last 5 rounds, and four models (Claude-3.5-Sonnet, Llama-3.1-70B-Instruct, Llama-3-70B-Instruct and Llama-2-70b-Chat). The bias figure rests on 40 runs for each Llama-3 model, 27 for the Claude model and 20 for Llama-2. The committed-minority runs used a pool of 2 names and 24 agents (48 for Llama-3-70B-Instruct), with every agent starting in agreement on one name (Fig. 3 caption).
 
 Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/sciadv.adu9368), OpenAlex for the abstract, and the Europe PMC full text (https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12077490/fullTextXML).
 
@@ -107,7 +108,7 @@ Records opened 2026-12-14: Crossref (https://api.crossref.org/works/10.1126/scia
 - With no central control, every agent in a population ended up using the same name (abstract; Results, section on spontaneous emergence, Fig. 1).
 - Populations leaned toward some names as a group, although agents tested one at a time showed no such lean (abstract; Fig. 2). The single-agent result holds in the two-name test for all four models (Fig. 2B caption). With ten names it is mixed: Llama-2 and Claude agents showed no lean, while Llama-3 and Llama-3.1 agents did (Results, collective-bias section).
 - A block of adversarial agents that never switched could move the rest of the population onto its own name (abstract).
-- The abstract states no threshold. The full text does (Results, section "Tipping points and critical mass", paragraph after Fig. 3). Above a model-specific share the whole population switched; below it the population stayed mixed. The share needed ran from 2% of agents for Llama-3-70B-Instruct to 67% for Llama-2-70b-Chat, which the authors note is no longer a minority. In Llama-3.1-70B-Instruct populations, a population holding the weaker name moved to the stronger name with no committed agents at all.
+- The abstract states no threshold. The full text does (Results, section "Tipping points and critical mass", paragraph after Fig. 3). Above a model-specific share the whole population switched; below it the population stayed mixed. The share needed ran from 2% of agents for Llama-3-70B-Instruct to 67% for Llama-2-70b-Chat, which the authors note is no longer a minority. With Llama-3.1-70B-Instruct as the model, a population holding the weaker name moved to the stronger name with no committed agents at all.
 - The name a population was more likely to pick from empty memory took a larger committed block to overturn than the other name (same section).
 - So the paper gives no single machine critical mass to set beside the roughly 25% seen with people in [[centola-2018-tipping-points]]. It reports a range that depends on the model and on which name is held.
 

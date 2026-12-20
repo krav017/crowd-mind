@@ -22,11 +22,11 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "It rises at each step from potential exposure, to actual exposure, to"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "It rises at each step: potential exposure first, then actual exposure, then"
-    - before: "- Most content rated as misinformation by Meta's Third-Party Fact-Checking Program sits"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Most content that the Third-Party Fact-Checking Program at Meta rated as"
-    - before: "- Sources favoured by conservative audiences were more prevalent on the platform"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- On the platform, sources that conservative audiences favoured were more prevalent"
 review_wording_r6:
   date: 2026-12-19

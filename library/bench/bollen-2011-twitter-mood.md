@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A society has measurable mood states, and they carry information about markets. Mood extracted from public Twitter posts is claimed to forecast daily moves in the Dow Jones Industrial Average.
 
 ## Method
-Daily Twitter text was scored with two tools. OpinionFinder gives positive against negative mood. A second tool scores six dimensions: calm, alert, sure, vital, kind and happy. The mood series were checked against the 2008 presidential election and Thanksgiving. Granger causality tests and a self-organizing fuzzy neural network then tested whether mood predicts index changes. Abstract read on arXiv (1010.3003); journal record confirmed on Crossref.
+Daily Twitter text was scored with two tools. OpinionFinder gives positive against negative mood. A second tool scores mood on six dimensions (happy, kind, vital, sure, alert and calm). The mood series were checked against the 2008 presidential election and Thanksgiving. Whether mood predicts index changes was then tested two ways: with Granger causality tests and with a fuzzy neural network of the self-organizing kind. Abstract read on arXiv (1010.3003); journal record confirmed on Crossref.
 
 ## Key findings
 - Some mood dimensions improved predictions of the index, and others did not.

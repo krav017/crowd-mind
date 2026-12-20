@@ -14,9 +14,9 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -26,6 +26,7 @@ review:
     - "The note correctly limits the finding: settled order, reserve claim false, no finding that issuance moved the Bitcoin price."
   fixes:
     - "Removed 'largest': the release does not rank the token."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 A US regulator found that the Tether dollar-pegged token was not fully backed during the 2017 boom, despite the issuer's public claims. The order was settled, not tried in court.
@@ -38,7 +39,7 @@ All figures are from the opened release.
 - Penalties: 41 million US dollars for Tether and 1.5 million for Bitfinex.
 - From at least 1 June 2016 to 25 February 2019 the issuer said every token was backed by fiat currency held in its bank accounts.
 - In a 26-month sample from 2016 through 2018, fiat reserves covered the tokens in circulation on only 27.6% of days.
-- Reserves included unsecured receivables and non-fiat assets, and were mixed with Bitfinex operating and customer funds.
+- Non-fiat assets and unsecured receivables were among the reserves, which were also mixed with Bitfinex operating and customer funds.
 - The promised routine professional audits were not completed.
 - Reserve funds were moved to Bitfinex, including during a liquidity shortfall there.
 

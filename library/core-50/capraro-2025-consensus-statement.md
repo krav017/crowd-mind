@@ -14,10 +14,11 @@ access: open
 tier: G
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Research on phones, social media and teenage mental health is scattered and argued over. The authors ask a large, mixed panel of researchers which common claims are supported, and report where the panel agrees.
@@ -27,10 +28,10 @@ A Delphi process: repeated, anonymous rating rounds with feedback. More than 120
 
 ## Key findings
 From the version 3 abstract opened via Crossref:
-- Large-majority agreement that adolescent mental health has declined in several Western countries.
-- Agreement that heavy smartphone and social media use can cause sleep problems.
-- Agreement that such use correlates with attention problems and behavioral addiction.
-- For girls, agreement on possible links with body dissatisfaction, perfectionism, exposure to mental disorders, harassment and predation.
+- Large-majority agreement that, in several Western countries, the mental health of adolescents has declined.
+- Agreement that sleep problems can be caused by heavy use of smartphones and social media.
+- Agreement that attention problems and behavioral addiction are correlated with such use.
+- For girls, agreement on possible links with five things: predation, harassment, exposure to mental disorders, perfectionism and body dissatisfaction.
 - The panel did not find enough evidence for most of the remaining claims. The studies behind them were few, pointed in different directions or could not show cause.
 - Panelists also warned that mental health is hard to measure, that cause is hard to prove, that the evidence comes from a narrow set of countries, and that policy could do unintended harm.
 The abstract gives no agreement percentages, so none are recorded here.

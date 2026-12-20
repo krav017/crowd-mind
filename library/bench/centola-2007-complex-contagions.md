@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: centola-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Weak, long ties move information fast, but that advantage does not carry over to contagions that need confirmation from more than one source. For those, long ties can slow or block spread.
@@ -29,7 +30,7 @@ Formal model and computer simulation. The authors take small-world networks and 
 - As adoption thresholds rise, long ties can impede diffusion.
 - What matters for a complex contagion is the width of the bridge between groups, meaning how many ties cross it, and not only its length.
 - Wide bridges are typical of spatial networks, which the authors offer as one reason social movements tend to spread from place to place.
-- The abstract names high-risk social movements, avant-garde fashions and unproven technologies as examples.
+- As examples the abstract names unproven technologies, avant-garde fashions and social movements that carry high risk.
 
 ## Replication and critique
 No retraction (OpenAlex). The model was tested experimentally in [[centola-2010-online-network-experiment]] and reviewed after ten years in [[guilbeault-2018-complex-contagions-review]]. The main theoretical challenge is [[eckles-2024-long-ties]]: if people adopt below threshold with even a small probability, random rewiring speeds spread again. The result therefore depends on thresholds being strict. The paper builds on [[granovetter-1978-threshold]] and on the cascade model in [[watts-2002-global-cascades]].

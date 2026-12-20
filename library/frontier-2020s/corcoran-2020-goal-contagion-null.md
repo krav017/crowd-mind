@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: graz-goal-contagion
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,12 +25,13 @@ review:
     - "record and abstract re-fetched on OpenAlex by DOI; 840 students, three experiments and the null result match"
     - "verified_via replaced with the DOI URL the skeptic opened, because the old search URL names a different paper"
     - "Brohmer 2019 record and abstract opened; three studies and a near-zero pooled effect confirmed"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The team set out to locate two moderators of goal contagion: how much effort the observed person shows, and how much the observer values the goal. They found neither the moderators nor the basic effect. Observers inferred the other person's goal but did not take it up.
 
 ## Method
-Three experiments with 840 university students in total. Participants read a short story about a student who either wants to earn money (target goal) or wants to do an internship (control), and who expects to put in much or little effort. Studies 1a and 1b measured goal inference. Study 2 tested the full chain from inference to pursuit of the money goal. The abstract does not state whether the studies were preregistered, so the note is typed as a primary study, not a replication.
+Three experiments with 840 university students in total. Participants read a short story. Its main character, a student, wants one of two things, to do an internship (the control) or to earn money (the target goal), and expects to put in much or little effort. Studies 1a and 1b measured goal inference. Study 2 tested the full chain from inference to pursuit of the money goal. The abstract does not state whether the studies were preregistered, so the note is typed as a primary study, not a replication.
 
 ## Key findings
 - Explicit and spontaneous goal inference occurred. Implicit inference did not.

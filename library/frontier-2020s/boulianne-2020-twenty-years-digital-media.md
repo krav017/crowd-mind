@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: boulianne-meta
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "Record and abstract re-fetched on Crossref and OpenAlex. Communication Research 47(7), 947-966. Crossref: online 2018-10-26, print 2020-10; OpenAlex lists 2018. Not retracted; no update notice."
     - "More than 300 studies, 20 years, 50 countries, more than 300,000 respondents, small then substantial coefficients: all match the abstract. No pooled effect in the abstract and none in the note. evidence_type meta-analysis follows the abstract's own label; the note says the inputs are survey correlations."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 The link between digital media use and taking part in civic and political life is positive, and it has grown over two decades. The trend over time matters more than differences between countries.
 
 ## Method
-A meta-analysis of published survey research. The abstract says more than 300 studies exist on the topic. The synthesis spans 20 years and 50 countries and draws on survey data from more than 300,000 respondents. The unit is the reported coefficient linking digital media use to participation. Abstract read on Crossref and OpenAlex. Full text not read. Crossref gives online publication in October 2018 and the print issue in October 2020.
+A meta-analysis of published survey research. The abstract says more than 300 studies exist on the topic. The synthesis spans 20 years and 50 countries and draws on surveys that together cover more than 300,000 respondents. The unit is the reported coefficient linking digital media use to participation. Abstract read on Crossref and OpenAlex. Full text not read. Crossref gives online publication in October 2018 and the print issue in October 2020.
 
 ## Key findings
 - Average coefficients were small and positive in the early years.

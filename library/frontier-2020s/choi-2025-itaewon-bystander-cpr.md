@@ -14,18 +14,19 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "Abstract re-fetched on PubMed (PMID 39709174). All counts and percentages are in the abstract."
-    - "Thesis reworded. The abstract says ambulance crews pronounced 90 victims dead; it does not say at the scene. It does not say compression-only resuscitation suits asphyxia poorly; it says a crush can lead to respiratory arrest and asks for an optimised protocol."
+    - "Thesis reworded. The abstract says ambulance crews pronounced 90 victims dead; it does not say at the scene. It does not say compression-only resuscitation suits asphyxia poorly; it says respiratory arrest can follow a crush and asks for an optimised protocol."
     - "Fixed: the registry holds 119 cardiac arrests, one of whom survived, not 119 of the dead."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 In the Itaewon crush, most people in cardiac arrest were pronounced dead by ambulance crews. Bystanders gave chest compressions almost always without rescue breaths. The authors say a crush can cause respiratory arrest and ask for a resuscitation protocol made for that case.

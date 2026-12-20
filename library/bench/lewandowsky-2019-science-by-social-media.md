@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "blog posts that did or did not support the scientific consensus on"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "blog posts that either supported the scientific consensus on climate change or"
 review_wording_r6:
   date: 2026-12-19

@@ -27,11 +27,11 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "605 participants from four countries traded a virtual asset on an experimental"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "A virtual asset was traded on an experimental platform by 605 participants"
-    - before: "The treatment platform added digital nudges, such as achievement badges and motivational"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "The treatment platform added digital nudges (motivational prompts and achievement badges, for"
-    - before: "- It was strongest among inexperienced traders with lower financial literacy."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- It was strongest among traders who were inexperienced and had lower"
 review_wording_r6:
   date: 2026-12-19

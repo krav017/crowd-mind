@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,16 +24,17 @@ review:
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
     - "added to Replication and critique: the opposing Nature comment by Ecker and colleagues 2024 (record only)"
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Public debate overstates how much false content the average person sees. Exposure is low on average and concentrated in a narrow fringe that seeks it out, so policy should focus on that tail.
 
 ## Method
-Review of behavioural science research on online misinformation. It is a narrative review by authors who produced several of the underlying studies, not a meta-analysis. Record opened on OpenAlex; abstract read on PubMed (PMID 38840013).
+A review of what behavioural science has found about misinformation online. It is a narrative review by authors who produced several of the underlying studies, not a meta-analysis. Record opened on OpenAlex; abstract read on PubMed (PMID 38840013).
 
 ## Key findings
-- Three common beliefs are named as misperceptions: that average exposure to problematic content is high, that algorithms mostly cause it, and that social media is a primary cause of problems such as polarization.
-- The research shows low exposure to false and inflammatory content, concentrated among people with strong motives to find it.
+- Three common beliefs are named as misperceptions. One: people are, on average, highly exposed to problematic content. Two: algorithms mostly cause that exposure. Three: problems such as polarization have social media as a primary cause.
+- The research shows that people's exposure to content that is false and inflammatory is low, and is concentrated among people with strong motives to find it.
 - The authors recommend holding platforms accountable for exposure in the tails, where harm risk is greatest.
 - They call for more platform transparency and note that evidence outside the United States and Western Europe is scant.
 

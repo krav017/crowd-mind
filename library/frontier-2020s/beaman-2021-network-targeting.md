@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   checks:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag. 200 villages and the 'consistent with' wording are in the abstract; no other number is used."
     - "Crossref record 10.1257/rct.2017 opened: registry entry issued 2018-08-03, so no preregistration is shown."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Whom you train first decides whether a new farming technique spreads. Seeding by network position beats the usual choice, and the pattern fits a process in which many farmers need to hear from several people before they adopt.
 
 ## Method
-Field experiment in 200 villages in Malawi, combined with social network data. Villages were assigned to different ways of choosing the farmers who first received information about a new agricultural technology. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1257/aer.20200295. Sample of farmers, adoption rates and effect sizes are not in the abstract, so none are given here.
+Field experiment across 200 Malawian villages, combined with social network data. Villages were assigned to different ways of choosing the farmers who first received information about a new agricultural technology. Record and abstract opened via OpenAlex; authors, volume and pages cross-checked at https://api.crossref.org/works/10.1257/aer.20200295. Sample of farmers, adoption rates and effect sizes are not in the abstract, so none are given here.
 
 ## Key findings
 - Targeting network-central farmers mattered for getting diffusion started.

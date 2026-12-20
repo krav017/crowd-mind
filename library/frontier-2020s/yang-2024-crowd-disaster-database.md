@@ -30,7 +30,7 @@ librarian_wording_r6b:
   agent: librarian
   check: "Each pair rewords one sentence that shared a run of 7 or more tokens with the OpenAlex abstract. No number, name, scope or meaning was changed. Abstract re-fetched from OpenAlex on 2026-12-19 and the run check re-run."
   changed:
-    - before: "- 293 crowd disasters from 1989 to 2021."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- 293 crowd disasters, dated 1989 to 2021."
 librarian_fix_r6s:
   date: 2026-12-19

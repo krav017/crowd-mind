@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-social-identity-crowds
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -24,12 +24,13 @@ review:
   notes:
     - "OpenAlex record and abstract re-fetched: PNAS 111(25), 9091-9096, two authors, not retracted. 1,194 pilgrims, Holy Mosque, 2012 Hajj, moderation and mediation results match."
     - "Cross-sectional self-report from the Sussex lab; the note states the felt-safety versus physical-safety limit."
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Density does not feel the same to everyone in a pilgrimage crowd. Pilgrims who identify with the crowd feel safer as it gets denser; those who do not feel less safe.
 
 ## Method
-Survey of 1,194 pilgrims at the Holy Mosque in Mecca during the 2012 Hajj. Measures: crowd density, identification with the crowd, perceived support from others, and reported safety. Moderation and mediation analyses. Abstract read on OpenAlex.
+Survey run during the 2012 Hajj at the Holy Mosque in Mecca; 1,194 pilgrims answered. Measures: crowd density, identification with the crowd, perceived support from others, and reported safety. Moderation and mediation analyses. Abstract read on OpenAlex.
 
 ## Key findings
 - Identification with the crowd moderated the effect of density on reported safety.

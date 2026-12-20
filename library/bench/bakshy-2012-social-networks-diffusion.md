@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Seeing that a friend shared a link makes a person more likely to share it, and sooner. Strong ties are more influential one by one, but weak ties carry most of the novel information because there are so many of them.
 
 ## Method
-Large field experiment on Facebook. The platform randomly withheld or showed signals about friends' link sharing. The abstract reports 253 million subjects. The authors then compared the role of strong and weak ties in spreading links. Record and abstract opened on OpenAlex; the same abstract was read on arXiv (1201.4145), where the paper is free.
+Large field experiment on Facebook. The platform randomly withheld or showed signals about friends' link sharing. The abstract reports 253 million subjects. The authors then compared strong ties with weak ties for the part each played in spreading links. Record and abstract opened on OpenAlex; the same abstract was read on arXiv (1201.4145), where the paper is free.
 
 ## Key findings
 - Exposed users were significantly more likely to share the same information than unexposed users, and did so sooner.

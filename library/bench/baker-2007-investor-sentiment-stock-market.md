@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: baker-wurgler-sentiment-index
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -25,6 +25,7 @@ review:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
     - "added to Replication and critique: Leong and colleagues 2025 replication and extension of Baker and Wurgler 2006"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Sentiment means holding views on future cash flows and risk that the available facts do not justify. The authors argue the live question is how to measure it and size its effects, not whether it exists. Their answer is a top-down, market-wide index. Stocks that are hard to value or hard to arbitrage should react most.
@@ -34,7 +35,7 @@ A review essay by the authors of [[baker-2006-investor-sentiment]]. It treats th
 
 ## Key findings
 - Sentiment can be measured with market proxies combined into one index.
-- Waves of sentiment have regular, visible effects on individual firms and on the aggregate market.
+- Waves of sentiment have regular, visible effects, both for single firms and for the market in aggregate.
 - The stocks most affected are those that are difficult to value or difficult to arbitrage.
 - No coefficients or return figures were read on an opened page. Not verified.
 

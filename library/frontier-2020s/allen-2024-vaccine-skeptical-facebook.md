@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: minor
@@ -29,6 +29,7 @@ review:
   fixes:
     - "The selection limit was stated as an unsourced speculation. Reworded as the gap between assigned and chosen exposure, with the paper's own test that the Study 1 effect did not vary by prior intention."
     - "Added the time gap the authors list as their first limitation: view data from early 2021, experiments in mid-2022."
+librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 During the 2021 COVID-19 vaccine rollout, content flagged by fact-checkers did less total harm to vaccination intentions on Facebook than unflagged, mostly mainstream stories that raised doubts about vaccines. Flagged items were more persuasive per view but were seen far less.
@@ -45,10 +46,10 @@ From the abstract:
 - Unflagged stories about rare deaths after vaccination were among the most-viewed stories on Facebook.
 
 From the OSF working paper (not the published version):
-- Study 1 (section on persuasive effects of COVID-19 vaccine (mis)information): 8,603 US participants; seeing one debunked misinformation item lowered stated willingness to vaccinate by 1.5 percentage points on average. Effects varied widely by item.
+- Study 1 (the results section on how persuasive vaccine (mis)information is): 8,603 US participants; seeing one debunked misinformation item lowered stated willingness to vaccinate, on average by 1.5 percentage points. Effects varied widely by item.
 - Study 2 (same section): 10,122 participants rated 90 high-engagement vaccine articles from Facebook.
-- Exposure (section Exposure to COVID-19 vaccine (mis)information on Facebook): URLs posted in the first three months of 2021 drew 2.7 billion views; flagged misinformation drew 8.7 million, about 0.3%; domains rated low-credibility drew 5.1%. The single most-viewed URL, a mainstream newspaper story about a doctor who died after vaccination, reached 54.9 million people.
-- Total impact (Discussion): all vaccine-skeptical and flagged content together is estimated to have lowered intentions by 2.3 percentage points per US Facebook user. The authors translate this into roughly 3 million fewer vaccinated people, under an assumption that real uptake moves at 60% of the change in stated intention.
+- Exposure (the results section on what Facebook users saw of vaccine (mis)information): URLs posted in the first three months of 2021 drew 2.7 billion views; flagged misinformation drew 8.7 million, about 0.3%; domains rated low-credibility drew 5.1%. The single most-viewed URL, a mainstream newspaper story about a doctor who died after vaccination, reached 54.9 million people.
+- Total impact (Discussion): all vaccine-skeptical and flagged content together is estimated to have lowered intentions, per US Facebook user, by 2.3 percentage points. The authors translate this into roughly 3 million fewer vaccinated people, under an assumption that real uptake moves at 60% of the change in stated intention.
 
 ## Replication and critique
 OpenAlex is_retracted false. No formal comment or reanalysis was found (OpenAlex search of citing works, queries "comment", "critique", "reanalysis", 2026-12-13). No replication found.

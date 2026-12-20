@@ -14,15 +14,15 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-19
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... strategies built on extreme quintiles of retail order imbalance."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... strategies built on the extreme quintiles of that imbalance."
 review_wording_r6:
   date: 2026-12-19
@@ -30,6 +30,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Two findings look contradictory: retail order imbalance predicts higher returns, yet retail investors lose money on their trades. Both are true, because retail buying is concentrated in attention-grabbing stocks that go on to underperform.
@@ -40,7 +41,7 @@ Empirical study of retail order imbalance and later returns. The authors split s
 ## Key findings
 - Among stocks with heavy retail trading, the long-short strategy earned an annualized return of -14.8%.
 - Among other stocks it earned 6.6%.
-- Smaller retail trades were more concentrated in attention-grabbing stocks and performed worse.
+- Smaller retail trades performed worse, and attention-grabbing stocks took a more concentrated share of them.
 
 ## Replication and critique
 No retraction (OpenAlex). The paper explains why [[kelley-2013-how-wise-are-crowds]] and [[boehmer-2021-tracking-retail]] can find positive prediction while [[barber-2022-attention-induced-trading]] finds losses: the positive result lives in stocks with little retail herding, the losses in stocks with a lot. It comes from the Barber and Odean team, so it is not an independent test of their earlier claim. No independent replication of the split was found in this search.

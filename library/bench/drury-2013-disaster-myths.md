@@ -28,9 +28,9 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Respondents were police officers, civilian safety professionals, sports event stewards and comparison"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Respondents were sports event stewards, civilian safety professionals, police officers and comparison"
-    - before: "They rated three disaster myths: mass panic, civil disorder and helplessness."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "They rated three disaster myths. These were mass panic, civil disorder and"
 review_wording_r6:
   date: 2026-12-19

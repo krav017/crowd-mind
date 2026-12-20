@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1111/j.1540-6261.2007.01204.x; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 ---
 ## Thesis
 Professional traders handle public signals better than students do in a cascade game.
 
 ## Method
-A controlled cascade experiment run with market professionals from the Chicago Board of Trade and a student control group. The analysis covers more than 1,500 individual decisions. Record and abstract opened on OpenAlex.
+A controlled cascade experiment in which Chicago Board of Trade market professionals took part, alongside a student control group. The analysis covers more than 1,500 individual decisions. Record and abstract opened on OpenAlex.
 
 ## Key findings
 - Professionals behaved differently from students.

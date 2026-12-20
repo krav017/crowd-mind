@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Topics: illness, transmission and mortality 24%; control measures 21%; treatment and"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Topics by share: 24% illness, transmission and mortality; 21% control measures;"
 review_wording_r6:
   date: 2026-12-19

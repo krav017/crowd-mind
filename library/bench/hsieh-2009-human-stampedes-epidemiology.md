@@ -29,7 +29,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- Higher median deaths in the Middle East, in developing countries, outdoors"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- Higher median deaths outdoors, in developing countries, in the Middle East"
 review_wording_r6:
   date: 2026-12-19

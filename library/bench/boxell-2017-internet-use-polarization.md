@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- The overall index, and all but one of the eight measures,"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- The overall index rose more among people older than 65 than"
 review_wording_r6:
   date: 2026-12-19

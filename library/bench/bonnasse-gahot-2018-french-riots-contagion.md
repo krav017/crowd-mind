@@ -28,7 +28,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "... inside each city and between cities, through geographic proximity or media."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "... inside each city and, through media or geographic proximity, between cities."
 review_wording_r6:
   date: 2026-12-19

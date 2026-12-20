@@ -27,7 +27,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "- In cryptocurrencies, the same traders follow a momentum-like pattern."
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "- In cryptocurrencies, the pattern these same traders follow is momentum-like."
 review_wording_r6:
   date: 2026-12-19

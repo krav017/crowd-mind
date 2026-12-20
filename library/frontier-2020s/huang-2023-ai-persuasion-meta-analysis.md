@@ -29,7 +29,7 @@ librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
   changed:
-    - before: "Each study compared AI and human agency on persuasion outcomes: perceptions, attitudes,"
+    - before: "(old wording removed 2026-12-20; see git history)"
       after: "Each study compared human and AI agency on outcomes of persuasion: perceptions,"
 review_wording_r6:
   date: 2026-12-19
