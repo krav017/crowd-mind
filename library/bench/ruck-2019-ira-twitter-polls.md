@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -65,6 +65,22 @@ recheck_r7:
   - 'Copied-run check, body against the Ruck and Dutta abstracts: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'New library note dutta-2021-ira-contact-behavior (phase 8, the one new note the owner allowed; HANDOFF.md W57). Lines that called the study an outside find with no note, or counted the library''s individual-level studies as two, are brought in line with it.'
+  opened:
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, record.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta and colleagues, full text read; page labels 90:1 to 90:22.'
+  changed:
+  - location: 'Replication and critique, last four sentences'
+    old_gist: 'Two individual-level studies with notes; Dutta as an outside find read from its abstract, no comparison group described.'
+    new_gist: 'Two studies that measured attitudes; dutta-2021-ira-contact-behavior cited with full-text locators: six months each side, change tested inside contacted users, baseline of 8,023 compared on calendar-span levels (p. 90:9), no causal claim (p. 90:21), behaviour not attitudes or votes.'
+  - location: 'What it changes in the map, last sentence'
+    old_gist: 'Behaviour less settled, given an outside find the library has not reviewed.'
+    new_gist: 'Behaviour less settled: dutta-2021-ira-contact-behavior reports a before-and-after rise in posting with no control for the election calendar.'
+  run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: no shared run of 7 words.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 Week-to-week success of Russian troll tweets came before matching moves in one candidate's poll numbers in 2016, which the authors take as a sign of possible influence.
@@ -79,10 +95,10 @@ A time-series study. Vector autoregression compared 2016 election opinion polls 
 - The authors conclude influence is plausible, noting the tweets were one part of a wider campaign.
 
 ## Replication and critique
-No correction found. This is the main quantitative support for the popular claim, and it is weak support. Prediction in a time series is not causation: campaign events can drive both troll engagement and polls, and the authors note the tweets tracked major political events. The data are aggregate, so nothing shows that the people who saw the tweets were the people who changed. The two individual-level studies with notes in this library found no meaningful effect: [[eady-2023-ira-exposure-2016]] linked 2016 feed exposure to attitudes, polarization and vote, and [[bail-2020-ira-twitter-attitudes]] linked late-2017 interaction to six measures of attitudes and behaviour. Outside find, no note, not cited as support: Dutta, Hanscom, Zhang, Han, Lehman, Lv and Mishra 2021, Proceedings of the ACM on Human-Computer Interaction 5(CSCW1), doi 10.1145/3449164. Per its OpenAlex abstract, it compared the Twitter behaviour of contacted users in the year before and the year after an IRA account first reached them, and reports statistically significant changes on most measures, larger among users who engaged with the IRA. The abstract describes no comparison group, and its outcomes are on-platform behaviour, not attitudes or votes.
+No correction found. This is the main quantitative support for the popular claim, and it is weak support. Prediction in a time series is not causation: campaign events can drive both troll engagement and polls, and the authors note the tweets tracked major political events. The data are aggregate, so nothing shows that the people who saw the tweets were the people who changed. The two individual-level studies in this library that measured attitudes found no meaningful effect: [[eady-2023-ira-exposure-2016]] linked 2016 feed exposure to attitudes, polarization and vote, and [[bail-2020-ira-twitter-attitudes]] linked late-2017 interaction to six measures of attitudes and behaviour. A third, [[dutta-2021-ira-contact-behavior]], tracked heavily contacted users' own tweeting. It reports more tweets and more candidate tags in the six months after first IRA contact than in the six months before, larger on most count measures among users who engaged back (Results, pp. 90:10 to 90:13; RQ2, p. 90:20). It tests that change inside contacted users only. Its baseline of 8,023 users is compared on levels over calendar spans, not on change around contact, and the authors claim no cause and effect (Method, p. 90:9; Limitations, p. 90:21). Its outcomes are on-platform behaviour, not attitudes or votes.
 
 ## What it changes in the map
-It shows what supportive evidence for troll influence looks like: aggregate and correlational. Hold it against the individual-level nulls on attitudes and vote in the library's notes. On-platform behaviour is less settled, given the outside find above, which the library has not reviewed.
+It shows what supportive evidence for troll influence looks like: aggregate and correlational. Hold it against the individual-level nulls on attitudes and vote in the library's notes. On-platform behaviour is less settled: [[dutta-2021-ira-contact-behavior]] reports a before-and-after rise in posting among heavily contacted users, with no control for the election calendar.
 
 ## Cards that depend on it
 Troll farms and opinion change. Correlation versus causation in time series.

@@ -14,9 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: centola-lab
-status: verified
+shares_authors_with: [ashery-2025-llm-conventions, iacopini-2022-critical-mass-groups, passaro-2026-network-llm-tipping, lucchini-2022-reddit-committed-minorities]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -55,6 +56,19 @@ review_r6sign:
     - "Baronchelli flag: this note keeps centola-lab and line 70 says iacopini-2022 shares an author with it. The hand rule in DECISIONS.md 2026-12-14 (centola-2018 and any baronchelli-naming-game note never count as two independent sources) is written out in the iacopini-2022 note (librarian_fix centola_2018 entry; Replication and critique) and the ashery-2025 note (Independence from the human work), and the ledger claim committed-minorities-flip-conventions applies it. This note does not restate the rule or name ashery-2025 and passaro-2026; not an error, so no change. Groups unchanged."
     - "Own words: no 6-word run shared with the extracted manuscript text (script). No quote. evidence_type primary-study, access open (repository copy), independence_group centola-lab: right."
   fixes: []
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [ashery-2025-llm-conventions, iacopini-2022-critical-mass-groups, passaro-2026-network-llm-tipping, lucchini-2022-reddit-committed-minorities]'
+  why: 'Andrea Baronchelli is on this author list and on those of all four linked notes. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://api.crossref.org/works/10.1126/science.aas8827 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/sciadv.adu9368 (200): author list read'
+  - 'https://api.crossref.org/works/10.1038/s42005-022-00845-y (200): author list read'
+  - 'https://export.arxiv.org/api/query?id_list=2610.31165 (200): author list read'
+  - 'https://api.crossref.org/works/10.1098/rsos.211488 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 An established convention can be overturned by a committed minority once that minority passes a critical size. Below it, the minority fails; above it, the group tips.

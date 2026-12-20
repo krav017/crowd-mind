@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -126,6 +126,25 @@ second_key_r7:
   - 'Context from the full text, not a change: the preprint uses 12 months before and 12 months after first contact, so "the year on either side" holds; it also has a random baseline of 8,023 uncontacted users compared by KS test, which the abstract does not describe. The note says "no comparison group described", scoped to the abstract, so it stays accurate. Reported to the orchestrator.'
   - 'Copied-run check, body (frontmatter and quoted spans excluded) against the Bail and Dutta abstracts: no shared run of 6 or more words.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'New library note dutta-2021-ira-contact-behavior (phase 8, the one new note the owner allowed; HANDOFF.md W57). Lines that called the study an outside find with no note, or counted the library''s individual-level studies as two, are brought in line with it.'
+  opened:
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, record.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta and colleagues, full text read; page labels 90:1 to 90:22.'
+  changed:
+  - location: 'Replication and critique, last sentence'
+    old_gist: 'Dutta and colleagues 2021 named as a study outside the library, no note.'
+    new_gist: 'Cites dutta-2021-ira-contact-behavior: more posting and candidate mentions after first contact; no attitude or vote measure; no control for the election calendar.'
+  - location: 'What it changes in the map, sentences 1 to 5'
+    old_gist: 'One of two individual-level tests with notes; Dutta as an outside find read from its abstract (year either side of contact, no comparison group described, behaviour not attitudes); null holds for attitudes, behaviour contested by an unreviewed study.'
+    new_gist: 'One of two individual-level tests on attitudes; dutta-2021-ira-contact-behavior cited with full-text locators: who was contacted and group sizes (Table 1, p. 90:8), six months each side for the tested change (p. 90:10), sentiment shift of 0.008 at most (p. 90:11), baseline of 8,023 compared on calendar-span levels only (p. 90:9), no randomization, no causal claim (p. 90:21). Nulls on attitudes (both) and vote (Eady) stand; posting behaviour rests on one uncontrolled association.'
+  - location: 'What it changes in the map, searched record'
+    old_gist: 'none of the three has a note'
+    new_gist: 'the first now has the note dutta-2021-ira-contact-behavior; the other two have none'
+  run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: no shared run of 7 words.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 Interacting with Russian troll accounts on Twitter in late 2017 showed no substantial effect on the political attitudes or behaviour of the American users studied. The trolls mostly reached people who were already polarized.
@@ -139,10 +158,10 @@ A longitudinal panel of 1,239 Twitter users, Republicans and Democrats, surveyed
 - The authors' reading: the trolls may have sown little discord because they mostly preached to the already convinced.
 
 ## Replication and critique
-No correction listed at Crossref (update filter checked 2026-12-13). The authors state the key limit themselves: the data are from late 2017, so the study cannot say whether the IRA influenced the 2016 election. It is observational, covers one platform and one month, and counts direct interaction, not passive exposure. [[eady-2023-ira-exposure-2016]], by a different team with 2016 data, reaches the same null. Among the notes in this library, the opposite reading rests on time-series correlation in [[ruck-2019-ira-twitter-polls]]. Outside the library, an individual-level study of contacted users reports behaviour change (Dutta and colleagues 2021, no note; see What it changes in the map).
+No correction listed at Crossref (update filter checked 2026-12-13). The authors state the key limit themselves: the data are from late 2017, so the study cannot say whether the IRA influenced the 2016 election. It is observational, covers one platform and one month, and counts direct interaction, not passive exposure. [[eady-2023-ira-exposure-2016]], by a different team with 2016 data, reaches the same null. Among the notes in this library, the opposite reading rests on time-series correlation in [[ruck-2019-ira-twitter-polls]]. A third individual-level study, [[dutta-2021-ira-contact-behavior]], reports that heavily contacted users posted more and named the 2016 candidates more after first contact. It has no attitude or vote measure and no control for the election calendar (see What it changes in the map).
 
 ## What it changes in the map
-Within this library it is one of two individual-level tests of troll influence that have notes, with [[eady-2023-ira-exposure-2016]], and both report no meaningful effect. Outside find, no note, not cited as support: Dutta, Hanscom, Zhang, Han, Lehman, Lv and Mishra 2021, Proceedings of the ACM on Human-Computer Interaction 5(CSCW1), doi 10.1145/3449164. Per its OpenAlex abstract, it compared the Twitter behaviour of users over the year on either side of the moment an IRA account first reached them, and reports statistically significant changes on most measures (how much they tweeted, the tone of their tweets, and how often and in what tone they named the two 2016 candidates), larger among users who engaged with the IRA. Its design limits, as read from the abstract: a before-and-after comparison of contacted users only, with no comparison group described, and outcomes that are behaviour on the platform, not attitudes. So the library's null holds for attitudes; for behaviour it is contested by a study the library has not reviewed. (searched: OpenAlex works citing this paper, filter cites:W2991581987 with search 'Internet Research Agency', 198 hits, first 50 titles screened on 2026-12-20; abstracts opened for doi 10.1145/3449164, for a 2020 Georgetown thesis on Reddit, OpenAlex W3117097858, which reports a pro-Trump shift in comment sentiment against a synthetic control, and for a RAND report, OpenAlex W3092826416, an experiment on reactions to the propaganda; none of the three has a note.) It also supplies the mechanism for the null: selective exposure concentrates foreign content on strong partisans.
+Within this library it is one of two individual-level tests of troll influence on attitudes, with [[eady-2023-ira-exposure-2016]], and both report no meaningful effect. A third individual-level study measures posting behaviour only. [[dutta-2021-ira-contact-behavior]] followed users whom IRA accounts had retweeted, replied to and mentioned: 1,839 with under 5,000 followers and 3,056 with 5,000 or more (its Table 1, p. 90:8). It reports more tweets and more tags of the two 2016 candidates in the six months after first contact than in the six months before, in all four of its groups, with larger changes on most count measures among users who engaged back (Results, pp. 90:10 to 90:13; RQ2, p. 90:20). Overall tweet sentiment moved by 0.008 at most on a scale from -1 to 1 (p. 90:11). Its limits, from the full text: the change is tested inside contacted users only; the baseline of 8,023 users is compared on levels over calendar spans, not on change around a contact date, so it is no control for the election calendar; nothing is randomized; the outcomes are behaviour on the platform, not attitudes or vote; and the authors claim no cause and effect (Method, p. 90:9; Limitations, pp. 90:21 to 90:22). So the library's nulls on attitudes (both studies) and vote (Eady) stand. For posting behaviour the library holds one uncontrolled before-and-after association. (searched: OpenAlex works citing this paper, filter cites:W2991581987 with search 'Internet Research Agency', 198 hits, first 50 titles screened on 2026-12-20; abstracts opened for doi 10.1145/3449164, for a 2020 Georgetown thesis on Reddit, OpenAlex W3117097858, which reports a pro-Trump shift in comment sentiment against a synthetic control, and for a RAND report, OpenAlex W3092826416, an experiment on reactions to the propaganda; the first now has the note [[dutta-2021-ira-contact-behavior]], the other two have none.) It also supplies the mechanism for the null: selective exposure concentrates foreign content on strong partisans.
 
 ## Cards that depend on it
 Troll farms and opinion change. Selective exposure. Minimal effects of political persuasion, see [[kalla-2018-minimal-persuasive-effects]].

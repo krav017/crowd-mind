@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -50,6 +50,19 @@ recheck_r7:
   - 'Copied-run check, body against the abstract: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'New library note dutta-2021-ira-contact-behavior (phase 8, the one new note the owner allowed; HANDOFF.md W57). Lines that called the study an outside find with no note, or counted the library''s individual-level studies as two, are brought in line with it.'
+  opened:
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, record.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta and colleagues, full text read; page labels 90:1 to 90:22.'
+  changed:
+  - location: 'Replication and critique, sentence on individual-level studies'
+    old_gist: 'Counted the individual-level studies with notes in the library as two.'
+    new_gist: 'The library now holds three. The two that measured attitudes are named as before; dutta-2021-ira-contact-behavior is added as a third that measured posting behaviour only (its Method, p. 90:9, lists six outcomes, none an attitude or vote).'
+  run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: no shared run of 7 words.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 The Internet Research Agency (IRA) ran a multi-year, multi-platform campaign to polarise US voters. Unpaid posts carried further than advertisements, and the campaign grew after 2016 instead of stopping.
@@ -66,7 +79,7 @@ A descriptive report by researchers at Oxford and Graphika. It analyses the acco
 - Facebook advertisement volume peaked in April 2017. Posting on Instagram and Facebook rose after the election.
 
 ## Replication and critique
-No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. The two individual-level tests with notes in this library found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. The committee's own volume is [[ssci-2019-russian-social-media]].
+No retraction found. The report counts shares and reach. It does not test whether anyone changed a view or a vote. The data set was selected by the platforms, so coverage is unknown. The two individual-level tests in this library that measured attitudes found no attitude effect: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. A third, [[dutta-2021-ira-contact-behavior]], measured posting behaviour only. The committee's own volume is [[ssci-2019-russian-social-media]].
 
 ## What it changes in the map
 It supplies the descriptive base: platforms, order of entry, target groups. It shows that, on the authors' reading, the campaign was designed to suppress votes as well as to persuade.

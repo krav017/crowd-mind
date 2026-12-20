@@ -14,10 +14,11 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+shares_authors_with: [hackenburg-2025-levers-political-persuasion]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 librarian_fix_2026_12_19:
   date: 2026-12-19
   agent: librarian
@@ -50,6 +51,16 @@ review_2026_12_19d:
     - "map conspiracy-belief (contested): cites this note and costello-2025-just-the-facts and calls the second a same-lab preprint. Its review note says the belief-change evidence is one lab. It does not count the two as independent."
     - "ledger ai-dialogue-reduces-conspiracy-belief (contested): says the four same-lab notes share one lab and count as one line of evidence. meyer-2024, its outside source, shares no author with this group."
   copying: "Script check for 7-word runs between the note body and the Crossref abstract, the PubMed abstract and the Retraction Watch text: none."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [hackenburg-2025-levers-political-persuasion]'
+  why: 'David G. Rand is on this author list and on that of the linked note. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://api.crossref.org/works/10.1126/science.adq1814 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/science.aea3884 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 Conspiracy beliefs are often said to resist evidence because they meet psychological needs. The authors propose a simpler reason for past failures: the counterevidence was weak and generic. Tailored, strong evidence may work.

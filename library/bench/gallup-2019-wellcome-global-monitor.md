@@ -13,11 +13,11 @@ unverified_reason:
 access: open
 tier: bench
 evidence_type: report
-independence_group:
-status: verified
+independence_group: wellcome-global-monitor
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,6 +29,16 @@ review:
         - "Wellcome report page and full PDF (cms.wellcome.org) opened. CC-BY statement, the suggested citation Gallup (2019), the April-December 2018 fieldwork, June 2019 publication, 140,000+ interviews in 140+ countries, people aged 15 and over, face-to-face interviews: all confirmed."
         - "Every number checked against the PDF summary of key findings (p.6-7) or the report page: 72%, 18/54/14/13%, a third versus one in ten, 73% doctor or nurse, 79% safe and 84% effective, 72% Northern America, 59% Western Europe, 50% Eastern Europe, one in three in France disagree, 32% in Central Africa. All match."
         - "evidence_type report and the not-peer-reviewed caveat are right."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'independence_group: wellcome-global-monitor'
+  why: 'This report is the first wave of the Wellcome Global Monitor (its own Method section). ireland-2026-science-versus-scientists-trust analyses the same survey family (2018, 2020 and 2025 waves) and already carries this group. The two are one data family, not independent confirmation. HANDOFF.md section 5a.'
+  opened:
+  - 'https://wellcome.org/insights/reports/wellcome-global-monitor-2018 (200): report page for the 2018 wave.'
+  - 'https://api.osf.io/v2/preprints/sbgjq_v1/ (200): Ireland 2026 abstract names Wellcome Global Monitor microdata for 2018 and 2025.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 Most people worldwide trust scientists at least moderately, but high trust is uncommon and varies sharply by region. Trust in science goes with trust in national institutions.

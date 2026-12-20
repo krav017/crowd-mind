@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: reddit-gamestop-shared-authors
-status: verified
+shares_authors_with: [ashery-2025-llm-conventions, passaro-2026-network-llm-tipping, iacopini-2022-critical-mass-groups, centola-2018-tipping-points]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 previous_review:
   verdict: pass
   date: 2026-12-13
@@ -39,6 +40,19 @@ librarian_fix:
       - "Replication and critique: one sentence on shared authors with the naming-game group added."
       - "Status set to draft and reviewer_agent cleared for skeptic re-check."
     resolved: "2026-12-14, skeptic: pass after one mechanical fix; verified. OpenAlex W3182283965 re-opened (RSOS, 2022-04-01, is_retracted false): Aiello A5034406723 and Baronchelli A5068182184 are authors. The same IDs appear on ashery-2025 (OpenAlex, Flint, Aiello, Baronchelli) and passaro-2026 (OpenAlex record for arXiv 2610.31165, also re-opened at the arXiv API: Passaro, Flint, Pastor-Satorras, Baronchelli, Aiello), and Baronchelli's on iacopini-2022. The abstract does frame the episode with earlier findings that a small committed fraction can trigger cascades. Keeping reddit-gamestop-shared-authors is justified: different design and data, with the overlap stated by hand. Fixed in place: Baronchelli is also an author of centola-2018-tipping-points (same OpenAlex ID), which the sentence left out; added, and 'those three notes' became 'those four'. Grep of map/, ledger/, cases/ and frontier/ re-run: only frontier/review.md cites this note together with any of the four, in different bullets."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [ashery-2025-llm-conventions, passaro-2026-network-llm-tipping, iacopini-2022-critical-mass-groups, centola-2018-tipping-points]'
+  why: 'Luca Maria Aiello and Andrea Baronchelli are on this author list and on those of ashery-2025 and passaro-2026; Baronchelli is also on iacopini-2022 and centola-2018. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://api.crossref.org/works/10.1098/rsos.211488 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/sciadv.adu9368 (200): author list read'
+  - 'https://export.arxiv.org/api/query?id_list=2610.31165 (200): author list read'
+  - 'https://api.crossref.org/works/10.1038/s42005-022-00845-y (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/science.aas8827 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 The GameStop squeeze of January 2021 looks like a cascade started by a small committed group. Commitment on Reddit rose first; the price moved after.

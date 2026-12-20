@@ -14,10 +14,11 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+shares_authors_with: [hackenburg-2025-levers-political-persuasion]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: pass
   date: 2026-12-14
@@ -57,6 +58,16 @@ review_2026_12_19d:
   copying: "Script check for 7-word runs between the note body and the publisher page after the fixes: none."
   advisory:
     - "The same-lab bullet names three of the seven other notes in the group. The other four also share authors with this paper: Costello, Pennycook and Rand on costello-2025-just-the-facts, costello-2026-unfolding-conspiracies, costello-2026-llm-bunking-conspiracies and boissin-2025-ai-perceived-human (Crossref and arXiv author lists opened 2026-12-19). The librarian may add them; nothing in the bullet is wrong without them."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [hackenburg-2025-levers-political-persuasion]'
+  why: 'Hause Lin and David G. Rand are on this author list and on that of the linked note. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://api.crossref.org/works/10.1038/s41586-025-09771-9 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/science.aea3884 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 Chatting with an AI that backs one of the two front-runners shifts stated candidate preference in real national elections, by more than video ads usually do. The models mostly persuade with facts and evidence, but not all of those facts are true, and models arguing for right-leaning candidates made more false claims.

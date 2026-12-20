@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -67,6 +67,19 @@ second_key_r7:
   - 'Printed p. 26 (PDF page 34): according to Facebook, the IRA-controlled accounts made over 80,000 posts before deactivation in August 2017, and the posts reached at least 29 million U.S. persons and may have reached an estimated 126 million people. "Directly" is not on the page; "Facebook also said" and "at least 29 million US persons" match.'
   - 'Copied-run check, body against the converted full text: no shared run of 7 words. One 6-word run, the reach figure with its verb ("posts reached at least 29 million"), is a number phrase below the 7-word bar; left as is.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'New library note dutta-2021-ira-contact-behavior (phase 8, the one new note the owner allowed; HANDOFF.md W57). Lines that called the study an outside find with no note, or counted the library''s individual-level studies as two, are brought in line with it.'
+  opened:
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, record.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta and colleagues, full text read; page labels 90:1 to 90:22.'
+  changed:
+  - location: 'Replication and critique, sentence on individual-level studies'
+    old_gist: 'Counted the individual-level studies with notes in the library as two.'
+    new_gist: 'The library now holds three. The two that measured attitudes are named as before; dutta-2021-ira-contact-behavior is added as a third that measured posting behaviour only (its Method, p. 90:9, lists six outcomes, none an attitude or vote).'
+  run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: the changed sentences share no run of 7 words. One older, unchanged phrase coincides for 7 tokens; it is the agency''s name with its abbreviation and nationality, and was left as it is.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 The Internet Research Agency (IRA), a Russian organisation, ran a social media campaign aimed at US audiences that favoured one candidate and attacked the other in 2016.
@@ -84,7 +97,7 @@ A criminal investigation by the Special Counsel, dated March 2019. Section II of
 - Investigators found no evidence that any US person knowingly coordinated with the IRA operation.
 
 ## Replication and critique
-No retraction. The report documents activity and reach, not persuasion. It makes no estimate of votes or attitudes changed. Reach figures come from the platforms themselves. The two individual-level studies with notes in this library found no measurable attitude effect: [[eady-2023-ira-exposure-2016]] and [[bail-2020-ira-twitter-attitudes]]. [[ruck-2019-ira-twitter-polls]] points the other way but is weak.
+No retraction. The report documents activity and reach, not persuasion. It makes no estimate of votes or attitudes changed. Reach figures come from the platforms themselves. The two individual-level studies in this library that measured attitudes found no measurable attitude effect: [[eady-2023-ira-exposure-2016]] and [[bail-2020-ira-twitter-attitudes]]. A third, [[dutta-2021-ira-contact-behavior]], measured posting behaviour only. [[ruck-2019-ira-twitter-polls]] points the other way but is weak.
 
 ## What it changes in the map
 It fixes the timeline and the scale of the operation from an official record. It separates reach from persuasion.

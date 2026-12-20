@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1187 sources, 1187 verified.
+1188 sources, 1188 verified.
 
 ## core-50 (60)
 
@@ -749,7 +749,7 @@
 | [[von-rueden-2016-status-reproductive-success]] | von Rueden, Christopher R. and Jaeggi, Adrian V. | 2016 | Men's status and reproductive success in 33 nonindustrial societies: Effects of subsistence, marriage system, and reproductive strategy | Proceedings of the National Academy of Sciences, 113(39), 10824-10829 | 10.1073/pnas.1606800113 | yes | bench |
 | [[celen-2004-cascades-vs-herds]] | Çelen, Boğaçhan and Kariv, Shachar | 2004 | Distinguishing Informational Cascades from Herd Behavior in the Laboratory | American Economic Review, 94(3), 484-498 | 10.1257/0002828041464461 | yes | bench |
 
-## frontier-2020s (452)
+## frontier-2020s (453)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -903,6 +903,7 @@
 | [[drury-2020-riot-diffusion]] | Drury, John et al. | 2020 | A social identity model of riot diffusion: From injustice to empowerment in the 2011 London riots | European Journal of Social Psychology, 50(3), 646-661 | 10.1002/ejsp.2650 | yes | frontier |
 | [[drury-2026-psychology-crowd-behavior]] | Drury, John | 2026 | The Psychology of Crowd Behavior | Annual Review of Psychology, 77(1), 339-364 | 10.1146/annurev-psych-012125-121447 | yes | frontier |
 | [[durkee-2020-status-allocation]] | Durkee, Patrick K. et al. | 2020 | Psychological foundations of human status allocation | Proceedings of the National Academy of Sciences, 117(35), 21235-21241 | 10.1073/pnas.2006148117 | yes | frontier |
+| [[dutta-2021-ira-contact-behavior]] | Dutta, Upasana et al. | 2021 | Analyzing Twitter Users' Behavior Before and After Contact by the Russia's Internet Research Agency | Proceedings of the ACM on Human-Computer Interaction, 5(CSCW1), Article 90, 1-24 | 10.1145/3449164 | yes | frontier |
 | [[eady-2023-ira-exposure-2016]] | Eady, Gregory et al. | 2023 | Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior | Nature Communications, 14(1), 62 | 10.1038/s41467-022-35576-9 | yes | frontier |
 | [[eaton-2022-brokerage-outages]] | Eaton, Gregory W. et al. | 2022 | Retail trader sophistication and stock market quality: Evidence from brokerage outages | Journal of Financial Economics, 146(2), 502-528 | 10.1016/j.jfineco.2022.08.002 | yes | frontier |
 | [[echeverria-huarte-2026-counterclockwise]] | Echeverría-Huarte, Iñaki et al. | 2026 | Individual locomotor bias drives counterclockwise motion in pedestrian crowds | Nature Communications, 17, 4869 | 10.1038/s41467-026-73713-w | yes | frontier |

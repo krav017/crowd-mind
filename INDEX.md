@@ -1180,7 +1180,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (452)
+### Sources: frontier-2020s (453)
 
 - [[abels-2025-hybrid-human-llm-crowds]] · Wisdom from Diversity: Bias Mitigation Through Hybrid Human-LLM Crowds
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
@@ -1330,6 +1330,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[drury-2020-riot-diffusion]] · A social identity model of riot diffusion: From injustice to empowerment in the 2011 London riots
 - [[drury-2026-psychology-crowd-behavior]] · The Psychology of Crowd Behavior
 - [[durkee-2020-status-allocation]] · Psychological foundations of human status allocation
+- [[dutta-2021-ira-contact-behavior]] · Analyzing Twitter Users' Behavior Before and After Contact by the Russia's Internet Research Agency
 - [[eady-2023-ira-exposure-2016]] · Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior
 - [[eaton-2022-brokerage-outages]] · Retail trader sophistication and stock market quality: Evidence from brokerage outages
 - [[echeverria-huarte-2026-counterclockwise]] · Individual locomotor bias drives counterclockwise motion in pedestrian crowds

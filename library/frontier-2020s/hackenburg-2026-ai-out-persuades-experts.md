@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: hackenburg-oxford-aisi
-status: verified
+shares_authors_with: [liu-2025-llm-incentivized-humans]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-20
 review:
   verdict: minor
   date: 2026-12-13
@@ -91,6 +92,16 @@ review_2026_12_19b:
     - "Table S9 bullet: 'the slopes do not differ reliably between classes' claimed a test the paper does not report. The joint test sets all six class slopes against the control slope at once. Reworded, and the bullet now says that SI 4.2 reports no AI-against-human slope test and states no adjustment for six comparisons."
     - "Humanness figures: scope added (Studies 1 to 3; unconstrained AI, 7,706 conversations, against all human classes pooled, 5,173; control and speed-capped AI left out)."
     - "Assignment bullet: SI 2.2 added as a locator, since it states conversation-level randomisation in terms."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [liu-2025-llm-incentivized-humans]'
+  why: 'Luke Hewitt and Ben M. Tappin are on this author list and on that of the linked note. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2606.16475 (200): author list read'
+  - 'https://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 In text conversation, frontier AI systems persuade better than skilled, well-paid human persuaders. The edge comes from delivering more information faster. A follow-up months later shows the effects mostly fade, with a small AI lead left on attitudes and none on donations.

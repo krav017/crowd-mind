@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: 
-status: verified
+independence_group: liu-2025-incentivized-persuasion
+shares_authors_with: [hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2025-scaling-diminishing-returns]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-20
 redteam_round5:
   date: 2026-12-14
   verdict: minor
@@ -36,6 +37,18 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2025-scaling-diminishing-returns]; independence_group: liu-2025-incentivized-persuasion'
+  why: 'Luke Hewitt and Ben M. Tappin are on this author list and on those of hackenburg-2025-levers and hackenburg-2026; Tappin is also on hackenburg-2025-scaling. independence_group was empty, so the validator keyed this note by the surname Liu, which joined it to two notes by other first authors named Liu (liu-2025-youtube-filter-bubble, liu-2026-terra-luna-run). A group label of its own stops the new links from pulling those two unrelated notes into the persuasion unit. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/science.aea3884 (200): author list read'
+  - 'https://export.arxiv.org/api/query?id_list=2606.16475 (200): author list read'
+  - 'https://api.crossref.org/works/10.1073/pnas.2413443122 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 A language model can out-persuade people who are paid to persuade, but the advantage depends on the model, on whether the push is toward truth or falsehood, and it fades with repeated contact.

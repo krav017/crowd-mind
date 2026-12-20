@@ -14,9 +14,9 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -50,6 +50,19 @@ recheck_r7:
   - 'Copied-run check, body against the full text: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   fixes: []
+librarian_fix_p8:
+  date: '2026-12-20'
+  agent: librarian
+  trigger: 'New library note dutta-2021-ira-contact-behavior (phase 8, the one new note the owner allowed; HANDOFF.md W57). Lines that called the study an outside find with no note, or counted the library''s individual-level studies as two, are brought in line with it.'
+  opened:
+  - 'https://api.crossref.org/works/10.1145/3449164 (200): Dutta and colleagues, record.'
+  - 'https://arxiv.org/pdf/2008.01273v2 (200, 5,933,487 bytes): Dutta and colleagues, full text read; page labels 90:1 to 90:22.'
+  changed:
+  - location: 'Replication and critique, sentence on individual-level studies'
+    old_gist: 'Counted the individual-level studies with notes in the library as two.'
+    new_gist: 'The library now holds three. The two that measured attitudes are named as before; dutta-2021-ira-contact-behavior is added as a third that measured posting behaviour only (its Method, p. 90:9, lists six outcomes, none an attitude or vote).'
+  run_check: 'Whole body, lower-case letter-and-digit tokens, against the arXiv v2 full text and the OpenAlex abstract of doi 10.1145/3449164: no shared run of 7 words.'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 A bipartisan Senate committee concluded that the Internet Research Agency (IRA) worked to hurt Clinton and help Trump in 2016, with Kremlin tasking and support, and that its aims went beyond one election result.
@@ -66,7 +79,7 @@ A committee inquiry. It used data that Facebook, Twitter and Google handed to th
 - The IRA drew unwitting Americans into offline activity.
 
 ## Replication and critique
-No retraction. The report measures output and engagement. It does not estimate any effect on votes. It leans on data chosen and supplied by the platforms. The two individual-level studies with notes in this library found no detectable attitude change: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. See also [[mueller-2019-russian-interference-report]].
+No retraction. The report measures output and engagement. It does not estimate any effect on votes. It leans on data chosen and supplied by the platforms. The two individual-level studies in this library that measured attitudes found no detectable attitude change: [[eady-2023-ira-exposure-2016]], [[bail-2020-ira-twitter-attitudes]]. A third, [[dutta-2021-ira-contact-behavior]], measured posting behaviour only. See also [[mueller-2019-russian-interference-report]].
 
 ## What it changes in the map
 It moves attention from advertisements to unpaid posting, and from election day to a longer campaign that continued afterwards.

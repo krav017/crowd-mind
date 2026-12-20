@@ -14,9 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hackenburg-oxford-aisi
-status: verified
+shares_authors_with: [costello-2024-ai-conspiracy-dialogues, lin-2025-ai-voter-persuasion, liu-2025-llm-incentivized-humans]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-20
 review:
   verdict: pass
@@ -143,6 +144,18 @@ review_r6sign3:
     - "7-word check of the body and the r6y block against the OpenAlex abstract and the full PDF text: no shared run."
   fixes:
     - "Narrowed: 'The 76,977 are 42,357 different people' equated the two counts; p. 30 gives 42,357 as unique individuals in at least one study, not as the head count behind the 76,977 with an outcome. Reworded to the paper's scope. Absence statement now ends in a searched list."
+librarian_independence_p8:
+  date: '2026-12-20'
+  agent: librarian
+  scope: frontmatter only; body unchanged
+  set: 'shares_authors_with: [costello-2024-ai-conspiracy-dialogues, lin-2025-ai-voter-persuasion, liu-2025-llm-incentivized-humans]'
+  why: 'David G. Rand is shared with costello-2024; Hause Lin and Rand with lin-2025; Luke Hewitt and Ben M. Tappin with liu-2025. Rand is also on the other pennycook-rand-ai-dialogues notes, which join through that group. HANDOFF.md W25 and W36: these pairs must not count as independent sources.'
+  opened:
+  - 'https://api.crossref.org/works/10.1126/science.aea3884 (200): author list read'
+  - 'https://api.crossref.org/works/10.1126/science.adq1814 (200): author list read'
+  - 'https://api.crossref.org/works/10.1038/s41586-025-09771-9 (200): author list read'
+  - 'https://export.arxiv.org/api/query?id_list=2505.09662 (200): author list read'
+  status_change: 'verified to draft, reviewer_agent cleared (was skeptic); the skeptic re-signs.'
 ---
 ## Thesis
 What makes a conversational model persuasive is how it is trained and prompted, not how big it is or how much it knows about the listener. The same methods that raise persuasion lower accuracy.
