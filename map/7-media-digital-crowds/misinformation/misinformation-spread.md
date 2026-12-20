@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation]
 related: [conspiracy-belief, prebunking, debunking, epistemic-vigilance, virality-drivers, structural-virality, echo-chambers, engagement-ranking, informational-cascades, propaganda, moral-outrage]
-status: verified
+status: draft
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-20
 glossary:
   misinformation: false or misleading content, whatever the intent of the person who passes it on
   supersharer: one of the few accounts that produce most of the fake news shared in a panel
@@ -23,6 +23,12 @@ review:
     - "No retraction flags on OpenAlex. Counter-evidence (size matching, community fact-checks, supersharer reach, definition critique) is stated fairly. Four rival explanations, ten sections, usable diagnostic questions. No trading instruction. No text close to source wording."
   fixes:
     - "Evidence, grade bullet: the statement that the concentration finding lacks independent replication contradicted the Grinberg note and the ledger claim, which cite other teams; reworded. Grade unchanged."
+theorist_fix_r6:
+  date: 2026-12-20
+  agent: theorist
+  answers: "r6-fixlist item 10"
+  changed:
+    - {where: "Evidence, base-rate bullet", old: "Fake news made up 0.15% of Americans' daily media diet (7-token run shared with the Allen 2020 abstract)", new: "In US data, fake news was 0.15% of all daily media consumption; numbers unchanged", note: "allen-2020 Key findings (14.2% of daily media time; 0.15% of the daily media diet)", finding: "item 10 (wording)"}
 ---
 ## Claim
 False content can out-travel true content among fact-checked rumors, but most of it is made, shared and seen by a small, motivated minority, and most readers can tell it from true news.
@@ -44,7 +50,7 @@ False content can out-travel true content among fact-checked rumors, but most of
 ## Evidence
 - Reach. An observational study of about 126,000 fact-checked stories on Twitter found false stories beat true ones on every diffusion measure, most of all in politics, and that bots did not explain the gap ([[vosoughi-2018-true-false-news]]). The ledger grades [[false-news-spreads-faster-than-true]] as contested.
 - Concentration. In a 2016 panel of registered voters, 1% of individuals received 80% of fake news exposures and 0.1% produced nearly 80% of shares ([[grinberg-2019-fake-news-twitter]]). In 2020, 2,107 voters out of 664,391 produced 80% of fake news shares ([[baribi-bartov-2024-supersharers]]). Both come from one research line. The ledger grades [[fake-news-exposure-is-concentrated]] as contested.
-- Base rate. Fake news made up 0.15% of Americans' daily media diet, and news of any kind at most 14.2% ([[allen-2020-fake-news-ecosystem]]).
+- Base rate. In US data, fake news was 0.15% of all daily media consumption, and news of any kind at most 14.2% ([[allen-2020-fake-news-ecosystem]]).
 - Discernment. A preregistered meta-analysis of 67 articles and 194,438 participants found true news rated more accurate than false news, d = 1.12. Readers erred toward doubt: they were better at rejecting false news than accepting true news, d = 0.32 ([[pfander-2025-news-judgements-meta]]).
 - Grade. The one meta-analysis covers judgment, not spread. The spread finding lacks an independent replication. The concentration finding has support from other teams and platforms in the ledger claim, but the two sources cited here are one research line. The card cannot out-grade the ledger, so it is contested.
 

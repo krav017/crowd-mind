@@ -24,3 +24,7 @@ Recheck T-C (skeptic, 2026-12-20): all four verified, minor narrowing fixes in p
 
 Recheck T-B1 (skeptic, 2026-12-20): all five verified (three minor fixes: attention-cap Current grade on Boissin; edge-fades Chen sentence narrowed; synthetic-majority Ye phrase). Power arithmetic re-run and correct; skeptic's own joint-power run (seed 20261220) about 0.83 at 10 points, 0.63 at 8, in the block only.
 New twins: ledger llms-persuade-as-well-as-humans :38, :82, :176 (chen-2026 records a delayed model-vs-human measure: chatbot 0.363 then 0.206, human video 0.349 then 0.196 at five weeks, p. 6; skeptic, librarian countersign); misinformation theme :198 (locator: cite lewandowsky-2019 Method, not go-2026; T-A); edge-fades Current grade advisory.
+
+## T-A (pandemic and misinformation), 2026-12-20: done (science-trust file left for T-E2)
+tic-wave hypothesis restated openly (timing claim withdrawn, answered by Jack's monthly series; kept only the 2024+2025 level and views conditions; new dispersion rule; power 0.84, simulation seed 20261220), fresh-falsehood (Aslett Studies 2 and 3 corrected; new Step 1 reanalysis of posted ratings, power about 0.37, cannot confirm or refute), stockpiling (g2 1.1 to 1.4; Prentice 2020 as outside find), pandemic theme (items 2, 14, g2 twins), misinformation theme (items 3, 12; Lewandowsky figures), misinformation-spread card (item 10), echo-chambers card (:51 and a second run).
+Twins for T-R: review.md :376, :377, :386, :394, :448, :631, :646, :658, :661.
