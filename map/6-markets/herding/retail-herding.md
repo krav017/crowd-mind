@@ -9,10 +9,10 @@ related: [attention-driven-trading, institutional-herding, noise-traders, limits
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   order imbalance: Buy volume minus sell volume in a stock, scaled by total volume.
-  correlated trading: Many unrelated accounts ending up on the same side of the same stock in the same period.
+  correlated trading: Many unrelated accounts trading one stock in the same direction in the same period.
   market order: An order to trade at once at the best available price.
   limit order: An order to trade only at a stated price or better.
 review:
@@ -29,12 +29,15 @@ theorist_fix_p8:
   triage:
   - 'absence-triage-T1: X0230 (downstream)'
   - 'Second pass: absence-triage-T3: T3-4 (A3512)'
+  - 'Third pass (2026-12-26): work/fix-skeptic-ledger-handoffs.md and work/fix-librarian-A-handoffs.md, optional Ardia facts; work/wording-cross-report.md, glossary run'
   opened:
   - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
   - Note ardia-2025-revisiting-retail-order-imbalance read.
   - 'Second pass: https://export.arxiv.org/api/query?id_list=2403.17095 (200): Ardia abstract re-opened. Note ardia-2025-revisiting-retail-order-imbalance read (typed replication; abstract only, no effect sizes).'
+  - 'Third pass (2026-12-26): note ardia-2025-revisiting-retail-order-imbalance read as it stands after the librarian fix (verified true, status draft, skeptic re-sign under way): Key findings, long-short bullet and the two published-abstract bullets. No page outside the repository opened.'
   changes:
   - 'Best counter-evidence, Boehmer bullet: added the 2016 to 2021 re-run (signal much weaker under the original method, none for large-cap weekly returns, conclusions depend on the flagging method). Description of evidence only.'
+  - 'Third pass (2026-12-26): Best counter-evidence, Boehmer bullet: two facts added from the note, with no size: the long-short sort on past imbalance stopped paying in 2016 to 2021, and the quote-midpoint method backed the original results more strongly than the original rule, traced mostly to wider bid-ask spreads. "The conclusions changed with the method" is replaced by the direction. Glossary, correlated trading: reworded (same meaning).'
   - 'Second pass: Grade paragraph: "no replication ... exists in the library" scoped to the clustering; the one replication in the library is named as a rerun of the return-prediction measure that weakened it. Agrees with the Boehmer bullet under Best counter-evidence, added in the first pass. Grade unchanged.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
@@ -70,7 +73,7 @@ Grade: contested. The clustering itself has three teams and two countries behind
 
 ## Best counter-evidence
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news.
-- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, and the conclusions changed with the method used to flag retail trades ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only).
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The later period brought two more results. A long-short portfolio built on past imbalance stopped paying. And the two flagging methods disagreed: the quote-midpoint method backed the original results more strongly than the original rule did, a gap the authors trace mostly to wider bid-ask spreads in those years (same note; published abstract).
 - [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 was well timed. Users added to holdings in the March 2020 fall.
 
 These sources do not deny the clustering. They deny that the cluster is uninformed or self-harming on average.

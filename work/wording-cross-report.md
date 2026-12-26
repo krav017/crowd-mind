@@ -1,13 +1,13 @@
 # Wording check, cross-source mode: token runs a file shares with another source
 
-- Date: 2026-12-20
+- Date: 2026-12-26
 - Command: `python3 tools/wording_check.py --offline --quiet --cross --paths library map ledger cases frontier mind applications exams methods --report work/wording-cross-report`
 - Minimum run: 7 tokens
 - Files scanned: 1587
 - Source texts in the index: 1461 from 1072 of 1188 library notes (abstracts 982, full texts 405, short open pages 74; `--cross-texts all`)
-- Files with prose hits: 170
-- Prose hits: 332 (body 268, frontmatter 64; shared with an abstract 138, with a full text or page only 194)
-- Prose hits whose matched source the file links: 283; not linked: 49
+- Files with prose hits: 164
+- Prose hits: 322 (body 257, frontmatter 65; shared with an abstract 132, with a full text or page only 190)
+- Prose hits whose matched source the file links: 275; not linked: 47
 - Prose hits found in 3 or more sources (likely a common phrase): 4
 - Exempt runs: names 52, numbers 64, reference 11, title 22
 - Quoted spans with 15 or more words from another source: 0
@@ -19,11 +19,11 @@
 |---|---|---|---|---|---|---|---|---|---|
 | applications | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cases | 45 | 33 | 136 | 115 | 21 | 30 | 136 | 34 | 0 |
-| exams | 6 | 2 | 4 | 3 | 1 | 2 | 1 | 0 | 0 |
-| frontier | 34 | 14 | 39 | 18 | 21 | 12 | 35 | 36 | 0 |
+| exams | 6 | 1 | 3 | 3 | 0 | 2 | 0 | 0 | 0 |
+| frontier | 34 | 12 | 36 | 15 | 21 | 11 | 33 | 36 | 0 |
 | ledger | 86 | 17 | 29 | 19 | 10 | 20 | 28 | 8 | 0 |
-| library | 1192 | 43 | 47 | 43 | 4 | 5 | 12 | 51 | 0 |
-| map | 187 | 57 | 73 | 66 | 7 | 65 | 68 | 20 | 0 |
+| library | 1192 | 47 | 51 | 43 | 8 | 8 | 16 | 51 | 0 |
+| map | 187 | 50 | 63 | 58 | 5 | 57 | 59 | 20 | 0 |
 | methods | 7 | 3 | 3 | 3 | 0 | 3 | 3 | 0 | 0 |
 | mind | 23 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0 |
 
@@ -334,12 +334,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 | 52 | body: Who moved first | 7 | following a group or an emergent leader | tokens | 1 | yes | `gershon-2012-wtc-evacuation-study` abstract |
 | 58 | body: Mechanisms that fired | 7 | following a group or an emergent leader | tokens | 1 | yes | `gershon-2012-wtc-evacuation-study` abstract |
 
-### exams/exam-evidence-and-dead-claims.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 102 | frontmatter: second_key_r7 > checked | 8 | for group b than group a 0 437 | tokens | 1 | yes | `katsagounos-2021-superforecasting-reality-check` full text |
-
 ### exams/exam-explain-markets-and-digital.md (3)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
@@ -355,13 +349,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 | 87 | frontmatter: recheck_r5 > checked | 9 | p 0 096 and 29 in the adapted periods | tokens | 1 | yes | `almaatouq-2020-adaptive-networks` full text |
 | 206 | body: Suspected | 7 | true news from fact checked false news | tokens | 1 | yes | `pfander-2025-news-judgements-meta` full text |
 | 225 | body: Unknown | 7 | at the end of each round the | tokens | 1 | no | `noth-2002-cascades-overconfidence` full text |
-
-### frontier/frontier-feeds-and-polarization.md (2)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 207 | body: Suspected | 7 | points on a 100 point scale in | tokens | 1 | no | `rauchfleisch-2026-persuasive-intent-disclosure` abstract; `rauchfleisch-2026-persuasive-intent-disclosure` full text |
-| 207 | body: Suspected | 8 | 5 4 points on a 101 point scale | tokens | 1 | yes | `holliday-2025-depolarization-hard` full text |
 
 ### frontier/frontier-generative-ai-and-synthetic-crowds.md (3)
 
@@ -450,12 +437,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 |---|---|---|---|---|---|---|---|
 | 91 | frontmatter: redteam_r6 > reasons > contradicted_by | 7 | the end of the third national lockdown | tokens | 1 | yes | `jack-2023-tic-incidence-covid` full text |
 | 207 | body: What is already tested | 7 | return to school for primary and secondary | tokens | 1 | yes | `institute-for-government-2021-lockdown-timeline` full text |
-
-### frontier/review.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 805 | body: 7. Parasocial crowds | 7 | watching a video on a shared screen | tokens | 1 | yes | `wolf-2025-online-experience-sharing` full text |
 
 ### ledger/claims/anomaly-returns-persist-where-arbitrage-is-costly.md (1)
 
@@ -581,7 +562,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 36 | body: Key findings | 8 | identification with the crowd moderated the effect of | tokens | 1 | yes | `novelli-2013-crowdedness-identification` full text |
+| 37 | body: Key findings | 8 | identification with the crowd moderated the effect of | tokens | 1 | yes | `novelli-2013-crowdedness-identification` full text |
 
 ### library/bench/balliet-2014-ingroup-favoritism-meta.md (1)
 
@@ -599,7 +580,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 30 | body: Thesis | 7 | put too much weight on their own | tokens | 1 | no | `noth-2002-cascades-overconfidence` full text |
+| 31 | body: Thesis | 7 | put too much weight on their own | tokens | 1 | no | `noth-2002-cascades-overconfidence` full text |
 
 ### library/bench/chen-2014-stock-opinions-social-media.md (1)
 
@@ -607,11 +588,29 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 |---|---|---|---|---|---|---|---|
 | 46 | body: Method | 7 | social media platforms in the united states | tokens | 2 | no | `bail-2020-ira-twitter-attitudes` full text; `mosleh-2025-news-quality-seven-platforms` full text |
 
+### library/bench/chenoweth-2011-why-civil-resistance-works.md (1)
+
+| line | section | tokens | shared run | found by | sources | linked | matched |
+|---|---|---|---|---|---|---|---|
+| 35 | frontmatter: skeptic_resign_p8 > checked | 12 | civil disobedience fails just as often as violence in toppling authoritarian regimes | tokens | 1 | yes | `lehoucq-2016-does-nonviolence-work` abstract |
+
+### library/bench/cohen-cole-2008-obesity-contagious.md (1)
+
+| line | section | tokens | shared run | found by | sources | linked | matched |
+|---|---|---|---|---|---|---|---|
+| 32 | frontmatter: skeptic_resign_p8 > checked | 8 | current methods have known and often unavoidable limitations | tokens | 1 | yes | `christakis-2013-social-contagion-theory` abstract |
+
 ### library/bench/festinger-1952-deindividuation.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
 | 41 | body: Replication and critique | 9 | a shift to group identity not a loss of | tokens | 1 | yes | `spears-2016-deindividuation` full text |
+
+### library/bench/fowler-2008-spread-happiness.md (1)
+
+| line | section | tokens | shared run | found by | sources | linked | matched |
+|---|---|---|---|---|---|---|---|
+| 33 | frontmatter: skeptic_resign_p8 > checked | 8 | current methods have known and often unavoidable limitations | tokens | 1 | yes | `christakis-2013-social-contagion-theory` abstract |
 
 ### library/bench/goldstein-2008-room-viewpoint.md (1)
 
@@ -654,7 +653,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 34 | body: Method | 7 | their profile picture to an equals sign | tokens | 1 | no | `guilbeault-2018-complex-contagions-review` full text |
+| 35 | body: Method | 7 | their profile picture to an equals sign | tokens | 1 | no | `guilbeault-2018-complex-contagions-review` full text |
 
 ### library/bench/strandberg-2017-like-minded-deliberation-norms.md (1)
 
@@ -666,7 +665,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 33 | body: Key findings | 8 | is higher in countries with more income inequality | tokens | 1 | no | `cologna-2025-trust-scientists-68-countries` full text |
+| 34 | body: Key findings | 8 | is higher in countries with more income inequality | tokens | 1 | no | `cologna-2025-trust-scientists-68-countries` full text |
 
 ### library/core-50/guess-2023-feed-algorithms.md (1)
 
@@ -678,7 +677,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 53 | body: Method | 7 | more than 4 5 million times by | tokens | 1 | no | `prollochs-2021-emotions-rumors` full text |
+| 54 | body: Method | 7 | more than 4 5 million times by | tokens | 1 | no | `prollochs-2021-emotions-rumors` full text |
 
 ### library/frontier-2020s/andreoni-2021-social-tipping.md (1)
 
@@ -691,7 +690,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
 | 31 | frontmatter: librarian_wording_r6 > changed > after | 7 | the authors found no evidence of a | tokens | 1 | no | `simoiu-2019-wisdom-at-scale` full text |
-| 156 | body: Key findings | 7 | the authors found no evidence of a | tokens | 1 | no | `simoiu-2019-wisdom-at-scale` full text |
+| 157 | body: Key findings | 7 | the authors found no evidence of a | tokens | 1 | no | `simoiu-2019-wisdom-at-scale` full text |
 
 ### library/frontier-2020s/ballot-2026-chatbots-conspiracy-ai-label.md (1)
 
@@ -715,13 +714,19 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 30 | body: Thesis | 7 | the link between digital media use and | tokens | 1 | yes | `lorenz-spreen-2022-digital-media-democracy` abstract; `lorenz-spreen-2022-digital-media-democracy` full text |
+| 31 | body: Thesis | 7 | the link between digital media use and | tokens | 1 | yes | `lorenz-spreen-2022-digital-media-democracy` abstract; `lorenz-spreen-2022-digital-media-democracy` full text |
+
+### library/frontier-2020s/brand-2020-prestige-online.md (1)
+
+| line | section | tokens | shared run | found by | sources | linked | matched |
+|---|---|---|---|---|---|---|---|
+| 36 | frontmatter: skeptic_resign_p8 > checked | 10 | a prestige bias account over a goal directed agent account | tokens | 1 | yes | `chellappoo-2020-rethinking-prestige` full text |
 
 ### library/frontier-2020s/burton-2021-reconsidering-moral-contagion.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 30 | body: Key findings | 8 | the moral contagion model performed no better than | tokens | 1 | yes | `brady-2025-moral-contagion-replication` full text |
+| 31 | body: Key findings | 8 | the moral contagion model performed no better than | tokens | 1 | yes | `brady-2025-moral-contagion-replication` full text |
 
 ### library/frontier-2020s/carrillo-2026-talk2ai-llm-persuasion.md (1)
 
@@ -739,7 +744,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 31 | body: Thesis | 8 | social media time would improve adolescent mental health | tokens | 1 | yes | `haidt-2026-social-media-harm` full text |
+| 32 | body: Thesis | 8 | social media time would improve adolescent mental health | tokens | 1 | yes | `haidt-2026-social-media-harm` full text |
 
 ### library/frontier-2020s/gu-2025-collective-oscillations.md (1)
 
@@ -775,13 +780,13 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 33 | body: Key findings | 7 | had no significant effect on any of | tokens | 1 | no | `gruning-2026-nextdoor-filtering` full text |
+| 34 | body: Key findings | 7 | had no significant effect on any of | tokens | 1 | no | `gruning-2026-nextdoor-filtering` full text |
 
 ### library/frontier-2020s/pew-2025-public-trust-government.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 29 | body: Thesis | 8 | can be trusted to do what is right | tokens | 1 | no | `jaidka-2026-elite-effect` full text |
+| 30 | body: Thesis | 8 | can be trusted to do what is right | tokens | 1 | no | `jaidka-2026-elite-effect` full text |
 
 ### library/frontier-2020s/prollochs-2021-emotions-rumors.md (1)
 
@@ -793,7 +798,7 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 34 | body: Method | 8 | a margin of error of plus or minus | tokens | 1 | no | `hampton-2014-social-media-spiral` full text |
+| 35 | body: Method | 8 | a margin of error of plus or minus | tokens | 1 | no | `hampton-2014-social-media-spiral` full text |
 
 ### library/frontier-2020s/prri-2022-persistence-of-qanon.md (1)
 
@@ -811,15 +816,15 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 81 | body: Method | 7 | and after the 2024 us presidential election | tokens | 1 | no | `brady-2026-redesigning-algorithms-norms` abstract |
-| 100 | body: Key findings | 7 | on the 0 100 scale in the | tokens | 1 | no | `rauchfleisch-2026-persuasive-intent-disclosure` full text |
+| 82 | body: Method | 7 | and after the 2024 us presidential election | tokens | 1 | no | `brady-2026-redesigning-algorithms-norms` abstract |
+| 101 | body: Key findings | 7 | on the 0 100 scale in the | tokens | 1 | no | `rauchfleisch-2026-persuasive-intent-disclosure` full text |
 
 ### library/frontier-2020s/tyson-2024-trust-scientists-policymaking.md (2)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
-| 115 | body: Key findings | 8 | a fair amount or a great deal of | tokens | 1 | no | `groh-2024-political-deepfake-detection` full text |
-| 118 | body: Key findings | 7 | with a great deal of confidence in | tokens | 1 | yes | `kennedy-2023-trust-scientists-decline` open page |
+| 116 | body: Key findings | 8 | a fair amount or a great deal of | tokens | 1 | no | `groh-2024-political-deepfake-detection` full text |
+| 119 | body: Key findings | 7 | with a great deal of confidence in | tokens | 1 | yes | `kennedy-2023-trust-scientists-decline` open page |
 
 ### library/frontier-2020s/valkenburg-2022-umbrella-review.md (1)
 
@@ -896,12 +901,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 |---|---|---|---|---|---|---|---|
 | 28 | body: Claim | 8 | to the extent that they identify with the | tokens | 1 | no | `haslam-2019-rethinking-cruelty` full text |
 | 57 | body: Best counter-evidence | 7 | did not tend to explain themselves by | tokens | 1 | yes | `hollander-2017-normalizing-trust` abstract |
-
-### map/2-social-influence/obedience/obedience-to-authority.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 41 | body: Boundary conditions | 7 | teacher and learner and the distance between | tokens | 1 | yes | `haslam-2014-meta-milgram` abstract; `haslam-2014-meta-milgram` full text |
 
 ### map/2-social-influence/persuasion/cialdini-principles.md (1)
 
@@ -983,12 +982,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 |---|---|---|---|---|---|---|---|
 | 47 | body: Evidence | 8 | from potential exposure to actual exposure to engagement | tokens | 1 | yes | `gonzalez-bailon-2023-ideological-segregation` abstract |
 
-### map/4-collective-dynamics/networks/network-degree-and-hubs.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 46 | body: Evidence | 7 | sample of 1 3 million facebook users | tokens | 1 | yes | `aral-2012-influential-susceptible` abstract |
-
 ### map/4-collective-dynamics/networks/simple-versus-complex-contagion.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
@@ -1021,29 +1014,11 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 |---|---|---|---|---|---|---|---|
 | 63 | body: Real example | 7 | number of passengers killed on the four | tokens | 1 | yes | `gigerenzer-2004-dread-risk` abstract |
 
-### map/5-judgment-uncertainty/heuristics-prospect/dual-process-thinking.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 54 | body: Best counter-evidence | 7 | causal effect of time pressure on cooperation | tokens | 1 | yes | `bouwmeester-2017-rrr-time-pressure-cooperation` abstract; `bouwmeester-2017-rrr-time-pressure-cooperation` full text |
-
-### map/5-judgment-uncertainty/heuristics-prospect/loss-aversion-model.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 67 | body: Real example | 9 | fuel economy were less loss averse for that attribute | tokens | 1 | yes | `mrkva-2020-moderating-loss-aversion` abstract |
-
 ### map/6-markets/herding/analyst-herding.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
 | 52 | body: Evidence | 7 | bold forecasts are more accurate than herding | tokens | 1 | yes | `clement-2005-analyst-herding` abstract |
-
-### map/6-markets/herding/retail-herding.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 15 | frontmatter: glossary > correlated trading | 8 | ending up on the same side of the | tokens | 1 | no | `fishkin-2021-america-one-room` full text |
 
 ### map/6-markets/mania-anatomy/narrative-economics.md (1)
 
@@ -1088,12 +1063,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 | 49 | body: Evidence | 8 | 26 lower out of sample and 58 lower | tokens | 1 | yes | `mclean-2016-academic-research-predictability` abstract |
 | 49 | body: Evidence | 9 | in stocks with high idiosyncratic risk and low liquidity | tokens | 1 | yes | `mclean-2016-academic-research-predictability` abstract |
 
-### map/6-markets/sentiment/noise-traders.md (1)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 66 | body: Evidence | 8 | stocks heavily sold by 4 4 percentage points | tokens | 1 | yes | `barber-2009-retail-trades-move-markets` abstract |
-
 ### map/7-media-digital-crowds/attention-ranking/attention-economy.md (1)
 
 | line | section | tokens | shared run | found by | sources | linked | matched |
@@ -1130,15 +1099,6 @@ The tokeniser, quote removal, run classes and matcher are those of the plain mod
 | line | section | tokens | shared run | found by | sources | linked | matched |
 |---|---|---|---|---|---|---|---|
 | 53 | body: Evidence | 7 | of an experiment and a content analysis | tokens | 1 | yes | `johnen-2018-digital-outcry` abstract; `johnen-2018-digital-outcry` full text |
-
-### map/7-media-digital-crowds/polarization/affective-polarization.md (4)
-
-| line | section | tokens | shared run | found by | sources | linked | matched |
-|---|---|---|---|---|---|---|---|
-| 38 | frontmatter: crossfile_fix > resolved | 8 | more than 2 points on a 100 point | tokens | 1 | yes | `piccardi-2025-feed-reranking` abstract |
-| 100 | body: Evidence | 10 | about twice as often as posts about the in group | tokens | 1 | yes | `rathje-2021-outgroup-animosity` abstract; `rathje-2021-outgroup-animosity` full text |
-| 101 | body: Evidence | 8 | a meta analysis of 77 treatments from 25 | tokens | 1 | yes | `holliday-2025-depolarization-hard` abstract; `holliday-2025-depolarization-hard` full text |
-| 101 | body: Evidence | 8 | 5 4 points on a 101 point scale | tokens | 1 | yes | `holliday-2025-depolarization-hard` full text |
 
 ### map/7-media-digital-crowds/polarization/echo-chambers.md (2)
 
@@ -1293,8 +1253,8 @@ None.
 | frontier/hypothesis-tic-wave-recedes-with-restrictions.md | 191 | body: Hypothesis | numbers | 7 | 13 1 per 10 000 person years | `jack-2023-tic-incidence-covid` full text |
 | frontier/hypothesis-tic-wave-recedes-with-restrictions.md | 232 | body: Proposed test | numbers | 7 | 13 1 per 10 000 person years | `jack-2023-tic-incidence-covid` full text |
 | frontier/review.md | 546 | frontmatter: skeptic_fix_r7b > opened | names | 7 | proc acm hum comput interact 5 cscw1 | `milli-2025-engagement-divisive-content` full text |
-| frontier/review.md | 626 | body: 1. Lockdowns and isolation | numbers | 9 | 2 5 per 10 000 person years in 2015 | `jack-2023-tic-incidence-covid` full text |
-| frontier/review.md | 874 | body: 12. Misinformation and correction (brief) | numbers | 8 | in 2020 down from 44 3 in 2016 | `moore-2023-untrustworthy-websites-2020` full text |
+| frontier/review.md | 629 | body: 1. Lockdowns and isolation | numbers | 9 | 2 5 per 10 000 person years in 2015 | `jack-2023-tic-incidence-covid` full text |
+| frontier/review.md | 877 | body: 12. Misinformation and correction (brief) | numbers | 8 | in 2020 down from 44 3 in 2016 | `moore-2023-untrustworthy-websites-2020` full text |
 | ledger/claims/fake-news-exposure-is-concentrated.md | 31 | body: Why this grade | numbers | 7 | in 2020 and 44 3 in 2016 | `dahlke-2026-ai-untrustworthy-websites-2024` abstract; `dahlke-2026-ai-untrustworthy-websites-2024` full text |
 | ledger/claims/indiscriminate-policing-escalates-crowd-conflict.md | 21 | body: Why this grade | names | 8 | in germany and the united states from 1960 | `nassauer-2019-situational-breakdowns` abstract |
 | ledger/claims/mass-persuasion-is-easy.md | 23 | body: Why this grade | numbers | 8 | 0 4 to 0 7 percentage points in | `dellavigna-2007-fox-news` abstract |
@@ -1304,7 +1264,7 @@ None.
 | ledger/claims/troll-farms-shift-opinion.md | 80 | frontmatter: countersign_r7b > opened | names | 7 | proc acm hum comput interact 5 cscw1 | `milli-2025-engagement-divisive-content` full text |
 | ledger/claims/untrustworthy-source-volume-is-concentrated.md | 31 | frontmatter: skeptic_fix_p8 > opened | numbers | 7 | 0 0 to 4 6 of participants | `chen-2023-youtube-subscriptions` full text |
 | library/README.md | 23 | body: File template | names | 7 | a b c d e f g | `papasavva-2022-gospel-according-to-q` full text |
-| library/bench/brewer-1999-ingroup-love.md | 49 | body: Cards that depend on it | reference | 7 | in group love versus out group hate | `kasper-2025-ingroup-outgroup-sharing` full text; `martin-gutierrez-2024-in-party-love` full text; `yu-2024-partisanship-social-media` full text |
+| library/bench/brewer-1999-ingroup-love.md | 50 | body: Cards that depend on it | reference | 7 | in group love versus out group hate | `kasper-2025-ingroup-outgroup-sharing` full text; `martin-gutierrez-2024-in-party-love` full text; `yu-2024-partisanship-social-media` full text |
 | library/bench/brown-2000-social-identity-theory.md | 51 | body: Cards that depend on it | reference | 7 | in group love versus out group hate | `kasper-2025-ingroup-outgroup-sharing` full text; `martin-gutierrez-2024-in-party-love` full text; `yu-2024-partisanship-social-media` full text |
 | library/bench/chen-2014-stock-opinions-social-media.md | 26 | frontmatter: review > checked | numbers | 8 | review of financial studies 27 5 1367 1403 | `cookson-2026-social-media-bank-run` full text |
 | library/bench/drury-2009-london-bombings.md | 32 | body: Thesis | names | 7 | the london bombings of 7 july 2005 | `london-assembly-2006-7-july-review` open page |
@@ -1312,9 +1272,9 @@ None.
 | library/bench/eade-1991-contesting-the-sacred.md | 34 | body: Method | names | 7 | journal for the scientific study of religion | `kruglanski-2022-significance-quest-theory` full text; `wolfowicz-2021-radicalization-risk-factors` full text |
 | library/bench/guess-2019-fake-news-facebook.md | 44 | body: Method | reference | 7 | during the 2016 united states presidential campaign | `lorenz-spreen-2022-digital-media-democracy` full text |
 | library/bench/kim-2015-network-targeting-trial.md | 45 | body: What it changes in the map | reference | 7 | your friends have more friends than you | `alexander-2022-seeding-urban-india` full text |
-| library/bench/lee-1991-closed-end-fund-puzzle.md | 42 | body: Replication and critique | numbers | 7 | journal of finance 48 2 795 800 | `gric-2023-sentiment-meta-analysis` full text |
+| library/bench/lee-1991-closed-end-fund-puzzle.md | 43 | body: Replication and critique | numbers | 7 | journal of finance 48 2 795 800 | `gric-2023-sentiment-meta-analysis` full text |
 | library/bench/matthes-2018-spiral-silence-meta.md | 26 | body: Thesis | title | 7 | of the spiral of silence is that | `hampton-2014-social-media-spiral` full text |
-| library/bench/mclean-2016-academic-research-predictability.md | 42 | body: Method | title | 7 | predict the cross section of stock returns | `dasgupta-2011-trade-persistence` full text |
+| library/bench/mclean-2016-academic-research-predictability.md | 43 | body: Method | title | 7 | predict the cross section of stock returns | `dasgupta-2011-trade-persistence` full text |
 | library/bench/moscovici-1969-group-polarizer.md | 32 | body: Thesis | title | 7 | the group as a polarizer of attitudes | `flache-2017-models-social-influence` full text |
 | library/bench/moscovici-1969-group-polarizer.md | 39 | body: Key findings | title | 7 | the group as a polarizer of attitudes | `flache-2017-models-social-influence` full text |
 | library/bench/ruck-2019-ira-twitter-polls.md | 44 | frontmatter: librarian_fix_r7 > opened | names | 9 | proceedings of the acm on human computer interaction 5 | `bandy-2023-marginally-abusive-exposure` full text; `moore-2023-untrustworthy-websites-2020` full text; `bak-coleman-2021-stewardship` full text; `fang-2025-chatbot-psychosocial-rct` full text; `go-2026-coordinated-llm-comments` full text; `gruning-2026-nextdoor-filtering` full text; and 5 more sources |
@@ -1324,15 +1284,15 @@ None.
 | library/bench/vanzomeren-2008-simca.md | 31 | frontmatter: librarian_wording_r6 > changed > after | title | 7 | the social identity model of collective action | `agostini-2021-collective-action-meta` full text; `da-costa-2023-collective-behavior-review` full text; `lorenz-spreen-2022-digital-media-democracy` full text |
 | library/bench/vanzomeren-2008-simca.md | 42 | body: Thesis | title | 7 | the social identity model of collective action | `agostini-2021-collective-action-meta` full text; `da-costa-2023-collective-behavior-review` full text; `lorenz-spreen-2022-digital-media-democracy` full text |
 | library/bench/walter-2019-continued-influence-meta.md | 116 | body: Replication and critique | reference | 8 | effects of fact checks on covid 19 misperceptions | `nyhan-2023-like-minded-sources` full text |
-| library/core-50/bikhchandani-1992-informational-cascades.md | 44 | body: Replication and critique | names | 7 | anderson and holt 1997 american economic review | `kubler-2004-limited-depth-reasoning` abstract |
+| library/core-50/bikhchandani-1992-informational-cascades.md | 45 | body: Replication and critique | names | 7 | anderson and holt 1997 american economic review | `kubler-2004-limited-depth-reasoning` abstract |
 | library/core-50/postmes-1998-deindividuation.md | 33 | body: Key findings | title | 7 | the social identity model of deindividuation effects | `huang-2016-anonymity-conformity-meta` open page; `spears-2016-deindividuation` full text |
-| library/core-50/reicher-1984-st-pauls.md | 53 | body: What it changes in the map | title | 7 | the social identity model of crowd behaviour | `neville-2011-experience-collective-participation` full text |
+| library/core-50/reicher-1984-st-pauls.md | 54 | body: What it changes in the map | title | 7 | the social identity model of crowd behaviour | `neville-2011-experience-collective-participation` full text |
 | library/frontier-2020s/altay-2022-quantifying-infodemic.md | 55 | body: Method | names | 7 | in the united states united kingdom france | `aslett-2023-online-search-misinformation` full text |
 | library/frontier-2020s/bail-2020-ira-twitter-attitudes.md | 70 | frontmatter: redteam_r7 > reasons | names | 8 | proceedings of the acm on human computer interaction | `bak-coleman-2021-stewardship` full text; `bandy-2023-marginally-abusive-exposure` full text; `fang-2025-chatbot-psychosocial-rct` full text; `go-2026-coordinated-llm-comments` full text; `gruning-2026-nextdoor-filtering` full text; `holbling-2025-llm-persuasion-meta-analysis` full text; and 5 more sources |
 | library/frontier-2020s/bail-2020-ira-twitter-attitudes.md | 79 | frontmatter: librarian_fix_r7 > opened | names | 8 | proceedings of the acm on human computer interaction | `bak-coleman-2021-stewardship` full text; `bandy-2023-marginally-abusive-exposure` full text; `fang-2025-chatbot-psychosocial-rct` full text; `go-2026-coordinated-llm-comments` full text; `gruning-2026-nextdoor-filtering` full text; `holbling-2025-llm-persuasion-meta-analysis` full text; and 5 more sources |
-| library/frontier-2020s/bergeron-boutin-2026-untrustworthy-sources-meta.md | 58 | body: Method | names | 7 | from 24 september to 23 december 2020 | `nyhan-2023-like-minded-sources` full text |
+| library/frontier-2020s/bergeron-boutin-2026-untrustworthy-sources-meta.md | 59 | body: Method | names | 7 | from 24 september to 23 december 2020 | `nyhan-2023-like-minded-sources` full text |
 | library/frontier-2020s/broockman-2022-affective-polarization-norms.md | 35 | body: Replication and critique | numbers | 7 | public opinion quarterly 85 2 663 677 | `stray-2026-prosocial-ranking-challenge` full text |
-| library/frontier-2020s/cologna-2025-trust-scientists-68-countries.md | 32 | body: Method | title | 7 | trust in scientists and views on their | `kennedy-2023-trust-scientists-decline` open page; `kennedy-2026-confidence-scientists-2025-wave` open page; `tyson-2024-trust-scientists-policymaking` full text |
+| library/frontier-2020s/cologna-2025-trust-scientists-68-countries.md | 33 | body: Method | title | 7 | trust in scientists and views on their | `kennedy-2023-trust-scientists-decline` open page; `kennedy-2026-confidence-scientists-2025-wave` open page; `tyson-2024-trust-scientists-policymaking` full text |
 | library/frontier-2020s/coppock-2020-political-advertising.md | 45 | body: Method | reference | 7 | during the 2016 united states presidential campaign | `lorenz-spreen-2022-digital-media-democracy` full text |
 | library/frontier-2020s/ehret-2022-group-identities-tipping.md | 31 | frontmatter: redteam_round4 > checks | numbers | 7 | nature human behaviour 6 12 1669 1679 | `passaro-2026-network-llm-tipping` full text |
 | library/frontier-2020s/fatfouta-2021-collective-narcissism-replication.md | 32 | body: Method | title | 7 | collective narcissism and implicit collective self esteem | `golec-de-zavala-2009-collective-narcissism` full text |

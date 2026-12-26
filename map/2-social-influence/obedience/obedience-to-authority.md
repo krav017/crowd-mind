@@ -6,10 +6,23 @@ branch: 2
 grade: contested
 sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency]
 related: [engaged-followership, identity-leadership-model, source-credibility, cialdini-principles, normative-conformity, informational-conformity, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist, other card lines: the Haslam 2014 synthesis was called a meta-analysis'
+  - 'work/wording-cross-report.md: line 41, 7-token run shared with the Haslam abstract'
+  opened:
+  - 'Note haslam-2014-meta-milgram read (Method: a pooled reanalysis of one laboratory''s series, not a meta-analysis of independent studies; evidence_type primary-study; group milgram-yale-data). No page outside the repository opened; no number changed.'
+  - 'python3 tools/twins.py --slug haslam-2014-meta-milgram: no other file in map, mind, exams or frontier calls it a meta-analysis.'
+  changes:
+  - 'Evidence, Haslam bullet: "meta-analysis" replaced by "pooled reanalysis", with the note''s reason. 21 conditions, N = 740 and 43.6% unchanged.'
+  - 'Boundary conditions, first bullet: the list of predictors reworded (same eight factors, grouped as in the note).'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 glossary:
   agentic state: Milgram's proposed mental state in which a person sees himself as the tool of an authority and hands over responsibility.
   prod: One of four scripted lines the experimenter used when a participant hesitated.
@@ -38,7 +51,7 @@ Milgram's account, described as history. The behaviour is supported; steps 4 and
 See [[engaged-followership]] for the main rival.
 
 ## Boundary conditions
-- The pooled analysis in [[haslam-2014-meta-milgram]] found eight features of the set-up that predict going to the maximum. They include how directive, legitimate and consistent the experimenter is, peer pressure to disobey, the closeness of teacher and learner, and the distance between teacher and experimenter.
+- The pooled analysis in [[haslam-2014-meta-milgram]] found eight features of the set-up that predict going to the maximum. Three concern the experimenter: how directive, legitimate and consistent he is. One is pressure from peers to disobey. Three concern how indirect, close and intimate the teacher's relation to the learner is. One is how far the teacher is from the experimenter. The abstract gives no direction or size for each.
 - Rates across conditions ran from none to nearly all ([[milgram-1974-obedience]]).
 - The modern replications cited here stop at 150 volts. Behaviour above that point is inferred from the 1960s data.
 - The task is short, novel and staged. Transfer to state violence is an inference that several authors reject.
@@ -46,7 +59,7 @@ See [[engaged-followership]] for the main rival.
 ## Evidence
 - [[milgram-1963-behavioral-study]]: one condition, deception, no control group. 26 of 40 participants pressed the highest switch.
 - [[milgram-1974-obedience]]: the book reporting the full series, known here through secondary summaries.
-- [[haslam-2014-meta-milgram]]: meta-analysis of 21 Milgram conditions, N = 740. Across them 43.6% reached the maximum. It reuses Milgram's records, so it is not independent.
+- [[haslam-2014-meta-milgram]]: pooled reanalysis of 21 Milgram conditions, N = 740. Across them 43.6% reached the maximum. It reuses one laboratory's records, so it is not a meta-analysis of independent studies and adds no independent leg.
 - [[burger-2009-replicating-milgram]]: partial replication in 2006 with 70 adults, stopped at 150 volts. Rates of continuing were only slightly below Milgram's.
 - [[dolinski-2017-electric-shock-2015]]: a second, independent partial replication with the same cut-off. Compliance was about as high as in the originals. The abstract gives no counts.
 - [[caspar-2016-coercion-agency]]: two experiments without deception. People ordered to harm a partner judged the gap between act and result as longer than under free choice, a marker of weaker felt agency. Partial support for a responsibility shift. Sample size not verified. The note records a critique of the timing measure and one study where compliant people reported more responsibility, not less.

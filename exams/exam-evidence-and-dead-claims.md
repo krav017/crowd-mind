@@ -2,10 +2,25 @@
 id: exam-evidence-and-dead-claims
 type: note
 title: "Exam: evidence and dead claims"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20 (Q98)'
+  - 'work/wording-cross-report.md: frontmatter record second_key_r7, 8-token run shared with the Katsagounos full text'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft).'
+  - 'Notes brown-2024-loss-aversion-meta-analysis (1.955), walasek-2024-loss-aversion-meta (1.31; the 2025 re-analysis, about 1.07), zeif-2022-loss-aversion-small-losses (five studies, n = 2,001) read. Cards loss-aversion-model and prospect-theory read. No page outside the repository opened.'
+  changes:
+  - 'Q98, question: it no longer says the claim is graded solid. It now asks how the two grades could differ, why the claim fell with its count of sources unchanged, and what grade the colleague''s sentence gets.'
+  - 'Q98, model answer: rewritten. It keeps the first lesson (a grade attaches to the claim as worded) and adds the second (meeting the count rule is not enough when real evidence sits on both sides). Three source links added. The count of meta-analyses is two, as in the claim file.'
+  - 'Q98, common wrong answer: replaced with the error the new answer guards against.'
+  - 'second_key_r7, Fig. 4 line: word order changed so that it no longer shares a run with the source; numbers unchanged.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 review:
   verdict: minor
   date: 2026-12-13
@@ -99,7 +114,7 @@ second_key_r7:
   - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section 4.3 re-read from the Fig. 3 discussion to the end of the section, with the Fig. 4 and Fig. 5 captions.'
   - 'library/frontier-2020s/katsagounos-2021-superforecasting-reality-check.md (verified: true, status verified): Key findings, training bullet; skeptic_fix_r7 and second_key_r7.'
   checked:
-  - 'Fig. 4 sentence: section 4.3 gives the sAvg_mean median as slightly lower, so better, for group B than group A (-0.437 against -0.252), and the whole boxplot the same way; the authors call it preliminary evidence of slightly better overall performance. No test is attached to the boxplot. "Slightly better median score for the trained arm, with no test reported" is accurate.'
+  - 'Fig. 4 sentence: section 4.3 gives the sAvg_mean median as slightly lower, so better, in group B (-0.437) than in group A (-0.252), and the whole boxplot the same way; the authors call it preliminary evidence of slightly better overall performance. No test is attached to the boxplot. "Slightly better median score for the trained arm, with no test reported" is accurate.'
   - 'Fig. 5 sentence: the tests the section reports for the arms are the top-band counts (not significant) and the bootstrap stochastic-dominance tests, under which group B outperforms group A on all metrics; the section ends by saying the training evidence was sufficient only for the whole distribution. "The only tested result that favours it is on the whole score distribution" is accurate; in context the preceding sentence already says the top-band gaps were tested and not significant.'
   - 'Agrees with the katsagounos-2021 note, Key findings training bullet, as countersigned.'
   - 'Copied-run check, Q99 model answer against the PMC7333631 full text, lower-case letter-and-digit tokens: no shared run of 7 words.'
@@ -286,13 +301,17 @@ Common wrong answer: "A randomized study with a huge sample is solid."
 
 ### Q98
 
-The ledger claim "losses weigh more than equal gains" is graded solid. The card on loss aversion is graded contested. A colleague plans a campaign on "losses hurt twice as much as gains". Explain how both grades can stand and what grade his sentence would get.
+Until 2026-12-20 the ledger graded "losses weigh more than equal gains" solid, while the card on loss aversion was graded contested. The claim is now contested too. A colleague plans a campaign on "losses hurt twice as much as gains". Explain how the two grades could differ, why the claim fell although its count of sources did not change, and what grade his sentence would get.
 
 **Model answer**
 
-A grade attaches to the claim as worded. [[loss-aversion]] (`solid`) covers direction only. Three separate teams with separate data support it, one with a meta-analysis, and every pooled interval opened sits above 1. The card [[loss-aversion-model]] (`contested`) says more: it covers the size and whether the asymmetry survives balanced task designs. Both are disputed. Two meta-analyses disagree, 1.955 against 1.31. One lab finds no loss aversion for small amounts. So "twice as much" would be graded `contested` today. The parent theory card [[prospect-theory]] is `solid` for choice patterns with stated odds. Critics accept that the choices replicate and dispute what they show. Plan on a direction, shrinking at small stakes and with knowledgeable people.
+A grade attaches to the claim as worded. [[loss-aversion]] covers direction only. The card [[loss-aversion-model]] (`contested`) says more: it covers the size, and whether the asymmetry survives balanced task designs. A narrow claim can hold a higher grade than a wider card, so the two grades could stand side by side.
 
-Common wrong answer: "The ledger says solid, so use two as the planning number."
+The claim fell for another reason. The count rule is still met. Three separate teams with separate data support the direction, and two of them ran meta-analyses. Both pooled intervals sit above 1: a mean of 1.955 ([[brown-2024-loss-aversion-meta-analysis]]) and 1.31 ([[walasek-2024-loss-aversion-meta]]). But the rule for `solid` is a floor. Real evidence on both sides makes a claim `contested`, whatever the count. One lab balanced the task in five studies, n = 2,001, and found no asymmetry for small amounts ([[zeif-2022-loss-aversion-small-losses]]). The same lab re-analysed the larger pooled dataset in 2025. Where gains and losses were equal in size and unordered, the coefficient was about 1.07, not reliably above 1 (recorded in the Walasek note; the paper has no note of its own). That bears on direction, not only on size. So the ledger now reads [[loss-aversion]] (`contested`).
+
+"Twice as much" is `contested` as well: the two meta-analyses disagree, 1.955 against 1.31. The parent theory card [[prospect-theory]] is `solid` for choice patterns with stated odds, and that grade does not cover the weight on losses. Critics accept that the choices replicate and dispute what they show. Plan on a direction that may be weak or absent at small stakes and that shrinks with knowledgeable people. Do not plan on a number.
+
+Common wrong answer: "Three teams and two meta-analyses meet the rule, so the direction is solid and two is a fair planning number."
 
 ### Q99
 

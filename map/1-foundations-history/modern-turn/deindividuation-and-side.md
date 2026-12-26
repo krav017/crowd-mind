@@ -9,7 +9,7 @@ related: [le-bon-group-mind, what-died-and-why, self-categorization-theory, soci
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   deindividuation: "Classic idea: in a group, people stop feeling singled out, inner restraints weaken, and impulsive acts follow."
   SIDE: "Social identity model of deindividuation effects: anonymity shifts people to a group identity and its norms."
@@ -26,9 +26,12 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T3: T3-6 (A3324)'
+  - 'Third pass (2026-12-26): work/fix-librarian-A-handoffs.md, theorist item 2 (the Huang note was extended from the open full text)'
   opened:
   - 'https://api.openalex.org/works/W2223832088 (200): Huang and Li abstract (13 articles; no publication-bias test mentioned). Note huang-2016-anonymity-conformity-meta read in full.'
+  - 'Third pass (2026-12-26): note huang-2016-anonymity-conformity-meta read as it stands after the librarian fix (verified true, status draft, skeptic re-sign under way): Method (Pearson r, p. 405), Key findings (23 correlations, 2,042 participants, interval 0.08 to 0.24, p. 407), Replication and critique (no publication-bias test; named as a limit, p. 412). No page outside the repository opened.'
   changes:
+  - 'Third pass (2026-12-26): Evidence, Huang bullet: "the metric is not shown in the abstract" replaced by the metric, the count of pooled correlations and people, and the interval, as the note records them from the full text. Best counter-evidence, last bullet: "its abstract reports no test" tightened to what the note now records from the full text. Grade unchanged.'
   - 'Best counter-evidence, last bullet: "No independent update was found" contradicted the card itself, which cites an independent meta-analysis. The bullet now names it, scopes it to online conformity, says its abstract reports no publication-bias test, and keeps only the narrow absence (no re-pooling of the 1998 study set in the library). Figures from the ledger twin that the note does not hold were left out. Grade unchanged.'
   run_check: 'Copied-run check, new sentences, 7 words, against the Huang abstract: no shared run.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
@@ -59,7 +62,7 @@ The SIDE account:
 
 ## Evidence
 - [[postmes-1998-deindividuation]]: meta-analysis of 60 studies that manipulated anonymity, self-awareness and group size. Little support for antinormative behaviour or for a distinct deindividuated state. Results fitted situation-specific norms better than general norms. The authors are proponents of SIDE. Effect sizes are not verified.
-- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the SIDE group. Anonymity online goes with more conformity to group norms. Weighted mean effect 0.16; visual anonymity 0.33; outgroup present 0.22, no outgroup 0.10. The metric is not shown in the abstract.
+- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the SIDE group. Anonymity online goes with more conformity to group norms. Weighted mean effect 0.16; visual anonymity 0.33; outgroup present 0.22, no outgroup 0.10. The metric is Pearson's r (note, Method; full text, p. 405). The overall figure pools 23 correlations from 2,042 participants, with a 95% interval of 0.08 to 0.24 (note, Key findings; p. 407).
 - [[johnson-1979-valence-of-cues]]: a shock experiment with costumes. Anonymity had no main effect. The costume cue set the direction. The design details are second-hand.
 - [[reicher-1995-side-model]]: the theory statement. No numbers.
 
@@ -70,7 +73,7 @@ On paper there are two meta-analyses from different first authors. The card stay
 - [[zimbardo-1969-human-choice]]: hooded women students gave longer shocks than students with name tags. The same chapter reports hooded Belgian soldiers giving shorter shocks.
 - [[diener-1976-halloween-deindividuation]]: anonymous children in groups broke a rule most often. Percentages are not verified. No replication was found.
 - [[huang-2016-anonymity-conformity-meta]] also limits SIDE. The effect is small, rests on 13 articles and is absent for two of three kinds of anonymity.
-- The 1998 pooling predates modern bias correction. The one independent pooling in the library that bears on it, [[huang-2016-anonymity-conformity-meta]], covers online conformity only, and its abstract reports no test for publication bias (same note, Replication and critique). No later re-pooling of the 1998 study set is in the library.
+- The 1998 pooling predates modern bias correction. The one independent pooling in the library that bears on it, [[huang-2016-anonymity-conformity-meta]], covers online conformity only. Its full text runs no test for publication bias and names that bias as a limit (same note, Replication and critique; p. 412). No later re-pooling of the 1998 study set is in the library.
 
 ## Rival explanations
 - Loss of restraint: the classic account. It fits the online correlation and the Halloween result. It does not fit the soldiers or the nurse costumes.

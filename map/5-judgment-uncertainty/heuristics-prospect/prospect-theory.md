@@ -6,9 +6,9 @@ branch: 5
 grade: solid
 sources: [kahneman-1979-prospect-theory, ruggeri-2020-prospect-theory-replication, wulff-2018-description-experience-meta, hertwig-2004-decisions-from-experience, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, card-2011-family-violence-football]
 related: [loss-aversion-model, heuristics-and-biases, affect-heuristic, dual-process-thinking, framing-effects, noise-traders, retail-herding, forced-selling, collective-fear, sport-crowds, forecasting-and-calibration]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -21,7 +21,17 @@ review:
     - "fix: two unsourced comparative sentences softened (framing on behaviour; loss framing and experts)"
     - "fix: added the 2025 preprint that did not replicate the reflection effect, already recorded in the Kahneman note"
     - "caution: card-2011-family-violence-football is verified: true but its note is still status: draft"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft). Card loss-aversion-model read (contested).'
+  changes:
+  - 'Evidence, grade paragraph: the ledger claim loss-aversion is no longer called solid for direction. Claim and card are both contested. The grade of this card is unchanged: it never covered the loss-weighting step.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 glossary:
   reference point: "The level, often the status quo or an expectation, from which outcomes are counted as gains or losses."
   decision weight: "The weight a person gives an outcome in choice, which differs from its stated probability."
@@ -53,7 +63,7 @@ When risks are described with stated odds, people choose by gains and losses fro
 - [[brown-2024-loss-aversion-meta-analysis]]: 607 estimates from 150 articles, mean loss aversion coefficient 1.955, interval 1.820 to 2.102.
 - [[walasek-2024-loss-aversion-meta]]: pooled coefficient 1.31, interval 1.10 to 1.53, from refitted choice data.
 
-The grade is solid for the choice patterns under description: an original study, an independent multinational replication, and meta-analyses. The solid grade does not cover step 3 of the mechanism. The ledger claim [[loss-aversion]] is graded solid for direction only, and the card [[loss-aversion-model]] is graded contested.
+The grade is solid for the choice patterns under description: an original study, an independent multinational replication, and meta-analyses. The solid grade does not cover step 3 of the mechanism, the extra weight on losses. The ledger claim [[loss-aversion]] and the card [[loss-aversion-model]] are both graded contested; the claim was lowered from solid on 2026-12-20.
 
 ## Best counter-evidence
 - The description-experience gap. Many real crowds learn risks by living through outcomes, not by reading odds. For them the theory's overweighting of rare events is the wrong prediction until the rare event occurs.

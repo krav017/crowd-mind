@@ -9,7 +9,7 @@ related: [limits-to-arbitrage, sentiment-measures, retail-herding, attention-dri
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   noise: Small events and beliefs that people trade on as if they were information about value.
   noise trader: A trader whose demand comes from noise, not from information about value.
@@ -30,11 +30,14 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0230 (downstream)'
+  - 'Third pass (2026-12-26): work/fix-skeptic-ledger-handoffs.md and work/fix-librarian-A-handoffs.md, optional Ardia facts; work/wording-cross-report.md, line 66, 8-token run shared with the Barber 2009 abstract'
   opened:
   - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
   - Note ardia-2025-revisiting-retail-order-imbalance read.
+  - 'Third pass (2026-12-26): note ardia-2025-revisiting-retail-order-imbalance read as it stands after the librarian fix (verified true, status draft, skeptic re-sign under way): Key findings, long-short bullet and the two published-abstract bullets. Note barber-2009-retail-trades-move-markets read (4.4 percentage points, annual horizon). No page outside the repository opened.'
   changes:
   - 'Best counter-evidence, Boehmer bullet: added the 2016 to 2021 re-run (signal much weaker under the original method, none for large-cap weekly returns, conclusions depend on the flagging method). Description of evidence only.'
+  - 'Third pass (2026-12-26): Best counter-evidence, Boehmer bullet: two facts added from the note, with no size: the long-short sort on past imbalance stopped paying in 2016 to 2021, and the quote-midpoint method backed the original results more strongly than the original rule, traced mostly to wider bid-ask spreads. "The conclusions changed with the method" is replaced by the direction. Evidence, Barber 2009 bullet: reworded (same finding, same 4.4 points).'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
@@ -63,14 +66,14 @@ Traders who act on beliefs that are not information move prices, and because nob
 - [[delong-1990-noise-trader-risk]]: the formal model. One risky asset, noise traders with random wrong beliefs, informed traders with short horizons. Prices can sit far from value even when fundamentals are certain. Model outcomes, not measurements.
 - [[lee-1991-closed-end-fund-puzzle]]: the first data test. Three predictions hold: fund discounts move together, new funds start when discounts are small, and discounts narrow when small stocks do well. The paper shares an author with the model, so it is not an independent test.
 - [[tetlock-2007-media-sentiment]]: high pessimism in one newspaper column predicts a market price drop that then reverses. Unusually high or unusually low pessimism predicts heavy trading. One column, the whole market, effects over days.
-- [[barber-2009-retail-trades-move-markets]]: stocks heavily bought by individuals trailed stocks heavily sold by 4.4 percentage points over the next year.
+- [[barber-2009-retail-trades-move-markets]]: over the next year, the stocks individuals bought heavily earned 4.4 percentage points less than the stocks they sold heavily.
 - [[barber-2024-resolving-paradox]]: among stocks with heavy retail trading, a long-short strategy on retail order imbalance earned -14.8% a year. Same lab as the 2009 paper.
 
 Grade: contested. The founding sources are an essay and a model. The data tests are primary studies, several from connected teams. The library holds no replication or meta-analysis of the model. The ledger claims [[limits-to-arbitrage-let-mispricing-persist]] and [[investor-sentiment-predicts-returns]] are both graded contested.
 
 ## Best counter-evidence
 - [[kelley-2013-how-wise-are-crowds]]: net retail buying went with higher returns the next month, with no reversal. Aggressive retail orders predicted firm news. That is information, not noise.
-- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, and the conclusions changed with the method used to flag retail trades ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only).
+- [[boehmer-2021-tracking-retail]]: stocks with net retail buying beat stocks with net selling by about 10 basis points over the next week. The method was later shown to mis-sign many trades. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only). The later period brought two more results. A long-short portfolio built on past imbalance stopped paying. And the two flagging methods disagreed: the quote-midpoint method backed the original results more strongly than the original rule did, a gap the authors trace mostly to wider bid-ask spreads in those years (same note; published abstract).
 - [[barber-2024-resolving-paradox]] cuts both ways. In stocks without heavy retail trading the same strategy earned 6.6% a year. Retail flow is noise in some stocks and signal in others.
 - [[barber-2009-retail-trades-move-markets]] cuts both ways too. Over one week the sign flips: stocks heavily bought earn strong returns the next week.
 - Mechanism step 7 is a model result with no data test in the library. [[delong-1990-noise-trader-risk]] records the older objection that mistaken traders lose money and drop out. A later model, described in that note, separates the two questions: such traders can still move prices after losing almost all their wealth.

@@ -6,19 +6,35 @@ branch: 5
 grade: contested
 sources: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, mrkva-2020-moderating-loss-aversion, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses, ruggeri-2020-prospect-theory-replication]
 related: [prospect-theory, heuristics-and-biases, affect-heuristic, framing-effects, cialdini-principles, collective-fear, forced-selling, retail-herding, noise-traders, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
   notes:
-    - "DOWNGRADE solid -> contested. The skeptic opened the abstract of Yechiam and Zeif 2025 (re-meta-analysis of the Brown dataset) on RePEc. In studies with symmetric, unordered gains and losses the coefficient is about 1.07 and not significantly above 1. The ledger claim loss-aversion names this paper as an unread gap and lists this kind of result as a trigger for contested. Real pooled evidence now sits on both sides, including on direction."
+    - "DOWNGRADE solid -> contested. The skeptic opened the abstract of Yechiam and Zeif 2025 (re-meta-analysis of the Brown dataset) on RePEc. In studies with symmetric, unordered gains and losses the coefficient is about 1.07, not reliably above 1. The ledger claim loss-aversion names this paper as an unread gap and lists this kind of result as a trigger for contested. Real pooled evidence now sits on both sides, including on direction."
     - "the count rule for solid is still met (brown-2024, walasek-2024, mrkva-2020 are independent; two are meta-analyses); the downgrade rests on counter-evidence, not on the count"
     - "re-fetched abstracts of brown-2024, walasek-2024 and mrkva-2020; 607, 150, 1.955, 1.820 to 2.102, 1.31, 1.10 to 1.53 and 17,720 match; zeif-2022 and Bleichrodt numbers match the verified note"
     - "fix: added the Yechiam and Zeif 2025 result to the counter-evidence and rewrote the grade sentences; claim sentence given one hedging clause"
     - "request to the orchestrator: add the changelog row for this downgrade; request to the ledger: re-check the claim loss-aversion against its own downgrade test; request to the librarian: write a source note for Yechiam and Zeif 2025"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20 (grade sentences; copied run in the Yechiam and Zeif bullet and in the review note)'
+  - 'work/fix-librarian-B-handoffs.md, For the theorist: the same copied run'
+  - 'work/wording-cross-report.md: line 67, 9-token run shared with the Mrkva abstract'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft).'
+  - 'Notes walasek-2024-loss-aversion-meta (Replication and critique) and mrkva-2020-moderating-loss-aversion (Key findings) read. No page outside the repository opened; no number changed.'
+  changes:
+  - 'Evidence, grade paragraph: the ledger claim is no longer called solid. It was re-checked on 2026-12-20 and is contested, like this card. The sentence that waited for the re-check is removed.'
+  - 'Best counter-evidence, Yechiam and Zeif 2025 bullet: the 1.07 sentence reworded (same number, same meaning). The same words in the review note of 2026-12-13 reworded.'
+  - 'Real example: the car-buyer sentence reworded (same finding).'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths on this file after the edit: 0 prose hits. The Yechiam and Zeif abstract is not in the cache, so the 1.07 sentence was also compared by eye with the run the two handoffs quote.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 glossary:
   loss aversion coefficient: "The ratio of the weight of a loss to the weight of an equal gain; 1 means no asymmetry."
   status quo bias: "A preference for the current state that needs no gain-loss asymmetry to explain it."
@@ -47,13 +63,13 @@ On average a loss moves choices more than an equal gain, by a factor that pooled
 - [[mrkva-2020-moderating-loss-aversion]]: five samples, combined N = 17,720. Loss aversion appeared at every level of knowledge and experience.
 - [[ruggeri-2020-prospect-theory-replication]] replicated the 1979 choice patterns with 4,098 people. It estimates no coefficient and is not counted as support for the asymmetry.
 
-The ledger claim [[loss-aversion]] is graded solid for direction only. The skeptic graded this card contested on 2026-12-13. Three teams with separate data support the direction and two are meta-analyses; the Brown and Walasek intervals sit above 1. But a re-analysis of the Brown dataset finds a coefficient near 1 in balanced designs (see below). There is real pooled evidence on both sides, so the lower grade stands until the ledger claim is re-checked. "Losses hurt twice as much" would be contested: the two meta-analyses give 1.955 and 1.31.
+Grade: contested, set by the skeptic on 2026-12-13. The ledger claim [[loss-aversion]] covers the direction only. It was re-checked on 2026-12-20 and lowered from solid to contested, so claim and card now agree. Three teams with separate data support the direction and two are meta-analyses; the Brown and Walasek intervals sit above 1. But a re-analysis of the Brown dataset finds a coefficient near 1 in balanced designs (see below). The count of sources would allow solid. Real pooled evidence on both sides does not. "Losses hurt twice as much" is contested as well: the two meta-analyses give 1.955 and 1.31.
 
 ## Best counter-evidence
 - [[gal-2018-loss-of-loss-aversion]] argues that the evidence shows no general tendency for losses to outweigh gains, and that classic demonstrations have other explanations. It is a review with no new data.
 - [[yechiam-2019-acceptable-losses]] re-reads the early utility studies: very large losses were overweighted, smaller ones often were not.
 - [[zeif-2022-loss-aversion-small-losses]]: five studies, n = 2,001, with symmetric and randomly ordered items. No loss aversion for small amounts; 1.16 at average losses of 40 dollars; 1.54 at 100 dollars. Yechiam and Zeif are one lab and count as one voice.
-- Yechiam and Zeif (2025, Journal of Economic Psychology, doi 10.1016/j.joep.2025.102801, described in [[walasek-2024-loss-aversion-meta]], no note yet) re-analysed the Brown dataset: 84 papers, 163 estimates, n = 149,218. Strong loss aversion appeared where losses were smaller than gains or items were ordered by size. With symmetric, unordered items the coefficient was about 1.07 and not significantly above 1. Same lab as the two notes above, but the data come from many labs.
+- Yechiam and Zeif (2025, Journal of Economic Psychology, doi 10.1016/j.joep.2025.102801, described in [[walasek-2024-loss-aversion-meta]], no note yet) re-analysed the Brown dataset: 84 papers, 163 estimates, n = 149,218. Strong loss aversion appeared where losses were smaller than gains or items were ordered by size. Where gains and losses were equal in size and unordered, the coefficient was about 1.07, not reliably above 1. Same lab as the two notes above, but the data come from many labs.
 - Most pooled estimates come from models that assume the asymmetry exists. They measure its size given the model more than they test it.
 
 ## Rival explanations
@@ -64,7 +80,7 @@ The ledger claim [[loss-aversion]] is graded solid for direction only. The skept
 - Selection, not influence. Experts and frequent traders show less loss aversion; they may have been less loss averse before they chose that life, since the moderator results are correlational.
 
 ## Real example
-The dispute itself is the documented case. Mrkva and colleagues measured loss aversion in five samples, one of them car buyers. Buyers who knew more about one attribute, such as fuel economy, were less loss averse for that attribute only. Zeif and Yechiam re-ran those tasks and got the same result in the same layout. Once they balanced the size and order of gains and losses, the small-stake asymmetry vanished. A reply by Bleichrodt and L'Haridon, described in the Zeif note, used a different control and found coefficients of 1.25 to 1.45 at small and high stakes.
+The dispute itself is the documented case. Mrkva and colleagues measured loss aversion in five samples, one of them car buyers. A buyer who knew more about one feature of a car, fuel economy for example, showed less loss aversion on that feature and no less on the others. Zeif and Yechiam re-ran those tasks and got the same result in the same layout. Once they balanced the size and order of gains and losses, the small-stake asymmetry vanished. A reply by Bleichrodt and L'Haridon, described in the Zeif note, used a different control and found coefficients of 1.25 to 1.45 at small and high stakes.
 
 ## How to use it
 - Marketing and sales: stating a true cost of inaction can move more than stating the matching gain. Expect the edge to be small for low stakes and for expert buyers.

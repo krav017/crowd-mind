@@ -9,7 +9,7 @@ related: [reputational-herding, informational-cascades, retail-herding, analyst-
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   same-quarter herding measure: The share of funds on the buy side of a stock in a quarter, compared with the share chance would give.
   cross-quarter herding: Institutional demand for a stock this quarter following institutional demand last quarter.
@@ -28,9 +28,12 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T3: twin of T3-17 (the ledger line A1105 in institutional-herding-is-modest carries the same sentence; this card line was not listed)'
+  - 'Third pass (2026-12-26): work/fix-librarian-A-handoffs.md, theorist item 1 (the Frey note now records the direction of the bias)'
   opened:
   - 'https://api.openalex.org/works/doi:10.1162/jeea.2009.7.1.206 (200): Cipriani and Guarino abstract. Note cipriani-2009-herding-professionals read (typed replication; verified true, note status draft; no sample size in the abstract).'
+  - 'Third pass (2026-12-26): note frey-2014-measuring-fund-herding read as it stands after the librarian fix (verified true, status draft, skeptic re-sign under way): Method, Key findings, Replication and critique, What it changes in the map. No page outside the repository opened. python3 tools/twins.py --slug frey-2014-measuring-fund-herding: this card is the only copy in map, mind, exams and frontier.'
   changes:
+  - 'Third pass (2026-12-26): Best counter-evidence, Frey bullet: "The direction of the bias was not read" and "this cuts both ways" removed. The bullet now gives the direction as the note records it (under the authors'' model the measure reads below true herding unless trades per stock-quarter are very many), its source (working-paper version, section 2.2.1), and its limits (model result, US samples not re-run, size not read). No size is stated. The review note of 2026-12-13 that says the critique is stated without a bias direction describes the earlier text. Grade unchanged.'
   - 'Grade paragraph: the absence scoped to herding in fund holdings or trading data; the one replication in the library, a laboratory market with professionals, is named with its limits. Grade unchanged.'
   sources_added:
   - 'cipriani-2009-herding-professionals'
@@ -69,7 +72,7 @@ Grade: contested. No replication, meta-analysis or preregistered study of herdin
 - The two founding studies find little herding in the average stock. Taken at face value, the popular picture of fund managers stampeding is wrong for large equities.
 - Where herds form, short-run returns continue instead of reversing in the Wermers data. That fits informed trading, not a bubble.
 - [[choi-2009-industry-herding]] itself points to shared signals, which is not social influence.
-- [[frey-2014-measuring-fund-herding]] shows the standard same-quarter measure is biased under a simple trading model, with a bias that varies by data set. This cuts both ways: low readings do not prove low herding, and readings across asset classes may not compare cleanly. The direction of the bias was not read.
+- [[frey-2014-measuring-fund-herding]] shows the standard same-quarter measure is biased under a simple trading model, with a bias that varies by data set. Under the authors' model the bias runs downward: when herding is present, the measure reads below the true level unless a stock has a very large number of trades in the quarter (note, Key findings; read in the working-paper version, section 2.2.1, p. 7; the published article was read in abstract only). So under that model a low reading is a lower bound and does not prove low herding. Readings from different samples or asset classes can also differ through trading activity alone, so they may not compare cleanly. The limits: this is a model result, the paper does not re-run the United States samples, the size of the shortfall in real samples was not read, and a different model of herding could give a different correction. It does not show that true herding is large.
 
 ## Rival explanations
 - Independent people responding to the same signal. Funds receive the same news, ratings and analyst reports. [[bikhchandani-2000-herd-behavior-financial-markets]] calls this spurious herding and treats identification as the known weak point.

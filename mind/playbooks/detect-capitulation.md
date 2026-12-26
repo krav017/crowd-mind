@@ -2,10 +2,20 @@
 id: detect-capitulation
 type: playbook
 title: "Detect capitulation"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft). Card loss-aversion-model read (contested).'
+  changes:
+  - 'Step 7: the direction of loss aversion is no longer called solid. Claim and card are both contested; the contrast between them is dropped.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,7 +49,7 @@ The output describes who is selling and why, with a probability. It is not a cal
 4. **Check the buyers.** A fall can feed on itself when those who normally absorb selling lose the capital or the will ([[liquidity-cascades]], `contested`).
 5. **Check indiscriminate selling.** Are strong and weak assets falling together? That fits constraint and also broad bad news.
 6. **Check who is herding.** Institutional sell herds are far stronger in corporate bonds than in shares, most of all in small, illiquid, speculative-grade issues ([[institutional-herding]], `contested`).
-7. **Check the long-term holders.** Losses may weigh more than equal gains. The direction is `solid` in the ledger ([[loss-aversion]]). The size is disputed, so the card [[loss-aversion-model]] is `contested`. Neither file tests the story that holders "give up late".
+7. **Check the long-term holders.** Losses may weigh more than equal gains. Since 2026-12-20 even the direction is `contested` in the ledger ([[loss-aversion]]), and so is the card [[loss-aversion-model]]: the size is disputed, and one re-analysis puts balanced tasks near 1. Neither file tests the story that holders "give up late".
 8. **Check the story and the mood.** Shared fear usually produces avoidance and protective action, not wild flight ([[collective-fear]], `contested`). Read sentiment only against its own history ([[sentiment-measures]], `contested`).
 9. **Ask what remains to be forced.** If large leveraged or crowded positions remain, more forced waves are possible ([[positioning-and-crowding]], `contested`).
 10. **Ask who can step in.** A discount lasts until fresh capital arrives. Arbitrage capital can be scarce when gaps are widest ([[limits-to-arbitrage]], `contested`).

@@ -2,10 +2,21 @@
 id: explain-a-market-move
 type: playbook
 title: "Explain a market move"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft). Card loss-aversion-model read (contested).'
+  changes:
+  - 'Step 9: the direction of loss aversion is no longer called solid. Claim and card are both contested; the contrast between them is dropped.'
+  - 'Checks: the line that listed the direction of loss aversion as one of two solid items now names the laboratory cascade claim alone.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -39,7 +50,7 @@ Use this when a price moved sharply and someone asks whether a crowd did it. The
 6. **Check the order of attention and price.** Individual investors buy what catches their attention ([[attention-driven-trading]], `contested`). Attention that follows price suggests people chasing the move.
 7. **Check for a cascade.** People who see earlier choices but not earlier evidence can rationally copy ([[informational-cascades]], `contested`; [[rational-herding-and-fragile-cascades]], `contested`). The laboratory result is firmer: cascades form, but subjects follow less often than would pay ([[lab-cascades-form-but-subjects-under-follow]], `solid`). One limit matters here: a price that moves with the order flow removes the gain from copying, and two laboratories found little or no herding in priced markets.
 8. **Check who herded.** Small investors trade the same stocks at the same time more than chance predicts ([[retail-herding]], `contested`). Crowded retail buying followed by poor returns is `contested` ([[retail-attention-herds-predict-poor-returns]]). Professionals have their own driver, career risk ([[reputational-herding]], `contested`), and the measured effect is modest ([[institutional-herding]], `contested`; [[institutional-herding-is-modest]], `contested`).
-9. **Check for a loop.** Did the price rise itself recruit buyers? Name each link. See [[market-reflexivity]] and [[feedback-loops]] (both `contested`). On the way down, losses may weigh more than equal gains. The direction is `solid` in the ledger ([[loss-aversion]]); the card [[loss-aversion-model]] is `contested` because the size is disputed.
+9. **Check for a loop.** Did the price rise itself recruit buyers? Name each link. See [[market-reflexivity]] and [[feedback-loops]] (both `contested`). On the way down, losses may weigh more than equal gains. Since 2026-12-20 even the direction is `contested` in the ledger ([[loss-aversion]]), and so is the card [[loss-aversion-model]]: the size is disputed, and one re-analysis puts balanced tasks near 1.
 10. **Ask why the gap lasted.** Informed traders may be unable or unwilling to lean against the move ([[limits-to-arbitrage]], [[noise-traders]], both `contested`).
 11. **Build the rivals.** Use [[tell-herding-from-common-information]] and [[04-rival-explanations]]. Include selection: these traders may be an unusual group who would act alike anyway.
 12. **Weigh and answer.** Give rough shares to information, forced flow, herding and noise. Add confidence and what would change it. Use [[05-forecasting-protocol]] for any forward claim.
@@ -49,7 +60,7 @@ Use this when a price moved sharply and someone asks whether a crowd did it. The
 - Every candidate cause has a timestamp that precedes the part of the move it explains.
 - Forced-flow evidence comes from positioning data, not from a guess.
 - The write-up contains an explicit "noise" share. Some moves have no findable cause.
-- Each mechanism named carries its grade. None is called `solid` except the laboratory cascade claim and the direction of loss aversion.
+- Each mechanism named carries its grade. None is called `solid` except the laboratory cascade claim. The direction of loss aversion was `solid` until 2026-12-20 and is `contested` now.
 - No sentence tells the reader what to trade.
 
 ## Common errors

@@ -6,10 +6,24 @@ branch: 7
 grade: contested
 sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity, asimovic-2021-facebook-deactivation-bosnia, asimovic-2023-deactivation-replication-cyprus]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-librarian-A-handoffs.md, theorist item 4 (the Holliday figure left its measure unnamed)'
+  - 'work/wording-cross-report.md: lines 100 and 101 (three runs shared with the Rathje and Holliday abstracts) and one run in the crossfile_fix record (Piccardi abstract)'
+  opened:
+  - 'Notes holliday-2025-depolarization-hard (Method; Key findings: out-party warmth rose by 5.4 points, SE 0.4, scale of 101 points; verified true, status draft, skeptic re-sign under way), rathje-2021-outgroup-animosity (Key findings) and piccardi-2025-feed-reranking (Key findings) read. No page outside the repository opened; no number changed.'
+  - 'python3 tools/twins.py --slug holliday-2025-depolarization-hard: the only other copy of the 5.4 figure is frontier-feeds-and-polarization, fixed in the same pass.'
+  changes:
+  - 'Evidence, hard-to-lower bullet: the 5.4 points now name the measure and direction (out-party warmth rose) and the standard error; the sentence on the pooled set reworded (77 treatments, 25 studies unchanged).'
+  - 'Evidence, hostile-content bullet: the sharing comparison reworded (same finding).'
+  - 'crossfile_fix record, resolved line: five words about the Piccardi thermometer reworded; nothing else in that record touched.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 glossary:
   affective polarization: the gap between warmth toward one's own party and warmth toward the other party
   ideological polarization: growing distance between camps on policy positions, a separate thing from dislike
@@ -35,7 +49,7 @@ crossfile_fix:
     where: "Best counter-evidence, Platforms as cause bullet; Real example"
     changed: "Both deactivation sentences now give the scope of allcott-2024: samples of 19,857 Facebook and 15,585 Instagram users who spent more than 15 minutes a day on the platform; 27% asked to stay off for 6 weeks; control group stayed off for 1 week. Real example no longer implies the whole samples left; its closing line now reads 'a six-week break by heavier users' instead of 'platform use as a whole'. Grade contested kept. Status set to draft, reviewer_agent cleared."
     why: "allcott-2024-deactivation-2020-election corrected in red-team round 4 (Thesis, Method, What it changes); frontier/review.md section 2 and frontier-feeds-and-polarization Shown item 2 carry the same scope."
-    resolved: "2026-12-14, skeptic, verdict minor, verified; grade contested kept. Platforms-as-cause bullet and Real example checked against the allcott-2024 note (Thesis, Method) and the full text (Europe PMC fullTextXML for PMC11126999; introduction para 3, Experimental Design para 4, Empirical Strategy para 2): 19,857 and 15,585, over 15 min a day, 27% (about a quarter) to 6 weeks, control off 1 week, polarization effects close to zero (abstract). Smaller earlier study traced to the allcott-2020 note. Piccardi line re-checked against its OpenAlex abstract: 10 days, 1,256, X, 2024, preregistered, more than 2 points on a 100-point thermometer. Fixed in place: Piccardi sentence shared an 8-word run with the abstract, reworded; Real example said affective polarization did not move, now near zero to match the abstract; the closing line now names the one-week comparison break so the conclusion carries the same scope as the sentences before it."
+    resolved: "2026-12-14, skeptic, verdict minor, verified; grade contested kept. Platforms-as-cause bullet and Real example checked against the allcott-2024 note (Thesis, Method) and the full text (Europe PMC fullTextXML for PMC11126999; introduction para 3, Experimental Design para 4, Empirical Strategy para 2): 19,857 and 15,585, over 15 min a day, 27% (about a quarter) to 6 weeks, control off 1 week, polarization effects close to zero (abstract). Smaller earlier study traced to the allcott-2020 note. Piccardi line re-checked against its OpenAlex abstract: 10 days, 1,256, X, 2024, preregistered, a shift of over 2 points on the thermometer, which runs to 100. Fixed in place: Piccardi sentence shared an 8-word run with the abstract, reworded; Real example said affective polarization did not move, now near zero to match the abstract; the closing line now names the one-week comparison break so the conclusion carries the same scope as the sentences before it."
 theorist_fix_r5b:
   date: 2026-12-19
   agent: theorist
@@ -97,8 +111,8 @@ Steps 3 to 5 are proposed causes of the rise. Each is disputed.
 - Founding study. Pooled US surveys over time show Democrats and Republicans increasingly dislike each other. The link between that feeling and policy attitudes is inconsistent ([[iyengar-2012-affect-not-ideology]]). Size of the trend: not verified.
 - Independent trend check. A second team measured twelve OECD countries over about forty years. The United States had the largest increase. Five countries rose less. Six fell ([[boxell-2024-cross-country-affective-polarization]]).
 - Content can move it. A preregistered 10-day field experiment on X with 1,256 people reranked hostile political posts down or up. Out-party feeling moved by a little over 2 points on a 0-100 feeling thermometer, in opposite directions ([[piccardi-2025-feed-reranking]]).
-- Hostile content travels. In 2,730,215 posts from news media and members of Congress, posts about the out-group were shared about twice as often as posts about the in-group ([[rathje-2021-outgroup-animosity]]). Observational; elite accounts only.
-- It is hard to lower. A meta-analysis of 77 treatments from 25 studies found an average drop of 5.4 points on a 101-point scale, decaying within two weeks ([[holliday-2025-depolarization-hard]]). One longitudinal experiment logged in that note disagrees: three brief treatments over a week had effects lasting at least a month.
+- Hostile content travels. In 2,730,215 posts from news media and members of Congress, a post about the out-group drew roughly double the shares of a post about the in-group ([[rathje-2021-outgroup-animosity]]). Observational; elite accounts only.
+- It is hard to lower. A meta-analysis pooled 77 treatments taken from 25 published studies. On average out-party warmth rose by 5.4 points (SE 0.4), on a thermometer with 101 points, and the gain decayed within two weeks ([[holliday-2025-depolarization-hard]], Method and Key findings). One longitudinal experiment logged in that note disagrees: three brief treatments over a week had effects lasting at least a month.
 
 ## Best counter-evidence
 - Consequences. Five survey experiments with 12,341 participants moved affective polarization a lot and found no change in many feared outcomes, such as excusing norm violations or opposing compromise ([[broockman-2022-affective-polarization-norms]]). The manipulations were brief. Correlational survey work logged in that note points the other way: polarized partisans backed or opposed constitutional protections depending on which party held power.

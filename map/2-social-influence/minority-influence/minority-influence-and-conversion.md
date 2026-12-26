@@ -6,10 +6,20 @@ branch: 2
 grade: contested
 sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one]
 related: [committed-minorities, normative-conformity, informational-conformity, preference-falsification, pluralistic-ignorance, elaboration-likelihood-model, source-credibility, social-identity-theory, threshold-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-2-handoffs.md, theorist section: the card had no ledger line; the claim now exists'
+  opened:
+  - 'ledger/claims/consistent-minorities-convert-private-judgment.md read as it stands (contested, status draft, countersign owed). Note wood-1994-minority-influence-meta-analysis read (Key findings). No page outside the repository opened; no number changed.'
+  changes:
+  - 'Evidence, grade paragraph: two sentences added. They link the new ledger claim with its grade and give its reason: the private-over-public pattern rests on one meta-analysis and holds for indirect private measures only.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 glossary: {conversion: "a private or delayed shift in judgment that the person does not show in public", validation: "examining the issue itself to work out why a dissenting source holds its view", behavioural style: "how a minority acts over time, above all whether it repeats the same position without wavering", indirect measure: "a question on a topic related to the minority's message but not the message itself"}
 review:
   verdict: pass
@@ -66,7 +76,7 @@ Step 5, two separate processes, is the disputed part ([[moscovici-1980-conversio
 - [[martin-2003-source-status-processing]], experiment 1: strong arguments beat weak ones when the source was a minority, and not when it was a majority. That is the sign of careful processing the theory predicts.
 - [[moscovici-1980-conversion]] supplies the theory. Its note rests on a secondary description, so it shows what the theory predicts, not a result.
 
-Grade: contested. One primary study and one meta-analysis support the private-shift pattern. The meta-analysis pools the same experimental tradition, and no later meta-analysis or preregistered replication is in the library.
+Grade: contested. One primary study and one meta-analysis support the private-shift pattern. The meta-analysis pools the same experimental tradition, and no later meta-analysis or preregistered replication is in the library. The ledger claim is [[consistent-minorities-convert-private-judgment]] (contested; the claim file is a draft awaiting its countersign). Its reason: only the meta-analysis reports a private-over-public contrast, and that contrast holds for indirect private measures, not for direct ones.
 
 ## Best counter-evidence
 - The meta-analysts themselves explain the weak direct effects by normative pressure: people avoid being seen with a deviant source. That reading needs no second process.

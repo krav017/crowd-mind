@@ -2,10 +2,23 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20'
+  opened:
+  - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft). Card loss-aversion-model read (contested).'
+  - 'Notes walasek-2024-loss-aversion-meta and brown-2024-loss-aversion-meta-analysis read for the two pooled coefficients and the re-analysis.'
+  changes:
+  - 'What is solid: the loss-aversion bullet removed. The prospect-theory card (solid for choice under stated odds) keeps its place, with a note that its grade does not cover the weight on losses.'
+  - 'Working positions: new bullet for loss-aversion (contested) and the card loss-aversion-model (contested).'
+  not_done: 'The new ledger claim time-ordered-feed-leaves-affective-polarization-unchanged (solid, status draft) is not yet in the What is solid list. It belongs to the final mind pass (step 4), after its countersign.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,7 +56,7 @@ These are the narrow claims the ledger grades `solid`. Each is narrower than its
 - People who identify more with a movement more often take part in its action: [[identification-predicts-collective-action-participation]] (`solid`).
 - In lab sequences cascades form, but subjects follow predecessors less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
 - At extreme density, parts of a crowd move together with no one intending it: [[dense-crowds-move-collectively-without-intent]] (`solid`).
-- Losses weigh more than equal gains: [[loss-aversion]] (`solid`). The fuller card [[loss-aversion-model]] is `contested` on size and task design. Choice under stated odds follows [[prospect-theory]] (`solid`).
+- Choice under stated odds follows [[prospect-theory]] (`solid`). That grade does not cover the extra weight on losses, which is a working position below.
 - On geopolitical questions, forecasting accuracy differs between people and persists: [[forecasting-accuracy-differences-persist]] (`solid`).
 - In United States data from 2016 and 2020, exposure to listed untrustworthy sources was concentrated in a minority of users: [[untrustworthy-source-volume-is-concentrated]] (`solid`).
 - Corrections move belief toward the facts and seldom backfire: [[debunking]] (`solid`). Wording shifts stated preferences but barely reaches behaviour: [[framing-effects]] (`solid`). Paths in large human networks are short: [[small-world-networks]] (`solid`).
@@ -61,6 +74,7 @@ Each of these is `contested`. The expert uses them and names the dispute.
 - Visible popularity makes hits less predictable: [[social-influence-makes-hits-unpredictable]] (`contested`), [[cumulative-advantage]] (`contested`).
 - Costly behaviours need reinforcement from several contacts: [[complex-contagion]] (`contested`).
 - Crowd averages need independent errors: [[crowd-wisdom-needs-independence]] (`contested`), [[wisdom-of-crowds]] (`contested`).
+- Losses weigh more than equal gains: [[loss-aversion]] (`contested`, lowered from `solid` on 2026-12-20). Two meta-analyses put the coefficient above 1, at 1.955 and 1.31. A re-analysis puts it near 1 where gains and losses are equal in size and unordered. The card [[loss-aversion-model]] is `contested` too.
 - Audiences resist most mass persuasion: [[epistemic-vigilance]] (`contested`). The opposite claim, [[mass-persuasion-is-easy]], is `dead`.
 - Weaker than their fame, all `contested`: [[social-proof-messaging-effects]], [[nudges-reliably-change-behaviour]], [[algorithms-drive-polarization]], [[emotional-contagion-through-feeds]], [[echo-chambers-enclose-most-users]], [[anonymity-makes-crowds-antisocial]], [[bystander-apathy]], [[influencers-start-cascades]].
 

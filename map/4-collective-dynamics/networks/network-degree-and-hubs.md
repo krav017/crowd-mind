@@ -4,12 +4,28 @@ type: model-card
 title: Degree and hubs
 branch: 4
 grade: contested
-sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy]
+sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy, beaman-2021-network-targeting]
 related: [cumulative-advantage, small-world-networks, clustering-and-weak-ties, simple-versus-complex-contagion, threshold-models, critical-mass, diffusion-of-innovations, structural-virality, finfluencers, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-librarian-B-handoffs.md, For the theorist: the dated caution that Beaman 2021 has no source note is stale'
+  - 'work/wording-cross-report.md: line 46, 7-token run shared with the Aral abstract'
+  opened:
+  - 'Note beaman-2021-network-targeting read (verified true, status verified; primary-study; abstract only, no effect sizes; Method, Key findings, Replication and critique). Note aral-2012-influential-susceptible read (Method: 1.3 million users per the authors'' abstract). No page outside the repository opened.'
+  - 'python3 tools/twins.py --slug beaman-2021-network-targeting: the ledger claim influencers-start-cascades states the same finding. Library grep for Hinz and 10.1509/jm.10.0088: no note; only the watts-2007 note names it.'
+  changes:
+  - 'Best counter-evidence, last bullet: the Malawi seeding experiment added as a second piece of field support for the weak form, with its limits (abstract only, no effect sizes, a costly farm technique). Source added.'
+  - 'review notes, caution line: a dated remark added that the Beaman note now exists and is cited; Hinz 2011 still has no note and is not cited.'
+  - 'Evidence, Aral bullet: the sample phrase reworded (same 1.3 million).'
+  sources_added:
+  - beaman-2021-network-targeting
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,7 +35,7 @@ review:
     - "fix: 'influence differs between people in a stable way' removed; the Aral and Walker abstract does not say it; replaced with the traits it reports"
     - "fix: 'hubs are often less susceptible' narrowed to what the experiment measured (influential people, not high-degree people)"
     - "fix: friend-nomination seeding labelled as tested in health trials only"
-    - "caution: Hinz 2011 and Beaman 2021, field tests that favour seeding central people, are described in watts-2007-influentials but have no source notes; the card cannot cite them until the librarian adds notes"
+    - "caution: Hinz 2011 and Beaman 2021, field tests that favour seeding central people, are described in watts-2007-influentials but have no source notes; the card cannot cite them until the librarian adds notes. [2026-12-26, theorist: beaman-2021-network-targeting now exists and the body cites it. Hinz 2011 still has no note and is not cited (searched: library grep for Hinz and 10.1509/jm.10.0088).]"
 glossary: {degree: "the number of ties a node has", hub: "a node with far more ties than the typical node", preferential attachment: "new ties go more often to nodes that already have many ties", scale-free network: "a network whose degree distribution follows a power law", friendship paradox: "on average, a person's friends have more friends than the person does", indegree: "the number of ties pointing at a node, such as followers or nominations"}
 ---
 ## Claim
@@ -43,7 +59,7 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 - [[barabasi-1999-emergence-scaling]]: theory. Growth plus preferential linking generates stable hubs with no planner.
 - [[bakshy-2011-everyones-influencer]]: observational, 1.6 million Twitter users and 74 million diffusion events. The largest cascades came, on average, from users with many followers. Predicting which user would produce one was unreliable.
 - [[banerjee-2013-diffusion-microfinance]]: field study in 43 villages in India. The network position of the first informed people predicted later take-up. Non-participants still carried about one-third of the spread.
-- [[aral-2012-influential-susceptible]]: randomized experiment in a sample of 1.3 million Facebook users. Influence and susceptibility differed with age, sex and marital status. Influential people were less susceptible than others and clustered together in the network.
+- [[aral-2012-influential-susceptible]]: randomized experiment on Facebook; the authors' abstract gives the sample as 1.3 million users. Influence and susceptibility differed with age, sex and marital status. Influential people were less susceptible than others and clustered together in the network.
 - [[kim-2015-network-targeting-trial]]: registered cluster randomised trial, 32 villages and 5773 people in Honduras. Seeding the highest-indegree villagers did no better than random seeding for either product. Seeding friends named by random villagers beat random seeding by 12.2% for multivitamins (95% CI 6.9 to 17.9).
 - The ledger claim [[influencers-start-cascades]] is graded contested. This card takes the same grade. Degree inequality is well supported. The causal role of hubs in spread is not settled.
 
@@ -52,7 +68,7 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 - [[watts-2007-influentials]]: in simulation, large cascades usually came from a critical mass of easily influenced people, not from hubs. It is a model, not field data.
 - [[cha-2010-million-follower-fallacy]]: on Twitter, follower count said little about who was retweeted or mentioned.
 - [[kim-2015-network-targeting-trial]]: the one large registered trial found no gain from targeting the best connected.
-- The record is mixed: the weak form, that seed position matters, has field support ([[banerjee-2013-diffusion-microfinance]]).
+- The record is mixed: the weak form, that seed position matters, has field support ([[banerjee-2013-diffusion-microfinance]]). A second field experiment points the same way for a costly farm technique: across 200 villages in Malawi, choosing network-central farmers as the first to be trained mattered for getting diffusion started ([[beaman-2021-network-targeting]], Method and Key findings; abstract only, no effect sizes). It compares seeding rules. It does not test hubs on a platform.
 
 ## Rival explanations
 - Independent people responding to the same signal. A hub's followers may all see the same outside news. They act together. The hub gets the credit.
