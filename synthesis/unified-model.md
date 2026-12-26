@@ -2,13 +2,14 @@
 id: unified-model
 type: note
 title: "The unified model: how crowds form, move and end"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 attack_fix_p8: {date: 2026-12-26, attack_files: 2, defects: 70, must_fix: 19, must_fix_fixed: 19, should_fix: 51, should_fix_fixed: 51, declined: 0, case_verdicts_changed: 6, case_tests_qualified: 4, case_tests_cut: 4, regime_table_cases_changed: 1, signoff_defects: 4, signoff_defects_fixed: 4, other_absence_lines_tried: 38, other_absence_lines_narrowed: 10}
 skeptic_signoff_p8: {date: 2026-12-26, checked: "git diff 0e77b38 and all 70 attack defect ids against the cards, claims, cases, hypothesis files and source notes they rest on; every changed sentence; bins against frontier/review.md; absence lines by grep; 18 abstracts re-fetched at OpenAlex; one full read for contradictions between sections. 68 fixes right; 7 overrides decided for the file. Two absence lines are answered by library notes (line 258, cookson-2026-social-media-bank-run; line 59, mori-2010-asch-without-confederates) and two tensions between sections are should-fix. Corrections in work/synthesis-signoff-fails.md", verdict: fail}
 skeptic_signoff_2_p8: {date: 2026-12-26, checked: "git diff 9eea0bf, every changed sentence. F1 against cookson-2026-social-media-bank-run and frontier/review.md section 4; F2 against mori-2010-asch-without-confederates and the normative-conformity card; F3 against gauthier-2026-x-feed-algorithm and the engagement-ranking card; F4 against sections 1, 3 and 9. The 10 narrowed absence lines against threshold-models, critical-mass, engagement-ranking, alexander-2022-seeding-urban-india, beaman-2021-network-targeting, silicon-valley-bank-run-2023, crypto-cycle-2021, crowd-safety-engineering, policing-legitimacy, go-2026-coordinated-llm-comments and kross-2019-counting-emotion-words, each also tried by grep; none became too narrow or added an unsupported claim. Sections 1, 6 and 9 re-read. One fix in place, section 9: the count of cited notes awaiting sign-off was three and is five after this pass added two citations. validate.py and wording_check.py clean", verdict: minor}
+forced_flow_fix_p8: {date: 2026-12-26, changed: "Section 6, Not forecastable, last bullet: the count of one measured case of forced flows is gone. Rewritten from the cards forced-selling and short-squeezes, the notes coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, allen-2021-volkswagen-short-squeeze and schultz-2024-short-squeezes, and the case gamestop-2021: forced selling and forced buying are stated apart, with what each study measured and what none measured. Conclusion narrowed to the size of the price effect. No number added. Status verified to draft, reviewer_agent cleared."}
 ---
 # The unified model
 
@@ -208,7 +209,7 @@ What separates each rival from influence:
 - Timing. [[market-reflexivity]] (contested) gives no date, and a stage is not a clock. [[bubbles-are-identifiable-in-advance]] is contested.
 - The spark. [[preference-falsification]] (contested) explains surprise afterwards and does not say when.
 - The single hit: [[social-influence-makes-hits-unpredictable]] (contested).
-- The price effect of forced flows. Expected in theory for leveraged holders, untested in this library, and very small in the one measured case, fund outflows: [[forced-selling]] (contested).
+- The size of the price effect of forced flows. Forced selling, [[forced-selling]] (contested): expected in theory for leveraged holders facing margin calls, and the library has no data study of that case. The one data study on the card is of mutual funds facing outflows ([[coval-2007-asset-fire-sales]]); with the flow measure corrected, the fall after outflows is very small and no reversal follows ([[wardlaw-2020-flow-pressure]]). Forced buying by short sellers, [[short-squeezes]] (contested): one case study found prices less efficient during the 2008 Volkswagen squeeze ([[allen-2021-volkswagen-short-squeeze]]), and one lending-market study found recall-driven squeezes rare in most stocks and costly to short sellers in the hardest to borrow ([[schultz-2024-short-squeezes]]). In [[gamestop-2021]], per the SEC staff report, short covering likely added to the price in short periods and was a small part of buy volume. Neither note and no case here gives a size for the price rise from covering, and no case dates a margin call ahead of sales by holders (section 9). The squeeze card gives a base rate for how often, not a size.
 
 **Procedure**, from [[05-forecasting-protocol]] and [[write-a-forecast]]: a binary statement; one resolution source and date; two reference classes; a counted base rate, or "not verified"; small adjustments, each with a card and grade; the case against; a number from 1% to 99%; update triggers; logged before the outcome.
 

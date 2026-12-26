@@ -20,6 +20,7 @@ mind_final_p8:
   - 'absence (sign-off F2, W55): Lookup table, row for low ambiguity with a unanimous group: the ally prediction now carries its limit. The library holds no independent confirmation, and the one independent test, with sincere majorities, went against it; the note is linked. The private-ballot test and the last sentence of the cell are unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+forced_flow_fix_p8: {date: 2026-12-26, changed: "Branch 7, first bullet (recheck fail F1): the count of one measured case of forced flows is gone. Rewritten from the cards forced-selling and short-squeezes, their four source notes and the case gamestop-2021: forced selling and forced buying are stated apart, and the absence is scoped to leveraged holders forced to sell by margin calls. No number added. reviewer_agent stays empty; status draft."}
 ---
 # Mechanism selector
 
@@ -96,7 +97,7 @@ Every candidate must pass the step 4 check and face the rivals in [[04-rival-exp
 
 **7. Presence of forced actors**
 
-- If some actors were compelled by margin, redemptions or mandates, consider [[forced-selling]], [[short-squeezes]], [[liquidity-cascades]] and [[positioning-and-crowding]] before any sentiment story. These leaves are thinly measured. The price effect of forced flows is very small in the one measured case, fund outflows, and untested in this library for leveraged holders, so a named constraint is a lead and not yet a cause.
+- If some actors were compelled by margin, redemptions or mandates, consider [[forced-selling]], [[short-squeezes]], [[liquidity-cascades]] and [[positioning-and-crowding]] before any sentiment story. These leaves are thinly measured. Forced selling: the one data study on the [[forced-selling]] card is of mutual funds facing outflows ([[coval-2007-asset-fire-sales]]); with the flow measure corrected, the fall after outflows is very small and no reversal follows ([[wardlaw-2020-flow-pressure]]). The library has no data study of leveraged holders forced to sell by margin calls. Forced buying: the [[short-squeezes]] card rests on one case study, which found prices less efficient during one squeeze ([[allen-2021-volkswagen-short-squeeze]]), and one lending-market study, which found recall-driven squeezes rare in most stocks and costly to short sellers in the hardest to borrow ([[schultz-2024-short-squeezes]]). In [[gamestop-2021]] short covering was a small part of buy volume. Neither note and no case here gives a size for the price rise from covering. So a named constraint is a lead and not yet a cause.
 - If one actor's exit pushes others to exit, consider [[feedback-loops]] and [[reflexivity]].
 - If actors are judged against peers, consider [[reputational-herding]], [[analyst-herding]] and [[institutional-herding]].
 - If an authority gave instructions, consider [[obedience-to-authority]] and [[engaged-followership]]. [[automatic-obedience]] is `contested`.
