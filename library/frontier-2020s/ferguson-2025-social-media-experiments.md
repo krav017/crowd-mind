@@ -8,7 +8,7 @@ venue: "Psychology of Popular Media, 14(2), 201-206"
 doi_or_url: 10.1037/ppm0000541
 verified: true
 verified_via: https://api.crossref.org/works/10.1037/ppm0000541
-verified_on: 2026-12-13
+verified_on: 2026-12-26
 unverified_reason:
 access: paywalled
 tier: frontier
@@ -26,26 +26,59 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/recheck-r4-part1-fails.md, Fail: ferguson-2025-social-media-experiments, corrections 1 to 6'
+    opened:
+    - 'https://api.openalex.org/works/doi:10.1037/ppm0000541 (200): abstract read, with the correction notice at its head; not retracted.'
+    - 'https://api.crossref.org/works/10.1037/ppm0000541 (200): title, author, 14(2), 201-206, issued 2025-04, record created 2024-05-02; no abstract; updated-by lists the correction.'
+    - 'https://api.crossref.org/works/10.1037/ppm0000586 (200): correction record, 14(2), p. 328, dated 2025-02-03; no abstract.'
+    - 'https://api.openalex.org/works/doi:10.1037/ppm0000586 (200): type erratum; no abstract. Erratum text unread.'
+    - 'https://api.openalex.org/works/doi:10.1037/ppm0000574 (200): Thrul abstract read; 27 studies, seven excluded, d = -0.175 and d = 0.156.'
+    - 'https://worldhappiness.report/ed/2026/social-media-is-harming-adolescents-at-a-scale-large-enough-to-cause-changes-at-the-population-level/ (200): Exhibit M read; 27 studies, d = 0.088, interval -0.018 to 0.197, and a citation of p. 205 of the paper on adolescents.'
+    - 'https://api.openalex.org/works/doi:10.1038/s41598-025-90984-3 (200): LeMahieu abstract read; 10 studies, N = 4,674.'
+    changed:
+    - '1. Method: absence line replaced. Crossref holds no abstract; OpenAlex serves one. The 2026-12-13 attempt is kept as dated history.'
+    - '2. Method: design of the pooled experiments now stated from the abstract.'
+    - '3. Thesis: scope set to users in general; the word adolescents removed from the Thesis. The adolescent conclusion moved to Key findings, attributed to the Haidt and Rausch chapter citing p. 205, marked as not opened in the paper.'
+    - '4. Key findings: six bullets from the abstract added (prior evidence, demand characteristics, null pooled evidence, heterogeneity, citation bias, recommendations). 27 studies and d = 0.088 with its interval stay attributed to the critics pages.'
+    - '5. Replication and critique: content of the correction notice stated from the abstract; erratum text recorded as unread after one try at Crossref and OpenAlex; retraction check added.'
+    - '6. Two sentences added on what the abstract and the critics disagree about; What it changes in the map gains the age and demand-effect caveats. verified_on set to the date the record was re-opened.'
 librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): one body sentence shared a run with the text of another library source; reworded, no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Link-only change: DOIs matched to the doi_or_url of thrul-2025 and lemahieu-2025; numbers unchanged (d = -0.175, d = 0.156, 10 studies, N = 4,674).", verdict: pass}
 skeptic_resign_r5_p8: {date: 2026-12-26, checked: "git diff 40ce78d: one Thesis sentence reworded. Old and new say the same thing (the causal claim about adolescents and less social media time). Then the abstract was opened to decide the sentence: https://api.openalex.org/works/doi:10.1037/ppm0000541 (200, not retracted) serves an abstract today; https://api.crossref.org/works/10.1037/ppm0000541 (200) serves none and lists the correction 10.1037/ppm0000586. wording_check --offline --notes: 0 prose hits, 0 quote-rule hits; --cross: 0 prose hits.", verdict: fail, reasons: ["Method says Crossref and OpenAlex hold no abstract. OpenAlex serves the abstract today, so the absence line is contradicted by an opened page and the note still rests on two critics' descriptions.", "Thesis, the sentence reworded today: the opened abstract speaks of users' mental well-being and of whether these designs can answer causal questions. It does not name adolescents. The word has no opened page behind it (W44).", "Replication and critique says the content of the correction was not read. The abstract now carries the correction notice: an erratum reported online on 3 February 2025; several sample and effect sizes were wrong in the original data set; the notice calls the errors minor and says direction and conclusion are unchanged.", "Abstract findings missing from Key findings: demand-characteristic weakness in all studies, large between-study heterogeneity, higher effect sizes in studies with citation bias. Exact corrections in work/recheck-r4-part1-fails.md. Status stays draft; the rewording itself changed no meaning."]}
 ---
 ## Thesis
-Experiments that change people's social media use do not show a reliable effect on mental health. So they cannot carry the causal claim that adolescents' mental health would get better if they spent less time on social media.
+Experiments that ask people to stay off social media do not show a reliable effect on mental health. The abstract speaks of users in general and names no age group. It also doubts that experiments of this kind can settle a causal question at all.
 
 ## Method
-A single-author meta-analysis of experiments, with a review of their design weaknesses. The record was opened at Crossref; it gives print publication in April 2025, and the linked correction notice cites the article as 2024, its online year. The publisher's abstract could not be opened (the APA page blocked the request, and Crossref and OpenAlex hold no abstract). The findings below are therefore taken from two opened pages that describe the paper: the abstract of a reanalysis by Thrul and colleagues and the text of [[haidt-2026-social-media-harm]]. Both are critics. A second attempt on 2026-12-13 also found no abstract (Semantic Scholar holds none). The direction of the sign of d in the original paper was not confirmed.
+A single-author meta-analysis of experiments, with a review of their design weaknesses. The abstract describes the experiments reviewed: one group is asked to stay off social media for a set period, and a control group keeps its usual use.
+
+Records opened on 2026-12-26: Crossref (https://api.crossref.org/works/10.1037/ppm0000541) and OpenAlex (https://api.openalex.org/works/doi:10.1037/ppm0000541). Crossref dates the issue April 2025 and shows that its record was created on 2 May 2024. The correction title and the Thrul abstract cite the article as Ferguson (2024). Crossref holds no abstract. OpenAlex serves one (opened 2026-12-26), with a correction notice at its head. The Thesis, the design line above and the first six Key findings are written from that abstract. History: an attempt on 2026-12-13 found no abstract; the note then recorded none at Crossref, OpenAlex or Semantic Scholar, and a blocked APA page. The APA page was not tried again, and the full text was not read.
+
+The abstract gives no count of studies, no pooled d and no interval. Those figures come from two pages by critics, both opened again on 2026-12-26: the abstract of [[thrul-2025-reanalysis-abstinence-length]] (OpenAlex) and the chapter page of [[haidt-2026-social-media-harm]] (Exhibit M). The direction of the sign of d in the original paper was not confirmed.
 
 ## Key findings
+From the abstract:
+- The author calls the correlational and longitudinal findings mixed, with effects that are weak at most.
+- Every experiment, whatever its result, has a weakness tied to demand characteristics. The author says this leaves it unclear whether such designs can answer causal questions.
+- The pooled evidence for a causal effect could not be told apart from zero statistically.
+- Results differed a lot from study to study (large heterogeneity).
+- Studies marked by citation bias reported larger effects. The author reads this as a sign that researchers' expectations shaped some results. The abstract does not define citation bias.
+- The author asks for stronger designs, open-science practice and no overstating of weak effects.
+
+Not in the abstract, read on the critics' pages:
 - 27 experimental studies were pooled (Thrul abstract; Haidt and Rausch chapter).
-- The pooled effect was d = 0.088, with an interval from -0.018 to 0.197 that includes zero (as reported by Haidt and Rausch).
-- The author concluded that the effect was not statistically different from zero.
+- The pooled effect was d = 0.088, with an interval from -0.018 to 0.197 that includes zero (Haidt and Rausch chapter, Exhibit M).
+- The same chapter cites page 205 of the paper for a conclusion about adolescents: the result undercuts the causal claim that their mental health would improve with less social media use. This is the only opened page that ties the word adolescent to the paper. Page 205 itself was not opened.
 
 ## Replication and critique
-A publisher correction exists (doi 10.1037/ppm0000586, Crossref record opened; its content was not read). [[thrul-2025-reanalysis-abstinence-length]] reanalysed the posted data. They dropped seven studies that were not reduction or abstinence interventions. Interventions shorter than one week made mental health worse (d = -0.175); those of one week or more improved it (d = 0.156). Haidt and Rausch add that mixing short and long studies, and broad and clinical outcomes, hides an effect. On the other side, a preregistered meta-analysis of abstinence studies, [[lemahieu-2025-social-media-abstinence]] (10 studies, N = 4,674), found no significant effect on affect or life satisfaction and no effect of duration. An SSRN commentary by Rausch and Haidt (doi 10.2139/ssrn.5224958, authorship confirmed at OpenAlex) argues the paper should not inform the debate; its text was not opened, and it comes from the same critics as the chapter above. The experimental evidence is still disputed.
+OpenAlex marks no retraction (opened 2026-12-26). A publisher correction exists (doi 10.1037/ppm0000586). The notice at the head of the abstract says an erratum was reported online on 3 February 2025. Several sample sizes and effect sizes in the original data set were wrong. The notice calls the errors minor and says they changed neither the direction nor the conclusion of the main results. The erratum's own text is still unread. It was tried once by DOI on 2026-12-26. Crossref returned the record: same journal, 14(2), page 328, linked to this article as a correction dated 2025-02-03, no abstract. OpenAlex returned the record: type erratum, no abstract. So no opened page says which numbers changed, or whether d = 0.088 is the original or the corrected figure.
+
+[[thrul-2025-reanalysis-abstinence-length]] reanalysed the posted data. They dropped seven studies that were not reduction or abstinence interventions. The abstract describes the experiments it reviews as abstinence against usual use; by Thrul's count, seven of the 27 pooled studies did not fit that description. Interventions shorter than one week made mental health worse (d = -0.175); those of one week or more improved it (d = 0.156). Haidt and Rausch add that mixing short and long studies, and broad and clinical outcomes, hides an effect. The abstract itself reports large heterogeneity; the dispute is over how to split the studies. On the other side, a preregistered meta-analysis of abstinence studies, [[lemahieu-2025-social-media-abstinence]] (10 studies, N = 4,674), found no significant effect on affect or life satisfaction and no effect of duration. An SSRN commentary by Rausch and Haidt (doi 10.2139/ssrn.5224958, authorship confirmed at OpenAlex) argues the paper should not inform the debate; its text was not opened, and it comes from the same critics as the chapter above. The experimental evidence is still disputed.
 
 ## What it changes in the map
-It shows that the answer from experiments depends on which studies are pooled and how long they ran. Grade the causal claim as contested, and note the under-one-week reversal.
+It shows that the answer from experiments depends on which studies are pooled and how long they ran. Grade the causal claim as contested, and note the under-one-week reversal. The abstract gives no ages, so applying the result to adolescents is an inference. Demand characteristics are a rival explanation for any self-reported change in an abstinence experiment.
 
 ## Cards that depend on it
 Social media and adolescent mental health. Digital detox and reduction experiments. Withdrawal effects in short abstinence studies. Garden of forking paths in meta-analysis.
