@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review, hampton-2014-social-media-spiral, glynn-1997-spiral-silence-meta]
 related: [pluralistic-ignorance, preference-falsification, normative-conformity, echo-chambers, agenda-setting, pile-ons, threshold-models, homophily]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, national survey bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the hampton-2014-social-media-spiral note (verified true; status draft only because its g-k signature is not yet written): 1,801 adults and 86% unchanged; 42% is the share of Facebook and Twitter users willing to post about the story; for Facebook users who felt their network agreed, the likelihood of joining a discussion there was about double. The departure is right: the triage clause named a place for the posting that the old card sentence did not state. Stated willingness, both figures and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

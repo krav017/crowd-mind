@@ -6,10 +6,11 @@ branch: 1
 grade: contested
 sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob]
 related: [self-categorization-theory, social-identity-theory, elaborated-social-identity-model, mcphail-critique, deindividuation-and-side, le-bon-group-mind, riot-escalation, shared-fate, collective-effervescence]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (Rival explanations, multi-level accounts), now two sentences; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the waddington-2008-madness-mob note (verified): a multivariate account in place of any single psychological cause; a loose version of the Flashpoints Model of Public Disorder. Both points, the word multivariate and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   physical crowd: "People who share a space without sharing an identity."
   psychological crowd: "People who define themselves as members of one category and act on its norms."

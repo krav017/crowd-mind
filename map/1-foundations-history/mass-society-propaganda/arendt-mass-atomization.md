@@ -6,10 +6,11 @@ branch: 1
 grade: contested
 sources: [arendt-1951-origins-totalitarianism, satyanath-2017-bowling-for-fascism, mcadam-1986-high-risk-activism, pfundmair-2022-exclusion-radicalism, wolfowicz-2021-radicalization-risk-factors, ernst-2022-loneliness-meta-analysis, desmet-2022-psychology-totalitarianism, borch-2012-politics-of-crowds]
 related: [hoffer-true-believer, ellul-total-propaganda, canetti-crowd-types, le-bon-group-mind, need-to-belong, significance-quest, uncertainty-identity, clustering-and-weak-ties, resource-mobilization, preference-falsification, pluralistic-ignorance, networked-protest, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (Best counter-evidence, Satyanath), two sentences reworded. Compared with the Method and Key findings of the satyanath-2017-bowling-for-fascism note (verified, re-signed 2026-12-20): newly collected association data, 229 towns and cities, interwar Germany; no link where a state's government was more stable. Numbers, the 15 percent figure, the correlation caveat, the 2025 critique lines and the link are as before; nothing added. Grade labels: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   atomization: "The loss of class, club and neighbourhood ties that leaves a person socially alone."
   mass (Arendt): "People who belong to no class or organized interest group and so have no settled political home."

@@ -10,6 +10,17 @@ status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-26
+skeptic_recheck_p8:
+  date: 2026-12-26
+  agent: skeptic
+  verdict: fail
+  checked: "git diff ebc3b01: Evidence, Huang bullet (metric, pooled counts and interval added) and Best counter-evidence, last bullet (rewritten). Huang figures compared with the huang-2016-anonymity-conformity-meta note and with the open PDF fetched today (ijoc.org article download 4037/1544, 19 pages): Pearson's r, p. 405; 23 correlations, N = 2,042, 95% interval 0.08 to 0.24, p. 407; publication bias named as a limit, p. 412; no funnel, fail-safe, trim or Egger test in the text. All confirmed. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file."
+  passes:
+    - "Evidence, Huang bullet: every added figure and page locator is confirmed on the page. This part needs no change."
+  reasons:
+    - "Best counter-evidence, last bullet: the words that Huang 2016 is the one independent pooling in the library that bears on the 1998 pooling are contradicted by a note this card cites. chu-2026-anonymity-cyber-aggression is a meta-analysis by other authors (80 studies, N = 57,725), it is the first bullet of the same section, and its note links postmes-1998-deindividuation on its critique line as a result it conflicts with in emphasis. Two independent poolings in the library bear on the 1998 result, and they point in different directions."
+    - "Same bullet: the closing absence line (no later re-pooling of the 1998 study set in the library) does not end with what was searched."
+  correction: "Exact replacement text is in work/recheck-r4-cards-A-fails.md. Substance, so not fixed in place (W34)."
 glossary:
   deindividuation: "Classic idea: in a group, people stop feeling singled out, inner restraints weaken, and impulsive acts follow."
   SIDE: "Social identity model of deindividuation effects: anonymity shifts people to a group identity and its norms."

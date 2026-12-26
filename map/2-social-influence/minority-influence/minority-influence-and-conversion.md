@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one]
 related: [committed-minorities, normative-conformity, informational-conformity, preference-falsification, pluralistic-ignorance, elaboration-likelihood-model, source-credibility, social-identity-theory, threshold-models]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two sentences added to the grade paragraph (ledger link with its grade and reason); no other body line changed. Compared with ledger claim consistent-minorities-convert-private-judgment as it stands (contested, status draft, countersign owed): only the meta-analysis reports the private-over-public contrast, and the contrast holds for indirect private measures, not direct ones. Compared with the Key findings of the wood-1994-minority-influence-meta-analysis note (verified): largest impact on private, indirect measures; weaker on direct private and on public measures. Label contested equals the claim grade today; card grade contested, not above the ledger. The words about the claim file being a draft are true today and should be cut when the claim is countersigned. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

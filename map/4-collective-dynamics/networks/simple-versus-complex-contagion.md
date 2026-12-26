@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [centola-2007-complex-contagions, centola-2010-online-network-experiment, eckles-2024-long-ties, ugander-2012-structural-diversity, guilbeault-2018-complex-contagions-review, monsted-2017-twitter-bots, weng-2013-virality-community, state-2015-equal-sign, lee-2025-complex-contagion-field-experiment, wan-2025-reach-reinforcement, st-onge-2023-nonlinear-bias]
 related: [threshold-models, critical-mass, clustering-and-weak-ties, small-world-networks, network-degree-and-hubs, homophily, social-proof, diffusion-of-innovations, structural-virality, virality-drivers, networked-protest, synthetic-consensus, informational-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one clause added in Boundary conditions (Wan), one Evidence bullet added (Lee), one Best counter-evidence bullet added (Wan), Rival explanations changed (two experiments now three; a measurement-artefact rival added), first sentence of the Real example reworded; three sources added. Lee bullet compared with the lee-2025-complex-contagion-field-experiment note (verified; full text read by the librarian) and with the abstract re-fetched at OpenAlex (doi 10.15195/v12.a28, 200): randomized peer encouragement design, one or two encouraged friends, a coupon for mobile data, independent cascades rejected; about 4 million focal people is from the note's full-text reading. Wan bullet compared with its note and the abstract re-fetched at OpenAlex (doi 10.1073/pnas.2422892122, 200): random networks as far or farther in most cases; clustered ahead by a 5% margin in 22% of the parameter space under the most favourable conditions; shared authors with the Lee paper (Riedl, Lazer). St-Onge bullet compared with the st-onge-2023-nonlinear-bias note (verified; critique): ignored differences in transmission rates make a simple contagion look complex; a model, not a reanalysis. The three experiments are Centola 2010, Monsted 2017 and Lee 2025, all in Evidence. Real example compared with the state-2015-equal-sign note and the abstract re-fetched at OpenAlex (doi 10.1145/2675133.2675290, 200): March 2013, 3 million users. Ledger label contested matches today; the card keeps the network step at one experiment from one lab. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

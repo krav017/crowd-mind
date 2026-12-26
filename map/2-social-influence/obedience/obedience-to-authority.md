@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency]
 related: [engaged-followership, identity-leadership-model, source-credibility, cialdini-principles, normative-conformity, informational-conformity, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Boundary conditions first bullet reworded (the eight predictors) and Evidence, Haslam bullet changed from meta-analysis to pooled reanalysis. Compared with the Method, Key findings and Replication and critique of the haslam-2014-meta-milgram note (verified; evidence_type primary-study; group milgram-yale-data): 21 conditions, N = 740, 43.6% unchanged; eight factors, three on the experimenter, one on peer pressure to disobey, three on the teacher and learner relation, one on distance from the experimenter; the abstract gives no direction or size; a pooled reanalysis of one laboratory's records and not independent of the original. The grade paragraph does not count it as a leg: one original and two independent partial replications, grade contested, level with ledger claim automatic-obedience. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

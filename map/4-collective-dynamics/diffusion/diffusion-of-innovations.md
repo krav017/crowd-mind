@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [rogers-2003-diffusion-innovations, greenhalgh-2004-diffusion-service-organizations, van-den-bulte-2001-medical-innovation-revisited, van-den-bulte-2004-contagion-income-heterogeneity, banerjee-2013-diffusion-microfinance, centola-2010-online-network-experiment, watts-2007-influentials, aral-2009-influence-homophily, wan-2025-reach-reinforcement]
 related: [bass-diffusion-model, cumulative-advantage, threshold-models, critical-mass, simple-versus-complex-contagion, network-degree-and-hubs, homophily, social-proof, tarde-imitation, informational-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three sentences added to the Centola 2010 bullet in Evidence and one source added. Compared with the Method and Key findings of the wan-2025-reach-reinforcement note (verified; evidence_type theory) and with the abstract re-fetched at OpenAlex (doi 10.1073/pnas.2422892122, 200, not retracted): a model with probabilistic adoption and reinforcement; in most cases random networks spread behaviour as far as clustered ones or farther, even with reinforcement; no human data. The card states it as a model that disputes how general the experiment is, not as a failed replication. Grade contested unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary: {adopter categories: "five labels for people sorted by how early they adopt, from innovators to laggards", S-curve: "cumulative adoption over time that starts slowly, speeds up, then levels off", perceived attributes: "features of an innovation as potential adopters see them, such as relative advantage", opinion leader: "a person whose example or advice others in a system follow more than average", pro-innovation bias: "the assumption that an innovation should be adopted by everyone"}
 review:
   verdict: pass

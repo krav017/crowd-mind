@@ -6,10 +6,11 @@ branch: 1
 grade: contested
 sources: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, drury-2000-new-social-identities, stott-2008-tackling-hooliganism, stott-2018-normative-dimensions-riot, nassauer-2019-situational-breakdowns, tiratelli-2021-riot-patterns, gorringe-2012-facilitating-ineffective-protest]
 related: [social-identity-model-of-crowds, self-categorization-theory, riot-escalation, policing-legitimacy, mcphail-critique, feedback-loops, sport-crowds, networked-protest]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (grade paragraph, the absence line scoped from exists to the library). Search rerun today: library grep for elaborated social identity and ESIM gives 14 notes (10 primary studies, 2 theory, 1 review, 1 book), none typed replication, meta-analysis or large-preregistered, and none records a preregistered test (drury-2000 says none was found); the three card sources outside that grep (nassauer-2019, tiratelli-2021, gorringe-2012) are a book and two primary studies. No note contradicts the line. Both ledger labels (contested) match today. wording_check --offline --cross --paths: 0 prose hits in this file.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 glossary:
   indiscriminate policing: "Treating every member of a crowd as dangerous, whatever each person is doing."
   empowerment: "The sense, built by acting together with success, that the group can enforce its own view of what is right."
@@ -63,7 +64,7 @@ All five come from one research network. Independent work:
 - [[nassauer-2019-situational-breakdowns]]: protests in Germany and the United States, 1960 to 2010. Violence is produced inside the event when routine interaction breaks down.
 - [[tiratelli-2021-riot-patterns]]: 414 British riots, 1800 to 1939. Riots often began with a provocation or a police intervention.
 
-No replication, meta-analysis or preregistered study is in the library. The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
+No replication, meta-analysis or preregistered study is in the library (searched: skeptic, 2026-12-26, library grep for elaborated social identity and ESIM, 14 notes, none typed replication, meta-analysis or large-preregistered). The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
 
 ## Best counter-evidence
 - [[nassauer-2019-situational-breakdowns]] says unfolding situations can override the strategies of both sides. That cuts against police strategy as the main lever.

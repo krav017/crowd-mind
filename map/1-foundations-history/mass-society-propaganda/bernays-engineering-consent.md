@@ -6,10 +6,11 @@ branch: 1
 grade: dead
 sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday, dellavigna-2007-fox-news, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio]
 related: [lippmann-pseudo-environment, ellul-total-propaganda, le-bon-group-mind, propaganda, source-credibility, social-proof, cialdini-principles, epistemic-vigilance, agenda-setting, synthetic-consensus, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Real example rewritten (handoff sentence; the theorist departed from the handoff text on one clause). Each sentence compared with the murphree-2015-torches-of-freedom note as re-signed today (Thesis, Method, Key findings, Replication and critique): the march is the stock proof of his power over the press; staging held; press success smaller than told; press coverage measured, not behaviour; the abstract does not give the subject of the march; the tie to women smoking comes from the outside find Topic 2021, named with its DOI as context and not support, and not in sources. The departure (no taboo clause) is right: the note does not hold it. The one quote is two words. Best counter-evidence line on the staging agrees with the note. Grade dead unchanged; no source added. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   engineering of consent: "Bernays's 1947 name for planned use of the communication system to win public support."
   staged event: "An event created so that the press will report it as news."

@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity, pfaff-2003-exit-voice-dynamics]
 related: [pluralistic-ignorance, spiral-of-silence-model, threshold-models, informational-cascades, critical-mass, normative-conformity, reputational-herding, networked-protest, political-opportunity]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one pointer sentence added to the Leipzig bullet in Evidence, one bullet added to Rival explanations (exit), one source added. Compared with the pfaff-2003-exit-voice-dynamics note (verified; Method, Key findings, Replication and critique) and with the abstract re-fetched at OpenAlex (doi 10.1086/378342, 200, not retracted): East German revolution of 1989-90, variation across counties, inverted U between emigration and protest, no coefficients. The card says abstract only and names the county as the unit. The causal wording sits under Rival explanations and follows the note, which also records that a third local factor is not ruled out. Grade contested unchanged; the new source is a rival, not support. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

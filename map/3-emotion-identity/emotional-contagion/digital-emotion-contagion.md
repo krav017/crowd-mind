@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, coviello-2014-detecting-emotional-contagion, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, ferrara-2015-measuring-emotional-contagion, rosenbusch-2019-emotion-transfer-youtube, verma-2014-expression-of-concern-kramer]
 related: [emotional-contagion-mimicry, emotional-contagion-appraisal, engagement-ranking, homophily, moral-outrage, virality-drivers, echo-chambers, parasocial-bonds, pile-ons, sentiment-measures, attention-economy, collective-effervescence]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, Twitter bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the ferrara-2015-measuring-emotional-contagion note (verified) and with the abstract re-fetched at OpenAlex (doi 10.1371/journal.pone.0142390, 200, not retracted): one week in September 2014, observational; exposure to negative content 4.34% above baseline before a negative post, and to positive content 4.50% above baseline before a positive post. Both figures, the unit, the direction and the link are kept. The abstract states both figures as averages; the old card sentence carried no such words either, so no hedge was lost in this pass. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   digital emotion contagion: People who see emotion expressed on digital media come to express more similar emotion themselves.
   expression versus experience: The gap between the emotional words a person posts and what the person feels.

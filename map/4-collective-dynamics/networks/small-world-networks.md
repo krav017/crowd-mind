@@ -6,10 +6,11 @@ branch: 4
 grade: solid
 sources: [travers-1969-small-world-experiment, watts-1998-small-world-networks, dodds-2003-global-social-search, backstrom-2011-four-degrees, easley-2010-networks-crowds-markets, centola-2007-complex-contagions, centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment, eckles-2024-long-ties, wan-2025-reach-reinforcement]
 related: [clustering-and-weak-ties, network-degree-and-hubs, simple-versus-complex-contagion, homophily, informational-cascades, structural-virality, agent-based-models, liquidity-cascades]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one bullet changed (How it fails, costly behaviour) and four sources added. Each new sentence compared with its note, all verified: centola-2010-online-network-experiment (Key findings: the behaviour reached more people, sooner, in clustered networks than in matched random ones); lee-2025-complex-contagion-field-experiment (two encouraged friends add more than two single exposures; no test of network type); eckles-2024-long-ties and wan-2025-reach-reinforcement (both models, no human data; a chance element in adoption restores or favours long and random ties). Lee and Wan abstracts re-fetched at OpenAlex today (200). The old absence line is gone and nothing in the library contradicts the new text. Grade rule with the longer source list: solid still rests on the 1969 field experiment and the 2003 replication by another team (dodds-2003, typed replication), plus the 2011 full-graph measurement; the four added notes concern costly behaviour and are not counted toward the short-path grade. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

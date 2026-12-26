@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news]
 related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-polarization, affective-polarization, ingroup-and-outgroup, social-identity-theory, simple-versus-complex-contagion, network-degree-and-hubs, cumulative-advantage, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed and split in two (Evidence, Gonzalez-Bailon bullet). Compared with the Method and Key findings of the gonzalez-bailon-2023-ideological-segregation note (verified true; status draft only because its g-k signature is not yet written): aggregated data on 208 million United States Facebook users in 2020, unchanged; segregation is high and rises at each of three layers, what a user could have seen, what the feed showed, and what the user engaged with. Order of the three steps, the figure and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

@@ -6,10 +6,11 @@ branch: 1
 grade: hypothesis
 sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Novelli bullet, result sentence). Compared with the Method and Key findings of the novelli-2013-crowdedness-identification note (verified, re-signed 2026-12-20): 48 and 112 respondents unchanged; stronger identification goes with feeling less crowded, a place in the densest part and more positive emotion. The reworded sentence states an association, as the old one did; the limits sentence and the link are unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   open crowd: "Canetti's term for a crowd with no boundary that seeks to keep growing."
   closed crowd: "Canetti's term for a crowd that accepts a boundary and a limit on its size."

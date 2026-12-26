@@ -6,10 +6,11 @@ branch: 3
 grade: contested
 sources: [slovic-1987-perception-of-risk, tannenbaum-2015-fear-appeals-meta, gigerenzer-2004-dread-risk, quarantelli-1954-panic, mawson-2005-mass-panic, drury-2018-emergency-identity, haghani-2019-panic-irrationality-herding, garcia-2019-collective-emotions-paris, dezecache-2021-mass-shooting]
 related: [panic-myth, collective-resilience, shared-fate, affect-heuristic, emotional-contagion-appraisal, digital-emotion-contagion, crowd-crush, forced-selling, liquidity-cascades, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one sentence added to Mechanism step 6 and one source added. Compared with the Method and Key findings of the dezecache-2021-mass-shooting note (verified) and with the abstract re-fetched at OpenAlex (doi 10.1371/journal.pone.0260392, 200, not retracted): interviews with 32 survivors of one attack; supportive acts reported more where people could not get out and had minimal protection. The abstract lists a third factor, felt closeness to others, which the card leaves to the identity account beside it; the sentence says the constraints share the explanation, not that they replace it. Grade contested unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: one hit, a sample size with its event name in the Evidence section (triage class fact-string), not on the changed line.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

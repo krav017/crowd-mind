@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades, pfaff-2003-exit-voice-dynamics]
 related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one sentence added to the Real example (Leipzig) and one source added. Compared with the Method and Key findings of the pfaff-2003-exit-voice-dynamics note (verified) and with the abstract re-fetched at OpenAlex (doi 10.1086/378342, 200, not retracted): a county-level study of East Germany in 1989-90; protest rose with emigration up to a point and fell beyond it. The card says abstract only and offers exit as a second rival, not as a finding about Leipzig alone. Grade contested unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_r6:
   date: 2026-12-20
   agent: theorist

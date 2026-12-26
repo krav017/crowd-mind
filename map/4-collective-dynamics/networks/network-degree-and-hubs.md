@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy, beaman-2021-network-targeting]
 related: [cumulative-advantage, small-world-networks, clustering-and-weak-ties, simple-versus-complex-contagion, threshold-models, critical-mass, diffusion-of-innovations, structural-virality, finfluencers, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Evidence, Aral bullet (sample phrase reworded); Best counter-evidence, last bullet (the Malawi seeding experiment added); a dated remark added to the old review caution; one source added. Aral phrase compared with the Method of the aral-2012-influential-susceptible note (verified): the authors' abstract gives 1.3 million users. Beaman sentences compared with the Method, Key findings and Replication and critique of the beaman-2021-network-targeting note (verified; primary-study) and with the abstract re-fetched at OpenAlex (doi 10.1257/aer.20200295, 200, not retracted): 200 Malawian villages, a field experiment; targeting network-central farmers mattered for getting diffusion started; no effect sizes in the abstract. The card says abstract only, calls it support for the weak form and says it does not test hubs on a platform. The remark on Hinz 2011 checked by grep today: no library note carries that name or DOI 10.1509/jm.10.0088 except the mention inside watts-2007-influentials, and the body does not cite it. Grade contested unchanged; the solid rule is not in play. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

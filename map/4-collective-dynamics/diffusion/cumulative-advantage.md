@@ -6,10 +6,11 @@ branch: 4
 grade: contested
 sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray]
 related: [social-proof, informational-cascades, feedback-loops, network-degree-and-hubs, diffusion-of-innovations, bass-diffusion-model, status-seeking, prestige-bias, virality-drivers, engagement-ranking, attention-driven-trading, wisdom-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Boundary conditions, quality bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified): quality mattered only in part; the top songs seldom did badly and the bottom songs seldom did well. The departure is right: the triage wording about ending near the bottom or top says more than the note holds. Both halves, the hedge (seldom) and the link are kept; the card paraphrases and does not repeat the note's one quotation. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens because early losers stop competing", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
 review:
   verdict: pass

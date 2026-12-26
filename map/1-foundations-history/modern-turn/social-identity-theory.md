@@ -6,10 +6,11 @@ branch: 1
 grade: contested
 sources: [tajfel-1979-intergroup-conflict, tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, brown-2000-social-identity-theory, rubin-1998-self-esteem-hypothesis, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership]
 related: [self-categorization-theory, social-identity-model-of-crowds, ingroup-and-outgroup, need-to-belong, status-seeking, uncertainty-identity, collective-narcissism, affective-polarization]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Rubin bullet, verdict sentence). Compared with the Thesis, Method and Key findings of the rubin-1998-self-esteem-hypothesis note (verified): narrative review of more than 40 studies; no convincing support for the hypothesis in its full, unqualified form. Count, scope word and link kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   minimal group paradigm: "Experiment in which people are sorted on a trivial basis and then divide rewards between anonymous members of each group."
   positive distinctiveness: "The favourable difference between one's own group and others that the theory says people seek."

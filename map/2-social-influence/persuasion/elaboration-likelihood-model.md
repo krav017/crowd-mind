@@ -6,10 +6,11 @@ branch: 2
 grade: contested
 sources: [petty-1986-elaboration-likelihood-model, carpenter-2014-elm-argument-quality-meta, kitchen-2014-elm-review-critique, kumkale-2004-sleeper-effect-meta, wilson-1993-source-effects-meta, kalla-2020-exclusionary-attitudes]
 related: [source-credibility, cialdini-principles, inoculation-theory, dual-process-thinking, heuristics-and-biases, epistemic-vigilance, framing-effects, attention-economy, ai-persuasion, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one clause changed (Evidence, outside meta-analysis bullet, after the colon). Compared with the Method and Key findings of the carpenter-2014-elm-argument-quality-meta note (verified): 134 cases unchanged; on the whole the pooled results fit the predicted interaction; no pooled effect size in the abstract. The hedge (mostly, for on the whole), the caveat and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   elaboration: The amount of thought a person gives to the arguments in a message.
   central route: Persuasion by weighing the arguments.
