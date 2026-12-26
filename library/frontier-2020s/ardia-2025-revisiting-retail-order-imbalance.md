@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -34,6 +34,13 @@ librarian_fix_p8:
   - 'Method: the page that served the published abstract is recorded.'
   - 'Cards that depend on it: now names the two cards that cite the note.'
   - 'Key findings, first bullet: reworded to remove a 7-word run shared with the published abstract; no fact changed.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/resign-a-b-fails.md, For the librarian (published abstract bears on the three causes); phase 8 step 2, R1 follow-up item 5'
+    opened:
+    - 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11408-025-00487-4?fields=title,abstract (200), fetched 2026-12-26: published abstract read.'
+    changed:
+    - 'Replication and critique, last bullet: two sentences added. The published abstract traces most of the gap between the signing methods to bid-ask spreads, which bears on the first of the three causes; it is silent on the other two.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline before and after the fix: 0 prose hits, 0 quote-rule hits. Published abstract re-fetched today at the Semantic Scholar record named in Method, and the arXiv abstract at export.arxiv.org/abs/2403.17095: weaker signal in 2016-2021; quote-midpoint method leaves the 2010-2015 conclusions materially unchanged and gives stronger support for the original results in 2016-2021; gap between methods largely driven by bid-ask spreads, wider in the later period. Cards line: retail-herding and noise-traders cite the note (grep today). Minor, fixed in place: in Replication and critique, 'The abstract does not separate these' now reads 'The arXiv abstract does not separate these', because the note now reads two abstracts and the sentence was written about the arXiv one. Narrowing only; no fact added.", verdict: minor}
 ---
 ## Thesis
@@ -56,7 +63,7 @@ From the arXiv abstract and, where marked, the published abstract:
 ## Replication and critique
 - This note is itself a replication and critique. No retraction; no citing works in OpenAlex as of 2026-12-13. No reply from the original authors was found.
 - It agrees with the measurement concern in the Boehmer note: Barber and colleagues 2024 (Journal of Finance, doi 10.1111/jofi.13334, abstract recorded in [[boehmer-2021-tracking-retail]]) found the original flagging rule misses or mis-signs many known retail trades.
-- A weaker signal after 2016 could come from the measure failing, from markets adapting, or from a change in retail order routing. The arXiv abstract does not separate these.
+- A weaker signal after 2016 could come from the measure failing, from markets adapting, or from a change in retail order routing. The arXiv abstract does not separate these. The published abstract bears on the first: it traces most of the gap between the two signing methods to bid-ask spreads, which were wider in the later period, and that points at the measure. It says nothing on the other two.
 
 ## What it changes in the map
 Any card that uses retail order imbalance as a measure of what the retail crowd is doing should state the sample period and the signing method, and treat post-2016 results as uncertain. Describes evidence; not advice.

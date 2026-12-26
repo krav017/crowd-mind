@@ -17,7 +17,7 @@ independence_group: sunstein-deliberation
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,6 +37,7 @@ librarian_fix_p8:
   - 'Replication and critique: the 2017 Finnish experiment named by DOI is now a link, marked as sharing an author with the 2015 one; the stale no-note sentence was cut.'
   - 'Replication and critique: sentences added for the preregistered same-party against mixed-group experiment as the closest outside test of free discussion.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note. strandberg-2017 shares Gronlund with gronlund-2015. Hobolt sentences checked against the abstract re-fetched at OpenAlex (doi 10.1017/S0003055423001211: large, preregistered, United Kingdom, same-party groups raise policy and affective polarization against mixed groups) and against the hobolt-2023 note. Fixed in place: that note puts 658 of the 724 partisans in the 86 discussions (66 had none), so 724 partisans in 86 groups became 724 partisans and 86 discussion groups; no number changed.", verdict: minor}
+librarian_second_key_p8: {date: 2026-12-26, checked: "Second key on the skeptic's in-place edit. Abstracts re-fetched at OpenAlex today for doi 10.1017/S0003055423001211 (Hobolt, Lawall and Tilley) and doi 10.1080/08913811.2010.508634 (this paper): neither abstract carries a count, so the figures cannot be checked there. They were checked in the open publisher PDF named in the hobolt-2023 note's verified_via (200, 1,254,956 bytes): the text gives 86 small group discussions and 724 participants (p. 1468); Table 1 gives 311 in mixed groups, 347 in same-party groups, 66 in a no-discussion arm, total 724 (p. 1469). 311 plus 347 is 658. The sentence as edited, 724 partisans and 86 discussion groups, matches the text and no longer places all 724 inside the 86 groups. The rest of the Hobolt sentence (United Kingdom, large, preregistered, same-party against mixed groups, policy and affective polarization) matches the abstract. Nothing added or changed in the body.", verdict: pass}
 ---
 ## Thesis
 When people who share a political outlook deliberate together, they come out more extreme and more alike.

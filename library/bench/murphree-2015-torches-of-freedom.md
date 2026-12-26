@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,9 +26,20 @@ review:
     - "Evidence type critique is honest. The limit (coverage measured, not smoking) is stated."
   fixes:
     - "Topić 2021 line: abstract opened on Crossref; description corrected to what it says."
+librarian_fix_p8:
+  date: '2026-12-26'
+  agent: librarian
+  triage: 'work/resign-a-b-fails.md, For the librarian (the Murphree abstract does not say the march concerned women smoking; the Topic abstract does and adds a second reading); phase 8 step 2, R1 follow-up item 5'
+  opened:
+  - 'https://api.openalex.org/works/doi:10.1080/08821127.2015.1064681 (200): Murphree, abstract read. Staging accurate; press success a myth traced to Bernays; coverage significant but less celebratory; impact likely smaller. Nothing on the subject of the march.'
+  - 'https://api.openalex.org/works/doi:10.1108/jhrm-05-2021-0019 (200): Topic 2021, volume 13, issue 3/4, pages 214-230, abstract read. No library note; an outside find.'
+  changed:
+  - 'Thesis: the clause that women smoked in public as a staged protest is dropped, because this paper''s abstract does not say it; the march is named as the abstract names it.'
+  - 'Replication and critique, second bullet: the limit is now worded as coverage against behaviour, without naming smoking, for the same reason.'
+  - 'Replication and critique, Topic bullet: marked as an outside find and not support, with the search recorded; now says that this abstract is where the tie to women smoking comes from, and records its reading of the campaign as a response to an existing social issue.'
 ---
 ## Thesis
-The 1929 march, in which women smoked in public as a staged protest, is the stock proof of Bernays's power over the press. The march was staged as described. The story of its sweeping press success is largely Bernays's own.
+The 1929 Torches of Freedom march is the stock proof of Bernays's power over the press. The march was staged as described. The story of its sweeping press success is largely Bernays's own. The abstract read for this note does not say what the march was about; see the outside find under Replication and critique.
 
 ## Method
 Archival history. The author examined how news media covered the event at the time and compared that coverage with later accounts by Bernays and by textbooks. Only the abstract was read; the article is paywalled. The number of outlets examined is not verified.
@@ -41,8 +52,8 @@ Archival history. The author examined how news media covered the event at the ti
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- This is a single historian's reading of press archives. It measures coverage, not smoking. It cannot say how many women took up smoking because of the march.
-- A Crossref record shows a related study by Topic (2021, Journal of Historical Research in Marketing, DOI 10.1108/jhrm-05-2021-0019) on the debate about women and smoking in the New York Times from 1870 to 1929. Its abstract, read on Crossref, reports 294 articles analysed. Only the abstract was read.
+- This is a single historian's reading of press archives. It measures press coverage, not behaviour. It cannot say what anyone did because of the march.
+- An outside find, not support: Topic (2021, Journal of Historical Research in Marketing, 13(3/4), 214-230, DOI 10.1108/jhrm-05-2021-0019). The library holds no note for it (searched: library/ for the DOI and for the author's name, 2026-12-26). Its abstract was read on Crossref and again at OpenAlex on 2026-12-26; nothing else was read. The study covers 294 New York Times articles from 1870 to 1929 on women, smoking and health. It is this abstract, not Murphree's, that ties the campaign to women smoking. It finds that women who smoked met growing hostility in the 1920s, which it calls oppression, and that the harm of cigarettes was not yet known. It reads the campaign as a response to that existing issue and not as a trick to make women start smoking. That reading concerns what the event meant. It does not test the press effect measured here.
 - The finding fits the general pattern in [[mercier-2017-how-gullible]]: famous cases of mass persuasion shrink when checked.
 
 ## What it changes in the map

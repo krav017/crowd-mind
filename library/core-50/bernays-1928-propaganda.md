@@ -14,9 +14,9 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,15 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1080/08821127.2015.1064681 (200): Murphree, abstract read.'
   changed:
   - 'Replication and critique: sentences added for Murphree 2015, an archival check of the press coverage of the 1929 march.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/resign-a-b-fails.md, For the librarian (the Murphree abstract does not say the march concerned women smoking); phase 8 step 2, R1 follow-up item 5'
+    opened:
+    - 'https://api.openalex.org/works/doi:10.1080/08821127.2015.1064681 (200), fetched 2026-12-26: Murphree, abstract read. It names the march and says nothing on its subject.'
+    - 'https://api.openalex.org/works/doi:10.1108/jhrm-05-2021-0019 (200), fetched 2026-12-26: Topic 2021, abstract read. No library note; an outside find.'
+    changed:
+    - 'Replication and critique: the march is now named as the Murphree abstract names it; the description of it as a march for women smokers is dropped from the Murphree sentence.'
+    - 'Replication and critique: sentences added that the subject of the march and a second reading of the campaign come from an outside find with no note, named as context and not as support, with the search recorded.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. New Murphree sentences checked against the abstract of doi 10.1080/08821127.2015.1064681 re-fetched at OpenAlex today: staging accurate, coverage less celebratory than Bernays claimed, impact likely smaller than suggested; and against the note murphree-2015-torches-of-freedom. That the march concerned women smoking is not in that abstract; it is in the abstract of Topic 2021 (doi 10.1108/jhrm-05-2021-0019, opened at OpenAlex today).", verdict: pass}
 ---
 ## Thesis
@@ -38,7 +47,7 @@ A practitioner's manifesto. Bernays was a publicity counsel and writes to sell h
 These are assertions and trade stories. Bernays says the specialist should not push a product directly. He should change the circumstances and customs around it, and work through group leaders whom people already trust. He treats the public as a set of overlapping groups, not a mass of separate individuals. He applies the method in turn to business, political leadership, women's activities, education, social service, and art and science. The famous line calls these specialists an "invisible government". He names Trotter, Le Bon and Lippmann as students of the group mind, so the book passes on classic crowd theory that the map grades dead.
 
 ## Replication and critique
-No retraction applies. Three problems stand. First, the case stories are self-reported by an interested party and were never tested. One later Bernays campaign has been checked: [[murphree-2015-torches-of-freedom]] examined press coverage of his 1929 march for women smokers. The staging was as described, but the coverage was less celebratory than Bernays claimed and the event's impact was probably smaller than the legend. That is a reason to discount his self-reported results. Second, Jansen 2013 (seen at https://api.openalex.org/works?search=Semantic+Tyranny+Bernays+Lippmann+Jansen) argues that Bernays misrepresented [[lippmann-1922-public-opinion]] as the theory behind his practice, and that later critical scholars repeated the error. Jansen's evidence is Bernays's 1923 book Crystallizing Public Opinion, not this one. Third, the book assumes strong, reliable effects of persuasion on mass behaviour. I did not open a source that measures those effects in this batch, so the size of the effect stays "not verified" here. On ethics the text is more careful than its reputation. It says the counsel must be candid and that material sent to editors must be labelled with its source. The book does not defend concealed sponsorship. Its indirect method, working through third parties and created events, can still be used to hide the sponsor, and the map describes that use only so it can be detected. Whether Bernays's own campaigns met his stated standard was not checked against an opened source.
+No retraction applies. Three problems stand. First, the case stories are self-reported by an interested party and were never tested. One later Bernays campaign has been checked: [[murphree-2015-torches-of-freedom]] examined press coverage of his 1929 Torches of Freedom march. The staging was as described, but the coverage was less celebratory than Bernays claimed and the event's impact was probably smaller than the legend. That is a reason to discount his self-reported results. The abstract of that study does not say what the march was about. An outside find does: the abstract of Topic 2021 (Journal of Historical Research in Marketing, doi 10.1108/jhrm-05-2021-0019, opened at OpenAlex on 2026-12-26) ties the campaign to women smoking, and reads it as a response to a social issue that already existed. The library holds no note for that paper (searched: library/ for the DOI and for the author's name, 2026-12-26), so it is context here and not support. Second, Jansen 2013 (seen at https://api.openalex.org/works?search=Semantic+Tyranny+Bernays+Lippmann+Jansen) argues that Bernays misrepresented [[lippmann-1922-public-opinion]] as the theory behind his practice, and that later critical scholars repeated the error. Jansen's evidence is Bernays's 1923 book Crystallizing Public Opinion, not this one. Third, the book assumes strong, reliable effects of persuasion on mass behaviour. I did not open a source that measures those effects in this batch, so the size of the effect stays "not verified" here. On ethics the text is more careful than its reputation. It says the counsel must be candid and that material sent to editors must be labelled with its source. The book does not defend concealed sponsorship. Its indirect method, working through third parties and created events, can still be used to hide the sponsor, and the map describes that use only so it can be detected. Whether Bernays's own campaigns met his stated standard was not checked against an opened source.
 
 ## What it changes in the map
 It is the founding text of public relations and a primary document for branch 7. The map uses it as a catalogue of tactics to recognise: indirect appeal, authority endorsement, staged events. It is not evidence that those tactics work.

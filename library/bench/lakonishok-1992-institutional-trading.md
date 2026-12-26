@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +34,15 @@ librarian_fix_p8:
   - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
   changed:
   - 'Replication and critique: the sentence that no abstract could be opened is replaced by what the abstract at EconPapers says; the name-and-DOI citation is now a link to the note.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/resign-l-p-fails.md, Fail (the one failed sentence); phase 8 step 2, R1 follow-up item 1'
+    opened:
+    - 'http://dspace.stir.ac.uk/bitstream/1893/11723/1/Herbst_2012_Measuring_Mutual_Fund_Herding.pdf (200, 431,306 bytes, 36 pages), fetched 2026-12-26: Frey, Herbst and Walter, working paper dated 27 June 2012; section 2.2.1, pp. 6-8 read.'
+    - 'library note frey-2014-measuring-fund-herding, Key findings, as re-signed by the skeptic on 2026-12-26.'
+    changed:
+    - 'Replication and critique: the false absence sentence about the frey-2014 note is replaced by the direction of the bias, with its working-paper locator, and by what stays unread for this sample.'
+    - 'Key findings, last bullet: the overall measure of 0.027 and the 52.7% against 47.3% reading are added as a secondary report from the same working paper (section 2.1, p. 4), marked as not checked against the primary text. Not asked for in the fails file; found while reading the working paper.'
 skeptic_resign_p8:
   date: 2026-12-20
   agent: skeptic
@@ -55,14 +64,14 @@ The data are the portfolios, reported each quarter, of 769 pension funds investe
 - No substantial positive-feedback trading either.
 - Small stocks are the exception on both counts.
 - Changes in pension fund holdings of a stock are not strongly correlated with its abnormal return.
-- The size of the herding measure was not read on an opened page. Not verified.
+- The size of the herding measure was not read in this paper or in its abstract. A secondary report exists: the 2012 working-paper version of [[frey-2014-measuring-fund-herding]] gives this paper's overall measure as 0.027 and repeats the authors' own reading of it. With an even split expected, 52.7% of managers moved one way in an average stock and 47.3% the other way (section 2.1, p. 4). Not checked against the primary text.
 
 ## Replication and critique
 - No retraction (OpenAlex record).
 - This paper introduced the herding measure that later studies reuse. [[wermers-1999-mutual-fund-herding]] applies the same idea to mutual funds over 20 years and again finds little herding in the average stock.
 - [[sias-2004-institutional-herding]] argues that a same-quarter measure misses following across quarters, and finds clear herding with a different test.
 - [[bikhchandani-2000-herd-behavior-financial-markets]] reviews what such measures can and cannot identify. Trading together is not proof of imitation: shared news produces the same pattern.
-- Later work questions the measure itself. [[frey-2014-measuring-fund-herding]] proposes a structural alternative and shows, under a simple model of trading, that the traditional measure is biased, with a bias that depends on the data set. That note does not hold the direction of the bias. A low reading on this measure is not proof of low herding.
+- Later work questions the measure itself. [[frey-2014-measuring-fund-herding]] proposes a structural alternative and shows, under a simple model of trading, that the traditional measure is biased, with a bias that depends on the data set. The 2012 working-paper version gives the direction (section 2.2.1, pp. 6-7; see that note). When funds do herd, the measure is expected to read below the true level unless a stock has a very large number of trades in the quarter, because the term that removes chance dispersion takes off too much. That is a result under the authors' model. How far the reading for this pension fund sample falls short was not read. A low reading on this measure is not proof of low herding.
 
 ## What it changes in the map
 It is the base rate for institutional herding: present, small on average, larger where information is thin. It also undercuts the popular picture of institutions as the main destabilisers.

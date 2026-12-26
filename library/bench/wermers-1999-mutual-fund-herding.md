@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +34,16 @@ librarian_fix_p8:
   - 'https://econpapers.repec.org/article/eeeintfin/v_3a32_3ay_3a2014_3ai_3ac_3ap_3a219-239.htm (200): Frey, Herbst and Walter, abstract read.'
   changed:
   - 'Replication and critique: bullet added for the structural critique of the herding measure.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/resign-q-z-fails.md: second key on the in-place cut, and For the librarian item 1 (direction of the bias); phase 8 step 2, R1 follow-up item 3'
+    opened:
+    - 'http://dspace.stir.ac.uk/bitstream/1893/11723/1/Herbst_2012_Measuring_Mutual_Fund_Herding.pdf (200, 431,306 bytes, 36 pages), fetched 2026-12-26: Frey, Herbst and Walter, working paper dated 27 June 2012; section 2.2.1, pp. 6-8, with footnote 9 on p. 7, read.'
+    - 'library note frey-2014-measuring-fund-herding, Key findings, as re-signed by the skeptic on 2026-12-26.'
+    second_key: 'The cut of the sentence that the frey-2014 note does not hold the direction of the bias is right: that note holds it, and the working paper states it on pp. 6-7. Pass.'
+    changed:
+    - 'Replication and critique, Frey bullet: sentences added for the direction of the bias (downward when herding is present) and what it means for the low average reported here; the size for this sample is marked as not read.'
+    - 'Status set to draft and reviewer cleared, because a sentence was added after the re-sign.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Frey, Herbst and Walter bullet checked against the frey-2014 note (the OpenAlex record for doi 10.1016/j.intfin.2014.05.006 has no abstract): biased under a simple trading model, bias varies with the data set. Fixed in place: the sentence that the frey-2014 note does not hold the direction of the bias was cut, because that note now records it from the working paper (section 2.2.1, p. 7). A cut only; nothing added.", verdict: minor}
 ---
 ## Thesis
@@ -53,7 +63,7 @@ The study covers mutual fund trades over 20 years, 1975 to 1994. It measures whe
 - No retraction (OpenAlex record).
 - It confirms the low average found for pension funds in [[lakonishok-1992-institutional-trading]] with a different investor type and a longer sample. The two share a measure, so they share its blind spots.
 - [[dasgupta-2011-trade-persistence]] finds the opposite sign at long horizons: stocks bought persistently over several quarters later underperform. Short-run continuation and long-run reversal can both be true.
-- [[frey-2014-measuring-fund-herding]] shows that the herding measure used here is biased under a simple model of trading, and that the bias varies with features of the data set. Levels of herding from this measure are therefore hard to compare across samples.
+- [[frey-2014-measuring-fund-herding]] shows that the herding measure used here is biased under a simple model of trading, and that the bias varies with features of the data set. Levels of herding from this measure are therefore hard to compare across samples. The 2012 working-paper version of that paper gives the direction (section 2.2.1, pp. 6-7; see that note). When funds do herd, the measure is expected to read below the true level unless a stock has a very large number of trades in the quarter. So under that model the low average reported here would understate true herding, not overstate it. The working paper cites this study as one where trades per stock sit in the range where the bias still matters (footnote 9, p. 7). The size of the shortfall for this sample was not read.
 - A six-month window cannot rule out later reversal.
 
 ## What it changes in the map

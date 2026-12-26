@@ -14,9 +14,9 @@ access: open
 tier: D
 evidence_type: theory
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,6 +26,15 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+  followup_2026_12_26:
+    agent: librarian
+    triage: 'work/resign-a-b-fails.md, For the librarian (two studies named without links; one stale batch line); phase 8 step 2, R1 follow-up item 5'
+    opened:
+    - 'https://api.openalex.org/works/W2130330641 (200): Anderson and Holt 1997, abstract read; the record equals the doi_or_url of the note anderson-1997-cascades-laboratory.'
+    - 'https://api.openalex.org/works/doi:10.2307/2118364 (200): Banerjee 1992, abstract read; the DOI equals the doi_or_url of the note banerjee-1992-herd-behavior.'
+    changed:
+    - 'Replication and critique: Anderson and Holt 1997 is now a link to its note; the locator text about a title search is dropped because the note holds it.'
+    - 'Replication and critique: Banerjee 1992 is now a link to its note; the stale line that it was not opened is replaced by what its abstract says.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: weizsacker-2010-follow-others, celen-2004-cascades-vs-herds.", verdict: pass}
 ---
 ## Thesis
@@ -42,7 +51,7 @@ A formal Bayesian model of sequential choice. No experiment or field data. Each 
 - No numbers recorded from the paper. These are results of a model, not observations of real crowds.
 
 ## Replication and critique
-No retraction is flagged. Laboratory tests support the basic effect and qualify the rationality assumption. Anderson and Holt (1997, American Economic Review; abstract opened via an OpenAlex title search, no DOI shown in that record) had subjects guess in turn which of two urns their private draws came from. When the first guesses agreed, later subjects usually followed them, as the model says a rational player should. [[weizsacker-2010-follow-others]] pooled 13 social-learning experiments. In the cases where copying others against one's own signal paid better, most players still did not copy. On average they went against their signal only when the odds that it was wrong exceeded 2 to 1. So real people overweight private information, and cascades are shorter and less complete than the model predicts. [[celen-2004-cascades-vs-herds]] separates true cascades from mere herding by eliciting beliefs. Banerjee's 1992 herding model is an independent parallel derivation; it was not opened in this batch.
+No retraction is flagged. Laboratory tests support the basic effect and qualify the rationality assumption. [[anderson-1997-cascades-laboratory]] had subjects guess in turn which of two urns their private draws came from. When the first guesses agreed, later subjects usually followed them, as the model says a rational player should. [[weizsacker-2010-follow-others]] pooled 13 social-learning experiments. In the cases where copying others against one's own signal paid better, most players still did not copy. On average they went against their signal only when the odds that it was wrong exceeded 2 to 1. So real people overweight private information, and cascades are shorter and less complete than the model predicts. [[celen-2004-cascades-vs-herds]] separates true cascades from mere herding by eliciting beliefs. [[banerjee-1992-herd-behavior]] is an independent parallel derivation from the same year. In that model people who decide in turn copy earlier choices and leave their own information unused, and the outcome is inefficient (abstract, read at OpenAlex on 2026-12-26).
 
 ## What it changes in the map
 It gives the informational route to herding, distinct from the payoff route in [[granovetter-1978-threshold]] and the reputational route in [[kuran-1995-private-truths]]. It predicts that uniform behaviour can be shallow and easy to reverse. Grade the mechanism as supported in the lab; grade its use as an explanation of specific market or fashion episodes as contested.
