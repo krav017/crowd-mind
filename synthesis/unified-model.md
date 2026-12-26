@@ -7,6 +7,7 @@ author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-26
 attack_fix_p8: {date: 2026-12-26, attack_files: 2, defects: 70, must_fix: 19, must_fix_fixed: 19, should_fix: 51, should_fix_fixed: 51, declined: 0, case_verdicts_changed: 6, case_tests_qualified: 4, case_tests_cut: 4, regime_table_cases_changed: 1}
+skeptic_signoff_p8: {date: 2026-12-26, checked: "git diff 0e77b38 and all 70 attack defect ids against the cards, claims, cases, hypothesis files and source notes they rest on; every changed sentence; bins against frontier/review.md; absence lines by grep; 18 abstracts re-fetched at OpenAlex; one full read for contradictions between sections. 68 fixes right; 7 overrides decided for the file. Two absence lines are answered by library notes (line 258, cookson-2026-social-media-bank-run; line 59, mori-2010-asch-without-confederates) and two tensions between sections are should-fix. Corrections in work/synthesis-signoff-fails.md", verdict: fail}
 ---
 # The unified model
 
