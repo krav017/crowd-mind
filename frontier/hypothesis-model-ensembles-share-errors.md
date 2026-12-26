@@ -2,10 +2,11 @@
 id: hypothesis-model-ensembles-share-errors
 type: note
 title: "Hypothesis: on clean questions, 8 models from 8 developers gain less from averaging than 8 people of matched accuracy"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body line changed, an author name in the Searched section (arXiv 2609.33257). Re-fetched https://export.arxiv.org/api/query?id_list=2609.12101,2609.33257,2606.29661 (200): the authors of 2609.33257 are Cheng Peng, Ruixi Luo, Zhi Chen and Wei Tang, so Peng, Luo, Chen and Tang is right. The three Searched bullets for Aitchison, Peng and Tiwari were re-read against the same abstracts (70 models, 11 of 16 groups; 4,974 questions; correlated forecasts on Metaculus benchmark questions): they hold. No absence line changed. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 redteam:
   date: 2026-12-13
   verdict: fail

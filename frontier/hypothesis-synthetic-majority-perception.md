@@ -2,10 +2,11 @@
 id: hypothesis-synthetic-majority-perception
 type: note
 title: "Hypothesis: planted AI accounts raise the perceived majority more than private opinion, and more with more accounts"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence split and relabelled (What is already tested, planted-comments bullet). Compared with the lewandowsky-2019-science-by-social-media note, Key findings: perceived reader agreement, interaction partial eta squared .115; own support for the post, .027; different scales; no shift in climate attitudes in the full sample. The new wording attaches each figure to the right outcome; no number changed. The Searched entry for Jovancevic, Smith and Quayle 2026 (unchanged here, restated today in the theme file) was re-read against the OpenAlex abstract (10.1016/j.actpsy.2026.106811, 200) and the open repository text: N = 718 in groups of five, N = 633 in pairs, scripted bots, the society item exploratory, stable across conditions in the group study. No absence line changed. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 redteam_r6:
   date: 2026-12-19
   verdict: minor

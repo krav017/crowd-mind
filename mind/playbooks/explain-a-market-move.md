@@ -2,10 +2,11 @@
 id: explain-a-market-move
 type: playbook
 title: "Explain a market move"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body places changed (step 9; the Checks line on grades). Compared with ledger/claims/loss-aversion.md as it stands (contested since 2026-12-20, direction only) and the card loss-aversion-model (contested). 'One re-analysis puts balanced tasks near 1' compared with the walasek-2024-loss-aversion-meta note, Replication and critique (about 1.07 for equal-sized, unordered items, not significantly above 1). Checks line: the laboratory cascade claim is the one solid item the playbook names; lab-cascades-form-but-subjects-under-follow is graded solid in the ledger today. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

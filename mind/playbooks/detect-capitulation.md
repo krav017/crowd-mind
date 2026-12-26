@@ -2,10 +2,11 @@
 id: detect-capitulation
 type: playbook
 title: "Detect capitulation"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (step 7). Compared with ledger/claims/loss-aversion.md as it stands (grade contested, lowered from solid on 2026-12-20; covers direction only) and the card loss-aversion-model (contested). 'One re-analysis puts balanced tasks near 1' compared with the walasek-2024-loss-aversion-meta note, Replication and critique: equal-sized, unordered items, coefficient about 1.07, not significantly above 1. The old contrast between a solid claim and a contested card is gone. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

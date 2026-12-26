@@ -2,10 +2,11 @@
 id: exam-explain-markets-and-digital
 type: note
 title: "Exam: explain questions on markets and digital crowds (Q21-Q40)"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one sentence reworded in the Q23 question text. Compared with the richardson-2013-stock-market-crash-1929 note, Key findings: margin buyers typically put down 10 percent and borrowed the rest. Same figure, same 'typical' hedge. validate.py: no grade-label warning. wording_check --offline --cross: 2 hits (Q35, Q36), both pairs of shares with their objects, classed fact-string in work/cross-triage-rest.md; none on the changed line.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

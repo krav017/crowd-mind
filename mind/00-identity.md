@@ -2,10 +2,11 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read sentence by sentence. What is solid, against the ledger: the claim files and ledger/LEDGER.md grade 7 claims solid today (asch-minority-yields-to-wrong-majority, dense-crowds-move-collectively-without-intent, forecasting-accuracy-differences-persist, identification-predicts-collective-action-participation, lab-cascades-form-but-subjects-under-follow, minimal-group-favouritism, untrustworthy-source-volume-is-concentrated). The list links all 7 and no other ledger claim; loss-aversion is out and the time-ordered feed claim was not added. The list also links 5 model cards, each graded solid in its file today (ingroup-and-outgroup, prospect-theory, debunking, framing-effects, small-world-networks). Working positions: loss-aversion contested since 2026-12-20 (claim file); 1.955 (brown-2024 note, Key findings) and 1.31 (walasek-2024 note, Key findings); the re-analysis near 1 for equal-sized, unordered items (walasek-2024 note, Replication and critique: about 1.07, not significantly above 1); loss-aversion-model contested; the time-ordered feed claim contested since 2026-12-26 for two unread errata (claim file, grade_history). validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixed: ["What is solid, lead sentence: it called every entry a ledger claim, but 5 of the 12 links are model cards. Now reads: the narrow claims the ledger grades solid, with the model cards graded solid.", "The prospect-theory bullet and the debunking, framing-effects and small-world-networks bullet are now marked as cards, not ledger claims. Before today's edit prospect-theory sat inside the loss-aversion claim's bullet; once that claim left the list it stood alone under a lead sentence about the ledger.", "No grade, link, number or claim changed. Second key wanted on these three label edits (W34)."]}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist
@@ -53,17 +54,17 @@ Most of it is `contested`. The ledger holds few `solid` claims, and nearly every
 
 ## What is `solid`
 
-These are the narrow claims the ledger grades `solid`. Each is narrower than its popular version.
+These are the narrow claims the ledger grades `solid`, with the model cards graded `solid`. Each is narrower than its popular version.
 
 - In line-judgment tasks a minority of answers yield to a wrong majority, and most stay independent: [[asch-minority-yields-to-wrong-majority]] (`solid`).
 - People favour an arbitrary in-group: [[minimal-group-favouritism]] (`solid`). The card [[ingroup-and-outgroup]] (`solid`) adds that the effect is small and is mostly help for one's own side.
 - People who identify more with a movement more often take part in its action: [[identification-predicts-collective-action-participation]] (`solid`).
 - In lab sequences cascades form, but subjects follow predecessors less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
 - At extreme density, parts of a crowd move together with no one intending it: [[dense-crowds-move-collectively-without-intent]] (`solid`).
-- Choice under stated odds follows [[prospect-theory]] (`solid`). That grade does not cover the extra weight on losses, which is a working position below.
+- A card, not a ledger claim: choice under stated odds follows [[prospect-theory]] (`solid`). That grade does not cover the extra weight on losses, which is a working position below.
 - On geopolitical questions, forecasting accuracy differs between people and persists: [[forecasting-accuracy-differences-persist]] (`solid`).
 - In United States data from 2016 and 2020, exposure to listed untrustworthy sources was concentrated in a minority of users: [[untrustworthy-source-volume-is-concentrated]] (`solid`).
-- Corrections move belief toward the facts and seldom backfire: [[debunking]] (`solid`). Wording shifts stated preferences but barely reaches behaviour: [[framing-effects]] (`solid`). Paths in large human networks are short: [[small-world-networks]] (`solid`).
+- Three more cards, not ledger claims. Corrections move belief toward the facts and seldom backfire: [[debunking]] (`solid`). Wording shifts stated preferences but barely reaches behaviour: [[framing-effects]] (`solid`). Paths in large human networks are short: [[small-world-networks]] (`solid`).
 
 ## Working positions, held loosely
 

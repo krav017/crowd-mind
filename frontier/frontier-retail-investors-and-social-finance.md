@@ -2,10 +2,11 @@
 id: frontier-retail-investors-and-social-finance
 type: note
 title: "Frontier review: retail investors and social finance after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the Unknown bullet Who bought was extended. (1) Under 10,000 unique accounts a day early in January 2021 to nearly 900,000 by 27 January: matches the sec-2021-gamestop-staff-report note, Key findings. (2) Hasso, Mueller, Pelster and Warkulat 2022: record re-opened at https://api.openalex.org/works/doi:10.1016/j.frl.2021.102140 (200) and https://api.crossref.org/works/10.1016/j.frl.2021.102140 (200): Finance Research Letters 45, 102140, title on who took part in the GameStop frenzy from brokerage accounts; neither serves an abstract today, so 'findings unread' still holds. (3) Absence line, no source note links forum accounts to brokerage accounts: library grep for brokerage and broker, 20 notes; lucchini-2022, barber-2022 and eaton-2022 opened; none matches forum accounts to brokerage accounts. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

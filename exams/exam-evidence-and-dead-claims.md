@@ -2,10 +2,11 @@
 id: exam-evidence-and-dead-claims
 type: note
 title: "Exam: evidence and dead claims"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Q98 rewritten (question, model answer, common wrong answer) and one stored sentence in second_key_r7 re-ordered. Each Q98 number opened in its note, not in the claim file. 1.955: brown-2024-loss-aversion-meta-analysis, Key findings (interval 1.820 to 2.102). 1.31: walasek-2024-loss-aversion-meta, Key findings (interval 1.10 to 1.53). So both pooled intervals sit above 1. Five studies, n = 2,001, no asymmetry for small amounts: zeif-2022-loss-aversion-small-losses, Method and Key findings. About 1.07, not reliably above 1, for equal-sized and unordered items, in a 2025 re-analysis of the Brown dataset by the same lab: walasek-2024 note, Replication and critique (not significantly above 1); 'the larger pooled dataset' agrees with that note, which calls Brown the larger meta-analysis. Three teams, two of them meta-analyses: Brown, Walasek and Mrkva, as in ledger/claims/loss-aversion.md. Shrinks with knowledge: mrkva-2020 note, Key findings. Labels: loss-aversion contested, loss-aversion-model contested, prospect-theory solid, all as in the files today. second_key_r7: -0.437 and -0.252 unchanged. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

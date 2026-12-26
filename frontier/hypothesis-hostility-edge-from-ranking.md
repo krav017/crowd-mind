@@ -2,10 +2,11 @@
 id: hypothesis-hostility-edge-from-ranking
 type: note
 title: "Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-over-praise engagement edge"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter only; the body is byte-identical to ebc3b01 (compared by script). One stored abstract sentence in second_key_r7b was replaced by the theorist's own wording. Compared with the guess-2023-feed-algorithms note, Key findings: on Facebook, less uncivil content and fewer slurs under the time-ordered feed. Same platform, same direction, an amount as before. validate.py: no grade-label warning. wording_check --offline --cross: 2 hits, both in older frontmatter records (a number string, a date string), classed generic in work/cross-triage-rest.md; none on a changed line.", verdict: pass}
 redteam_round5:
   date: 2026-12-14
   verdict: minor

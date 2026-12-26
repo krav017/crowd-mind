@@ -2,10 +2,11 @@
 id: hypothesis-network-level-feed-effects
 type: note
 title: "Hypothesis: feed changes applied to whole clusters move attitudes more than changes applied to lone users"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter only; the body is byte-identical to ebc3b01 (compared by script). The last clause of one recheck_r6 entry was reworded. Compared with the stray-2026-prosocial-ranking-challenge note, Replication and critique: the authors say the design cannot estimate second-order effects of changing everyone's feed, and expect such effects would enlarge the effect. The reworded clause says the same. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

@@ -2,10 +2,11 @@
 id: hypothesis-hostile-content-dose
 type: note
 title: "Hypothesis: demoting posts hostile to the out-party warms out-party feeling at 26 weeks, more at full than at half dose"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences added (What is already tested, item 6; the Facebook bullet under the rivals). Both compared with the bagchi-2024-algorithms-curb-misinformation note as it stands (verified; Thesis, Key findings, Method): temporary emergency ranking changes after the 2020 election cut misinformation in the control group, which had the ranked feed; the result may not describe the algorithm outside the study period; abstract only. Hedges and the abstract-only locator are kept; nothing is added beyond the note. No absence line changed. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

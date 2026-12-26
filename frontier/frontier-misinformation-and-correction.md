@@ -2,10 +2,11 @@
 id: frontier-misinformation-and-correction
 type: note
 title: "Frontier review: misinformation and correction after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one clause reworded in the Unknown bullet on user-level concentration. Compared with the dahlke-2026-ai-untrustworthy-websites-2024 note, Key findings: 16.5% exposed in 2024 against 26.1% in 2020 (p. 7); among the exposed, mean visits 22.8 in 2020 and 46.0 in 2024 (95% CI 23.4 to 68.6; one-tailed P = 0.029) (p. 8). The new wording puts the interval beside the 2024 mean and the P value beside the rise; figures, locator and links are unchanged. The absence wording of the bullet did not change. validate.py: no grade-label warning. wording_check --offline --cross: 3 hits, none on the changed clause, all classed fact-string in work/cross-triage-rest.md.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

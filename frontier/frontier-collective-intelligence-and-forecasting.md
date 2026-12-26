@@ -2,10 +2,11 @@
 id: frontier-collective-intelligence-and-forecasting
 type: note
 title: "Frontier review: collective intelligence and forecasting after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Unknown bullets changed (pooling near-tests; models added to a human crowd). Every new figure compared with the abstracts re-fetched at https://export.arxiv.org/api/query?id_list=2609.12101,2609.33257,2606.29661 (200). Tiwari, Bandaru and Ji: 4,974 resolved binary questions, four models, best single model 24.94% higher Brier loss than the calibrated external forecast, gate 3.35% better (95% CI 1.80 to 4.90%), external forecast a market, crowd or statistical model, no random assignment described. Peng, Luo, Chen and Tang: 70 forecasters on ForecastBench, a learned pool of a weaker pair matched or beat the strongest single model in 11 of 16 groups, more models did not consistently help. Aitchison and colleagues: as before. None has a note and none is cited as support. Absence lines: library grep for forecast crossed with language model, LLM, GPT and machine, 12 notes; the notes that bear on the two bullets (schoenegger-2024, karger-2025, kim-2025, douven-2026, abels-2025, spiro-2026, benjamin-2023, khiani-2026) are named in the file or in the hypothesis file it points to, and none is a randomized one-platform test of models added to a human crowd. The pointer to the Searched section of hypothesis-model-ensembles-share-errors holds: Tiwari, Peng and Aitchison are listed there. validate.py: no grade-label warning. wording_check --offline --cross: 3 hits, none on a changed line, all classed generic in work/cross-triage-rest.md.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

@@ -2,10 +2,11 @@
 id: frontier-pandemic-collective-behaviour
 type: note
 title: "Frontier review: collective behaviour in the COVID-19 pandemic"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter only; the body is byte-identical to ebc3b01 (compared by script). In the redteam record, the result clauses of the Ireland 2026 entry were replaced by a pointer. The ireland-2026-science-versus-scientists-trust note exists, is verified, and its Key findings hold the figures the pointer names (95 mode-stable countries, strong trust in science 34% to 30%, scientists up 1.8 points, telephone mode about 5.6 to 6 points). The entry still ends 'Preprint, no note': that is the dated record of 2026-12-13, and the pointer beside it now names the note. validate.py: no grade-label warning. wording_check --offline --cross: 4 hits, none on a changed line, classed generic or fact-string in work/cross-triage-rest.md.", verdict: pass}
 redteam_r6:
   date: 2026-12-19
   verdict: minor

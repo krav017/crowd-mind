@@ -2,10 +2,11 @@
 id: frontier-generative-ai-and-synthetic-crowds
 type: note
 title: "Frontier review: generative AI and synthetic crowds after 2020"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: four body places and one frontmatter clause changed. (1) What changed, troll-farm bullet: compared with the dutta-2021-ira-contact-behavior note (Method, Key findings, Replication and critique): six posting outcomes per user and month, no attitude or vote measure; users reached by retweet, reply and mention; tweets and candidate tags rose in all four groups, six months each side; tested within contacted users only; baseline of 8,023 compared on levels over 2009 to 2016 and 2014 to 2016; nothing randomized; the authors claim no cause and effect. All hold. (2) Unknown, troll or bot exposure: up to 126 million matches mueller-2019 Key findings; over 30 million sharers matches howard-2018 Key findings. Library grep for troll, bot, astroturf, inauthentic, sockpuppet, state-sponsored and Internet Research Agency: no note measures per-user exposure off Twitter (ssci-2019 and linvill-2020 opened as well). (3) Unknown, first bullet, search record: the Jovancevic, Smith and Quayle 2026 entry compared with the OpenAlex abstract (10.1016/j.actpsy.2026.106811, 200: two preregistered studies, groups of five N = 718, pairs N = 633) and with the open repository text at researchrepository.ul.ie (item, exploratory status, stable in the group study, scripted bots): holds. (4) Covert-campaign bullet: endline clause reworded; 0.03 s.d., about nine weeks after removal, not significant, as in the velez-2026 note, pilot bullet. Frontmatter recheck_r7 clause reworded, same facts. validate.py: no grade-label warning. wording_check --offline --cross: 1 hit, a list of topic names in an older record, classed generic.", verdict: pass}
 redteam_round5:
   date: 2026-12-14
   verdict: fail
