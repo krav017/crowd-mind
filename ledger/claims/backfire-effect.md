@@ -5,12 +5,23 @@ claim: Correcting a false belief makes people believe it more strongly
 grade: dead
 supporting: [nyhan-2010-when-corrections-fail]
 opposing: [wood-2019-elusive-backfire-effect, guess-2020-counter-attitudinal-backlash, swire-thompson-2020-backfire-review, nyhan-2021-backfire-durability]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-26
+  agent: skeptic
+  triage:
+  - 'work/cross-triage-rest.md, item R5: line 21, class reword'
+  opened:
+  - 'library/frontier-2020s/guess-2020-counter-attitudinal-backlash.md, Method and Key findings read as they stood on 2026-12-26 (verified: true).'
+  changes:
+  - 'Why this grade, Guess sentence: a 14-token run shared with the source abstract reworded from the note, Method. Same three experiments and the same two kinds of sample. No number or link changed.'
+  grade_effect: 'none; dead stands. No changelog row.'
+  status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 ---
 ## Why this grade
 
@@ -18,7 +29,7 @@ As a general rule the claim is false. Corrections usually move beliefs toward th
 
 The origin is [[nyhan-2010-when-corrections-fail]]. By its first author's own later account, it found that corrections could sometimes backfire on contested issues among people whose views were challenged. That is a narrow result. The popular claim turned it into a law.
 
-Later tests did not find the effect. [[guess-2020-counter-attitudinal-backlash]] ran three survey experiments, two on Mechanical Turk and one on a nationally representative sample. It found no backlash, even under conditions that theory says should favour it. Its target is wider than the claim: attitude backlash to counter-attitudinal information, not only belief change after a factual correction. [[wood-2019-elusive-backfire-effect]] reports the same direction from a different team. That note rests on the title and record only, so it carries less weight here. The review [[swire-thompson-2020-backfire-review]] covers both the worldview and the familiarity versions and concludes that backfire does not hold up. It points to unreliable measures as a source of apparent backfire. A follow-up described in that note tested 21 items in two experiments with 388 and 532 participants. No item backfired against a test-retest control. Less reliable items showed more apparent backfire. Finally, the original author wrote in [[nyhan-2021-backfire-durability]] that corrections typically improve accuracy at least somewhat. That paper is not independent of the 2010 study, but it is an admission against interest.
+Later tests did not find the effect. [[guess-2020-counter-attitudinal-backlash]] ran three survey experiments: two used Mechanical Turk samples and the third a sample representative of the national population. It found no backlash, even under conditions that theory says should favour it. Its target is wider than the claim: attitude backlash to counter-attitudinal information, not only belief change after a factual correction. [[wood-2019-elusive-backfire-effect]] reports the same direction from a different team. That note rests on the title and record only, so it carries less weight here. The review [[swire-thompson-2020-backfire-review]] covers both the worldview and the familiarity versions and concludes that backfire does not hold up. It points to unreliable measures as a source of apparent backfire. A follow-up described in that note tested 21 items in two experiments with 388 and 532 participants. No item backfired against a test-retest control. Less reliable items showed more apparent backfire. Finally, the original author wrote in [[nyhan-2021-backfire-durability]] that corrections typically improve accuracy at least somewhat. That paper is not independent of the 2010 study, but it is an admission against interest.
 
 Counter-evidence, stated fairly. The 2010 study is real and its data are archived. No meta-analysis of backfire was opened, so the rate of backfire is not known to be zero. Single items or subgroups may still backfire at times.
 

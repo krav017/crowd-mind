@@ -8,7 +8,7 @@ opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble,
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from limits-to-arbitrage-let-mispricing-persist: a 97-predictor out-of-sample re-test, an independent 39-market repeat that its authors call a meta-analysis, and a third team's 162-anomaly borrow-fee study agree; no failed replication of the narrow statement was found"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than its sources. Persistence outside the United States rests on one study, which reports no reliable decline and gives no return figures. The 2025 fee study finds nothing left once borrow fees are paid, so 'do not vanish' holds only before costs. The costly-stock pattern has two independent primary findings and no repeat of either."}
@@ -34,12 +34,23 @@ skeptic_fix_p8:
   grade_effect: none; contested stands. The claim was already graded on its weakest part.
   twins: 'python3 tools/twins.py --slug hou-2020-replicating-anomalies: one other copy, map/6-markets/sentiment/limits-to-arbitrage.md, which agrees. The second ledger copy is in limits-to-arbitrage-let-mispricing-persist, fixed in the same pass.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    agent: skeptic
+    triage:
+    - 'work/cross-triage-rest.md, item R5: line 42, class reword'
+    opened:
+    - 'library/bench/mclean-2016-academic-research-predictability.md, Key findings read as they stood on 2026-12-26 (verified: true).'
+    changes:
+    - 'Why this grade, McLean bullet, third sentence: a 9-token run shared with the source abstract reworded from the note. The sentence now speaks of predictor portfolios concentrated in such stocks, as the note does. The triage wording said the returns stayed higher; the note gives no period for that finding, so the verb is kept as it was. No number or link changed.'
+    grade_effect: 'none; contested stands. No changelog row.'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 
 Parent claim: [[limits-to-arbitrage-let-mispricing-persist]]
 
-- [[mclean-2016-academic-research-predictability]] re-tested 97 published predictors. Returns fell 58% after publication, so part survived. They were higher in stocks with high idiosyncratic risk and low liquidity.
+- [[mclean-2016-academic-research-predictability]] re-tested 97 published predictors. Returns fell 58% after publication, so part survived. They were higher for predictor portfolios concentrated in illiquid stocks with high idiosyncratic risk.
 - [[jacobs-2020-anomalies-across-globe]] repeated the design on 241 anomalies in 39 markets. Only the United States showed a reliable post-publication decline. The authors call it a meta-analysis. This is the replication leg.
 - [[muravyev-2025-anomalies-short-sale-costs]] covered 162 anomalies, all before short-sale costs unless stated. The average long-short return was 0.14% a month before borrow fees and -0.01% after. Without the 12% of stock-dates with high fees, no profit remained even before fees.
 

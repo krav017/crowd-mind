@@ -5,15 +5,26 @@ claim: "Collective attention waves have a shorter half-life than a decade ago"
 grade: hypothesis
 supporting: [lorenz-spreen-2019-accelerating-attention]
 opposing: [candia-2019-decay-collective-memory]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-26
+  agent: skeptic
+  triage:
+  - 'work/cross-triage-rest.md, item R5: line 16, class reword'
+  opened:
+  - 'library/bench/lorenz-spreen-2019-accelerating-attention.md, Method and Key findings read as they stood on 2026-12-26 (verified: true): 17.5 hours in 2013, 11.9 hours in 2016, hourly top 50.'
+  changes:
+  - 'Why this grade, Twitter sentence: an 8-token run shared with the source full text reworded from the note. Both figures, both years and the unit are unchanged.'
+  grade_effect: 'none; hypothesis stands. No changelog row.'
+  status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 ---
 ## Why this grade
-One study tests this directly. [[lorenz-spreen-2019-accelerating-attention]] measured how fast topics rise and fall in seven data sets. On Twitter, a hashtag stayed in the hourly top 50 for 17.5 hours on average in 2013 and 11.9 hours in 2016. Books, film ticket sales, Google Trends and Reddit showed the same direction. The authors explain it by more content competing for fixed attention.
+One study tests this directly. [[lorenz-spreen-2019-accelerating-attention]] measured how fast topics rise and fall in seven data sets. On Twitter, the mean time a hashtag spent in the hourly top 50 fell from 17.5 hours in 2013 to 11.9 hours in 2016. Books, film ticket sales, Google Trends and Reddit showed the same direction. The authors explain it by more content competing for fixed attention.
 
 That is real evidence, but it has four limits.
 

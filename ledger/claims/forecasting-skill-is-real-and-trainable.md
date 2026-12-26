@@ -5,10 +5,10 @@ claim: Some people forecast world events with consistent, trainable accuracy
 grade: contested
 supporting: [tetlock-2015-superforecasting, mellers-2014-forecasting-tournament, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts]
 opposing: [hauenstein-2024-teams-training]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The trainable half rests on one project. A 2024 reanalysis of that project's own data found the training and teaming effects reduced, removed or reversed, and no reply was found. The one outside replication calls its training result preliminary and its abstract shows no accuracy scores."}
@@ -41,9 +41,9 @@ ledger_edit_r7:
     new: A boxplot shows a slightly better median score for the trained arm, with no test reported (section 4.3, Fig. 4). The one tested result that favours training is that the trained arm's whole score distribution stochastically dominates the other's (section 4.3, Fig. 5).
     why: Same.
   - location: Why this grade, half two, Chang sentence
-    old: improved Brier scores by 6 to 11% over control
+    old: '(old wording removed 2026-12-26; see git history)'
     new: gave Brier scores 6 to 11% better than control
-    why: 'The old text shared a 7-token run with the Chang abstract (brier scores by 6 to 11 over); the new text shares only the number phrase.'
+    why: 'The old text shared a 7-token run with the Chang abstract; the new text shares only the number phrase.'
   grade_effect: none; contested stands. No changelog row.
   run_check: 'Body against the Chang abstract and the Katsagounos full text, lower-case letter-and-digit tokens, after the edits: no shared run of 7 words.'
   status_note: Kept draft for the librarian countersign.
@@ -64,6 +64,17 @@ countersign_r7:
   - 'Every supporting and opposing note is status verified on 2026-12-20: tetlock-2015-superforecasting, mellers-2014-forecasting-tournament, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, hauenstein-2024-teams-training. Also linked in the body and verified: himmelstein-2021-forecasting-forecaster-accuracy, tetlock-2005-expert-political-judgment, and the claim forecasting-accuracy-differences-persist.'
   - 'Grade: contested stands. Under the solid rule the training half has one project, a weakening reanalysis and one unregistered outside trial with a null headline count.'
   status_change: 'draft to verified; reviewer_agent librarian (second key on the skeptic edits).'
+skeptic_fix_p8:
+  date: 2026-12-26
+  agent: skeptic
+  triage:
+  - 'work/cross-triage-rest.md, item R5: lines 44 and 46, class reword (frontmatter record ledger_edit_r7)'
+  opened:
+  - 'This file, record ledger_edit_r7, third change entry. No source text was needed: the edit removes stored wording and states nothing new.'
+  changes:
+  - 'ledger_edit_r7, change entry for the Chang sentence: the old value held the copied wording and the why line repeated the copied run. Both now hold a pointer. The body is unchanged.'
+  grade_effect: 'none; contested stands. No changelog row.'
+  status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 ---
 ## Why this grade
 

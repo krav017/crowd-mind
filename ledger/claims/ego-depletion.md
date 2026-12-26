@@ -5,12 +5,24 @@ claim: Self-control is a limited resource that is depleted by use
 grade: dead
 supporting: [baumeister-1998-ego-depletion, hagger-2010-ego-depletion-meta-analysis, dang-2021-ego-depletion-multilab]
 opposing: [hagger-2016-ego-depletion-rrr, vohs-2021-ego-depletion-multisite, carter-2015-depletion-meta-analysis]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
+skeptic_fix_p8:
+  date: 2026-12-26
+  agent: skeptic
+  triage:
+  - 'work/cross-triage-rest.md, item R5: line 21, class reword'
+  opened:
+  - 'library/frontier-2020s/vohs-2021-ego-depletion-multisite.md, Method and Key findings read as they stood on 2026-12-26 (verified: true): Bayesian analysis, informed prior centred on 0.30, factor of 4 for the null.'
+  - 'Cached Europe PMC abstract of the Vohs paper, read 2026-12-26: the factor of 4 belongs to the confirmatory Bayesian analysis; the exploratory full-sample analysis is reported apart.'
+  changes:
+  - 'Why this grade, Vohs passage, Bayes sentence: an 11-token run shared with the source abstract reworded. The factor of 4 and the 0.30 are unchanged. The sentence now names the test as confirmatory and Bayesian and the 0.30 as the centre of the alternative, as the note and the abstract give them.'
+  grade_effect: 'none; dead stands. No changelog row.'
+  status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 ---
 ## Why this grade
 
@@ -18,7 +30,7 @@ The claim as popularly stated needs a clear drop in self-control after effort. L
 
 The origin is [[baumeister-1998-ego-depletion]]: four experiments, including the radish and chocolate study. [[hagger-2010-ego-depletion-meta-analysis]] pooled 83 published studies and found a medium effect, d = 0.62. [[carter-2015-depletion-meta-analysis]] then applied bias-sensitive tests and found very little evidence that the effect is real.
 
-New data settled most of it. [[hagger-2016-ego-depletion-rrr]] ran one protocol in 23 labs with 2,141 participants: d = 0.04, with a 95% interval from -0.07 to 0.15. [[vohs-2021-ego-depletion-multisite]] ran 36 labs with 3,531 participants and two procedures meant to tax self-control. The confirmatory result was d = 0.06, not significant. The data were 4 times more likely under the null than under an effect of 0.30. These two projects have different first authors. The first was led by the author of the supporting meta-analysis.
+New data settled most of it. [[hagger-2016-ego-depletion-rrr]] ran one protocol in 23 labs with 2,141 participants: d = 0.04, with a 95% interval from -0.07 to 0.15. [[vohs-2021-ego-depletion-multisite]] ran 36 labs with 3,531 participants and two procedures meant to tax self-control. The confirmatory result was d = 0.06, not significant. The confirmatory Bayesian test favoured no effect by a factor of 4 over an alternative centred on an effect of 0.30. These two projects have different first authors. The first was led by the author of the supporting meta-analysis.
 
 The strongest counter-evidence is [[dang-2021-ego-depletion-multilab]], also preregistered: 12 labs, 1,775 participants, d = 0.10, significant, and 0.16 after exclusions. The Vohs project also found d = 0.08 in an exploratory full-sample analysis, and a larger effect among people who reported fatigue. So a small after-effect of hard mental work is not ruled out.
 

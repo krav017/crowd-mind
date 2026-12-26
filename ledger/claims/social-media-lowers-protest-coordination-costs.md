@@ -5,10 +5,10 @@ claim: Social media penetration increases protest participation
 grade: contested
 supporting: [enikolopov-2020-social-media-protest, manacorda-2020-liberation-technology, qin-2024-social-media-china, lorenz-spreen-2022-digital-media-democracy, gonzalez-bailon-2011-protest-recruitment, larson-2019-networks-protest, zhuravskaya-2020-political-effects-internet]
 opposing: [hassanpour-2014-media-disruption, tufekci-2017-twitter-tear-gas]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-14, grade: contested, reason: "re-judged after the critique scan read the enikolopov-2020 corrigendum: weak first stage with corrected straight-line distances, strong again with the authors' road-distance fix (F 14.41; protest 0.466 to 0.430, Putin vote 0.152 to 0.100, both significant). Direction holds; fragility noted. Grade unchanged."}
@@ -28,12 +28,23 @@ review:
     confirmed:
       - "Every statement matches its note: 4.6% and 19% from the original specification; Africa 1998 to 2012 with an effect only in downturns; spread between Chinese cities through news of events elsewhere; 496 articles with no pooled effect; recruitment through ties without a net platform effect; Cairo dispersion after the 2011 shutdown; fast but fragile mobilisation."
       - "Lists right. Groups right: enikolopov-2020 and zhuravskaya-2020 share enikolopov-petrova and the text says the review is not independent; the other seven carry no group and have distinct first authors. Contested is justified: no replication, meta-analysis or large preregistered study, and the main instrument is sensitive to one control choice. Grade not touched."
+skeptic_fix_p8:
+  date: 2026-12-26
+  agent: skeptic
+  triage:
+  - 'work/cross-triage-rest.md, item R5: line 36, second row, class reword. The first row for that line (instrument sentence) is classed generic and is left.'
+  opened:
+  - 'library/frontier-2020s/enikolopov-2020-social-media-protest.md, Method and Key findings read as they stood on 2026-12-26 (verified: true): 10%, 4.6% and 19% from the original specification.'
+  changes:
+  - 'Why this grade, Enikolopov bullet, second sentence: a 15-token run shared with the source abstract reworded from the note. The three percentages and the words "published specification" are unchanged.'
+  grade_effect: 'none; contested stands. No changelog row.'
+  status_change: 'verified to draft; reviewer_agent cleared; needs the librarian countersign.'
 ---
 ## Why this grade
 
 Three causal studies by separate teams agree on direction. Each measures something different, and none replicates another.
 
-- [[enikolopov-2020-social-media-protest]] uses an instrument for VK penetration across Russian cities in 2011. In the published specification a 10% rise in penetration raised the probability of a protest by 4.6% and the number of protesters by 19%. One instrument, one country, one wave. The authors' 2023 corrigendum, now read in full, found wrong coordinates for 58 of 625 cities, which broke two distance controls. With corrected straight-line distances the instrument goes weak: effective F about 0.7, against 10.97 before. Their preferred fix uses road distances instead. That gives an effective F of 14.41, and the protest coefficient moves from 0.466 to 0.430 and the 2012 Putin-vote coefficient from 0.152 to 0.100, both still significant (corrigendum, Section 2, Tables VIII and IX). The direction survives, but the estimate now depends on a control choice made by the authors after the error, and no outside team has re-run it.
+- [[enikolopov-2020-social-media-protest]] uses an instrument for VK penetration across Russian cities in 2011. In the published specification, 10% higher penetration made a protest 4.6% more likely and raised the count of protesters by 19%. One instrument, one country, one wave. The authors' 2023 corrigendum, now read in full, found wrong coordinates for 58 of 625 cities, which broke two distance controls. With corrected straight-line distances the instrument goes weak: effective F about 0.7, against 10.97 before. Their preferred fix uses road distances instead. That gives an effective F of 14.41, and the protest coefficient moves from 0.466 to 0.430 and the 2012 Putin-vote coefficient from 0.152 to 0.100, both still significant (corrigendum, Section 2, Tables VIII and IX). The direction survives, but the estimate now depends on a control choice made by the authors after the error, and no outside team has re-run it.
 - [[manacorda-2020-liberation-technology]] studies mobile phone coverage in Africa from 1998 to 2012. Coverage raised protest only in economic downturns. This is phones, mostly before social media.
 - [[qin-2024-social-media-china]] finds that microblogs spread protests and strikes between Chinese cities. The channel is news of events elsewhere, not explicit organising.
 

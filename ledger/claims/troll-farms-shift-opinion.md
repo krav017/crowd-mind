@@ -8,7 +8,7 @@ opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzale
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_r7:
@@ -26,7 +26,7 @@ ledger_edit_r7:
   agent: skeptic
   trigger: 'Librarian request on countersigning bail-2020 (Monsted wording), and coordinator request to scope any no-comparison-group reading of Dutta.'
   opened:
-  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0184148 (200): Monsted abstract rebuilt. Social bots deployed to carry out coordinated attempts at spreading information on Twitter; the word hashtag does not appear.'
+  - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0184148 (200): Monsted abstract rebuilt: a controlled Twitter experiment that used social bots to spread information in a coordinated way; the word hashtag does not appear.'
   - 'https://arxiv.org/pdf/2008.01273 (200, 5,933,487 bytes; v2, 15 Feb 2021, header Proc. ACM Hum.-Comput. Interact. Vol. 5, CSCW1, Article 90): converted to text. Section Data Collection, Random Baseline of Twitter Users: 8,023 random users kept after the same filters. Section Method: the 12-month periods before and after each user''s first IRA contact; Wilcoxon tests for before against after; Kolmogorov-Smirnov tests against the baseline, which has no before-and-after values. No randomized assignment.'
   changes:
   - location: Why this grade, Not evidence of opinion change
@@ -104,6 +104,17 @@ skeptic_fix_p8:
   grade_effect: none; contested stands. The down-to-dead and up-to-solid tests both ask for attitude or vote outcomes, which this study lacks.
   twins: 'python3 tools/twins.py --slug dutta-2021-ira-contact-behavior: copies in frontier/review.md, frontier/frontier-generative-ai-and-synthetic-crowds.md, map/7-media-digital-crowds/ai/synthetic-consensus.md and the library; no other ledger copy. The case cases/digital/ira-troll-farm-2016.md is the analyst''s.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    agent: skeptic
+    triage:
+    - 'work/cross-triage-rest.md, item R5: line 29, class reword (frontmatter record ledger_edit_r7, opened)'
+    opened:
+    - 'library/bench/monsted-2017-twitter-bots.md, Method read as it stood on 2026-12-26 (verified: true): a field experiment with bots acting together on Twitter.'
+    changes:
+    - 'ledger_edit_r7, first opened line: the line restated a sentence of the source abstract in its own words. It now describes the design in this repositorys words and keeps the URL, the status code and the finding that the word hashtag is absent. The body is unchanged.'
+    grade_effect: 'none; contested stands. No changelog row.'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 

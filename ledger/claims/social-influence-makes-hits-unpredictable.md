@@ -8,7 +8,7 @@ opposing: [van-de-rijt-2019-self-correcting]
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The only source typed as a replication, Epstein 2021, counted 549 voters in 16 worlds and stopped short of its preregistered 1,000. That meets the downgrade condition this file set. The other independent multiple-worlds study uses political opinions, not cultural products, and the self-correction critique stands unanswered."}
@@ -26,6 +26,18 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   twins: 'python3 tools/twins.py --slug lederrey-2018-when-sheep-shop: no copy outside the note. No other ledger file cites godinho-de-matos-2016 or muchnik-2013.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    agent: skeptic
+    triage:
+    - 'work/cross-triage-rest.md, item R5: line 46, class reword'
+    opened:
+    - 'library/bench/van-de-rijt-2014-success-breeds-success.md, Key findings read as they stood on 2026-12-26 (verified: true).'
+    - 'Cached Europe PMC abstract of the van de Rijt paper, read 2026-12-26: the authors present the point as what their findings suggest.'
+    changes:
+    - 'Why this grade, van de Rijt bullet, second sentence: a 7-token run shared with the source abstract reworded. The triage wording said the authors conclude; the abstract hedges, so the verb "read that as" is kept.'
+    grade_effect: 'none; contested stands. No changelog row.'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 
@@ -43,7 +55,7 @@ Counter-evidence and limits:
 - [[van-de-rijt-2019-self-correcting]] is the strongest counter-evidence. In reanalysed experiments and a new one run to convergence, the better option won. Unpredictability is strong when options are close in quality or choices are few. It is weak when one option is clearly better.
 - Quality bounds luck. In the 2008 study the best songs recovered.
 - Negative pushes were corrected in Muchnik 2013.
-- Larger seeded advantages gave little extra gain in van de Rijt 2014. Its authors read that as a more modest role for cumulative advantage than earlier work assumed.
+- Larger seeded advantages gave little extra gain in van de Rijt 2014. Its authors read that as a sign that cumulative advantage matters less than earlier work assumed.
 - No source is a large preregistered study.
 
 New search, 2026-12-13. The grade stays contested and no narrow version reaches solid. Unpredictability half: [[fox-2021-academic-literature-market]] is a second small independent multiple-worlds test, with 215 users in 4 worlds, and it is an unreviewed preprint. [[salganik-2009-web-experiments-cultural-markets]] replicates with 2,930 participants but is the same lab. [[abeliuk-2017-taming-unpredictability]] shows unpredictability depends on the ranking policy. Early-signal half: [[cai-2009-observational-learning-restaurant]] and [[godinho-de-matos-2016-culling-the-herd]] add randomized field evidence for a short-run effect, and the second finds quick correction for known, costly films. On how long an early signal lasts, the library holds a conflicting result. [[lederrey-2018-when-sheep-shop]] matched the same beers across two rating sites. After a very high first rating the second rating averaged half a standard deviation above the one that followed a very low first rating, and the effect was still visible after 20 or more ratings (note, Key findings; abstract only, with no count of beers). It is observational, so it weighs less than the randomized film study. The settings also differ: free ratings of beers there, paid and well-known films here. [[glenski-2017-rating-effects-reddit]] was proposed as the replication of Muchnik. It is not one: a random up-vote raised Reddit posts by 11.02% on average but did nothing for comments, the item type Muchnik treated. No meta-analysis of popularity-signal experiments was found. [[tucker-2011-popularity-information-field]] and [[krumme-2012-quantifying-social-influence]] qualify the inequality half.
