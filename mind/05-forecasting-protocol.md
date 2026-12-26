@@ -2,10 +2,10 @@
 id: 05-forecasting-protocol
 type: note
 title: "Forecasting protocol"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -17,6 +17,21 @@ review:
     - "2026-12-13 theorist update: the label beside exchange-after-first-estimates-helps changed from `solid` to `contested` after the ledger downgrade; the Step 10 sentence now leans only on the averaged-peer-estimate route and says the discussion route rests on one study. Status reset to draft for skeptic re-sign."
   recheck:
     - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The Step 10 reason now leans only on the averaged-peer-estimate route and states why the claim is contested. Other labels in the passage (wisdom-of-crowds, analyst-herding, crowd-wisdom-needs-independence contested) match. Validator: no label warning for this file; every other grade label checked by the validator matches its target."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'synthesis/unified-model.md section 6; card forced-selling; forecasts/log.csv (12 rows, all dated 2026-12-13, outcome and brier empty); forecasts/calibration.md (0 resolved).'
+  - 'work/synthesis-signoff-fails.md (F4); synthesis/unified-model.md sections 1 (item 5), 6 and 9; cases/CASES.md count (40 cases).'
+  changes:
+  - 'synthesis: Why crowds are hard to forecast, the price effect of forced flows added to what the map cannot forecast, worded from the forced-selling card. No number added.'
+  - 'synthesis: one pointer to unified-model section 6 added.'
+  - 'forecasting: Scoring, one paragraph added on the state of the log on 2026-12-26: 12 forecasts logged on 2026-12-13, none resolved, no Brier score or calibration result. Figures re-read in forecasts/log.csv and forecasts/calibration.md.'
+  - 'synthesis (sign-off F4): Why crowds are hard to forecast, threshold bullet: one sentence added that no threshold was measured before the event in any of the 40 cases, so nearness to tipping is forecastable in principle only.'
+  - 'synthesis (sign-off F4): the list of more stable features now says structure where it said conditions, so it cannot be read as tipping conditions.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Forecasting protocol
 
@@ -36,11 +51,11 @@ Three findings set the ceiling. None is `solid`, so hold each loosely.
 
 - Visible popularity makes outcomes more unequal and less predictable: [[social-influence-makes-hits-unpredictable]] (`contested`), card [[cumulative-advantage]] (`contested`). "Which one wins" is harder than "how unequal the outcome will be". The card adds that leads have diminishing returns and often fade when quality differences are clear.
 - Herds can form on thin information: [[informational-cascades]] (`contested`). The fragility of such herds is split evidence: [[rational-herding-and-fragile-cascades]] (`contested`). Do not forecast a reversal because cascades are "fragile". In the laboratory, cascades form but subjects follow less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
-- Outcomes that depend on who joins after whom turn on the spread of thresholds, not on average attitude: [[threshold-models]] (`contested`). The card warns that [[preference-falsification]] (`contested`) explains surprise after the fact. It does not say when.
+- Outcomes that depend on who joins after whom turn on the spread of thresholds, not on average attitude: [[threshold-models]] (`contested`). The card warns that [[preference-falsification]] (`contested`) explains surprise after the fact. It does not say when. No threshold was measured before the event in any of the 40 cases in this repository, so how near a crowd is to tipping can be forecast in principle only.
 
-In markets the same caution holds: [[bubbles-are-identifiable-in-advance]] is `contested`, and [[minsky-kindleberger-anatomy]] (`contested`) warns that a stage is not a clock.
+In markets the same caution holds: [[bubbles-are-identifiable-in-advance]] is `contested`, and [[minsky-kindleberger-anatomy]] (`contested`) warns that a stage is not a clock. The price effect of forced flows is not forecastable from this map either. [[forced-selling]] (`contested`) expects it in theory for leveraged holders, the library holds no test of that case, and in the one measured case, fund outflows, the effect was very small.
 
-Forecast the features that are more stable: shape, inequality, conditions and base rates. Be modest about the winner and the day.
+Forecast the features that are more stable: shape, inequality, structure and base rates. Be modest about the winner and the day. The full list of what this map can and cannot forecast is in [[unified-model]], section 6.
 
 ## The sequence
 
@@ -74,6 +89,8 @@ The record over N forecasts is the mean:
 Also check calibration. Group resolved forecasts by stated probability. Of the statements given about 70%, about seven in ten should have come true. If fewer did, you are overconfident. Shrink future numbers toward the base rate. `forecasts/calibration.md` holds this report.
 
 One score means little. Luck dominates a single outcome. Judge the method on the whole log. The card adds two limits: easy questions inflate scores, and a good record in one domain is no licence in another.
+
+The state of the log on 2026-12-26: `forecasts/log.csv` holds 12 forecasts, all logged on 2026-12-13. None has resolved. There is no Brier score and no calibration result yet, so every probability produced by this protocol is still unscored.
 
 ## Update rules
 

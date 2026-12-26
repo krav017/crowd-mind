@@ -2,10 +2,23 @@
 id: 03-mechanism-selector
 type: note
 title: "Mechanism selector"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Card forced-selling; synthesis/unified-model.md sections 1 to 3 and 6.'
+  - 'work/synthesis-signoff-fails.md (F2); note mori-2010-asch-without-confederates (Method, Key findings, Replication and critique; verified: true, status verified, a replication); card normative-conformity (Best counter-evidence); claim conformity-under-ambiguity-and-unanimity (Why this grade, What would change the grade). grep of mind/ for ally, dissent and unanimity: this row was the only copy.'
+  changes:
+  - 'synthesis: branch 7, first bullet now says the forced-flow leaves are thinly measured, as the forced-selling card and synthesis section 6 do. No number added.'
+  - 'synthesis: Limits of this version, one pointer line to unified-model added.'
+  - 'absence (sign-off F2, W55): Lookup table, row for low ambiguity with a unanimous group: the ally prediction now carries its limit. The library holds no independent confirmation, and the one independent test, with sincere majorities, went against it; the note is linked. The private-ballot test and the last sentence of the cell are unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Mechanism selector
 
@@ -82,7 +95,7 @@ Every candidate must pass the step 4 check and face the rivals in [[04-rival-exp
 
 **7. Presence of forced actors**
 
-- If some actors were compelled by margin, redemptions or mandates, consider [[forced-selling]], [[short-squeezes]], [[liquidity-cascades]] and [[positioning-and-crowding]] before any sentiment story.
+- If some actors were compelled by margin, redemptions or mandates, consider [[forced-selling]], [[short-squeezes]], [[liquidity-cascades]] and [[positioning-and-crowding]] before any sentiment story. These leaves are thinly measured. The price effect of forced flows is very small in the one measured case, fund outflows, and untested in this library for leveraged holders, so a named constraint is a lead and not yet a cause.
 - If one actor's exit pushes others to exit, consider [[feedback-loops]] and [[reflexivity]].
 - If actors are judged against peers, consider [[reputational-herding]], [[analyst-herding]] and [[institutional-herding]].
 - If an authority gave instructions, consider [[obedience-to-authority]] and [[engaged-followership]]. [[automatic-obedience]] is `contested`.
@@ -103,7 +116,7 @@ Every candidate must pass the step 4 check and face the rivals in [[04-rival-exp
 | Feature observed | Candidate cards | What else must be true |
 | --- | --- | --- |
 | High ambiguity | [[informational-conformity]]; [[informational-cascades]]; [[pluralistic-ignorance]]; [[prestige-bias]] | People who can check the answer alone follow less. The shift persists in private. Behaviour reverses when clear public information arrives. |
-| Low ambiguity, unanimous group | [[normative-conformity]] | Agreement drops on a private ballot or when one ally dissents. Most responses still stay independent. |
+| Low ambiguity, unanimous group | [[normative-conformity]] | Agreement drops on a private ballot. A drop when one ally dissents is the textbook prediction, but the library holds no independent confirmation of it, and the one independent test, with sincere majorities, found that unanimity made almost no difference ([[mori-2010-asch-without-confederates]]). Most responses still stay independent. |
 | Others' choices visible, with counts | [[cumulative-advantage]]; [[social-proof]]; [[informational-cascades]] | Early arbitrary leads predict final rank. Hiding the counts flattens outcomes. Clear quality differences weaken the effect. |
 | Public acts visible, private views hidden | [[preference-falsification]]; [[pluralistic-ignorance]]; [[spiral-of-silence-model]] | Anonymous answers differ from public behaviour. Dissent is costly. Revealing true views shifts beliefs, and behaviour only sometimes. |
 | Identity salient | [[social-identity-model-of-crowds]]; [[collective-resilience]]; [[elaborated-social-identity-model]]; [[identity-leadership-model]] | Behaviour is selective and fits group norms. Targets are not random. Members say "we". Conflict follows treatment of the whole crowd as one. |
@@ -120,3 +133,4 @@ Every candidate must pass the step 4 check and face the rivals in [[04-rival-exp
 - Almost every leaf is `contested`. The tree narrows the search. Only traces from step 4 raise confidence.
 - Classic cards are never candidates: [[le-bon-group-mind]], [[freud-leader-identification]] and [[bernays-engineering-consent]] are `dead`. [[canetti-crowd-types]], [[collective-euphoria]] and [[mimetic-desire]] are `hypothesis` and can be named only with their test.
 - Known selection errors are listed in [[07-failure-modes]].
+- How the candidates join into one chain, and how the chain differs between physical crowds, markets, digital crowds and movements, is set out in [[unified-model]], sections 1 to 3.

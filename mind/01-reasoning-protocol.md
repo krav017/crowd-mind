@@ -2,10 +2,22 @@
 id: 01-reasoning-protocol
 type: note
 title: "Reasoning protocol"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'cases/README.md (procedure 2, rules 1 to 5); synthesis/unified-model.md.'
+  changes:
+  - 'procedure: Step 4 output, a not-found entry now names what was searched.'
+  - 'procedure: Rules, one bullet added for real events written up as cases (located citations on timeline and who-moved-first claims, numbers named to their report, absence lines ending in what was searched, a separate strongest counter-account).'
+  - 'synthesis: Rules, one pointer line to unified-model added.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Reasoning protocol
 
@@ -41,7 +53,7 @@ One invented case runs through all seven steps. It is an illustration, not a rea
 
 **Do.** Open each candidate card. Read its Boundary conditions and Diagnostic questions. Write two or three observable consequences that would hold if the mechanism operated and would not hold otherwise. Then look. A mechanism that predicts nothing checkable is dropped.
 
-**Output.** A table: card, predicted trace, found or not found or no data.
+**Output.** A table: card, predicted trace, found or not found or no data. Each "not found" names what was searched.
 
 **Illustration.**
 - If a cascade ran, buying should rise after shelf photos spread, not before.
@@ -97,4 +109,6 @@ Here the common-signal rival is strong. Stocking water after a warning is pruden
 - When the lead mechanism is `contested`, confidence in the final answer stays moderate at most unless the step 4 traces are strong.
 - Run the checklist in [[07-failure-modes]] before sending any answer.
 - Never let the label in the question choose the mechanism. "Why did the crowd panic?" assumes panic. Step 1 removes that assumption.
+- When the question is a real event and the answer is written up as a case, follow case procedure 2 in `cases/README.md`. Each timeline entry and each claim about who moved first cites its source and the place in it. Each number and time names the report it came from. Each statement that something is absent ends with what was searched. The strongest account that disagrees gets its own section, apart from the rivals of step 5.
+- The whole model that these steps apply, link by link, with what it can and cannot forecast, is in [[unified-model]].
 - Playbooks: [[explain-a-viral-event]], [[explain-a-market-move]], [[audit-a-pop-science-claim]].

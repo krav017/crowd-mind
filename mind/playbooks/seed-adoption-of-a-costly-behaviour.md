@@ -2,10 +2,10 @@
 id: seed-adoption-of-a-costly-behaviour
 type: playbook
 title: "Seed adoption of a costly behaviour"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,17 @@ review:
     - "All 13 grades beside links opened and matched (all contested). The clustered-network half is stated as resting mainly on one lab, as the card and the ledger claim say; a spread-seed arm hedges it."
     - "Card statements checked: independent studies tested cheap acts, strong influencer form has no direct test, one experiment carries the committed-minority claim and critical sizes disagree, clustering real and causal step not established."
     - "No number in the file and no tipping share quoted. Only real adopters may be shown. Six sections present with content; steps are concrete and ordered. No buy or sell instruction."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Claims complex-contagion and committed-minorities-flip-conventions (Why this grade); notes aral-2017-exercise-contagion and mlakar-2026-consistent-minorities-tipping (Key findings; verified: true).'
+  changes:
+  - 'absence: When to use, the line on what the independent studies tested now follows the claim file: cheap acts in the independent tests of reinforcement, one costly repeated behaviour where the count effect vanished, and two seeding trials without randomized sources. No number added.'
+  - 'absence: Step 9 now says one experiment carries the best-known figure and records the second research group''s result, without a share or a count.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Seed adoption of a costly behaviour
 
@@ -22,7 +33,7 @@ Use this when the behaviour you want to spread costs the adopter something: mone
 
 Do not use it for cheap things such as a link or a piece of news. Those can pass on a single contact.
 
-Hold the core idea loosely. The card [[simple-versus-complex-contagion]] is `contested`, and so is the ledger claim [[complex-contagion]]. One half has support from several teams: more adopting contacts go with more adoption. The other half, that clustered networks therefore spread costly behaviour better, rests mainly on one lab. The independent studies tested cheap acts.
+Hold the core idea loosely. The card [[simple-versus-complex-contagion]] is `contested`, and so is the ledger claim [[complex-contagion]]. One half has support from several teams: more adopting contacts go with more adoption. The other half, that clustered networks therefore spread costly behaviour better, rests mainly on one lab. The independent tests of reinforcement used cheap acts. On one costly, repeated behaviour, exercise, the effect of the number of adopting friends vanished once the variety of their social groups was controlled. Two seeding trials fit reinforcement, but neither randomized the number of sources per person.
 
 ## Inputs needed
 
@@ -42,7 +53,7 @@ Hold the core idea loosely. The card [[simple-versus-complex-contagion]] is `con
 6. **Mix the seeds.** [[threshold-models]] (`contested`) says people differ in how many adopters they need to see. A seed group made only of enthusiasts leaves a gap before the cautious majority. Include respected ordinary members.
 7. **Make adoption visible and true.** Show real adopters to their own contacts. Never display adopters who have not adopted. See [[08-ethics-line]].
 8. **Plan the exit from the cluster.** Dense seeding can trap the behaviour inside one community, and [[homophily]] (`contested`) makes sorted clusters stop at their border. Choose a next cluster joined to the first by several ties, not one.
-9. **Do not quote a tipping share.** The ledger claim [[committed-minorities-flip-conventions]] is `contested`. One experiment carries it, and the reported critical sizes disagree. The size depends on payoffs, group structure and who the minority are.
+9. **Do not quote a tipping share.** The ledger claim [[committed-minorities-flip-conventions]] is `contested`. One experiment carries the best-known figure. A second research group, using a different game, saw a committed minority of the same share tip many groups but not all. The critical sizes reported across models and experiments disagree. The size depends on payoffs, group structure and who the minority are.
 10. **Log a forecast.** State which cluster passes majority adoption first, and by when. Use [[write-a-forecast]].
 11. **Measure by cluster.** Track adoption in seeded clusters, in neighbouring clusters and in an unseeded comparison cluster.
 12. **Decide to extend or stop.** Extend only if adoption moved past the seeds to their contacts. If only the seeds adopted, the mechanism did not fire.

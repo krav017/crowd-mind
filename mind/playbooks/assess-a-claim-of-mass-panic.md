@@ -2,10 +2,10 @@
 id: assess-a-claim-of-mass-panic
 type: playbook
 title: "Assess a claim of mass panic"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,19 @@ review:
     - "every grade next to a link checked against the linked card or claim file; all match"
     - "fix: the alcohol finding is in the ledger claim, not in the two cards named in the example; link added"
     - "96 deaths, 1989 and 2012 traced to crowd-safety-engineering; panic-is-rare held at contested, Le Bon graded dead"
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Case hillsborough-1989 read in full (verified, procedure 2); notes hillsborough-independent-panel-2012-report, jones-2017-hillsborough-families, cocking-2013-talking-hillsborough and scraton-2013-legacy-hillsborough (Key findings; all verified: true); cases/README.md.'
+  changes:
+  - 'absence: Worked example rewritten from the case hillsborough-1989. Three lines that said the cards hold no record (who first blamed the fans, helping, trampling) are replaced by what the case records, each with the case section it sits in.'
+  - 'procedure: Worked example now shows procedure 2 in use: facts located through the case, the death count named to its report with the later count noted, absence lines ending in what was searched, and a strongest counter-account paragraph.'
+  - 'procedure: Step 8 asks for what was searched when no panic marker is found; Checks, one bullet added on case procedure 2.'
+  - 'Numbers re-read: 96 dead (panel note and jones note, Key findings); 97 on a 2023 government page (jones note; case Timeline); four survivor accounts (cocking note, as the case cites it). Dates 1981, 1988, 1989, 2012, 2016 as in the case Timeline. Graded answer unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Assess a claim of mass panic
 
@@ -44,7 +57,7 @@ So the panic claim needs evidence, and the physical account is checked first.
 5. **Check confinement and inflow.** A crush needs walls, fences, a tunnel or a slope, and inflow that nobody stops or watches ([[crowd-crush]]).
 6. **Check management.** Was entry counted and controlled? Did someone hold authority to stop inflow and use it in time ([[crowd-safety-engineering]], `contested`)?
 7. **Look for helping.** A shared threat tends to turn strangers into a temporary group that helps and coordinates ([[collective-resilience]], [[shared-fate]], both `contested`). Record what you find either way.
-8. **Look for true panic markers.** Search honestly for people trampling others they could have avoided, or fleeing where no danger existed. The cards concede that flight occurs when escape routes seem to be closing, and that very short time raises competitive behaviour.
+8. **Look for true panic markers.** Search honestly for people trampling others they could have avoided, or fleeing where no danger existed. If you find none, say what you searched. The cards concede that flight occurs when escape routes seem to be closing, and that very short time raises competitive behaviour.
 9. **Ask how fear spread.** People read each other's reactions as information about a shared event ([[emotional-contagion-appraisal]], `contested`).
 10. **For media-caused panic, look for behaviour, not reports.** Seek records made at the time.
 11. **Build the rivals.** Common signal: each person fled a real threat they could see. Selection: the press chose the most distressed witnesses and the most dramatic footage. Physical constraint: density and layout alone produced the harm.
@@ -56,6 +69,7 @@ So the panic claim needs evidence, and the physical account is checked first.
 - Site, density and inflow evidence were examined before any psychological account.
 - Step 8 was done in earnest. The ledger lists opposing evidence, including one crush study that names escalating panic among primary causes.
 - The write-up does not blame the dead or injured without direct evidence.
+- If the answer is written up as a case, it meets case procedure 2 in `cases/README.md`. Each timeline entry and each claim about who spoke or moved first cites its source and the place in it. Each number and time names its report. Each "no evidence" line ends with what was searched. The strongest counter-account has its own section.
 
 ## Common errors
 
@@ -66,18 +80,22 @@ So the panic claim needs evidence, and the physical account is checked first.
 
 ## Worked example
 
-Hillsborough stadium, 1989, as described in [[crowd-safety-engineering]] and [[sport-crowds]] (both `contested`). 96 people died.
+Hillsborough stadium, 15 April 1989, read from the case [[hillsborough-1989]]. That case cites the page of its report for every fact used below. The 2012 panel report gives 96 dead. A government page of 2023 speaks of 97, and the pages the case read do not give the reason for the change.
 
-Steps 1 and 2: early accounts blamed the fans. No card records who first said what, so the speakers' interests are flagged, not scored.
+Steps 1 and 2: the first official account blamed drunk and violent fans. Per the panel, it came from the police force, which was itself a party, and it was in the press within days (case, Who moved first). The official label was disorder, not panic. The pages the case read do not show officials using the word "panic" (searched: the five sources listed in the case under [[panic-myth]]). The press told of a rush after an exit gate was opened. Minutes of a 1989 Police Federation meeting, as the panel records them, say the video showed no such rush.
 
-Steps 4 and 5: fans entered through a tunnel into two central pens that were already full. A fence stood at the front. Confinement and unchecked inflow were both present.
+Step 3: a study of four survivor accounts found the word "panic" used often, while the conduct those survivors described was orderly and cooperative (case, Mechanisms that fired). The label and the behaviour came apart.
 
-Step 6: there were too few turnstiles and no count of people per pen. Earlier crushing at the ground had shown the risk.
+Steps 4 and 5: fans entered through a tunnel into two fenced central pens that were already overcrowded. A fence stood at the front. Per the panel, density in the pen where most people died was well above the safety guide's maximum. The pages the case read give no density in people per square metre (searched: the panel pages listed in the case). Confinement and unchecked inflow were both present.
 
-Step 7: the cards hold no count of helping at Hillsborough. The result is recorded as "not verified here", not as absent.
+Step 6: there were too few turnstiles and no count of people per pen. An exit gate was opened on police authority, and no one closed the tunnel or directed the people coming in. Crushes at the same ground in 1981 and 1988 had shown the risk.
 
-Step 8: the cards record no evidence of wilful trampling. The 2012 panel found no evidence that alcohol played a part ([[crowd-crushes-come-from-density-not-panic]]).
+Step 7: helping is on record. Fans carried the dead and the injured on advertising hoardings, and the panel found that most fans on the pitch helped with rescue. The four survivor accounts describe cooperation. The interview evidence is thin: four people, who lived and chose to speak.
 
-Step 11, rivals. Physical constraint fits every recorded observation. Selection: events that draw excited or intoxicated crowds may also have poor venues; the panel rejects that account for this case.
+Step 8: the four survivor accounts do not describe selfish, uncontrolled flight. The panel found no evidence that alcohol played a part ([[crowd-crushes-come-from-density-not-panic]]), and nothing in the disclosed documents to support the claims of exceptional drunkenness or violence. These are absence lines, so their reach is stated: they cover the report pages and abstracts listed in the case's Sources section, not every witness statement.
 
-Graded answer: no panic shown; deaths under lethal physical constraint and failed crowd management. Confidence is high for this case, because a full archival review supports it. Confidence in the general rule stays lower. The parent claims are `contested`, and a few well-known cases dominate the evidence.
+Step 11, rivals. Physical constraint fits every recorded observation. Common signal: each fan came to the same match on the same day, which explains the arrival peak and needs no copying. It sits beside the crush account, not against it. Selection: survivors who chose to speak may overstate calm, which limits the interview evidence only. One bad decision, the opening of the gate: partial, because it does not explain the earlier crushes at the ground.
+
+Strongest counter-account. The first inquiry, the panel and the 2016 inquest jury all reject the claim that fans caused the disaster. The jury was asked whether supporter behaviour caused or added to the danger at the turnstiles and answered no, unanimously. So the strongest dissent is the police force's own submission to the first inquiry, as the panel records it: large numbers of drunk fans without tickets forcing their way in. It agrees with the case on the physical route, through the gate, down the tunnel and into the pens.
+
+Graded answer: no panic shown; deaths under lethal physical constraint and failed crowd management. Confidence is high for this case, because an archival review and a later jury support it. One caution from the case: the panel report and the two later sources share authors or panel members, and the jury's answers are known here only as one of them reports them. Confidence in the general rule stays lower. The parent claims are `contested`, and a few well-known cases dominate the evidence.

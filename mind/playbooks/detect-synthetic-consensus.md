@@ -2,10 +2,10 @@
 id: detect-synthetic-consensus
 type: playbook
 title: "Detect synthetic consensus"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,16 @@ review:
     - "All 9 grades beside links opened and matched (synthetic-consensus hypothesis, untrustworthy-source-volume-is-concentrated solid, mass-persuasion-is-easy dead, the rest contested). The card's statement that no measured swarm attack is documented is carried over."
     - "Fixed: the concentration claim was applied to post volume in general; it now carries the claim's own scope."
     - "Detection and defence only: no guidance on producing fake support, and the checks forbid naming account holders. The four-family rule is labelled a working rule, not a finding. No number beyond the count of signal families. Six sections present with content; steps are concrete and ordered. No buy or sell instruction."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Card synthetic-consensus (Evidence, Best counter-evidence); frontier/review.md section 6.'
+  changes:
+  - 'frontier: When to use, three sentences added on the two partial single-session experiments the card and the frontier review record, with their limits. No number added. The hypothesis grade and the no-field-attack line stay.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Detect synthetic consensus
 
@@ -22,7 +32,7 @@ Use this when a view, a product or a cause appears to have broad support and you
 
 This playbook is for detection and defence only. Producing fake support is out of scope under [[08-ethics-line]].
 
-The card [[synthetic-consensus]] is a `hypothesis`. No measured AI swarm attack is documented in its sources. Older human-run operations lower the prior: the ledger claim [[troll-farms-shift-opinion]] is `contested` and sits near the bottom of that grade.
+The card [[synthetic-consensus]] is a `hypothesis`. No measured AI swarm attack is documented in its sources. The nearest tests are two experiments, each run in one sitting. In one, planted comments written by people raised readers' estimate of how many others agreed. In the other, coordinated AI comments moved private agreement. Neither was an attack in the field, and neither varied the number of fake accounts. Older human-run operations lower the prior: the ledger claim [[troll-farms-shift-opinion]] is `contested` and sits near the bottom of that grade.
 
 ## Inputs needed
 

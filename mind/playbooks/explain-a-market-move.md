@@ -2,9 +2,9 @@
 id: explain-a-market-move
 type: playbook
 title: "Explain a market move"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body places changed (step 9; the Checks line on grades). Compared with ledger/claims/loss-aversion.md as it stands (contested since 2026-12-20, direction only) and the card loss-aversion-model (contested). 'One re-analysis puts balanced tasks near 1' compared with the walasek-2024-loss-aversion-meta note, Replication and critique (about 1.07 for equal-sized, unordered items, not significantly above 1). Checks line: the laboratory cascade claim is the one solid item the playbook names; lab-cascades-form-but-subjects-under-follow is graded solid in the ledger today. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
@@ -25,6 +25,20 @@ review:
     - "every grade next to a link checked against the linked card or claim file; all match"
     - "fix: removed 'within weeks' from the worked example; the meme-stocks card gives no duration"
     - "no buy or sell instruction; only the two solid ledger claims are called solid"
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Case gamestop-2021 (Who moved first, Mechanisms that fired, Strongest counter-account, Rival explanations; verified, procedure 2); note sec-2021-gamestop-staff-report (Key findings; verified: true); cards forced-selling, short-squeezes, meme-stocks, institutional-herding; claim institutional-herding-is-modest; synthesis/unified-model.md sections 3, 6 and 9.'
+  changes:
+  - 'synthesis: Step 4 now says forced actors can trade whatever they believe, and gives the thin state of measurement from the forced-selling card. No number added.'
+  - 'synthesis: Step 8, the institutional reading is tied to the same-quarter measure, with the lower-bound caveat from one team''s model.'
+  - 'synthesis and absence: Worked example rewritten from the case gamestop-2021. Individual accounts moved first in trading; short covering was a small part of buy volume on the one report that measured it; the margin event fell on brokers; posts are not linked to trades. Three no-card lines are replaced by what the case records or by absence lines that end in what was searched. The answer no longer makes forced buying a joint lead.'
+  - 'procedure: Worked example gains a strongest counter-account paragraph; Checks, one bullet added on case procedure 2.'
+  - 'Numbers: none beyond dates (11, 13 and 22 January 2021), as in the case and the SEC note. No price, volume or dollar figure is given.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Explain a market move
 
@@ -46,11 +60,11 @@ Use this when a price moved sharply and someone asks whether a crowd did it. The
 1. **Restate the move.** Size, speed, window and volume.
 2. **Check for news first.** If public information arrived before the move, independent traders responding to the same signal is the default explanation.
 3. **Check the comparables.** If the sector or the whole market moved the same way, the cause is probably common. If one asset moved alone, look closer.
-4. **Check for forced actors.** Margin calls, redemptions, recalled share loans and risk limits make people trade whatever they believe. See [[forced-selling]], [[liquidity-cascades]] and [[short-squeezes]] (all `contested`). The squeeze card warns that short interest alone says little; scarce lendable shares matter more.
+4. **Check for forced actors.** Margin calls, redemptions, recalled share loans and risk limits can make people trade whatever they believe. See [[forced-selling]], [[liquidity-cascades]] and [[short-squeezes]] (all `contested`). The price effect is thinly measured: very small after fund outflows once the measure was corrected, and the library holds no data study of margin calls forcing sales by leveraged holders. The squeeze card warns that short interest alone says little; scarce lendable shares matter more.
 5. **Check positioning.** Many similar, leveraged holders carry a hidden exit risk, but the evidence that crowding alone predicts crashes is mixed ([[positioning-and-crowding]], `contested`).
 6. **Check the order of attention and price.** Individual investors buy what catches their attention ([[attention-driven-trading]], `contested`). Attention that follows price suggests people chasing the move.
 7. **Check for a cascade.** People who see earlier choices but not earlier evidence can rationally copy ([[informational-cascades]], `contested`; [[rational-herding-and-fragile-cascades]], `contested`). The laboratory result is firmer: cascades form, but subjects follow less often than would pay ([[lab-cascades-form-but-subjects-under-follow]], `solid`). One limit matters here: a price that moves with the order flow removes the gain from copying, and two laboratories found little or no herding in priced markets.
-8. **Check who herded.** Small investors trade the same stocks at the same time more than chance predicts ([[retail-herding]], `contested`). Crowded retail buying followed by poor returns is `contested` ([[retail-attention-herds-predict-poor-returns]]). Professionals have their own driver, career risk ([[reputational-herding]], `contested`), and the measured effect is modest ([[institutional-herding]], `contested`; [[institutional-herding-is-modest]], `contested`).
+8. **Check who herded.** Small investors trade the same stocks at the same time more than chance predicts ([[retail-herding]], `contested`). Crowded retail buying followed by poor returns is `contested` ([[retail-attention-herds-predict-poor-returns]]). Professionals have their own driver, career risk ([[reputational-herding]], `contested`), and the same-quarter measure reads modest ([[institutional-herding]], `contested`; [[institutional-herding-is-modest]], `contested`). One team's model says that measure reads low when herding is present, so a modest reading may be a lower bound.
 9. **Check for a loop.** Did the price rise itself recruit buyers? Name each link. See [[market-reflexivity]] and [[feedback-loops]] (both `contested`). On the way down, losses may weigh more than equal gains. Since 2026-12-20 even the direction is `contested` in the ledger ([[loss-aversion]]), and so is the card [[loss-aversion-model]]: the size is disputed, and one re-analysis puts balanced tasks near 1.
 10. **Ask why the gap lasted.** Informed traders may be unable or unwilling to lean against the move ([[limits-to-arbitrage]], [[noise-traders]], both `contested`).
 11. **Build the rivals.** Use [[tell-herding-from-common-information]] and [[04-rival-explanations]]. Include selection: these traders may be an unusual group who would act alike anyway.
@@ -63,6 +77,7 @@ Use this when a price moved sharply and someone asks whether a crowd did it. The
 - The write-up contains an explicit "noise" share. Some moves have no findable cause.
 - Each mechanism named carries its grade. None is called `solid` except the laboratory cascade claim. The direction of loss aversion was `solid` until 2026-12-20 and is `contested` now.
 - No sentence tells the reader what to trade.
+- If the answer is written up as a case, it meets case procedure 2 in `cases/README.md`. Each timeline entry and each claim about who moved first cites its source and the place in it. Each price, volume and time names its report. Each "no source shows" line ends with what was searched. The strongest counter-account has its own section.
 
 ## Common errors
 
@@ -71,16 +86,18 @@ Use this when a price moved sharply and someone asks whether a crowd did it. The
 
 ## Worked example
 
-GameStop, January 2021, as described in [[meme-stocks]] (`contested`). The share price surged.
+GameStop, January 2021, read from the case [[gamestop-2021]]. That case cites the page of its report for each fact below. The share price surged in the second half of January and then fell back.
 
-Step 2: no card records company news of matching scale. The information share is marked uncertain, not zero.
+Step 2: news came first. Per the SEC staff report, a board announcement on 11 January drew media attention before the jump of 13 January. So the common-signal reading starts alive: many buyers could have acted on the news alone.
 
-Steps 4 and 5: the [[meme-stocks]] card says a crowded short position makes such a surge far sharper. Forced buying by short sellers is the mechanism in [[short-squeezes]]. That card's one base-rate study covers recall-driven squeezes only and finds them very unlikely outside the hardest-to-borrow stocks. The mechanical share is plausible; its size is not established.
+Steps 4 and 5: short interest stood above the whole float, so forced buying was possible ([[short-squeezes]], `contested`). The measured part is small. Per the SEC staff report, buying by holders of large short positions rose from about 22 January, likely added to the price in discrete periods, and was a small fraction of total buy volume. The report found no evidence of a squeeze driven by options. The one margin event on record fell on brokers, not on holders: limits on buying followed clearing margin calls ([[liquidity-cascades]], `contested`). The case found no trace of forced sales among holders (searched: the report pages listed in the case).
 
-Step 6: commitment on Reddit's Wallstreetbets rose first, and the price surged after.
+Step 6: commitment on Reddit's Wallstreetbets rose before the first price surge. In trading, the report's account data show individual accounts surging first, on 13 January. Posts are not trades. The sources the case read do not link forum users to the accounts that bought first (searched: the six sources listed in the case under Who moved first).
 
-Step 8: the committed users sat at the centre of the discussion, and identity language strengthened as the episode ran. The card reads this as a committed core plus a shared identity that kept holders in ([[committed-minorities]], [[social-identity-theory]], both `contested`).
+Step 8: the committed users sat at the centre of the discussion, and identity language strengthened as the episode ran. The [[meme-stocks]] card (`contested`) reads this as a committed core plus a shared identity that kept holders in ([[committed-minorities]], [[social-identity-theory]], both `contested`). The case marks the tipping reading untested: no source it read measures the committed share.
 
-Step 11, rivals. Common information: research posts on the forum predicted returns before the squeeze, per [[finfluencers]] (`contested`). So early buyers may each have acted on real analysis, with no imitation. Selection: forum members may already have been risk-seeking traders who would act alike anyway. No card measures that.
+Step 11, rivals. Common information: the news of 11 January, public short-interest data, and forum research posts that predicted returns before the squeeze, per [[finfluencers]] (`contested`). Early buyers may each have acted on real analysis, with no imitation. No source the case read reports whether accounts with no forum exposure bought at the same time, so this rival is alive and untested. Selection: people already bullish gathered in the forum and would act alike anyway. Alive.
 
-Answer: a committed online core and forced buying by short sellers are the leading joint account. Confidence is low to moderate. Every card involved is `contested`. Trade-level data showing who supplied the buying would change the weights most.
+Strongest counter-account: the SEC staff report itself. It agrees on the order of trading and on the small share of short covering. It departs on cause. It calls the social causes outside its scope, and it names belief in the company's fundamentals as one possible motive beside a wish to squeeze short sellers. The Reddit studies dissent the other way: their abstracts describe a squeeze orchestrated by forum investors, which the report's volume finding does not support.
+
+Answer: a buying wave of individual accounts, with a committed online core moving first in the conversation, is the leading account. On the one report that measured it, short covering was an episode inside the wave and not its engine. Confidence is low to moderate. Every card involved is `contested`, the short-covering finding rests on one staff report, and the link from posts to trades is missing. Trade-level data showing who supplied the buying would change the weights most.

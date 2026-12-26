@@ -2,9 +2,9 @@
 id: detect-capitulation
 type: playbook
 title: "Detect capitulation"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (step 7). Compared with ledger/claims/loss-aversion.md as it stands (grade contested, lowered from solid on 2026-12-20; covers direction only) and the card loss-aversion-model (contested). 'One re-analysis puts balanced tasks near 1' compared with the walasek-2024-loss-aversion-meta note, Replication and critique: equal-sized, unordered items, coefficient about 1.07, not significantly above 1. The old contrast between a solid claim and a contested card is gone. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
@@ -24,6 +24,18 @@ review:
     - "every grade next to a link checked against the linked card or claim file; all match"
     - "capitulation itself is labelled hypothesis with a proposed test; no card or claim exists for it"
     - "worked-example statements traced to institutional-herding, forced-selling and liquidity-cascades; 6 May 2010 matches the card"
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Cards forced-selling and institutional-herding (Boundary conditions, Best counter-evidence, How to use it); synthesis/unified-model.md sections 6 and 9; grep for capitulation in map/ and ledger/ (no hit).'
+  changes:
+  - 'synthesis: Step 3, the leveraged case is now stated as strongest in theory and untested in the library, with the small measured effect after fund outflows. No number added.'
+  - 'synthesis: Step 6 now carries the card limit that readings from different samples may not compare cleanly.'
+  - 'absence: the line that the map has no card and the ledger no claim for capitulation was re-checked and kept.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Detect capitulation
 
@@ -46,10 +58,10 @@ The output describes who is selling and why, with a probability. It is not a cal
 
 1. **Start with the base rate.** In past declines this deep, how often did a climax-like day mark the low? No card gives that number. Write "unknown" unless you have counted it yourself.
 2. **Check the news.** If fresh bad information is still arriving, independent sellers responding to the same signal is the default reading.
-3. **Identify forced sellers.** Who must sell whatever they believe? See [[forced-selling]] (`contested`). It is strongest when holders are leveraged, similar and funded by the same lenders.
+3. **Identify forced sellers.** Who must sell whatever they believe? See [[forced-selling]] (`contested`). In theory it is strongest when holders are leveraged, similar and funded by the same lenders. The library holds no data study of that case, and the one measured case, fund outflows, shows a very small price effect.
 4. **Check the buyers.** A fall can feed on itself when those who normally absorb selling lose the capital or the will ([[liquidity-cascades]], `contested`).
 5. **Check indiscriminate selling.** Are strong and weak assets falling together? That fits constraint and also broad bad news.
-6. **Check who is herding.** Institutional sell herds are far stronger in corporate bonds than in shares, most of all in small, illiquid, speculative-grade issues ([[institutional-herding]], `contested`).
+6. **Check who is herding.** Institutional sell herds are far stronger in corporate bonds than in shares, most of all in small, illiquid, speculative-grade issues ([[institutional-herding]], `contested`). The card adds that readings from different samples may not compare cleanly, so treat "far stronger" as a direction, not a ratio.
 7. **Check the long-term holders.** Losses may weigh more than equal gains. Since 2026-12-20 even the direction is `contested` in the ledger ([[loss-aversion]]), and so is the card [[loss-aversion-model]]: the size is disputed, and one re-analysis puts balanced tasks near 1. Neither file tests the story that holders "give up late".
 8. **Check the story and the mood.** Shared fear usually produces avoidance and protective action, not wild flight ([[collective-fear]], `contested`). Read sentiment only against its own history ([[sentiment-measures]], `contested`).
 9. **Ask what remains to be forced.** If large leveraged or crowded positions remain, more forced waves are possible ([[positioning-and-crowding]], `contested`).

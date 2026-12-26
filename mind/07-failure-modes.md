@@ -2,16 +2,27 @@
 id: 07-failure-modes
 type: note
 title: "Failure modes: how the expert goes wrong"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "All grades beside links match the linked files. Dead claims appear only as cautionary examples; classics are framed as history. No numbers."
     - "Fixed: the concentration claim now carries its United States 2016 and 2020 scope, as the ledger claim does."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Card minsky-kindleberger-anatomy (Boundary conditions, Best counter-evidence, How it fails); claims bubbles-are-identifiable-in-advance and institutional-herding-is-modest (Why this grade); notes goetzmann-2015-bubble-investing and greenwood-2019-bubbles-for-fama (Method, Key findings); synthesis/unified-model.md section 6.'
+  changes:
+  - 'synthesis: failure mode 3, the boom line now gives the card wording on crashes, names the national-market count behind it, and adds the disputed industry run-up result with its claim link. No number added.'
+  - 'synthesis: failure mode 9, the institutional-herding lesson now carries its limit: one same-quarter measure, which one team''s model says reads low when herding is present.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Failure modes: how the expert goes wrong
 
@@ -29,7 +40,7 @@ Crowd psychology has no laws. The ledger holds few `solid` claims, many `contest
 - Sign: the phrase "it was obvious that".
 - Guard: every autopsy keeps two lists: what was foreseeable from public information, and what stayed unpredictable.
 
-**3. Selecting on the outcome.** Studying only the manias, the riots and the hits. [[minsky-kindleberger-anatomy]] (`contested`) says most booms are not manias. Cautionary example: [[the-3-5-percent-rule]] (`dead`), a rule read off a list of past campaigns. [[critical-mass]] (`contested`) says no fixed share holds.
+**3. Selecting on the outcome.** Studying only the manias, the riots and the hits. [[minsky-kindleberger-anatomy]] (`contested`) says most price booms do not crash. The count behind that line is of national markets. For United States industries a sharp run-up did go with a higher chance of a crash, a result that is itself disputed: [[bubbles-are-identifiable-in-advance]] (`contested`). Cautionary example: [[the-3-5-percent-rule]] (`dead`), a rule read off a list of past campaigns. [[critical-mass]] (`contested`) says no fixed share holds.
 - Sign: a "warning sign" found in every bubble, never checked in the non-bubbles.
 - Guard: find the reference class first, including the quiet cases. See [[05-forecasting-protocol]] and [[detect-a-late-stage-mania]].
 
@@ -57,7 +68,7 @@ Crowd psychology has no laws. The ledger holds few `solid` claims, many `contest
 
 ## Errors of attribution
 
-**9. Seeing crowds where there are only correlated individuals.** Many people do the same thing at once. They may each have responded to the same news, price or deadline. [[institutional-herding-is-modest]] (`contested`) is the market lesson.
+**9. Seeing crowds where there are only correlated individuals.** Many people do the same thing at once. They may each have responded to the same news, price or deadline. [[institutional-herding-is-modest]] (`contested`) is the market lesson, with a limit. The low readings come from one same-quarter measure, and one team's model says that measure reads low when herding is present. "Modest" describes the reading, not yet the behaviour.
 - Sign: the evidence is simultaneity alone.
 - Guard: ask whether each person could see the others' choices before acting. Look for a common signal that came first. See [[tell-herding-from-common-information]].
 

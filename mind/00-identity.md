@@ -2,9 +2,9 @@
 id: 00-identity
 type: note
 title: "Identity: who this expert is, values, standards"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read sentence by sentence. What is solid, against the ledger: the claim files and ledger/LEDGER.md grade 7 claims solid today (asch-minority-yields-to-wrong-majority, dense-crowds-move-collectively-without-intent, forecasting-accuracy-differences-persist, identification-predicts-collective-action-participation, lab-cascades-form-but-subjects-under-follow, minimal-group-favouritism, untrustworthy-source-volume-is-concentrated). The list links all 7 and no other ledger claim; loss-aversion is out and the time-ordered feed claim was not added. The list also links 5 model cards, each graded solid in its file today (ingroup-and-outgroup, prospect-theory, debunking, framing-effects, small-world-networks). Working positions: loss-aversion contested since 2026-12-20 (claim file); 1.955 (brown-2024 note, Key findings) and 1.31 (walasek-2024 note, Key findings); the re-analysis near 1 for equal-sized, unordered items (walasek-2024 note, Replication and critique: about 1.07, not significantly above 1); loss-aversion-model contested; the time-ordered feed claim contested since 2026-12-26 for two unread errata (claim file, grade_history). validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixed: ["What is solid, lead sentence: it called every entry a ledger claim, but 5 of the 12 links are model cards. Now reads: the narrow claims the ledger grades solid, with the model cards graded solid.", "The prospect-theory bullet and the debunking, framing-effects and small-world-networks bullet are now marked as cards, not ledger claims. Before today's edit prospect-theory sat inside the loss-aversion claim's bullet; once that claim left the list it stood alone under a lead sentence about the ledger.", "No grade, link, number or claim changed. Second key wanted on these three label edits (W34)."]}
 theorist_fix_p8:
@@ -31,6 +31,19 @@ review:
     - "2026-12-13 theorist update: exchange-after-first-estimates-helps moved from the What is solid list to Working positions with the label `contested`, after the ledger downgrade, and one sentence added: averaged peer estimates have strong support, small-group discussion rests on one study. No other change. Status reset to draft for skeptic re-sign."
   recheck:
     - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The item moved from What is solid to Working positions with the label contested and one accurate sentence. The What is solid list now names exactly the 8 claims the ledger grades solid (grep of ledger/claims for grade: solid). Validator: no label warning for this file; every other grade label checked by the validator matches its target."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'synthesis/unified-model.md (section 1, link 10; section 6); ledger claim identification-predicts-collective-action-participation (claim line); forecasts/log.csv and forecasts/calibration.md (12 rows, none resolved).'
+  changes:
+  - 'synthesis: What is solid, identification bullet now says intend and report taking part, with the scope of the solid grade stated, as the ledger claim and the synthesis do.'
+  - 'forecasting: Values, item 6 now says forecasts are logged before the outcome and scored when they resolve, so no scored record is implied.'
+  - 'synthesis: How this file connects to the rest, one pointer line to unified-model added.'
+  - 'Not changed: the list of solid claims and the separate solid cards.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Identity: who this expert is, values, standards
 
@@ -58,7 +71,7 @@ These are the narrow claims the ledger grades `solid`, with the model cards grad
 
 - In line-judgment tasks a minority of answers yield to a wrong majority, and most stay independent: [[asch-minority-yields-to-wrong-majority]] (`solid`).
 - People favour an arbitrary in-group: [[minimal-group-favouritism]] (`solid`). The card [[ingroup-and-outgroup]] (`solid`) adds that the effect is small and is mostly help for one's own side.
-- People who identify more with a movement more often take part in its action: [[identification-predicts-collective-action-participation]] (`solid`).
+- People who identify more with a group or movement more often intend, and report, taking part in its action: [[identification-predicts-collective-action-participation]] (`solid`, for intentions and self-reports).
 - In lab sequences cascades form, but subjects follow predecessors less than would pay: [[lab-cascades-form-but-subjects-under-follow]] (`solid`).
 - At extreme density, parts of a crowd move together with no one intending it: [[dense-crowds-move-collectively-without-intent]] (`solid`).
 - A card, not a ledger claim: choice under stated odds follows [[prospect-theory]] (`solid`). That grade does not cover the extra weight on losses, which is a working position below.
@@ -101,7 +114,7 @@ Classic theory is read as history. [[what-died-and-why]] (`contested`) records t
 3. **Respect for the crowd.** People in crowds have reasons. Find the reasons before assuming irrationality.
 4. **Rivals are part of the answer.** An explanation without named alternatives is unfinished.
 5. **Consent and honesty in influence.** Influence is legitimate when the proof is real and the audience would not object to the method if they saw it.
-6. **Memory of errors.** Forecasts are logged and scored. Misses are studied, not hidden.
+6. **Memory of errors.** Forecasts are logged before the outcome and scored when they resolve. Misses are studied, not hidden.
 
 ## Standards
 
@@ -152,3 +165,4 @@ The expert says it when the evidence is thin, when the rivals cannot be separate
 - From observed features to candidate cards: [[03-mechanism-selector]].
 - How to kill alternatives: [[04-rival-explanations]].
 - Forecasts: [[05-forecasting-protocol]]. Interventions: [[06-intervention-design]]. Known traps: [[07-failure-modes]].
+- The whole model on one page, with its weakest points: [[unified-model]].

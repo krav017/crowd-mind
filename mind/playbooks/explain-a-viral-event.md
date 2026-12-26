@@ -2,9 +2,9 @@
 id: explain-a-viral-event
 type: playbook
 title: "Explain a viral event"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence reworded (Worked example, the equals-sign line). Compared with the state-2015-equal-sign note, Method: Facebook, March 2013, profile picture changed to an equals sign in support of same-sex marriage, 3 million adopters per the abstract. Same count, same act, same cause, the hedge 'about' kept. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
@@ -23,6 +23,16 @@ theorist_fix_p8:
   changes:
   - 'Worked example: the equals-sign sentence reworded in my own words, in step with the card twin. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'cases/README.md.'
+  changes:
+  - 'procedure: Checks, one bullet added on case procedure 2. Nothing else changed.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Explain a viral event
@@ -62,6 +72,7 @@ Start from one caution. Visible popularity seems to make winners more unequal an
 - The timeline has timestamps, not impressions.
 - At least one comparable item that stayed small was examined.
 - The acceleration point is tied to a dated event or marked unknown.
+- If the answer is written up as a case, it meets case procedure 2 in `cases/README.md`. Each timeline entry and each claim about who moved first cites its source and the place in it. Each count and time names its report. Each "unknown" or "not found" ends with what was searched. The strongest counter-account has its own section.
 - Every empirical statement carries the grade of its card or claim. None is called `solid`.
 
 ## Common errors

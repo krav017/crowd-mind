@@ -2,10 +2,10 @@
 id: 04-rival-explanations
 type: note
 title: "Rival explanations"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,17 @@ review:
     - "2026-12-13 theorist update: exchange-after-first-estimates-helps taken out of the list of solid influence results and labelled `contested` after the ledger downgrade, with one clause on why (averaged peer estimates well supported, discussion one study). No other change. Status reset to draft for skeptic re-sign."
   recheck:
     - "Re-review of the 2026-12-13 label fix. Ledger claim exchange-after-first-estimates-helps opened: grade contested; its Why this grade says the averaged-peer-information route meets the solid rule (Becker 2019 preregistered with internal replication, Jayles 2017 independent) and small-group discussion rests on Navajas 2018 alone. The influence paragraph now names asch-minority-yields-to-wrong-majority and lab-cascades-form-but-subjects-under-follow as the solid lab results (both solid, verified) and labels the exchange claim contested with an accurate reason. Validator: no label warning for this file; every other grade label checked by the validator matches its target."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'cases/README.md (rules 4 and 5).'
+  changes:
+  - 'procedure: Procedure step 5, an untested rival now says what was searched.'
+  - 'procedure: Procedure step 8 added: in a case autopsy the strongest counter-account gets its own section and does not replace the five rivals.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Rival explanations
 
@@ -94,9 +105,10 @@ Where popularity is visible, early luck is amplified: [[cumulative-advantage]], 
 2. Open that card's "Rival explanations" section. The card's own rivals come first.
 3. Write one sentence for each of the five rivals, fitted to this case.
 4. For each rival, name the one observation that would separate it from the influence story.
-5. Collect that observation if you can. If you cannot, mark the rival "alive, untested".
+5. Collect that observation if you can. If you cannot, mark the rival "alive, untested" and say what was searched.
 6. Give each explanation a share of belief. Rivals left untested keep a real share. When the influence card is `contested`, an untested rival keeps a large one.
 7. Report the two strongest live rivals in the final answer, with the test that would settle them.
+8. In a case autopsy, case procedure 2 in `cases/README.md` asks for one thing more: a section for the strongest counter-account. That is the strongest official or primary account that disagrees with the reading, cited at its place in the source, with where it disagrees and where it agrees. It does not replace the five rivals.
 
 ## Rules of thumb
 

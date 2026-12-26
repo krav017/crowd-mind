@@ -2,10 +2,10 @@
 id: detect-a-late-stage-mania
 type: playbook
 title: "Detect a late-stage mania"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,19 @@ review:
     - "every grade next to a link checked against the linked card or claim file; all match"
     - "fix: 'low then as now' cut to what the ledger records; the explosive-price dating now reads mid-1995, Nasdaq, and links the ledger claim that holds it"
     - "collective-euphoria kept as hypothesis with a proposed test; output is a probability, no trade instruction"
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Cards minsky-kindleberger-anatomy and forced-selling; claim bubbles-are-identifiable-in-advance; notes goetzmann-2015-bubble-investing and greenwood-2019-bubbles-for-fama (verified: true); synthesis/unified-model.md sections 2 and 6.'
+  changes:
+  - 'synthesis: Step 1 now names the national-market count behind the card line and sets the disputed industry run-up result beside it, with the claim link.'
+  - 'synthesis: Step 4, future forced sellers are now stated as theory with no data study in the library, as the forced-selling card says.'
+  - 'synthesis: Common errors, the forced-to-act phrase now says could, not will.'
+  - 'synthesis: Worked example step 1 now gives two reference classes that disagree, not a single low base rate. The industry study covers United States industries to 2014 (greenwood note, Method), so its sample includes the episode. No number added.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Detect a late-stage mania
 
@@ -34,10 +47,10 @@ Know the limits before you start. Whether bubbles can be identified before they 
 
 ## Steps
 
-1. **Start with the base rate.** Of past rises this steep, how many ended in a large fall, and over what window? Use [[05-forecasting-protocol]]. The stage-model card states that most price booms do not crash.
+1. **Start with the base rate.** Of past rises this steep, how many ended in a large fall, and over what window? Use [[05-forecasting-protocol]]. The stage-model card states that most price booms do not crash; the count behind that line is of national markets. For United States industries a sharp run-up went with a substantially higher chance of a crash, and that result is itself disputed ([[bubbles-are-identifiable-in-advance]]). Match the reference class to the unit: a whole market or one industry.
 2. **Name the displacement.** What real change started the rise? A true story is the normal start.
 3. **Track the story.** Has it moved from "this is improving" to "the old measures no longer apply"? Stories matter most where facts are ambiguous and feedback is slow ([[narrative-economics]], `contested`).
-4. **Check credit.** The model needs credit: a boom paid for with cash can fall without a wider crisis ([[minsky-kindleberger-anatomy]]). Leverage also creates future forced sellers ([[forced-selling]], `contested`).
+4. **Check credit.** The model needs credit: a boom paid for with cash can fall without a wider crisis ([[minsky-kindleberger-anatomy]]). In theory leverage also creates future forced sellers; the library holds no data study of that case ([[forced-selling]], `contested`).
 5. **Check the marginal buyer.** Look for a shift to new, inexperienced buyers who all pick the same few names ([[attention-driven-trading]], [[retail-herding]], [[trading-apps]], all `contested`).
 6. **Check the price and belief loop.** Does the rising price serve as the main evidence for the story? See [[market-reflexivity]] (`contested`). The loop needs a channel from price to fundamentals, such as collateral lending or share issuance. See also [[crypto-cycles]] (`contested`).
 7. **Check supply.** The ledger records that share issuance, volatility and turnover add information after a sharp run-up. That sits inside a `contested` claim ([[bubbles-are-identifiable-in-advance]]).
@@ -58,13 +71,13 @@ Know the limits before you start. Whether bubbles can be identified before they 
 
 - **Hindsight.** Past manias look obvious because we know the ending. See [[07-failure-modes]].
 - **Leaning on legend.** Tulip mania as national ruin is `dead` ([[tulip-mania-as-economic-catastrophe]]). Do not use it as a reference case.
-- **Mind-reading the crowd.** "Greed" explains nothing. Name the loop and who will be forced to act.
+- **Mind-reading the crowd.** "Greed" explains nothing. Name the loop and who could be forced to act.
 
 ## Worked example
 
 United States technology shares, 1998 to 2000, as described in [[positioning-and-crowding]], [[market-reflexivity]] and [[collective-euphoria]].
 
-Step 1: the base rate is low. The ledger records that a boom raises crash risk only slightly in a count across world markets.
+Step 1: two reference classes disagree. In a count across world markets a boom raises crash risk only slightly. For United States industries a sharp run-up went with a substantially higher chance of a crash. That study was published after this episode, its sample includes the episode, and the claim file records that the result is disputed ([[bubbles-are-identifiable-in-advance]]). Technology shares were one sector, so the second class is the closer one. The starting probability sits between the two, and the spread is written down.
 
 Step 9: a valuation warning existed years early. In 1996 the chairman of the Federal Reserve spoke of "irrational exuberance". The market peak came in 2000. Valuation said nothing about timing.
 

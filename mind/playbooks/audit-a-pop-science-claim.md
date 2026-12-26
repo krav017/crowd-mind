@@ -2,10 +2,10 @@
 id: audit-a-pop-science-claim
 type: playbook
 title: "Audit a pop-science claim about crowds"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -13,6 +13,16 @@ review:
     - "All 18 grades beside links opened and matched (debunking and dense-crowds-move-collectively-without-intent solid; the-38-genovese-witnesses, backfire-effect, le-bon-group-mind, the-group-mind and war-of-the-worlds-mass-panic dead; the rest contested)."
     - "The working prior was counted in ledger/claims: 51 contested, 14 dead, 9 solid, 6 hypothesis. Le Bon is treated as history and graded dead. The worked example refuses to promote the debunk and keeps both halves at contested."
     - "Grading rule in step 12 equals the rule in CLAUDE.md. No number in the file beyond that rule. Six sections present with content; steps are concrete and ordered. No buy or sell instruction."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'tools/README.md; python3 tools/twins.py --help.'
+  changes:
+  - 'tools: Checks, three bullets added naming tools/twins.py, tools/absence_check.py and tools/wording_check.py once each, with what each one does. No step or grade changed.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Audit a pop-science claim about crowds
 
@@ -52,6 +62,9 @@ Working prior from the verified ledger: most graded claims are `contested`. `sol
 - A search for failed replications and critiques was run, and its terms are noted.
 - The grade follows the rule, not the fame of the author.
 - Every number you repeat appears on a page you opened.
+- Before changing what the repository says about a source, `python3 tools/twins.py --slug <source-slug>` was run. It lists every statement tied to that source, so the fix reaches each copy.
+- Before writing "no replication", "untested" or "no study", `python3 tools/absence_check.py --report <path>` was run. It pairs each such line with studies the repository already records.
+- Before handing the text over, `python3 tools/wording_check.py --offline --cross --paths <folder>` was run. It flags any run of seven or more words shared with a source.
 
 ## Common errors
 

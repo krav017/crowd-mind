@@ -2,15 +2,25 @@
 id: 06-intervention-design
 type: note
 title: "Intervention design"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "All grades beside links match the linked files. Each 'how it fails' cell was compared with the failure section of its card and matches. Three solid cards in the table confirmed. No numbers. Fabricated proof is named only as out of scope."
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'synthesis/unified-model.md section 7.'
+  changes:
+  - 'synthesis: The levers, one pointer sentence to unified-model section 7 added after the table. No lever, grade or failure line changed.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Intervention design
 
@@ -43,7 +53,7 @@ Each line gives the card, its grade, and the lesson from its "How it fails or ba
 | Correct a false claim | [[debunking]] `solid` | A bare denial with no replacement cause leaves the old story in use. Fixing a belief does not by itself change behaviour. The [[backfire-effect]] is `dead`. |
 | Warn in advance | [[prebunking]] `contested`; [[inoculation-theory]] `contested` | The gain fades unless refreshed. It can teach blanket distrust of true reports. |
 
-Three cards in this table are `solid`. Each says its effect is small, fades or barely reaches behaviour. `solid` means replicated, not large.
+Three cards in this table are `solid`. Each says its effect is small, fades or barely reaches behaviour. `solid` means replicated, not large. The same levers, set against the link of the chain each one moves and the size to expect, are in [[unified-model]], section 7.
 
 Do not design around `dead` claims: [[behavioural-priming]], [[subliminal-advertising-controls-buyers]], [[bernays-engineering-consent]], [[le-bon-group-mind]].
 

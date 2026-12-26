@@ -2,10 +2,21 @@
 id: 02-diagnostic-questions
 type: note
 title: "Diagnostic questions"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+mind_final_p8:
+  date: '2026-12-26'
+  agent: theorist
+  brief: work/brief-mind-final.md
+  opened:
+  - 'Card forced-selling (Boundary conditions, Best counter-evidence, How to use it); synthesis/unified-model.md section 6; cases/README.md.'
+  changes:
+  - 'synthesis: question 34 now says forced flows move prices in theory and gives the state of measurement from the forced-selling card (very small after fund outflows, untested here for leveraged holders). No number added.'
+  - 'procedure: How to use the answers, one bullet added tying questions 1, 3, 10, 31 and 36 to case procedure 2.'
+  run_check: 'python3 tools/wording_check.py --offline --cross --paths mind after the edits: 23 files scanned, 0 prose hits, 0 long quotes.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Diagnostic questions
 
@@ -65,7 +76,7 @@ These questions describe mechanisms. None is an instruction to trade.
 31. **Did price and volume move before or after the news or attention spike?** Order separates reaction from anticipation. Detects: [[attention-driven-trading]], [[narrative-economics]], [[sentiment-measures]].
 32. **Did related assets move together?** A whole-sector move points to common information, not asset-specific herding. Detects: [[retail-herding]], [[institutional-herding]]. Playbook: [[tell-herding-from-common-information]].
 33. **How one-sided was positioning before the move?** Crowded positions carry a hidden exit risk; the evidence that crowding alone predicts crashes is mixed. Detects: [[positioning-and-crowding]], [[short-squeezes]], [[meme-stocks]].
-34. **Was the move driven by flows with no choice: margin calls, redemptions, deadlines?** These can move prices without any change in belief. Detects: [[forced-selling]], [[liquidity-cascades]], [[limits-to-arbitrage]].
+34. **Was the move driven by flows with no choice: margin calls, redemptions, deadlines?** In theory these move prices without any change in belief. The measured price effect is thin: very small after fund outflows once the measure was corrected, and untested in this library for leveraged holders facing margin calls. Detects: [[forced-selling]], [[liquidity-cascades]], [[limits-to-arbitrage]].
 35. **Who was the marginal trader: retail, institutions or market makers?** [[retail-attention-herds-predict-poor-returns]] is `contested`. Detects: [[retail-herding]], [[noise-traders]], [[trading-apps]], [[crypto-cycles]], [[market-reflexivity]], [[minsky-kindleberger-anatomy]].
 
 ## G. Evidence quality (36-40)
@@ -82,4 +93,5 @@ These questions describe mechanisms. None is an instruction to trade.
 - Questions 4, 10, 32 and 39 feed the two mandatory rivals.
 - Questions 36 to 40 decide how much weight any answer can bear.
 - A "Detects" list is a set of candidates, not a finding. Each candidate still needs the step 4 check.
+- In a case autopsy the answers follow case procedure 2 in `cases/README.md`. The answer to question 3 cites its source and the place in it. Every count and time in questions 1, 10 and 31 names its report. An answer of "unknown" or "not found" ends with what was searched. Question 36 also asks for the strongest account that disagrees, stated in its own section.
 - An unanswered question is recorded as "unknown". Unknowns lower the confidence stated in step 7.
