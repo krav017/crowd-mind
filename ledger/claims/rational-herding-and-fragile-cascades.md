@@ -5,10 +5,11 @@ claim: Rational people can herd on thin information, and the resulting cascades 
 grade: contested
 supporting: [bikhchandani-1992-informational-cascades, banerjee-1992-herd-behavior, anderson-1997-cascades-laboratory, hung-2001-cascades-replication, goeree-2007-self-correcting-cascades]
 opposing: [weizsacker-2010-follow-others, kubler-2004-limited-depth-reasoning, ziegelmeyer-2010-fragility-cascades, goeree-2007-self-correcting-cascades, drehmann-2005-herding-contrarian-internet]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed sentence and one list entry. Drehmann sentence against the drehmann-2005 note (Method; Key findings): internet experiment, more than 6,400 subjects, a flexible market price prevented herding, contrarian behaviour distorted prices, abstract only: match. Lists: 9 distinct slugs exist, all verified true (hung-2001 reads draft pending the g-k signatures; goeree-2007 sits on both lists). drehmann-2005 as opposing is fair: with a flexible price the herding half did not appear. The skeptic left open whether cipriani-2005 should join it in the list; not required, the body links it. Units: supporting 5, opposing 4. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Herding in the lab is replicated, but a 13-experiment meta-dataset shows subjects under-follow, and the fragility half has direct evidence on both sides (Goeree 2007 for, Ziegelmeyer 2010 against)."}

@@ -5,10 +5,11 @@ claim: A committed minority near a quarter of a group can flip an established co
 grade: contested
 supporting: [centola-2018-tipping-points, xie-2011-committed-minorities, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping]
 opposing: [iacopini-2022-critical-mass-groups, andreoni-2021-social-tipping]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages, all on independence. Frontmatter of centola-2018 read: independence_group centola-lab and shares_authors_with naming ashery-2025, iacopini-2022, passaro-2026 and lucchini-2022; ashery-2025 and iacopini-2022 carry baronchelli-naming-game; ye-2021 and mlakar-2026 carry groningen-social-diffusion; xie-2011 and andreoni-2021 carry no group. So the sentence that the 2018 note and the Ashery note form one unit through the link is right. Count re-run with the validator functions over this claim today: supporting 4 notes in 3 units, opposing 2 notes in 2 units, 4 units over the 6 notes, as the new paragraph says. No evidence sentence changed. Lists: 6 slugs exist, all verified true. Grade contested follows: no supporting note is a replication, meta-analysis or large preregistered study. History rows through 2026-12-14 present; no change in phase 8. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "One lab has shown the roughly 25% result with human subjects. No independent human replication was found. Models give thresholds from very small to about 10%, and an independent payoff experiment finds harmful norms often persist."}

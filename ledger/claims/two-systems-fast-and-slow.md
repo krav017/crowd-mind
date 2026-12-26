@@ -5,10 +5,11 @@ claim: "The mind runs on two systems: a fast, automatic one that produces errors
 grade: contested
 supporting: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow]
 opposing: [melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "New claim, full check from scratch; every sentence read against its note. kahneman-2011 note: a book, not opened, with the caution that many treat the two-system split as a metaphor: match. evans-2013 note: theoretical review with no new data, default-interventionist model, two defining features (working memory and hypothetical thinking), long lists of paired traits dropped, support from cognitive science claimed with no study or number in the abstract: match. melnikoff-2018 note: opinion article with no new data, four features as separate dimensions that do not align, the two-type split never tested directly, four published comments listed on PubMed and not opened: match. bouwmeester-2017 note: 21 preregistered replications, -0.37 percentage points against 8.6 on the original data, 65.9% under time pressure missed the limit, 10.37 points among compliers read as selection, one manipulation in one game; the 2016 meta-analysis by the original author (67 studies, 17.3% more pure cooperation) is recorded there, predates the report and has no note: match. Absence line (nothing in the library tests the slim two-type version directly) re-checked by grep for dual-process, System 1, two systems, time pressure, cognitive load and working memory load: no further test found. Lists: 4 slugs exist, all verified true. Listing the book as supporting is fair as the popular statement, and the body says it is not evidence. Units: supporting 2 with no strong type, opposing 2 with one large preregistered study. Grade contested follows: not solid because no supporting source is a test, not dead because the critique is argument and one prediction failed. One history row, 2026-12-20, with its reason. The tests under What would change the grade are real and checkable. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-20, grade: contested, reason: "first grading, phase 8 ledger gap W3: support is a theory review and a popular book, neither an empirical test; a theoretical critique rejects the trait-bundle form; one large preregistered replication found no causal effect for one derived prediction; the slim two-type version has no direct test for or against it in the library"}
 skeptic_fix_p8:

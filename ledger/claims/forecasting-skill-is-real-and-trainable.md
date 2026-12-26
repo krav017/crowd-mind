@@ -5,10 +5,11 @@ claim: Some people forecast world events with consistent, trainable accuracy
 grade: contested
 supporting: [tetlock-2015-superforecasting, mellers-2014-forecasting-tournament, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts]
 opposing: [hauenstein-2024-teams-training]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; the body is unchanged. The phase 8 edit is in the frontmatter record ledger_edit_r7: the stored old wording of the Chang sentence and its why line, which carried a run copied from the Chang abstract, now hold pointers. Nothing new is stated, so nothing new needed a source. Body Chang sentence re-read against the chang-2016 note, Key findings (Brier accuracy better by 6 to 11% against control, four years): match. Lists: 7 slugs exist, all verified true (katsagounos-2021 reads draft pending the g-k signatures). Units: supporting 3, opposing 1. Grade contested unchanged; history rows for solid and contested on 2026-12-13 present. wording_check offline cross: one 7-token run left in the same record, in an opened line (the figure and the words that follow it in the Chang abstract). Fixed in place: that line reworded, same figure and meaning. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The trainable half rests on one project. A 2024 reanalysis of that project's own data found the training and teaming effects reduced, removed or reversed, and no reply was found. The one outside replication calls its training result preliminary and its abstract shows no accuracy scores."}
@@ -30,7 +31,7 @@ ledger_edit_r7:
   trigger: 'Librarian request on countersigning katsagounos-2021 (second_key_r7), and coordinator request on a copied run with the Chang abstract.'
   opened:
   - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7333631 (200, 120,192 bytes): section 4.3 re-read. Fig. 4 text: the sAvg_mean median is slightly lower, so better, for group B (-0.437 against -0.252), the authors call it preliminary evidence, and no test is attached. Fig. 5: stochastic-dominance tests. End of section 4.3, the last subsection of section 4: RQ2 evidence sufficient only for the whole distribution.'
-  - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): Chang 2016 abstract rebuilt; 6 to 11% over the control condition, Brier scores.'
+  - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): Chang 2016 abstract rebuilt; Brier scores, with a gain of 6 to 11% against the control arm.'
   changes:
   - location: skeptic_fix_r7.grade_effect
     old: whose only positive result is distribution-level, unregistered, on 195 completers

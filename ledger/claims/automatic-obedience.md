@@ -5,10 +5,11 @@ claim: People obey authority automatically
 grade: contested
 supporting: [milgram-1974-obedience, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015]
 opposing: [haslam-2012-contesting-conformity, haslam-2014-nothing-by-mere-authority, reicher-2012-working-toward-experimenter, packer-2008-systematic-disobedience, perry-2019-credibility-incredulity, haslam-2014-meta-milgram]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages and one list entry. Hollander sentences against the hollander-2017 note (Method; Key findings): 91 archived recordings of interviews held right after the sessions, obedient participants mostly did not explain themselves by identification with science, many treated the situation as harmless and trusted the experimenter, accounts varied, abstract only: match. Synthesis paragraph against the haslam-2014-meta-milgram note (Method; Key findings; Replication and critique): 21 of 23 conditions, N = 740, 43.6% to the maximum, eight predictors with no direction or size in the abstract, first author Nick Haslam, shares Gina Perry with perry-2019, reuses one laboratory's records: match. Dead test: the second bullet is met by the note and the first is not; reading it as both needed is consistent with the body. Lists: 9 slugs exist, all verified true (haslam-2012 reads draft pending the g-k signatures). Units: supporting 3, opposing 5. Grade contested follows. Not carried, and not wrong: the note also records a 2018 reply by Haslam and Reicher to the Hollander paper; see work/countersign-ledger-fails.md, last section. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 review:

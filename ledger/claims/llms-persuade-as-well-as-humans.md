@@ -5,10 +5,11 @@ claim: Large language models persuade at least as well as humans
 grade: contested
 supporting: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2026-ai-out-persuades-experts, chen-2026-persuasion-risks-framework]
 opposing: [holbling-2025-llm-persuasion-meta-analysis, liu-2025-llm-incentivized-humans, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-scaling-diminishing-returns, chen-2026-persuasion-risks-framework]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read as a word diff; the changes are confined to the independence paragraph. Count re-run today with the validator functions over this claim: supporting 7 notes in 5 units, opposing 5 notes in 4 units, as the paragraph now says, with the Salvi, Liu and expert-preprint notes in one joined unit. The named members of each unit agree with the author overlaps the paragraph already listed (Salvi on the Salvi and Liu papers; Hewitt and Tappin on the Liu preprint and the expert preprint; Tappin on the scaling paper). Every opposing unit also sits on the supporting side, so five units across both lists is right. No evidence sentence, number or list changed. Lists: 8 distinct slugs exist, all verified true (hackenburg-2026 reads draft pending the g-k signatures). Grade contested is the lower grade: the count for solid can be met on paper and the four reasons for holding it lower do not rest on the count. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix:

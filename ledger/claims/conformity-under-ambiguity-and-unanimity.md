@@ -5,10 +5,11 @@ claim: People conform under ambiguity and under unanimous pressure
 grade: contested
 supporting: [asch-1956-minority-of-one, bond-1996-culture-conformity, franzen-2023-asch-replication, sherif-1936-social-norms]
 opposing: [perrin-1981-asch-child-of-time, lalancette-1990-asch-fails-again, friend-1990-asch-misinterpretation, mori-2010-asch-without-confederates]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages. Abrams sentences against the abrams-1990-self-categorization-influence note (Method; Key findings; Replication and critique): autokinetic task, confederates shaped the emerging norm less as their out-group status grew more salient, abstract only with no sample or effect sizes, self-categorization group testing its own theory, no direct replication located: match. The file is right to call it a moderation test and not a replication of the convergence result. Absence line re-checked by library grep for autokinetic: sherif-1936 and the Abrams note only. The paper has two notes (abrams-1990-knowing-what-to-think is being merged into this one); the body links one of them and counts the paper once, in neither list. Lists: 8 slugs exist, all verified true. Units: supporting 4, opposing 4. Grade contested follows: the ambiguity half has no verified replication and the unanimity half has opposing replications. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The bare Asch effect is replicated, but the two conditions the claim names are not: the ambiguity half rests on a Sherif note built from a secondary description, and unanimity made almost no difference in Mori 2010. Two failed replications exist. Independence is the modal response."}

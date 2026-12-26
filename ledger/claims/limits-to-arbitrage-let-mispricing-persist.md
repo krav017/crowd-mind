@@ -5,10 +5,11 @@ claim: Noise-trader risk and limits to arbitrage let mispricing persist
 grade: contested
 supporting: [delong-1990-noise-trader-risk, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, mitchell-2002-limited-arbitrage, dejong-2009-dual-listed-arbitrage, lamont-2003-carve-outs, brunnermeier-2004-hedge-funds-bubble]
 opposing: [battalio-2006-options-bubble, hou-2020-replicating-anomalies]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages and one list entry. Froot sentences against the froot-1999 note, Replication and critique: the 2009 dual-listed paper extends the twin-share evidence to 12 companies with a different team and does not rerun the test, so it is not a formal replication: match. Hou sentences against the hou-2020 note (Key findings; Replication and critique): 452 anomalies, 65% fail at 1.96, 82% at 2.78, abstract only, down-weighting microcaps removes the hardest-to-arbitrage stocks so the result fits two readings: match, and the same figures as the twin in anomaly-returns-persist-where-arbitrage-is-costly. Up test: the replication route is correctly marked not met. Lists: 9 slugs exist, all verified true. hou-2020 as opposing is fair. Units: supporting 7, opposing 2; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "No supporting source is a replication, meta-analysis or large preregistered study, and none was found. The evidence is three independent sets of case studies plus theory. The rule for solid is not met."}

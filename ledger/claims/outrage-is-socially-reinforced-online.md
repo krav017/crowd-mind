@@ -5,10 +5,11 @@ claim: Likes and shares teach users to express more moral outrage over time
 grade: contested
 supporting: [brady-2021-social-learning-outrage, lindstrom-2021-reward-learning-social-media]
 opposing: [brady-2023-overperception-outrage]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed sentence. Old: no strong opposing study exists. New: no strong opposing study was found in that search (OpenAlex, 2026-12-13). The new sentence claims less and names its search; nothing else changed. Lists: 3 slugs exist, all verified true. Units: supporting 2, opposing 1; neither supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows from missing independent confirmation. Unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

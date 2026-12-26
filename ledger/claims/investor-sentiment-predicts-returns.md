@@ -5,10 +5,11 @@ claim: High investor sentiment predicts low subsequent returns for hard-to-value
 grade: contested
 supporting: [baker-2006-investor-sentiment, baker-2007-investor-sentiment-stock-market, baker-2012-global-local-sentiment, stambaugh-2012-short-of-it, huang-2015-sentiment-aligned, gric-2023-sentiment-meta-analysis, leong-2025-sentiment-replication]
 opposing: [sibley-2016-information-content-sentiment]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed passages and one list entry. Leong paragraph against the leong-2025 note (Method; Key findings; Replication and critique): replication by a team with no author of the 2006 study, effect significant in 1963 to 2002 and in 2002 to 2023, forecasting strength of sentiment measures can shift or reverse, effect disappears in China when its preconditions fail, abstract only with no coefficients, does not answer the business-cycle reading in sibley-2016: all match. Re-read line (first half of the up test met, second half not): the library notes that pair sentiment with the business cycle or risk were grepped today (baker-2006, huang-2015, kumar-2006, lee-1991, sibley-2016, leong-2025, black-1986) and none holds a test that separates mood from the cycle for hard-to-value stocks. Lists: 8 slugs exist, all verified true (gric-2023 reads draft pending the g-k signatures). leong-2025 as supporting is fair; its limits are in the body. Units: supporting 6, opposing 1. Grade contested is the lower grade and stands on the unanswered risk reading. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

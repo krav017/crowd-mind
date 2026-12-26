@@ -5,10 +5,11 @@ claim: Anonymity in a crowd makes people antisocial
 grade: contested
 supporting: [zimbardo-1969-human-choice, diener-1976-halloween-deindividuation, chu-2026-anonymity-cyber-aggression]
 opposing: [postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, johnson-1979-valence-of-cues, reicher-1995-side-model, spears-2016-deindividuation]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed passages and one list entry. Chu bullet against the chu-2026 note (Method; Key findings; Replication and critique): meta-analysis, 80 studies, 57,725 participants, r = .463 with interval .342 to .568, authors read it as support for deindividuation theory, online only, correlations cannot separate cause from selection, abstract silent on manipulated anonymity and on group norms: all match. Last line of the grade section against the same note: written from the abstract, full text unread: match. Lists: 8 slugs exist, all verified true (huang-2016 reads draft pending the g-k signatures). chu-2026 as supporting is fair and its limits are in the body. Units: supporting 3, opposing 4. Grade contested follows; history rows for dead and contested on 2026-12-13 present; no change in phase 8. wording_check offline cross: one 7-token run shared with the spears-2016 full text in the Postmes bullet, a sentence that predates phase 8. Fixed in place: the phrase on anonymity and group immersion reworded, same meaning, checked against the postmes-1998 note. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Real evidence on both sides. The refutation rests on one meta-analysis by proponents of the rival model plus an online conformity meta-analysis. A 2026 meta-analysis found by the skeptic, not yet in the library, links anonymity to online aggression."}
@@ -34,7 +35,7 @@ As a general law the claim fails. As a conditional effect it has support. That i
 
 Against the general law:
 
-- [[postmes-1998-deindividuation]] pooled 60 studies. It found little support for the idea that anonymity and group immersion produce norm-breaking. People followed the norm of the situation more closely.
+- [[postmes-1998-deindividuation]] pooled 60 studies. It found little support for the view that being anonymous and immersed in a group produces norm-breaking. People followed the norm of the situation more closely.
 - [[huang-2016-anonymity-conformity-meta]], by other authors, pooled 13 articles on online groups. Anonymity went with more conformity to group norms. The weighted mean effect was 0.16. For visual anonymity it was 0.33.
 - [[johnson-1979-valence-of-cues]] found no main effect of anonymity on shocks. The costume cue set the direction.
 - [[zimbardo-1969-human-choice]] contains its own counter-example. Hooded soldiers gave shorter shocks.

@@ -5,10 +5,11 @@ claim: Stocks bought in retail attention herds earn poor subsequent returns
 grade: contested
 supporting: [barber-2022-attention-induced-trading, barber-2009-retail-trades-move-markets, barber-2024-resolving-paradox, da-2011-in-search-of-attention]
 opposing: [welch-2022-robinhood-crowd, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; three changed passages. Ardia sentences against the ardia-2025 note (Method; Key findings; Replication and critique): rerun of the 2010 to 2015 analysis on 2016 to 2021, signal much weaker, past imbalance no longer predicts weekly returns of large-cap stocks, the long-short sort no longer earns a return, the two signing methods disagree in the later years and the quote-midpoint method backs the original results more strongly, little change for 2010 to 2015, most of the gap traced to wider bid-ask spreads, arXiv and published abstracts only with no effect sizes: all match. The closing reading (the counter-evidence depends on period and signing rule) follows from those bullets. Barber 2009 and Da 2011 rewordings against their notes: 4.4 percentage points over the following year; Google search volume, 2004 to 2008, Russell 3000 stocks, 2-week rise and reversal within the year: same meaning as before. Lists: 7 slugs exist, all verified true (kelley-2013 reads draft pending the g-k signatures). ardia-2025 in neither list is fair. Units: supporting 3, opposing 3. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Three of four supporting studies come from one team, no replication, meta-analysis or preregistered study exists, and three studies of retail order flow find positive short-horizon returns. The sign depends on horizon and on how concentrated the buying is."}

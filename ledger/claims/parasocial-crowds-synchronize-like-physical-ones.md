@@ -5,10 +5,11 @@ claim: "Parasocial online crowds synchronize emotion and action like physical cr
 grade: hypothesis
 supporting: [garcia-2019-collective-emotions-paris, kramer-2014-facebook-emotional-contagion, ferrara-2015-measuring-emotional-contagion]
 opposing: [wolf-2025-online-experience-sharing, goldenberg-2020-digital-emotion-contagion, kross-2019-counting-emotion-words]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one added sentence and one list entry. Kross sentence against the kross-2019 note, Key findings: emotion words in Facebook posts did not track how their writers said they felt, abstract only: match, and the same reading as the twin in emotional-contagion-through-feeds. Lists: 6 slugs exist, all verified true (kramer-2014, goldenberg-2020 and kross-2019 read draft pending the g-k signatures). kross-2019 as opposing is fair: it weakens the word-count measure. Units: supporting 3, opposing 3. Grade hypothesis unchanged since 2026-12-13 and still fits: no study compares online and physical crowds. wording_check offline cross: one 7-token run shared with the garcia-2019 abstract (the sample count and the words after it), in a sentence that predates phase 8. Fixed in place: the Garcia sentence reworded, same count, platform and event, checked against the garcia-2019 note. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
 skeptic_fix_p8:
@@ -29,7 +30,7 @@ skeptic_fix_p8:
 ## Why this grade
 The claim has two parts. Part one: online publics show shared emotion. Part two: that sharing matches a physical crowd in strength and in joint action. Only part one has evidence.
 
-For part one, [[garcia-2019-collective-emotions-paris]] tracked 62,114 Twitter users after the Paris attacks of November 2015. A shared negative response appeared, and solidarity words stayed higher for months. [[kramer-2014-facebook-emotional-contagion]] changed Facebook feeds at random, and users' own wording shifted the same way. [[ferrara-2015-measuring-emotional-contagion]] found the same direction on Twitter without an experiment. Its shifts were small: emotional posts followed exposure to about 4.3% to 4.5% more same-tone content than baseline.
+For part one, [[garcia-2019-collective-emotions-paris]] tracked the tweets of 62,114 users in the period that followed the November 2015 attacks in Paris. A shared negative response appeared, and solidarity words stayed higher for months. [[kramer-2014-facebook-emotional-contagion]] changed Facebook feeds at random, and users' own wording shifted the same way. [[ferrara-2015-measuring-emotional-contagion]] found the same direction on Twitter without an experiment. Its shifts were small: emotional posts followed exposure to about 4.3% to 4.5% more same-tone content than baseline.
 
 All three measure words in posts. None measures felt emotion, real-time synchrony or joint action. The one direct test of that measure in the library found that emotion words in Facebook posts did not track how their writers said they felt ([[kross-2019-counting-emotion-words]], Key findings; abstract only). None has a physical comparison group. The review [[goldenberg-2020-digital-emotion-contagion]] says shared events and homophily can produce the same pattern, so even part one is not settled.
 

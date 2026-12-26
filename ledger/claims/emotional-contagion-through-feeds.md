@@ -5,10 +5,11 @@ claim: "Emotions spread from person to person through social media feeds"
 grade: contested
 supporting: [kramer-2014-facebook-emotional-contagion, coviello-2014-detecting-emotional-contagion, ferrara-2015-measuring-emotional-contagion, rosenbusch-2019-emotion-transfer-youtube]
 opposing: [panger-2015-reassessing-facebook-experiment, goldenberg-2020-digital-emotion-contagion, kross-2019-counting-emotion-words]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed passages and one list entry. Kross sentences against the kross-2019 note (Method; Key findings): 4 experience-sampling studies of young adults, self-reported feelings did not predict emotion words in Facebook posts and the words did not predict feelings, judges' ratings did predict feelings, abstract only: match. That it is the one direct test of the measure in the library: library grep for LIWC and emotion words gives six notes and only this one tests the measure. Effect-size paragraph against the kramer-2014 note, Key findings: the abstract reports no effect size and the note holds none: match. The case facebook-emotional-contagion-2014 does carry d figures with paragraph locators, and the card digital-emotion-contagion calls the shift small (both grepped today); the claim repeats no figure. Lists: 7 slugs exist, all verified true (kramer-2014, goldenberg-2020 and kross-2019 read draft pending the g-k signatures). kross-2019 as opposing is fair: it tests the measure all four supporting studies use. Units: supporting 3, opposing 3. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

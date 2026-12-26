@@ -5,10 +5,11 @@ claim: Crowd averages are accurate only when individual errors are independent; 
 grade: contested
 supporting: [galton-1907-vox-populi, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, simoiu-2019-wisdom-at-scale, becker-2021-crowd-classification]
 opposing: [becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, farrell-2011-social-influence-letter, becker-2021-crowd-classification]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; four changed passages and two list entries. Simoiu paragraph against the simoiu-2019 note (Method; Key findings): 1,000 questions, 50 domains, about 510,000 answers, 1,707 people, four arms, control crowd rank 66 numerical and 60 categorical (Table 3), consensus below control in all four cells and significantly in three, no rebound under consensus, the two other displays not significantly different, absolute error 0.19 against 0.22 not reconciled by the paper, conference paper, no preregistration stated: all match. Becker 2021 sentences against the becker-2021 note: preregistered vote-only experiment, 60 trials of 20, wrong-start groups lost 6.3 points and right-start groups gained 9.3 (preprint pp. 15-16), the mean-against-vote point rests on a reanalysis of three data sets with thresholds set after the fact, same lab as the 2017 paper: match. The count sentence (three teams for the harm side, one of them for a single display) follows from the Lorenz, Frey and Simoiu paragraphs. Lists: 9 slugs exist, all verified true (galton-1907 reads draft pending the g-k signatures). becker-2021 on both lists is fair: wrong starts got worse and right starts got better. Units: supporting 5, opposing 4; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The word 'only' is contradicted by three independent experimental teams that found social influence improved crowd accuracy. The second half is supported under sequential or centralised influence. Lorenz 2011 has no replication."}

@@ -5,10 +5,11 @@ claim: Hidden private preferences make regimes look stable until a sudden cascad
 grade: contested
 supporting: [kuran-1995-private-truths, kuran-1991-now-out-of-never, lohmann-1994-informational-cascades, jiang-2016-lying-or-believing, granovetter-1978-threshold]
 opposing: [blair-2020-sensitivity-bias, frye-2017-putin-popularity, shen-2021-self-censorship]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one added passage. Pfaff sentences against the pfaff-2003 note (Method; Key findings): migration and protest across East German counties in 1989 and 1990, inverted U (protest rises with emigration up to a point and falls beyond it), abstract only with no coefficients or turning points, counties and not people: match. Calling it a second rival beside the Lohmann account is a fair reading of the note. Lists: 8 slugs exist, all verified true (kuran-1995 and granovetter-1978 read draft pending the g-k signatures). pfaff-2003 in neither list is fair: it measures no hidden preferences. Units: supporting 4, opposing 3; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

@@ -5,10 +5,11 @@ claim: People often misjudge what their peers privately think, and correcting th
 grade: contested
 supporting: [prentice-1993-pluralistic-ignorance, sparkman-2022-false-social-reality, andre-2024-climate-action-support, bursztyn-2022-misperceptions-about-others, bursztyn-2020-misperceived-norms, schroeder-1998-exposing-pluralistic-ignorance]
 opposing: [foxcroft-2015-social-norms-alcohol, bursztyn-2022-misperceptions-about-others]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one reworded sentence. The old wording is in git history at ebc3b01 and is not repeated here, since it carried the copied run. New: a follow-up some months on found their wives had more often applied for, and been interviewed for, work outside the home. Same timing, same two outcomes and same direction as the old sentence, and it matches the bursztyn-2020 note (Method; Key findings: months later, wives more likely to have applied for work outside the home and to have interviewed for it). No number, list or grade changed. Lists: 7 distinct slugs exist, all verified true (bursztyn-2022 sits on both lists). Units: supporting 4, opposing 2. Grade contested unchanged since 2026-12-13; no history row owed. wording_check offline cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

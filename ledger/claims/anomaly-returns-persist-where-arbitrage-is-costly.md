@@ -5,10 +5,11 @@ claim: Published stock-return anomalies do not vanish once known; they shrink af
 grade: contested
 supporting: [mclean-2016-academic-research-predictability, jacobs-2020-anomalies-across-globe, muravyev-2025-anomalies-short-sale-costs, pontiff-1996-costly-arbitrage, chu-2020-causal-limits-arbitrage]
 opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble, hou-2020-replicating-anomalies]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed sentences and one list entry. Hou sentence against the hou-2020 note (Method; Key findings; Replication and critique): 452 anomalies, microcaps down-weighted, 65% fail at 1.96, 96% in trading frictions, 82% fail at 2.78, abstract only, two readings of the failures, two later papers without notes that find most anomalies replicate: all match. McLean rewording (2026-12-26) against the mclean-2016 note, Key findings: 97 predictors, 58% lower after publication, higher where the predictor portfolio sits in illiquid stocks with high idiosyncratic risk; the new sentence means what the old one meant and adds no period. Lists: 8 slugs exist, all verified true (heath-2023 reads draft pending the g-k signatures). hou-2020 as opposing is fair: it disputes how many anomalies are real. Units: supporting 4, opposing 3. Grade contested is the lower grade and stands; history rows present for solid and contested on 2026-12-13. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from limits-to-arbitrage-let-mispricing-persist: a 97-predictor out-of-sample re-test, an independent 39-market repeat that its authors call a meta-analysis, and a third team's 162-anomaly borrow-fee study agree; no failed replication of the narrow statement was found"}
   - {date: 2026-12-13, grade: contested, reason: "Second-key review. The sentence is wider than its sources. Persistence outside the United States rests on one study, which reports no reliable decline and gives no return figures. The 2025 fee study finds nothing left once borrow fees are paid, so 'do not vanish' holds only before costs. The costly-stock pattern has two independent primary findings and no repeat of either."}

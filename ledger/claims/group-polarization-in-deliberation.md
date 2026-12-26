@@ -5,10 +5,11 @@ claim: Like-minded groups move to more extreme positions after discussion
 grade: contested
 supporting: [sunstein-2009-going-to-extremes, schkade-2010-deliberation-extremism, isenberg-1986-group-polarization-meta, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms]
 opposing: [gronlund-2015-enclave-deliberation, fishkin-2021-america-one-room, luskin-2002-considered-opinions]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; five changed passages and two list entries. Strandberg sentences against the strandberg-2017 note (Key findings; Replication and critique): like-minded groups polarized under free discussion and did not under deliberative norms, no sample or effect size in the abstract, shares authors with gronlund-2015 and counts with it as one group, independent of schkade-2010: match. Hobolt sentence against the hobolt-2023 note: preregistered, 724 partisans in England, same-party against mixed discussion: match (the note adds that 658 of the 724 took part in discussions). The re-read sentence that the count for solid is now met for free discussion (three experiments from three teams, one large and preregistered) follows from the types: schkade-2010, strandberg-2017, hobolt-2023. Lists: 8 slugs exist, all verified true (gronlund-2015 reads draft pending the g-k signatures). Adding hobolt-2023 and strandberg-2017 to supporting is fair. Units: supporting 5, opposing 2. Grade contested is the lower grade and is justified: the sentence carries no condition and the deliberative-norms results run against it. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "the only meta-analysis could not be read past a cut-off abstract and the founding review has no readable abstract, so verified support is one experiment from one team, with an independent experiment against"}

@@ -5,10 +5,11 @@ claim: "Collective attention waves have a shorter half-life than a decade ago"
 grade: hypothesis
 supporting: [lorenz-spreen-2019-accelerating-attention]
 opposing: [candia-2019-decay-collective-memory]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one reworded sentence. The old wording is in git history at ebc3b01 and is not repeated here, since it carried the copied run. New: the mean time a hashtag spent in the hourly top 50 fell from 17.5 hours in 2013 to 11.9 hours in 2016. Same two figures, years and direction as the old sentence, and it matches the lorenz-spreen-2019 note, Key findings. No list or grade changed. Lists: 2 slugs exist, both verified true. Grade hypothesis unchanged since 2026-12-13: one direct study, no independent repeat. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

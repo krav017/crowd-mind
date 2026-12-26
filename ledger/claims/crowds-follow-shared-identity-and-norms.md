@@ -5,10 +5,11 @@ claim: Crowds act on shared identity and group norms, not mindlessness
 grade: contested
 supporting: [reicher-1984-st-pauls, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, adang-2015-project-x-haren]
 opposing: [adang-2015-project-x-haren, tiratelli-2021-riot-patterns]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed passage at the end of the follow-up paragraph. Against the paez-2015 note (Method; Key findings): four studies of folkloric marches and protest demonstrations, two correlational, one semi-longitudinal, one experimental, participation went with stronger collective identity and identity fusion, abstract only with no sample sizes, self-report: match. Against the pizarro-2022 note (Method; Key findings): 50 studies, r = 0.52 for group identity in demonstrations; author field shows Paez, Rime, Basabe, Zumeta and Wlodarczyk on both papers, so calling it the same group is right. The narrowed absence line (no field study from outside the network that measures shared identity at an event and tests whether it guides conduct) is scoped to the library and carries its search; no note read here contradicts it. Lists: 6 distinct slugs exist, all verified true (adang-2015 sits on both lists). paez-2015 and pizarro-2022 in neither list is fair. Units: supporting 5, opposing 2. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "The negative half (not mindless) has independent support. The positive half (shared identity is the guide) rests on one research network, with no independent replication, meta-analysis or preregistered test, and the one independent large-N study reports limits to identity."}

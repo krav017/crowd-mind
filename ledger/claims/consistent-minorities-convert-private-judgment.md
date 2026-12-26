@@ -5,10 +5,11 @@ claim: A consistent minority changes what people privately think more than what 
 grade: contested
 supporting: [wood-1994-minority-influence-meta-analysis, moscovici-1969-consistent-minority]
 opposing: [martin-2003-source-status-processing]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "New claim, full check from scratch; every sentence read against its note. wood-1994 note: 97 experiments, largest impact on private and indirect measures, weaker on direct private and on public measures, consistency raises influence, authors explain weak direct effects by avoidance of a deviant source, no pooled sizes in the abstract, no bias test reported: match. moscovici-1969 note: groups of six, two confederates, blue slides called green, more green answers than control when consistent, minimal impact when inconsistent, discrimination test read as a perceptual shift, no sample size, 1995 Martin report on the afterimage studies with shifts after both sources: match. moscovici-1980 note: theory chapter read second-hand, predictions only: match. martin-2003 note: experiment 1 and experiment 2 as described, one lab, no preregistration, typed critique: match. mlakar-2026 note: 37 of 56 against 28 of 56, total effect whose interval touches zero, public choices: match. Lists: 3 slugs exist, all verified true; the 1969 study is listed as support for the consistency lever and the body says it reports no private-against-public contrast. Units: supporting 2 with one meta-analysis, so the count for solid is met on paper; contested is the lower grade and is justified because only one source tests the contrast. One history row, 2026-12-20, with its reason. The tests under What would change the grade are real and checkable (bias-corrected pooling, preregistered multi-lab replication, full-text reading of the 1994 paper). wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-20, grade: contested, reason: "first grading, phase 8 ledger gap W3: one meta-analysis reports the private-over-public pattern, and only for indirect measures; the second source is the founding study of the tradition that the meta-analysis pools and reports no private-against-public contrast; the two-process mechanism is disputed; no later pooling, replication or preregistered test is in the library"}
 skeptic_fix_p8:

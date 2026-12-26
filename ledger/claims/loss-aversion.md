@@ -5,10 +5,11 @@ claim: Losses weigh more than equal gains
 grade: contested
 supporting: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, mrkva-2020-moderating-loss-aversion, walasek-2024-loss-aversion-meta]
 opposing: [gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; the grade section is rewritten and one list entry added. Walasek sentence against the walasek-2024 note, Key findings: 1.31, interval 1.10 to 1.53, refit of the few usable sets of mixed-gamble choices: match. 2025 re-analysis against the same note, Replication and critique: Yechiam and Zeif, doi 10.1016/j.joep.2025.102801, Brown dataset, 84 papers, 163 estimates, n = 149,218, strong loss aversion where losses were smaller than gains or items were ordered, near 1.07 and not significantly above 1 where sizes were equal and unordered, same lab as the Yechiam and Zeif notes: match; it has no note and sits in no list. Zeif sentences against the zeif-2022 note: first re-ran the Mrkva tasks and got the original result, then five balanced studies, n = 2,001, none at small amounts, 1.16 at 40 dollars, 1.54 at 100, reply by Bleichrodt and L'Haridon with 1.25 to 1.45: match. Brown and Mrkva figures unchanged from before. Lists: 7 slugs exist, all verified true (kahneman-1979 and gal-2018 read draft pending the g-k signatures). walasek-2024 as supporting is fair: its interval sits above 1. Units: supporting 4 with two meta-analyses, opposing 2. Grade: solid to contested on 2026-12-20; the history row is there with its reason and the changelog carries the same row. The count for solid is met; contested is the lower grade and is justified by pooled and experimental evidence against the direction for balanced items. The tests back up to solid and down to dead are checkable. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-20, grade: contested, reason: 'Re-check asked for by the card loss-aversion-model, which has been contested since 2026-12-13. The 2025 re-analysis of the Brown dataset, abstract re-opened at RePEc, puts the coefficient near 1.07, not reliably above 1, for equal-sized, unordered items across 84 papers, and zeif-2022 found none for small amounts in five balanced studies (1.16 at 40 dollars, 1.54 at 100). The count rule for solid is still met, but there is real pooled evidence on both sides of the direction, and the lower grade stands until new sources are added.'}

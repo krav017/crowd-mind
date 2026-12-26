@@ -5,10 +5,11 @@ claim: Foreign troll farms and bot networks measurably shifted voters' opinions
 grade: contested
 supporting: [ruck-2019-ira-twitter-polls]
 opposing: [eady-2023-ira-exposure-2016, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
+reviewer_agent: librarian
 last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one rewritten passage on the Dutta study and one trimmed frontmatter line. Against the dutta-2021 note (Method; Key findings; Replication and critique): users whom IRA accounts had retweeted, replied to and mentioned; 1,839 with under 5,000 followers and 3,056 with 5,000 or more as Table 1 prints them (p. 90:8); six outcomes, all about posting, none on attitude or vote (p. 90:9); tweets and candidate tags rose in all four groups from the six months before first contact to the six months after; overall sentiment moved by 0.008 at most on a scale from -1 to 1; the change is tested inside the contacted groups only; baseline of 8,023 users with no contact date, compared on monthly levels over January 2009 to December 2016 and 2014 to 2016; nothing randomized; the authors do not claim cause and effect (p. 90:21): all match. The absence line (no individual-level study in the library reports a shift in attitudes or vote) agrees with the eady-2023, bail-2020 and dutta-2021 notes. Lists: 4 slugs exist, all verified true (gonzalez-bailon-2021 reads draft pending the g-k signatures). dutta-2021 in neither list is fair: it measures neither opinion nor vote. Units: supporting 1, opposing 3. Grade contested unchanged since 2026-12-13; no history row owed. wording_check offline cross: one 8-token run shared with the eady-2023 abstract in the Eady bullet (the two percentages and the words between them), which predates phase 8. Fixed in place: reworded, same 1% and 70%, checked against the eady-2023 note. Re-run after the fix: 0 prose hits.", verdict: minor}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_r7:
@@ -121,7 +122,7 @@ skeptic_fix_p8:
 The seed grade stands, but it sits at the bottom of contested. The best direct tests found no shift in attitudes or vote. The only positive evidence on opinion is one aggregate correlation.
 
 Against the claim:
-- [[eady-2023-ira-exposure-2016]] linked survey panels to respondents' own Twitter feeds in 2016. Exposure to Russian accounts was concentrated: 1% of users accounted for 70% of exposures, mostly strong Republicans. Domestic media and politicians swamped it. No meaningful link to change in attitudes, polarization or vote.
+- [[eady-2023-ira-exposure-2016]] linked survey panels to respondents' own Twitter feeds in 2016. Exposure to Russian accounts was concentrated: a single 1% of users took 70% of the exposures, and they were mostly strong Republicans. Domestic media and politicians swamped it. No meaningful link to change in attitudes, polarization or vote.
 - [[bail-2020-ira-twitter-attitudes]] followed 1,239 partisan Twitter users in late 2017. Interaction with troll accounts did not substantially change any of 6 measures of political attitudes and behaviour over one month.
 - [[gonzalez-bailon-2021-bots-less-central]] found bots less visible than verified accounts in two protest events. This bounds reach, not persuasion.
 

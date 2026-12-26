@@ -5,10 +5,11 @@ claim: Tic-like behaviours spread through social media as a new form of mass soc
 grade: contested
 supporting: [mueller-vahl-2022-social-media-illness, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, martino-2022-functional-tic-registry]
 opposing: [conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hartung-2025-msmi-tic-followup]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; four changed passages and one list entry. Arbuckle sentences against the arbuckle-2022 note (Method; Key findings; Replication and critique): independent of the Hannover and Calgary groups, published functional cases set beside 89 children with Provisional Tic Disorder seen a median of 3.6 months after the first tic, obscene words or gestures in 1 of the 89 against over half of reported functional cases, functional side drawn from published reports that favour striking cases, no measure of viewing: match. Hartung bullet against the hartung-2025 note (Method; Key findings; Replication and critique): 30 patients from the Hannover clinic, mean 26.3 months, 19 improved and 7 in full remission, change in daily social media time made no difference, no control group, same clinic as the Hannover paper: match. Absence line now scoped to the lists; the 11 library notes on tics were grepped today and none adds a comparison group on exposure. Lists: 7 slugs exist, all verified true. hartung-2025 as opposing is fair. Units: supporting 4, opposing 3; no listed note is a replication, meta-analysis or large preregistered study. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:

@@ -5,10 +5,11 @@ claim: Weak ties deliver more novel information and job opportunities than stron
 grade: contested
 supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion]
 opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review, park-2018-long-range-ties]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one removed sentence, two changed sentences and one list entry. Park sentences against the park-2018 note (Method; Key findings; Replication and critique): 11 population-scale networks of mobile phone subscribers and Twitter users, long-range ties nearly as strong as ties embedded among mutual friends, no test of jobs or of novelty of information, abstract only: match. The stale line that the study had no note is gone. Lists: 8 slugs exist, all verified true (granovetter-1973 and gee-2017-paradox-weak-ties read draft pending the g-k signatures). park-2018 as opposing is fair: it undercuts the premise that bridges are weak, and the body states what it does not test. Units: supporting 3, opposing 4; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "No replication, meta-analysis or large preregistered study is in the library. The claim holds for weak ties as a group and fails tie for tie: two Facebook studies and one field experiment find a single strong tie worth more than a single weak tie. The one causal test finds an inverted U and an industry limit."}

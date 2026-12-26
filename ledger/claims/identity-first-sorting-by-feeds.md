@@ -5,10 +5,11 @@ claim: "Recommendation feeds sort people by identity first and information secon
 grade: hypothesis
 supporting: [milli-2025-engagement-divisive-content, rathje-2021-outgroup-animosity, huszar-2022-algorithmic-amplification-politics, gonzalez-bailon-2023-ideological-segregation, piccardi-2025-feed-reranking, brady-2017-moral-contagion, brady-2023-algorithm-mediated-social-learning]
 opposing: [chen-2023-youtube-subscriptions, guess-2023-feed-algorithms, nyhan-2023-like-minded-sources, guess-2023-reshares]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed sentences. First sentence now scoped to the library (no study in the library tests the claim as stated): a narrower statement than before, and no note read today contradicts it. New Freiling sentence against the freiling-2025 note (Method; Key findings): published letter, Meta's own classifiers, emergency ranking changes during the study window, argument and not new data: match; the caveat is the same one the parent claim algorithms-drive-polarization carries. Lists: 11 slugs exist, all verified true (gonzalez-bailon-2023, guess-2023-feed-algorithms and guess-2023-reshares read draft pending the g-k signatures). The three Meta notes in opposing are one unit (meta-2020-election), as the body says. Grade hypothesis unchanged since 2026-12-13 and still fits: no direct test in the library, and the file names one. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: hypothesis, reason: "seed grade from the build brief"}
 skeptic_fix_r6:

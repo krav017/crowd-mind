@@ -5,10 +5,11 @@ claim: A few special influencers start most cascades
 grade: contested
 supporting: [aral-2012-influential-susceptible, banerjee-2013-diffusion-microfinance, beaman-2021-network-targeting]
 opposing: [watts-2007-influentials, bakshy-2011-everyones-influencer, goel-2016-structural-virality, cha-2010-million-follower-fallacy, kim-2015-network-targeting-trial]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed passages. New Kim sentences against the kim-2015 note (frontmatter; Method; Replication and critique): registered cluster randomised trial (NCT01672580), 32 Honduran villages, 5,773 people, outcome is uptake by the whole village, one group, no independent replication, typed large-preregistered and listed as opposing: match. The narrowed line (no replication, meta-analysis or large preregistered study supports the claim) agrees with the types of the three supporting notes. Beaman rewording against the beaman-2021 note: 200 villages, Malawi: same meaning. Lists: 8 slugs exist, all verified true (goel-2016 reads draft pending the g-k signatures). Units: supporting 3, opposing 3. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 review:

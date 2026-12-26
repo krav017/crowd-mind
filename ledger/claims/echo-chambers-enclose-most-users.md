@@ -5,10 +5,11 @@ claim: Most people online live in ideological echo chambers
 grade: contested
 supporting: [cinelli-2021-echo-chamber-effect, gonzalez-bailon-2023-ideological-segregation, nyhan-2023-like-minded-sources, bakshy-2015-ideologically-diverse-news, terren-2021-echo-chambers-systematic-review]
 opposing: [guess-2021-online-media-diets, flaxman-2016-filter-bubbles, dubois-2018-echo-chamber-overstated, eady-2019-political-bubbles, ross-arguedas-2022-echo-chambers-review, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources, terren-2021-echo-chambers-systematic-review]
-status: draft
+status: verified
 author_agent: skeptic
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: librarian
+last_checked: 2026-12-26
+librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one changed paragraph and two list entries. Against the terren-2021 note (Method; Key findings; Replication and critique): 55 studies classified, clear echo chambers only in digital trace studies, none in self-report studies, no pooled effect, search ended before the 2023 Facebook studies, guess-2021 used tracking data and still found moderate overlapping diets: all match. Second author is Borge-Bravo on the record; the claim now cites the note and no longer prints the name. Lists: 10 distinct slugs exist, all verified true (gonzalez-bailon-2023 reads draft pending the g-k signatures). terren-2021 on both lists is fair, as for bakshy-2015 and nyhan-2023: its two halves point opposite ways. Units: supporting 4, opposing 8. Grade contested follows; the review gives no share of users enclosed, so the dead test is not met. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_r6:
