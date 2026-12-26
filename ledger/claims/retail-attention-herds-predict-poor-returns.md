@@ -8,7 +8,7 @@ opposing: [welch-2022-robinhood-crowd, kelley-2013-how-wise-are-crowds, boehmer-
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "Three of four supporting studies come from one team, no replication, meta-analysis or preregistered study exists, and three studies of retail order flow find positive short-horizon returns. The sign depends on horizon and on how concentrated the buying is."}
@@ -29,16 +29,30 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   twins: 'python3 tools/twins.py --slug ardia-2025-revisiting-retail-order-imbalance: copies in map/6-markets/herding/retail-herding.md, map/6-markets/sentiment/noise-traders.md, frontier/frontier-retail-investors-and-social-finance.md and frontier/review.md; no other ledger copy of the Boehmer line.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    task: 'work/brief-ledger-r3.md item b; work/fix-librarian-A-handoffs.md, skeptic item 2; work/fix-theorist-3-handoffs.md, ledger owner item 2'
+    opened:
+    - 'library/frontier-2020s/ardia-2025-revisiting-retail-order-imbalance.md, read in full as it stood on 2026-12-26 (verified: true; status verified, re-signed today).'
+    - 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11408-025-00487-4?fields=title,abstract (200), fetched 2026-12-26: published abstract read. The quote-midpoint method leaves the 2010 to 2015 conclusions materially unchanged and gives stronger support for the original results in 2016 to 2021; the gap between methods is put down largely to bid-ask spreads, wider on average in the later period.'
+    changes:
+    - 'Counter-evidence, Boehmer passage: three sentences added on the direction of the method gap, the unchanged first period and the bid-ask spread explanation; the locator now names both abstracts; the closing sentence says which rule the fading holds under.'
+    - 'Support paragraphs: two runs of 8 and 7 tokens shared with the barber-2009 and da-2011 abstracts reworded (python3 tools/wording_check.py --offline --cross, run 2026-12-26). No number, date or direction changed.'
+    closes: 'the not_applied line above (the note now records the direction).'
+    lists: unchanged.
+    grade_effect: 'none; contested stands. The addition makes one opposing source less weak than the sentence implied; it adds nothing on returns after attention herds.'
+    twins: 'python3 tools/twins.py --slug ardia-2025-revisiting-retail-order-imbalance, run 2026-12-26: the cards retail-herding and noise-traders already give the direction (theorist third pass); the copies in frontier/frontier-retail-investors-and-social-finance.md and frontier/review.md say only that the measure is sensitive to period and signing method, which holds. No handoff.'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 
 The claim holds in a narrow form and fails in a broad one.
 
-Support. [[barber-2022-attention-induced-trading]] found that each day's most-bought Robinhood stocks had an average abnormal return of -4.7% over the next 20 days. [[barber-2009-retail-trades-move-markets]] found stocks heavily bought by individuals trailed stocks heavily sold by 4.4 percentage points over the following year. [[barber-2024-resolving-paradox]] built long-short strategies on the extremes of retail order imbalance. They earned -14.8% a year among stocks with heavy retail trading, and +6.6% among other stocks. These three share one research team. [[barber-2008-all-that-glitters]], same team, shows attention-driven buying only and reports no return result.
+Support. [[barber-2022-attention-induced-trading]] found that each day's most-bought Robinhood stocks had an average abnormal return of -4.7% over the next 20 days. [[barber-2009-retail-trades-move-markets]] found that stocks individuals bought heavily trailed those they sold heavily by 4.4 percentage points over the following year. [[barber-2024-resolving-paradox]] built long-short strategies on the extremes of retail order imbalance. They earned -14.8% a year among stocks with heavy retail trading, and +6.6% among other stocks. These three share one research team. [[barber-2008-all-that-glitters]], same team, shows attention-driven buying only and reports no return result.
 
-One team is independent. [[da-2011-in-search-of-attention]] used Google searches for Russell 3000 stocks from 2004 to 2008. A search spike was followed by a 2-week price rise and a reversal within the year. It measures attention, not purchases.
+One team is independent. [[da-2011-in-search-of-attention]] used Google search volume, 2004 to 2008, for stocks in the Russell 3000 index. A search spike was followed by a 2-week price rise and a reversal within the year. It measures attention, not purchases.
 
-Counter-evidence. [[kelley-2013-how-wise-are-crowds]] found net retail buying went with higher returns the next month, with no reversal. [[boehmer-2021-tracking-retail]] found about 10 basis points of outperformance over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, the long-short sort on it stopped earning a return, and the two ways of flagging retail trades led to different conclusions for those years ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; abstract only, no effect sizes). So this piece of counter-evidence depends on the period and on how retail trades are signed. [[welch-2022-robinhood-crowd]] found the pooled Robinhood portfolio did well from mid-2018 to mid-2020. It uses the same holdings data as the 2022 Barber paper. The 2009 Barber paper itself shows the sign flips: bought stocks did well the following week.
+Counter-evidence. [[kelley-2013-how-wise-are-crowds]] found net retail buying went with higher returns the next month, with no reversal. [[boehmer-2021-tracking-retail]] found about 10 basis points of outperformance over the next week. Its method for flagging retail trades was later shown to mis-sign many of them. A re-run on 2016 to 2021 found the signal much weaker under the original method: past retail imbalance no longer predicted weekly returns of large-cap stocks, the long-short sort on it stopped earning a return, and the two ways of flagging retail trades led to different conclusions for those years. The quote-midpoint method backed the original results more strongly than the original flagging rule did. For 2010 to 2015 the choice of method changed little. The authors trace most of the gap between the two methods to bid-ask spreads, which were wider on average in the later years ([[ardia-2025-revisiting-retail-order-imbalance]], Key findings; arXiv and published abstracts only, no effect sizes). So this piece of counter-evidence depends on the period and on how retail trades are signed: it fades after 2015 under the rule the original study used, and fades less under the other rule. [[welch-2022-robinhood-crowd]] found the pooled Robinhood portfolio did well from mid-2018 to mid-2020. It uses the same holdings data as the 2022 Barber paper. The 2009 Barber paper itself shows the sign flips: bought stocks did well the following week.
 
 So horizon and concentration decide the sign. Poor returns appear for the most crowded, attention-driven buys at horizons of weeks to a year. Ordinary retail order flow shows the opposite at short horizons.
 

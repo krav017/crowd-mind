@@ -8,7 +8,7 @@ opposing: [panger-2015-reassessing-facebook-experiment, goldenberg-2020-digital-
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
 skeptic_fix_p8:
@@ -25,6 +25,19 @@ skeptic_fix_p8:
   grade_effect: none; contested stands. The down test asks for an experiment on feeds with wording change and no mood change; this is a test of the measure, not of a feed.
   twins: 'python3 tools/twins.py --slug kross-2019-counting-emotion-words: copies in map/3-emotion-identity/emotional-contagion/digital-emotion-contagion.md, cases/digital/facebook-emotional-contagion-2014.md and methods/computational-social-science.md agree. The same limit sentence in ledger/claims/parasocial-crowds-synchronize-like-physical-ones.md is fixed in this pass.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    task: 'work/brief-ledger-r3.md item c; work/fix-librarian-A-handoffs.md, skeptic item 5'
+    opened:
+    - 'library/bench/kramer-2014-facebook-emotional-contagion.md, read in full as it stood on 2026-12-26 (verified: true; status draft; content reviewed in the g to k re-sign). Key findings: the abstract reports no effect size; not verified.'
+    - 'cases/digital/facebook-emotional-contagion-2014.md lines 50, 62, 66 and 81 (status verified, procedure 2): effect sizes cited at paras 11 and 15 of the full text on PubMed Central (PMC4066473), opened by the analyst on 2026-12-13.'
+    - 'https://www.ebi.ac.uk/europepmc/webservices/rest/PMC4066473/fullTextXML (500, 150 bytes), tried once on 2026-12-26: full text not served. Not read.'
+    changes:
+    - 'Last paragraph of Why this grade: the sentence that no effect size was read on an opened page was wider than the repository (a case holds located figures). It now says what the note holds, where the case figures come from, and that this claim uses none.'
+    lists: unchanged.
+    grade_effect: 'none; contested stands. No up or down test depends on the size of the wording effect.'
+    handoffs: 'Analyst and librarian: work/fix-skeptic-ledger-3-handoffs.md (the case cites figures the note does not hold).'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 The evidence shows that emotional words spread through feeds. It does not show that feelings do.
@@ -35,7 +48,7 @@ So three independent groups agree on direction. The grade still cannot be `solid
 
 Against, or limiting: every study measures words in posts, not felt emotion. A person may match the tone of a feed without feeling it. [[kross-2019-counting-emotion-words]] is the one direct test of that measure in the library. In 4 experience-sampling studies of young adults, how people said they felt did not predict the emotion words in their Facebook posts, and the words did not predict the feelings. Judges' ratings of the same posts did predict feelings (note, Key findings; abstract only). So a change in word counts is weak evidence of a change in feeling. [[panger-2015-reassessing-facebook-experiment]] argues the experiment's design cannot support claims about users' well-being. [[goldenberg-2020-digital-emotion-contagion]] treats the measurement of felt emotion online as unsettled and names shared events and homophily as rivals. The observational studies cannot fully exclude those rivals.
 
-[[hatfield-1994-emotional-contagion]] is face-to-face theory. It is background, not evidence about feeds, and is not counted. No effect size for the Kramer experiment was read on an opened page, so none is given here.
+[[hatfield-1994-emotional-contagion]] is face-to-face theory. It is background, not evidence about feeds, and is not counted. Effect size of the Kramer experiment: the source note holds none. The abstract reports no effect size, and the note was written from the abstract (note, Key findings). The case [[facebook-emotional-contagion-2014]] cites effect sizes with paragraph locators from the full text, which the analyst opened on PubMed Central on 2026-12-13. Those figures are not in the note, so this claim does not repeat them or lean on them. On 2026-12-26 the full text could not be opened by script for this file (Europe PMC full-text service, HTTP 500). The grade does not turn on the size: the case and the card [[digital-emotion-contagion]] both call the effect small, and the open question here is whether feeling moves at all.
 
 ## What would change the grade
 - Up to `solid` for the narrow claim ("exposure to emotional posts shifts the emotional tone of a user's own posts"): a preregistered replication of the feed manipulation with informed consent, for example by reranking feeds through a browser tool without platform cooperation, or a meta-analysis of experiments that manipulate exposure.

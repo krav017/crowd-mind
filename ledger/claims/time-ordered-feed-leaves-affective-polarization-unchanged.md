@@ -2,15 +2,16 @@
 id: time-ordered-feed-leaves-affective-polarization-unchanged
 type: claim
 claim: "In two US field experiments (Facebook and Instagram in 2020, X in 2023), moving users from the platform's ranked feed to a time-ordered feed for 7 weeks to 3 months produced no statistically significant change in affective polarization"
-grade: solid
+grade: contested
 supporting: [guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm]
 opposing: [piccardi-2025-feed-reranking, stray-2026-prosocial-ranking-challenge, brady-2026-redesigning-algorithms-norms, bagchi-2024-algorithms-curb-misinformation]
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-20, grade: solid, reason: "first grading, phase 8 ledger gap W4, narrow version split from algorithms-drive-polarization: two verified experiments by teams with no shared author, on different platforms and in different years, report the same null for the same switch and outcome, and the X experiment is large and preregistered; the sentence is cut to what both abstracts state; the Meta leg is read from its abstract and has two unread errata, recorded as the first downgrade trigger"}
+  - {date: 2026-12-26, grade: contested, reason: "lowered from solid on an open check, not on a finding against the claim. Science has published two errata to the Meta leg (2024-12-05 and 2026-03-19). After a second attempt neither text has been read: the Crossref and OpenAlex records for both DOIs opened on 2026-12-26 and carry no text, and the publisher page answered 403 on 2026-12-20. A leg with a known, unread correction does not count toward the solid rule, because a correction can change a result without a retraction (the library holds one such case, salvi-2025). That leaves one counted leg. The claim returns to solid, with no new source, once both errata are read and leave the affective polarization result unchanged."}
 skeptic_fix_p8:
   date: 2026-12-20
   agent: skeptic
@@ -25,6 +26,26 @@ skeptic_fix_p8:
   searched: 'library grep for chronological, time-ordered and newest-first: 11 notes. python3 tools/twins.py --slug for guess-2023-feed-algorithms and gauthier-2026-x-feed-algorithm: no failed replication or retraction of either recorded; critiques recorded are bagchi-2024, freiling-2025 and the two errata.'
   grade_decision: 'solid, for this sentence only. The 2026-12-13 ruling is confirmed with a narrower sentence: it now names the two experiments and says no statistically significant change, which is what both abstracts state.'
   open_check: 'The two errata to the Meta paper are unread. If either changes the affective polarization result, the grade falls to contested.'
+  pass_2:
+    date: 2026-12-26
+    task: 'work/brief-ledger-r3.md items e and f'
+    opened:
+    - 'https://api.crossref.org/works/10.1126/science.adu8261 (429 twice, then 200 on a third request some minutes later, 2,314 bytes): erratum record, correction to 10.1126/science.abp9364 dated 2024-12-05, Science 386(6726); no abstract or text.'
+    - 'https://api.crossref.org/works/10.1126/science.aeh2575 (200, 2,230 bytes): erratum record, correction to the same paper dated 2026-03-19, Science 391(6791); no abstract or text.'
+    - 'https://api.openalex.org/works/doi:10.1126/science.adu8261 and https://api.openalex.org/works/doi:10.1126/science.aeh2575 (both 200): type erratum, closed access, no abstract, no full text held.'
+    - 'https://api.openalex.org/works/doi:10.1126/science.abp9364 (200): is_retracted false; abstract rebuilt, still stating no significant change in affective polarization over the 3-month period.'
+    - 'Notes read as they stood on 2026-12-26: guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, bagchi-2024-algorithms-curb-misinformation, thorp-2024-context-matters; salvi-2025-conversational-persuasiveness-gpt4 for its Author Correction.'
+    not_opened: 'The text of either erratum. science.org was not requested again (403 on 2026-12-20; the brief limits the retry to Crossref and OpenAlex).'
+    searched: 'library grep 2026-12-26 for notes that link guess-2023-feed-algorithms: 25 notes. None dated after 2026-03-19 records, from an opened full text, what the Meta feed paper finds on affective polarization. Supporting lists of the other 7 claims graded solid checked for notes that record an unread erratum or correction: none.'
+    changes:
+    - 'grade: solid to contested; grade_history row added.'
+    - 'Why this grade: the paragraph headed "The rule" is replaced by the rule as re-applied, the open check on the two errata, what still points to the null, and the dates of the critique and the first erratum.'
+    - 'Limits, Meta-leg bullet: shortened to point at the rule paragraph; says the abstract served today may not be a corrected one.'
+    - 'What would change the grade: rewritten for a contested claim. First line is the way back to solid (read both errata). The old first downgrade trigger is now a trigger toward dead for the two-experiment sentence.'
+    - 'Cards line added for item e (engagement-ranking): the card stays contested under the parent claim.'
+    decision_rule: 'A supporting leg with a known, unread correction notice is not counted toward the solid rule until the notice is read. Applied to this claim only; no other solid claim has such a leg.'
+    lists: unchanged.
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 
@@ -35,13 +56,23 @@ The parent is graded contested. This is the narrow null inside it. It is about a
 - [[guess-2023-feed-algorithms]]: Facebook and Instagram during the 2020 US election, run by academics together with Meta researchers. Consenting users were randomly assigned to a reverse-chronological feed in place of the default ranked feed, for 3 months. They spent less time on the platforms and saw different content. Affective polarization did not change significantly, and neither did issue polarization (note, Method; Key findings; abstract only, with no sample size and no interval).
 - [[gauthier-2026-x-feed-algorithm]]: X in summer 2023, run without the platform's cooperation and preregistered. The main sample is 4,965 active US users from a survey panel, paid to stay on a randomly assigned feed for about 7 weeks. 76% had used the ranked feed before the study. Moving off the ranked feed did not significantly change affective polarization, which was built from feeling thermometers. The paper's text calls the estimate a precise null (note, Method; Key findings). The point estimate sits in a supplementary table that was not opened.
 
-The rule. Two verified sources. The author lists share no name. The platforms, companies, years and data differ. The X experiment is large and preregistered. That meets the rule for this sentence and for nothing wider.
+The rule, re-applied on 2026-12-26. On a count, the rule for solid is met for this sentence and for nothing wider: two verified sources, no shared author, different platforms, companies, years and data, and the X experiment is large and preregistered. The grade is lowered to contested all the same, because one of the two legs cannot be confirmed as it now stands in print.
+
+- Science has published two errata to the Meta paper, on 2024-12-05 (doi 10.1126/science.adu8261) and 2026-03-19 (doi 10.1126/science.aeh2575).
+- Neither text has been read. On 2026-12-20 the publisher page answered 403. On 2026-12-26 the Crossref and OpenAlex records for both DOIs were opened: each gives a title, a date and the link to the corrected paper, and none carries the text of the correction.
+- The skeptic's check asks for a search for corrections and retractions of each key study. Two corrections found and none read leaves that check open.
+- A correction can change a result without a retraction. The library holds one case: an Author Correction turned a significant contrast in the Salvi debate study into a non-significant one ([[salvi-2025-conversational-persuasiveness-gpt4]], Replication and critique).
+- So a leg with a known, unread correction is not counted toward the rule until the correction is read. That leaves one counted leg, and one study is contested at best.
+
+What still points to the null holding. The Meta paper is not retracted (OpenAlex record, 2026-12-26). Both notices are typed as corrections or errata (Crossref and OpenAlex records). The X paper appeared on 18 February 2026, after the first erratum, and its discussion calls its own null consistent with the Meta study (Nature full text, opened 2026-12-20). No source that describes the Meta result and was opened here is dated after the second erratum. No source in the library reports a changed result. The grade marks an open check. It is not a finding against the claim.
+
+One date is worth noting. The first erratum came ten weeks after a critique of the Meta experiment's control feed was posted as a Science eLetter on 26 September 2024 ([[bagchi-2024-algorithms-curb-misinformation]], Method). Whether the erratum answers that critique is not known. Only the dates were read.
 
 Limits. Each one narrows what the sentence may be used for.
 
 - A null means not detected. The Meta abstract says the change was not significant, and the note holds no interval. Small effects are not ruled out by anything on record here.
 - Each platform has one test. The X study repeats the Meta result with another ranker, another company and another year. It is not a rerun on the same platform.
-- The Meta leg is read from its abstract. Science published two errata for the paper, dated 2024-12-05 and 2026-03-19. Their text could not be opened on 2026-12-20, so what they change is not verified.
+- The Meta leg is read from its abstract, and its two errata are unread (see the rule above). The abstract read is the one OpenAlex serves today; it may be the original and not a corrected one.
 - In the Meta experiment the ranked control feed may not have been the everyday ranker. A critique reports temporary emergency ranking changes after the election, which the paper did not account for ([[bagchi-2024-algorithms-curb-misinformation]], Key findings; abstract only). That bears on what "ranked" meant in that leg. The critique reports no effect on attitudes.
 - One person's feed changed. Everyone else's stayed ranked. The result says nothing about a whole network switching at once.
 - Length: 7 weeks and 3 months. Nothing here covers years.
@@ -58,8 +89,14 @@ How these fit. A time-ordered feed is not a low-hostility feed. In the Meta expe
 
 ## What would change the grade
 
-Down to contested:
-- Either erratum to the Meta paper, once read, changes the affective polarization result or its significance.
+Up to solid, with no new source:
+- Both errata to the Meta paper are read and neither changes the affective polarization result or its significance. The [[guess-2023-feed-algorithms]] note then records what each erratum changes, and the rule above is met in full. The publisher page blocks scripts, so this needs a person with a browser, or a library copy of the two notices.
+
+Stays contested, with a narrower sentence:
+- An erratum changes what "the platform's ranked feed" was in the Meta leg, for example by recording the emergency ranking changes. The null could stand, but the sentence would have to say which ranker was switched off.
+
+Down, toward dead for the sentence as written:
+- Either erratum changes the affective polarization result of the Meta leg or its significance. The sentence names two experiments and would then be true of one.
 - A preregistered experiment that assigns a platform's own ranked feed against a time-ordered feed for 7 weeks or more and finds a significant change in affective polarization.
 - An independent reanalysis of the Meta data that overturns its null.
 
@@ -68,4 +105,6 @@ Wider versions, none granted today:
 - Beyond 3 months, or for a whole network: no test in the library.
 - Switching ranking on: one test, on X.
 
-Needed in the library: a full-text reading of the Meta feed paper with the interval for affective polarization and the text of both errata, and Supplementary Table 2.16 of the X paper for its point estimates.
+Cards. [[engagement-ranking]] carries this null as one line of evidence. That card states a wider claim and stays contested under the parent claim, whatever grade this sentence holds.
+
+Needed in the library: the text of both errata first; then a full-text reading of the Meta feed paper with the interval for affective polarization, and Supplementary Table 2.16 of the X paper for its point estimates.

@@ -8,7 +8,7 @@ opposing: [guess-2023-feed-algorithms, guess-2023-reshares, nyhan-2023-like-mind
 status: draft
 author_agent: skeptic
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "re-checked after the Gauthier 2026 note was added: affective-polarization null on X goes to opposing; its one-way issue shift is a move toward conservative positions, not a measured widening between parties; the Prosocial Ranking Challenge goes to supporting but shares a group with Piccardi 2025, so support is still one line of evidence; grade unchanged"}
@@ -89,6 +89,14 @@ skeptic_fix_p8:
     - 'Why this grade, X paragraph: one 7-token run shared with the gauthier-2026 abstract reworded; no fact changed.'
     lists: unchanged.
     grade_effect: 'none; contested stands. The narrow null was already counted here as the opposing evidence from two teams.'
+  pass_3:
+    date: 2026-12-26
+    task: 'work/brief-ledger-r3.md item f, twin of the grade label'
+    changes:
+    - 'Why this grade, end: the label on the narrow claim follows its new grade (contested since 2026-12-26, was solid), with the reason and the way back.'
+    lists: unchanged.
+    grade_effect: 'none; contested stands. The two feed experiments stay in the opposing list; the unread errata concern how firmly the narrow null is graded, not whether the Meta paper is evidence here.'
+    status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
 ---
 ## Why this grade
 Direct tests of ranking disagree.
@@ -111,7 +119,7 @@ Deactivation outside the United States. [[asimovic-2021-facebook-deactivation-bo
 
 Not `solid`: one line of evidence, the Piccardi study and the Challenge preprint from overlapping authors, supports a small effect on feelings, and larger direct tests of platform ranking are null. Not `dead`: the nulls on affective polarization come from two teams, the Meta 2020 project and the X experiment, on three platforms, each lasting at most three months, and the X experiment did find opinion change. The Asimovic trials add platform-level evidence against the broad claim from a third team, but they do not test ranking, so they do not move the grade.
 
-Narrow version graded solid: [[time-ordered-feed-leaves-affective-polarization-unchanged]]. It covers one switch, from a platform's ranked feed to a time-ordered feed, in the Meta 2020 and X 2023 experiments, and one outcome, affective polarization. It does not cover reranking of hostile content, issue attitudes or switching ranking on.
+Narrow version: [[time-ordered-feed-leaves-affective-polarization-unchanged]]. It was first graded solid on 2026-12-20 and lowered to contested on 2026-12-26, because two errata to the Meta feed paper have not been read; it returns to solid if they leave the result unchanged. It covers one switch, from a platform's ranked feed to a time-ordered feed, in the Meta 2020 and X 2023 experiments, and one outcome, affective polarization. It does not cover reranking of hostile content, issue attitudes or switching ranking on.
 
 ## What would change the grade
 - Up to `solid` for a narrow version ("ranking hostile content higher raises out-party hostility"): an independent preregistered replication of the reranking result on a second platform, lasting at least 3 months, with an effect that persists after the treatment ends.
