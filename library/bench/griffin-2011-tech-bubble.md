@@ -35,7 +35,7 @@ The authors classify trading in technology stocks by investor type: hedge funds,
 From the abstract:
 - Between 1997 and March 2000, technology stocks gained more than five-fold.
 - Over that rise, institutions bought more of the new supply of technology shares than individuals did.
-- The most aggressive buyers were hedge funds. The most capital came from mutual funds and independent investment advisors, both net of flows.
+- The most aggressive buyers were hedge funds. The most capital came from mutual funds and independent investment advisors, net of flows.
 - The reversal in March 2000 came with a broad institutional sell-off.
 - Individuals, especially discount brokerage clients, bought faster as prices fell.
 - The authors read this as support for a model in which rational traders ride a bubble until they sell together.

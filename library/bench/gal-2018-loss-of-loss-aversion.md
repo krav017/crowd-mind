@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-13
 review:
   verdict: pass
@@ -37,7 +37,7 @@ Narrative review and critique in four parts, as laid out in the abstract: what t
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction (OpenAlex). This is the strongest general attack on the claim. It drew a direct empirical reply: [[mrkva-2020-moderating-loss-aversion]] reports loss aversion in five samples and rejects the view that it is a fallacy. [[brown-2024-loss-aversion-meta-analysis]] puts the pooled coefficient near 2. [[yechiam-2019-acceptable-losses]] and [[zeif-2022-loss-aversion-small-losses]] side with the critique for small stakes. The dispute is now about scope, not about whether any asymmetry is ever observed.
+No retraction (OpenAlex). This is the strongest general attack on the claim. It drew a direct empirical reply: [[mrkva-2020-moderating-loss-aversion]] reports loss aversion in five samples and says its results cast doubt on the view that it is a fallacy. [[brown-2024-loss-aversion-meta-analysis]] puts the pooled coefficient near 2. [[yechiam-2019-acceptable-losses]] and [[zeif-2022-loss-aversion-small-losses]] side with the critique for small stakes. The dispute is now about scope, not about whether any asymmetry is ever observed.
 
 ## What it changes in the map
 Loss aversion should be stated with conditions, not as a universal constant. Rival mechanisms, chiefly status quo bias and inertia, must be listed whenever an endowment or default effect is explained by loss aversion.

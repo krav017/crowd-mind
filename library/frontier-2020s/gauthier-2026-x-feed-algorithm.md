@@ -73,4 +73,4 @@ From the abstract and the full text (results section):
 It is the first independent test of a platform's own ranked feed against a time-ordered feed on X, and it gives a second platform for the null on affective polarization. It shows that issue attitudes can move even when affective polarization does not, and that an on switch and an off switch need not be mirror images. For feed hypotheses, the time-ordered arm has now been run on X for seven weeks, with no change in affective polarization.
 
 ## Cards that depend on it
-As of 2026-12-20 the card [[engagement-ranking]], the ledger claim [[algorithms-drive-polarization]] and the theme file [[frontier-feeds-and-polarization]] cite it.
+As of 2026-12-26 the card [[engagement-ranking]], the ledger claims [[algorithms-drive-polarization]] and [[time-ordered-feed-leaves-affective-polarization-unchanged]], and the theme file [[frontier-feeds-and-polarization]] cite it.
