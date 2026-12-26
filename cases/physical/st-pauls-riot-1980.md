@@ -7,10 +7,11 @@ event_date: 1980-04-02
 mechanisms: [social-identity-model-of-crowds, riot-escalation, policing-legitimacy, mcphail-critique, clustering-and-weak-ties]
 sources: [house-of-commons-1980-bristol-disturbance, reicher-1984-st-pauls, reicher-1985-psychological-theory-intergroup, ball-2012-violent-urban-disturbance, peplow-2018-public-inquiries-bristol-riot, waddington-2008-madness-mob, newburn-2021-urban-riot]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 8 body lines changed (5 Timeline bullets, Who moved first second sentence, counter-account withdrawal bullet, Lessons item 4). Each compared with the old sentence and with the cached Hansard page; the 1981 bullet with the Peplow abstract cached from OpenAlex. Column 659: officers went to a club with a search warrant for suspected drink and drug offences; reinforcements were heavily outnumbered by a crowd grown to between 200 and 300 that threw three kinds of missile (bottles, bricks, stones); then a running fight with police cars overturned and set on fire; that evening damage to shops and to other premises, one bank on fire, looting; police went back in with riot shields and order returned by midnight. The range, the three missiles, the order of events and midnight are all kept, and the range stays per the statement. Columns 662-664: a Bristol member said it was not a race riot in any simple sense and not one community attacking another; unchanged in substance. Column 667: the Home Secretary gave great weight to the chief constable's operational judgment and said that coping with no death or serious injury went some way to justify his action; the case's gloss (getting order back) is the old sentence's own and the own-wording row kept it. Peplow abstract: an inquiry was granted only after the greater violence in Brixton the next year; the alarm the triage text added is left out, as in the old sentence. The absence line in Who moved first and its searched list are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 3 hits on unchanged lines: an office title (line 44), a place name (line 46) and a phrase naming two parties in reported speech (line 71).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

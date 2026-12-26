@@ -7,10 +7,11 @@ event_date: 1979-12-03
 mechanisms: [crowd-crush, crowd-density-and-flow, panic-myth, collective-resilience, crowd-safety-engineering]
 sources: [johnson-1987-who-concert, ventre-1981-crowd-ingress, henein-2008-crowds-made-of-people, chertkoff-1999-dont-panic, ammon-1999-crowd-management-practices]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed, both in Mechanisms that fired (crowd-crush paragraph, thesis sentence; panic-myth paragraph, Johnson sentence). No Timeline bullet or who-moved-first line moved. Each compared with the old sentence and with the abstract cached from OpenAlex, then with the note. Henein abstract: a small number of agents at the back of a crowd can produce injuries and jamming close to the front, and front-to-back communication lets agents lower force and injuries; the hedge can, both outcomes and the abstract locator are kept. Johnson abstract: the interviews show no stampede over other people by those entering, and the author judges panic and craze models of little use for this kind of event; both halves and the abstract locator are kept. The absence line at the end of the crowd-crush paragraph and its searched list are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

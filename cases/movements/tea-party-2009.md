@@ -7,10 +7,11 @@ event_date: 2009-04-15
 mechanisms: [resource-mobilization, collective-action-framing, agenda-setting, critical-mass]
 sources: [madestam-2013-tea-party-protests, williamson-2011-tea-party-remaking, pew-2011-tea-party-religion, arceneaux-2012-tea-party-who-what-why]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 2010 primaries and general election, last clause). Compared with the old clause, with the Williamson abstract cached from OpenAlex and with the note. The abstract says that in 2010 the activism changed many Republican primaries and lifted turnout, with a mixed outcome in the November general election; the new clause (results uneven) keeps that contrast, the month, the attribution to the abstract and the abstract locator. No number or date is in the clause. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits on unchanged lines: a date string (line 77) and a percentage with its object (line 79).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

@@ -7,10 +7,11 @@ event_date: 2022-10-29
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, bystander-intervention, framing-effects]
 sources: [un-hrc-2023-korea-concluding-observations, choi-2025-itaewon-bystander-cpr, su-2024-itaewon-preventable, choi-2024-itaewon-victim-blaming, liang-2024-seoul-crowd-crush, kim-2026-itaewon-early-warning-index, barr-2023-bethnal-green, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends, yang-2024-crowd-disaster-database, helbing-2012-love-parade]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed (Timeline, during the calls, last clause; Timeline, 22:18 and 22:28, first clause). Each compared with the old sentence and with the Liang full text cached from PubMed Central. During the calls: fifty personnel to police stations after the third call, officers to the station exits after the sixth and eighth calls, twenty military police officers on traffic at 21:34; each count stays with its call or its time. 22:18 and 22:28: 22:18 is the Yongsan police chief's order for all available personnel, and 22:28 is the arrival of the first emergency rescue team; neither time moved to the other actor. Per Liang and both locators are kept. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

@@ -7,10 +7,11 @@ event_date: 2021-11-05
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, lippmann-pseudo-environment]
 sources: [texas-task-force-2022-concert-safety, house-oversight-2021-astroworld-letter, murray-2024-astroworld-crisis-management, vilanova-2025-astroworld-blame, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 3 body lines changed (Timeline, by 21:38; Timeline, outcome, first sentence; counter-account, conduct bullet, third sentence). Each compared with the old sentence and with the cached source text. Congressional release, para 3: a police activity log has police officers and firefighters responding by 21:38 to a reported mass casualty event; the time, the log and both services are kept, and the own-wording row keeps the response in progress, as the old bullet had it. Task force report, p. 4 (PDF page located): ten attendees dead, one of them a boy of ten, and hundreds more taken to hospital with critical injuries; all three figures stay per the task force, and the release's and the Vilanova abstract's counts on the same bullet are untouched. Task force, pp. 8 and 9: the attendee code of conduct with ejection rules starts on p. 8 and the line on artists with a recorded history of urging attendees to ignore safety is on p. 9; both pages kept. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, line 49, a place description with the venue name, on an unchanged line.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

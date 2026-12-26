@@ -7,10 +7,11 @@ event_date: 2013-05-27
 mechanisms: [elaborated-social-identity-model, policing-legitimacy, networked-protest, homophily]
 sources: [echr-2019-kavala-v-turkey, demirel-pegg-2018-gezi-escalation, budak-2015-spirit-of-gezi, varol-2014-gezi-online-behavior, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: the body is identical line for line (a script diffed everything after the frontmatter: 0 lines changed). One frontmatter record changed: in recheck_r6 > fixes, the absence-claim item now points to Demirel-Pegg p. 16 by subject. The pointer was compared with the old record and with the cached open copy of the paper: the passage dates the clearing of the park only by reference to the first standing-man protest, two days apart, and its one date can attach to either event, so the record's reading (15 or 17 June) and its conclusion (the case cannot state the date) stand. No number, date or locator in the record moved. Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, line 110, a sample size with its object (the Budak panel), on an unchanged line.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

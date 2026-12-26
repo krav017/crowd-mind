@@ -7,10 +7,11 @@ event_date: 2020-05-26
 mechanisms: [collective-action-framing, elaborated-social-identity-model, riot-escalation, policing-legitimacy]
 sources: [kishi-2020-acled-summer-demonstrations, pressman-2022-protests-under-trump, reny-2021-floyd-protests-opinion, nyc-doi-2020-nypd-floyd-protests]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Who moved first, first bullet, last clause) and no other body line moved. The clause was compared with the old one and with the Pressman abstract cached from OpenAlex, then with the note. The abstract pairs the 2020 antiracism protests with one national student walkout and gives them the widest spread of any reported protest in the country; the new clause says the same, keeps the tie with the walkout and the abstract locator, and the own-wording row (on record, where the triage text added a phrase about national history) adds nothing the old clause lacked. The 2,440 locations, 22 August and the ACLED locator are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today (validator: no labelled warning). wording_check --offline --cross: 1 hit, line 54, a count with its places (2,440 locations, 50 states, the capital), on an unchanged line.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

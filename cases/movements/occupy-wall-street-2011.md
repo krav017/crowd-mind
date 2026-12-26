@@ -7,10 +7,11 @@ event_date: 2011-09-17
 mechanisms: [networked-protest, homophily, resource-mobilization, collective-action-framing]
 sources: [knuckey-2012-suppressing-protest, conover-2013-digital-evolution-occupy, gaby-2012-occupy-online, gitlin-2013-occupys-predicament, bennett-2012-connective-action, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 3 body lines changed (Timeline, to August 2012, first sentence; resource-mobilization paragraph, report sentence; Rival explanations, changed-the-debate bullet). Each compared with the old sentence and with the cached source text. Twitter study (PubMed Central full text): average Occupy traffic fell 80.8% from the first half to the second half of 17 September 2011 to 31 August 2012; both dates, the figure and the direction are kept, and the Results citation on the next sentence of the bullet still covers it. Knuckey report, printed p. 11 (PDF page located): most protesters were not at the camps all the time, far more came for particular marches, and the camps linked existing civil society groups; the own-wording row (not in the camps day and night) is closer to the page than the triage text. Knuckey p. vi: within weeks the protests widened national debate on the gap between rich and poor, the bank bailouts and money in politics; three topics kept. The absence line after it and its searched list are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 4 hits, all on unchanged lines: a percentage with its object (line 56), a common idiom of time (line 59) and the list of defendants in the court ruling (lines 61, 102).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

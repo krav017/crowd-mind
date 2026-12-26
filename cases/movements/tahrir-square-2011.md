@@ -7,10 +7,11 @@ event_date: 2011-01-25
 mechanisms: [threshold-models, preference-falsification, networked-protest, riot-escalation, political-opportunity]
 sources: [hrw-2012-world-report-egypt, tufekci-2012-tahrir-participation, clarke-2018-launching-revolution, ketchley-2014-army-people-one-hand, hassanpour-2014-media-disruption, kadivar-2018-unarmed-collective-violence, tufekci-2017-twitter-tear-gas, kuran-1991-now-out-of-never, bennett-2012-connective-action]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed (Timeline, 25 January 2011, first sentence; Timeline, during the uprising, second sentence). Each compared with the old sentence and with the cached source text. HRW country chapter, opening paragraph: peaceful protests from 25 January against a president of 30 years, with three demands (social justice, democracy, an end to police brutality); the new sentence keeps Per HRW, 30 years, the three demands in a new order and the locator. Hassanpour abstract (OpenAlex): the protester survey shows the square's share of all Cairo participation falling significantly when the disruption began, on its first day; the survey, the hedge significant, day one and the abstract locator are kept. The Clarke and Kocak sentence and the 12,000 figure are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, lines 45 and 66, the same count with its object and legal venue (12,000 civilians, military tribunals), on unchanged lines.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

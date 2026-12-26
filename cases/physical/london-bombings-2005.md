@@ -7,10 +7,11 @@ event_date: 2005-07-07
 mechanisms: [panic-myth, collective-resilience, shared-fate, bystander-intervention, collective-fear]
 sources: [home-office-2006-london-bombings-account, london-assembly-2006-7-july-review, drury-2009-london-bombings, drury-2009-everyone-for-themselves, rubin-2005-london-bombings-stress, sheppard-2006-panic-prone-public, mawson-2005-mass-panic, quarantelli-1954-panic, gigerenzer-2004-dread-risk]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 4 body lines changed, all Timeline (Piccadilly Line train, last sentence; Aldgate; 09.47, second sentence; afterwards, last sentence). Each compared with the old sentence and with the cached PDF text of the London Assembly review at the paragraph cited. Para 4.7: two police officers arrived after half an hour and took passengers back by the track to King's Cross; their arrival was the first contact with passengers outside the first carriage. Para 5.1: at Aldgate some passengers got off on their own and walked to one of two named stations while others waited to be told what to do by someone in authority; both stations kept. Paras 2.69 and 2.70: doctors and first-aiders came out of the medical association building beside the bus, and the first ambulance arrived at 9.57 am; the time stays with the review and with the ambulance. Para 11.6: hundreds left the scenes untended; the review says this in a paragraph on the lack of planned care for survivors, so the new wording (no one looking after them) stays inside the source. The 4,000 and 946 figures are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 5 hits on unchanged lines: two station names (line 46), two clock times with their objects (line 48), a duration (line 71) and an odds ratio after its noun (line 75).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

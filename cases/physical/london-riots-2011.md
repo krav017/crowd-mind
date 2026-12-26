@@ -7,10 +7,11 @@ event_date: 2011-08-06
 mechanisms: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, feedback-loops, threshold-models, mcphail-critique]
 sources: [home-office-2011-disorder-overview, stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, ball-2012-representing-riots, reicher-2011-mad-mobs, newburn-2021-urban-riot]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, Haringey bullet, first sentence). Compared with the old sentence and with the Stott 2018 abstract cached from OpenAlex. The abstract reports, for the borough of Haringey, that group attacks on police targets came first and looting after; the new sentence keeps the borough, the order of the two phases and police targets (the own-wording row; the triage text had narrowed it to the police). The sentence has no citation of its own, as before; the abstract citation on the next sentence of the bullet covers it, and that sentence's absence line (no clock times in the abstract) still holds against the abstract. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits on unchanged lines: a count with its object (line 48) and a percentage with its object (line 78).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

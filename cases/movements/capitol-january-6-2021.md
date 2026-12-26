@@ -7,10 +7,11 @@ event_date: 2021-01-06
 mechanisms: [identity-leadership-model, engaged-followership, demagoguery, collective-action-framing, conspiracy-belief]
 sources: [select-committee-2022-january-6-final-report, us-senate-2021-capitol-attack-security-review, doj-oig-2024-fbi-sources-january-6, haslam-2023-dual-agency-capitol, mccabe-2024-deplatforming-january-6, pressman-2022-protests-under-trump]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 4 body lines changed (Timeline 10:30 a.m.; Who moved first, defence bullet; Rival 5; What was foreseeable, march bullet). Each compared with the old sentence and with the cached PDF text of the Senate review and of the Inspector General report, located by PDF page. 10:30 a.m.: the Capitol Police update, 25,000 to 30,000 at the Ellipse and the organisers' plan to go to the Capitol after the speech sit on printed p. 22; the time, the range and the actor are unchanged, and the own-wording row keeps march to, as before. Defence bullet: no threat assessment or bulletin on possible violence from either agency is on printed p. 1; both agencies kept. Rival 5: the report says of the first 3 sources and again of the other 23 that none was authorised to enter the building or a restricted area and none was directed to encourage illegal acts (pp. 4-5); 26, 4 and 13 unchanged. Foreseeable bullet: same passage as the Timeline, p. 22. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13
