@@ -1,12 +1,13 @@
 ---
 type: simulation
 title: threshold
-status: reviewed
+status: verified
 author_agent: modeler
 reviewer_agent: skeptic
 reviewed_on: 2026-12-13
-review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` is on record."
-last_checked: 2026-12-20
+review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` was on record before 2026-12-26; that sign-off is in skeptic_signoff_p8."
+last_checked: 2026-12-26
+skeptic_signoff_p8: {date: 2026-12-26, checked: "Read threshold.py and test_threshold.py line by line. Ran python3 -m pytest simulations/threshold -q twice: 17 passed both times; every random draw in the tests has a fixed seed. Update rule (join when the count or share already acting is at least the own threshold; neighbours only in the network view) compared with the notes granovetter-1978-threshold and watts-2002-global-cascades and the card threshold-models: it matches, and no number is attributed to either paper. Re-ran every command in this README (three How-to-run commands, --demo classic, --demo sweep, the three third-run commands) and recomputed the robustness lines (seeds 2 to 8 at n=10000, critical_sd at means 0.15, 0.20, 0.30, 0.40, tipping counts for seeds 1 to 20 at n=10000, 1000 and 100, network runs for seeds 2 to 8): every number reproduces. Limits section present; no grade label beside a link; no empirical claim made. Fix in place: the Parameters table gave command-line defaults under a function-argument column; header renamed and the three differing function defaults listed.", verdict: minor}
 ---
 # threshold: Granovetter's threshold model
 
@@ -33,7 +34,7 @@ Two views:
 
 ## Parameters
 
-| flag | function argument | meaning | default |
+| flag | function argument | meaning | command-line default |
 |---|---|---|---|
 | `--seed` | `seed` | random seed for thresholds and rewiring | 1 |
 | `--n` | `n` | crowd size | 1000 |
@@ -46,6 +47,8 @@ Two views:
 | `--k` | `k` | neighbours per agent on the ring, even | 10 |
 | `--rewire` | `rewire` | probability that a tie is rewired | 0 |
 | `--demo` | | `classic` or `sweep`: print a documented result | none |
+
+The defaults in the table are those of the command line. Three function defaults differ: `make_thresholds` has `dist="uniform"` and `seed=0`, and `ring_lattice` has `k=4` and `seed=0`. Pass these arguments explicitly when calling the functions.
 
 Function API in `threshold.py`:
 

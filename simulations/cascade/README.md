@@ -1,12 +1,13 @@
 ---
 type: simulation
 title: cascade
-status: reviewed
+status: verified
 author_agent: modeler
 reviewer_agent: skeptic
 reviewed_on: 2026-12-13
-review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` is on record."
-last_checked: 2026-12-20
+review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` was on record before 2026-12-26; that sign-off is in skeptic_signoff_p8."
+last_checked: 2026-12-26
+skeptic_signoff_p8: {date: 2026-12-26, checked: "Read cascade.py and test_cascade.py line by line. Ran python3 -m pytest simulations/cascade -q twice: 12 passed both times; every generator in the tests has a fixed seed. Model compared with the note bikhchandani-1992-informational-cascades and the card informational-cascades: sequential choice, private binary signal, actions seen and signals not, Bayes update, cascade when the action no longer depends on the signal; it matches. The coin-flip tie rule is attributed to the 1992 paper and the note does not hold it, so the open copy named in the note (http://www.dklevine.com/archive/refs41193.pdf) was fetched and read: section II.A, p. 996, states that an indifferent individual adopts or rejects with equal probability, and footnote 11 gives p(1-p) for no cascade after two, which the flip closed form in theory_wrong_cascade reproduces. Ran python3 simulations/cascade/cascade.py --seed 1 twice: outputs identical to each other and, by diff, to the output block in this README. Re-ran seeds 2, 3, 4 and 99, --seed 5 --p 0.6, and the seed 6 flip command: every number in the robustness notes reproduces. Limits section cites the lab record on both sides and matches the notes anderson-1997, weizsacker-2010, goeree-2007 and ziegelmeyer-2010; no grade label beside a link. Fix in place: the tie-rule attribution now carries its location.", verdict: minor}
 ---
 # cascade: the informational cascade model
 
@@ -28,7 +29,7 @@ It is the runnable companion to the card [[informational-cascades]]. Related car
 1. Work out the public belief: the odds that action 1 is correct, given only the earlier actions. The agent knows the rule the others used, so it knows which earlier actions revealed a signal and which did not.
 2. Combine the public belief with the own signal by Bayes' rule.
 3. Take the action that is more likely to be correct.
-4. Tie-breaking. `--tie signal` (default): an indifferent agent follows its own signal. `--tie flip`: an indifferent agent tosses a fair coin, as in the 1992 paper.
+4. Tie-breaking. `--tie signal` (default): an indifferent agent follows its own signal. `--tie flip`: an indifferent agent tosses a fair coin, as in the specific model of the 1992 paper ([[bikhchandani-1992-informational-cascades]], section II.A, p. 996 of the open copy named in that note).
 
 A cascade starts at the first agent who would take the same action whatever its signal says. From then on actions carry no news and the public belief stops moving.
 

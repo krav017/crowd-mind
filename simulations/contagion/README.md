@@ -1,12 +1,13 @@
 ---
 type: simulation
 title: contagion
-status: reviewed
+status: verified
 author_agent: modeler
 reviewer_agent: skeptic
 reviewed_on: 2026-12-13
-review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` is on record."
-last_checked: 2026-12-20
+review_record: "PROGRESS.md gate 6 row (passed 2026-12-13: three simulations each with a reviewed surprising result) and the skeptic re-run of 2026-12-13 recorded in the robustness part of this README. No skeptic sign-off of the code and tests at `verified` was on record before 2026-12-26; that sign-off is in skeptic_signoff_p8."
+last_checked: 2026-12-26
+skeptic_signoff_p8: {date: 2026-12-26, checked: "Read contagion.py and test_contagion.py line by line. Ran python3 -m pytest simulations/contagion -q twice: 19 passed both times; every network and run in the tests has a fixed seed. Update rule (adopt with at least m active neighbours on a ring rewired tie by tie; optional small chance below m) compared with the notes centola-2007-complex-contagions, watts-1998-small-world-networks and eckles-2024-long-ties, the card simple-versus-complex-contagion and the claim complex-contagion: it matches, and no number is attributed to a paper. Re-ran the four How-to-run commands and the three sweeps (Parts 1 to 3, seed 1): each output is identical to the block in this README. Re-ran the eight rows of the robustness table, --seed 101 --k 4 and --seed 202 --below 0.05: every number reproduces. Recomputed the 20 final counts at 50 percent rewiring (16 at 1000, four at 8 to 37) and the seed sizes. Grade label contested beside complex-contagion equals the claim grade. Limits section present. Four fixes in place: (1) the seed-size range 3 to 12 holds for Parts 1 to 3 only, the robustness runs reach 17, sentence scoped; (2) the 4.0 rounds figure holds at 1000 agents, the 3000-agent run took 4.5, sentence scoped; (3) the sentence on why the claim is contested named one of the two reasons the claim gives, second reason added; (4) a phrase credited the card committed-minorities with a dense, visible core that the card does not describe, replaced with what the card says. Also the Parameters table header now says command-line default and the differing function default is listed.", verdict: minor}
 ---
 # contagion: simple versus complex contagion on a rewired ring
 
@@ -35,7 +36,7 @@ The graph is built with numpy and plain Python. No networkx. No network calls.
 
 ## Parameters
 
-| flag | function argument | meaning | default |
+| flag | function argument | meaning | command-line default |
 |---|---|---|---|
 | `--seed` | `seed` | random seed for rewiring and adoption | 1 |
 | `--n` | `n` | number of agents | 1000 |
@@ -46,6 +47,8 @@ The graph is built with numpy and plain Python. No networkx. No network calls.
 | `--below` | `below` | chance per round of adopting with 1 to `m - 1` active neighbours | 0.0 |
 | `--runs` | `runs` | networks per row in the sweep | 20 |
 | `--demo` | | `sweep`: print the documented result | none |
+
+The defaults in the table are those of the command line. One function default differs: `ring_lattice`, `run` and `run_once` have `seed=0`. Pass the seed explicitly when calling the functions.
 
 Function API in `contagion.py`:
 
@@ -172,7 +175,7 @@ share = mean final adoption share; full = runs that reached 90% or more;
 rounds = mean rounds to the final state in the full runs
 ```
 
-Here an agent with only one active neighbour adopts with a 5% chance per round. Nothing else changes. The stop is gone. The random network now spreads the behaviour to everyone in 10.2 rounds, against 162.8 on the ring. Long ties help again. This is the argument of [[eckles-2024-long-ties]], shown in this code. It is why the claim [[complex-contagion]] is graded contested: the whole result turns on whether real people ever adopt a costly act after one exposure, and that rate has not been measured well.
+Here an agent with only one active neighbour adopts with a 5% chance per round. Nothing else changes. The stop is gone. The random network now spreads the behaviour to everyone in 10.2 rounds, against 162.8 on the ring. Long ties help again. This is the argument of [[eckles-2024-long-ties]], shown in this code. It is one reason the claim [[complex-contagion]] is graded contested: the whole result turns on whether real people ever adopt a costly act after one exposure, and that rate has not been measured well. The other reason given there is that only one experiment has compared clustered with random networks on people, and it has no replication.
 
 ### How robust the result is
 
@@ -191,7 +194,7 @@ Checked by the skeptic on 2026-12-13 with other seeds, sizes and thresholds. Eac
 
 What holds:
 
-- **Robust at 1000 agents or more.** With every seed tried, the fully random network spread the simple contagion to everyone in 4.0 rounds and stopped the complex one in at least 19 of 20 runs. The ring rows (124 and 165 rounds) are exact and do not depend on the seed.
+- **Robust at 1000 agents or more.** With every seed tried at 1000 agents, the fully random network spread the simple contagion to everyone in 4.0 rounds and stopped the complex one in at least 19 of 20 runs. At 3000 agents (seed 1) the simple contagion took 4.5 rounds and the complex one stopped in 20 of 20 runs. The ring rows (124 and 165 rounds) are exact and do not depend on the seed.
 - **Robust in Part 2.** `--seed 101 --k 4` gives 16/20 full runs and 696.4 rounds at 0.1% rewiring, and 0/20 at 1%. The slow-then-stop pattern is not a one-seed artefact.
 - **Robust in Part 3.** `--seed 202 --below 0.05` gives 20/20 full runs at every rewiring value and 10.8 rounds on the random network.
 
@@ -205,7 +208,7 @@ What is fragile:
 
 - **Ask what one exposure does.** If one contact is enough, expect speed through weak, far ties as in [[clustering-and-weak-ties]]. If one is never enough, expect slow spread through dense groups. If one is enough sometimes, expect long ties to win. The answer is an empirical fact about the behaviour, not about the network.
 - **Reach is not adoption.** A message can reach everyone in 4 rounds while the behaviour it asks for reaches 1%. Views, impressions and awareness measure the simple contagion.
-- **Seed clusters, not scattered individuals.** A complex contagion needs its first adopters next to each other, so that their neighbours see two of them. This fits the role of a dense, visible core in [[committed-minorities]].
+- **Seed clusters, not scattered individuals.** A complex contagion needs its first adopters next to each other, so that their neighbours see two of them. The card [[committed-minorities]] covers a related case, a subgroup that never drops the new behaviour. It adds a limit: a cluster sealed off from the rest tips nobody.
 - **Look at the share needed, not the count.** Needing 2 of 4 contacts is far more fragile than needing 2 of 8.
 - **Expect all-or-nothing outcomes near the breaking point.** At 50% rewiring with `k = 8`, 16 runs reached everyone and 4 reached almost nobody. The mean of 80.4% describes no single run.
 
@@ -220,7 +223,7 @@ The model leaves out:
 - **Tie strength.** Real long ties tend to be weak and local ties strong. Here all ties are equal.
 - **Leaving.** Agents never drop the behaviour and never recover.
 - **Other channels.** There is no broadcast media and no exposure outside the network.
-- **Real network shape.** A rewired ring has no hubs and no communities of unequal size. Rewiring also changes how many neighbours an agent has, so the seed size varies from 3 to 12 agents across the runs above.
+- **Real network shape.** A rewired ring has no hubs and no communities of unequal size. Rewiring also changes how many neighbours an agent has, so the seed size varies from 3 to 12 agents across the three documented sweeps (Parts 1 to 3) and from 3 to 17 once the robustness runs are counted.
 - **Homophily.** Agents do not choose ties to people like them. In field data this can look like reinforcement.
 - **Timing.** Updates happen in equal rounds. Rounds are not days.
 - **Sample size and crowd size.** Each row is 20 networks of 1000 agents. Shares near the breaking point are noisy. With 300 agents the fully random network no longer stops the complex contagion (17 of 20 runs spread).
