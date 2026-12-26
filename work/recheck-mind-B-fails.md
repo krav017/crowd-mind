@@ -79,3 +79,10 @@ Noted, no change asked: step 8 says "One team's model says that measure reads lo
 ## To re-sign
 
 Fix F1 in the first file and F1 and F2 in the second, with the should-fix lines. The skeptic then rechecks the two worked examples only.
+
+## Second pass
+
+Date: 2026-12-26. Diff base: `f7afa23`. Owner record: `mind_final_fix_p8`. My record: `skeptic_mind_final_2_p8`. Both files are now `verified`. No open fail remains in this file.
+
+- `assess-a-claim-of-mass-panic`: pass. F1 and S1 to S5 are in and right against the case and the panel pages (p. 16, paras 76-77; p. 17, para 81; p. 27, para 1.5; p. 360, paras 2.12.152-2.12.153). The further narrowed lines (physical-constraint rival, jury answer named to the Jones report) say no more than the case.
+- `explain-a-market-move`: minor. F1, F2, S1 and S2 are in and right against the case and the SEC pages (p. 18; p. 20, note 60; p. 26; p. 28, note 78). One wording fix in place: in the opening sentence the fall by 19 February had "the closing price" as its subject; the report gives a price low there, not a close (p. 21). It now reads "and the price had fallen far back by 19 February". No figure recorded as not opened is stated.
