@@ -4,7 +4,7 @@ type: model-card
 title: "Need for certainty: uncertainty-identity"
 branch: 3
 grade: contested
-sources: [hogg-2007-uncertainty-identity, choi-2019-self-uncertainty-meta, holbrook-2011-unconscious-vigilance, rubin-1998-self-esteem-hypothesis, barreto-2017-prototypical-leaders, hogg-2001-social-identity-leadership, abrams-1990-knowing-what-to-think, pew-2025-public-trust-government]
+sources: [hogg-2007-uncertainty-identity, choi-2019-self-uncertainty-meta, holbrook-2011-unconscious-vigilance, rubin-1998-self-esteem-hypothesis, barreto-2017-prototypical-leaders, hogg-2001-social-identity-leadership, abrams-1990-self-categorization-influence, pew-2025-public-trust-government]
 related: [need-to-belong, status-seeking, significance-quest, social-identity-theory, self-categorization-theory, identity-leadership-model, demagoguery, charisma, hoffer-true-believer, informational-conformity, collective-fear, conspiracy-belief, group-polarization, ingroup-and-outgroup]
 status: verified
 author_agent: theorist
@@ -33,7 +33,7 @@ People who feel unsure about who they are identify somewhat more with groups, an
 3. A group supplies a prototype: what members think, do and expect. Identifying with the group imports that answer.
 4. Groups with sharp borders and plain rules give a clearer answer, so uncertain people are predicted to prefer them. [[hogg-2007-uncertainty-identity]]
 5. The member who best fits the prototype gains influence, and followers build a charismatic image of that person. [[hogg-2001-social-identity-leadership]]
-6. Disagreement from fellow members brings the uncertainty back, which adds pressure toward agreement inside the group. [[abrams-1990-knowing-what-to-think]]
+6. Disagreement from fellow members brings the uncertainty back, which adds pressure toward agreement inside the group. [[abrams-1990-self-categorization-influence]]
 
 ## Boundary conditions
 - The uncertainty must concern the self. Doubt about a fact or a price is a different thing and is handled by [[informational-conformity]].

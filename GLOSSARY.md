@@ -133,7 +133,7 @@ Every term, one line each, linked to its card.
 - **contrarian trader**: A trader who buys after price falls and sells after price rises. [[crypto-cycles]]
 - **convention**: a behaviour people follow mainly because they expect others to follow it [[committed-minorities]]
 - **conversion**: a private or delayed shift in judgment that the person does not show in public [[minority-influence-and-conversion]]
-- **correlated trading**: Many unrelated accounts ending up on the same side of the same stock in the same period. [[retail-herding]]
+- **correlated trading**: Many unrelated accounts trading one stock in the same direction in the same period. [[retail-herding]]
 - **cost of dissent**: What a person expects to lose by disagreeing openly. [[normative-conformity]]
 - **Critical mass**: A collective effort becomes self-sustaining once a core of early contributors passes a critical size, but that size depends on payoffs and on who the contributors are, so no fixed share of a population holds. [[critical-mass]]
 - **critical mass**: the set of early contributors whose action makes a collective effort self-sustaining [[critical-mass]]

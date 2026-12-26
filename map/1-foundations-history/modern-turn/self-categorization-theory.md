@@ -4,7 +4,7 @@ type: model-card
 title: Self-categorization theory
 branch: 1
 grade: contested
-sources: [turner-1987-rediscovering-social-group, abrams-1990-knowing-what-to-think, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot]
+sources: [turner-1987-rediscovering-social-group, abrams-1990-self-categorization-influence, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot]
 related: [social-identity-theory, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, identity-leadership-model, informational-conformity, normative-conformity, group-polarization]
 status: verified
 author_agent: theorist
@@ -43,7 +43,7 @@ When a shared category becomes salient, people define themselves as interchangea
 
 ## Evidence
 - [[turner-1987-rediscovering-social-group]]: the founding book. It was not read; no numbers are verified from it.
-- [[abrams-1990-knowing-what-to-think]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. When responses were private, in-group influence fell and out-group influence rose. Sample sizes are not verified. No preregistered replication was found.
+- [[abrams-1990-self-categorization-influence]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. When responses were private, in-group influence fell and out-group influence rose. Sample sizes are not verified. No preregistered replication was found.
 - [[barreto-2017-prototypical-leaders]]: meta-analysis of 35 studies, N = 6,678. Leader prototypicality and leader evaluation correlate at r = .49. Correlational studies give r = .60, experiments r = .35.
 - [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect, stronger among followers who identify more with the group.
 - [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity. The authors read this as in line with the anonymity model in [[reicher-1995-side-model]], a theory paper with no numbers.
@@ -55,7 +55,7 @@ The meta-analyses test derived predictions, not depersonalization itself. Both l
 - The gap between r = .60 in surveys and r = .35 in experiments suggests reverse causation: liked leaders come to be seen as typical.
 - [[huang-2016-anonymity-conformity-meta]] found no clear effect for two of three kinds of anonymity, and the overall effect is small.
 - [[hornsey-2008-historical-review]] discusses limitations of the approach. Its abstract does not list them, so none is credited to it here.
-- In [[abrams-1990-knowing-what-to-think]], in-group influence dropped when people answered in private and out-group influence rose. Part of the in-group effect may be public compliance, not norms taken as one's own, and influence did not stop fully at the group boundary.
+- In [[abrams-1990-self-categorization-influence]], in-group influence dropped when people answered in private and out-group influence rose. Part of the in-group effect may be public compliance, not norms taken as one's own, and influence did not stop fully at the group boundary.
 - Salience is often identified after the fact. Then any outcome can be assigned to whichever identity fits.
 
 ## Rival explanations

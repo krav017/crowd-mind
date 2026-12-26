@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1188 sources, 1188 verified.
+1187 sources, 1187 verified.
 
 ## core-50 (60)
 
@@ -69,7 +69,7 @@
 | [[van-bavel-2020-covid-response]] | Van Bavel, Jay J. et al. | 2020 | Using social and behavioural science to support COVID-19 pandemic response | Nature Human Behaviour, 4(5), 460-471 | 10.1038/s41562-020-0884-z | yes | G |
 | [[vosoughi-2018-true-false-news]] | Vosoughi, Soroush et al. | 2018 | The spread of true and false news online | Science | 10.1126/science.aap9559 | yes | G |
 
-## bench (675)
+## bench (674)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -77,7 +77,6 @@
 | [[odonnell-2018-professor-priming-rrr]] | O'Donnell, Michael et al. | 2018 | Registered Replication Report: Dijksterhuis and van Knippenberg (1998) | Perspectives on Psychological Science, 13(2), 268-294 | 10.1177/1745691618755704 | yes | bench |
 | [[ogorman-1986-discovery-pluralistic-ignorance]] | O'Gorman, Hubert J. | 1986 | The discovery of pluralistic ignorance: An ironic lesson | Journal of the History of the Behavioral Sciences, 22(4), 333-347 | 10.1002/1520-6696(198610)22:4<333::aid-jhbs2300220405>3.0.co;2-x | yes | bench |
 | [[abeliuk-2017-taming-unpredictability]] | Abeliuk, Andrés et al. | 2017 | Taming the Unpredictability of Cultural Markets with Social Influence | Proceedings of the 26th International Conference on World Wide Web (WWW 2017), 745-754 | 10.1145/3038912.3052680 | yes | bench |
-| [[abrams-1990-knowing-what-to-think]] | Abrams, Dominic et al. | 1990 | Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization | British Journal of Social Psychology, 29(2), 97-119 | 10.1111/j.2044-8309.1990.tb00892.x | yes | bench |
 | [[abrams-1990-self-categorization-influence]] | Abrams, Dominic et al. | 1990 | Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization | British Journal of Social Psychology, 29(2), 97-119 | 10.1111/j.2044-8309.1990.tb00892.x | yes | bench |
 | [[acerbi-2016-conformity-signatures]] | Acerbi, Alberto et al. | 2016 | Conformity cannot be identified based on population-level signatures | Scientific Reports, 6(1), 36068 | 10.1038/srep36068 | yes | bench |
 | [[adang-2015-project-x-haren]] | Adang, Otto M. J. and van Ham, Tom | 2015 | Contextual and Individual Factors Determining Escalation of Collective Violence: Case Study of the Project X Riot in Haren, the Netherlands | The British Journal of Criminology, 55(6), 1226-1244 | 10.1093/bjc/azv024 | yes | bench |
