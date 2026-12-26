@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 review_2:
   verdict: minor
   date: 2026-12-14
@@ -33,6 +33,22 @@ review_2:
 librarian_fix:
   date: 2026-12-14
   changed: "Replication and critique: the two Asimovic deactivation trials, cited before by DOI with no note, now link their notes asimovic-2021-facebook-deactivation-bosnia and asimovic-2023-deactivation-replication-cyprus; the Cyprus rerun is marked as same-team; one sentence added that the Bosnian trial also found lower news knowledge and lower anxiety (PNAS full text, PMC8237683, Results). Status lowered to draft for skeptic re-check."
+librarian_fix_p8:
+  date: '2026-12-26'
+  agent: librarian
+  triage: 'work/recheck-r4-part3-fails.md, Fail 1, correction 1'
+  opened:
+  - 'https://web.stanford.edu/~gentzkow/research/facebook.pdf (200, 3,416,916 bytes, 122 PDF pages): the authors copy dated 8 November 2019. Read in whole: main text pp. 3, 13, 15, 21; Online Appendix pp. 19-23. Read in part: pp. 2, 10-11, 14, 16, 18, 22; Online Appendix pp. 14, 17, 24 and 56 (Figure A35). The AER version of record was not opened; its PDF answered 403 on 2026-12-14 and was not tried again.'
+  - 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11126999&retmode=xml (200): the 2020 study, turnout and Trump-vote paragraphs re-read for the comparison sentences in Replication and critique.'
+  changed:
+  - 'Method: copy read and pages read are stated. Recruitment, the 102-dollar payment, the randomized sample of 1,661 (580 and 1,081) and the estimand are now given with page locators. The two not-verified lines on sample size and payment are replaced; the 2026-12-14 change away from the word paid is reversed, because p. 2 states the payment.'
+  - 'Key findings: turnout added. Voter-file measure, 81% match rate, 0.03 (SE 0.03) in the records, -0.03 (SE 0.02) by self-report, the two robustness samples, the over-report of voting, and the engagement index. Each null is worded as not detected.'
+  - 'Key findings: the secondary vote-preference item added (-0.04, SE 0.02, p = 0.06, q = 0.08), with what the item measures and the two caveats the authors give.'
+  - 'Key findings: the polarization index split into its measures. Beyond the brief; added because the page read shows that the party-feeling measure alone was not a detected effect, and citers use this study on affective polarization.'
+  - 'Replication and critique: the 2020 study is named as a second trial with a turnout outcome by overlapping authors; the vote-preference items of the two trials are set side by side; one sentence on which polarization measures moved.'
+  - 'What it changes in the map: one sentence on what the turnout null does and does not show.'
+  not_done:
+  - 'HANDOFF 5a optional item (two 24-hour deactivation periods for all participants) was not taken up; those pages were not read in full.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,20 +60,37 @@ review:
 Leaving Facebook for a month changes how people spend time, what they know and how divided they are. The platform as a whole, not one ranking rule, is the treatment.
 
 ## Method
-A randomized field experiment in the United States. Some users were assigned to switch off Facebook for a four-week stretch that ended with the 2018 midterm election. Others kept using it. Record opened at Crossref; abstract read at Crossref and OpenAlex. The sample size and any payment to participants are not in the abstract: not verified.
+A randomized field experiment in the United States. Some users were assigned to switch off Facebook for a four-week stretch that ended with the 2018 midterm election. Others kept using it. Record opened at Crossref; abstract read at Crossref and OpenAlex. The abstract gives no sample size and names no payment.
+
+Full text read on 2026-12-26 in the authors' copy dated 8 November 2019 (https://web.stanford.edu/~gentzkow/research/facebook.pdf, 122 PDF pages). This is not the journal's version of record. The AER print was not opened, so page numbers below are this copy's and may differ from the journal's. The copy's online appendix has its own page numbers, written here as OA p. Read in whole: main text pp. 3, 13, 15 and 21; OA pp. 19-23. Read in part, for the passages cited below: pp. 2, 10-11, 14, 16, 18 and 22; OA pp. 14, 17, 24 and 56 (Figure A35). The rest of the paper was not read.
+
+From that copy: 2,743 users recruited through Facebook ads named the price at which they would deactivate for four weeks. Those who named less than $102 were randomized. The treatment group was paid $102 to deactivate; the control group was offered nothing (pp. 2, 10-11). This randomized group, which the paper calls the impact evaluation sample, has 1,661 people: 580 in treatment and 1,081 in control (p. 16). The estimates are local average treatment effects, meaning effects for people whom the payment moved to deactivate (p. 18).
 
 ## Key findings
 - Deactivation cut online activity and raised offline activity, such as watching television alone and time with family and friends.
 - It lowered factual news knowledge and lowered political polarization.
 - It raised subjective well-being.
 - After the study, the deactivation group used Facebook less and valued it less. The Crossref and OpenAlex copies of the abstract drop part of this item; the full sentence was read on the publisher page (https://www.aeaweb.org/articles?id=10.1257/aer.20190658).
-- The abstract gives no effect sizes. Not verified.
+- The abstract gives no effect sizes. Every figure below comes from the full text.
+
+From the full text (authors' copy of 8 November 2019; locators as in Method):
+- Turnout in the 2018 midterm was measured in two ways. The planned measure matched participants to a voter file from the data firm L2, using name, year of birth and zip code (p. 13). A survey item also asked people at endline whether they had voted. The analysis plan ranked that item as secondary, since the voter-file measure replaces it (p. 15).
+- Match rate: 81% of the 1,661 participants were found in the voter file. The rate did not differ detectably between treatment and control (OA p. 19; Table A7, OA p. 20). That leaves 1,341 matched people (Table A8, OA p. 21).
+- Turnout in the voting records: an effect was not detected. The estimate is 0.03, or 3 percentage points up, with a standard error of 0.03 and an unadjusted p of 0.32. It rests on the 1,341 matched people; 0.71 of the matched control group voted (p. 21; Table A10, row `Voted`, OA p. 22; Table A8, column 1, OA p. 21).
+- Two other samples read the same way. Counting every unmatched person as a non-voter gives 0.02 with a standard error of 0.02 (1,661 people). Keeping only the 818 people matched under the strictest rule gives 0.02 with a standard error of 0.03 (Table A8, OA p. 21).
+- Self-reported turnout: an effect was not detected either, and the sign is reversed. The estimate is -0.03 with a standard error of 0.02 and an unadjusted p of 0.18 (p. 21; Table A11, row `Voted (self-report)`, OA p. 23).
+- Self-reports overstate voting. Among uniquely matched people whom the records show as non-voters, 43% said at endline that they had voted (Table A9, OA p. 21).
+- These are non-detections, not proof of a zero. The tables print standard errors and p-values and no confidence intervals. A standard error as large as the estimate leaves room for a turnout effect of a few points in either direction; that is this note's reading, not a sentence in the paper.
+- The political engagement index combines the voter-file turnout measure with clicks on a politics email. Its estimate is 0.07 standard deviations with a standard error of 0.06 and a p of 0.27 (Table A12, OA p. 24).
+- Vote preference, a secondary outcome. The item `Voted Republican` is not a ballot record. It is a survey answer on a scale from -1 to 1: which party's congressional candidate the person voted for, or would have voted for if they did not vote, weighted by how convinced they were (p. 15; OA pp. 14 and 17). The estimate is -0.04 with a standard error of 0.02; the unadjusted p is 0.06 and the adjusted value is 0.08 (p. 21; Table A11, OA p. 23). The authors call this marginally significant and say deactivation may have lowered support for Republican congressional candidates. They attach two caveats of their own: the outcome was labelled secondary in the analysis plan (p. 21), and it was labelled so because they expected its estimates to be too noisy to be useful (p. 15).
+- A related measure inside the polarization index, vote polarization, scores how strongly a person prefers the candidate of their own party. Its estimate is -0.00 with a standard error of 0.02 and a p of 0.91 (Table A10, OA p. 22).
+- What the polarization finding covers. The index of seven measures dropped 0.16 standard deviations, with a standard error of 0.04 (pp. 3, 22; Table A12, OA p. 24). Two measures carry it: congenial news exposure (-0.20 standard deviations, standard error 0.05) and issue polarization (-0.10, standard error 0.04, p = 0.01). For party affective polarization, the gap in warmth toward one's own party and the other party, an effect was not detected: -0.06 standard deviations, standard error 0.04, p = 0.16 (Table A10, OA p. 22; pp. 3, 22). The authors report that the index result survives dropping any one measure, but that without congenial news exposure the estimate shrinks and its p rises to 0.09 (p. 22, footnote 22).
 
 ## Replication and critique
-No retraction on the OpenAlex record. The same lead authors ran a much larger deactivation study in 2020 with the platform's cooperation, [[allcott-2024-deactivation-2020-election]]. There the effects on affective and issue polarization were close to zero. So the polarization result did not repeat in the bigger sample, while the loss of news knowledge partly did. The well-being gain is also disputed: pooled abstinence experiments in [[lemahieu-2025-social-media-abstinence]] and [[ferguson-2025-social-media-experiments]] find no reliable average effect. Participants knew their condition, so self-reports may carry demand effects. Deactivation does not always point the same way: a one-week trial in Bosnia and Herzegovina found that people who deactivated reported lower regard for ethnic out-groups ([[asimovic-2021-facebook-deactivation-bosnia]]), and a preregistered rerun in Cyprus by the same team could not reject a zero effect ([[asimovic-2023-deactivation-replication-cyprus]]). The Bosnian trial also found lower news knowledge and lower anxiety after deactivation, in line with this paper.
+No retraction on the OpenAlex record. The same lead authors ran a much larger deactivation study in 2020 with the platform's cooperation, [[allcott-2024-deactivation-2020-election]]. There the effects on affective and issue polarization were close to zero. So the polarization result did not repeat in the bigger sample, while the loss of news knowledge partly did. The 2018 drop was in the index, in issue polarization and in congenial news exposure; on party affective polarization alone the 2018 trial had not detected an effect either (Key findings). The 2020 study also measured turnout, by self-report and by a match to state voting records, and again detected no significant effect (full text of that study, PMC11126999, re-read 2026-12-26). So the library holds two randomized deactivation trials with a turnout outcome, not one. Allcott and Gentzkow are authors of both, so the two are one line of evidence, not two. In both trials a vote-preference item moved away from the Republican side and stayed above 0.05 after adjustment for multiple tests: here 0.08 on a secondary item, there Q = 0.076 on a Trump-vote item, against a preregistered threshold of 0.05. The well-being gain is also disputed: pooled abstinence experiments in [[lemahieu-2025-social-media-abstinence]] and [[ferguson-2025-social-media-experiments]] find no reliable average effect. Participants knew their condition, so self-reports may carry demand effects. Deactivation does not always point the same way: a one-week trial in Bosnia and Herzegovina found that people who deactivated reported lower regard for ethnic out-groups ([[asimovic-2021-facebook-deactivation-bosnia]]), and a preregistered rerun in Cyprus by the same team could not reject a zero effect ([[asimovic-2023-deactivation-replication-cyprus]]). The Bosnian trial also found lower news knowledge and lower anxiety after deactivation, in line with this paper.
 
 ## What it changes in the map
-It is the best early causal evidence that using a platform adds to polarization, and it is now weakened by its own larger follow-up. It tests the whole platform. It cannot separate the feed algorithm from the network, the content or the time spent.
+It is the best early causal evidence that using a platform adds to polarization, and it is now weakened by its own larger follow-up. It tests the whole platform. It cannot separate the feed algorithm from the network, the content or the time spent. On voting it is a second randomized test of platform access, beside the 2020 study, and it comes from an overlapping team. It did not detect a turnout effect in voting records or in self-reports, and its standard errors are too wide to show that there is none.
 
 ## Cards that depend on it
 Algorithmic amplification; echo chambers and polarization; social media and well-being; deactivation experiments.
