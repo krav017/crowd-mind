@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -41,6 +41,7 @@ redteam_r7:
   fixes:
     - "Thesis and What it changes said flatly that viewing did not move attitudes; the abstract hedges ('seemingly no effect'). Both sentences now carry the hedge."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. The one reworded line sits in an old review record; body unchanged.", verdict: pass}
 ---
 ## Thesis
 In a field experiment with young adults at one large US public university, watching political influencers on TikTok made participants feel worse; the authors report seemingly no effect on their political attitudes.

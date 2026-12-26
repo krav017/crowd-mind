@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: baker-wurgler-sentiment-index
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +34,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1111/ecin.13290 (200): Leong and colleagues, abstract read; samples 1963 to 2002 and 2002 to 2023.'
   changed:
   - 'Replication and critique: the Leong 2025 replication is now linked to its note; the stale no-note sentence is cut. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Leong link: DOI equals doi_or_url of leong-2025-sentiment-replication; abstract re-fetched at OpenAlex today: replication confirmed in 1963 to 2002 and 2002 to 2023; indicator strength can shift or invert; effect absent in China when conditions are not met.", verdict: pass}
 ---
 ## Thesis
 Sentiment means holding views on future cash flows and risk that the available facts do not justify. The authors argue the live question is how to measure it and size its effects, not whether it exists. Their answer is a top-down, market-wide index. Stocks that are hard to value or hard to arbitrage should react most.

@@ -14,10 +14,10 @@ access: paywalled
 tier: F
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -29,6 +29,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: sentences added for the Leong 2025 replication and extension.'
   - 'Replication and critique: the Sibley 2016 and Huang 2015 studies are now linked to their notes.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. Sibley and Huang: DOIs equal the doi_or_url of the linked notes; their sentences keep the 63% figure and every finding. New Leong sentences checked against the abstract of doi 10.1111/ecin.13290 re-fetched at OpenAlex today: samples 1963 to 2002 and 2002 to 2023, predictive strength can shift or invert, effect absent in China when conditions are not met; the five authors share none with Baker and Wurgler. The closing sentence (mood or business cycle not settled) is the note's inference; the abstract does not address it.", verdict: pass}
 ---
 ## Thesis
 Waves of investor optimism and pessimism do not hit all stocks equally. They move most the stocks that are hard to value and hard to arbitrage. So market-wide sentiment should predict which kinds of stocks do well or badly afterwards.

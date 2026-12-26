@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: twitter-timelines-holdback
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -37,6 +37,7 @@ redteam_round2:
   fixes:
     - "Method, RQ1 data: 'account with at least one impression on an English' shared a 7-word run with the full text (p. 27); reworded. No 7-word run with the abstract."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 

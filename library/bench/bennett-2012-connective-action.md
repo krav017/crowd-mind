@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record and abstract re-fetched on OpenAlex and Crossref by the skeptic. Title, authors, year, venue, volume, issue and pages match. Not retracted; no Crossref update notice. OpenAlex marks it open access."
     - "evidence_type theory is honest: a typology from cases. No numbers. Main limit (Tufekci 2017) and the Boulianne syntheses are linked. Wording is not close to the abstract."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Abstract re-fetched at OpenAlex today: two logics; the ideal types of action network number three.", verdict: pass}
 ---
 ## Thesis
 Large protests of the early 2010s, such as the Arab Spring, the indignados in Spain and Occupy Wall Street, do not all run on the classic logic of collective action. Some run on a second logic, which the authors call connective action: people share personalized content across media networks, and the communication itself does the organizing.

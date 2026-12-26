@@ -14,10 +14,10 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1080/08821127.2015.1064681 (200): Murphree, abstract read.'
   changed:
   - 'Replication and critique: sentences added for Murphree 2015, an archival check of the press coverage of the 1929 march.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. New Murphree sentences checked against the abstract of doi 10.1080/08821127.2015.1064681 re-fetched at OpenAlex today: staging accurate, coverage less celebratory than Bernays claimed, impact likely smaller than suggested; and against the note murphree-2015-torches-of-freedom. That the march concerned women smoking is not in that abstract; it is in the abstract of Topic 2021 (doi 10.1108/jhrm-05-2021-0019, opened at OpenAlex today).", verdict: pass}
 ---
 ## Thesis
 Organised shaping of mass opinion is a normal and necessary part of a large democracy. A small number of specialists arrange what the public wants, and Bernays presents this as a service, not a threat.

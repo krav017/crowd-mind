@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1016/j.joep.2024.102740 (200): Walasek and colleagues, abstract read; pooled 1.31, 95% interval 1.10 to 1.53.'
   changed:
   - 'Replication and critique: the Walasek 2024 meta-analysis is now linked to its note; the stale no-note clause is cut. Figures re-read on the abstract; unchanged.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Walasek link: DOI equals doi_or_url of walasek-2024-loss-aversion-meta; abstract re-fetched at OpenAlex today: 1.31, 95% interval 1.10 to 1.53; few usable datasets; much of the data poor.", verdict: pass}
 ---
 ## Thesis
 Across the published literature, estimated loss aversion coefficients centre close to 2. On average, a loss counts roughly twice as much as an equal gain in the studies that have tried to measure it.

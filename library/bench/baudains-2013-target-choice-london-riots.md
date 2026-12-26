@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "OpenAlex and Crossref re-fetched: Criminology 51(2), 251-285, 2013. Near-home, hubs, Thames and 24-hour repeat findings match the abstract. Not retracted."
     - "Davies et al. DOI 10.1038/srep01303 confirmed in Crossref."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Rioters choose where to offend in patterned ways. The old view held that riot decisions were irrational and belonged to a collective mind. This study tests that view against theories built for everyday urban crime, and against contagion.

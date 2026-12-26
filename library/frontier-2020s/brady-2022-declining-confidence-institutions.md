@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: us-confidence-surveys
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: added the military exception for Democrats, the accountability explanation and the authors' hedge on the inequality story, all from the re-fetched abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Confidence in most American institutions has fallen sharply over fifty years, and what remains has split by party. The authors treat the decline and the partisan split as two sides of one process.

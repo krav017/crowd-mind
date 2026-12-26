@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4127 (200): Becker, Guilbeault and Smith, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the Becker 2021 reanalysis (yes/no votes can worsen while the mean estimate improves), marked as same-lab.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. New sentences checked against the abstract of doi 10.1287/mnsc.2021.4127 re-fetched at OpenAlex today (influence grows the majority vote share; initially inaccurate groups become more inaccurate; the vote can worsen while the mean estimate improves) and against the note becker-2021-crowd-classification (three reanalysed sets: Lorenz 2011, Gurcay 2015 and this paper; thresholds set after the fact; split rests on the reanalysis). Becker is first author of both.", verdict: pass}
 ---
 ## Thesis
 Social influence does not always damage crowd accuracy. In networks where everyone has equal influence, exchanging estimates makes the group more accurate even as opinions converge. Damage comes from centralised networks.

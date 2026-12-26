@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "OpenAlex record and abstract re-fetched: two authors, 2015, Sociological Science, open, not retracted. 'Over 30,000 Twitter users' is in the abstract; selection dominating is the authors' own conclusion."
     - "No replication found; the note says so. Wording is not close to the abstract."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Observers of Gezi reported new solidarity between groups that had been indifferent or hostile to each other. Two processes could produce that picture. Taking part may have changed people, or the people who took part may have been more open already. Both happened, and selection was the larger part.

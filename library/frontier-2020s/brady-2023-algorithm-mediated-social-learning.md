@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "red-team: abstract re-fetched on PubMed (PMID 37543440); 27(10), 947-960 and all findings match"
     - "red-team: marked the definition of functional misalignment as a gloss that is not in the abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 People learn from others with built-in biases toward information that is prestigious, comes from the in-group, or is moral or emotional. The authors shorten this to PRIME information. Their claim is that engagement algorithms exploit these biases, so PRIME content gets amplified beyond its usefulness.

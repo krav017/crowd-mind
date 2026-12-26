@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Crossref and OpenAlex re-fetched: metadata match; no retraction flag. 200 villages and the 'consistent with' wording are in the abstract; no other number is used."
     - "Crossref record 10.1257/rct.2017 opened: registry entry issued 2018-08-03, so no preregistration is shown."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Whom you train first decides whether a new farming technique spreads. Seeding by network position beats the usual choice, and the pattern fits a process in which many farmers need to hear from several people before they adopt.

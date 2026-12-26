@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13: removed two time claims that are not in the opened abstract (within weeks; first months of 2020); 53 studies, N = 4,823, volume, issue and pages confirmed"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Early research on pandemic loneliness was mostly too weak to show change. Where change could be measured, the answer depended on when the comparison point was taken.

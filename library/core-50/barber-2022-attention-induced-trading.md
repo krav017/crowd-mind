@@ -14,10 +14,10 @@ access: paywalled
 tier: F
 evidence_type: primary-study
 independence_group: robinhood-holdings-2018-2020
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: welch-2022-robinhood-crowd.", verdict: pass}
 ---
 ## Thesis
 A trading app that makes buying effortless and shows users what is moving concentrates retail buying on the stocks that grab attention. That herd buying pushes prices up briefly, and the buyers then lose as prices fall back.

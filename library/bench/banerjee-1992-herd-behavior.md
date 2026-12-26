@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1257/000282805775014317 (200): Drehmann and colleagues, abstract read; flexible price prevented herding.'
   changed:
   - 'Replication and critique: the Drehmann 2005 study is now linked to its note; the stale no-note clause is cut. No fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. Link-only change: DOI equals doi_or_url of drehmann-2005-herding-contrarian-internet; abstract re-fetched at OpenAlex today: a flexible market price prevents herding.", verdict: pass}
 ---
 ## Thesis
 People who choose in sequence and can see earlier choices will rationally copy them, because earlier choosers may know something. The result is herding, and the herd wastes information.

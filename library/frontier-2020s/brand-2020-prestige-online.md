@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1007/s11229-020-02565-8 (200): Chellappoo, abstract read.'
   changed:
   - 'Replication and critique: "No replication was found" narrowed to independent replication; the same-lab extension (Brand 2021) and the Chellappoo critique added.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New sentences checked against abstracts re-fetched at OpenAlex today: doi 10.1371/journal.pone.0255346 (n = 397; same-topic prestige preferred; general prestige used when no same-topic cue is available; Brand, Mesoudi and Morgan are authors of both papers) and doi 10.1007/s11229-020-02565-8 (conceptual critique: doubts a prestige-bias account over a goal-directed agent account; questions how prestige is defined in empirical work).", verdict: pass}
 ---
 ## Thesis
 People copy the prestigious when prestige is a useful stand-in for success and when they cannot see success directly. Prestige copying is a fallback, used flexibly.

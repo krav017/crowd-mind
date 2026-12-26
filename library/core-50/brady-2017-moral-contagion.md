@@ -14,10 +14,10 @@ access: open
 tier: G
 evidence_type: primary-study
 independence_group: brady-van-bavel-moral-contagion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: burton-2021-reconsidering-moral-contagion, brady-2025-moral-contagion-replication; N = 849,266, 1.17, 27 studies, 5 labs, N = 4,821,006, 1.13 (1.06 to 1.20) all unchanged.", verdict: pass}
 ---
 ## Thesis
 Political messages that use moral-emotional words get shared more. The authors call this moral contagion. The boost works mostly inside an ideological camp and weakly across camps.

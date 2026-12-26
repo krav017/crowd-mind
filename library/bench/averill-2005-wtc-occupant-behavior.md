@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: nist-wtc-investigation
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,7 @@ review:
     - "The thesis line 'delay, not flight' is the librarian's reading; the report documents delay and does not rank it against flight."
     - "2026-12-13 skeptic check of the librarian addition (two-key): nvlpubs PDF re-opened at printed pp. 94-95, 98, 105, 109-110, 115-117, 148, 168, with section numbers checked against the contents list. The 86% to 91% range and its footnote (plus or minus 5 points), table 6-14 (n=363; 26, 21, 17, 11%), table 8-1 (87% begun, 41% out), 8 of 66 staying (five leaders or wardens), the 9:00 and 9:02 announcements, the concourse route with escalators off and the human chain toward Borders, and the section 11.4 conclusion all traced. One mechanical fix: the statement that remaining WTC 1 evacuees had to leave outdoors is on p. 117, not p. 115; locator corrected. Verdict: pass with one fix."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 Most occupants below the impact floors got out of the towers. Delay, not flight, was the behavioural problem.

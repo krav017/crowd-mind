@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1093/rfs/hhn035 (200): abstract read; the 4.4-point result is stated for small-trade order imbalance.'
   changed:
   - 'Key findings: the 4.4-point result is now stated for small-trade order imbalance, the proxy the abstract uses, with the proxy step named.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Fix checked against the abstract of doi 10.1093/rfs/hhn035 re-fetched at OpenAlex today: the 4.4-point annual result is stated for small-trade order imbalance, which the abstract says correlates well with retail-broker order imbalance.", verdict: pass}
 ---
 ## Thesis
 Individual investors herd, and their combined buying and selling predicts returns. The direction depends on the horizon: up over the next week, down over the next year.

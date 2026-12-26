@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: antonakis-lausanne
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1287/mnsc.2021.4219 (200): abstract read; effectiveness varies and appears to depend on social context.'
   changed:
   - 'Key findings: the hedge in the abstract on the link to social context is restored.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Fix checked against the abstract of doi 10.1287/mnsc.2021.4219 re-fetched at OpenAlex today: up to 19% in the laboratory; the hedge on social context (the effect varies and only seems to hinge on it) is in the abstract.", verdict: pass}
 ---
 ## Thesis
 Charisma can be defined as a style of speech and tested by experiment. A charismatic speech makes people work harder at a cost to themselves, with no change in pay.

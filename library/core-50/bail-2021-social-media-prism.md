@@ -14,10 +14,10 @@ access: book
 tier: G
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: bail-2018-opposing-views-polarization.", verdict: pass}
 ---
 ## Thesis
 Confirmed on an opened page: the book argues that the common echo-chamber and filter-bubble stories about social media miss the mark, and it offers a prism metaphor in their place (title and the Social Forces review). Not confirmed on an opened page: the usual summary of the prism argument, which says that platforms bend how users present themselves and see others, that people use them to build identity and win status, that extremists gain most, and that moderates go quiet. The book, the publisher page and Open Library's description could not be opened, so treat that summary as reported, not verified.

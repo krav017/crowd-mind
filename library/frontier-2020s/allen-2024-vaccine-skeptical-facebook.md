@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -30,6 +30,7 @@ review:
     - "The selection limit was stated as an unsourced speculation. Reworded as the gap between assigned and chosen exposure, with the paper's own test that the Study 1 effect did not vary by prior intention."
     - "Added the time gap the authors list as their first limitation: view data from early 2021, experiments in mid-2022."
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. The two reworded section labels were checked against the cached OSF working paper: both sections sit under its heading Method and Results.", verdict: pass}
 ---
 ## Thesis
 During the 2021 COVID-19 vaccine rollout, content flagged by fact-checkers did less total harm to vaccination intentions on Facebook than unflagged, mostly mainstream stories that raised doubts about vaccines. Flagged items were more persuasive per view but were seen far less.

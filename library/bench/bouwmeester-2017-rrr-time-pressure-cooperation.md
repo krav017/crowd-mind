@@ -14,17 +14,18 @@ access: open
 tier: bench
 evidence_type: large-preregistered
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic on Crossref and OpenAlex; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract; 21 replications, -0.37, 8.6, 65.9%, 7.5%, 10.37 and 15.31 match; 56 authors as on Crossref"
     - "fix: added the Rand 2016 meta-analysis as the strongest evidence against the null reading; abstract opened by the skeptic"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 A well-known 2012 study reported that people give more to a group project when forced to decide fast than when forced to wait. That fit the idea that intuition favours cooperation and deliberation favours self-interest. This multi-lab replication finds that time pressure has no causal effect on cooperation.

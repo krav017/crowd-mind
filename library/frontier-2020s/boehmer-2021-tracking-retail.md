@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11408-025-00487-4?fields=title,abstract (200): Ardia and colleagues, published abstract read. link.springer.com returned a bot-check page (200, 3,038 bytes) and was not read.'
   changed:
   - 'Replication and critique: sentences added for the Ardia 2025 re-run on 2016 to 2021 (weaker signal under the original algorithm; stronger support under the quote-midpoint method).'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Ardia sentences checked against the published abstract (Semantic Scholar record for doi 10.1007/s11408-025-00487-4) and the arXiv abstract (2403.17095), both re-fetched today: no weekly prediction for large-cap stocks and no profit for the long-short strategy in 2016-2021; with quote-midpoint signing the 2010-2015 conclusions stand and the later sample supports the original results more strongly than the original algorithm does. Barber 2024 figures (85,000 trades, 35%, 28%, 30%) unchanged and re-read at OpenAlex.", verdict: pass}
 ---
 ## Thesis
 Retail buying and selling can be identified from public US trade data, and stocks that retail investors buy on balance outperform those they sell over the next week.

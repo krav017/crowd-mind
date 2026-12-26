@@ -14,10 +14,10 @@ access: open
 tier: D
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: weizsacker-2010-follow-others, celen-2004-cascades-vs-herds.", verdict: pass}
 ---
 ## Thesis
 The model shows that people who decide in sequence, each with a private signal and a view of earlier choices, can rationally stop using their own information. Once the visible choices of predecessors outweigh any single private signal, copying is optimal. From then on actions carry no new information, so the whole group can lock onto the same choice, right or wrong. The authors argue this explains both local conformity and why mass behaviour is fragile.

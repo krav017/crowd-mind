@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: large-preregistered
 independence_group: brady-lab-algorithm-norms
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -26,6 +26,7 @@ review:
     - "Fixed in place: the sentence on Bluesky's left lean and early adopters had no locator; it now cites PRF p. 15 and p. 24 and SI p. 100. Two phrases close to the PRF wording reworded (post-treatment conditioning; early or infrequent users). The open SI 8.2 question is given a likely reconciliation, labelled as the skeptic's reading: the 8.2 effects are on the share of engagements, the main-text null on whether any engagement occurred."
     - "Grade-relevant: evidence_type large-preregistered is right for a Registered Report with 2,000 randomized. Independence group distinct from brady-2023 notes, with the caution stated. No retraction or comment found (Crossref, OpenAlex). Own words apart from titles, numbers and list items; no trading advice."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 A feed that ranks posts by predicted engagement fills people's feeds with more political, moralized, emotional and toxic posts than a time-ordered feed. It also shifts what they think others find acceptable and how much they think the parties dislike each other. In this study it did not detectably change what users themselves chose to like, repost or reply to. A redesigned ranking that demotes toxic posts and very heavy posters cut that content without making the feed less enjoyable.

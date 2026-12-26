@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex and Crossref (10.1093/restud/rdag014). More than 10,000 households and 100 experts are in the published abstract. The news-consumption experiment is in the working-paper abstract (SSRN 4506321, read on Semantic Scholar), which reports more than 8,000 households. Zenodo DOI confirmed on DataCite."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 The stories households tell to explain inflation can be measured directly, and those stories change what households expect. This gives narrative economics a causal test at the level of individual beliefs.

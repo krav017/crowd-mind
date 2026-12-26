@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "skeptic check (work run 2026-12-14 UTC): Crossref record and the PLOS article XML opened. Every figure matches the text: 788 hits, 209 articles; 179 found online (85%), 125 with photos; Mirror 35%, Mail 19%, Sun 19%, Independent 12%, Guardian 11%, Metro 3%; left-leaning 46%; 96% March-April, 82% March; 18 to 21 March, 62 articles, against 16 to 22 March in the abstract; 89% sensational (Independent 84%, Mirror 88%); 68% negative, 2% positive, 20% mixed, 9% neutral; empty shelves 64%, queues 40%, 91% of empty-shelf images in popular and mid-market titles; industry 62%, experts 30%, political 27%; themes 88%, 79%, 74%, 72%, 70%, 41%; pleas 46%, no-shortage 27%, stockpile advice 7% (Sun 10 March, Mail 13 March 2020), contradictory advice 7%; one coder, no intercoder reliability; no firm conclusion on media effects. Shared 7-word runs are theme labels with figures and the affiliation only. No retraction; two citing works, no critique."
     - "Skeptic check 2026-12-13 (work run 2026-12-14 UTC). Crossref record and OpenAlex abstract re-opened (not retracted); full text re-read from the PLOS article XML. Checked at their locations: 788 hits to 209 articles, 1 March to 31 July 2020 (Reporting trends); Table 3 counts 73, 40, 39, 25, 24 and shares 35%, 19%, 19%, 12%, 11%; left-leaning 46%; 96% in March and April, 82% in March; peak 18-21 March with 62 articles in the results against 16-22 March in the abstract; spikes tied to statements by Vallance, Hancock and Eustice and other events (Fig. 2 text); 179 articles (85%) found online, 125 with relevant photos; empty shelves 64%; 89% sensational, 68% negative; industry voices 62%, political 27%; tensions 46%, 27%, 7%, 7%; Sun stockpile checklist 10 March 2020 and Daily Mail guide 13 March 2020; one coder, no intercoder reliability; authors cannot draw firm conclusions on media effects (Limitations). Wording is the note's own; no 7-word run shared with the abstract."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 ---
 ## Thesis
 English newspapers in spring 2020 covered panic buying in a sensational and mostly negative way and illustrated it heavily with empty shelves. Supermarkets, not government, were the main voice, and the coverage sent mixed messages. The authors argue this may have fed public anxiety, but their design cannot show effects on behaviour.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: barber-odean-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-19
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -31,6 +31,7 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Abstract re-fetched at OpenAlex today: its last sentence gives both facts for the smaller trades, worse performance and heavier concentration in attention-grabbing stocks.", verdict: pass}
 ---
 ## Thesis
 Two findings look contradictory: retail order imbalance predicts higher returns, yet retail investors lose money on their trades. Both are true, because retail buying is concentrated in attention-grabbing stocks that go on to underperform.

@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -28,6 +28,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the Drehmann 2005 study is now linked to its note; the stale no-note sentence is cut.'
   - 'Replication and critique: one sentence added for Noth and Weber 2002, a further laboratory that observed cascades.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. Drehmann link: DOI equals doi_or_url of drehmann-2005-herding-contrarian-internet; abstract re-fetched at OpenAlex today: more than 6,400 subjects, flexible price prevents herding, contrarian behaviour distorts prices. New Noth and Weber sentence: abstract of doi 10.1111/1468-0297.00091 re-fetched at OpenAlex today: with random ordering, cascades are observable; authors differ from this paper's.", verdict: pass}
 ---
 ## Thesis
 Information cascades are not only a theorem. Paid subjects in a controlled urn task form them when early choices line up.

@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex; metadata, numbers and wording compared with the opened abstract; no retraction flag"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Abstract re-fetched at OpenAlex today: the confederates' impact on the norm falls as their different category is made more salient. Re-signed on its own diff; the duplicate with abrams-1990-self-categorization-influence is left to the orchestrator.", verdict: pass}
 ---
 ## Thesis
 Social influence depends on who the source is. People take others as a guide to reality, and feel pressure to comply, only when they see those others as members of their own category. This sets self-categorization against the older split between normative and informational influence.
