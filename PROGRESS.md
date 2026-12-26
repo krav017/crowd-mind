@@ -1,45 +1,42 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 is in progress and PAUSED at the owner's request (2026-12-20), mid step 2.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**Phases 0 to 7 closed. Phase 8 is in progress (resumed 2026-12-26): step 2 rechecks nearly done, step 4 (synthesis) being written.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
-> **Resume phase 8 at step 2, item R1 below (the rechecks). Do not re-run the tools' builds or the triage; they are done.**
+> **Finish the open items O1 to O5 below, then the skeptic's attack on `synthesis/unified-model.md`, the final `mind/` pass, the red-team (step 5) and the close (step 6).**
 
 Owner rules (DECISIONS 2026-12-20): at most 4 agents in parallel; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written); a fix that needs a new source narrows the sentence and records the search.
 
-### Where things stand
+### Where things stand (2026-12-26)
 
 | step | what | state |
 |---|---|---|
-| 1 | Tools | **done**, pushed, tests pass. `tools/wording_check.py`, `tools/twins.py`, `tools/absence_check.py`, `tools/redteam_sample.py`; W1 and W2 fixed in `stats.py` and `validate.py`. Usage: `tools/README.md` |
-| 2 | Whole-repo sweep | triage **done**; owner fixes **done**; **rechecks owed** (R1 to R7 below) |
-| 3 | Ledger gaps W3, W4 | drafted by the skeptic (3 new claims, `draft`); **librarian countersign owed** (R3) |
-| 4 | `synthesis/unified-model.md` and final `mind/` pass | **not started** |
+| 1 | Tools | **done** |
+| 2 | Whole-repo sweep | triage, owner fixes and rechecks **done** except O1 to O4 below |
+| 3 | Ledger gaps W3, W4 | **done**: 3 new claims countersigned; 79 of 83 claims verified, 4 await a countersign (O3) |
+| 4 | `synthesis/unified-model.md` and final `mind/` pass | synthesis **being written** (brief `work/brief-synthesis.md`); skeptic attack and `mind/` pass owed |
 | 5 | Full-repo red-team, at most 2 rounds | **not started** |
 | 6 | Validator, tests, build_index, stats, README, PROGRESS, `FINAL.md`; delete `work/`; push | **not started** |
 
-### What the sweep found (all in `work/`, see DECISIONS 2026-12-20)
+### Done on 2026-12-26
 
-- Copied runs (`work/wording-report.md`): 406 of 1,188 notes had 609 runs of 7 or more words shared with their abstract or open full text. All reworded in four batches; the library now shows 0 prose hits. 158 notes had no text to compare and are unchecked.
-- Absence claims (`work/absence-report.md`, `work/absence-triage-T1.md`, `-T2.md`, `-T3.md`): 119 of 486 live statements failed. All fixed by their owners.
-- Twins (`work/twins-report.md`, `work/twins-triage-TW1.md`, `-TW2.md`, `-TW3.md`): 606 hits read, 1 defect (fixed), 206 note gaps (left as open librarian requests), 18 figures not opened (SEC GameStop report 13, Kramer paper 5).
-- Grade events: `loss-aversion` solid to contested; three new claims (two contested, one solid). All four are in `ledger/changelog.md`.
+- Library re-sign: a-b 79 of 79, c-f 85 of 85, the 8 follow-up notes (Lakonishok, Frey with working-paper sizes, Wermers, Bikhchandani, Ardia, Bernays, Murphree, the merged Abrams note), Festinger and Kruglanski. Dutta 2021 passed its from-scratch check.
+- The Abrams 1990 duplicate is merged and deleted; links repointed.
+- Ledger: `time-ordered-feed-leaves-affective-polarization-unchanged` solid to contested (two unread errata to guess-2023; rule in DECISIONS). The ledger holds 7 solid claims. `institutional-herding-is-modest` re-decided, stays contested. Countersign: 37 of 39 passed.
+- Cross-source wording (R5): 322 runs triaged; 146 reworded by their owners (cases 80, map 31, frontier 13, ledger 11, library 7, methods 2, exams 1, mind 1).
+- Rechecks (R4): cards 58 of 59 verified, cases digital and markets 14 of 14, methods 3 of 3, sales manual, frontier 11 of 13, mind 4 of 4, exams 2 of 2.
+- Simulations (R6): all three verified.
 
-### Owed, in order
+### Open items, in order
 
-Files are `draft` only because of today's edits. `python3 tools/validate.py` lists every verified file that links a draft file; the count must reach 0 warnings before step 4.
-
-- **R1. Re-sign draft library notes** (skeptic; brief `work/brief-resign-library.md`; base commit for diffs `ebc3b01`). Done: l-p (93 of 94 verified) and q-z (97 of 97 verified). **Owed: three parts, 267 notes: a-b (79), c-f (85), g-k (103)**; one skeptic per part, same brief, fails file `work/resign-<part>-fails.md`. The Dutta note (`library/frontier-2020s/dutta-2021-ira-contact-behavior.md`) is new and gets a full source check. Then: (a) librarian applies the correction to `lakonishok-1992-institutional-trading` in `work/resign-l-p-fails.md` once `frey-2014` is re-signed, and a skeptic signs it; (b) a second key (librarian) on the two substance edits a skeptic made in place: `wermers-1999` (a false line about frey-2014 cut) and `schkade-2010` ("724 partisans and 86 discussion groups"; 658 were in a discussion), listed in `work/resign-q-z-fails.md`.
-- **R2. Theorist pass 3** (small; brief `work/brief-fix-common.md`). Apply: the stale loss-aversion labels listed in `work/fix-skeptic-ledger-handoffs.md` "For the theorist" (2 cards, `mind/00-identity.md`, 2 playbooks, one exam answer, the obedience card's "meta-analysis" wording); the 4 stale "no ledger claim" lines in `work/fix-skeptic-ledger-2-handoffs.md`; from `work/fix-librarian-A-handoffs.md`: `institutional-herding` card line 72 (frey-2014 now gives the bias direction), `deindividuation-and-side` lines 62 and 73, `affective-polarization` line 101; from `work/fix-librarian-B-handoffs.md`: a copied run in the `loss-aversion-model` card and the hubs card's stale Beaman caution.
-- **R3. Skeptic, ledger** (33 claims are `draft`). First the open ledger lines: (a) re-decide the grade of `institutional-herding-is-modest` (lines 60, 70): `frey-2014` now records that the same-quarter measure understates herding (working-paper section 2.2.1; size not read), and the claim's "dead" test asked for exactly that direction; (b) `retail-attention-herds-predict-poor-returns` line 41 and the Kramer effect size in `emotional-contagion-through-feeds` (the claim says the paper is unread; the case cites d = 0.001), both in `work/fix-librarian-A-handoffs.md`; (c) cut the "6 against 5" sentence in `llms-persuade-as-well-as-humans` (`work/fix-librarian-B-handoffs.md`; the supporting side now counts 5 units); (d) decide the two solid-rule questions in `work/fix-theorist-2-handoffs.md` (engagement-ranking card on the affective-polarization null; group-polarization card for free discussion). Any grade change gets a `ledger/changelog.md` row from the orchestrator. Then **librarian countersign of every draft claim** (`grep -l '^status: draft' ledger/claims/*.md`), each `skeptic_fix_p8` change checked against the library note; the three new claims (`consistent-minorities-convert-private-judgment`, `two-systems-fast-and-slow`, `time-ordered-feed-leaves-affective-polarization-unchanged`) get a full check. Open on the solid one: the two errata to guess-2023 returned 403; if they touch the result the grade is contested.
-- **R4. Skeptic recheck of every draft card, frontier file, case, manual and methods guide** changed by `theorist_fix_p8`, `analyst_fix_p8` or `modeler_fix_p8` (`grep -rl '^status: draft' map frontier cases applications methods mind exams`). Check each changed sentence against the library note; cases under procedure 2. Analyst handoff: an 8-word copied run in `cases/physical/world-trade-center-evacuation-2001.md` about line 40. After the three hypothesis files are re-signed, set their rows in the `frontier/review.md` hypothesis table back to verified.
-- **R5. Cross-source wording hits** (`work/wording-cross-report.md`; re-run with `python3 tools/wording_check.py --offline --cross --paths library map ledger cases frontier mind applications exams methods --report work/wording-cross-report`). Untriaged counts on 2026-12-20: library 47 runs in 43 notes (5 are known generic coincidences, listed in `work/wording-flags-4.md`); outside the library 285 runs, never scanned before: cases 136, map 73, frontier 39, ledger 29, exams 4, methods 3, mind 1. A skeptic triages first (common phrase, a name or title, or a real restatement of a source); owners reword the real ones; re-sign with R1 and R4. This is a bigger job than R2 or R3; budget one triage agent and up to four fix agents.
-- **R6. Skeptic sign-off of the three simulations** (`simulations/cascade`, `contagion`, `threshold`; now `status: reviewed` in their READMEs): code, seeded tests and the documented result.
-- **R7. Orchestrator**: `abrams-1990-knowing-what-to-think` and `abrams-1990-self-categorization-influence` are one paper with one DOI (librarian and skeptic both confirmed). With no agent running: keep one slug, repoint every link, delete the other, or set `shares_authors_with` between them so they count as one source; log the choice in DECISIONS. Then `python3 tools/build_index.py && python3 tools/validate.py` must give 0 errors and 0 warnings, `python3 -m pytest tools simulations -q` must pass. Commit, push.
-- **Step 4** (after R1 to R7): theorist writes `synthesis/unified-model.md`: one model linking the 8 branches, built only from verified cards with each grade shown beside its link, the cases that test each link, and the frontier review's Shown, Suspected and Unknown bins; written for a reader who wants to understand, predict and act on crowds; plain and dense. Skeptic attacks it; theorist fixes; skeptic signs. Then the final `mind/` pass: 00-08 and the 12 playbooks brought into line with case procedure 2, `frontier/review.md`, the corrected grades and the synthesis; skeptic signs.
-- **Step 5**: `python3 tools/redteam_sample.py --seed 20261224 --frac 0.2 --out work/redteam-r1` (about 343 units of 1,693, stratified by type; `frontier/review.md` and the synthesis always included). Skeptics re-audit from scratch in batches of 4 agents; check each gate 5 defect class on purpose (W48 to W55); gate at 10% fails, all fixed. If round 1 fails, fix and draw round 2 with seed 20261225. If round 2 fails, fix every failed unit, mark gate 8 "closed by owner decision with residual defects" and list rates and defect classes in `HANDOFF.md`.
-- **Step 6**: build_index, validate, tests, stats; README and PROGRESS counts; `FINAL.md` (what the mind now knows, where it is weakest, how to use it); move the open librarian requests (the 206 note gaps, the 18 unopened figures, the Kramer paragraph locator, the 158 notes with no text to compare) into `HANDOFF.md`; delete `work/`; push; stop.
+- **O1. Signatures for library notes g-k.** The skeptic reviewed all 103 (99 pass, 4 minor, 0 fail; `work/resign-g-k-fails.md`). The session's permission check blocked the script that writes the signatures; the orchestrator did not write them. They stay `draft` until the owner approves the signing (then a skeptic writes `status: verified`, `reviewer_agent: skeptic`, `last_checked`, `skeptic_resign_p8` from the recorded verdicts) . `gal-2018-loss-of-loss-aversion` is in the same state (wording fix in place, sign-off unrecorded). Until then the validator warns on every verified file that links one of them.
+- **O2. Three failed files from the recheck** (`work/recheck-r4-part3-fails.md`): `frontier/frontier-feeds-and-polarization.md` and `frontier/review.md` count one randomized vote test where the library's sources hold two (the 2018 deactivation trial also measured turnout); `ferguson-2025-social-media-experiments` describes a later commentary as an unread preprint. Order: librarian extends `allcott-2020-welfare-effects-social-media` and fixes the Ferguson line (running), theorist fixes the two frontier files and the card sentence in `work/fix-skeptic-ledger-4-handoffs.md`, skeptic re-signs all.
+- **O3. Ledger**: 4 claims await the librarian countersign after today's skeptic fixes (`institutional-herding-is-modest`, `us-elite-outparty-posts-draw-more-engagement`, `social-media-harms-teen-mental-health`, `loss-aversion`); apply any ledger handoff from O2 first, then countersign once.
+- **O4. Rechecks still running or owed**: movement and physical cases (15, running); `deindividuation-and-side` (one sentence fixed by the theorist, skeptic re-sign owed).
+- **O5. Step 4**: skeptic attacks the synthesis; theorist fixes; skeptic signs. Then the final `mind/` pass (00-08 and the 12 playbooks brought into line with case procedure 2, `frontier/review.md`, the corrected grades and the synthesis); skeptic signs.
+- **Step 5**: `python3 tools/redteam_sample.py --seed 20261224 --frac 0.2 --out work/redteam-r1`; skeptics re-audit from scratch in batches of 4; gate at 10% fails, all fixed; round 2 with seed 20261225 if needed; if round 2 fails, fix every failed unit, mark gate 8 "closed by owner decision with residual defects" and list rates and defect classes in HANDOFF.md.
+- **Step 6**: build_index, validate, tests, stats; README and PROGRESS counts; `FINAL.md`; move the open librarian requests into HANDOFF.md (206 note gaps, 18 unopened figures, the Kramer locator and effect sizes, 158 notes with no text to compare, the two guess-2023 errata, the Ferguson erratum, outside finds with no note: Bellando 2010, Fujiwara 2023, Topic 2021, Usto 2019); delete `work/`; push.
 
 ## Gates
 
