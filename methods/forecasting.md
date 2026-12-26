@@ -2,10 +2,10 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -58,6 +58,13 @@ recheck_r6z:
     - "The earlier recheck_r6 lines that passed 'mostly news' are superseded history; this block replaces them."
     - "All 32 body wikilinks resolve to status verified files after today's signing. Wording agrees with the other six r6z files. 7-word check of the body and the r6z block against the Yang full text and the three abstracts: no shared run."
   fixes: []
+modeler_fix_p8:
+  - date: 2026-12-26
+    agent: modeler
+    item: "R5, work/cross-triage-rest.md, methods/forecasting.md, row at line 72 (class reword)"
+    location: "section 1, bullet 'A warning', sentence on the Grossmann tournaments"
+    change: "Sentence rewritten in own words from the Thesis and Key findings of the grossmann-2023-societal-change-forecasts note. Meaning, the 'on average' hedge, both comparison groups and the link unchanged."
+    status_change: "verified to draft; reviewer_agent cleared pending a skeptic recheck"
 ---
 # Forecasting: probability forecasts for crowd events
 
@@ -69,7 +76,7 @@ Hold each part of the method at its grade.
 
 - **Solid:** some people forecast geopolitical questions better than others, and the lead persists ([[forecasting-accuracy-differences-persist]]). The stability is moderate. In [[himmelstein-2021-forecasting-forecaster-accuracy]], accuracy on the first half of the questions correlated with accuracy on the second half at 0.29 to 0.41 in one season and 0.49 to 0.66 in the next.
 - **Contested:** that short training causes the skill ([[forecasting-skill-is-real-and-trainable]]). [[chang-2016-forecasting-training]] reports a gain of 6 to 11% in Brier scores. [[hauenstein-2024-teams-training]] reanalysed the same project and found the training and teaming effects shrank, vanished or reversed.
-- **A warning:** credentials do not guarantee accuracy. In [[grossmann-2023-societal-change-forecasts]], teams of social scientists were on average no more accurate than simple statistical benchmarks or the pooled forecasts of lay people.
+- **A warning:** credentials do not guarantee accuracy. In [[grossmann-2023-societal-change-forecasts]], teams of social scientists did not, on average, forecast more accurately than simple statistical benchmarks or the pooled forecasts of lay people.
 - **A counter-example:** [[mandel-2014-strategic-intelligence-forecasts]] scored 1,514 forecasts from real intelligence reports. Discrimination and calibration were both very good.
 
 Sections 2 to 4 are common advice. The card states that no source in the library tests it directly. Let the log test it.

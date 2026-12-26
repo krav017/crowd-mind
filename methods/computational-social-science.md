@@ -2,10 +2,10 @@
 id: computational-social-science
 type: note
 title: "Computational social science: reading studies built on platform data"
-status: verified
+status: draft
 author_agent: modeler
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,6 +19,13 @@ review:
     - "section 4: 'two protest events' changed to 'two contentious political events', the wording the gonzalez-bailon-2021 note supports"
     - "section 5: 'both rest on such counts' removed; neither note states a dictionary word count, both state scoring of wording"
     - "section 7: checklist numbering jumped from 7 to 10; renumbered 8 and 9"
+modeler_fix_p8:
+  - date: 2026-12-26
+    agent: modeler
+    item: "R5, work/cross-triage-rest.md, methods/computational-social-science.md, row at line 55 (class reword)"
+    location: "section 3, first bullet under 'What they could identify', sentence on the time-ordered feed"
+    change: "Sentence rewritten in own words from the Key findings of the guess-2023-feed-algorithms note. Meaning, hedges and link unchanged: less time on the platform, more political content, more content from untrustworthy sources."
+    status_change: "verified to draft; reviewer_agent cleared pending a skeptic recheck"
 ---
 # Computational social science: reading studies built on platform data
 
@@ -52,7 +59,7 @@ Read the Meta 2020 studies as one source. They share one collaboration, one plat
 
 **What they could identify**
 
-- Changing the feed changes exposure. A time-ordered feed cut time on the platform and raised the amount of political and untrustworthy content seen ([[guess-2023-feed-algorithms]]). Removing reshares cut political news seen, and news knowledge fell ([[guess-2023-reshares]]).
+- Changing the feed changes exposure. A time-ordered feed cut time on the platform, and its users saw more political content and more from untrustworthy sources ([[guess-2023-feed-algorithms]]). Removing reshares cut political news seen, and news knowledge fell ([[guess-2023-reshares]]).
 - Most of what users see comes from like-minded sources. Cutting that content by about one third, among 23,377 users, moved none of eight preregistered attitude outcomes ([[nyhan-2023-like-minded-sources]]).
 - Six weeks of deactivation left polarization, perceived legitimacy and turnout near zero change, and lowered online political participation ([[allcott-2024-deactivation-2020-election]]).
 
