@@ -4,11 +4,11 @@ type: model-card
 title: "McDougall: group emotion"
 branch: 1
 grade: contested
-sources: [mcdougall-1920-group-mind, allport-1924-social-psychology, hatfield-1994-emotional-contagion, dezecache-2015-contagion-limits, kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, quarantelli-1954-panic, johnson-1987-who-concert]
+sources: [mcdougall-1920-group-mind, allport-1924-social-psychology, hatfield-1994-emotional-contagion, dezecache-2015-contagion-limits, kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, quarantelli-1954-panic, johnson-1987-who-concert, wagenmakers-2016-facial-feedback-rrr, coles-2022-many-smiles, holland-2021-facial-mimicry-meta, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, rosenbusch-2019-emotion-transfer-youtube, aguirre-2011-station-fire, fahy-2012-panic-fire, haghani-2019-panic-irrationality-herding, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, emotional-contagion-mimicry, emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, collective-fear, panic-myth, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -18,10 +18,11 @@ review:
     - "fix: 'panic flight is rare' attributed to the standard reading, since the Quarantelli abstract gives no frequency"
     - "fix: 'died outside the venue' changed to 'before the concert began', which is what the abstract supports"
     - "fix: removed 'a little' for the Facebook effect; no effect size is in a verified note"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 glossary:
   sympathetic induction: "McDougall's term for an emotion being aroused in an observer by the sight of its expression in others."
   organised group: "In McDougall, a lasting group with a shared self-idea, traditions, rivals and division of roles."
+carryback_p8: {date: 2026-12-26, added: [wagenmakers-2016-facial-feedback-rrr, coles-2022-many-smiles, holland-2021-facial-mimicry-meta, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, rosenbusch-2019-emotion-transfer-youtube, aguirre-2011-station-fire, fahy-2012-panic-fire, haghani-2019-panic-irrationality-herding, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania], thin_lines_changed: 1}
 ---
 ## Claim
 McDougall claimed in 1920 that a crowd intensifies emotion because each member's expressed feeling directly arouses the same feeling in the others, and that this lowers thinking unless the group is organised; the intensification idea is a live but contested hypothesis, and the panic and group-mind parts are dead.
@@ -40,17 +41,19 @@ The steps are McDougall's propositions in [[mcdougall-1920-group-mind]]. He repo
 - The claim is about people who can see and hear each other. Online evidence concerns text in feeds and is a different setting.
 - Induction is not context-free. The Hatfield note reports the argument that mimicry depends on the relation between the people and tracks pleasant versus unpleasant tone, not specific emotions.
 - Panic flight, on the standard reading, is rare and needs specific conditions: perceived entrapment, a sense that the group is powerless, and felt isolation ([[quarantelli-1954-panic]]).
-- The library holds no meta-analysis of emotion transfer in face-to-face groups.
+- The library holds no meta-analysis of emotion transfer in face-to-face groups (searched 2026-12-26: library notes typed meta-analysis that mention emotion). The nearest is [[holland-2021-facial-mimicry-meta]], on mimicry and empathy between individuals.
 
 ## Evidence
 - [[hatfield-1994-emotional-contagion]]: a book-length review that restates induction as three steps: mimicry, bodily feedback, convergence of feeling. No effect sizes verified. The full chain is weakly tested.
-- [[kramer-2014-facebook-emotional-contagion]]: a randomised field experiment on Facebook, with 689,003 users according to its significance statement. Lowering positive posts in the feed led to fewer positive and more negative words in users' own posts, and the reverse. Limits: word counts are not felt emotion, and the journal published an expression of concern about consent. A feed is not a crowd.
+- The first two steps have been tested apart from crowds. Feedback: [[wagenmakers-2016-facial-feedback-rrr]] pooled 17 direct replications of the pen-in-mouth study and found a difference of 0.03 rating units, against 0.82 in the original. The adversarial [[coles-2022-many-smiles]], preregistered with 3,878 participants in 19 countries, found that copying or deliberately forming a smile raised reported happiness; the pen task was less conclusive. Neither tests transfer between people. Mimicry: [[holland-2021-facial-mimicry-meta]] pooled 162 effects from 28 studies and found a weak positive link between mimicry and empathy and none with emotion recognition.
+- [[kramer-2014-facebook-emotional-contagion]]: a randomised field experiment on Facebook, with 689,003 users according to its significance statement. Lowering positive posts in the feed led to fewer positive and more negative words in users' own posts, and the reverse. Limits: word counts are not felt emotion, and the journal published an expression of concern about consent. A feed is not a crowd. [[kross-2019-counting-emotion-words]] tested the measure: in 4 experience-sampling studies of young adults, reported feelings did not predict emotion words in the same people's Facebook posts, while judges' ratings of the posts did. [[panger-2015-reassessing-facebook-experiment]] argues, with no new data, that the design was too weak to support claims about well-being.
+- [[rosenbusch-2019-emotion-transfer-youtube]]: a different team, platform and method. Across 2,083 vlogs from 110 creators, the emotion of a single video predicted the emotion in viewer comments, and so did the channel's average, which the authors read as homophily. Correlational, and it scores expression by word lists.
 - [[goldenberg-2020-digital-emotion-contagion]]: a review that treats proof of real emotional transfer online as unsettled.
 - Ledger: [[emotional-contagion-through-feeds]] is graded contested. [[collective-effervescence-bonds-ritual-crowds]] is graded contested. [[the-group-mind]] is graded dead.
 
 ## Best counter-evidence
 - [[dezecache-2015-contagion-limits]]: an opinion article arguing that the contagion model has hardened into near dogma and has limits. It treats emotional expressions as signals in communication. Only the short abstract was opened.
-- [[quarantelli-1954-panic]]: field data on disasters. Panic is a narrow behaviour with specific conditions, not the general response to danger. This contradicts McDougall's panic passage. The ledger claim [[mass-panic-in-disasters-is-rare]] is graded contested, since the evidence is case-based.
+- [[quarantelli-1954-panic]]: field data on disasters. Panic is a narrow behaviour with specific conditions, not the general response to danger. This contradicts McDougall's panic passage. The ledger claim [[mass-panic-in-disasters-is-rare]] is graded contested, since the evidence is case-based. Independent later work fits it: a census of the Station nightclub fire across 179 groups ([[aguirre-2011-station-fire]]) and a fire-safety review that found panic very rare in fire incidents ([[fahy-2012-panic-fire]]). Two limits are held. [[haghani-2019-panic-irrationality-herding]] finds no agreed definition of panic, so its rarity is hard to check. [[elinder-2012-maritime-disasters]], on 18 maritime disasters and more than 15,000 people, found that crew survived at a higher rate than passengers and women at a lower rate than men; [[frey-2010-titanic-lusitania]] read survival on the Lusitania, which sank in 18 minutes, as selfish. Both measure who lived, not what people did.
 - [[johnson-1987-who-concert]]: interview transcripts from a fatal crowd crush. People helped each other. They did not trample others in blind fear.
 - [[allport-1924-social-psychology]]: the crowd strengthens responses the person already has. No new mind and no transfer are needed.
 

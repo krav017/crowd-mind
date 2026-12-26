@@ -4,11 +4,11 @@ type: model-card
 title: Committed minorities and tipping of conventions
 branch: 2
 grade: contested
-sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule, lucchini-2022-reddit-committed-minorities]
+sources: [centola-2018-tipping-points, xie-2011-committed-minorities, andreoni-2021-social-tipping, mlakar-2026-consistent-minorities-tipping, ye-2021-inertia-trend-seeking, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, ashery-2025-llm-conventions, barrie-2025-llm-data-leakage, passaro-2026-network-llm-tipping, chenoweth-2020-three-point-five-rule, lucchini-2022-reddit-committed-minorities, ehret-2022-group-identities-tipping]
 related: [minority-influence-and-conversion, critical-mass, threshold-models, schelling-tipping, simple-versus-complex-contagion, descriptive-and-injunctive-norms, dynamic-norms, preference-falsification, synthetic-consensus, voter-model, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (How to use it, Markets) and one source added. Compared with the lucchini-2022-reddit-committed-minorities note (verified; Key findings, Replication and critique) and with the abstract re-fetched at OpenAlex (doi 10.1098/rsos.211488, 200, not retracted): commitment rose before the first price surge; observational, one event, posts not trades, timing does not show cause; author overlap with four of this card's sources is recorded in the note. The open full text was also read at Europe PMC (PMC8984357): it counts commitment events and the users behind them, states no share of committed users and tests no threshold. Search rerun for the absence line: 7 library notes on committed minorities, critical mass or tipping carry market terms; none tests a threshold among traders (card-2008-tipping-segregation estimates a tipping point for neighbourhoods). The new source is not counted as support and the grade stays contested. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", fix: "Two in-place fixes, no new claim. (1) The absence line did not end with its search; the bracket was added from my own rerun. (2) The clause that the study measured no committed share was credited to the note's Replication and critique section, which does not hold it; it is narrowed to what the note holds (the abstract gives no counts) and given its true locator, Key findings. The full-text reading is left for the librarian to add to the note (work/recheck-r4-cards-A-fails.md).", verdict: minor}
 glossary: {committed minority: "a subgroup that uses the new behaviour every time and never switches back", convention: "a behaviour people follow mainly because they expect others to follow it", naming game: "a coordination task in which paired players are rewarded only for choosing the same name", critical share: "the committed fraction above which a group tips to the new convention in a given setting"}
@@ -82,6 +82,7 @@ theorist_fix_p8:
   - 'lucchini-2022-reddit-committed-minorities'
   run_check: 'Copied-run check, new sentences, 7 words, against the Lucchini abstract: no shared run.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [ehret-2022-group-identities-tipping], thin_lines_changed: 0}
 ---
 ## Claim
 A minority that never abandons a new behaviour can flip an established convention once its share passes a critical size, but that size depends on payoffs, group structure and who the minority are, so no fixed percentage holds.
@@ -112,6 +113,7 @@ The ledger claim [[committed-minorities-flip-conventions]] is graded contested, 
 
 ## Best counter-evidence
 - In [[andreoni-2021-social-tipping]] harmful norms persisted widely. Deviating first cost too much, even when people set that cost themselves. Payoffs did the work, not a fixed share.
+- [[ehret-2022-group-identities-tipping]]: an experiment from the lab behind the Efferson model, independent of the 2018 naming game. Control groups moved to a new norm rapidly after an intervention. Groups in which the choice was tied to a group identity stayed in costly disagreement; the abstract says that link destroyed tipping entirely. The trigger was a payoff change for about half of each group, not a planted minority, so it limits tipping in general and does not test a critical share. No effect sizes are in the abstract.
 - [[efferson-2019-harmful-traditions]] shows in models that spillovers from a converted seed group range from negligible to decisive, even when conformity drives every choice.
 - [[mlakar-2026-consistent-minorities-tipping]] found that never giving way also made the minority look uncompromising, and that perception impeded tipping. It also made the minority look confident, which helped. The two paths roughly cancelled: the consistent arm still tipped more groups, 37 against 28 of 56, a total effect whose interval touches zero (Key findings).
 - The reported thresholds disagree: about 10% in one model, roughly 25% in one experiment, and very small or large in [[iacopini-2022-critical-mass-groups]]. Machine agents spread wider still: 2% to 67% across four language models in one study ([[ashery-2025-llm-conventions]], Key findings), and medians of 3% to 35% by network position on the most uneven network in simulations from the same group ([[passaro-2026-network-llm-tipping]], Key findings).

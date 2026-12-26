@@ -4,12 +4,12 @@ type: model-card
 title: Cialdini's principles of influence
 branch: 2
 grade: contested
-sources: [cialdini-2021-influence, genschow-2021-door-in-the-face-replication, feeley-2012-door-in-the-face-meta, barton-2022-scarcity-meta, wilson-1993-source-effects-meta, goldstein-2008-room-viewpoint, bohner-2014-towel-reuse-revisited, kalla-2018-minimal-persuasive-effects]
+sources: [cialdini-2021-influence, genschow-2021-door-in-the-face-replication, feeley-2012-door-in-the-face-meta, barton-2022-scarcity-meta, wilson-1993-source-effects-meta, goldstein-2008-room-viewpoint, bohner-2014-towel-reuse-revisited, kalla-2018-minimal-persuasive-effects, bergquist-2019-social-norms-field-meta, maier-2022-nudging-publication-bias, coppock-2020-political-advertising, shapiro-2021-tv-advertising]
 related: [social-proof, source-credibility, elaboration-likelihood-model, inoculation-theory, descriptive-and-injunctive-norms, obedience-to-authority, heuristics-and-biases, epistemic-vigilance, shared-fate, loss-aversion-model]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   compliance cue: A feature of a request, such as a gift or a deadline, that raises the chance of a yes without adding a reason.
   door-in-the-face: Asking for something large, taking the refusal, then asking for the smaller thing actually wanted.
@@ -22,6 +22,7 @@ review:
     - "Abstracts re-fetched: Genschow 2021 and Feeley 2012 (OpenAlex). r = .126 (k = 78), r = .052 (k = 39), 416 effect sizes, 131 studies, 9% and 16%, 724 and 204 observations, 40 and nine experiments all trace to verified notes."
     - "Grade contested holds: the founding source is an unopened trade book, pooled support exists for two of seven principles only, and the related ledger claims are contested or dead."
     - "Counter-evidence is fair: the behavioural null and the rival social responsibility account are stated in numbers. Ethics and no-trading-advice rules are met. Ten sections, three rivals, five diagnostic questions."
+carryback_p8: {date: 2026-12-26, added: [bergquist-2019-social-norms-field-meta, maier-2022-nudging-publication-bias, coppock-2020-political-advertising, shapiro-2021-tv-advertising], thin_lines_changed: 1}
 ---
 ## Claim
 A short list of cues (reciprocation, commitment, social proof, liking, authority, scarcity, unity) raises agreement to requests, but each cue has its own evidence record and most measured effects are small.
@@ -40,22 +41,24 @@ The list is a taxonomy, not one theory. Each principle stands or falls alone.
 - Shrinks as the cost of saying yes rises. In the door-in-the-face record, lower baseline compliance went with smaller effects. [[feeley-2012-door-in-the-face-meta]]
 - Verbal agreement moves more than later action.
 - The best scarcity cue depends on the product type. [[barton-2022-scarcity-meta]]
-- The library holds no pooled evidence for commitment, liking or unity.
+- The library holds no pooled evidence for commitment, liking or unity (searched 2026-12-26: library for foot-in-the-door, commitment, liking and unity; no meta-analysis found).
 
 ## Evidence
 - Reciprocation: a direct replication of the 1975 door-in-the-face study, 45 years later and on another continent, found compliance rates close to the original. A refused large request beat both the target request alone and a small-request-first control. [[genschow-2021-door-in-the-face-replication]]
 - Reciprocation, pooled: verbal compliance r = .126 across k = 78 cases. [[feeley-2012-door-in-the-face-meta]]
-- Scarcity: a meta-analysis of 416 effect sizes from 131 studies found that scarcity cues generally raise purchase intentions. No pooled effect size was verified. [[barton-2022-scarcity-meta]]
+- Scarcity: a meta-analysis pooled 131 studies with 416 effect sizes and found that scarcity cues generally raise purchase intentions. No pooled effect size was verified. [[barton-2022-scarcity-meta]]
 - Authority: source manipulations explained 9% of variance on average and expert sources 16%, in studies with significant results only. [[wilson-1993-source-effects-meta]] See [[source-credibility]].
 - Social proof: hotel signs saying most guests reuse towels beat the standard environmental sign in two field experiments. [[goldstein-2008-room-viewpoint]] See [[social-proof]].
+- Social proof, pooled: across 91 field experiments with 227,730 participants, norm messages beat no-treatment controls on pro-environmental behaviour. The comparison is against no message, the easier test, and no pooled effect size was verified. [[bergquist-2019-social-norms-field-meta]] The book's note also records a meta-analysis of 297 studies, with no note of its own, in which descriptive norms acted on behaviour more than injunctive norms did.
 
 Grade: contested. The founding source is a trade book whose text was not opened. Two principles have pooled support, and the pooled effects are small or unsized. The related ledger claims are no higher: [[social-proof-messaging-effects]] and [[nudges-reliably-change-behaviour]] are contested, and [[mass-persuasion-is-easy]] is dead.
 
 ## Best counter-evidence
 - The same door-in-the-face meta-analysis found behavioural compliance at r = .052 across k = 39 cases, not significant. People said yes more often. They did not reliably do more. Its authors favour a social responsibility account over reciprocity. [[feeley-2012-door-in-the-face-meta]]
 - The towel result did not replicate cleanly. In two German hotels (724 and 204 observations) norm signs beat no sign but not the plain environmental sign. [[bohner-2014-towel-reuse-revisited]]
-- The scarcity outcome is stated intention, not sales. [[barton-2022-scarcity-meta]] The authority figure excludes null results. [[wilson-1993-source-effects-meta]]
-- In the field, 40 earlier experiments and nine new ones on campaign contact averaged zero effect on candidate choice in United States general elections. [[kalla-2018-minimal-persuasive-effects]]
+- The scarcity outcome is stated intention, not sales, and whether the pooled estimate survives a publication-bias correction was not verified. [[barton-2022-scarcity-meta]] In the neighbouring nudge literature such a correction cut a pooled d of 0.43 to 0.04; the authors call the overall evidence undecided. [[maier-2022-nudging-publication-bias]] The authority figure excludes null results. [[wilson-1993-source-effects-meta]]
+- In the field, 40 earlier experiments and nine new ones on campaign contact averaged zero effect on candidate choice in United States general elections. [[kalla-2018-minimal-persuasive-effects]] A different team's survey experiments on political advertisements found small average effects with little variation behind them. [[coppock-2020-political-advertising]]
+- In commerce, a study of television advertising for 288 established brands found elasticities well below the earlier literature and a negative marginal return for more than 80% of brands. The data are observational. It tests advertising in general, not any single cue. [[shapiro-2021-tv-advertising]]
 
 ## Rival explanations
 - Any second request works. Asking twice, or simply paying attention to the person, may raise compliance. The replication's small-request-first control argues against this for door-in-the-face.

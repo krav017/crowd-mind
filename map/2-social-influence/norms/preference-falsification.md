@@ -4,11 +4,11 @@ type: model-card
 title: Preference falsification
 branch: 2
 grade: contested
-sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity, pfaff-2003-exit-voice-dynamics]
+sources: [kuran-1995-private-truths, kuran-1991-now-out-of-never, granovetter-1978-threshold, jiang-2016-lying-or-believing, lohmann-1994-informational-cascades, blair-2020-sensitivity-bias, shen-2021-self-censorship, frye-2017-putin-popularity, pfaff-2003-exit-voice-dynamics, opp-1993-dissident-groups-networks]
 related: [pluralistic-ignorance, spiral-of-silence-model, threshold-models, informational-cascades, critical-mass, normative-conformity, reputational-herding, networked-protest, political-opportunity]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one pointer sentence added to the Leipzig bullet in Evidence, one bullet added to Rival explanations (exit), one source added. Compared with the pfaff-2003-exit-voice-dynamics note (verified; Method, Key findings, Replication and critique) and with the abstract re-fetched at OpenAlex (doi 10.1086/378342, 200, not retracted): East German revolution of 1989-90, variation across counties, inverted U between emigration and protest, no coefficients. The card says abstract only and names the county as the unit. The causal wording sits under Rival explanations and follows the note, which also records that a third local factor is not ruled out. Grade contested unchanged; the new source is a rival, not support. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
@@ -36,6 +36,7 @@ theorist_fix_p8:
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - pfaff-2003-exit-voice-dynamics
+carryback_p8: {date: 2026-12-26, added: [opp-1993-dissident-groups-networks], thin_lines_changed: 1}
 ---
 ## Claim
 Where open dissent is costly, people state public preferences that differ from their private ones, which can make an arrangement look stable until a few defections trigger a fast public reversal; how large the hidden gap usually is remains disputed.
@@ -58,15 +59,16 @@ The threshold logic comes from [[granovetter-1978-threshold]]. See [[threshold-m
 
 ## Evidence
 - Theory: a threshold model of public expression with a reading of the 1989 East European revolutions. It presents no new quantitative data. Article and book count as one source. [[kuran-1991-now-out-of-never]] [[kuran-1995-private-truths]]
-- Direct measurement: a national Chinese survey was in the field in 2006 when a political purge hit Shanghai. Among Shanghai respondents, expressed support rose sharply after the purge. An indirect measure of actual support fell by a similar amount. One event, one city. [[jiang-2016-lying-or-believing]]
+- Direct measurement: a national Chinese survey was in the field in 2006 when a political purge hit Shanghai. Among Shanghai respondents, expressed support rose sharply after the purge. An indirect measure of actual support fell by a similar amount. One event, one city. The note records a second measurement in China by a different team with a different method, with no note of its own: four list experiments in a web survey put self-censorship of regime support at 24.5 to 26.5 percentage points. It agrees on direction and rests on a web sample. [[jiang-2016-lying-or-believing]]
 - A documented cascade: 42 Monday demonstrations in Leipzig between 1989 and 1991. Turnout dynamics fit a process in which protest size carries information. This supports the sudden shift but with a different mechanism. [[lohmann-1994-informational-cascades]] A second rival for the same marches is exit; see Rival explanations.
 
-Grade: contested, matching the ledger claim [[preference-falsification-and-sudden-cascades]]. The supporting side has no replication or meta-analysis. No source measured hidden preferences first and then watched a cascade arrive.
+Grade: contested, matching the ledger claim [[preference-falsification-and-sudden-cascades]]. The supporting side has no replication or meta-analysis in the library (searched 2026-12-26: the Replication and critique sections of the nine notes cited here; one second measurement in China is recorded without a note). No source measured hidden preferences first and then watched a cascade arrive.
 
 ## Best counter-evidence
 - A meta-analysis of about 30 years of list experiments finds that sensitivity bias is typically under 10 percentage points and near zero in some domains. [[blair-2020-sensitivity-bias]]
-- List experiments in Russia in early 2015 put support for Putin at about 80%, within 10 percentage points of direct polls. [[frye-2017-putin-popularity]]
+- List experiments in Russia in early 2015 put support for Putin at about 80%, within 10 percentage points of direct polls. The note records the same team's repeat for late 2020 to mid-2022: a naive reading put him 10 to 20 points below the polls, placebo tests showed the list method itself deflates estimates, and the authors judged him roughly as popular as polls suggest while saying they cannot be definitive. It also records a wartime online survey of 3,000 Russians by another team, 71% support for the war when asked directly against 61% in a list. Neither has a note of its own. [[frye-2017-putin-popularity]]
 - A cross-national index built from skipped questions finds that citizens of many authoritarian states do not avoid regime questions more than citizens of democracies. [[shen-2021-self-censorship]]
+- A retrospective survey of Leipzig residents, taken a year after the 1989 marches, found that expected repression made no difference to taking part; political discontent weighted by a sense of influence did, and friendship networks carried the mobilisation. That conflicts with a fear-based threshold account. Answers given after the regime fell may be coloured by the outcome. Abstract only. [[opp-1993-dissident-groups-networks]]
 - Limits of this side: list designs can deflate estimates, and a nonresponse index cannot see a false "yes". The base rate may understate the gap under acute threat.
 
 ## Rival explanations

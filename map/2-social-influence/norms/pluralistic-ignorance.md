@@ -6,9 +6,9 @@ branch: 2
 grade: contested
 sources: [prentice-1993-pluralistic-ignorance, ogorman-1986-discovery-pluralistic-ignorance, sparkman-2022-false-social-reality, andre-2024-climate-action-support, bursztyn-2022-misperceptions-about-others, bursztyn-2020-misperceived-norms, schroeder-1998-exposing-pluralistic-ignorance, foxcroft-2015-social-norms-alcohol]
 related: [descriptive-and-injunctive-norms, preference-falsification, spiral-of-silence-model, bystander-intervention, normative-conformity, threshold-models, synthetic-consensus, dynamic-norms]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, correction bullet, the follow-up sentence). Compared with the Method and Key findings of the bursztyn-2020-misperceived-norms note (verified): months later, in the corrected group, the men's wives had more often applied for work and interviewed; no effect sizes read. Direction, comparison group, the no-effect-sizes caveat and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
@@ -36,6 +36,8 @@ theorist_fix_p8:
   - 'Evidence, correction bullet: the follow-up sentence reworded in my own words, in step with the ledger twin named in the triage. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+redteam_fix_r1: {date: 2026-12-26, changed: "Boundary and counter-evidence now state both climate correction tests, the null and the positive one, from the opened abstracts and the Andre note."}
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 3}
 ---
 ## Claim
 Members of a group often misjudge what the others privately think, so a norm can persist that most of them do not support; correcting the misjudgement changes beliefs reliably and behaviour only sometimes.
@@ -52,7 +54,7 @@ Members of a group often misjudge what the others privately think, so a norm can
 - It needs private views that are hard to observe and public behaviour that is easy to observe.
 - Misperceptions are much larger for beliefs about out-groups.
 - The first half (misperception is common) is far better supported than the second half (correction changes behaviour).
-- In the sources here, the one clear success of correction was a one-off choice, in a single study. Correction has worked poorly for a repeated habit such as drinking.
+- In the sources here, correction clearly worked twice. One was a one-off choice: the Saudi job-search sign-up. The other was stated willingness: a United States experiment by the Andre team in which correcting norm misperceptions made people more willing to act on climate. That second study has no note of its own, is logged in [[andre-2024-climate-action-support]] and is not independent of it. A test of the same step in 11 countries was largely ineffective. Correction has worked poorly for a repeated habit such as drinking.
 
 ## Evidence
 - History: the concept dates from Floyd Allport and his students Katz and Schanck. A historical review argues the error belongs to the social setting, not to defective individuals. [[ogorman-1986-discovery-pluralistic-ignorance]]
@@ -68,8 +70,8 @@ Grade: contested, matching the ledger claim [[pluralistic-ignorance-is-common-an
 ## Best counter-evidence
 - Cochrane review, 70 randomised trials, 44,958 students: correcting drinking norms moved outcomes by standardised mean differences of -0.06 to -0.21 at four months or more. The authors judge the benefit too small to matter. [[foxcroft-2015-social-norms-alcohol]]
 - The pooled review reports that behaviour change after correction often appears only right after treatment. [[bursztyn-2022-misperceptions-about-others]]
-- A direct test in the climate domain failed. In 11 countries with 3,653 adults, people underestimated pro-climate views, and telling them the true consensus was largely ineffective for climate action. The study has no note of its own; it is logged in [[sparkman-2022-false-social-reality]].
-- The Saudi result is one study with no independent replication in a new sample. The early drinking trial came from the lab that revived the idea and had no untreated control.
+- Two direct tests in the climate domain point in different directions. In 11 countries with 3,653 adults, people underestimated pro-climate views, and telling them the true consensus was largely ineffective for climate action, apart from a slight rise in willingness to voice a pro-climate opinion (abstract opened at OpenAlex, 2026-12-26). In a large sample of United States adults, the Andre team found that correcting misperceived norms made people more willing to act on climate and more supportive of climate policies, most of all among people sceptical about global warming (abstract opened at OpenAlex, 2026-12-26; it gives no follow-up period). Neither study has a note of its own; both are logged in [[andre-2024-climate-action-support]], and the first also in [[sparkman-2022-false-social-reality]]. The positive one comes from the team behind the 125-country survey, so it is not an independent check.
+- The Saudi result is one study with no independent replication in a new sample. Its note lists two 2024 reproduction records on a reproduction platform; only the records were opened, so their results are not known. The early drinking trial came from the lab that revived the idea and had no untreated control.
 - Measurement: guesses about percentages may drift toward the middle. No library source tests this here. Part of any gap from a true value near 75% may be a response artefact.
 
 ## Rival explanations

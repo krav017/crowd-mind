@@ -4,11 +4,11 @@ type: model-card
 title: Deindividuation and the SIDE model
 branch: 1
 grade: contested
-sources: [festinger-1952-deindividuation, zimbardo-1969-human-choice, reicher-1995-side-model, postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, johnson-1979-valence-of-cues, diener-1976-halloween-deindividuation]
+sources: [festinger-1952-deindividuation, zimbardo-1969-human-choice, reicher-1995-side-model, postmes-1998-deindividuation, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, johnson-1979-valence-of-cues, diener-1976-halloween-deindividuation, spears-2016-deindividuation, rost-2016-online-firestorms]
 related: [le-bon-group-mind, what-died-and-why, self-categorization-theory, social-identity-model-of-crowds, mcphail-critique, pile-ons, descriptive-and-injunctive-norms, normative-conformity]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_4_p8: {date: 2026-12-26, checked: "git diff a466cc7: one bullet changed, Best counter-evidence, last bullet; it is the replacement text of work/recheck-r4-cards-A-fails.md, word for word. Compared with the three notes as they stand. huang-2016-anonymity-conformity-meta (verified true; status draft for an owed signature): points the same way as the 1998 pooling, online conformity only, no test for publication bias in the full text, bias named as a limit on p. 412. chu-2026-anonymity-cyber-aggression (verified): pooled correlations between anonymity and cyber aggression, read by its authors as support for deindividuation theory, abstract only, and the note records no test for publication bias. postmes-1998-deindividuation (verified): predates modern bias correction. Huang and Chu share no author with the 1998 paper or with each other. The Chu figures in the first bullet of the section match its note. Search re-run today: 11 library notes name both deindividuation and anonymity; three are typed meta-analysis, replication or large-preregistered, the 1998 paper, Huang 2016 and Chu 2026; neither later one re-pools the 1998 set. A looser grep for either word gives 27 notes and four more typed ones (becker-2019, bouwmeester-2017, lalancette-1990, blair-2020); each uses anonymous only to describe its own procedure and none pools deindividuation studies, so the absence line holds on both searches. Grade contested, unchanged. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: minor, fixes: ["Wording only, in the search bracket: 'library grep for deindividuation and anonymity' now reads 'library grep for notes that name both deindividuation and anonymity' and gives the count, 11 notes. The count of three typed notes is exact for that search and not for a grep on either word. No claim changed."]}
 skeptic_recheck_p8:
@@ -48,6 +48,7 @@ theorist_fix_p8:
   - 'Best counter-evidence, last bullet: "No independent update was found" contradicted the card itself, which cites an independent meta-analysis. The bullet now names it, scopes it to online conformity, says its abstract reports no publication-bias test, and keeps only the narrow absence (no re-pooling of the 1998 study set in the library). Figures from the ledger twin that the note does not hold were left out. Grade unchanged.'
   run_check: 'Copied-run check, new sentences, 7 words, against the Huang abstract: no shared run.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [spears-2016-deindividuation, rost-2016-online-firestorms], thin_lines_changed: 0}
 ---
 ## Claim
 Anonymity in a group does not remove self-control; it changes which norm controls, so anonymous members follow the local group norm more closely, for better or worse.
@@ -78,6 +79,8 @@ The SIDE account:
 - [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the SIDE group. Anonymity online goes with more conformity to group norms. Weighted mean effect 0.16; visual anonymity 0.33; outgroup present 0.22, no outgroup 0.10. The metric is Pearson's r (note, Method; full text, p. 405). The overall figure pools 23 correlations from 2,042 participants, with a 95% interval of 0.08 to 0.24 (note, Key findings; p. 407).
 - [[johnson-1979-valence-of-cues]]: a shock experiment with costumes. Anonymity had no main effect. The costume cue set the direction. The design details are second-hand.
 - [[reicher-1995-side-model]]: the theory statement. No numbers.
+- [[spears-2016-deindividuation]]: a handbook review by one of the model's builders. On close reading the primary studies give at best mixed support for the classic account, and textbooks report them as stronger than they are. It adds no data beyond the 1998 pooling. The note records an outside review from 2017 that still treats several theoretical questions as open.
+- [[rost-2016-online-firestorms]]: field data from one petition platform. In online firestorms, users who posted under their names were more aggressive than anonymous users. Anonymity was chosen, not assigned. The note records a laboratory experiment by a different team, with no note of its own, in which an aggressive peer norm raised aggressive wording and named users were not harsher.
 
 On paper there are two meta-analyses from different first authors. The card stays contested: the first is by the model's authors, the second measures conformity, not antisocial acts, and the ledger claim [[anonymity-makes-crowds-antisocial]] is contested.
 

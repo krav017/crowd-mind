@@ -4,12 +4,12 @@ type: model-card
 title: "Hoffer: the true believer"
 branch: 1
 grade: contested
-sources: [hoffer-1951-true-believer, wolfowicz-2021-radicalization-risk-factors, mcadam-1986-high-risk-activism, kruglanski-2014-significance-quest, pfundmair-2022-exclusion-radicalism, satyanath-2017-bowling-for-fascism]
+sources: [hoffer-1951-true-believer, wolfowicz-2021-radicalization-risk-factors, mcadam-1986-high-risk-activism, kruglanski-2014-significance-quest, pfundmair-2022-exclusion-radicalism, satyanath-2017-bowling-for-fascism, da-silva-2023-significance-quest-meta, mcadam-1993-social-ties-activism]
 related: [arendt-mass-atomization, ellul-total-propaganda, canetti-crowd-types, significance-quest, need-to-belong, uncertainty-identity, identity-fusion, resource-mobilization, clustering-and-weak-ties, ingroup-and-outgroup, collective-narcissism, social-identity-theory, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   true believer: "Hoffer's name for the convert who joins a mass movement to escape a self he finds spoiled."
   interchangeability: "Hoffer's claim that opposite movements compete for the same recruits because the motive, not the doctrine, drives joining."
@@ -70,6 +70,7 @@ recheck_r5f:
     - "Grade. Contested stands: the motive half rests on a theory paper and a narrative review, the recruitment half is contradicted by a meta-analysis and two primary studies, and no source is a replication or meta-analysis of Hoffer's claim. Template sections are all present."
     - "Copying: no 7-word run shared with the full text (script check). Frontmatter parses with a loader that rejects duplicate keys."
   fixes: []
+carryback_p8: {date: 2026-12-26, added: [da-silva-2023-significance-quest-meta, mcadam-1993-social-ties-activism], thin_lines_changed: 0}
 ---
 ## Claim
 Hoffer claimed in 1951 that mass movements of every kind recruit the same frustrated person who wants to escape a spoiled self; the misfit portrait fares badly against recruitment data, while a narrower motive, the wish to matter combined with a network that offers a route, keeps partial support.
@@ -92,14 +93,14 @@ This is an essayist's portrait. Treat it as a lens.
 - Violent action is rare and poorly covered by the data. Most studies measure attitudes.
 
 ## Evidence
-- [[kruglanski-2014-significance-quest]]: theory paper with a review. Three parts: a motive to matter, an ideology that names the route, and a network that carries the person along. It adds the network Hoffer left out. Most support comes from the authors' own group. See [[significance-quest]].
+- [[kruglanski-2014-significance-quest]]: theory paper with a review. Three parts: a motive to matter, an ideology that names the route, and a network that carries the person along. It adds the network Hoffer left out. Most support comes from the authors' own group. The main outside check is [[da-silva-2023-significance-quest-meta]], a meta-analysis of 17 reports with 42 studies by a different team. All four links to violent extremism were significant: the quest r = .34, the network r = .26, the narrative r = .24 and the need itself r = .15. Every outcome was a stated intention, 33 of the 42 studies were cross-sectional, and many came from the theory's authors. The weak need link is the part closest to Hoffer's frustrated self. See [[significance-quest]].
 - [[pfundmair-2022-exclusion-radicalism]]: narrative review of experiments. Brief exclusion raised stated willingness to fight and die for a cause and approval of extreme political action. The authors call the evidence "initial". The outcomes are stated intentions, not membership.
 
-Neither source is a replication or a meta-analysis of Hoffer's claim. No direct test of interchangeability was found.
+None of these sources is a replication or a meta-analysis of Hoffer's claim. No direct test of interchangeability was found.
 
 ## Best counter-evidence
 - [[wolfowicz-2021-radicalization-risk-factors]]: systematic review and meta-analysis of 127 studies, 206 samples and 1,302 effect sizes across more than 100 factors. Risk is spread over many factors. Sociodemographic factors mostly give the smallest estimates, with some exceptions, which fits poorly with a portrait built on social position (same note, What it changes in the map). The exceptions are for behaviour. The authors call male gender, unemployment and recent job loss salient risk factors for behaviour, and on a separate list they name unemployment, gender and deviant or radical peers as considerably larger for behaviour than for attitudes or intentions (section 7.1.1). Recent job loss is on the first list and in the moderate tier (Table 7); it is not on the second, because Tables 5 and 6 have no row for it to be compared with. The full text gives separate estimates for poverty and displacement, as pooled correlations (same note, Key findings, Tables 5 to 7). Poverty markers are near zero for radical attitudes: unemployment r = .05 (k = 13) and socioeconomic status -.04 (k = 27) (Table 5). For intentions, unemployment is not significant (.06, k = 2; Table 6). For radical behaviour, unemployment is .19, with a 95% interval from .06 to .31 (k = 7; Table 7). Split by region, only the EU estimate is significant on its own: .29 (k = 2), against .06 in US samples (k = 2, not significant) and .19 in other democracies (not significant) (section 6.3.4, Table 9). Recent job loss, the marker closest to Hoffer's newly poor, is .37 for behaviour, from only 2 effect sizes (Table 7). Immigrant status is not significant for attitudes (.01) or behaviour (.05), and for intentions it is protective (-.22, interval -.38 to -.05) (Tables 5 to 7). So the poor part of the portrait has almost no support for attitudes and small support for behaviour, with job loss the one moderate marker, and the displaced part has no support in the main estimates; with two trim-and-fill effect sizes imputed, the estimate for immigrant status and behaviour rises to .12 (interval .02 to .21, p < .05; Table 13). The largest significant estimates in Table 7 for behaviour are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35, interval .10 to .56). Current military service is also .35, level with criminal history, but it is not significant, so it is left out of this ranking (same note, Key findings, small mismatches between the text and the tables). So one poverty marker, recent job loss, ranks above criminal history, on 2 effect sizes; unemployment (.19) ranks below all four. These are differences between groups, from mostly cross-sectional samples; they are not forecasts of who will join (same note, Replication and critique).
-- [[mcadam-1986-high-risk-activism]]: applications for the 1964 Freedom Summer project. The 720 who went had more organizational memberships, more prior activism and stronger ties to other volunteers than the 241 who withdrew. The abstract names structure, not values, as what mainly separated the two groups.
+- [[mcadam-1986-high-risk-activism]]: applications for the 1964 Freedom Summer project. The 720 who went had more organizational memberships, more prior activism and stronger ties to other volunteers than the 241 who withdrew. The abstract names structure, not values, as what mainly separated the two groups. The author's later paper on the same files, [[mcadam-1993-social-ties-activism]], faults earlier tie research for imprecision and fits a fuller model; it is the same applicant pool, so one evidence group.
 - [[satyanath-2017-bowling-for-fascism]]: 229 German towns. One standard deviation more association density went with at least 15 percent faster entry into the Nazi Party. A 2025 critique disputes the econometrics, and the dispute is open.
 
 No ledger claim covers "movements recruit frustrated misfits". The nearest are [[mass-formation-psychosis]], graded `dead`, and [[crowds-follow-shared-identity-and-norms]], graded `contested`. Evidence sits on both sides of the motive question, so the card is `contested`. The misfit portrait alone would grade lower.

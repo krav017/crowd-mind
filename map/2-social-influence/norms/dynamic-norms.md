@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [sparkman-2017-dynamic-norms, aldoh-2021-dynamic-norms-replication, reintgen-kamphuisen-2026-dynamic-norms-meta, andreoni-2021-social-tipping, cialdini-1990-focus-theory]
 related: [descriptive-and-injunctive-norms, social-proof, threshold-models, critical-mass, committed-minorities, diffusion-of-innovations, pluralistic-ignorance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -21,6 +21,7 @@ glossary:
   dynamic norm: Information that a behaviour is becoming more or less common over time.
   static norm: Information about how common a behaviour is right now.
   preconformity: Acting now in line with a norm one expects to hold in the future.
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 1}
 ---
 ## Claim
 Telling people that a minority behaviour is growing can move them toward it even while the majority still does the opposite, but the average effect is very small and the best-known result failed direct replication.
@@ -37,19 +38,19 @@ Telling people that a minority behaviour is growing can move them toward it even
 - The message must be believed. A trend claim that clashes with what people see has no force.
 - Pooled moderators, from one meta-analysis: general reference groups beat specific ones, short time frames beat long ones, and messages about people changing beat messages about a behaviour changing.
 - Adding an injunctive appeal helped, which ties the effect back to [[descriptive-and-injunctive-norms]].
-- The pooled evidence covers pro-environmental behaviour only. Transfer to other domains is untested here.
+- The pooled evidence covers pro-environmental behaviour only. Transfer to other domains is untested here (searched 2026-12-26: library and ledger for dynamic norm; four notes, all on meat, water or other pro-environmental behaviour).
 - A perceived trend is not a tipping point. Groups often stay in a harmful norm when moving first is costly. [[andreoni-2021-social-tipping]]
 
 ## Evidence
 - Founding paper: five experiments, three online and two in the field. A message that Americans were starting to eat less meat raised stated interest in eating less. In a cafe, the abstract reports that meatless orders doubled. Sample sizes were not verified. [[sparkman-2017-dynamic-norms]]
-- Meta-analysis: 79 studies from 49 articles. The overall effect on pro-environmental behaviour is r = .03 to .10. Wording choices moderate it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
+- Meta-analysis: 49 articles supplied 79 studies. The overall effect on pro-environmental behaviour is r = .03 to .10. Wording choices moderate it. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
 - Theory base: a norm guides action only when attention is on it. A trend message is one way to direct that attention. [[cialdini-1990-focus-theory]]
 
 Grade: contested. One positive founding paper, one null direct replication, and a meta-analysis that finds an effect close to zero. No ledger claim exists for dynamic norms yet.
 
 ## Best counter-evidence
-- Direct replication in Britain with three conditions (dynamic norm n = 276, static norm n = 284, no norm n = 286). The dynamic message changed none of the outcomes. It also failed to shift what people predicted about future meat eating, which is the first link in the proposed mechanism. [[aldoh-2021-dynamic-norms-replication]]
-- The pooled estimate of r = .03 to .10 sits far below what the founding field result implies. Early effects look inflated. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
+- Direct replication in Britain. Group sizes: 276 for the dynamic norm, 284 for the static norm and 286 with no norm. The dynamic message changed none of the outcomes. It also failed to shift what people predicted about future meat eating, which is the first link in the proposed mechanism. The note records a later, larger online study by the same team (N = 1,294, no note of its own) that again found no advantage of dynamic over static norms, apart from a short-lived gain when a visual cue was added. [[aldoh-2021-dynamic-norms-replication]]
+- The pooled estimate of r = .03 to .10 sits far below what the founding field result implies. Early effects look inflated. The note records a separate preprint that pooled vegetarian-food studies at d = 0.07. [[reintgen-kamphuisen-2026-dynamic-norms-meta]]
 - Limits of the counter-evidence: the replication was online, in another country, and measured self-reports. It did not rerun the cafe study.
 
 ## Rival explanations

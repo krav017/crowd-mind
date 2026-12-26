@@ -4,12 +4,12 @@ type: model-card
 title: Self-categorization theory
 branch: 1
 grade: contested
-sources: [turner-1987-rediscovering-social-group, abrams-1990-self-categorization-influence, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot]
+sources: [turner-1987-rediscovering-social-group, abrams-1990-self-categorization-influence, hornsey-2008-historical-review, barreto-2017-prototypical-leaders, steffens-2021-leader-prototypicality, reicher-1995-side-model, huang-2016-anonymity-conformity-meta, stott-2018-normative-dimensions-riot, bond-1996-culture-conformity, postmes-1998-deindividuation, chu-2026-anonymity-cyber-aggression, balliet-2014-ingroup-favoritism-meta]
 related: [social-identity-theory, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, identity-leadership-model, informational-conformity, normative-conformity, group-polarization]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   depersonalization: "Seeing oneself as an interchangeable member of a category instead of a unique person; not a loss of self."
   salience: "Which level of self-definition, personal or group, is switched on in a given situation."
@@ -21,6 +21,7 @@ review:
   fixes:
     - "Red-team re-audit 2026-12-13: abstracts of Abrams 1990, Barreto 2017, Steffens 2021, Huang and Li 2016 and Stott 2018 re-fetched on OpenAlex; all numbers match. Fixes: the claim said influence flows only from the in-group, but the Abrams abstract reports out-group influence rising in private, so only became mainly and the private-response result was added to Evidence and Best counter-evidence; the month August and the word retrospective were not in the Stott abstract and were removed; reicher-1995-side-model was in sources but uncited in the body and is now cited."
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
+carryback_p8: {date: 2026-12-26, added: [bond-1996-culture-conformity, postmes-1998-deindividuation, chu-2026-anonymity-cyber-aggression, balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
 ---
 ## Claim
 When a shared category becomes salient, people define themselves as interchangeable members of it and take its norms as their own, so influence flows mainly from those seen as in-group.
@@ -43,10 +44,10 @@ When a shared category becomes salient, people define themselves as interchangea
 
 ## Evidence
 - [[turner-1987-rediscovering-social-group]]: the founding book. It was not read; no numbers are verified from it.
-- [[abrams-1990-self-categorization-influence]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. When responses were private, in-group influence fell and out-group influence rose. Sample sizes are not verified. No preregistered replication was found.
+- [[abrams-1990-self-categorization-influence]]: three experiments by the theory's own lab, reusing the Sherif, Asch and polarization paradigms. Confederates shaped an emerging norm less as their out-group status became salient. Being observed created pressure when observers were in-group, not when they were out-group. A salient split inside a discussion group blocked convergence. When responses were private, in-group influence fell and out-group influence rose. Sample sizes are not verified. No direct replication was located, preregistered or not. The line-judgment paradigm it reuses gives results that shift with culture and period ([[bond-1996-culture-conformity]]), which limits how far one study in it can carry.
 - [[barreto-2017-prototypical-leaders]]: meta-analysis of 35 studies, N = 6,678. Leader prototypicality and leader evaluation correlate at r = .49. Correlational studies give r = .60, experiments r = .35.
 - [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect, stronger among followers who identify more with the group.
-- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity. The authors read this as in line with the anonymity model in [[reicher-1995-side-model]], a theory paper with no numbers.
+- [[huang-2016-anonymity-conformity-meta]]: meta-analysis of 13 articles by authors outside the tradition. Anonymity online goes with more conformity to group norms: weighted mean effect 0.16, and 0.33 for visual anonymity. The authors read this as in line with the anonymity model in [[reicher-1995-side-model]], a theory paper with no numbers. The earlier pooling for that model, [[postmes-1998-deindividuation]], covers 60 laboratory studies and found that anonymous members moved toward the norm of the situation; two of the model's authors wrote it.
 
 The meta-analyses test derived predictions, not depersonalization itself. Both leadership pools have authors who built the theory. The ledger grades [[identity-leadership]] and [[crowds-follow-shared-identity-and-norms]] as contested. No ledger claim covers self-categorization directly.
 
@@ -54,6 +55,8 @@ The meta-analyses test derived predictions, not depersonalization itself. Both l
 - The core process has no direct measure. A theory whose engine is inferred from its outputs is hard to refute.
 - The gap between r = .60 in surveys and r = .35 in experiments suggests reverse causation: liked leaders come to be seen as typical.
 - [[huang-2016-anonymity-conformity-meta]] found no clear effect for two of three kinds of anonymity, and the overall effect is small.
+- [[chu-2026-anonymity-cyber-aggression]]: a meta-analysis of 80 studies with 57,725 participants found anonymity correlated with cyber aggression at r = .463, and its authors read that as support for the older loss-of-restraint account. The pool is correlational and the abstract does not say whether group norms were coded, so it neither tests nor fits the norm reading cleanly.
+- [[balliet-2014-ingroup-favoritism-meta]]: in-group favouritism in cooperation is d = 0.32 overall, d = 0.19 when the parties do not depend on each other and d = 0.42 when they do. A bare category does less than a category plus expected reciprocity.
 - [[hornsey-2008-historical-review]] discusses limitations of the approach. Its abstract does not list them, so none is credited to it here.
 - In [[abrams-1990-self-categorization-influence]], in-group influence dropped when people answered in private and out-group influence rose. Part of the in-group effect may be public compliance, not norms taken as one's own, and influence did not stop fully at the group boundary.
 - Salience is often identified after the fact. Then any outcome can be assigned to whichever identity fits.

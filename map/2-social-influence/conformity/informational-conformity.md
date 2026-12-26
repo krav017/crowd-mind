@@ -4,12 +4,12 @@ type: model-card
 title: Informational conformity (Sherif)
 branch: 2
 grade: contested
-sources: [sherif-1936-social-norms, bailey-2022-weight-of-advice-meta, baron-1996-task-importance, abrams-1990-self-categorization-influence, deutsch-1955-normative-informational, bond-2005-group-size-conformity, lalancette-1990-asch-fails-again, lorenz-2011-social-influence-wisdom]
+sources: [sherif-1936-social-norms, bailey-2022-weight-of-advice-meta, baron-1996-task-importance, abrams-1990-self-categorization-influence, deutsch-1955-normative-informational, bond-2005-group-size-conformity, lalancette-1990-asch-fails-again, lorenz-2011-social-influence-wisdom, franzen-2023-asch-replication, perrin-1981-asch-child-of-time, bond-1996-culture-conformity, becker-2019-wisdom-partisan-crowds]
 related: [normative-conformity, social-proof, descriptive-and-injunctive-norms, informational-cascades, conformist-transmission, self-categorization-theory, wisdom-of-crowds, epistemic-vigilance, source-credibility, pluralistic-ignorance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ glossary:
   autokinetic effect: A fixed point of light in a dark room appears to move.
   weight of advice: The share of the gap between one's own estimate and an adviser's that a person closes.
   private acceptance: A change in what a person believes, kept when nobody is watching.
+carryback_p8: {date: 2026-12-26, added: [franzen-2023-asch-replication, perrin-1981-asch-child-of-time, bond-1996-culture-conformity, becker-2019-wisdom-partisan-crowds], thin_lines_changed: 2}
 ---
 ## Claim
 When people are unsure what is true, they treat other people's judgments as evidence and move part of the way toward them, and the move can persist in private.
@@ -47,15 +48,15 @@ When people are unsure what is true, they treat other people's judgments as evid
 - History: Sherif had people estimate the movement of a light in a dark room, alone and in small groups. By the secondary description behind the source note, group members' estimates converged, groups settled on different values, and people kept the group value when tested alone later. No numbers are verified. [[sherif-1936-social-norms]]
 - The vocabulary comes from Deutsch and Gerard, who split influence into normative and informational kinds and built Asch variants to separate them. Only the design is verified here, not the results. [[deutsch-1955-normative-informational]]
 - Meta-analysis of the judge-adviser task: 346 effect sizes, 129 datasets, 17,296 participants. People closed 32%, 37% and 48% of the gap to an adviser described as low, neutral or high in quality. With a neutral adviser, they took more advice on uncertain and subjective estimates. [[bailey-2022-weight-of-advice-meta]]
-- Two experiments with wrong confederates: accuracy incentives reduced yielding on an easy task and increased it on a hard task. No rates verified. One lab, no direct replication found. [[baron-1996-task-importance]]
+- Two experiments with wrong confederates: accuracy incentives reduced yielding on an easy task and increased it on a hard task. No rates verified. One lab, and no direct replication of the crossover was found. The easy-task half has modern support: a 2023 replication paid for correct line judgments and the error rate fell from 33% to 25% ([[franzen-2023-asch-replication]]). [[baron-1996-task-importance]]
 - Meta-analysis of 125 Asch-type studies: the group-size curve differs between public and private answers. The author reads private, indirect settings as the informational case. [[bond-2005-group-size-conformity]]
 
-Grade: contested. The broad claim sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested, and a card may not out-grade it. There is no verified replication of Sherif's convergence. The one meta-analysis measures private advice-taking, not group norm formation. A narrower claim, "people weight others' judgments as evidence, more so under uncertainty", is closer to solid. Related claims [[rational-herding-and-fragile-cascades]] and [[conformist-and-prestige-biased-learning]] are contested too.
+Grade: contested. The broad claim sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested, and a card may not out-grade it. No direct replication of Sherif's convergence is held. The nearest is the autokinetic experiment in [[abrams-1990-self-categorization-influence]], which found convergence and a limit on it; the Sherif note also records a 1961 extension across laboratory generations whose abstract was not read. The one meta-analysis measures private advice-taking, not group norm formation. A narrower claim, "people weight others' judgments as evidence, more so under uncertainty", is closer to solid. Related claims [[rational-herding-and-fragile-cascades]] and [[conformist-and-prestige-biased-learning]] are contested too.
 
 ## Best counter-evidence
 - People under-use others. Average shifts stay below half even for a high-quality adviser, so "people copy when unsure" overstates it. [[bailey-2022-weight-of-advice-meta]]
 - Its uncertainty effect held only for neutral advisers.
-- More ambiguity did not produce conformity in a modified Asch procedure. Sample size is not verified. [[lalancette-1990-asch-fails-again]]
+- More ambiguity did not produce conformity in a modified Asch procedure. Sample size is not verified. It follows an earlier null among British students, compliance on 1 of 396 critical trials ([[perrin-1981-asch-child-of-time]]). Pooled evidence still finds the Asch effect, varying with culture and decade ([[bond-1996-culture-conformity]]), so the fair reading is variation, not absence. [[lalancette-1990-asch-fails-again]]
 - Three experiments suggest ambiguity is not the driver on its own. In the autokinetic task, confederates marked as out-group shaped the norm less. The authors argue that group membership decides whose answer counts as information. [[abrams-1990-self-categorization-influence]]
 - In the same paper's line-task experiment, in-group influence fell when answers were private. Influence from one's own group did not fully hold without an audience.
 
@@ -66,7 +67,7 @@ Grade: contested. The broad claim sits under the ledger claim [[conformity-under
 - Referent informational influence. People adopt the position that defines their group, whatever the ambiguity. See [[self-categorization-theory]].
 
 ## Real example
-In a 2011 laboratory experiment, 144 participants answered factual estimation questions over five rounds. Some saw others' answers between rounds. The spread of their estimates shrank and their confidence rose. Collective error did not improve. Later network experiments dispute that convergence must hurt accuracy; the convergence itself is not disputed. [[lorenz-2011-social-influence-wisdom]]
+In a 2011 laboratory experiment, 144 participants answered factual estimation questions over five rounds. Some saw others' answers between rounds. The spread of their estimates shrank and their confidence rose. Collective error did not improve. Later network experiments dispute that convergence must hurt accuracy; the convergence itself is not disputed. In the preregistered [[becker-2019-wisdom-partisan-crowds]], the error of the group mean fell from round 1 to round 3 in all 24 networks, by 35% on average, while the spread of answers shrank. That design used the anonymous average of four peers, with no talk and no central voice. [[lorenz-2011-social-influence-wisdom]]
 
 ## How to use it
 - Marketing and sales: when buyers cannot judge quality themselves, true evidence of what informed peers chose reduces their uncertainty. State who the peers are and why they are competent. Use real data only. See [[social-proof]] and [[source-credibility]].

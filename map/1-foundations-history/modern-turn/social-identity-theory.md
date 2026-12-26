@@ -4,11 +4,11 @@ type: model-card
 title: Social identity theory
 branch: 1
 grade: contested
-sources: [tajfel-1979-intergroup-conflict, tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, brown-2000-social-identity-theory, rubin-1998-self-esteem-hypothesis, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership]
+sources: [tajfel-1979-intergroup-conflict, tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, brown-2000-social-identity-theory, rubin-1998-self-esteem-hypothesis, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership, mullen-1992-ingroup-bias-meta, romano-2021-national-parochialism]
 related: [self-categorization-theory, social-identity-model-of-crowds, ingroup-and-outgroup, need-to-belong, status-seeking, uncertainty-identity, collective-narcissism, affective-polarization]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Rubin bullet, verdict sentence). Compared with the Thesis, Method and Key findings of the rubin-1998-self-esteem-hypothesis note (verified): narrative review of more than 40 studies; no convincing support for the hypothesis in its full, unqualified form. Count, scope word and link kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -33,6 +33,7 @@ theorist_fix_p8:
   - 'Best counter-evidence, Rubin bullet: the verdict sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [mullen-1992-ingroup-bias-meta, romano-2021-national-parochialism], thin_lines_changed: 0}
 ---
 ## Claim
 Part of a person's self-image comes from group membership, and the wish for that image to be positive leads people to favour their own group, even when the groups are arbitrary and no interests clash.
@@ -58,8 +59,10 @@ Steps 1 and 5 are an observed effect. Steps 2 to 4 explain it. The two are grade
 ## Evidence
 The behavioural effect:
 - [[tajfel-1971-social-categorization]]: the original experiments. People sorted on an irrelevant criterion gave more to anonymous members of their own group, with no gain for themselves. Sample sizes are not verified.
+- [[mullen-1992-ingroup-bias-meta]]: the early meta-analysis. In-group bias was significant and of moderate size, and stronger when the in-group was salient. The abstract gives no number and does not say how bias was measured; the paper predates modern checks for publication bias.
 - [[balliet-2014-ingroup-favoritism-meta]]: meta-analysis of costly cooperation. Overall d = 0.32. With no interdependence d = 0.19; with interdependence d = 0.42.
-- [[lane-2016-discrimination-laboratory]]: meta-analysis of 441 results from 77 economics experiments with real stakes. Discrimination was significant in roughly a third of cases, and stronger for laboratory-made identities than for ethnicity or nationality.
+- [[lane-2016-discrimination-laboratory]]: meta-analysis of 441 results from 77 economics experiments with real stakes. Discrimination was significant in roughly a third of cases, and stronger for laboratory-made identities than for ethnicity or nationality. The 1992 pooling found the opposite order, stronger bias in real groups than in artificial ones, so that moderator is unsettled.
+- [[romano-2021-national-parochialism]]: an experiment across 42 nations found favouritism toward fellow nationals to a similar degree everywhere, in private as well as public choices. It shares authors with the Balliet meta-analysis and the Yamagishi experiment, and nations are not arbitrary categories. An author correction is listed; its text was not opened.
 
 These lines come from different fields and authors. The ledger claim [[minimal-group-favouritism]] is graded solid on this basis.
 
@@ -71,7 +74,7 @@ Why the card is contested: the card grades the full claim, including the motive.
 ## Best counter-evidence
 - [[rubin-1998-self-esteem-hypothesis]]: narrative review of more than 40 studies. Its verdict: the self-esteem hypothesis, taken in its unqualified version, lacks convincing support.
 - [[brown-2000-social-identity-theory]]: a sympathetic insider lists five standing problems. They include the weak link between identification and bias, the self-esteem hypothesis, and the reward-harm asymmetry.
-- [[yamagishi-2008-shared-group-membership]]: in a dictator game, favouritism appeared when membership was mutually known and not when only the giver knew it. That points to expected repayment. One experiment, but the Balliet meta-analysis found the same moderator.
+- [[yamagishi-2008-shared-group-membership]]: in a dictator game, favouritism appeared when membership was mutually known and not when only the giver knew it. That points to expected repayment. One experiment, but the Balliet meta-analysis found the same moderator. The 42-nation study cuts the other way on this point: favouritism appeared under private choice too.
 - [[brewer-1999-ingroup-love]]: attachment to the in-group is separate from negative attitudes to out-groups. Labels do not by themselves create hostility.
 - Size: d = 0.19 under mere categorisation is small. About two thirds of results in the economics pool showed no significant discrimination.
 

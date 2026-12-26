@@ -4,11 +4,11 @@ type: model-card
 title: "Le Bon: group mind, suggestion, contagion"
 branch: 1
 grade: dead
-sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits]
+sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits, reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression]
 related: [tarde-imitation, mcdougall-group-emotion, freud-leader-identification, mcphail-critique, social-identity-model-of-crowds, deindividuation-and-side, what-died-and-why, panic-myth, emotional-contagion-mimicry]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,11 +19,12 @@ review:
     - "no fixes needed"
     - "red-team re-audit 2026-12-13, verdict minor: all seven notes opened; abstracts of postmes-1998 and reicher-1984 re-fetched at OpenAlex; the Allport Bastille passage and the group fallacy heading read in the Internet Archive text. One wording fix: the Reicher abstract speaks of limits of crowd action, not targets"
     - "second red-team pass 2026-12-13: the five mechanism steps and the jury, voter and parliament chapters checked against the Project Gutenberg text; abstracts of drury-2026 (OpenAlex) and dezecache-2015 (PubMed) re-fetched; an unsourced sentence about press accounts removed from the real example"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 glossary:
   group mind: "Le Bon's supposed single collective mind that replaces the minds of crowd members."
   suggestion: "Le Bon's term for uncritical acceptance of ideas, modelled on hypnosis."
   group fallacy: "Allport's name for treating a crowd or group as if it had a mind of its own."
+carryback_p8: {date: 2026-12-26, added: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 0}
 ---
 ## Claim
 Le Bon claimed in 1895 that people in a crowd lose their individual minds and merge into one impulsive, credulous collective mind that leaders steer by suggestion; this is history, and modern evidence does not support it.
@@ -50,11 +51,12 @@ This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. No step was
 ## Best counter-evidence
 - [[allport-1924-social-psychology]]: rejected the crowd mind as a "group fallacy" within 30 years. Only individuals have minds. This is argument, not crowd data.
 - [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Recorded behaviour is purposive and varied. See [[mcphail-critique]].
-- [[reicher-1984-st-pauls]]: a field study of one riot. Participation and crowd action both had socially patterned limits. A mindless crowd would not show them. One qualitative case, by a proponent of the rival theory.
-- [[postmes-1998-deindividuation]]: a meta-analysis of 60 studies. Anonymity and group immersion did not produce general norm-breaking. People followed the local norm more closely. Its authors co-wrote the rival model with Reicher, so it is not an independent line from the riot study.
+- [[reicher-1984-st-pauls]]: a field study of one riot. Participation and crowd action both had socially patterned limits. A mindless crowd would not show them. One qualitative case, by a proponent of the rival theory. Two later case studies from the same group, a 1988 student demonstration in London ([[reicher-1996-battle-westminster]]) and England football supporters in Italy in 1990 ([[stott-1998-how-conflict-escalates]]), trace conflict to the exchange between crowd and police. They share an author with the riot study and count as one line with it.
+- [[postmes-1998-deindividuation]]: a meta-analysis of 60 studies. Anonymity and group immersion did not produce general norm-breaking. People followed the local norm more closely. Its authors co-wrote the rival model with Reicher, so it is not an independent line from the riot study. The outside check is [[huang-2016-anonymity-conformity-meta]], by authors who did not build the model: across 13 articles on online groups, anonymity went with more conformity to the group norm, r = 0.16 from 23 correlations and 2,042 participants. It runs no publication-bias test.
+- [[couch-1968-collective-behavior-stereotypes]]: a conceptual audit from American sociology. Many traits attributed to crowds lacked evidence, and many of the rest did not set crowds apart from other social systems. [[schweingruber-2005-crowd-myths]] coded 20 introductory sociology textbooks for seven crowd myths, defined as rejected claims with no empirical support. Every book held at least one. Its abstract does not name the seven, so the group mind's place among them is inferred. Both sit in the same tradition as McPhail: one line, separate from the Reicher group.
 - [[dezecache-2015-contagion-limits]]: an opinion article arguing that the contagion model of emotion has limits.
 - [[drury-2026-psychology-crowd-behavior]]: a current review that explains crowd conduct by shared identity. Written by an advocate of that view.
-- Fair limits: the critics disagree with each other. Allport and McPhail put the cause in individuals. The Reicher group puts it in shared identity. The ledger claims [[crowds-follow-shared-identity-and-norms]] and [[anonymity-makes-crowds-antisocial]] are both graded contested. The source note records a minority paper defending Le Bon against the identity school; it reports no new test.
+- Fair limits: the critics disagree with each other. Allport and McPhail put the cause in individuals. The Reicher group puts it in shared identity. The ledger claims [[crowds-follow-shared-identity-and-norms]] and [[anonymity-makes-crowds-antisocial]] are both graded contested. The source note records a minority paper defending Le Bon against the identity school; it reports no new test. The idea still had academic defenders in the 2000s: [[waddington-2008-madness-mob]] answers a proposal to look again at the group mind and rejects it, arguing from the French riots of 2005 for an account on several levels. That essay is an argument from one case. One step of the mechanism keeps correlational backing online: [[chu-2026-anonymity-cyber-aggression]] pooled 80 studies with 57,725 participants and found anonymity correlated with cyber aggression, r = .463. A correlation cannot tell anonymity causing aggression from aggressive users seeking anonymity.
 
 ## Rival explanations
 - Shared identity and norms: people act alike because they define themselves as one group and follow its norms. See [[social-identity-model-of-crowds]] and [[deindividuation-and-side]].

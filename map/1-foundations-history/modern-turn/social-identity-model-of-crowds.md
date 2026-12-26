@@ -4,11 +4,11 @@ type: model-card
 title: Social identity model of crowd behaviour (SIM)
 branch: 1
 grade: contested
-sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob]
+sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors]
 related: [self-categorization-theory, social-identity-theory, elaborated-social-identity-model, mcphail-critique, deindividuation-and-side, le-bon-group-mind, riot-escalation, shared-fate, collective-effervescence]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (Rival explanations, multi-level accounts), now two sentences; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the waddington-2008-madness-mob note (verified): a multivariate account in place of any single psychological cause; a loose version of the Flashpoints Model of Public Disorder. Both points, the word multivariate and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -33,6 +33,7 @@ theorist_fix_p8:
   - 'Rival explanations, multi-level bullet: reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors], thin_lines_changed: 1}
 ---
 ## Claim
 People in a crowd shift from personal to shared social identity, and that identity sets who joins, what the crowd does and where it stops.
@@ -60,10 +61,13 @@ The model replaces loss of self with change of self. It answers [[le-bon-group-m
 Conduct inside a crowd:
 - [[reicher-1984-st-pauls]]: case study of the disturbances in St Pauls, Bristol, in April 1980. Participation and crowd action were both bounded in a socially meaningful way. One author, one event, qualitative. Data sources are not verified.
 - [[templeton-2018-walking-together]]: 280 tracked trajectories. An identity-primed group walked slower, further and closer together than ordinary pedestrians. One study, two conditions, no random assignment, no effect sizes in the abstract.
+- [[postmes-1998-deindividuation]]: meta-analysis of 60 studies. Anonymous, immersed group members moved toward the norm of the situation, not toward lawlessness. Its authors are proponents of the model, and its studies are mostly laboratory experiments, not crowds.
+- The negative half, that crowds are not mindless, also has support from a separate school: [[mcphail-1991-madding-crowd]] and the textbook audit [[schweingruber-2005-crowd-myths]]. That school explains coordination by individual purposes, so it does not back the identity mechanism.
 
 Who joins:
 - [[vanzomeren-2008-simca]]: three meta-analyses, 182 effects. Identity, injustice and efficacy each had a medium effect on collective action. Identity also fed the other two.
 - [[agostini-2021-collective-action-meta]]: 1,235 effects from 403 samples, N = 123,707. Identity, injustice, efficacy and morality each had unique medium-sized effects.
+- A German lab outside the crowd network agrees. [[simon-1998-collective-identification]]: in two studies, identification as an activist and cost-benefit motives each predicted willingness to take part. [[sturmer-2004-collective-identification-panel]]: in a panel, identification with the organisation predicted later self-reported participation. One lab, so the two count once. The ledger grades the narrow claim [[identification-predicts-collective-action-participation]] solid.
 
 The two meta-analyses share an author. They measure intentions and reported participation. They show that identity predicts who mobilizes. They do not test whether identity sets the limits of conduct. That rests on case studies from one research network.
 
@@ -73,7 +77,7 @@ The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested
 - [[adang-2015-project-x-haren]]: in one Dutch riot, groups formed on the spot, which fits the model. But arrested suspects were not a cross-section. A minority fitted a profile over-represented in collective violence.
 - [[tiratelli-2021-riot-patterns]]: an independent catalogue of 414 British riots from 1800 to 1939. It finds feedback between action and identity. It also concludes that identity explains less than commonly assumed, and that its weight changes by period.
 - [[newburn-2021-urban-riot]]: riot research over-focuses on causes and neglects how riots spread, end and what follows. The review does not single out the identity models in its abstract; applying the point to them is this card's reading.
-- No replication, preregistered test or independent meta-analysis of conduct inside crowds exists in the library.
+- No replication, preregistered test or independent meta-analysis of conduct inside crowds exists in the library. The nearest outside test is [[newson-2018-football-warriors]]: among 465 Brazilian football fans, fusion with the group plus felt threat from rivals went with reported violence, and maladjustment did not. It measures identity fusion, a different construct, by self-report at one time point.
 - Retrospective accounts may present targets as selective to justify what was done.
 
 ## Rival explanations

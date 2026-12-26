@@ -4,11 +4,11 @@ type: model-card
 title: Group polarization
 branch: 2
 grade: contested
-sources: [moscovici-1969-group-polarizer, myers-1976-group-polarization, isenberg-1986-group-polarization-meta, schkade-2010-deliberation-extremism, sunstein-2009-going-to-extremes, sieber-2019-processing-effort, gronlund-2015-enclave-deliberation, luskin-2022-deliberative-distortions, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms]
+sources: [moscovici-1969-group-polarizer, myers-1976-group-polarization, isenberg-1986-group-polarization-meta, schkade-2010-deliberation-extremism, sunstein-2009-going-to-extremes, sieber-2019-processing-effort, gronlund-2015-enclave-deliberation, luskin-2022-deliberative-distortions, hobolt-2023-partisan-echo-chambers, strandberg-2017-like-minded-deliberation-norms, fishkin-2021-america-one-room]
 related: [echo-chambers, affective-polarization, informational-conformity, normative-conformity, homophily, groupthink, bounded-confidence-models, informational-cascades, elaboration-likelihood-model, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Boundary bullets extended, two Evidence bullets added (Hobolt, Strandberg), grade paragraph rewritten and extended with the ruling of 2026-12-26; two sources added. Hobolt bullet compared with the hobolt-2023-partisan-echo-chambers note (verified, large-preregistered; Method, Key findings, Replication and critique): 724 partisans, 86 Zoom discussions, 30 minutes, groups of 6 to 8 or balanced, light facilitation, no deliberative rules; more than 1 point on 0 to 10; about 5 points on -100 to +100; +1.97 and -3.2 within condition; one country, one issue, one meeting. Abstract re-fetched at OpenAlex (doi 10.1017/S0003055423001211, 200, not retracted): preregistered, same-party against mixed groups, policy and affective polarization both higher. Strandberg bullet compared with its note and with the abstract re-fetched at OpenAlex (doi 10.1177/0192512117692136, 200): two enclaves by attitude to a linguistic minority, random assignment to norms or no norms, free talk polarized, norms groups did not, no sample or effect size; shared author with the Gronlund study. Grade paragraph compared with ledger claims group-polarization-in-deliberation and unstructured-like-minded-talk-polarizes (both contested today): three experiments from three teams, none a direct replication. The departure from the handoff text listed in work/fix-theorist-4-handoffs.md is right: the narrow claim records the Finnish design as a randomized contrast of free talk with norms and the Schkade study as a before-and-after shift with no comparison group. Grade contested unchanged and not above the ledger. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -51,6 +51,7 @@ theorist_fix_p8:
   - hobolt-2023-partisan-echo-chambers
   - strandberg-2017-like-minded-deliberation-norms
   run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+carryback_p8: {date: 2026-12-26, added: [fishkin-2021-america-one-room], thin_lines_changed: 0}
 ---
 ## Claim
 Free discussion among people who already lean the same way tends to move the group further in that direction, but rules, facilitation and mixed membership can cancel or reverse the shift.
@@ -82,8 +83,9 @@ Grade: contested, matching the ledger claim [[group-polarization-in-deliberation
 
 ## Best counter-evidence
 - 2,601 group-issue pairs from 21 Deliberative Polls: no routine polarization. The faint pattern ran toward slight moderation. The size of any distortion depended on the design of the deliberation. The authors created the method, so this is not an independent evaluation. [[luskin-2022-deliberative-distortions]]
+- From the same programme: a weekend of moderated small-group deliberation with a national sample, with participants assigned to groups at random. Policy attitudes moved toward each other across party lines and dislike of the other side fell. The abstract gives no effect sizes. The groups were mixed by design, so this marks the limit of the claim and does not contradict polarization among the like-minded. A follow-up by overlapping authors is recorded in the note; whether the attitude changes lasted is not stated there. [[fishkin-2021-america-one-room]]
 - Independent test: people with restrictive views on immigration were placed in like-minded groups run under deliberative rules. They became more tolerant, not more extreme. One experiment, one issue. [[gronlund-2015-enclave-deliberation]]
-- Both results concern structured deliberation. They limit the claim; they do not test free talk among the like-minded.
+- All three results concern structured deliberation. They limit the claim; they do not test free talk among the like-minded.
 
 ## Rival explanations
 - Selection, not influence. People who already hold stronger views choose like-minded groups and stay in them, while moderates leave. The group mean moves with no one changing their mind. See [[homophily]].

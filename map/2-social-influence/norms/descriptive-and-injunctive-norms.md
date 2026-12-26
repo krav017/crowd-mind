@@ -4,12 +4,12 @@ type: model-card
 title: Descriptive and injunctive norms
 branch: 2
 grade: contested
-sources: [cialdini-1990-focus-theory, schultz-2007-power-social-norms, bergquist-2019-social-norms-field-meta, rhodes-2020-changing-norms, allcott-2011-social-norms-energy, allcott-2015-site-selection-bias, bohner-2014-towel-reuse-revisited, foxcroft-2015-social-norms-alcohol]
+sources: [cialdini-1990-focus-theory, schultz-2007-power-social-norms, bergquist-2019-social-norms-field-meta, rhodes-2020-changing-norms, allcott-2011-social-norms-energy, allcott-2015-site-selection-bias, bohner-2014-towel-reuse-revisited, foxcroft-2015-social-norms-alcohol, allcott-2014-short-long-run, reintgen-kamphuisen-2026-dynamic-norms-meta, maier-2022-nudging-publication-bias]
 related: [social-proof, normative-conformity, informational-conformity, dynamic-norms, pluralistic-ignorance, cialdini-principles, conformist-transmission]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ glossary:
   injunctive norm: What most people in a group approve or disapprove of.
   boomerang effect: A norm message that moves better-than-average people toward the worse average.
   norm salience: Whether attention is on a given norm at the moment of choice.
+carryback_p8: {date: 2026-12-26, added: [allcott-2014-short-long-run, reintgen-kamphuisen-2026-dynamic-norms-meta, maier-2022-nudging-publication-bias], thin_lines_changed: 0}
 ---
 ## Claim
 Telling people what others do (descriptive norm) or approve of (injunctive norm) shifts their behaviour toward that norm by a small average amount, and only while attention is on the norm.
@@ -47,11 +48,14 @@ Telling people what others do (descriptive norm) or approve of (injunctive norm)
 - Meta-analysis of field experiments: 91 experiments, 227,730 participants, pro-environmental behaviour. Norm messages beat no-treatment controls. No pooled effect size was verified. [[bergquist-2019-social-norms-field-meta]]
 - Independent meta-analysis across health, drinking and other topics: 110 articles. Norm manipulations worked across outcomes. Effects tended to be small and varied a lot. Injunctive norms may do more than had been thought. [[rhodes-2020-changing-norms]]
 - Large randomised field programmes: letters comparing a household with its neighbours, about 600,000 households. Average energy use fell 2.0%. The top tenth of users cut 6.3%, the bottom tenth 0.3%. [[allcott-2011-social-norms-energy]]
+- Persistence in the same programme: early reports produced a cycle of action and backsliding. When reports stopped after two years, the effect decayed at 10% to 20% a year. Same data source as the study above, so not an independent check. The claim's "only while attention is on the norm" fits one-off messages better than two years of repeated mailings. [[allcott-2014-short-long-run]]
 - Boomerang: in a smaller field experiment, a bare descriptive message made low users consume more. An approval signal removed that shift. [[schultz-2007-power-social-norms]]
 
 Grade: contested, matching the ledger claim [[social-proof-messaging-effects]], which rests on the same sources. Two independent meta-analyses and a separate large randomised programme agree that norm information moves behaviour a little. Neither pooled effect was verified against publication bias, which is the ledger's condition for solid.
+- A meta-analysis of the newer dynamic form of norm messages found very small effects on pro-environmental behaviour, r = .03 to .10, and found that a descriptive plus an injunctive appeal beat a descriptive appeal alone. [[reintgen-kamphuisen-2026-dynamic-norms-meta]] See [[dynamic-norms]].
 
 ## Best counter-evidence
+- Publication bias in the wider nudge literature: a reanalysis of a large nudge meta-analysis cut the pooled effect from d = 0.43 to d = 0.04 (interval 0.00 to 0.14) after adjustment. Evidence against an average effect was clear for information nudges, the category norm messages fall closest to. The authors call the overall evidence undecided, and bias corrections can over-correct. It does not re-pool the norm meta-analyses cited here. [[maier-2022-nudging-publication-bias]]
 - A Cochrane review of 70 trials with 44,958 students found that drinking-norm feedback moved outcomes by standardised mean differences of -0.06 to -0.21 at four months or more. The authors judged that too small to matter. [[foxcroft-2015-social-norms-alcohol]]
 - A preregistered replication of the littering studies (total n = 1,798) confirmed less littering in clean settings but reversed the single-piece-of-litter result. See the replication section of [[cialdini-1990-focus-theory]].
 - A German replication of the hotel towel experiments (724 and 204 observations) found that norm signs beat no sign but did not beat a plain environmental appeal. [[bohner-2014-towel-reuse-revisited]]

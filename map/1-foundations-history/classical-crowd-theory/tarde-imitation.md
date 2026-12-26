@@ -4,11 +4,11 @@ type: model-card
 title: "Tarde: imitation"
 branch: 1
 grade: contested
-sources: [tarde-1890-laws-of-imitation, katz-2006-rediscovering-tarde, cracco-2018-automatic-imitation, shalizi-2011-homophily-contagion, van-den-bulte-2001-medical-innovation-revisited, muthukrishna-2016-conformist-transmission, acerbi-2016-conformity-signatures, jimenez-2019-prestige-bias-review]
+sources: [tarde-1890-laws-of-imitation, katz-2006-rediscovering-tarde, cracco-2018-automatic-imitation, shalizi-2011-homophily-contagion, van-den-bulte-2001-medical-innovation-revisited, muthukrishna-2016-conformist-transmission, acerbi-2016-conformity-signatures, jimenez-2019-prestige-bias-review, morgan-2012-social-learning, efferson-2008-conformists-mavericks, atkisson-2012-prestige-arrowheads, brand-2020-prestige-online, brand-2021-domain-specific-prestige, van-den-bulte-2004-contagion-income-heterogeneity, eriksson-2007-conformist-critique, chellappoo-2020-rethinking-prestige, st-onge-2023-nonlinear-bias]
 related: [le-bon-group-mind, mcdougall-group-emotion, freud-leader-identification, diffusion-of-innovations, conformist-transmission, prestige-bias, homophily, simple-versus-complex-contagion, informational-cascades, mimetic-desire, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -17,11 +17,12 @@ review:
     - "re-fetched abstracts of cracco-2018 and van-den-bulte-2001; numbers match"
     - "fix: removed 'four towns' and '1950s' from the real example, not in any opened page"
     - "fix: softened the marketing sentence to match the abstract, which says marketing may have played an important role"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 glossary:
   somnambulism: "Tarde's word for the hypnotic state, which he took as the model of everyday influence."
   extra-logical laws: "Tarde's rules for copying that depend on who the model is, not on the merit of the idea."
   automatic imitation: "The laboratory finding that watching a movement speeds up making the same movement."
+carryback_p8: {date: 2026-12-26, added: [morgan-2012-social-learning, efferson-2008-conformists-mavericks, atkisson-2012-prestige-arrowheads, brand-2020-prestige-online, brand-2021-domain-specific-prestige, van-den-bulte-2004-contagion-income-heterogeneity, eriksson-2007-conformist-critique, chellappoo-2020-rethinking-prestige, st-onge-2023-nonlinear-bias], thin_lines_changed: 2}
 ---
 ## Claim
 Tarde claimed in 1890 that social life consists of a few inventions copied from person to person, mostly downward from higher-status and nearer models; the questions survived into diffusion research, the hypnosis analogy did not, and the general law remains unproven.
@@ -39,20 +40,24 @@ The steps are Tarde's propositions in [[tarde-1890-laws-of-imitation]]. None was
 ## Boundary conditions
 - The weak version holds in the laboratory: people copy simple movements without intending to.
 - The strong version, imitation as the engine of society, has no direct test.
-- Copying is not constant. One experiment found it rises with the number of options and with the stakes.
+- Copying is not constant. Linked laboratory studies found it rises with the number of options and with the stakes, and shifts with confidence, difficulty and cost.
 - In observational data, copying cannot be told apart from prior similarity or common causes. Claims of imitation need random assignment or a strong natural experiment.
 
 ## Evidence
 - [[cracco-2018-automatic-imitation]]: meta-analysis of 161 studies containing 226 experiments. Overall effect gz = 0.95, 95% CI 0.88 to 1.02. The tasks are reaction-time tasks with finger and hand movements. It supports the smallest version of the claim only.
-- [[muthukrishna-2016-conformist-transmission]]: laboratory experiments. Social learning and majority-copying rose with more options, higher stakes and more faithful transmission. No outside replication was found, and an author is a leading proponent of the theory.
-- [[jimenez-2019-prestige-bias-review]]: narrative review of copying prestigious people, the modern form of Tarde's superior-to-inferior law. It weighs evidence for and against. No pooled estimate.
+- [[muthukrishna-2016-conformist-transmission]]: laboratory experiments. Social learning and majority-copying rose with more options, higher stakes and more faithful transmission. No outside replication was found, and an author is a leading proponent of the theory. Two related experiments are held. [[morgan-2012-social-learning]]: copying rose with the number of demonstrators and their agreement, and moved with confidence, task difficulty and cost, each time in the direction that pays. [[efferson-2008-conformists-mavericks]]: some social learners copied the majority as the conformity model predicts; the rest ignored how common each choice was. The three share authors or a school, so they are one line.
+- [[jimenez-2019-prestige-bias-review]]: narrative review of copying prestigious people, the modern form of Tarde's superior-to-inferior law. It weighs evidence for and against. No pooled estimate. Three direct tests are held, all from one research group that shares an author with the review. [[atkisson-2012-prestige-arrowheads]]: in a laboratory task, people copied prestigious models and used prestige as much as success information, although prestige was the weaker cue; a predicted rise in prestige use did not appear. [[brand-2020-prestige-online]]: 269 people in an online quiz used the prestige cue when direct success information was missing. [[brand-2021-domain-specific-prestige]]: 397 people preferred prestige earned on the same quiz topic.
 - [[katz-2006-rediscovering-tarde]]: historical essay. Tarde's standing recovered because research on networks, interpersonal influence, diffusion and public opinion returned to his unit of analysis.
-- Grade: contested. Only one meta-analysis bears on the claim, and it covers motor copying. The related ledger claims [[complex-contagion]] and [[network-contagion-of-obesity-and-happiness]] are both graded contested. No ledger claim covers Tarde directly.
+- [[van-den-bulte-2004-contagion-income-heterogeneity]]: meta-analysis of the ratio of the imitation to the innovation coefficient in published Bass-model fits. Where incomes were more unequal the ratio was higher, which fits differences among adopters, and it varied with culture and with competing standards in ways that fit contagion. Both readings got support. Number of studies not verified.
+- Grade: contested. Two meta-analyses bear on the claim. One covers motor copying. The other, on aggregate adoption curves, does not separate copying from differences among adopters. The related ledger claims [[complex-contagion]] and [[network-contagion-of-obesity-and-happiness]] are both graded contested. No ledger claim covers Tarde directly.
 
 ## Best counter-evidence
 - [[shalizi-2011-homophily-contagion]]: a formal argument. Observational network data cannot in general separate influence from similar people linking up or from each person's own traits. Most field evidence for imitation is of this kind.
 - [[van-den-bulte-2001-medical-innovation-revisited]]: a reanalysis of the classic study of doctors adopting a new drug. Once drug-company marketing was controlled, the contagion effect disappeared.
 - [[acerbi-2016-conformity-signatures]]: simulation. The S-shaped curve read as a sign of majority-copying also appears when no agent has a conformist bias.
+- [[eriksson-2007-conformist-critique]]: two models, a literature review and a vignette study. Copying at random beat conforming unless cultural change was very slow, and the review found no solid backing for a general conformist bias. The laboratory studies above answer part of it.
+- [[chellappoo-2020-rethinking-prestige]]: a conceptual critique with no new data. Experiments define prestige unlike the everyday word, and the evidence does not clearly favour a prestige bias over plain goal-directed copying.
+- [[st-onge-2023-nonlinear-bias]]: a modelling paper. When groups differ in transmission rate and the analyst ignores it, a simple contagion looks reinforced. It is a second confound for observed exposure curves, beside homophily. It shows a possible bias, not how often it occurred.
 - The Cracco note reports a companion study that found no meaningful correlation between the laboratory effect and mimicry in real interaction. Motor copying, mimicry and diffusion are not one mechanism.
 
 ## Rival explanations

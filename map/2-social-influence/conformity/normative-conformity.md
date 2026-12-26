@@ -4,12 +4,12 @@ type: model-card
 title: Normative conformity (Asch) and its moderators
 branch: 2
 grade: contested
-sources: [asch-1956-minority-of-one, bond-1996-culture-conformity, franzen-2023-asch-replication, deutsch-1955-normative-informational, bond-2005-group-size-conformity, abrams-1990-self-categorization-influence, perrin-1981-asch-child-of-time, lalancette-1990-asch-fails-again, mori-2010-asch-without-confederates]
+sources: [asch-1956-minority-of-one, bond-1996-culture-conformity, franzen-2023-asch-replication, deutsch-1955-normative-informational, bond-2005-group-size-conformity, abrams-1990-self-categorization-influence, perrin-1981-asch-child-of-time, lalancette-1990-asch-fails-again, mori-2010-asch-without-confederates, capuano-2024-conformity-systematic-review, friend-1990-asch-misinterpretation, baron-1996-task-importance]
 related: [informational-conformity, descriptive-and-injunctive-norms, pluralistic-ignorance, preference-falsification, spiral-of-silence-model, minority-influence-and-conversion, obedience-to-authority, self-categorization-theory, need-to-belong, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ glossary:
   public compliance: Giving the group's answer aloud without believing it.
   critical trial: A trial on which the majority gives a wrong answer by design.
   cost of dissent: What a person expects to lose by disagreeing openly.
+carryback_p8: {date: 2026-12-26, added: [capuano-2024-conformity-systematic-review, friend-1990-asch-misinterpretation, baron-1996-task-importance], thin_lines_changed: 0}
 ---
 ## Claim
 Facing a majority that gives a plainly wrong answer, a minority of public answers bend toward the majority to avoid the cost of standing apart, and how many bend depends on culture, era, publicity and stakes.
@@ -51,6 +52,8 @@ Facing a majority that gives a plainly wrong answer, a minority of public answer
 - The label comes from Deutsch and Gerard, who ran face-to-face, anonymous and commitment variants of the line task. Design verified; results not. [[deutsch-1955-normative-informational]]
 - Meta-analysis: 133 Asch-type studies from 17 countries. The effect appears across the pool. It declined in United States studies over time and was larger in collectivist countries. Pooled effect sizes not verified. [[bond-1996-culture-conformity]]
 - Replication, 2023: N = 210, five confederates per group. Error rate 33% on the standard task, 25% when correct answers were paid, and 38% conformity on political statements. [[franzen-2023-asch-replication]]
+- Systematic review of conformity research since 2004: recent studies still find conformity across contexts, moderated by age, gender, culture and above all setting. It pools no effect sizes and calls for new meta-analyses and replications. [[capuano-2024-conformity-systematic-review]]
+- The Perrin note records one more modern rerun with no note of its own: 95 students in Bosnia and Herzegovina yielded on 35.4% of critical trials.
 - Meta-analysis of 125 Asch-type studies: group-size effects differ between public and private answers and between face-to-face and booth procedures. Same first author and study pool as the 1996 meta-analysis, so the two count as one evidence group. [[bond-2005-group-size-conformity]]
 
 Grade: contested. The bare core, that some answers yield to a wrong majority, has a meta-analysis and an independent modern replication and would grade solid alone. This card also asserts moderators, and it sits under the ledger claim [[conformity-under-ambiguity-and-unanimity]], graded contested. A card may not out-grade the ledger. The normative reading itself, fear of social cost as the cause, has one verified direct test here, from one lab: [[abrams-1990-self-categorization-influence]].
@@ -59,7 +62,8 @@ Grade: contested. The bare core, that some answers yield to a wrong majority, ha
 - British students complied on 1 of 396 critical trials. Yielding returned to roughly Asch's level among youths on probation facing probation officers. [[perrin-1981-asch-child-of-time]]
 - A second replication saw no conformity, with anonymous and individuated conditions alike. Sample not verified. [[lalancette-1990-asch-fails-again]]
 - With sincere majorities and no actors (104 Japanese undergraduates), minority women conformed and minority men did not. Unanimity made almost no difference. That contradicts the best-known moderator. [[mori-2010-asch-without-confederates]]
-- A 33% error rate means about two thirds of critical answers defy the group. The popular "people are sheep" reading is not supported.
+- A 33% error rate means about two thirds of critical answers defy the group. The popular "people are sheep" reading is not supported. An audit of textbooks found frequent distortion of what Asch reported, and later books gave conformity more weight and independence less. The coding is by the authors alone and stops in 1984. [[friend-1990-asch-misinterpretation]]
+- Stakes do not simply remove yielding. In one lab, accuracy incentives reduced yielding to wrong confederates on an easy task and raised it on a hard one. The crossover has no direct replication. [[baron-1996-task-importance]]
 - Payment cut the error rate by 8 percentage points only. If yielding were pure social fear with no doubt, the residual 25% is hard to explain.
 
 ## Rival explanations

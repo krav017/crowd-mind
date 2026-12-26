@@ -4,11 +4,11 @@ type: model-card
 title: Elaborated social identity model (ESIM)
 branch: 1
 grade: contested
-sources: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, drury-2000-new-social-identities, stott-2008-tackling-hooliganism, stott-2018-normative-dimensions-riot, nassauer-2019-situational-breakdowns, tiratelli-2021-riot-patterns, gorringe-2012-facilitating-ineffective-protest]
+sources: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, drury-2000-new-social-identities, stott-2008-tackling-hooliganism, stott-2018-normative-dimensions-riot, nassauer-2019-situational-breakdowns, tiratelli-2021-riot-patterns, gorringe-2012-facilitating-ineffective-protest, stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2025-columbus-dialogue-policing, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, adang-2015-project-x-haren]
 related: [social-identity-model-of-crowds, self-categorization-theory, riot-escalation, policing-legitimacy, mcphail-critique, feedback-loops, sport-crowds, networked-protest]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (grade paragraph, the absence line scoped from exists to the library). Search rerun today: library grep for elaborated social identity and ESIM gives 14 notes (10 primary studies, 2 theory, 1 review, 1 book), none typed replication, meta-analysis or large-preregistered, and none records a preregistered test (drury-2000 says none was found); the three card sources outside that grep (nassauer-2019, tiratelli-2021, gorringe-2012) are a book and two primary studies. No note contradicts the line. Both ledger labels (contested) match today. wording_check --offline --cross --paths: 0 prose hits in this file.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 glossary:
@@ -31,6 +31,7 @@ theorist_fix_p8:
   - 'Grade paragraph: the universal "exists" scoped to the library. Grade unchanged.'
   run_check: 'Wording-only scope change; no sentence taken from a source.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [stott-2020-patterns-disorder-hong-kong, ipcc-2020-thematic-study-public-order-events, stott-2025-columbus-dialogue-policing, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, adang-2015-project-x-haren], thin_lines_changed: 0}
 ---
 ## Claim
 Crowd conflict develops through interaction between groups: when a powerful out-group, usually police, treats a mixed crowd as one dangerous mass, crowd members come to see themselves as one group opposed to it, and conflict spreads.
@@ -59,10 +60,12 @@ Reverse path: targeted, low-profile policing keeps the peaceful norm, and the cr
 - [[drury-2000-new-social-identities]]: participant observation at one environmental protest. Some participants showed a radicalized self-concept afterwards.
 - [[stott-2008-tackling-hooliganism]]: structured observation and a fan survey at Euro 2004. Disorder among England fans was largely absent under non-paramilitary policing. No numbers are in the abstract. Policing style was not randomly assigned.
 - [[stott-2018-normative-dimensions-riot]]: Haringey, 2011, 41 interviews. Targets moved from police to looting. Empowerment is described as a feedback loop.
+- Later studies from the same network extend the account. [[stott-2020-patterns-disorder-hong-kong]]: in Hong Kong in 2019, protest spread and changed form after police used dispersal tactics; the official study [[ipcc-2020-thematic-study-public-order-events]] gives the opposite reading. [[stott-2025-columbus-dialogue-policing]]: an ethnography of a dialogue-led unit in one United States city across more than sixty events. Three of its five authors are listed with that police department, and the abstract gives no counted outcomes.
 
-All five come from one research network. Independent work:
+All of these come from one research network. Independent work:
 - [[nassauer-2019-situational-breakdowns]]: protests in Germany and the United States, 1960 to 2010. Violence is produced inside the event when routine interaction breaks down.
 - [[tiratelli-2021-riot-patterns]]: 414 British riots, 1800 to 1939. Riots often began with a provocation or a police intervention.
+- Three outside quantitative studies bear on the step from police force to more protest. None was designed as a test of this model, and all are observational. [[castro-2022-deterrence-or-defiance]], Chile 2019: tear gas and water cannon, the tactics that hit a whole crowd, went with more protest over longer windows, and in the survey arm they were the only exposure that raised both perceived police abuse and the view that protest is justified. Beatings and arrests did not shift attitudes. [[steinert-threlkeld-2021-state-protester-violence]], five countries, from posted images: light state violence went with larger next-day protest and severe violence with smaller. [[siddiqui-2025-bangladesh-repression-backfire]], a preprint on Bangladesh in 2024: deaths were followed by more protest events even in the most lethal phase, a result that depends on the break date chosen.
 
 No replication, meta-analysis or preregistered study is in the library (searched: skeptic, 2026-12-26, library grep for elaborated social identity and ESIM, 14 notes, none typed replication, meta-analysis or large-preregistered). The ledger grades [[indiscriminate-policing-escalates-crowd-conflict]] and [[crowds-follow-shared-identity-and-norms]] as contested.
 
@@ -71,6 +74,8 @@ No replication, meta-analysis or preregistered study is in the library (searched
 - [[tiratelli-2021-riot-patterns]] concludes that identity and triggers explain less than assumed. Organised state force often ended riots.
 - [[gorringe-2012-facilitating-ineffective-protest]]: in Edinburgh in 2009, a force committed to facilitation often fell back on containment. The remedy is fragile.
 - The source note says the Euro 2004 evaluators helped design the policing. The abstract does not confirm this.
+- [[adang-2015-project-x-haren]]: a Dutch riot. Groups formed on the spot, which fits the model. Arrested suspects were not a cross-section: a minority matched a profile that is over-represented in collective violence. Who is in the crowd matters alongside context. The first author has co-written with the network, and arrests over-sample the most visible offenders.
+- Severity may reverse the sign. In the five-country image study above, severe state violence went with smaller next-day protest. The model's own cases are mostly light to moderate force.
 - Looting is a hard case. Personal gain is a rival motive, and the Haringey abstract reports no test against it.
 - Interviews are retrospective. Blaming the police also excuses the speaker.
 

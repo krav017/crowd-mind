@@ -4,11 +4,11 @@ type: model-card
 title: Minority influence and conversion
 branch: 2
 grade: contested
-sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one]
+sources: [moscovici-1980-conversion, moscovici-1969-consistent-minority, wood-1994-minority-influence-meta-analysis, martin-2003-source-status-processing, mlakar-2026-consistent-minorities-tipping, asch-1956-minority-of-one, franzen-2023-asch-replication, perrin-1981-asch-child-of-time, friend-1990-asch-misinterpretation]
 related: [committed-minorities, normative-conformity, informational-conformity, preference-falsification, pluralistic-ignorance, elaboration-likelihood-model, source-credibility, social-identity-theory, threshold-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_4_p8: {date: 2026-12-26, checked: "One stale clause, raised in work/fix-theorist-5-handoffs.md and work/recheck-r4-cards-A-fails.md. Ledger claim consistent-minorities-convert-private-judgment read as it stands: grade contested, status verified, reviewer_agent librarian. Its Why this grade still gives the reason the card states: only the meta-analysis reports the private-over-public contrast, and the contrast holds for indirect private measures, not direct ones. No other body line read or changed.", verdict: minor, fixes: ["Wording only, no substance: in the grade paragraph, '(contested; the claim file is a draft awaiting its countersign)' now reads '(contested)'. The claim was countersigned by the librarian on 2026-12-26, so the second half was stale. Grade, link and reason unchanged."]}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two sentences added to the grade paragraph (ledger link with its grade and reason); no other body line changed. Compared with ledger claim consistent-minorities-convert-private-judgment as it stands (contested, status draft, countersign owed): only the meta-analysis reports the private-over-public contrast, and the contrast holds for indirect private measures, not direct ones. Compared with the Key findings of the wood-1994-minority-influence-meta-analysis note (verified): largest impact on private, indirect measures; weaker on direct private and on public measures. Label contested equals the claim grade today; card grade contested, not above the ledger. The words about the claim file being a draft are true today and should be cut when the claim is countersigned. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
@@ -50,6 +50,7 @@ recheck_r6:
   opened:
     - "https://api.openalex.org/works/doi:10.1038/s41598-026-39481-9 (200)"
     - "Library note mlakar-2026-consistent-minorities-tipping"
+carryback_p8: {date: 2026-12-26, added: [franzen-2023-asch-replication, perrin-1981-asch-child-of-time, friend-1990-asch-misinterpretation], thin_lines_changed: 1}
 ---
 ## Claim
 A minority that holds one position consistently can shift what majority members privately think on related questions, even when few side with it in public.
@@ -84,10 +85,10 @@ Grade: contested. One primary study and one meta-analysis support the private-sh
 - The meta-analysts themselves explain the weak direct effects by normative pressure: people avoid being seen with a deviant source. That reading needs no second process.
 - [[martin-2003-source-status-processing]], experiment 2, reverses the theory under personal stakes. Only the majority source produced careful processing when the message threatened the recipient.
 - The strongest form of the claim, that a minority changes what people perceive, is the weakest point. The related afterimage studies did not hold up well: a 1995 replication report says later attempts failed to reproduce the conversion finding, and it found shifts after majority and minority sources alike, which fits closer attention to the slide ([[moscovici-1969-consistent-minority]]).
-- Majority pressure is itself partial. Most answers stayed independent in [[asch-1956-minority-of-one]], so the majority route is not plain compliance. See [[conformity-under-ambiguity-and-unanimity]], graded contested.
+- Majority pressure is itself partial. Most answers stayed independent in [[asch-1956-minority-of-one]], so the majority route is not plain compliance. A 2023 replication with 210 participants found a 33% error rate, which leaves about two thirds of critical answers independent ([[franzen-2023-asch-replication]]); one earlier rerun among British students found compliance on 1 of 396 critical trials ([[perrin-1981-asch-child-of-time]]); and an audit of textbooks found the yielding story had been inflated over time ([[friend-1990-asch-misinterpretation]]). See [[conformity-under-ambiguity-and-unanimity]], graded contested.
 
 ## Rival explanations
-- **One process, not two.** Influence may simply scale with the number of sources, so minorities work like majorities, only less. The single-process papers are not yet in the library.
+- **One process, not two.** Influence may simply scale with the number of sources, so minorities work like majorities, only less. The single-process papers are not yet in the library (searched 2026-12-26: library for single process and social impact theory; no note).
 - **Independent people responding to the same signal.** Private opinion may drift because the evidence changed for everyone. The minority only saw it first.
 - **Selection, not influence.** People already leaning toward the minority view are the ones who listen, stay and later agree.
 - **Novelty.** An unexpected position draws scrutiny whoever holds it. See [[elaboration-likelihood-model]].

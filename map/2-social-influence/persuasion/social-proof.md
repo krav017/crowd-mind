@@ -4,12 +4,12 @@ type: model-card
 title: Social proof
 branch: 2
 grade: contested
-sources: [milgram-1969-drawing-power-crowds, bergquist-2019-social-norms-field-meta, rhodes-2020-changing-norms, goldstein-2008-room-viewpoint, bohner-2014-towel-reuse-revisited, schultz-2007-power-social-norms, salganik-2006-music-lab, muchnik-2013-social-influence-bias]
+sources: [milgram-1969-drawing-power-crowds, bergquist-2019-social-norms-field-meta, rhodes-2020-changing-norms, goldstein-2008-room-viewpoint, bohner-2014-towel-reuse-revisited, schultz-2007-power-social-norms, salganik-2006-music-lab, muchnik-2013-social-influence-bias, glenski-2017-rating-effects-reddit, van-de-rijt-2019-self-correcting, godinho-de-matos-2016-culling-the-herd, maier-2022-nudging-publication-bias, foxcroft-2015-social-norms-alcohol, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends]
 related: [cialdini-principles, descriptive-and-injunctive-norms, informational-conformity, dynamic-norms, informational-cascades, cumulative-advantage, conformist-transmission, synthetic-consensus, threshold-models, retail-herding]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   social proof: Using what other people visibly do as evidence of what is correct or worth doing.
   popularity signal: A displayed count of prior choices, such as downloads, votes or buyers.
@@ -24,6 +24,7 @@ review:
     - "Ten sections, three rivals, six diagnostic questions. Fabricated proof is named as fraud and sent to detection only."
   fixes:
     - "Best counter-evidence: the sentence that no replication of the street study was located was wrong. Replaced with the Gallup 2012 result now recorded in the Milgram note."
+carryback_p8: {date: 2026-12-26, added: [glenski-2017-rating-effects-reddit, van-de-rijt-2019-self-correcting, godinho-de-matos-2016-culling-the-herd, maier-2022-nudging-publication-bias, foxcroft-2015-social-norms-alcohol, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends], thin_lines_changed: 0}
 ---
 ## Claim
 People treat the visible choices of others as evidence about what to do, so showing that many others act raises the share who follow, by an amount that is usually small and often no larger than a plain request.
@@ -44,7 +45,7 @@ People treat the visible choices of others as evidence about what to do, so show
 
 ## Evidence
 - Street field experiment: a group stood and looked up at a building. A greater proportion of passersby copied as the group grew. The abstract gives no percentages. [[milgram-1969-drawing-power-crowds]]
-- Web experiment with 14,341 participants: showing prior download counts made song success more unequal and less predictable. [[salganik-2006-music-lab]]
+- Web experiment with 14,341 participants: showing prior download counts made song success more unequal and less predictable. [[salganik-2006-music-lab]] The same lab repeated it with 2,930 new participants and similar results. [[salganik-2009-web-experiments-cultural-markets]] A different lab's small replication with images, 549 users in 16 worlds, also reports more inequality and unpredictability under social influence; its authors say some analyses are underpowered. [[epstein-2021-local-trends]]
 - Randomised field experiment on a social news site, more than 100,000 items: one arbitrary up-vote raised the chance of a positive next rating by 32% and final ratings by 25% on average. [[muchnik-2013-social-influence-bias]]
 - Hotel field experiments: signs stating that most guests reuse towels beat the standard environmental sign. A same-room norm did best. [[goldstein-2008-room-viewpoint]]
 - Meta-analysis of 91 field experiments with 227,730 participants: norm messages beat no-treatment controls. No pooled effect size was verified. [[bergquist-2019-social-norms-field-meta]]
@@ -57,6 +58,9 @@ Grade: contested, the same as the ledger claim [[social-proof-messaging-effects]
 - The meta-analytic support compares norm messages with doing nothing. [[bergquist-2019-social-norms-field-meta]]
 - Social proof can push the wrong way. Households told the neighbourhood average raised their energy use if they were below it. [[schultz-2007-power-social-norms]]
 - Crowds correct some false signals. An arbitrary down-vote had only small long-term effects. [[muchnik-2013-social-influence-bias]]
+- The vote result did not carry over cleanly to another platform. A different team gave random votes on Reddit. A positive push raised final ratings of posts by 11.02% on average, below the 25% above, and showed no herding on comments, the item type the first study treated. Negative pushes stuck: final ratings fell 5.15% for posts and 37.4% for comments, where the first study saw them corrected. [[glenski-2017-rating-effects-reddit]]
+- Popularity signals may wash out when quality is clear. A reanalysis of earlier experiments plus a longer new one found that better alternatives gained popularity over time and ended dominant in every trial. Its limit: the new experiment used options with a clear quality ranking. [[van-de-rijt-2019-self-correcting]] A randomised field experiment on paid films agrees: promoted or demoted titles returned to their quality position fairly quickly. [[godinho-de-matos-2016-culling-the-herd]]
+- Publication bias: neither norm meta-analysis was verified against it, and in the wider nudge literature a bias adjustment cut a pooled d of 0.43 to 0.04, with clear evidence against an average effect for information nudges. The authors call the overall evidence undecided. [[maier-2022-nudging-publication-bias]] A Cochrane review of 70 trials with 44,958 students found drinking-norm feedback too weak to matter. [[foxcroft-2015-social-norms-alcohol]]
 - The street study is one site and one near-costless act. A 2012 field repetition found that copying levelled off for larger groups and was too weak to produce a tipping point. [[milgram-1969-drawing-power-crowds]]
 
 ## Rival explanations
@@ -65,7 +69,7 @@ Grade: contested, the same as the ledger claim [[social-proof-messaging-effects]
 - Any reminder works. The towel replication suggests that a sign of any kind does most of the work.
 
 ## Real example
-Researchers worked with a social news site where readers vote on comments. New comments were randomly given one up-vote, one down-vote or nothing. The single fake up-vote raised the chance that the next real reader voted up by 32%, and final ratings ended 25% higher on average. The single down-vote was mostly corrected by later readers.
+Researchers worked with a social news site where readers vote on comments. New comments were randomly given one up-vote, one down-vote or nothing. The single fake up-vote raised the chance that the next real reader voted up by 32%, and final ratings ended 25% higher on average. The single down-vote was mostly corrected by later readers. A later test on another platform found the opposite for down-votes and no up-vote effect on comments; see Best counter-evidence.
 
 ## How to use it
 - Marketing and sales: show true counts of what comparable customers do. State the reference group. Test the message against a plain request, not against silence. Fabricated reviews, bought followers and invented counts are fraud and out of scope. See [[synthetic-consensus]] for how to detect them.

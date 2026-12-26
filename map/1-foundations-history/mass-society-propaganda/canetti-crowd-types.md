@@ -4,11 +4,11 @@ type: model-card
 title: "Canetti: crowd types"
 branch: 1
 grade: hypothesis
-sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters]
+sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters, alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, sieben-2023-love-parade-eyewitnesses]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Novelli bullet, result sentence). Compared with the Method and Key findings of the novelli-2013-crowdedness-identification note (verified, re-signed 2026-12-20): 48 and 112 respondents unchanged; stronger identification goes with feeling less crowded, a place in the densest part and more positive emotion. The reworded sentence states an association, as the old one did; the limits sentence and the link are unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -38,9 +38,10 @@ theorist_fix_p8:
   - 'Evidence, Novelli bullet: the result sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, sieben-2023-love-parade-eyewitnesses], thin_lines_changed: 2}
 ---
 ## Claim
-Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and in the one study that examined a piece of it, comfort in density went with identifying with the crowd.
+Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and in the surveys from one lab that examined a piece of it, comfort in density went with identifying with the crowd.
 
 ## Mechanism
 The steps follow [[canetti-1960-crowds-power]]. The book was not opened. The type names below follow standard descriptions of the book and should be checked against the text before quoting.
@@ -55,12 +56,13 @@ The steps follow [[canetti-1960-crowds-power]]. The book was not opened. The typ
 Canetti built his own terms and set aside the psychology of his day. [[brighenti-2010-crowds-packs]] reads his crowds and packs as multiplicities: neither a sum of individuals nor a single subject. That essay defends the terms as theory and tests nothing. Treat them as a lens.
 
 ## Boundary conditions
-- The touch reversal is tied to identifying with the crowd. In the one study, at the music event (n = 48), weak identifiers felt worse as they felt more crowded and strong identifiers did not. On the march (n = 112) that moderation was not significant. The moderation detail is from the open full text, opened at Europe PMC (PMC3827307).
+- The touch reversal is tied to identifying with the crowd. In the one paper on felt crowding, at the music event (n = 48, answers given from memory years later), weak identifiers felt worse as they felt more crowded and strong identifiers did not. On the march (n = 112) that moderation was not significant. The moderation detail is from the open full text, opened at Europe PMC (PMC3827307).
 - Felt comfort has a hard physical ceiling. Past a certain density, flow turns turbulent and people are crushed whatever they feel.
 - The types have no agreed measure. Two observers can sort the same event into different types.
 
 ## Evidence
-- [[novelli-2013-crowdedness-identification]]: two field surveys, 48 people at an outdoor music event and 112 on a demonstration march. People who identified more strongly with the crowd reported feeling less crowded, more often stood in the densest part, and reported more positive emotion. Small self-selected samples, self-report, one research group, no independent replication.
+- [[novelli-2013-crowdedness-identification]]: two surveys, read in the open full text on the PLOS site on 2026-12-26. Study 1 was an online questionnaire in March 2011, completed for a small fee by 48 people who had attended a free beach music event in Brighton on 13 July 2002. They answered from memory more than eight years later, and the authors name that delay as the study's first limit. Study 2 surveyed 112 people in the field at a trade-union march and rally in London on 3 November 2007. People who identified more strongly with the crowd reported feeling less crowded (study 1), more often stood in the densest part (study 2), and reported more positive emotion. Small self-selected samples, self-report, one research group.
+- [[alnabulsi-2014-hajj-density-safety]]: a survey of 1,194 pilgrims at the 2012 Hajj. Low identifiers reported feeling less safe at higher density and high identifiers more safe. The outcome is reported safety, not comfort with touch, and the design is cross-sectional. It comes from the same lab, so it extends the result and is not an independent replication. None is held.
 - [[drury-2018-emergency-identity]]: narrative review. A threat that hits everyone produces a sense of common fate and then mutual help. This resembles Canetti's felt equality but does not test him. See [[shared-fate]].
 
 No study tests the typology. The grade is `hypothesis`: plausible, untested, and in need of a stated test.
@@ -70,7 +72,7 @@ Proposed test. Write a coding manual for the types from observable features: bou
 ## Best counter-evidence
 - [[mcphail-1991-madding-crowd]]: the classic theories explained crowds before anyone had recorded what people in them do. Observed gatherings show varied, purposive action, not one ruling emotion per crowd. See [[mcphail-critique]].
 - [[reicher-2001-crowd-dynamics]]: the standard review contrasting classic models with models of crowd sociality. A pointer to the shared-identity literature, not separate evidence. See [[social-identity-model-of-crowds]].
-- [[helbing-2007-crowd-disasters]]: video of the Mina disaster on 12 January 2006. Flow passed from smooth to stop-and-go to turbulent, and turbulence killed. The ledger grades [[crowd-crushes-come-from-density-not-panic]] `contested`.
+- [[helbing-2007-crowd-disasters]]: video of the Mina disaster on 12 January 2006. Flow passed from smooth to stop-and-go to turbulent, and turbulence killed. A second team found the same signature in video taken just before the 2010 Love Parade disaster and reports that crowd pressure worked as a warning indicator ([[ma-2013-crowd-quakes]]); that note records a later paper that calls the Duisburg motion periodic, not turbulent. From a third lab, 136 police witness statements from that event describe falls, piling and wedging; helping was the behaviour named most often and witnesses rejected the idea of mass panic ([[sieben-2023-love-parade-eyewitnesses]]). The ledger grades [[crowd-crushes-come-from-density-not-panic]] `contested`.
 - The ledger grades [[the-group-mind]] `dead`. A crowd said to want growth reads as a single subject. This paraphrases standard descriptions; the book was not opened. [[brighenti-2010-crowds-packs]] disputes that reading of Canetti.
 
 ## Rival explanations

@@ -4,12 +4,12 @@ type: model-card
 title: Source credibility
 branch: 2
 grade: contested
-sources: [hovland-1951-source-credibility, wilson-1993-source-effects-meta, kumkale-2004-sleeper-effect-meta, petty-1986-elaboration-likelihood-model, coppock-2020-political-advertising, brand-2020-prestige-online, jimenez-2019-prestige-bias-review, mercier-2017-how-gullible]
+sources: [hovland-1951-source-credibility, wilson-1993-source-effects-meta, kumkale-2004-sleeper-effect-meta, petty-1986-elaboration-likelihood-model, coppock-2020-political-advertising, brand-2020-prestige-online, jimenez-2019-prestige-bias-review, mercier-2017-how-gullible, brand-2021-domain-specific-prestige, huang-2023-ai-persuasion-meta-analysis]
 related: [elaboration-likelihood-model, cialdini-principles, prestige-bias, epistemic-vigilance, obedience-to-authority, charisma, finfluencers, parasocial-bonds, analyst-herding, propaganda]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   source credibility: How expert and how trustworthy an audience judges the sender of a message to be.
   discounting cue: Information, such as a distrusted source, that leads people to mark a message down.
@@ -22,6 +22,7 @@ review:
     - "Abstracts re-fetched: Hovland 1951 and Kumkale 2004 (OpenAlex). The Wilson 1993 figures were confirmed in search snippets of the DOI page; the publisher page blocked the skeptic. 59 experiments, 49 advertisements, about 34,000 people and 269 participants trace to verified notes."
     - "Grade contested holds: the only pooled numbers come from one 1993 review that excludes null results, and no replication or preregistered test of the basic effect is in the library."
     - "The Hovland study is framed as a founding experiment and the popular sleeper reading is marked unsupported. Ten sections, three rivals, six diagnostic questions."
+carryback_p8: {date: 2026-12-26, added: [brand-2021-domain-specific-prestige, huang-2023-ai-persuasion-meta-analysis], thin_lines_changed: 1}
 ---
 ## Claim
 The same message persuades somewhat more when the audience sees its sender as expert and trustworthy, and the size of that advantage is modest, conditional and not fixed over time.
@@ -37,6 +38,7 @@ The same message persuades somewhat more when the audience sees its sender as ex
 - Expertise is the strongest source trait in the pooled record. [[wilson-1993-source-effects-meta]]
 - The cue matters less when the audience holds firm prior beliefs or can judge the content itself. [[mercier-2017-how-gullible]]
 - People use indirect cues of standing mainly when direct evidence of success is missing. [[brand-2020-prestige-online]]
+- Standing is read by domain. In a follow-up with the same quiz design and lead author, participants overwhelmingly chose a model whose standing was earned on the same topic over one with standing on another topic, and fell back on general standing only when no same-topic cue was on offer. No effect sizes in the abstract. Its note records a study sharing one of its authors that found no support for prestige-biased copying in an online social dilemma game. [[brand-2021-domain-specific-prestige]]
 - The delayed fading of the discount needs specific conditions, listed below.
 - Credibility is a perception. The same sender is credible to one group and not to another.
 
@@ -47,11 +49,12 @@ The same message persuades somewhat more when the audience sees its sender as ex
 - Online experiment with 269 participants: people copied those whom others had already copied, when that cue signalled success and no direct success information was available. [[brand-2020-prestige-online]]
 - Review of prestige-bias work: evidence on both sides, no verdict in the abstract. [[jimenez-2019-prestige-bias-review]]
 
-Grade: contested. The only pooled numbers date from 1993 and exclude null results. No replication or preregistered test of the basic effect is in the library. No ledger claim is specific to this card. The related claim [[mass-persuasion-is-easy]] is dead.
+Grade: contested. The only pooled numbers date from 1993 and exclude null results. No replication or preregistered test of the basic effect is in the library (searched 2026-12-26: library for source credibility, expert source and source cue; eleven notes, none a replication of the expert-source effect). No ledger claim is specific to this card. The related claim [[mass-persuasion-is-easy]] is dead.
 
 ## Best counter-evidence
 - The 9% figure is an upper estimate. Studies that found nothing were left out. [[wilson-1993-source-effects-meta]]
 - In 59 randomised experiments with 49 real campaign advertisements and about 34,000 people, effects were small and did not vary in any substantial way by sender, whether candidate or outside group. [[coppock-2020-political-advertising]]
+- Who the source is said to be made no pooled difference in one large comparison: a meta-analysis of 121 randomised experiments, total N = 53,977, found artificial-intelligence and human sources equally persuasive overall, with humans ahead on behavioural intentions only. It compares kinds of source, not expert against non-expert, so it bounds the claim without testing it. [[huang-2023-ai-persuasion-meta-analysis]]
 - The popular reading of the sleeper effect, that distrusted sources win in the end, is not supported. The pooled record shows a delayed rise only when arguments and cue both hit hard at first, when recipients think about the message, and when the cue comes after the message. [[kumkale-2004-sleeper-effect-meta]]
 - People calibrate trust to competence and goodwill and check claims against what they already believe. A credible label does not carry an implausible claim far. [[mercier-2017-how-gullible]]
 

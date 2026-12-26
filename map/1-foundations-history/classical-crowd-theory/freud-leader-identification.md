@@ -4,11 +4,11 @@ type: model-card
 title: "Freud: identification with the leader"
 branch: 1
 grade: dead
-sources: [freud-1921-group-psychology, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, haslam-2020-leadership, van-knippenberg-2013-charisma-critique, selb-2018-hitler-speeches, quarantelli-1954-panic]
+sources: [freud-1921-group-psychology, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, haslam-2020-leadership, van-knippenberg-2013-charisma-critique, selb-2018-hitler-speeches, quarantelli-1954-panic, antonakis-2021-charismatic-speech]
 related: [le-bon-group-mind, tarde-imitation, mcdougall-group-emotion, identity-leadership-model, charisma, demagoguery, engaged-followership, social-identity-theory, identity-fusion, panic-myth, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 review:
   verdict: pass
   date: 2026-12-13
@@ -17,11 +17,13 @@ review:
     - "re-fetched abstracts of steffens-2021, barreto-2017 and selb-2018; all numbers match"
     - "fix: 'panic is rare' attributed to the standard reading, since the Quarantelli abstract gives no frequency"
     - "caution: selb-2018-hitler-speeches is verified: true but its note is still status: draft"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 glossary:
   libidinal tie: "Freud's term for an emotional bond driven by redirected love or sexual energy."
   ego ideal: "In Freud, the inner standard a person measures themselves against; followers are said to put the leader in its place."
   leader prototypicality: "How far followers see a leader as standing for what the group is; the modern, testable successor idea."
+redteam_fix_r1: {date: 2026-12-26, changed: "Counter-evidence now carries the held speech experiments and the 1896 Bryan study recorded in the Selb note."}
+carryback_p8: {date: 2026-12-26, added: [antonakis-2021-charismatic-speech], thin_lines_changed: 0}
 ---
 ## Claim
 Freud claimed in 1921 that a group is held together because each member puts the same leader in the place of their own ideal and then identifies with the other members; the mechanism was never tested, and modern leadership evidence points to shared group identity instead.
@@ -44,15 +46,16 @@ The steps are Freud's propositions in [[freud-1921-group-psychology]]. He report
 ## Evidence
 - For Freud's mechanism: none. [[freud-1921-group-psychology]] is the origin of the claim, not support for it. The grade is dead on the rule "no traceable evidence".
 - For the successor idea, the evidence is real but contested:
-  - [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect of leader prototypicality on evaluations and behaviour. Stronger among followers who identify more with the group.
+  - [[steffens-2021-leader-prototypicality]]: meta-analysis, k = 128, N = 32,834. A moderate-to-large effect of leader prototypicality on evaluations and behaviour. Stronger among followers who identify more with the group. The note records a 2024 repeat of one moderator result by four of the same five authors; it adds no independent unit.
   - [[barreto-2017-prototypical-leaders]]: meta-analysis of 35 studies, N = 6,678. Overall r = .49. Correlational studies gave r = .60, experiments r = .35.
   - [[haslam-2020-leadership]]: book-length synthesis. Leaders gain influence by creating, representing, advancing and embedding a shared identity.
 - Both meta-analyses come from inside the theory's own tradition. The ledger claim [[identity-leadership]] is graded contested. The ledger claim [[the-group-mind]], which lists Freud as an origin, is graded dead.
 
 ## Best counter-evidence
 - Direction of the tie. Freud says the bond to the leader creates the bond between members. The identity evidence fits the reverse order: the effect of a leader is stronger where group identification is already high. Neither meta-analysis tests the causal order directly.
-- [[van-knippenberg-2013-charisma-critique]]: charisma research is the main modern attempt to measure the leader's personal hold. This critique finds no clear definition, no causal model, measures confounded with outcomes, and invalid questionnaires. Its link to Freud is indirect.
-- [[selb-2018-hitler-speeches]]: Hitler's campaign speeches had a negligible effect on the Nazi vote share, with one exception. See the real example.
+- [[van-knippenberg-2013-charisma-critique]]: charisma research is the main modern attempt to measure the leader's personal hold. This critique finds no clear definition, no causal model, measures confounded with outcomes, and invalid questionnaires. Its link to Freud is indirect. The note records a 2017 meta-analysis of charismatic leadership whose abstract could not be opened; it is not used here.
+- [[antonakis-2021-charismatic-speech]] answers the measurement objection by varying the speech itself and measuring what listeners then do. In a field experiment, temporary workers who heard a charismatic speech produced about 17% more than workers who heard a standard one. In laboratory public goods games, contributions rose by as much as 19%. The authors say the effect varied with the social setting. The note records two later tests that have no notes: one team found no effect with video speeches (118 participants) and a positive effect in a second sample (274 participants); a preregistered five-country set pooled with earlier studies gave d = 0.52 in person and d = 0.01 in virtual settings. So delivery can move short-run effort on a task. That is not a test of a libidinal tie, of lasting loyalty or of votes.
+- [[selb-2018-hitler-speeches]]: Hitler's campaign speeches had a negligible effect on the Nazi vote share, with one exception. See the real example. The note records a study of similar design in another setting, with no note of its own: campaign visits by William J. Bryan on the one-sided 1896 United States tour raised his vote share by about one percentage point. That is small, not zero, and it matches the one-sided exception.
 - [[quarantelli-1954-panic]]: panic depends on perceived entrapment, powerlessness and isolation. On the standard reading it is rare. Freud's claim that panic follows the loss of the leader has no field support.
 - Fair point for Freud: he saw that suggestion was a label, not an explanation.
 

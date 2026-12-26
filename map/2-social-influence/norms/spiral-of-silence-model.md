@@ -6,9 +6,9 @@ branch: 2
 grade: contested
 sources: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review, hampton-2014-social-media-spiral, glynn-1997-spiral-silence-meta]
 related: [pluralistic-ignorance, preference-falsification, normative-conformity, echo-chambers, agenda-setting, pile-ons, threshold-models, homophily]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, national survey bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the hampton-2014-social-media-spiral note (verified true; status draft only because its g-k signature is not yet written): 1,801 adults and 86% unchanged; 42% is the share of Facebook and Twitter users willing to post about the story; for Facebook users who felt their network agreed, the likelihood of joining a discussion there was about double. The departure is right: the triage clause named a place for the posting that the old card sentence did not state. Stated willingness, both figures and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
@@ -32,6 +32,7 @@ theorist_fix_p8:
   - 'Evidence, national survey bullet: the 42% sentence and the Facebook sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 1}
 ---
 ## Claim
 People who believe their opinion is losing public support speak out slightly less, and the theory adds that this silence makes the opinion look rarer and feeds on itself; the first step has weak support and the second has no direct test.
@@ -60,9 +61,9 @@ Grade: contested, matching the ledger claim [[spiral-of-silence]]. A narrower cl
 
 ## Best counter-evidence
 - Size: r = .10 means the perceived climate explains about 1% of the variance in expression. The strong popular version is not supported. [[matthes-2018-spiral-silence-meta]]
-- The loop is untested. The meta-analysis covers the silencing step only. No source in the library follows a group over time to show silence shifting the perceived climate.
+- The loop is untested. The meta-analysis covers the silencing step only. No source in the library follows a group over time to show silence shifting the perceived climate (searched 2026-12-26: library and ledger for spiral of silence; seven notes, none a panel test of the loop).
 - A conceptual review after 25 years found inconsistent definitions and measures, and argued that these explain much of the variation in results. [[scheufele-2000-spiral-of-silence-review]]
-- The strongest effect sits among close ties, not in the anonymous public that the theory describes.
+- The strongest effect sits among close ties, not in the anonymous public that the theory describes. The founding note records one 1998 survey of 217 adults, with no note of its own, in which agreement with family and friends predicted speaking out and agreement with society at large did not. [[noelle-neumann-1984-spiral-of-silence]]
 
 ## Rival explanations
 - Selection, not influence. People choose discussion partners and networks that agree with them. Those in agreeable settings talk more because the setting was chosen, not because a climate pushed them. See [[homophily]].

@@ -4,11 +4,11 @@ type: model-card
 title: Obedience to authority (Milgram)
 branch: 2
 grade: contested
-sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency]
+sources: [milgram-1963-behavioral-study, milgram-1974-obedience, haslam-2014-meta-milgram, burger-2009-replicating-milgram, dolinski-2017-electric-shock-2015, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience, caspar-2016-coercion-agency, haslam-2014-nothing-by-mere-authority, hollander-2017-normalizing-trust]
 related: [engaged-followership, identity-leadership-model, source-credibility, cialdini-principles, normative-conformity, informational-conformity, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Boundary conditions first bullet reworded (the eight predictors) and Evidence, Haslam bullet changed from meta-analysis to pooled reanalysis. Compared with the Method, Key findings and Replication and critique of the haslam-2014-meta-milgram note (verified; evidence_type primary-study; group milgram-yale-data): 21 conditions, N = 740, 43.6% unchanged; eight factors, three on the experimenter, one on peer pressure to disobey, three on the teacher and learner relation, one on distance from the experimenter; the abstract gives no direction or size; a pooled reanalysis of one laboratory's records and not independent of the original. The grade paragraph does not count it as a leg: one original and two independent partial replications, grade contested, level with ledger claim automatic-obedience. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
@@ -35,6 +35,7 @@ review:
     - "softened two universal statements about full-voltage replication that no opened source supports"
     - "added the limit on the Caspar agency measure recorded in its source note"
     - "red-team 2026-12-13: abstracts of Burger, Dolinski, Haslam (Nick), Packer and Perry re-fetched on OpenAlex; all numbers match. One loose sentence fixed: only the Dolinski abstract says ethics prevent a full replication; Burger's says the cut-off protects participants"
+carryback_p8: {date: 2026-12-26, added: [haslam-2014-nothing-by-mere-authority, hollander-2017-normalizing-trust], thin_lines_changed: 1}
 ---
 ## Claim
 Many ordinary adults will carry out a harmful instruction from a legitimate-looking authority in a structured setting, but the rate depends heavily on the situation and the classic explanation, automatic obedience in an agentic state, is not established.
@@ -63,19 +64,21 @@ See [[engaged-followership]] for the main rival.
 - [[haslam-2014-meta-milgram]]: pooled reanalysis of 21 Milgram conditions, N = 740. Across them 43.6% reached the maximum. It reuses one laboratory's records, so it is not a meta-analysis of independent studies and adds no independent leg.
 - [[burger-2009-replicating-milgram]]: partial replication in 2006 with 70 adults, stopped at 150 volts. Rates of continuing were only slightly below Milgram's.
 - [[dolinski-2017-electric-shock-2015]]: a second, independent partial replication with the same cut-off. Compliance was about as high as in the originals. The abstract gives no counts.
-- [[caspar-2016-coercion-agency]]: two experiments without deception. People ordered to harm a partner judged the gap between act and result as longer than under free choice, a marker of weaker felt agency. Partial support for a responsibility shift. Sample size not verified. The note records a critique of the timing measure and one study where compliant people reported more responsibility, not less.
+- [[caspar-2016-coercion-agency]]: two experiments without deception. People ordered to harm a partner judged the gap between act and result as longer than under free choice, a marker of weaker felt agency. Partial support for a responsibility shift. Sample size not verified. The note records a critique of the timing measure and one study by an independent team where compliant people reported more responsibility, not less; neither has a note of its own.
 
 Grade: contested. The behaviour has one original and two independent partial replications. The mechanism has no direct confirmation. The ledger claim [[automatic-obedience]] is contested, and a card may not out-grade the ledger.
 
 ## Best counter-evidence
 - [[perry-2019-credibility-incredulity]]: archival reanalysis. In 18 of 23 variations, participants who fully believed the shocks were real gave lower shocks than doubters. Some counted obedience was people playing along. Limit: belief was reported afterwards, so the direction of cause is open.
 - [[packer-2008-systematic-disobedience]]: in all eight studies examined, refusal was most likely at 150 volts, where the learner first asks to be released. Refusal did not track the learner's rising pain. That looks like a judgment, not a reflex.
+- [[haslam-2014-nothing-by-mere-authority]]: an experiment in a milder analogue task by the rival model's own team. Continuing rose the more a prod appealed to science and fell the more it was an order. If orders as such reduce compliance, obedience is the wrong name for the behaviour. One research group, one analogue task.
+- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants mostly described the situation as harmless and said they trusted the experimenter. That fits neither an agentic state nor, by the authors' reading, identification with science. Limit: spoken accounts can hide motives.
 - The pooled rate is below one half. The famous 65% describes one condition.
-- No full-voltage replication under current ethics rules is in the library. The Dolinski abstract says ethical considerations prevent one. Burger stopped at 150 volts to protect participants.
+- No full-voltage replication under current ethics rules is in the library (searched 2026-12-26: library for full voltage and 450 volts; four notes, all on Milgram's own records). The Dolinski abstract says ethical considerations prevent one. Burger stopped at 150 volts to protect participants.
 
 ## Rival explanations
 - **Engaged followership.** People continue because they identify with the scientific cause, not because they are ordered. See [[engaged-followership]].
-- **Disbelief and trust.** Participants doubt the harm is real or trust that the experimenter will not allow injury ([[perry-2019-credibility-incredulity]]).
+- **Disbelief and trust.** Participants doubt the harm is real or trust that the experimenter will not allow injury ([[perry-2019-credibility-incredulity]], [[hollander-2017-normalizing-trust]]).
 - **Independent people responding to the same signal.** Each participant, alone, reads the same cues: a university, a calm scientist, a consenting volunteer. Similar behaviour then needs no obedience state. Compare [[informational-conformity]].
 - **Selection, not influence.** Participants volunteered for a university study. Such people may be more cooperative with researchers than the general public.
 

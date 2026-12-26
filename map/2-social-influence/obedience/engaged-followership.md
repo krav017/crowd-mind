@@ -4,11 +4,11 @@ type: model-card
 title: Engaged followership
 branch: 2
 grade: contested
-sources: [reicher-2012-working-toward-experimenter, haslam-2014-nothing-by-mere-authority, birney-2022-toxic-science, haslam-2014-happy-service, hollander-2017-normalizing-trust, haslam-2012-contesting-conformity, haslam-2014-meta-milgram, caspar-2016-coercion-agency]
+sources: [reicher-2012-working-toward-experimenter, haslam-2014-nothing-by-mere-authority, birney-2022-toxic-science, haslam-2014-happy-service, hollander-2017-normalizing-trust, haslam-2012-contesting-conformity, haslam-2014-meta-milgram, caspar-2016-coercion-agency, perry-2019-credibility-incredulity, packer-2008-systematic-disobedience]
 related: [obedience-to-authority, identity-leadership-model, social-identity-theory, self-categorization-theory, charisma, source-credibility, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Hollander bullet). Compared with the Thesis and Key findings of the hollander-2017-normalizing-trust note (verified true; status draft only because its g-k signature is not yet written): 91 interviews unchanged; identification with science was not how obedient participants tended to explain themselves. The hedge (mostly, for tended) and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: one hit, in the Claim, a common connective phrase the triage classed generic and matched to a text other than the cited one; the changed line has none.", verdict: pass}
 glossary:
@@ -35,9 +35,11 @@ theorist_fix_p8:
   - 'Best counter-evidence, Hollander bullet: one sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+redteam_fix_r1: {date: 2026-12-26, changed: "Claim reworded; the critics' 2018 rejoinder added from the hollander note; the no-independent-replication line narrowed to name the unread 2026 lead recorded in the birney note."}
+carryback_p8: {date: 2026-12-26, added: [perry-2019-credibility-incredulity, packer-2008-systematic-disobedience], thin_lines_changed: 1}
 ---
 ## Claim
-People carry out harmful or unpleasant instructions to the extent that they identify with the authority and believe its cause is worthy, and they stop when they identify with the victim instead.
+People carry out harmful or unpleasant instructions more readily when they see the authority's cause as their own and as worthy, and they stop when the victim becomes the side they identify with.
 
 ## Mechanism
 1. A leader presents a project as serving a valued shared goal, such as scientific progress.
@@ -62,11 +64,13 @@ All direct support comes from one research group and counts as one line of evide
 - [[haslam-2014-happy-service]]: archive study of participant feedback from the Yale series. Many participants reported being glad to have taken part.
 - [[haslam-2012-contesting-conformity]]: review essay with historical work on officials who used initiative.
 - Indirectly relevant, from an independent team: [[haslam-2014-meta-milgram]] pooled 21 Milgram conditions (N = 740) and found eight factors, among them experimenter legitimacy, that predict going to the maximum. Identification is not tested, and the abstract does not give the direction of each factor.
+- Consistent with step 5, from an author outside the group: across eight of Milgram's studies the most likely point of refusal was 150 volts, where the learner first asks to be let out, and the learner's rising expressions of pain had no association with refusal. The data show timing, not reasons, and all come from Milgram's own records. [[packer-2008-systematic-disobedience]]
 
-Grade: contested. No independent replication or meta-analysis of the model is in the library. Its best preregistered test gave a partial result. The ledger claim [[automatic-obedience]] is also contested; this model is its main opponent.
+Grade: contested. No independent replication or meta-analysis of the model is in the library. The Birney note records one unread lead, a 2026 test by another team of identification with the experimenter and disobedience; it has no note, its result is not verified here and it is not counted. Its best preregistered test gave a partial result. The ledger claim [[automatic-obedience]] is also contested; this model is its main opponent.
 
 ## Best counter-evidence
-- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants mostly did not give identification with science as their reason. They treated the situation as harmless and trusted the experimenter. Limit: spoken accounts can hide motives. The model's authors replied that trust in the experimenter can itself express shared identity; that reply makes the model harder to falsify.
+- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants mostly did not give identification with science as their reason. They treated the situation as harmless and trusted the experimenter. Limit: spoken accounts can hide motives. The model's authors replied that trust in the experimenter can itself express shared identity; that reply makes the model harder to falsify. The critics answered again in the same journal in 2018; that text was not opened.
+- [[perry-2019-credibility-incredulity]]: a team independent of the model's authors reanalysed an unpublished Milgram measure of belief. In 18 of 23 variations, participants who fully believed they were causing pain gave lower mean shocks than those who did not. Doubt that the harm was real, not service to science, may explain part of the continuing. Limit: belief was reported afterwards, so people who defied may have reported stronger belief to justify it.
 - The failed third study in [[birney-2022-toxic-science]], explained only after the fact.
 - [[caspar-2016-coercion-agency]]: people acting under orders showed a weaker implicit sense of agency than people acting freely. This keeps a responsibility-shift account alive. Limit: the measure's meaning is debated.
 - The archive feedback was collected after debriefing. It can reflect a wish to look good, not the motive during the task.

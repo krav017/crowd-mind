@@ -4,12 +4,12 @@ type: model-card
 title: Inoculation theory
 branch: 2
 grade: contested
-sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, higham-2024-difference-scores-discernment, capewell-2024-decay-without-posttest, maertens-2025-booster-shots, modirrousta-galian-2023-gamified-inoculation, simchon-2026-inoculation-sdt-meta]
+sources: [mcguire-1961-belief-defense-immunity, banas-2010-inoculation-meta, roozenbeek-2022-inoculation-videos, lu-2023-inoculation-meta, higham-2024-difference-scores-discernment, capewell-2024-decay-without-posttest, maertens-2025-booster-shots, modirrousta-galian-2023-gamified-inoculation, simchon-2026-inoculation-sdt-meta, maertens-2021-long-term-inoculation, tay-2026-short-format-claims]
 related: [prebunking, debunking, misinformation-spread, epistemic-vigilance, elaboration-likelihood-model, source-credibility, cialdini-principles, propaganda, conspiracy-belief, ai-persuasion]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   inoculation: A warning of a coming persuasive attack plus a weak version of it with a rebuttal.
   refutational preemption: The part of an inoculation message that raises counterarguments and answers them in advance.
@@ -33,6 +33,7 @@ critscan_fix:
     changed: "Lu 2023 discernment d = 0.20 named as a disputed difference score with CIs and the full scope of the Loughnan letter; Roozenbeek 2022 sharing gains limited to study tasks, with the 2025 field test; 'immediate effect is well supported' narrowed to the developers' trials. Grade stays contested."
     why: "lu-2023-inoculation-meta corrected after red-team round 3; roozenbeek-2022 critique scan."
     resolved: "2026-12-14, skeptic, verdict minor. Same checks as prebunking: lu-2023, higham-2024 and roozenbeek-2022 notes re-read; Lu, Higham, Roozenbeek 2022 and RSOS 2025 abstracts re-fetched at OpenAlex. Numbers match (6,464; 22,632; 967,640; 7.5%; 42 studies; 42,530; d = -0.36, 0.20, -0.35 with their CIs). Grade contested equals the ledger claim prebunking-durability. No 7-word run with any abstract except statistics. Frontmatter parses. Fixed in place: Grade paragraph 'four of the eight sources' corrected to nine, since higham-2024 was added; 'no change' in posting or retweeting corrected to 'no meaningful change' twice (Evidence, Real example); 'has not been re-checked with a criterion-free measure' narrowed to the cited reanalyses."
+carryback_p8: {date: 2026-12-26, added: [maertens-2021-long-term-inoculation, tay-2026-short-format-claims], thin_lines_changed: 1}
 ---
 ## Claim
 Warning people about a persuasive attack and letting them rebut a weak version of it makes them harder to persuade soon afterwards, and the protection fades within days to weeks unless refreshed.
@@ -51,6 +52,7 @@ The classic theory said that felt threat drives step 3. The pooled record did no
 - Classic studies measured attitudes after a persuasive attack. Modern studies measure recognition of manipulation techniques.
 - Rebutting the same arguments as the later attack and rebutting different ones worked equally well. [[banas-2010-inoculation-meta]]
 - Text and video can stay effective for one month. Games appear to fade faster. [[maertens-2025-booster-shots]]
+- Most modern tests have people rate short claims or headlines. A 2026 methods critique argues that this design supports inferences about claim evaluation only and is weak evidence about behaviour when stakes are high. It is an argument, not a test, and its full text was not opened. [[tay-2026-short-format-claims]]
 - It works before exposure. After a belief has formed, see [[debunking]].
 
 ## Evidence
@@ -65,6 +67,8 @@ Grade: contested. The immediate gain in technique recognition is well supported 
 ## Best counter-evidence
 - Decay is fast. In two preregistered studies (503 and 673 participants), viewers tested only at 48 hours did not differ from controls: d = 0.010. Viewers who also took a test right after the video still showed an effect at 48 hours: d = 0.416. [[capewell-2024-decay-without-posttest]]
 - In the classic literature, resistance decayed after two weeks. [[banas-2010-inoculation-meta]]
+- Same group, earlier and on a longer scale: after an inoculation game, the effect held for at least 3 months when participants were tested repeatedly, and without repeated testing it decayed over 2 months and was no longer significant. The repeated tests seem to act as boosters. Samples are small. [[maertens-2021-long-term-inoculation]]
+- The video note records an outside team's five studies with 7,286 participants using real true and false headlines, with no note of their own: an emotional-manipulation inoculation helped people spot the technique and did not improve their telling of true from false unless paired with an accuracy prompt. [[roozenbeek-2022-inoculation-videos]]
 - A re-analysis of five game studies found no gain in telling true from fake. Players called more of everything false. [[modirrousta-galian-2023-gamified-inoculation]]
 - A re-analysis of 33 experiments with 37,025 participants found better discrimination and no rise in response bias. Two of its authors built the interventions. [[simchon-2026-inoculation-sdt-meta]]
 - The effect on intention to share misinformation was not significant in the outside meta-analysis: d = -0.35, 95% CI -0.79 to 0.09. [[lu-2023-inoculation-meta]]
@@ -77,7 +81,7 @@ Grade: contested. The immediate gain in technique recognition is well supported 
 - Independent people responding to the same signal. Treated and untreated people may both reject a weak attack because it is plainly false.
 
 ## Real example
-Researchers ran short videos as advertisements on YouTube. Each video explained one manipulation technique, such as scapegoating or a false dichotomy. The field study covered 22,632 users. Those who saw a video were better at recognising the technique afterwards. A 2025 rerun of one video as Twitter/X ads found no meaningful change in posting or retweeting, but most targets never saw it. Later work by the same group found that without an immediate practice test the effect of such a video was gone within 48 hours.
+Researchers ran short videos as advertisements on YouTube. Each video explained one manipulation technique, such as scapegoating or a false dichotomy. The field study covered 22,632 users. Those who saw a video were better at recognising the technique afterwards. A 2025 rerun of one video as Twitter/X ads found no meaningful change in posting or retweeting, but most targets never saw it. Later work by the same group found that without an immediate practice test the effect of such a video was gone within 48 hours ([[capewell-2024-decay-without-posttest]]); no outside team's retest of that decay result is in the library (searched 2026-12-26: Replication and critique of the capewell, roozenbeek and both Maertens notes).
 
 ## How to use it
 - Communications: warn an audience before a known attack arrives. Name the technique, show a weak example and give the rebuttal. Schedule boosters. See [[prebunking]].

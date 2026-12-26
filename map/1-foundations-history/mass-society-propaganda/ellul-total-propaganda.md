@@ -4,12 +4,12 @@ type: model-card
 title: "Ellul: propaganda as total environment"
 branch: 1
 grade: contested
-sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects]
+sources: [ellul-1965-propaganda, voigtlander-2015-nazi-indoctrination, cantoni-2017-curriculum-ideology, huang-2018-hard-propaganda, adena-2015-radio-nazis, yanagizawa-drott-2014-propaganda-rwanda, mercier-2020-not-born-yesterday, kalla-2018-minimal-persuasive-effects, straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta]
 related: [lippmann-pseudo-environment, bernays-engineering-consent, arendt-mass-atomization, hoffer-true-believer, propaganda, preference-falsification, spiral-of-silence-model, pluralistic-ignorance, descriptive-and-injunctive-norms, epistemic-vigilance, obedience-to-authority, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   integration propaganda: "Ellul's term for slow, many-channel messaging that fits a person to a society and its way of life."
   agitation propaganda: "Ellul's term for short, intense messaging that pushes people toward revolt or attack."
@@ -26,6 +26,8 @@ review:
     - "Best counter-evidence: \"not replicated\" corrected after finding the Lutscher and Donnay 2024 extension."
     - "Real example: \"no clear shift\" changed to \"mixed\", the abstract's word."
     - "Red-team re-audit 2026-12-13, verdict minor: abstracts of Voigtlander 2015, Cantoni 2017, Huang 2018, Yanagizawa-Drott 2014, Adena 2015 and Kalla 2018 re-fetched on OpenAlex; all numbers match. Ellul's steps re-checked against the Wikipedia article text. Two loose phrases fixed: the glossary said few believe hard propaganda, which no source states; the real example said students were compared just before and just after the change, a design detail not in the abstract."
+redteam_fix_r1: {date: 2026-12-26, changed: "Voigtlander sentence reworded in own words; the Huang bullet now carries the held China study that bounds it."}
+carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, shen-2025-forced-selective-propaganda, coppock-2020-political-advertising, pfander-2025-news-judgements-meta], thin_lines_changed: 0}
 ---
 ## Claim
 Ellul argued that modern propaganda is a permanent, many-channel environment that aims at action and conformity more than belief, and that people take part in it willingly; the strong version of near-total effect is unsupported, while a narrow version has support: years of state-controlled schooling shift attitudes, and crude propaganda can deter dissent without persuading.
@@ -52,18 +54,18 @@ The supporting evidence comes from a narrow set of conditions:
 Outside those conditions, the adult studies cited below, from United States elections, find average effects near zero.
 
 ## Evidence
-- [[voigtlander-2015-nazi-indoctrination]]: cohort comparison using German surveys from 1996 and 2006. People who grew up under the Nazi regime held more anti-Semitic views decades later. The share of committed anti-Semites in those cohorts was 2 to 3 times the share in the whole population. The effect was largest in districts that had voted for anti-Semitic parties before 1914. Observational design.
+- [[voigtlander-2015-nazi-indoctrination]]: cohort comparison using German surveys from 1996 and 2006. People raised under the regime held more anti-Semitic views decades later than cohorts born before or after. The share of committed anti-Semites in those cohorts was 2 to 3 times the share in the whole population. The effect was largest in districts that had voted for anti-Semitic parties before 1914. Observational design.
 - [[cantoni-2017-curriculum-ideology]]: natural experiment from the staggered rollout of a new Chinese high-school curriculum between 2004 and 2010. Students under the new textbooks reported views closer to those the government intended. Evidence on behaviour was mixed. Sample size: not verified.
 - [[adena-2015-radio-nazis]]: observational study of radio access in Germany. Radio slowed Nazi growth while it carried pro-government news and helped the party after the takeover. No effect sizes verified.
-- [[yanagizawa-drott-2014-propaganda-rwanda]]: village-level radio reception in 1994. The paper attributes about 51,000 perpetrators, roughly 10% of the violence, to one station. The size is disputed.
+- [[yanagizawa-drott-2014-propaganda-rwanda]]: village-level radio reception in 1994. The paper attributes about 51,000 perpetrators, roughly 10% of the violence, to one station. The size is disputed. [[straus-2007-hate-radio]], working from timing, broadcast content and perpetrator interviews, rejects radio as a primary cause and finds conditional effects only. The note also records a 2018 critique that reception is a weak proxy for listening.
 
 These are single primary studies. None is a replication or meta-analysis, and none tests the total-environment idea itself. The grade is `contested`.
 
 ## Best counter-evidence
-- [[huang-2018-hard-propaganda]]: a survey experiment in China. Crude state messages lowered opinion of the regime. They also lowered stated willingness to protest, because they signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment in one country. The source note records a 2024 choice experiment in Venezuela by a different team with a similar pattern; it is an extension, not a direct replication.
+- [[huang-2018-hard-propaganda]]: a survey experiment in China. Crude state messages lowered opinion of the regime. They also lowered stated willingness to protest, because they signalled state strength. This counts against belief control and fits Ellul's point that the target is conduct. One experiment in one country. The source note records a 2024 choice experiment in Venezuela by a different team with a similar pattern; it is an extension, not a direct replication. A later study in China bounds the result: in six survey experiments with 5,165 respondents, an ordinary state-media article raised pro-regime attitudes when people were made to read it and did not move those who chose it ([[shen-2025-forced-selective-propaganda]]). The outcome was measured in the same session, the articles were not crude, and the result reverses the author's registered prediction.
 - [[adena-2015-radio-nazis]]: Nazi radio moved people most where anti-Semitism was long established and pushed the other way where it was not.
-- [[kalla-2018-minimal-persuasive-effects]]: 40 pooled field experiments plus 9 new ones, average persuasion effect zero in United States general elections.
-- [[mercier-2020-not-born-yesterday]]: people filter messages by source and prior belief. Volume and repetition are weak.
+- [[kalla-2018-minimal-persuasive-effects]]: 40 pooled field experiments plus 9 new ones, average persuasion effect zero in United States general elections. A different team reached the same result for advertising: 59 randomized experiments with 49 real advertisements on about 34,000 people, with small effects for every sender, receiver and context tested ([[coppock-2020-political-advertising]]).
+- [[mercier-2020-not-born-yesterday]]: people filter messages by source and prior belief. Volume and repetition are weak. A preregistered meta-analysis of 194,438 participants found people rate true headlines well above false ones and err more by doubting true news ([[pfander-2025-news-judgements-meta]]).
 - The ledger grades [[mass-persuasion-is-easy]] `dead`.
 
 ## Rival explanations

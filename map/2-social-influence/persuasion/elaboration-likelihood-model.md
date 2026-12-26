@@ -4,11 +4,11 @@ type: model-card
 title: Elaboration likelihood model
 branch: 2
 grade: contested
-sources: [petty-1986-elaboration-likelihood-model, carpenter-2014-elm-argument-quality-meta, kitchen-2014-elm-review-critique, kumkale-2004-sleeper-effect-meta, wilson-1993-source-effects-meta, kalla-2020-exclusionary-attitudes]
+sources: [petty-1986-elaboration-likelihood-model, carpenter-2014-elm-argument-quality-meta, kitchen-2014-elm-review-critique, kumkale-2004-sleeper-effect-meta, wilson-1993-source-effects-meta, kalla-2020-exclusionary-attitudes, martin-2003-source-status-processing]
 related: [source-credibility, cialdini-principles, inoculation-theory, dual-process-thinking, heuristics-and-biases, epistemic-vigilance, framing-effects, attention-economy, ai-persuasion, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one clause changed (Evidence, outside meta-analysis bullet, after the colon). Compared with the Method and Key findings of the carpenter-2014-elm-argument-quality-meta note (verified): 134 cases unchanged; on the whole the pooled results fit the predicted interaction; no pooled effect size in the abstract. The hedge (mostly, for on the whole), the caveat and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
@@ -35,6 +35,7 @@ theorist_fix_p8:
   - 'Evidence, outside meta-analysis bullet: the clause after the colon reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [martin-2003-source-status-processing], thin_lines_changed: 1}
 ---
 ## Claim
 How much a person thinks about a message decides what persuades them: under high thought the quality of the arguments matters most, and under low thought simple cues matter most.
@@ -50,6 +51,7 @@ How much a person thinks about a message decides what persuades them: under high
 - The key test is an interaction: the gap between strong and weak arguments should widen as thought increases.
 - The model needs a measure of argument quality that is independent of the outcome. It usually lacks one.
 - It was built on single messages in the laboratory. Its fit to repeated, multi-channel media is questioned. [[kitchen-2014-elm-review-critique]]
+- Who the source is can set the level of thought, not only act as a cue. In two laboratory experiments from one lab, argument quality mattered only when a minority was the source; when the message argued for an outcome that would hurt the recipient, only the majority source drew careful processing. Not preregistered, and its note found no independent replication. [[martin-2003-source-status-processing]]
 - It says which input matters, not how large the effect is. See [[mass-persuasion-is-easy]], graded dead.
 
 ## Evidence
@@ -65,7 +67,7 @@ Grade: contested. One independent meta-analysis supports the core interaction. T
 - The strength of the processing manipulation, by the studies' own checks, did not track the size of the effect. A causal account predicts that a stronger push toward thought gives a bigger gap. [[carpenter-2014-elm-argument-quality-meta]]
 - Argument quality is defined by pretesting what persuades. That risks circularity. [[kitchen-2014-elm-review-critique]]
 - The model describes more than it predicts. What moves a person along the continuum is not specified, and people may use both routes at once. [[kitchen-2014-elm-review-critique]]
-- No large preregistered test of the interaction is in the library.
+- No large preregistered test of the interaction is in the library (searched 2026-12-26: library for elaboration likelihood and argument quality; eight notes, none a preregistered test of the interaction).
 
 ## Rival explanations
 - One process, not two. Sources and arguments are both evidence. People weigh whatever evidence is easy to use at the level of effort they give. No verified note for this rival is in the library.
