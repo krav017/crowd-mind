@@ -11,6 +11,7 @@ author_agent: theorist
 reviewer_agent: skeptic
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Welch paragraph). Compared with the Key findings of the welch-2022-robinhood-crowd note (verified): users increased their holdings during the March 2020 bear market, read as no collective panic and no wave of margin calls. Month, direction and the author's reading unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that the card gives no instruction to buy or sell. wording_check --offline --cross: 0 prose hits.", verdict: pass}
+skeptic_forced_flow_p8: {date: 2026-12-26, checked: "Twin check of one sentence, How to use it, first bullet, after the forced-flow fails in mind/03 and mind/05; no other line re-read. The card is about forced selling only, and its Best counter-evidence already scopes the absence: no data study of leveraged holders facing margin calls. Absence re-run by grep of library, map and cases for margin call, fire sale, liquidation, deleveraging, forced sale and leverage: no data study of forced sales by leveraged holders; welch-2022-robinhood-crowd is a holdings study read as no wave of margin calls, not a test of that case. True as scoped to forced selling; the scope was not in the sentence, and the library holds studies of leveraged short sellers forced to buy (allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes). Words changed, no substance: but it is untested in this library became but forced selling by such holders is untested in this library. Grade and status unchanged. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 glossary:
   fire sale: A sale made under compulsion at a price below what the asset fetches in calm conditions.
   natural buyer: A holder who values an asset most because it knows or uses that asset best.
@@ -76,7 +77,7 @@ The critique has limits. It tests one measure, in equity mutual funds, at quarte
 United States equity mutual funds, 1980 to 2003. [[coval-2007-asset-fire-sales]] reported that stocks shared by funds under heavy outflows came under price pressure and that buyers earned returns for stepping in. [[wardlaw-2020-flow-pressure]] later showed that the measure used by the follow-on literature was contaminated by the stocks' own returns. The record is now both an example of the mechanism and a warning about its measurement.
 
 ## How to use it
-- Trading analysis: separate two cases before estimating risk. Unlevered funds meeting redemptions is the weak case. Leveraged holders with a common lender is the strong case in theory, but it is untested in this library.
+- Trading analysis: separate two cases before estimating risk. Unlevered funds meeting redemptions is the weak case. Leveraged holders with a common lender is the strong case in theory, but forced selling by such holders is untested in this library.
 - A known, large, constrained position is exposed. Others have a reason to trade against it.
 - Use reversal as the test. State in advance what recovery would look like and by when.
 - This card describes mechanisms and probabilities. It gives no instruction to buy or sell.
