@@ -14,16 +14,17 @@ independence_group:
 verified: true
 verified_on: 2026-12-13
 unverified_reason:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Skeptic re-opened the San Francisco Fed page: Economic Letter 2018-12, 7 May 2018, four authors match. Traced on the page: under 1,150 dollars until 22 February 2017; about 10 months of rise; peak 19,511 dollars on 17 December 2017; CME futures 17 December; CBOE 10 December with thin trading; about six times the daily volume; about 12,000 against 200,000 bitcoins; the post-peak fall larger than two earlier 2017 reversals, which recovered in about a month."
     - "evidence_type report is right: descriptive letter, no formal test, and the note says so. The two later formal tests are named as unopened. Wording is the note's own."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the Augustin 2023 abstract (opened today) is summarised and the Hattori record is marked as having no abstract; deps line names the case that cites the note"}
 ---
 ## Thesis
 The 2017 peak was not a random change of mood. Bitcoin could be bought but not easily sold short, so only optimists set the price. Futures gave pessimists a way in, and the price turned.
@@ -40,10 +41,10 @@ All figures are from the opened letter.
 - The fall after the peak was deeper and longer than the two earlier falls of 2017.
 
 ## Replication and critique
-The argument rests on one coincidence in time. First-week futures volume was small beside spot turnover, by the letter's own figures (about 12,000 against 200,000 bitcoins). An OpenAlex search on 2026-12-13 listed later tests of this claim (DOI 10.1016/j.najef.2020.101322; DOI 10.1287/mnsc.2023.4900); they were not opened and have no notes. A rival supply-side account is [[griffin-2020-bitcoin-untethered]].
+The argument rests on one coincidence in time. First-week futures volume was small beside spot turnover, by the letter's own figures (about 12,000 against 200,000 bitcoins). An OpenAlex search on 2026-12-13 listed two later studies; neither has a note. Hattori and Ishida (2020, DOI 10.1016/j.najef.2020.101322) ask in their title whether the futures launch crashed the market; the record carries no abstract and the paper was not read. Augustin, Rubtsov and Shin (2023, Management Science 69(11), DOI 10.1287/mnsc.2023.4900; abstract opened on OpenAlex on 2026-12-26) compare the bitcoin-dollar pair with other pairs after the December 2017 launch. They report that prices on different exchanges moved together more closely, and that price efficiency, market quality and liquidity rose. They read the futures as letting investors get round limits on short selling. Their abstract does not test whether the launch caused the price fall. A rival supply-side account is [[griffin-2020-bitcoin-untethered]].
 
 ## What it changes in the map
 It adds a market-structure rival to herding: one-sided markets overprice until short selling arrives. It also fixes the dates of the 2017 peak. Descriptive; not advice.
 
 ## Cards that depend on it
-None yet. Candidate use: the 2017 case, and cards on limits to arbitrage.
+As of 2026-12-26 these files cite the note: case [[bitcoin-bubble-2017]]. No card cites it.

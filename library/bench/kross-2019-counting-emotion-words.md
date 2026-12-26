@@ -17,8 +17,9 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the measure line now separates the two word-count studies from ferrara-2015, which used a sentiment algorithm (full text re-opened today); deps line lists citing files"}
 ---
 ## Thesis
 Counting emotion words in posts does not reveal how the writer feels. Studies of emotion on social networks rest on the assumption that it does, and this paper tests that assumption directly.
@@ -32,10 +33,10 @@ Two parts. First, 4 studies of young adults that used experience sampling: parti
 - Judges' ratings of the posts did predict how people felt, in all analyses.
 
 ## Replication and critique
-No retraction on the record. The participants were young adults and the platform was Facebook, so other groups and platforms are untested here. Null results in modest samples can miss small true links; the simulations address this in part. The finding strikes at the measure used in [[kramer-2014-facebook-emotional-contagion]], [[coviello-2014-detecting-emotional-contagion]] and [[ferrara-2015-measuring-emotional-contagion]]: all three infer emotion from word counts. It supports the measurement doubts in [[panger-2015-reassessing-facebook-experiment]] and [[goldenberg-2020-digital-emotion-contagion]].
+No retraction on the record. The participants were young adults and the platform was Facebook, so other groups and platforms are untested here. Null results in modest samples can miss small true links; the simulations address this in part. The finding strikes at the measure used in [[kramer-2014-facebook-emotional-contagion]] and [[coviello-2014-detecting-emotional-contagion]], which class posts by counting emotion words. [[ferrara-2015-measuring-emotional-contagion]] did not count emotion words: its open full text (PLOS ONE, Methods, re-opened 2026-12-26) says the tweets were scored with the SentiStrength sentiment algorithm. That is a close relative of word counting which this paper did not test, and its platform was Twitter, so for that study the result is a caution and not a refutation. It supports the measurement doubts in [[panger-2015-reassessing-facebook-experiment]] and [[goldenberg-2020-digital-emotion-contagion]].
 
 ## What it changes in the map
 It separates contagion of expression from contagion of feeling. The feed studies show that wording spreads. This paper shows that wording is a poor proxy for mood, so the felt-emotion claim stays unproven.
 
 ## Cards that depend on it
-Digital emotion contagion.
+As of 2026-12-26 these files cite the note: card [[digital-emotion-contagion]]; case [[facebook-emotional-contagion-2014]]; claims [[emotional-contagion-through-feeds]], [[parasocial-crowds-synchronize-like-physical-ones]]; synthesis file [[unified-model]]; methods guide [[computational-social-science]].

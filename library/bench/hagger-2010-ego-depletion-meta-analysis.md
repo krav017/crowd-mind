@@ -17,13 +17,14 @@ independence_group: hagger-ego-depletion
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added pooled d = 0.62 with its traceable source, and the Carter and McCullough 2014 bias reanalysis"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the two later multi-site tests held in the library (vohs-2021, dang-2021) added with their estimates; deps line lists the claim and methods guide that cite the note"}
 ---
 ## Thesis
 Pooling the published experiments, self-control exertion reliably weakens later self-control. The authors saw this as early support for the strength model.
@@ -40,10 +41,10 @@ A meta-analysis of 83 studies, abstract read via OpenAlex. It tested the depleti
 - The authors note that motivation and fatigue remain rival explanations.
 
 ## Replication and critique
-The pooled estimate was d = 0.62, a medium effect; that figure is not in this paper's abstract and is taken from the abstract of Carter and McCullough (2014, Frontiers in Psychology, DOI 10.3389/fpsyg.2014.00823, opened at https://api.openalex.org/works/doi:10.3389/fpsyg.2014.00823), who reanalysed the same data, found very strong signs of publication bias and a corrected effect no different from zero. This analysis pooled published studies without strong correction for selective publication. [[carter-2015-depletion-meta-analysis]] reanalysed the literature with bias-sensitive methods and found very little evidence of a real effect. The same first author then led a preregistered 23-lab replication that found d = 0.04: [[hagger-2016-ego-depletion-rrr]]. So the lead author of the supporting meta-analysis also produced one of the strongest opposing results. OpenAlex does not flag a retraction.
+The pooled estimate was d = 0.62, a medium effect; that figure is not in this paper's abstract and is taken from the abstract of Carter and McCullough (2014, Frontiers in Psychology, DOI 10.3389/fpsyg.2014.00823, opened at https://api.openalex.org/works/doi:10.3389/fpsyg.2014.00823), who reanalysed the same data, found very strong signs of publication bias and a corrected effect no different from zero. This analysis pooled published studies without strong correction for selective publication. [[carter-2015-depletion-meta-analysis]] reanalysed the literature with bias-sensitive methods and found very little evidence of a real effect. The same first author then led a preregistered 23-lab replication that found d = 0.04: [[hagger-2016-ego-depletion-rrr]]. So the lead author of the supporting meta-analysis also produced one of the strongest opposing results. Two later preregistered multi-site tests used other tasks. [[vohs-2021-ego-depletion-multisite]], with 36 laboratories and 3,531 participants, found d = 0.06 in its confirmatory test, not significant; an exploratory analysis of the full sample gave d = 0.08. [[dang-2021-ego-depletion-multilab]], with 12 laboratories and 1,775 participants, found d = 0.10, small and significant, and d = 0.16 after dropping participants who may have answered at random. All three multi-lab estimates are far below the d = 0.62 pooled here. OpenAlex does not flag a retraction.
 
 ## What it changes in the map
 It is the main supporting source for ego depletion and a case study in how a meta-analysis of a biased literature can mislead. Pair it with the preregistered tests whenever it is cited.
 
 ## Cards that depend on it
-Planned ledger claim on ego depletion. Planned methods note on publication bias in meta-analysis.
+As of 2026-12-26 these files cite the note: claim [[ego-depletion]]; methods guide [[evidence-literacy]]. No card cites it.

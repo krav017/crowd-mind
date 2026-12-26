@@ -14,24 +14,25 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sias-institutional-demand
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on EconPapers; the 40% average cross-quarter correlation matches. Shared author with Sias 2004 is declared in independence_group."
+redteam_fix_r1: {date: 2026-12-26, changed: "Thesis and Key findings bullet 1 reworded in own words from the EconPapers abstract (re-opened today); no fact changed; deps line lists citing files"}
 ---
 ## Thesis
-Institutions follow each other into and out of whole industries, not only single stocks. The main driver looks like shared signals, not blind copying.
+Institutions tend to buy and sell whole industries in each other's wake, not only single stocks. The main driver looks like shared signals, not blind copying.
 
 ## Method
 The authors compute, for each industry and quarter, the share of institutional traders that are net buyers. They correlate this share across industries with the same share one quarter earlier. Further tests try to separate causes of the pattern. Only the abstract was read; sample size and years were not read on an opened page.
 
 ## Key findings
-- The cross-sectional correlation between the fraction of institutions buying an industry this quarter and last quarter averages 40%.
+- Across industries, the share of institutional traders who are net buyers in one quarter correlates with the same share one quarter before. The average correlation is 40%.
 - The authors call the evidence for industry herding strong.
 - Their extra tests point to correlated signals as the main cause.
 - The pattern supports models of style investing, in which money moves between categories of assets.
@@ -47,4 +48,4 @@ The authors compute, for each industry and quarter, the share of institutional t
 Herding by professionals shows more clearly at the level of sectors and styles than in single stocks. It also warns that much of what is measured is common information.
 
 ## Cards that depend on it
-Institutional herding; style investing and sector rotation; herding measurement.
+As of 2026-12-26 these files cite the note: card [[institutional-herding]]; claim [[institutional-herding-is-modest]].

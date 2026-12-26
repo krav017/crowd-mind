@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the virtual-presence condition is now stated as the abstract gives it (OpenAlex, re-opened today); deps line lists citing files"}
 ---
 ## Thesis
 The bystander effect is real on average but moderate, and it shrinks or disappears when the emergency is clearly dangerous.
@@ -33,7 +34,7 @@ Quantitative meta-analysis of bystander research from the 1960s up to 2010, with
 ## Key findings
 - Overall effect size g = -0.35: individuals help less when others are present.
 - The effect was weaker when the situation was seen as dangerous, when a perpetrator was present, and when the cost of intervening was physical.
-- The effect was also weaker when bystanders were all male, when they were naive participants instead of passive confederates or merely imagined others, and when they were not strangers.
+- The effect was also weaker when bystanders were all male, when they were naive participants instead of passive confederates or people who were only virtually present, and when they were not strangers.
 - The authors report non-negative effects in some dangerous emergencies, where other bystanders serve as physical support.
 - They read the pattern through the arousal-cost-reward model: danger makes an emergency unambiguous and raises arousal.
 
@@ -44,4 +45,4 @@ No retraction listed. The headline estimate comes from a fixed-effects model, wh
 It supports a narrow claim as solid: one more bystander lowers each individual's chance of helping in ambiguous, low-danger situations among strangers. It contradicts the broad claim that groups do not help.
 
 ## Cards that depend on it
-Bystander effect. Diffusion of responsibility. Danger as a moderator of helping.
+As of 2026-12-26 these files cite the note: card [[bystander-intervention]]; claims [[bystander-apathy]], [[the-38-genovese-witnesses]].

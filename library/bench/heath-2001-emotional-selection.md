@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched on OpenAlex and Crossref; metadata, numbers and wording compared with the opened abstract; no retraction or update notice"
     - "two findings reworded because they sat close to the abstract's wording"
     - "Stubbersfield 2017 figures (120 participants, recall, no valence effect) confirmed on the opened OpenAlex abstract"
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: two later studies by another team that re-test the disgust bias on the choice to pass a story on are summarised from their opened OpenAlex abstracts, with the cross-cultural limit; the absence line narrowed to exact replication; deps line lists citing files"}
 ---
 ## Thesis
 Stories survive in circulation partly because of the emotion they stir, not only because they are true or useful. The authors call this emotional selection and set it against informational selection.
@@ -38,10 +39,10 @@ Three studies on urban legends, with disgust as the test emotion because its tri
 - Legends with more disgust motifs appeared on more websites.
 
 ## Replication and critique
-No retraction flag on OpenAlex. Studies 1 and 2 measure stated willingness to share, not actual sharing. Study 3 is correlational. One emotion and one genre were tested. A later transmission-chain experiment with 120 participants, Stubbersfield, Tehrani and Flynn (2017, DOI 10.1163/15685373-12342189, abstract opened on OpenAlex), found that high-emotion legends were recalled more accurately than low-emotion ones and that valence made no difference. That supports the general idea with a different outcome, recall. It has no source note yet. No direct replication of the three original studies was found.
+No retraction flag on OpenAlex. Studies 1 and 2 measure stated willingness to share, not actual sharing. Study 3 is correlational. One emotion and one genre were tested here. The disgust result has since been re-tested by another team on the same outcome. Eriksson and Coultas (2014, Journal of Cognition and Culture 14(1-2), 1-26, DOI 10.1163/15685373-12342107; abstract opened on OpenAlex on 2026-12-26; no note here) ran serial-transmission experiments with stories based on urban legends, written to be high or low in disgust. They report support for emotional selection in three phases: choosing to receive a story, encoding and retrieving it, and choosing to pass it on. The last is the outcome of Study 2 here. Eriksson, Coultas and de Barra (2016, same journal 16(1-2), 122-143, DOI 10.1163/15685373-12342171; abstract opened on OpenAlex on 2026-12-26; no note here) ran their studies online in the United States and India. Their first study found the bias for disgusting content among Americans and not among Indians, so the effect did not carry over to a second country. A transmission-chain experiment with 120 participants, Stubbersfield, Tehrani and Flynn (2017, DOI 10.1163/15685373-12342189, abstract opened on OpenAlex, no note here), found that high-emotion legends were recalled more accurately than low-emotion ones and that valence made no difference. That adds recall as an outcome. No exact replication of the three original studies was found (searched 2026-12-26: OpenAlex works citing this paper with replication or replicat in the title, 0 hits; the 22 citing works with urban legends in the title were listed and the three above opened). Two more of those 22 look relevant and were not opened: a 2008 pilot study on emotional content and the spread of urban legends (DOI 10.2466/pr0.102.2.623-629) and a 2014 study of social and survival information in legend transmission (DOI 10.1111/bjop.12073). The full texts of the two Eriksson papers were not read.
 
 ## What it changes in the map
 It is the pre-social-media root of the claim that emotion drives transmission. [[berger-2012-viral-content]] moved the idea to online news and from disgust to arousal.
 
 ## Cards that depend on it
-Virality drivers. Rumor and urban legend cards.
+As of 2026-12-26 these files cite the note: card [[virality-drivers]].

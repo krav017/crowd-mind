@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -57,6 +57,7 @@ review_r6sign:
     - "Held run from review_wording_r6 (10 tokens in the 0.4 to 0.7 bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is the 6-token date span in Method."
     - "Martin and Yurukoglu figures (0.3 points, 2.5 more minutes a week) re-checked on their OpenAlex abstract: match."
     - "evidence_type primary-study: right."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the Kalla sentence now carries that note's scope, United States general elections; deps line lists citing files"}
 ---
 ## Thesis
 A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.
@@ -71,10 +72,10 @@ An observational natural experiment. Between October 1996 and November 2000 Fox 
 - The authors leave open whether the effect is temporary learning or lasting persuasion.
 
 ## Replication and critique
-OpenAlex lists no retraction. A different team using a different instrument, cable channel position, also found an effect: Martin and Yurukoglu (2017, DOI 10.1257/aer.20160812, abstract read on OpenAlex) estimate a 0.3 point gain in Republican vote share among viewers induced to watch 2.5 more minutes a week. So the direction is independently confirmed. Limits: the design is not randomised and rests on entry being as good as random. The 3 to 28% range is wide. The town-level effect is under one percentage point. Field experiments on campaign contact find average effects of zero, see [[kalla-2018-minimal-persuasive-effects]].
+OpenAlex lists no retraction. A different team using a different instrument, cable channel position, also found an effect: Martin and Yurukoglu (2017, DOI 10.1257/aer.20160812, abstract read on OpenAlex) estimate a 0.3 point gain in Republican vote share among viewers induced to watch 2.5 more minutes a week. So the direction is independently confirmed. Limits: the design is not randomised and rests on entry being as good as random. The 3 to 28% range is wide. The town-level effect is under one percentage point. Field experiments on campaign contact and advertising in United States general elections find average effects of about zero, see [[kalla-2018-minimal-persuasive-effects]].
 
 ## What it changes in the map
 It is opposing evidence to a blanket "media cannot persuade". Sustained exposure to a slanted source over years moves vote share by a fraction of a point. That is real, and decisive only in close races. It is not easy mass persuasion.
 
 ## Cards that depend on it
-Media persuasion effects. Limits of mass persuasion. Partisan media. Small effects in close contests.
+As of 2026-12-26 these files cite the note: card [[bernays-engineering-consent]]; case [[ira-troll-farm-2016]]; claim [[mass-persuasion-is-easy]]; frontier file [[frontier-misinformation-and-correction]].

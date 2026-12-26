@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at OpenAlex (and EconPapers or the author copy where OpenAlex has no abstract); metadata, numbers and wording compared with the opened abstract"
     - "reworded phrases that ran close to the abstract; meaning unchanged"
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: jegadeesh-2010-do-analysts-herd added as an opposite-sign result on brokerage size for a different outcome; deps line lists citing files"}
 ---
 ## Thesis
 Earnings forecast revisions can be sorted into bold ones and herding ones. Who issues bold forecasts follows the pattern that career-concern theory predicts, and the bold forecasts are the better ones.
@@ -44,9 +45,10 @@ The authors classify each analyst forecast revision as bold or herding by where 
 - It agrees with [[hong-2000-analysts-career-concerns]] on experience and boldness.
 - The traits that predict boldness also mark ability and resources. The abstract itself names both career concerns and ability, so the design does not isolate the career motive.
 - [[bernhardt-2006-who-herds]] disputes classifications built on distance from consensus.
+- [[jegadeesh-2010-do-analysts-herd]] finds that analysts at larger brokerages herd more in their recommendations. Here brokerage size goes with boldness in earnings forecasts. The sign differs and so does the outcome, so the two do not test the same thing, but the career-concern story does not predict both.
 
 ## What it changes in the map
 It adds a second, independent data pattern for the analyst herding claim and shows a cost of herding: less information reaches investors. The career interpretation remains one of two that fit.
 
 ## Cards that depend on it
-Analyst herding; bold forecasts; career concerns versus ability; information loss from herding.
+As of 2026-12-26 these files cite the note: cards [[reputational-herding]], [[analyst-herding]]; claim [[analysts-herd-for-career-reasons]].

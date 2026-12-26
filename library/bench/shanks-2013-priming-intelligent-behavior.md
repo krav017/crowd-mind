@@ -14,15 +14,17 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: 
-status: verified
+shares_authors_with: [odonnell-2018-professor-priming-rrr]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the registered report is no longer called an independent team, since Crossref lists Shanks and Newell among its authors; shares_authors_with set; deps line names the claim that cites the note"}
 ---
 ## Thesis
 Thinking about professors or soccer hooligans does not change how well people answer general knowledge questions. The intelligence-priming effect could not be produced.
@@ -37,10 +39,10 @@ Nine experiments with 475 participants in total, as stated in the abstract read 
 - The authors read this as fitting ordinary word priming, which generalises narrowly and fades fast.
 
 ## Replication and critique
-A later 23-lab registered report with 4,493 participants reached the same result: [[odonnell-2018-professor-priming-rrr]]. That report replicates the same original finding by Dijksterhuis and van Knippenberg (1998), so the two notes are independent teams on one target. The elderly-walking prime failed in [[doyen-2012-behavioral-priming]]. Against this, [[weingarten-2016-primed-concepts-action]] reports a small pooled effect across word-priming studies. OpenAlex does not flag a retraction.
+A later 23-lab registered report with 4,493 participants reached the same result: [[odonnell-2018-professor-priming-rrr]]. That report replicates the same original finding by Dijksterhuis and van Knippenberg (1998). Its 124 authors include Shanks and Newell, the first two authors of this paper (Crossref record for DOI 10.1177/1745691618755704, opened 2026-12-26). So the two notes share authors and count as one independent unit, not two. The elderly-walking prime failed in [[doyen-2012-behavioral-priming]]. Against this, [[weingarten-2016-primed-concepts-action]] reports a small pooled effect across word-priming studies. OpenAlex does not flag a retraction.
 
 ## What it changes in the map
-It shows that a second flagship social prime, beyond walking speed, fails under repeated testing by an independent lab. It also models good practice: a positive control (incentives) inside a null result.
+It shows that a second flagship social prime, beyond walking speed, fails under repeated testing by a lab independent of the original authors. It also models good practice: a positive control (incentives) inside a null result.
 
 ## Cards that depend on it
-Planned ledger claim on behavioural priming.
+As of 2026-12-26 these files cite the note: claim [[behavioural-priming]]. No card cites it.

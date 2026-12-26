@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "PDF in verified_via re-fetched; every figure traced to the executive summary or page 9. gov.uk content API confirms publication on 24 October 2011."
     - "Mechanical fix: the 5,175 crime total is for 20 forces, not 19 (footnote 6); the ten-force total of 5,112 added. Percentages marked as ten-force figures."
     - "Ministry of Justice bulletin of 13 September 2012 opened; 3,103 people before the courts by 10 August 2012 confirmed."
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the locator of the 20-force crime total corrected to footnote 6 on page 10 (PDF re-opened today); deps line lists citing files"}
 ---
 ## Thesis
 The official statistical picture of the August 2011 disorder in England: where and when crimes were recorded, what kind they were, and who was arrested. It describes; it does not explain causes.
@@ -35,7 +36,7 @@ Police forces sent the Home Office data on every recorded crime and arrest they 
 ## Key findings
 - Disorder began in Tottenham on Saturday 6 August 2011 after a peaceful protest over the shooting of Mark Duggan.
 - Recorded crime peaked in London on Monday 8 August and elsewhere on Tuesday 9 August.
-- 5,175 crimes across all 20 forces that saw some disorder (a footnote on page 9); 5,112 of them in the ten main forces. The data from 19 forces cover 4,105 arrests. The Metropolitan Police recorded 3,461 crimes (68% of the ten main forces' total).
+- 5,175 crimes across all 20 forces that saw some disorder (footnote 6 on page 10); 5,112 of them in the ten main forces. The data from 19 forces cover 4,105 arrests. The Metropolitan Police recorded 3,461 crimes (68% of the ten main forces' total).
 - 15 local authority areas held 71% of crimes.
 - In the ten main forces, 50% of crimes were acquisitive, 36% criminal damage, 7% violent. 51% were against commercial premises.
 - Arrestees: 89% male, 46% aged 18 to 24, 26% aged 10 to 17.
@@ -49,4 +50,4 @@ The report itself warns that arrestees may not represent all participants. [[bal
 It sets the factual baseline for the case and removes "gangs organised it" as a main cause.
 
 ## Cards that depend on it
-Riot spread across cities. Looting and target choice. Arrest data as a biased sample.
+As of 2026-12-26 these files cite the note: case [[london-riots-2011]]. No card cites it.

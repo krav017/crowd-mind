@@ -13,17 +13,18 @@ unverified_reason:
 access: open
 tier: bench
 evidence_type: primary-study
-independence_group: xygalatas-ritual-field
-status: verified
+independence_group: fischer-bulbulia-ritual
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "independence_group set to the value xygalatas-2013 and mogan-2017 carry, since three authors are shared with the 2013 study; village wording cut to what the abstract says; deps line lists citing files"}
 ---
 ## Thesis
 A collective ritual can align bodily arousal between the people who perform it and the people who watch it. The alignment follows social ties, not shared movement.
 
 ## Method
-Field study at a fire-walking ritual in a Spanish village. Heart rate was recorded from 38 people during the 30-minute ritual: fire-walkers, spectators related to them, and unrelated spectators. Recurrence quantification analysis was run on each person's series, and cross-recurrence analysis on pairs. Abstract read on OpenAlex.
+Field study at a Spanish fire-walking ritual. Heart rate was recorded from 38 people during the 30-minute ritual: fire-walkers, spectators related to them, and unrelated spectators. Recurrence quantification analysis was run on each person's series, and cross-recurrence analysis on pairs. Abstract read on OpenAlex.
 
 ## Key findings
 - Heart-rate dynamics of fire-walkers matched those of related spectators.
@@ -31,10 +32,10 @@ Field study at a fire-walking ritual in a Spanish village. Heart rate was record
 - Walkers and watchers moved very differently, so the authors argue the link runs through information and meaning, not through copied motion.
 
 ## Replication and critique
-No retraction on the OpenAlex record. The sample is 38 people at one event in one village, with no control ritual. Heart rate measures arousal, not a named emotion, so the result does not show shared joy or awe. It shows shared activation. The same team's later field study is [[xygalatas-2013-extreme-rituals]], so the two are not independent. Laboratory synchrony effects are pooled in [[mogan-2017-synchrony-meta]]. No direct independent replication of the fire-walking result was found in this search. Skeptic check: record and abstract re-opened on OpenAlex on 2026-12-13; the 38 participants and the 30-minute ritual are in the abstract, and no retraction is flagged.
+No retraction on the OpenAlex record. The sample is 38 people at one event, with no control ritual. Heart rate measures arousal, not a named emotion, so the result does not show shared joy or awe. It shows shared activation. The same team's later field study is [[xygalatas-2013-extreme-rituals]]: Xygalatas, Bulbulia and Roepstorff are authors of both (OpenAlex record and that note's author list), so the two are not independent and share one independence group. Laboratory synchrony effects are pooled in [[mogan-2017-synchrony-meta]]. No direct independent replication of the fire-walking result was found in this search. Skeptic check: record and abstract re-opened on OpenAlex on 2026-12-13; the 38 participants and the 30-minute ritual are in the abstract, and no retraction is flagged.
 
 ## What it changes in the map
 It gives Durkheim's idea in [[durkheim-1912-elementary-forms]] a physiological marker. It also sets a boundary: bystanders without a tie to the performers did not synchronize, so co-presence alone was not enough.
 
 ## Cards that depend on it
-Collective effervescence. Emotional contagion in physical crowds.
+As of 2026-12-26 these files cite the note: card [[collective-effervescence]].

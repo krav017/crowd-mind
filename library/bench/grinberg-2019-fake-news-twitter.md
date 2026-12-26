@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: lazer-twitter-voter-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -62,6 +62,7 @@ review_r6sign:
     - "Reworded first Key findings line (r6b): 80% of exposures on 1% of individuals, as in the before-line and the abstract. Four reworded r6 lines: same meaning."
     - "Held run from review_wording_r6 (7 tokens in the 1% and 80% bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens."
     - "evidence_type primary-study, independence_group lazer-twitter-voter-panel: right."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the held 2026 Meta study added with its weaker skew and its authors' comparison with Twitter, and deverna-2024 added for supply; deps line lists citing files"}
 ---
 ## Thesis
 Fake news on Twitter in 2016 was a concentrated phenomenon. A tiny group of accounts saw and shared most of it, while most people's political news came from mainstream outlets.
@@ -77,10 +78,10 @@ Observational study of Twitter accounts matched to registered United States vote
 - Mainstream media still supplied most political news exposure, for people across the political spectrum.
 
 ## Replication and critique
-No retraction (OpenAlex). The concentration result was repeated for the 2020 election by an overlapping team in [[baribi-bartov-2024-supersharers]]. Independent teams using other data reach the same conclusion: Facebook sharing in [[guess-2019-fake-news-facebook]], web browsing in [[guess-2020-untrustworthy-websites]] and its 2020 repeat [[moore-2023-untrustworthy-websites-2020]]. Limits: one platform, one election, registered voters only, and fake news defined by source, not by story.
+No retraction (OpenAlex). The concentration result was repeated for the 2020 election by an overlapping team in [[baribi-bartov-2024-supersharers]]. Independent teams using other data reach the same conclusion: Facebook sharing in [[guess-2019-fake-news-facebook]], web browsing in [[guess-2020-untrustworthy-websites]] and its 2020 repeat [[moore-2023-untrustworthy-websites-2020]]. On Facebook and Instagram in 2020 the skew was weaker: 80% of exposure to untrustworthy sources fell on 23% of users on Facebook and 11% on Instagram, and the authors say this is less concentrated than the earlier Twitter results ([[bergeron-boutin-2026-untrustworthy-sources-meta]]; one of its 30 authors, Lazer, is an author here). A third team finds top-heavy supply on Twitter in 2020: removing the 1,000 top-ranked accounts removed 73 to 78% of retweeted low-credibility content ([[deverna-2024-superspreaders-low-credibility]]). Limits: one platform, one election, registered voters only, and fake news defined by source, not by story.
 
 ## What it changes in the map
 It is the anchor source for concentrated exposure. It supplies the two verified percentages most often quoted.
 
 ## Cards that depend on it
-Exposure concentration. Heavy-tailed participation online, see also [[vosoughi-2018-true-false-news]].
+As of 2026-12-26 these files cite the note: card [[misinformation-spread]]; case [[covid-infodemic-2020]]; claims [[fake-news-exposure-is-concentrated]], [[untrustworthy-source-volume-is-concentrated]]; frontier files [[frontier-misinformation-and-correction]], [[review]]; synthesis file [[unified-model]]; methods guide [[computational-social-science]]. Related library note: [[vosoughi-2018-true-false-news]].

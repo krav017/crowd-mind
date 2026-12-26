@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,7 @@ review:
     - "Added the Neuman 2014 two-way-attention finding as a critique of the one-way reading (abstract opened)."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the cross-sectional line is marked as background not in the abstract; the two held notes on direction of influence added; deps line lists citing files"}
 ---
 ## Thesis
 Across four decades of studies, the issues that news media stress and the issues the public calls important are linked, and the link is of moderate to large size.
@@ -44,13 +45,14 @@ A meta-analysis of empirical studies of agenda setting that appeared from 1972 t
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
 - Correlations computed over a handful of issue categories are aggregate. They can be much higher than the effect on any single person. The split by unit of analysis in the abstract points at this problem.
-- Most pooled studies are cross-sectional, so the direction of influence between media and public stays open in many of them.
+- Background, not from the abstract: agenda-setting studies are often cross-sectional, and where they are, the direction of influence between media and public stays open. The abstract does not say what share of the pooled studies are.
 - The window ends in 2015. It says little about feed-driven news. For field experiments on feeds see [[guess-2023-feed-algorithms]].
 - Direction of influence is disputed in the wider literature. Neuman and colleagues (2014, Journal of Communication, DOI 10.1111/jcom.12088, abstract read on OpenAlex, no library note yet) tracked 29 political issues in 2012 and report that attention does not run one way from traditional media to the audience; traditional and social media interact.
+- Two held notes bear on direction. [[barbera-2019-who-leads-who-follows]] found that legislators were more likely to follow public discussion of issues than to lead it, after controlling for the media's agenda-setting effect. [[king-2017-news-media-public-expression]] is a randomized test in which coverage raised public discussion of a policy area by about 62.7% of one day's volume. So the media effect has causal support, and influence can also run upward from the public.
 - No direct critique of this meta-analysis was found in the Crossref searches run for this note.
 
 ## What it changes in the map
 It is the strongest quantitative support for the testable core of [[lippmann-1922-public-opinion]] and [[mccombs-1972-agenda-setting]]: media shape what people attend to. It does not show that media dictate opinions.
 
 ## Cards that depend on it
-Lippmann pseudo-environment and stereotypes; agenda setting; Ellul total propaganda, as a bound on what saturation coverage can do.
+As of 2026-12-26 these files cite the note: cards [[lippmann-pseudo-environment]], [[agenda-setting]].

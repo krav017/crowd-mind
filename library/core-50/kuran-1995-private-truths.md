@@ -13,11 +13,11 @@ unverified_reason:
 access: book
 tier: C
 evidence_type: book
-independence_group:
+independence_group: kuran-preference-falsification
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+redteam_fix_r1: {date: 2026-12-26, changed: "independence_group set, shared with kuran-1991, which that note's text already treats as one source with this book; no sentence changed; deps line lists citing files"}
 ---
 ## Thesis
 The book argues that people often state preferences in public that differ from what they hold in private, because open dissent carries social costs. Kuran calls this preference falsification. Because everyone sees only the public statements, a society can look solidly behind a policy, regime or norm that most members privately dislike. The same mechanism makes sudden reversals possible: once a few people defect, others learn they are not alone and the public picture flips fast.
@@ -48,4 +49,4 @@ No retraction. This is a theory, so the question is measurement. [[jiang-2016-ly
 It separates the visible crowd from the latent crowd. Forecasts built on public statements need a discount where dissent is costly. Grade the existence of preference falsification as supported in specific settings; grade its prevalence as contested.
 
 ## Cards that depend on it
-Preference falsification. Pluralistic ignorance. Revolutionary cascades and unanticipated regime collapse. Spiral of silence. Shy-voter effects in polling. Built on the threshold logic of [[granovetter-1978-threshold]].
+As of 2026-12-26 these files cite the note: card [[preference-falsification]]; claim [[preference-falsification-and-sudden-cascades]]. Built on the threshold logic of [[granovetter-1978-threshold]].

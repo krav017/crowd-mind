@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
   redteam:
     - "red-team 2026-12-13: '25-year special issue' was not on the Crossref or Europe PMC record; replaced with what those records show"
     - "red-team 2026-12-13 (second pass): minor: one bullet still followed the abstract's phrasing; reworded. Record and abstract re-fetched at Europe PMC and OpenAlex"
+redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale planned-claim line replaced by the claim and card that cite the note today"}
 ---
 ## Thesis
 Groupthink has very little empirical support, yet textbooks and articles present it as fact. The authors call this a collective failure to speak up against a popular error.
@@ -48,4 +49,4 @@ This is the strongest opposing statement in the library. The same two authors ma
 It names a crowd effect inside science: a vivid, well-named theory spreads through textbooks faster than its tests. It warns the map not to use groupthink as a ready label for any bad group decision.
 
 ## Cards that depend on it
-Planned ledger claim on groupthink.
+As of 2026-12-26 these files cite the note: card [[groupthink]]; claim [[groupthink-causes-fiascos]].

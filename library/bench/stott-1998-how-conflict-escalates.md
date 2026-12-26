@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
+redteam_fix_r1: {date: 2026-12-26, changed: "Thesis: the clause about a crowd mind removed, since the abstract (re-opened today) argues only against the hooligan disposition account; deps line lists citing files"}
 ---
 ## Thesis
-Football crowd violence is not explained by violent fans alone, and not by a crowd mind. It develops from the interaction between fans and police. Treating every fan as dangerous can make the prediction come true.
+Football crowd violence is not explained by violent fans alone. It develops from the interaction between fans and police. Treating every fan as dangerous can make the prediction come true.
 
 ## Method
 Case study of England supporters at the 1990 World Cup in Italy. The authors analyse how relations between fans and the Italian police changed over the tournament. Abstract read on OpenAlex. Full text not read, so the data sources and sample are not recorded here.
@@ -42,4 +43,4 @@ No retraction on the Crossref or OpenAlex record. One event, qualitative, and by
 It moves the unit of analysis from "the crowd" to the crowd plus the authorities facing it. Policing style becomes a cause of crowd behaviour.
 
 ## Cards that depend on it
-Group mind (dead). Police-crowd escalation. Elaborated social identity model. Self-fulfilling expectations in public order.
+As of 2026-12-26 these files cite the note: cards [[le-bon-group-mind]], [[elaborated-social-identity-model]], [[riot-escalation]]; cases [[gilets-jaunes-2018]], [[hong-kong-protests-2019]]; claims [[indiscriminate-policing-escalates-crowd-conflict]], [[the-group-mind]]; methods guide [[fieldwork]].

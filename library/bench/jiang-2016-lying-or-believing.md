@@ -4,7 +4,7 @@ type: source-note
 title: "Lying or Believing? Measuring Preference Falsification From a Political Purge in China"
 authors: ["Jiang, Junyan", "Yang, Dali L."]
 year: 2016
-venue: "Comparative Political Studies"
+venue: "Comparative Political Studies, 49(5), 600-634"
 doi_or_url: 10.1177/0010414015626450
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1177/0010414015626450
@@ -14,21 +14,22 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added Robinson and Tannenberg 2019 list experiments in China"
+redteam_fix_r1: {date: 2026-12-26, changed: "Method: the description of the two measures cut back to what the abstract states (re-opened today); venue carries volume and pages from the OpenAlex record; deps line lists citing files"}
 ---
 ## Thesis
 Preference falsification is widely assumed in studies of authoritarian rule but rarely measured. The authors use a natural experiment to show people raising their stated support for the regime while their real support falls.
 
 ## Method
-A nationwide Chinese survey was in the field in 2006 when a major political purge occurred in Shanghai. The authors compare Shanghai respondents interviewed before and after the purge. They build two composite measures: expressed political support, from direct questions, and actual support, from less direct items. They track both and run robustness checks against other explanations. The sample size was not in the abstract opened.
+A nationwide Chinese survey was in the field in 2006 when a major political purge occurred in Shanghai. The authors compare Shanghai respondents interviewed before and after the purge. They build two composite measures, one of expressed political support and one of actual support. The abstract does not say which survey items go into each. They track both and run robustness checks against other explanations. The sample size was not in the abstract opened.
 
 ## Key findings
 - After the purge, expressed support among Shanghai respondents rose sharply.
@@ -46,4 +47,4 @@ A second measurement in China agrees with this paper on direction. Robinson and 
 It is the best direct evidence for the first half of the claim: public support can rise while private support falls. It does not observe a cascade.
 
 ## Cards that depend on it
-Preference falsification. Self-censorship under threat. Regime stability illusion.
+As of 2026-12-26 these files cite the note: card [[preference-falsification]]; claim [[preference-falsification-and-sudden-cascades]].

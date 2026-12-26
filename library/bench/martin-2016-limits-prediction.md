@@ -13,11 +13,11 @@ unverified_reason:
 access: open
 tier: bench
 evidence_type: primary-study
-independence_group:
-status: verified
+independence_group: watts-diffusion-group
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,7 @@ review:
     - "red-team 2026-12-13: author corrected to 'Sharma, Amit' and venue to the proceedings title, both as printed in the Crossref record (https://api.crossref.org/works/10.1145/2872427.2883001)"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "independence_group set to the value goel-2016, watts-2007 and bakshy-2011 carry, as the note's own text says it is not independent of them; deps line lists citing files"}
 ---
 ## Thesis
 Prediction error for success has two sources: too little data or weak models, and randomness built into social spreading. The second source puts a ceiling on how well cascade size can be forecast before it starts.
@@ -43,10 +44,10 @@ A stylized model that separates the two sources of error. Then an empirical test
 - The authors judge the realistic ceiling close to what they found in the data.
 
 ## Replication and critique
-No retraction flag on OpenAlex. No independent replication of the variance figure was found in this search. The paper shares authors (Watts, Hofman, Anderson) with [[goel-2016-structural-virality]] and is not independent of that line. The ceiling depends on the simulated diffusion model, which is a simplification. The test predicts from conditions before posting. [[cheng-2014-cascades-predicted]] shows much better performance once early reshares are observed, so the limit applies to ex-ante forecasts, not to tracking a live cascade. The finding matches the experiments in [[salganik-2006-music-lab]], where identical songs ended at different ranks in parallel worlds.
+No retraction flag on OpenAlex. No independent replication of the variance figure was found in this search. The paper shares authors (Watts, Hofman, Anderson) with [[goel-2016-structural-virality]] and is not independent of that line; it carries the same independence group. The ceiling depends on the simulated diffusion model, which is a simplification. The test predicts from conditions before posting. [[cheng-2014-cascades-predicted]] shows much better performance once early reshares are observed, so the limit applies to ex-ante forecasts, not to tracking a live cascade. The finding matches the experiments in [[salganik-2006-music-lab]], where identical songs ended at different ranks in parallel worlds.
 
 ## What it changes in the map
 It is the strongest counter to any recipe for virality. Content and author features leave most of the outcome unexplained. Forecasts of cascade size should carry wide intervals.
 
 ## Cards that depend on it
-Structural virality. Virality drivers. Forecasting methods.
+As of 2026-12-26 these files cite the note: cards [[structural-virality]], [[virality-drivers]]; methods guide [[forecasting]].

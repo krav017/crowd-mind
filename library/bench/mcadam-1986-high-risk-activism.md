@@ -13,11 +13,11 @@ unverified_reason:
 access: paywalled
 tier: bench
 evidence_type: primary-study
-independence_group: 
-status: verified
+independence_group: mcadam-freedom-summer-applicants
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
   fixes:
     - "\"It did not separate\" overstated the abstract, which says participants were distinguished \"primarily\" by structure; reworded."
     - "Removed \"mostly college students\" and \"broad moral support\": not on the opened page."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the two later papers on the same applicant files held in the library are added, the Granovetter line no longer calls a 1973 paper later work; independence_group set to the value its two sibling notes carry; deps line lists citing files"}
 ---
 ## Thesis
 People who join dangerous activism are not isolated or adrift. They are pulled in by organizations they already belong to and by friends who are also going.
@@ -45,10 +46,12 @@ Archival comparison. The 1964 Freedom Summer project sent volunteers to Mississi
 - A follow-up on the same applications, Fernandez and McAdam (1988, Sociological Forum, DOI 10.1007/bf01116431), appears in Crossref. It was not opened and shares the dataset, so it is not independent.
 - The case is one campaign in one movement. It may not transfer to extremist or totalitarian movements.
 - All applicants had already chosen to apply, so the study speaks to follow-through, not to first attraction.
-- Later work on weak and strong ties in mobilization is in [[granovetter-1973-weak-ties]].
+- The idea that ties carry recruitment is older than this paper; see [[granovetter-1973-weak-ties]].
+- The author's own later paper on the same applicant files, [[mcadam-1993-social-ties-activism]], says that earlier work on ties and recruitment was imprecise in theory and in measurement. It names three faults: no account of why ties matter, no test of which features of a tie matter, and no attention to ties that pull in opposite directions. It then tests a fuller model on the Freedom Summer applicants. That is a critique and refinement of the tie finding here by its own author.
+- [[mcadam-1989-biographical-consequences]] follows the same applicants two decades on. The three notes rest on one applicant pool and count as one evidence group.
 
 ## What it changes in the map
 It is the classic counter-evidence to [[hoffer-1951-true-believer]] and to mass-society accounts such as [[arendt-1951-origins-totalitarianism]]. Joiners were the better-connected, not the lonely.
 
 ## Cards that depend on it
-Hoffer true believer; Arendt mass atomization.
+As of 2026-12-26 these files cite the note: cards [[arendt-mass-atomization]], [[hoffer-true-believer]], [[need-to-belong]], [[significance-quest]], [[collective-action-framing]], [[resource-mobilization]]; case [[freedom-summer-1964]]; frontier file [[frontier-movements-and-mobilization]].

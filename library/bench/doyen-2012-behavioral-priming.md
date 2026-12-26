@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "red-team 2026-12-13: added that the original author disputed the replication, flagged as not verified"
     - "none; record re-fetched and abstract compared with the note"
     - "red-team 2026-12-13 (second pass): Thesis said the effect may come from expectations and not from the words; the abstract says both contribute. Thesis softened and the authors' reading added to Key findings"
+redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale planned-claim line replaced by the claim that cites the note today"}
 ---
 ## Thesis
 The famous finding that elderly-related words make people walk slowly may depend on the experimenter's expectations and not on the words alone.
@@ -46,4 +47,4 @@ This is the best-known failed direct replication in the priming debate. It was f
 It supplies a rival explanation for behavioural priming results: experimenter expectancy and participant awareness. It moves the walking-speed claim from textbook fact to failed replication.
 
 ## Cards that depend on it
-Planned ledger claim on behavioural priming. Planned methods note on experimenter effects and blinding.
+As of 2026-12-26 these files cite the note: claim [[behavioural-priming]]. No card cites it.

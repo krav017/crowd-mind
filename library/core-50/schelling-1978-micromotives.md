@@ -14,10 +14,10 @@ access: book
 tier: D
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +27,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the name-and-DOI citation of the 2006 neighbourhood-choice paper became a link to its note. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the Bruch and Mare reply is now summarised from the opened PMC full text (code error, 2006 simulation result withdrawn); deps line lists citing files"}
 ---
 ## Thesis
 The book argues that individual choices that each depend on what others choose add up to group patterns that nobody intended and that often nobody wants. The aggregate cannot be read back as a picture of individual motives. Schelling shows this with a small set of simple models: sorting and mixing, critical mass, tipping, and binary choices with externalities.
@@ -43,10 +44,10 @@ A book of essays built on thought experiments and very simple models, some worke
 - No numbers recorded; none were read on an opened page.
 
 ## Replication and critique
-No retraction; this is theory, not data. The segregation model has been tested against survey data with mixed results. Clark (1991, Demography, doi 10.2307/2061333; abstract opened via OpenAlex search) found that measured preference schedules had a different shape from the one Schelling assumed, yet still pointed to mixed neighbourhoods being hard to sustain. [[bruch-2006-neighborhood-choice]] argued that high segregation in such models needs threshold-shaped preferences. With continuous responses to racial mix, which their vignette data showed, preferences alone did not produce it. That result did not stand unchallenged. A published comment by van de Rijt, Siegel and Macy (2009, American Journal of Sociology, doi 10.1086/588795; preprint abstract opened at https://arxiv.org/abs/0801.0719v1) reports that they rebuilt the model and found the published results for linear and empirical preferences to be incorrect. In their runs, continuous preferences gave integration only when ethnic preference was weak relative to chance; with strong preferences, linear functions produced more segregation than thresholds, the reverse of the original claim. Bruch and Mare published a reply in the same issue (doi 10.1086/597599; record opened at https://api.crossref.org/works/10.1086/597599, no abstract available, argument not read). Do not cite Bruch and Mare 2006 as evidence against Schelling without this correction. The general lesson is that the model proves sufficiency, not that preferences are the actual cause of observed segregation; discrimination, prices and policy are rivals.
+No retraction; this is theory, not data. The segregation model has been tested against survey data with mixed results. Clark (1991, Demography, doi 10.2307/2061333; abstract opened via OpenAlex search) found that measured preference schedules had a different shape from the one Schelling assumed, yet still pointed to mixed neighbourhoods being hard to sustain. [[bruch-2006-neighborhood-choice]] argued that high segregation in such models needs threshold-shaped preferences. With continuous responses to racial mix, which their vignette data showed, preferences alone did not produce it. The simulation half of that result was later withdrawn by its authors. A published comment by van de Rijt, Siegel and Macy (2009, American Journal of Sociology, doi 10.1086/588795; preprint abstract opened at https://arxiv.org/abs/0801.0719v1) reports that they rebuilt the model and found the published results for linear and empirical preferences to be incorrect. In their runs, continuous preferences gave integration only when ethnic preference was weak relative to chance; with strong preferences, linear functions produced more segregation than thresholds, the reverse of the original claim. Bruch and Mare published a reply in the same issue (doi 10.1086/597599; author manuscript open as PMC4214614, full text opened 2026-12-26). They report an error in their simulation code, state that their 2006 results for continuous preference functions were wrong, and accept that realistic preferences can produce high segregation. They keep the narrower claim that the shape of the preference function affects how segregation develops, and they dispute the commenters' report that continuous rules end more segregated than thresholds. Do not cite Bruch and Mare 2006 as evidence against Schelling. The general lesson is that the model proves sufficiency, not that preferences are the actual cause of observed segregation; discrimination, prices and policy are rivals.
 
 ## What it changes in the map
 It supplies the core micro-to-macro warning for every branch: do not infer what individuals want from what the crowd does. It also gives the vocabulary of critical mass and tipping used across markets, movements and adoption.
 
 ## Cards that depend on it
-Micro-macro gap. Schelling sorting and segregation. Critical mass. Tipping. Self-fulfilling expectations. Binary choice with externalities. Companion to [[granovetter-1978-threshold]].
+As of 2026-12-26 these files cite the note: cards [[agent-based-models]], [[schelling-tipping]]. Companion to [[granovetter-1978-threshold]].

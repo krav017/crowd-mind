@@ -17,13 +17,14 @@ independence_group: crsp-power-pose-special-issue
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale planned-claim line replaced by the claim that cites the note today"}
 ---
 ## Thesis
 Across preregistered studies, expansive poses do make people report feeling more powerful. The evidence is weaker among people who have not heard of power posing.
@@ -43,4 +44,4 @@ The special issue's closing editorial (Jonas and 27 co-authors, 2017, DOI 10.108
 It marks the surviving part of power posing: a self-report shift, possibly inflated by expectation. The map should separate this from the dead hormone and risk claims.
 
 ## Cards that depend on it
-Planned ledger claim on power posing.
+As of 2026-12-26 these files cite the note: claim [[power-posing]]. No card cites it.

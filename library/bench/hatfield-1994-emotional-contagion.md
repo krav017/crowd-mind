@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -32,12 +32,13 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: bullets added for the 17-lab registered replication of the pen-in-mouth study (Wagenmakers 2016), the Parkinson 2011 review and the Dezecache 2015 opinion article.'
   - 'Replication and critique: the Many Smiles study and the Hess and Fischer review are now linked to their notes.'
+redteam_fix_r1: {date: 2026-12-26, changed: "Method: the Crossref dates are now given as print 1993 and online 2012 (record re-opened today); the pen-in-mouth result is worded as in the coles-2022 note; deps line lists citing files"}
 ---
 ## Thesis
 Moods pass from person to person. The authors call the basic form primitive emotional contagion. People copy the faces, voices and postures of those around them without intending to. Feedback from the copied expression then shifts their own feeling toward the other person's.
 
 ## Method
-A book-length review, not a single study. The publisher abstract says it draws evidence from several fields: history, psychopathology, and the social, developmental, cross-cultural and experimental branches of psychology. Record note: Crossref dates the online record 24 September 1993; Open Library dates the print edition 1994 (Library of Congress number 93003921). The same authors published a short article with the same title in Current Directions in Psychological Science in 1993 (DOI 10.1111/1467-8721.ep10770953).
+A book-length review, not a single study. The publisher abstract says it draws evidence from several fields: history, psychopathology, and the social, developmental, cross-cultural and experimental branches of psychology. Record note: Crossref gives 24 September 1993 as the print date and 5 June 2012 as the date of the online edition (record re-opened 2026-12-26); Open Library dates the print edition 1994 (Library of Congress number 93003921). The same authors published a short article with the same title in Current Directions in Psychological Science in 1993 (DOI 10.1111/1467-8721.ep10770953).
 
 ## Key findings
 - Contagion is proposed as a chain of three steps: mimicry, bodily feedback, convergence of feeling.
@@ -47,7 +48,7 @@ A book-length review, not a single study. The publisher abstract says it draws e
 
 ## Replication and critique
 - No retraction. OpenAlex lists the record as not retracted (https://api.openalex.org/works/doi:10.1017/cbo9781139174138).
-- The feedback step rests on the facial feedback hypothesis, which has a mixed record. The Many Smiles Collaboration, [[coles-2022-many-smiles]], ran a preregistered test with 3,878 participants in 19 countries. Mimicking and posing a smile raised reported happiness. The pen-in-mouth method gave inconclusive results (PubMed 36266452).
+- The feedback step rests on the facial feedback hypothesis, which has a mixed record. The Many Smiles Collaboration, [[coles-2022-many-smiles]], ran a preregistered test with 3,878 participants in 19 countries. Mimicking and posing a smile raised reported happiness. The pen-in-mouth method gave less conclusive evidence (PubMed 36266452).
 - Before that, [[wagenmakers-2016-facial-feedback-rrr]] pooled 17 direct replications of the original pen-in-mouth study. The smile and pout conditions differed by 0.03 units of rated funniness (95% interval -0.11 to 0.16), against 0.82 in the original.
 - [[hess-2013-emotional-mimicry-social-regulation]] argues that evidence supports mimicry of pleasant versus unpleasant tone only, not of specific emotions, and that mimicry depends on context and on the relation between the two people.
 - [[parkinson-2011-interpersonal-emotion-transfer]] reviews the evidence and concludes that the passing of emotion between people does not seem to hinge directly on mimicry; it sets social appraisal beside contagion as a second route. [[dezecache-2015-contagion-limits]], a short opinion article, probes the limits of the contagion model from the view that emotional expressions are communication.
@@ -57,4 +58,4 @@ A book-length review, not a single study. The publisher abstract says it draws e
 It gives the standard name and the standard three-step mechanism for mood transfer in face-to-face groups. Treat the automatic, context-free version as contested. Treat the weaker claim, that expressed emotion shifts the emotion of observers, as better supported. Digital extensions are covered in [[goldenberg-2020-digital-emotion-contagion]].
 
 ## Cards that depend on it
-Emotional contagion; facial mimicry and feedback; mood convergence in groups; crowd arousal; susceptibility to contagion.
+As of 2026-12-26 these files cite the note: cards [[mcdougall-group-emotion]], [[emotional-contagion-appraisal]], [[emotional-contagion-mimicry]]; claim [[emotional-contagion-through-feeds]].

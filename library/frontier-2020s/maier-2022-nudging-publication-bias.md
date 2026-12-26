@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +27,7 @@ librarian_fix_p8:
   changed:
   - 'Method and Replication and critique: the meta-analysis, the companion letter and the nudge-unit study are now links to their notes. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1073/pnas.2107346118 and 10.3982/ECTA18709; the new link for the companion letter points at the note for PNAS e2200732119. Figures 0.45, 126, 1.4 and 8.7 unchanged. wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "The original authors' reply, which the note left unopened, was opened today in full text and is now summarised with its two sensitivity figures; dependents line regenerated."}
 ---
 ## Thesis
 The average nudge effect reported in the largest meta-analysis of nudging mostly disappears once publication bias is corrected. Some individual nudges may still work, because effects vary a lot between studies.
@@ -43,10 +44,10 @@ Numbers are from the letter's text and Table 1.
 - Heterogeneity is present almost everywhere.
 
 ## Replication and critique
-No retraction is listed. Two other letters criticised the same meta-analysis in the same issue: one by Szaszi and colleagues ([[szaszi-2022-no-large-consistent-nudge-effects]]), and one by Bakdash and Marusich on left-truncated effects. The original authors replied (PNAS, e2202928119, listed in the Europe PMC record; not opened). The title overstates the result: the letter's own text reports undecided evidence overall and stresses heterogeneity. Bias-correction methods also rest on assumptions and can over-correct when studies differ widely. Independent evidence points the same way without relying on those corrections: [[dellavigna-2022-rcts-to-scale]] compared 126 trials run by two US nudge units with published academic trials. The average effect was 1.4 percentage points in the nudge units against 8.7 in the journals, and its authors attribute most of the gap to selective publication and low power. That supports a small, non-zero average effect.
+No retraction is listed. Two other letters criticised the same meta-analysis in the same issue: one by Szaszi and colleagues ([[szaszi-2022-no-large-consistent-nudge-effects]]), and one by Bakdash and Marusich on left-truncated effects. The original authors replied to all three letters (Mertens, Herberz, Hahnel and Brosch 2022, PNAS 119(31), e2202928119, doi 10.1073/pnas.2202928119; full text opened at Europe PMC, PMC9351449, on 2026-12-26). They agree that publication bias in this literature is a problem. They point to their own sensitivity analyses, which put the average effect at d = 0.31 under moderate and d = 0.08 under severe publication bias, and to their statement that the true effect is likely smaller than their model's estimate. They also agree that the wide spread of effects needs explaining. The reply does not dispute the letter's reanalysis. The title overstates the result: the letter's own text reports undecided evidence overall and stresses heterogeneity. Bias-correction methods also rest on assumptions and can over-correct when studies differ widely. Independent evidence points the same way without relying on those corrections: [[dellavigna-2022-rcts-to-scale]] compared 126 trials run by two US nudge units with published academic trials. The average effect was 1.4 percentage points in the nudge units against 8.7 in the journals, and its authors attribute most of the gap to selective publication and low power. That supports a small, non-zero average effect.
 
 ## What it changes in the map
 It cuts the expected size of a generic nudge from small-to-medium to near zero on average. The useful question becomes which nudge, where, for whom.
 
 ## Cards that depend on it
-Nudges and choice architecture. Defaults. Social norm messaging. Publication bias in behavioural science. Effect size shrinkage from lab to field.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[descriptive-and-injunctive-norms]]; ledger claims [[nudges-reliably-change-behaviour]], [[social-proof-messaging-effects]]; other files `methods/evidence-literacy.md`.

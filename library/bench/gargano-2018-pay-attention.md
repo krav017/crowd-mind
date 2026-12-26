@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on OpenAlex; 'up to six months' matches."
     - "Fix: removed the statements that the data record time on the platform and come from one broker. The abstract says neither."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the weak-returns finding is credited to barber-2022 only, since the barber-2008 note holds no return result; deps line lists citing files"}
 ---
 ## Thesis
 Among individual investors, more attention goes with better results. Buying attention-grabbing stocks helped the attentive investors in this sample.
@@ -39,7 +40,7 @@ The authors use a brokerage account data set that lets them measure investor att
 
 ## Replication and critique
 - No retraction (Crossref and OpenAlex records).
-- This runs against the usual reading of [[barber-2008-all-that-glitters]] and [[barber-2022-attention-induced-trading]], in which attention-driven buying is followed by weak returns.
+- This runs against [[barber-2022-attention-induced-trading]], where heavy attention-driven buying is followed by poor returns. [[barber-2008-all-that-glitters]] shows the buying pattern; its abstract reports no later returns.
 - The two can both hold. This paper measures the attention an investor chooses to spend. The Barber papers measure stocks that seize attention from many people at once. Effortful research and crowded impulse buying are different things.
 - Attentive investors may differ in skill or wealth. The link is a correlation, not a causal effect of attention.
 - One data set and one period. The persistence of up to six months sits beside the reversal within a year in [[da-2011-in-search-of-attention]]; horizons differ.
@@ -48,4 +49,4 @@ The authors use a brokerage account data set that lets them measure investor att
 Attention is not a bias in itself. A card on attention-driven trading must separate attention as effort from attention as a shared trigger, and must state the horizon.
 
 ## Cards that depend on it
-Attention-driven trading; retail herding; investor skill and information processing.
+As of 2026-12-26 these files cite the note: card [[attention-driven-trading]].

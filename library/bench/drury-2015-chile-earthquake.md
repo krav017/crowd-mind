@@ -14,9 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-social-identity-crowds
-status: verified
+shares_authors_with: [drury-2009-everyone-for-themselves]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -27,25 +28,27 @@ review:
     - "OpenAlex citing-works search for comment, reply, replication, critique, correction and retraction run on 2026-12-13. No failed replication found."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "duplicate record merged: the second note for DOI 10.1002/ejsp.2146 (slug drury-2016-chile-earthquake, now deleted) is folded in with its critique lines and map line; shares_authors_with joins it to drury-2009-everyone-for-themselves (same first author on both records); deps line lists citing files"}
 ---
 ## Thesis
-After a large earthquake, people who felt at one with other survivors, and who saw others helping, gave more help themselves.
+After a large earthquake, people who felt at one with other survivors, and who saw others helping, gave more help themselves. The proposed chain: exposure to the disaster creates a sense of common fate, common fate creates identification with other survivors, and identification, together with seeing others help, drives giving help.
 
 ## Method
-Cross-sectional survey after the 2010 earthquake in Chile; the sample was 1240 adults whom it had affected. Measures: disaster exposure, common fate, identification with other survivors, support observed, support expected, support given, collective efficacy. Path analysis. Abstract read on OpenAlex. Published online in 2015; the issue is dated 2016.
+Cross-sectional survey after the 2010 earthquake in Chile; the sample was 1240 adults whom it had affected. Measures: disaster exposure, common fate, identification with other survivors, support observed, support expected, support given, collective efficacy. Path analysis. Abstract read on OpenAlex. Published online on 31 August 2015; the issue, 46(2), is dated March 2016. This note is the library's one record for DOI 10.1002/ejsp.2146; a second note for the same DOI, filed under 2016, was merged into it on 2026-12-26.
 
 ## Key findings
 - Giving emotional support was associated with identification with other survivors.
 - Exposure predicted identification through a sense of common fate.
 - Seeing others help predicted giving emotional support and joining coordinated practical help.
-- Expected support carried much of these links.
+- Expected support carried much of these links. It also predicted collective efficacy.
 - Identification changed the size of the link between seeing help and giving it.
+- The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction on the record. The sample is large, but everything is self-report at one time point, so the paths are correlations. It covers the aftermath of a disaster, not the minutes of flight where panic is said to occur. Same lead author as [[drury-2009-everyone-for-themselves]]. No preregistration is mentioned in the abstract.
+No retraction on the record. The sample is large, but everything is self-report at one time point, so the paths are correlations and the order of exposure, common fate and identification is assumed, not shown. It covers the aftermath of a disaster, not the minutes of flight where panic is said to occur. No preregistration is mentioned in the abstract. The interview study that came before it is [[drury-2009-everyone-for-themselves]]; the review of the whole line is [[drury-2018-emergency-identity]]. All three share the lead author, so they are not independent of each other. [[ntontis-2020-emergent-groups]], from an overlapping team, shows that the togetherness fades once the common fate ends. Independent field evidence on cooperation under threat is in [[aguirre-2011-station-fire]] and [[dezecache-2021-mass-shooting]]. An outside team (Guevara Beltran and colleagues 2024, PLoS ONE, DOI 10.1371/journal.pone.0307829; abstract re-opened on OpenAlex on 2026-12-26; no note here) tracked 1,006 people over 14 time points from March to August 2020. People who perceived more interdependence with others kept their stated willingness to cooperate steadier, while stated willingness fell overall. That is perceived shared fate and stated intent in a pandemic, not emergent identity in a sudden disaster.
 
 ## What it changes in the map
-A large-N quantitative version of the Sussex claim, in a non-European setting. It moves the identity mechanism from 21 interviews to 1240 respondents but not to an independent lab.
+A large-N quantitative version of the Sussex claim, in a non-European setting. It moves the identity mechanism from 21 interviews to 1240 respondents but not to an independent lab. It is the largest quantitative test in this library of the chain from shared threat to shared identity to mutual aid. It also adds a second driver that is not identity: people copy visible helping.
 
 ## Cards that depend on it
-Helping in emergencies. Emergent shared identity.
+As of 2026-12-26 these files cite the note: cards [[shared-fate]], [[collective-resilience]]; claim [[mass-panic-in-disasters-is-rare]].

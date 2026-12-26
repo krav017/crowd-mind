@@ -14,28 +14,29 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the dread factor is now recorded from the open typescript copy (opened today, pp. 8 to 9) with its status stated; Replication and critique: the held critique sjoberg-2006 and finucane-2000 linked in place of an unverified sentence; deps line lists citing files"}
 ---
 ## Thesis
 Public fear of a hazard does not follow expert estimates of deaths. It follows how people characterize the hazard. To predict or manage public reaction, study those lay judgments.
 
 ## Method
-A review of psychometric research on risk perception. In these studies people rate many hazardous activities and technologies on a set of qualities, and the ratings are analyzed for common dimensions. Abstract read on OpenAlex and Europe PMC (PMID 3563507). The abstract states the aims of the research programme and gives no numbers.
+A review of psychometric research on risk perception. In these studies people rate many hazardous activities and technologies on a set of qualities, and the ratings are analyzed for common dimensions. Abstract read on OpenAlex and Europe PMC (PMID 3563507). The abstract states the aims of the research programme and gives no numbers. The open copy that OpenAlex links for this DOI was opened on 2026-12-26 (https://scholarsbank.uoregon.edu/bitstreams/0439bd1c-eca4-4e9e-95b7-3082de3bc55b/download). It is a Decision Research typescript headed Risk Perception, not the printed article, so page numbers below are the typescript's and its wording may differ from the journal's.
 
 ## Key findings
 - The abstract says the work aims to explain and anticipate public responses to hazards.
 - It aims to improve risk communication among lay people, experts and decision-makers.
 - It warns that policy made without this understanding may not work.
-- The abstract does not use the word dread. That this article is the usual citation for dread risk is stated from general knowledge and is not verified on an opened page. The definition that was read, rare events with very large consequences, is in the abstract of [[gigerenzer-2004-dread-risk]]. The detailed factor structure was not read on an opened page and is not recorded here.
+- The abstract does not use the word dread. The typescript does (pp. 8 to 9). It says factor analysis reduces the many rated qualities to a few factors: how well a risk is understood, how much dread it evokes, and in several studies a third, how many people are exposed. It calls the dread factor the most important one. The higher a hazard scores on it, the higher lay people rate its risk and the more they want it reduced and strictly regulated. Experts' ratings instead track expected annual deaths. These points are from the typescript and were not checked against the printed article. A related definition, rare events with very large consequences, is in the abstract of [[gigerenzer-2004-dread-risk]].
 
 ## Replication and critique
-No retraction on the record. OpenAlex lists more than 12,000 citing works, so the framework is widely used. Known limits of the psychometric approach: it relies on ratings of named hazards, and averages across people can hide individual and cultural differences. These limits are stated from general knowledge of the field, not verified on an opened page in this session; treat them as not verified.
+No retraction on the record. OpenAlex lists more than 12,000 citing works, so the framework is widely used. A held critique bears on how to read the dread factor. [[sjoberg-2006-meaning-of-affect]] argues that the evidence for emotion as the main driver of risk perception is weak once affect is taken to mean emotion, and that judged severity of consequences does much of the work; on that reading the dread factor should not be taken as pure emotion. The behavioural pattern behind the affect reading is in [[finucane-2000-affect-heuristic]], which shares an author with this article. Other limits often named for the psychometric approach, that it relies on ratings of named hazards and that averages across people can hide individual and cultural differences, are not verified on an opened page.
 
 ## What it changes in the map
 It is the founding source for why crowds fear some threats far beyond their statistical toll. It supplies the variable, dread, that the collective fear card needs.
 
 ## Cards that depend on it
-Collective fear. Risk perception and availability.
+As of 2026-12-26 these files cite the note: cards [[collective-fear]], [[affect-heuristic]].

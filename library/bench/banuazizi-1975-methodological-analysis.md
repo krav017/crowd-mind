@@ -14,15 +14,16 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "Bartels 2015 figure (2 of 14 textbooks) confirmed on https://api.openalex.org/works/doi:10.1177/1475725714568007"
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the DeJong 1975 comment is summarised from its opened OpenAlex abstract, the reply is marked as having no abstract; Key findings bullet 3 points to it; deps line lists citing files"}
 ---
 ## Thesis
 The earliest published methodological critique of the Stanford Prison Experiment. The authors question the inferences drawn from it and offer another reading of what the participants did.
@@ -33,13 +34,13 @@ Critique with supporting data. The abstract on OpenAlex says the authors questio
 ## Key findings
 - The paper appeared in 1975, two years after [[haney-1973-simulated-prison]]. Doubt about the study is as old as the study.
 - The abstract lists 28 references.
-- The usual summary in the later literature is that the authors blame demand characteristics, with participants acting out a stereotype of guards and prisoners. I did not read that on an opened page of this paper. Treat it as not verified.
+- The usual summary in the later literature is that the authors blame demand characteristics, with participants acting out a stereotype of guards and prisoners. I did not read that on an opened page of this paper. Treat it as not verified from the paper itself. The abstract of DeJong's 1975 comment points the same way: it answers this critique by arguing that the prisoners' behaviour was more than a performance for the experiment's perceived demands.
 
 ## Replication and critique
-No retraction on the Crossref or OpenAlex record. Crossref lists a comment in the same journal later in 1975 (DeJong, DOI 10.1037/0003-066x.30.10.1013) and a reply by the authors (DOI 10.1037/0003-066x.30.10.1016). I did not open either. Later archive work, [[letexier-2019-debunking-spe]] and [[haslam-2019-rethinking-cruelty]], found direct evidence of experimenters steering guards, which fits an expectation-based reading. A content analysis by Bartels (2015, DOI 10.1177/1475725714568007) found that only two of 14 introductory textbooks cited any critical article.
+No retraction on the Crossref or OpenAlex record. Crossref lists a comment in the same journal later in 1975 (DeJong, DOI 10.1037/0003-066x.30.10.1013) and a reply by the authors (DOI 10.1037/0003-066x.30.10.1016). DeJong's abstract was opened on OpenAlex on 2026-12-26 (https://api.openalex.org/works/doi:10.1037/0003-066x.30.10.1013). He disputes this critique: in his reading the evidence shows that the prisoners' passivity, depression and helplessness were not merely acted out to meet what the experiment seemed to ask for. So the critique had a published counter in the same year. The reply's record carries no abstract and the reply was not read. Neither item has a note here. Later archive work, [[letexier-2019-debunking-spe]] and [[haslam-2019-rethinking-cruelty]], found direct evidence of experimenters steering guards, which fits an expectation-based reading. A content analysis by Bartels (2015, DOI 10.1177/1475725714568007) found that only two of 14 introductory textbooks cited any critical article.
 
 ## What it changes in the map
 The Stanford claim was contested in the field's main journal from 1975. Its textbook status was never earned by replication.
 
 ## Cards that depend on it
-Stanford Prison Experiment (dead as popularly told). Demand characteristics. Founding myths in social psychology.
+As of 2026-12-26 these files cite the note: claim [[stanford-prison-experiment-roles-create-cruelty]]. No card cites it.

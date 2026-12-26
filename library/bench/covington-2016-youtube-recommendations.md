@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings bullet 1 reworded in own words from the full text (PDF re-opened today); no fact changed; deps line lists citing files"}
 ---
 ## Thesis
 Three Google engineers describe how YouTube picked videos for each user in 2016. The system ranks by predicted watch time, not by clicks.
@@ -26,7 +27,7 @@ Three Google engineers describe how YouTube picked videos for each user in 2016.
 An industry system description. Abstract read on OpenAlex. Full text read at https://research.google.com/pubs/archive/45530.pdf. The system has two stages. A first neural network narrows the catalogue to a candidate set. A second network scores and orders the candidates. The paper reports design lessons and offline comparisons. It tests nothing about users' attitudes or wellbeing.
 
 ## Key findings
-- The ranking objective is tuned by live A/B tests and is mostly a function of expected watch time per impression.
+- The ranking objective is adjusted in the light of live experiments. In most cases it comes down to how long a shown video is expected to be watched.
 - The authors chose watch time because ranking by click-through rate promoted "clickbait": videos people open and do not finish.
 - Training examples are weighted by observed watch time.
 - Success is judged on engagement metrics in live experiments.
@@ -42,4 +43,4 @@ An industry system description. Abstract read on OpenAlex. Full text read at htt
 It is a primary document for what "engagement ranking" means in practice: a model trained to predict a behavior and sort by it. It shows the metric is a design choice, changed once already from clicks to watch time.
 
 ## Cards that depend on it
-Engagement ranking; attention economy.
+As of 2026-12-26 these files cite the note: card [[engagement-ranking]].

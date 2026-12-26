@@ -14,13 +14,14 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: add-health-cohen-cole-fletcher
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the same-issue statement now covers only the happiness paper; deps line lists citing files"}
 ---
 ## Thesis
 A placebo test. If the standard network model also finds contagion in traits that cannot plausibly spread between friends, the model is not measuring contagion.
@@ -35,10 +36,10 @@ The authors applied the usual specification, logistic regression with a person's
 - Note that the abstract calls the unadjusted acne and headache effects significant although both intervals include 1.
 
 ## Replication and critique
-No retraction listed. The test targets the method behind [[christakis-2007-spread-obesity]] and [[fowler-2008-spread-happiness]], which appeared in the same BMJ issue. [[vanderweele-2011-sensitivity-contagion]] examined the critique and concluded that the height, acne and headache effects are easily explained away by confounding, while the obesity estimate is harder to explain away. So the placebo test shows the method can mislead, not that every result from it is false. [[christakis-2013-social-contagion-theory]] is the original authors' general reply. Add Health follows adolescents and their named friends, a different population from the Framingham cohort. Companion paper: [[cohen-cole-2008-obesity-contagious]].
+No retraction listed. The test targets the method behind [[christakis-2007-spread-obesity]] and [[fowler-2008-spread-happiness]]. The happiness paper appeared in the same BMJ issue as this one; the obesity paper is a 2007 article in another journal. [[vanderweele-2011-sensitivity-contagion]] examined the critique and concluded that the height, acne and headache effects are easily explained away by confounding, while the obesity estimate is harder to explain away. So the placebo test shows the method can mislead, not that every result from it is false. [[christakis-2013-social-contagion-theory]] is the original authors' general reply. Add Health follows adolescents and their named friends, a different population from the Framingham cohort. Companion paper: [[cohen-cole-2008-obesity-contagious]].
 
 ## What it changes in the map
 It is the simplest demonstration that shared environment can pass for contagion. Any network contagion claim should be asked what a placebo outcome would show.
 
 ## Cards that depend on it
-Homophily versus influence. Network contagion of health behaviour. Shared environment as a rival explanation.
+As of 2026-12-26 these files cite the note: claim [[network-contagion-of-obesity-and-happiness]]; methods guide [[evidence-literacy]]. No card cites it.
