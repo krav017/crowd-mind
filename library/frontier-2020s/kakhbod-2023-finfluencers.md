@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-14
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -70,6 +70,7 @@ redteam_round2_response:
     - "What it changes in the map and Cards that depend on it rewritten."
     - "Opposing evidence now links dim-2025-social-media-analysts-skill, which has its own note."
 librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans in records cut to one, under 15 words; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line rewritten as a plain list of the files that cite the note; the instructions to the card, which the card has already carried out, are removed."}
 ---
 ## Thesis
 On a finance social-media platform, audience size runs against skill. Most stock-picking influencers show no skill or negative skill, and these accounts draw bigger followings than the skilled minority. Both versions of the paper make this claim. They give different reasons for it (see Key findings).
@@ -113,4 +114,4 @@ No retraction notice found (OpenAlex is_retracted false; no Crossref update noti
 It gives the core association for finfluencers: on one platform, accounts with no skill or negative skill have larger audiences than skilled ones. Both versions report this, so the association can be cited from either. The cause is open. The 2023 version points to homophily, which [[cookson-2023-echo-chambers]] measures directly as selective following on StockTwits; the 2025 version points to engagement-first ranking, the subject of [[engagement-ranking]]. A card may name both as candidate causes, attributed to their versions, and must not call either one the paper's settled mechanism. The optimistic tweets followed by price reversals in the 2025 version bear on the price-pressure-then-reversal step. The group shares, the returns and the contrarian figure must be labelled as March 2023 figures. Descriptive; the contrarian result is not advice.
 
 ## Cards that depend on it
-[[finfluencers]]: the Evidence bullet needs the March 2023 label on its figures and must drop "Returns are before costs"; the Mechanism needs the 2025 engagement reading beside homophily. Also cited by [[frontier-retail-investors-and-social-finance]], [[review]] and [[hypothesis-finfluencer-audience-ignores-accuracy]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[finfluencers]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-finfluencer-audience-ignores-accuracy]], [[hypothesis-forum-fame-dilutes-signal]], [[review]].

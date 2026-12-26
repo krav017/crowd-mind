@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record re-fetched at Crossref and OpenAlex on 2026-12-13: title, authors, year, volume, issue and pages match; no retraction flag."
     - "The Springer page in verified_via returned a bot challenge to the skeptic and was not opened. OpenAlex and Semantic Scholar hold no abstract. Both figures (9 percent among studies reporting significant findings; 16 percent for expert versus non-expert) were confirmed in web-search snippets of the DOI landing page on 2026-12-13."
     - "Pornpitakpan 2004 doi resolves at Crossref with the stated title."
+redteam_fix_r1: {date: 2026-12-26, changed: "The later narrative review that was left unopened is now summarised from its abstract, opened today on OpenAlex; dependents line regenerated."}
 ---
 ## Thesis
 Who delivers a message changes how persuasive it is, but by a modest amount. Among source traits, expertise matters most.
@@ -39,10 +40,10 @@ A quantitative review of experiments that manipulated a message source and measu
 - The authors offer the figures as benchmarks for judging later source studies.
 
 ## Replication and critique
-No retraction is flagged. The main weakness is stated in the abstract itself: the 9 percent average comes from studies with significant results. Null results are excluded, so the figure is an upper estimate, not a population effect. The review predates modern bias-correction methods. It measures persuasion soon after exposure; [[kumkale-2004-sleeper-effect-meta]] shows the source discount can shrink later under some conditions. [[hovland-1951-source-credibility]] is the founding study. A later narrative review by Pornpitakpan (2004, doi 10.1111/j.1559-1816.2004.tb02547.x) was found at Crossref but not opened.
+No retraction is flagged. The main weakness is stated in the abstract itself: the 9 percent average comes from studies with significant results. Null results are excluded, so the figure is an upper estimate, not a population effect. The review predates modern bias-correction methods. It measures persuasion soon after exposure; [[kumkale-2004-sleeper-effect-meta]] shows the source discount can shrink later under some conditions. [[hovland-1951-source-credibility]] is the founding study. A later narrative review by Pornpitakpan (2004, Journal of Applied Social Psychology 34(2), 243-281, doi 10.1111/j.1559-1816.2004.tb02547.x; abstract read on 2026-12-26 at https://api.openalex.org/works/doi:10.1111/j.1559-1816.2004.tb02547.x) covers five decades of studies. Studies of the main effect favour the high-credibility source. Studies of interactions show that high credibility can be a liability under some conditions. The moderators fall into five groups: source, message, channel, receiver and destination, with message and receiver variables the most studied. It is a narrative review, gives no pooled size, and has no source note here.
 
 ## What it changes in the map
 It gives the source credibility card its only pooled numbers and a ranking: expertise first. It also sets the honest ceiling. Even selected studies show the source explains a minority of the variance in persuasion.
 
 ## Cards that depend on it
-Source credibility. Cialdini's principles of influence (authority).
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[cialdini-principles]], [[elaboration-likelihood-model]], [[source-credibility]].

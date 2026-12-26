@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -49,6 +49,7 @@ review_r6sign:
     - "Every Key-findings item read in the PMC full text: ten search terms in 23 languages, five panic terms; index scoring of schools, gatherings (over 500 or 50 to 500) and movement, half points, range 0 to 5, dated at announcement; model in section 3.4 with two lags, day-of-week dummies, WLS, N 54, T 119, and the paper's own April 31st and T 122 slip; average index 0.40 to 2.80 on 11 March; Fig. 5 country lists; UK peak before domestic restrictions and footnote 20; Australia 1.3 to 7.9; France 1.75 on 16 March; Italy peak 22 March; impulse responses 19%, 30% on day 2, 20% on 13 March, none on 1 April; 13% in the domestic-only model; Sims test 6.907 in Model 1; Table 3 Model 2 coefficients, standard errors and R-squared 0.404; cases 8% and 23%; fit half to two-thirds; footnote 21; section 4.6 robustness."
     - "Own words: no 7-word run shared with the abstract or full text outside the title. evidence_type primary-study, access open (free copy at PMC), no independence_group: right."
     - "Supplementary material (MMC S1) not opened; the note does not cite it."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: one sentence reworded to remove a run of words shared with the cited purchase-data paper; no fact changed; dependents line regenerated."}
 ---
 ## Thesis
 Panic buying in early 2020 tracked both the spread of the virus and government announcements, at home and abroad. Announced internal restrictions (school closures, bans on gatherings, limits on movement) set off short bursts of panic that faded within about a week to ten days. In several countries, the United Kingdom among them, panic peaked before the domestic announcements came.
@@ -93,7 +94,7 @@ From the full text, each at the place named:
 ## Replication and critique
 No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). The outcome is search interest, a proxy for buying, not purchases. The only check against sales is a visual match between the index and the industry tracker for six countries: the US, the UK, Germany, France, Italy and Spain (section 2.1, Fig. 1). Policy is coded by the authors at country level, with half points for partial action, and they call the coding partly subjective (section 2.2). The paper's own descriptive sections show panic leading domestic announcements in the UK and in the late-acting countries, so the regression result (announcements raise panic for a week to ten days) holds alongside a foreign-signal channel, not in place of it.
 
-Purchase data from the UK: [[oconnell-2021-pandemic-panic-buying-uk]] dates the peak of household spending on staples and household supplies to 14 March 2020, before the lockdown of 23 March. That fits this paper's statement that UK panic peaked ahead of domestic restrictions. Survey data on who over-bought: [[bentall-2021-pandemic-buying]].
+Purchase data from the UK: [[oconnell-2021-pandemic-panic-buying-uk]] dates the peak of spending on staples and on household supplies to 14 March 2020, before the lockdown of 23 March. That fits this paper's statement that UK panic peaked ahead of domestic restrictions. Survey data on who over-bought: [[bentall-2021-pandemic-buying]].
 
 ## What it changes in the map
 It ties panic buying to policy news, not only to fear of the disease. It also shows the spike is brief, which matters for any forecast of shortages.
@@ -101,4 +102,4 @@ It ties panic buying to policy news, not only to fear of the disease. It also sh
 The full text adds two cautions. The trigger index is wider than limits on movement: it also counts school closures and gathering bans. And signals from abroad moved the index before domestic announcements did, most clearly in the UK, so a domestic announcement date does not mark the start of the surge in every country.
 
 ## Cards that depend on it
-Panic buying. Announcement effects. Scarcity cues.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-pandemic-collective-behaviour]], [[hypothesis-stockpiling-follows-announcements]], [[review]].

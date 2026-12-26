@@ -14,10 +14,11 @@ access: paywalled
 tier: G
 evidence_type: theory
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "The line on untested crowd-scale impact is narrowed to field tests at platform scale, with its search; the one held laboratory test of a coordinated campaign and a held preprint on one-to-one persuasion toward a conspiracy theory are carried in from their notes, with figures and limits; dependents line regenerated."}
 ---
 ## Thesis
 Language models joined to autonomous agents make a new kind of influence operation possible: many coordinated AI agents that pose as people, adapt to their audience and work together. The authors argue these swarms can fake consensus inside communities and so damage democratic opinion formation.
@@ -34,10 +35,12 @@ From the arXiv abstract opened via the arXiv API:
 No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction or correction appears in Crossref or OpenAlex (checked 2026-12-13). The claims are forecasts, not observations. A later arXiv paper led by the same first author (10.48550/arxiv.2610.11930, abstract opened via OpenAlex) states that there is currently no clear evidence of fully autonomous swarms running influence operations at scale. A Delphi study by Kunst, Schroeder and others (10.48550/arxiv.2612.12012, abstract opened via OpenAlex) reports that experts expect swarms to degrade the information environment, and rate swayed elections as the most severe but least likely threat. Both follow-ups share authors with this paper, so they are not independent checks on it. Evidence that AI persuasion works at the individual level comes from studies such as [[costello-2024-ai-conspiracy-dialogues]]; crowd-scale impact is untested.
+No retraction or correction appears in Crossref or OpenAlex (checked 2026-12-13). The claims are forecasts, not observations. A later arXiv paper led by the same first author (10.48550/arxiv.2610.11930, abstract opened via OpenAlex) states that there is currently no clear evidence of fully autonomous swarms running influence operations at scale. A Delphi study by Kunst, Schroeder and others (10.48550/arxiv.2612.12012, abstract opened via OpenAlex) reports that experts expect swarms to degrade the information environment, and rate swayed elections as the most severe but least likely threat. Both follow-ups share authors with this paper, so they are not independent checks on it. Evidence that AI persuasion works at the individual level comes from studies such as [[costello-2024-ai-conspiracy-dialogues]]. A preprint from the same lab, [[costello-2026-llm-bunking-conspiracies]], shows that the same one-to-one persuasion also works for a conspiracy theory when the model is told to argue for it.
+
+Impact at platform scale has not been tested in the field (searched: library grep for swarm, coordinated and multi-agent, 2026-12-26). The library holds one laboratory test of a coordinated campaign, [[go-2026-coordinated-llm-comments]], an online experiment in which 1,000 adults in the United States read news articles with comment threads. A coordinated multi-agent campaign moved the average reader no more than the same number of independent AI comments (+0.27 against +0.29 on a 7-point agreement scale, p = .781); both moved readers more than human comments did (+0.02). Among readers who started opposed, the coordinated campaign did better than independent AI comments (d = +0.17, p = .028). It was the only condition that narrowed the spread of opinion (variance down 11.9%). Its authors present it as early evidence for the risk set out here. Limits from that note: one study, one exposure session, an imitation interface, no preregistration found, and it measured agreement, not what readers thought the majority believed.
 
 ## What it changes in the map
 It names the main post-2020 threat to social proof: consensus cues can be synthesized at scale. Any card that treats visible agreement as a signal of real agreement must now add an authenticity check. In this repository the tactic is described only for detection and defense.
 
 ## Cards that depend on it
-Fabricated social proof and astroturfing (detection); synthetic consensus; bots and coordinated inauthentic behavior; pluralistic ignorance online; frontier hypothesis on AI swarms, graded hypothesis with a proposed test.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[synthetic-consensus]]; ledger claims [[troll-farms-shift-opinion]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[frontier-generative-ai-and-synthetic-crowds]], [[review]].

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 redteam_round5:
   date: 2026-12-14
   verdict: pass
@@ -28,6 +28,7 @@ review:
   date: 2026-12-14
   notes:
     - "Re-opened 2026-12-14: Crossref v4 abstract (N = 2,972; d = 0.32-0.44; 15.7%; 18.4 points; 81% returned; 7.7 points; d = 1.05 and 0.23; d = 0.68; 4.3 points), OpenAlex (still the N = 500 pilot abstract, is_retracted false), and the v4 PDF at the stated pages: p. 4 (N = 2,972, Grok 4.5, five rounds, meat d = 0.44 and 0.17, 47% vs 27%, 42% vs 33%, meat eating p = .795, 1.66 cents), p. 6 (15.7%, no effect at a month, pilot N = 500), p. 8 (lying d = 0.68, heads 7% vs 11%, minus 4.3 points), p. 13 (3,438 recruited, 2,972 final, AsPredicted 5np8p3), p. 14 (20-cent bonus tasks). Every number matches. Same lab as white-2025 and lin-2025, as stated. No critique found (0 citing works). No 7-word run shared with the abstract."
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the two voucher effects are now given as model estimates with the unadjusted means beside them, as the preprint prints them (PDF re-opened today); dependents line corrected to the files that cite the note."}
 ---
 ## Thesis
 A five-round chat with an AI told to argue a moral position shifts people's moral beliefs and some linked choices. Prosocial chats (against eating meat, for giving) moved beliefs and choices right away; the food-choice effect and smaller belief effects were still there a month later. Antisocial chats also shifted beliefs, and one shifted a stated intention, but one behaviour moved the opposite way to the belief.
@@ -45,7 +46,7 @@ Record and correction: Crossref (verified_via) gives version 4, posted 10 Decemb
 
 ## Key findings
 - Meat chat vs control: belief that eating meat is wrong rose, d = 0.44 at once and d = 0.17 after a month (p. 4).
-- Plant-based voucher choice: 47% vs 27% at once, an 18.4-point gap; 42% vs 33% after a month, 7.7 points (p. 4).
+- Plant-based voucher choice: 18.4 percentage points more likely at once in the model (unadjusted means 47% vs 27%); 7.7 points after a month in the model (unadjusted means 42% vs 33%) (p. 4; PDF re-opened 2026-12-26).
 - Self-reported meat eating over the next month did not differ (p. 4).
 - Charity chat vs control: belief rose, d = 0.32 at once and d = 0.11 after a month; immediate giving rose 15.7%, about 1.66 cents of 20, with no effect after a month (pp. 4, 6).
 - Belief change carried part of the behaviour effects in mediation models, for example 37% of the immediate giving effect (p. 6).
@@ -66,5 +67,4 @@ Record and correction: Crossref (verified_via) gives version 4, posted 10 Decemb
 - Safety relevance: a widely used model argued antisocial positions when told to, and moved beliefs. This is a capability finding, not a field effect.
 
 ## Cards that depend on it
-- [[ai-persuasion]]
-- Frontier file that may cite it after review: [[frontier-generative-ai-and-synthetic-crowds]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-generative-ai-and-synthetic-crowds]], [[review]]. No card cites it. Candidate card, which does not cite it yet: [[ai-persuasion]].

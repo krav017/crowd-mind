@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: hybrid-forecasting-competition
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -30,6 +30,7 @@ review:
         - "arXiv full text (https://arxiv.org/pdf/2412.10981v1, 20 pages, dated 18 February 2023) opened. Checked: RCT-B April to November 2019, 398 questions, mean duration 87.07 days, $20 per task, at least five forecasts (p. 9); 547 SAGE users, 538 control from the same pool on a different platform (pp. 6, 10); 177 of 398 with charts (p. 6); Table 1 0.3065 against 0.3398 and 0.3052 against 0.3325, d = 0.126 (p. 10); backcast 31% and 97% of the 0.0333 gap (p. 11); machine weight of eight or four average forecasters (p. 11); Table 3 means -0.021, 0.051, 0.039, 0.002 and z-Brier -0.618 against -0.545 (p. 11); correlation 0.3 (p. 13); 6% and 2%-3% (p. 13); d = 0.56 and up to 7% (p. 14); modest gains (pp. 15-16). All match."
         - "Fixed in place: Method said questions had 2 to 5 answer options; p. 9 gives 205 with two options and 193 with more than two (154 ordinal, 39 nominal) and no maximum. Replaced with those counts."
         - "independence_group hybrid-forecasting-competition is correct (same RCT-B season as himmelstein-2021; Atanasov, Budescu and Himmelstein are shared authors). No 7-word run shared with the abstract or full text other than the title. No trading advice."
+redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line corrected: it now lists the two frontier files that cite the note and marks the two cards it named as candidates that do not cite it."}
 ---
 ## Thesis
 A forecasting system that shows people machine forecasts and then blends human and machine forecasts can beat a human-only crowd on real geopolitical questions. The gains were consistent but small. The bigger payoff was scale: machine forecasts kept the blend accurate when fewer people answered each question.
@@ -64,4 +65,4 @@ Record opened at Crossref (title, 29 authors, AI Magazine 44(1), pages 112-128, 
 It is the largest direct field test of a human-machine forecasting crowd in the library. It moves human-AI hybrid crowds from untested to tested once, in one competition, with small aggregate gains. It also shows that how human forecasts are weighted mattered more than adding the machine. Pre-2023 machine models here are time-series methods, not language models, so it says nothing direct about crowds that include chatbots.
 
 ## Cards that depend on it
-[[wisdom-of-crowds]]. [[forecasting-and-calibration]]. Frontier file: [[frontier-collective-intelligence-and-forecasting]] (Unknown item on human-AI hybrid crowds). Related note: [[schoenegger-2024-silicon-crowd]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-collective-intelligence-and-forecasting]], [[review]]. No card cites it. Candidate cards, which do not cite it yet: [[wisdom-of-crowds]] and [[forecasting-and-calibration]]. Related note: [[schoenegger-2024-silicon-crowd]].

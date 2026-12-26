@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the later meta-analysis is no longer called independent; it is described as the work of a different team that likely pools many of the same primary studies, as its held note says; dependents line regenerated."}
 ---
 ## Thesis
 People who use short-form video more (TikTok, Douyin, Reels, Shorts) score worse on measures of cognition and of mental health. The link with cognition is the stronger of the two.
@@ -34,10 +35,10 @@ All numbers are from the abstract.
 - Few studies tested memory or reasoning.
 
 ## Replication and critique
-No retraction or correction is listed in the records opened. An independent meta-analysis, [[tang-2026-short-form-video]], also finds links with depression, anxiety and stress, but shows that they come mostly from "problematic use" scales, while plain time or frequency of use shows weak and unstable links. That matters here: addiction-style scales share wording with distress scales, which can inflate correlations. The pooled data are correlations, so they cannot show that video use causes poor attention; people with weak attention control may simply watch more. No formal published rebuttal was found in an OpenAlex search of citing works on 2026-12-13. The paper is already cited in the World Happiness Report 2026: [[haidt-2026-social-media-harm]] lists it in an endnote on harm to cognitive development. That is a citation by one side of the debate, not a test of the result.
+No retraction or correction is listed in the records opened. A meta-analysis by a different team, [[tang-2026-short-form-video]], also finds links with depression, anxiety and stress, but shows that they come mostly from "problematic use" scales, while plain time or frequency of use shows weak and unstable links. That matters here: addiction-style scales share wording with distress scales, which can inflate correlations. The two reviews likely pool many of the same primary studies, as the Tang note says, so they are not fully independent of each other. The pooled data are correlations, so they cannot show that video use causes poor attention; people with weak attention control may simply watch more. No formal published rebuttal was found in an OpenAlex search of citing works on 2026-12-13. The paper is already cited in the World Happiness Report 2026: [[haidt-2026-social-media-harm]] lists it in an endnote on harm to cognitive development. That is a citation by one side of the debate, not a test of the result.
 
 ## What it changes in the map
 It gives the short-video debate a pooled estimate where before there were only single studies. It supports an association claim, graded no higher than contested for any causal reading.
 
 ## Cards that depend on it
-Short-form video and attention. Infinite scroll and variable reward design. Problematic use versus time spent. Social media and adolescent mental health.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claims [[short-form-video-shortens-attention]].

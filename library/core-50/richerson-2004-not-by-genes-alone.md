@@ -14,10 +14,10 @@ access: book
 tier: E
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +34,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: sentences added for the modelling critique of conformist bias.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Eriksson, Enquist and Ghirlanda sentences checked against the abstract re-fetched at OpenAlex (doi 10.1556/jep.2007.1009): two models without the assumption that all variants are known to all, random copying ahead of conformity unless cultural evolution is very slow, no strong empirical or theoretical case for a general conformist bias.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "The count of held critiques of the conformist-bias argument is corrected to two, and the second, a simulation critique of the population-level evidence, is carried in from its note; stale planned-cards wording in the dependents line replaced by the citing files."}
 ---
 ## Thesis
 Culture is part of human biology. It is neither a free-floating layer above individuals nor a mere servant of the genes. Humans evolved a psychology built to acquire, store and transmit complex culture, and that psychology explains both the species' ecological reach and its unusual social systems. Genes and culture evolve together and each alters the other's path.
@@ -49,10 +50,10 @@ These are the authors' theoretical positions as the jacket describes them, not m
 - The book reports no single headline statistic; no numbers are given here.
 
 ## Replication and critique
-A book of theory cannot be replicated or retracted in the usual sense. No retraction notice was found in Crossref. Crossref search returned published reviews, among them Gifford (2008, Journal of Bioeconomics, DOI 10.1007/s10818-008-9031-z) and Sokol (2007, Lide mesta, DOI 10.14712/12128112.3774); their texts were not read, so their verdicts are not reported. A related empirical dispute concerns demographic models of cultural complexity in this tradition: Vaesen and colleagues (2016, DOI 10.1073/pnas.1520288113, abstract read via OpenAlex) say such models fit the archaeological record poorly; Henrich, Boyd and co-authors replied in the same journal (2016, DOI 10.1073/pnas.1610005113, record confirmed in Crossref, text not read). One critique of the conformist-bias argument is in the library. [[eriksson-2007-conformist-critique]] presents two models that drop the assumption that every person knows every variant. In them, copying at random does better than copying the majority unless culture changes very slowly. The authors' review of the evidence finds no strong empirical or theoretical case for a general conformist bias. Specific critiques of the book's group-selection arguments are not verified here.
+A book of theory cannot be replicated or retracted in the usual sense. No retraction notice was found in Crossref. Crossref search returned published reviews, among them Gifford (2008, Journal of Bioeconomics, DOI 10.1007/s10818-008-9031-z) and Sokol (2007, Lide mesta, DOI 10.14712/12128112.3774); their texts were not read, so their verdicts are not reported. A related empirical dispute concerns demographic models of cultural complexity in this tradition: Vaesen and colleagues (2016, DOI 10.1073/pnas.1520288113, abstract read via OpenAlex) say such models fit the archaeological record poorly; Henrich, Boyd and co-authors replied in the same journal (2016, DOI 10.1073/pnas.1610005113, record confirmed in Crossref, text not read). Two critiques that bear on the conformist-bias argument are in the library (library grep for conformist, 2026-12-26). The first is aimed at the models. [[eriksson-2007-conformist-critique]] presents two models that drop the assumption that every person knows every variant. In them, copying at random does better than copying the majority unless culture changes very slowly. The authors' review of the evidence finds no strong empirical or theoretical case for a general conformist bias. The second is aimed at the evidence, not at the book's models. [[acerbi-2016-conformity-signatures]], a simulation, shows that the S-shaped curve usually read as the sign of conformist copying can appear in a population where nobody has a conformist bias. It shows what could produce such data, not what does. Specific critiques of the book's group-selection arguments are not verified here.
 
 ## What it changes in the map
 It supplies the formal vocabulary for social transmission: biased copying, cultural variants, selection among groups with different norms. Crowd behaviour becomes one fast, visible case of the same copying rules that build traditions over centuries.
 
 ## Cards that depend on it
-Planned cards on conformist bias, prestige bias, gene-culture coevolution, cultural group selection and norm spread. Companion source: [[henrich-2016-secret-of-our-success]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claims [[conformist-and-prestige-biased-learning]].

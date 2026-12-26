@@ -13,11 +13,11 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: google-mobility-oxcgrt-panels
-status: verified
+independence_group:
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-14
@@ -40,6 +40,7 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 7 tokens remains, a confidence interval (number string)."
+redteam_fix_r1: {date: 2026-12-26, changed: "A one-member independence group that contradicted the label on the overlapping note is cleared, and the prose now states exactly which public data sources the two notes share and that they share no author; dependents line regenerated."}
 ---
 ## Thesis
 As COVID-19 vaccine coverage rose across countries, people went out more. That extra movement gave back part of what vaccination gained against case growth. The authors read this as risk compensation (the Peltzman effect): people take more risks when they feel protected.
@@ -64,7 +65,7 @@ From the abstract, checked against the PDF (p. 1, p. 6, p. 9):
 - No retraction: OpenAlex `is_retracted` is false and Crossref shows no update relation (checked 2026-12-14). Ten citing works are listed in OpenAlex. None found is a comment or rebuttal.
 - The authors list the limits themselves (p. 10). Google mobility data cover only people who turned on location history, so children and older adults are under-represented. There are no individual data, so vaccinated and unvaccinated people cannot be told apart. The extra mobility may be a spillover onto the unvaccinated rather than compensation by the vaccinated. Confounding remains despite the controls and an instrument. Country reporting was not harmonized. The authors state the design cannot support causal claims (p. 11).
 - A key confound: governments eased restrictions as coverage rose. The model controls for the stringency index, but timing of reopening, seasonality and fatigue all move with coverage.
-- The data sources overlap with other country-panel studies of the same period, hence the independence group `google-mobility-oxcgrt-panels`. [[petherick-2021-pandemic-fatigue-adherence]] covers an earlier stretch of the pandemic and partly uses the same tracker.
+- Data overlap. [[petherick-2021-pandemic-fatigue-adherence]] uses two of the same public sources, Google mobility reports and the Oxford policy tracker, for the period up to December 2020; its main outcome is survey self-report in 14 countries. The two notes share no author. That note's `oxcgrt` group marks the team that built the tracker, which this team is not part of. This note carried a group label of its own that no other note used; it is cleared, because a one-member group counts nothing. As of 2026-12-26 no card or claim cites both notes. If one ever does, count the 2020 mobility evidence once.
 
 ## What it changes in the map
 - Cross-country evidence that protective behaviour fell as vaccine coverage rose in 2021. This fits risk compensation, but it is also consistent with reopening and fatigue.
@@ -72,4 +73,4 @@ From the abstract, checked against the PDF (p. 1, p. 6, p. 9):
 - It answers the open item in [[frontier-pandemic-collective-behaviour]] on whether adherence kept falling after vaccines arrived. It did, at the level of country mobility.
 
 ## Cards that depend on it
-No risk-compensation card exists yet. Related: [[feedback-loops]] and [[affect-heuristic]] (felt safety). Frontier: [[frontier-pandemic-collective-behaviour]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-pandemic-collective-behaviour]], [[review]].

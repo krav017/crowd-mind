@@ -14,15 +14,16 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: social-identity-crowd-network
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Open Library (work OL4088952W, first published 1987, Blackwell); book not read and no numbers claimed"
+redteam_fix_r1: {date: 2026-12-26, changed: "The two meta-analyses are no longer called independent support; the sentence now states their authorship ties to the theory, from this note's author field and the two held notes; dependents line regenerated."}
 ---
 ## Thesis
 A group exists psychologically when people define themselves as members of the same category. The self can be categorized at different levels, from unique person to group member. When a group level is salient, people see themselves as interchangeable with fellow members and take the group's norms as their own. This is self-categorization theory.
@@ -35,10 +36,10 @@ Theory book with chapters reviewing the authors' experiments on group formation,
 - No numbers verified.
 
 ## Replication and critique
-No retraction notice applies to a 1987 monograph, and none was found. Direct experimental tests came from the same group in [[abrams-1990-self-categorization-influence]]. Independent quantitative support for one derived prediction, that members who fit the group prototype gain influence, comes from [[barreto-2017-prototypical-leaders]] and [[steffens-2021-leader-prototypicality]]. [[hornsey-2008-historical-review]] sets out limits of the approach. Depersonalization is hard to measure directly, which leaves the core mechanism inferred from outcomes.
+No retraction notice applies to a 1987 monograph, and none was found. Direct experimental tests came from the same group in [[abrams-1990-self-categorization-influence]]. Meta-analytic support for one derived prediction, that members who fit the group prototype gain influence, comes from [[barreto-2017-prototypical-leaders]] and [[steffens-2021-leader-prototypicality]]. Neither is independent of the theory's authors. Hogg co-wrote this book and the first meta-analysis, whose note says it does not supply independent confirmation. The second is by later developers of the theory, and its note calls independence its main problem: the authors pool a literature they largely produced. [[hornsey-2008-historical-review]] sets out limits of the approach. Depersonalization is hard to measure directly, which leaves the core mechanism inferred from outcomes.
 
 ## What it changes in the map
 It supplies the cognitive engine that the crowd models need. [[reicher-1984-st-pauls]] and [[reicher-1995-side-model]] both rest on it.
 
 ## Cards that depend on it
-Self-categorization theory. Social identity model of crowd behaviour. SIDE model. Identity leadership.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[self-categorization-theory]].

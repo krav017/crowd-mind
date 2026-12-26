@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -36,6 +36,7 @@ librarian_fix_p8:
   - 'No page: repository check only (grep for the slug in map, ledger and frontier on 2026-12-20).'
   changed:
   - 'Cards that depend on it: the line that no card cites the note is replaced by the files that cite it now.'
+redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the feed-reranking note: the duration of that experiment is now given as in its preprint (10-day experiment, 7 days of reranking after 3 baseline days); nothing else changed."}
 ---
 ## Thesis
 Turning on X's ranked feed moved users' views on current political issues to the right within seven weeks. Turning it off did not move them back. Neither switch changed affective polarization or party identity. The authors trace the one-way effect to the accounts people began to follow while on the ranked feed.
@@ -66,7 +67,7 @@ From the abstract and the full text (results section):
 ## Replication and critique
 - No retraction, correction or matters-arising reply found (OpenAlex citing works and a Crossref search, 2026-12-13). Too recent for a replication.
 - Consistent with [[guess-2023-feed-algorithms]] on affective polarization: on Facebook and Instagram, a time-ordered feed for three months also left polarization unchanged. It differs on issue attitudes, which moved here but not there. The authors argue the asymmetry matters: Meta's test only switched the algorithm off.
-- Differs from [[piccardi-2025-feed-reranking]], which moved out-party feeling by about 2 points in 10 days by reranking hostile posts. The two designs answer different questions: the presence of a platform's own ranker versus a targeted change in hostile content.
+- Differs from [[piccardi-2025-feed-reranking]], which moved out-party feeling by about 2 points in a 10-day experiment, with 7 days of reranking hostile posts after 3 baseline days. The two designs answer different questions: the presence of a platform's own ranker versus a targeted change in hostile content.
 - Limits stated by the authors: one platform, one period, an owner whose preferences shape the ranker; the platform can change its algorithm mid-study without notice; compliance is self-reported for most participants; active users only, so effects may be smaller among light users. Recruited from an online panel; how far the sample matches X users is not established in the text read.
 
 ## What it changes in the map

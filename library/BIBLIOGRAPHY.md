@@ -2,7 +2,7 @@
 
 # Bibliography
 
-1187 sources, 1187 verified.
+1186 sources, 1186 verified.
 
 ## core-50 (60)
 
@@ -69,7 +69,7 @@
 | [[van-bavel-2020-covid-response]] | Van Bavel, Jay J. et al. | 2020 | Using social and behavioural science to support COVID-19 pandemic response | Nature Human Behaviour, 4(5), 460-471 | 10.1038/s41562-020-0884-z | yes | G |
 | [[vosoughi-2018-true-false-news]] | Vosoughi, Soroush et al. | 2018 | The spread of true and false news online | Science | 10.1126/science.aap9559 | yes | G |
 
-## bench (674)
+## bench (673)
 
 | id | authors | year | title | venue | DOI or URL | verified | tier |
 |---|---|---|---|---|---|---|---|
@@ -262,7 +262,6 @@
 | [[drury-2013-disaster-myths]] | Drury, John et al. | 2013 | Psychological disaster myths in the perception and management of mass emergencies | Journal of Applied Social Psychology, 43(11), 2259-2270 | 10.1111/jasp.12176 | yes | bench |
 | [[drury-2015-averting-disaster-music-event]] | Drury, John et al. | 2015 | Managing to avert disaster: Explaining collective resilience at an outdoor music event | European Journal of Social Psychology, 45(4), 533-547 | 10.1002/ejsp.2108 | yes | bench |
 | [[drury-2015-chile-earthquake]] | Drury, John et al. | 2015 | Emergent social identity and observing social support predict social support provided by survivors in a disaster: Solidarity in the 2010 Chile earthquake | European Journal of Social Psychology, 46(2), 209-223 | 10.1002/ejsp.2146 | yes | bench |
-| [[drury-2016-chile-earthquake]] | Drury, John et al. | 2016 | Emergent social identity and observing social support predict social support provided by survivors in a disaster: Solidarity in the 2010 Chile earthquake | European Journal of Social Psychology, 46(2), 209-223 | 10.1002/ejsp.2146 | yes | bench |
 | [[du-2018-cip-deviations]] | Du, Wenxin et al. | 2018 | Deviations from Covered Interest Rate Parity | The Journal of Finance, 73(3), 915-957 | 10.1111/jofi.12620 | yes | bench |
 | [[dubois-2018-echo-chamber-overstated]] | Dubois, Elizabeth and Blank, Grant | 2018 | The echo chamber is overstated: the moderating effect of political interest and diverse media | Information, Communication & Society, 21(5), 729-745 | 10.1080/1369118x.2018.1428656 | yes | bench |
 | [[durkheim-1912-elementary-forms]] | Durkheim, Émile | 1912 | Les formes élémentaires de la vie religieuse (The Elementary Forms of the Religious Life) | F. Alcan, Paris; English translation by J. W. Swain, Allen & Unwin, 1915 | https://openlibrary.org/works/OL606921W | yes | bench |
@@ -407,13 +406,13 @@
 | [[hrw-2012-world-report-egypt]] | Human Rights Watch | 2012 | World Report 2012: Egypt. Events of 2011 | Human Rights Watch, World Report 2012, country chapter | https://www.hrw.org/world-report/2012/country-chapters/egypt | yes | bench |
 | [[hung-2001-cascades-replication]] | Hung, Angela A. and Plott, Charles R. | 2001 | Information Cascades: Replication and an Extension to Majority Rule and Conformity-Rewarding Institutions | American Economic Review, 91(5), 1508-1520 | 10.1257/aer.91.5.1508 | yes | bench |
 | [[hvidkjaer-2008-small-trades]] | Hvidkjaer, Soeren | 2008 | Small Trades and the Cross-Section of Stock Returns | Review of Financial Studies, 21(3), 1123-1151 | 10.1093/rfs/hhn049 | yes | bench |
-| [[isenberg-1986-group-polarization-meta]] | Isenberg, Daniel J. | 1986 | Group polarization: A critical review and meta-analysis | Journal of Personality and Social Psychology | 10.1037/0022-3514.50.6.1141 | yes | bench |
+| [[isenberg-1986-group-polarization-meta]] | Isenberg, Daniel J. | 1986 | Group polarization: A critical review and meta-analysis | Journal of Personality and Social Psychology, 50(6), 1141-1151 | 10.1037/0022-3514.50.6.1141 | yes | bench |
 | [[iyengar-2012-affect-not-ideology]] | Iyengar, Shanto et al. | 2012 | Affect, Not Ideology: A Social Identity Perspective on Polarization | Public Opinion Quarterly, 76(3), 405-431 | 10.1093/poq/nfs038 | yes | bench |
 | [[jachimowicz-2019-default-effects-meta-analysis]] | Jachimowicz, Jon M. et al. | 2019 | When and why defaults influence decisions: a meta-analysis of default effects | Behavioural Public Policy, 3(2), 159-186 | 10.1017/bpp.2018.43 | yes | bench |
 | [[janis-1982-groupthink]] | Janis, Irving L. | 1982 | Groupthink: Psychological Studies of Policy Decisions and Fiascoes | Houghton Mifflin (2nd edition) | https://openlibrary.org/books/OL3513757M | yes | bench |
 | [[jayles-2017-social-information]] | Jayles, Bertrand et al. | 2017 | How social information can improve estimation accuracy in human groups | Proceedings of the National Academy of Sciences, 114(47), 12620-12625 | 10.1073/pnas.1703695114 | yes | bench |
 | [[jegadeesh-2010-do-analysts-herd]] | Jegadeesh, Narasimhan and Kim, Woojin | 2010 | Do Analysts Herd? An Analysis of Recommendations and Market Reactions | Review of Financial Studies, 23(2), 901-937 | 10.1093/rfs/hhp093 | yes | bench |
-| [[jiang-2016-lying-or-believing]] | Jiang, Junyan and Yang, Dali L. | 2016 | Lying or Believing? Measuring Preference Falsification From a Political Purge in China | Comparative Political Studies | 10.1177/0010414015626450 | yes | bench |
+| [[jiang-2016-lying-or-believing]] | Jiang, Junyan and Yang, Dali L. | 2016 | Lying or Believing? Measuring Preference Falsification From a Political Purge in China | Comparative Political Studies, 49(5), 600-634 | 10.1177/0010414015626450 | yes | bench |
 | [[jimenez-2019-prestige-bias-review]] | Jiménez, Ángel V. and Mesoudi, Alex | 2019 | Prestige-biased social learning: current evidence and outstanding questions | Palgrave Communications (now Humanities and Social Sciences Communications), 5(1), 20 | 10.1057/s41599-019-0228-7 | yes | bench |
 | [[johnen-2018-digital-outcry]] | Johnen, Marius et al. | 2018 | The digital outcry: What incites participation behavior in an online firestorm? | New Media & Society, 20(9), 3140-3160 | 10.1177/1461444817741883 | yes | bench |
 | [[johnson-1994-continued-influence]] | Johnson, Hollyn M. and Seifert, Colleen M. | 1994 | Sources of the continued influence effect: When misinformation in memory affects later inferences | Journal of Experimental Psychology: Learning, Memory, and Cognition, 20(6), 1420-1436 | 10.1037/0278-7393.20.6.1420 | yes | bench |
@@ -450,7 +449,7 @@
 | [[kuligowski-2011-wtc-pre-evacuation]] | Kuligowski, Erica D. | 2011 | Terror Defeated: Occupant Sensemaking, Decision-Making and Protective Action in the 2001 World Trade Center Disaster | Doctoral dissertation, Department of Sociology, University of Colorado Boulder (CU Scholar) | https://scholar.colorado.edu/socy_gradetds/4 | yes | bench |
 | [[kumar-2006-retail-sentiment-comovement]] | Kumar, Alok and Lee, Charles M. C. | 2006 | Retail Investor Sentiment and Return Comovements | The Journal of Finance, 61(5), 2451-2486 | 10.1111/j.1540-6261.2006.01063.x | yes | bench |
 | [[kumkale-2004-sleeper-effect-meta]] | Kumkale, G. Tarcan and Albarracín, Dolores | 2004 | The Sleeper Effect in Persuasion: A Meta-Analytic Review | Psychological Bulletin, 130(1), 143-172 | 10.1037/0033-2909.130.1.143 | yes | bench |
-| [[kuran-1991-now-out-of-never]] | Kuran, Timur | 1991 | Now out of Never: The Element of Surprise in the East European Revolution of 1989 | World Politics | 10.2307/2010422 | yes | bench |
+| [[kuran-1991-now-out-of-never]] | Kuran, Timur | 1991 | Now out of Never: The Element of Surprise in the East European Revolution of 1989 | World Politics, 44(1), 7-48 | 10.2307/2010422 | yes | bench |
 | [[kubler-2004-limited-depth-reasoning]] | Kübler, Dorothea and Weizsäcker, Georg | 2004 | Limited Depth of Reasoning and Failure of Cascade Formation in the Laboratory | Review of Economic Studies, 71(2), 425-441 | 10.1111/0034-6527.00290 | yes | bench |
 | [[laidlaw-2017-online-shaming-privacy]] | Laidlaw, Emily B. | 2017 | Online Shaming and the Right to Privacy | Laws, 6(1), 3 | 10.3390/laws6010003 | yes | bench |
 | [[lakonishok-1992-institutional-trading]] | Lakonishok, Josef et al. | 1992 | The impact of institutional trading on stock prices | Journal of Financial Economics, 32(1), 23-43 | 10.1016/0304-405x(92)90023-q | yes | bench |
@@ -852,7 +851,7 @@
 | [[capuano-2024-conformity-systematic-review]] | Capuano, Carla and Chekroun, Peggy | 2024 | A Systematic Review of Research on Conformity | International Review of Social Psychology, 37(1), article 13 | 10.5334/irsp.874 | yes | frontier |
 | [[carrillo-2026-talk2ai-dataset]] | Carrillo, Alexis et al. | 2026 | Talk2AI: A Longitudinal Dataset of Human–AI Persuasive Conversations | arXiv preprint 2604.04354 (cs.HC) | https://arxiv.org/abs/2604.04354 | yes | frontier |
 | [[carrillo-2026-talk2ai-llm-persuasion]] | Carrillo, Alexis et al. | 2026 | LLMs can persuade only psychologically susceptible humans on societal issues, via trust in AI and emotional appeals, amid logical fallacies | arXiv preprint 2604.16935 (cs.AI) | https://arxiv.org/abs/2604.16935 | yes | frontier |
-| [[castro-2022-deterrence-or-defiance]] | Castro, Francisca | 2022 | Deterrence or Defiance? How Severity and Selectivity Shape Protest Responses to Repression | OSF Preprints (version 1 posted 25 January 2022; version 2, the DOI cited here, posted 22 July 2025) | 10.31219/osf.io/2nfhz_v2 | yes | frontier |
+| [[castro-2022-deterrence-or-defiance]] | Castro, Francisca | 2025 | Deterrence or Defiance? How Severity and Selectivity Shape Protest Responses to Repression | Mobilization: An International Quarterly, 30(4), 387-408 (December 2025). First posted on OSF Preprints (version 1, 25 January 2022; version 2, 22 July 2025, doi 10.31219/osf.io/2nfhz_v2), the text read for this note | 10.17813/1086-671x-30-4-387 | yes | frontier |
 | [[chapkovski-2025-gamified-risk-taking]] | Chapkovski, Philipp et al. | 2025 | Gamified risk-taking | Journal of Behavioral and Experimental Finance, 46, 101049 | 10.1016/j.jbef.2025.101049 | yes | frontier |
 | [[chellappoo-2020-rethinking-prestige]] | Chellappoo, Azita | 2020 | Rethinking prestige bias | Synthese, 198(9), 8191-8212 | 10.1007/s11229-020-02565-8 | yes | frontier |
 | [[chen-2023-youtube-subscriptions]] | Chen, Annie Y. et al. | 2023 | Subscriptions and external links help drive resentful users to alternative and extremist YouTube channels | Science Advances | 10.1126/sciadv.add8080 | yes | frontier |
@@ -886,7 +885,7 @@
 | [[costello-2026-unfolding-conspiracies]] | Costello, Thomas H. et al. | 2026 | Reducing belief in conspiracy theories as they unfold using large language models | Proceedings of the National Academy of Sciences, 123(48), e2628011123 | 10.1073/pnas.2628011123 | yes | frontier |
 | [[da-silva-2023-significance-quest-meta]] | Da Silva, Caroline et al. | 2023 | Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism | Trauma, Violence, & Abuse, 25(2), 1184-1200 (online 2023, issue dated April 2024) | 10.1177/15248380231176056 | yes | frontier |
 | [[da-2020-harnessing-wisdom-crowds]] | Da, Zhi and Huang, Xing | 2020 | Harnessing the Wisdom of Crowds | Management Science, 66(5), 1847-1867 | 10.1287/mnsc.2019.3294 | yes | frontier |
-| [[dahlke-2026-ai-untrustworthy-websites-2024]] | Dahlke, Ross et al. | 2026 | Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election | PsyArXiv preprint (Center for Open Science), version 1, posted 2026-02-11 | 10.31234/osf.io/qtdmg_v1 | yes | frontier |
+| [[dahlke-2026-ai-untrustworthy-websites-2024]] | Dahlke, Ross et al. | 2026 | Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election | Nature Communications (article in press, published online 2026-12-19; no volume or article number on the Crossref record on 2026-12-26). Preprint: PsyArXiv, version 1, posted 2026-02-11, doi 10.31234/osf.io/qtdmg_v1, under the title Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election; that preprint is the text read for this note | 10.1038/s41467-026-80223-2 | yes | frontier |
 | [[dang-2021-ego-depletion-multilab]] | Dang, Junhua et al. | 2021 | A Multilab Replication of the Ego Depletion Effect | Social Psychological and Personality Science, 12(1), 14-24 | 10.1177/1948550619887702 | yes | frontier |
 | [[de-freitas-2025-ai-companions-loneliness]] | De Freitas, Julian et al. | 2025 | AI Companions Reduce Loneliness | Journal of Consumer Research, 52(6), 1126-1148 | 10.1093/jcr/ucaf040 | yes | frontier |
 | [[deverna-2024-superspreaders-low-credibility]] | DeVerna, Matthew et al. | 2024 | Identifying and characterizing superspreaders of low-credibility content on Twitter | PLoS ONE, 19(5), e0302201 | 10.1371/journal.pone.0302201 | yes | frontier |
@@ -915,7 +914,7 @@
 | [[epstein-2021-local-trends]] | Epstein, Ziv et al. | 2021 | Social Influence Leads to the Formation of Diverse Local Trends | Proceedings of the ACM on Human-Computer Interaction, 5(CSCW2), 1-18 | 10.1145/3479553 | yes | frontier |
 | [[ernst-2022-loneliness-meta-analysis]] | Ernst, Mareike et al. | 2022 | Loneliness before and during the COVID-19 pandemic: A systematic review with meta-analysis | American Psychologist | 10.1037/amp0001005 | yes | frontier |
 | [[everall-2025-pareto-tipping]] | Everall, Jordan P. et al. | 2025 | The Pareto effect in tipping social networks: from minority to majority | Earth System Dynamics, 16(1), 189-214 | 10.5194/esd-16-189-2025 | yes | frontier |
-| [[fang-2025-chatbot-psychosocial-rct]] | Fang, Cathy Mengying et al. | 2025 | How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study | arXiv preprint 2503.17473 | https://arxiv.org/abs/2503.17473 | yes | frontier |
+| [[fang-2025-chatbot-psychosocial-rct]] | Fang, Cathy Mengying et al. | 2025 | How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use | arXiv preprint 2503.17473 (version 3, 23 December 2026; versions 1 and 2 carried the subtitle A Longitudinal Randomized Controlled Study). Accepted at Nature Communications Psychology per the arXiv comment field; not yet published on 2026-12-26 | https://arxiv.org/abs/2503.17473 | yes | frontier |
 | [[fatfouta-2021-collective-narcissism-replication]] | Fatfouta, Ramzi et al. | 2021 | Collective narcissism and explicit and implicit collective self-esteem revisited: A preregistered replication and extension | Journal of Research in Personality, 95, 104144 | 10.1016/j.jrp.2021.104144 | yes | frontier |
 | [[fazio-2023-ice-bucket-prosocial]] | Fazio, Andrea et al. | 2023 | Social media charity campaigns and pro-social behaviour. Evidence from the Ice Bucket Challenge | Journal of Economic Psychology, 96, 102624 | 10.1016/j.joep.2023.102624 | yes | frontier |
 | [[feliciani-2023-crowd-accident-trends]] | Feliciani, Claudio et al. | 2023 | Trends in Crowd Accidents Based on an Analysis of Press Reports | Safety Science, 164, 106174 | 10.1016/j.ssci.2023.106174 | yes | frontier |

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -73,6 +73,7 @@ second_key_r7:
   - 'Marked as not a library note and not support: right. Wording: one 6-word run with the abstract, the design name (comparative interrupted time-series design); a technical term.'
   verdict: pass
   corrected: none
+redteam_fix_r1: {date: 2026-12-26, changed: "A held study of cross-platform displacement after a platform shutdown is linked in Replication and critique, with the statement that it is a different event and outcome and not a replication; stale dependents line replaced by the citing files."}
 ---
 ## Thesis
 When Facebook removed groups that pushed anti-vaccine content, the Twitter users linked to those groups posted more anti-vaccine language on Twitter afterwards. Moderation on one platform can push the same talk onto another.
@@ -91,10 +92,12 @@ All from the abstract (OpenAlex record above).
 ## Replication and critique
 OpenAlex is_retracted false. No direct replication or critique was found (OpenAlex search of works citing it, queries "deplatforming" and "spillover", 2026-12-13). Related work found in that search: a 2023 PNAS study of deplatforming hate groups on Facebook, now opened in full and noted as [[thomas-2023-disrupting-hate-deplatforming]]; and a 2025 SSRN paper on multihoming users and moderation (doi 10.2139/ssrn.5093800), not opened and not cited as support. Thomas and Wahedi measure the same platform that did the removing and find that the audience saw and posted less hate, with a short backlash among the closest users that faded within the 73-day window. They do not observe other platforms, which is exactly where this paper finds the rise. The two results can be read together: removal may clean up the platform that acts while part of the talk moves elsewhere. That reading is not tested by either study. A further outside find, recorded by the skeptic on 2026-12-20 (not a library note, not cited as support), cuts against the first half of that reading for vaccine content: Broniatowski, Simons, Gu, Jamison and Abroms, "The efficacy of Facebook's vaccine misinformation policies and architecture during the COVID-19 pandemic", Science Advances 9(37), eadh2132, 2023, doi 10.1126/sciadv.adh2132 (record and abstract read on OpenAlex). In a comparative interrupted time-series design, they report that Facebook removed some anti-vaccine content but that this did not lower overall engagement with anti-vaccine content on Facebook itself. Thomas and Wahedi study the removal of core members of hate organizations; this paper studies the removal of anti-vaccine groups. The outcomes and the users differ, and neither study measures both platforms for the same people.
 
+One more held study measures displacement directly. [[horta-ribeiro-2023-parler-deplatforming]] follows panel users across sites after Parler lost its hosting in January 2021 and finds that prior Parler users moved to other fringe sites, with no significant net change in their fringe activity. It is a different event, a whole platform going offline, and a different outcome, daily visits. It is not a replication of this paper.
+
 Limits visible from the abstract. Group removal was not random; Facebook chose what to remove, so removed and kept groups may differ in ways the design does not absorb. The outcome is keyword counts, not exposure or belief. The window is one month. The treated users are those who already linked the groups on Twitter, a cross-platform minority. Contrast [[mccabe-2024-deplatforming-january-6]], where removals on Twitter cut the spread of misinformation on Twitter itself; the two do not conflict, since one measures the same platform and the other a second one.
 
 ## What it changes in the map
 It is a direct, if small, sign of supply substitution across platforms after moderation: the content does not vanish, part of it relocates. It is relevant to [[hypothesis-superspreader-supply-substitution]], which asks whether hiding top sources is offset by other supply. It measures production by linked users, not consumption by an audience.
 
 ## Cards that depend on it
-None yet. Candidate: [[misinformation-spread]] (moderation side effects).
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-misinformation-and-correction]], [[frontier-movements-and-mobilization]], [[hypothesis-superspreader-supply-substitution]], [[review]].

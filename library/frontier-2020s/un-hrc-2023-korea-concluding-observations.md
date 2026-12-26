@@ -14,19 +14,20 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "PDF re-fetched from the UN Digital Library and read. Paragraphs 27 and 28: date, 159 deaths, hundreds injured, the four recommendations. Meeting dates and the 24 November 2023 issue date are on page 1."
     - "Wording compared with the PDF: own words, no quote."
+redteam_fix_r1: {date: 2026-12-26, changed: "Thesis and map section now carry the Committee's own hedges (concern, an alleged failure, an investigation that seems not to have been run) from paragraph 27 of the PDF, re-opened today; the contrast with crowd behaviour is marked as the note's reading; dependents line regenerated."}
 ---
 ## Thesis
-A United Nations treaty body found that South Korea had not shown adequate prevention of, or response to, the Itaewon crush, and had not run a full independent investigation by late 2023.
+A United Nations treaty body voiced concern that South Korea allegedly lacked adequate measures for preventing the Itaewon crush and for responding to it, and said that, as far as it could tell in late 2023, no full independent investigation had been run (paragraph 27; PDF re-opened 2026-12-26). These are a committee's concerns, worded as an alleged failure and as an investigation that does not seem to have happened; they are not findings of fact.
 
 ## Method
 Periodic review of a state under the civil and political rights covenant. The Committee examined the state report, held a dialogue with the delegation on 19 and 20 October 2023, and adopted its observations on 30 October. The English PDF, dated 24 November 2023, was opened. The Itaewon section is paragraphs 27 and 28, under the right to life.
@@ -43,7 +44,7 @@ Periodic review of a state under the civil and political rights covenant. The Co
 The Committee did not investigate the scene. It relies on state and civil-society submissions and words the prevention failure as alleged. It gives no timeline or crowd measurements. Its toll of 159 matches [[su-2024-itaewon-preventable]]. [[choi-2025-itaewon-bystander-cpr]] gives the emergency response data it lacks, and [[liang-2024-seoul-crowd-crush]] the crowd dynamics. Korean police and parliamentary reports from January 2023 were located only through news coverage and are not in the library.
 
 ## What it changes in the map
-An official external body places the cause in state duty, not crowd behaviour. It also dates the gap: one year on, no independent inquiry existed.
+An official external body frames the disaster as a question of state duty. The Committee says nothing about crowd behaviour; reading that silence as placing the cause in state duty and not in the crowd is this note's reading. It also dates the gap: one year on, no full independent inquiry appeared to exist.
 
 ## Cards that depend on it
-Crowd crushes from density. Blaming the crowd. Institutional failure in crowd safety.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cases [[itaewon-crush-2022]]; frontier files [[frontier-crowd-safety-and-dynamics]].

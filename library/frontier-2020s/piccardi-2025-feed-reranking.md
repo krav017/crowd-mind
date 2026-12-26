@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   date: 2026-12-13
   fixes:
@@ -32,23 +32,28 @@ librarian_fix_p8:
   changed:
   - 'Studies named by DOI or record address are now links to their notes: gauthier-2026-x-feed-algorithm. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Links that replace a DOI or record address: doi_or_url of each linked note matches the DOI removed; the sentences about those studies are otherwise unchanged. Checked: 10.1038/s41586-026-10098-2; 10 days, 1,256 and 7 weeks unchanged.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Baseline and reranking days, arm sizes and the two estimates with intervals added from the preprint full text opened today; the held follow-up by an overlapping team and a different team's unfollowing experiment carried into Replication and critique from their notes; persistence line now says the study did not test it; dependents line regenerated."}
 ---
 ## Thesis
 What a feed ranks high changes how people feel about the other party. Pushing hostile political posts down cools feelings toward opponents. Pushing them up heats those feelings. The effect can be tested without the platform's help.
 
 ## Method
-A preregistered field experiment on X lasting 10 days during the 2024 US presidential campaign, with 1,256 participants. A tool built without platform cooperation reranked each participant's real feed in real time. A large language model scored each post for partisan animosity and antidemocratic attitudes; the tool then moved such posts down or up. The record was opened at Crossref. The abstract was read at arXiv (https://export.arxiv.org/api/query?id_list=2411.14652, version 2), which lists the Science reference, and at OpenAlex. The Science version is the version of record; the preprint is free to read.
+A preregistered field experiment on X lasting 10 days during the 2024 US presidential campaign, with 1,256 participants. The 10 days were 3 baseline days with no change to the feed, then 7 days of reranking. There were two separate experiments, each with its own control group: reduced exposure (727 people) and increased exposure (529). Participants were recruited between 7 July and 14 August 2024 and had to have at least 5% political content in their feed (preprint version 2, full text opened 2026-12-26 at https://arxiv.org/pdf/2411.14652v2). A tool built without platform cooperation reranked each participant's real feed in real time. A large language model scored each post for partisan animosity and antidemocratic attitudes; the tool then moved such posts down or up. The record was opened at Crossref. The abstract was read at arXiv (https://export.arxiv.org/api/query?id_list=2411.14652, version 2), which lists the Science reference, and at OpenAlex. The Science version is the version of record; the preprint is free to read.
 
 ## Key findings
-- Less exposure and more exposure each moved out-party feeling by roughly 2 points on a 100-point thermometer, in opposite directions. The preprint abstract says two points; the Science abstract says more than 2. No exact estimate or interval was read.
+- Less exposure and more exposure each moved out-party feeling by roughly 2 points on a 100-point thermometer, in opposite directions. The preprint abstract says two points; the Science abstract says more than 2. The preprint text gives the estimates from the survey taken at the end: reduced exposure warmed out-party feeling by 2.11 degrees (95% CI 0.15 to 4.06, P = 0.035); increased exposure cooled it by 2.48 degrees (95% CI -4.79 to -0.17, P = 0.036). Both intervals come close to zero. These are the preprint's figures; the Science text was not opened, so its final figures are not confirmed here.
 - No detectable difference between Democrats and Republicans.
 - The authors read this as causal evidence that exposure to this content changes affective polarization.
 
 ## Replication and critique
-No retraction or correction is listed in the records opened. No independent replication was found. The effect is small and was measured over 10 days in volunteers; whether it lasts is not shown in the abstract. Other feed experiments point elsewhere. A 2026 Nature experiment on X, [[gauthier-2026-x-feed-algorithm]], switched users between algorithmic and chronological feeds for 7 weeks and found no significant change in affective polarization, though opinions shifted. That abstract also notes that earlier experiments on Meta platforms, in which the algorithm was switched off, found no political effects. The results fit together if what matters is the specific content reranked, not the presence of an algorithm.
+No retraction or correction is listed in the records opened. No independent replication was found (library grep for rerank and for this slug, 2026-12-26). The effect is small and was measured in volunteers over 10 days, 7 of them with reranking. The study did not test whether it lasts: the preprint says it covers short-term effects only and does not address persistence.
+
+The library holds one follow-up, from an overlapping team. [[stray-2026-prosocial-ranking-challenge]], a preregistered field experiment and a preprint (arXiv record checked 2026-12-26: version 2, no journal reference), ran five researcher-built rankers on Facebook, Reddit and X from September 2024 to February 2025 with 9,386 people. Pooled across its arms the affective polarization index fell by 0.03 s.d., which includes a 1.5-point drop in the gap between in-party and out-party thermometer ratings. Its authors set that beside the 2.1 points they cite for this study. It shares Bernstein and Saveski with this paper and builds on its browser-extension method, so it is not an independent replication; the two notes carry one independence group. Its endline fell inside the treatment period, so it does not measure persistence after reranking stops either, and its toxic-downranking arm also promoted bridging posts, so it does not isolate the demotion tested here. A different team's field experiment, [[rathje-2025-unfollowing-hyperpartisan-influencers]], paid X users to unfollow hyperpartisan accounts for a month and found warmer out-party feeling that was still there six months later. It points the same way with a different lever, unfollowing and not reranking.
+
+Other feed experiments point elsewhere. A 2026 Nature experiment on X, [[gauthier-2026-x-feed-algorithm]], switched users between algorithmic and chronological feeds for 7 weeks and found no significant change in affective polarization, though opinions shifted. That abstract also notes that earlier experiments on Meta platforms, in which the algorithm was switched off, found no political effects. The results fit together if what matters is the specific content reranked, not the presence of an algorithm.
 
 ## What it changes in the map
 It moves "feeds affect polarization" from assertion to a measured, small, content-specific effect. It also adds a research method: independent audits by client-side reranking.
 
 ## Cards that depend on it
-Algorithmic amplification of outrage. Affective polarization. Feed ranking as an intervention point. Platform-independent audits.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[engagement-ranking]], [[affective-polarization]]; ledger claims [[algorithms-drive-polarization]], [[identity-first-sorting-by-feeds]], [[time-ordered-feed-leaves-affective-polarization-unchanged]], [[us-elite-outparty-posts-draw-more-engagement]]; cases [[meta-election-studies-2020]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-hostility-edge-from-ranking]], [[hypothesis-network-level-feed-effects]], [[hypothesis-superspreader-supply-substitution]], [[review]]; other files `methods/computational-social-science.md`.

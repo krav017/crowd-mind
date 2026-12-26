@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-19
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,9 +35,10 @@ review_wording_r6:
   verdict: pass
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
+redteam_fix_r1: {date: 2026-12-26, changed: "A word that appears on no opened page is replaced by the abstract's own description of the setting, in the Thesis and in Replication and critique; dependents line regenerated."}
 ---
 ## Thesis
-During a Hungarian fuel shortage under capped prices, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.
+During a period of fixed fuel prices in Hungary, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.
 
 ## Method
 Time-series study at hourly resolution. Social-listening counts of fuel-related online media impressions, split by platform type, are joined with transaction data from a company. A vector autoregression with Granger causality tests and impulse responses estimates which series leads which. Published online 6 January 2025 (Crossref). The abstract was read in OpenAlex (https://api.openalex.org/works/doi:10.1080/10696679.2025.2449923); Crossref carries none. Full text not read; the study period and sample counts are not given here.
@@ -49,10 +50,10 @@ All from the abstract.
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Granger causality shows that one series leads another, not that it causes it; a common shock could drive both. One country, one shortage, one company's transactions. The fixed price removes price as a signal, which makes the setting clean but unusual. Fits the announcement-driven bursts in [[keane-2021-consumer-panic-covid]].
+No retraction or correction in Crossref or OpenAlex (checked 2026-12-13). Granger causality shows that one series leads another, not that it causes it; a common shock could drive both. One country, one episode, one company's transactions. The fixed price removes price as a signal, which makes the setting clean but unusual. Fits the announcement-driven bursts in [[keane-2021-consumer-panic-covid]].
 
 ## What it changes in the map
 It gives a channel ranking for one panic: peer platforms first, news second. It also supports early warning from keyword volume.
 
 ## Cards that depend on it
-Panic buying. Social media contagion. Early-warning indicators.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-pandemic-collective-behaviour]], [[hypothesis-stockpiling-follows-announcements]], [[review]].

@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+shares_authors_with: [altay-2023-misinformation-on-misinformation]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -34,6 +35,7 @@ review_wording_r6:
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Two stored old wordings were replaced by pointers.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "The meta-analysis is no longer presented as a test from outside the founding group: the prose states the authors' ties, from the OpenAlex and Crossref records opened today, and a shared-author link to the second author's other held note is added; dependents line regenerated."}
 ---
 ## Thesis
 Ordinary readers can separate true news from false news that has been fact-checked. When they err, they err toward doubt, not toward belief.
@@ -49,10 +51,10 @@ A systematic literature review with a preregistered meta-analysis. It pooled 303
 - The authors conclude that the larger room for gain lies in raising acceptance of true news.
 
 ## Replication and critique
-OpenAlex and Crossref list no retraction or correction. Limits follow from the design. The false items were all fact-checked, so they may be easier to spot than fresh falsehoods. Ratings were made in survey experiments, not while scrolling a feed. Accuracy ratings are not sharing behaviour. The opposing body of evidence is the repetition effect in [[dechene-2010-truth-effect-meta]]. The second author also wrote [[altay-2023-misinformation-on-misinformation]], so treat those two as one research group.
+OpenAlex and Crossref list no retraction or correction. Limits follow from the design. The false items were all fact-checked, so they may be easier to spot than fresh falsehoods. Ratings were made in survey experiments, not while scrolling a feed. Accuracy ratings are not sharing behaviour. The opposing body of evidence is the repetition effect in [[dechene-2010-truth-effect-meta]]. The second author also wrote [[altay-2023-misinformation-on-misinformation]], so treat those two as one research group; the frontmatter now links them with `shares_authors_with`. The authors are also close to the group behind the vigilance thesis, though neither wrote the 2010 paper. The first author's affiliation is the Institut Jean Nicod in Paris, the affiliation of Sperber and Origgi on the 2010 paper (OpenAlex records of both papers, opened 2026-12-26). References 13 and 14 are papers Altay wrote with Mercier (Crossref reference list, opened 2026-12-26). The red-team audit of 2026-12-26 also read acknowledgements thanking Mercier in the full text (PMC12018262); Europe PMC answered with a server error on three tries today, so that line was not re-opened here.
 
 ## What it changes in the map
-It gives the vigilance thesis of [[sperber-2010-epistemic-vigilance]] a large quantitative test by authors outside the founding team. It also supports crowd-based fact-checking, as in [[drolsbach-2023-community-fact-checked]].
+It gives the vigilance thesis of [[sperber-2010-epistemic-vigilance]] a large quantitative test by authors who did not write the 2010 paper but are close to its group (see Replication and critique). It is not an arm's-length test. It also supports crowd-based fact-checking, as in [[drolsbach-2023-community-fact-checked]].
 
 ## Cards that depend on it
-Epistemic vigilance. Wisdom of crowds and its conditions (crowd fact-checking).
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[bernays-engineering-consent]], [[ellul-total-propaganda]], [[epistemic-vigilance]], [[misinformation-spread]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[frontier-misinformation-and-correction]], [[hypothesis-fresh-falsehood-discernment-gap]], [[review]].

@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +31,7 @@ librarian_fix_p8:
   - 'https://www.nature.com/articles/d41586-024-00902-2 (200, 255,202 bytes): Odgers, review text read.'
   changed:
   - 'Replication and critique: the Odgers review is now linked to its note and summarized from the review text; the stale sentence that only its title could be used is cut.'
+redteam_fix_r1: {date: 2026-12-26, changed: "The author's held reply to the Odgers review and the two held pooled analyses of reduction experiments are carried into Replication and critique from their notes, with the reply marked as coming from an interested party; dependents line regenerated."}
 ---
 ## Thesis
 Adolescent mental health worsened sharply from the early 2010s. Haidt attributes this to two linked shifts: less free, unsupervised play, and a childhood moved onto smartphones and social media. He calls the result a rewiring of childhood and says girls were hit harder. This is the author's argument, not an established finding.
@@ -46,10 +47,10 @@ As described in the summary opened at https://en.wikipedia.org/wiki/The_Anxious_
 - The fix needs collective action, because one family acting alone leaves its child excluded. Proposals include phone-free schools, later access to smartphones and social media, and more independent play.
 
 ## Replication and critique
-The causal claim is disputed. [[odgers-2024-great-rewiring]], a review in Nature by a researcher in the field, argues that trends rising together do not show cause, that the search for large effects has turned up null, small or inconsistent associations in mostly correlational data, and that other causes of poor youth mental health are on record. Tobias Dienlin's review in Journalism and Mass Communication Quarterly (10.1177/10776990241268990, abstract opened via OpenAlex) says the book leans on anecdote and selected studies and passes over research showing smaller effects. The expert Delphi panel in [[capraro-2025-consensus-statement]], which Haidt co-authored, found agreement on a mental health decline and on sleep harm, and judged most other claims short of sufficient evidence. Grade the strong causal claim as contested.
+The causal claim is disputed. [[odgers-2024-great-rewiring]], a review in Nature by a researcher in the field, argues that trends rising together do not show cause, that the search for large effects has turned up null, small or inconsistent associations in mostly correlational data, and that other causes of poor youth mental health are on record. The book's author answered that review. In [[haidt-2026-social-media-harm]], Haidt and Rausch say the three longitudinal studies the review cites do not support its reading, and that most recent high-quality longitudinal studies find use predicting later depression, mainly in girls. That reply comes from an interested party and was not checked against the three studies. On experiments, two pooled analyses of social media reduction are in the library and neither finds a reliable average gain: [[lemahieu-2025-social-media-abstinence]] found no significant effect of abstinence on affect or life satisfaction, and [[ferguson-2025-social-media-experiments]] reports a pooled effect that could not be told apart from zero; the Haidt and Rausch chapter disputes the second as a blend of unlike studies. A reanalysis of that second pool, [[thrul-2025-reanalysis-abstinence-length]], splits it by length and reports a small gain for breaks of 1 week or longer (d = 0.156) and a small worsening for shorter ones; the split was chosen after the results were known. Tobias Dienlin's review in Journalism and Mass Communication Quarterly (10.1177/10776990241268990, abstract opened via OpenAlex) says the book leans on anecdote and selected studies and passes over research showing smaller effects. The expert Delphi panel in [[capraro-2025-consensus-statement]], which Haidt co-authored, found agreement on a mental health decline and on sleep harm, and judged most other claims short of sufficient evidence. Grade the strong causal claim as contested.
 
 ## What it changes in the map
 The book matters twice. First as a claim about social media and youth distress, to be held loosely. Second as a crowd event in itself: a single narrative that moved parents, schools and legislators. Its collective-action argument is a clean coordination-problem example.
 
 ## Cards that depend on it
-Social media and adolescent mental health (contested); collective action traps and coordination pledges; moral panic versus real harm diagnostics; narrative-driven policy cascades.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claims [[lasting-isolation-residue]], [[social-media-harms-teen-mental-health]].

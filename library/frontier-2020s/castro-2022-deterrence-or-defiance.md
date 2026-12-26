@@ -3,21 +3,21 @@ id: castro-2022-deterrence-or-defiance
 type: source-note
 title: "Deterrence or Defiance? How Severity and Selectivity Shape Protest Responses to Repression"
 authors: ["Castro, Francisca"]
-year: 2022
-venue: "OSF Preprints (version 1 posted 25 January 2022; version 2, the DOI cited here, posted 22 July 2025)"
-doi_or_url: 10.31219/osf.io/2nfhz_v2
+year: 2025
+venue: "Mobilization: An International Quarterly, 30(4), 387-408 (December 2025). First posted on OSF Preprints (version 1, 25 January 2022; version 2, 22 July 2025, doi 10.31219/osf.io/2nfhz_v2), the text read for this note"
+doi_or_url: 10.17813/1086-671x-30-4-387
 verified: true
-verified_via: https://api.openalex.org/works/doi:10.31219/osf.io/2nfhz_v2
-verified_on: 2026-12-13
+verified_via: https://api.crossref.org/works/10.17813/1086-671x-30-4-387
+verified_on: 2026-12-26
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-14
@@ -25,11 +25,14 @@ review:
     - "Record re-opened at OpenAlex (one author, preprint, not retracted). Full text re-opened (OSF v2 PDF): Table 2 counts 258, 750, 103 and 1,191 (p. 19); 346 municipalities, 74 days, 25,604 observations (p. 19); beatings, rubber bullets (0.03 to 0.05; 0.04 to 0.07), arrests and crowd-control findings (pp. 22-25); ACLED media result 0.172 at 7 days, 18.8% per incident, n.s. at 1 and 3 days (pp. 26-27, Table 3); larger coefficients without lagged protest (p. 29); under-reporting of routine tactics (p. 31). All match."
     - "Fixed in place: ammunition-records locator p. 31 corrected to pp. 30-31 (the passage starts on p. 30)."
     - "Critique search: OpenAlex citing works searched for replication, critique, comment and reanalysis; none found. Preprint, single author; the note says so."
+redteam_fix_r1: {date: 2026-12-26, changed: "Journal publication recorded from the Crossref and OpenAlex records opened today (Mobilization 30(4), 387-408, December 2025); venue, DOI, year and verified_via now point to the article; body says the findings and page numbers come from the version 2 preprint and that the article text was not opened; dependents line regenerated."}
 ---
 ## Thesis
 In Chile's 2019 protest wave, nearly every kind of police repression was followed by more protest in the same municipality, not less. This held for severe, targeted tactics such as beatings, which theory expects to deter, and for mild tactics such as arrests and tear gas, whatever their targeting.
 
-Record: OpenAlex (verified_via) gives the title, one author (Humboldt-Universität zu Berlin), type preprint, not retracted. Crossref (https://api.crossref.org/works/10.31219/osf.io/2nfhz_v2) dates this version 22 July 2025 and links it to the base DOI 10.31219/osf.io/2nfhz, which Crossref dates 25 January 2022. The OSF API (https://api.osf.io/v2/preprints/2nfhz_v1/) confirms version 1 was published 25 January 2022. The year field and slug follow the first posting, as in the brief; the findings below come from version 2. Not peer reviewed. Full text read in the version 2 PDF from OSF (https://osf.io/download/h9vrz/). Page numbers below are the printed page numbers of that PDF.
+Publication status, checked 2026-12-26: published after peer review as Castro 2025, Mobilization: An International Quarterly 30(4), 387-408, December 2025, doi 10.17813/1086-671x-30-4-387 (Crossref, the verified_via record, and https://api.openalex.org/works/doi:10.17813/1086-671x-30-4-387, both opened 2026-12-26; type journal article, one author, not retracted, closed access). The journal abstract on those records has the same text as the preprint abstract; only the apostrophe characters differ. The journal article itself was not opened, so every finding and page number below comes from the version 2 preprint, and any change made between that version and the printed article is not known here. The year field follows the journal record; the slug keeps the year of first posting.
+
+Preprint record: OpenAlex (https://api.openalex.org/works/doi:10.31219/osf.io/2nfhz_v2) gives the title, one author (Humboldt-Universität zu Berlin), type preprint, not retracted. Crossref (https://api.crossref.org/works/10.31219/osf.io/2nfhz_v2) dates this version 22 July 2025 and links it to the base DOI 10.31219/osf.io/2nfhz, which Crossref dates 25 January 2022. The OSF API (https://api.osf.io/v2/preprints/2nfhz_v1/) confirms version 1 was published 25 January 2022. The preprint text read here is not the peer-reviewed text. Full text read in the version 2 PDF from OSF (https://osf.io/download/h9vrz/). Page numbers below are the printed page numbers of that PDF.
 
 ## Method
 - Protest events: Social Conflict Observatory press-based catalogue, 18 October to 31 December 2019 (Section 5.1, p. 18).
@@ -49,7 +52,7 @@ Record: OpenAlex (verified_via) gives the title, one author (Humboldt-Universit�
 - Results hold without lagged protest terms; coefficients are then larger (p. 29).
 
 ## Replication and critique
-Preprint, no published comment or replication found (OpenAlex citing works, 2026-12-13; two citing works). Limits:
+No published comment or replication was found. The preprint's citing works were searched on OpenAlex on 2026-12-13 (two citing works). The journal article's OpenAlex record lists 2 citing works on 2026-12-26; their titles were not screened. The Crossref record of the article carries no update or relation entry (2026-12-26). Limits:
 - Repression data come from formal complaints. Routine tactics such as tear gas are likely under-reported; the author argues this biases effects toward zero (p. 31).
 - Protest and repression cluster in the same places and days; lags and fixed structure reduce but do not remove reverse causation.
 - Effects are reported mostly as predicted-probability plots; most sizes are not stated in the text.
@@ -60,4 +63,4 @@ Preprint, no published comment or replication found (OpenAlex citing works, 2026
 It is a within-wave, local test with short lags in a democracy. Both halves matter: severe selective tactics brought short-term mobilization, and mild tactics brought rising mobilization over a week. The media-report finding suggests news of repression spreads its effect beyond the place it happened.
 
 ## Cards that depend on it
-Related test for [[riot-escalation]], [[policing-legitimacy]] and [[elaborated-social-identity-model]]. Cited as a related test in frontier/hypothesis-police-force-next-week-turnout; its media-report result also bears on frontier/hypothesis-protest-news-not-calls.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-movements-and-mobilization]], [[hypothesis-police-force-next-week-turnout]] (as a related test) and [[hypothesis-protest-news-not-calls]] (for the media-report result). No card cites it. Candidate cards, which do not cite it yet: [[riot-escalation]], [[policing-legitimacy]] and [[elaborated-social-identity-model]].

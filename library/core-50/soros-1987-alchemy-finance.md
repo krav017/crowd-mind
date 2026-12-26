@@ -14,10 +14,10 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +27,7 @@ librarian_fix_p8:
   changed:
   - 'Studies named by DOI or record address are now links to their notes: notturno-2013-soros-popper. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Two held papers from the 2013 special issue and one held review of a narrower price feedback are carried into Replication and critique from their notes, with what each keeps and drops of the theory; dependents line regenerated."}
 ---
 ## Thesis
 Market participants act on flawed views, and their actions change the very facts those views are about. Soros calls this two-way loop reflexivity. Prices do not only reflect fundamentals; they also alter them, for example through the credit that rising collateral values unlock. The loop can reinforce itself for a long time, then reverse. Markets therefore tend toward boom and bust, not toward a resting point.
@@ -41,10 +42,10 @@ A practitioner's book. It sets out the theory in words, applies it to historical
 - These are qualitative claims. The book offers no measured effect sizes.
 
 ## Replication and critique
-The theory is a framework, not a tested model. The Wikipedia page above says mainstream economics showed little interest for decades and more after the 2008 crash; that is a secondary report, not a measured fact. In 2013 the Journal of Economic Methodology ran a special issue on it, with Soros's restatement (doi 10.1080/1350178x.2013.859415) and replies, found at https://api.openalex.org/works?search=Soros+reflexivity+fallibility+human+uncertainty+principle. Notturno ([[notturno-2013-soros-popper]]) accepts that fallibility and reflexivity matter but disputes Soros's account of scientific method. Bronk (2018, doi 10.4324/9781315471617-23, opening text read at OpenAlex) says Soros worked the ideas out mostly alone and that they are bold but unrefined. He adds that uncertainty was already central for Knight, Keynes, Hayek and Shackle. The trading diary is a single self-reported track record. It cannot separate skill from luck. The theory does not say when a loop will reverse, so it is hard to falsify.
+The theory is a framework, not a tested model. The Wikipedia page above says mainstream economics showed little interest for decades and more after the 2008 crash; that is a secondary report, not a measured fact. In 2013 the Journal of Economic Methodology ran a special issue on it, with Soros's restatement (doi 10.1080/1350178x.2013.859415) and replies, found at https://api.openalex.org/works?search=Soros+reflexivity+fallibility+human+uncertainty+principle. Notturno ([[notturno-2013-soros-popper]]) accepts that fallibility and reflexivity matter but disputes Soros's account of scientific method. Two more papers from that issue are in the library. [[cross-2013-reflections-soros]], a friendly critique, rejects reflexivity as a clean line between economics and the physical sciences and keeps the dynamic claim, which it restates as learning by agents with limited information and backs with simulations, not field data. [[hommes-2013-reflexivity-expectations-feedback]] restates reflexivity as expectations feedback and reports laboratory markets where participants settle on trend-following forecasts and prices stay far from the rational benchmark; that is evidence from small-stakes experiments in one laboratory. Outside the issue, [[bond-2012-real-effects-financial-markets]] reviews a narrower feedback in mainstream finance, where decision makers learn rationally from prices; it does not need the biased beliefs that drive Soros's loop. Bronk (2018, doi 10.4324/9781315471617-23, opening text read at OpenAlex) says Soros worked the ideas out mostly alone and that they are bold but unrefined. He adds that uncertainty was already central for Knight, Keynes, Hayek and Shackle. The trading diary is a single self-reported track record. It cannot separate skill from luck. The theory does not say when a loop will reverse, so it is hard to falsify.
 
 ## What it changes in the map
 It gives the map the idea that crowd beliefs can make themselves true for a while through credit and prices. Use it as a lens for feedback, with the grade of a plausible but weakly tested theory.
 
 ## Cards that depend on it
-Reflexivity. Self-fulfilling and self-defeating beliefs. Procyclical credit. Boom-bust sequence. Limits of equilibrium thinking. Related sources: [[aliber-2023-manias-panics-crashes]] and [[delong-1990-noise-trader-risk]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[reflexivity]], [[market-reflexivity]].

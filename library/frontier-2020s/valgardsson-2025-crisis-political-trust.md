@@ -8,16 +8,16 @@ venue: "British Journal of Political Science"
 doi_or_url: 10.1017/s0007123424000498
 verified: true
 verified_via: https://api.openalex.org/works/doi:10.1017/s0007123424000498
-verified_on: 2026-12-13
+verified_on: 2026-12-26
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -51,18 +51,20 @@ review_r6sign:
     - "evidence_type primary-study, access open: right."
   fixes:
     - "What it changes in the map named parliaments, parties and governments as the falling institutions. The abstract names no institutions, and Key findings says so. Narrowed to 'trust in representative institutions is falling; trust in implementing institutions is not'."
+redteam_fix_r1: {date: 2026-12-26, changed: "The scope word for the global trend is narrowed to the 89 democracies of the pooled models, and the six institutions and the size of the trends are filled in from the full text, opened today at the publisher page; dependents line regenerated."}
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.
 
 ## Method
-A pooled analysis of survey data in volume 55, article e15. It combines 3,377 surveys from 50 survey projects. They cover 143 countries and the years 1958 to 2019. Bayesian dynamic latent trait models estimate the underlying trend in trust for six institutions. Abstract read on OpenAlex. It pools thousands of surveys but is not an effect-size meta-analysis, so it is filed as a primary study.
+A pooled analysis of survey data in volume 55, article e15. It combines 3,377 surveys from 50 survey projects. They cover 143 countries and the years 1958 to 2019. Bayesian dynamic latent trait models estimate the underlying trend in trust for six institutions. Abstract read on OpenAlex. The full text was opened at Cambridge Core on 2026-12-26 (https://doi.org/10.1017/s0007123424000498 resolved to the article page). Country trends use the whole dataset. The regional and global trends use a subset: 2,799 surveys in 89 countries that counted as democracies, liberal or electoral, for most of the period under the Varieties of Democracy classification. So the global result is a result for democracies. It pools thousands of surveys but is not an effect-size meta-analysis, so it is filed as a primary study.
 
 ## Key findings
-- Trust in representative institutions has generally declined in recent decades worldwide.
+- Trust in representative institutions has generally declined in recent decades across the 89 democracies in the pooled global models.
 - For implementing institutions, trust has been stable or rising.
 - Countries and regions differ a great deal.
-- The abstract does not list the six institutions or the size of the decline. Not verified.
+- The six institutions (full text): parliament, government and political parties, treated as representative; the civil service, the legal system and the police, treated as implementing.
+- Size, from the sensitivity analysis with multi-level regression models over 1990 to 2019 (full text): trust in parliament is predicted to fall about 8.4 percentage points and trust in government about 7.3; trust in the police is predicted to rise about 12.5 points and in the civil service about 5.2. A second method, Stimson's algorithm, gives larger moves: parliament about 18 points lower in 2019 than in 1990, police about 15 points higher. The abstract gives no sizes.
 
 ## Replication and critique
 - No retraction on the OpenAlex record.
@@ -75,4 +77,4 @@ A pooled analysis of survey data in volume 55, article e15. It combines 3,377 su
 It is the strongest single source for grading the trust claim. The claim as popularly stated is too broad. The supported version is narrower: trust in representative institutions is falling; trust in implementing institutions is not. The paper has no measure of trust in peers or in-groups, so the migration half stays untested.
 
 ## Cards that depend on it
-Institutional trust; legitimacy; trust migration; crisis-of-democracy narrative.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claims [[trust-migration-from-institutions-to-in-groups]]; frontier files [[hypothesis-science-trust-fall-is-partisan]].

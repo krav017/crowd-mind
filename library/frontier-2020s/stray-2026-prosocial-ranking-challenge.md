@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group: stanford-feed-reranking
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -74,6 +74,7 @@ librarian_fix_p8:
   changed:
   - 'Cards that depend on it: the None-yet line is replaced by the card and claims that cite the note now (checked by grep on 2026-12-20).'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. The reordered list keeps the same five secondary outcomes. Cards line re-listed by grep today. Fixed in place: the ledger claim time-ordered-feed-leaves-affective-polarization-unchanged, drafted today, also cites the note and was added to the line.", verdict: minor}
+redteam_fix_r1: {date: 2026-12-26, changed: "Preprint-status line re-dated from the arXiv record opened today; three further author overlaps with held notes added to the Independence bullet from the arXiv author list; the earlier field experiment the full text names as a similar result is linked with the figure the full text gives."}
 ---
 ## Thesis
 Feeds that push up bridging and constructive posts, or push down toxic ones, can cut affective polarization a little without cutting the time people spend on the platform. The effect held across three platforms over months, but it is small.
@@ -107,10 +108,11 @@ From the arXiv abstract, cross-checked in the full text:
 - Authors' benchmark: the 1.5-point change is close to the 2.1 points they cite for [[piccardi-2025-feed-reranking]], and they set it against US affective polarization growing by roughly 0.6 points a year.
 
 ## Replication and critique
-- Preprint, not yet peer reviewed in a journal as of 2026-12-13. No retraction, reply or critique found among 15 citing works in OpenAlex.
+- Preprint, not yet peer reviewed in a journal as of 2026-12-26: the arXiv record still shows version 2 of 18 August 2026 and no journal reference (arXiv API re-opened 2026-12-26). No retraction, reply or critique found among 15 citing works in OpenAlex.
 - Effects are small. The pooled estimate mixes five different rankers, and individual arms are less certain.
 - Endline response was 3,739 of 9,386, so many outcome estimates rest on a subset. Desktop-only users on Chrome, recruited through panels, more Democratic than the US public.
-- Independence: Michael Bernstein and Martin Saveski are authors here and on [[piccardi-2025-feed-reranking]], and the extension extends that study's method. The two are not independent tests of feed reranking. Guess, Tucker and Wojcieszak are also authors of the Meta 2020 election studies, such as [[guess-2023-feed-algorithms]]; the data differ. George Beknazar-Yuzbashev, Kylan Rutherford and Mateusz Stalinski are also authors here. Beknazar-Yuzbashev and Stalinski are authors of [[beknazar-yuzbashev-2025-toxic-content-engagement]], and all three of [[beknazar-yuzbashev-2026-toxicity-mental-health]]; both are desktop browser-extension field experiments that hide toxic content. Where those notes are counted beside this one on toxicity or ranking, they share authors and method and are not fully independent.
+- Independence: Michael Bernstein and Martin Saveski are authors here and on [[piccardi-2025-feed-reranking]], and the extension extends that study's method. The two are not independent tests of feed reranking. Guess, Tucker and Wojcieszak are also authors of the Meta 2020 election studies, such as [[guess-2023-feed-algorithms]]; the data differ. Three more of the 44 authors wrote other library notes (arXiv author list against the notes' author fields, 2026-12-26): Smitha Milli is first author of [[milli-2025-engagement-divisive-content]], Chris Bail of [[bail-2018-opposing-views-polarization]] and [[bail-2021-social-media-prism]], and Yphtach Lelkes is an author of [[holliday-2025-depolarization-hard]]. The data differ in each case, but where those notes are counted beside this one on feeds and polarization, they are not from fully separate teams. George Beknazar-Yuzbashev, Kylan Rutherford and Mateusz Stalinski are also authors here. Beknazar-Yuzbashev and Stalinski are authors of [[beknazar-yuzbashev-2025-toxic-content-engagement]], and all three of [[beknazar-yuzbashev-2026-toxicity-mental-health]]; both are desktop browser-extension field experiments that hide toxic content. Where those notes are counted beside this one on toxicity or ranking, they share authors and method and are not fully independent.
+- Similar earlier result named in the full text (Discussion, arXiv HTML version 2, re-opened 2026-12-26): the authors set their mean shift of 1.5 points beside 2.1 points for the Piccardi study and 0.96 points for [[levy-2021-social-media-news-polarization]], a field experiment in which users subscribed to counter-attitudinal news outlets. They say the line of work may be producing replicable results. The Levy study is by a different author with a different intervention, so it is a comparison, not a replication.
 - **Preregistered against pending** (supplementary text 1.1 to 1.2). Reported as preregistered: the pooled and per-arm effects, platform and demographic splits (party, gender, race), and the survey outcomes, with two changes the authors list: two experience outcomes merged into one index, and trust reported both alone and as the preregistered two-item index. Changed in practice: the 50-item reranking slate (slate sizes varied by platform) and some classifiers dropped from the two bridging arms. Pending: the view-based engagement outcomes above, and the preregistered splits by baseline exposure to political and toxic content, which the draft says are still being built. Endline response (3,739) fell well short of the registration's upper bound of 80% retention (about 12,000).
 - Scope of the design: it estimates the effect on the people whose feeds changed. The authors say it cannot estimate second-order effects of changing everyone's feed on a platform, such as network and creator responses, which they expect would enlarge the effect (Discussion).
 - There is no time-ordered arm. The toxic-downranking arm is bundled with bridging upranking, so demotion of hostile posts alone was not tested.

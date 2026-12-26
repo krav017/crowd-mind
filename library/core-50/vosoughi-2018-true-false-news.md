@@ -14,10 +14,10 @@ access: paywalled
 tier: G
 evidence_type: primary-study
 independence_group: twitter-factchecked-cascades-2006-2017
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -46,6 +46,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the name-and-DOI citation of the cascade-size reanalysis is now a link to its note. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique now carries the opposing data held in the library (a community fact-check study with the opposite sign, a five-platform source-level comparison, an argument paper) and the same-data reanalysis that names the sampling limit, each written from its note with its limits; dependents line regenerated."}
 ---
 ## Thesis
 On Twitter, fact-checked false stories travelled further, faster, deeper and more broadly than fact-checked true stories. The authors attribute the gap to human sharing choices, not to automated accounts.
@@ -61,10 +62,12 @@ Observational study of Twitter rumor cascades from 2006 to 2017. The abstract re
 - Bots sped up true and false stories at the same rate, so the difference comes from people.
 
 ## Replication and critique
-No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The main critique is [[juul-2021-cascade-size-matching]]. Its authors reanalysed the same data and matched cascades on size. The structural differences in depth, breadth and speed then almost vanish. Their reading: false stories are simply more infectious per exposure, and they do not spread by a different mechanism. A scope limit also applies. The sample holds only stories that fact-checkers chose to check, so it describes contested rumors, not all news. This limit is the librarian's reading of the sampling design, not a number from an opened critique.
+No retraction or correction (OpenAlex flag is false; Crossref `updated-by` is empty, rechecked by the skeptic on 2026-12-13). The main reanalysis is [[juul-2021-cascade-size-matching]]. Its authors reanalysed the same data and matched cascades on size. The structural differences in depth, breadth and speed then almost vanish. Their reading: false stories are simply more infectious per exposure, and they do not spread by a different mechanism. A scope limit also applies. The sample holds only stories that fact-checkers chose to check, so it describes contested rumors, not all news. Later work in the library names the same limit. [[prollochs-2021-emotions-rumors]], which reuses this cascade set and so is not independent of it, lists the dependence on which rumors fact-checkers picked as a bias.
+
+The library also holds opposing data, none of it a reply to this paper. [[drolsbach-2023-community-fact-checked]] looked at posts that drew community fact-checks in the Birdwatch pilot on the same platform. Its estimate has the opposite sign: posts rated misleading received 36.62% fewer retweets than posts rated not misleading. Its authors put the difference partly down to which posts get selected for checking, which is the scope limit above; its labels come from self-selected crowd raters, not professionals. [[cinelli-2020-covid-infodemic]] compared COVID-19 content across five platforms and found no difference in spreading pattern between reliable and questionable sources. It classifies sources, not single stories, and covers one topic over a short period. [[altay-2023-misinformation-on-misinformation]] is an argument paper that disputes the general reading of the speed result and cites these studies. So the finding holds for professionally fact-checked rumors on Twitter from 2006 to 2017, and the general claim that falsehood outruns truth is disputed.
 
 ## What it changes in the map
 It supports the claim that fact-checked falsehoods reach more people than fact-checked truths on Twitter, and that humans drive this. It does not support the stronger claim that lies spread through a special structural pathway. The popular six-times-faster figure was not read on an opened page, so it is not recorded.
 
 ## Cards that depend on it
-Rumor and misinformation cascades. Novelty bias in sharing. Emotional contagion online. Bots versus human amplification. Information cascade structure, see also [[brady-2017-moral-contagion]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[narrative-economics]], [[misinformation-spread]], [[structural-virality]]; ledger claims [[false-news-spreads-faster-than-true]]; frontier files [[frontier-misinformation-and-correction]], [[hypothesis-fact-check-selection-spread-gap]], [[review]]; other files `methods/computational-social-science.md`.

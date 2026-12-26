@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: large-preregistered
-independence_group: frey-van-de-rijt
-status: verified
+independence_group: van-de-rijt-lab
+shares_authors_with: [frey-2021-sequential-wisdom]
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -31,6 +32,7 @@ review:
         - "The note's flag on two cells is correct: p. 5 prints 'independent 72.9% versus conservative-first 62.9%' beside a positive ATE of 9.0, and 50.1 to 42.1 beside an ATE of 8.9. Keeping those cells as not verified is right."
         - "Grade-relevant: evidence_type large-preregistered is justified (preregistered on OSF, 4,000 people); independence_group frey-van-de-rijt is correct (Frey and van de Rijt are both authors of frey-2021)."
         - "No 7-word run shared with the abstract or full text other than the title and one marked numeric quote under 15 words. No trading advice."
+redteam_fix_r1: {date: 2026-12-26, changed: "Independence label aligned with the senior author's 2019 note and an author link added to the 2021 note, so the validator joins all three as the prose says; dependents line corrected: only frontier files cite the note."}
 ---
 ## Thesis
 Showing people how earlier raters judged a message's truth can make later raters more accurate, but only when the early raters are a political mix. When a message is first rated by people whose politics it flatters, and it is false, the visible tally pulls later raters toward the wrong verdict.
@@ -57,11 +59,11 @@ Record opened at Crossref (title, three authors, Scientific Reports volume 13, a
 - Two reported pairs on p. 5 do not reconcile with their effect sizes. Conservative-first true items read "independent 72.9% versus conservative-first 62.9%" next to a positive ATE of 9.0 points. Liberal-first false items read 50.1% to 42.1%, an 8.0-point gap, next to an ATE of 8.9. The direction stated in the text and figure is clear; the exact percentages for those two cells should be treated as not verified until the OSF data are checked.
 - The segregated condition is an extreme ideal type: every aligned rater goes first. The authors say real platforms sit somewhere between their two orders (p. 2).
 - Not incentivised, and raters' identities were hidden, which removes the partisan signalling seen on real platforms (p. 7).
-- Same authors as [[frey-2021-sequential-wisdom]] (Frey, van de Rijt) and same senior author as [[van-de-rijt-2019-self-correcting]], so it is not independent of that line. Hence `independence_group: frey-van-de-rijt`.
+- Same authors as [[frey-2021-sequential-wisdom]] (Frey, van de Rijt) and same senior author as [[van-de-rijt-2019-self-correcting]], so it is not independent of that line. The frontmatter now joins the three: this note carries the group `van-de-rijt-lab`, the same label as the 2019 note, and a `shares_authors_with` link to the 2021 note, which has no group label of its own. Count the three as one source.
 - OpenAlex lists 11 citing works (searched 2026-12-13, all titles read). None is a comment, reply, reanalysis or replication. The nearest follow-up is a model by the first author: Stein and colleagues 2026, PNAS, doi 10.1073/pnas.2518472123 (abstract read at OpenAlex), where unconstrained exchange harmed even ideal Bayesian agents. No note yet.
 
 ## What it changes in the map
 It is counter-evidence to the broad claim that seeing others' answers before your own harms the crowd. In this test, a visible running tally raised accuracy in mixed groups for both true and false items. Harm appeared only under a specific order: a false message rated first by the side it flatters. The boundary condition is ideological sorting of who answers first, not visibility as such. It also bears on crowd fact-checking tools such as Community Notes (see [[drolsbach-2023-community-fact-checked]]).
 
 ## Cards that depend on it
-[[wisdom-of-crowds]]. [[informational-cascades]]. [[informational-conformity]]. [[homophily]]. [[echo-chambers]]. [[misinformation-spread]]. Frontier files: [[frontier-collective-intelligence-and-forecasting]], [[hypothesis-blind-first-forecast-gain]], [[hypothesis-exchange-helps-mean-hurts-vote]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-collective-intelligence-and-forecasting]], [[frontier-misinformation-and-correction]], [[hypothesis-blind-first-forecast-gain]], [[hypothesis-exchange-helps-mean-hurts-vote]], [[review]]. No card cites it yet. Candidate cards: [[wisdom-of-crowds]], [[informational-cascades]], [[informational-conformity]], [[homophily]], [[echo-chambers]] and [[misinformation-spread]].

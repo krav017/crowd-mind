@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   checks:
     - "Abstract re-fetched on OpenAlex; Crossref record opened: volume 28, issue 1, e12657, published online 2024-10-20. N = 185 and 154 and the 10-day window are in the abstract."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the timing of the two survey waves now matches the abstract and the note's own Method line (both waves within the first 10 days, abstract re-opened on OpenAlex today); dependents line regenerated."}
 ---
 ## Thesis
 After the Itaewon crush, people who believe the world is generally just were more likely to blame the victims. Fatalistic thinking carried part of that link.
@@ -40,10 +41,10 @@ A two-wave survey in South Korea during the first 10 days after the disaster. Me
 - No effect sizes are given in the abstract.
 
 ## Replication and critique
-No retraction on the record. No replication found. The sample is small and the abstract does not say how respondents were recruited, so the level of victim-blaming in the population is unknown. The design is correlational; two waves 10 days apart do not show cause. The finding matches the long line of just-world research but that link was not checked here. It explains why crowd-blaming accounts spread, and so supports reading them with care; the institutional account is in [[su-2024-itaewon-preventable]] and [[un-hrc-2023-korea-concluding-observations]].
+No retraction on the record. No replication found. The sample is small and the abstract does not say how respondents were recruited, so the level of victim-blaming in the population is unknown. The design is correlational; two waves inside the first 10 days do not show cause. The finding matches the long line of just-world research but that link was not checked here. It explains why crowd-blaming accounts spread, and so supports reading them with care; the institutional account is in [[su-2024-itaewon-preventable]] and [[un-hrc-2023-korea-concluding-observations]].
 
 ## What it changes in the map
 Blaming the crowd is partly a property of the observer, not the event. Early public accounts of a crush should be discounted for this bias.
 
 ## Cards that depend on it
-Blaming the crowd. Just-world belief. Public reaction to disasters.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cases [[itaewon-crush-2022]]; frontier files [[frontier-crowd-safety-and-dynamics]].

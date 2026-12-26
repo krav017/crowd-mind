@@ -17,7 +17,7 @@ independence_group:
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -98,6 +98,7 @@ second_key_r7:
   - 'Copied-run check, body (frontmatter and quoted spans excluded) against the full text, lowercase letter-and-digit tokens: no shared run of 6 or more words.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "The line that called this the single outside test now names the second outside test held in the library, with its figures and its stated limits on independence, written from that note; dependents line regenerated."}
 ---
 ## Thesis
 The superforecaster result should hold in ordinary organisations, with few experts and little time, or it has little practical use. This study tests that and reports that it holds.
@@ -113,10 +114,10 @@ A forecasting experiment run by a team outside the original project. Per the abs
 - The abstract describes the original project as having more than 5,000 participants and 260 superforecasters.
 
 ## Replication and critique
-No retraction (OpenAlex). This is the only independent test of the superforecasting hypothesis found in this search. Limits: one study, a small pool, 9 months, and no accuracy numbers in the abstract. The authors say they wrote their questions to match the difficulty of the original tournament's (section 3.1); no item-level comparison with [[mellers-2015-superforecasters]] was made here. The training result is weaker than the identification result and faces the critique in [[hauenstein-2024-teams-training]]. Added by the skeptic: the replication label is kept because an outside team ran a new test of the same hypothesis. It is a conceptual replication in a different setting, not a direct one, and the abstract shows no accuracy scores. A search of works citing [[hauenstein-2024-teams-training]] on OpenAlex found no reply that bears on this study.
+No retraction (OpenAlex). This is one of two outside tests of the superforecasting result held in the library. The other, [[himmelstein-2021-forecasting-forecaster-accuracy]], used a later tournament with new forecasters and new questions. It found that accuracy on the first half of a season's questions predicted accuracy on the second half: correlations of 0.29 to 0.41 in its first season and 0.49 to 0.66 in its second. That note limits its own independence: its second author worked on the original project and the funder is the same. It tests persistence across all forecasters and does not single out a top 2% band, which is the test run here (searched: library grep for superforecast, 2026-12-26, 12 notes; the other ten are the original project's own papers and books, a critique of its analysis, or studies of other questions). Limits: one study, a small pool, 9 months, and no accuracy numbers in the abstract. The authors say they wrote their questions to match the difficulty of the original tournament's (section 3.1); no item-level comparison with [[mellers-2015-superforecasters]] was made here. The training result is weaker than the identification result and faces the critique in [[hauenstein-2024-teams-training]]. Added by the skeptic: the replication label is kept because an outside team ran a new test of the same hypothesis. It is a conceptual replication in a different setting, not a direct one, and the abstract shows no accuracy scores. A search of works citing [[hauenstein-2024-teams-training]] on OpenAlex found no reply that bears on this study.
 
 ## What it changes in the map
 It lets the claim rest on more than one lab. The existence of consistent forecasters now has an outside confirmation. Trainability does not: extra training produced no significant gain in the count of superforecasters or top forecasters, only a shift in the whole score distribution.
 
 ## Cards that depend on it
-Forecasting skill and calibration, see [[tetlock-2015-superforecasting]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[forecasting-and-calibration]]; ledger claims [[forecasting-accuracy-differences-persist]], [[forecasting-skill-is-real-and-trainable]]; frontier files [[frontier-collective-intelligence-and-forecasting]], [[review]]; other files `exams/exam-evidence-and-dead-claims.md`.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -30,6 +30,7 @@ review:
   fixes:
     - "The one- and six-month durability results come from a section the authors title 'Exploratory Analysis of Enduring Effects'. The note gave the section name but did not say the analyses were exploratory; now it does. The title word 'durably' rests on exploratory follow-ups."
     - "Behavioural-outcome bullet reworded to remove a 7-word run shared with the text, and the two significant coefficients (0.45 and 0.90) added from the same paragraph; locator given as the full section title."
+redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the feed-reranking note: the duration of that experiment is now given as in its preprint (10-day experiment, 7 days of reranking); nothing else changed."}
 ---
 ## Thesis
 Paying X (Twitter) users to unfollow a set of hyperpartisan accounts made them feel warmer toward the other party, and the effect lasted at least six months. Removing a few accounts, rather than quitting the platform, was enough.
@@ -60,7 +61,7 @@ Limits. Participants were recruited through ads aimed at followers of partisan a
 It changes the social graph, not the ranking. It removes whole accounts at one strength, so it is not a test of ranked demotion of hostile posts or of dose.
 
 ## What it changes in the map
-It is a field experiment, months long, showing that cutting exposure to a small set of hyperpartisan accounts warms feelings toward the other side. That supports the view that specific content sources, not social media as a whole, carry the polarizing load. It sits beside [[piccardi-2025-feed-reranking]] (10 days, reranking) as a second design pointing the same way, from a different team.
+It is a field experiment, months long, showing that cutting exposure to a small set of hyperpartisan accounts warms feelings toward the other side. That supports the view that specific content sources, not social media as a whole, carry the polarizing load. It sits beside [[piccardi-2025-feed-reranking]] (a 10-day experiment with 7 days of reranking) as a second design pointing the same way, from a different team.
 
 ## Cards that depend on it
 [[affective-polarization]], [[moral-outrage]], [[engagement-ranking]].

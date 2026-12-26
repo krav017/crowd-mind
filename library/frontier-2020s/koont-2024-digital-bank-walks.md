@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -50,15 +50,16 @@ second_key_r7:
   - 'Marked as not a library note and not support: right. No run of 6 or more words shared with the Fascione abstract.'
   verdict: pass
   corrected: none
+redteam_fix_r1: {date: 2026-12-26, changed: "Thesis direction corrected from the abstract opened today on OpenAlex and IDEAS: franchise value effect ambiguous, duration always longer, which the authors link to less stability; working-paper status re-checked and dated; dependents line regenerated."}
 ---
 ## Thesis
-Digital banking makes deposits less sticky. When policy rates rise, banks with mobile apps lose deposits faster and must pass more of the rate rise to savers. That shortens the life of the deposit franchise and makes banks less stable.
+Digital banking makes deposits less sticky. When policy rates rise, banks with mobile apps lose deposits faster and must pass more of the rate rise to savers. The effect on what the deposit franchise is worth is ambiguous. Its duration always gets longer, and the authors say the longer duration undermines bank stability. The abstract does not spell out the step from longer duration to less stability, and the full text was not opened.
 
 ## Method
 Record confirmed on Crossref (report, NBER, June 2024, three authors) and on OpenAlex (`https://api.openalex.org/works/doi:10.3386/w32601`, `is_retracted: false`). Abstract read on OpenAlex and on IDEAS/RePEc (`https://ideas.repec.org/p/nbr/nberwo/32601.html`). The NBER full text returned 403 here, so design details beyond the abstract are not verified.
 - A model of deposit stickiness predicts that digital access raises the response of deposit levels and deposit rates to the Fed funds rate.
 - The test uses US bank data. It compares banks with and without mobile apps and brokerage services.
-- Earlier and later versions exist on SSRN (doi 10.2139/ssrn.4443273 from 2023; 10.2139/ssrn.4874245 and 10.2139/ssrn.4891224 from 2024; 10.2139/ssrn.5393266 from 2025, records seen on Crossref). No journal version was found as of 2026-12-13.
+- Earlier and later versions exist on SSRN (doi 10.2139/ssrn.4443273 from 2023; 10.2139/ssrn.4874245 and 10.2139/ssrn.4891224 from 2024; 10.2139/ssrn.5393266 from 2025, records seen on Crossref). No journal version was found: an OpenAlex title search on 2026-12-26 returned the NBER report and the four SSRN versions only.
 
 ## Key findings
 - Abstract: as rates rise, banks that offer a mobile app and brokerage lose more deposits ("walks") and pass more of the rate rise on to savers; the abstract calls both gaps significant.
@@ -68,7 +69,7 @@ Record confirmed on Crossref (report, NBER, June 2024, three authors) and on Ope
 
 ## Replication and critique
 - No retraction: OpenAlex `is_retracted` is false and Crossref shows no update notice.
-- Working paper, not peer reviewed as of the check date.
+- Working paper, not peer reviewed (checked 2026-12-26, see Method).
 - [[kelly-2025-rushing-to-judgment]] (p. 29, footnote 90) calls it a very important finding but one with fewer implications for runs. They argue: the 2023 runs did not come from banks refusing to raise rates, and deposit betas did not rise above trend after the runs (their reading of Luck and Plosser 2024, not opened here).
 - [[benmelech-2023-branch-density-runs]] reaches a related result with a different proxy for digital banking (branch density).
 - Contrary outside find, recorded by the skeptic on 2026-12-20 (not a library note, not cited as support): Fascione, Jacoubian, Scheubel, Stracca and Wildmann, "Mind the App: Do European Deposits React to Digitalisation?", SSRN 2025, doi 10.2139/ssrn.5388190 (record and abstract read on OpenAlex). In banks supervised by the ECB, they find that online banking slightly amplified extreme deposit outflows, a mobile app added nothing beyond that, and in calm periods neither online banking use nor a mobile app caused deposits to swing more. This is a different market and a different outcome (volatility and tail outflows, not rate pass-through), so it limits how far the US result can be generalized rather than refuting it.
@@ -78,4 +79,4 @@ Record confirmed on Crossref (report, NBER, June 2024, three authors) and on Ope
 It shows that the deposit channel itself changes how depositors move money. Apps make many small savers more rate-sensitive. The link to crowd panic is indirect: a walk is many people acting on a price signal, not on each other.
 
 ## Cards that depend on it
-None yet. Requested for frontier/frontier-retail-investors-and-social-finance.md (the run-speed Unknown).
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-retail-investors-and-social-finance]], [[review]].

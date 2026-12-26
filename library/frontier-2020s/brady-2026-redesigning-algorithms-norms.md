@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: large-preregistered
 independence_group: brady-lab-algorithm-norms
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 review:
   verdict: minor
@@ -27,6 +27,7 @@ review:
     - "Grade-relevant: evidence_type large-preregistered is right for a Registered Report with 2,000 randomized. Independence group distinct from brady-2023 notes, with the caution stated. No retraction or comment found (Crossref, OpenAlex). Own words apart from titles, numbers and list items; no trading advice."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Citing-works count and its date updated from OpenAlex, opened today, with the titles screened again; dependents line corrected to the files that cite the note, with the cards that do not cite it marked as candidates."}
 ---
 ## Thesis
 A feed that ranks posts by predicted engagement fills people's feeds with more political, moralized, emotional and toxic posts than a time-ordered feed. It also shifts what they think others find acceptable and how much they think the parties dislike each other. In this study it did not detectably change what users themselves chose to like, repost or reply to. A redesigned ranking that demotes toxic posts and very heavy posters cut that content without making the feed less enjoyable.
@@ -57,7 +58,7 @@ Locators used below. "Abstract" is the abstract on the nature.com article page (
 Does the paper split hostile or attack posts from praise posts? Not in anything read. The perceived-intergroup survey item asks about posts that are biased toward a party, and its examples put praise of one side and criticism of the other in one question (SI p. 10, section 1.3). The intergroup classifier marks whether a post is about a social or political group, not whether it attacks the out-party or praises the in-party (SI p. 58, section 3.3.3; SI p. 129, section 6.11). Engagement is split by positive against negative emotional valence and by toxicity (SI p. 185), which is not the same as out-party attack against in-party praise. A text search of the SI and the Peer Review File for "praise", "hostile", "attack" and "derogat" found only the survey item above. The main text was not read, so a split there cannot be ruled out, but the SI's full list of analyses (Supplementary Information Guide, pp. 2-3) has none.
 
 ## Replication and critique
-- No retraction, correction or comment found. The Crossref record carries no update relation (checked 2026-12-14). OpenAlex lists 16 citing works, none of them a comment or reply.
+- No retraction, correction or comment found. The Crossref record carries no update relation (re-checked 2026-12-26). OpenAlex lists 32 citing works on 2026-12-26 (31 in the work record's own count); the 32 titles were screened and none reads as a comment, reply or replication.
 - Registered Report: hypotheses and analysis plan were peer reviewed before data collection, which limits flexible analysis. The deviations found are the lowered exclusion threshold (63% instead of 75%), a binary coding of engagement outcomes, a replaced intergroup classifier, and a design that ran past election day. Reviewer 2 judged the plan mostly followed (PRF p. 8).
 - Reviewer 2 flagged more attrition in the RC arm, which fits other evidence that people use time-ordered feeds less. The authors answered with relaxed-threshold robustness checks (PRF p. 8; SI section 9).
 - A reviewer warned that RQ3 hypotheses H3-H4 condition on something measured after treatment began, a choice that can bias the estimates (PRF p. 2 and p. 24).
@@ -71,4 +72,4 @@ Does the paper split hostile or attack posts from praise posts? Not in anything 
 - For [[hypothesis-hostility-edge-from-ranking]]: this is the closest randomized test yet of ranking against time order. It does not split out-party attack from in-party praise, so the hypothesis's core contrast stays untested.
 
 ## Cards that depend on it
-[[engagement-ranking]], [[moral-outrage]], [[affective-polarization]], [[pluralistic-ignorance]], [[descriptive-and-injunctive-norms]]. Frontier: [[hypothesis-hostility-edge-from-ranking]], [[frontier-feeds-and-polarization]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[moral-outrage]]; ledger claims [[time-ordered-feed-leaves-affective-polarization-unchanged]], [[us-elite-outparty-posts-draw-more-engagement]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-hostility-edge-from-ranking]], [[hypothesis-network-level-feed-effects]], [[review]]. Of the cards, only [[moral-outrage]] cites it. Candidate cards, which do not cite it yet: [[engagement-ranking]], [[affective-polarization]], [[pluralistic-ignorance]] and [[descriptive-and-injunctive-norms]].

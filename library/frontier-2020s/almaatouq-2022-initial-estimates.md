@@ -14,16 +14,17 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "The line that left overlap with library notes unverified is replaced: the open full text, opened today, names the four reanalysed experiments, all four are held notes, and the note now says its empirical part is not independent of them; dependents line regenerated."}
 ---
 ## Thesis
 Studies disagree on whether social influence helps or harms crowd estimates. The authors argue the disagreement comes from looking at network shape alone. The effect of influence depends on network shape together with how the first, independent guesses are spread.
 
 ## Method
-Three parts: mathematical analysis, numerical simulation, and a reanalysis of four existing experimental datasets with 2,885 human participants in total. The two variables of interest are how centralised the influence network is and the distribution of initial estimates. The abstract does not name the four datasets, so overlap with other notes in this library is not verified.
+Three parts: mathematical analysis, numerical simulation, and a reanalysis of four existing experimental datasets with 2,885 human participants in total. The two variables of interest are how centralised the influence network is and the distribution of initial estimates. The abstract does not name the four datasets. The full text does (Europe PMC, PMC9530231, opened 2026-12-26; references 9, 10, 14 and 16): they are the experiments of [[lorenz-2011-social-influence-wisdom]], [[becker-2017-network-dynamics-wisdom]], [[gurcay-2015-social-influence-estimation]] and [[becker-2019-wisdom-partisan-crowds]]. Together they hold 99 independent groups and 54 estimation tasks. All four have notes here, so the empirical part of this paper is a reanalysis of data the library already counts and is not independent of those four notes.
 
 ## Key findings
 - Crowd accuracy after interaction depends on the interaction between network centralisation and the distribution of initial estimates.
@@ -38,4 +39,4 @@ OpenAlex and Crossref list no retraction or correction. A preprint with a differ
 It reconciles the harm found by [[lorenz-2011-social-influence-wisdom]] with the benefit found by [[becker-2017-network-dynamics-wisdom]]. The usable rule: ask who holds influence and which way the initial guesses lean before predicting whether talk improves a crowd.
 
 ## Cards that depend on it
-Wisdom of crowds and its conditions.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[wisdom-of-crowds]]; ledger claims [[crowd-wisdom-needs-independence]], [[exchange-after-first-estimates-helps]]; frontier files [[frontier-collective-intelligence-and-forecasting]].

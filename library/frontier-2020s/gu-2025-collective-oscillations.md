@@ -17,7 +17,7 @@ independence_group: navarra-pedestrian-lab
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,6 +35,7 @@ review:
       checks:
         - "Edited paragraph checked against the echeverria-huarte-2026 full text: reference 9 is this paper, cited as showing similar numbers and sizes of clockwise and counterclockwise regions in a very dense crowd. OpenAlex re-fetched: Zuriguel is an author of both, so the 'not independent labs' statement and the navarra-pedestrian-lab group are right."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the disputed label is now attributed to the 2012 Love Parade analysis the full text cites for it (a held note), and the 2013 study is credited, as in the full text, with reporting periodic oscillations; full text re-opened today; dependents line regenerated."}
 ---
 ## Thesis
 A confined crowd of thousands, once dense enough, starts to swing in large slow orbits on its own. No one leads it and no one intends it. The motion follows from mechanics.
@@ -49,10 +50,10 @@ Measurement of the motion of thousands of densely packed people at the San Ferm√
 - The authors propose a way to anticipate the onset.
 
 ## Replication and critique
-No retraction or correction on the Crossref record. Published in 2025; no independent re-measurement by another group was found in the OpenAlex citing list on 2026-12-13. The check on Love Parade footage is by the same team, so it is a robustness test, not an outside replication. One author is also on [[pastor-2015-faster-is-slower]]. The festival crowd was dense but not a disaster, which is a strength for the argument: the collective motion appears without any emergency or fear. On one point the paper agrees with [[helbing-2007-crowd-disasters]] and [[ma-2013-crowd-quakes]], from different labs with different methods: a very dense crowd moves collectively without anyone intending it. On another it disagrees. The full text says the Duisburg motion was periodic, not turbulent, and treats the turbulence label as a misdescription. Which description is right is open. A 2026 paper from a team that includes Zuriguel, [[echeverria-huarte-2026-counterclockwise]], found that sparse roaming crowds circle counterclockwise because of a bias in each walker, not interaction. It is not a direct rival: it studies low density, and its full text cites this paper as showing no net preferred direction in a very dense crowd. Read together, the two separate a low-density individual bias from a high-density mechanical rotation; they are not independent labs.
+No retraction or correction on the Crossref record. Published in 2025; no independent re-measurement by another group was found in the OpenAlex citing list on 2026-12-13. The check on Love Parade footage is by the same team, so it is a robustness test, not an outside replication. One author is also on [[pastor-2015-faster-is-slower]]. The festival crowd was dense but not a disaster, which is a strength for the argument: the collective motion appears without any emergency or fear. On one point the paper agrees with [[helbing-2007-crowd-disasters]] and [[ma-2013-crowd-quakes]], from different labs with different methods: a very dense crowd moves collectively without anyone intending it. On another it disagrees. The full text says the Duisburg motion was periodic, not turbulent, and treats the turbulence label as a misdescription. The label it disputes is cited there to Helbing and Mukerji 2012, held as [[helbing-2012-love-parade]] (reference 4; Europe PMC, PMC11798876, re-opened 2026-12-26). The same passage credits [[ma-2013-crowd-quakes]] (reference 21) with having reported periodic velocity oscillations at Duisburg. The authors differ from Ma and colleagues only on the form of the motion: orbits with a rotation direction, not back-and-forth swaying. Which description is right is open. A 2026 paper from a team that includes Zuriguel, [[echeverria-huarte-2026-counterclockwise]], found that sparse roaming crowds circle counterclockwise because of a bias in each walker, not interaction. It is not a direct rival: it studies low density, and its full text cites this paper as showing no net preferred direction in a very dense crowd. Read together, the two separate a low-density individual bias from a high-density mechanical rotation; they are not independent labs.
 
 ## What it changes in the map
 Third lab and third setting showing that uncontrolled collective motion starts from density alone. Strong support for the physical half of the crush claim.
 
 ## Cards that depend on it
-Crowd crushes from density. Crowd turbulence. Early warning of crowd danger.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[crowd-crush]], [[crowd-density-and-flow]]; ledger claims [[crowd-crushes-come-from-density-not-panic]], [[dense-crowds-move-collectively-without-intent]]; cases [[love-parade-2010]], [[mina-hajj-crush-2015]]; frontier files [[frontier-crowd-safety-and-dynamics]], [[hypothesis-oscillation-onset-warning]], [[review]]; other files `methods/fieldwork.md`, `synthesis/unified-model.md`.

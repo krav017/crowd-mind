@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: report
 independence_group: pew-american-trends-panel
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "the note correctly says this measures awareness and evaluation, not belief"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the page's own caveat that the two awareness figures come from the same panel members is added next to them (page re-opened today); stale dependents line replaced by the citing file."}
 ---
 ## Thesis
 A short data summary. Awareness of QAnon among US adults roughly doubled during 2020, but few had heard a lot about it, and most who had heard of it judged it bad for the country.
@@ -35,7 +36,7 @@ Read on the opened page, box "How we did this". Pew surveyed 9,220 US adults fro
 
 ## Key findings
 All figures read on the opened page.
-- Awareness of QAnon (heard a little or a lot about it): 23% in February to March 2020, 47% by September 2020.
+- Awareness of QAnon (heard a little or a lot about it): 23% in February to March 2020, 47% by September 2020. Caveat on the page: the same adults were sampled in both surveys, and Pew says part of the rise may come from asking the same people again (page re-opened 2026-12-26).
 - Heard a lot: 3% in February, 9% in September.
 - In September, 55% of Democrats and Democratic leaners had heard at least a little, against 39% of Republicans and leaners.
 - Among those who had heard of QAnon: 57% said it was very bad for the country, 17% somewhat bad, 20% somewhat or very good; 6% did not answer.
@@ -49,4 +50,4 @@ A pollster's short read, not peer-reviewed. It measures awareness and evaluation
 It separates attention from belief. Awareness doubled in about six months of 2020 while most of those aware disapproved, which is what the [[agenda-setting]] card predicts: coverage raises salience, not agreement. It also shows the YouTube supply was concentrated in a few channels, in line with the [[misinformation-spread]] card.
 
 ## Cards that depend on it
-None yet. Intended for the [[qanon-2017-2021]] case: dated awareness figures for 2020 from a pollster independent of the Enders group.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cases [[qanon-2017-2021]]; frontier files [[frontier-misinformation-and-correction]]. It gives the case dated awareness figures for 2020 from a pollster independent of the Enders group.

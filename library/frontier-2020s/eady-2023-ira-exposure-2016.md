@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -59,12 +59,13 @@ review_r6sign:
     - "Reworded concentration line (r6b): 70% of exposures on 1% of users, as in the before-line and the abstract. Three reworded r6 lines: same meaning."
     - "Held run from review_wording_r6 (8 tokens in the 1% and 70% bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens in the Thesis."
     - "evidence_type primary-study, access open, independence_group nyu-csmap: right."
+redteam_fix_r1: {date: 2026-12-26, changed: "Sample size and survey design added from the open full text, opened today; the held observational study of contacted users is carried into Replication and critique with what it does and does not measure; dependents line regenerated."}
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.
 
 ## Method
-Longitudinal survey data on US respondents, joined to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract and is not given here.
+Longitudinal survey data on US respondents, joined to the content of their own Twitter feeds during the 2016 campaign. The team counted each respondent's exposures to posts from Russian accounts and related exposure to change in attitudes, polarization and vote choice. Abstract read at Crossref. The sample size is not in the abstract. The full text gives it (Europe PMC, PMC9829855, opened 2026-12-26): 1,496 US respondents in a three-wave survey run by YouGov, all of whom agreed to share their Twitter account information.
 
 ## Key findings
 - Exposure was heavily concentrated: 70% of all exposures fell on 1% of users.
@@ -73,10 +74,10 @@ Longitudinal survey data on US respondents, joined to the content of their own T
 - The authors found no evidence that exposure was meaningfully related to change in attitudes, polarization or voting behaviour.
 
 ## Replication and critique
-No correction listed at Crossref (update filter checked 2026-12-13); OpenAlex shows no retraction. Limits: one platform (Twitter, not Facebook or Instagram, where the campaign also ran); a survey sample that cannot detect very small effects or effects on a tiny subgroup; no measure of indirect routes such as news coverage of the leaks or agenda effects on journalists. The finding matches [[bail-2020-ira-twitter-attitudes]] from a different team and period. It conflicts with the aggregate correlation in [[ruck-2019-ira-twitter-polls]].
+No correction listed at Crossref (update filter checked 2026-12-13); OpenAlex shows no retraction. Limits: one platform (Twitter, not Facebook or Instagram, where the campaign also ran); a survey sample that cannot detect very small effects or effects on a tiny subgroup; no measure of indirect routes such as news coverage of the leaks or agenda effects on journalists. The finding matches [[bail-2020-ira-twitter-attitudes]] from a different team and period. It conflicts with the aggregate correlation in [[ruck-2019-ira-twitter-polls]]. A third held study, [[dutta-2021-ira-contact-behavior]], measures posting behaviour among heavily contacted users, not attitudes or votes, and has no control for the election calendar; it does not touch the null here. Its baseline comparison points the same way on selection: the accounts the campaign reached were unusual users to begin with.
 
 ## What it changes in the map
 It is the most direct test of the popular claim for 2016 and it comes out null. The exposure pattern, few people, already decided, is the reusable lesson.
 
 ## Cards that depend on it
-Troll farms and opinion change. Concentration of exposure. Domestic versus foreign information sources.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claims [[troll-farms-shift-opinion]]; cases [[ira-troll-farm-2016]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-generative-ai-and-synthetic-crowds]], [[hypothesis-ai-persuasion-attention-cap]], [[review]].

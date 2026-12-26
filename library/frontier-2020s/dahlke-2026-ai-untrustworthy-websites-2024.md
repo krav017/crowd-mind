@@ -1,22 +1,22 @@
 ---
 id: dahlke-2026-ai-untrustworthy-websites-2024
 type: source-note
-title: "Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election"
-authors: ["Dahlke, Ross", "Moore, Ryan Christopher", "Hancock, Jeffrey"]
+title: "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election"
+authors: ["Dahlke, Ross", "Moore, Ryan C.", "Hancock, Jeffrey T."]
 year: 2026
-venue: "PsyArXiv preprint (Center for Open Science), version 1, posted 2026-02-11"
-doi_or_url: 10.31234/osf.io/qtdmg_v1
+venue: "Nature Communications (article in press, published online 2026-12-19; no volume or article number on the Crossref record on 2026-12-26). Preprint: PsyArXiv, version 1, posted 2026-02-11, doi 10.31234/osf.io/qtdmg_v1, under the title Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election; that preprint is the text read for this note"
+doi_or_url: 10.1038/s41467-026-80223-2
 verified: true
-verified_via: https://api.crossref.org/works/10.31234/osf.io/qtdmg_v1
-verified_on: 2026-12-14
+verified_via: https://api.crossref.org/works/10.1038/s41467-026-80223-2
+verified_on: 2026-12-26
 unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: moore-dahlke-hancock-yougov-pulse
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 review:
   verdict: minor
@@ -41,6 +41,7 @@ review:
     - "Further limits, AI baseline: 'The pages read do not say' replaced by the full-text search result and the preregistration evidence; Hanley and Durumeric locator changed from p. 5 to pp. 4-5 (the sentence starts on p. 4)."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+redteam_fix_r1: {date: 2026-12-26, changed: "Journal publication recorded from the Crossref and OpenAlex records opened today (Nature Communications, online 2026-12-19): title, authors, venue, DOI and verified_via now follow the article; published abstract compared with the preprint abstract; body says figures and page numbers come from the version 1 preprint and that the article page did not open; dependents line regenerated."}
 ---
 ## Thesis
 Fewer Americans landed on untrustworthy news sites during the 2024 election than in 2020 or 2016, but those who did went back more often. Sites written mostly by AI reached more people than in 2020, yet they made up a tiny share of untrustworthy traffic and showed no clear age or party skew.
@@ -54,7 +55,11 @@ Preregistered study (OSF registration 10.17605/OSF.IO/CS3Z6, p. 5) by the team t
 - Referrers: a platform counts as the referrer if it was visited within the three visits and 30 seconds before the untrustworthy visit (p. 15).
 - Comparisons with 2016 and 2020 reuse those waves' YouGov Pulse data and design (pp. 6, 25).
 
-Record checks: Crossref (title, three authors with ORCIDs, posted 2026-02-11, CC0 licence, abstract), OSF preprint API https://api.osf.io/v2/preprints/qtdmg_v1/ (version 1, latest version, preregistration and data links), OpenAlex W7128615445 (not retracted, 3 citing works). Full text read in the 131-page PDF (main text plus supplement) at https://osf.io/download/jnakm/. Page numbers below are the PDF's own printed numbers.
+Publication status, checked 2026-12-26: published after peer review in Nature Communications, online 19 December 2026, doi 10.1038/s41467-026-80223-2, under a new title (Crossref, the verified_via record: journal article, the same three authors, CC BY-NC-ND licence, no volume or article number yet, no update or relation entry; OpenAlex W7128615445 now carries the journal title, date and source, is not retracted and lists 3 citing works). The article page and its PDF at nature.com answered 503 on 2026-12-26 and were not opened. Every figure and page number in this note still comes from the version 1 preprint.
+
+Published abstract against the preprint abstract (OpenAlex record of the article and Crossref record of the preprint, both opened 2026-12-26). The sample is the same (1,069 adults, about 6 million visits) and no point in this note is reversed. The published abstract prints figures that the preprint abstract left to the text: 16.5% exposed against 26.1% in 2020 and 44.3% in 2016; 46.0 visits among the exposed against 22.8 in 2020; AI-generated sites reaching 6.5% against 2.6%. All match this note. It adds one figure this note did not hold: untrustworthy sites were 1.5% of news visits in 2024 and 1.7% in 2020, a small and stable share because reach fell while intensity rose. It no longer mentions the narrower age and party gaps, the rise of Twitter/X as a referrer or the lack of demographic skew for AI sites. Whether the article text keeps those results was not read on a page opened today. The red-team audit of 2026-12-26 read a cached copy of the article-in-press PDF and reports that the main figures are unchanged and that the article adds a candidate-support contrast for all untrustworthy sites and a detector check on the AI list; those additions are not entered here until the publisher page opens.
+
+Preprint record checks (2026-12-14): Crossref (title, three authors with ORCIDs, posted 2026-02-11, CC0 licence, abstract), OSF preprint API https://api.osf.io/v2/preprints/qtdmg_v1/ (version 1, latest version, preregistration and data links), OpenAlex W7128615445 (not retracted, 3 citing works). Full text read in the 131-page PDF (main text plus supplement) at https://osf.io/download/jnakm/. Page numbers below are the PDF's own printed numbers.
 
 ## Key findings
 - Share of US adults who visited at least one untrustworthy site: 16.5% in 2024 (95% CI 13.7% to 19.4%), against 26.1% in 2020 and 44.3% in 2016 (p. 7). The fall holds at exposure thresholds from 1 visit to over 50 (p. 8).
@@ -68,7 +73,7 @@ Record checks: Crossref (title, three authors with ORCIDs, posted 2026-02-11, CC
 - Exploratory: partisans' guesses of their own untrustworthy share tracked their logs; nonpartisans' did not. Higher digital literacy went with more exposure (p. 20).
 
 ## Replication and critique
-No retraction (OpenAlex). Only version 1 exists on OSF, and no journal version was found on Crossref or OpenAlex as of 2026-12-14. OpenAlex lists 3 citing works; none is a reply or critique. An OpenAlex search for comments on AI-generated untrustworthy websites since 2025 found none.
+No retraction (OpenAlex, 2026-12-26). The paper is published: Nature Communications, online 2026-12-19, doi 10.1038/s41467-026-80223-2 (Crossref and OpenAlex opened 2026-12-26). The preprint had one version on OSF when checked on 2026-12-14. OpenAlex lists 3 citing works; none was a reply or critique when they were screened on 2026-12-14. An OpenAlex search for comments on AI-generated untrustworthy websites since 2025 found none.
 
 Not independent of [[moore-2023-untrustworthy-websites-2020]]. Same three authors, same panel provider and design, and the 2020 comparison data are that paper's. Note a small mismatch: this paper gives 26.1% exposed in 2020 (p. 7), while the 2023 abstract gives 26.2%.
 
@@ -78,7 +83,7 @@ Limits stated by the authors (p. 24):
 - New or short-lived AI sites may vanish before NewsGuard lists them.
 - No outcome data: exposure is not shown to change belief or behaviour.
 
-Further limits noted here:
+Further limits noted here. They were written against the preprint and its preregistration. The journal text was not opened on 2026-12-26, so each stands for the preprint and needs a re-read against the article:
 - The AI category is only as good as one commercial rater's list. The four criteria rest on visible traces such as leftover chatbot text, so carefully edited AI sites would be missed.
 - Neither the main text nor the supplement says how the 2020 AI-generated baseline was built. The preregistration suggests the AI list was matched against the 2020 logs: its power analysis for H9 uses visit lengths on AI-generated sites taken from the 2020 data (section Hypothesis 9). If so, the 2.6% counts 2020 visits to domains that NewsGuard flagged later, whose content may have changed after 2020. The paper itself dates the surge of synthetic articles on such sites to after ChatGPT's late-2022 release (pp. 4-5, citing Hanley and Durumeric). Treat the 2.6% baseline, and so the rise to 6.5%, with caution until the authors explain it.
 - The preregistration states H5 and H11 as Trump supporters against Harris supporters (section RQ1 and RQ2). The paper tests them as Republicans against Democrats (pp. 11, 17; S1, pp. S-4 to S-5) without noting the change. For all untrustworthy sites the candidate contrast is also reported and significant (p. 11). For AI-generated sites the registered candidate contrast is not reported.
@@ -90,4 +95,4 @@ Further limits noted here:
 It adds a third point to the 2016-2020-2024 browsing series: the exposed share keeps falling while the exposed few visit more. That supports the concentration pattern in [[grinberg-2019-fake-news-twitter]] and [[altay-2026-misinformation-prevalence-review]]. It is the first behavioural estimate in the library of reach for AI-written news sites. In 2024 that reach was real but small, and AI sites did not displace older untrustworthy sources. It says nothing about AI content inside platforms or private apps, which is where the authors think the activity may have moved.
 
 ## Cards that depend on it
-None yet. Candidate users: the misinformation-spread card in branch 7 and the frontier note on generative AI and misinformation, both owned by the theorist.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): ledger claim [[untrustworthy-source-volume-is-concentrated]]; frontier files [[frontier-misinformation-and-correction]] and [[review]]. No card cites it. Candidate card, which does not cite it yet: [[misinformation-spread]].

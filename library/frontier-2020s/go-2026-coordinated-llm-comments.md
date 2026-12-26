@@ -17,7 +17,7 @@ independence_group: go-kim-kaist-llm-comments
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record re-opened 2026-12-14 at Crossref (title, five authors, pp. 42361-42391, Budapest) and OpenAlex (abstract, cc-by, is_retracted false, 0 citing works). Full text opened at the ACL Anthology PDF and every located line checked against its page: design, pipelines and 400-account pools pp. 42362-42364; 1,000 adults, $6.00, 165-168 per cell, d = 0.15 at 80% power p. 42364; 80 articles, 20 per category (Table 7, appendix); XDAC F1 90.2%, 2.69%, 83.4% and 81.0%, outcome and models p. 42365; +0.29, +0.27, +0.02, 32.9% against 24.9%, p = .781, d = +0.17, 55.2%, 48.2%, 46.4%, -11.9% with CI 0.83-0.93 p. 42366; d = -0.26 to -0.34, 33.2% to 32.7%, OR 0.97, d' 0.36 and 1.07 p. 42367; own-comment d = 0.12 p. 42380; limitations p. 42370. No preregistration link found in the text (searched the extracted text for preregist, OSF, registered). No retraction or correction."
     - "Fixed in place: the two majority-alignment items are QPost.6 and QPost.7 on p. 42386 (section J.4 starts on p. 42385); no results for them anywhere in the text. No 7-word run shared with the abstract or full text other than the title, the badge wording and table numbers. Single study, so it supports no solid grade on its own; its limits are stated fairly."
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
+redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line corrected: it now lists the files that cite the note and marks the two cards that do not cite it as candidates."}
 ---
 ## Thesis
 A coordinated team of language-model accounts, posting in a news comment section, does not move the average reader more than the same number of independent AI comments. It does pull in more readers who started out disagreeing, and it narrows the spread of opinion. A per-comment "Likely AI-generated" badge makes readers rate the comments as less believable but does not reliably stop the opinion shift.
@@ -72,7 +73,4 @@ Record: OpenAlex (verified_via) and Crossref (https://api.crossref.org/works/10.
 - AI persuasion edge: it shows AI comments beat an undirected human baseline in one sitting. It does not test AI against directed human persuaders or over weeks.
 
 ## Cards that depend on it
-- [[synthetic-consensus]]
-- [[ai-persuasion]]
-- [[social-proof]]
-- Frontier files that may cite it after review: [[hypothesis-synthetic-majority-perception]], [[hypothesis-ai-persuasion-edge-fades]], [[frontier-generative-ai-and-synthetic-crowds]].
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[synthetic-consensus]]; frontier files [[frontier-generative-ai-and-synthetic-crowds]], [[frontier-misinformation-and-correction]], [[hypothesis-ai-persuasion-attention-cap]], [[hypothesis-ai-persuasion-edge-fades]], [[hypothesis-synthetic-majority-perception]], [[review]]; mind files [[detect-synthetic-consensus]]; other files `synthesis/unified-model.md`. Of the cards, only [[synthetic-consensus]] cites it. Candidate cards, which do not cite it yet: [[ai-persuasion]] and [[social-proof]].

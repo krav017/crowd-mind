@@ -14,10 +14,10 @@ access: book
 tier: frontier
 evidence_type: book
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,16 +25,17 @@ review:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened page or abstract (Open Library search record)"
     - "corrected the statement that only book reviews and a preprint use the term: one peer-reviewed narrative review adopts it (Schippers, Ioannidis and Joffe 2022, abstract opened at OpenAlex)"
     - "added to Replication and critique: Ghent University restricted use of the book in teaching in 2023 (VRT News page opened)"
+redteam_fix_r1: {date: 2026-12-26, changed: "Method: the outline is now tied to the one named source, and the unnamed second source is stated as not identifiable and not relied on; Key findings say who relayed the account; dependents line regenerated."}
 ---
 ## Thesis
 The book argues that modern populations can fall into mass formation, a hypnosis-like state in which isolated, anxious people fuse around one narrative and stop tolerating dissent. It applies this to the COVID-19 response. This is the claim source for the mass formation psychosis claim.
 
 ## Method
-A trade book by a Belgian clinical psychology professor. Open Library confirms the title, author, 2022 first publication and Chelsea Green as publisher. The book was not read. The outline below comes from the Associated Press account in [[fichera-2022-mass-formation-fact-check]] of how the idea was presented in public, and from a short 2022 profile indexed at OpenAlex.
+A trade book by a Belgian clinical psychology professor. Open Library confirms the title, author, 2022 first publication and Chelsea Green as publisher. The book was not read. The outline below comes from the Associated Press account in [[fichera-2022-mass-formation-fact-check]] of how the idea was presented in public. An earlier version of this note also named a short 2022 profile indexed at OpenAlex, without title or link; it could not be identified again on 2026-12-26, so nothing below rests on it.
 
 ## Key findings
-- The account as relayed: when people feel cut off from each other and carry free-floating anxiety, a leader or event can fix their attention on one point, as in hypnosis, after which they can be led anywhere.
-- The same account was offered as an explanation of Nazi Germany.
+- The account as relayed by the podcast guest quoted in the Associated Press account: when people feel cut off from each other and carry free-floating anxiety, a leader or event can fix their attention on one point, as in hypnosis, after which they can be led anywhere.
+- The same guest offered the account as an explanation of Nazi Germany.
 - The book reports no experiment, survey or dataset that was confirmed here. No numbers are recorded.
 
 ## Replication and critique
@@ -44,4 +45,4 @@ No peer-reviewed test of mass formation was found in OpenAlex or Crossref search
 It is a live example of Le Bon's model returning under a new name. Describe it, then grade it against modern crowd research.
 
 ## Cards that depend on it
-Group mind fallacy. Mass formation claim. Pathologising the opposing crowd.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[arendt-mass-atomization]]; ledger claims [[mass-formation-psychosis]]; frontier files [[frontier-pandemic-collective-behaviour]].

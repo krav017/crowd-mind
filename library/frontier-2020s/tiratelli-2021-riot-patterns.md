@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: one quantifier brought back to the abstract's wording of frequency (abstract re-opened on OpenAlex today); dependents line regenerated."}
 ---
 ## Thesis
 Riots follow recognisable sequences over time. Identity and triggers explain part of them, and how much they explain changes across historical periods.
@@ -27,7 +28,7 @@ A historical catalogue of 414 riots in Britain from the nineteenth and early twe
 
 ## Key findings
 - Riots often began with a provocation, a police intervention, or a routine that licensed violence.
-- Most were short, but some were chained together by cycles of revenge and by feedback between action and identity.
+- Riots were often short, but some were chained together by cycles of revenge and by feedback between action and identity.
 - The state's monopoly of organised force was often what ended them.
 - The author concludes that triggers and identity each explain less than is commonly assumed, and that how much they explain changes from period to period.
 
@@ -38,4 +39,4 @@ OpenAlex flags no retraction. The author is not part of the social identity grou
 It supplies the large-N, independent check that the single-case studies lack, and it returns a mixed verdict. The map should present shared identity as one patterned cause of crowd action among several.
 
 ## Cards that depend on it
-Social identity model of crowd behaviour. Police action as riot trigger. Norms licensing violence. State capacity.
+Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[elaborated-social-identity-model]], [[mcphail-critique]], [[social-identity-model-of-crowds]], [[riot-escalation]]; ledger claims [[crowds-follow-shared-identity-and-norms]], [[identification-predicts-collective-action-participation]]; frontier files [[frontier-movements-and-mobilization]], [[hypothesis-police-force-next-week-turnout]]; other files `methods/fieldwork.md`, `synthesis/unified-model.md`.
