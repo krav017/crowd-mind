@@ -7,16 +7,16 @@ event_date: 2010-05-06
 mechanisms: [liquidity-cascades, feedback-loops, limits-to-arbitrage]
 sources: [cftc-sec-2010-flash-crash-findings, menkveld-2019-flash-crash-fragmented, andersen-2014-vpin-dispute, cftc-2015-sarao-spoofing-complaint, kirilenko-2017-flash-crash, brogaard-2018-hft-extreme-price-movements, brunnermeier-2009-market-funding-liquidity]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
   prior_verdict: "fail (2026-12-13 strict audit): para 5 locators to [[cftc-2015-sarao-spoofing-complaint]] and the release-agrees sentence could not be checked at the release page."
   checks:
-    - "Re-check, procedure 2: re-opened CFTC release 7156-15 at https://www.cftc.gov/PressRoom/PressReleases/7156-15 through the web-fetch tool, four separate reads. Counted from the Washington, DC paragraph as para 1, para 2 describes the index and contract, para 3 begins According to the Complaint, for over five years (the sentence beginning In particular sits inside it), para 4 begins The Complaint alleges that Defendants often cycled, para 5 begins As alleged in the Complaint and is the only paragraph on 6 May 2010. One read split para 3 in two; three reads agree on the numbering above."
+    - "Re-check, procedure 2: re-opened CFTC release 7156-15 at https://www.cftc.gov/PressRoom/PressReleases/7156-15 through the web-fetch tool, four separate reads. Counted from the Washington, DC paragraph as para 1, para 2 describes the index and contract, para 3 is the paragraph on the five-year course of conduct (the sentence beginning In particular sits inside it), para 4 is the paragraph on switching the layering algorithm on and off, para 5 is the only paragraph on 6 May 2010. One read split para 3 in two; three reads agree on the numbering above."
     - "Para 5 confirmed to say: the program ran for over two hours immediately before the E-mini drop; close to 200 million US dollars of downward pressure; an order-book imbalance that contributed to the conditions for the crash (contributed appears, caused does not); a sharp E-mini fall followed by sharp falls in other indices and stocks; a rebound to near earlier prices after a few minutes. Earlier fail reasons 1 and 2 are fixed."
     - "Para 5 does not mention sell orders or cancellation. Para 3 does: exceptionally large sell orders, the vast majority cancelled. The Timeline bullet locator was widened to paras 3, 5."
     - "Absence claims re-checked: the full joint report text (sec.gov PDF, text extracted) contains no instance of spoofing, layering or margin, so 'the 2010 report pages read do not mention spoofing' and 'do not describe margin calls forcing sales' hold. OpenAlex abstracts of Kirilenko and colleagues and Menkveld and Yueshen re-read: no margin calls, no case outcome. A text search of every note in library/ finds the trader only in the release note and the bibliography; no note records the case outcome."
@@ -32,19 +32,29 @@ review:
     - "2026-12-13 procedure 2 strict audit: 12 timeline entries and 6 who-moved-first claims checked at their locations; 4 fixed in place; verdict fail"
     - "2026-12-13 analyst fix: re-opened CFTC release 7156-15 at https://www.cftc.gov/PressRoom/PressReleases/7156-15 (fetched through the web-fetch tool, which got past the bot challenge; a direct script request was refused by the permission system). Counted 12 body paragraphs from the Washington, DC paragraph; para 5 begins with the words As alleged in the Complaint and is the only paragraph on 6 May 2010. Para 5 carries the over-two-hours statement, the close-to-200-million-dollar downward pressure, the order-book imbalance that contributed to the conditions for the crash (contributed, not caused), and the statement that markets rebounded to near previous prices after a few minutes. All four para 5 locators kept as correct. The release-agrees sentence in Strongest counter-account rewritten to match para 5 exactly (sharp E-mini fall, other indices and stocks followed, rebound to near earlier prices within minutes). Asked the librarian to record the paragraph locators and the rebound statement in the source note so the skeptic can check them without the page."
     - "2026-12-13 procedure 2 re-check after analyst fix: release paragraphs recounted, para 5 content confirmed, 2 fixed in place; verdict minor; status verified."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 19, review > checks, CFTC release re-check: paragraphs 3 to 5 are now named by subject, not by their opening words.'
+  - 'R5 line 40, Timeline, morning to 1 p.m.: reworded; about 1 p.m. stays with the euro, p. 1 kept. Own wording at one point: Greek default, as before, not Greek government default.'
+  - 'R5 line 47, Timeline, about 2:45 p.m.: reworded; p. 17 kept. Own wording, not the triage text, which added that the firms said so; the old sentence did not hold that.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
 Thing to explain: on one afternoon, United States stock index futures fell more than 5% in about four and a half minutes, the fall stopped, and hundreds of securities traded at prices far from their level minutes earlier. Times are US Eastern. Page numbers for [[cftc-sec-2010-flash-crash-findings]] (the joint report) are the printed page numbers of the PDF at sec.gov; printed p. 1 is the first page of the executive summary. Paragraph numbers for [[cftc-2015-sarao-spoofing-complaint]] count the body paragraphs of the release page from the "Washington, DC" paragraph.
 
-- Morning to 1 p.m. Per the joint report, US trading opened to unsettling news about the European debt crisis, premiums for protection against a Greek default rose, and at about 1 p.m. the euro began a sharp fall against the dollar and the yen ([[cftc-sec-2010-flash-crash-findings]], p. 1).
+- Morning to 1 p.m. Per the joint report, worrying news on the European debt crisis met the US open, the cost of insuring against a Greek default went up, and the euro started to drop steeply against the dollar and the yen at about 1 p.m. ([[cftc-sec-2010-flash-crash-findings]], p. 1).
 - For over two hours before the drop. Per CFTC release 7156-15, the complaint alleges that a layering program placed large sell orders in E-mini S&P 500 futures, most later cancelled, applying close to 200 million US dollars of downward pressure. This is an allegation made in 2015 ([[cftc-2015-sarao-spoofing-complaint]], paras 3, 5).
 - By 2:30 p.m. Per the joint report, the Dow was down about 2.5%, the VIX was up 22.5% from the open, and buy-side depth in the E-mini had fallen from nearly 6 billion US dollars in the early morning to 2.65 billion, a 55% decline ([[cftc-sec-2010-flash-crash-findings]], p. 1). SPY depth fell 20% over the same span, per the same report ([[cftc-sec-2010-flash-crash-findings]], p. 2).
 - 2:32 p.m. Per the joint report, a mutual fund complex began selling 75,000 E-mini contracts, about 4.1 billion US dollars, as a hedge. Its algorithm targeted 9% of the previous minute's volume, without regard to price or time ([[cftc-sec-2010-flash-crash-findings]], p. 2).
 - 2:41 to 2:44 p.m. Per the joint report, high-frequency traders, who had built a net long position of about 3,300 contracts, sold about 2,000 contracts to cut it; the combined selling took the E-mini down about 3% in four minutes ([[cftc-sec-2010-flash-crash-findings]], p. 3). The report says the sell algorithm raised its selling rate as volume rose ([[cftc-sec-2010-flash-crash-findings]], p. 3).
 - 2:45:13 to 2:45:27 p.m. Per the joint report, high-frequency traders traded over 27,000 contracts, about 49% of volume, while buying only about 200 net, and the E-mini fell a further 1.7% in these 15 seconds to its low of 1056 ([[cftc-sec-2010-flash-crash-findings]], pp. 3-4).
 - 2:41 to 2:45:27 p.m. Per the joint report, the E-mini fell more than 5% and SPY more than 6% in four and a half minutes ([[cftc-sec-2010-flash-crash-findings]], p. 4).
-- About 2:45 p.m. Per the joint report, many cross-market trading firms had stopped running their cross-market strategies because of the abnormal price changes ([[cftc-sec-2010-flash-crash-findings]], p. 17).
+- About 2:45 p.m. Per the joint report, many firms that trade across markets had by then switched those strategies off because of the abnormal price moves ([[cftc-sec-2010-flash-crash-findings]], p. 17).
 - 2:45:28 p.m. Per the joint report, the exchange's Stop Logic paused E-mini trading for five seconds; trading resumed at 2:45:33 p.m. and prices stabilised ([[cftc-sec-2010-flash-crash-findings]], p. 4).
 - To about 2:51 p.m. Per the joint report, the sell algorithm kept selling as prices rose ([[cftc-sec-2010-flash-crash-findings]], p. 4).
 - 2:40 to 3:00 p.m. Per the joint report, over 20,000 trades in more than 300 securities printed 60% or more away from their 2:40 p.m. prices; the exchanges and FINRA cancelled them after the close ([[cftc-sec-2010-flash-crash-findings]], p. 6).

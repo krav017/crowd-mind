@@ -7,10 +7,10 @@ event_date: 1929-10-29
 mechanisms: [minsky-kindleberger-anatomy, market-reflexivity, forced-selling, liquidity-cascades]
 sources: [richardson-2013-stock-market-crash-1929, white-1990-boom-crash-1929, rappoport-1993-bubble-1929, mcgrattan-2004-irving-fisher-right, aliber-2023-manias-panics-crashes, sornette-2003-stock-markets-crash, goetzmann-2015-bubble-investing, fama-2014-two-pillars]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -27,6 +27,14 @@ review:
     - "2026-12-13 converted to case procedure 2 by analyst: re-opened the full Federal Reserve History essay (21 body paragraphs, endnotes 1-9, chart 1 caption) and gave every Timeline bullet and Who-moved-first claim a paragraph, note or chart locator. Found that 381.17, 3 September 1929, 8 July 1932 and 23 November 1954 are in the chart caption, while the body text gives 381, September 1929, summer 1932 and November 1954; both are now named. Added from the essay: the Board's refusals of New York's rate requests (para 9), Babson's 5 September forecast and the Babson break, Fisher's 16 and 23 October statements (n. 1), Mitchell as leader of the October buying and the essay's description of heavy selling after it failed (para 11), the New York Fed's actions (paras 12-13), the essay's statement that the slump deepened from autumn 1930 through other financial problems (para 16), and the Meltzer symptom view (n. 7). Re-fetched the OpenAlex abstracts of White, Rappoport and White, McGrattan and Prescott, Goetzmann and Sornette; narrowed the loan-pricing claim to what the Rappoport abstract says (lenders' view of the future price path, a bubble component), dropping 'priced a fall'. Opened the Nobel Foundation copy of Fama's lecture, section E: it names August 1929 to June 1932 as the largest decline on its chart and ties it to the recession; rival 3 now cites it. Removed 'panic has no source': the essay does describe heavy selling, so the claim is narrowed to motives. Nine absence claims narrowed with searched lists. Added Strongest counter-account: the Federal Reserve's own essay as the official account, with McGrattan and Prescott as the scholarly rival."
     - "2026-12-13 procedure 2 strict audit: 17 timeline entries and 5 who-moved-first claims checked at their locations; 7 fixed in place; verdict minor"
     - "2026-12-13 gate 4 red-team round 2 (seed 20261214): 17 timeline entries and 5 who-moved-first claims checked at their locations; 4 fixed; verdict minor. Opened afresh: the Federal Reserve History essay page (21 body paragraphs counted from 'The Roaring Twenties', chart 1 caption, endnotes 1-9); the OpenAlex abstracts of White, Rappoport and White, McGrattan and Prescott, Goetzmann and the Fama journal record, none retracted; the Nobel Foundation PDF of Fama's lecture, section E, p. 376 (August 1929 to June 1932 first of five declines; 1929 market peak is the business-cycle peak); the Sornette abstract at OpenAlex (names the Great Crash of October 1929; not retracted). Every price, date and percentage traced: 63 and 381 (para 1), 10 percent (para 3), 2 February letter (para 8, n. 2, n. 4), 6 percent (para 9), split votes (n. 5), 381.17, 3 September 1929, 41.22, 8 July 1932, 23 November 1954 (chart 1), nearly 13 and nearly 12 percent, almost half by mid-November, 89 percent (para 2), summer 1929 (para 15), autumn 1930 (para 16), Babson 5 September and Fisher 16 and 23 October (n. 1), Meltzer (n. 7), bubble lesson (para 18), about 10 percent after a doubling (Goetzmann). One quote, under 15 words. Absence claims match their searched lists. Four cards and the ledger claim bubbles-are-identifiable-in-advance are contested, as labelled. Common signal (rival 3) and selection (rival 4) present. No buy or sell instruction. Counter-account (the Fed essay as official account, McGrattan and Prescott as scholarly rival) located and fair. Fixes: (1) the September bullet tied Mitchell's urging to September; para 11 gives that sentence no date; now said; (2) to (4) wording too close to para 11 (gyrating prices, the bankers' public purchase), para 12 (funds flowing to New York banks) and para 16 (impact faded, recovery imminent) rewritten."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 37, Timeline, 1929 before August: reworded; actors, order and para 9 kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -34,7 +42,7 @@ All dates, prices and official moves come from one institutional essay, [[richar
 
 - August 1921 to September 1929. The Dow Jones index rises six-fold, from 63 in August 1921 to 381 in September 1929, per the essay's body text ([[richardson-2013-stock-market-crash-1929]], para 1). Margin buyers typically put down 10 percent and borrowed the rest, with the shares as collateral, per the same essay ([[richardson-2013-stock-market-crash-1929]], para 3).
 - 2 February 1929. The Federal Reserve Board asks reserve banks to refuse credit to member banks that lend to speculators, and warns the public about speculation ([[richardson-2013-stock-market-crash-1929]], para 8; [[richardson-2013-stock-market-crash-1929]], n. 4).
-- 1929, before August. The New York Fed asks several times to raise its discount rate; the Board turns down several of the requests ([[richardson-2013-stock-market-crash-1929]], para 9).
+- 1929, before August. The New York Fed's repeated requests for a higher discount rate meet several refusals from the Board ([[richardson-2013-stock-market-crash-1929]], para 9).
 - Summer 1929. The economic contraction begins, per the essay ([[richardson-2013-stock-market-crash-1929]], para 15).
 - August 1929. The Board agrees, and New York's discount rate reaches 6 percent, per the essay ([[richardson-2013-stock-market-crash-1929]], para 9).
 - 3 September 1929. The index's peak close is 381.17, per the essay's chart caption ([[richardson-2013-stock-market-crash-1929]], chart 1).

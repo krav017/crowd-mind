@@ -7,10 +7,10 @@ event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
 sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -43,12 +43,20 @@ review:
     - "fix: 'disposed people to apply' misread the 1986 abstract, which says identification disposes toward participation; lesson 3 built on that reading and now states only what the applicant data can show."
     - "fix: the clustering card does not say strong ties carry costly commitments; the case now restates the card's claim. Andrews line reworded to the abstract's 'central, though complex' role."
     - "confirmed on the DOJ pages: approval several weeks before; 16 June church attack; about 3 p.m. arrest and about 10:30 p.m. release; chase, shooting, earthen dam; car 23 June; bodies 4 August after an informant; eight federal convictions in 1967; one state conviction in 2005; no state charges in the 1960s. Confirmed in abstracts: 720, 241, 1983-84, 212, 118. Four cards exist, are linked and are contested; ledger grades quoted correctly; no private individual profiled; no wording close to a source."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 51, Timeline, 1964, first sentence: reworded; COFO, the summer of 1964 and p. 5 kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
 The thing to explain: among people accepted for a dangerous project, why did some go and some stay home? Crime dates come from one federal cold-case report, [[us-doj-2016-neshoba-murders-report]], re-opened for this version at pp. 3-12 (introduction, factual summary and the 1964 investigation). The report says its summary rests mainly on the 1967 and 2005 trial records and two confessions (p. 5). The McAdam papers and the Andrews paper were read as abstracts.
 
-- 1964. Per the federal report, COFO, one of the most active civil rights groups in Mississippi, plans a concentrated effort in the summer of 1964 to register Black voters, promoted as Freedom Summer ([[us-doj-2016-neshoba-murders-report]], p. 5). People apply to go before the project runs. The 1986 abstract reports applications for 720 people who went to Mississippi and 241 "no shows" ([[mcadam-1986-high-risk-activism]], abstract); the 1989 abstract describes its own no-shows as people who applied, were accepted and did not take part ([[mcadam-1989-biographical-consequences]], abstract).
+- 1964. Per the federal report, COFO, which it ranks among Mississippi's most active civil rights groups, prepares a focused drive to register Black voters in the summer of 1964, publicised as Freedom Summer ([[us-doj-2016-neshoba-murders-report]], p. 5). People apply to go before the project runs. The 1986 abstract reports applications for 720 people who went to Mississippi and 241 "no shows" ([[mcadam-1986-high-risk-activism]], abstract); the 1989 abstract describes its own no-shows as people who applied, were accepted and did not take part ([[mcadam-1989-biographical-consequences]], abstract).
 - 1964, before the church attack. A COFO organizer and a local COFO volunteer set up a community center in Meridian in 1964 ([[us-doj-2016-neshoba-murders-report]], p. 5), and before 16 June they have visited the Mount Zion church and worked with its parishioners ([[us-doj-2016-neshoba-murders-report]], p. 6). Killing the organizer is a routine topic at Klan meetings, and several weeks before the murders the state Klan leader authorizes it ([[us-doj-2016-neshoba-murders-report]], p. 5).
 - 16 June 1964, evening. After a Klan meeting, armed Klansmen drive to Mount Zion Methodist Church in Neshoba County looking for white civil rights workers. None is there. They beat Black parishioners and later burn the church. Afterwards some Klansmen speculate that the attack might lure the organizer back ([[us-doj-2016-neshoba-murders-report]], p. 6).
 - Mid-June to 20 June 1964. The organizer and the local volunteer are at a COFO training program in Ohio when they hear of the attack. With a new volunteer, a college student from New York, they drive back and reach Meridian by 20 June ([[us-doj-2016-neshoba-murders-report]], p. 6).

@@ -7,10 +7,10 @@ event_date: 2021-11-05
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, lippmann-pseudo-environment]
 sources: [texas-task-force-2022-concert-safety, house-oversight-2021-astroworld-letter, murray-2024-astroworld-crisis-management, vilanova-2025-astroworld-blame, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -30,6 +30,16 @@ review:
     - "Gaps list: 'no interview evidence from inside the crowd' was too wide; release para 2 relays attendee statements on barricades. Narrowed."
   red_team:
     - "2026-12-13 gate 4 red-team re-audit by skeptic: minor. Re-opened the task force PDF and the committee release in full, and the OpenAlex abstracts of the four journal sources; every number, date and attribution traced. No retraction on any record. Five fixes. (1) Lesson 2 called minutes to show-stop 'the decisive variable'; rival 4 says this is untested. Reworded. (2) The task force reports injuries through the day after the breach and says the rush overwhelmed resources; the case called 21:20 the first injury reports and said nothing was known about whether the breach mattered. Both qualified. (3) 'The fire department acted first' was wrong: medical staff were already treating injuries. (4) The safety-engineering card speaks of authority to stop inflow, not the event; paraphrase corrected. (5) Added the task force's own words on surge and compression to the crush section, with their limit."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 43, Timeline, by 21:38: reworded; para 3 kept. Own wording: the response stays in progress, where the triage text made it complete.'
+  - 'R5 line 45, Timeline, outcome, first sentence: reworded; ten deaths, the boy aged ten, hundreds and p. 4 kept, still per the task force.'
+  - 'R5 line 77, counter-account, conduct bullet, third sentence: first clause reworded; p. 8 and p. 9 kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -40,9 +50,9 @@ Clock times come from the congressional release, which rests on press reports an
 - About 21:00. Per the congressional release, citing press reports, the headline performer takes the stage ([[house-oversight-2021-astroworld-letter]], para 3).
 - About 21:20. Per the same release, medical staff answer the first reports of injuries about twenty minutes into the set ([[house-oversight-2021-astroworld-letter]], para 3). The task force says on-site medical staff were dealing with injuries by mid-concert and reports injuries earlier in the day ([[texas-task-force-2022-concert-safety]], p. 4), so "first" holds for the headline set at most.
 - During the set, before the stop. Per the task force, the Houston Fire Department starts its own response, which leads to the declaration of a mass-casualty incident ([[texas-task-force-2022-concert-safety]], p. 4). The release quotes the Houston fire chief saying his staff went straight to the producers to warn them that people were going down ([[house-oversight-2021-astroworld-letter]], para 3). Neither source gives a clock time for that warning (searched: [[texas-task-force-2022-concert-safety]], pp. 1-9, full text; [[house-oversight-2021-astroworld-letter]], paras 1-7, full release).
-- By 21:38. Per the release, a police activity log shows police officers and firefighters responding to reports of a mass casualty event ([[house-oversight-2021-astroworld-letter]], para 3).
+- By 21:38. Per the release, a police activity log shows police officers and firefighters answering reports that describe a mass casualty event ([[house-oversight-2021-astroworld-letter]], para 3).
 - About 22:10. Per the release, Live Nation stops the concert ([[house-oversight-2021-astroworld-letter]], para 3). That is about 32 minutes after the 21:38 log entry, by this case's arithmetic on the release's two times. The task force says the concert went on for another half hour after the declaration, and that crowd compression continued despite emergency personnel's efforts to stop the concert ([[texas-task-force-2022-concert-safety]], p. 4).
-- Outcome. Per the task force, ten attendees die, one of them a ten-year-old boy, and hundreds are sent to hospital with critical injuries ([[texas-task-force-2022-concert-safety]], p. 4). The release gives ten killed and hundreds injured ([[house-oversight-2021-astroworld-letter]], para 1). The Vilanova abstract gives thousands injured ([[vilanova-2025-astroworld-blame]], abstract). The range is not resolved.
+- Outcome. Per the task force, ten attendees die, one of them a boy aged ten, and hospitals take in hundreds more with critical injuries ([[texas-task-force-2022-concert-safety]], p. 4). The release gives ten killed and hundreds injured ([[house-oversight-2021-astroworld-letter]], para 1). The Vilanova abstract gives thousands injured ([[vilanova-2025-astroworld-blame]], abstract). The range is not resolved.
 - 10 November 2021. Per the task force, the governor announces it in a press release ([[texas-task-force-2022-concert-safety]], p. 4).
 - 22 December 2021. Per the release, five members of Congress write to Live Nation's chief executive, asking for information by 7 January 2022 and a briefing on 12 January 2022 ([[house-oversight-2021-astroworld-letter]], para 1; para 6; para 7).
 - 19 April 2022. The task force presents its report to the governor, with five findings ([[texas-task-force-2022-concert-safety]], p. 1; p. 5).
@@ -74,7 +84,7 @@ On the response side, on-site medical staff are the first named responders. The 
 The strongest official account is the state task force, the only source in the library that states findings ([[texas-task-force-2022-concert-safety]], p. 5). The congressional release is the other official voice ([[house-oversight-2021-astroworld-letter]], para 1). Neither a police investigation, a court finding nor the promoter's own account is among the six sources read (searched: [[texas-task-force-2022-concert-safety]], pp. 1-9, full text; [[house-oversight-2021-astroworld-letter]], paras 1-7, full release; [[murray-2024-astroworld-crisis-management]], abstract; [[vilanova-2025-astroworld-blame]], abstract; [[haghani-2023-swiss-cheese-crowd-safety]], abstract; [[feliciani-2023-crowd-accident-trends]], abstract).
 
 Where the task force disagrees with this case:
-- It gives conduct more room. It says the crowd surged ([[texas-task-force-2022-concert-safety]], p. 3). Under planning it says some artists have a documented history of urging attendees to disregard safety, and it calls for an attendee code of conduct with ejection rules ([[texas-task-force-2022-concert-safety]], p. 8; p. 9). This case treats crowd and artist conduct on the night as untested (rival 1).
+- It gives conduct more room. It says the crowd surged ([[texas-task-force-2022-concert-safety]], p. 3). Under planning it says there are artists on record as having urged attendees to disregard safety, and it calls for an attendee code of conduct with ejection rules ([[texas-task-force-2022-concert-safety]], p. 8; p. 9). This case treats crowd and artist conduct on the night as untested (rival 1).
 - It gives the breach more weight. It says the rush of unticketed people overwhelmed resources and caused injuries through the day, and its planning finding treats breaches as a serious risk at temporary sites ([[texas-task-force-2022-concert-safety]], p. 4; p. 8). This case leaves the breach's link to the deaths unresolved.
 
 Where the congressional release disagrees: it calls the event a stampede and points responsibility at one company, Live Nation, citing its staffing and a history of fines and lawsuits ([[house-oversight-2021-astroworld-letter]], para 1; para 2; para 4). This case treats the stampede word as unsupported by any cited observation, and spreads the failure across layers and governments.

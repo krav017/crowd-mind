@@ -7,10 +7,10 @@ event_date: 2011-09-17
 mechanisms: [networked-protest, homophily, resource-mobilization, collective-action-framing]
 sources: [knuckey-2012-suppressing-protest, conover-2013-digital-evolution-occupy, gaby-2012-occupy-online, gitlin-2013-occupys-predicament, bennett-2012-connective-action, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -32,6 +32,16 @@ review:
     - "2026-12-13 procedure 2 strict audit fix: Mechanisms, resource-mobilization: 'it gives no measure of its size' was wider than the page. Page 12 note 49 cites a press headline of 700 people at one protest. Narrowed to the page text, with the note cited."
     - "2026-12-13 procedure 2 strict audit fix: Strongest counter-account: 'a list of events with no counts' narrowed to 'whose text gives no counts of participants (pp. 12-13)', for the same reason."
     - "2026-12-13 procedure 2 strict audit fix: Absence claims: five searched lists omitted sources in `sources` (the court-finding claim omitted Gaby and Bennett; the core-size claim omitted Conover, Gaby, Bennett and most report pages read; the opinion-effect claim omitted Bennett; the camp-growth and unanswered-calls claims omitted Gitlin, Bennett and most report pages read). Each now lists all five opened sources and the report pages read. Re-read: none of them contains what is said to be absent."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 51, Timeline, to August 2012, first sentence: reworded; both dates and 80.8% kept; the section Results citation on the next sentence still covers it.'
+  - 'R5 line 73, resource-mobilization paragraph, report sentence, first clause: reworded; p. 11 kept. Own wording, closer to the old sense than the triage text.'
+  - 'R5 line 84, Rival explanations, changed-the-debate bullet, first sentence: reworded; three topics and p. vi kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -48,7 +58,7 @@ Dates and counts for New York come from a fact-finding report by two law school 
 - 15 November 2011. The city clears the park in the middle of the night, at the request of Brookfield Properties. Protesters may return only under rules that ban sleeping, lying down and tents ([[knuckey-2012-suppressing-protest]], p. 8). The Twitter study marks the clearing as one burst of traffic ([[conover-2013-digital-evolution-occupy]], figure 1).
 - By December 2011. Per the report, authorities have forcibly cleared many of the original US camps. Protest continues in many cities after the evictions ([[knuckey-2012-suppressing-protest]], p. 12).
 - 7 June 2012. In Garcia v. Bloomberg, a federal judge lets the Brooklyn Bridge arrest claims against the arresting officers go forward and dismisses the claims against the city, the mayor and the police commissioner, per the report ([[knuckey-2012-suppressing-protest]], p. 110; [[knuckey-2012-suppressing-protest]], p. 19).
-- To August 2012. Per the Twitter study, average Occupy traffic in the second half of the period from 17 September 2011 to 31 August 2012 is 80.8% lower than in the first half. The share of sampled users posting about Occupy falls below 5% in the last three months ([[conover-2013-digital-evolution-occupy]], section Results).
+- To August 2012. Per the Twitter study, over 17 September 2011 to 31 August 2012 Occupy traffic averages 80.8% less in the later half of that span than in the earlier half. The share of sampled users posting about Occupy falls below 5% in the last three months ([[conover-2013-digital-evolution-occupy]], section Results).
 - By July 2012. The report gives more than 7,000 arrests across the country in ten months, in its executive summary, with no footnote there ([[knuckey-2012-suppressing-protest]], p. vii). Elsewhere it points to an activist website that kept a running total of Occupy arrests ([[knuckey-2012-suppressing-protest]], p. 13).
 
 The report's Appendix I lists 130 alleged incidents of police force in New York City, which it says warrant investigation ([[knuckey-2012-suppressing-protest]], p. 1). Apart from the motion ruling of 7 June 2012, no court finding on these events appears in the pages read (searched: [[knuckey-2012-suppressing-protest]], pp. vi-vii, 1, 3, 6-13, 19, 88, 110; [[conover-2013-digital-evolution-occupy]], full text; [[gaby-2012-occupy-online]], abstract; [[gitlin-2013-occupys-predicament]], abstract; [[bennett-2012-connective-action]], abstract).
@@ -70,7 +80,7 @@ Not in the pages and abstracts read: crowd sizes at the park on any given day or
 
 **[[homophily]]** (`contested`). The card says similar people are tied together, so behaviour clusters with no influence at all. Occupy's Twitter participants formed a highly interconnected set whose political interests came before the movement ([[conover-2013-digital-evolution-occupy]], abstract). If homophily operated, the movement should activate an existing network and recruit few outsiders. That is what the Twitter data show: in-group retweets and mentions rose during the peak and then drifted back towards pre-Occupy levels ([[conover-2013-digital-evolution-occupy]], section Results). The limit: Twitter users are not the movement. Camp residents and union marchers who never tweeted are invisible.
 
-**[[resource-mobilization]]** (`contested`). The card says activity follows the supply of organisation, labour and space, not grievance. Unions and membership groups supplied most of the people at the large demonstrations ([[gitlin-2013-occupys-predicament]], abstract). The report says most protesters did not stay in the camps around the clock, far more came for set marches, and the camps connected existing civil society groups ([[knuckey-2012-suppressing-protest]], p. 11). Read this way, the camp was both the tactic and the organisation, so eviction removed both. That is an inference from Gitlin's essay, not a measured result. If the card operated, activity should fall when a resource is lost while grievance stays constant. The New York camp was cleared on 15 November 2011 ([[knuckey-2012-suppressing-protest]], p. 8). The report says protest went on in many cities after the evictions ([[knuckey-2012-suppressing-protest]], p. 12). Its text there gives no measure of the size of that protest; the only figures are in the titles of press articles cited in its notes, such as 700 people at one California protest ([[knuckey-2012-suppressing-protest]], p. 12, note 49).
+**[[resource-mobilization]]** (`contested`). The card says activity follows the supply of organisation, labour and space, not grievance. Unions and membership groups supplied most of the people at the large demonstrations ([[gitlin-2013-occupys-predicament]], abstract). The report says most protesters were not in the camps day and night, far more came for set marches, and the camps connected existing civil society groups ([[knuckey-2012-suppressing-protest]], p. 11). Read this way, the camp was both the tactic and the organisation, so eviction removed both. That is an inference from Gitlin's essay, not a measured result. If the card operated, activity should fall when a resource is lost while grievance stays constant. The New York camp was cleared on 15 November 2011 ([[knuckey-2012-suppressing-protest]], p. 8). The report says protest went on in many cities after the evictions ([[knuckey-2012-suppressing-protest]], p. 12). Its text there gives no measure of the size of that protest; the only figures are in the titles of press articles cited in its notes, such as 700 people at one California protest ([[knuckey-2012-suppressing-protest]], p. 12, note 49).
 
 **[[collective-action-framing]]** (`contested`). The card says people join when a movement's account of a wrong fits what they already believe. Gitlin reports that Occupy began with broad public sympathy ([[gitlin-2013-occupys-predicament]], abstract). Confrontational messages and solidarity messages were the most common themes among top Facebook posts ([[gaby-2012-occupy-online]], abstract). The card adds that frames work best on people who already hold the grievance, and the Twitter data show exactly such people. But the card expects a frame to name a remedy, and the core refused formal demands. If framing had recruited new people, engagement should have widened beyond the already political. It did not on Twitter: per the study, interest in domestic politics rose only slightly between the first and last 12 weeks of the sample ([[conover-2013-digital-evolution-occupy]], section Results).
 
@@ -81,7 +91,7 @@ No official city or police account is in the library. The strongest primary acco
 Where it disagrees with this case:
 - **Force, not fading interest, ended the camps.** The report says authorities cleared many camps by force by December 2011 ([[knuckey-2012-suppressing-protest]], p. 12), and that abusive policing made people afraid to attend peaceful assemblies ([[knuckey-2012-suppressing-protest]], p. vii). This case leans on network decay and the loss of the camp as an organisation.
 - **The movement did not stall.** The report says regular marches, demonstrations and assemblies went on in many places, New York included ([[knuckey-2012-suppressing-protest]], p. vii), and lists later campaigns on foreclosures, student debt and bank rules ([[knuckey-2012-suppressing-protest]], pp. 12-13). This case reads the Twitter decay and Gitlin's verdict of stalling as the main outcome.
-- **It changed the debate.** The report says that within weeks the protests widened US political debate on the gap between rich and poor, bank bailouts and money in politics ([[knuckey-2012-suppressing-protest]], p. vi). The sources read give no measure of an effect on opinion (searched: [[knuckey-2012-suppressing-protest]], pp. vi-vii, 1, 3, 6-13, 19, 88, 110; [[conover-2013-digital-evolution-occupy]], full text; [[gaby-2012-occupy-online]], abstract; [[gitlin-2013-occupys-predicament]], abstract; [[bennett-2012-connective-action]], abstract).
+- **It changed the debate.** The report says that within weeks the protests widened US political debate on the rich-poor gap, the bank bailouts and money in politics ([[knuckey-2012-suppressing-protest]], p. vi). The sources read give no measure of an effect on opinion (searched: [[knuckey-2012-suppressing-protest]], pp. vi-vii, 1, 3, 6-13, 19, 88, 110; [[conover-2013-digital-evolution-occupy]], full text; [[gaby-2012-occupy-online]], abstract; [[gitlin-2013-occupys-predicament]], abstract; [[bennett-2012-connective-action]], abstract).
 - **Social media did recruit.** The report credits social media with helping the movement recruit new members and link up cities ([[knuckey-2012-suppressing-protest]], p. 13). This case, on the Twitter data, says the online core was already political.
 
 Where it agrees:

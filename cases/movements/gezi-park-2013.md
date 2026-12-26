@@ -7,10 +7,10 @@ event_date: 2013-05-27
 mechanisms: [elaborated-social-identity-model, policing-legitimacy, networked-protest, homophily]
 sources: [echr-2019-kavala-v-turkey, demirel-pegg-2018-gezi-escalation, budak-2015-spirit-of-gezi, varol-2014-gezi-online-behavior, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -52,7 +52,7 @@ recheck_r6:
     - "https://api.openalex.org/works/doi:10.1145/2615569.2615699 and https://api.openalex.org/works/doi:10.15195/v2.a18 (HTTP 200; Varol and Budak abstracts; is_retracted false)."
   confirmed: "Demirel-Pegg: definitions of policing and targeted arrests (pp. 6-7); 10 weeks, 79 cities, 2.5 to 3.5 million, seven deaths, 8,000 injuries, about 5,000 arrests, all cited from other sources (p. 10); Cumhuriyet, 1,416 events, daily aggregation (pp. 11-12); tools, little or no concession (p. 12); co-movement in weeks one to three, protest higher, backlash reading (pp. 12-13, 15); from 18 June, 211 then 75, 64%, unit not named, four arrest waves, 48 Taksim Solidarity members, 20 in Ankara (p. 14); escalation gone after the switch (p. 15); standing-man protests and forums, 18 to 25 June (pp. 16-17); weak organisation (pp. 13, 17-18); endnote 48 (p. 27). Judgment: every cited paragraph says what the case says. Sweep g3 F4-1 is handled: Gezi is now cited for both halves (backlash under on-site policing, decline under off-site arrests) in the Timeline, Who moved first, three mechanism paragraphs, rival 5 and lesson 1."
   fixes:
-    - "Absence claim wider than its search (Timeline, paragraph after Deaths): 'the date the park was finally cleared' removed from the list. Demirel-Pegg p. 16 places a brutal clearance of the area two days before a standing-man protest (the sentence can be read as 15 or 17 June); the note records the clearance without the date, so the case cannot state it. Cut that narrows."
+    - "Absence claim wider than its search (Timeline, paragraph after Deaths): 'the date the park was finally cleared' removed from the list. Demirel-Pegg p. 16 dates the clearing of the park only relative to a standing-man protest, two days earlier (the sentence can be read as 15 or 17 June); the note records the clearance without the date, so the case cannot state it. Cut that narrows."
     - "Wording toward the source: 'protest and repression rise together' (Timeline, June and July 2013) and 'rose together' (Who moved first, last bullet) now 'counts move/moved closely together', as p. 12 says; the paper does not say repression rose."
     - "Who moved first, police bullet: the Commissioner's word is excessive force (para 21); 'disproportionate' changed to 'excessive'."
     - "Own words: three 7-word runs shared with the judgment rewritten (para 16 'about fifty environmental activists and local residents', twice; para 153 'sought to organise and fund an insurrection', twice). Remaining shared runs are proper names, the offence charged and the Government's list of damaged property."
@@ -61,6 +61,14 @@ recheck_r6:
     - "Librarian: demirel-pegg-2018-gezi-escalation, Key findings or Replication and critique, add the clearance date as printed on p. 16 (two days before the first standing-man protest, dated 17 June in the same sentence; ambiguous) so the analyst can use it."
   absence_claims: "All seven end in a searched list and are no wider than it after the cut above."
   counter_account: "Government and indictment as recorded by the court (paras 17-19, 49-51, 145), with the court's partial agreement (para 142) and rejection for one applicant (paras 149, 153). Strongest official account available, located, fair."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 55, recheck_r6 > fixes, absence-claim item: the restated page wording replaced by a pointer. No body text changed.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 

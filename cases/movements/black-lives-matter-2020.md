@@ -7,10 +7,10 @@ event_date: 2020-05-26
 mechanisms: [collective-action-framing, elaborated-social-identity-model, riot-escalation, policing-legitimacy]
 sources: [kishi-2020-acled-summer-demonstrations, pressman-2022-protests-under-trump, reny-2021-floyd-protests-opinion, nyc-doi-2020-nypd-floyd-protests]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,6 +31,14 @@ review:
   notes:
     - "2026-12-13 converted to case procedure 2 by analyst: re-opened the ACLED web report (all paragraphs read; locators give the section heading and the paragraph counted from it), the NYC Department of Investigation PDF (pp. 1-8 of the executive summary and Part I, pp. 23-25 on data), and the OpenAlex abstracts of Pressman and colleagues and of Reny and Newman. Every Timeline bullet and Who-moved-first claim now carries a page, section or abstract locator, and every number names its report. Fixed: the counter-protest counts cover 24 May to 22 August and all demonstrations, not only movement events (ACLED). Added from opened pages: protests began in Minneapolis and Saint Paul on 26 May, and the inquiry's Minneapolis figures of two additional deaths, about 330 damaged buildings and an estimated 82 million dollars of damage (NYC inquiry, p. 7); New York's first protest on 28 May (p. 8); the inquiry's statement that New York events formed largely organically and through social media (p. 7); ACLED's Oregon before-and-after figures on intervention and violence after federal deployment; ACLED footnote 7, which counts events where police started the violence as violent demonstrations. Absence claims narrowed to the sources read, with searched lists. Rival 1 now uses the one-city damage figure. Added Strongest counter-account: the NYC inquiry's own finding that most officers acted appropriately, its record of crowd violence toward officers, and the police leaders' under-deployment account."
     - "2026-12-13 procedure 2 strict audit: 12 timeline entries and 5 who-moved-first claims checked at their locations; 8 fixed in place; verdict minor"
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 58, Who moved first, first bullet, last clause: reworded; the tie with one student walkout and the abstract locator kept. Own wording: the triage text added in United States history.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -55,7 +63,7 @@ The sources read do not give nationwide totals of participants, deaths, arrests,
 
 - The first protests came on 26 May in Minneapolis and Saint Paul, one day after the killing ([[nyc-doi-2020-nypd-floyd-protests]], p. 7). New York followed on 28 May ([[nyc-doi-2020-nypd-floyd-protests]], p. 8).
 - Who called them is not named in the sources read. For New York only, the inquiry describes the events as mostly self-starting or arranged over social media, generally without permits or advance coordination with police ([[nyc-doi-2020-nypd-floyd-protests]], p. 7). (searched: [[nyc-doi-2020-nypd-floyd-protests]], pp. 1-8; [[kishi-2020-acled-summer-demonstrations]], sections Introduction to Looking Forward and footnotes (the whole web report); [[pressman-2022-protests-under-trump]], abstract; [[reny-2021-floyd-protests-opinion]], abstract.)
-- The fact to explain is the spread: more than 2,440 locations by 22 August ([[kishi-2020-acled-summer-demonstrations]], section "Black Lives Matter: Racism and Police Violence", para 2), and, with one student walkout, the broadest geographic spread of any reported United States protest ([[pressman-2022-protests-under-trump]], abstract).
+- The fact to explain is the spread: more than 2,440 locations by 22 August ([[kishi-2020-acled-summer-demonstrations]], section "Black Lives Matter: Racism and Police Violence", para 2), and, together with one student walkout, a wider geographic reach than any other United States protest on record ([[pressman-2022-protests-under-trump]], abstract).
 - First destructive acts. ACLED relays press reports that, on 27 May in Minneapolis, a man later linked to a white supremacist gang smashed store windows; per one newspaper, police investigators judged this among the first destructive acts that day and a spark for looting after peaceful protests ([[kishi-2020-acled-summer-demonstrations]], section "An Overwhelmingly Peaceful Movement", para 4). This is one incident, reported second-hand.
 - The police were a second set of first movers. New York police leaders told the inquiry that the size, number and intensity of the protests surprised them, and that early deployments were too small ([[nyc-doi-2020-nypd-floyd-protests]], p. 3).
 

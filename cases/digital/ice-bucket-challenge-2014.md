@@ -7,10 +7,10 @@ event_date: 2014
 mechanisms: [normative-conformity, status-seeking, prestige-bias, network-degree-and-hubs, virality-drivers, attention-economy]
 sources: [ni-2014-ice-bucket-transmissibility, sohn-2017-ice-bucket-delivers, pressgrove-2017-what-is-contagious, fazio-2023-ice-bucket-prosocial, wu-2007-novelty-collective-attention, bond-1996-culture-conformity]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -33,13 +33,22 @@ review:
     - "counter-account checked: no official finding exists in the sources read (searched list complete for the case's event sources); the recipients' account as relayed by Sohn and the Ni authors' own dissent on the size of R0 are the strongest available, cited at paragraphs that say what the case says, and agreement and disagreement are stated fairly. The ALS Association's own reports remain a librarian request."
     - "2026-12-13 procedure 2 strict audit: 10 timeline entries and 9 who-moved-first claims checked at their locations; 8 fixed in place; verdict minor"
     - "2026-12-13 gate 4 red-team round 2 (seed 20261214): 10 timeline entries and 9 who-moved-first claims checked at their locations; 3 fixed; verdict minor. Re-opened from scratch: the Sohn feature at nature.com/articles/550S113a (29 body paragraphs recounted by the stated rule; paras 5-8, 10-14, 18-19, 21-22, 24-29 hold what is cited), the Ni full text through Europe PMC (PMC4267700: Introduction para 1 with reference 3, Participants para 1, Data collection paras 1-2, Statistical analysis para 1 with reference 15 to TIME, Results para 1, Discussion para 1, Limitations para 1), and OpenAlex abstracts of Ni, Fazio, Pressgrove, Wu and Bond; none retracted. All counts, dates and percentages match. Fixes: (1) the 'before mid-July' dating of the general stunt rested on para 10 alone, which gives no date; the order from paras 10-11 is now cited; (2) the 'Summer 2014' label on the $115 million row had no locator; para 3 added; (3) the para 21 paraphrase on repeat attempts was close to the source wording; rewritten. Six mechanism cards and the linked ledger claims are contested, as labelled. Common-signal and selection rivals present. Counter-account is the strongest held in the library, located and fair; the librarian request for the association's own reports stands."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 40, Timeline, mid-July 2014, second sentence: reworded; names kept; the para 11 citation on the next sentence still covers it.'
+  - 'R5 line 42, Timeline, by 1 September 2014, first sentence: reworded; three counts, the second-hand attribution and the locator kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
 - Before mid-July 2014. Per Sohn's Nature feature, the ice-water stunt seems to have begun as a general charity dare, used for causes from cancer to a mayoral campaign; its exact origins are debated ([[sohn-2017-ice-bucket-delivers]], para 10). The "before mid-July" dating rests on the order the feature gives: the general stunt first, the ALS version from mid-July ([[sohn-2017-ice-bucket-delivers]], paras 10-11).
-- Mid-July 2014. Per the same feature, professional golfer Chris Kennedy does it for ALS. It then travels through established fundraising networks to Pete Frates, a former baseball player in Boston with a large social media following. Brian Frederick, an ALS Association officer, credits Frates' supporters with making it global ([[sohn-2017-ice-bucket-delivers]], para 11). Pat Quinn is credited, with the other two, with starting the ALS version by connecting the two athletes' networks ([[sohn-2017-ice-bucket-delivers]], para 28). The feature gives no exact day.
+- Mid-July 2014. Per the same feature, professional golfer Chris Kennedy does it for ALS. From there it reaches Pete Frates of Boston, who used to play baseball and has many followers on social media, by way of fundraising networks that already existed. Brian Frederick, an ALS Association officer, credits Frates' supporters with making it global ([[sohn-2017-ice-bucket-delivers]], para 11). Pat Quinn is credited, with the other two, with starting the ALS version by connecting the two athletes' networks ([[sohn-2017-ice-bucket-delivers]], para 28). The feature gives no exact day.
 - Early August 2014. Per Ni and colleagues, citing a TIME report, the challenge had already taken off by early August ([[ni-2014-ice-bucket-transmissibility]], section Statistical analysis, para 1). Per Fazio and colleagues, it went viral in August 2014 ([[fazio-2023-ice-bucket-prosocial]], abstract).
-- By 1 September 2014. Per Ni and colleagues, citing another report, more than 17 million challenge videos had been shared on Facebook alone and viewed more than 10 billion times by more than 440 million people ([[ni-2014-ice-bucket-transmissibility]], introduction, para 1). Sohn's feature gives the 17 million as people who uploaded videos, with the same view figures and no date ([[sohn-2017-ice-bucket-delivers]], para 5). The two reports count different things: videos on one platform, against people.
+- By 1 September 2014. Per Ni and colleagues, citing another report, Facebook alone carried more than 17 million challenge videos, and those drew more than 10 billion views from more than 440 million people ([[ni-2014-ice-bucket-transmissibility]], introduction, para 1). Sohn's feature gives the 17 million as people who uploaded videos, with the same view figures and no date ([[sohn-2017-ice-bucket-delivers]], para 5). The two reports count different things: videos on one platform, against people.
 - Up to 13 September 2014. Per Ni and colleagues, the authors viewed 145 challenge videos up to that date ([[ni-2014-ice-bucket-transmissibility]], section Data collection, para 1). From eight famous index cases, followed for up to five generations, they enrolled 99 participants. Each produced about 1.4 new ones (reproduction number 1.43, 95% CI 1.23 to 1.65), with a mean gap of 2.1 days and a median of 1 day ([[ni-2014-ice-bucket-transmissibility]], abstract).
 - By the end of summer 2014. Per Sohn's feature, more than 28 million people had given an estimated $220 million worldwide ([[sohn-2017-ice-bucket-delivers]], para 6). The feature does not say where this figure comes from (searched: [[sohn-2017-ice-bucket-delivers]], paras 1-29); it is not audited.
 - Summer 2014 (the feature places the challenge in the summer of 2014, para 3). Per the feature, the ALS Association receives $115 million, about half the world total, against $2.8 million in the same period of 2013 ([[sohn-2017-ice-bucket-delivers]], para 12).

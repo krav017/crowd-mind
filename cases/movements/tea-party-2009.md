@@ -7,10 +7,10 @@ event_date: 2009-04-15
 mechanisms: [resource-mobilization, collective-action-framing, agenda-setting, critical-mass]
 sources: [madestam-2013-tea-party-protests, williamson-2011-tea-party-remaking, pew-2011-tea-party-religion, arceneaux-2012-tea-party-who-what-why]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -34,6 +34,14 @@ review:
     - "Who moved first: 'many local groups were launched' changed to 'local groups were often launched', the quoted book's word (p. 5)."
     - "Framing section: 'an October 2010 survey' changed to the manuscript's 'about two weeks before Election Day 2010' (p. 23)."
     - "Absence claims: 'no funding amounts' was too wide; the manuscript reports donations to one Tea Party PAC (p. 21; p. 26). Narrowed in the gaps list and the resource-mobilization section to elite or umbrella-group funding."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 51, Timeline, 2010 primaries and general election: last clause reworded; abstract locator kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -48,7 +56,7 @@ Page numbers for [[madestam-2013-tea-party-protests]] are those printed on the a
 - After the 2008 election; the abstract gives no year. Per the Williamson abstract, the movement wins wide attention while its favourability with the general public stays flat or falls ([[williamson-2011-tea-party-remaking]], abstract).
 - 1 July 2010. Date of the IREHR count of Tea Party social-network profiles that the study uses to measure local organisers; the study gives about 150,000 profiles nationwide in 2010 ([[madestam-2013-tea-party-protests]], p. 10; p. 20).
 - August 2010. Per Pew, 86% of registered voters have heard of the Tea Party and 27% agree with it ([[pew-2011-tea-party-religion]], section "The Tea Party and the Conservative Christian Movement").
-- 2010 primaries and general election. Per the Williamson abstract, Tea Party activism reshapes many Republican primaries and raises turnout, with a mixed record in the November general election ([[williamson-2011-tea-party-remaking]], abstract).
+- 2010 primaries and general election. Per the Williamson abstract, Tea Party activism reshapes many Republican primaries and raises turnout, but its results in the November general election are uneven ([[williamson-2011-tea-party-remaking]], abstract).
 - 2 November 2010. Per Pew, citing exit polls, supporters are 41% of the electorate and 86% of them vote for Republican House candidates ([[pew-2011-tea-party-religion]], opening section).
 
 No government inquiry, court finding or regulator's report is among the four sources read (searched: [[madestam-2013-tea-party-protests]], pp. 1-48 with tables and figures, full manuscript text; [[williamson-2011-tea-party-remaking]], abstract; [[pew-2011-tea-party-religion]], page text, full report and footnotes; [[arceneaux-2012-tea-party-who-what-why]], abstract). The same four sources give no date for the broadcast, no organiser of the February protests, no size or organiser for the September 2009 rally, no amounts of funding supplied by business elites or umbrella groups (the study measures only donations to one Tea Party PAC), no count of local chapters and no seat changes in 2010 (searched: [[madestam-2013-tea-party-protests]], pp. 1-48 with tables and figures, full manuscript text; [[williamson-2011-tea-party-remaking]], abstract; [[pew-2011-tea-party-religion]], page text, full report and footnotes; [[arceneaux-2012-tea-party-who-what-why]], abstract).

@@ -7,10 +7,10 @@ event_date: 2011-08-06
 mechanisms: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, feedback-loops, threshold-models, mcphail-critique]
 sources: [home-office-2011-disorder-overview, stott-2017-tottenham-hackney-riots, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, ball-2012-representing-riots, reicher-2011-mad-mobs, newburn-2021-urban-riot]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -23,13 +23,21 @@ review:
     - "2026-12-13 converted to case procedure 2 by analyst: re-downloaded the Home Office overview PDF (36 pages; printed page numbers equal PDF page numbers) and read pp. 3-8 and 12-19 in full, plus footnote 6 on p. 10; searched the full text for messaging, social media, deaths, cost and officer numbers (no hits). Re-fetched the OpenAlex abstracts of Stott 2017, Stott 2018, Drury 2020, Baudains 2013 and Newburn 2021, and the figshare record of Ball and Drury 2012. Every Timeline bullet and Who-moved-first claim now carries a page or abstract locator. The 5,175 footnote is on p. 10, not p. 9 as the source note says. Added from the report: the day-by-day spread table (p. 7), the Met's 2,315 crimes on Monday into Tuesday (Figure 1, p. 8), the second arrest count of 4,681 to 29 September beside the 4,105 snapshot (p. 3), the 3,960 ten-force arrests (pp. 4, 15), 88% of arrestees known to police (p. 16), the court data to 12 October 2011 (pp. 5, 19) and the target table with 6% of crimes against police (p. 14). Cut the Ministry of Justice bulletin bullet (3,103 defendants): no library note holds that bulletin. Gang figures re-attributed from the Ball and Drury critique to the Home Office report (pp. 5, 18-19). 'Deaths not established' narrowed: the report records a small number of murder and attempted murder crimes but no death toll (p. 4). 'When and why it stopped' narrowed: the report dates the end (p. 7) but does not explain it. Absence claims narrowed with searched lists. Added Strongest counter-account: the Home Office overview as the official account, with Baudains and colleagues as the strongest scholarly rival."
     - "2026-12-13 procedure 2 strict audit (skeptic, from scratch; earlier review lines not relied on): re-downloaded the Home Office PDF (35 PDF pages; printed page = PDF page) and read pp. 3-10, 14-16, 18-19 at the cited places; re-fetched OpenAlex abstracts of Stott 2017, Stott 2018, Drury 2020, Baudains 2013, Newburn 2021, the figshare record of Ball and Drury 2012 (peer reviewed: No) and the Open Library record of Reicher and Stott 2011. Every number traced: 5,112, 68%/3,461, 5,175 (p. 10 fn 6), 4,105 and 4,681 (p. 3), 3,960 by 12 September (p. 15), 2,315 and 581 (Figure 1, p. 8), 1,984 and 28% (pp. 5, 19), 50/36/7/51% (p. 4), 330/2,584/993 (p. 14), 88% (p. 16), 76%/26% (p. 5), 417/337 (pp. 5, 18-19), 89/46/26% (p. 4). Library search found no other 2011 official account (HMIC, Met, Victims Panel, Reading the Riots). No retraction flags (OpenAlex, Crossref updates). Fixes in place: (1) police shooting narrowed to the shooting of Mark Duggan in Who moved first and What was foreseeable, since no source read says who fired; (2) on the day removed from the Stott 2017 claim, not in the abstract; (3) What was foreseeable: crowd-police interaction narrowed to identity-based interaction dynamics, as the abstract has it; (4) seldom across the Thames corrected to less likely to cross, per Baudains abstract; (5) Baudains does not model police interaction narrowed to its abstract reports no such term; (6) report records no police tactics narrowed to the pages read, with full-text search added; (7-10) searched lists completed with the missing sources (Drury 2020, Baudains, Ball and Drury, Newburn abstracts; Reicher and Stott record) in Who moved first, riot-escalation, What was foreseeable and What stayed unpredictable; (11-13) three phrases reworded away from source wording (Drury 2020 self-relevant, Stott 2017 social understandings, Stott 2018 formed the basis of further action) and far from random reworded twice."
     - "2026-12-13 procedure 2 strict audit: 9 timeline entries and 7 who-moved-first claims checked at their locations; 16 fixed in place; verdict minor"
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 32, Timeline, Haringey bullet, first sentence: reworded; police targets kept, where the triage text had the police; the abstract citation on the next sentence still covers it.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
 Dates and counts come from the Home Office statistical overview, a snapshot from early September 2011 ([[home-office-2011-disorder-overview]], p. 3). Page numbers for that report are its printed page numbers, which equal the PDF page numbers. Its day-by-day spread table is on p. 7. Its counts cover the ten forces with 20 or more disorder crimes unless a bullet says otherwise (p. 3).
 
 - Saturday 6 August 2011. Per the Home Office report, the first outbreaks of disorder occur in Tottenham, London, after a peaceful protest over the shooting of Mark Duggan ([[home-office-2011-disorder-overview]], pp. 3, 6). Its table records vehicles, shops and homes set alight and shops looted in Tottenham that day ([[home-office-2011-disorder-overview]], p. 7).
-- In the borough of Haringey, which contains Tottenham, behaviour shifts from collective attacks on police targets to looting. The abstract gives no clock times for the shift ([[stott-2018-normative-dimensions-riot]], abstract).
+- In the borough of Haringey, which contains Tottenham, the pattern of action moves from joint attacks aimed at police targets to looting. The abstract gives no clock times for the shift ([[stott-2018-normative-dimensions-riot]], abstract).
 - Sunday 7 August. Per the Home Office table, disorder spreads to other parts of London, mainly Enfield, Wood Green, Brixton, Walthamstow and Islington ([[home-office-2011-disorder-overview]], p. 7).
 - Monday 8 August. Per the Home Office table, disorder occurs across almost all London boroughs, and also in Bristol, Birmingham and Liverpool ([[home-office-2011-disorder-overview]], p. 7). Recorded crime peaks in London that day ([[home-office-2011-disorder-overview]], p. 3). Its Figure 1 gives 2,315 Metropolitan Police crimes from Monday 07:30 to Tuesday 07:29, out of 3,461 for the Met over all five days ([[home-office-2011-disorder-overview]], p. 8).
 - Tuesday 9 August. Per the Home Office table, disorder in London begins to fade while it spreads to Reading, Milton Keynes, Leeds, Leicester, Salford and Manchester ([[home-office-2011-disorder-overview]], p. 7). Recorded crime outside London peaks that day ([[home-office-2011-disorder-overview]], p. 3). All 581 Greater Manchester crimes fall on Tuesday into Wednesday morning, per Figure 1 ([[home-office-2011-disorder-overview]], pp. 7-8).

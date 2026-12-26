@@ -7,10 +7,10 @@ event_date: 2021-01-28
 mechanisms: [meme-stocks, committed-minorities, attention-driven-trading, short-squeezes, liquidity-cascades]
 sources: [sec-2021-gamestop-staff-report, house-financial-services-2022-game-stopped, mancini-2022-gamestop-consensus, desiderio-2025-gamestop-collective-action, lucchini-2022-reddit-committed-minorities, pedersen-2022-game-on, schultz-2024-short-squeezes, bradley-2024-wallstreetbets-research, allen-2021-volkswagen-short-squeeze, brunnermeier-2009-market-funding-liquidity]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -71,6 +71,14 @@ recheck_r6:
     - "Own words (pre-existing 7-word runs, reworded with numbers unchanged): SEC p. 18 'short interest ratio of 84% was reportedly noted on Reddit in April 2020'; SEC p. 21 'fell as low as 40.59' (twice); House p. 52 'an Excess Capital Premium charge of 2.2 billion' (twice); House p. 3 'from a peak of 2.6 billion'."
   absence_claims: "All end in a searched list and are no wider than it; Desiderio entries now name the Results pages as recorded in the note."
   counter_account: "SEC staff report where it departs (scope p. 15, fundamentals pp. 17 and 26, short covering pp. 25-26 and 30), House majority staff report on broker practice (pp. 4-5, 51-52, 101), and the Reddit studies' squeeze frame. Strongest available, located, fair."
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 131, Rival explanations, chance and outcome selection, second sentence: reworded; abstract locator kept.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -128,7 +136,7 @@ The strongest scholarly dissent is the participants' frame used by the Reddit st
 - **Selection, not influence.** People already bullish gathered in the forum. Posted positions are self-selected and may be untrue. After the event the forum's culture and its reports changed ([[bradley-2024-wallstreetbets-research]], abstract), so who posts is not constant. Alive.
 - **The popular account: a pure short squeeze.** Weakened by the SEC staff report's volume analysis (p. 26). It rests on that one report.
 - **The popular account: hedge funds ordered the buying halt.** Weakened. Both reports trace the halt to clearing collateral calls ([[sec-2021-gamestop-staff-report]], pp. 32-33; [[house-financial-services-2022-game-stopped]], pp. 51-52). Per the SEC staff report, witnesses at the February 2021 hearing denied any hedge-fund role ([[sec-2021-gamestop-staff-report]], p. 33, note 92). One report is a majority-staff product.
-- **Chance and outcome selection.** GME is studied because it surged. For most stocks the probability of a squeeze is very low ([[schultz-2024-short-squeezes]], abstract).
+- **Chance and outcome selection.** GME is studied because it surged. Most stocks carry only a very small chance of a short squeeze ([[schultz-2024-short-squeezes]], abstract).
 
 ## What was foreseeable
 

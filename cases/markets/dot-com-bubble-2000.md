@@ -7,10 +7,10 @@ event_date: 2000
 mechanisms: [limits-to-arbitrage, market-reflexivity, institutional-herding, positioning-and-crowding, noise-traders]
 sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,6 +31,16 @@ review:
   notes:
     - "2026-12-13 converted to case procedure 2 by analyst: re-opened the OpenAlex abstracts of Griffin, Brunnermeier and Nagel, Ofek and Richardson, Lamont and Thaler, Battalio and Schultz, Phillips and colleagues, Shleifer and Vishny, and De Long and colleagues; re-opened the bubble section of Fama's lecture in the Nobel Foundation copy (pp. 375-377 of that copy); checked the Shiller book at Crossref (2015 edition) and Open Library (first publication year 2000). Every Timeline bullet and Who-moved-first claim now carries a locator. The December 1996 rows now say who reports what: the Phillips abstract names Greenspan's remark; Fama reports that Shiller's own website says he warned Greenspan at a 3 December 1996 lunch, two days before the speech. Fama's index is now named as the CRSP value-weight wealth index with dividends, with its dates (3 December 1996, 1 September 2000, 11 March 2003). The March 2000 book row is narrowed: the month comes from the library note, not an opened record; the book's text was not opened. Added Fama's dating of the 2000-2002 fall as one of the five largest declines. Who moved first: the motive sentence now reports the authors' own model reading instead of saying the motive is unsourced; 'individuals moved last' narrowed to what the Griffin abstract says. Five absence claims narrowed with searched lists, and the Phillips abstract's epigraph quoting Krueger on 8 trillion dollars is reported as a quotation, not a measurement. Added Strongest counter-account: Fama's lecture as the strongest scholarly rival, with Pastor and Veronesi on valuation. No official inquiry account exists in the library; a primary record of Greenspan's December 1996 speech is requested from the librarian."
     - "2026-12-13 procedure 2 strict audit: 12 timeline entries and 8 who-moved-first claims checked at their locations; 9 fixed in place; verdict minor"
+analyst_fix_p8:
+  date: '2026-12-26'
+  agent: analyst
+  triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5).'
+  changes:
+  - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
+  - 'R5 line 42, Timeline, 1997 to March 2000: reworded; more than five-fold and the abstract locator kept.'
+  - 'R5 line 56, Who moved first, way up: reworded; dates, the three investor types, net of flows and the abstract locator kept.'
+  - 'R5 line 58, Who moved first, way down, first candidate: reworded; both abstract locators kept in order.'
+  run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -39,7 +49,7 @@ Page numbers for [[fama-2014-two-pillars]] are those printed in the Nobel Founda
 - Mid-1995. A recursive test for explosive prices, run years later, dates the start of explosive behaviour in the Nasdaq index to mid-1995 ([[phillips-2011-explosive-behavior]], abstract).
 - 3 to 5 December 1996. The Phillips abstract places Alan Greenspan's irrational-exuberance remark in December 1996 ([[phillips-2011-explosive-behavior]], abstract). Fama reports that Shiller's own website says Shiller warned Greenspan at a lunch on 3 December 1996 that stock prices were irrationally high, and that the speech followed two days later ([[fama-2014-two-pillars]], pp. 376-377).
 - 3 December 1996. Per Fama, the CRSP index of US stock market wealth, with dividends reinvested, stood at 1518 ([[fama-2014-two-pillars]], p. 377).
-- 1997 to March 2000. Per the Griffin abstract, technology stocks rose more than five-fold, and institutions bought more of the new technology supply than individuals did ([[griffin-2011-tech-bubble]], abstract).
+- 1997 to March 2000. Per the Griffin abstract, technology stocks went up more than five-fold, and institutions took up more of the new supply of technology shares than individuals did ([[griffin-2011-tech-bubble]], abstract).
 - 1998 to 2000. In the Lamont and Thaler sample of US technology carve-outs, the parent's share price was below the value of the subsidiary shares each parent share was due to receive; 3Com and Palm is the named example ([[lamont-2003-carve-outs]], abstract).
 - 1999 to 2000. Per the Battalio and Schultz abstract, at the peak of the internet boom, prices implied by options almost never diverged from stock prices, and the public could short internet stocks cheaply through options ([[battalio-2006-options-bubble]], abstract).
 - 2000. The first edition of Shiller's Irrational Exuberance appears ([[shiller-2015-irrational-exuberance]], record). The library note gives March 2000 and says the book argued US stocks were overvalued; the month and the summary come from the note, not from an opened copy of the book.
@@ -53,9 +63,9 @@ The sources read for this case do not give the Nasdaq peak level and day, a meas
 
 ## Who moved first
 
-On the way up, institutions. Per the Griffin abstract, from 1997 to March 2000 institutions bought more of the new technology supply than individuals; hedge funds were the most aggressive buyers, and independent investment advisors and mutual funds, net of flows, put in the most capital ([[griffin-2011-tech-bubble]], abstract). Per the Brunnermeier and Nagel abstract, hedge funds were heavily invested in technology stocks rather than leaning against them ([[brunnermeier-2004-hedge-funds-bubble]], abstract). The motive is the authors' reading, not an observation: both abstracts read their data as rational traders riding a bubble ([[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract).
+On the way up, institutions. Per the Griffin abstract, from 1997 to March 2000 institutions took up more of the new supply of technology shares than individuals did; among institutions hedge funds bought hardest, while the most capital, net of flows, came from mutual funds and independent investment advisors ([[griffin-2011-tech-bubble]], abstract). Per the Brunnermeier and Nagel abstract, hedge funds were heavily invested in technology stocks rather than leaning against them ([[brunnermeier-2004-hedge-funds-bubble]], abstract). The motive is the authors' reading, not an observation: both abstracts read their data as rational traders riding a bubble ([[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract).
 
-On the way down, two candidates. First, hedge funds, which cut positions in stocks that were about to decline ([[brunnermeier-2004-hedge-funds-bubble]], abstract), within a broad institutional sell-off at the March 2000 reversal ([[griffin-2011-tech-bubble]], abstract). Second, insiders freed by an unprecedented level of lockup expirations ([[ofek-2003-dotcom-mania]], abstract). The two accounts name different sellers. The three abstracts read do not reconcile them, and the Replication and critique sections of their three library notes record no paper that does (searched: [[griffin-2011-tech-bubble]], abstract and library note; [[brunnermeier-2004-hedge-funds-bubble]], abstract and library note; [[ofek-2003-dotcom-mania]], abstract and library note).
+On the way down, two candidates. First, hedge funds, which sold down their holdings of stocks shortly before those stocks fell ([[brunnermeier-2004-hedge-funds-bubble]], abstract), within a broad institutional sell-off at the March 2000 reversal ([[griffin-2011-tech-bubble]], abstract). Second, insiders freed by an unprecedented level of lockup expirations ([[ofek-2003-dotcom-mania]], abstract). The two accounts name different sellers. The three abstracts read do not reconcile them, and the Replication and critique sections of their three library notes record no paper that does (searched: [[griffin-2011-tech-bubble]], abstract and library note; [[brunnermeier-2004-hedge-funds-bubble]], abstract and library note; [[ofek-2003-dotcom-mania]], abstract and library note).
 
 Individuals went the other way. Per the Griffin abstract, they accelerated their buying as the reversal came, especially discount brokerage clients ([[griffin-2011-tech-bubble]], abstract).
 

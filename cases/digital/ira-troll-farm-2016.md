@@ -10,7 +10,7 @@ procedure: 2
 status: draft
 author_agent: analyst
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -97,7 +97,7 @@ skeptic_fix_r7:
   reasons:
   - 'Rival 2: ''both measure attitudes and vote'' is false for Bail and colleagues, who measured 6 attitude and behaviour items over one month in late 2017 and no vote (Bail abstract; bail-2020 note, Key findings). It also hid that Bail''s null covers online behaviour, the outcome Dutta reports changed. Procedure 2: wrong attribution is a fail.'
   - 'Rival 1: ''at least 29 million served posts directly'' is not on the opened page; p. 26 says the posts reached at least 29 million U.S. persons.'
-  - 'Timeline, 16 February 2018 bullet: two 7-word runs shared with p. 174 (''a federal grand jury in the District of Columbia''; ''13 Russian nationals and three Russian entities'').'
+  - 'Timeline, 16 February 2018 bullet: two 7-word runs shared with p. 174 (''a federal grand jury in the District of Columbia''; the second run is the count of people and entities charged).'
   changed:
   - location: Rival 2, sentence 2
     old: Both individual-level studies in the library support this, and both measure attitudes and vote (eady abstract; bail abstract).
@@ -106,7 +106,7 @@ skeptic_fix_r7:
     old: at least 29 million served posts directly,
     new: at least 29 million US persons reached by the posts,
   - location: Timeline, 16 February 2018
-    old: a federal grand jury in the District of Columbia indicts 13 Russian nationals and three Russian entities, the IRA among them
+    old: first wording of the bullet; it shared two runs of 7 or more words with p. 174 (see reasons)
     new: a grand jury in Washington, DC, charges 13 Russian citizens and 3 Russian organisations, the IRA one of them
   checked:
   - Dutta sentence in Rival 2 matches its abstract; outside find named, not support, with a searched record. Verdict line holds.
@@ -128,7 +128,7 @@ second_key_r7:
   - 'Rival 2: matches the eady-2023 note (Method and Key findings: attitudes, polarization and vote) and the bail-2020 note (Method: attitudes and online behaviour, 1,239 users, late 2017; Key findings: 6 measures of political attitudes and behaviour; one month per the abstract). Agrees with the bail-2020 Dutta paragraph: the library null holds for attitudes, and Dutta reports behaviour change in contacted users. The verdict line (attitudes and vote) is no wider than that.'
   - 'Rival 2, no vote measure: the abstract gives 6 measures of attitudes and behaviours over one month in late 2017 and says the study cannot tell whether the IRA influenced the 2016 election. The Bail full text confirms it: 4 outcomes from the survey, 2 behavioural outcomes observed on Twitter accounts, and the authors say they could not study voting behaviour. True as written; the abstract locator fits.'
   - 'Rival 1: p. 26 says the posts reached at least 29 million U.S. persons, according to Facebook; p. 15 gives up to 126 million, 3,814 accounts and about 1.4 million notified. Match. Note for the record: p. 15 footnote 6 quotes Facebook testimony that about 29 million people were served content directly in their News Feeds, so the old wording had a source on p. 15; the new wording follows the main text of p. 26 and is the better attribution. No change.'
-  - 'Timeline, 16 February 2018: p. 174 gives the date, a federal grand jury in the District of Columbia, an indictment of 13 Russian nationals and three Russian entities, the IRA among them. Bullet matches; locator p. 174 is right.'
+  - 'Timeline, 16 February 2018: p. 174 gives the date, the court and the count of people and organisations charged, the IRA one of them. Bullet matches; locator p. 174 is right.'
   - 'Copied-run check, whole body (quoted spans and wikilinks removed, lower-case letter-and-digit tokens) against Volume I full text, Senate Volume 2 full text, Bail full text and Dutta abstract: no shared run of 7 words. Against p. 174 and p. 26 alone at 5 words: only the agency name and the bare figure.'
   status_decision: 'At first check bail-2020-ira-twitter-attitudes and mueller-2019-russian-interference-report were draft. Re-checked after build_index and validate: both now verified, reviewer_agent skeptic, each with a librarian second_key_r7 that changed no body text the case relies on. All 13 sources verified, so status draft to verified, reviewer_agent skeptic.'
   style_note: 'Rival 2 reads measured 6 measures; a plainer form is 6 items. Not changed, to avoid a further edit needing a key.'
@@ -151,6 +151,17 @@ analyst_fix_p8:
   - 'Sources section: one bullet for the note.'
   run_check: 'Body, wikilinks removed, lower-case letter-and-digit tokens, against the arXiv v2 full text (line-break hyphens rejoined) and the OpenAlex abstract: no shared run of 7 words.'
   history_note: 'The analyst_fix_r7, skeptic_fix_r7 and second_key_r7 records above describe the abstract-only reading of that date and stay as history.'
+  r5_2026_12_26:
+    date: '2026-12-26'
+    agent: analyst
+    triage: 'work/cross-triage-cases.md, rows classed reword (phase 8, step 2, item R5); orchestrator note 3 of the same file (line 100).'
+    changes:
+    - 'Frontmatter: status stays draft; reviewer_agent stays empty; last_checked 2026-12-26.'
+    - 'R5 line 109, skeptic_fix_r7 > changed, Timeline 16 February 2018: the old value now points to the reasons list; the removed wording is no longer stored.'
+    - 'R5 line 131, second_key_r7 > checked, Timeline 16 February 2018: the restated page wording replaced by a pointer.'
+    - 'Line 100, skeptic_fix_r7 > reasons, Timeline item: the record held two quoted spans from the Special Counsel report. One kept (9 words); the other is now described, not quoted. The body holds no quote from that report.'
+    - 'R5 line 212, What was foreseeable, DellaVigna sentence: reworded; 0.4 to 0.7 percentage points and the abstract locator kept. Own wording, not the triage text, which named cable systems, a detail the old sentence did not hold.'
+    run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 ---
 ## Timeline
 
@@ -209,7 +220,7 @@ The strongest scholarly rival is Ruck and colleagues: changes in one candidate's
 
 ## What was foreseeable
 
-- Mass persuasion is hard. The ledger claim [[mass-persuasion-is-easy]] is `dead`, and the [[propaganda]] card puts effects near zero on choices with strong prior cues, such as US general elections. Only part of that evidence existed before 2016. Per DellaVigna and Kaplan, Republicans gained 0.4 to 0.7 percentage points of vote share in towns that carried Fox News ([[dellavigna-2007-fox-news]], abstract). Per Adena and colleagues, radio propaganda moved people most where prejudice was long established and pushed the other way elsewhere ([[adena-2015-radio-nazis]], abstract). The main sources behind the grade came later, in 2018 and 2020 ([[kalla-2018-minimal-persuasive-effects]], abstract; [[coppock-2020-political-advertising]], abstract). So a null on vote choice was a reasonable prior in 2016, and its firm base-rate status is hindsight.
+- Mass persuasion is hard. The ledger claim [[mass-persuasion-is-easy]] is `dead`, and the [[propaganda]] card puts effects near zero on choices with strong prior cues, such as US general elections. Only part of that evidence existed before 2016. Per DellaVigna and Kaplan, where a town carried Fox News the Republican vote share rose by 0.4 to 0.7 percentage points ([[dellavigna-2007-fox-news]], abstract). Per Adena and colleagues, radio propaganda moved people most where prejudice was long established and pushed the other way elsewhere ([[adena-2015-radio-nazis]], abstract). The main sources behind the grade came later, in 2018 and 2020 ([[kalla-2018-minimal-persuasive-effects]], abstract; [[coppock-2020-political-advertising]], abstract). So a null on vote choice was a reasonable prior in 2016, and its firm base-rate status is hindsight.
 - The operator was on record. Press investigations described the IRA in 2015 ([[ssci-2019-russian-social-media]], p. 72), and the committee traces state-run disinformation against the United States back through the Cold War ([[ssci-2019-russian-social-media]], p. 12). The same report cuts the other way: it says the IRA's existence and activity were not well known to the US public or government until well after the election ([[ssci-2019-russian-social-media]], p. 71). The method was knowable; this campaign was not widely known.
 - Impersonation was possible: per the Special Counsel report, staff used fictitious US personas from as early as 2014 ([[mueller-2019-russian-interference-report]], p. 14). The [[social-proof]] card names visible signals of what others do as the thing people follow, so faking those signals was an obvious route. This is the analyst's inference, not a finding in a source.
 - Partisan content would reach partisans first ([[homophily]]). The evidence predates the event: like-minded ties were documented by 2001 ([[mcpherson-2001-birds-of-a-feather]], abstract) and ideologically sorted Facebook friend networks by 2015 ([[bakshy-2015-ideologically-diverse-news]], abstract).
