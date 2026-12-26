@@ -14,9 +14,9 @@ access: open
 tier: A
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
@@ -36,6 +36,7 @@ librarian_fix_p8:
     - 'Replication and critique: the march is now named as the Murphree abstract names it; the description of it as a march for women smokers is dropped from the Murphree sentence.'
     - 'Replication and critique: sentences added that the subject of the march and a second reading of the campaign come from an outside find with no note, named as context and not as support, with the search recorded.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline: 0 prose hits, 0 quote-rule hits. New Murphree sentences checked against the abstract of doi 10.1080/08821127.2015.1064681 re-fetched at OpenAlex today: staging accurate, coverage less celebratory than Bernays claimed, impact likely smaller than suggested; and against the note murphree-2015-torches-of-freedom. That the march concerned women smoking is not in that abstract; it is in the abstract of Topic 2021 (doi 10.1108/jhrm-05-2021-0019, opened at OpenAlex today).", verdict: pass}
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: in Replication and critique the march is renamed and four sentences are added; nothing else in the body changed. Murphree abstract fetched by the skeptic today at OpenAlex (doi 10.1080/08821127.2015.1064681, 200): it names the 1929 Torches of Freedom march, calls it a textbook case of a pseudo-event used to advance a cause, and has no word on what the cause was. So the new name and the sentence that the abstract does not say what the march was about both hold; the three kept findings (staging accurate, coverage less celebratory, impact likely smaller) are unchanged. Topic 2021 abstract fetched today at OpenAlex and at Crossref (doi 10.1108/jhrm-05-2021-0019, both 200; Journal of Historical Research in Marketing 13(3/4), 214-230, not retracted): it is about women, health and smoking before the campaign and says the campaign addressed an existing social issue. Both halves of the Topic sentence match. Absence claim checked by grep today: no note under library/ carries that DOI, and the author's name appears only in this note and in murphree-2015-torches-of-freedom; the search list matches the claim. The paper is named as context, with its opened URL, and is not listed as support anywhere in this note. No run of six or more words shared with either abstract (own n-gram check); wording_check offline: 0 prose hits, 0 quote-rule hits. Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 Organised shaping of mass opinion is a normal and necessary part of a large democracy. A small number of specialists arrange what the public wants, and Bernays presents this as a service, not a threat.

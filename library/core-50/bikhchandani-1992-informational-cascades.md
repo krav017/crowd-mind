@@ -14,9 +14,9 @@ access: open
 tier: D
 evidence_type: theory
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
@@ -36,6 +36,7 @@ librarian_fix_p8:
     - 'Replication and critique: Anderson and Holt 1997 is now a link to its note; the locator text about a title search is dropped because the note holds it.'
     - 'Replication and critique: Banerjee 1992 is now a link to its note; the stale line that it was not opened is replaced by what its abstract says.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; link-only change: each DOI in the old sentence equals the doi_or_url of the note now linked; every number in the sentence is the same before and after; wording_check offline: 0 prose hits, 0 quote-rule hits. Linked: weizsacker-2010-follow-others, celen-2004-cascades-vs-herds.", verdict: pass}
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: one paragraph, two changes. (1) Anderson and Holt 1997 named in text became a link to anderson-1997-cascades-laboratory: that note exists, is verified: true and status verified, and its doi_or_url is the OpenAlex work W2130330641. The skeptic opened https://api.openalex.org/works/W2130330641 today (200): Anderson and Holt, American Economic Review 87(5), 847-862, not retracted; the abstract says subjects guess in sequence which of two urns was used, and that rational cascades formed in most periods where early decisions were lopsided. The two kept sentences are unchanged and match it. The dropped text was a locator only, and the linked note holds it. (2) Banerjee 1992 became a link to banerjee-1992-herd-behavior (exists, verified: true, status verified, doi 10.2307/2118364), and the stale line that it was not opened was replaced. The skeptic opened https://api.openalex.org/works/doi:10.2307/2118364 today (200): Quarterly Journal of Economics 107(3), 797-817, year 1992, not retracted; the abstract describes a sequential decision model in which optimizing people do what others do and do not use their own information, with an inefficient equilibrium. The new sentence matches, and 'same year' is right (both 1992). No number added or moved. No run of six or more words shared with either abstract (own n-gram check); wording_check offline: 0 prose hits, 0 quote-rule hits. Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 The model shows that people who decide in sequence, each with a private signal and a view of earlier choices, can rationally stop using their own information. Once the visible choices of predecessors outweigh any single private signal, copying is optimal. From then on actions carry no new information, so the whole group can lock onto the same choice, right or wrong. The authors argue this explains both local conformity and why mass behaviour is fragile.

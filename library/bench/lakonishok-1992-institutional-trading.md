@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -52,6 +52,8 @@ skeptic_resign_p8:
     - "The first new sentence passes: structural alternative, bias shown under a simple trading model, bias depends on the data. All in the EconPapers abstract."
     - "The second new sentence fails: it says the linked note does not hold the direction of the bias. Since today's edit that note does hold it: Key findings give a downward bias from the authors' 2012 working paper, section 2.2.1, p. 7. The skeptic opened that PDF today (University of Stirling repository, 200) and read p. 7: the expected value of the traditional measure sits below the true herding parameter unless the trades in a stock-quarter are very many."
     - "Correction for the librarian: replace that sentence with the direction as the frey-2014 note records it, with its locator (working-paper version, section 2.2.1, p. 7; size in real samples not read), or cut the sentence. Start from the opened page, not from this record (W55)."
+  superseded_by: 'skeptic_resign_followup_p8, 2026-12-26: the failed sentence was replaced and the note passes'
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: two changed passages, both substance. Working paper fetched by the skeptic on 2026-12-26 from the Stirling repository URL in the librarian record (HTTP 200, 431,306 bytes, pdfinfo 36 pages, dated 27 June 2012; printed page numbers equal PDF page numbers) and read at each locator. Section 2.1, p. 4: gives this paper's overall herding measure as 0.027 and quotes the authors' reading of it, 52.7% of managers one way and 47.3% the other when the expected buy share is 0.5; the Key findings bullet matches, names the working paper as a secondary report and says it was not checked against the primary text. Section 2.2.1, pp. 6-7: when funds herd, the measure's expected value sits below the true parameter unless trades in a stock-quarter are extremely many, because the adjustment factor overcorrects; the result holds under the authors' model. The four new sentences in Replication and critique match, with the hedge kept, and the size for this pension fund sample is correctly marked as not read (no page read gives it). The 2026-12-20 fail asked for exactly this replacement. No run of six or more words is shared with the working-paper text (own n-gram check; wording_check offline holds no text for this note: 0 prose hits, 0 quote-rule hits). Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 Money managers are often accused of moving in herds and chasing past winners, and so of pushing prices around. In pension fund data the authors find little of either, except in small stocks.

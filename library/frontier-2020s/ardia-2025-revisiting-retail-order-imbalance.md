@@ -14,9 +14,9 @@ access: open
 tier: frontier
 evidence_type: replication
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -42,6 +42,7 @@ librarian_fix_p8:
     changed:
     - 'Replication and critique, last bullet: two sentences added. The published abstract traces most of the gap between the signing methods to bid-ask spreads, which bears on the first of the three causes; it is silent on the other two.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; wording_check offline before and after the fix: 0 prose hits, 0 quote-rule hits. Published abstract re-fetched today at the Semantic Scholar record named in Method, and the arXiv abstract at export.arxiv.org/abs/2403.17095: weaker signal in 2016-2021; quote-midpoint method leaves the 2010-2015 conclusions materially unchanged and gives stronger support for the original results in 2016-2021; gap between methods largely driven by bid-ask spreads, wider in the later period. Cards line: retail-herding and noise-traders cite the note (grep today). Minor, fixed in place: in Replication and critique, 'The abstract does not separate these' now reads 'The arXiv abstract does not separate these', because the note now reads two abstracts and the sentence was written about the arXiv one. Narrowing only; no fact added.", verdict: minor}
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: two sentences added to the last bullet of Replication and critique; nothing else in the body changed. Published abstract fetched by the skeptic today at the Semantic Scholar record named in Method (200) and read in full. Its last sentence puts most of the gap between the two methods down to bid-ask spreads, and says the gap grows in 2016-2021, a period of wider average spreads. The first new sentence matches: most of the gap between the two signing methods traced to spreads, wider in the later period (the Key findings bullet carries 'on average'). 'That points at the measure' is the librarian's inference, worded as one; it fits the abstract's other statement that in 2016-2021 the quote-midpoint method backs the original results more strongly than the original algorithm does. 'It says nothing on the other two' holds: the abstract has no word on markets adapting or on retail order routing. OpenAlex record for the DOI opened today: three authors, volume 40, issue 2, pages 273-306, not retracted, no abstract held there. No run of six or more words shared with the published abstract (own n-gram check); wording_check offline: 0 prose hits, 0 quote-rule hits. Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 The finding that retail order imbalance predicts next-week stock returns is fragile. It weakens in a later sample and depends on how retail trades are identified and signed.

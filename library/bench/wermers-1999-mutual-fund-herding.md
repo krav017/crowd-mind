@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -45,6 +45,7 @@ librarian_fix_p8:
     - 'Replication and critique, Frey bullet: sentences added for the direction of the bias (downward when herding is present) and what it means for the low average reported here; the size for this sample is marked as not read.'
     - 'Status set to draft and reviewer cleared, because a sentence was added after the re-sign.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Frey, Herbst and Walter bullet checked against the frey-2014 note (the OpenAlex record for doi 10.1016/j.intfin.2014.05.006 has no abstract): biased under a simple trading model, bias varies with the data set. Fixed in place: the sentence that the frey-2014 note does not hold the direction of the bias was cut, because that note now records it from the working paper (section 2.2.1, p. 7). A cut only; nothing added.", verdict: minor}
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: four sentences added to the Frey bullet in Replication and critique, all substance; nothing else in the body changed. Working paper fetched by the skeptic on 2026-12-26 from the Stirling repository URL in the librarian record (HTTP 200, 431,306 bytes, pdfinfo 36 pages, dated 27 June 2012) and read at each locator. Section 2.2.1, pp. 6-7: with herding the expected value of the traditional measure is biased downwards against the true parameter unless trades in a stock-quarter are extremely many; the direction sentence matches. 'Would understate, not overstate' follows from that and keeps the hedge 'under that model'; p. 8 of the working paper adds that the fall in measured herding in this study's Table 3 as the trade threshold rises would be sharper in the true parameter. Footnote 9, p. 7: mutual fund studies have trade counts in the plotted range where the bias is not negligible, with this study and Wylie 2005 cited; the sentence matches. No page read gives a size for this sample, as the note says. The direction also agrees with the frey-2014 note as re-signed today. No run of six or more words is shared with the working-paper text (own n-gram check); wording_check offline: 0 prose hits, 0 quote-rule hits. Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 Mutual funds herd little in the average stock. They herd much more in small stocks and among growth-oriented funds. Where they herd, prices move in the same direction afterwards and do not snap back within six months.

@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -37,6 +37,7 @@ librarian_fix_p8:
   - 'Thesis: the clause that women smoked in public as a staged protest is dropped, because this paper''s abstract does not say it; the march is named as the abstract names it.'
   - 'Replication and critique, second bullet: the limit is now worded as coverage against behaviour, without naming smoking, for the same reason.'
   - 'Replication and critique, Topic bullet: marked as an outside find and not support, with the search recorded; now says that this abstract is where the tie to women smoking comes from, and records its reading of the campaign as a response to an existing social issue.'
+skeptic_resign_followup_p8: {date: 2026-12-26, agent: skeptic, checked: "git diff 385627e read line by line: Thesis (one clause dropped, one sentence added), the limits bullet and the Topic bullet changed; all substance. Murphree abstract fetched by the skeptic today at OpenAlex (doi 10.1080/08821127.2015.1064681, 200; American Journalism 32(3), 258-281, not retracted): staging accurate, press success a myth traced to Bernays, coverage significant but less celebratory, impact likely smaller; the march is said to advance a cause and the cause is not named. So dropping the women-smoking clause from the Thesis is right, the sentence that the abstract does not say what the march was about holds, and the limits bullet (press coverage measured, not behaviour) claims no more than the abstract. Topic 2021 abstract fetched today at OpenAlex and at Crossref (doi 10.1108/jhrm-05-2021-0019, both 200): volume 13, issue 3/4, pages 214-230; 294 New York Times articles, 1870 to 1929, on women, health and smoking; harm of cigarettes not known in that coverage; women smokers faced oppression that grew stronger in the 1920s; the campaign addressed an existing social issue and did not engineer women into smoking. Each sentence of the bullet matches; 'growing hostility' is the note's gloss and the bullet says the abstract's own word is oppression. Absence claim checked by grep today: no note under library/ carries that DOI, and the author's name appears only here and in bernays-1928-propaganda; the search list matches the claim. The paper is named as an outside find with its DOI and is not used as support. The one quote in the note is two words. No run of six or more words shared with either abstract (own n-gram check); wording_check offline: 0 prose hits, 0 quote-rule hits. Frontmatter parses; required fields kept.", verdict: pass}
 ---
 ## Thesis
 The 1929 Torches of Freedom march is the stock proof of Bernays's power over the press. The march was staged as described. The story of its sweeping press success is largely Bernays's own. The abstract read for this note does not say what the march was about; see the outside find under Replication and critique.
