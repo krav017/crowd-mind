@@ -7,10 +7,11 @@ event_date: 2020
 mechanisms: [engagement-ranking, echo-chambers, homophily, affective-polarization, misinformation-spread]
 sources: [guess-2023-feed-algorithms, guess-2023-reshares, nyhan-2023-like-minded-sources, gonzalez-bailon-2023-ideological-segregation, allcott-2024-deactivation-2020-election, bagchi-2024-algorithms-curb-misinformation, freiling-2025-industry-control-reply, thorp-2024-context-matters, piccardi-2025-feed-reranking, allcott-2020-welfare-effects-social-media, asimovic-2021-facebook-deactivation-bosnia, asimovic-2023-deactivation-replication-cyprus]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 4 sentences added to the scholarly-rival paragraph of the counter-account, 2 Sources bullets, 2 slugs added to sources; no Timeline bullet and no who-moved-first claim changed. Compared with the notes asimovic-2021-facebook-deactivation-bosnia and asimovic-2023-deactivation-replication-cyprus and with the cached Bosnian abstract and Europe PMC full text: 7 to 14 July 2019 and 353 endline surveys (note, Method, from Research Design; n = 353 also in the Results text), outgroup regard index down 0.24 SD (Results), counter to preregistered expectations (abstract), one lab (same independence group in both notes), Cyprus main effect not distinguishable from zero (note, from the abstract only). The summary of four deactivation trials was checked against a grep of the library for deactivation: the two Allcott trials and the two Asimovic trials are the only ones held. Grade labels: every label beside a link equals the linked file today; the ledger claim time-ordered-feed-leaves-affective-polarization-unchanged, lowered to contested today, is not linked or named in this case, so no label needed a change. The body already says the two errata to the feed paper were not opened. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 crossfile_fix:
   - date: 2026-12-14
     agent: analyst

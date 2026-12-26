@@ -7,10 +7,11 @@ event_date: 2014
 mechanisms: [normative-conformity, status-seeking, prestige-bias, network-degree-and-hubs, virality-drivers, attention-economy]
 sources: [ni-2014-ice-bucket-transmissibility, sohn-2017-ice-bucket-delivers, pressgrove-2017-what-is-contagious, fazio-2023-ice-bucket-prosocial, wu-2007-novelty-collective-attention, bond-1996-culture-conformity]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 Timeline sentences changed. Each compared with the old sentence and with the cached source text. Mid-July 2014: Kennedy, Frates, Boston, the former player, the social media following and the existing fundraising networks are in the Sohn feature at the passage cited as para 11; the reworded sentence has no citation of its own, as before, and the para 11 citation on the next sentence of the bullet covers it. By 1 September 2014: the three counts (over 17 million videos on Facebook alone, over 10 billion views, over 440 million people) and the second-hand attribution match the Ni full text, introduction, para 1; the Sohn note agrees on the people count. No number, name, hedge, link or locator was lost or moved. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, both in unchanged sentences and both classed generic in the triage (a sample size with a method phrase; a confidence interval).", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

@@ -7,10 +7,11 @@ event_date: 2017-12-17
 mechanisms: [crypto-cycles, attention-driven-trading, limits-to-arbitrage, market-reflexivity, minsky-kindleberger-anatomy]
 sources: [hale-2018-futures-bitcoin-prices, howell-2020-initial-coin-offerings, benedetti-2021-digital-tulips, cftc-2021-tether-bitfinex-order, griffin-2020-bitcoin-untethered, liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, aliber-2023-manias-panics-crashes]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline clause changed. Compared with the old sentence and with the cached page of the San Francisco Fed letter: the fall after futures began is larger than the two earlier falls of 2017, and as of late April the price was still under its peak from before futures trading, at the passage cited as para 10. The year 2018, the hedge clearly, the link and the locator are kept. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

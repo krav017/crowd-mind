@@ -7,10 +7,11 @@ event_date: 2010-05-06
 mechanisms: [liquidity-cascades, feedback-loops, limits-to-arbitrage]
 sources: [cftc-sec-2010-flash-crash-findings, menkveld-2019-flash-crash-fragmented, andersen-2014-vpin-dispute, cftc-2015-sarao-spoofing-complaint, kirilenko-2017-flash-crash, brogaard-2018-hft-extreme-price-movements, brunnermeier-2009-market-funding-liquidity]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 Timeline sentences and 1 frontmatter record changed. Each sentence compared with the old one and with the cached text of the joint report. Morning to 1 p.m.: news on the European debt crisis at the US open, dearer protection against a Greek default, and the euro falling sharply against the dollar and the yen from about 1 p.m.; the time stays with the euro and p. 1 is kept. About 2:45 p.m.: many cross-market firms had stopped those strategies because of abnormal price changes; the report gives this as what the firms told it, and the case attributes it to the joint report, as the old sentence did; p. 17 is kept. The two own-wording rows add nothing the old sentences lacked. The review record now names paragraphs 3 to 5 of the CFTC release by subject. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, both figure strings in unchanged sentences, classed fact-string in the triage.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

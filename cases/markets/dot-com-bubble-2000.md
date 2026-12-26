@@ -7,10 +7,11 @@ event_date: 2000
 mechanisms: [limits-to-arbitrage, market-reflexivity, institutional-herding, positioning-and-crowding, noise-traders]
 sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline sentence and 2 who-moved-first sentences changed. Each compared with the old sentence and with the cached OpenAlex abstracts. Griffin: 1997 to March 2000, the rise of more than five-fold, institutions buying more of the new supply than individuals, hedge funds as the most aggressive, mutual funds and independent advisors as the largest source of capital once flows are netted out, and the broad institutional sell-off at the March 2000 reversal. Brunnermeier and Nagel: hedge funds cut positions in stocks about to fall. The order of who moved is unchanged, both abstract locators stay in order, and the own-wording row adds no detail (the triage's in price is left out). Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, a return figure with its statistical name in an unchanged sentence, classed fact-string in the triage.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

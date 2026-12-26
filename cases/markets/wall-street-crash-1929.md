@@ -7,10 +7,11 @@ event_date: 1929-10-29
 mechanisms: [minsky-kindleberger-anatomy, market-reflexivity, forced-selling, liquidity-cascades]
 sources: [richardson-2013-stock-market-crash-1929, white-1990-boom-crash-1929, rappoport-1993-bubble-1929, mcgrattan-2004-irving-fisher-right, aliber-2023-manias-panics-crashes, sornette-2003-stock-markets-crash, goetzmann-2015-bubble-investing, fama-2014-two-pillars]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline sentence changed. Compared with the old sentence and with the cached page of the Federal Reserve history essay: in 1929 New York asked repeatedly to raise its discount rate and the Board refused several of the requests, at the passage cited as para 9. Actors, order, the count several, the link and the locator are kept. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

@@ -7,10 +7,11 @@ event_date: 2021-01-28
 mechanisms: [meme-stocks, committed-minorities, attention-driven-trading, short-squeezes, liquidity-cascades]
 sources: [sec-2021-gamestop-staff-report, house-financial-services-2022-game-stopped, mancini-2022-gamestop-consensus, desiderio-2025-gamestop-collective-action, lucchini-2022-reddit-committed-minorities, pedersen-2022-game-on, schultz-2024-short-squeezes, bradley-2024-wallstreetbets-research, allen-2021-volkswagen-short-squeeze, brunnermeier-2009-market-funding-liquidity]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 sentence changed, in Rival explanations; no Timeline bullet and no who-moved-first claim. Compared with the old sentence and with the cached Schultz abstract: a very low probability of a short squeeze for most stocks. The scope (most stocks), the link and the abstract locator are kept. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

@@ -7,10 +7,11 @@ event_date: 1938-10-30
 mechanisms: [panic-myth, collective-fear, epistemic-vigilance, source-credibility, agenda-setting, lippmann-pseudo-environment]
 sources: [cantril-1940-invasion-from-mars, socolow-2008-hyped-panic, pooley-2013-panic-myth, pooley-2013-invasion-misremembered, campbell-2010-getting-it-wrong, hayes-2011-war-worlds-reinterpretation, potter-2003-letters-fcc-war-worlds, schwartz-2015-broadcast-hysteria, heyer-2003-america-under-attack]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 Timeline sentences, 3 mechanism sentences and 1 frontmatter record changed. Each compared with the old sentence and with the cached source page. Pooley and Socolow: several important CBS affiliates, WEEI in Boston among them, replaced the play with local programmes (para 10); the Washington Post reader on F Street during the broadcast who saw no hysteria (para 13). Socolow: phone lines jammed in New York and in a handful of other cities (opening section). Potter: 1,086 of 1,770 to the main CBS station, 91 percent at the Mercury Theatre, roughly 40 percent at the FCC, each figure with its own recipient (para 14); the three reasons Cantril's interviewees gave, in the same order (para 11). No number, name, hedge, link or locator was lost or moved. The review record no longer lists the removed phrases. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, both counts with a named recipient in unchanged sentences, classed fact-string in the triage.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

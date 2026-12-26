@@ -7,10 +7,11 @@ event_date: 2023-03-10
 mechanisms: [reflexivity, threshold-models, network-degree-and-hubs, homophily, liquidity-cascades, panic-myth]
 sources: [federal-reserve-2023-svb-review, jiang-2024-bank-fragility-2023, cookson-2026-social-media-bank-run, cipriani-2024-tracing-bank-runs, brunnermeier-2009-market-funding-liquidity, kelly-2025-rushing-to-judgment, benmelech-2023-branch-density-runs, fed-oig-2023-svb-material-loss-review]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline sentence split in two on 2026-12-20, 1 frontmatter record turned into a pointer on 2026-12-26; no other body text changed. Compared with the note federal-reserve-2023-svb-review (Key findings and its page record) and with the cached text of the review PDF: management expected over 100 billion dollars more to leave on 10 March (executive summary passage and the later passage that says the bank told supervisors so; the note's record gives pp. 4 and 24); the 9 March outflow and the expected outflow together as roughly 85 percent of the deposit base appears once, in the first passage (the note's record gives p. 4). Both sentences name the Fed review; the locators now fit. The critscan_fix record names its four points and holds no abstract wording. The open item on 21 against 24 billion dollars stays attributed to each report, as before. Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, in a frontmatter record, a null finding in the paper's technical terms, classed generic in the triage.", verdict: pass}
 analyst_fix:
   date: 2026-12-19
   agent: analyst

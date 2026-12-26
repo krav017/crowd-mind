@@ -7,10 +7,11 @@ event_date: 2014
 mechanisms: [digital-emotion-contagion, engagement-ranking, moral-outrage, framing-effects]
 sources: [kramer-2014-facebook-emotional-contagion, verma-2014-expression-of-concern-kramer, panger-2015-reassessing-facebook-experiment, kross-2019-counting-emotion-words, coviello-2014-detecting-emotional-contagion, ferrara-2015-measuring-emotional-contagion, goldenberg-2020-digital-emotion-contagion, schroepfer-2014-research-at-facebook, jouhki-2016-facebook-experiment-research-ethics, flick-2015-informed-consent-facebook, meyer-2015-two-cheers-corporate-experimentation]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 4 body sentences changed, no Timeline bullet and no who-moved-first claim. Ferrara sentence compared with the old sentence and with the cached OpenAlex abstract: 4.34%, 4.50%, the baseline, the order of exposure and post, and the hedge on average are all in the abstract; locator unchanged. Kramer d = 0.02 and d = 0.001: the source note holds no effect size, and the Europe PMC REST call for PMC4066473 (fullTextXML) answered 500 on 2026-12-26, one attempt, no workaround, so the figures were not re-opened by me. All three places that give a d value (mechanism paragraph, counter-account, What was foreseeable) attribute it to the paper, keep the paragraph locator and carry the not re-opened mark; none is unmarked. Open point carried forward: whether d = 0.02 sits in para 10 or para 11. Grade labels beside links equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13
