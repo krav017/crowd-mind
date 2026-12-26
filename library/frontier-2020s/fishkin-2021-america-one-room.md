@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: deliberative-polling
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
     - "2026-12-13 red-team re-audit: minor; mixed group composition was stated as fact but is not in the opened abstract; marked as inferred. Volume, issue and pages added to venue from Crossref"
     - "2026-12-13 red-team re-audit, second pass: open-access article PDF opened; random assignment to moderated small groups, vetted briefings, 526 deliberators and a control group of 844 read there and recorded; two phrases close to the abstract reworded"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Structured deliberation among a national cross-section of voters reduces polarization. That is the opposite of what a group polarization reading of political talk would predict.

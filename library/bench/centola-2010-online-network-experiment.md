@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -28,6 +28,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge and colleagues, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the Wan 2025 model, the Lee 2025 field experiment (reinforcement supported; clustering not tested) and the St-Onge 2023 method caution.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wan 2025 sentences checked against the OpenAlex abstract for doi 10.1073/pnas.2422892122, fetched 2026-12-26: random networks spread as far or farther in most cases even with reinforcement; clustered networks ahead by a 5% margin in 22% of the parameter space under their most favourable conditions. Lee 2025 against the OpenAlex abstract for doi 10.15195/v12.a28: country-scale randomized field experiment, one or two friends encouraged to share a coupon, strong support, signals from several sources amplify each other; Lazer and Riedl are on both author lists; the no-clustering-test sentence matches the lee-2025 note. St-Onge 2023 against the OpenAlex abstract for doi 10.1073/pnas.2312202121: ignoring unequal transmission rates biases a simple contagion toward looking complex, a caution for inference from incidence data.", verdict: pass}
 ---
 ## Thesis
 A behaviour that needs social reinforcement spreads further and faster through a clustered network than through a random network with the same number of ties. Redundant ties help because one contact is often not enough.

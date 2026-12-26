@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1257/000282805775014317; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
     - "skeptic addition: Park and Sgroi found herding in a priced laboratory market under some signal structures"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 When a price moves with the order flow, people stop herding. A different error appears: some trade against the crowd.

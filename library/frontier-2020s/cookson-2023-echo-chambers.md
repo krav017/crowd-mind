@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -86,6 +86,7 @@ review_r6sign:
   - 'Method, filter line: "at least 2,000 such messages" changed to "2,000 or more messages"; the paper does not say the count is of tagged messages, and the old wording shared a 7-token run with p. 7.'
   - 'Key findings, returns bullet: "stock, day, user-by-stock and stock-by-month controls" changed to "stock-level controls and day, user-by-stock and stock-by-month fixed effects", as Table 11 and p. 24 state; "about 2.67 million user-stock-day observations" limited to "in the 5-day test" (the 10-day test has 2,640,068).'
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Investors build their own echo chambers. On an investor social network, people follow voices that agree with their position, and those who do so earn less.

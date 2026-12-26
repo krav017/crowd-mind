@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: add-health-cohen-cole-fletcher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,6 +29,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1002/sim.5408 (200): Christakis and Fowler, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the 2013 review by the original authors and defence, marked as same-team.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Christakis and Fowler sentences checked against the OpenAlex abstract for doi 10.1002/sim.5408, fetched 2026-12-26: a review by the two original authors of their own research, which says current methods have known and often unavoidable limitations. Marked as same-team in the note.", verdict: pass}
 ---
 ## Thesis
 The obesity contagion estimate does not survive standard controls for shared context. Friends gain weight together because they share surroundings, not because weight spreads.

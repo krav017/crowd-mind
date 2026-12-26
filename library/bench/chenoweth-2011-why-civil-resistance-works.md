@@ -14,10 +14,10 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: navco
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.5129/001041516817037691 (200): Lehoucq, abstract read.'
   changed:
   - 'Replication and critique: one sentence added for the Lehoucq 2016 review essay.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Lehoucq sentence checked against the OpenAlex abstract for doi 10.5129/001041516817037691, fetched 2026-12-26: the essay suggests civil disobedience fails just as often as violence in toppling authoritarian regimes and concludes that dictators' choices shape whether the opposition stays peaceful. Reworded Method sentence keeps 1900 to 2006.", verdict: pass}
 ---
 ## Thesis
 Nonviolent campaigns beat armed ones because more kinds of people can join them. Wide participation makes a campaign harder to crush, more disruptive, and more likely to pull police, soldiers and officials away from the regime.

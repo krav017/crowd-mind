@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
     - "Wording checked against the abstract by 5-word overlap; only short technical phrases match."
     - "Added by skeptic: null conformity result of Watson et al. 2021. Note for the orchestrator: McElreath also leads mcelreath-2008-payoff-frequency-strategies, so this note is not independent of the efferson-richerson-lab group."
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 How much people lean on others, and whom they copy, shifts with the kind of change they face. Moving to a new place calls for copying the locals. A change in the world that hits everyone calls for less of it.

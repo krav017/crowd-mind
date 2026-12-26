@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Fixed: the claim of no inferential statistics was not on the opened page; replaced with what the abstract says about the analysis."
     - "OpenAlex search on 2026-12-13 found no failed replication or direct critique of this paper."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Two older accounts explain behaviour in emergencies: mass panic, or the strength of ties people had before the event. The paper tests a third. A shared identity raises solidarity and lowers selfish, panic-like behaviour, and that identity can be created by the emergency itself among strangers.

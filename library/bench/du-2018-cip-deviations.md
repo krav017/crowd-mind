@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1111/jofi.12620 (200): abstract read; the correlations "appear" significant.'
   changed:
   - 'Key findings: the hedge in the abstract on the correlations is restored.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Restored hedge checked against the OpenAlex abstract for doi 10.1111/jofi.12620, fetched 2026-12-26: the deviations 'also appear significantly correlated' with other fixed-income spreads and nominal interest rates. Reworded first bullet says the same.", verdict: pass}
 ---
 ## Thesis
 A textbook arbitrage relation in currency markets has been broken for years. The gap is large, lasting and tied to limits on bank balance sheets.

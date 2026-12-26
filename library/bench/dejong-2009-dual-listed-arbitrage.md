@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -38,6 +38,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.3386/w6572 (200): Froot and Dabora, working-paper abstract read; both authors listed.'
   changed:
   - 'Replication and critique: the Froot and Dabora study is now linked to its note and its main result is stated from the working-paper abstract; three stale sentences (abstract not opened, second author unconfirmed, no note) are cut.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Froot and Dabora sentence checked against the OpenAlex working-paper abstract for doi 10.3386/w6572, fetched 2026-12-26: a twin's relative price rises when the market where it is traded more intensively rises; two authors listed. The link's DOI matches the froot-1999 note. The three cut sentences were stale. Reworded returns bullet keeps 'up to almost 10% a year'.", verdict: pass}
 ---
 ## Thesis
 Twin shares of a dual-listed company are claims on the same cash flows, yet their prices drift apart. Trading on the gap pays on paper. The path is so uncertain and volatile that arbitrageurs are deterred.

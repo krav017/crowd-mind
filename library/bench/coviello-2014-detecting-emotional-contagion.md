@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: facebook-emotion-2014
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -30,6 +30,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1037/emo0000416 (200): Kross and colleagues, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the Kross 2019 test of emotion-word counts against self-reported feeling (4 experience-sampling studies).'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Kross 2019 sentences checked against the OpenAlex abstract for doi 10.1037/emo0000416, fetched 2026-12-26: 4 experience-sampling studies; reported feelings neither predict nor are predicted by emotion words in Facebook posts; judges' ratings of the posts predict feelings. The reworded dry-cities bullet says the same.", verdict: pass}
 ---
 ## Thesis
 Rain changes what people post, and that change shows up in the posts of their friends in other cities where it is not raining. Emotional expression spreads through an online network.

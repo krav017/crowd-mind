@@ -14,10 +14,10 @@ access: book
 tier: C
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Link-only change for three studies: DOIs matched to the doi_or_url of genschow-2021, barton-2022 and bohner-2014; numbers unchanged (416 effect sizes, 131 studies; N = 724 and N = 204).", verdict: pass}
 ---
 ## Thesis
 People facing too much information decide by shortcuts. A small set of cues reliably triggers agreement. These shortcuts usually serve people well, which is why sellers and fundraisers can exploit them. The 2021 edition lists seven: reciprocation, commitment and consistency, social proof, liking, authority, scarcity, and unity.

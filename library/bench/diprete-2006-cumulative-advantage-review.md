@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "marked the 'widening gap is not proof' point as this note's inference, since the abstract states only that the term has multiple meanings"
     - "narrowed the scope sentence to what the abstract lists"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Cumulative advantage is a general mechanism of inequality, not only a fact about scientific careers. It applies to any process over time in which being well placed relative to others turns into a resource, and that resource yields more relative gains. But sociologists use the term in several different senses, and these must be kept apart.

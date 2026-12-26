@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1037/emo0000416 (200): Kross and colleagues, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the Kross 2019 test of emotion-word counts against self-reported feeling, with its limit (Facebook, word counts; not the scorer used in this study).'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Kross 2019 sentences checked against the OpenAlex abstract for doi 10.1037/emo0000416, fetched 2026-12-26: 4 experience-sampling studies; reported feelings neither predict nor are predicted by emotion words in Facebook posts; judges' ratings of the posts predict feelings. That this study's scorer is not an emotion-word count was confirmed in the cached open full text, which names SentiStrength. The 4.34% bullet matches the OpenAlex abstract for doi 10.1371/journal.pone.0142390.", verdict: pass}
 ---
 ## Thesis
 Emotional contagion on social media can be detected without manipulating anyone's feed. The authors compare what Twitter users saw before posting with the tone of what they then posted.

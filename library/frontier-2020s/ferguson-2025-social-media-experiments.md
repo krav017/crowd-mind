@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Link-only change: DOIs matched to the doi_or_url of thrul-2025 and lemahieu-2025; numbers unchanged (d = -0.175, d = 0.156, 10 studies, N = 4,674).", verdict: pass}
 ---
 ## Thesis
 Experiments that change people's social media use do not show a reliable effect on mental health. So they cannot carry the causal claim that cutting social media time would improve adolescent mental health.

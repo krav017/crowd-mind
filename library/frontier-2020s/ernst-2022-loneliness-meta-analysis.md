@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 redteam_round5:
   date: 2026-12-14
   verdict: minor
@@ -26,6 +26,7 @@ redteam_round5:
   fixes:
     - "Thesis said the pooled studies measured 'the same people or matched samples'. Pseudo-longitudinal studies compare separate samples; the abstract does not say they were matched. Reworded to 'comparable samples drawn at both times'."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Loneliness rose during the pandemic compared with before it, but only by a small amount on average. The authors base this on studies that measured loneliness before and during the pandemic, either in the same people or in comparable samples drawn at both times.

@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-13
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,7 @@ review:
     - "no dollar figures in the note; none added"
     - "skeptic 2026-12-13, second key on the librarian's dated list in Method: re-downloaded the govinfo PDF; PDF page 4 (title leaf) says the report was submitted by the commission pursuant to Public Law 111-21, January 2011, with no day; PDF page 2 says the printing includes the errata found on the FCIC website as of February 25, 2011; re-fetched the govinfo detail record (Date Issued February 25, 2011; dateIssued 25 Feb. 2011; origDateIssued 2011-02-25). The list states each date at the place given and keeps submission apart from issue. Status verified stands."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 The official US inquiry into the 2008 crisis concludes that the crisis could have been avoided.

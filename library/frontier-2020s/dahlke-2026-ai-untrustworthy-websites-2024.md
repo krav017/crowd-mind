@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: moore-dahlke-hancock-yougov-pulse
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-14
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-14
@@ -40,6 +40,7 @@ review:
     - "Further limits: added the undisclosed change of H5 and H11 from candidate support (registered) to party (reported), checked in the registration PDF and pp. 11, 17, S-4, S-5; searched the PDF for deviation and candidate-support wording, none flags it."
     - "Further limits, AI baseline: 'The pages read do not say' replaced by the full-text search result and the preregistration evidence; Hanley and Durumeric locator changed from p. 5 to pp. 4-5 (the sentence starts on p. 4)."
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 Fewer Americans landed on untrustworthy news sites during the 2024 election than in 2020 or 2016, but those who did went back more often. Sites written mostly by AI reached more people than in 2020, yet they made up a tiny share of untrustworthy traffic and showed no clear age or party skew.

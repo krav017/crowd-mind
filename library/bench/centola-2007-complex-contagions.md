@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -27,6 +27,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan and colleagues, abstract read; 5% margin in 22% of the parameter space.'
   changed:
   - 'Replication and critique: sentences added for the Wan 2025 model (random networks do as well or better in most of the parameter space).'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wan 2025 sentences checked against the OpenAlex abstract for doi 10.1073/pnas.2422892122, fetched 2026-12-26: random networks spread as far or farther in most cases even with reinforcement; clustered networks ahead by a 5% margin in 22% of the parameter space under their most favourable conditions. The reworded examples bullet keeps the three examples.", verdict: pass}
 ---
 ## Thesis
 Weak, long ties move information fast, but that advantage does not carry over to contagions that need confirmation from more than one source. For those, long ties can slow or block spread.

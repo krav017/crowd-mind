@@ -14,10 +14,10 @@ access: paywalled
 tier: B
 evidence_type: review
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -26,6 +26,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1371/journal.pone.0260392 (200): Dezecache and colleagues, abstract read; 32 survivors.'
   changed:
   - 'Replication and critique: the open line asking for notes on independent tests is replaced by the Dezecache 2021 survivor study held in the library, with its abstract findings.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Dezecache sentences checked against the OpenAlex abstract for doi 10.1371/journal.pone.0260392, fetched 2026-12-26: 32 survivors of the Bataclan attack; supportive behaviours frequently reported; reported more with no way out, minimal protection and closeness to others. No author overlap with this review.", verdict: pass}
 ---
 ## Thesis
 People caught in emergencies and disasters often help each other. The review explains this with one chain. A threat that hits everyone creates a sense of common fate. Common fate produces a new shared identity among survivors. Shared identity motivates support for strangers.

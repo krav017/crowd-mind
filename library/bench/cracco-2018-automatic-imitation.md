@@ -14,17 +14,18 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "re-fetched the OpenAlex abstract: 161 studies, 226 experiments, gz = 0.95, CI 0.88 to 1.02 and all moderator statements confirmed; Genschow 2017 abstract opened and confirmed"
     - "red-team 2026-12-13: abstract re-fetched, all figures confirmed; removed the statement that tasks were mostly finger or hand movements, which is not in the opened abstract"
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 ---
 ## Thesis
 People copy observed movements without meaning to. Watching a movement speeds up making the same movement and slows down making a different one. The paper pools the evidence for this effect and tests what strengthens or weakens it.

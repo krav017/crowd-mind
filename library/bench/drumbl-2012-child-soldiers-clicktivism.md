@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1093/jhuman/hus023 (200): opening text read; the share of girls is given as nearly 40 percent.'
   changed:
   - 'Key findings: "about 40% are girls" corrected to "nearly 40%", as in the text.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Corrected figure checked against the text served by OpenAlex for doi 10.1093/jhuman/hus023, fetched 2026-12-26: the share of girls is given as nearly 40 percent and Africa's share as about 40 percent; adolescents are the majority; roughly two-thirds are said to show some initiative.", verdict: pass}
 ---
 ## Thesis
 Kony 2012 spread a simplified picture of child soldiering that fits existing myths. Policy built on that picture soothes audiences and achieves little. Attention won by simplification also fades fast.

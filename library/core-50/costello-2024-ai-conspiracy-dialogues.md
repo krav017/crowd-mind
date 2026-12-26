@@ -15,10 +15,10 @@ tier: G
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
 shares_authors_with: [hackenburg-2025-levers-political-persuasion]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 librarian_fix_2026_12_19:
   date: 2026-12-19
   agent: librarian
@@ -72,6 +72,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the sentence that no replication by a different lab exists is narrowed to direct replication; the Ballot 2026 conceptual replication and the Meyer 2024 reflection study are added with their abstract figures.'
   - 'Replication and critique: the Boissin 2025 same-lab study is now linked to its note.'
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. shares_authors_with: David G. Rand confirmed on the Crossref author lists for 10.1126/science.adq1814 and 10.1126/science.aea3884, opened 2026-12-26. Added items checked against OpenAlex abstracts fetched 2026-12-26: Ballot 2026 (10.1038/s41598-026-66242-5: 554 participants, 7.88 points and d = 0.63 for the AI label, 13.76 points and d = 0.87 for the human label, both against control); Meyer 2024 (10.37016/mr-2020-164: weaker conviction after the reflection chatbot and after reflection with no chatbot); Boissin 2025 (10.1093/pnasnexus/pgaf325: preregistered, N = 955, Costello, Rand and Pennycook among the authors). The narrowing to 'direct replication' is consistent with the two added studies.", verdict: pass}
 ---
 ## Thesis
 Conspiracy beliefs are often said to resist evidence because they meet psychological needs. The authors propose a simpler reason for past failures: the counterevidence was weak and generic. Tailored, strong evidence may work.
