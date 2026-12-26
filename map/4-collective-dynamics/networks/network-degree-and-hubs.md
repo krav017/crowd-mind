@@ -4,12 +4,13 @@ type: model-card
 title: Degree and hubs
 branch: 4
 grade: contested
-sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy, beaman-2021-network-targeting]
+sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy, beaman-2021-network-targeting, goel-2016-structural-virality, alexander-2022-seeding-urban-india]
 related: [cumulative-advantage, small-world-networks, clustering-and-weak-ties, simple-versus-complex-contagion, threshold-models, critical-mass, diffusion-of-innovations, structural-virality, finfluencers, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [goel-2016-structural-virality, alexander-2022-seeding-urban-india], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Evidence, Aral bullet (sample phrase reworded); Best counter-evidence, last bullet (the Malawi seeding experiment added); a dated remark added to the old review caution; one source added. Aral phrase compared with the Method of the aral-2012-influential-susceptible note (verified): the authors' abstract gives 1.3 million users. Beaman sentences compared with the Method, Key findings and Replication and critique of the beaman-2021-network-targeting note (verified; primary-study) and with the abstract re-fetched at OpenAlex (doi 10.1257/aer.20200295, 200, not retracted): 200 Malawian villages, a field experiment; targeting network-central farmers mattered for getting diffusion started; no effect sizes in the abstract. The card says abstract only, calls it support for the weak form and says it does not test hubs on a platform. The remark on Hinz 2011 checked by grep today: no library note carries that name or DOI 10.1509/jm.10.0088 except the mention inside watts-2007-influentials, and the body does not cite it. Grade contested unchanged; the solid rule is not in play. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
@@ -61,14 +62,15 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 - [[bakshy-2011-everyones-influencer]]: observational, 1.6 million Twitter users and 74 million diffusion events. The largest cascades came, on average, from users with many followers. Predicting which user would produce one was unreliable.
 - [[banerjee-2013-diffusion-microfinance]]: field study in 43 villages in India. The network position of the first informed people predicted later take-up. Non-participants still carried about one-third of the spread.
 - [[aral-2012-influential-susceptible]]: randomized experiment on Facebook; the authors' abstract gives the sample as 1.3 million users. Influence and susceptibility differed with age, sex and marital status. Influential people were less susceptible than others and clustered together in the network.
-- [[kim-2015-network-targeting-trial]]: registered cluster randomised trial, 32 villages and 5773 people in Honduras. Seeding the highest-indegree villagers did no better than random seeding for either product. Seeding friends named by random villagers beat random seeding by 12.2% for multivitamins (95% CI 6.9 to 17.9).
+- [[goel-2016-structural-virality]]: observational, a billion diffusion events on Twitter. Spread through many generations was typically slight whatever the size of the event, so popularity was driven mostly by the size of the largest single broadcast. Same research group as the simulation and the Twitter study above; count the three as one line. It supports reach and undercuts the picture of a hub setting off a long chain.
+- [[kim-2015-network-targeting-trial]]: cluster randomised trial, 32 villages and 5773 people in Honduras. It was registered, but not in advance: the registry record was first submitted six days after the last village was treated. Seeding the highest-indegree villagers did no better than random seeding for either product. Seeding friends named by random villagers beat random seeding by 12.2% for multivitamins (95% CI 6.9 to 17.9).
 - The ledger claim [[influencers-start-cascades]] is graded contested. This card takes the same grade. Degree inequality is well supported. The causal role of hubs in spread is not settled.
 
 ## Best counter-evidence
 - [[broido-2019-scale-free-rare]] tested nearly 1000 networks. Strong scale-free structure was rare. A log-normal fit as well or better for most. This attacks the functional form. It does not deny hubs: a log-normal network still has very unequal degrees.
 - [[watts-2007-influentials]]: in simulation, large cascades usually came from a critical mass of easily influenced people, not from hubs. It is a model, not field data.
 - [[cha-2010-million-follower-fallacy]]: on Twitter, follower count said little about who was retweeted or mentioned.
-- [[kim-2015-network-targeting-trial]]: the one large registered trial found no gain from targeting the best connected.
+- [[kim-2015-network-targeting-trial]]: the one randomised trial of indegree seeding found no gain from targeting the best connected. No independent replication of that null was found. Two later trials from the same group again favour friend nomination and are not independent: one in 176 Honduran villages, which has no source note, and one with 2,491 women in 50 Mumbai buildings ([[alexander-2022-seeding-urban-india]]).
 - The record is mixed: the weak form, that seed position matters, has field support ([[banerjee-2013-diffusion-microfinance]]). A second field experiment points the same way for a costly farm technique: across 200 villages in Malawi, choosing network-central farmers as the first to be trained mattered for getting diffusion started ([[beaman-2021-network-targeting]], Method and Key findings; abstract only, no effect sizes). It compares seeding rules. It does not test hubs on a platform.
 
 ## Rival explanations

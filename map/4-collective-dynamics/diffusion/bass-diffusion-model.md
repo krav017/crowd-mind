@@ -4,12 +4,13 @@ type: model-card
 title: Bass diffusion model
 branch: 4
 grade: contested
-sources: [bass-1969-new-product-growth, sultan-1990-meta-analysis-diffusion-models, van-den-bulte-2004-contagion-income-heterogeneity, van-den-bulte-1997-bass-estimation-bias, rogers-2003-diffusion-innovations]
+sources: [bass-1969-new-product-growth, sultan-1990-meta-analysis-diffusion-models, van-den-bulte-2004-contagion-income-heterogeneity, van-den-bulte-1997-bass-estimation-bias, rogers-2003-diffusion-innovations, van-den-bulte-2001-medical-innovation-revisited]
 related: [diffusion-of-innovations, cumulative-advantage, threshold-models, critical-mass, feedback-loops, agent-based-models, social-proof, homophily]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [van-den-bulte-2001-medical-innovation-revisited], thin_lines_changed: 0}
 glossary: {innovation coefficient: "the Bass parameter for adoption that does not depend on earlier adopters", imitation coefficient: "the Bass parameter for adoption that grows with the number of earlier adopters", market ceiling: "the total number of eventual first-time buyers assumed by the model", right censoring: "a data series that stops before the process it tracks has finished", installed base: "the number of buyers who have already adopted"}
 review:
   verdict: pass
@@ -47,12 +48,12 @@ Two meta-analyses with different first authors confirm that the model has been f
 
 ## Best counter-evidence
 - [[van-den-bulte-1997-bass-estimation-bias]] tracked 12 innovations as observations were added. A 10% rise in observed penetration went with roughly 5% more estimated market size, 10% less imitation and 15% more innovation. The same drift appeared in simulated data where the Bass model was true by construction. In typical marketing settings, market size can be underestimated by 20% and imitation overestimated by 30%. The estimated ceiling often sits close to the last observed count.
-- [[van-den-bulte-2004-contagion-income-heterogeneity]] found the imitation-to-innovation ratio is higher in countries with more income inequality. That fits a reading with no imitation at all.
+- [[van-den-bulte-2004-contagion-income-heterogeneity]] found that where income inequality is greater, the imitation-to-innovation ratio is higher. That fits a reading with no imitation at all.
 - Published fits are likely to be the successful ones.
 
 ## Rival explanations
 - Heterogeneity. Households differ in income or readiness. As price falls, they buy in order of readiness. The curve is the same S, with no copying.
-- Independent people responding to the same signal. Advertising, distribution and price change over the product's life. Sales rise because supply-side effort rises.
+- Independent people responding to the same signal. Advertising, distribution and price change over the product's life. Sales rise because supply-side effort rises. In the classic data on doctors adopting tetracycline, the contagion effect disappeared once drug makers' advertising was controlled; that is one team's reanalysis of one observational data set ([[van-den-bulte-2001-medical-innovation-revisited]]).
 - Selection, not influence. Buyers resemble their contacts. Clusters of buyers then look like imitation in aggregate data. See [[homophily]].
 
 Aggregate sales data cannot separate these. Individual-level or experimental data are needed.

@@ -4,12 +4,13 @@ type: model-card
 title: Digital emotion contagion
 branch: 3
 grade: contested
-sources: [kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, coviello-2014-detecting-emotional-contagion, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, ferrara-2015-measuring-emotional-contagion, rosenbusch-2019-emotion-transfer-youtube, verma-2014-expression-of-concern-kramer]
+sources: [kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, coviello-2014-detecting-emotional-contagion, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, ferrara-2015-measuring-emotional-contagion, rosenbusch-2019-emotion-transfer-youtube, verma-2014-expression-of-concern-kramer, flick-2015-informed-consent-facebook, meyer-2015-two-cheers-corporate-experimentation]
 related: [emotional-contagion-mimicry, emotional-contagion-appraisal, engagement-ranking, homophily, moral-outrage, virality-drivers, echo-chambers, parasocial-bonds, pile-ons, sentiment-measures, attention-economy, collective-effervescence]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [flick-2015-informed-consent-facebook, meyer-2015-two-cheers-corporate-experimentation], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, Twitter bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the ferrara-2015-measuring-emotional-contagion note (verified) and with the abstract re-fetched at OpenAlex (doi 10.1371/journal.pone.0142390, 200, not retracted): one week in September 2014, observational; exposure to negative content 4.34% above baseline before a negative post, and to positive content 4.50% above baseline before a positive post. Both figures, the unit, the direction and the link are kept. The abstract states both figures as averages; the old card sentence carried no such words either, so no hedge was lost in this pass. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   digital emotion contagion: People who see emotion expressed on digital media come to express more similar emotion themselves.
@@ -63,7 +64,7 @@ Grade: contested. The ledger claim [[emotional-contagion-through-feeds]] is grad
 
 ## Best counter-evidence
 - The measure may not measure feeling. Across 4 experience-sampling studies of young adults, emotion-word counts in Facebook posts did not predict self-reported feelings, and feelings did not predict word counts. Human judges' ratings of the same posts did predict feelings. In simulations with very large samples, 3 of 6 models gave significant links with the wrong sign. [[kross-2019-counting-emotion-words]]
-- All four supporting studies infer emotion from words.
+- All four supporting studies infer emotion from text. The feed experiment and the rain study class posts by counting emotion words, the measure tested above. The Twitter study scored tweets with the SentiStrength sentiment algorithm, a close relative that the test did not cover, so for it the result is a caution, not a refutation.
 - A critique argues the feed experiment's design cannot settle whether Facebook use affects well-being. [[panger-2015-reassessing-facebook-experiment]]
 - The journal attached an Editorial Expression of Concern about consent. It does not question the data. [[verma-2014-expression-of-concern-kramer]]
 - The field's main review treats proof of real transfer as unsettled. [[goldenberg-2020-digital-emotion-contagion]]
@@ -75,7 +76,7 @@ Grade: contested. The ledger claim [[emotional-contagion-through-feeds]] is grad
 - Tone matching. Users follow the local norm of expression. A grieving thread is no place for a joke.
 
 ## Real example
-The Facebook News Feed experiment, published in 2014. The platform changed the feeds of nearly 700,000 users to shift the emotional mix they saw, and the wording of their own posts moved the same way. Public criticism centred on consent, and the journal issued a notice of concern. The paper was not retracted. The dispute over whether words in posts show feelings remains open. [[kramer-2014-facebook-emotional-contagion]] [[verma-2014-expression-of-concern-kramer]] [[panger-2015-reassessing-facebook-experiment]]
+The Facebook News Feed experiment, published in 2014. The platform changed the feeds of nearly 700,000 users to shift the emotional mix they saw, and the wording of their own posts moved the same way. Public criticism centred on consent, and the journal issued a notice of concern. The paper was not retracted. The dispute over whether words in posts show feelings remains open. [[kramer-2014-facebook-emotional-contagion]] [[verma-2014-expression-of-concern-kramer]] [[panger-2015-reassessing-facebook-experiment]] The ethics dispute has two held sides. One argues that oversight fell between the company and the university and that users never gave informed consent. [[flick-2015-informed-consent-facebook]] The other argues that consent can be waived when risk is minimal, and that a ban on such tests protects no one from the untested feed. [[meyer-2015-two-cheers-corporate-experimentation]] The argument is normative, so evidence cannot settle it.
 
 ## How to use it
 - Marketing: the tone of a brand's posts raises the probability of replies in a matching tone. That is a change in conversation, not proof of changed feelings or sales. Use real content only.

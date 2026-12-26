@@ -4,12 +4,13 @@ type: model-card
 title: Homophily
 branch: 4
 grade: contested
-sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news]
+sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news, nyhan-2023-like-minded-sources, freiling-2025-industry-control-reply, lyons-2011-evidence-poor-medicine, cohen-cole-2008-obesity-contagious, christakis-2013-social-contagion-theory]
 related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-polarization, affective-polarization, ingroup-and-outgroup, social-identity-theory, simple-versus-complex-contagion, network-degree-and-hubs, cumulative-advantage, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [nyhan-2023-like-minded-sources, freiling-2025-industry-control-reply, lyons-2011-evidence-poor-medicine, cohen-cole-2008-obesity-contagious, christakis-2013-social-contagion-theory], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed and split in two (Evidence, Gonzalez-Bailon bullet). Compared with the Method and Key findings of the gonzalez-bailon-2023-ideological-segregation note (verified true; status draft only because its g-k signature is not yet written): aggregated data on 208 million United States Facebook users in 2020, unchanged; segregation is high and rises at each of three layers, what a user could have seen, what the feed showed, and what the user engaged with. Order of the three steps, the figure and the link are kept. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
@@ -57,12 +58,13 @@ People are tied to similar others far more often than chance would produce, and 
 - [[wimmer-2010-beyond-racial-homophily]]: one college cohort on Facebook, modelled with several mechanisms at once. Shared residence, reciprocity, closure and non-racial similarity each shaped ties more than racial preference did.
 - [[bakshy-2015-ideologically-diverse-news]]: 10.1 million United States Facebook users. Friend networks were ideologically sorted.
 - [[gonzalez-bailon-2023-ideological-segregation]]: aggregated data on 208 million United States Facebook users in 2020. Ideological segregation in political news was high. It grew at each step: from what users could have seen, to what their feeds showed them, to what they engaged with.
-- Grade. The pattern is reported by independent teams with different data, and no source in the library disputes that it exists. But the library holds no replication, meta-analysis or large preregistered study of it. By the grading rule the card is contested. The split between preference and opportunity is contested on the evidence as well.
+- [[nyhan-2023-like-minded-sources]]: the same collaboration, so not a separate source. Like-minded sources supplied the majority of what United States Facebook users saw in 2020. In a preregistered field experiment with 23,377 users, cutting that content by about one third had no measurable effect on eight attitude outcomes.
+- Grade. The pattern is reported by independent teams with different data, and no source in the library disputes that it exists. But the library holds no replication or meta-analysis of it. The one held study typed large-preregistered is the like-minded-sources experiment, which describes exposure on one platform and tests what reducing it does; it does not test how ties come to be alike. By the grading rule the card is contested. The split between preference and opportunity is contested on the evidence as well.
 
 ## Best counter-evidence
 - Sameness is not preference. In the best decomposition available here, racial preference was one mechanism among several and not the largest ([[wimmer-2010-beyond-racial-homophily]]).
 - Sorted networks do not seal people in. Friends still supplied cross-cutting news, and individual choice of what to click limited exposure more than feed ranking did ([[bakshy-2015-ideologically-diverse-news]]). The ledger claim [[echo-chambers-enclose-most-users]] is graded contested and leans toward dead.
-- The platform studies rest on internal classifiers that outsiders cannot audit ([[gonzalez-bailon-2023-ideological-segregation]]).
+- The platform studies rest on internal classifiers that outsiders cannot audit ([[gonzalez-bailon-2023-ideological-segregation]]). A published letter adds that the platform ran emergency ranking changes during the study window that the papers did not mention ([[freiling-2025-industry-control-reply]]); the authors' own letter in that exchange was not read. The source note records an independent analysis of Facebook's public URL data for 2017 to 2020 that also finds an ideological gap in news engagement; it has no source note.
 - Homophily and influence cannot be separated in ordinary observational data, in either direction ([[shalizi-2011-homophily-contagion]]).
 
 ## Rival explanations
@@ -72,7 +74,7 @@ People are tied to similar others far more often than chance would produce, and 
 - Independent people responding to the same signal. Friends share a city, an employer and a news diet. They act alike because the same outside event reached each of them.
 
 ## Real example
-Obesity clusters among friends in a long-running United States cohort. The original authors read this as spread from person to person. Critics showed that the method could not separate spread from friends being alike or sharing surroundings. The ledger claim [[network-contagion-of-obesity-and-happiness]] is graded contested for this reason. The clustering is real. Its cause is not settled.
+Obesity clusters among friends in a long-running United States cohort. The original authors read this as spread from person to person. Critics showed that the method could not separate spread from friends being alike or sharing surroundings ([[shalizi-2011-homophily-contagion]], [[lyons-2011-evidence-poor-medicine]]). A rerun of the model on a second dataset found an effect that could not be told from zero once shared context was added ([[cohen-cole-2008-obesity-contagious]]). The original authors replied and granted that current methods for causal inference on network data have known limits ([[christakis-2013-social-contagion-theory]]). The ledger claim [[network-contagion-of-obesity-and-happiness]] is graded contested for this reason. The clustering is real. Its cause is not settled.
 
 ## How to use it
 - Marketing: a customer's contacts resemble the customer. Referral programmes work partly because the network pre-selects likely buyers. That is targeting by selection. Do not report it as persuasion.

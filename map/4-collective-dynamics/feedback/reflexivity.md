@@ -4,12 +4,13 @@ type: model-card
 title: Reflexivity (beliefs that change what they describe)
 branch: 4
 grade: contested
-sources: [soros-1987-alchemy-finance, merton-1948-self-fulfilling-prophecy, heemeijer-2009-expectations-feedback, hommes-2013-reflexivity-expectations-feedback, mackenzie-2003-constructing-market, cross-2013-reflections-soros, salganik-2008-leading-herd-astray, van-de-rijt-2019-self-correcting]
+sources: [soros-1987-alchemy-finance, merton-1948-self-fulfilling-prophecy, heemeijer-2009-expectations-feedback, hommes-2013-reflexivity-expectations-feedback, mackenzie-2003-constructing-market, cross-2013-reflections-soros, salganik-2008-leading-herd-astray, van-de-rijt-2019-self-correcting, bond-2012-real-effects-financial-markets, muchnik-2013-social-influence-bias, van-de-rijt-2014-success-breeds-success, notturno-2013-soros-popper]
 related: [feedback-loops, market-reflexivity, cumulative-advantage, informational-cascades, narrative-economics, minsky-kindleberger-anatomy, noise-traders, limits-to-arbitrage, social-proof, pluralistic-ignorance, forecasting-and-calibration, lippmann-pseudo-environment]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [bond-2012-real-effects-financial-markets, muchnik-2013-social-influence-bias, van-de-rijt-2014-success-breeds-success, notturno-2013-soros-popper], thin_lines_changed: 0}
 glossary: {reflexivity: "a two-way loop in which beliefs about a situation change the situation itself", self-fulfilling prophecy: "a belief, possibly false at first, that causes the behaviour which makes it true", performativity: "the case where using a theory or model moves the world toward what the model says", self-defeating belief: "a belief that causes behaviour which makes it false"}
 review:
   verdict: pass
@@ -29,7 +30,7 @@ In social systems a widely held belief can change the facts it is about, so a be
 2. They act on the view. They withdraw, buy or download.
 3. The action changes the situation. Withdrawals drain the bank. Buying lifts the price.
 4. The changed situation looks like proof. More people adopt the view.
-5. In markets the loop can also reach fundamentals. Higher collateral values unlock more credit, which supports higher prices ([[soros-1987-alchemy-finance]]).
+5. In markets the loop can also reach fundamentals. Higher collateral values unlock more credit, which supports higher prices ([[soros-1987-alchemy-finance]]). Mainstream finance studies a narrower loop, in which decision makers learn rationally from prices and prices then affect real decisions; it needs no biased belief and does not by itself imply mispricing ([[bond-2012-real-effects-financial-markets]], a review; abstract only).
 6. The loop runs until beliefs and facts drift too far apart. It then works in reverse.
 7. Some beliefs are self-defeating instead. A forecast of a shortage that brings new supply cancels itself. This is the negative-loop case in [[feedback-loops]].
 
@@ -42,17 +43,18 @@ Reflexivity is a lens. It says where to look for a loop, not when the loop start
 - Hard facts set a limit. Where quality or cash flow is clear and checked often, false beliefs are corrected ([[van-de-rijt-2019-self-correcting]]).
 
 ## Evidence
-- [[merton-1948-self-fulfilling-prophecy]]: the founding essay, with no data. The library note rests on a secondary description of the essay, not on its full text.
+- [[merton-1948-self-fulfilling-prophecy]]: the founding essay, with no data. The library note rests on a secondary description of the essay, not on its full text. The note records the main empirical critique, which has no source note: a review of 35 years of research on teacher expectations concluded that self-fulfilling effects in classrooms are real but usually small, may fade more often than they build, and may be stronger for students from stigmatised groups.
 - [[soros-1987-alchemy-finance]]: a practitioner's book. It states the market version in words, with cases and the author's own trading record. No formal model, no statistical test.
 - [[heemeijer-2009-expectations-feedback]]: a laboratory experiment where forecasts set the price they forecast. Prices swung widely only when the feedback was positive.
-- [[hommes-2013-reflexivity-expectations-feedback]]: a review from the same Amsterdam group. In positive-feedback markets participants settle on trend-following beliefs that are wrong but nearly confirm themselves. Not independent of the experiment above.
-- [[salganik-2008-leading-herd-astray]]: a web experiment with 12,207 people. Displayed download counts were inverted. Most songs kept their false rank. The best songs climbed back.
+- [[hommes-2013-reflexivity-expectations-feedback]]: a review from the same Amsterdam group. In positive-feedback markets participants settle on trend-following beliefs that are wrong but nearly confirm themselves. Not independent of the experiment above. The note records a later experiment from the same laboratory with markets of 21 to 32 people, in which large bubbles formed in six of seven; it has no source note.
+- [[salganik-2008-leading-herd-astray]]: a web experiment with 12,207 people. Displayed download counts were inverted. Most songs kept their false rank. The best songs climbed back. Field tests of a planted early signal by other teams exist ([[muchnik-2013-social-influence-bias]], [[van-de-rijt-2014-success-breeds-success]]); see [[feedback-loops]].
 - [[mackenzie-2003-constructing-market]]: one historical case, described below.
 
-Grade reasoning. No replication, meta-analysis or large preregistered study of reflexivity is in the library. The support is one laboratory group, one cultural market experiment and one historical case. The founding texts are theory. That is contested at best. No ledger claim covers reflexivity itself. Neighbouring claims [[social-influence-makes-hits-unpredictable]], [[limits-to-arbitrage-let-mispricing-persist]] and [[bubbles-are-identifiable-in-advance]] are all graded contested.
+Grade reasoning. No replication, meta-analysis or large preregistered study of reflexivity is in the library (searched 2026-12-26: library grep for reflexiv and self-fulfilling; no note of those three types). The support is one laboratory group, one cultural market experiment with field tests of planted signals beside it, and one historical case. The founding texts are theory. That is contested at best. No ledger claim covers reflexivity itself. Neighbouring claims [[social-influence-makes-hits-unpredictable]], [[limits-to-arbitrage-let-mispricing-persist]] and [[bubbles-are-identifiable-in-advance]] are all graded contested.
 
 ## Best counter-evidence
 - [[cross-2013-reflections-soros]] rejects reflexivity as a clean line between social and physical science. A failed prediction does not show which assumption was wrong, so what can be learned from failure is uncertain. It keeps the dynamic claim, supported by simulation only.
+- [[notturno-2013-soros-popper]], in the same journal issue, argues that reflexivity may also occur outside the social sciences, so it cannot mark the boundary between the two kinds of science. It is a critique of framing and leaves the feedback loop standing. Only the abstract was read.
 - [[van-de-rijt-2019-self-correcting]]: with real quality differences and many choices, false early signals washed out and the better option won.
 - In [[salganik-2008-leading-herd-astray]] the prophecy held only in part, and the authors call their results partial.
 - The theory does not predict the turning point. A boom that continues and a boom that reverses both fit it.
@@ -63,7 +65,7 @@ Grade reasoning. No replication, meta-analysis or large preregistered study of r
 - **Accurate forecasting.** A belief can be confirmed because it was right from the start. The test is whether it was false, or undetermined, before people acted.
 
 ## Real example
-The Chicago Board Options Exchange, studied in [[mackenzie-2003-constructing-market]]. Option pricing theory came to fit option prices. The authors argue that it did not simply find patterns that were already there. Traders used the theory in arbitrage, and the market shifted toward the conditions the theory assumes. The authors state that this effect has limits. It is a single case.
+The Chicago Board Options Exchange, studied in [[mackenzie-2003-constructing-market]]. Option pricing theory came to fit option prices. The authors argue that it did not simply find patterns that were already there. Traders used the theory in arbitrage, and the market shifted toward the conditions the theory assumes. The authors state that this effect has limits. It is a single case. The note records a later critique, with no source note, which concludes that research so far does not support the strong form of the thesis, that a theory can be made true by construction; it supports only the looser claim that economics takes an active part in building markets.
 
 ## How to use it
 - Analysis: for any shared belief, ask whether acting on it moves the outcome, and in which direction.

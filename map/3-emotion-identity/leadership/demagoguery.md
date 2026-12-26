@@ -4,12 +4,13 @@ type: model-card
 title: Demagoguery
 branch: 3
 grade: contested
-sources: [lowenthal-1949-prophets-deceit, bos-2020-populist-identity-framing, selb-2018-hitler-speeches, mercier-2017-how-gullible, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis]
+sources: [lowenthal-1949-prophets-deceit, bos-2020-populist-identity-framing, selb-2018-hitler-speeches, mercier-2017-how-gullible, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio, amsalem-2020-framing-meta-analysis, kalla-2020-exclusionary-attitudes]
 related: [charisma, identity-leadership-model, propaganda, ingroup-and-outgroup, collective-narcissism, moral-outrage, epistemic-vigilance, le-bon-group-mind, hoffer-true-believer, collective-action-framing, affective-polarization, inoculation-theory]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [straus-2007-hate-radio, amsalem-2020-framing-meta-analysis, kalla-2020-exclusionary-attitudes], thin_lines_changed: 2}
 glossary:
   demagoguery: Leadership by speech that binds an in-group against a blamed out-group and offers the speaker as the remedy.
   agitator: Lowenthal and Guterman's term for a speaker who keeps grievance alive instead of solving it.
@@ -45,17 +46,17 @@ Step 6 is this card's reading of the evidence below. The 1949 catalogue describe
 - State backing and local enforcement raise the effect. [[yanagizawa-drott-2014-propaganda-rwanda]]
 
 ## Evidence
-- Survey experiment, 15 European countries, N = 7,286: the anti-elitist identity frame persuaded and mobilised. No effect size verified. Not confirmed as preregistered. No replication found. [[bos-2020-populist-identity-framing]]
-- Rwanda, 1994: village radio reception served as a natural experiment. The study attributes about 51,000 perpetrators, roughly 10% of the violence, to one station. Spillover to nearby villages exceeded the direct effect for militia violence. Critics dispute the size. [[yanagizawa-drott-2014-propaganda-rwanda]]
-- No replication, meta-analysis or large preregistered study supports the positive claim. The grade cannot exceed contested.
+- Survey experiment, 15 European countries, N = 7,286: the anti-elitist identity frame persuaded and mobilised. No effect size verified. Not confirmed as preregistered. No direct replication was found. The note records a companion experiment by two members of the same team, with no source note: populist messages widened the perceived divide between the people and out-groups only in some cases, with small effects and no regional pattern. [[bos-2020-populist-identity-framing]]
+- Rwanda, 1994: village radio reception served as a natural experiment. The study attributes about 51,000 perpetrators, roughly 10% of the violence, to one station. Spillover to nearby villages exceeded the direct effect for militia violence. Two critiques dispute the size or the inference. One, written before this study from timing, broadcast content and interviews with convicted perpetrators, rejects radio as a primary cause and finds only conditional media effects. [[straus-2007-hate-radio]] The other, recorded in the note, argues that reception is a weak proxy for listening. A 10% share is consistent with radio as a secondary factor. [[yanagizawa-drott-2014-propaganda-rwanda]]
+- No replication, meta-analysis or large preregistered study tests demagogic speech itself. The nearest held pool is a meta-analysis of 138 political framing experiments: medium effects on attitudes and emotions, negligible effects on behaviour, and small effects where opposing frames compete. It covers framing in general. [[amsalem-2020-framing-meta-analysis]] The grade cannot exceed contested.
 - The popular version, the spellbinding orator who converts a nation, is the ledger claim [[mass-persuasion-is-easy]], graded dead. The related [[mass-formation-psychosis]] is also dead.
 
 ## Best counter-evidence
-- Hitler's speeches from 1927 to 1933 had a negligible effect on Nazi vote share, except in the 1932 presidential runoff. [[selb-2018-hitler-speeches]]
+- Hitler's speeches from 1927 to 1933 had a negligible effect on Nazi vote share, except in the 1932 presidential runoff. The note records a similar design applied to the one-sided 1896 Bryan tour in the United States: about one percentage point of vote share per visit, small and not zero. It has no source note. [[selb-2018-hitler-speeches]]
 - A meta-analysis of 40 field experiments plus 9 new ones found an average persuasive effect of zero for campaign contact in United States general elections. [[kalla-2018-minimal-persuasive-effects]]
-- In 59 randomised experiments on about 34,000 people, 49 real campaign advertisements had small effects whatever the sender, receiver, content or context. [[coppock-2020-political-advertising]]
+- In 59 randomised experiments on about 34,000 people, 49 real campaign advertisements had small effects whatever the sender, receiver, content or context. The note records a 2026 conceptual replication in Canada, 15 advertisements and 3,346 respondents, with very small effects; it has no source note. [[coppock-2020-political-advertising]]
 - A review of demagoguery, propaganda and advertising concludes that false messages are accepted mainly when they fit existing beliefs. [[mercier-2017-how-gullible]]
-- Limit of this counter-evidence: it measures conversion of votes, mostly in one country. It does not measure mobilisation of people already inside a movement.
+- Limit of this counter-evidence: it measures conversion of votes, mostly in one country. It does not measure mobilisation of people already inside a movement. Nor does it show that nothing persuades: in three preregistered canvassing experiments with 6,869 voters by the same authors, arguments alone changed nothing, while a non-judgemental exchange of personal stories lowered exclusionary attitudes by d = 0.04 to 0.08 for at least four months. [[kalla-2020-exclusionary-attitudes]]
 
 ## Rival explanations
 - **Selection, not influence.** The aggrieved choose the demagogue. The crowd at the rally was hostile to the enemy before it arrived.

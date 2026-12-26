@@ -4,12 +4,13 @@ type: model-card
 title: Moral outrage
 branch: 3
 grade: contested
-sources: [crockett-2017-moral-outrage-digital-age, brady-2025-moral-contagion-replication, brady-2021-social-learning-outrage, batson-2007-anger-at-unfairness, jordan-2016-third-party-punishment-signal, sawaoka-2018-paradox-viral-outrage, burton-2021-reconsidering-moral-contagion, brady-2023-overperception-outrage]
+sources: [crockett-2017-moral-outrage-digital-age, brady-2025-moral-contagion-replication, brady-2021-social-learning-outrage, batson-2007-anger-at-unfairness, jordan-2016-third-party-punishment-signal, sawaoka-2018-paradox-viral-outrage, burton-2021-reconsidering-moral-contagion, brady-2023-overperception-outrage, candia-2026-moral-saturation, lindstrom-2021-reward-learning-social-media, rebasso-2026-moral-content-selection, brady-2026-redesigning-algorithms-norms]
 related: [pile-ons, digital-emotion-contagion, virality-drivers, engagement-ranking, affective-polarization, ingroup-and-outgroup, status-seeking, pluralistic-ignorance, descriptive-and-injunctive-norms, collective-action-framing]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [candia-2026-moral-saturation, lindstrom-2021-reward-learning-social-media, rebasso-2026-moral-content-selection, brady-2026-redesigning-algorithms-norms], thin_lines_changed: 1}
 review:
   verdict: pass
   date: 2026-12-13
@@ -45,15 +46,17 @@ The idea that digital media change how outrage is expressed entered the literatu
 - The victim must matter to the observer. Without empathic concern, unfairness to a stranger produced little anger. [[batson-2007-anger-at-unfairness]]
 
 ## Evidence
-- Spread: a preregistered replication with N = 849,266 gave an incidence rate ratio of 1.17 per moral-emotional word. A meta-analysis of 27 studies from 5 labs, N = 4,821,006, gave 1.13, with a 95% interval of 1.06 to 1.20. All pooled studies are observational, and the replication is by the original lab. [[brady-2025-moral-contagion-replication]]
-- Reinforcement: two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus two experiments with 240 people in total. Positive feedback on outrage predicted later outrage. No effect size verified. [[brady-2021-social-learning-outrage]]
+- Spread: a preregistered replication with N = 849,266 gave an incidence rate ratio of 1.17 per moral-emotional word. A meta-analysis of 27 studies from 5 labs, N = 4,821,006, gave 1.13, with a 95% interval of 1.06 to 1.20. All pooled studies are observational, and the replication is by the original lab. [[brady-2025-moral-contagion-replication]] The per-word ratio is not a straight line. An independent team with 1,621,147 observations on Twitter, Reddit and 8chan found that engagement rose with a post's overall moral relevance but fell as moral content was packed more densely across its words, peaking at a density of 0.30. One new observational study. [[candia-2026-moral-saturation]]
+- Reinforcement: two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus two experiments with 240 people in total. Positive feedback on outrage predicted later outrage. No effect size verified. [[brady-2021-social-learning-outrage]] A separate lab fitted reward-learning models to more than one million posts by more than 4,000 people and ran an experiment with 176: social reward shaped how often people post. It did not test what they say, so the outrage-specific step still rests on one group. [[lindstrom-2021-reward-learning-social-media]]
 - Signalling: in economic games, third parties who punished were trusted more and behaved in a more trustworthy way. Sample sizes not verified. [[jordan-2016-third-party-punishment-signal]]
 
-Grade: contested. The two ledger claims are both contested: [[moral-outgroup-content-spreads-further]] and [[outrage-is-socially-reinforced-online]]. The spread result has only a same-lab replication and an unresolved independent critique. The reinforcement, signalling and backlash results are each single-lab findings.
+Grade: contested. The two ledger claims are both contested: [[moral-outgroup-content-spreads-further]] and [[outrage-is-socially-reinforced-online]]. The spread result has a same-lab replication, an unresolved independent critique, and one independent observational study that supports a link with moral relevance and opposes a per-word reading. The outrage-specific reinforcement result and the signalling and backlash results are each single-lab findings.
 
 ## Best counter-evidence
 - An independent re-analysis tested the moral contagion model with out-of-sample prediction and specification curves. It predicted sharing no better than a nonsense model. The original lab reports the opposite. No third party has settled it. [[burton-2021-reconsidering-moral-contagion]]
 - When personal anger, empathic anger and anger at a broken rule were separated in experiments, the authors found the first two and little of the third. Much of what is counted as moral outrage may be anger on behalf of one's own side. A same-lab follow-up agrees. The source note lists an independent 2018 test whose result was not read, so this point is open. [[batson-2007-anger-at-unfairness]]
+- Demand side. In three preregistered studies in the United States, an independent team found that people choosing what to see did not pick moral-emotional content over neutral or emotional content. It tests selection, not sharing, and the sample sizes were not read. [[rebasso-2026-moral-content-selection]]
+- Steps 5 and 6 predict that heavier exposure to outrage makes the norm look harsher. A registered report that randomized 2,000 Bluesky users to feeds found that an engagement-ranked feed served more moral outrage, yet its users rated posting toxic political content as less acceptable than users of a time-ordered feed did, and were no more likely to engage with moral or toxic content. Same first author as the overperception paper, with new data; the ranking was built by the authors. [[brady-2026-redesigning-algorithms-norms]]
 - Viral outrage backfires with observers. Across six experiments with 3,377 participants, a commenter was judged more harshly when many others had posted similar outrage, and sympathy for the offender rose. [[sawaoka-2018-paradox-viral-outrage]]
 
 ## Rival explanations

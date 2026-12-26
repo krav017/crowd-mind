@@ -4,12 +4,13 @@ type: model-card
 title: Critical mass
 branch: 4
 grade: contested
-sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades, pfaff-2003-exit-voice-dynamics]
+sources: [oliver-1985-critical-mass, centola-2018-tipping-points, andreoni-2021-social-tipping, xie-2011-committed-minorities, iacopini-2022-critical-mass-groups, efferson-2019-harmful-traditions, chenoweth-2020-three-point-five-rule, lohmann-1994-informational-cascades, pfaff-2003-exit-voice-dynamics, ehret-2022-group-identities-tipping, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping, anisin-2020-debunking-nonviolent-myths]
 related: [threshold-models, schelling-tipping, committed-minorities, minority-influence-and-conversion, informational-cascades, preference-falsification, diffusion-of-innovations, bass-diffusion-model, resource-mobilization, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [ehret-2022-group-identities-tipping, ye-2021-inertia-trend-seeking, mlakar-2026-consistent-minorities-tipping, anisin-2020-debunking-nonviolent-myths], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one sentence added to the Real example (Leipzig) and one source added. Compared with the Method and Key findings of the pfaff-2003-exit-voice-dynamics note (verified) and with the abstract re-fetched at OpenAlex (doi 10.1086/378342, 200, not retracted): a county-level study of East Germany in 1989-90; protest rose with emigration up to a point and fell beyond it. The card says abstract only and offers exit as a second rival, not as a finding about Leipzig alone. Grade contested unchanged. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_r6:
   date: 2026-12-20
@@ -65,22 +66,25 @@ A collective effort becomes self-sustaining once a core of early contributors pa
 - Accelerating cases have a hard start. Contracts or conventions are the fitting remedy ([[oliver-1985-critical-mass]]).
 - The critical size moves with the cost of deviating first ([[andreoni-2021-social-tipping]]).
 - It moves with group size and with how readily people change ([[iacopini-2022-critical-mass-groups]]).
+- It can vanish when the choice carries a group identity. In one experiment, groups whose options carried partisan labels stayed in costly disagreement after an intervention that moved neutrally labelled groups to the new norm ([[ehret-2022-group-identities-tipping]]). The trigger there was a payoff change for about half of each group, not a planted minority.
 - It depends on who the core are. A core made of the easiest converts may not reach the rest ([[efferson-2019-harmful-traditions]]).
 - Results from coordination tasks do not carry over to contests over power, where the other side can use force.
 
 ## Evidence
-- [[oliver-1985-critical-mass]]: the founding sociological paper. Formal analysis and simulation, no field or laboratory data. Its abstract gives no share of the population as a threshold.
+- [[oliver-1985-critical-mass]]: the founding sociological paper. Formal analysis and simulation, no field or laboratory data. Its abstract gives no share of the population as a threshold. The note records one attempt to measure production functions, with no source note: a survey experiment on a hypothetical student protest with 880 undergraduates found decelerating functions on average, the case in which the paper expects free-riding. It measured stated intentions, not behaviour.
 - [[centola-2018-tipping-points]]: an online experiment with an artificial naming convention, 194 people in 10 groups of 20 to 30 (section Method, p. 4). Confederates who never gave way pushed a new name. In the five groups with a committed share below 25%, few players switched, on average 6% of the other players by the last round, and those who did later switched back. In the five groups at 25% to 31%, the new name reached a majority every time (section Key findings, p. 5). The largest share that failed was 21% and the smallest that succeeded was 25%, so for this design the critical size lies between them (same section, Figure 1 caption, p. 9). The authors say 25% is not a universal value (same section, p. 6).
+- [[ye-2021-inertia-trend-seeking]]: another lab, a different coordination game with money paid on consensus, 148 players in 20 groups. Computer bots held 2, 3 or 4 of the 12 seats (17%, 25% or 33%). The regular players all moved to the alternative at some point in 6 of 7, 4 of 6 and 6 of 7 groups. The rate did not rise with the share, three of the switches in the 17% groups did not last, and there are too few groups per level to locate a threshold.
+- [[mlakar-2026-consistent-minorities-tipping]]: the same group as the study above, preregistered, 826 players in 112 groups of 12 with a 25% bot minority. With a consistent minority, 37 of 56 groups tipped on the main outcome and 30 of 56 on the preregistered one, full conversion. The share was held fixed, so this is a success rate at 25%, not a threshold.
 - [[andreoni-2021-social-tipping]]: an independent laboratory experiment with real payoffs. A threshold model predicted success or failure in abandoning a norm in 96% of instances. It did not test a fixed share.
 - [[xie-2011-committed-minorities]]: a physics model with no human data. Its critical committed fraction is about 10%.
 
-Two independent experiments show that tipping past a critical point occurs. Neither is a replication, meta-analysis or large preregistered study, and no independent replication of the roughly 25% result exists. The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card takes the same grade. The ledger claim [[the-3-5-percent-rule]] is graded dead.
+Three laboratories show that tipping past a critical point occurs; the two bot-minority studies come from one of them. No held note on this question is typed as a replication, meta-analysis or large preregistered study. No independent replication of the naming-game threshold exists: the other lab ran a 25% share in a different game, and it tipped some groups and not others. The ledger claim [[committed-minorities-flip-conventions]] is graded contested, and this card takes the same grade. The ledger claim [[the-3-5-percent-rule]] is graded dead.
 
 ## Best counter-evidence
 - In [[andreoni-2021-social-tipping]] harmful norms persisted widely, because deviating first cost too much.
-- The numbers disagree: about 10% in one model, roughly 25% in one experiment, very small or large in [[iacopini-2022-critical-mass-groups]].
-- [[efferson-2019-harmful-traditions]] shows in models that converting a seed group can produce anything from negligible to decisive spillover.
-- [[chenoweth-2020-three-point-five-rule]]: the author of the best-known protest threshold records two campaigns above it that failed. Bahrain in 2011 to 2014 exceeded 6% at its peak. Brunei in 1962 reached about 4%. She calls the rule "a tendency, rather than a law".
+- The numbers disagree: about 10% in one model, roughly 25% as a sharp line in one experiment, a 25% bot minority that tipped only about half to two thirds of groups in another lab's game, very small or large in [[iacopini-2022-critical-mass-groups]].
+- [[efferson-2019-harmful-traditions]] shows in models that converting a seed group can produce anything from negligible to decisive spillover. The note records adjacent field evidence, with no source note: a cluster-randomized trial in Pakistan reports that which spouse was targeted changed whether reductions in child marriage spread to the village level.
+- [[chenoweth-2020-three-point-five-rule]]: the author of the best-known protest threshold records two campaigns above it that failed. Bahrain in 2011 to 2014 exceeded 6% at its peak. Brunei in 1962 reached about 4%. She calls the rule "a tendency, rather than a law". A reanalysis of the parent dataset with added cases disputes its coding ([[anisin-2020-debunking-nonviolent-myths]]); that recoding has not been independently replicated.
 
 ## Rival explanations
 - **Independent people responding to the same signal.** A border opens, a price falls or a law changes. Everyone's payoff shifts at once. The early core were only the fastest responders.

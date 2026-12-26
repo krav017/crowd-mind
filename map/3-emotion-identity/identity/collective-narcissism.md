@@ -4,12 +4,13 @@ type: model-card
 title: Collective narcissism
 branch: 3
 grade: contested
-sources: [golec-de-zavala-2009-collective-narcissism, sternisko-2021-national-narcissism, fatfouta-2021-collective-narcissism-replication, brewer-1999-ingroup-love]
+sources: [golec-de-zavala-2009-collective-narcissism, sternisko-2021-national-narcissism, fatfouta-2021-collective-narcissism-replication, brewer-1999-ingroup-love, balliet-2014-ingroup-favoritism-meta]
 related: [ingroup-and-outgroup, identity-fusion, social-identity-theory, conspiracy-belief, misinformation-spread, moral-outrage, demagoguery, affective-polarization, significance-quest, status-seeking, propaganda]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [balliet-2014-ingroup-favoritism-meta], thin_lines_changed: 1}
 glossary:
   collective narcissism: The belief that one's group is exceptional and is not given the recognition it is owed.
   national narcissism: Collective narcissism with the nation as the group.
@@ -37,7 +38,7 @@ People who believe their group is great and denied its due recognition report mo
 The founding paper added a deeper step: the pride compensates for a low automatic evaluation of the group. That step is not supported. The order of steps is theory. The data are cross-sectional.
 
 ## Boundary conditions
-- The construct is separate from plain attachment to a group. Group love does not imply hostility to outsiders. [[brewer-1999-ingroup-love]]
+- The construct is separate from plain attachment to a group. Group love does not imply hostility to outsiders. [[brewer-1999-ingroup-love]] A meta-analysis of cooperation experiments supports the split for behaviour: the gap between groups came from favouring the in-group, not from harming the out-group. [[balliet-2014-ingroup-favoritism-meta]]
 - Outcomes are attitudes, beliefs and stated intentions. None is observed behaviour.
 - The trait may not be one thing. A replication found distinct agentic and communal forms. [[fatfouta-2021-collective-narcissism-replication]]
 
@@ -46,7 +47,7 @@ The founding paper added a deeper step: the pride compensates for a low automati
 - Large correlational test: two national surveys in the United States and United Kingdom with a combined N of 950, and a secondary analysis of a 56-country dataset with N = 50,757. National narcissism was positively linked to belief in COVID-19 conspiracy theories and to readiness to spread them. No effect sizes in the abstract. [[sternisko-2021-national-narcissism]]
 - Preregistered replication, N = 481, by an independent team: the low implicit group esteem result of the founding paper did not replicate. [[fatfouta-2021-collective-narcissism-replication]]
 
-Grade: contested. The two supporting papers share an author and count as one network. The only replication in the library is a failed one, on a sub-claim. No independent meta-analysis is in the library. The link to hostile and conspiratorial beliefs is contested. The hidden-insecurity mechanism is unsupported. No ledger claim exists yet.
+Grade: contested. The two supporting papers share an author and count as one network. The only replication in the library is a failed one, on a sub-claim. No independent meta-analysis is in the library. The founding note records a 2022 review led by the founding author that reports meta-analytic support for the conspiracy link and says the link varies with the content of the theory; it is in-house, has no source note, and its abstract gives no pooled number. The link to hostile and conspiratorial beliefs is contested. The hidden-insecurity mechanism is unsupported. No ledger claim exists yet.
 
 ## Best counter-evidence
 - The mask model failed. A preregistered study larger than the original did not reproduce the low implicit group esteem result. Before it, only one published study had shown that split. Implicit measures have reliability limits, so the null is not final proof. [[fatfouta-2021-collective-narcissism-replication]]

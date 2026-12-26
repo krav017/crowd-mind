@@ -4,12 +4,13 @@ type: model-card
 title: Schelling tipping
 branch: 4
 grade: contested
-sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, card-2008-tipping-segregation, easterly-2009-racial-tipping-point, granovetter-1978-threshold]
+sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, card-2008-tipping-segregation, easterly-2009-racial-tipping-point, granovetter-1978-threshold, windrum-2007-empirical-validation-abm, bruch-2006-neighborhood-choice]
 related: [threshold-models, critical-mass, committed-minorities, homophily, agent-based-models, feedback-loops, cumulative-advantage, positioning-and-crowding]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [windrum-2007-empirical-validation-abm, bruch-2006-neighborhood-choice], thin_lines_changed: 0}
 glossary: {tipping point: "the mix at which departures by one group start to feed further departures", tolerance: "the largest share of unlike neighbours a person accepts before moving", regression discontinuity: "a design that looks for a jump in an outcome at a cut-off value of another variable", micro-macro gap: "the mismatch between what individuals want and the pattern their choices add up to"}
 ---
 ## Claim
@@ -30,7 +31,8 @@ This is the same chain logic as [[threshold-models]], applied to staying and lea
 - People must be able to see group membership and the local mix.
 - Moving must be possible and affordable. Lock-in, contracts or housing shortages slow or block the chain.
 - The tipping point is not one number. Field estimates differ by city and move with attitudes ([[card-2008-tipping-segregation]]).
-- The model shows that mild preferences are sufficient for strong sorting. It does not show they are the actual cause in any real place.
+- The model shows that mild preferences are sufficient for strong sorting. It does not show they are the actual cause in any real place. A proof of possibility is still useful when unvalidated; the step to actual cause needs outside data ([[windrum-2007-empirical-validation-abm]]).
+- The shape of the preference rule is not decisive. A 2006 study argued from its simulations that only step-shaped preferences give high segregation. A published comment rebuilt the model and disputed that. In their 2009 reply the authors reported an error in their code and accepted that realistic, smooth preferences can also lead to high segregation. They keep a narrower point: the shape of the rule changes how segregation develops ([[bruch-2006-neighborhood-choice]]). The founding book's note also records an older survey study, with no source note, in which measured preferences had a different shape from the assumed one and still pointed to mixed neighbourhoods being hard to sustain.
 
 ## Evidence
 - [[schelling-1971-dynamic-models-segregation]]: the founding paper. It is theory with no field data. A simulation of two groups moving across a space, plus an analysis of a bounded area, shows that movement produces more separation than individual preferences ask for.

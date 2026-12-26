@@ -4,12 +4,13 @@ type: model-card
 title: Emotional contagion by mimicry
 branch: 3
 grade: contested
-sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others]
+sources: [hatfield-1994-emotional-contagion, coles-2022-many-smiles, wagenmakers-2016-facial-feedback-rrr, holland-2021-facial-mimicry-meta, hess-2013-emotional-mimicry-social-regulation, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, dezecache-2015-contagion-limits]
 related: [emotional-contagion-appraisal, digital-emotion-contagion, collective-effervescence, mcdougall-group-emotion, le-bon-group-mind, collective-fear, collective-euphoria, ingroup-and-outgroup, self-categorization-theory, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Mechanism, the absence line scoped to the library). Search rerun today: library grep for mimicry among notes that mention a crowd, audience or gathering gives 6 notes (coles-2022, holland-2021, cracco-2018, hatfield-1994, parkinson-2011, hess-2013): two meta-analyses, one multi-lab study, a book, a review and a theory paper, all laboratory or conceptual. A wider grep (mimic, facial feedback, synchrony with crowd or ritual terms, 22 notes) adds field studies of synchrony and effervescence; none measures mimicry, feedback and convergence together in a crowd. No note contradicts the line. Grade labels: no mislabelled link. wording_check --offline --cross --paths: one hit, a figure with its unit in the Evidence section (triage class fact-string), not on the changed line.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 glossary:
   primitive emotional contagion: Catching another person's mood by copying their expression without intending to.
@@ -48,8 +49,8 @@ This is the standard three-step chain: mimicry, feedback, convergence. [[hatfiel
 
 ## Evidence
 - The founding statement is a book-length review across several fields. It proposes the chain. No effect sizes are verified. [[hatfield-1994-emotional-contagion]]
-- Step 3, the failed test. A registered replication in 17 laboratories reran the 1988 pen-in-mouth study. The original difference in funniness ratings was 0.82 units on a 10-point scale. The pooled replication difference was 0.03 units, 95% confidence interval -0.11 to 0.16. [[wagenmakers-2016-facial-feedback-rrr]]
-- Step 3, the partial rescue. A preregistered adversarial study with 3,878 participants in 19 countries found that copying a pictured smile and forming a smile on instruction both raised reported happiness. The pen task gave less conclusive evidence. No effect size is verified. [[coles-2022-many-smiles]]
+- Step 3, the failed test. A registered replication in 17 laboratories reran the 1988 pen-in-mouth study. The original difference in funniness ratings was 0.82 units on a 10-point scale. The pooled replication difference was 0.03 units, 95% confidence interval -0.11 to 0.16. [[wagenmakers-2016-facial-feedback-rrr]] The source note records a 2018 paper, with no note of its own, arguing that the replication told participants a camera was recording them, which the original did not, and that feeling observed removes the effect.
+- Step 3, the partial rescue. A preregistered adversarial study with 3,878 participants in 19 countries found that copying a pictured smile and forming a smile on instruction both raised reported happiness. The pen task gave less conclusive evidence. No effect size is verified. [[coles-2022-many-smiles]] The note also records a 2019 meta-analysis of 138 studies, with no note of its own, that found a small and variable feedback effect.
 - Steps 2 to 3 as a correlation. A meta-analysis of 162 effects from 28 studies found a significant but weak positive link between measured facial mimicry and empathy, and no significant link with emotion recognition. No pooled coefficient is verified. [[holland-2021-facial-mimicry-meta]]
 
 Grade: contested. The strong studies exist, but they test feedback inside one person, not transfer between people, and they point both ways. No verified study in the library shows mimicry carrying emotion through a crowd. No ledger claim covers face-to-face mimicry. The nearest, [[emotional-contagion-through-feeds]], is contested.
@@ -58,6 +59,7 @@ Grade: contested. The strong studies exist, but they test feedback inside one pe
 - The best-known proof of unnoticed facial feedback did not replicate. [[wagenmakers-2016-facial-feedback-rrr]]
 - Where feedback does appear, people know they are smiling. Demand effects stay a live explanation. [[coles-2022-many-smiles]]
 - Mimicry is tied to empathy only loosely, and the pooled studies are correlational. A weak link cannot be the main engine of transfer. [[holland-2021-facial-mimicry-meta]]
+- A short opinion article says the contagion model has come close to dogma in cognitive science and probes its limits, treating expressions as communication. An argument with no data; only its abstract was read. [[dezecache-2015-contagion-limits]]
 - A review of transfer studies concludes that people do copy expressions, but that transfer of feeling does not appear to depend directly on that copying. [[parkinson-2011-interpersonal-emotion-transfer]]
 
 ## Rival explanations

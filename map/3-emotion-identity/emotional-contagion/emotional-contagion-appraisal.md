@@ -4,12 +4,13 @@ type: model-card
 title: Emotional contagion by social appraisal
 branch: 3
 grade: contested
-sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris]
+sources: [coles-2022-many-smiles, parkinson-2011-interpersonal-emotion-transfer, parkinson-2009-affecting-others, hess-2013-emotional-mimicry-social-regulation, holland-2021-facial-mimicry-meta, hatfield-1994-emotional-contagion, garcia-2019-collective-emotions-paris, dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr]
 related: [emotional-contagion-mimicry, digital-emotion-contagion, informational-conformity, collective-fear, moral-outrage, ingroup-and-outgroup, self-categorization-theory, source-credibility, affect-heuristic, panic-myth, shared-fate]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [dezecache-2015-contagion-limits, wagenmakers-2016-facial-feedback-rrr], thin_lines_changed: 0}
 glossary:
   social appraisal: Using another person's emotion as evidence about how to judge an event.
   appraisal: A person's judgment of what an event means for them, such as how risky or important it is.
@@ -39,6 +40,7 @@ The emotion is about something. [[emotional-contagion-mimicry]] needs no object.
 - A narrative review sets out the two routes and what each predicts. It concludes that people do copy expressions automatically, but that transfer of feeling does not appear to depend directly on that copying. Transfer can follow changes in how the observer interprets the event. No new data. [[parkinson-2011-interpersonal-emotion-transfer]]
 - A diary study: 41 participants recorded decisions that involved other people over 3 weeks. Their own anxiety and excitement tracked the emotion they perceived in the other person. Appraisals of risk and importance partly mediated the transfer of anxiety. No coefficients are verified. [[parkinson-2009-affecting-others]]
 - An independent theory paper argues that people copy what an expression means in its setting, not muscle movements as such, and that copying varies with the relationship. So even mimicry depends on interpretation. No new data. [[hess-2013-emotional-mimicry-social-regulation]]
+- A short opinion article from another team says the contagion model has come close to dogma and probes where it stops working, treating emotional expressions as communication. An argument with no data; only its abstract was read. [[dezecache-2015-contagion-limits]]
 - Indirect support: a meta-analysis of 162 effects from 28 studies found facial mimicry only weakly related to empathy and unrelated to emotion recognition. That leaves room for a second route. It does not test appraisal. [[holland-2021-facial-mimicry-meta]]
 
 Grade: contested. The direct evidence is one small correlational diary study and one review from the same lab: one group. The library holds no replication, meta-analysis or large preregistered test of this route. No ledger claim exists yet.
@@ -46,7 +48,7 @@ Grade: contested. The direct evidence is one small correlational diary study and
 ## Best counter-evidence
 - In the diary study the other person's emotion still predicted the participant's emotion after appraisals were controlled. Something more direct, or unmeasured, remained. [[parkinson-2009-affecting-others]]
 - The same study is self-report from one person in each pair. Mediation in correlational data cannot prove causal order. Feeling anxious may make a choice look riskier, not the reverse.
-- The rival account has a tested step: deliberately copied smiles did raise reported happiness in a preregistered study of 3,878 people. [[coles-2022-many-smiles]] The rival's standard statement is [[hatfield-1994-emotional-contagion]].
+- The rival account has a tested step: deliberately copied smiles did raise reported happiness in a preregistered study of 3,878 people. [[coles-2022-many-smiles]] The earlier rerun of the pen-in-mouth form of that step, pooled over 17 laboratories, found a difference near zero. [[wagenmakers-2016-facial-feedback-rrr]] The rival's standard statement is [[hatfield-1994-emotional-contagion]].
 
 ## Rival explanations
 - Independent people responding to the same signal. Two people facing the same risky choice both feel anxious with no transfer. This is the main threat to the diary evidence.

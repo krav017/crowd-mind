@@ -4,12 +4,13 @@ type: model-card
 title: "Need for certainty: uncertainty-identity"
 branch: 3
 grade: contested
-sources: [hogg-2007-uncertainty-identity, choi-2019-self-uncertainty-meta, holbrook-2011-unconscious-vigilance, rubin-1998-self-esteem-hypothesis, barreto-2017-prototypical-leaders, hogg-2001-social-identity-leadership, abrams-1990-self-categorization-influence, pew-2025-public-trust-government]
+sources: [hogg-2007-uncertainty-identity, choi-2019-self-uncertainty-meta, holbrook-2011-unconscious-vigilance, rubin-1998-self-esteem-hypothesis, barreto-2017-prototypical-leaders, hogg-2001-social-identity-leadership, abrams-1990-self-categorization-influence, pew-2025-public-trust-government, bond-1996-culture-conformity, steffens-2021-leader-prototypicality, antonakis-2010-causal-claims, brown-2000-social-identity-theory]
 related: [need-to-belong, status-seeking, significance-quest, social-identity-theory, self-categorization-theory, identity-leadership-model, demagoguery, charisma, hoffer-true-believer, informational-conformity, collective-fear, conspiracy-belief, group-polarization, ingroup-and-outgroup]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [bond-1996-culture-conformity, steffens-2021-leader-prototypicality, antonakis-2010-causal-claims, brown-2000-social-identity-theory], thin_lines_changed: 0}
 glossary:
   self-uncertainty: Feeling unsure about who you are, what to think and how to act.
   entitativity: How far a group looks like one clear, bounded unit with firm rules.
@@ -38,6 +39,7 @@ People who feel unsure about who they are identify somewhat more with groups, an
 ## Boundary conditions
 - The uncertainty must concern the self. Doubt about a fact or a price is a different thing and is handled by [[informational-conformity]].
 - The size of the pooled link depends on how uncertainty was made real in the study. It was smallest when self-uncertainty was operationalised directly. The abstract reports the largest link for uncertainty about the social identity itself, but prints that correlation with a negative sign, so its direction is not verified and may run against the theory. [[choi-2019-self-uncertainty-meta]]
+- Step 6 rests on one study in the Asch paradigm, run by the theory's own group. The Asch effect itself varies with culture and period, which limits how far one such study can carry. [[bond-1996-culture-conformity]]
 - A group must be available and open to the person.
 - The step from more identification in a study to zealotry in life is argued, not shown. [[hogg-2007-uncertainty-identity]]
 - Most evidence is from short laboratory or survey studies.
@@ -45,7 +47,7 @@ People who feel unsure about who they are identify somewhat more with groups, an
 ## Evidence
 - Founding source: a theory chapter by the theory's author, reviewing direct and indirect tests. No numbers in the abstract. [[hogg-2007-uncertainty-identity]]
 - Meta-analysis of 35 studies, 4,657 participants. Self-uncertainty went with group identification at r = .14 for direct operationalisation, about 2.0% of variance, and r = .23 for indirect, about 5.3%. The abstract says manipulated and measured uncertainty did not differ. It prints two other correlations with negative signs, for social identity uncertainty and for measured self-uncertainty. If the signs are real, those links run against the stated direction. The full text was not opened, so their direction is unverified and this card does not count them as support. [[choi-2019-self-uncertainty-meta]]
-- Leadership side: a meta-analysis of 35 studies, N = 6,678, found that prototypical leaders were rated more favourably, r = .49 overall and r = .35 in experiments. It tests prototypicality, not uncertainty. [[barreto-2017-prototypical-leaders]]
+- Leadership side: a meta-analysis of 35 studies, N = 6,678, found that prototypical leaders were rated more favourably, r = .49 overall and r = .35 in experiments. It tests prototypicality, not uncertainty. [[barreto-2017-prototypical-leaders]] A larger pool by the leadership theory's own builders, k = 128 and N = 32,834, found a moderate-to-large effect, stronger among followers who identify more with the group. [[steffens-2021-leader-prototypicality]] Most of this literature rests on follower ratings, the design a general critique says cannot carry causal claims. [[antonakis-2010-causal-claims]]
 
 Grade: contested. The founding chapter and the meta-analysis share an author and an independence group. No outside or preregistered replication was found. The rule for solid is not met. No ledger claim covers this theory; the nearest are [[identity-leadership]] (contested) and [[crowds-follow-shared-identity-and-norms]] (contested).
 
@@ -53,7 +55,7 @@ Grade: contested. The founding chapter and the meta-analysis share an author and
 - The pooled effect for self-uncertainty explains about 2 to 5 percent of variance in identification, and 6.8% when the uncertainty is about the social identity itself, a figure the abstract prints with a negative correlation. That is far short of an account of extremism. [[choi-2019-self-uncertainty-meta]]
 - The meta-analysis abstract mentions no publication-bias test. With 35 studies and small effects, selective publication could account for a large share. [[choi-2019-self-uncertainty-meta]]
 - In a paper of four experiments, two produced defence of the in-group worldview from subliminal threats that had nothing to do with uncertainty. The other two used death reminders and targets unrelated to worldview. Uncertainty may be one alarm cue among many. Those studies are themselves unreplicated subtle-priming work. [[holbrook-2011-unconscious-vigilance]]
-- The earlier motive proposed for identification, self-esteem, found no convincing support in its full form across more than 40 studies. Motive stories attached to identity effects have a weak record. [[rubin-1998-self-esteem-hypothesis]]
+- The earlier motive proposed for identification, self-esteem, found no convincing support in its full form across more than 40 studies. A later review of the theory lists the self-esteem hypothesis among five standing problems. [[brown-2000-social-identity-theory]] Motive stories attached to identity effects have a weak record. [[rubin-1998-self-esteem-hypothesis]]
 
 ## Rival explanations
 - Generic threat reactivity. Any faint alarm tightens loyalty. The forecast is the same; the label is wrong. [[holbrook-2011-unconscious-vigilance]]

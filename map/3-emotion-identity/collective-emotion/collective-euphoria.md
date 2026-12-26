@@ -4,12 +4,13 @@ type: model-card
 title: Collective euphoria
 branch: 3
 grade: hypothesis
-sources: [aliber-2023-manias-panics-crashes, shiller-2015-irrational-exuberance, gric-2023-sentiment-meta-analysis, hopkins-2015-explaining-effervescence, edmans-2007-sports-sentiment, bollen-2011-twitter-mood, greenwood-2019-bubbles-for-fama, garber-2000-famous-first-bubbles]
+sources: [aliber-2023-manias-panics-crashes, shiller-2015-irrational-exuberance, gric-2023-sentiment-meta-analysis, hopkins-2015-explaining-effervescence, edmans-2007-sports-sentiment, bollen-2011-twitter-mood, greenwood-2019-bubbles-for-fama, garber-2000-famous-first-bubbles, leong-2025-sentiment-replication, fama-2014-two-pillars]
 related: [collective-effervescence, minsky-kindleberger-anatomy, narrative-economics, sentiment-measures, noise-traders, feedback-loops, market-reflexivity, meme-stocks, crypto-cycles, sport-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [leong-2025-sentiment-replication, fama-2014-two-pillars], thin_lines_changed: 0}
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,7 +44,7 @@ This is the proposed chain. Each step is a conjecture unless a source is cited.
 
 ## Evidence
 - Crowd joy: a survey of 416 pilgrims at a month-long Hindu festival. Seeing the crowd as sharing one's identity predicted positive experience, through acting out that identity and through closeness to others. Cross-sectional self-report. No effect size verified. [[hopkins-2015-explaining-effervescence]]
-- Sentiment and returns: a meta-analysis of 1311 estimates from 30 studies. Higher survey sentiment is followed by lower stock returns. The effect remains after correction for publication bias and is smaller than papers report. Size not verified. [[gric-2023-sentiment-meta-analysis]]
+- Sentiment and returns: a meta-analysis of 1311 estimates from 30 studies. Higher survey sentiment is followed by lower stock returns. The effect remains after correction for publication bias and is smaller than papers report. Size not verified. [[gric-2023-sentiment-meta-analysis]] For the market-based sentiment index, a replication by a team with no author in common with the original found the cross-stock effect in the original sample, 1963 to 2002, and in a new one, 2002 to 2023. It also reports that the forecasting strength of sentiment measures can shift or reverse over time, and that the effect disappears in China when its preconditions fail. Abstract only. [[leong-2025-sentiment-replication]]
 - Price run-ups: in United States industries from 1926 to 2014, a sharp rise did not predict low average returns but did predict a higher chance of a crash. The source note records a later working paper that disputes the crash result. [[greenwood-2019-bubbles-for-fama]]
 
 Grade: hypothesis. The market evidence measures sentiment indexes and prices, not shared joy. The one crowd study is cross-sectional. The nearest ledger claims are both contested: [[investor-sentiment-predicts-returns]] and [[collective-effervescence-bonds-ritual-crowds]]. This card may not out-grade them and has less direct evidence than either.
@@ -51,7 +52,7 @@ Grade: hypothesis. The market evidence measures sentiment indexes and prices, no
 Proposed test. Pick events that lift a group's mood without changing fundamentals, such as national tournament wins. Preregister. Measure felt emotion in a panel by experience sampling before and after. Measure a behaviour in the same people: retail trading volume, new account openings, spending. Compare with matched people who do not identify with the winning group. The hypothesis is refuted if joy rises and the behaviour does not move, or if identifiers and non-identifiers respond alike.
 
 ## Best counter-evidence
-- The best natural experiment finds the wrong sign. National stock indexes fell after international soccer losses, by 49 basis points the day after a World Cup elimination loss. The abstract reports no matching rise after wins. Shared gloom moved prices; no effect of shared joy is reported. [[edmans-2007-sports-sentiment]]
+- The best natural experiment finds the wrong sign. National stock indexes fell after international soccer losses, by 49 basis points the day after a World Cup elimination loss. The abstract reports no matching rise after wins. Shared gloom moved prices; no effect of shared joy is reported. The source note records one peer-reviewed follow-up by another team, which reports below-average United States market returns across World Cup periods. It is an extension with a different design, not a direct replication, and has no source note. [[edmans-2007-sports-sentiment]]
 - The founding claim that online mood forecasts the market reported 87.6% accuracy for daily direction. The source note records a failed reproduction that found no out-of-sample value, and that the mood dimension that mattered was calm, not happiness. [[bollen-2011-twitter-mood]]
 - The classic early manias have a fundamentals reading. On that account, calling an episode a mania replaces explanation with a label. [[garber-2000-famous-first-bubbles]]
 - Sentiment indexes may track the business cycle and risk, not mood. See [[sentiment-measures]].
@@ -62,7 +63,7 @@ Proposed test. Pick events that lift a group's mood without changing fundamental
 - Reverse causation. Gains cause the joy. The mood is a result of the boom, not its engine.
 
 ## Real example
-The United States stock boom of the late 1990s. In 1996 the chairman of the Federal Reserve used the phrase "irrational exuberance". In March 2000 Shiller published a book of that name arguing that stocks were overvalued. The episode is the standard case for the feedback account. It also shows the limit: the warning phrase came years before the book, so valuation said nothing about timing. Whether mood or fundamentals drove prices is the open question. [[shiller-2015-irrational-exuberance]]
+The United States stock boom of the late 1990s. In 1996 the chairman of the Federal Reserve used the phrase "irrational exuberance". In March 2000 Shiller published a book of that name arguing that stocks were overvalued. The episode is the standard case for the feedback account. It also shows the limit: the warning phrase came years before the book, so valuation said nothing about timing. Whether mood or fundamentals drove prices is the open question. [[shiller-2015-irrational-exuberance]] The efficient-markets reply uses the same episode: Shiller's own warning dates from December 1996, when the index stood at 1518, and at the March 2003 low after the fall it stood at 1739, about 15% above that level. The lecture chose the two cases it checks. [[fama-2014-two-pillars]]
 
 ## How to use it
 - Trading: treat "euphoria" as a label for a set of observables: fast price rise, high turnover, share issuance, new-era stories. The first three go with higher crash risk in one study, which a later working paper disputes, and not with a date. [[greenwood-2019-bubbles-for-fama]] Probabilities only; nothing here is a signal to buy or sell.

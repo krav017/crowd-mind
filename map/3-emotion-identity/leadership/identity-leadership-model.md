@@ -4,12 +4,13 @@ type: model-card
 title: Identity leadership
 branch: 3
 grade: contested
-sources: [haslam-2020-leadership, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, van-dick-2018-identity-leadership-global, antonakis-2010-causal-claims, bos-2020-populist-identity-framing, haslam-2019-rethinking-cruelty]
+sources: [haslam-2020-leadership, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, van-dick-2018-identity-leadership-global, antonakis-2010-causal-claims, bos-2020-populist-identity-framing, haslam-2019-rethinking-cruelty, letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments]
 related: [social-identity-theory, self-categorization-theory, engaged-followership, charisma, demagoguery, freud-leader-identification, ingroup-and-outgroup, uncertainty-identity, source-credibility, collective-action-framing]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments], thin_lines_changed: 0}
 glossary:
   leader group prototypicality: How far followers see a leader as embodying what the group is and stands for.
   identity entrepreneurship: A leader's work of defining what "we" means so that the leader's project fits it.
@@ -36,16 +37,16 @@ A leader gains influence over a group to the degree that members see the leader 
 
 ## Boundary conditions
 - It needs a group that matters to its members. The effect is stronger among followers who identify more with the group. [[steffens-2021-leader-prototypicality]]
-- It is stronger when the prototype is the group's ideal type, not its average member. [[steffens-2021-leader-prototypicality]]
+- It is stronger when the prototype is the group's ideal type, not its average member. The note records a 2024 repeat of this result by four of the same five authors; it is not independent and has no source note. [[steffens-2021-leader-prototypicality]]
 - It is stronger in long-lived groups and for formal leaders. [[steffens-2021-leader-prototypicality]]
 - Visible group-serving acts partly replace prototypicality. An outsider who delivers for the group can still lead. [[steffens-2021-leader-prototypicality]]
 - It says little about leading people who share no identity.
 
 ## Evidence
-- Meta-analysis, k = 128, N = 32,834: a moderate-to-large effect of prototypicality on evaluations and behaviour. The pooled coefficient is not verified. The authors are the theory's own builders. [[steffens-2021-leader-prototypicality]]
+- Meta-analysis, k = 128, N = 32,834: prototypicality improved both evaluations of leaders and behavioural outcomes, by an amount the authors rate moderate to large. The pooled coefficient is not verified. The authors are the theory's own builders. [[steffens-2021-leader-prototypicality]]
 - Meta-analysis from another lab, 35 studies, N = 6,678: overall r = .49. Correlational studies gave r = .60; experiments gave r = .35. The senior author founded the theory. [[barreto-2017-prototypical-leaders]]
 - Survey of 5,290 employees in more than 20 countries: the four-part questionnaire kept its structure across cultures and predicted self-reported outcomes beyond rival leadership scales. Cross-sectional, one rater. [[van-dick-2018-identity-leadership-global]]
-- Experiment in 15 countries, N = 7,286: a message that framed ordinary people as an in-group harmed by elites persuaded. No effect size verified. [[bos-2020-populist-identity-framing]]
+- Experiment in 15 countries, N = 7,286: a message that framed ordinary people as an in-group harmed by elites persuaded. No effect size verified. The note records a companion experiment by two of the same team in which such messages widened the perceived divide only in some cases, with small effects. [[bos-2020-populist-identity-framing]]
 - The ledger claim [[identity-leadership]] is graded contested. This card follows it.
 
 ## Best counter-evidence
@@ -58,7 +59,7 @@ No failed replication was found. The weakness is the evidence base itself. Most 
 - **Exchange.** Followers back whoever delivers benefits. The substitution finding leaves room for this. [[steffens-2021-leader-prototypicality]]
 
 ## Real example
-The Stanford Prison Experiment was long read as guards turning cruel by role alone. Archival work shows the experimenters urged guards to act tough and framed toughness as service to a worthy shared cause. The authors read this as identity leadership. [[haslam-2019-rethinking-cruelty]] The original team rejected part of the criticism, and the authors of the reanalysis had a prior stake in the theory.
+The Stanford Prison Experiment was long read as guards turning cruel by role alone. Archival work shows the experimenters urged guards to act tough and framed toughness as service to a worthy shared cause. The authors read this as identity leadership. [[haslam-2019-rethinking-cruelty]] A historian working separately from the same archive reached a converging account; the two readings share their evidence. [[letexier-2019-debunking-spe]] The original team rejected part of the criticism in a three-page comment whose abstract does not rebut the coaching of the guards. [[zimbardo-2020-dehumanizing-environments]] The three authors answered in the same issue and invited others to inspect the archive. They had a prior stake in the theory.
 
 ## How to use it
 - **Marketing.** A spokesperson works when the audience counts that person as one of their own. Check fit to the audience's ideal member before reach. Use real members and real proof only.

@@ -4,12 +4,13 @@ type: model-card
 title: Charisma
 branch: 3
 grade: contested
-sources: [weber-1978-economy-society, antonakis-2021-charismatic-speech, degroot-2000-charismatic-leadership-meta, van-knippenberg-2013-charisma-critique, selb-2018-hitler-speeches, antonakis-2010-causal-claims, hogg-2001-social-identity-leadership]
+sources: [weber-1978-economy-society, antonakis-2021-charismatic-speech, degroot-2000-charismatic-leadership-meta, van-knippenberg-2013-charisma-critique, selb-2018-hitler-speeches, antonakis-2010-causal-claims, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders]
 related: [identity-leadership-model, demagoguery, freud-leader-identification, le-bon-group-mind, source-credibility, prestige-bias, parasocial-bonds, epistemic-vigilance, obedience-to-authority, finfluencers]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders], thin_lines_changed: 0}
 glossary:
   charismatic authority: Weber's term for rule that rests on followers treating one person as exceptional.
   charismatic signalling: A style of speech, built from learnable verbal and delivery elements, that can be manipulated in an experiment.
@@ -42,13 +43,14 @@ In all three the steps are the same in outline: a leader appears, followers judg
 - Charisma needs continued belief. It does not survive visible failure well. [[weber-1978-economy-society]]
 
 ## Evidence
-- Field experiment with temporary workers: a charismatic speech raised output by about 17% over a standard speech. That was similar to the effect of strong financial incentives. Laboratory public goods games: contributions rose by up to 19%. Sample sizes are not verified. Independent replication is mixed: one team found no charisma effect with video speeches (n = 118) and a positive effect in a second study (n = 274). A preregistered five-country study found a pooled effect near zero in virtual settings (d = 0.01, k = 6). [[antonakis-2021-charismatic-speech]]
+- Field experiment with temporary workers: a charismatic speech raised output by about 17% over a standard speech. That was similar to the effect of strong financial incentives. Laboratory public goods games: contributions rose by up to 19%. Sample sizes are not verified. Independent replication is mixed: one team found no charisma effect with video speeches (n = 118) and a positive effect in a second study (n = 274). A preregistered five-country study, pooled with earlier experiments, gave d = 0.52 for performance in person (k = 4), d = 0.21 overall (k = 10) and d = 0.01 in virtual settings (k = 6). So the effect has partial independent support in person and none online. [[antonakis-2021-charismatic-speech]]
 - Meta-analysis of charismatic leadership surveys: r = 0.31 with subordinate performance at individual level and r = 0.49 at group level. The link to leader effectiveness is much weaker once common-method variance is controlled. The number of studies is not verified. [[degroot-2000-charismatic-leadership-meta]]
+- Attribution model: two pooled tests of leader prototypicality are held, one with k = 128 and N = 32,834, one with 35 studies and N = 6,678 (r = .49 overall, r = .35 in experiments). Both come from inside the theory's own tradition. [[steffens-2021-leader-prototypicality]] [[barreto-2017-prototypical-leaders]] See [[identity-leadership-model]].
 - No ledger claim on charisma exists yet.
 
 ## Best counter-evidence
-- A 60-page critique finds four faults in charismatic-transformational research: no clear definition, no causal model, a concept measured partly by its own effects, and questionnaires that fail to reproduce the theory's dimensions. The authors advise dropping the label. One author favours a rival group-based theory. [[van-knippenberg-2013-charisma-critique]]
-- Hitler's speeches from 1927 to 1933 are a most-likely case for a charismatic orator. Their effect on local Nazi vote share was negligible, with one exception in the 1932 presidential runoff. The authors say the result "questions the importance of charismatic leaders for the success of populist movements." [[selb-2018-hitler-speeches]]
+- A 60-page critique finds four faults in charismatic-transformational research: no clear definition, no causal model, a concept measured partly by its own effects, and questionnaires that fail to reproduce the theory's dimensions. The authors advise dropping the label. One author favours a rival group-based theory. The note records a 2017 meta-analysis of charismatic leadership whose abstract could not be opened; it has no source note and its results are not used here. [[van-knippenberg-2013-charisma-critique]]
+- Hitler's speeches from 1927 to 1933 are a most-likely case for a charismatic orator. Their effect on local Nazi vote share was negligible, with one exception in the 1932 presidential runoff. The authors say the result "questions the importance of charismatic leaders for the success of populist movements." The note records a study with a similar design in another setting: campaign visits in William J. Bryan's one-sided 1896 tour raised his vote share by about one percentage point. That is small, not zero, and it matches the one-sided exception. It has no source note. [[selb-2018-hitler-speeches]]
 - Most leadership surveys cannot support causal claims. [[antonakis-2010-causal-claims]]
 
 ## Rival explanations

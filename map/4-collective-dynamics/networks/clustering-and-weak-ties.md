@@ -4,12 +4,13 @@ type: model-card
 title: Clustering and weak ties
 branch: 4
 grade: contested
-sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties, dodds-2003-global-social-search]
+sources: [granovetter-1973-weak-ties, watts-1998-small-world-networks, rajkumar-2022-weak-ties-causal, gee-2017-paradox-weak-ties, kim-2023-weak-ties-review, aral-2011-diversity-bandwidth, kossinets-2009-origins-homophily, park-2018-long-range-ties, dodds-2003-global-social-search, gee-2017-strong-ties-job-finding, bakshy-2012-social-networks-diffusion]
 related: [small-world-networks, homophily, network-degree-and-hubs, simple-versus-complex-contagion, diffusion-of-innovations, informational-cascades, echo-chambers, networked-protest, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [gee-2017-strong-ties-job-finding, bakshy-2012-social-networks-diffusion], thin_lines_changed: 0}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the grade bullet in Evidence changed (absence scoped to the weak-tie job result; the Dodds replication named) and one source added. Compared with the Method and Key findings of the dodds-2003-global-social-search note (verified; evidence_type replication) and with the abstract re-fetched at OpenAlex (doi 10.1126/science.1081058, 200, not retracted): an e-mail experiment, more than 60,000 participants, 18 targets, 13 countries; successful chains ran mainly through ties of intermediate to weak strength. The card says abstract only and counts it as support for weak ties in search, not for job moves. Search rerun for the absence line: library grep for weak tie gives 23 notes; the only one typed replication, meta-analysis or large-preregistered is the Dodds note. Ledger label contested matches today; card grade contested. wording_check --offline --cross --paths: two hits, both number strings the triage classed generic or fact-string (the theorist's opened record and the Real example), neither on the changed sentence.", fix: "The absence line did not end with its search; the search bracket was added in the body from my own rerun. No claim changed.", verdict: minor}
 review:
   verdict: pass
@@ -61,6 +62,8 @@ Social networks are made of tight clusters joined by sparser ties, and as a grou
 - [[kossinets-2009-origins-homophily]]: longitudinal data from one university. New ties were heavily shaped by shared friends and shared settings. The abstract gives no share.
 - [[rajkumar-2022-weak-ties-causal]]: randomized experiments on LinkedIn's recommendation algorithm, more than 20 million people over 5 years. Weaker ties raised job moves up to a point, then returns fell: an inverted U. The abstract gives no effect sizes. One platform; no replication.
 - [[gee-2017-paradox-weak-ties]]: observational Facebook data, almost 17 million ties in 55 countries. More people ended up at a weak tie's employer, because weak ties are numerous.
+- [[gee-2017-strong-ties-job-finding]]: the earlier study by an overlapping team, about 6 million Facebook users. Most job matches ran through weak ties, and a single stronger tie was worth more at the margin than a single weak one. The two Gee studies count as one source.
+- [[bakshy-2012-social-networks-diffusion]]: a randomized experiment on link sharing with 253 million Facebook subjects, run by the platform's own researchers. Individual strong ties had more influence; weak ties, being far more numerous, carried most of the novel information. It concerns links, not jobs.
 - The ledger claim [[weak-ties-carry-novel-opportunities]] is graded contested. No replication, meta-analysis or large preregistered study of the weak-tie job result is in the library (searched: skeptic, 2026-12-26, library grep for weak tie, 23 notes, one typed replication, none typed meta-analysis or large-preregistered). The one replication held is of the small-world search, not of job moves: in an e-mail experiment with more than 60,000 participants and 18 targets in 13 countries, successful chains ran mainly through ties of intermediate to weak strength ([[dodds-2003-global-social-search]], Method and Key findings; abstract only). This card is contested too.
 
 ## Best counter-evidence

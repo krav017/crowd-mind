@@ -4,12 +4,13 @@ type: model-card
 title: Collective effervescence
 branch: 3
 grade: contested
-sources: [durkheim-1912-elementary-forms, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, tewari-2012-mass-gatherings-wellbeing, rennung-2016-synchrony-prosociality-meta, atwood-2022-expectancy-synchrony, konvalinka-2011-synchronized-arousal-firewalking, liebst-2019-sources-effervescence]
+sources: [durkheim-1912-elementary-forms, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, tewari-2012-mass-gatherings-wellbeing, rennung-2016-synchrony-prosociality-meta, atwood-2022-expectancy-synchrony, konvalinka-2011-synchronized-arousal-firewalking, liebst-2019-sources-effervescence, khan-2016-collective-participation-identity, mogan-2017-synchrony-meta]
 related: [collective-euphoria, emotional-contagion-mimicry, emotional-contagion-appraisal, social-identity-model-of-crowds, identity-fusion, shared-fate, pilgrimage-crowds, festival-crowds, sport-crowds, parasocial-bonds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [khan-2016-collective-participation-identity, mogan-2017-synchrony-meta], thin_lines_changed: 0}
 review:
   verdict: pass
   date: 2026-12-13
@@ -43,10 +44,10 @@ People who gather and act together in a ritual often report a shared emotional h
 ## Evidence
 - Meta-analysis of gatherings: 50 studies, 182,738 participants. In demonstrations, effervescence correlated with group identity at r = 0.52 and with collective efficacy at r = 0.37. All figures are correlations between self-reports. [[pizarro-2022-collective-effervescence-meta]]
 - Four studies of marches and demonstrations, one of them experimental: participation went with stronger identity and positive affect, and felt synchrony statistically carried the effect. Sample sizes not verified. [[paez-2015-perceived-emotional-synchrony]]
-- Field study with a comparison group: 416 pilgrims and 127 non-attending controls, measured one month before and one month after a month-long Hindu festival. Pilgrims' well-being rose relative to controls. Effect size not verified. [[tewari-2012-mass-gatherings-wellbeing]]
+- Field study with a comparison group: 416 pilgrims and 127 non-attending controls, measured one month before and one month after a month-long Hindu festival. Pilgrims' well-being rose relative to controls. Effect size not verified. [[tewari-2012-mass-gatherings-wellbeing]] A second paper from the same project found that pilgrims, and not the comparison group, identified more strongly as Hindu one month after the festival. It is the same project and counts as the same evidence; its sample size was not read. [[khan-2016-collective-participation-identity]]
 - Meta-analysis of 60 laboratory experiments: acting in synchrony produced a medium effect on prosocial attitudes and behaviour. The pooled statistic is not verified. [[rennung-2016-synchrony-prosociality-meta]]
 
-Grade: contested, the same as ledger claim [[collective-effervescence-bonds-ritual-crowds]]. There are independent teams and two meta-analyses. But the field meta-analysis is correlational, the experimental one covers pairs and small groups, and the expectancy critique below is unanswered.
+Grade: contested, the same as ledger claim [[collective-effervescence-bonds-ritual-crowds]]. There are independent teams and two meta-analyses. A third meta-analysis, of synchrony, is held as [[mogan-2017-synchrony-meta]]; its results were not read, so it is not counted. But the field meta-analysis is correlational, the experimental one covers pairs and small groups, and the expectancy critique below is unanswered.
 
 ## Best counter-evidence
 - A review found that most synchrony experiments lack controls for experimenter bias, and that several independent replications with such controls did not recover the effect. A preregistered study showed that people who never moved in synchrony still predicted the published pattern. Expectation alone could produce the literature. [[atwood-2022-expectancy-synchrony]]

@@ -4,12 +4,13 @@ type: model-card
 title: Bounded-confidence models
 branch: 4
 grade: contested
-sources: [deffuant-2000-mixing-beliefs, hegselmann-2002-bounded-confidence, chacoma-2015-opinion-experiments, flache-2017-models-social-influence, sobkowicz-2009-opinion-physics-reality, windrum-2007-empirical-validation-abm, bail-2018-opposing-views-polarization, macy-2019-opinion-cascades]
+sources: [deffuant-2000-mixing-beliefs, hegselmann-2002-bounded-confidence, chacoma-2015-opinion-experiments, flache-2017-models-social-influence, sobkowicz-2009-opinion-physics-reality, windrum-2007-empirical-validation-abm, bail-2018-opposing-views-polarization, macy-2019-opinion-cascades, levy-2021-social-media-news-polarization]
 related: [agent-based-models, voter-model, group-polarization, echo-chambers, homophily, affective-polarization, source-credibility, informational-conformity]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [levy-2021-social-media-news-polarization], thin_lines_changed: 0}
 glossary: {bounded confidence: "the assumption that a person is moved only by opinions within a fixed distance of their own", confidence bound: "the largest opinion gap across which influence still happens", opinion cluster: "a group of agents that end with the same opinion and no longer influence outsiders", fragmentation: "an end state with many separate opinion clusters"}
 review:
   verdict: pass
@@ -42,14 +43,14 @@ The model produces camps from tolerance limits alone. Nobody dislikes anybody. N
 
 ## Evidence
 - [[deffuant-2000-mixing-beliefs]]: simulation. A high threshold made opinions converge on an average. A low threshold left several clusters, each uniform inside.
-- [[hegselmann-2002-bounded-confidence]]: analysis plus simulation. One framework covers classical consensus models and the bounded-confidence model. The outcomes studied are consensus, polarization and fragmentation.
+- [[hegselmann-2002-bounded-confidence]]: analysis plus simulation. One framework covers classical consensus models and the bounded-confidence model. The outcomes studied are consensus, polarization and fragmentation. The note records a 2023 survey of convergence results for the model, with no note of its own; that work is mathematical.
 - [[flache-2017-models-social-influence]]: a review co-written by an author of the pairwise model. It says the micro assumptions of such models still need empirical testing.
 
 The model's internal behaviour has been reproduced many times in simulation. That confirms the logic, not the fit to people. No supportive human test of the confidence bound is in the library. There is no replication, meta-analysis or large preregistered study. The grade is contested. No ledger claim covers bounded confidence. The neighbouring claims [[group-polarization-in-deliberation]] and [[echo-chambers-enclose-most-users]] are both graded contested.
 
 ## Best counter-evidence
-- [[chacoma-2015-opinion-experiments]]: 85 subjects answered 20 quantitative questions before and after seeing another opinion. Opinion change did not depend on the initial gap. It depended strongly on the subject's own confidence. This cuts against the defining assumption. Limits: a small sample, and estimation questions instead of political attitudes.
-- [[bail-2018-opposing-views-polarization]]: a field experiment on Twitter. Republicans paid to follow a bot that reposted liberal accounts became substantially more conservative. Distant views were not ignored. They pushed people away. The basic model has no such move. The effect was significant for one party only.
+- [[chacoma-2015-opinion-experiments]]: 85 subjects answered 20 quantitative questions before and after seeing another opinion. Opinion change did not depend on the initial gap. It depended strongly on the subject's own confidence. This cuts against the defining assumption. Limits: a small sample, and estimation questions instead of political attitudes. The note records a later experiment by other authors, with no source note: influence was very weak overall, and people with extreme opinions moved less. Together the two do not support a sharp distance cut-off, and they do not settle the question.
+- [[bail-2018-opposing-views-polarization]]: a field experiment on Twitter. Republicans paid to follow a bot that reposted liberal accounts became substantially more conservative. Distant views were not ignored. They pushed people away. The basic model has no such move. The effect was significant for one party only. A different design points the other way: in a field experiment on Facebook, random exposure to news outlets from the other side lowered negative feelings toward the opposing party ([[levy-2021-social-media-news-polarization]]). The two studies differ in platform, in content and in outcome, so repulsion by distant views is a single finding with no direct replication in the library.
 - [[sobkowicz-2009-opinion-physics-reality]] and [[windrum-2007-empirical-validation-abm]]: opinion simulations are weakly tied to observation, and no agreed validation method exists.
 
 ## Rival explanations

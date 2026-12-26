@@ -4,12 +4,13 @@ type: model-card
 title: Agent-based models
 branch: 4
 grade: contested
-sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, bruch-2006-neighborhood-choice, windrum-2007-empirical-validation-abm, flache-2017-models-social-influence, helbing-2000-escape-panic, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, granovetter-1978-threshold]
+sources: [schelling-1971-dynamic-models-segregation, schelling-1978-micromotives, bruch-2006-neighborhood-choice, windrum-2007-empirical-validation-abm, flache-2017-models-social-influence, helbing-2000-escape-panic, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, granovetter-1978-threshold, sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point]
 related: [schelling-tipping, threshold-models, critical-mass, voter-model, bounded-confidence-models, feedback-loops, crowd-density-and-flow, panic-myth, informational-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [sobkowicz-2009-opinion-physics-reality, pastor-2015-faster-is-slower, card-2008-tipping-segregation, easterly-2009-racial-tipping-point], thin_lines_changed: 0}
 glossary: {agent-based model: "a computer simulation in which many simple agents follow local rules and the group pattern is read off the run", micro rule: "the rule one agent follows when it reacts to its surroundings", proof of possibility: "a demonstration that a rule set is sufficient for a pattern, not that it caused it", calibration: "setting a model's parameters from measured data instead of by assumption", equifinality: "different rule sets producing the same aggregate pattern"}
 review:
   verdict: pass
@@ -36,22 +37,22 @@ The classic lesson is the micro-macro gap. The group pattern does not mirror ind
 ## Boundary conditions
 - The method earns trust when the micro rule is measured, not assumed.
 - It works best where physics limits behaviour, such as bodies at a bottleneck. It is weakest for opinions, where the rule is unobserved.
-- Results can hinge on one functional form. A step-shaped rule and a smooth rule can give different cities ([[bruch-2006-neighborhood-choice]]).
+- Results can hinge on one functional form. In the corrected runs of one study, a step-shaped rule segregated more than a smooth one when preferences were mild; when they were strong, both segregated ([[bruch-2006-neighborhood-choice]], authors' 2009 reply).
 - Matching one aggregate pattern is weak support. Different rule sets can produce the same output ([[windrum-2007-empirical-validation-abm]]).
 
 ## Evidence
 - [[schelling-1971-dynamic-models-segregation]]: theory, no field data. Two groups move across a space. Movement produces more separation than any individual preference asks for.
 - [[granovetter-1978-threshold]]: formal model. Two groups with nearly the same average preferences can end in very different outcomes.
-- [[bruch-2006-neighborhood-choice]]: simulations plus survey vignettes. It is the standard case of testing a micro rule against data. In the authors' runs, high segregation needed threshold-shaped preferences. The vignettes showed smooth preferences.
-- [[helbing-2000-escape-panic]]: simulation only. Pedestrians modelled as pushed particles jam at exits.
+- [[bruch-2006-neighborhood-choice]]: simulations plus survey vignettes. It is the standard case of testing a micro rule against data. The vignettes showed smooth preferences, and that finding stands. The 2006 simulation claim, that high segregation needs threshold-shaped preferences, was withdrawn by its authors in 2009 after they found an error in their code.
+- [[helbing-2000-escape-panic]]: simulation only. Pedestrians modelled as pushed particles jam at exits. The note records a 2024 re-examination, with no source note: it found claims that the cited references do not support, and assumptions about panic that do not match later evidence.
 
 All four are theory or single studies. No replication, meta-analysis or large preregistered study supports the method's claims about real crowds. The grade is contested. No ledger claim covers agent-based models as a method. The related claim [[crowd-crushes-come-from-density-not-panic]] is graded contested.
 
 ## Best counter-evidence
 - [[windrum-2007-empirical-validation-abm]]: modellers have no agreed way to validate these models against data. The paper compares three approaches and presents none as settled.
-- [[flache-2017-models-social-influence]]: a review by seven modellers. It reports a strong imbalance between many theory papers and little empirical work.
-- The Bruch and Mare simulation result was itself challenged. A published comment reports that a rebuilt model gave the reverse result for strong preferences; the authors replied (recorded in [[schelling-1978-micromotives]]). A model can fail to reproduce in other hands.
-- [[haghani-2019-push-shove]]: a controlled exit experiment with 114 people. More rush never gave slower egress, against the "faster is slower" prediction credited to the simulation in [[helbing-2000-escape-panic]]. Another experiment did observe slowing ([[garcimartin-2014-faster-is-slower]]), so the tests are mixed.
+- [[flache-2017-models-social-influence]]: a review by seven modellers. It reports a strong imbalance between many theory papers and little empirical work. An earlier critique says the same of physics-style opinion models ([[sobkowicz-2009-opinion-physics-reality]]).
+- The Bruch and Mare simulation result did not survive. A published comment rebuilt the model and reported that the published results for smooth preferences were incorrect. In their reply the authors reported an error in their simulation code, stated that their 2006 results for continuous preference functions were wrong, and accepted that realistic preferences can produce high segregation. They still reject the commenters' report that smooth rules end more segregated than step rules ([[bruch-2006-neighborhood-choice]], Replication and critique; reply read in full by the note's author). A published simulation can be wrong, and here it took a rebuild by others to show it.
+- [[haghani-2019-push-shove]]: a controlled exit experiment with 114 people. More rush never gave slower egress, against the "faster is slower" prediction credited to the simulation in [[helbing-2000-escape-panic]]. Another experiment did observe slowing ([[garcimartin-2014-faster-is-slower]]), so the tests are mixed. The group behind that experiment repeated the effect with 95 volunteers, with sheep and with grains ([[pastor-2015-faster-is-slower]]); the people followed instructed levels of competitiveness in a drill.
 
 ## Rival explanations
 - **Independent people responding to the same signal.** The real pattern may come from a shared outside cause, such as a price change or a policy. The simulated interaction is then unnecessary.
@@ -60,7 +61,7 @@ All four are theory or single studies. No replication, meta-analysis or large pr
 - **Tuning.** With enough free parameters a model can match almost any pattern after the event.
 
 ## Real example
-The Schelling model and United States neighbourhoods. The 1971 simulation showed mild preferences could segregate a city ([[schelling-1971-dynamic-models-segregation]]). In 2006 a study fed measured, smooth preferences into the same kind of model and reported that preferences alone did not segregate the simulated city ([[bruch-2006-neighborhood-choice]]). A 2009 comment in the same journal disputed that result. One simulation produced three published readings. See [[schelling-tipping]].
+The Schelling model and United States neighbourhoods. The 1971 simulation showed mild preferences could segregate a city ([[schelling-1971-dynamic-models-segregation]]). In 2006 a study fed measured, smooth preferences into the same kind of model and reported that preferences alone did not segregate the simulated city ([[bruch-2006-neighborhood-choice]]). A 2009 comment in the same journal rebuilt the model and got a different result. In reply the authors found a code error, withdrew the 2006 simulation finding and accepted that realistic preferences can lead to high segregation. One simulation produced three published readings. Field tests of the model on census tracts also disagree ([[card-2008-tipping-segregation]], [[easterly-2009-racial-tipping-point]]). See [[schelling-tipping]].
 
 ## How to use it
 - Analysis: use a simulation to list which micro rules are sufficient for an observed pattern. Then seek data that separates them.

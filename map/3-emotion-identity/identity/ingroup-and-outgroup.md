@@ -4,12 +4,13 @@ type: model-card
 title: Ingroup favouritism and outgroup bias
 branch: 3
 grade: solid
-sources: [tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, mullen-1992-ingroup-bias-meta, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership, romano-2021-national-parochialism, tajfel-1979-intergroup-conflict]
+sources: [tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, mullen-1992-ingroup-bias-meta, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership, romano-2021-national-parochialism, tajfel-1979-intergroup-conflict, rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory]
 related: [social-identity-theory, self-categorization-theory, shared-fate, identity-fusion, collective-narcissism, affective-polarization, homophily, need-to-belong, moral-outrage, echo-chambers]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory], thin_lines_changed: 0}
 glossary:
   minimal group: A group created in the laboratory on a trivial basis, with no history, no contact and no shared interest.
   ingroup favouritism: Giving better treatment or ratings to members of one's own group.
@@ -46,7 +47,7 @@ People treat members of their own group better than outsiders, even when the gro
 - Meta-analysis, social psychology: 137 tests, a significant bias of moderate size. No pooled number is given in the abstract. [[mullen-1992-ingroup-bias-meta]]
 - Meta-analysis, costly cooperation: d = 0.32 overall, d = 0.19 with no interdependence, d = 0.42 with interdependence. [[balliet-2014-ingroup-favoritism-meta]]
 - Meta-analysis, economics with real stakes: 441 results from 77 studies. Significant discrimination in roughly a third of cases, stronger for laboratory-made identities than for ethnicity or nationality. [[lane-2016-discrimination-laboratory]]
-- Generality: 18,411 participants in 42 nations cooperated more with fellow nationals, in private and in public. It shares authors with the cooperation meta-analysis, so it is not independent. [[romano-2021-national-parochialism]]
+- Generality: 18,411 participants in 42 nations cooperated more with fellow nationals, in private and in public. It shares authors with the cooperation meta-analysis, so it is not independent. An author correction is listed on Crossref; it was not opened. [[romano-2021-national-parochialism]]
 
 Grade: solid. Three meta-analyses with different first authors, fields and outcome measures agree on direction. The ledger claim [[minimal-group-favouritism]] is solid. The grade covers favouritism only, not hostility and not a large effect.
 
@@ -54,6 +55,7 @@ Grade: solid. Three meta-analyses with different first authors, fields and outco
 - Size. With mere categorisation the pooled effect is a small d = 0.19. [[balliet-2014-ingroup-favoritism-meta]]
 - Direction. A review argues that attachment to the ingroup and negative attitudes to outgroups are independent. The cooperation meta-analysis agrees. [[brewer-1999-ingroup-love]]
 - Mechanism. In a dictator game, favouritism appeared when membership was mutually known and not when only the giver knew it. That fits expected repayment, not identity alone. One experiment. [[yamagishi-2008-shared-group-membership]]
+- Motive. The identity account in step 2 says bias serves self-esteem. A narrative review found no convincing support for that hypothesis in its full form. [[rubin-1998-self-esteem-hypothesis]] A later review of the theory lists it among five standing problems, and does not dispute the minimal group effect itself. [[brown-2000-social-identity-theory]]
 - None of the three meta-analytic abstracts reports a check for publication bias.
 
 ## Rival explanations

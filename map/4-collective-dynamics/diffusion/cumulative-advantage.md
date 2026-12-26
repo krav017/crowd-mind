@@ -4,12 +4,13 @@ type: model-card
 title: Cumulative advantage
 branch: 4
 grade: contested
-sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray]
+sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray, glenski-2017-rating-effects-reddit, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends, macy-2019-opinion-cascades, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop]
 related: [social-proof, informational-cascades, feedback-loops, network-degree-and-hubs, diffusion-of-innovations, bass-diffusion-model, status-seeking, prestige-bias, virality-drivers, engagement-ranking, attention-driven-trading, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [glenski-2017-rating-effects-reddit, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends, macy-2019-opinion-cascades, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Boundary conditions, quality bullet); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified): quality mattered only in part; the top songs seldom did badly and the bottom songs seldom did well. The departure is right: the triage wording about ending near the bottom or top says more than the note holds. Both halves, the hedge (seldom) and the link are kept; the card paraphrases and does not repeat the note's one quotation. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens because early losers stop competing", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
 review:
@@ -48,21 +49,24 @@ The term has several senses ([[diprete-2006-cumulative-advantage-review]]). This
 - Strongest when options are close in quality, quality is hard to judge and few choices have been made.
 - Weak when one option is clearly better and many choices accumulate ([[van-de-rijt-2019-self-correcting]]).
 - Returns diminish. Larger initial gifts did not produce much larger later gains ([[van-de-rijt-2014-success-breeds-success]]).
-- Asymmetric on rating systems. Upward pushes stick. Downward pushes are mostly corrected ([[muchnik-2013-social-influence-bias]]).
+- Asymmetric on one rating system: upward pushes stuck and downward pushes were mostly corrected ([[muchnik-2013-social-influence-bias]]). The asymmetry did not carry over to another platform. In a randomized test on Reddit by another team, a random up-vote raised the final rating of posts by 11.02% on average and did nothing for comments, the item type treated in the first study. Down-votes stuck: final ratings fell by 5.15% for posts and 37.4% for comments ([[glenski-2017-rating-effects-reddit]]).
 - Quality bounds luck. The highest-quality songs seldom fared badly and the lowest-quality songs seldom fared well ([[salganik-2006-music-lab]]).
 
 ## Evidence
 - [[merton-1968-matthew-effect]]: the founding essay. Theory from cases of joint authorship and multiple discovery. No sample, no test.
 - [[salganik-2006-music-lab]]: a web experiment with 14,341 participants. Showing earlier download counts raised both inequality and unpredictability of song success.
 - [[salganik-2008-leading-herd-astray]]: the same lab, 12,207 participants. Inverted download counts became real for most songs. The very best songs climbed back.
+- Repeats of the Music Lab. The original team got similar results with 2,930 new participants and 48 songs ([[salganik-2009-web-experiments-cultural-markets]]). A different lab adapted the design to images and reports more inequality and more unpredictability under social influence, with 549 users in 16 worlds; the authors stopped short of their preregistered 1,000 and call some analyses underpowered ([[epstein-2021-local-trends]]). Another lab moved the design to political positions with 4,581 participants: the same position took opposite partisan alignments in different worlds ([[macy-2019-opinion-cascades]]).
 - [[muchnik-2013-social-influence-bias]]: a randomized field experiment on a news site with more than 100,000 items. One positive first vote raised the chance of a positive next rating by 32% and raised final ratings by 25% on average.
 - [[van-de-rijt-2014-success-breeds-success]]: randomized field experiments in live systems. Arbitrary gifts of money, ratings, awards or endorsements all raised later success against controls.
 - [[bol-2018-matthew-effect-funding]]: a natural experiment at a grant threshold. Narrow winners gathered more than twice the funding of narrow losers over the next 8 years. Part of the gap came from losers applying less often.
 
-Three independent groups give randomized or near-randomized evidence for the causal step. The Bol and van de Rijt papers share one lab and count as one. None of these sources is typed as a replication, a meta-analysis or a large preregistered study. The ledger claim [[social-influence-makes-hits-unpredictable]] is graded contested, and a card may not out-grade the ledger. The grade is contested.
+Three independent groups give randomized or near-randomized evidence for the causal step. The Bol and van de Rijt papers share one lab and count as one. Two held notes are typed as replications, both of the Music Lab: one by the original lab, and one by another lab that is small and underpowered. No meta-analysis or large preregistered study of the causal step is held. The ledger claim [[social-influence-makes-hits-unpredictable]] is graded contested, and a card may not out-grade the ledger. The grade is contested.
 
 ## Best counter-evidence
 [[van-de-rijt-2019-self-correcting]] reanalysed earlier experiments in which early social information favoured inferior options. In each, the better options gained over time. In a new experiment run to convergence, the better option ended up dominant in every trial. Durable success of a worse option therefore needs special conditions that block correction. The limit of this critique: its new experiment used options with a clear quality ranking, which songs and opinions often lack.
+
+Field tests of lasting bias disagree. In a randomized experiment on a paid video-on-demand service, films moved up or down the peer-rating lists returned to their true position fairly quickly ([[godinho-de-matos-2016-culling-the-herd]]). In an observational comparison of the same beers on two rating sites, the pull of a first rating was still noticeable after 20 or more ratings ([[lederrey-2018-when-sheep-shop]]).
 
 A second limit concerns science funding. A study of a different funder, recorded in the critique section of [[bol-2018-matthew-effect-funding]], found that near-miss applicants who stayed in the system later outperformed narrow winners. An early win brought more money in one program; it did not bring better later work in the other.
 

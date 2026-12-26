@@ -4,12 +4,13 @@ type: model-card
 title: Threshold models (Granovetter)
 branch: 4
 grade: contested
-sources: [granovetter-1978-threshold, macy-2020-predictability-paradox, gonzalez-bailon-2011-protest-recruitment, watts-2002-global-cascades, centola-2010-online-network-experiment, andreoni-2021-social-tipping, eckles-2024-long-ties, kuran-1991-now-out-of-never]
+sources: [granovetter-1978-threshold, macy-2020-predictability-paradox, gonzalez-bailon-2011-protest-recruitment, watts-2002-global-cascades, centola-2010-online-network-experiment, andreoni-2021-social-tipping, eckles-2024-long-ties, kuran-1991-now-out-of-never, monsted-2017-twitter-bots, lee-2025-complex-contagion-field-experiment, ugander-2012-structural-diversity, aral-2017-exercise-contagion, shalizi-2011-homophily-contagion, st-onge-2023-nonlinear-bias]
 related: [schelling-tipping, critical-mass, committed-minorities, informational-cascades, simple-versus-complex-contagion, preference-falsification, network-degree-and-hubs, clustering-and-weak-ties, homophily, agent-based-models, riot-escalation, networked-protest]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [monsted-2017-twitter-bots, lee-2025-complex-contagion-field-experiment, ugander-2012-structural-diversity, aral-2017-exercise-contagion, shalizi-2011-homophily-contagion, st-onge-2023-nonlinear-bias], thin_lines_changed: 0}
 glossary: {threshold: "the number or share of others who must already be acting before a given person joins", threshold distribution: "how thresholds are spread across the members of a group", instigator: "a person with a threshold of zero, who acts with nobody else acting", cascade window: "the range of network density in which a small seed can spread to most of a network"}
 ---
 ## Claim
@@ -33,7 +34,7 @@ Each person joins a collective act only after enough others have joined, so the 
 - [[granovetter-1978-threshold]]: the founding paper. It is a formal model with no new data. It shows that small changes in the threshold distribution can produce large changes in the outcome.
 - [[watts-2002-global-cascades]]: theory and simulation on random networks. Large cascades occur only in a window of connectivity.
 - [[andreoni-2021-social-tipping]]: a laboratory experiment with real payoffs. A threshold model predicted whether groups abandoned a harmful norm in 96% of instances. Thresholds there followed from payoffs set by the experimenters.
-- [[centola-2010-online-network-experiment]]: an online experiment. People were much more likely to adopt a health behaviour after signals from several network neighbours than after one.
+- [[centola-2010-online-network-experiment]]: an online experiment. People were much more likely to adopt a health behaviour after signals from several network neighbours than after one. Two field experiments by other groups point the same way for cheap acts. With coordinated bots on Twitter, a model in which several sources reinforce each other fitted sharing better than a one-contact model ([[monsted-2017-twitter-bots]]). At a mobile carrier, two encouraged friends produced more coupon adoption than two separate single exposures would predict ([[lee-2025-complex-contagion-field-experiment]]).
 - [[gonzalez-bailon-2011-protest-recruitment]]: an observational study of Twitter during the Spanish protests of May 2011. Users tended to post after several accounts they followed had posted.
 
 No replication, meta-analysis or large preregistered study of the threshold model is in the library, and no study measured individual thresholds in a real crowd beforehand. The grade is contested. No ledger claim covers the model itself. The neighbouring claim [[complex-contagion]] is graded contested.
@@ -41,8 +42,9 @@ No replication, meta-analysis or large preregistered study of the threshold mode
 ## Best counter-evidence
 - [[macy-2020-predictability-paradox]] shows in simulation that a little random behaviour bridges gaps in the threshold sequence. Outcomes then track the strength of shared interest. The knife-edge result weakens.
 - [[eckles-2024-long-ties]] shows that a small chance of adopting below threshold reverses a well-known network conclusion drawn from strict thresholds.
-- The two experiments used built settings. Neither shows that people in a street crowd carry stable thresholds.
-- The Twitter study's timing data cannot fully separate influence from shared interests.
+- Two large studies cut against a plain count of adopting contacts. In observational data on the growth of Facebook, the chance of joining tracked how many separate clusters a person's contacts formed; with that held fixed, more contacts usually went with a lower chance ([[ugander-2012-structural-diversity]]). In a natural experiment on about 1.1 million runners, the number of running friends went with influence only when analysed alone; the link disappeared and turned negative once structural diversity was controlled ([[aral-2017-exercise-contagion]]). One reading is that a threshold counts social circles, not people. Neither study randomized the number of exposures.
+- The two laboratory and online experiments used built settings. Neither shows that people in a street crowd carry stable thresholds.
+- The Twitter study's timing data cannot fully separate influence from shared interests ([[shalizi-2011-homophily-contagion]]). A modelling paper adds that a one-contact contagion can produce the rising exposure curve of a threshold process when transmission rates differ between settings and the analysis ignores it ([[st-onge-2023-nonlinear-bias]]).
 
 ## Rival explanations
 - **Independent people responding to the same signal.** A verdict, a price rise or a broadcast reaches everyone at once. People act at different speeds. The curve looks like a chain but nobody reacted to anybody.

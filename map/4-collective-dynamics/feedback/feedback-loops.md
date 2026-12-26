@@ -4,12 +4,13 @@ type: model-card
 title: Feedback loops (positive and negative)
 branch: 4
 grade: contested
-sources: [maruyama-1963-second-cybernetics, heemeijer-2009-expectations-feedback, muchnik-2013-social-influence-bias, glenski-2017-rating-effects-reddit, van-de-rijt-2014-success-breeds-success, van-de-rijt-2019-self-correcting, delong-1990-positive-feedback-trading, abeliuk-2017-taming-unpredictability]
+sources: [maruyama-1963-second-cybernetics, heemeijer-2009-expectations-feedback, muchnik-2013-social-influence-bias, glenski-2017-rating-effects-reddit, van-de-rijt-2014-success-breeds-success, van-de-rijt-2019-self-correcting, delong-1990-positive-feedback-trading, abeliuk-2017-taming-unpredictability, hommes-2013-reflexivity-expectations-feedback, brunnermeier-2004-hedge-funds-bubble, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop]
 related: [reflexivity, cumulative-advantage, informational-cascades, threshold-models, critical-mass, social-proof, engagement-ranking, market-reflexivity, noise-traders, limits-to-arbitrage, minsky-kindleberger-anatomy, liquidity-cascades, agent-based-models, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [hommes-2013-reflexivity-expectations-feedback, brunnermeier-2004-hedge-funds-bubble, godinho-de-matos-2016-culling-the-herd, lederrey-2018-when-sheep-shop], thin_lines_changed: 1}
 glossary: {positive feedback: "a loop in which a change causes more change in the same direction", negative feedback: "a loop in which a change causes a push back toward the starting level", initial kick: "the small early deviation that a positive loop enlarges", loop gain: "how much extra change one unit of change produces on the next round"}
 review:
   verdict: pass
@@ -29,7 +30,7 @@ When a crowd's outcome feeds back into the next round of behaviour, the sign of 
 4. In a positive loop the reaction adds to the change. A high score draws more votes. A rising price draws more buyers.
 5. Under a positive loop a small accidental push grows. The direction of the final result follows the direction of the push ([[maruyama-1963-second-cybernetics]]).
 6. Similar starts can therefore end far apart.
-7. Amplification stops when a negative loop takes over: quality becomes visible, attention runs out, or buyers run out of money.
+7. Amplification stops when a negative loop takes over: quality becomes visible, attention runs out, or buyers run out of money. The founding essay says as much in words: a real system holds both kinds of loop, and an amplifying loop can turn into a counteracting one, as when returns diminish ([[maruyama-1963-second-cybernetics]], pp. 14 to 15). It gives no rule for when.
 
 ## Boundary conditions
 - The outcome must be visible to later actors. Hidden counts cannot feed back.
@@ -39,16 +40,17 @@ When a crowd's outcome feeds back into the next round of behaviour, the sign of 
 
 ## Evidence
 - [[maruyama-1963-second-cybernetics]]: the founding essay. It separates deviation-counteracting from deviation-amplifying loops. Theory, no data.
-- [[heemeijer-2009-expectations-feedback]]: a laboratory experiment. Participants forecast a price that was computed from their own average forecast. With negative feedback, prices moved quickly to equilibrium. With positive feedback, large swings were likely. No independent laboratory has confirmed it.
+- [[heemeijer-2009-expectations-feedback]]: a laboratory experiment. Participants forecast a price that was computed from their own average forecast. With negative feedback, prices moved quickly to equilibrium. With positive feedback, large swings were likely. No independent laboratory has repeated it. Two later experiments are recorded in the library without notes of their own. Another laboratory, using a price-setting task, found very fast adjustment when actions were substitutes and slow adjustment when they were complements: convergent evidence from a different task, not a replication. The original group later ran markets of 21 to 32 people, and large bubbles formed in six of seven ([[hommes-2013-reflexivity-expectations-feedback]], Replication and critique).
 - [[muchnik-2013-social-influence-bias]]: a randomized field experiment on a news site. One positive first vote raised final ratings by 25% on average. Negative first votes were mostly corrected.
 - [[glenski-2017-rating-effects-reddit]]: a conceptual replication by another team on another platform. A positive random vote raised the final rating of posts by 11.02% on average. It found no positive herding on comments. Negative votes stuck: final ratings fell 5.15% for posts and 37.4% for comments.
 - [[van-de-rijt-2014-success-breeds-success]]: randomized gifts of early success in four live systems. Each raised later success.
-- [[delong-1990-positive-feedback-trading]]: a model, not data. Informed traders can profit by buying ahead of trend-followers, which strengthens the loop.
+- [[delong-1990-positive-feedback-trading]]: a model, not data. Informed traders can profit by buying ahead of trend-followers, which strengthens the loop. Field support is indirect: during the technology bubble, hedge funds were heavily invested in technology stocks and cut their holdings shortly before those stocks fell ([[brunnermeier-2004-hedge-funds-bubble]]).
 
 Grade reasoning. The narrow step, a random early upvote raising a post's later score, has two independent randomized field experiments, one a replication. The wider claim falls short of solid. The replication disagrees on comments and on negative pushes. The market evidence is one laboratory. Long-run lock-in is disputed. No ledger claim covers feedback loops as such. The nearest, [[social-influence-makes-hits-unpredictable]], is graded contested. The card takes the lower grade.
 
 ## Best counter-evidence
 - [[van-de-rijt-2019-self-correcting]] reanalysed experiments where early signals favoured the worse option and ran a new one to convergence. The better option gained ground each time and won every trial of the new experiment. Lasting lock-in of a poor option needs special conditions.
+- Two field studies of how long a pushed rating lasts disagree. On a paid video-on-demand service, films moved up or down the rating lists by experiment returned to their true position fairly quickly ([[godinho-de-matos-2016-culling-the-herd]]). In a non-randomized comparison of the same beers on two rating sites, the pull of the first rating was still visible after 20 or more ratings ([[lederrey-2018-when-sheep-shop]]).
 - Effect sizes are modest and unstable: 25% on one site, 11.02% on another, and no positive effect detected for comments on the second.
 - [[abeliuk-2017-taming-unpredictability]] shows that amplification depends on platform design. Ranking by estimated quality, with social signals still shown, reduced the rich-get-richer effect.
 

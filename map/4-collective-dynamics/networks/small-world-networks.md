@@ -4,12 +4,13 @@ type: model-card
 title: Small-world networks
 branch: 4
 grade: solid
-sources: [travers-1969-small-world-experiment, watts-1998-small-world-networks, dodds-2003-global-social-search, backstrom-2011-four-degrees, easley-2010-networks-crowds-markets, centola-2007-complex-contagions, centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment, eckles-2024-long-ties, wan-2025-reach-reinforcement]
+sources: [travers-1969-small-world-experiment, watts-1998-small-world-networks, dodds-2003-global-social-search, backstrom-2011-four-degrees, easley-2010-networks-crowds-markets, centola-2007-complex-contagions, centola-2010-online-network-experiment, lee-2025-complex-contagion-field-experiment, eckles-2024-long-ties, wan-2025-reach-reinforcement, ugander-2012-structural-diversity, aral-2017-exercise-contagion]
 related: [clustering-and-weak-ties, network-degree-and-hubs, simple-versus-complex-contagion, homophily, informational-cascades, structural-virality, agent-based-models, liquidity-cascades]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [ugander-2012-structural-diversity, aral-2017-exercise-contagion], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one bullet changed (How it fails, costly behaviour) and four sources added. Each new sentence compared with its note, all verified: centola-2010-online-network-experiment (Key findings: the behaviour reached more people, sooner, in clustered networks than in matched random ones); lee-2025-complex-contagion-field-experiment (two encouraged friends add more than two single exposures; no test of network type); eckles-2024-long-ties and wan-2025-reach-reinforcement (both models, no human data; a chance element in adoption restores or favours long and random ties). Lee and Wan abstracts re-fetched at OpenAlex today (200). The old absence line is gone and nothing in the library contradicts the new text. Grade rule with the longer source list: solid still rests on the 1969 field experiment and the 2003 replication by another team (dodds-2003, typed replication), plus the 2011 full-graph measurement; the four added notes concern costly behaviour and are not counted toward the short-path grade. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 review:
   verdict: pass
@@ -67,7 +68,7 @@ In the large human networks measured so far, the typical path between two people
 - [[travers-1969-small-world-experiment]]: field experiment. 296 starters tried to pass a document to one target through personal acquaintances. 64 chains arrived. Completed chains used a mean of 5.2 intermediaries.
 - [[watts-1998-small-world-networks]]: model plus three real networks (a worm's nervous system, a power grid, film actors). All three had high clustering and short paths.
 - [[dodds-2003-global-social-search]]: conceptual replication by e-mail. More than 60,000 participants, 18 targets, 13 countries. After correcting for attrition, the median chain was five to seven steps.
-- [[backstrom-2011-four-degrees]]: full Facebook graph, about 721 million users and 69 billion friendship links. Average distance was 4.74 links. This measures paths that exist, not paths people found.
+- [[backstrom-2011-four-degrees]]: full Facebook graph, about 721 million users and 69 billion friendship links. Average distance was 4.74 links. This measures paths that exist, not paths people found. The note records a follow-up by two of the authors that answers public criticism of the method and of what average distance means; only its abstract was read and it has no source note.
 - [[easley-2010-networks-crowds-markets]]: textbook. Used here only to state the model, not as evidence.
 - Grade. Three independent teams, three methods, one of them a replication at large scale. The 1998 and 2003 papers share an author and count as one team. Short paths meet the rule for solid. The grade covers the short-path claim only. Tight clustering in human networks rests here on one human network, film actors, and is not solid. Navigability and "everyone is reachable" are not solid.
 
@@ -75,7 +76,7 @@ In the large human networks measured so far, the typical path between two people
 - Most chains fail. In 1969 about one in five arrived ([[travers-1969-small-world-experiment]]). If long chains break more often, completed chains understate true distance. That is an inference, not a statement in the 1969 abstract; the 2003 study corrected for attrition for this reason ([[dodds-2003-global-social-search]]).
 - The e-mail study found that small changes in willingness to forward produced large changes in whether a target was reached. Success depended on incentives ([[dodds-2003-global-social-search]]).
 - The two chain studies disagree on hubs. In 1969, 48 per cent of completed chains passed through three people. In 2003, success did not depend on highly connected people.
-- An archival critique of the original experiment exists (Kleinfeld 2002). It could not be read, so it has no source note and is not cited as support. No ledger claim on "six degrees" exists yet.
+- An archival critique of the original experiment exists (Kleinfeld 2002). Its bibliographic record was confirmed, but the record has no abstract and the text was not read. So its argument is not summarised here, it has no source note and it is not cited as support. No ledger claim on "six degrees" exists yet.
 - For reinforced behaviour, a model predicts that long ties slow spread ([[centola-2007-complex-contagions]]).
 
 ## Rival explanations
@@ -94,7 +95,7 @@ In the e-mail experiment, volunteers around the world were each given one of 18 
 
 ## How it fails or backfires
 - Planning on "six degrees" as if every chain completes. Most do not.
-- Assuming shortcuts speed up costly behaviour. A model predicts that one distant contact is not enough ([[centola-2007-complex-contagions]]). The evidence with people is thin and split. One online experiment in built networks found that a health behaviour reached more people, sooner, in clustered networks than in matched random ones ([[centola-2010-online-network-experiment]]). One large field experiment found that two encouraged friends add more than two separate single exposures would; it did not compare long ties with clustered ones ([[lee-2025-complex-contagion-field-experiment]]). Two later models reverse the prediction once adoption has a chance element ([[eckles-2024-long-ties]], [[wan-2025-reach-reinforcement]]). See [[simple-versus-complex-contagion]].
+- Assuming shortcuts speed up costly behaviour. A model predicts that one distant contact is not enough ([[centola-2007-complex-contagions]]). The evidence with people is thin and split. One online experiment in built networks found that a health behaviour reached more people, sooner, in clustered networks than in matched random ones ([[centola-2010-online-network-experiment]]). One large field experiment found that two encouraged friends add more than two separate single exposures would; it did not compare long ties with clustered ones ([[lee-2025-complex-contagion-field-experiment]]). Two large studies without randomized exposure counts cut against the model's reinforcement step: on Facebook and among runners, the number of separate clusters among a person's contacts predicted joining or influence, and the plain count of contacts did not once that was held fixed ([[ugander-2012-structural-diversity]], [[aral-2017-exercise-contagion]]). Two later models reverse the prediction once adoption has a chance element ([[eckles-2024-long-ties]], [[wan-2025-reach-reinforcement]]). See [[simple-versus-complex-contagion]].
 - Treating average distance as each person's distance. An average says nothing about the people farthest from the core.
 
 ## Diagnostic questions

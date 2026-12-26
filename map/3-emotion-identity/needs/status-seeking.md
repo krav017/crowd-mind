@@ -4,12 +4,13 @@ type: model-card
 title: Status seeking
 branch: 3
 grade: contested
-sources: [anderson-2015-desire-for-status, von-rueden-2016-status-reproductive-success, durkee-2020-status-allocation, henrich-2001-evolution-of-prestige, jimenez-2019-prestige-bias-review, brand-2020-prestige-online, lucchini-2022-reddit-committed-minorities, merton-1968-matthew-effect]
+sources: [anderson-2015-desire-for-status, von-rueden-2016-status-reproductive-success, durkee-2020-status-allocation, henrich-2001-evolution-of-prestige, jimenez-2019-prestige-bias-review, brand-2020-prestige-online, lucchini-2022-reddit-committed-minorities, merton-1968-matthew-effect, brand-2021-domain-specific-prestige, chellappoo-2020-rethinking-prestige, van-de-rijt-2019-self-correcting]
 related: [need-to-belong, significance-quest, uncertainty-identity, prestige-bias, payoff-biased-learning, cumulative-advantage, reputational-herding, source-credibility, charisma, identity-leadership-model, committed-minorities, meme-stocks, finfluencers, fandoms, mimetic-desire]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
+carryback_p8: {date: 2026-12-26, added: [brand-2021-domain-specific-prestige, chellappoo-2020-rethinking-prestige, van-de-rijt-2019-self-correcting], thin_lines_changed: 0}
 glossary:
   status: Respect, admiration and deference that others give freely.
   prestige: Status granted for skill or value that others want access to.
@@ -39,7 +40,7 @@ People seek respect and deference from others as a motive separate from belongin
 - Founding source: a narrative review testing status against criteria for a basic motive. It reports that well-being and health track granted status, that the motive does not reduce to belonging, and that it appears across cultures. No pooled effect; much of the evidence is correlational. [[anderson-2015-desire-for-status]]
 - Phylogenetic meta-analysis of 288 associations from 46 studies in 33 nonindustrial societies. Men's status went with reproductive success at r = 0.19, in foragers as in farmers. The figure given for nonhuman primates is r = 0.80. [[von-rueden-2016-status-reproductive-success]]
 - Rating study: 515 US raters scored 240 traits; 2,751 raters in 14 nations had judged each trait's effect on status. Benefit generation explained most of the variance. [[durkee-2020-status-allocation]]
-- Online experiment with 269 participants: prestige, counted as times copied, emerged from behaviour and was used when success information was missing. [[brand-2020-prestige-online]]
+- Online experiment with 269 participants: prestige, counted as times copied, emerged from behaviour and was used when success information was missing. [[brand-2020-prestige-online]] A follow-up with the same lead author and quiz design, 397 participants, found that people overwhelmingly chose a prestige cue earned in the same topic over a general one, though it rested on fewer observations. It extends the first study more than it replicates it. Its note records a study that shares an author and found no support for prestige-biased transmission in an online social dilemma game; that one has no source note. [[brand-2021-domain-specific-prestige]]
 
 Grade: contested. The motive has a review and an independent meta-analysis behind it, but that meta-analysis is correlational and has no replication. What earns status is in open dispute. The related ledger claim [[conformist-and-prestige-biased-learning]] is contested, and this card does not out-grade it.
 
@@ -47,6 +48,8 @@ Grade: contested. The motive has a review and an independent meta-analysis behin
 - In joint models, the ability and will to inflict costs was a weak or null predictor of status. That cuts against the dominance route in [[henrich-2001-evolution-of-prestige]]. Dual-pathway authors objected that the predictors overlap too much to separate; the original team re-analysed and kept its conclusion. The dispute is open. [[durkee-2020-status-allocation]]
 - A selection effect of r = 0.19 is small. It fits a weak pressure, and health or kin support could drive both status and family size. [[von-rueden-2016-status-reproductive-success]]
 - Nearly 20 years after prestige bias was proposed, a review still had to weigh evidence for and against it. [[jimenez-2019-prestige-bias-review]]
+- A philosophical critique doubts that a prestige-bias account explains more than a plain goal-directed learner would, and notes that experiments define prestige far from its everyday meaning, as a copy count in one source used here. An argument with no new data. [[chellappoo-2020-rethinking-prestige]]
+- Step 5 has a limit. A reanalysis of earlier experiments, with one new experiment, found that better options gained ground over time: arbitrary early advantages often fade where quality differences are real and choices are many. [[van-de-rijt-2019-self-correcting]]
 - Health may raise status as much as status raises health. [[anderson-2015-desire-for-status]]
 
 ## Rival explanations
