@@ -14,16 +14,29 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
+shares_authors_with: [rathje-2021-outgroup-animosity]
 status: draft
 author_agent: librarian
 reviewer_agent:
-last_checked: 2026-12-13
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "record and abstract re-fetched at OpenAlex; 1.6 million and 149 thousand are in the abstract; the shared co-author with rathje-2021 is confirmed"
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
+librarian_fix_p8:
+  date: '2026-12-26'
+  agent: librarian
+  triage: 'phase 8 step 3, second countersign of us-elite-outparty-posts-draw-more-engagement: the claim counts 2 supporting units and the validator counted 3, because the shared author was recorded in the note text only.'
+  opened:
+  - 'https://api.crossref.org/works/10.1038/s41467-024-52179-8 (200): author list read; Kyrychenko, Brik, van der Linden (ORCID 0000-0002-0269-1744), Roozenbeek.'
+  - 'https://api.crossref.org/works/10.1073/pnas.2024292118 (200): author list read; Rathje, Van Bavel, van der Linden (same ORCID).'
+  - 'https://api.crossref.org/works/10.1073/pnas.2512765122 (200): author list read; Marks, Kyrychenko, Gärdebo, Roozenbeek. No author in common with the 2021 paper; the link to it runs through this note.'
+  changed:
+  - 'Frontmatter: shares_authors_with set to rathje-2021-outgroup-animosity (one shared author, Sander van der Linden, confirmed on two Crossref records). Body unchanged; Replication and critique already says the two papers share a co-author.'
+  effect: 'Validator unit counts recomputed over every claim and card before and after: one change, supporting units of us-elite-outparty-posts-draw-more-engagement 3 to 2. No solid grade is touched.'
+  status_change: 'none. The note was already draft; the skeptic re-sign it owes now also covers this field.'
 ---
 ## Thesis
 In Ukraine, mentions of the out-group went with engagement before the 2022 invasion. After it, posts expressing solidarity with the in-group drew more engagement than hostile ones.
