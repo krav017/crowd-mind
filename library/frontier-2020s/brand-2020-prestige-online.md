@@ -23,7 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
-librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed", cross_r5: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): source wording stored in the skeptic_resign_p8 record replaced by a pointer to the note body; body, verdict and date unchanged"}}
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -33,7 +33,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1007/s11229-020-02565-8 (200): Chellappoo, abstract read.'
   changed:
   - 'Replication and critique: "No replication was found" narrowed to independent replication; the same-lab extension (Brand 2021) and the Chellappoo critique added.'
-skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New sentences checked against abstracts re-fetched at OpenAlex today: doi 10.1371/journal.pone.0255346 (n = 397; same-topic prestige preferred; general prestige used when no same-topic cue is available; Brand, Mesoudi and Morgan are authors of both papers) and doi 10.1007/s11229-020-02565-8 (conceptual critique: doubts a prestige-bias account over a goal-directed agent account; questions how prestige is defined in empirical work).", verdict: pass}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New sentences checked against abstracts re-fetched at OpenAlex today: doi 10.1371/journal.pone.0255346 (n = 397; same-topic prestige preferred; general prestige used when no same-topic cue is available; Brand, Mesoudi and Morgan are authors of both papers) and doi 10.1007/s11229-020-02565-8 (conceptual critique; the note's two sentences on it agree with the abstract; source wording not stored here, see the note body, Replication and critique).", verdict: pass}
 ---
 ## Thesis
 People copy the prestigious when prestige is a useful stand-in for success and when they cannot see success directly. Prestige copying is a fallback, used flexibly.

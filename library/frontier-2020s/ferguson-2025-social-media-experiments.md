@@ -14,9 +14,9 @@ access: paywalled
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 librarian_fix_p8:
   date: '2026-12-20'
@@ -26,10 +26,11 @@ librarian_fix_p8:
   - 'No page: link-only change; each DOI in the sentence was matched to the doi_or_url field of the linked note.'
   changed:
   - 'Appendix A (absence-triage-T1): study named by DOI now linked to its note; no fact changed.'
+librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): one body sentence shared a run with the text of another library source; reworded, no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Link-only change: DOIs matched to the doi_or_url of thrul-2025 and lemahieu-2025; numbers unchanged (d = -0.175, d = 0.156, 10 studies, N = 4,674).", verdict: pass}
 ---
 ## Thesis
-Experiments that change people's social media use do not show a reliable effect on mental health. So they cannot carry the causal claim that cutting social media time would improve adolescent mental health.
+Experiments that change people's social media use do not show a reliable effect on mental health. So they cannot carry the causal claim that adolescents' mental health would get better if they spent less time on social media.
 
 ## Method
 A single-author meta-analysis of experiments, with a review of their design weaknesses. The record was opened at Crossref; it gives print publication in April 2025, and the linked correction notice cites the article as 2024, its online year. The publisher's abstract could not be opened (the APA page blocked the request, and Crossref and OpenAlex hold no abstract). The findings below are therefore taken from two opened pages that describe the paper: the abstract of a reanalysis by Thrul and colleagues and the text of [[haidt-2026-social-media-harm]]. Both are critics. A second attempt on 2026-12-13 also found no abstract (Semantic Scholar holds none). The direction of the sign of d in the original paper was not confirmed.

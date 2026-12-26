@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: kruglanski-significance-quest
-status: verified
+status: draft
 author_agent: librarian
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
   fixes:
     - "Wolfowicz line: \"no single class of factors has a large effect\" is not what that abstract says (it ranks criminogenic and psychological factors largest); reworded."
     - "Jasko 2016 line: abstract opened on Crossref; finding and sample added."
+librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): one body sentence shared a run with the text of another library source; reworded, no fact changed"}
 ---
 ## Thesis
 People turn to violent extremism when they seek to matter. The need for personal significance is the motive; an ideology and a network turn that motive into violence.
@@ -42,7 +43,7 @@ A theory paper with a review of supporting studies by the authors and others. It
 
 ## Replication and critique
 - No retraction; OpenAlex marks the record as not retracted.
-- Much of the supporting evidence comes from the authors' own group. A later test from the same group, Jasko and colleagues (2016, Political Psychology, DOI 10.1111/pops.12376), is in Crossref. Its abstract, read there, reports a sample of 1,496 people who committed ideologically motivated crimes in the United States; economic and social loss of significance and radicalized friends each predicted use of violence. Same group, so not independent.
+- Much of the supporting evidence comes from the authors' own group. A later test from the same group, Jasko and colleagues (2016, Political Psychology, DOI 10.1111/pops.12376), is in Crossref. Its abstract, read there, reports a sample of 1,496 people whose crimes in the United States had an ideological motive; economic and social loss of significance and radicalized friends each predicted use of violence. Same group, so not independent.
 - A field-wide meta-analysis spreads risk over more than 100 factors and finds attitudinal and experiential factors too small for interventions on them to cut risk much: [[wolfowicz-2021-radicalization-risk-factors]].
 - The significance motive is broad. It can explain joining a movement, a career or a sport, so it predicts weakly on its own. This is the librarian's assessment.
 

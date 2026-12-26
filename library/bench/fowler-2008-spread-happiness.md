@@ -21,7 +21,7 @@ last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
-librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
+librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed", cross_r5: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): source wording stored in the skeptic_resign_p8 record replaced by a pointer to the note body; body, verdict and date unchanged"}}
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -30,7 +30,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.1002/sim.5408 (200): Christakis and Fowler, abstract read.'
   changed:
   - 'Replication and critique: sentences added for the 2013 review by the same authors and defence, marked as same-team.'
-skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Christakis and Fowler sentences checked against the OpenAlex abstract for doi 10.1002/sim.5408, fetched 2026-12-26: a review by the two original authors of their own research, which says current methods have known and often unavoidable limitations. Marked as same-team in the note. The reworded tie bullet keeps the three estimates and intervals.", verdict: pass}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Christakis and Fowler sentences checked against the OpenAlex abstract for doi 10.1002/sim.5408, fetched 2026-12-26: a review by the two original authors of their own research; the note's sentence on the limits of the methods agrees with the abstract's hedge (source wording not stored here; see the note body, Replication and critique). Marked as same-team in the note. The reworded tie bullet keeps the three estimates and intervals.", verdict: pass}
 ---
 ## Thesis
 Happiness clusters in social networks and, the authors argue, passes from person to person through close ties that are also close in space.

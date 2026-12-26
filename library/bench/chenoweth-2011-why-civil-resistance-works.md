@@ -23,7 +23,7 @@ review:
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
-librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed"}
+librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the abstract of another library source; no fact changed", cross_r5: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): source wording stored in the skeptic_resign_p8 record replaced by a pointer to the note body; body, verdict and date unchanged"}}
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -32,7 +32,7 @@ librarian_fix_p8:
   - 'https://api.openalex.org/works/doi:10.5129/001041516817037691 (200): Lehoucq, abstract read.'
   changed:
   - 'Replication and critique: one sentence added for the Lehoucq 2016 review essay.'
-skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Lehoucq sentence checked against the OpenAlex abstract for doi 10.5129/001041516817037691, fetched 2026-12-26: the essay suggests civil disobedience fails just as often as violence in toppling authoritarian regimes and concludes that dictators' choices shape whether the opposition stays peaceful. Reworded Method sentence keeps 1900 to 2006.", verdict: pass}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Lehoucq sentence checked against the OpenAlex abstract for doi 10.5129/001041516817037691, fetched 2026-12-26: the note's sentence agrees with the abstract in claim and hedge (source wording not stored here; see the note body, Replication and critique). Reworded Method sentence keeps 1900 to 2006.", verdict: pass}
 ---
 ## Thesis
 Nonviolent campaigns beat armed ones because more kinds of people can join them. Wide participation makes a campaign harder to crush, more disruptive, and more likely to pull police, soldiers and officials away from the regime.
