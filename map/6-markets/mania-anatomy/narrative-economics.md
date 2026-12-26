@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [shiller-2019-narrative-economics, shiller-2015-irrational-exuberance, andre-2026-narratives-macroeconomy, bybee-2023-narrative-asset-pricing, roos-2024-narratives-economics, goel-2016-structural-virality, vosoughi-2018-true-false-news, juul-2021-cascade-size-matching]
 related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, attention-driven-trading, virality-drivers, structural-virality, simple-versus-complex-contagion, framing-effects, agenda-setting, collective-action-framing, finfluencers, meme-stocks, crypto-cycles, misinformation-spread]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three body passages changed, one source added. (1) Vosoughi bullet: compared with the juul-2021-cascade-size-matching note (verified; Key findings, Replication and critique): structural differences almost entirely explained by false cascades being larger, the size result left standing. (2) Grade paragraph: the untested line is scoped to the library and points to the bybee-2023 note, Replication and critique, which says the result is about priced risk and does not show epidemic spread or price causation; no library note found that tests it (absence_check candidates read: the Shiller book note and one riot-contagion note, neither a test). (3) Real example, experiments sentence; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text: compared with the andre-2026 note, Key findings: the experiments bear on the way households arrive at their expectations and on how they read new information, not on the level expected; the card's wording is the faithful one. Ledger label matches (bubbles-are-identifiable-in-advance, contested). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
   topic: A cluster of words that appear together in text. It shows what is discussed, not what people conclude.

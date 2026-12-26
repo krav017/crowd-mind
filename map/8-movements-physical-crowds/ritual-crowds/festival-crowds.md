@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade]
 related: [collective-effervescence, collective-euphoria, shared-fate, social-identity-model-of-crowds, emotional-contagion-mimicry, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, sport-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed. (1) Evidence, Drury bullet; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text: compared with the Method and Key findings of the drury-2015-averting-disaster-music-event note (verified): survey of 48, 20 interviews, people who identified with the crowd felt safer, both directly and through two expectations (help from others, trust in others). The card says part of the link ran through those expectations, which keeps the direct path the triage wording dropped. (2) Real example, the video sentence: compared with the Key findings of the helbing-2012-love-parade note (verified true): one fall causing the next until people lay on top of each other, traced by the authors to crowd turbulence. Counts and attribution unchanged. Ledger label matches (crowd-crushes-come-from-density-not-panic, contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   transformative experience: A self-reported sense of having been deeply changed by an event.
   moral regard: The range of people a person feels moral concern for.

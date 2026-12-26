@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles]
 related: [homophily, group-polarization, affective-polarization, engagement-ranking, attention-economy, clustering-and-weak-ties, bounded-confidence-models, misinformation-spread, spiral-of-silence-model, pluralistic-ignorance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter record only (theorist_fix_r6, whole-diets entry, the old value): stored source wording replaced by a pointer. No body line is in the diff. The new value of the entry keeps the facts (nearly 65% in 2015, roughly 50% a year later). Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 84, an item count with its object, classed fact-string in work/cross-triage-rest.md; a figure, not a restated finding.", verdict: pass}
 glossary:
   echo chamber: a setting where a person meets mostly like-minded voices, built mainly by the person's own choices
   filter bubble: a narrowed information stream said to be produced by personalization algorithms without the user's knowledge

@@ -6,10 +6,11 @@ branch: 5
 grade: contested
 sources: [galton-1907-vox-populi, surowiecki-2004-wisdom-of-crowds, simoiu-2019-wisdom-at-scale, lorenz-2011-social-influence-wisdom, frey-2021-sequential-wisdom, farrell-2011-social-influence-letter, almaatouq-2022-initial-estimates, becker-2017-network-dynamics-wisdom, jayles-2017-social-information, navajas-2018-debates, becker-2021-crowd-classification, becker-2019-wisdom-partisan-crowds]
 related: [informational-cascades, reputational-herding, informational-conformity, forecasting-and-calibration, epistemic-vigilance, group-polarization, groupthink, network-degree-and-hubs, cumulative-advantage, sentiment-measures, positioning-and-crowding, analyst-herding]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Evidence bullets and the grade paragraph changed, two sources added. Becker 2017 bullet, the yes-or-no limit: compared with the becker-2021-crowd-classification note (verified; Thesis, Key findings, Replication and critique): exchange enlarges the side that led, the mean-up vote-down split rests on one team's reanalysis with thresholds set after the fact. New Becker 2019 bullet: compared with the becker-2019-wisdom-partisan-crowds note (verified, large-preregistered, group centola-lab): groups of 35 of one party, average of four neighbours shown twice, error of the mean down 35% and 31%, control error up 4% and not significant, both parties erring the same way, anonymous averaged influence. Grade paragraph: the absence line carries its search; rerun today, library notes typed replication, meta-analysis or large-preregistered that mention wisdom of crowds or aggregation: 7 notes, none pools or repeats the basic pooling effect. Contested stands under the ledger claim crowd-wisdom-needs-independence (contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   wisdom of crowds: "The finding that a pooled estimate from many people is often closer to the truth than a typical single estimate."
   aggregate: "The single number built from many answers, such as the median or the mean."

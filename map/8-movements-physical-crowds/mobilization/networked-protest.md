@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [bennett-2012-connective-action, tufekci-2017-twitter-tear-gas, boulianne-2020-twenty-years-digital-media, boulianne-2015-social-media-participation, enikolopov-2020-social-media-protest, larson-2019-networks-protest, gonzalez-bailon-2011-protest-recruitment, hassanpour-2014-media-disruption, manacorda-2020-liberation-technology]
 related: [resource-mobilization, political-opportunity, collective-action-framing, threshold-models, critical-mass, simple-versus-complex-contagion, clustering-and-weak-ties, homophily, informational-cascades, structural-virality, riot-escalation, meme-stocks]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Tufekci bullet): the universal about no systematic test is scoped to the library. Search rerun today: library grep for fragile and fragility among notes on protest, movements and resistance gives the Tufekci book note, the connective-action theory note and one policing note; none tests the fragility argument on a systematic sample. The line holds and no note contradicts it. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   connective action: Protest organized by people sharing personalized content across media networks, with little formal organization.
   tactical freeze: The inability of a leaderless movement to change tactics or negotiate once the state adapts.

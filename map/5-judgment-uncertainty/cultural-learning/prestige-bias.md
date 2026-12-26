@@ -6,10 +6,11 @@ branch: 5
 grade: contested
 sources: [henrich-2001-evolution-of-prestige, brand-2020-prestige-online, brand-2021-domain-specific-prestige, atkisson-2012-prestige-arrowheads, chellappoo-2020-rethinking-prestige, jimenez-2019-prestige-bias-review]
 related: [payoff-biased-learning, conformist-transmission, source-credibility, status-seeking, cumulative-advantage, social-proof, parasocial-bonds, finfluencers, epistemic-vigilance, charisma]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Brand bullet, last sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text (two when-clauses, not two joint conditions). Compared with the Key findings of the brand-2020-prestige-online note (verified): the cue was used when it indirectly signalled success, and also when people had no direct view of who was succeeding; the note lists them as two findings, so the card's wording is the faithful one. 269 participants and the copied-count definition unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   prestige: Status that others give freely, shown by attention and deference, as opposed to status taken by force.
   dominance: Status that rests on force or threat.

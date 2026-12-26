@@ -6,10 +6,11 @@ branch: 5
 grade: hypothesis
 sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab]
 related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Real example, the quality sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified), which holds the abstract sentence as its one quotation: the best songs seldom did badly and the worst seldom did well. The card paraphrases it, says no more than it (the triage wording about the bottom and the top was correctly not used), and does not quote it. Grade hypothesis unchanged, proposed test still present. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

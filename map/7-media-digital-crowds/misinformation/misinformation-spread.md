@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation]
 related: [conspiracy-belief, prebunking, debunking, epistemic-vigilance, virality-drivers, structural-virality, echo-chambers, engagement-ranking, informational-cascades, propaganda, moral-outrage]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter record only (theorist_fix_r6, base-rate entry, the old value): stored source wording replaced by a pointer. No body line is in the diff. The new and note values of the entry keep the facts (0.15% of all daily media consumption; 14.2% of daily media time). Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 86, the share 5.2% with its object, classed fact-string in work/cross-triage-rest.md; a figure, not a restated finding.", verdict: pass}
 glossary:
   misinformation: false or misleading content, whatever the intent of the person who passes it on
   supersharer: one of the few accounts that produce most of the fake news shared in a panel

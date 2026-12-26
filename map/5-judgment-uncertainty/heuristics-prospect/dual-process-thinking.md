@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation]
 related: [heuristics-and-biases, affect-heuristic, prospect-theory, elaboration-likelihood-model, epistemic-vigilance, misinformation-spread, attention-economy, emotional-contagion-appraisal, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed. (1) Evidence, grade paragraph: the stale no-ledger-claim line now links two-systems-fast-and-slow; that claim read today: grade contested, supporting evans-2013 and kahneman-2011, opposing melnikoff-2018 and bouwmeester-2017, the same four sources as this card. (2) Best counter-evidence, Bouwmeester bullet: compared with the Key findings of the bouwmeester-2017 note (verified): 21 preregistered replications, -0.37 against 8.6 percentage points, the authors read the results as time pressure not causing a change in cooperation; numbers and hedge unchanged. Fixed in place, wording only: the clause saying the claim file is a draft awaiting its countersign was cut, because the librarian countersigned the claim today (status verified); the grade label beside the link is unchanged. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -59,7 +60,7 @@ Only steps 1 to 3 belong to the defended academic form in [[evans-2013-dual-proc
 - [[kahneman-2011-thinking-fast-slow]]: the popular statement. A book, not opened in full; its priming chapter rests on studies the author later conceded were underpowered.
 - [[bouwmeester-2017-rrr-time-pressure-cooperation]]: the only strong-design source here, and it is counter-evidence. See below.
 
-No replication or meta-analysis in the library supports the theory as a whole. The ledger claim is [[two-systems-fast-and-slow]] (contested, like this card; the claim file is a draft awaiting its countersign). The grade is contested: a serious theoretical defence, a serious theoretical attack, and one failed prediction under strict test.
+No replication or meta-analysis in the library supports the theory as a whole. The ledger claim is [[two-systems-fast-and-slow]] (contested, like this card). The grade is contested: a serious theoretical defence, a serious theoretical attack, and one failed prediction under strict test.
 
 ## Best counter-evidence
 - [[melnikoff-2018-mythical-number-two]] argues that the usual features (intentional, controllable, conscious, efficient) are separate dimensions that do not travel together. A process can be unintentional yet controllable. Sorting processes into two bins has never been tested directly. The authors call the typology a "convenient and seductive myth". This hits the popular trait-bundle form hard and the slim Evans and Stanovich form less.

@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [de-freitas-2025-ai-companions-loneliness, fang-2025-chatbot-psychosocial-rct, laestadius-2022-replika-emotional-dependence, kirk-2025-relationship-seeking-ai, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, tukachinsky-2020-parasocial-meta-analysis]
 related: [parasocial-bonds, need-to-belong, ai-persuasion, synthetic-consensus, source-credibility, fandoms, attention-economy, social-media-induced-illness]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Boundary conditions, the two four-week trials): the 981-person statement now cites the note that holds it. Compared with the fang-2025-chatbot-psychosocial-rct note (verified; Method: four weeks, n = 981, ChatGPT; Replication and critique: no arm without a chatbot) and with the kirk-2025-relationship-seeking-ai note (verified true; Method: N = 2,028, four weeks, five steered variants of Llama-3.1-70B compared with each other, v2 pp. 2-3). Each trial now sits with its own note. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   companion bot: a chatbot built or used for ongoing personal conversation and emotional support
   feeling heard: the user's sense that the other party attended to and understood what they said

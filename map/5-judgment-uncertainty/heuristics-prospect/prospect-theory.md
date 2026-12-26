@@ -6,9 +6,10 @@ branch: 5
 grade: solid
 sources: [kahneman-1979-prospect-theory, ruggeri-2020-prospect-theory-replication, wulff-2018-description-experience-meta, hertwig-2004-decisions-from-experience, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, card-2011-family-violence-football]
 related: [loss-aversion-model, heuristics-and-biases, affect-heuristic, dual-process-thinking, framing-effects, noise-traders, retail-herding, forced-selling, collective-fear, sport-crowds, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body passage changed (Evidence, grade paragraph): the ledger claim loss-aversion and the card loss-aversion-model are now both labelled contested, with the date of the claim's downgrade. Both files read today: grade contested in each; grade_history entry of 2026-12-20 in the claim. Grade rule for this card re-applied: solid is scoped to the choice patterns under description and rests on kahneman-1979 (primary study) and ruggeri-2020 (typed replication, no shared independence group), two independent units, one a replication; the loss-weighting step is excluded in the text. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

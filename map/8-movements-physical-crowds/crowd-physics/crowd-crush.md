@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, gu-2025-collective-oscillations, ma-2013-crowd-quakes, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, haghani-2019-push-shove, liang-2024-seoul-crowd-crush]
 related: [crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, collective-fear, feedback-loops, le-bon-group-mind, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, grade bullet): the universal about meta-analyses and large preregistered studies is scoped to the library. Search rerun today: library notes that mention a crowd crush, crowd disaster, crowd quake, crowd turbulence, stampede or pedestrians and are typed meta-analysis, large-preregistered or replication: one note, ma-2013-crowd-quakes (replication), already cited in the same bullet. The line holds. Ledger labels match (dense-crowds-move-collectively-without-intent solid; crowd-crushes-come-from-density-not-panic and mass-panic-in-disasters-is-rare contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   crowd crush: Death or injury caused by pressure inside a packed crowd, not by people running over others.
   crowd turbulence: Irregular, involuntary mass motion in a very dense crowd, also called a crowd quake.

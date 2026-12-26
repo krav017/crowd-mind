@@ -6,10 +6,11 @@ branch: 5
 grade: contested
 sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter records only (skeptic_fix_r7, Chang entry, old and why; second_key_r7, Edit 2 and out_of_unit): stored source wording replaced by pointers. No body line is in the diff. The pointer text keeps the facts of the record (under one hour, 6 to 11% against control, four-year series) and adds none. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 117 (the Hauenstein bullet), a date phrase naming two tournament years, classed generic in work/cross-triage-rest.md; not a restatement.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

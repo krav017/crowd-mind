@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [simon-1971-information-rich-world, goldhaber-1997-attention-economy-net, weng-2012-competition-memes-attention, lorenz-spreen-2019-accelerating-attention, wu-2007-novelty-collective-attention, candia-2019-decay-collective-memory, andrzejewski-2024-flynn-effect-attention, barber-2008-all-that-glitters]
 related: [engagement-ranking, cumulative-advantage, virality-drivers, agenda-setting, attention-driven-trading, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, acceleration bullet, the hashtag sentence). Compared with the Key findings of the lorenz-spreen-2019-accelerating-attention note (verified): the average hashtag spent 17.5 hours in the hourly top 50 in 2013 and 11.9 hours in 2016. Both figures, both years, the unit and the mean unchanged; the card's sentence equals the twin in the ledger claim shorter-attention-wave-half-life as listed in work/fix-theorist-4-handoffs.md. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   attention scarcity: more items arrive than a person or a public can process, so items compete for a fixed budget
   collective attention: the total notice a population gives one item, measured by posts, searches, votes or sales over time

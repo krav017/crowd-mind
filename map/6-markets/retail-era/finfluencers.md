@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [kakhbod-2023-finfluencers, cookson-2023-echo-chambers, chen-2014-stock-opinions-social-media, bradley-2024-wallstreetbets-research, pedersen-2022-game-on, bakshy-2011-everyones-influencer, cha-2010-million-follower-fallacy]
 related: [homophily, echo-chambers, source-credibility, prestige-bias, parasocial-bonds, social-proof, network-degree-and-hubs, epistemic-vigilance, wisdom-of-crowds, retail-herding, attention-driven-trading, meme-stocks, trading-apps, crypto-cycles, engagement-ranking]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Cookson bullet, the 50-day sentence). Compared with the Method and Key findings of the cookson-2023-echo-chambers note (verified): about 400,000 StockTwits users, in a 50-day window a bull's feed carries 62 more bullish and 24 fewer bearish posts than a bear's. Numbers, window and comparison group unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that no instruction to buy or sell follows. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   finfluencer: A person who gives investment opinions to a large social media audience.
   negative skill: Advice that is followed by returns below the benchmark more often than chance would give.

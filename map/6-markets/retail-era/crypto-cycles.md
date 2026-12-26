@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention]
 related: [market-reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, attention-driven-trading, retail-herding, noise-traders, limits-to-arbitrage, trading-apps, finfluencers, meme-stocks, diffusion-of-innovations, sentiment-measures, collective-euphoria]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Kogan bullet). Compared with the Method and Key findings of the kogan-2024-cryptos-different note (verified): eToro account data, the same traders contrarian in stocks and gold and momentum-like in cryptocurrencies. The card now says momentum-like, the note's word; no number is involved. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that no instruction to buy or sell follows. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   time-series momentum: The tendency of an asset's own past return to predict its next return with the same sign.
   network factor: A measure of user adoption of a cryptocurrency, such as growth in active users.

@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [kumar-2006-retail-sentiment-comovement, barber-2009-retail-trades-move-markets, dorn-2008-correlated-trading, eaton-2022-brokerage-outages, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, welch-2022-robinhood-crowd, ardia-2025-revisiting-retail-order-imbalance]
 related: [attention-driven-trading, institutional-herding, noise-traders, limits-to-arbitrage, sentiment-measures, trading-apps, meme-stocks, informational-cascades, social-proof, wisdom-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the grade paragraph, the Boehmer bullet and one glossary line changed, one source added. Compared with the Method and Key findings of the ardia-2025-revisiting-retail-order-imbalance note (verified, typed replication, abstracts only): rerun on 2016 to 2021, much weaker prediction under the original method, none for weekly returns of large-cap stocks, the long-short sort no longer profitable, the two flagging methods disagree in the later period with the quote-midpoint method backing the original results more strongly, most of the gap traced to wider bid-ask spreads (published abstract). Direction and attribution match; no size is stated, as none is in the note. Absence line scoped to the clustering and rechecked against the library notes typed replication, meta-analysis or large-preregistered that mention herding: none repeats the clustering. Ledger labels match (both contested). Glossary rewording keeps the meaning. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   order imbalance: Buy volume minus sell volume in a stock, scaled by total volume.
   correlated trading: Many unrelated accounts trading one stock in the same direction in the same period.

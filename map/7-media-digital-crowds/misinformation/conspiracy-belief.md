@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [douglas-2017-psychology-conspiracy-theories, bowes-2023-conspiratorial-mind-meta, uscinski-2022-conspiracy-beliefs-over-time, costello-2024-ai-conspiracy-dialogues, costello-2025-just-the-facts, costello-2026-llm-bunking-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label]
 related: [misinformation-spread, debunking, prebunking, epistemic-vigilance, uncertainty-identity, collective-narcissism, ingroup-and-outgroup, significance-quest, ai-persuasion, dual-process-thinking, collective-fear]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three sentences added to the Change bullet in Evidence, one source added. Compared with the ballot-2026-chatbots-conspiracy-ai-label note (verified; Method, Key findings, Replication and critique): 554 in the final sample, COVID-19 claims, AI-labelled debate 7.88 points more than control (d = 0.63), human-labelled 13.76 points more (d = 0.87), outcome right after the chat, 87 people who doubted the human label excluded, team independent of the Costello, Pennycook and Rand group. Every figure and both limits match. Grade contested unchanged: the added study is one related test, not a replication of the two-month result. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   conspiracy theory: an account of an important event as a secret plot by a powerful, hostile group
   epistemic motive: the wish to understand what is happening and why

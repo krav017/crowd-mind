@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, mrkva-2020-moderating-loss-aversion, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses, ruggeri-2020-prospect-theory-replication]
 related: [prospect-theory, heuristics-and-biases, affect-heuristic, framing-effects, cialdini-principles, collective-fear, forced-selling, retail-herding, noise-traders, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three body passages and one review-note line changed. (1) Evidence, grade paragraph: the ledger claim loss-aversion read today: grade contested, grade_history entry of 2026-12-20 (solid to contested), direction only; the card's label and date agree. (2) Yechiam and Zeif 2025 bullet: compared with the walasek-2024 note, Replication and critique (verified): 84 papers, 163 estimates, n = 149,218, about 1.07 for equal-sized unordered items; the note says not significantly above 1 and the card says not reliably above 1, the wording the ledger claim also uses; same meaning. (3) Real example, car-buyer sentence: compared with the mrkva-2020 note, Key findings: more knowledge of one attribute went with lower loss aversion for that attribute only; still correlational in the card. Grade rule: contested stands on counter-evidence, not on the count. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

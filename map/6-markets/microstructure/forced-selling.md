@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [shleifer-1992-liquidation-values, coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, brunnermeier-2005-predatory-trading, brunnermeier-2009-market-funding-liquidity, stein-2009-sophisticated-investors, shleifer-1997-limits-of-arbitrage, welch-2022-robinhood-crowd]
 related: [liquidity-cascades, short-squeezes, positioning-and-crowding, limits-to-arbitrage, institutional-herding, retail-herding, noise-traders, feedback-loops, minsky-kindleberger-anatomy]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, Welch paragraph). Compared with the Key findings of the welch-2022-robinhood-crowd note (verified): users increased their holdings during the March 2020 bear market, read as no collective panic and no wave of margin calls. Month, direction and the author's reading unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that the card gives no instruction to buy or sell. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   fire sale: A sale made under compulsion at a price below what the asset fetches in calm conditions.
   natural buyer: A holder who values an asset most because it knows or uses that asset best.

@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [black-1986-noise, delong-1990-noise-trader-risk, lee-1991-closed-end-fund-puzzle, tetlock-2007-media-sentiment, barber-2009-retail-trades-move-markets, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, barber-2024-resolving-paradox, ardia-2025-revisiting-retail-order-imbalance]
 related: [limits-to-arbitrage, sentiment-measures, retail-herding, attention-driven-trading, institutional-herding, market-reflexivity, feedback-loops, wisdom-of-crowds, meme-stocks, heuristics-and-biases]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Evidence and counter-evidence bullets changed, one source added. Barber 2009 bullet compared with the Key findings of the barber-2009-retail-trades-move-markets note (verified): stocks heavily bought in small trades did 4.4 percentage points worse over the following year than stocks heavily sold; figure, horizon and direction unchanged. Boehmer bullet compared with the Key findings of the ardia-2025-revisiting-retail-order-imbalance note (verified, typed replication, abstracts only): 2016 to 2021 rerun, much weaker signal under the original method, none for weekly large-cap returns, long-short sort no longer profitable, quote-midpoint method backing the original results more strongly, gap traced mostly to wider bid-ask spreads. Same sentences as the twin in retail-herding; no size stated. Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   noise: Small events and beliefs that people trade on as if they were information about value.
   noise trader: A trader whose demand comes from noise, not from information about value.

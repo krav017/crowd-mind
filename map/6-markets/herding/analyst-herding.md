@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd]
 related: [reputational-herding, informational-cascades, institutional-herding, source-credibility, informational-conformity, wisdom-of-crowds, forecasting-and-calibration, status-seeking, prestige-bias]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Clement bullet, the accuracy sentence). Compared with the Key findings of the clement-2005-analyst-herding note (verified): bold forecasts land closer to actual earnings than herding forecasts; the card says herding forecasts are less accurate than bold ones, the same comparison, with no size (the note holds none). Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   consensus forecast: The average of the outstanding analyst forecasts for a firm.
   bold forecast: A revision that moves away from both the consensus and the analyst's own prior forecast.

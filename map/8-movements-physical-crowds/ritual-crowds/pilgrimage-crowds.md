@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [clingingsmith-2009-impact-hajj, tewari-2012-mass-gatherings-wellbeing, khan-2016-collective-participation-identity, hopkins-2015-explaining-effervescence, alnabulsi-2014-hajj-density-safety, eade-1991-contesting-the-sacred, helbing-2007-crowd-disasters, durkheim-1912-elementary-forms]
 related: [collective-effervescence, social-identity-theory, self-categorization-theory, ingroup-and-outgroup, shared-fate, identity-fusion, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, festival-crowds, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence): the universal about a second lottery study is scoped to the library and carries its search. Search rerun today: library grep for lottery gives 10 notes; only clingingsmith-2009-impact-hajj concerns a pilgrimage. Count and result equal the line. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 63, a plain description of the Magh Mela shared with a sister study of the same event, classed generic in work/cross-triage-rest.md.", verdict: pass}
 glossary:
   pilgrimage crowd: A mass gathering of people who travel to a sacred site for a shared rite.
   communitas: Victor Turner's term for a spontaneous unity among pilgrims that suspends rank and status.

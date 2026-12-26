@@ -6,10 +6,11 @@ branch: 7
 grade: hypothesis
 sources: [schroeder-2026-ai-swarms, go-2026-coordinated-llm-comments, lewandowsky-2019-science-by-social-media, kreps-2023-ai-constituent-letters, goldstein-2024-ai-generated-propaganda, simon-2023-misinformation-reloaded, bail-2020-ira-twitter-attitudes, gonzalez-bailon-2021-bots-less-central, ferrara-2016-rise-social-bots, centola-2018-tipping-points, dutta-2021-ira-contact-behavior]
 related: [ai-persuasion, social-proof, pluralistic-ignorance, spiral-of-silence-model, normative-conformity, informational-conformity, committed-minorities, critical-mass, simple-versus-complex-contagion, propaganda, preference-falsification, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the first counter-evidence bullet and one search record changed, one source added. Compared with the bail-2020-ira-twitter-attitudes note (verified; Method, Key findings): panel of 1,239, no substantial change on 6 measures of political attitudes and behaviour after interaction with the troll accounts, reach mostly among the already polarized. Compared with the dutta-2021-ira-contact-behavior note (verified; Method, Key findings, Replication and critique): users reached by retweet, reply and mention; tweets and candidate tags up after first contact; paired before-and-after test inside contacted groups; the baseline compares calendar levels and is no control for the change; no attitude or vote measure. The card states the posting result with these limits and keeps it apart from attitudes. Search record: the source list now has eleven notes and the record says ten before 2026-12-20, which is right. Grade hypothesis unchanged, proposed test still present; troll-farms-shift-opinion label matches (contested). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   synthetic consensus: an appearance of wide agreement produced by AI accounts that pose as separate people
   AI swarm: many coordinated AI agents that act as distinct personas without a human writing each post

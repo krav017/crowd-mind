@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [iyengar-2012-affect-not-ideology, boxell-2024-cross-country-affective-polarization, boxell-2017-internet-use-polarization, holliday-2025-depolarization-hard, broockman-2022-affective-polarization-norms, piccardi-2025-feed-reranking, allcott-2024-deactivation-2020-election, allcott-2020-welfare-effects-social-media, rathje-2021-outgroup-animosity, asimovic-2021-facebook-deactivation-bosnia, asimovic-2023-deactivation-replication-cyprus]
 related: [ingroup-and-outgroup, social-identity-theory, echo-chambers, group-polarization, engagement-ranking, moral-outrage, virality-drivers, homophily, collective-narcissism, demagoguery]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two Evidence bullets and one line of the crossfile_fix record changed. Hard-to-lower bullet compared with the Method and Key findings of the holliday-2025-depolarization-hard note (verified true): 77 treatments from 25 published studies, out-party warmth up 5.4 points (SE 0.4) on a scale of 101 points, decay within two weeks; the figure now names its measure and direction, and the bullet heading still fits because warmth up is animosity down. The dissenting one-week study is kept as that note records it. Hostile-content bullet compared with the Key findings of the rathje-2021-outgroup-animosity note (verified): 2,730,215 posts, out-group posts shared about twice as often as in-group posts; count and ratio unchanged. Record line: five words about the thermometer reworded, facts unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
   agent: theorist

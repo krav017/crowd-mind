@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [lakonishok-1992-institutional-trading, wermers-1999-mutual-fund-herding, sias-2004-institutional-herding, choi-2009-industry-herding, dasgupta-2011-trade-persistence, cai-2019-bond-herding, frey-2014-measuring-fund-herding, scharfstein-1990-herd-behavior-investment, cipriani-2009-herding-professionals]
 related: [reputational-herding, informational-cascades, retail-herding, analyst-herding, positioning-and-crowding, forced-selling, liquidity-cascades, limits-to-arbitrage, payoff-biased-learning]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the grade paragraph and the Frey bullet changed, one source added. Frey bullet compared with the frey-2014-measuring-fund-herding note as verified today (Method, Key findings, Replication and critique) and with the working paper itself, fetched again today (http://dspace.stir.ac.uk/bitstream/1893/11723/1/Herbst_2012_Measuring_Mutual_Fund_Herding.pdf, 200, 37 PDF pages, converted to text): bias downward unless trades per stock-quarter are extremely many (p. 7); 0.0874 expected at 1,000 trades (footnote 9, p. 7); figure 1 set at true herding 0.1 (appendix A, p. 21; figure notes, p. 34); new measure 2.8 times the traditional on average (section 3.2.1, p. 13); means 0.0545 and 0.1526 (table 5, p. 31; ratio 2.80 by my arithmetic); data 1998 to 2004 (p. 12). All match, and the card marks them as working-paper figures under the authors' model, with the United States shortfall unread. The handoff departure (the two means and the figure 1 setting added) is in the note with these locators. Grade paragraph compared with the cipriani-2009-herding-professionals note (verified, typed replication, abstract only, same lab as the student experiment); absence line scoped and rechecked: library notes typed replication, meta-analysis or large-preregistered that mention herding are ardia-2025, cipriani-2009, weizsacker-2010, hung-2001 and one off-topic note, none on fund holdings or trading data. Ledger labels match (institutional-herding-is-modest and rational-herding-and-fragile-cascades, contested). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   same-quarter herding measure: The share of funds on the buy side of a stock in a quarter, compared with the share chance would give.
   cross-quarter herding: Institutional demand for a stock this quarter following institutional demand last quarter.

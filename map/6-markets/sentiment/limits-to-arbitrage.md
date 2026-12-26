@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, mitchell-2002-limited-arbitrage, dejong-2009-dual-listed-arbitrage, mclean-2016-academic-research-predictability, chu-2020-causal-limits-arbitrage, hou-2020-replicating-anomalies, battalio-2006-options-bubble, heath-2023-reusing-natural-experiments]
 related: [noise-traders, sentiment-measures, short-squeezes, forced-selling, liquidity-cascades, positioning-and-crowding, minsky-kindleberger-anatomy, market-reflexivity, meme-stocks, retail-herding]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed (Evidence, McLean bullet). Compared with the Method and Key findings of the mclean-2016-academic-research-predictability note (verified): 97 predictors, returns lower by 26% out of sample and by 58% after publication, returns higher where a predictor portfolio is concentrated in stocks with low liquidity and high idiosyncratic risk. Numbers and order unchanged; the second sentence now speaks of predictor portfolios, as the note does. Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   arbitrage: Buying a cheap asset and selling an equivalent dear one to profit when the prices meet.
   anomaly: A pattern in stock returns that standard pricing models do not explain.

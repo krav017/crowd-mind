@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together, ma-2013-crowd-quakes]
 related: [crowd-crush, crowd-safety-engineering, panic-myth, collective-resilience, agent-based-models, feedback-loops, pilgrimage-crowds, festival-crowds, sport-crowds, social-identity-model-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the Mina bullet in Evidence changed, one source added. Compared with the ma-2013-crowd-quakes note (verified, typed replication; Thesis, Key findings, Replication and critique): video from just before the 2010 Love Parade disaster, a congested counterflow, turbulent features in velocities and flow field, crowd pressure as a warning indicator, a team with no author in common with the Mina study, and the dispute recorded from gu-2025 over periodic or turbulent motion. Two events and two teams is what the note supports; the dispute is stated. Grade contested unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   density: Number of people per square metre of floor.
   flow: Number of people passing a line per metre of width per second.
