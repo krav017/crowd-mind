@@ -2,10 +2,11 @@
 id: 02-diagnostic-questions
 type: note
 title: "Diagnostic questions"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: question 34 and one bullet in How to use the answers. Question 34 against the forced-selling card (Best counter-evidence, How to use it) and the wardlaw-2020-flow-pressure note (verified: true; Key findings: only a very small quarterly fall once the return component is removed; Replication and critique: it does not test forced sales by leveraged holders facing margin calls). The absence clause was tried by grep of library, map and cases for margin call, fire sale, liquidation, deleveraging, forced sale and short covering: 18 notes and 7 market cases. No note or case measures a price effect of margin calls on leveraged holders; liquidity-cascades (Best counter-evidence) and the cases wall-street-crash-1929, flash-crash-2010 and gamestop-2021 say the same of the pages they read. The clause holds as worded. The sentence gives no count of measured cases, so the squeeze studies held on the short-squeezes card do not contradict it; the twin lines in 03 and 05 do give a count and failed on it. The procedure bullet against cases/README.md rules 2 to 5 and against questions 1, 3, 10, 31 and 36 as numbered here. No number added. No trade instruction (rule 7). wording_check: 0 prose hits.", verdict: pass}
 mind_final_p8:
   date: '2026-12-26'
   agent: theorist

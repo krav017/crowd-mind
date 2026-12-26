@@ -2,10 +2,11 @@
 id: 06-intervention-design
 type: note
 title: "Intervention design"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: one pointer sentence added after the lever table; no lever, grade or failure cell changed. The sentence against unified-model section 7 as it stands after commit a2c3bc2: a table with the columns link moved, lever, card and grade, expected size and how it backfires. The 14 levers here were set against its 7 rows: 12 appear there; the social-proof row and the row for stronger arguments or simple cues do not, and section 7 adds two levers this table lacks (venue design, policing). validate.py: no label warning; the three solid cards in the table are solid today. Rule 6: fabricated proof is named only as out of scope. wording_check: 0 prose hits.", verdict: minor, fixed: ["Pointer sentence: it said the same levers are in section 7, but 2 of the 14 rows here have no row there. Now reads: Most of these levers. No lever, grade, number or claim changed."]}
 review:
   verdict: pass
   date: 2026-12-13
@@ -53,7 +54,7 @@ Each line gives the card, its grade, and the lesson from its "How it fails or ba
 | Correct a false claim | [[debunking]] `solid` | A bare denial with no replacement cause leaves the old story in use. Fixing a belief does not by itself change behaviour. The [[backfire-effect]] is `dead`. |
 | Warn in advance | [[prebunking]] `contested`; [[inoculation-theory]] `contested` | The gain fades unless refreshed. It can teach blanket distrust of true reports. |
 
-Three cards in this table are `solid`. Each says its effect is small, fades or barely reaches behaviour. `solid` means replicated, not large. The same levers, set against the link of the chain each one moves and the size to expect, are in [[unified-model]], section 7.
+Three cards in this table are `solid`. Each says its effect is small, fades or barely reaches behaviour. `solid` means replicated, not large. Most of these levers, set against the link of the chain each one moves and the size to expect, are in [[unified-model]], section 7.
 
 Do not design around `dead` claims: [[behavioural-priming]], [[subliminal-advertising-controls-buyers]], [[bernays-engineering-consent]], [[le-bon-group-mind]].
 

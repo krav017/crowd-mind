@@ -2,10 +2,11 @@
 id: 04-rival-explanations
 type: note
 title: "Rival explanations"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: Procedure step 5 gained five words and step 8 is new. Step 5 against cases/README.md rule 4 (an absence statement lists what was searched). Step 8 against rule 5: the strongest official or primary account that disagrees, cited at a location, with where it disagrees and where it agrees; the README does not let it replace the rivals section, which the case template keeps as its own heading. No fact, number, grade or absence claim about the world was added. wording_check --offline --cross --paths mind: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

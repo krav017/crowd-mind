@@ -2,10 +2,11 @@
 id: 01-reasoning-protocol
 type: note
 title: "Reasoning protocol"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: one sentence added to the Step 4 output and two Rules bullets added. The case bullet against cases/README.md, procedure 2: located citations on Timeline bullets and who-moved-first claims (rules 1 and 2), every number and time named to its report (rule 3), absence lines ending in what was searched (rule 4), a separate strongest counter-account (rule 5). Step 5 of this file is the rivals step, as the bullet says. Pointer to unified-model: section 2 goes link by link and section 6 lists what can and cannot be forecast. No fact, number, grade or absence claim about the world was added. wording_check --offline --cross --paths mind: 0 prose hits, so no run shared with cases/README.md or a source.", verdict: pass}
 mind_final_p8:
   date: '2026-12-26'
   agent: theorist

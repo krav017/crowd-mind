@@ -2,10 +2,11 @@
 id: 07-failure-modes
 type: note
 title: "Failure modes: how the expert goes wrong"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: failure modes 3 and 9. Mode 3 against the card minsky-kindleberger-anatomy (Boundary conditions: most price booms do not crash), the goetzmann-2015-bubble-investing note (verified: true; a panel of world equity markets; count all booms and most did not crash), the greenwood-2019-bubbles-for-fama note (verified: true; United States industries 1926 to 2014; a sharp run-up predicts a substantially higher chance of a crash; the 2026 out-of-sample working paper recorded there says booms do not reliably predict crashes) and the claim bubbles-are-identifiable-in-advance (contested). Unit, direction and the dispute are stated as the notes give them; no number added. Mode 9 against the claim institutional-herding-is-modest (contested; the two supporting studies share the same-quarter measure; under the authors' model a low reading is a lower bound; modest is a fact about the reading, not yet about the behaviour) and the frey-2014-measuring-fund-herding note (verified: true; direction of the bias, working paper pp. 6-7). The words one team's model state what the verified note holds; the second analysis the claim reports has no note and is unread, so its absence here is not an error, and the sentence does not say only one team. validate.py: no label warning. Rule 7: no trade instruction. wording_check: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
