@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [shleifer-1992-liquidation-values, coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, brunnermeier-2005-predatory-trading, brunnermeier-2009-market-funding-liquidity, stein-2009-sophisticated-investors, shleifer-1997-limits-of-arbitrage, welch-2022-robinhood-crowd]
 related: [liquidity-cascades, short-squeezes, positioning-and-crowding, limits-to-arbitrage, institutional-herding, retail-herding, noise-traders, feedback-loops, minsky-kindleberger-anatomy]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   fire sale: A sale made under compulsion at a price below what the asset fetches in calm conditions.
   natural buyer: A holder who values an asset most because it knows or uses that asset best.
@@ -21,6 +21,17 @@ review:
   fixes:
     - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
     - "reworded one phrase close to the Wardlaw abstract"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): forced-selling, 1 row (reword)'
+  opened:
+  - 'Note welch-2022-robinhood-crowd read (Method; Key findings).'
+  changes:
+  - 'Best counter-evidence, Welch paragraph: one sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 When holders must sell for reasons unrelated to the asset, and the usual buyers are constrained at the same moment, the price falls below its calm-market level until fresh capital arrives.
@@ -53,7 +64,7 @@ The library holds one empirical study and one critique of its method, and no rep
 
 The critique has limits. It tests one measure, in equity mutual funds, at quarterly frequency. It does not test leveraged holders facing margin calls. The library has no data study of that case.
 
-[[welch-2022-robinhood-crowd]] adds a negative case. Robinhood users increased their holdings in the March 2020 fall. The author reads this as no wave of margin calls. A sharp fall does not prove forced selling.
+[[welch-2022-robinhood-crowd]] adds a negative case. During the market fall of March 2020, Robinhood users added to their positions. The author reads this as no wave of margin calls. A sharp fall does not prove forced selling.
 
 ## Rival explanations
 - Independent people responding to the same signal. Bad news about a firm makes funds sell and makes fund investors withdraw. Sales and price falls then share a cause. This is the core of the Wardlaw critique.

@@ -6,14 +6,25 @@ branch: 7
 grade: contested
 sources: [simon-1971-information-rich-world, goldhaber-1997-attention-economy-net, weng-2012-competition-memes-attention, lorenz-spreen-2019-accelerating-attention, wu-2007-novelty-collective-attention, candia-2019-decay-collective-memory, andrzejewski-2024-flynn-effect-attention, barber-2008-all-that-glitters]
 related: [engagement-ranking, cumulative-advantage, virality-drivers, agenda-setting, attention-driven-trading, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   attention scarcity: more items arrive than a person or a public can process, so items compete for a fixed budget
   collective attention: the total notice a population gives one item, measured by posts, searches, votes or sales over time
   novelty decay: the regular fall in new attention to an item as it stops being new
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): attention-economy, 1 row (reword; twin of the ledger claim shorter-attention-wave-half-life)'
+  opened:
+  - 'Note lorenz-spreen-2019-accelerating-attention read (Method; Key findings): 17.5 hours in 2013, 11.9 hours in 2016.'
+  changes:
+  - 'Evidence, acceleration bullet: the hashtag sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 When information is abundant, the attention of the audience is the scarce resource, so items compete for a fixed budget, a few win most of it, and each win fades on a regular curve.
@@ -36,7 +47,7 @@ When information is abundant, the attention of the audience is the scarce resour
 - History of the idea. Simon stated the scarcity premise in a 1971 lecture; the source note takes his argument from a secondary description, not from the chapter text ([[simon-1971-information-rich-world]]). Goldhaber supplied the term and the star and fan asymmetry in an essay with no data ([[goldhaber-1997-attention-economy-net]]). Both are theory, not evidence.
 - Sufficiency test. An agent-based model gave every meme equal appeal and gave each agent limited attention. A few memes still became very popular and most died. The output matched Twitter data on popularity, lifetime and diversity ([[weng-2012-competition-memes-attention]]).
 - Decay law. On digg.com, with about 1 million users, attention to a story faded as a stretched exponential ([[wu-2007-novelty-collective-attention]]). Across papers, patents, songs, films and biographies, decay followed a two-stage curve ([[candia-2019-decay-collective-memory]]).
-- Acceleration. A multi-dataset observational study found steeper rises and falls over time. A Twitter hashtag stayed in the hourly top 50 for 17.5 hours on average in 2013 and 11.9 hours in 2016 ([[lorenz-spreen-2019-accelerating-attention]]).
+- Acceleration. A multi-dataset observational study found steeper rises and falls over time. The mean time a Twitter hashtag spent in the hourly top 50 fell from 17.5 hours in 2013 to 11.9 hours in 2016 ([[lorenz-spreen-2019-accelerating-attention]]).
 - Markets. Individual investors were net buyers of stocks in the news, with unusual volume or with extreme one-day moves ([[barber-2008-all-that-glitters]]).
 - All supporting studies are primary and observational or model-based. None is a replication, a meta-analysis or a preregistered test. That fixes the grade at contested.
 

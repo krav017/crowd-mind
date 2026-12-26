@@ -9,7 +9,7 @@ related: [attention-economy, moral-outrage, affective-polarization, echo-chamber
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   engagement ranking: ordering a feed by a model's prediction of clicks, watch time, likes, replies or shares
   reverse-chronological feed: a feed that shows posts newest first with no predictive ordering
@@ -45,18 +45,21 @@ theorist_fix_p8:
   triage:
   - 'absence-triage-T1: X0124 (downstream)'
   - 'Second pass: absence-triage-T3: T3-3 (A3573, A3570)'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): work/fix-skeptic-ledger-3-handoffs.md, For the theorist, item 4'
   opened:
   - 'https://export.arxiv.org/api/query?id_list=2403.17095,2409.18393 (200): Ardia and Bagchi abstracts.'
   - Note bagchi-2024-algorithms-curb-misinformation read.
   - 'Second pass: https://api.openalex.org/works/doi:10.1038/s41586-026-10098-2 (200): Gauthier abstract. https://www.nature.com/articles/s41586-026-10098-2 (200, 440,905 bytes): full text; 4,965 in the main sample, 7 weeks and 1 day on average, combined index 0.12 standard deviations (95% interval 0.04 to 0.21), AEARCTR-0011464, no follow-up survey after the treatment phase.'
   - 'Second pass: https://export.arxiv.org/api/query?id_list=2603.19626 (200): Stray abstract (9,386 users, five rankers, three platforms, 0.03 s.d., 1.5 points). Dates, arms and the shared-author record are from the note (Method; Replication and critique); the arXiv full text was not re-opened.'
   - 'Second pass: Notes gauthier-2026-x-feed-algorithm and stray-2026-prosocial-ranking-challenge read in full; both verified true, note status draft.'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): ledger/claims/time-ordered-feed-leaves-affective-polarization-unchanged.md read as it stands (contested since 2026-12-26, status draft): Why this grade; What would change the grade; Cards line for this card.'
   changes:
   - 'Meta 2020 feed bullet: added the critique that temporary emergency ranking changes cut misinformation in the ranked feed during the study, so the untrustworthy-content gap may not hold in ordinary periods.'
   - 'Second pass: Boundary conditions: "not established" replaced. An attitude effect of a deployed ranker is shown once, for issue views only, measured at the end of the trial.'
   - 'Second pass: Evidence: new bullet for the X feed experiment (issue views moved when the ranked feed was switched on, not when switched off; affective polarization and partisanship unchanged; one platform, one team, not repeated in the library).'
   - 'Second pass: Best counter-evidence: "small, short and unreplicated" replaced. Small still holds; short no longer holds for reranking as a class (months-long prosocial ranking trial); no independent replication, since that trial shares authors and method with the 10-day study and does not isolate hostile-post demotion.'
   - 'Second pass: For the skeptic: grade kept at contested (ledger cap). The null on affective polarization from a ranked-against-time-ordered switch now rests on two independent trials on different platforms (guess-2023, gauthier-2026, the second large and preregistered).'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): Best counter-evidence, ledger bullet: the narrow null now links its own ledger claim with its grade, the reason (two unread errata to the Meta paper) and the condition for a return to solid. Card grade unchanged (contested).'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
@@ -64,6 +67,7 @@ theorist_fix_p8:
   - gauthier-2026-x-feed-algorithm
   - stray-2026-prosocial-ranking-challenge
   run_check_second_pass: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against the Gauthier abstract and full text and the Stray abstract: no shared run.'
+  run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
 ---
 ## Claim
 Feeds ordered by predicted engagement show more emotional and out-group-hostile content than a time-ordered feed would, and this changes exposure strongly while its effect on attitudes is small or undetected.
@@ -95,7 +99,7 @@ Feeds ordered by predicted engagement show more emotional and out-group-hostile 
 - A large field experiment on Facebook and Instagram in 2020 replaced the ranked feed with a time-ordered one for 3 months. Time on platform fell substantially. Polarization, knowledge and other attitudes did not change significantly. On Facebook the time-ordered feed showed less uncivil content, but both platforms showed more political content and more content from untrustworthy sources ([[guess-2023-feed-algorithms]]). A critique argues that temporary emergency ranking changes after the election cut misinformation in the ranked feed while the study ran, so the gap in untrustworthy content may not hold in ordinary periods ([[bagchi-2024-algorithms-curb-misinformation]], Key findings; abstract only).
 - A US panel of over 300,000 adults, January 2016 to December 2019, found no evidence that YouTube recommendations systematically cause far-right viewing. Viewing mostly followed tastes shown across the web ([[hosseinmardi-2021-radical-content-youtube]], Thesis, Method and Key findings). Limits recorded in the same note (Method; Replication and critique): it is observational, not an experiment; it logged what people watched on desktop browsers in one country, not what was recommended to them; its data stop in December 2019, so they say little about the recommender after that; and finding no systematic effect does not rule out effects on a few users. Two audits recorded in that note point the other way, but they have no source notes, so they are not cited here. A 2022 review that counts this panel's preprint among its 2 of 23 studies that did not implicate the recommender is not separate evidence: by its own account, its only studies of real users are this panel and one other (same note, Replication and critique).
 - The reranking effect is small, and no independent team has replicated it in the library. The 10-day study found about 2 points. A longer preregistered trial ran five researcher-built rankers on Facebook, Reddit and X from September 2024 to February 2025. Pooled over the five, the affective polarization index fell 0.03 s.d., which includes 1.5 points on the 100-point thermometer gap ([[stray-2026-prosocial-ranking-challenge]], Method and Key findings). That trial is a preprint and shares authors and its browser-extension method with the 10-day study. It has no time-ordered arm, and its toxic-downranking arm also upranks bridging posts, so it does not isolate the demotion of hostile posts (same note, Replication and critique).
-- The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them.
+- The ledger grades [[algorithms-drive-polarization]] as contested, [[moral-outgroup-content-spreads-further]] as contested and [[identity-first-sorting-by-feeds]] as hypothesis. This card cannot out-grade them. The null on affective polarization is graded separately in the ledger. [[time-ordered-feed-leaves-affective-polarization-unchanged]] covers the switch from a platform's ranked feed to a time-ordered feed in the Meta 2020 and X 2023 experiments. It is contested since 2026-12-26, because two errata to the Meta paper are unread and that leg is not yet counted; it returns to solid if they leave the result unchanged. This card's claim is wider and stays contested under the broad claim either way.
 
 ## Rival explanations
 - Selection, not influence. Users choose whom to follow and what to watch. Hostile content reaches people who already want it.

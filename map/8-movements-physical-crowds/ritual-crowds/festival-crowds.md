@@ -6,10 +6,10 @@ branch: 8
 grade: contested
 sources: [durkheim-1912-elementary-forms, neville-2011-experience-collective-participation, yudkin-2022-transformative-mass-gatherings, pizarro-2022-collective-effervescence-meta, paez-2015-perceived-emotional-synchrony, atwood-2022-expectancy-synchrony, drury-2015-averting-disaster-music-event, helbing-2012-love-parade]
 related: [collective-effervescence, collective-euphoria, shared-fate, social-identity-model-of-crowds, emotional-contagion-mimicry, collective-resilience, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, sport-crowds, pilgrimage-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   transformative experience: A self-reported sense of having been deeply changed by an event.
   moral regard: The range of people a person feels moral concern for.
@@ -24,6 +24,17 @@ review:
     - "No retraction flags on OpenAlex. Counter-evidence fair. Four rival explanations, ten sections, usable diagnostic questions. Marketing guidance requires real testimonials. No text close to source wording."
   fixes:
     - "Real example: removed 'free electronic', the tunnel and ramp, and 'density rose'; none is in the Helbing note or abstract. Replaced with the video finding the abstract states."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): festival-crowds, 2 rows (reword)'
+  opened:
+  - 'Notes drury-2015-averting-disaster-music-event (Method; Key findings: the link ran directly and through two expectations) and helbing-2012-love-parade (Method; Key findings; verified true, note status draft) read.'
+  changes:
+  - 'Evidence, Drury bullet: the result sentence reworded in my own words. Real example: the video sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People at music and arts festivals who sense a shared identity with the crowd report closeness to strangers, intense positive emotion and a wider circle of concern, but cause, duration and behavioural change are not established.
@@ -50,7 +61,7 @@ People at music and arts festivals who sense a shared identity with the crowd re
 - [[yudkin-2022-transformative-mass-gatherings]]: field surveys at secular multi-day gatherings in the United States and United Kingdom over 5 years. Samples were 1,217 during events, 1,866 within four weeks after and 710 at six months. Transformative experiences were common and rose with time on site. Moral regard widened day by day.
 - [[pizarro-2022-collective-effervescence-meta]]: meta-analysis of 50 studies with 182,738 participants across many kinds of gathering. Effervescence goes with group identity, positive emotion and well-being. The pooled figures are correlations between self-reports.
 - [[paez-2015-perceived-emotional-synchrony]]: four studies of marches and demonstrations. Felt synchrony carried the gains in identity and positive affect.
-- [[drury-2015-averting-disaster-music-event]]: a survey of 48 attendees and 20 interviews at one overcrowded music event. Identification with the crowd predicted feeling safe, through expected help and trust.
+- [[drury-2015-averting-disaster-music-event]]: a survey of 48 attendees and 20 interviews at one overcrowded music event. Attendees who identified more with the crowd felt safer; part of that link ran through expecting help from others and trusting them.
 - The ledger grades [[collective-effervescence-bonds-ritual-crowds]] as contested. This card cannot grade higher.
 
 ## Best counter-evidence
@@ -66,7 +77,7 @@ People at music and arts festivals who sense a shared identity with the crowd re
 - Substances and time away from work. Each can lift mood without any crowd process.
 
 ## Real example
-The Love Parade in Duisburg on 24 July 2010 was a music festival. Videos show that people stumbled and piled up in a domino effect, which the authors trace to crowd turbulence. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
+The Love Parade in Duisburg on 24 July 2010 was a music festival. On the video recordings people trip and fall onto one another in a chain reaction, which the authors trace to crowd turbulence. The analysis of videos and planning documents found a failure of the whole system of crowd management, with no bad intent in the crowd. The ledger grades [[crowd-crushes-come-from-density-not-panic]] as contested. See [[crowd-crush]].
 
 ## How to use it
 - Marketing: the documented product is felt connection among people who share an identity. Design for a common theme and shared moments. Promise only what attendees report.

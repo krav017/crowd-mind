@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [vosoughi-2018-true-false-news, juul-2021-cascade-size-matching, drolsbach-2023-community-fact-checked, pfander-2025-news-judgements-meta, grinberg-2019-fake-news-twitter, baribi-bartov-2024-supersharers, allen-2020-fake-news-ecosystem, altay-2023-misinformation-on-misinformation]
 related: [conspiracy-belief, prebunking, debunking, epistemic-vigilance, virality-drivers, structural-virality, echo-chambers, engagement-ranking, informational-cascades, propaganda, moral-outrage]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   misinformation: false or misleading content, whatever the intent of the person who passes it on
   supersharer: one of the few accounts that produce most of the fake news shared in a panel
@@ -28,7 +28,7 @@ theorist_fix_r6:
   agent: theorist
   answers: "r6-fixlist item 10"
   changed:
-    - {where: "Evidence, base-rate bullet", old: "Fake news made up 0.15% of Americans' daily media diet (7-token run shared with the Allen 2020 abstract)", new: "In US data, fake news was 0.15% of all daily media consumption; numbers unchanged", note: "allen-2020 Key findings (14.2% of daily media time; 0.15% of the daily media diet)", finding: "item 10 (wording)"}
+    - {where: "Evidence, base-rate bullet", old: "(old wording removed 2026-12-26; see git history)", new: "In US data, fake news was 0.15% of all daily media consumption; numbers unchanged", note: "allen-2020 Key findings (14.2% of daily media time; 0.15% of the daily media diet)", finding: "item 10 (wording)"}
 recheck_r6:
   date: 2026-12-20
   auditor: skeptic
@@ -43,6 +43,17 @@ recheck_r6:
     - "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=32284969&rettype=abstract&retmode=text"
   fixes: []
   twins: []
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): misinformation-spread, 1 frontmatter row (reword by pointer; the line 74 row is a fact-string, no action)'
+  opened:
+  - 'Frontmatter record theorist_fix_r6 read. No body line changed, so no note was re-read.'
+  changes:
+  - 'Frontmatter only: the stored old wording in theorist_fix_r6 (changed, base-rate bullet, old) replaced by a pointer. The rest of the record is kept. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 False content can out-travel true content among fact-checked rumors, but most of it is made, shared and seen by a small, motivated minority, and most readers can tell it from true news.

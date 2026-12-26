@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [kakhbod-2023-finfluencers, cookson-2023-echo-chambers, chen-2014-stock-opinions-social-media, bradley-2024-wallstreetbets-research, pedersen-2022-game-on, bakshy-2011-everyones-influencer, cha-2010-million-follower-fallacy]
 related: [homophily, echo-chambers, source-credibility, prestige-bias, parasocial-bonds, social-proof, network-degree-and-hubs, epistemic-vigilance, wisdom-of-crowds, retail-herding, attention-driven-trading, meme-stocks, trading-apps, crypto-cycles, engagement-ranking]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-14
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   finfluencer: A person who gives investment opinions to a large social media audience.
   negative skill: Advice that is followed by returns below the benchmark more often than chance would give.
@@ -37,6 +37,17 @@ redteam_round2_fix:
     - "Best counter-evidence: 28% skilled labelled as March 2023, with the 2025 revision's 'a minority'."
     - "How to use it and How it fails: contrarian result and cost statement attributed to the right version."
     - "Grade unchanged at contested: the association is reported in both versions, Chen 2014 and Bradley 2024 still point the other way, and only the stated cause changed."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): finfluencers, 1 row (reword)'
+  opened:
+  - 'Note cookson-2023-echo-chambers read (Method; Key findings): 62 more bullish and 24 fewer bearish posts in a 50-day window.'
+  changes:
+  - 'Evidence, Cookson bullet: the 50-day sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 In financial social media, audience size does not track accuracy and may run against it; the central study named homophily, followers drawn to like-minded voices, as the cause in its 2023 version and platforms that reward engagement over results in its 2025 revision, and neither version's abstract reports a causal test of its cause.
@@ -64,7 +75,7 @@ In financial social media, audience size does not track accuracy and may run aga
   - March 2023 version: 28% of influencers were skilled, with monthly abnormal returns of 2.6%. 16% were unskilled. 56% had negative skill, with -2.3% a month. Negatively skilled accounts had more followers and more effect on retail trading than skilled ones. The authors read this as homophily.
   - May 2025 revision: most influencers are unskilled or antiskilled, with negative abnormal returns, and a minority are skilled; no shares are given. The low-skill accounts draw more engagement and larger followings than skilled ones, and their tweets are overly optimistic and come before price reversals. The authors now explain the pattern with a model in which the platform rewards engagement, not skill. Homophily is not mentioned.
   - Neither abstract reports a causal test of its stated mechanism, and neither full text was read. The shares depend on the statistical model. The abstracts do not say whether returns are net of costs.
-- [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, bulls see 62 more bullish and 24 fewer bearish messages than bears. Beliefs formed this way go with lower later returns.
+- [[cookson-2023-echo-chambers]]: about 400,000 StockTwits users. A bull is five times more likely than a bear to follow a user bullish on the same stock. Over 50 days, a bull's feed carries 62 more bullish messages than a bear's, and 24 fewer bearish ones. Beliefs formed this way go with lower later returns.
 - [[pedersen-2022-game-on]]: theory. In a network of naive learners, the views of stubborn nodes come to dominate.
 - [[bakshy-2011-everyones-influencer]] and [[cha-2010-million-follower-fallacy]]: outside finance, large accounts produce large cascades on average, but follower count alone says little about who moves others, and no single account is a reliable trigger.
 

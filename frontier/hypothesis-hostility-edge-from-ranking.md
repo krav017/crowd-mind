@@ -2,10 +2,10 @@
 id: hypothesis-hostility-edge-from-ranking
 type: note
 title: "Hypothesis: over 8 weeks, X's own ranking supplies most of the attack-over-praise engagement edge"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 redteam_round5:
   date: 2026-12-14
   verdict: minor
@@ -214,7 +214,7 @@ second_key_r7b:
   verdict: pass
   scope: skeptic_fix_r7 (Current grade, five near-tests paragraph; Why the claim was re-scoped, item 2). Named second_key_r7b because this file already holds the theorist's earlier second_key_r7 block.
   opened:
-  - 'https://api.openalex.org/works/doi:10.1126/science.abp9364 (200): Guess abstract. The chronological feed decreased the amount of content classified as uncivil or containing slur words that users saw on Facebook. An amount, as the edit says.'
+  - 'https://api.openalex.org/works/doi:10.1126/science.abp9364 (200): Guess abstract: on Facebook the time-ordered feed lowered how much uncivil or slur-containing content users saw. An amount, as the edit says.'
   - 'https://api.openalex.org/works/doi:10.1609/icwsm.v17i1.22123 (200): Bandy abstract, for the copied-run check.'
   - 'library notes bandy-2023-marginally-abusive-exposure (Key findings, RQ2: 0.55% against 0.59% share; median 116 against 95 impressions; about 19 against 15 marginally abusive impressions a month, p. 29 and Fig. 5), guess-2023-feed-algorithms (Key findings) and brady-2026-redesigning-algorithms-norms (Key findings, RQ1: ranked feeds served more toxic content; RC tracked the platform base rate).'
   checked:
@@ -225,6 +225,17 @@ second_key_r7b:
   - 'Every library note linked in the changed lines, and in the whole body, is verified: true and status verified on 2026-12-20.'
   grade: hypothesis, unchanged.
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): hypothesis-hostility-edge-from-ranking, 1 frontmatter row (reword by pointer; the two other rows are generic, no action)'
+  opened:
+  - 'Frontmatter record second_key_r7b (opened) read. Note guess-2023-feed-algorithms, Key findings: on Facebook, less uncivil content and fewer slurs. No body line changed.'
+  changes:
+  - 'Frontmatter only: in second_key_r7b, the restated abstract sentence replaced by a short description in my own words. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 
 Part of [[frontier-feeds-and-polarization]].

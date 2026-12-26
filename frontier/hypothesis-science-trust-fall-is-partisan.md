@@ -2,10 +2,10 @@
 id: hypothesis-science-trust-fall-is-partisan
 type: note
 title: "Hypothesis: from 2018 to 2025, strong trust in scientists fell where pandemic measures split the parties, and not where they did not"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -23,7 +23,7 @@ redteam:
   auditor: skeptic
   scope: "phase 5 reopen sweep, from scratch"
   defects:
-    - "Bar (a), What is already tested: the file has no such section and misses a near-direct test. Ireland 2026, SocArXiv preprint doi 10.31235/osf.io/sbgjq_v1 (abstract read at OpenAlex; Crossref record posted 2026-11-09): Wellcome Global Monitor microdata for 95 countries asked the same items in the same mode in 2018 and 2025. Strong trust in scientists rose slightly in the average country; strong trust in science fell from 34% to 30%; telephone mode went with about 6 points higher strong trust in science. It tests the cross-national change this hypothesis is about, though not the party-gap moderator, so status stays hypothesis; but the file's feasibility sentence ('if two matching waves exist') and its framing of the outcome are now out of date, and the item choice (scientists or science) changes the expected result."
+    - "Bar (a), What is already tested: the file has no such section and misses a near-direct test. Ireland 2026, SocArXiv preprint doi 10.31235/osf.io/sbgjq_v1 (abstract read at OpenAlex; Crossref record posted 2026-11-09) (figures: see [[ireland-2026-science-versus-scientists-trust]], Key findings; old wording in git history). It tests the cross-national change this hypothesis is about, though not the party-gap moderator, so status stays hypothesis; but the file's feasibility sentence ('if two matching waves exist') and its framing of the outcome are now out of date, and the item choice (scientists or science) changes the expected result."
     - "Bar (a), US evidence missed: Pew Research Center, 14 November 2024 (page opened 2026-12-13): confidence in scientists 76%, up from 73% in 2023, still below 87% in April 2020; Democrats 88%, similar to pre-pandemic; Republicans 66%, against 85% in April 2020. Milkoreit and Smith 2024, doi 10.1177/09636625241302970 (abstract read at OpenAlex): the US partisan gap in trust in science opened fast from 2018, before the pandemic, with a rise among liberals as well as a fall among conservatives. That is a rival timing the test must separate. Starr 2025, doi 10.1177/00027162261481299, and Seyd 2025, doi 10.1016/j.copsyc.2025.102201 (polarisation of trust in certain countries only), also bear on the claim. None has a note."
     - "Bar (c): Confirms is not a set of numbered, preregistered one-sided tests. The two tercile thresholds are point means with no inference, and 'the slope survives the controls' has no sign, test or alpha, so a positive but non-significant slope, or a significant slope of the wrong sign, decides nothing."
     - "Bar (d): no precondition under which the test counts as not run (for example: fewer than 25 countries with an identical item in both waves; a change of survey mode between waves, which the 2026 preprint finds worth about 6 points; no party-gap index for enough countries)."
@@ -145,7 +145,7 @@ skeptic_fix_r7:
   opened:
   - 'https://www.pewresearch.org/science/2024/11/14/public-trust-in-scientists-and-views-on-their-role-in-policymaking/ (200): sections Key findings and Differences in confidence by party.'
   checked:
-  - 'Corrected clause holds: Democrats 88%, and the page says the share with at least a fair amount of confidence is similar to levels seen prior to the pandemic; Republicans 66%, against 85% in April 2020. The page gives no Democratic dip and recovery at that level.'
+  - 'Corrected clause holds: Democrats 88%, which the page puts close to the pre-pandemic level for that share; Republicans 66%, against 85% in April 2020. The page gives no Democratic dip and recovery at that level.'
   - 'Copied-run check, body against the Pew page text, after the edits: no shared run of 7 words.'
   - 'Strict YAML loader: no duplicate keys.'
   changed:
@@ -273,6 +273,17 @@ second_key_r7b:
   - 'Strict YAML loader with a duplicate-key check: passes.'
   grade: hypothesis, unchanged.
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck r7b passed the rest of the file, and this is the second key from another agent on the skeptic edits.'
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): hypothesis-science-trust-fall-is-partisan, 5 frontmatter rows in two entries (reword by pointer; the two other rows are generic, no action)'
+  opened:
+  - 'Frontmatter records redteam (defects, bar a) and skeptic_fix_r7 (checked) read. Note ireland-2026-science-versus-scientists-trust is verified true and holds the figures the pointer names. Note tyson-2024-trust-scientists-policymaking, frontmatter and Thesis: Democrats 88%, similar to before the pandemic; Republicans 66%, 85% in April 2020. No body line changed.'
+  changes:
+  - 'Frontmatter only: in the redteam record, the result clauses of the Ireland 2026 entry replaced by a pointer to the source note; in skeptic_fix_r7, the restated page sentence replaced by a description in my own words. Citations and numbers kept. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 Part of [[frontier-pandemic-collective-behaviour]].
 

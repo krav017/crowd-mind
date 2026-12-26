@@ -6,10 +6,10 @@ branch: 5
 grade: contested
 sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -55,9 +55,9 @@ skeptic_fix_r7:
     new: The one tested result for training is that the trained arm's whole score distribution
     why: Fig. 4 and the bin counts also favour the trained arm, untested or not significant; same fix as the katsagounos note.
   - location: Evidence, chang-2016 bullet
-    old: improved Brier scores by 6 to 11% over control across 4 years.
+    old: '(old wording removed 2026-12-26; see git history)'
     new: gave Brier scores 6 to 11% better than control across 4 years.
-    why: Shared the 7-token run 'brier scores by 6 to 11 over' with the Chang abstract (pre-existing).
+    why: Shared a 7-token run with the Chang abstract (pre-existing).
 second_key_r7:
   date: '2026-12-20'
   agent: theorist
@@ -68,11 +68,22 @@ second_key_r7:
   - 'https://api.openalex.org/works/doi:10.1017/s1930297500004599 (200): Chang abstract rebuilt from the inverted index.'
   checked:
   - 'Edit 1, "the one tested result": section 4.3 gives the Fig. 4 boxplot (median -0.437 against -0.252, better for group B) as preliminary evidence with no test attached, and says the bin gaps are not statistically significant on all four metrics. The only test favouring group B is the bootstrap stochastic-dominance set (Fig. 5). The wording holds and matches the katsagounos-2021 note (Key findings, training bullet, "only tested result"), now verified after the librarian second key of 2026-12-20, and the ledger claim forecasting-skill-is-real-and-trainable (distribution-level result).'
-  - 'Edit 2, Chang bullet: the abstract says the under-one-hour module improved accuracy (Brier scores) by 6 to 11% over control in a four-year series. "Gave Brier scores 6 to 11% better than control across 4 years" keeps that meaning (lower Brier is better). Agrees with the chang-2016 note (Key findings) and the collective-intelligence theme (6 to 11% better Brier scores).'
+  - 'Edit 2, Chang bullet: checked against the Chang abstract (training under one hour; Brier gain of 6 to 11% against control; four-year series). "Gave Brier scores 6 to 11% better than control across 4 years" keeps that meaning (lower Brier is better). Agrees with the chang-2016 note (Key findings) and the collective-intelligence theme (6 to 11% better Brier scores).'
   - 'Copied-run check, body (frontmatter and quoted spans excluded) against the Katsagounos full text and the Chang abstract, lower-case letter-and-digit tokens: no shared run of 7 words, and none of 6.'
   - 'Every slug in sources is verified: true and status verified on 2026-12-20, katsagounos-2021 included.'
-  out_of_unit: 'ledger/claims/forecasting-skill-is-real-and-trainable.md, Why this grade, half two, still has the old wording "improved Brier scores by 6 to 11% over control", the 7-token run this edit removed from the card. Skeptic-owned; not edited.'
+  out_of_unit: 'ledger/claims/forecasting-skill-is-real-and-trainable.md, Why this grade, half two, still had, on 2026-12-20, the old wording of this bullet with the 7-token run this edit removed from the card (wording not stored here). Skeptic-owned; not edited.'
   status_change: 'draft to verified, reviewer_agent skeptic: the skeptic recheck passed and this is the second key from another agent.'
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): forecasting-and-calibration, 2 frontmatter rows (reword by pointer; the line 105 row is generic, no action)'
+  opened:
+  - 'Frontmatter records skeptic_fix_r7 and second_key_r7 read. No body line changed, so no note was re-read.'
+  changes:
+  - 'Frontmatter only: the stored old wording in skeptic_fix_r7 (changed, Chang bullet: old and why) and second_key_r7 (checked, Edit 2; out_of_unit) replaced by pointers. The rest of each record is kept. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Forecast accuracy can be measured with a scoring rule, some people score well year after year, and credentials alone do not predict who they are; whether short training causes the skill is disputed.

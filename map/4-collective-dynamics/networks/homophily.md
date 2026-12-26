@@ -6,10 +6,10 @@ branch: 4
 grade: contested
 sources: [mcpherson-2001-birds-of-a-feather, kossinets-2009-origins-homophily, wimmer-2010-beyond-racial-homophily, shalizi-2011-homophily-contagion, aral-2009-influence-homophily, gonzalez-bailon-2023-ideological-segregation, bakshy-2015-ideologically-diverse-news]
 related: [clustering-and-weak-ties, echo-chambers, schelling-tipping, group-polarization, affective-polarization, ingroup-and-outgroup, social-identity-theory, simple-versus-complex-contagion, network-degree-and-hubs, cumulative-advantage, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -19,6 +19,17 @@ review:
     - "fix: boundary line on shared residence restated; the Wimmer abstract says co-residence shaped ties more than racial homophily, not that homophily is weaker where settings force mixing"
     - "caution: the claim sentence generalises the 'modest preference amplified by structure' reading from one university (Kossinets) and one college cohort (Wimmer); the card says the split is contested, which is fair"
 glossary: {homophily: "the tendency for ties to form between similar people", choice homophily: "similarity among ties that comes from preferring similar others", induced homophily: "similarity among ties that comes from whom a person can meet", homogeneity: "the observed sameness of a network, whatever caused it", focal closure: "ties formed through a shared setting such as a class, team or residence"}
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): homophily, 1 row (reword)'
+  opened:
+  - 'Note gonzalez-bailon-2023-ideological-segregation read (Method; Key findings; verified true, note status draft): three layers, segregation rises at each.'
+  changes:
+  - 'Evidence, Gonzalez-Bailon bullet: the result sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People are tied to similar others far more often than chance would produce, and this sameness comes from a modest preference amplified by who meets whom, not from preference alone.
@@ -44,7 +55,7 @@ People are tied to similar others far more often than chance would produce, and 
 - [[kossinets-2009-origins-homophily]]: longitudinal data from one university community. Very similar pairs were more likely to form a tie. Tie formation was strongly shaped by friends of friends and by shared classes or groups.
 - [[wimmer-2010-beyond-racial-homophily]]: one college cohort on Facebook, modelled with several mechanisms at once. Shared residence, reciprocity, closure and non-racial similarity each shaped ties more than racial preference did.
 - [[bakshy-2015-ideologically-diverse-news]]: 10.1 million United States Facebook users. Friend networks were ideologically sorted.
-- [[gonzalez-bailon-2023-ideological-segregation]]: aggregated data on 208 million United States Facebook users in 2020. Ideological segregation in political news was high and rose from potential exposure to actual exposure to engagement.
+- [[gonzalez-bailon-2023-ideological-segregation]]: aggregated data on 208 million United States Facebook users in 2020. Ideological segregation in political news was high. It grew at each step: from what users could have seen, to what their feeds showed them, to what they engaged with.
 - Grade. The pattern is reported by independent teams with different data, and no source in the library disputes that it exists. But the library holds no replication, meta-analysis or large preregistered study of it. By the grading rule the card is contested. The split between preference and opportunity is contested on the evidence as well.
 
 ## Best counter-evidence

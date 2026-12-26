@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, mitchell-2002-limited-arbitrage, dejong-2009-dual-listed-arbitrage, mclean-2016-academic-research-predictability, chu-2020-causal-limits-arbitrage, hou-2020-replicating-anomalies, battalio-2006-options-bubble, heath-2023-reusing-natural-experiments]
 related: [noise-traders, sentiment-measures, short-squeezes, forced-selling, liquidity-cascades, positioning-and-crowding, minsky-kindleberger-anatomy, market-reflexivity, meme-stocks, retail-herding]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   arbitrage: Buying a cheap asset and selling an equivalent dear one to profit when the prices meet.
   anomaly: A pattern in stock returns that standard pricing models do not explain.
@@ -23,6 +23,17 @@ review:
     - "grade contested stands: equals the ledger claim; the causal test is single and its pilot is heavily reused"
     - "fix: boundary sentence stated the Hou result as settled fact; softened, since Chen-Zimmermann and Jensen-Kelly-Pedersen dispute it (recorded in the hou-2020 note)"
     - "fix: linked heath-2023-reusing-natural-experiments at the reuse caveat and added it to sources"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): limits-to-arbitrage, 2 rows (reword; twin of the ledger claim anomaly-returns-persist-where-arbitrage-is-costly)'
+  opened:
+  - 'Note mclean-2016-academic-research-predictability read (Method; Key findings): 26% and 58%; returns higher where a predictor portfolio is concentrated in stocks with low liquidity and high idiosyncratic risk.'
+  changes:
+  - 'Evidence, McLean bullet: two sentences reworded in my own words. The second now says predictor portfolios concentrated in such stocks, as the note does; the triage records that this is slightly narrower than the old wording. Numbers and link unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Traders who see a mispricing often cannot or will not trade enough to remove it, because the trade needs capital, carries risk and can be closed by force before prices converge.
@@ -46,7 +57,7 @@ Traders who see a mispricing often cannot or will not trade enough to remove it,
 - [[shleifer-1997-limits-of-arbitrage]]: the founding model. No data. [[gromb-2010-limits-of-arbitrage]] sorts the later theory into four costs: risk, short-selling costs, margin limits and capital limits.
 - [[mitchell-2002-limited-arbitrage]]: 82 cases where a parent was worth less than its stake in a listed subsidiary. In 30 percent the link was cut before the gap closed.
 - [[dejong-2009-dual-listed-arbitrage]]: 12 dual-listed companies, 1980 to 2002. Simple rules earned up to almost 10% a year on paper. Gaps were volatile and large losses were frequent.
-- [[mclean-2016-academic-research-predictability]]: a re-test of 97 published return predictors. Returns were 26% lower out of sample and 58% lower after publication. What survived sat in stocks with high idiosyncratic risk and low liquidity.
+- [[mclean-2016-academic-research-predictability]]: a re-test of 97 published return predictors. Out of sample, returns were lower by 26%; after publication, by 58%. Returns stayed higher for predictor portfolios concentrated in illiquid stocks with high idiosyncratic risk.
 - [[chu-2020-causal-limits-arbitrage]]: a regulatory pilot eased short selling for a near-random set of United States stocks. Across 11 anomalies, the combined long-short return fell by 72 basis points per month in pilot stocks. The change came only from the short legs. This is the one causal test. Many papers reuse this pilot, which raises false-positive risk (see [[heath-2023-reusing-natural-experiments]]). The result is unconfirmed, not refuted.
 
 Grade: contested. Several independent teams point the same way, and one source is an out-of-sample re-test. The case studies are small and selected. The matching ledger claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested, and a card may not out-grade the ledger.

@@ -6,10 +6,10 @@ branch: 5
 grade: hypothesis
 sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab]
 related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,17 @@ glossary:
   external mediation: "Copying a model who is out of reach, so no contest follows."
   internal mediation: "Copying a peer who can reach the same object, so copying turns into rivalry."
   goal contagion: "Inferring another person's goal from their behaviour and then pursuing it oneself."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): mimetic-desire, 1 row (reword; twin of cumulative-advantage)'
+  opened:
+  - 'Note salganik-2006-music-lab read (Key findings). The note holds the abstract sentence as its one quotation; the card paraphrases it and does not quote it.'
+  changes:
+  - 'Real example: the quality sentence reworded in my own words, the same sentence as in cumulative-advantage. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Girard's lens says people want things because a model wants them, and that close models turn copied wanting into rivalry; only a narrow laboratory core has been tested, and it has no independent direct replication.
@@ -64,7 +75,7 @@ Proposed test: a preregistered, multi-site direct replication of the object-rati
 - Status. An object many people chase signals rank. The desire is for rank; see [[status-seeking]].
 
 ## Real example
-The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, success became less predictable and the gap between hits and the rest widened. The authors report that the best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
+The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, success became less predictable and the gap between hits and the rest widened. The authors report that the highest-quality songs seldom fared badly and the lowest-quality songs seldom fared well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
 
 ## How to use it
 - Use it to generate questions, not to explain. Ask who the model is, then look for evidence.

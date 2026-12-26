@@ -2,10 +2,10 @@
 id: exam-explain-markets-and-digital
 type: note
 title: "Exam: explain questions on markets and digital crowds (Q21-Q40)"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -46,6 +46,17 @@ review:
     fixes:
       - "Q25: 'Borrowers depended on rising prices, not income, to repay' stated as fact what the case gives as a prediction and the Adelino abstract gives as a reading; now framed as a fit, with the reading attributed to the study authors."
     fail_count: 0
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): exam-explain-markets-and-digital, Q23, 1 row (reword; the Q35 and Q36 rows are fact-strings, no action)'
+  opened:
+  - 'Note richardson-2013-stock-market-crash-1929 read (Key findings: margin buyers typically put down 10 percent and borrowed the rest).'
+  changes:
+  - 'Q23, question text: the margin sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 
 # Exam: explain, markets and digital crowds
@@ -72,7 +83,7 @@ Common wrong answer: Everyone lost their judgment at once; the one ledger studie
 
 ### Q23
 
-In October 1929 the US index fell by nearly 13 and nearly 12 percent on two consecutive days. Buyers typically paid 10 percent and borrowed the rest. The index then kept falling for almost three years. Explain the two-day speed, and say what your mechanism cannot explain.
+In October 1929 the US index fell by nearly 13 and nearly 12 percent on two consecutive days. A typical buyer put down 10 percent of the price and took a loan for the remainder. The index then kept falling for almost three years. Explain the two-day speed, and say what your mechanism cannot explain.
 
 **Model answer**
 

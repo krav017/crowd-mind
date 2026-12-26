@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd]
 related: [reputational-herding, informational-cascades, institutional-herding, source-credibility, informational-conformity, wisdom-of-crowds, forecasting-and-calibration, status-seeking, prestige-bias]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   consensus forecast: The average of the outstanding analyst forecasts for a firm.
   bold forecast: A revision that moves away from both the consensus and the analyst's own prior forecast.
@@ -24,6 +24,17 @@ review:
     - "Fix: Jegadeesh 2010 ties herding to stocks with less dispersed recommendations, not to brokerages with less dispersion. Boundary line corrected."
     - "Fix: the commission payoff for bold forecasts was stated as fact with no opened source. Softened and flagged."
     - "Caution kept: the Bernhardt 2006 line rests on the 2002 working paper abstract, and the card says so. Kim 2023 is flagged as little cited and unreplicated."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): analyst-herding, 1 row (reword)'
+  opened:
+  - 'Note clement-2005-analyst-herding read (Method; Key findings): bold forecasts land closer to actual earnings.'
+  changes:
+  - 'Evidence, Clement bullet: the accuracy sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Sell-side analysts pull their stock recommendations toward what other analysts have just said, but in earnings forecasts the average analyst leans away from the consensus, so "analysts herd" holds for one task and not the other.
@@ -49,7 +60,7 @@ Sell-side analysts pull their stock recommendations toward what other analysts h
 - [[welch-2000-herding-security-analysts]]: sequences of recommendations. One analyst's call pulls the next two the same way. The consensus pulls no harder when it later proves right, which points to imitation on thin information.
 - [[jegadeesh-2010-do-analysts-herd]]: a different team and method. Prices react more to recommendations that move away from the consensus than toward it.
 - [[hong-2000-analysts-career-concerns]]: analysts with longer tenure forecast earlier and deviate more from the consensus.
-- [[clement-2005-analyst-herding]]: bold forecasts are more likely from analysts with experience, good past accuracy and large employers. Bold forecasts are more accurate than herding ones.
+- [[clement-2005-analyst-herding]]: bold forecasts are more likely from analysts with experience, good past accuracy and large employers. Forecasts that herd are less accurate than bold ones.
 - [[kim-2023-do-analysts-herd]]: brokerage mergers change how many analysts cover a firm. The change in dispersion fits a strategic incentive to herd in earnings forecasts. A recent, little-cited paper with no replication. Hold loosely.
 
 No effect sizes were read in any of these notes, so none is given. Grade: contested. Recommendation herding has two independent supports but no replication or meta-analysis, and the two tasks point in opposite directions. The ledger claim [[analysts-herd-for-career-reasons]] is contested.

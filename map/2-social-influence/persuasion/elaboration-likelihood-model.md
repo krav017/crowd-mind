@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [petty-1986-elaboration-likelihood-model, carpenter-2014-elm-argument-quality-meta, kitchen-2014-elm-review-critique, kumkale-2004-sleeper-effect-meta, wilson-1993-source-effects-meta, kalla-2020-exclusionary-attitudes]
 related: [source-credibility, cialdini-principles, inoculation-theory, dual-process-thinking, heuristics-and-biases, epistemic-vigilance, framing-effects, attention-economy, ai-persuasion, social-proof]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   elaboration: The amount of thought a person gives to the arguments in a message.
   central route: Persuasion by weighing the arguments.
@@ -23,6 +23,17 @@ review:
     - "Abstracts re-fetched: Carpenter 2014 (OpenAlex) and Kitchen 2014 (Crossref). k = 134, 9%, 230 canvassers, 6,869 voters, 7 locations and d = 0.08 trace to verified notes."
     - "Grade contested holds: one independent meta-analysis with no pooled size, founding text unread, conceptual objections open. The card says the durability prediction and the unimodel rival are unverified."
     - "Ten sections, four rivals, five diagnostic questions. The doorstep example reads its own fit and misfit fairly."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): elaboration-likelihood-model, 1 row (reword)'
+  opened:
+  - 'Note carpenter-2014-elm-argument-quality-meta read (Method; Key findings): on the whole the pooled results fit the prediction; no pooled effect size.'
+  changes:
+  - 'Evidence, outside meta-analysis bullet: the clause after the colon reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 How much a person thinks about a message decides what persuades them: under high thought the quality of the arguments matters most, and under low thought simple cues matter most.
@@ -42,7 +53,7 @@ How much a person thinks about a message decides what persuades them: under high
 
 ## Evidence
 - Founding statement: a long theory chapter that organises the authors' own earlier experiments into two routes and reviews variables that raise or lower elaboration. The full text was not read. [[petty-1986-elaboration-likelihood-model]]
-- Meta-analysis by an author outside the founding lab, 134 cases that crossed argument quality with a processing manipulation: the data were generally consistent with the predicted interaction. The abstract gives no pooled effect size. [[carpenter-2014-elm-argument-quality-meta]]
+- Meta-analysis by an author outside the founding lab, 134 cases that crossed argument quality with a processing manipulation: the results mostly fit the predicted interaction. The abstract gives no pooled effect size. [[carpenter-2014-elm-argument-quality-meta]]
 - Converging pattern from another literature: a discounted message gains force over time mainly when recipients had the ability or motivation to think about it. [[kumkale-2004-sleeper-effect-meta]]
 - Cue side: source manipulations explained 9% of variance on average, in studies with significant results only. [[wilson-1993-source-effects-meta]] See [[source-credibility]].
 

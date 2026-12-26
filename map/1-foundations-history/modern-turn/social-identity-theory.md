@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [tajfel-1979-intergroup-conflict, tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, lane-2016-discrimination-laboratory, brown-2000-social-identity-theory, rubin-1998-self-esteem-hypothesis, brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership]
 related: [self-categorization-theory, social-identity-model-of-crowds, ingroup-and-outgroup, need-to-belong, status-seeking, uncertainty-identity, collective-narcissism, affective-polarization]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   minimal group paradigm: "Experiment in which people are sorted on a trivial basis and then divide rewards between anonymous members of each group."
   positive distinctiveness: "The favourable difference between one's own group and others that the theory says people seek."
@@ -21,6 +21,17 @@ review:
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
     - "removed an untraced sentence about a published reply to Brown 2000"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): social-identity-theory, 1 row (reword)'
+  opened:
+  - 'Note rubin-1998-self-esteem-hypothesis read (Thesis; Key findings).'
+  changes:
+  - 'Best counter-evidence, Rubin bullet: the verdict sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Part of a person's self-image comes from group membership, and the wish for that image to be positive leads people to favour their own group, even when the groups are arbitrary and no interests clash.
@@ -57,7 +68,7 @@ The theory:
 Why the card is contested: the card grades the full claim, including the motive. The effect is solid. The motive is not.
 
 ## Best counter-evidence
-- [[rubin-1998-self-esteem-hypothesis]]: narrative review of more than 40 studies. It found no convincing support for the self-esteem hypothesis in its full form.
+- [[rubin-1998-self-esteem-hypothesis]]: narrative review of more than 40 studies. Its verdict: the self-esteem hypothesis, taken in its unqualified version, lacks convincing support.
 - [[brown-2000-social-identity-theory]]: a sympathetic insider lists five standing problems. They include the weak link between identification and bias, the self-esteem hypothesis, and the reward-harm asymmetry.
 - [[yamagishi-2008-shared-group-membership]]: in a dictator game, favouritism appeared when membership was mutually known and not when only the giver knew it. That points to expected repayment. One experiment, but the Balliet meta-analysis found the same moderator.
 - [[brewer-1999-ingroup-love]]: attachment to the in-group is separate from negative attitudes to out-groups. Labels do not by themselves create hostility.

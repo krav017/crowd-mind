@@ -2,10 +2,10 @@
 id: frontier-pandemic-collective-behaviour
 type: note
 title: "Frontier review: collective behaviour in the COVID-19 pandemic"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 redteam_r6:
   date: 2026-12-19
   verdict: minor
@@ -59,7 +59,7 @@ redteam:
   scope: "phase 5 reopen sweep, from scratch; the round 1 block is kept as redteam_round1"
   defects:
     - "New finds that change Unknown and Suspected trust items (1): Pew Research Center, 14 November 2024, 'Public Trust in Scientists and Views on Their Role in Policymaking' (page opened 2026-12-13): 76% of US adults had at least a fair amount of confidence in scientists, up from 73% in October 2023, a halt to the pandemic decline but below 87% in April 2020; Democrats 88%, similar to pre-pandemic levels; Republicans 66%, against 85% in April 2020. This answers most of the Unknown 'Whether the United States fall in trust in scientists lasted beyond 2023' and bears on the Suspected US item. No source note exists."
-    - "New finds that change Unknown and Suspected trust items (2): Ireland 2026, SocArXiv preprint doi 10.31235/osf.io/sbgjq_v1 (abstract read at OpenAlex; Crossref record posted 2026-11-09): Wellcome Global Monitor microdata, 95 countries surveyed in the same mode in 2018 and 2025. Strong trust in scientists rose slightly; strong trust in science fell from 34% to 30% in the average country; telephone mode went with about 6 points higher strong trust in science. This bears on the Unknown 'or occurred elsewhere', on the What changed bullet 'Trust became a split picture: high level worldwide, a measured fall in one country', and on the open hypothesis line. Preprint, no note."
+    - "New finds that change Unknown and Suspected trust items (2): Ireland 2026, SocArXiv preprint doi 10.31235/osf.io/sbgjq_v1 (abstract read at OpenAlex; Crossref record posted 2026-11-09) (figures: see [[ireland-2026-science-versus-scientists-trust]], Key findings; old wording in git history). This bears on the Unknown 'or occurred elsewhere', on the What changed bullet 'Trust became a split picture: high level worldwide, a measured fall in one country', and on the open hypothesis line. Preprint, no note."
     - "Absence claim wider than its search: Unknown 'Whether adherence decayed with time, and why' is stated about the world, but the search line covers library/ and frontier/ only. A direct test exists: Petherick and colleagues 2021, Nature Human Behaviour, doi 10.1038/s41562-021-01181-x (abstract read at Europe PMC, PMID 34345009): self-reports from 14 countries (N = 238,797) plus mobility data for 124 countries, March to December 2020; physical distancing declined, with the decline slowing and small later rebounds; mask wearing rose; the distancing decline was weaker in high-trust countries. No source note exists."
     - "Unknown bullets carry no per-bullet (searched: ...). The one section-level line names library and frontier greps only, so the unscoped bullets (adherence decay; how many unaffected teenagers watched tic content; pooled change after 2022) claim more than was searched."
     - "Shown bin: items 2, 3 and 4 had no replication, meta-analysis or large preregistered source (all cited notes are primary-study, dataset or report). Fixed in place by a 'Grade: contested' sentence on each; whether they stay under Shown is the theorist's call. Item 1 rests on three meta-analyses and meets the rule."
@@ -244,6 +244,17 @@ recheck_r6b:
     - "https://api.openalex.org/works/doi:10.31235/osf.io/sbgjq_v1 (200; abstract)"
     - "https://osf.io/download/yfc2k/ (200 after redirect; 48-page PDF, 1,258,100 bytes; PDF p. 43 and whole-text search)"
   fixes: []
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): frontier-pandemic-collective-behaviour, 3 frontmatter rows, one entry (reword by pointer; the four other rows are generic or fact-strings, no action)'
+  opened:
+  - 'Frontmatter record redteam (defects, second new find) read. Note ireland-2026-science-versus-scientists-trust exists and is verified true; its Key findings hold the figures the pointer names. No body line changed.'
+  changes:
+  - 'Frontmatter only: in the redteam record, the result clauses of the Ireland 2026 entry replaced by a pointer to the source note. Citation and the bears-on part kept. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 Scope: compliance, norms, panic buying, shared identity, trust, vaccination and socially spread illness, 2020 onward. Cards used: [[descriptive-and-injunctive-norms]] (contested), [[source-credibility]] (contested), [[identity-leadership-model]] (contested), [[shared-fate]] (contested), [[collective-resilience]] (contested), [[panic-myth]] (contested), [[collective-fear]] (contested), [[informational-cascades]] (contested), [[social-media-induced-illness]] (contested), [[need-to-belong]] (contested), [[conspiracy-belief]] (contested), [[collective-narcissism]] (contested), [[sport-crowds]] (contested), [[le-bon-group-mind]] (dead). Rumour and news exposure are covered in [[frontier-misinformation-and-correction]]. Cases: [[tiktok-tics-2021]], [[covid-infodemic-2020]].
 

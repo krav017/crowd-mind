@@ -9,7 +9,7 @@ related: [market-reflexivity, minsky-kindleberger-anatomy, sentiment-measures, a
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   economic narrative: A shared story that explains an economic situation and suggests what a group should do about it.
   topic: A cluster of words that appear together in text. It shows what is discussed, not what people conclude.
@@ -29,18 +29,22 @@ theorist_fix_p8:
   triage:
   - 'absence-triage-T1: X0133 (downstream)'
   - 'Second pass: absence-triage-T3: T3-10 (A3522)'
+  - 'Pass of 2026-12-26 (R5 wording): work/cross-triage-rest.md (item R5, copied wording): narrative-economics, 1 row (reword)'
   opened:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2100786118 (200): Juul abstract.'
   - Note juul-2021-cascade-size-matching read.
   - 'Second pass: Note bybee-2023-narrative-asset-pricing, Replication and critique, read: the result concerns priced risk and does not show epidemic spread or a causal effect on prices.'
+  - 'Pass of 2026-12-26 (R5 wording): Note andre-2026-narratives-macroeconomy read (Method; Key findings).'
   changes:
   - 'Best counter-evidence, Vosoughi bullet: the reanalysis is now cited by its own note and worded from it (structural differences almost wholly accounted for by size; the size gap stands).'
   - 'Second pass: Grade paragraph: "is untested" scoped to the library, with the note location that says the nearest result does not show it. Grade unchanged.'
+  - 'Pass of 2026-12-26 (R5 wording): Real example: the experiments sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - juul-2021-cascade-size-matching
   run_check_second_pass: 'Wording-only scope change; no sentence taken from a source.'
+  run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
 ---
 ## Claim
 Popular stories spread from person to person like infections and change what people spend, save and invest, so they help cause booms and slumps.
@@ -82,7 +86,7 @@ Grade: contested. The evidence supports two weaker links: a story, once held, mo
 - Broadcast, not contagion. A few large outlets push one frame to everyone at once (see [[agenda-setting]]).
 
 ## Real example
-The United States inflation surge of the early 2020s, as studied in [[andre-2026-narratives-macroeconomy]]. Households explained inflation in their own words. Households stressed supply-side causes more than demand-side causes and often gave politically charged explanations. A series of experiments showed that narratives shape how households form inflation expectations. This documents step 4. It does not show the stories spreading by contagion or moving prices.
+The United States inflation surge of the early 2020s, as studied in [[andre-2026-narratives-macroeconomy]]. Households explained inflation in their own words. Households stressed supply-side causes more than demand-side causes and often gave politically charged explanations. A series of experiments showed that narratives change the way households arrive at their inflation expectations. This documents step 4. It does not show the stories spreading by contagion or moving prices.
 
 ## How to use it
 - Trading analysis: list the stories now used to justify a price. For each, write the causal claim and the action it implies. Then ask what observable fact would contradict it. Story prevalence is context, not a signal with a known probability.

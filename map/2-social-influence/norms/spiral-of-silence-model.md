@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review, hampton-2014-social-media-spiral, glynn-1997-spiral-silence-meta]
 related: [pluralistic-ignorance, preference-falsification, normative-conformity, echo-chambers, agenda-setting, pile-ons, threshold-models, homophily]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -20,6 +20,17 @@ glossary:
   opinion climate: A person's impression of which views are gaining or losing public support.
   fear of isolation: The expected social cost of voicing a view that others reject.
   obtrusive issue: An issue people meet directly in daily life, not only through media.
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): spiral-of-silence-model, 2 rows (reword)'
+  opened:
+  - 'Note hampton-2014-social-media-spiral read (Method; Key findings; verified true, note status draft): 42% among users of the two platforms; likelihood about double on Facebook.'
+  changes:
+  - 'Evidence, national survey bullet: the 42% sentence and the Facebook sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People who believe their opinion is losing public support speak out slightly less, and the theory adds that this silence makes the opinion look rarer and feeds on itself; the first step has weak support and the second has no direct test.
@@ -41,7 +52,7 @@ People who believe their opinion is losing public support speak out slightly les
 ## Evidence
 - Origin: a book built on West German opinion surveys from the Allensbach institute. It states the theory. No figures from the book were verified. Treat it as the historical statement, not as a test. [[noelle-neumann-1984-spiral-of-silence]]
 - Meta-analysis: 66 studies with more than 27,000 participants. The correlation between perceived opinion support and political expression was r = .10. The largest effect, r = .34, appeared when people talk with family, friends or neighbours about obtrusive issues. [[matthes-2018-spiral-silence-meta]]
-- National survey: 1,801 United States adults on the 2013 Snowden revelations. 86% were willing to discuss the story in person. 42% of Facebook and Twitter users were willing to post about it. Facebook users who felt their network agreed were about twice as likely to join a discussion there. [[hampton-2014-social-media-spiral]]
+- National survey: 1,801 United States adults on the 2013 Snowden revelations. 86% were willing to discuss the story in person. Among Facebook and Twitter users, 42% said they would post about the story. On Facebook, a user who thought the network shared their view had roughly double the likelihood of taking part in a discussion there. [[hampton-2014-social-media-spiral]]
 - An earlier meta-analysis of survey studies exists. Only its record was opened, so it is cited for existence and not for any number. [[glynn-1997-spiral-silence-meta]]
 
 Grade: contested, matching the ledger claim [[spiral-of-silence]]. A narrower claim, that people speak slightly less when they expect disagreement, is closer to what the evidence supports.

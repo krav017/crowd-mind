@@ -6,10 +6,10 @@ branch: 1
 grade: hypothesis
 sources: [canetti-1960-crowds-power, novelli-2013-crowdedness-identification, brighenti-2010-crowds-packs, reicher-2001-crowd-dynamics, mcphail-1991-madding-crowd, drury-2018-emergency-identity, helbing-2007-crowd-disasters]
 related: [le-bon-group-mind, tarde-imitation, freud-leader-identification, arendt-mass-atomization, hoffer-true-believer, mcphail-critique, social-identity-model-of-crowds, elaborated-social-identity-model, collective-effervescence, shared-fate, crowd-density-and-flow, crowd-crush, panic-myth, festival-crowds, pilgrimage-crowds, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   open crowd: "Canetti's term for a crowd with no boundary that seeks to keep growing."
   closed crowd: "Canetti's term for a crowd that accepts a boundary and a limit on its size."
@@ -26,6 +26,17 @@ review:
     - "red-team re-audit 2026-12-13, verdict minor: seven notes cited in the body opened; abstracts of Novelli 2013, Helbing 2007, Drury 2018 and Brighenti 2010 re-fetched at OpenAlex; Novelli full text opened at Europe PMC. Fixes: the claim and boundary said the reversal holds only for identifiers, but the moderation was significant at the music event and not on the march; the Brighenti sentence now states what the abstract says (multiplicity, not a single subject) and the counter-evidence bullet records that it disputes the single-subject reading; borch-2012-politics-of-crowds removed from sources because the body never cites it"
     - "second red-team pass 2026-12-13: two phrases stood in quotation marks as if taken from the book, which was not opened; both are now plain paraphrase"
     - "Mechanism step 5: the five type names could not be traced (Open Library has no description, the Wikipedia article does not list them, OpenAlex abstracts searched); flagged in place as unconfirmed."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): canetti-crowd-types, 1 row (reword)'
+  opened:
+  - 'Note novelli-2013-crowdedness-identification read (Method; Key findings).'
+  changes:
+  - 'Evidence, Novelli bullet: the result sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Canetti proposed in 1960 that crowds form because density cancels the ordinary fear of being touched, and that they fall into types by shape and ruling emotion; this is a literary vocabulary with no direct test, and in the one study that examined a piece of it, comfort in density went with identifying with the crowd.
@@ -48,7 +59,7 @@ Canetti built his own terms and set aside the psychology of his day. [[brighenti
 - The types have no agreed measure. Two observers can sort the same event into different types.
 
 ## Evidence
-- [[novelli-2013-crowdedness-identification]]: two field surveys, 48 people at an outdoor music event and 112 on a demonstration march. Stronger identification with the crowd predicted feeling less crowded, standing in the densest part, and more positive emotion. Small self-selected samples, self-report, one research group, no independent replication.
+- [[novelli-2013-crowdedness-identification]]: two field surveys, 48 people at an outdoor music event and 112 on a demonstration march. People who identified more strongly with the crowd reported feeling less crowded, more often stood in the densest part, and reported more positive emotion. Small self-selected samples, self-report, one research group, no independent replication.
 - [[drury-2018-emergency-identity]]: narrative review. A threat that hits everyone produces a sense of common fate and then mutual help. This resembles Canetti's felt equality but does not test him. See [[shared-fate]].
 
 No study tests the typology. The grade is `hypothesis`: plausible, untested, and in need of a stated test.

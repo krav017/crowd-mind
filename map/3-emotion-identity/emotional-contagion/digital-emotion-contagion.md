@@ -6,10 +6,10 @@ branch: 3
 grade: contested
 sources: [kramer-2014-facebook-emotional-contagion, goldenberg-2020-digital-emotion-contagion, coviello-2014-detecting-emotional-contagion, kross-2019-counting-emotion-words, panger-2015-reassessing-facebook-experiment, ferrara-2015-measuring-emotional-contagion, rosenbusch-2019-emotion-transfer-youtube, verma-2014-expression-of-concern-kramer]
 related: [emotional-contagion-mimicry, emotional-contagion-appraisal, engagement-ranking, homophily, moral-outrage, virality-drivers, echo-chambers, parasocial-bonds, pile-ons, sentiment-measures, attention-economy, collective-effervescence]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   digital emotion contagion: People who see emotion expressed on digital media come to express more similar emotion themselves.
   expression versus experience: The gap between the emotional words a person posts and what the person feels.
@@ -22,6 +22,17 @@ review:
     - "689,003 is not in the Kramer abstract. Confirmed in the significance statement at https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=4066473&retmode=xml"
     - "Community management line stated an untested effect as fact; marked as an extrapolation."
     - "The only randomized test narrowed to the only randomized test in the library; no opened source supports the universal. Rosenbusch 2019, Panger 2015 (OpenAlex) and Goldenberg 2020 (PubMed) abstracts also re-fetched; they match."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): digital-emotion-contagion, 1 row (reword)'
+  opened:
+  - 'Note ferrara-2015-measuring-emotional-contagion read (Method; Key findings): 4.34% and 4.50% above baseline.'
+  changes:
+  - 'Evidence, Twitter bullet: the two exposure sentences reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Seeing emotional posts in a feed shifts the emotional tone of what a user posts next by a small amount; whether it shifts what the user feels is not shown.
@@ -44,7 +55,7 @@ Step 4 is observed. Its cause is open: changed mood, re-judged events ([[emotion
 ## Evidence
 - The only randomized test in the library. Facebook lowered the share of positive or negative posts in the News Feeds of 689,003 users. With fewer positive posts, users wrote fewer positive and more negative words, and the reverse. No effect size is verified. The sample size is from the paper's significance statement as recorded in [[goldenberg-2020-digital-emotion-contagion]]. [[kramer-2014-facebook-emotional-contagion]]
 - A natural experiment. Rain in a user's city changed the tone of that user's status updates, and also of friends' updates in dry cities. About one to two further people were affected for each person affected directly. It shares an author and a data source, Facebook's internal data, with the experiment: one group. [[coviello-2014-detecting-emotional-contagion]]
-- Twitter, observational, one week in September 2014. Negative posts followed exposure to 4.34% more negative content than baseline. Positive posts followed 4.50% more positive content. [[ferrara-2015-measuring-emotional-contagion]]
+- Twitter, observational, one week in September 2014. Before a negative post, the negative content a user had seen ran 4.34% above baseline. Before a positive post, the positive content seen ran 4.50% above baseline. [[ferrara-2015-measuring-emotional-contagion]]
 - YouTube, observational, 2,083 vlogs from 110 vloggers. The emotion in a given video predicted emotion in its comments. So did the channel's usual tone, read as homophily. [[rosenbusch-2019-emotion-transfer-youtube]]
 
 Grade: contested. The ledger claim [[emotional-contagion-through-feeds]] is graded contested, and a card may not out-grade it. Three independent groups agree on direction, but none is a replication, a meta-analysis or a large preregistered study. No replication of the feed experiment was found. Spread of moral-emotional content is a separate claim, [[moral-outgroup-content-spreads-further]], also contested.

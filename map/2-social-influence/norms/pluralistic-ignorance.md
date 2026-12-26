@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [prentice-1993-pluralistic-ignorance, ogorman-1986-discovery-pluralistic-ignorance, sparkman-2022-false-social-reality, andre-2024-climate-action-support, bursztyn-2022-misperceptions-about-others, bursztyn-2020-misperceived-norms, schroeder-1998-exposing-pluralistic-ignorance, foxcroft-2015-social-norms-alcohol]
 related: [descriptive-and-injunctive-norms, preference-falsification, spiral-of-silence-model, bystander-intervention, normative-conformity, threshold-models, synthetic-consensus, dynamic-norms]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,17 @@ glossary:
   pluralistic ignorance: Many group members privately hold one view while each wrongly believes most others hold a different view.
   second-order belief: A belief about what other people believe.
   norm correction: Telling people the measured, true distribution of others' views or behaviour.
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): pluralistic-ignorance, 1 row (reword)'
+  opened:
+  - 'Note bursztyn-2020-misperceived-norms read (Method; Key findings).'
+  changes:
+  - 'Evidence, correction bullet: the follow-up sentence reworded in my own words, in step with the ledger twin named in the triage. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Members of a group often misjudge what the others privately think, so a norm can persist that most of them do not support; correcting the misjudgement changes beliefs reliably and behaviour only sometimes.
@@ -48,7 +59,7 @@ Members of a group often misjudge what the others privately think, so a norm can
 - United States, representative sample, N = 6,119: true support for climate policies was 66 to 80%. The average estimate was 37 to 43%. [[sparkman-2022-false-social-reality]]
 - 125 countries, nearly 130,000 respondents: 69% said they would give 1% of income to fight climate change. Across countries, people guessed too low on their fellow citizens. [[andre-2024-climate-action-support]]
 - Review with pooled data, 434 elicited perceptions: misperceptions are widespread and lean to one side. Information treatments shift the targeted belief. [[bursztyn-2022-misperceptions-about-others]]
-- Correction, best case: Saudi men told the true level of peer support were more willing to sign their wives up for a job-search service. Months later the wives were more likely to have applied and interviewed. No effect sizes verified. [[bursztyn-2020-misperceived-norms]]
+- Correction, best case: Saudi men told the true level of peer support were more willing to sign their wives up for a job-search service. A follow-up some months on found their wives had more often applied for jobs and gone to interviews. No effect sizes verified. [[bursztyn-2020-misperceived-norms]]
 - Correction, early trial: students in a session that explained pluralistic ignorance reported less drinking four to six months later than students in a comparison session. [[schroeder-1998-exposing-pluralistic-ignorance]]
 
 Grade: contested, matching the ledger claim [[pluralistic-ignorance-is-common-and-correctable]]. The misperception half alone would grade higher.

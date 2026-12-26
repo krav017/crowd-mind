@@ -6,10 +6,10 @@ branch: 1
 grade: contested
 sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob]
 related: [self-categorization-theory, social-identity-theory, elaborated-social-identity-model, mcphail-critique, deindividuation-and-side, le-bon-group-mind, riot-escalation, shared-fate, collective-effervescence]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   physical crowd: "People who share a space without sharing an identity."
   psychological crowd: "People who define themselves as members of one category and act on its norms."
@@ -21,6 +21,17 @@ review:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
     - "red-team re-audit 2026-12-13, verdict minor: all eight notes opened; all eight abstracts re-fetched at OpenAlex; 280, 182, 1,235, 403, 123,707 and 414 trace. Three wording fixes: the Reicher abstract speaks of limits of crowd action, not targets; the Newburn abstract does not name the identity models; the Waddington abstract does not list the levels the card gave"
     - "second red-team pass 2026-12-13: mechanism labelled as the model's proposal, because steps 4 and 5 were not read on an opened page and no cited study measures them; glossary entry for limits of crowd action aligned with the Reicher abstract"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): social-identity-model-of-crowds, 1 row (reword)'
+  opened:
+  - 'Note waddington-2008-madness-mob read (Method; Key findings): multivariate account in place of a single psychological cause; loose version of the Flashpoints Model.'
+  changes:
+  - 'Rival explanations, multi-level bullet: reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People in a crowd shift from personal to shared social identity, and that identity sets who joins, what the crowd does and where it stops.
@@ -69,7 +80,7 @@ The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested
 - Independent people responding to the same signal: a police action or a provocation gives many people the same reason to act at the same moment.
 - Selection, not influence: people who already hold the same grievance and norms are the ones who come out. The crowd's limits then reflect who attended.
 - Predisposition: a violence-prone minority does most of the damage.
-- Multi-level accounts: [[waddington-2008-madness-mob]] argues for a multivariate analysis of riots, loosely based on the Flashpoints Model of Public Disorder, in place of any single psychological cause.
+- Multi-level accounts: [[waddington-2008-madness-mob]] rejects any single psychological cause of riots. It argues for a multivariate analysis and uses the Flashpoints Model of Public Disorder as a loose guide.
 - Thresholds: people join when enough others have. See [[threshold-models]].
 
 ## Real example

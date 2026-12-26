@@ -2,16 +2,27 @@
 id: explain-a-viral-event
 type: playbook
 title: "Explain a viral event"
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "every grade next to a link checked against the linked card or claim file; all match"
     - "3 million and March 2013 traced to simple-versus-complex-contagion; no other numbers; step 9 is detection only"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): explain-a-viral-event, 1 row (reword; twin of the card simple-versus-complex-contagion)'
+  opened:
+  - 'Note state-2015-equal-sign read (Method; Key findings): March 2013; 3 million adopters per the abstract.'
+  changes:
+  - 'Worked example: the equals-sign sentence reworded in my own words, in step with the card twin. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 # Explain a viral event
 
@@ -61,7 +72,7 @@ Start from one caution. Visible popularity seems to make winners more unequal an
 
 ## Worked example
 
-The equals-sign profile picture, March 2013, as described in [[simple-versus-complex-contagion]]. About 3 million Facebook users changed their profile picture to an equals sign in support of same-sex marriage.
+The equals-sign profile picture, March 2013, as described in [[simple-versus-complex-contagion]]. About 3 million people on Facebook swapped their profile photo for an equals sign to back same-sex marriage.
 
 Step 6: the act was public and mildly costly. The study of the platform's data found that most adopters had seen several friends change first. A model with thresholds that differ between people reproduced the adoption curve. That fits reinforcement from several sources ([[threshold-models]], `contested`).
 

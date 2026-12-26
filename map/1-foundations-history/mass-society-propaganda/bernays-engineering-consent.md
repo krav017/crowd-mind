@@ -6,10 +6,10 @@ branch: 1
 grade: dead
 sources: [bernays-1928-propaganda, bernays-1947-engineering-consent, murphree-2015-torches-of-freedom, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, shapiro-2021-tv-advertising, mercier-2017-how-gullible, mercier-2020-not-born-yesterday, dellavigna-2007-fox-news, yanagizawa-drott-2014-propaganda-rwanda, adena-2015-radio-nazis, straus-2007-hate-radio]
 related: [lippmann-pseudo-environment, ellul-total-propaganda, le-bon-group-mind, propaganda, source-credibility, social-proof, cialdini-principles, epistemic-vigilance, agenda-setting, synthetic-consensus, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   engineering of consent: "Bernays's 1947 name for planned use of the communication system to win public support."
   staged event: "An event created so that the press will report it as news."
@@ -35,6 +35,17 @@ review:
       - "Reworded the universal to the two best-measured settings. Added one counter-evidence bullet and four verified sources. Numbers (0.4 to 0.7 points, about 10%) confirmed in the abstracts re-fetched on OpenAlex. Grade dead unchanged: the added effects are small or conditional on prior leanings."
       - "Abstracts of Bernays 1947, Murphree 2015 and Shapiro 2021 re-fetched; card numbers match."
       - "Softened three unsourced assertions: customs were already changing; Shapiro shows how selection inflates effects (the abstract only reports effects below the earlier literature); budgets are set by the legend."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/fix-librarian-C-handoffs.md, For the theorist, item 2 (Real example)'
+  opened:
+  - 'Note murphree-2015-torches-of-freedom read as it stands (verified true, status verified): Thesis, Method, Key findings, Replication and critique. Its abstract does not say what the march was about; the outside find Topic 2021 is recorded there with its search (library searched for the DOI and the author name, 2026-12-26; no note). No page outside the repository opened. python3 tools/twins.py --slug murphree-2015-torches-of-freedom: the only other card line, Best counter-evidence, says the march was planned as described, which the note holds.'
+  changes:
+  - 'Real example: the subject of the march is no longer credited to the Murphree note; the tie to women smoking is given as an outside find, context and not support. The limit sentence now says press coverage against behaviour, as the note does. One departure from the handoff text: the textbook sentence no longer says he broke a taboo, because the note says only that the march is the stock proof of his power over the press. Grade unchanged (dead).'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Bernays claimed that a small group of specialists can reliably arrange what a mass public wants by working through trusted leaders and staged events; as stated this is `dead`, because measured effects of mass persuasion are small and his proof cases rest on his own telling.
@@ -82,7 +93,7 @@ Three independent teams agree. The ledger grades [[mass-persuasion-is-easy]] `de
 - Self-promotion. The reputation for power is itself the product. Firms keep buying advertising with negative marginal returns, which suggests that belief in persuasion outruns its effect.
 
 ## Real example
-The "Torches of Freedom" march, 1929. Women smoked in public as a staged protest arranged by Bernays. Textbooks present it as proof that he broke a taboo through the press. [[murphree-2015-torches-of-freedom]] compared press coverage at the time with later accounts. The staging held up. The sweeping press success did not: coverage was real but less celebratory than Bernays said, and the author calls the larger story a "Bernays-driven myth". The study measured coverage, not smoking, so it cannot say how many women changed their habit.
+The "Torches of Freedom" march, 1929. A staged event arranged by Bernays. The abstract behind the note does not say what the march was about; an outside find with no library note, Topic 2021 (doi 10.1108/jhrm-05-2021-0019, abstract only), ties the campaign to women smoking. That is context, not support. Textbooks present the march as proof of his power over the press. [[murphree-2015-torches-of-freedom]] compared press coverage at the time with later accounts. The staging held up. The sweeping press success did not: coverage was real but less celebratory than Bernays said, and the author calls the larger story a "Bernays-driven myth". The study measured press coverage, not behaviour, so it cannot say what anyone did because of the march.
 
 ## How to use it
 - Trading: a large promotional campaign around an asset is evidence of spending, not of demand. Ask for independent measures of adoption. Mechanism only.

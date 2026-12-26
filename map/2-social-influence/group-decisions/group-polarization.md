@@ -9,7 +9,7 @@ related: [echo-chambers, affective-polarization, informational-conformity, norma
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 glossary:
   group polarization: After discussion, a group's average position sits further out in the direction its members already leaned.
   risky shift: The older name for the same pattern when the topic is a choice about risk.
@@ -32,20 +32,24 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0112 (downstream)'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): work/fix-skeptic-ledger-3-handoffs.md, For the theorist, item 5'
   opened:
   - 'https://api.openalex.org/works/doi:10.1017/S0003055423001211 (200): Hobolt abstract.'
   - 'https://api.openalex.org/works/doi:10.1177/0192512117692136 (200): Strandberg abstract.'
   - Notes hobolt-2023-partisan-echo-chambers (full-text figures), strandberg-2017-like-minded-deliberation-norms and gronlund-2015-enclave-deliberation read. Ledger claims group-polarization-in-deliberation and unstructured-like-minded-talk-polarizes read (both contested).
+  - 'Pass of 2026-12-26 (ledger-3 handoff): ledger/claims/group-polarization-in-deliberation.md and ledger/claims/unstructured-like-minded-talk-polarizes.md read as they stand (both contested): Why this grade; What would change the grade.'
   changes:
   - 'Evidence: added the preregistered England experiment (724 partisans, 86 group discussions; policy gap more than 1 point on 0 to 10; dislike of the other party about 5 points on -100 to +100; same-party groups +1.97, mixed groups -3.2) and the Finnish free-talk-against-norms experiment.'
   - 'Boundary conditions: mixed-group and deliberative-norm bullets now cite those two notes.'
   - 'Grade paragraph: the sentences "one experiment from one team" and "no modern preregistered replication" were no longer true against the library and are replaced: three experiments from three teams for free discussion, none a direct replication, effect not general. Grade unchanged: contested, matching both ledger claims.'
   - 'For the skeptic: the grade is kept. The narrow free-talk claim was lowered to contested at second key; this card states the wider claim.'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): Grade paragraph: the skeptic ruling of 2026-12-26 added. One departure from the handoff text: it called both older experiments before-and-after shifts; the narrow claim records that one of them (the Finnish design) compares free talk with deliberative norms, so the sentence says that. Card grade unchanged (contested).'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - hobolt-2023-partisan-echo-chambers
   - strandberg-2017-like-minded-deliberation-norms
+  run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
 ---
 ## Claim
 Free discussion among people who already lean the same way tends to move the group further in that direction, but rules, facilitation and mixed membership can cancel or reverse the shift.
@@ -73,7 +77,7 @@ Free discussion among people who already lean the same way tends to move the gro
 - Large preregistered experiment in England: 724 Labour and Conservative partisans, 86 group discussions on Zoom, 30 minutes on a government immigration and asylum plan, with a facilitator who stayed in the background and no deliberative rules. People were randomly placed with 6 to 8 fellow partisans or in a group balanced between the parties. Relative to mixed groups, same-party discussion widened the gap between the parties on the policy by more than 1 point on a 0 to 10 scale and raised dislike of the other party by about 5 points on a scale from -100 to +100. Part of that gap is mixed groups moving together: same-party groups rose 1.97 points and mixed groups fell 3.2. One country, one issue, one meeting; persistence not tested. [[hobolt-2023-partisan-echo-chambers]]
 - Free talk against rules in one design: participants were sorted into two like-minded enclaves by their attitude to a linguistic minority, then randomly assigned to discuss with or without deliberative norms. Free discussion polarized the groups; groups under norms did not polarize. The abstract gives no sample size and no effect sizes. The team shares an author with the Gronlund study below, so the two count as one group; it is independent of the Schkade experiment. [[strandberg-2017-like-minded-deliberation-norms]]
 
-Grade: contested, matching the ledger claim [[group-polarization-in-deliberation]]. The only meta-analysis could not be read past a truncated abstract. For free discussion the read support is three experiments from three teams, one of them large and preregistered, plus one laboratory's mechanism study. None directly replicates another. The preregistered one compares same-party with mixed groups, and part of its gap is mixed groups depolarizing. Under deliberative rules, like-minded groups did not polarize. So the effect holds for free discussion and is not general. The ledger grades the narrow free-talk version separately, also contested: [[unstructured-like-minded-talk-polarizes]].
+Grade: contested, matching the ledger claim [[group-polarization-in-deliberation]]. The only meta-analysis could not be read past a truncated abstract. For free discussion the read support is three experiments from three teams, one of them large and preregistered, plus one laboratory's mechanism study. None directly replicates another. The preregistered one compares same-party with mixed groups, and part of its gap is mixed groups depolarizing. Under deliberative rules, like-minded groups did not polarize. So the effect holds for free discussion and is not general. The ledger grades the narrow free-talk version separately, also contested: [[unstructured-like-minded-talk-polarizes]]. Skeptic ruling, 2026-12-26: for free discussion the count of sources meets the solid rule, and the grade still stays contested. The one preregistered experiment tests same-party groups against mixed groups. Of the other two, one compares free talk with talk under deliberative norms and one reports a before-and-after shift with no comparison group; both are read from abstracts with no sample or effect size. No experiment repeats another. The narrow claim lists what would lift it.
 
 ## Best counter-evidence
 - 2,601 group-issue pairs from 21 Deliberative Polls: no routine polarization. The faint pattern ran toward slight moderation. The size of any distortion depended on the design of the deliberation. The authors created the method, so this is not an independent evaluation. [[luskin-2022-deliberative-distortions]]

@@ -6,10 +6,10 @@ branch: 5
 grade: contested
 sources: [henrich-2001-evolution-of-prestige, brand-2020-prestige-online, brand-2021-domain-specific-prestige, atkisson-2012-prestige-arrowheads, chellappoo-2020-rethinking-prestige, jimenez-2019-prestige-bias-review]
 related: [payoff-biased-learning, conformist-transmission, source-credibility, status-seeking, cumulative-advantage, social-proof, parasocial-bonds, finfluencers, epistemic-vigilance, charisma]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   prestige: Status that others give freely, shown by attention and deference, as opposed to status taken by force.
   dominance: Status that rests on force or threat.
@@ -23,6 +23,17 @@ review:
     - "Fix: one boundary bullet said prestige cues are used more by people doing badly. Atkisson's abstract says this of social learning in general. Sentence corrected."
     - "Counter-evidence is fair and leads with the outside critique. Not in the library yet: Watson et al. 2021 (DOI 10.3390/g12040089), no prestige bias in a social dilemma game, and Cruz y Celis Peniche 2024 (DOI 10.1163/15685373-12340196). Request to librarian for source notes."
     - "Henrich and Gil-White 2001 is framed as founding theory with no experiment. No text close to a source abstract. Bought followers named only for detection."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): prestige-bias, 1 row (reword)'
+  opened:
+  - 'Note brand-2020-prestige-online read (Thesis; Method; Key findings).'
+  changes:
+  - 'Evidence, Brand bullet: the last sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 When people cannot see who is skilled, they copy those who already receive attention and deference from others, and they do so as a fallback, not as a blanket rule.
@@ -45,7 +56,7 @@ When people cannot see who is skilled, they copy those who already receive atten
 ## Evidence
 - [[henrich-2001-evolution-of-prestige]]: theory paper. It builds the argument and checks it against published findings. No new experiment.
 - [[atkisson-2012-prestige-arrowheads]]: laboratory task, designing arrowheads. Prestige was the time others spent looking at a model. Participants preferred prestigious models and used the prestige cue as much as the success cue.
-- [[brand-2020-prestige-online]]: online quiz, 269 participants. Prestige was the number of times a player had been copied. It arose from the players' own behaviour. Players used it when it signalled success and when direct success information was absent.
+- [[brand-2020-prestige-online]]: online quiz, 269 participants. Prestige was the number of times a player had been copied. It arose from the players' own behaviour. Players relied on it when the cue pointed to success, and when they could not see directly who was succeeding.
 - [[brand-2021-domain-specific-prestige]]: online quiz, 397 participants. Offered same-topic and cross-topic prestige cues, players overwhelmingly chose same-topic cues.
 
 All three experiments and the review share one author and count as one research group. None is a replication, a meta-analysis or a large preregistered study. No effect sizes are verified. The ledger claim [[conformist-and-prestige-biased-learning]] is graded contested; this card matches it.

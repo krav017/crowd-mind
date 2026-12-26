@@ -11,14 +11,18 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'work/fix-skeptic-ledger-handoffs.md, For the theorist: loss-aversion claim downgraded solid to contested on 2026-12-20'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): work/fix-skeptic-ledger-3-handoffs.md, For the theorist, item 3'
   opened:
   - 'ledger/claims/loss-aversion.md read as it stands (grade contested, grade_history entry of 2026-12-20, status draft). Card loss-aversion-model read (contested).'
   - 'Notes walasek-2024-loss-aversion-meta and brown-2024-loss-aversion-meta-analysis read for the two pooled coefficients and the re-analysis.'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): ledger/claims/time-ordered-feed-leaves-affective-polarization-unchanged.md read as it stands (contested since 2026-12-26, status draft).'
   changes:
   - 'What is solid: the loss-aversion bullet removed. The prospect-theory card (solid for choice under stated odds) keeps its place, with a note that its grade does not cover the weight on losses.'
   - 'Working positions: new bullet for loss-aversion (contested) and the card loss-aversion-model (contested).'
+  - 'Pass of 2026-12-26 (ledger-3 handoff): Working positions: new bullet for the time-ordered feed claim (contested until two errata to the Meta paper are read). It is not added to What is solid. The not_done line below is closed by this: the claim was lowered before its countersign, and the solid list is unchanged.'
   not_done: 'The new ledger claim time-ordered-feed-leaves-affective-polarization-unchanged (solid, status draft) is not yet in the What is solid list. It belongs to the final mind pass (step 4), after its countersign.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+  run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
 review:
   verdict: pass
   date: 2026-12-13
@@ -75,6 +79,7 @@ Each of these is `contested`. The expert uses them and names the dispute.
 - Costly behaviours need reinforcement from several contacts: [[complex-contagion]] (`contested`).
 - Crowd averages need independent errors: [[crowd-wisdom-needs-independence]] (`contested`), [[wisdom-of-crowds]] (`contested`).
 - Losses weigh more than equal gains: [[loss-aversion]] (`contested`, lowered from `solid` on 2026-12-20). Two meta-analyses put the coefficient above 1, at 1.955 and 1.31. A re-analysis puts it near 1 where gains and losses are equal in size and unordered. The card [[loss-aversion-model]] is `contested` too.
+- Switching a platform's ranked feed to a time-ordered one left affective polarization without a significant change in two US experiments: [[time-ordered-feed-leaves-affective-polarization-unchanged]] (`contested` since 2026-12-26). The grade marks an open check: two errata to the Meta paper are unread. It is not a finding that ranking has no effect.
 - Audiences resist most mass persuasion: [[epistemic-vigilance]] (`contested`). The opposite claim, [[mass-persuasion-is-easy]], is `dead`.
 - Weaker than their fame, all `contested`: [[social-proof-messaging-effects]], [[nudges-reliably-change-behaviour]], [[algorithms-drive-polarization]], [[emotional-contagion-through-feeds]], [[echo-chambers-enclose-most-users]], [[anonymity-makes-crowds-antisocial]], [[bystander-apathy]], [[influencers-start-cascades]].
 

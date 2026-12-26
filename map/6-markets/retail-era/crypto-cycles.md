@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention]
 related: [market-reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, attention-driven-trading, retail-herding, noise-traders, limits-to-arbitrage, trading-apps, finfluencers, meme-stocks, diffusion-of-innovations, sentiment-measures, collective-euphoria]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   time-series momentum: The tendency of an asset's own past return to predict its next return with the same sign.
   network factor: A measure of user adoption of a cryptocurrency, such as growth in active users.
@@ -27,6 +27,17 @@ review:
     - "Red-team re-audit 2026-12-13: abstracts of Liu and Tsyvinski 2021, Kogan 2024, Griffin and Shams 2020, Da 2011 and Grobys and Sapkota 2019 re-fetched on OpenAlex; all statements match. Fix: the Detection line stated a disputed inference as fact; softened."
     - "Red-team re-audit 2026-12-13, second fix: the card called the momentum result disputed without saying that the null result uses a cross-coin test and the supporting study a time-series test; caveat added from the source note."
     - "Best counter-evidence: added the independent null result on cross-coin momentum (Grobys and Sapkota 2019) and the aggregate Tether tests (Wei 2018), both opened by the skeptic and now in the source notes. The card had stated momentum without its main challenge."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): crypto-cycles, 1 row (reword)'
+  opened:
+  - 'Note kogan-2024-cryptos-different read (Method; Key findings): contrarian in stocks and gold; momentum-like in cryptocurrencies.'
+  changes:
+  - 'Evidence, Kogan bullet: one sentence reworded in my own words. The note says momentum-like, and the card now uses that word. No other change of meaning.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 Cryptocurrency prices move in strong boom and bust cycles because retail traders treat a rising price as proof of future adoption, so attention, adoption and past returns feed each other until new buyers run out.
@@ -50,7 +61,7 @@ Cryptocurrency prices move in strong boom and bust cycles because retail traders
 
 ## Evidence
 - [[liu-2021-risks-returns-cryptocurrency]]: asset-pricing study. Crypto returns load on measures of user adoption and not on production cost. Returns show strong time-series momentum. Proxies for investor attention forecast future returns. The abstract gives no coefficients.
-- [[kogan-2024-cryptos-different]]: account data from the retail platform eToro. The same traders are contrarian in stocks and gold and follow momentum in cryptocurrencies. Trader traits, fees and a taste for lottery-like assets do not explain the gap. The adoption-belief reading is the authors' conjecture. Beliefs were not measured.
+- [[kogan-2024-cryptos-different]]: account data from the retail platform eToro. In stocks and gold these retail traders act as contrarians; in cryptocurrencies the same people follow a momentum-like strategy. Trader traits, fees and a taste for lottery-like assets do not explain the gap. The adoption-belief reading is the authors' conjecture. Beliefs were not measured.
 - [[da-2011-in-search-of-attention]]: in stocks, a search spike is followed by a 2-week price rise and a reversal within the year. Not a crypto result.
 - [[greenwood-2019-bubbles-for-fama]]: in stock industries, a sharp run-up raises crash probability while average returns stay ordinary. A later working paper disputes the crash result. Not a crypto study.
 - [[aliber-2023-manias-panics-crashes]]: the eighth edition gives Bitcoin its own chapter within the mania stage pattern. Only chapter titles were read.

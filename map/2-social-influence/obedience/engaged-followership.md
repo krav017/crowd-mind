@@ -6,10 +6,10 @@ branch: 2
 grade: contested
 sources: [reicher-2012-working-toward-experimenter, haslam-2014-nothing-by-mere-authority, birney-2022-toxic-science, haslam-2014-happy-service, hollander-2017-normalizing-trust, haslam-2012-contesting-conformity, haslam-2014-meta-milgram, caspar-2016-coercion-agency]
 related: [obedience-to-authority, identity-leadership-model, social-identity-theory, self-categorization-theory, charisma, source-credibility, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   engaged followership: Carrying out a leader's request because one identifies with the leader's cause, not because one was ordered.
   analogue paradigm: A milder laboratory task built to mimic the structure of the Milgram procedure without shocks.
@@ -23,6 +23,17 @@ review:
     - "corrected the Study 3 explanation: the comparison cause gained standing, the favoured cause did not lose it"
     - "added the authors' 2018 reply to the Hollander critique for fairness"
     - "marked the Study 4 link as indirect"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): engaged-followership, 1 row (reword; the line 28 row is generic, no action)'
+  opened:
+  - 'Note hollander-2017-normalizing-trust read (Thesis; Key findings; verified true, note status draft).'
+  changes:
+  - 'Best counter-evidence, Hollander bullet: one sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 People carry out harmful or unpleasant instructions to the extent that they identify with the authority and believe its cause is worthy, and they stop when they identify with the victim instead.
@@ -54,7 +65,7 @@ All direct support comes from one research group and counts as one line of evide
 Grade: contested. No independent replication or meta-analysis of the model is in the library. Its best preregistered test gave a partial result. The ledger claim [[automatic-obedience]] is also contested; this model is its main opponent.
 
 ## Best counter-evidence
-- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants did not tend to explain themselves by identification with science. They treated the situation as harmless and trusted the experimenter. Limit: spoken accounts can hide motives. The model's authors replied that trust in the experimenter can itself express shared identity; that reply makes the model harder to falsify.
+- [[hollander-2017-normalizing-trust]]: an independent team analysed 91 interviews recorded right after Milgram's sessions. Obedient participants mostly did not give identification with science as their reason. They treated the situation as harmless and trusted the experimenter. Limit: spoken accounts can hide motives. The model's authors replied that trust in the experimenter can itself express shared identity; that reply makes the model harder to falsify.
 - The failed third study in [[birney-2022-toxic-science]], explained only after the fact.
 - [[caspar-2016-coercion-agency]]: people acting under orders showed a weaker implicit sense of agency than people acting freely. This keeps a responsibility-shift account alive. Limit: the measure's meaning is debated.
 - The archive feedback was collected after debriefing. It can reflect a wish to look good, not the motive during the task.

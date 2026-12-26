@@ -9,7 +9,7 @@ related: [threshold-models, critical-mass, clustering-and-weak-ties, small-world
 status: draft
 author_agent: theorist
 reviewer_agent:
-last_checked: 2026-12-20
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,23 +24,27 @@ theorist_fix_p8:
   agent: theorist
   triage:
   - 'absence-triage-T1: X0088, X0089; X0195, X0202 (optional method caution)'
+  - 'Pass of 2026-12-26 (R5 wording): work/cross-triage-rest.md (item R5, copied wording): simple-versus-complex-contagion, 1 row (reword; twin of the playbook explain-a-viral-event)'
   opened:
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2422892122 (200): Wan abstract.'
   - 'https://api.openalex.org/works/doi:10.15195/v12.a28 (200): Lee abstract.'
   - 'https://api.openalex.org/works/doi:10.1073/pnas.2312202121 (200): St-Onge abstract.'
   - Notes wan-2025-reach-reinforcement and lee-2025-complex-contagion-field-experiment read.
+  - 'Pass of 2026-12-26 (R5 wording): Note state-2015-equal-sign read (Method; Key findings): March 2013; 3 million adopters per the abstract.'
   changes:
   - 'Evidence: added the Lee field experiment (about 4 million focal people; two encouraged friends add more than two single exposures; tests reinforcement, not the network step).'
   - 'Best counter-evidence: added the Wan model (random networks reach at least as far in most conditions; clustered lead of 5% or more in 22% of the parameter space under the kindest conditions).'
   - 'Boundary conditions: one clause citing the Wan model beside the Eckles model.'
   - 'Rival explanations: "two experiments" is now "three experiments"; added a measurement-artefact rival for observational exposure curves (St-Onge model).'
   - 'Grade unchanged: contested. The network step still has one experiment from one lab.'
+  - 'Pass of 2026-12-26 (R5 wording): Real example: first sentence reworded in my own words, in step with the playbook twin. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'Copied-run check, new sentences, lower-case letter-and-digit tokens, 7 words, against every abstract or text listed under opened: no shared run.'
   status_change: verified to draft, reviewer_agent cleared; needs the skeptic recheck.
   sources_added:
   - lee-2025-complex-contagion-field-experiment
   - wan-2025-reach-reinforcement
   - st-onge-2023-nonlinear-bias
+  run_check_2026_12_26: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
 ---
 ## Claim
 Information and disease can pass on a single contact, while costly or contested behaviour is said to need several sources, which would make clustered networks better than shortcut-rich ones for spreading it; the first half has support, the network half rests mainly on one lab.
@@ -80,7 +84,7 @@ Information and disease can pass on a single contact, while costly or contested 
 - Measurement artefact. A modelling paper shows that when transmission rates differ between settings and the analysis ignores this, a simple contagion produces the rising exposure curve of a complex one ([[st-onge-2023-nonlinear-bias]]). Observational exposure counts are open to that bias; the randomized experiments are not.
 
 ## Real example
-In March 2013 about 3 million Facebook users changed their profile picture to an equals sign in support of same-sex marriage. A study of the platform's data found that most adopters had seen several friends change first, and a model with thresholds that differ between people reproduced the adoption curve ([[state-2015-equal-sign]]). The act was public and mildly costly. The data are observational, so like-minded friends and shared news can produce the same pattern.
+In March 2013 about 3 million people on Facebook swapped their profile photo for an equals sign to back same-sex marriage. A study of the platform's data found that most adopters had seen several friends change first, and a model with thresholds that differ between people reproduced the adoption curve ([[state-2015-equal-sign]]). The act was public and mildly costly. The data are observational, so like-minded friends and shared news can produce the same pattern.
 
 ## How to use it
 - First classify the item. Does one exposure plausibly move a person? Free trials and links: often yes. A switch of bank, a protest, a costly tool that only pays if colleagues use it: probably no.

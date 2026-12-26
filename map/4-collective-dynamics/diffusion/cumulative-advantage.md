@@ -6,10 +6,10 @@ branch: 4
 grade: contested
 sources: [merton-1968-matthew-effect, van-de-rijt-2014-success-breeds-success, salganik-2006-music-lab, bol-2018-matthew-effect-funding, van-de-rijt-2019-self-correcting, diprete-2006-cumulative-advantage-review, muchnik-2013-social-influence-bias, salganik-2008-leading-herd-astray]
 related: [social-proof, informational-cascades, feedback-loops, network-degree-and-hubs, diffusion-of-innovations, bass-diffusion-model, status-seeking, prestige-bias, virality-drivers, engagement-ranking, attention-driven-trading, wisdom-of-crowds]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary: {Matthew effect: "Merton's name for already-recognized people receiving extra credit and attention for comparable work", multiple-worlds design: "an experiment that runs the same items in separate parallel groups to see whether outcomes diverge", participation effect: "a gap that opens because early losers stop competing", self-correction: "the tendency of a popularity gap that does not match quality to close as more choices accumulate"}
 review:
   verdict: pass
@@ -17,6 +17,17 @@ review:
   fixes:
     - "added the near-miss counter-finding recorded in the Bol note to the counter-evidence"
     - "changed 'no longer applying' and 'stopped applying' to 'applied less often' to match the abstract"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): cumulative-advantage, 1 row (reword; twin of mimetic-desire)'
+  opened:
+  - 'Note salganik-2006-music-lab read (Key findings). The note holds the abstract sentence as its one quotation; the card paraphrases it and does not quote it.'
+  changes:
+  - 'Boundary conditions, quality bullet: reworded in my own words, the same sentence as in mimetic-desire. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 An early lead in success, even an arbitrary one, raises the chance of later success, so outcomes become more unequal than quality differences alone would make them; the effect starts easily, has diminishing returns and often fades when quality differences are clear.
@@ -37,7 +48,7 @@ The term has several senses ([[diprete-2006-cumulative-advantage-review]]). This
 - Weak when one option is clearly better and many choices accumulate ([[van-de-rijt-2019-self-correcting]]).
 - Returns diminish. Larger initial gifts did not produce much larger later gains ([[van-de-rijt-2014-success-breeds-success]]).
 - Asymmetric on rating systems. Upward pushes stick. Downward pushes are mostly corrected ([[muchnik-2013-social-influence-bias]]).
-- Quality bounds luck. The best songs rarely did poorly and the worst rarely did well ([[salganik-2006-music-lab]]).
+- Quality bounds luck. The highest-quality songs seldom fared badly and the lowest-quality songs seldom fared well ([[salganik-2006-music-lab]]).
 
 ## Evidence
 - [[merton-1968-matthew-effect]]: the founding essay. Theory from cases of joint authorship and multiple discovery. No sample, no test.

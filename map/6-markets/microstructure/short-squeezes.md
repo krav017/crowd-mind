@@ -6,10 +6,10 @@ branch: 6
 grade: contested
 sources: [brunnermeier-2005-predatory-trading, allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, lamont-2003-carve-outs, battalio-2006-options-bubble]
 related: [forced-selling, liquidity-cascades, positioning-and-crowding, limits-to-arbitrage, meme-stocks, retail-herding, trading-apps, noise-traders, feedback-loops]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   short sale: Selling a borrowed share in order to buy it back later at a lower price.
   short squeeze: A forced early closing of short positions that pushes the price up.
@@ -22,6 +22,17 @@ review:
   fixes:
     - "all cited source notes opened; abstracts of the load-bearing sources re-fetched; grade contested confirmed (no replication or meta-analysis, theory plus single studies)"
     - "claim narrowed to what the recall-only base-rate study shows; added the 2025 prevalence study to counter-evidence and adjusted the base-rate line in How to use it; reworded Volkswagen phrases close to the abstract"
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): short-squeezes, 1 row (reword)'
+  opened:
+  - 'Note schultz-2024-short-squeezes read (Thesis; Key findings).'
+  changes:
+  - 'Best counter-evidence, base-rate bullet: one sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 When short sellers are forced to buy back shares at the same time, their buying lifts the price and forces more of them out, but the one base-rate study, which covers recall-driven squeezes only, finds this very unlikely outside the hardest-to-borrow stocks.
@@ -52,7 +63,7 @@ When short sellers are forced to buy back shares at the same time, their buying 
 The base is one case study, one lending-market study and theory. There is no replication or meta-analysis. The grade is contested. No ledger claim covers squeezes directly. The related claim [[limits-to-arbitrage-let-mispricing-persist]] is graded contested.
 
 ## Best counter-evidence
-- [[schultz-2024-short-squeezes]] is also the base-rate check. For most stocks the probability of a recall-driven squeeze is very low. The hazard is concentrated, not general. The definition is narrow: squeezes that begin with a lender's recall, not with a price rise.
+- [[schultz-2024-short-squeezes]] is also the base-rate check. Most stocks face a very low chance of a recall-driven squeeze. The hazard is concentrated, not general. The definition is narrow: squeezes that begin with a lender's recall, not with a price rise.
 - [[battalio-2006-options-bubble]]: at the height of the internet boom, option-implied prices matched stock prices and shorting through options was cheap. This conflicts with the shorting costs inferred in the carve-out study.
 - The base rate depends on the definition. Allen, Haas, Pirovano and Tengulov (Journal of Banking & Finance, 2025, DOI 10.1016/j.jbankfin.2025.107436; abstract opened at OpenAlex, no note yet) measure squeezes set off by sharp price rises as well as by recalls. Single stock-day squeezes are rare and short. Yet 9.9% of United States stocks have a price-driven squeeze in a quarter and 8.7% a recall-driven one. That paper has no note in the library yet and shares three authors with the Volkswagen study.
 - The Volkswagen case is a single extreme event. The manipulation reading is the authors' argument and not a court finding.

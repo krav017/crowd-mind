@@ -6,10 +6,10 @@ branch: 7
 grade: contested
 sources: [pariser-2011-filter-bubble, sunstein-2009-going-to-extremes, terren-2021-echo-chambers-systematic-review, guess-2021-online-media-diets, cinelli-2021-echo-chamber-effect, nyhan-2023-like-minded-sources, ross-arguedas-2022-echo-chambers-review, flaxman-2016-filter-bubbles]
 related: [homophily, group-polarization, affective-polarization, engagement-ranking, attention-economy, clustering-and-weak-ties, bounded-confidence-models, misinformation-spread, spiral-of-silence-model, pluralistic-ignorance]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   echo chamber: a setting where a person meets mostly like-minded voices, built mainly by the person's own choices
   filter bubble: a narrowed information stream said to be produced by personalization algorithms without the user's knowledge
@@ -30,7 +30,7 @@ theorist_fix_r6:
   answers: "sign-r6-results S3, stale citer of guess-2021"
   changed:
     - {where: "Evidence, whole-diets bullet", old: "A small partisan group drove much of the traffic to slanted sites", new: "drove a disproportionate share of the traffic to slanted sites", note: "guess-2021 Key findings (traffic to slanted sites came disproportionately from a small group of partisans)", finding: "S3 stale citer, echo-chambers line 51"}
-    - {where: "Evidence, whole-diets bullet", old: "overlapped by nearly 65% in 2015 and roughly 50% in 2016 (7-token run shared with the Guess 2021 abstract, found by the theorist check)", new: "nearly 65% in 2015; a year later the overlap was roughly 50%; numbers unchanged", note: "guess-2021 Key findings", finding: "own 7-word check"}
+    - {where: "Evidence, whole-diets bullet", old: "(old wording removed 2026-12-26; see git history)", new: "nearly 65% in 2015; a year later the overlap was roughly 50%; numbers unchanged", note: "guess-2021 Key findings", finding: "own 7-word check"}
 recheck_r6:
   date: 2026-12-20
   auditor: skeptic
@@ -47,6 +47,17 @@ recheck_r6:
   fixes: []
   twins:
     - "ledger/claims/echo-chambers-enclose-most-users.md:19 shares the 7-token run 'in 2015 and roughly 50% in 2016' with the Guess abstract (skeptic-owned; librarian countersign)."
+theorist_fix_p8:
+  date: '2026-12-26'
+  agent: theorist
+  triage:
+  - 'work/cross-triage-rest.md (item R5, copied wording): echo-chambers, 1 frontmatter row (reword by pointer; the line 72 row is a fact-string, no action)'
+  opened:
+  - 'Frontmatter record theorist_fix_r6 read. No body line changed, so no note was re-read.'
+  changes:
+  - 'Frontmatter only: the stored old wording in theorist_fix_r6 (changed, whole-diets bullet, second entry, old) replaced by a pointer. The rest of the record is kept. Body unchanged.'
+  run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
+  status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
 A small, highly partisan minority does sort itself into like-minded information clusters online, but the popular claim that most users are sealed in by algorithms, and polarized by it, is not supported.
