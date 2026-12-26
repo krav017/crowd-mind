@@ -44,7 +44,7 @@
 | [[investor-sentiment-predicts-returns]] | High investor sentiment predicts low subsequent returns for hard-to-value stocks | contested | 7 | 1 | verified | 2026-12-26 |
 | [[limits-to-arbitrage-let-mispricing-persist]] | Noise-trader risk and limits to arbitrage let mispricing persist | contested | 7 | 2 | verified | 2026-12-26 |
 | [[llms-persuade-as-well-as-humans]] | Large language models persuade at least as well as humans | contested | 7 | 5 | verified | 2026-12-26 |
-| [[loss-aversion]] | Losses weigh more than equal gains | contested | 4 | 3 | verified | 2026-12-26 |
+| [[loss-aversion]] | Losses weigh more than equal gains | contested | 4 | 3 | draft | 2026-12-26 |
 | [[mass-panic-in-disasters-is-rare]] | Mass panic in disasters is rare; cooperation is the common response | contested | 8 | 3 | verified | 2026-12-13 |
 | [[mass-social-media-induced-illness]] | Tic-like behaviours spread through social media as a new form of mass sociogenic illness | contested | 4 | 3 | verified | 2026-12-26 |
 | [[moral-outgroup-content-spreads-further]] | Moral-emotional and outgroup-hostile content spreads further online | contested | 7 | 3 | verified | 2026-12-20 |
@@ -58,7 +58,7 @@
 | [[rational-herding-and-fragile-cascades]] | Rational people can herd on thin information, and the resulting cascades are fragile | contested | 5 | 5 | verified | 2026-12-26 |
 | [[retail-attention-herds-predict-poor-returns]] | Stocks bought in retail attention herds earn poor subsequent returns | contested | 4 | 3 | verified | 2026-12-26 |
 | [[social-influence-makes-hits-unpredictable]] | Visible popularity makes cultural hits more unequal and less predictable | contested | 6 | 1 | verified | 2026-12-26 |
-| [[social-media-harms-teen-mental-health]] | Social media harms adolescent mental health at population scale | contested | 6 | 6 | verified | 2026-12-13 |
+| [[social-media-harms-teen-mental-health]] | Social media harms adolescent mental health at population scale | contested | 6 | 6 | draft | 2026-12-26 |
 | [[social-media-lowers-protest-coordination-costs]] | Social media penetration increases protest participation | contested | 7 | 2 | verified | 2026-12-26 |
 | [[social-proof-messaging-effects]] | Social-proof messages reliably shift behaviour | contested | 7 | 4 | verified | 2026-12-13 |
 | [[spiral-of-silence]] | People who think they hold a minority view fall silent, which makes the view look rarer | contested | 3 | 1 | verified | 2026-12-13 |
@@ -66,7 +66,7 @@
 | [[troll-farms-shift-opinion]] | Foreign troll farms and bot networks measurably shifted voters' opinions | contested | 1 | 3 | verified | 2026-12-26 |
 | [[two-systems-fast-and-slow]] | The mind runs on two systems: a fast, automatic one that produces errors and a slow, deliberate one that corrects them | contested | 2 | 2 | verified | 2026-12-26 |
 | [[unstructured-like-minded-talk-polarizes]] | Like-minded groups that discuss a contested political issue with little or no deliberative structure end up further toward their own side than mixed groups or like-minded groups run under deliberative rules | contested | 3 | 1 | verified | 2026-12-13 |
-| [[us-elite-outparty-posts-draw-more-engagement]] | Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises | contested | 3 | 3 | draft | 2026-12-20 |
+| [[us-elite-outparty-posts-draw-more-engagement]] | Posts by US politicians and partisan accounts that target the other party draw more likes and shares than posts that favour their own party, outside party crises | contested | 3 | 3 | draft | 2026-12-26 |
 | [[weak-ties-carry-novel-opportunities]] | Weak ties deliver more novel information and job opportunities than strong ties | contested | 3 | 5 | verified | 2026-12-26 |
 | [[backfire-effect]] | Correcting a false belief makes people believe it more strongly | dead | 1 | 4 | verified | 2026-12-26 |
 | [[behavioural-priming]] | Subtle primes such as age-related words change complex social behaviour | dead | 2 | 5 | verified | 2026-12-13 |

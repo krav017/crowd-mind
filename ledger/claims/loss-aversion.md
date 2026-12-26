@@ -5,9 +5,9 @@ claim: Losses weigh more than equal gains
 grade: contested
 supporting: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, mrkva-2020-moderating-loss-aversion, walasek-2024-loss-aversion-meta]
 opposing: [gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
+reviewer_agent:
 last_checked: 2026-12-26
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; the grade section is rewritten and one list entry added. Walasek sentence against the walasek-2024 note, Key findings: 1.31, interval 1.10 to 1.53, refit of the few usable sets of mixed-gamble choices: match. 2025 re-analysis against the same note, Replication and critique: Yechiam and Zeif, doi 10.1016/j.joep.2025.102801, Brown dataset, 84 papers, 163 estimates, n = 149,218, strong loss aversion where losses were smaller than gains or items were ordered, near 1.07 and not significantly above 1 where sizes were equal and unordered, same lab as the Yechiam and Zeif notes: match; it has no note and sits in no list. Zeif sentences against the zeif-2022 note: first re-ran the Mrkva tasks and got the original result, then five balanced studies, n = 2,001, none at small amounts, 1.16 at 40 dollars, 1.54 at 100, reply by Bleichrodt and L'Haridon with 1.25 to 1.45: match. Brown and Mrkva figures unchanged from before. Lists: 7 slugs exist, all verified true (kahneman-1979 and gal-2018 read draft pending the g-k signatures). walasek-2024 as supporting is fair: its interval sits above 1. Units: supporting 4 with two meta-analyses, opposing 2. Grade: solid to contested on 2026-12-20; the history row is there with its reason and the changelog carries the same row. The count for solid is met; contested is the lower grade and is justified by pooled and experimental evidence against the direction for balanced items. The tests back up to solid and down to dead are checkable. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
@@ -33,6 +33,20 @@ skeptic_fix_p8:
   grade_effect: 'solid to contested. Rule applied: two verified independent sources with a meta-analysis are present, but real evidence on both sides is contested, and the card and claim disagreed, so the lower grade stands.'
   twins: 'python3 tools/twins.py --slug walasek-2024-loss-aversion-meta: the card loss-aversion-model agrees on every number. Lines elsewhere that still call this claim solid are listed in work/fix-skeptic-ledger-handoffs.md.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+  pass_2:
+    date: 2026-12-26
+    task: 'phase 8 step 3, item 4: work/recheck-r4-part1-fails.md, twin of the evidence-literacy minor fix.'
+    opened:
+    - 'library notes brown-2024-loss-aversion-meta-analysis and walasek-2024-loss-aversion-meta, read in full (both verified: true, status verified).'
+    - 'https://api.openalex.org/works/doi:10.1257/jel.20221698 (200): Brown abstract; a large-scale meta-analysis, 607 estimates from 150 articles, mean 1.955, interval 1.820 to 2.102. No statement that it is the largest.'
+    - 'https://api.openalex.org/works/doi:10.1016/j.joep.2024.102740 (200): Walasek abstract; few usable datasets, 1.31, interval 1.10 to 1.53. It gives no count of estimates or datasets.'
+    - 'https://ideas.repec.org/a/eee/joepsy/v107y2025ics0167487025000133.html (200): abstract of the 2025 re-analysis; it re-analysed the Brown dataset; 84 papers, 163 estimates, n = 149,218; about 1.07, not significantly above 1, for symmetric, unordered items.'
+    changes:
+    - 'Why contested and not solid: the superlative on the pooled dataset is cut. The sentence now names the Brown dataset by its note and its two counts, gives 1.07 in place of near 1, and says what the two notes hold about relative size.'
+    lists: unchanged.
+    grade_effect: 'none; contested stands. No number, direction or test changed.'
+    twins: 'repo grep on 2026-12-26 for largest pooled, largest meta, largest dataset and biggest pooled: this file was the only place the phrase was attached to the Brown dataset; methods/evidence-literacy.md was fixed by the skeptic earlier the same day. Nothing in map/, cases/ or frontier/.'
+    status_change: 'verified to draft; reviewer_agent cleared; needs a new librarian countersign.'
 ---
 ## Why this grade
 
@@ -46,7 +60,7 @@ Against. [[gal-2018-loss-of-loss-aversion]] argues that the classic demonstratio
 
 The same lab then re-analysed the Brown dataset: Yechiam and Zeif 2025, doi 10.1016/j.joep.2025.102801. It has no note of its own. Its abstract is recorded in [[walasek-2024-loss-aversion-meta]], Replication and critique, and the skeptic re-opened it on 2026-12-20 at https://ideas.repec.org/a/eee/joepsy/v107y2025ics0167487025000133.html. The split was possible for 84 papers with 163 estimates, n = 149,218. Strong loss aversion appeared where losses were smaller than gains or items were ordered by size. Where gains and losses were equal in size and unordered, the coefficient was about 1.07, which is not reliably above 1 on the authors' test. Yechiam and Zeif are one lab and count as one voice. The estimates they re-sorted come from many labs.
 
-Why contested and not solid. The count rule is met, but real evidence on both sides is contested, and the opposing side is no longer argument alone. A balanced five-study test found no asymmetry for small amounts and 1.16 at 40 dollars, though 1.54 at 100. A re-analysis of the largest pooled dataset put the coefficient near 1 across items that are equal in size and unordered. That bears on direction, not only on size. This file asked for evidence that the pooled estimates vanish once ordering effects are removed; the 2025 paper reports that on multi-lab data. Most pooled estimates also come from models that assume the asymmetry exists. The card [[loss-aversion-model]] has been contested since 2026-12-13 on this evidence, and the lower grade stands until new sources are added.
+Why contested and not solid. The count rule is met, but real evidence on both sides is contested, and the opposing side is no longer argument alone. A balanced five-study test found no asymmetry for small amounts and 1.16 at 40 dollars, though 1.54 at 100. A re-analysis of the larger of the two pooled datasets held here, the one in [[brown-2024-loss-aversion-meta-analysis]] (607 estimates from 150 articles; the split was possible for 84 papers), put the coefficient near 1.07, not reliably above 1, across the items that are equal in size and unordered. No opened page ranks that dataset against all others: its abstract calls the meta-analysis large-scale, and the walasek-2024 note calls it the larger of the two. That bears on direction, not only on size. This file asked for evidence that the pooled estimates vanish once ordering effects are removed; the 2025 paper reports that on multi-lab data. Most pooled estimates also come from models that assume the asymmetry exists. The card [[loss-aversion-model]] has been contested since 2026-12-13 on this evidence, and the lower grade stands until new sources are added.
 
 Why not lower. Both pooled intervals read on an opened page sit above 1. The balanced tests and the re-analysis come from one lab. Whether the re-analysis corrects for publication bias is not stated in its abstract, and no repeat of it by an outside team is recorded in the library (searched: the walasek-2024, brown-2024, zeif-2022 and kahneman-1979 notes, Replication and critique; Crossref and OpenAlex records for the 2025 paper, 2026-12-20, which serve no abstract).
 
