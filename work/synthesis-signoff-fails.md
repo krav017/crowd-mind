@@ -65,3 +65,18 @@ Line numbers are those of the file today.
 ## To re-sign
 
 Fix F1 and F2 (and F3, F4 if accepted). The skeptic then rechecks the four lines and the twin in `mind/03-mechanism-selector.md`; no full re-audit is needed if nothing else changes.
+
+## Second pass
+
+Date: 2026-12-26. State checked: the file after `9eea0bf`. Verdict: **minor**. The file is signed (`skeptic_signoff_2_p8`).
+
+- F1 confirmed. Line 259 now scopes the absence to order in time and states what the Twitter study does relate, as the note and `frontier/review.md` section 4 have it.
+- F2 confirmed. Line 60 says "no independent confirmation" and gives the one independent test and its result, as the note and the [[normative-conformity]] card have it.
+- F3 confirmed. The falsifier is stated in units of the X result, and the file says that result does not meet it.
+- F4 confirmed. The tipping bullet moved to "Not forecastable" and cites section 9.
+- The 10 narrowed lines hold against their cards, notes and cases. None is now too narrow, and none adds an unsupported claim. "Two record a holder under pressure selling" was tried against all ten market cases.
+- One fix in place, section 9: "Three notes quoted here ... await a sign-off record" became five. This pass added citations to [[go-2026-coordinated-llm-comments]] and [[kross-2019-counting-emotion-words]], both `verified: true` with `status: draft`.
+
+The twin in `mind/03-mechanism-selector.md` (one-ally line) now carries the same limit.
+
+Still open, not blocking: `validate.py` gives 5 warnings and 0 errors for the file, one for each cited note with `status: draft` (the five named in section 9). They clear when those notes are signed.

@@ -2,12 +2,13 @@
 id: unified-model
 type: note
 title: "The unified model: how crowds form, move and end"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 attack_fix_p8: {date: 2026-12-26, attack_files: 2, defects: 70, must_fix: 19, must_fix_fixed: 19, should_fix: 51, should_fix_fixed: 51, declined: 0, case_verdicts_changed: 6, case_tests_qualified: 4, case_tests_cut: 4, regime_table_cases_changed: 1, signoff_defects: 4, signoff_defects_fixed: 4, other_absence_lines_tried: 38, other_absence_lines_narrowed: 10}
 skeptic_signoff_p8: {date: 2026-12-26, checked: "git diff 0e77b38 and all 70 attack defect ids against the cards, claims, cases, hypothesis files and source notes they rest on; every changed sentence; bins against frontier/review.md; absence lines by grep; 18 abstracts re-fetched at OpenAlex; one full read for contradictions between sections. 68 fixes right; 7 overrides decided for the file. Two absence lines are answered by library notes (line 258, cookson-2026-social-media-bank-run; line 59, mori-2010-asch-without-confederates) and two tensions between sections are should-fix. Corrections in work/synthesis-signoff-fails.md", verdict: fail}
+skeptic_signoff_2_p8: {date: 2026-12-26, checked: "git diff 9eea0bf, every changed sentence. F1 against cookson-2026-social-media-bank-run and frontier/review.md section 4; F2 against mori-2010-asch-without-confederates and the normative-conformity card; F3 against gauthier-2026-x-feed-algorithm and the engagement-ranking card; F4 against sections 1, 3 and 9. The 10 narrowed absence lines against threshold-models, critical-mass, engagement-ranking, alexander-2022-seeding-urban-india, beaman-2021-network-targeting, silicon-valley-bank-run-2023, crypto-cycle-2021, crowd-safety-engineering, policing-legitimacy, go-2026-coordinated-llm-comments and kross-2019-counting-emotion-words, each also tried by grep; none became too narrow or added an unsupported claim. Sections 1, 6 and 9 re-read. One fix in place, section 9: the count of cited notes awaiting sign-off was three and is five after this pass added two citations. validate.py and wording_check.py clean", verdict: minor}
 ---
 # The unified model
 
@@ -280,7 +281,7 @@ The bins are those of `frontier/review.md` on 2026-12-26. A Shown item can sit u
 **Residual defects on record** (HANDOFF section 4; DECISIONS, 2026-12-20).
 - Gate 5 closed by owner decision above its 10% failure bar. Expect about one unaudited file in eight to carry a defect of classes W48 to W55: an absence line that a recorded study answers, drifted copies of one fact, an unrecorded correction, a hypothesis already tested, or a test hidden in an unread full text.
 - 18 figures in two cases were not re-opened; this file quotes none of them. 206 figures in cards and cases are cited at their page but are not yet in the source note. Every number here was read in a source note with `verified: true`.
-- State on 2026-12-26: all 40 cases are verified. Three notes quoted here are `verified: true` and still await a sign-off record: [[gauthier-2026-x-feed-algorithm]], [[gu-2025-collective-oscillations]], [[goel-2016-structural-virality]].
+- State on 2026-12-26: all 40 cases are verified. Five notes quoted here are `verified: true` and still await a sign-off record: [[gauthier-2026-x-feed-algorithm]], [[gu-2025-collective-oscillations]], [[goel-2016-structural-virality]], [[go-2026-coordinated-llm-comments]], [[kross-2019-counting-emotion-words]].
 - Many source notes rest on abstracts.
 
 ## 10. What would falsify the model
