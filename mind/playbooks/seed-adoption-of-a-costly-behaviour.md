@@ -2,10 +2,11 @@
 id: seed-adoption-of-a-costly-behaviour
 type: playbook
 title: "Seed adoption of a costly behaviour"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: two body places changed (When to use; step 9). When to use compared with ledger/claims/complex-contagion.md (independent studies tested cheap acts; the 2026-12-13 search paragraph) and with the aral-2017-exercise-contagion note, Key findings (the link with the number of running friends disappeared once structural diversity was controlled; verified true); the two seeding trials are alexander-2022 and beaman-2021 as the claim names them, neither with randomized sources per person. Step 9 compared with ledger/claims/committed-minorities-flip-conventions.md and the mlakar-2026-consistent-minorities-tipping note (a different lab and game, a fixed 25 percent share, 37 of 56 groups tipped, 30 on the preregistered outcome; verified true): many groups but not all. No share or count added. Step 10 asks for a logged forecast as a test of the plan and does not say tipping can be forecast. Rule 6: only real adopters may be shown. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

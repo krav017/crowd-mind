@@ -2,10 +2,11 @@
 id: explain-a-viral-event
 type: playbook
 title: "Explain a viral event"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: one Checks bullet added on case procedure 2, nothing else in the body. Compared with cases/README.md rules 1 to 5: located citations on timeline entries and who-moved-first claims, counts and times named to their report, unknown or not-found lines ending in what was searched, a separate strongest counter-account. Matches. No source statement, number or grade changed. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence reworded (Worked example, the equals-sign line). Compared with the state-2015-equal-sign note, Method: Facebook, March 2013, profile picture changed to an equals sign in support of same-sex marriage, 3 million adopters per the abstract. Same count, same act, same cause, the hedge 'about' kept. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass

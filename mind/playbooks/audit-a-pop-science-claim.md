@@ -2,10 +2,11 @@
 id: audit-a-pop-science-claim
 type: playbook
 title: "Audit a pop-science claim about crowds"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: three Checks bullets added, nothing else in the body. Each bullet compared with tools/README.md and with the --help of tools/twins.py (--slug: every statement that cites the slug or sits in its note), tools/absence_check.py (--report PATH; pairs untested, unknown and no-study lines with studies the repository records) and tools/wording_check.py (--offline, --cross, --paths; shortest run reported 7). Commands and descriptions match. No grade, number or source statement changed. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

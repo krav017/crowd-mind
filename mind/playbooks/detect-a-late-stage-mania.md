@@ -2,10 +2,11 @@
 id: detect-a-late-stage-mania
 type: playbook
 title: "Detect a late-stage mania"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: four body places changed (step 1, step 4, one common error, worked example step 1). Step 1 and the worked example compared with the goetzmann-2015-bubble-investing note (world equity markets, a boom raises crash risk only a little; verified true) and the greenwood-2019-bubbles-for-fama note (United States industries 1926 to 2014, substantially higher crash probability, published 2019 so the sample holds the 1998 to 2000 episode; the out-of-sample dispute in Replication and critique; verified true), with the claim bubbles-are-identifiable-in-advance and the card minsky-kindleberger-anatomy (most price booms do not crash). No number added. Step 4 compared with the card forced-selling, Best counter-evidence (no data study of leveraged holders facing margin calls); absence line re-run by library grep for margin call, fire sale, forced sale, liquidation and deleveraging, 18 notes, none a data study of that case. Says no more than synthesis/unified-model.md sections 2 and 6 (draft today). Output is a probability; no buy or sell instruction in the file. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

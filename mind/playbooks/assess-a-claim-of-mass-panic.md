@@ -6,6 +6,7 @@ status: draft
 author_agent: theorist
 reviewer_agent:
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: step 8, one Checks bullet and the whole worked example. The worked example read line by line against cases/physical/hillsborough-1989.md and the four source notes, and against the panel report PDF opened today from GOV.UK (389 pages; pp. 6-9 and 360 read in full, and the cited paragraphs on pp. 3, 15, 16, 17, 25 and 26). Step 8 and the Checks bullet match cases/README.md procedure 2. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: fail, reasons: "Worked example, Strongest counter-account: the agreement on the physical route (gate, tunnel, pens) is attributed to the police submission to the first inquiry. The case and the panel give it to a police presentation at the 1989 Police Federation meeting (p. 360, paras 2.12.152-2.12.153); the submission is recorded only as also naming structural defects in the ground and its management by the club (p. 16, para 77). Five should-fix lines go with it: the opening sentence says every fact is cited by report page, and some are cited by abstract; the line on the count of 97 states no search; the locator for the press date; the density finding is the Health and Safety Executive's as the panel reports it; the hoardings carried the dead and dying. Every other fact, count and date in the example matches the case and the page. Exact corrections: work/recheck-mind-B-fails.md, section 1."}
 review:
   verdict: pass
   date: 2026-12-13

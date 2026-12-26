@@ -2,10 +2,11 @@
 id: detect-synthetic-consensus
 type: playbook
 title: "Detect synthetic consensus"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: three sentences added in When to use. Compared with the card synthetic-consensus, Evidence (the coordinated AI comment experiment: private agreement moved, perceived majority not measured, share of fake accounts not varied, one sitting; the human-written planted comments: perceived share moved in one online session, ten commenters in every thread) and with frontier/review.md section 6, Unknown, first bullet. Both notes are verified true (go-2026-coordinated-llm-comments awaits its sign-off record). No number added; grade stays hypothesis; the no-field-attack line stays; nothing promoted. Two notes for the reader, no change asked: the rise in the perceived share is measured against opposing threads, with no cell without comments; review section 6, Suspected, also holds bot-minority convention games that did vary the number of bots, and the sentence on not varying the number is scoped to the two experiments named. Rule 6: detection and defence only, no guidance on producing fake support, no account holder named. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

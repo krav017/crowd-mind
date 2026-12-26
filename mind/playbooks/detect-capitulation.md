@@ -2,10 +2,11 @@
 id: detect-capitulation
 type: playbook
 title: "Detect capitulation"
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
+skeptic_mind_final_p8: {date: 2026-12-26, checked: "git diff 6cdd6ba: two body sentences changed (steps 3 and 6). Step 3 compared with the card forced-selling (Boundary conditions; Best counter-evidence: with the flow measure corrected, outflows are followed by a very small quarterly decline, and the library has no data study of leveraged holders facing margin calls; How to use it: the leveraged case is strong in theory and untested here) and with synthesis/unified-model.md sections 6 and 9 (draft today); the playbook says no more than either. Absence line re-run by library grep for margin call, fire sale, forced sale, liquidation and deleveraging: 18 notes, none a data study of that case. Step 6 compared with the card institutional-herding (Boundary conditions and Best counter-evidence: readings from different samples may not compare cleanly). The line that the map has no card and the ledger no claim for capitulation re-run by grep of map, ledger, cases, frontier and library notes: no hit. Output is a description with a probability; no buy or sell instruction. validate.py: no grade-label warning. wording_check --offline --cross --paths mind/playbooks: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (step 7). Compared with ledger/claims/loss-aversion.md as it stands (grade contested, lowered from solid on 2026-12-20; covers direction only) and the card loss-aversion-model (contested). 'One re-analysis puts balanced tasks near 1' compared with the walasek-2024-loss-aversion-meta note, Replication and critique: equal-sized, unordered items, coefficient about 1.07, not significantly above 1. The old contrast between a solid claim and a contested card is gone. validate.py: no grade-label warning. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
