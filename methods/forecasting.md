@@ -2,9 +2,9 @@
 id: forecasting
 type: note
 title: "Forecasting: probability forecasts for crowd events"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -65,6 +65,7 @@ modeler_fix_p8:
     location: "section 1, bullet 'A warning', sentence on the Grossmann tournaments"
     change: "Sentence rewritten in own words from the Thesis and Key findings of the grossmann-2023-societal-change-forecasts note. Meaning, the 'on average' hedge, both comparison groups and the link unchanged."
     status_change: "verified to draft; reviewer_agent cleared pending a skeptic recheck"
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (section 1, 'A warning', Grossmann tournaments). Compared with the Thesis and Key findings of the grossmann-2023-societal-change-forecasts note and with the abstract re-fetched at Europe PMC (search DOI 10.1038/s41562-022-01517-1, 200; OpenAlex serves no abstract, is_retracted false): social scientists' forecasts were on average no more accurate than simple statistical models or the aggregate forecasts of a general-public sample. The 'on average' hedge, both comparison groups and the link are kept; no number in the sentence. Grade labels: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits. The cited note is verified: true; its status is still draft (signature owed from the g-k batch).", verdict: pass}
 ---
 # Forecasting: probability forecasts for crowd events
 

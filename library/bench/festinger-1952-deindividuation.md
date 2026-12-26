@@ -14,9 +14,9 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -27,6 +27,7 @@ review:
     - "No number in the note. One quote, 5 words, matches the abstract."
     - "The Zimbardo and Johnson and Downing details in the critique section rest on notes that are themselves second-hand; hold them loosely."
 librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): one body sentence shared a run with the text of another library source; reworded, no fact changed"}
+skeptic_resign_p8: {date: 2026-12-26, checked: "git diff 40ce78d and git diff ebc3b01 (same diff; no earlier phase 8 change): one sentence under Replication and critique, on reicher-1995-side-model. Old: a shift to group identity, not a loss of self. New: people move from a personal to a group identity and do not lose their sense of self. The added word personal checked against the reicher-1995-side-model note (Thesis) and the abstract re-fetched at https://api.openalex.org/works/doi:10.1080/14792779443000049 (200): self at a personal and a categorical level, loss of selfhood rejected. Same item, same direction, no number. Festinger record re-fetched at https://api.openalex.org/works/doi:10.1037/h0057906: not retracted. wording_check --offline --notes: 0 prose hits, 0 quote-rule hits; --cross: 0 prose hits. Frontmatter parses with every required field.", verdict: pass}
 ---
 ## Thesis
 The paper names de-individuation and gives it a first definition: a condition in a group where members stop attending to each other as separate persons and do not feel singled out themselves. The claim is that this weakens inner restraints, so members do things they normally hold back from. A second claim is that the release is pleasant and makes the group more attractive.

@@ -2,10 +2,10 @@
 id: crowd-patterns-in-sales
 type: note
 title: "Crowd patterns in sales: a field manual"
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: minor
   date: 2026-12-13
@@ -67,6 +67,7 @@ analyst_fix_p8:
   changes:
   - 'Frontmatter: status to draft; reviewer_agent cleared; last_checked 2026-12-20.'
   - 'Section 5 ledger line: the loss-aversion label changed from solid to contested, to match the ledger. The two table rows that lean on loss framing already cite loss-aversion-model as contested; no row text changed.'
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body line changed (section 5, ledger-claims line). ledger/claims/loss-aversion.md opened: grade contested, grade_history row of 2026-12-20 solid to contested, first line of Why this grade limits the grade to direction. Card loss-aversion-model opened: grade contested. Both section 5 and detection rows that use loss framing label loss-aversion-model contested and prospect-theory solid; no row text changed and no number added. Grade labels across the file: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits. Not re-audited: the unchanged rows and the 2026-12-13 review counts. The claim loss-aversion and the card loss-aversion-model are status draft today (second keys owed).", verdict: pass}
 ---
 # Crowd patterns in sales: a field manual
 

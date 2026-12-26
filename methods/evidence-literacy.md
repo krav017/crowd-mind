@@ -2,10 +2,10 @@
 id: evidence-literacy
 type: note
 title: "Evidence literacy: how to judge a crowd-psychology study"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
-last_checked: 2026-12-20
+reviewer_agent: skeptic
+last_checked: 2026-12-26
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,6 +24,7 @@ modeler_fix_p8:
   numbers: "Three teams, two meta-analyses, five balanced studies and the coefficient of about 1.07 are read from ledger/claims/loss-aversion.md, Why this grade. The 2025 re-analysis has no library note; the sentence says so and points to the note that records its abstract."
   grades_checked: "Every line in methods/ that states a grade beside a linked card or claim was compared with that file's grade field by script (50 lines in six guides). Only this line was stale."
   status_change: "verified to draft; reviewer_agent cleared pending a new review"
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: section 7, 'Three points' to 'Four points' (four bullets counted), the rewritten grade-wording bullet and the new count-rule bullet. Each sentence compared with the source notes and with abstracts re-fetched today, not only with the claim file. loss-aversion claim: grade contested, grade_history row of 2026-12-20 solid to contested, scope direction only. Split example: forecasting-accuracy-differences-persist is solid and its grade_history names forecasting-skill-is-real-and-trainable (contested) as the claim it was split from. Three teams, two meta-analyses: brown-2024 (607 estimates, 150 articles; OpenAlex abstract 10.1257/jel.20221698), walasek-2024 (interval above 1) and mrkva-2020 (five samples; OpenAlex abstract 10.1002/jcpy.1156), three different author teams. zeif-2022: five studies with symmetric, randomly ordered items, no loss aversion for small amounts (OpenAlex abstract 10.1017/s193029750000930x). 2025 re-analysis: abstract re-opened at https://ideas.repec.org/a/eee/joepsy/v107y2025ics0167487025000133.html (200): Brown dataset, symmetric and unordered items, about 1.07, not significantly above 1.0. One lab: zeif-2022 independence_group yechiam-lab and the walasek-2024 note. No note of its own: no library note carries doi 10.1016/j.joep.2025.102801 as its doi_or_url; the walasek-2024 note records the abstract. Grade labels: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits. Fixed in place: 'the largest pooled dataset' had no opened page behind the superlative (the Brown abstract says large-scale; the walasek-2024 note calls Brown the larger meta-analysis); now 'the larger pooled dataset, the one in [[brown-2024-loss-aversion-meta-analysis]]', which is what the RePEc abstract and the walasek-2024 note state. No number, grade or direction changed. The linked claims loss-aversion and forecasting-skill-is-real-and-trainable are status draft (librarian countersign owed).", verdict: minor}
 ---
 # Evidence literacy: how to judge a crowd-psychology study
 
@@ -114,7 +115,7 @@ Four points follow.
 
 - Independence means different first authors or labs and different data. Two papers on one cohort count once.
 - A grade attaches to the claim as worded. The file for [[loss-aversion]] grades the direction only: a loss moves choices more than an equal gain. It never graded "twice as much". Narrow wording did not protect it: on 2026-12-20 the direction fell from solid to contested. A split can still leave halves with different grades. [[forecasting-accuracy-differences-persist]] is solid. The wider claim it was split from, [[forecasting-skill-is-real-and-trainable]], is contested.
-- Meeting the count rule does not make a claim solid. Three independent teams support the direction in [[loss-aversion]], and two of them ran meta-analyses. The claim is contested because real evidence now sits on both sides. [[zeif-2022-loss-aversion-small-losses]] balanced the task in five studies and found no asymmetry for small amounts. A 2025 re-analysis of the largest pooled dataset put the coefficient near 1.07 where gains and losses were equal in size and unordered. Both tests come from one lab, which is one reason the grade is not lower. The 2025 paper has no note of its own; its abstract is recorded in [[walasek-2024-loss-aversion-meta]].
+- Meeting the count rule does not make a claim solid. Three independent teams support the direction in [[loss-aversion]], and two of them ran meta-analyses. The claim is contested because real evidence now sits on both sides. [[zeif-2022-loss-aversion-small-losses]] balanced the task in five studies and found no asymmetry for small amounts. A 2025 re-analysis of the larger pooled dataset, the one in [[brown-2024-loss-aversion-meta-analysis]], put the coefficient near 1.07 where gains and losses were equal in size and unordered. Both tests come from one lab, which is one reason the grade is not lower. The 2025 paper has no note of its own; its abstract is recorded in [[walasek-2024-loss-aversion-meta]].
 - Large samples do not lift a grade alone. [[complex-contagion]] cites a field experiment with about 4 million people and stays contested, because no replication or preregistration exists.
 
 ## 8. Ten-item checklist for auditing a claim

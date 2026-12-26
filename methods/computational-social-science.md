@@ -2,9 +2,9 @@
 id: computational-social-science
 type: note
 title: "Computational social science: reading studies built on platform data"
-status: draft
+status: verified
 author_agent: modeler
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-26
 review:
   verdict: pass
@@ -26,6 +26,7 @@ modeler_fix_p8:
     location: "section 3, first bullet under 'What they could identify', sentence on the time-ordered feed"
     change: "Sentence rewritten in own words from the Key findings of the guess-2023-feed-algorithms note. Meaning, hedges and link unchanged: less time on the platform, more political content, more content from untrustworthy sources."
     status_change: "verified to draft; reviewer_agent cleared pending a skeptic recheck"
+skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (section 3, time-ordered feed). Compared with the Key findings of the guess-2023-feed-algorithms note and with the abstract re-fetched at https://api.openalex.org/works/doi:10.1126/science.abp9364 (200, not retracted): less time on the platforms, more political content and more untrustworthy content on both platforms. Direction, link and scope unchanged from the old sentence; no number in it. Grade labels: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits. The cited note is verified: true; its status is still draft (signature owed from the g-k batch).", verdict: pass}
 ---
 # Computational social science: reading studies built on platform data
 
