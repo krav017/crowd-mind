@@ -505,7 +505,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (673)
+### Sources: bench (676)
 
 - [[abeliuk-2017-taming-unpredictability]] · Taming the Unpredictability of Cultural Markets with Social Influence
 - [[abrams-1990-self-categorization-influence]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
@@ -708,6 +708,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[edmans-2007-sports-sentiment]] · Sports Sentiment and Stock Returns
 - [[efferson-2008-conformists-mavericks]] · Conformists and mavericks: the empirics of frequency-dependent cultural transmission
 - [[efferson-2019-harmful-traditions]] · The promise and the peril of using social influence to reverse harmful traditions
+- [[eisenberg-2013-roommate-mental-health-contagion]] · Social contagion of mental health: evidence from college roommates
 - [[eisinger-1973-conditions-protest]] · The Conditions of Protest Behavior in American Cities
 - [[elinder-2012-maritime-disasters]] · Gender, social norms, and survival in maritime disasters
 - [[elliott-1993-football-stadia-disasters]] · Football stadia disasters in the United Kingdom: learning from tragedy?
@@ -738,6 +739,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[frey-2010-titanic-lusitania]] · Interaction of natural survival instincts and internalized social norms exploring the Titanic and Lusitania disasters
 - [[frey-2014-measuring-fund-herding]] · Measuring mutual fund herding - A structural approach
 - [[friend-1990-asch-misinterpretation]] · A puzzling misinterpretation of the Asch 'conformity' study
+- [[frijters-2019-roommate-health-outcomes]] · Roommate effects in health outcomes
 - [[froot-1999-location-of-trade]] · How are stock prices affected by the location of trade?
 - [[fruin-1971-pedestrian-planning]] · Pedestrian Planning and Design
 - [[frye-2017-putin-popularity]] · Is Putin's popularity real?
@@ -1172,6 +1174,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[wulff-2018-description-experience-meta]] · A meta-analytic review of two modes of learning and the description-experience gap
 - [[xie-2011-committed-minorities]] · Social consensus through the influence of committed minorities
 - [[xygalatas-2013-extreme-rituals]] · Extreme Rituals Promote Prosociality
+- [[yakusheva-2011-freshman-15-peer-effects]] · Peer effects and the Freshman 15: Evidence from a natural experiment
 - [[yamagishi-2008-shared-group-membership]] · Does Shared Group Membership Promote Altruism? Fear, Greed, and Reputation
 - [[yanagizawa-drott-2014-propaganda-rwanda]] · Propaganda and Conflict: Evidence from the Rwandan Genocide
 - [[yechiam-2019-acceptable-losses]] · Acceptable losses: the debatable origins of loss aversion
@@ -1181,7 +1184,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ziegelmeyer-2013-weizsacker-comment]] · Do We Follow Others when We Should? A Simple Test of Rational Expectations: Comment
 - [[zimbardo-1969-human-choice]] · The human choice: Individuation, reason, and order versus deindividuation, impulse, and chaos
 
-### Sources: frontier-2020s (453)
+### Sources: frontier-2020s (464)
 
 - [[abels-2025-hybrid-human-llm-crowds]] · Wisdom from Diversity: Bias Mitigation Through Hybrid Human-LLM Crowds
 - [[agostini-2021-collective-action-meta]] · Toward a comprehensive and potentially cross-cultural model of why people engage in collective action: A quantitative research synthesis of four motivations and structural constraints
@@ -1289,6 +1292,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[chenoweth-2020-future-nonviolent-resistance]] · The Future of Nonviolent Resistance
 - [[chenoweth-2020-three-point-five-rule]] · Questions, Answers, and Some Cautionary Updates Regarding the 3.5% Rule
 - [[chenoweth-2023-role-of-violence]] · The Role of Violence in Nonviolent Resistance
+- [[chenoweth-2026-evidence-surprisingly-strong]] · Evidence for the Effectiveness of Nonviolent Resistance is Surprisingly Strong
 - [[chiossi-2023-short-form-videos-prospective-memory]] · Short-Form Videos Degrade Our Capacity to Retain Intentions: Effect of Context Switching On Prospective Memory
 - [[choi-2024-itaewon-victim-blaming]] · Victims of the Itaewon crowd crush died twice: The role of justice beliefs (general vs. personal) and fatalism in predicting victim-blaming
 - [[choi-2025-itaewon-bystander-cpr]] · Bystander cardiopulmonary resuscitation and outcomes of mass cardiac arrests caused by a crowd crush
@@ -1310,14 +1314,17 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[costello-2025-just-the-facts]] · Just the facts: How dialogues with AI reduce conspiracy beliefs
 - [[costello-2026-llm-bunking-conspiracies]] · Large language models can effectively convince people to believe conspiracies
 - [[costello-2026-unfolding-conspiracies]] · Reducing belief in conspiracy theories as they unfold using large language models
+- [[crabtree-2026-peaceful-resistance-evidence]] · How Strong Is the Evidence for Peaceful Resistance? Not Very.
 - [[da-2020-harnessing-wisdom-crowds]] · Harnessing the Wisdom of Crowds
 - [[da-costa-2023-collective-behavior-review]] · Social movements and collective behavior: an integration of meta-analysis and systematic review of social psychology studies
 - [[da-silva-2023-significance-quest-meta]] · Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism
 - [[dahlke-2026-ai-untrustworthy-websites-2024]] · Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election
 - [[dang-2021-ego-depletion-multilab]] · A Multilab Replication of the Ego Depletion Effect
+- [[dang-2025-revisiting-ego-depletion]] · Revisiting Ego Depletion: Evidence from Multi-Lab Collaborations
 - [[de-freitas-2025-ai-companions-loneliness]] · AI Companions Reduce Loneliness
 - [[deffner-2020-dynamic-social-learning]] · Dynamic social learning in temporally and spatially variable environments
 - [[dellavigna-2022-rcts-to-scale]] · RCTs to Scale: Comprehensive Evidence From Two Nudge Units
+- [[den-elzen-2026-bad-news-youth]] · Effects of a misinformation inoculation game in youth
 - [[desiderio-2025-gamestop-collective-action]] · The dynamics of the Reddit collective action leading to the GameStop short squeeze
 - [[desmet-2022-psychology-totalitarianism]] · The Psychology of Totalitarianism
 - [[deverna-2024-superspreaders-low-credibility]] · Identifying and characterizing superspreaders of low-credibility content on Twitter
@@ -1332,6 +1339,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[drury-2026-psychology-crowd-behavior]] · The Psychology of Crowd Behavior
 - [[durkee-2020-status-allocation]] · Psychological foundations of human status allocation
 - [[dutta-2021-ira-contact-behavior]] · Analyzing Twitter Users' Behavior Before and After Contact by the Russia's Internet Research Agency
+- [[dworschak-2023-civil-resistance-streetlight]] · Civil Resistance in the Streetlight: Replicating and Assessing Evidence on Nonviolent Effectiveness
 - [[eady-2023-ira-exposure-2016]] · Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior
 - [[eaton-2022-brokerage-outages]] · Retail trader sophistication and stock market quality: Evidence from brokerage outages
 - [[echeverria-huarte-2026-counterclockwise]] · Individual locomotor bias drives counterclockwise motion in pedestrian crowds
@@ -1366,6 +1374,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[gerlach-2021-loveparade-ursachen]] · Fachliche Aufbereitung von Ursachen der tragischen Ereignisse bei der Loveparade Duisburg 2010
 - [[go-2026-coordinated-llm-comments]] · Forewarned Is Not Forearmed: How Coordinated LLMs Shift Reader Opinions in News Comment Sections
 - [[godel-2021-crowdsourced-fact-checking]] · Moderating with the Mob: Evaluating the Efficacy of Real-Time Crowdsourced Fact-Checking
+- [[goetzmann-2026-bubbles-booms-crashes]] · Bubbles, Booms and Crashes in the US Stock Market 1792-2024
 - [[goldstein-2024-ai-generated-propaganda]] · How persuasive is AI-generated propaganda?
 - [[gonzalez-bailon-2021-bots-less-central]] · Bots are less central than verified accounts during contentious political events
 - [[gorton-2020-good-booms-bad-booms]] · Good Booms, Bad Booms
@@ -1387,6 +1396,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[hackenburg-2026-ai-out-persuades-experts]] · AI out-persuades expert humans in text-based dialogue
 - [[haghani-2023-swiss-cheese-crowd-safety]] · A roadmap for the future of crowd safety research and practice: Introducing the Swiss Cheese Model of Crowd Safety and the imperative of a Vision Zero target
 - [[haidt-2026-social-media-harm]] · Social media is harming adolescents at a scale large enough to cause changes at the population level
+- [[haroon-2023-youtube-audit]] · Auditing YouTube's recommendation system for ideologically congenial, extreme, and problematic recommendations
 - [[hartung-2025-msmi-tic-followup]] · Long-Term Follow-Up of Patients with Mass Social Media-Induced Illness Presenting with Functional Tic-like Behaviors
 - [[haslam-2023-dual-agency-capitol]] · Examining the role of Donald Trump and his supporters in the 2021 assault on the U.S. Capitol: A dual-agency model of identity leadership and engaged followership
 - [[hauenstein-2024-teams-training]] · Rethinking the Role of Teams and Training in Geopolitical Forecasting: The Effect of Uncontrolled Method Variance on Statistical Conclusions
@@ -1398,6 +1408,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[holbling-2025-llm-persuasion-meta-analysis]] · A meta-analysis of the persuasive power of large language models
 - [[holland-2021-facial-mimicry-meta]] · Facial mimicry, empathy, and emotion recognition: a meta-analysis of correlations
 - [[holliday-2025-depolarization-hard]] · Why depolarization is hard: Evaluating attempts to decrease partisan animosity in America
+- [[horta-ribeiro-2020-youtube-radicalization]] · Auditing radicalization pathways on YouTube
 - [[horta-ribeiro-2023-parler-deplatforming]] · Deplatforming did not decrease Parler users' activity on fringe social media
 - [[hosseinmardi-2021-radical-content-youtube]] · Examining the consumption of radical content on YouTube
 - [[house-financial-services-2022-game-stopped]] · Game Stopped: How the Meme Stock Market Event Exposed Troubling Business Practices, Inadequate Risk Management, and the Need for Regulatory and Legislative Reform
@@ -1590,10 +1601,12 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[su-2024-itaewon-preventable]] · Deadly yet Preventable? Lessons From South Korea's Halloween Crowd Crush
 - [[sulemana-2023-pandemic-fatigue-japan]] · Pandemic Fatigue in Japan: Factors Affecting the Declining COVID-19 Preventive Measures
 - [[sun-2023-mental-health-134-cohorts]] · Comparison of mental health symptoms before and during the covid-19 pandemic: evidence from a systematic review and meta-analysis of 134 cohorts
+- [[sun-2025-prebunking-ipd-network-meta]] · The Impact of Prebunking Interventions Against Misinformation on Discrimination Ability and Criterion: An IPD Network Meta-Analysis
 - [[sutin-2022-personality-change-pandemic]] · Differential personality change earlier and later in the coronavirus pandemic in a longitudinal sample of adults in the United States
 - [[swire-thompson-2020-backfire-review]] · Searching for the backfire effect: Measurement and design considerations
 - [[szaszi-2022-no-large-consistent-nudge-effects]] · No reason to expect large and consistent effects of nudge interventions
 - [[tang-2026-short-form-video]] · Association Between Short-Form Video Use and Mental Health: Systematic Review and Meta-Analysis
+- [[tannenberg-2021-autocratic-bias]] · The autocratic bias: self-censorship of regime support
 - [[tay-2026-short-format-claims]] · Addressing the methodological limits of the short-format claims paradigm in psychological research on misinformation
 - [[terren-2021-echo-chambers-systematic-review]] · Echo Chambers on Social Media: A Systematic Review of the Literature
 - [[texas-task-force-2022-concert-safety]] · Report from the Texas Task Force on Concert Safety
@@ -1611,6 +1624,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[valgardsson-2025-crisis-political-trust]] · A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019
 - [[valkenburg-2022-umbrella-review]] · Social media use and its impact on adolescent mental health: An umbrella review of the evidence
 - [[van-der-wal-2021-incident-videos]] · Evacuation behaviors and emergency communications: An analysis of real-world incident videos
+- [[van-woerden-2020-roommate-bmi]] · First-year college students' weight change is influenced by their randomly assigned roommates' BMI
 - [[vanumu-2020-human-stampedes-overview]] · Human stampedes at mass gatherings: An overview
 - [[varmann-2023-fusion-meta]] · How identity fusion predicts extreme pro-group orientations: A meta-analysis
 - [[velez-2026-stealth-ai-persuasion]] · Eight weeks of stealth AI persuasion has little effect on political views: A field experiment
