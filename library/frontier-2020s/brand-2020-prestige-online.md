@@ -13,11 +13,12 @@ unverified_reason:
 access: open
 tier: frontier
 evidence_type: primary-study
-independence_group: 
+independence_group: mesoudi-prestige-experiments
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists of this paper and brand-2021 opened at OpenAlex: three of the four authors here wrote both, so the shared label fits the last row of DECISIONS. Units of the citing cards and claims recomputed with the validator's functions, HEAD against now: as the librarian reports, no solid grade falls below the rule. jimenez-2019 shares the last author, Mesoudi, on the same question and is not linked yet; that goes to the librarian. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -34,6 +35,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: "No replication was found" narrowed to independent replication; the same-lab extension (Brand 2021) and the Chellappoo critique added.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New sentences checked against abstracts re-fetched at OpenAlex today: doi 10.1371/journal.pone.0255346 (n = 397; same-topic prestige preferred; general prestige used when no same-topic cue is available; Brand, Mesoudi and Morgan are authors of both papers) and doi 10.1007/s11229-020-02565-8 (conceptual critique; the note's two sentences on it agree with the abstract; source wording not stored here, see the note body, Replication and critique).", verdict: pass}
+librarian_twin_r6: {date: 2026-12-27, changed: "independence_group set to the label of brand-2021 (three of the four authors wrote both; author lists opened at OpenAlex and Crossref); deps line lists the citing files"}
 ---
 ## Thesis
 People copy the prestigious when prestige is a useful stand-in for success and when they cannot see success directly. Prestige copying is a fallback, used flexibly.
@@ -48,10 +50,10 @@ Online experiment with 269 participants, per the abstract. Participants answered
 - The abstract gives no effect sizes.
 
 ## Replication and critique
-No retraction (OpenAlex). This is one of the few direct tests of [[henrich-2001-evolution-of-prestige]]. It shares an author with [[jimenez-2019-prestige-bias-review]], so it is not fully independent of that review. One online quiz task with 269 people is a narrow base. It shows prestige cues are used; it does not show that prestige outweighs payoff information when both are present. No independent replication was found. The same lab extended the task in [[brand-2021-domain-specific-prestige]] (n = 397): people preferred prestige earned on the same quiz topic and fell back on general prestige when no same-topic cue was on offer. [[chellappoo-2020-rethinking-prestige]] is a conceptual critique. It doubts that the evidence favours a prestige bias over plain goal-directed copying, and it questions how prestige is defined in the experiments.
+No retraction (OpenAlex). This is one of the few direct tests of [[henrich-2001-evolution-of-prestige]]. It shares an author with [[jimenez-2019-prestige-bias-review]], so it is not fully independent of that review. One online quiz task with 269 people is a narrow base. It shows prestige cues are used; it does not show that prestige outweighs payoff information when both are present. No independent replication was found. The same lab extended the task in [[brand-2021-domain-specific-prestige]] (n = 397): people preferred prestige earned on the same quiz topic and fell back on general prestige when no same-topic cue was on offer. Brand, Morgan and Mesoudi wrote both papers, so the two notes carry one group label and count as one source. Morgan is also first author of [[morgan-2012-social-learning]]; that is one shared name on other data, and it is not linked. [[chellappoo-2020-rethinking-prestige]] is a conceptual critique. It doubts that the evidence favours a prestige bias over plain goal-directed copying, and it questions how prestige is defined in the experiments.
 
 ## What it changes in the map
 It supports a conditional version of prestige bias. The map should say people copy the often-copied when better evidence of skill is missing.
 
 ## Cards that depend on it
-Prestige-biased learning, see [[henrich-2016-secret-of-our-success]]. Popularity cues online, see also [[salganik-2006-music-lab]] and [[muchnik-2013-social-influence-bias]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[payoff-biased-learning]], [[prestige-bias]], [[source-credibility]], [[status-seeking]], [[tarde-imitation]]; claim [[conformist-and-prestige-biased-learning]].

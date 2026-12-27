@@ -14,10 +14,12 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
+shares_authors_with: [guess-2019-fake-news-facebook, guess-2023-feed-algorithms]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists opened at OpenAlex: three names shared with guess-2019, Guess and Tucker shared with guess-2023; both links fit the last row of DECISIONS. Units of the citing cards and claims recomputed with the validator's functions, HEAD against now: as the librarian reports, no solid grade falls below the rule. Other notes that share two or more authors with this one are not linked yet; that is the librarian's to set, and no solid grade depends on it. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +27,7 @@ review:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+librarian_twin_r6: {date: 2026-12-27, changed: "shares_authors_with set to guess-2019 (three shared authors) and guess-2023-feed-algorithms (Guess and Tucker), from author lists opened at OpenAlex; the overlap was stated in the text but not in a field; deps line lists the citing files"}
 ---
 ## Thesis
 On Twitter, liberals and conservatives follow overlapping sets of media accounts, and many users follow no media at all. Bubbles are partial, and they are not symmetric.
@@ -39,10 +42,10 @@ A representative survey of Americans linked to respondents' public Twitter accou
 - The authors suggest these choices are tempered by habits of watching news online.
 
 ## Replication and critique
-No retraction (OpenAlex). The team overlaps with [[guess-2019-fake-news-facebook]] and [[guess-2021-online-media-diets]], so it is not independent of those. Following an account is not the same as reading it. Twitter users are not typical of the public. The result contrasts with the interaction-network clustering in [[cinelli-2021-echo-chamber-effect]], which studied active posters on contested topics.
+No retraction (OpenAlex). The team overlaps with other notes. Nagler, Guess and Tucker also wrote [[guess-2019-fake-news-facebook]], and Guess alone wrote [[guess-2021-online-media-diets]]. Guess and Tucker are also among the authors of the Meta 2020 papers, for example [[guess-2023-feed-algorithms]]. The data differ, but the notes are linked and count as one source. Following an account is not the same as reading it. Twitter users are not typical of the public. The result contrasts with the interaction-network clustering in [[cinelli-2021-echo-chamber-effect]], which studied active posters on contested topics.
 
 ## What it changes in the map
 It puts a number on overlap for Twitter: about half. That contradicts the claim that most users are sealed off, while leaving room for real sorting.
 
 ## Cards that depend on it
-Echo chambers and selective exposure, see also [[nyhan-2023-like-minded-sources]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[echo-chambers]]; claim [[echo-chambers-enclose-most-users]].

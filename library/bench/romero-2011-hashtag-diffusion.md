@@ -14,10 +14,12 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
+shares_authors_with: [ugander-2012-structural-diversity]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists of this paper and ugander-2012 opened at OpenAlex: Kleinberg is last author of both, on how contacts drive adoption, so the link fits the last row of DECISIONS. Units of the citing cards and claims recomputed with the validator's functions, HEAD against now: as the librarian reports, no solid grade falls below the rule. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -28,6 +30,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: method caution added from the model study of varied transmission rates.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New St-Onge sentences checked against the abstract re-fetched at OpenAlex (doi 10.1073/pnas.2312202121): ignored variation in transmission makes a simple contagion look superlinear; a model and inference study with no reanalysis of these data; the caution for observational exposure curves matches that note's own reading.", verdict: pass}
+librarian_twin_r6: {date: 2026-12-27, changed: "shares_authors_with set to ugander-2012 (Kleinberg is last author of both, on the same question; author lists opened at OpenAlex); deps line lists the citing files"}
 ---
 ## Thesis
 Different kinds of content spread by different mechanics. For politically controversial hashtags, each repeated exposure keeps adding to the chance of adoption. For idioms and neologisms, exposures after the first add little.
@@ -43,10 +46,10 @@ Observational study of hashtag adoption on Twitter. The authors built a network 
 - Early-adopter network structure also differed by topic.
 
 ## Replication and critique
-No retraction (OpenAlex). Independent of the lab behind [[centola-2010-online-network-experiment]]. The design is observational, so exposure counts are confounded with homophily and with outside news; [[monsted-2017-twitter-bots]] later addressed this with an experiment. The finding cuts both ways for the claim: reinforcement matters for contentious content, and does not for casual content. [[weng-2013-virality-community]] reaches a compatible split between memes. [[st-onge-2023-nonlinear-bias]] adds a method caution: when transmission rates differ between settings and the analysis ignores this, a simple contagion can look complex. Observational exposure curves like the one here are open to that bias. That paper is a model study and did not reanalyse these data.
+No retraction (OpenAlex). Independent of the lab behind [[centola-2010-online-network-experiment]]. Not independent of [[ugander-2012-structural-diversity]]: Kleinberg is last author of both, and both ask how the pattern of adopters around a person drives adoption. The two notes are linked and count as one source, although one uses Twitter hashtags and the other the growth of Facebook. The design is observational, so exposure counts are confounded with homophily and with outside news; [[monsted-2017-twitter-bots]] later addressed this with an experiment. The finding cuts both ways for the claim: reinforcement matters for contentious content, and does not for casual content. [[weng-2013-virality-community]] reaches a compatible split between memes. [[st-onge-2023-nonlinear-bias]] adds a method caution: when transmission rates differ between settings and the analysis ignores this, a simple contagion can look complex. Observational exposure curves like the one here are open to that bias. That paper is a model study and did not reanalyse these data.
 
 ## What it changes in the map
 Sets the boundary condition by content type. Controversial or identity-laden items behave as complex contagions; low-stakes items behave close to simple ones.
 
 ## Cards that depend on it
-Complex contagion. Content type as a moderator. Hashtag diffusion. Political messaging online.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[simple-versus-complex-contagion]], [[threshold-models]]; claim [[complex-contagion]].

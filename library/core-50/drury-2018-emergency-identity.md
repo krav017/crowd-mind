@@ -13,11 +13,12 @@ unverified_reason:
 access: paywalled
 tier: B
 evidence_type: review
-independence_group:
+independence_group: sussex-social-identity-crowds
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists opened at OpenAlex: Drury is sole author here, first author of the two 2009 survivor papers and an author of barr-2023. The label fits the last row of DECISIONS. Units of the citing cards and claims recomputed with the validator's functions, HEAD against now: as the librarian reports, no solid grade falls below the rule. Fix in place: the text said this review carries the label of the 2009 pair, but that pair has another label and joins through drury-2015; the sentence now says so, and the count of one source is unchanged. Links to three more Drury papers that meet the rule are not set and go to the librarian. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: minor}
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -27,6 +28,7 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the open line asking for notes on independent tests is replaced by the Dezecache 2021 survivor study held in the library, with its abstract findings.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Dezecache sentences checked against the OpenAlex abstract for doi 10.1371/journal.pone.0260392, fetched 2026-12-26: 32 survivors of the Bataclan attack; supportive behaviours frequently reported; reported more with no way out, minimal protection and closeness to others. No author overlap with this review.", verdict: pass}
+librarian_twin_r6: {date: 2026-12-27, changed: "independence_group set to the Sussex crowd label (Drury, sole author here, is first author of the group's survivor studies and an author of barr-2023; author lists opened at OpenAlex and Crossref); deps line lists the citing files"}
 ---
 ## Thesis
 People caught in emergencies and disasters often help each other. The review explains this with one chain. A threat that hits everyone creates a sense of common fate. Common fate produces a new shared identity among survivors. Shared identity motivates support for strangers.
@@ -42,10 +44,10 @@ A narrative, integrative review of the author's research programme and related s
 - The same model is offered to explain why some dangerous crowd events do not end in disaster.
 
 ## Replication and critique
-OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1080/10463283.2018.1471948). Limits to hold in mind: the review is written by the main author of the programme, and the abstract does not list the designs of the studies it integrates. Where the underlying evidence is survivor interviews and surveys collected after the event, memory and self-presentation can colour the reports, and causal order between common fate, identity and helping is hard to fix. The mix of designs is not verified here. A related paper by Drury, Novelli and Stott (DOI 10.1080/21693293.2013.765740) searched 47 UK emergency planning guidance documents, found 9 that referred to "panic", and reports that this language framed crowds as psychologically vulnerable. I found no retraction or failed replication in OpenAlex searches run on 2026-12-13. One study by another team is in the library: [[dezecache-2021-mass-shooting]] interviewed 32 survivors of the Bataclan attack in Paris. Supportive acts were often reported, which fits this review. They were reported more when people could not get out, had little protection and felt close to those around them, so physical constraints share the explanation with shared identity.
+OpenAlex lists no retraction (https://api.openalex.org/works/doi:10.1080/10463283.2018.1471948). Limits to hold in mind: the review is written by the main author of the programme, and the abstract does not list the designs of the studies it integrates. Where the underlying evidence is survivor interviews and surveys collected after the event, memory and self-presentation can colour the reports, and causal order between common fate, identity and helping is hard to fix. The mix of designs is not verified here. A related paper by Drury, Novelli and Stott (DOI 10.1080/21693293.2013.765740) searched 47 UK emergency planning guidance documents, found 9 that referred to "panic", and reports that this language framed crowds as psychologically vulnerable. I found no retraction or failed replication in OpenAlex searches run on 2026-12-13. On counting: Drury also led [[drury-2009-everyone-for-themselves]] and [[drury-2009-london-bombings]] and co-wrote [[barr-2023-bethnal-green]]. This review now carries the group label of the 2023 note, and a link on [[drury-2015-chile-earthquake]] ties the 2009 pair to that group, so all of it counts as one source. One study by another team is in the library: [[dezecache-2021-mass-shooting]] interviewed 32 survivors of the Bataclan attack in Paris. Supportive acts were often reported, which fits this review. They were reported more when people could not get out, had little protection and felt close to those around them, so physical constraints share the explanation with shared identity.
 
 ## What it changes in the map
 It argues for moving "mass panic" from default expectation to exception; a single-author narrative review cannot settle that alone. It gives planners a mechanism to work with: the public is a resource, and shared identity can be supported or undermined by how authorities communicate.
 
 ## Cards that depend on it
-Collective resilience in emergencies. Mass panic myth. Common fate and emergent identity. Crowd self-organisation. Emergency communication design.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[canetti-crowd-types]], [[collective-fear]], [[collective-resilience]], [[mcdougall-group-emotion]], [[panic-myth]], [[shared-fate]]; claims [[crowd-crushes-come-from-density-not-panic]], [[mass-formation-psychosis]], [[mass-panic-in-disasters-is-rare]], [[war-of-the-worlds-mass-panic]].

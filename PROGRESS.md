@@ -1,10 +1,10 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 is in progress (2026-12-27): steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 and R2 are done, R3 is running, R4 and R5 follow. The owner wants a stop before R6.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**Phases 0 to 7 closed. Phase 8 is in progress (2026-12-27): steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1, R2 and R3 are done, R4 is running, R5 follows. The owner wants a stop before R6.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
-> **Finish R2 to R5 below, in order, re-sign every changed file, then STOP before R6 and tell the owner (owner message 2026-12-27). After the owner resumes: R6, red-team round 2 (seed 20261225), then the close (step 6).**
+> **Finish R4 and R5 below, in order, re-sign every changed file, then STOP before R6 and tell the owner (owner message 2026-12-27). After the owner resumes: R6, red-team round 2 (seed 20261225), then the close (step 6).**
 
 Owner rules (DECISIONS 2026-12-20): at most 4 agents in parallel; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written); a fix that needs a new source narrows the sentence and records the search.
 
@@ -40,8 +40,8 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 
 - **R1. Library: DONE 2026-12-27.** 112 changed notes reviewed from their sources by eight skeptics: 88 signed at first pass, 24 failed, corrected by the librarian and signed on a second review (`work/r1-resign-results.md`, groups in `work/r1-resign-groups.md`, brief `work/brief-r1-resign.md`).
 - **R2. Cards: DONE 2026-12-27.** All 136 cards swept against the library and signed by a skeptic who did not write them (first check: 80 signed, 55 failed and corrected, 1 unchanged; every fail signed on a second or third check). No grade changed. Results: `work/r2-sign-1to4.md`, `work/r2-sign-5to8.md`, `work/r2-close.md`; the later file wins where they differ (the da-2020 direction in `r2-sign-5to8.md` is wrong). Validator: 0 errors, 0 warnings.
-- **R3. Claims: 65 of 81 changed claims countersigned, 2 unchanged, 16 failed and running through a fix and a second countersign.** The skeptic swept all 83 claims and decided every grade doubt: no grade moved (`6cb8010`, `work/r3-claims-sweep.md`; `0172390`, `work/r3-countersign.md`). Running with it: the last card and library twins and a skeptic on those. If interrupted: `grep -l '^status: draft' ledger/claims/*.md map/*/*/*.md library/*/*.md` lists what is owed.
-- **R4. Cases and applications** (analyst): the 8 audited cases (S1, S2), carry-back on the other 32 at score 5 or more, application twins; then skeptic re-sign.
+- **R3. Claims: DONE 2026-12-27.** All 83 claims swept by the skeptic and countersigned by a librarian (65 at first countersign, 16 after a fix). Every grade doubt decided; no grade moved. Results: `work/r3-claims-sweep.md`, `work/r3-countersign.md`, `work/r3-close.md`. Validator: 0 errors, 0 warnings.
+- **R4. Cases and applications: RUNNING** (brief `work/brief-r4-cases.md`, groups `work/r4-groups.md`) (analyst): the 8 audited cases (S1, S2), carry-back on the other 32 at score 5 or more, application twins; then skeptic re-sign.
 - **R5. Frontier** (theorist): `frontier/review.md` (11 defects in `work/redteam-r1-F1.md`), the F2 files, carry-back on the 33 files; then skeptic re-sign.
 - **R6. Synthesis, mind, methods, exams** (theorist; modeler for methods): synthesis (10 defects in F1), the M1 and A1 findings, twins from R1 to R5; then skeptic re-sign. Last, because they are written from the cards.
 - **Round 2**: `python3 tools/redteam_sample.py --seed 20261225 --frac 0.2 --out work/redteam-r2`, split as in `work/redteam-r1-parts.md`, audited under `work/brief-redteam.md`. If it fails: fix every failed unit, mark gate 8 "closed by owner decision with residual defects", list rates and defect classes in HANDOFF.md.

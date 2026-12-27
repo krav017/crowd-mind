@@ -14,10 +14,12 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
+shares_authors_with: [wan-2025-reach-reinforcement]
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists of this paper and wan-2025 opened at OpenAlex: Lazer and Riedl wrote both, so the link fits the last row of DECISIONS. Units of the citing cards and claims recomputed with the validator's functions, HEAD against now: as the librarian reports, no solid grade falls below the rule. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,6 +37,7 @@ redteam_round3:
     - "Critique and version search: all 12 OpenAlex citing works read by title (none a comment, reply, reanalysis or replication); OpenAlex also lists an SSRN copy, an earlier version, which the note does not rely on. Linked notes wan-2025, centola-2010 and monsted-2017 exist and are verified; Mønsted et al. 2017 is cited in the PDF."
   fixes:
     - "Wording: three sentences shared 7-word runs with the PDF (the carrier's subscriber count, the adoption-rate sentence, and the clustered-spread sentence). Rewritten in own words; no 7-word run with the abstract or PDF remains."
+librarian_twin_r6: {date: 2026-12-27, changed: "shares_authors_with set to wan-2025 (Lazer and Riedl wrote both; author lists opened at OpenAlex); deps line lists the citing files"}
 ---
 ## Thesis
 A second source adds more than a second independent chance to adopt. Signals from two friends amplify each other. The authors treat this synergy, not faster spread on clustered networks, as the proper test of complex contagion.
@@ -50,10 +53,10 @@ Randomized field experiment run with the largest mobile carrier of a large Asian
 - Limits named by the authors: they see spillovers, not the mechanism; the design compares only one against two encouraged friends.
 
 ## Replication and critique
-No retraction in OpenAlex. Published October 2025; no replication or critique found. The behaviour is a free coupon, so it is cheap, not costly or risky. The data are proprietary; the authors share a de-identified sample of 70,000 people and code. The study is independent of the lab behind [[centola-2010-online-network-experiment]] and tests the reinforcement half of that work with randomization at very large scale. It does not test whether clustered networks spread behaviour farther. The same group's model, [[wan-2025-reach-reinforcement]], argues that they usually do not. The authors build on [[monsted-2017-twitter-bots]] for the point that repeats from one source differ from signals from several sources.
+No retraction in OpenAlex. Published October 2025; no replication or critique found. The behaviour is a free coupon, so it is cheap, not costly or risky. The data are proprietary; the authors share a de-identified sample of 70,000 people and code. The study is independent of the lab behind [[centola-2010-online-network-experiment]] and tests the reinforcement half of that work with randomization at very large scale. It does not test whether clustered networks spread behaviour farther. The same group's model, [[wan-2025-reach-reinforcement]], argues that they usually do not. Lazer and Riedl wrote both papers, so the two notes are linked and count as one source. The authors build on [[monsted-2017-twitter-bots]] for the point that repeats from one source differ from signals from several sources.
 
 ## What it changes in the map
 Reinforcement from a second source now has causal support from a third independent team, at country scale. The step from reinforcement to "clustered networks win" is cut: the authors of the strongest reinforcement test reject that inference.
 
 ## Cards that depend on it
-Complex contagion. Social reinforcement and multiple exposures. Seeding and referral design.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[simple-versus-complex-contagion]], [[small-world-networks]], [[tarde-imitation]], [[threshold-models]]; claim [[complex-contagion]]; frontier files [[frontier-generative-ai-and-synthetic-crowds]], [[review]]; other file `synthesis/unified-model.md`.

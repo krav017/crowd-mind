@@ -4,12 +4,13 @@ type: model-card
 title: Bystander intervention
 branch: 2
 grade: contested
-sources: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander, philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese]
+sources: [darley-1968-bystander-intervention, latane-1981-group-size-helping, fischer-2011-bystander-meta-analysis, liebst-2019-cctv-bystander, philpot-2020-cctv-intervention, levine-2008-responsive-bystander, manning-2007-kitty-genovese, kassin-2017-killing-kitty-genovese, drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr]
 related: [pluralistic-ignorance, informational-conformity, descriptive-and-injunctive-norms, social-identity-theory, self-categorization-theory, shared-fate, collective-resilience, panic-myth, what-died-and-why, social-proof]
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD: the added bullet against the drury-2009, dezecache-2021 and choi-2025 notes and their abstracts opened at OpenAlex: help more common than selfish acts; supportive acts often reported; 19 of 22 resuscitations by bystanders among 119 registered victims: match. The limit is right: none of the three relates help to the number of bystanders. In step with the ledger claim bystander-apathy. Grade contested unchanged. All 11 sources verified and cited, 9 units. carryback.py at score 3 read. wording_check offline cross: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 glossary:
   bystander effect: Each individual is less likely, or slower, to help when other observers are present.
   diffusion of responsibility: Felt personal duty to act is divided among everyone believed to know about the emergency.
@@ -25,6 +26,7 @@ review:
   fixes:
     - "Mechanism step 2: added that the look-at-others step is not tested in the cited notes and that Darley 1968 used unseen bystanders."
     - "Counter-evidence: 'the first studies measure intention' was an inference; replaced with the study descriptions in the Levine abstract."
+carryback_p8: {date: 2026-12-27, added: [drury-2009-london-bombings, dezecache-2021-mass-shooting, choi-2025-itaewon-bystander-cpr], thin_lines_changed: 0, changed: "Best counter-evidence: three records of help in dangerous emergencies added, as in the ledger claim bystander-apathy; grade untouched"}
 ---
 ## Claim
 Each added stranger lowers each person's chance of helping in an ambiguous, low-danger emergency, yet the chance that someone helps usually stays high and rises with numbers, and shared identity can reverse the individual effect.
@@ -58,6 +60,7 @@ Grade: contested, held to the ledger claim [[bystander-apathy]], which is graded
 - Four experiments: group size encouraged helping among friends and among people who shared a category with the victim. The authors conclude the effect is not a generic result of group size. Study 1 used a scenario; Study 4 measured real helping. [[levine-2008-responsive-bystander]]
 - The pooled number assumes one true effect. With moderators this strong, hold it loosely.
 - Limits of the counter-evidence: the opposing studies share one researcher, and the camera study has no independent replication.
+- Outside those studies, records of three dangerous emergencies also show help: mutual help was more common than selfish acts after the 2005 London bombings ([[drury-2009-london-bombings]]), survivors of the Bataclan attack often reported supportive acts ([[dezecache-2021-mass-shooting]]), and in the Itaewon crush bystanders gave 19 of the 22 resuscitations begun before ambulance crews took over, among 119 registered victims ([[choi-2025-itaewon-bystander-cpr]]); none of the three relates help to the number of bystanders.
 
 ## Rival explanations
 - Independent people responding to the same signal. Each bystander judges alone that the event is ambiguous or not serious. Inaction is common because the signal is weak, not because others are present.

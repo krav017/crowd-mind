@@ -9,6 +9,7 @@ related: [moral-outrage, deindividuation-and-side, descriptive-and-injunctive-no
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD: the reward bullet against the brady-2021 note and the abstract opened at OpenAlex: two preregistered observational studies, 7,331 users, 12.7 million tweets, positive social feedback and later outrage, experiments with 240 people: match, and the causal wording is gone. Grade contested unchanged. All 10 sources verified and cited, 9 units. carryback.py at score 3 read. wording_check offline cross: 0 prose hits.", verdict: pass}
 last_checked: 2026-12-27
 skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. The ten cited notes opened; the added sentences (huang-2016 r = 0.16, 13 articles; lindstrom-2021; chu-2026 r = .463, 80 studies, 57,725 people) compared with the notes. Carryback list from score 3, replication sections, sibling cards and claims, and absence lines tried. wording_check --offline --cross: 0 prose hits. Fixed in place, to agree with the chu-2026 bullet the card already carried: the rival-explanation line on anonymous disinhibition and the community-design line on removing anonymity; the line that no note tests slower spread or hidden counts now says against pile-ons, because guess-2023-reshares tested removing reshares on other outcomes.", verdict: minor}
 glossary:
@@ -24,7 +25,7 @@ review:
     - "Fix: the card said the Johnen study 'found' the two motives. The abstract presents them as the authors' argument; sentence corrected."
     - "Fix: added one line of counter-evidence from an independent experiment on anonymity, now recorded in the Rost note."
     - "Ethics: the card is framed for detection and resistance and gives no guidance on running a pile-on."
-carryback_p8: {date: 2026-12-27, added: [huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 2}
+carryback_p8: {date: 2026-12-27, added: [huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 2, r3_twins: {date: 2026-12-27, added: [], thin_lines_changed: 0, changed: "Reward bullet: positive social feedback in place of likes and shares, and the Twitter part marked as observational"}}
 ---
 ## Claim
 A pile-on is norm enforcement by a visible group: members attack a target to punish a perceived violation and to show membership, and anonymity is not the main driver.
@@ -53,7 +54,7 @@ This card exists so pile-ons can be detected and resisted. Designing one is out 
 - Anonymity and norms. A meta-analysis of 60 studies found that anonymity and group immersion move people toward the local norm, not toward lawlessness ([[postmes-1998-deindividuation]]). Its authors favour the model it supports. An outside team pooled 13 articles on online groups and found the same direction: anonymity went with a little more conformity to the group norm, r = 0.16 (95% interval 0.08 to 0.24), carried by visual anonymity alone ([[huang-2016-anonymity-conformity-meta]]). See [[deindividuation-and-side]].
 - Sequence. A qualitative model from interviews with 28 people who had been harassed and 9 trust and safety workers: accusation, outrage, wave of messages, then self-censorship by the target ([[marwick-2021-networked-harassment]]). It builds a model and does not test it.
 - Why people join. One team ran an experiment and analysed real user comments. Its authors argue that moral judgment and a wish for recognition drive participation. Their reported results concern crowd size and moral arousal: higher moral arousal raised perceived similarity with earlier participants, which shaped whether and how people posted ([[johnen-2018-digital-outcry]]). Sample sizes: not verified.
-- Reward. Two preregistered observational studies of 7,331 Twitter users and 12.7 million tweets, plus experiments with 240 people, found that likes and shares on outrage raise later outrage ([[brady-2021-social-learning-outrage]]). It concerns outrage in general, not pile-ons. A separate lab found that likes shape how often people post, without testing outrage ([[lindstrom-2021-reward-learning-social-media]]).
+- Reward. In two preregistered studies of 7,331 Twitter users and 12.7 million tweets, positive social feedback on an outraged post went with more outrage later; these are observational, and experiments with 240 people tested the same learning ([[brady-2021-social-learning-outrage]]). It concerns outrage in general, not pile-ons. A separate lab found that likes shape how often people post, without testing outrage ([[lindstrom-2021-reward-learning-social-media]]).
 
 ## Best counter-evidence
 - The snowball picture is too simple. A larger number of earlier participants lowered willingness to comment ([[johnen-2018-digital-outcry]]).

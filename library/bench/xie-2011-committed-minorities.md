@@ -17,7 +17,9 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. The iacopini-2022 line against that paper's abstract, opened at OpenAlex: very small critical mass when agents are little inclined to change, group size acts in no simple way, no thresholds given: match. This paper's record at OpenAlex: not retracted. Fix in place: the map line said the 10% figure comes from a simulation; the Method here is an analytical model plus simulation, so it now says a model. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: minor}
+last_checked: 2026-12-27
+librarian_twin_r6: {date: 2026-12-27, changed: "Replication and critique: the line on iacopini-2022 now says what its abstract says; the sentence on the spread and the map line separate the simulation from the human experiment; deps line lists the citing files"}
 ---
 ## Thesis
 In a model population, a small set of agents who never change their opinion and keep promoting it can reverse the majority view quickly, once their share passes a critical value.
@@ -32,10 +34,10 @@ Analytical model and simulation, with no human participants. Committed agents ar
 - Random graphs and scale-free networks behaved in a qualitatively similar way.
 
 ## Replication and critique
-No retraction (OpenAlex). This is a physics model, not evidence about people. Its number differs from the roughly 25% observed with human subjects in [[centola-2018-tipping-points]]. [[iacopini-2022-critical-mass-groups]] shows that the predicted critical mass moves widely with assumptions about group size and stubbornness. The spread of predicted values, from very small to a quarter or more, is the main reason not to quote a single threshold. The model also assumes that the minority never wavers.
+No retraction (OpenAlex). This is a physics model, not evidence about people. Its number differs from the roughly 25% observed with human subjects in [[centola-2018-tipping-points]]. [[iacopini-2022-critical-mass-groups]] adds group interactions to a model of this family. There the critical mass can be very small when people are only a little inclined to change their minds, and what a committed minority can overturn depends on group size in no simple way (abstract re-opened on OpenAlex on 2026-12-27; it gives no thresholds). The spread, from very small in that model to about a quarter in the human experiment, is the main reason not to quote a single threshold. The model also assumes that the minority never wavers.
 
 ## What it changes in the map
-Establishes that a tipping threshold is a generic property of opinion models with committed agents. Shows that the popular 10% and 25% figures come from different models, so neither is a law.
+Establishes that a tipping threshold is a generic property of opinion models with committed agents. Shows that the popular 10% figure comes from a model and the 25% figure from an experiment with people, so neither is a law.
 
 ## Cards that depend on it
-Committed minorities. Critical mass. Opinion dynamics models. Simulation of tipping.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[committed-minorities]], [[critical-mass]]; claim [[committed-minorities-flip-conventions]].

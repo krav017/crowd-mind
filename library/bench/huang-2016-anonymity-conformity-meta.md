@@ -17,6 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. The new pointer against the chu-2026 abstract, opened at OpenAlex: 80 studies, 57,725 participants, r = .463, on aggression and not on conformity: match. No change to this note's own numbers. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
 skeptic_twin_r5: {date: 2026-12-27, checked: "git diff HEAD: deps line only; the 11 citing files equal a fresh grep of the nine folders. Absence lines tried by library grep: chu-2026-anonymity-cyber-aggression is a later and larger pool, but of aggression and not of conformity, so the line on later meta-analyses was narrowed to anonymity and conformity. wording_check offline: 0 prose hits.", verdict: minor}
 last_checked: 2026-12-27
 review:
@@ -38,6 +39,7 @@ librarian_fix_p8:
   - 'Frontmatter: venue now gives the printed page range 398-415 read on the PDF.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read by the skeptic; PDF (473,730 bytes, 19 pages, printed 398-415): every added count, N, interval and page (404, 405, 407, 408, 412) found; no funnel, fail-safe, trim or Egger in the text.", verdict: pass, signature: "signature written 2026-12-27 by the orchestrator on the owner's approval, from the skeptic's verdict recorded in commit 4dd8e51; note unchanged since"}
 librarian_twin_r5: {date: 2026-12-27, changed: "deps line lists the citing files; body unchanged"}
+librarian_twin_r6: {date: 2026-12-27, changed: "Replication and critique: pointer added to the later and larger pool on anonymity and online aggression; deps line re-checked"}
 ---
 ## Thesis
 Across online experiments, anonymity goes with more conformity to group norms, not less. The size is small and depends on the kind of anonymity.
@@ -53,7 +55,7 @@ Meta-analysis of 13 journal articles on anonymity and conformity to group norms 
 - The authors read the result as in line with [[reicher-1995-side-model]].
 
 ## Replication and critique
-No retraction found. Thirteen articles is a small base. The full text runs no test for publication bias (searched the PDF text for funnel, fail-safe, trim and Egger). It names that bias as a limit and says pooled effects may be overstated (p. 412). Unpublished work was left out by design (p. 404). The outcome is conformity to a group norm, not antisocial behaviour as such; the link to the anonymity claim is by inference. The settings are online text groups, not street crowds. Even so, it is the main quantitative check on [[postmes-1998-deindividuation]] by authors who did not create the model, and it points the same way. No listing in OpenAlex of a later, larger meta-analysis of anonymity and conformity was found on 2026-12-13.
+No retraction found. Thirteen articles is a small base. The full text runs no test for publication bias (searched the PDF text for funnel, fail-safe, trim and Egger). It names that bias as a limit and says pooled effects may be overstated (p. 412). Unpublished work was left out by design (p. 404). The outcome is conformity to a group norm, not antisocial behaviour as such; the link to the anonymity claim is by inference. The settings are online text groups, not street crowds. Even so, it is the main quantitative check on [[postmes-1998-deindividuation]] by authors who did not create the model, and it points the same way. No listing in OpenAlex of a later, larger meta-analysis of anonymity and conformity was found on 2026-12-13. A later and larger pool on a neighbouring question is [[chu-2026-anonymity-cyber-aggression]], with 80 studies and 57,725 people (abstract re-opened on OpenAlex on 2026-12-27). Its outcome is aggression online, which goes up with anonymity (r = .463). It does not measure conformity to a group norm, so it neither repeats nor contradicts the figures here.
 
 ## What it changes in the map
 Independent support, in a second domain, for the norm-following account of anonymity. It also sets a limit: the effect is small and not general across anonymity types.

@@ -17,7 +17,8 @@ independence_group: pennycook-rand-ai-dialogues
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Full text opened at arXiv, 2611.05572 version 1, pages 2 to 9, 12 to 14 and 22 to 25: sizes per arm, sample, the lack of a later belief measure, the power statement and the limits all match, and each page locator is right. Deps line equals a fresh grep. wording_check offline and a 7-word run test against the full text: 0 hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +27,7 @@ review:
     - "red-team 2026-12-13: added that the expression of concern on the 2024 paper was later rescinded"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+librarian_twin_r6: {date: 2026-12-27, changed: "Method, Key findings and Replication and critique extended from the abstract to the open full text (arXiv 2611.05572, version 1): sizes per arm, no later belief measure, power only for large gaps between arms, limits; deps line lists the citing files"}
 ---
 ## Thesis
 The follow-up asks why AI debunking works. The answer offered: the model supplies relevant, well-reasoned counterevidence. Rapport, storytelling and empathy add little.
@@ -33,17 +35,21 @@ The follow-up asks why AI debunking works. The answer offered: the model supplie
 ## Method
 A preprint, not peer reviewed in the record opened. The Crossref abstract for version 4 (dated November 2026) describes two experiments, total N = 2,193, run with adults in the US who were recruited online. Possible causes were removed one at a time: disclosure of the persuasive goal, a debate framing, an instruction to inform instead of persuade, half-length replies, a different belief measure, and a single tailored message in place of a dialogue. One arm told the model to persuade without facts or arguments. The OpenAlex record holds an earlier version describing one experiment with eight arms and N = 1,297. OpenAlex dates the work 2025.
 
+The full text is open at arXiv (2611.05572, version 1, 3 November 2026, https://arxiv.org/pdf/2611.05572). Its main text was read on 2026-12-27; page numbers below are the printed ones. Study 1 (N = 1,290, GPT-4) set seven variants against the baseline dialogue. Study 2 (N = 903, GPT-5.2) set the baseline dialogue against a single message and against a chat on an unrelated topic (pp. 3 to 6). People rated the belief from 0 to 100 just before the chat and again directly after it (p. 7). Neither study measured the belief at a later date. The regressions were preregistered; every other analysis was post hoc, the Bayesian contrasts below included (pp. 8, 12).
+
 ## Key findings
-- The debunking effect survived every manipulation except one.
-- Removing factual evidence and argument substantially reduced the effect (the earlier version called it a null).
+- Study 1, baseline dialogue: belief fell by 10.9 points out of 100 (95% interval 8.65 to 13.11, p. 9).
+- Six of the seven variants did not differ detectably from it. The seventh, without facts or arguments, did: belief fell by only 3.81 points (1.36 to 6.27, p. 12). The modelled gap to the baseline was 7.17 points (2.83 to 11.39). So the effect was cut sharply but was not zero (the earlier version called it a null).
+- Study 2: belief fell by 14.6 points on average in the baseline dialogue and by 1.4 points in the unrelated chat. The modelled gap was 13.11 points (9.71 to 16.52, p. 13).
+- The null results are coarse. In Study 1 each one had 80% power only for a gap of about 6 to 7 points, which is 53% to 63% of the baseline effect (p. 12). In Study 2 the figure was about 4.6 points, or 35% (p. 13). The authors say single features may still add smaller amounts (p. 23).
 - Content analysis and participants' own accounts tied larger belief drops to factual argument.
-- A single tailored message also worked, so back-and-forth dialogue is not essential.
+- A single tailored message also worked: 11.76 points, an estimated 79% of the dialogue's effect (58% to 101%, p. 13). Back-and-forth dialogue is not essential, though it may add something.
 
 ## Replication and critique
-Same lab as [[costello-2024-ai-conspiracy-dialogues]], so it is not independent. The sample size and design description changed between versions; cite the version. The original paper received an editorial expression of concern in June 2026, which Crossref now titles as rescinded, and an erratum in October 2026 (see that note; Crossref records 10.1126/science.aej2383 and 10.1126/science.aem1178 opened). No independent replication of the mechanism test was found in OpenAlex searches on 2026-12-13.
+Same lab as [[costello-2024-ai-conspiracy-dialogues]], so it is not independent. The sample size and design description changed between versions; cite the version. The original paper received an editorial expression of concern in June 2026, which Crossref now titles as rescinded, and an erratum in October 2026 (see that note; Crossref records 10.1126/science.aej2383 and 10.1126/science.aem1178 opened). No independent replication of the mechanism test was found in OpenAlex searches on 2026-12-13. This paper does not test how long the change lasts; for that the authors point to the two-month follow-up in the 2024 paper (p. 23). They name two limits that matter here (p. 24). The arm without facts lost several things at once, such as sources and precise claims, so "facts" stands for a bundle. And the participants chose to join online studies, so the most committed believers may be missing.
 
 ## What it changes in the map
 It supports an information account of belief change over a relationship account. It also implies a human with the same evidence at hand could do as well, which the authors state as a suggestion, not a result.
 
 ## Cards that depend on it
-AI dialogue and belief correction. Evidence quality as persuasion lever. Message versus conversation format.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[conspiracy-belief]], [[epistemic-vigilance]]; claim [[ai-dialogue-reduces-conspiracy-belief]].

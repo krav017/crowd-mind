@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Author lists of this paper, eady-2019, guess-2019 and guess-2023 opened at OpenAlex: Guess is the one name shared with eady-2019. The validator's functions put this note, eady-2019 and the Meta 2020 papers in one unit, as the new text says. Deps line equals a fresh grep. wording_check offline: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -59,6 +60,7 @@ review_r6sign:
     - "evidence_type primary-study: right."
   fixes:
     - "Thesis said the small partisan group generates 'much of' the traffic to slanted sites; the abstract says a disproportionate amount. Changed to 'a disproportionate share of'."
+librarian_twin_r6: {date: 2026-12-27, changed: "Replication and critique: author overlap with eady-2019 and the Meta 2020 papers stated, from author lists opened at OpenAlex; no field set here, because the eady-2019 note holds the link; deps line lists the citing files"}
 ---
 ## Thesis
 Most Americans, left and right, read a fairly centrist mix of online news. Echo chambers exist for a small group of partisans, who generate a disproportionate share of the traffic to slanted sites.
@@ -73,10 +75,10 @@ Behavioural data on Americans' web browsing in 2015 and 2016, validated by the a
 - Traffic to ideologically slanted websites came disproportionately from a small group of partisans.
 
 ## Replication and critique
-No retraction (OpenAlex). The fall in overlap from 2015 to 2016 shows the picture moves with the election cycle. The data are website visits; they miss what people see inside social feeds, where [[gonzalez-bailon-2023-ideological-segregation]] found more segregation. Independent browsing studies agree on the main result: [[flaxman-2016-filter-bubbles]] in the United States and the review in [[ross-arguedas-2022-echo-chambers-review]].
+No retraction (OpenAlex). The fall in overlap from 2015 to 2016 shows the picture moves with the election cycle. The data are website visits; they miss what people see inside social feeds, where [[gonzalez-bailon-2023-ideological-segregation]] found more segregation. Guess is also an author of that paper and of [[eady-2019-political-bubbles]], so neither is an outside voice. He is one shared name on other data, so this note sets no link of its own. It still counts as one source with both, because the 2019 note links the Guess and Tucker papers to the Meta 2020 group. Independent browsing studies agree on the main result: [[flaxman-2016-filter-bubbles]] in the United States and the review in [[ross-arguedas-2022-echo-chambers-review]].
 
 ## What it changes in the map
 It is the best behavioural source against the claim that most users are enclosed. It also explains why echo chambers look large: the few inside them are loud.
 
 ## Cards that depend on it
-Echo chambers and selective exposure. Vocal minorities, see also [[bail-2021-social-media-prism]].
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): card [[echo-chambers]]; claim [[echo-chambers-enclose-most-users]]; frontier files [[frontier-feeds-and-polarization]], [[review]].

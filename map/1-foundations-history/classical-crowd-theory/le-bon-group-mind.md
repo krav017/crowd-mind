@@ -4,11 +4,12 @@ type: model-card
 title: "Le Bon: group mind, suggestion, contagion"
 branch: 1
 grade: dead
-sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits, reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression]
+sources: [lebon-1895-crowd, allport-1924-social-psychology, mcphail-1991-madding-crowd, reicher-1984-st-pauls, postmes-1998-deindividuation, drury-2026-psychology-crowd-behavior, dezecache-2015-contagion-limits, reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression, baudains-2013-target-choice-london-riots]
 related: [tarde-imitation, mcdougall-group-emotion, freud-leader-identification, mcphail-critique, social-identity-model-of-crowds, deindividuation-and-side, what-died-and-why, panic-myth, emotional-contagion-mimicry]
 status: verified
 author_agent: theorist
 reviewer_agent: skeptic
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD: the added sentence against the baudains-2013 note and the abstract opened at OpenAlex: detected offenders, London, August 2011, choice of area far from random, ordinary crime theories fit best, some support for contagion: match. In step with the ledger claim the-group-mind. Grade dead unchanged. All 15 sources verified and cited, 13 units. carryback.py at score 3 read. wording_check offline cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -24,7 +25,7 @@ glossary:
   group mind: "Le Bon's supposed single collective mind that replaces the minds of crowd members."
   suggestion: "Le Bon's term for uncritical acceptance of ideas, modelled on hypnosis."
   group fallacy: "Allport's name for treating a crowd or group as if it had a mind of its own."
-carryback_p8: {date: 2026-12-26, added: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [reicher-1996-battle-westminster, stott-1998-how-conflict-escalates, huang-2016-anonymity-conformity-meta, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, chu-2026-anonymity-cyber-aggression], thin_lines_changed: 0, r3_twins: {date: 2026-12-27, added: [baudains-2013-target-choice-london-riots], thin_lines_changed: 1, changed: "the London riot study added beside the line that no study tests a group mind directly; grade untouched"}}
 skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the seven added notes: reicher-1996 and stott-1998 (case studies, same network), huang-2016 (13 articles, 23 correlations, 2,042 participants, r = .16), couch-1968, schweingruber-2005 (20 books), waddington-2008, chu-2026 (80 studies, 57,725 participants, r = .463, correlational). All match. carryback.py at min-score 5: the leads left over (spears-2016, adang-2015, reicher-1995, vanzomeren-2008, reicher-1985) add no missing point on the group mind. Grade dead unchanged. Fix in place: the Mechanism opening said no step was ever measured, while the card cites later tests of the anonymity step; it now says that Le Bon measured none of them. wording_check: 0 prose hits.", verdict: minor}
 ---
 ## Claim
@@ -46,7 +47,7 @@ This is the mechanism as Le Bon asserted it in [[lebon-1895-crowd]]. He measured
 
 ## Evidence
 - [[lebon-1895-crowd]]: armchair argument from anecdotes about French history and the press. No observation, survey or experiment. It is the origin of the claim, not support for it.
-- No study tests a group mind directly, because the claim was never made measurable.
+- No study tests a group mind directly, because the claim was never made measurable. One outside team did set the collective-mind view against theories of everyday crime: in police records of offenders detected in the London riots of August 2011, the choice of area was far from random and ordinary crime patterns explained it best, with some support for contagion as well ([[baudains-2013-target-choice-london-riots]]).
 - The ledger claim [[the-group-mind]] is graded dead. This card takes the same grade.
 
 ## Best counter-evidence

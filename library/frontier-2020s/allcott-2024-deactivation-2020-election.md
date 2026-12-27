@@ -17,7 +17,8 @@ independence_group: meta-2020-election
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-20
+skeptic_twin_r6: {date: 2026-12-27, checked: "git diff HEAD read. Full text opened at PMC11126999: the six items of the participation index, the drops of 0.167 and 0.090 standard deviations with P and Q below 0.01, and the online items behind the Facebook drop: match. Record at OpenAlex: not retracted; the 2026 correction is already in the note. Deps line equals a fresh grep. wording_check offline and a 7-word run test against the full text: 0 hits.", verdict: pass}
+last_checked: 2026-12-27
 librarian_fix:
   - date: 2026-12-14
     changes:
@@ -91,6 +92,7 @@ review_r6sign:
     - "Key findings, validated-turnout bullet: 'No interval is printed for the validated measure' narrowed to 'The text prints no interval for the validated measure'; the Fig. 4 panel and SI Fig. S3 were not read for intervals."
     - "librarian_fix_r6s, confirmed: a 14-token run shared with Political Participation and Turnout, paragraph 2, reworded."
     - "redteam_round4, defects: a 10-token run shared with Empirical Strategy, paragraph 2, reworded."
+librarian_twin_r6: {date: 2026-12-27, changed: "Key findings: the six items of the participation index, the two effect sizes and the items behind the Facebook drop added from the full text, re-opened today; deps line lists the citing files"}
 ---
 ## Thesis
 Among people who used Facebook or Instagram for more than 15 minutes a day, six weeks off the platform before a national election barely moved political attitudes, compared with a control group that stayed off for one week. It lowered online political participation.
@@ -106,6 +108,8 @@ A randomized deactivation experiment run with Meta before the 2020 US election. 
 
 From the full text (PMC11126999), section Effects on Primary and Secondary Outcomes:
 - Turnout and Trump vote were two of the eight prespecified primary outcomes (first paragraph of the section; Fig. 3).
+- The participation index adds up six things a participant could report: going to a protest or rally; giving money to a candidate or political organization; signing a petition online; trying to persuade someone how to vote; writing and posting about politics online; and talking politics with someone they know (Political Participation and Turnout, first paragraph; re-opened through NCBI efetch on 2026-12-27).
+- Facebook deactivation lowered the index by 0.167 SD and Instagram deactivation by 0.090 SD (P and Q below 0.01 for both; second paragraph). On Facebook the drop came mostly from two online items, political posts and petitions (third paragraph). The text prints no separate estimate for protest attendance; Fig. 4 shows the six items and was not read for values.
 - The primary turnout measure is self-reported: whether the participant said they voted. Deactivating Facebook did not change it significantly, nor did deactivating Instagram. The 95% intervals exclude any effect above roughly 1.6 percentage points, up or down (Political Participation and Turnout, first and second paragraphs).
 - Turnout was also measured without self-report, by matching participants to state voting records (Experimental Design, sixth paragraph). On that validated measure the Facebook effect was again near zero and not significant, and the text says the Instagram results were similar (Political Participation and Turnout, third paragraph). The text prints no interval for the validated measure.
 - Trump vote is coded 1 for a reported Trump vote, -1 for a reported Biden vote and 0 otherwise. Facebook deactivation lowered it by 0.026 units (P = 0.015, Q = 0.076, 95% CI -0.046 to -0.005). The preregistered rule was Q below 0.05, so by the study's own rule this is not significant, although the unadjusted interval excludes zero. Instagram deactivation had no significant effect on it (95% CI -0.012 to 0.034) (Candidate Evaluations and Vote Choice, first and second paragraphs).
@@ -122,4 +126,4 @@ Later work on the same experiment (searched 2026-12-14):
 It is the strongest single piece of evidence against the claim that platform use drives polarization in the short run. That evidence is scoped: it covers people who used the platform more than 15 minutes a day, and it compares six weeks off with one week off, not with no break. It does not test long-run or society-wide effects, or light users.
 
 ## Cards that depend on it
-Algorithmic amplification; echo chambers and polarization; deactivation experiments; platform-run research and independence.
+As of 2026-12-27 these files cite the note (grep of `map`, `ledger`, `cases`, `frontier`, `mind`, `synthesis`, `exams`, `methods`, `applications`): cards [[affective-polarization]], [[networked-protest]]; claims [[algorithms-drive-polarization]], [[social-media-harms-teen-mental-health]], [[social-media-lowers-protest-coordination-costs]]; case [[meta-election-studies-2020]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-network-level-feed-effects]], [[review]]; other file `methods/computational-social-science.md`.
