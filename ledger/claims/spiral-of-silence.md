@@ -4,13 +4,14 @@ type: claim
 claim: People who think they hold a minority view fall silent, which makes the view look rarer
 grade: contested
 supporting: [noelle-neumann-1984-spiral-of-silence, matthes-2018-spiral-silence-meta, hampton-2014-social-media-spiral]
-opposing: [matthes-2018-spiral-silence-meta]
-status: verified
+opposing: [matthes-2018-spiral-silence-meta, scheufele-2000-spiral-of-silence-review]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+carryback_p8: {date: 2026-12-27, added: [scheufele-2000-spiral-of-silence-review], thin_lines_changed: 1, note: "Moy, Domke and Stamm 2001 worded as recorded in the noelle-neumann-1984 note, not counted"}
 ---
 ## Why this grade
 
@@ -18,11 +19,11 @@ The claim has two steps. Step one: people who sense little support speak less. S
 
 The theory comes from [[noelle-neumann-1984-spiral-of-silence]]. That note records the theory's claims, not tested results.
 
-The best evidence is [[matthes-2018-spiral-silence-meta]]. It pooled 66 studies with more than 27,000 participants. The correlation between perceived opinion support and political expression was r = .10. That is positive and reliable, and it is small: about 1% of variance. The link was not weaker online. The largest effect, r = .34, appeared when people talked with family, friends or neighbours about obtrusive issues. So the effect is strongest among close ties, not in the anonymous public the theory describes. This is why the same source sits on both sides.
+The best evidence is [[matthes-2018-spiral-silence-meta]]. It pooled 66 studies with more than 27,000 participants. The correlation between perceived opinion support and political expression was r = .10. That is positive and reliable, and it is small: about 1% of variance. The link was not weaker online. The largest effect, r = .34, appeared when people talked with family, friends or neighbours about obtrusive issues. So the effect is strongest among close ties, not in the anonymous public the theory describes. This is why the same source sits on both sides. A 1998 survey of 217 adults, recorded in the [[noelle-neumann-1984-spiral-of-silence]] note without a note of its own, fits: agreement with family and friends went with speaking out, and agreement with society at large did not.
 
 [[hampton-2014-social-media-spiral]] fits step one. In a survey of 1,801 United States adults, 86% would discuss the Snowden story in person and 42% of Facebook and Twitter users would post about it. People who felt their audience agreed were more willing to speak. It is one issue, one country, one time point, and the authors say it cannot show causation.
 
-Three limits keep the grade at contested. Most studies are correlational. Many measure stated willingness to speak, not observed speech. Nothing in the library follows a group over time to show that silence shifts the perceived climate.
+Four limits keep the grade at contested. Studies do not share one definition or one measure, and cross-national tests leave out what differs between cultures; a conceptual review after 25 years of research, [[scheufele-2000-spiral-of-silence-review]], suspects that this explains much of the spread in results. Most studies are correlational. Many measure stated willingness to speak, not observed speech. Nothing in the library follows a group over time to show that silence shifts the perceived climate.
 
 [[glynn-1997-spiral-silence-meta]] is an earlier meta-analysis. Only its record could be opened, so it is not counted on either side.
 

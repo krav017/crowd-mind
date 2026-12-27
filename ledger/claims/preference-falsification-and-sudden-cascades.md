@@ -3,12 +3,12 @@ id: preference-falsification-and-sudden-cascades
 type: claim
 claim: Hidden private preferences make regimes look stable until a sudden cascade
 grade: contested
-supporting: [kuran-1995-private-truths, kuran-1991-now-out-of-never, lohmann-1994-informational-cascades, jiang-2016-lying-or-believing, granovetter-1978-threshold]
-opposing: [blair-2020-sensitivity-bias, frye-2017-putin-popularity, shen-2021-self-censorship]
-status: verified
+supporting: [kuran-1995-private-truths, kuran-1991-now-out-of-never, lohmann-1994-informational-cascades, jiang-2016-lying-or-believing, granovetter-1978-threshold, andreoni-2021-social-tipping]
+opposing: [blair-2020-sensitivity-bias, frye-2017-putin-popularity, shen-2021-self-censorship, opp-1993-dissident-groups-networks]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one added passage. Pfaff sentences against the pfaff-2003 note (Method; Key findings): migration and protest across East German counties in 1989 and 1990, inverted U (protest rises with emigration up to a point and falls beyond it), abstract only with no coefficients or turning points, counties and not people: match. Calling it a second rival beside the Lohmann account is a fair reading of the note. Lists: 8 slugs exist, all verified true (kuran-1995 and granovetter-1978 read draft pending the g-k signatures). pfaff-2003 in neither list is fair: it measures no hidden preferences. Units: supporting 4, opposing 3; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. No grade change. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
@@ -27,27 +27,28 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   twins: 'python3 tools/twins.py --slug pfaff-2003-exit-voice-dynamics: copies in map/2-social-influence/norms/preference-falsification.md, map/4-collective-dynamics/thresholds-tipping/critical-mass.md and cases/movements/leipzig-monday-demonstrations-1989.md agree; no other ledger file cites lohmann-1994.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+carryback_p8: {date: 2026-12-27, added: [andreoni-2021-social-tipping, opp-1993-dissident-groups-networks], thin_lines_changed: 2, note: "studies recorded in the jiang-2016 and frye-2017 notes, without notes of their own, are worded as such and not counted"}
 ---
 ## Why this grade
 
-The mechanism is coherent. The measurements disagree. No source in the library measured hidden preferences first and then watched a cascade arrive.
+The mechanism is coherent. The measurements disagree. No field source in the library measured hidden preferences first and then watched a cascade arrive.
 
-The theory is in [[kuran-1991-now-out-of-never]] and [[kuran-1995-private-truths]]. They are one author and count as one source. The threshold logic is from [[granovetter-1978-threshold]]. These supply a model and a reading of 1989. They do not test it. A theory that predicts surprise is also hard to refute.
+The theory is in [[kuran-1991-now-out-of-never]] and [[kuran-1995-private-truths]]. They are one author and count as one source. The threshold logic is from [[granovetter-1978-threshold]]. These supply a model and a reading of 1989. They do not test it. A theory that predicts surprise is also hard to refute. The threshold half has laboratory support. In [[andreoni-2021-social-tipping]], with 54 groups whose preferences were set by payoffs, a threshold model called the outcome correctly in 96% of cases, and harmful norms often stayed in place. Nothing there was hidden out of fear.
 
-[[lohmann-1994-informational-cascades]] documents a real cascade: 42 Monday demonstrations in Leipzig. It supports the "sudden cascade" part with a rival mechanism. In her account protests reveal information about the regime. They do not unmask fixed preferences. A second rival is exit. [[pfaff-2003-exit-voice-dynamics]] analysed migration and protest across East German counties in 1989 and 1990 and reports an inverted U: protest rose with emigration up to a point and fell beyond it (note, Key findings; abstract only, with no coefficients; counties, not people). On that account the wave of people leaving, and not only hidden preferences or revealed information, drove the marches.
+[[lohmann-1994-informational-cascades]] documents a real cascade: 42 Monday demonstrations in Leipzig. It supports the "sudden cascade" part with a rival mechanism. In her account protests reveal information about the regime. They do not unmask fixed preferences. A second rival is exit. [[pfaff-2003-exit-voice-dynamics]] analysed migration and protest across East German counties in 1989 and 1990 and reports an inverted U: protest rose with emigration up to a point and fell beyond it (note, Key findings; abstract only, with no coefficients; counties, not people). On that account the wave of people leaving, and not only hidden preferences or revealed information, drove the marches. A survey of Leipzig residents in autumn 1990 also strains the fear account: expected repression made no difference to who joined, while discontent backed by a sense of influence did, and friends were the main setting for joining ([[opp-1993-dissident-groups-networks]]; asked a year later, abstract only).
 
-[[jiang-2016-lying-or-believing]] is the one direct measurement in the library. After a 2006 purge in Shanghai, expressed support rose while an indirect measure of actual support fell. It is one event in one city.
+[[jiang-2016-lying-or-believing]] is the best measured case among the notes. After a 2006 purge in Shanghai, expressed support rose sharply while a composite meant to capture actual support fell; the abstract sizes neither change. It is one event in one city.
 
-The counter-evidence is about size. [[blair-2020-sensitivity-bias]], a meta-analysis of list experiments, finds sensitivity bias is typically under 10 percentage points. [[frye-2017-putin-popularity]] puts support for Putin at about 80%, within 10 points of direct polls. [[shen-2021-self-censorship]] finds that citizens of many authoritarian states do not skip regime questions more than citizens of democracies. Each has a gap. List experiments can deflate estimates. A nonresponse index cannot see a false "yes".
+The counter-evidence is about size. [[blair-2020-sensitivity-bias]], a meta-analysis of list experiments, finds sensitivity bias is typically under 10 percentage points; its abstract does not say how many of the pooled studies come from autocracies, so using that figure for regimes is an extrapolation. [[frye-2017-putin-popularity]] puts support for Putin at about 80%, within 10 points of direct polls. [[shen-2021-self-censorship]] finds that citizens of many authoritarian states do not skip regime questions more than citizens of democracies. Each has a gap. List experiments can deflate estimates. A nonresponse index cannot see a false "yes".
 
-Evidence without a note cuts the other way. Robinson and Tannenberg (2019, Research & Politics, abstract opened at https://api.openalex.org/works/doi:10.1177/2053168019856449) ran list experiments in China and estimate self-censorship of regime support at 24.5 to 26.5 percentage points.
+Evidence without notes of its own is mixed. Robinson and Tannenberg (2019, Research & Politics, abstract opened at https://api.openalex.org/works/doi:10.1177/2053168019856449) ran list experiments in China and estimate self-censorship of regime support at 24.5 to 26.5 percentage points. The [[jiang-2016-lying-or-believing]] note records a second Chinese study with a large gap (Carter, Carter and Schick 2024: approval above 90% when asked directly, 50 to 70% in list form). The [[frye-2017-putin-popularity]] note records weaker signs in Russia: the same team's later lists fell 10 to 20 points below the polls, but placebo lists showed that the method itself lowers the estimate, and a 2026 paper traces part of such gaps to weak preferences and list format.
 
 So falsification exists, its usual size is disputed, and the link from hidden preferences to sudden collapse is inferred after the fact.
 
 ## What would change the grade
 
 Up to solid:
-- Verified notes on two or more independent measurements of falsification above 10 points in autocracies, one of them a meta-analysis or large preregistered study.
+- Verified notes on two or more independent measurements of falsification above 10 points in autocracies, one of them a meta-analysis or large preregistered study. The two Chinese list studies are the first candidates; neither has a note.
 - And one prospective case: hidden opposition measured before a cascade, with the measured gap predicting where or when public opposition spread.
 
 Down to dead:

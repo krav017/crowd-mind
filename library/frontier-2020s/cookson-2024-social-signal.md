@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,6 +35,8 @@ redteam_round3:
   fixes:
     - "Key findings shared a 7-word run with the published abstract, in the sentence on the first principal component of sentiment; reworded."
     - "Replication and critique gave the Bradley et al. horizon as 20-day returns; the Bradley working paper (russelljame.com, opened) uses 5 and 21 trading days, as the bradley-2024 note records. Corrected."
+librarian_twin_r4: {date: 2026-12-27, changed: "deps line now lists the files that cite the note; body unchanged"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Diff against HEAD: only the deps line and the status fields changed. The line equals a grep of map, ledger, cases, mind, frontier, synthesis, exams, methods and applications for links to the note and its slug in source lists. OpenAlex record opened: title, authors, volume and article number match, not retracted. Findings not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 Attention to a stock looks much the same on Twitter, StockTwits and Seeking Alpha, but sentiment does not. The platforms differ because their users and their design differ. After the January 2021 GameStop episode, the next-day return signal in social media sentiment vanished, and on StockTwits the loss sat in users who had joined since January 2020.
@@ -74,4 +76,4 @@ GameStop and new users. The published abstract does not mention this result. It 
 It is a direct test of the idea that a surge of newcomers dilutes a forum's signal. On StockTwits after GameStop, the answer is yes for daily sentiment, with a weak formal difference test. It also warns that platform results on sentiment may not transfer across platforms, while attention results may. Describes evidence; not advice.
 
 ## Cards that depend on it
-None yet. Intended for frontier file hypothesis-forum-fame-dilutes-signal and the meme-stock material.
+As of 2026-12-27 these files cite the note: cards [[attention-driven-trading]], [[finfluencers]], [[meme-stocks]], [[sentiment-measures]]; claim [[investor-sentiment-predicts-returns]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-forum-fame-dilutes-signal]], [[review]].

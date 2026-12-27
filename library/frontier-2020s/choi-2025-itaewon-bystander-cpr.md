@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,8 @@ review:
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
+librarian_twin_r4: {date: 2026-12-27, changed: "deps line now lists the files that cite the note; body unchanged"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Diff against HEAD: only the deps line and the status fields changed. The line equals a grep of map, ledger, cases, mind, frontier, synthesis, exams, methods and applications for links to the note and its slug in source lists. OpenAlex record opened: title, authors, volume and article number match, not retracted. Findings not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 In the Itaewon crush, most people in cardiac arrest were pronounced dead by ambulance crews. Bystanders gave chest compressions almost always without rescue breaths. The authors say a crush can cause respiratory arrest and ask for a resuscitation protocol made for that case.
@@ -51,4 +53,4 @@ No retraction on the record. No independent replication found; the registry cove
 Hard numbers on who acted first: bystanders, not services. It shows helping behaviour inside a crush and the cost of a late response.
 
 ## Cards that depend on it
-Crowd crushes from density. Bystander helping in emergencies. Emergency response delay.
+As of 2026-12-27 these files cite the note: card [[crowd-crush]]; claims [[bystander-apathy]], [[crowd-crushes-come-from-density-not-panic]]; case [[itaewon-crush-2022]]; frontier file [[frontier-crowd-safety-and-dynamics]].

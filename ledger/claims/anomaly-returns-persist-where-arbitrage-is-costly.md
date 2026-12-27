@@ -5,10 +5,10 @@ claim: Published stock-return anomalies do not vanish once known; they shrink af
 grade: contested
 supporting: [mclean-2016-academic-research-predictability, jacobs-2020-anomalies-across-globe, muravyev-2025-anomalies-short-sale-costs, pontiff-1996-costly-arbitrage, chu-2020-causal-limits-arbitrage]
 opposing: [heath-2023-reusing-natural-experiments, battalio-2006-options-bubble, hou-2020-replicating-anomalies]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; two changed sentences and one list entry. Hou sentence against the hou-2020 note (Method; Key findings; Replication and critique): 452 anomalies, microcaps down-weighted, 65% fail at 1.96, 96% in trading frictions, 82% fail at 2.78, abstract only, two readings of the failures, two later papers without notes that find most anomalies replicate: all match. McLean rewording (2026-12-26) against the mclean-2016 note, Key findings: 97 predictors, 58% lower after publication, higher where the predictor portfolio sits in illiquid stocks with high idiosyncratic risk; the new sentence means what the old one meant and adds no period. Lists: 8 slugs exist, all verified true (heath-2023 reads draft pending the g-k signatures). hou-2020 as opposing is fair: it disputes how many anomalies are real. Units: supporting 4, opposing 3. Grade contested is the lower grade and stands; history rows present for solid and contested on 2026-12-13. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "narrow version split from limits-to-arbitrage-let-mispricing-persist: a 97-predictor out-of-sample re-test, an independent 39-market repeat that its authors call a meta-analysis, and a third team's 162-anomaly borrow-fee study agree; no failed replication of the narrow statement was found"}
@@ -46,6 +46,7 @@ skeptic_fix_p8:
     - 'Why this grade, McLean bullet, third sentence: a 9-token run shared with the source abstract reworded from the note. The sentence now speaks of predictor portfolios concentrated in such stocks, as the note does. The triage wording said the returns stayed higher; the note gives no period for that finding, so the verb is kept as it was. No number or link changed.'
     grade_effect: 'none; contested stands. No changelog row.'
     status_change: 'none. Stays draft; reviewer_agent left empty for the librarian countersign.'
+carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 2, note: "no slug added; the two re-tests recorded in the hou-2020 note, without notes of their own, are now described and one is set against the no-second-team line"}
 ---
 ## Why this grade
 
@@ -58,21 +59,21 @@ Parent claim: [[limits-to-arbitrage-let-mispricing-persist]]
 Second-key review, 2026-12-13. The sentence has three parts, and only one passes the solid rule.
 
 - Shrinks after publication in the United States: passes. Two independent teams, both re-tests of published predictors, agree.
-- Persists in other markets: one study. Its abstract reports no reliable decline outside the United States and gives no return figures. No second team has repeated it.
+- Persists in other markets: one study. Its abstract reports no reliable decline outside the United States and gives no return figures. No second team with a note in the library has repeated it. The hou-2020 note records a 2023 paper by Jensen, Kelly and Pedersen that finds most factors hold up out of sample in data from 93 countries. That bears on this part, but it was read as an abstract, has no note and carries no weight on the grade.
 - What remains sits in costly stocks: two independent teams agree, one with risk and liquidity, one with borrow fees. Each finding is original. Neither repeats the other's test. The fee study also finds an average of -0.01% a month after fees, so anomaly returns survive only before costs.
 
 The joined sentence takes the grade of its weakest part: contested.
 
 [[pontiff-1996-costly-arbitrage]] shows the same logic in closed-end funds but shares an author with the 2016 paper.
 
-Limits and counter-evidence. The 39-market study infers arbitrage barriers; it does not measure them. The one causal test, [[chu-2020-causal-limits-arbitrage]], uses the Regulation SHO pilot. [[heath-2023-reusing-natural-experiments]] found that about one in ten significant results from that pilot survive multiple-testing correction, and does not say whether this one does. So "anomalies weaken when shorting gets easier" is left out of the claim. [[battalio-2006-options-bubble]] found cheap synthetic shorting for internet stocks in one episode. Rival reading: [[hou-2020-replicating-anomalies]] rebuilt 452 published anomalies with microcaps down-weighted. 65% failed a t-value of 1.96, 96% in the trading-frictions category, and 82% failed the stricter 2.78 (note, Key findings; abstract only). That disputes how many anomalies are real, not where surviving returns sit. Down-weighting microcaps also takes out the stocks that are hardest to arbitrage, so the failures fit two readings: data mining, or mispricing held in hard-to-trade stocks (note, Replication and critique). The note records two later papers, without notes of their own, that find most anomalies do replicate; they are outside finds and carry no weight here.
+Limits and counter-evidence. The 39-market study infers arbitrage barriers; it does not measure them. The one causal test, [[chu-2020-causal-limits-arbitrage]], uses the Regulation SHO pilot. [[heath-2023-reusing-natural-experiments]] found that about one in ten significant results from that pilot survive multiple-testing correction, and does not say whether this one does. So "anomalies weaken when shorting gets easier" is left out of the claim. [[battalio-2006-options-bubble]] found cheap synthetic shorting for internet stocks in one episode. Rival reading: [[hou-2020-replicating-anomalies]] rebuilt 452 published anomalies with microcaps down-weighted. 65% failed a t-value of 1.96, 96% in the trading-frictions category, and 82% failed the stricter 2.78 (note, Key findings; abstract only). That disputes how many anomalies are real, not where surviving returns sit. Down-weighting microcaps also takes out the stocks that are hardest to arbitrage, so the failures fit two readings: data mining, or mispricing held in hard-to-trade stocks (note, Replication and critique). The count is disputed. The note records two later papers, without notes of their own. With the original papers' methods, 98% of 161 clearly significant predictors reproduce (Chen and Zimmermann), and the Jensen paper above concludes that most factors replicate. Neither carries weight here.
 
 The claim does not show that noise traders create these returns, and it does not rule out unmeasured risk. It describes a mechanism, not a trading rule.
 
 ## What would change the grade
 
 Up to solid:
-- A second team, on other data, finding that published anomalies keep their returns outside the United States.
+- A second team, on other data, finding that published anomalies keep their returns outside the United States. A source note for the 2023 Jensen, Kelly and Pedersen paper is the first step: does it test returns after publication, market by market?
 - A repeat of the borrow-fee result on another fee dataset or period, or a pooled study of where post-publication returns sit.
 - Or cut the sentence to the part that passes now: published anomaly returns shrink after publication in the United States and do not fall to zero before costs.
 

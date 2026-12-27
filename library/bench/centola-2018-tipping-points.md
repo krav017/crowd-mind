@@ -18,7 +18,7 @@ shares_authors_with: [ashery-2025-llm-conventions, iacopini-2022-critical-mass-g
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -78,6 +78,8 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: one bullet added linking Efferson 2019 (model: spillovers can be small) and Ehret 2022 (identity labels blocked tipping), written from those notes.'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. shares_authors_with: Andrea Baronchelli confirmed on five opened author lists on 2026-12-26: Crossref for 10.1126/science.aas8827 and 10.1126/sciadv.adu9368; OpenAlex for 10.1038/s42005-022-00845-y and 10.1098/rsos.211488 (Crossref returned 429); arXiv API for 2610.31165. New bullet checked against the efferson-2019 and ehret-2022 notes; Crossref author lists show Efferson and Vogt on both. Fixed in place: 'shares two authors with it' could be read as this paper; now 'with the Efferson paper'. Body otherwise unchanged.", verdict: minor}
+librarian_twin_r4: {date: 2026-12-27, changed: "iacopini-2022 sentence rewritten from its abstract; deps line lists the citing files"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Whole diff against HEAD: one sentence and the deps line. OpenAlex record and abstract of 10.1038/s42005-022-00845-y opened: Baronchelli is an author; group interactions in a model; very small critical mass when the propensity to change views is limited; complex dependence on group size; offered as reconciling earlier sizes. The old phrase on a large critical size is not in the abstract and is gone. Deps line equals a grep of the repo. wording_check offline and cross 0 prose hits, no 7-word run with the abstract.", verdict: pass}
 ---
 ## Thesis
 An established convention can be overturned by a committed minority once that minority passes a critical size. Below it, the minority fails; above it, the group tips.
@@ -105,11 +107,11 @@ Online experiment with an artificial naming convention. Source: the accepted man
 - The "about 25%" result rests on 10 groups: five below the line and five above it, with the decisive shares bracketed between 21% and 25%. One lab, one task.
 - Stakes were small: 10 cents per interaction, an incentive only to match a partner, and confederates who never gave way.
 - I found no independent human replication of the naming-game threshold. [[mlakar-2026-consistent-minorities-tipping]], from another lab, ran a 25% committed share with bots in groups of 12 in a different coordination game. It held the share fixed, so it reports a tipping rate at 25% (37 of 56 groups on its main outcome, 30 of 56 on its preregistered outcome, consistent arm) rather than a threshold. It is not a replication of this result.
-- Models disagree on the number: [[xie-2011-committed-minorities]] predicts about 10%, and [[iacopini-2022-critical-mass-groups]], which shares an author with this paper, shows the critical size can be very small or large depending on group interactions and willingness to change. An independent laboratory test of tipping with real payoffs, [[andreoni-2021-social-tipping]], confirms threshold dynamics but finds that harmful norms often persist.
+- Models disagree on the number: [[xie-2011-committed-minorities]] predicts about 10%, and [[iacopini-2022-critical-mass-groups]], which shares an author with this paper, shows in a model with group interactions that the critical size can be very small when people are only a little inclined to change their views, and that group size affects the outcome in a way that is not simple (abstract re-opened on OpenAlex on 2026-12-27). Its authors offer this as a reason why earlier studies found such different sizes. An independent laboratory test of tipping with real payoffs, [[andreoni-2021-social-tipping]], confirms threshold dynamics but finds that harmful norms often persist.
 - Two notes bound the reach of the result without replicating it. [[efferson-2019-harmful-traditions]] argues from models that ordinary differences between people can sharply limit spillovers, so converting a seed group can do anything from very little to tipping the whole population. [[ehret-2022-group-identities-tipping]], an experiment that shares two authors with the Efferson paper, found that groups whose choices carried partisan labels stayed stuck after an intervention while neutrally labelled groups moved to the new norm.
 
 ## What it changes in the map
 Experimental proof that a tipping point exists in one coordination task. The figure of a quarter is a result for this design and these 10 groups, not a constant. One lab, so contested at best for the number.
 
 ## Cards that depend on it
-Committed minorities. Critical mass. Convention change. Movement strategy. Astroturfing detection.
+As of 2026-12-27 these files cite the note: cards [[committed-minorities]], [[critical-mass]], [[synthetic-consensus]]; claim [[committed-minorities-flip-conventions]]; frontier files [[frontier-movements-and-mobilization]], [[hypothesis-identity-tags-block-tipping]]; synthesis file [[unified-model]].

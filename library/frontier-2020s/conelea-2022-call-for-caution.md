@@ -17,12 +17,14 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Crossref, OpenAlex, PubMed or arXiv; metadata, numbers and wording compared with the opened abstract"
+librarian_twin_r4: {date: 2026-12-27, changed: "the Hannover reply was opened in full and is summarised; deps line lists the citing files"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Whole diff against HEAD: the lines on the reply and the deps line. PMC9129092 opened in full through NCBI today: categorical distinction kept, comparison with epilepsy and non-epileptic seizures, difficulty granted for those without experience of tics, no view that patients malinger, the title phrase aimed at clinicians who misdiagnose; 32 patients with an equal split and Tourette syndrome in 47%, both marked unpublished; the data statement reports no new data. The mueller-vahl-2022 note says the same. Deps line equals a grep of the repo. No 7-word run with the reply.", verdict: pass}
 ---
 ## Thesis
 The label of mass sociogenic illness for the new tic-like presentations goes beyond the evidence, and the dismissive tone around it can harm patients.
@@ -39,10 +41,10 @@ A letter to the editor responding to [[mueller-vahl-2022-social-media-illness]].
 - It questions a clean categorical line between functional tics and Tourette tics.
 
 ## Replication and critique
-No correction listed at Crossref. This is a critique, not a study, and brings no new data. The original authors replied in the same journal (10.1093/brain/awac029; not read). Later registry data in [[martino-2022-functional-tic-registry]] supplied some of the missing numbers and supported clinical differences, which answers part of the objection. The point about causal proof still stands.
+No correction listed at Crossref. This is a critique, not a study, and brings no new data. The original authors replied in the same journal (10.1093/brain/awac029; full text opened on 2026-12-27 through NCBI, PMC9129092). They keep the categorical line: having both conditions does not remove the difference, they say, and they compare it with epilepsy and non-epileptic seizures. They grant that telling the two apart can be hard for clinicians with little experience of tics. They say they never held that patients fake symptoms, and that "Stop that" in their title spoke to clinicians who give a wrong diagnosis. The reply cites figures from the clinic, all marked unpublished: 32 patients with an equal split between the sexes, and Tourette syndrome also present in 47%. The second figure lends some weight to the letter's point about overlap. None of the figures can be checked. [[mueller-vahl-2022-social-media-illness]] has more on the reply. Later registry data in [[martino-2022-functional-tic-registry]] supplied some of the missing numbers and supported clinical differences, which answers part of the objection. The point about causal proof still stands.
 
 ## What it changes in the map
 It is the main published opposition to the mass social media-induced illness label. It separates two questions: whether the wave happened, which it grants, and whether social contagion explains it, which it disputes.
 
 ## Cards that depend on it
-Mass sociogenic illness. Stigma and diagnostic labels. Rival explanations for symptom waves.
+As of 2026-12-27 these files cite the note: cards [[parasocial-bonds]], [[social-media-induced-illness]]; claim [[mass-social-media-induced-illness]]; case [[tiktok-tics-2021]]; frontier file [[frontier-pandemic-collective-behaviour]].

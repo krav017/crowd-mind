@@ -340,7 +340,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[ego-depletion]] · Self-control is a limited resource that is depleted by use · `dead`
 - [[emotional-contagion-through-feeds]] · Emotions spread from person to person through social media feeds · `contested`
 - [[exchange-after-first-estimates-helps]] · On numeric questions with a true answer, exchanging estimates after a private first answer, through evenly connected networks or small-group discussion, usually lowers the error of the crowd average · `contested`
-- [[fake-news-exposure-is-concentrated]] · Exposure to and sharing of fake news is concentrated in a small share of users · `contested`
+- [[fake-news-exposure-is-concentrated]] · Fake news exposure and sharing are concentrated in a small share of users · `contested`
 - [[false-news-spreads-faster-than-true]] · False news spreads farther and faster than true news · `contested`
 - [[forecasting-accuracy-differences-persist]] · Some people forecast geopolitical questions more accurately than others, and those who score better on earlier questions tend to score better on later ones · `solid`
 - [[forecasting-skill-is-real-and-trainable]] · Some people forecast world events with consistent, trainable accuracy · `contested`

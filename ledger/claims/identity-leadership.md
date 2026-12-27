@@ -5,12 +5,13 @@ claim: Leaders gain influence by being seen as prototypical of the group and adv
 grade: contested
 supporting: [haslam-2020-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, van-dick-2018-identity-leadership-global]
 opposing: []
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+carryback_p8: {date: 2026-12-27, added: [birney-2022-toxic-science, antonakis-2010-causal-claims, antonakis-2021-charismatic-speech, van-knippenberg-2013-charisma-critique], thin_lines_changed: 1}
 ---
 ## Why this grade
 
@@ -22,7 +23,13 @@ The theory is set out in [[haslam-2020-leadership]]. The largest test is [[steff
 
 The strongest counter-evidence sits inside the supporting sources. First, Barreto and Hogg found r = .60 in correlational studies and r = .35 in experiments. That gap points to common-method variance or reverse causation: liked leaders come to be seen as typical. Second, most outcomes are ratings of the leader by the same people who rated prototypicality. Third, the claim joins two parts. Steffens and colleagues found that visible group-serving behaviour weakens the prototypicality effect. The two parts partly substitute for each other. The library has no dedicated test of "advancing group interests" as a source of influence.
 
-No opposing source is listed because no failed replication or published empirical critique was found. That absence is not confirmation.
+No failed replication of the link between a prototypical leader and influence was found (searched 2026-12-27: `library/` for prototypical, identity leadership and failed replication), so no opposing source is listed. That absence is not confirmation. Three lines of work bear on it from the side.
+
+- The theory's own circle ran a Milgram-type task online and varied how typical of science the work seemed. People completed more trials for the more typical science in two experiments and not in a third ([[birney-2022-toxic-science]]). That varies the cause, not the leader. The note records three outside tests of the same followership idea, none with a note of its own: two found no effect, one found support.
+- An audit of 110 leadership articles found that 66% to 90% of the conditions for a causal reading went unaddressed ([[antonakis-2010-causal-claims]]). It names no single theory in its abstract. It fits the gap between surveys and experiments above.
+- A rival route to influence is speech. Temporary workers who heard a charismatic speech produced about 17% more than workers who heard a standard one ([[antonakis-2021-charismatic-speech]]; one team). It did not measure prototypicality, so it neither supports nor refutes this claim. The older charisma questionnaires are no test either: a critique co-written by one of the prototypicality theorists says they mix the leadership with its effects ([[van-knippenberg-2013-charisma-critique]]).
+
+The steffens note also records a 2024 repeat of one result, that the ideal type matters more than the average member. It is by four of the same five authors and has no note.
 
 [[van-knippenberg-2011-embodying]] exists only as a verified record and is not counted.
 

@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-14
+last_checked: 2026-12-27
 librarian_fix:
   date: 2026-12-14
   agent: librarian
@@ -56,6 +56,8 @@ review:
       fixes:
         - "Close wording with the full text reworded in five places: the What-it-changes gap sentence, the browsing-panels sentence and the TikTok/handful sentence (now one short quote, 'essentially unmeasured'), the United States sentence, and the GRADE list."
         - "Data line: the PDF names GitHub only; the Zenodo record comes from OpenAlex (W7225332687). Reworded so p. 1 is not cited for Zenodo."
+librarian_twin_r4: {date: 2026-12-27, changed: "deps line now lists the files that cite the note; body unchanged"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Diff against HEAD: only the deps line and the status fields changed. The line equals a grep of map, ledger, cases, mind, frontier, synthesis, exams, methods and applications for links to the note and its slug in source lists. OpenAlex record opened: title and author match, not retracted. Findings not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 Published figures for how much misinformation people meet differ by orders of magnitude, and most of that spread comes from how each study counted, not from what it studied. Measured in behaviour, false or unreliable content is a small slice of what people see online. It is a much larger slice of what people say they see. A tiny group of heavy users accounts for most of the exposure and sharing that does occur.
@@ -98,4 +100,4 @@ Known limits, most stated by the author (pp. 12-13): English-language reports on
 It gives a systematic, study-level figure for how concentrated exposure and sharing are (top 1%, median 70%, from 5 studies). Before this, the library had single studies such as [[grinberg-2019-fake-news-twitter]] and [[baribi-bartov-2024-supersharers]], and the narrative review [[budak-2024-misinformation-harms]]. It also documents a gap the frontier must keep open: almost nobody has logged what people actually see on video apps or closed messaging apps. The pooled figure should not be read as covering those platforms.
 
 ## Cards that depend on it
-None yet. Candidate users: the misinformation-spread card in branch 7 and the frontier note on misinformation and correction, both owned by the theorist.
+As of 2026-12-27 these files cite the note: card [[misinformation-spread]]; claims [[fake-news-exposure-is-concentrated]], [[untrustworthy-source-volume-is-concentrated]]; frontier files [[frontier-misinformation-and-correction]], [[review]].

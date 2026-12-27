@@ -17,7 +17,7 @@ independence_group: twitter-timelines-holdback
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-26
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -38,6 +38,8 @@ redteam_round2:
     - "Method, RQ1 data: 'account with at least one impression on an English' shared a 7-word run with the full text (p. 27); reworded. No 7-word run with the abstract."
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
+librarian_twin_r4: {date: 2026-12-27, changed: "deps line now lists the files that cite the note; body unchanged"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Diff against HEAD: only the deps line and the status fields changed. The line equals a grep of map, ledger, cases, mind, frontier, synthesis, exams, methods and applications for links to the note and its slug in source lists; two more frontier files name it only in change records, as not cited. OpenAlex record opened: title, authors, volume and pages match, not retracted. Findings not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 
@@ -85,6 +87,4 @@ Ranked versus chronological (RQ2, pp. 28-29):
 - It does not test whether ranking rewards attack posts over praise posts with engagement. That claim remains untested in this source.
 
 ## Cards that depend on it
-
-- Frontier note `hypothesis-hostility-edge-from-ranking` (must cite it under What is already tested).
-- Candidate support for [[engagement-ranking]] (map/7-media-digital-crowds/attention-ranking), at the theorist's discretion.
+As of 2026-12-27 these files cite the note: card [[engagement-ranking]]; claims [[algorithms-drive-polarization]], [[us-elite-outparty-posts-draw-more-engagement]]; frontier files [[frontier-feeds-and-polarization]], [[hypothesis-hostility-edge-from-ranking]], [[review]].

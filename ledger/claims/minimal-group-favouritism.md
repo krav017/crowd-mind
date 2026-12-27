@@ -5,12 +5,13 @@ claim: People favour their in-group even when groups are arbitrary
 grade: solid
 supporting: [tajfel-1971-social-categorization, balliet-2014-ingroup-favoritism-meta, mullen-1992-ingroup-bias-meta, lane-2016-discrimination-laboratory, tajfel-1979-intergroup-conflict]
 opposing: [brewer-1999-ingroup-love, yamagishi-2008-shared-group-membership]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
+carryback_p8: {date: 2026-12-27, added: [rubin-1998-self-esteem-hypothesis, brown-2000-social-identity-theory], thin_lines_changed: 0}
 ---
 ## Why this grade
 
@@ -20,11 +21,11 @@ The seed grade stands. The effect is replicated across decades, disciplines and 
 
 These lines are independent. The three meta-analyses have different first authors, come from social psychology, cooperation research and experimental economics, were published over 24 years, and use different outcome measures. That meets the bar for solid. [[tajfel-1979-intergroup-conflict]] is the theory, not extra evidence.
 
-The limits are firm. First, size: d = 0.19 is small, and in the economics pool only about a third of results showed significant discrimination. Second, direction: [[brewer-1999-ingroup-love]] argues the bias is help for one's own side, not harm to the other, and the Balliet meta-analysis confirmed that for cooperation. Third, mechanism: the results of [[yamagishi-2008-shared-group-membership]] supported a model that predicts no bias when the recipient cannot know the giver's group. That points to expected repayment from one's own side, not identity alone. The Balliet result that bias is stronger under common knowledge fits this.
+The limits are firm. First, size: d = 0.19 is small, and in the economics pool only about a third of results showed significant discrimination. Second, direction: [[brewer-1999-ingroup-love]] argues the bias is help for one's own side, not harm to the other, and the Balliet meta-analysis confirmed that for cooperation. Third, mechanism: the results of [[yamagishi-2008-shared-group-membership]] supported a model that predicts no bias when the recipient cannot know the giver's group. That points to expected repayment from one's own side, not identity alone. The Balliet result that bias is stronger under common knowledge fits this. The identity theorists' own motive is weak too: a review of the self-esteem hypothesis found no convincing support for its full form ([[rubin-1998-self-esteem-hypothesis]]), and [[brown-2000-social-identity-theory]] lists it among five standing problems. Neither disputes the effect itself.
 
 Fourth, two open points. The Mullen pool found stronger bias in real groups than in artificial ones, the reverse of the ordering in the economics pool, so that moderator is unsettled. None of the three abstracts reports a publication-bias check.
 
-So the claim holds as worded. It does not license the stronger readings: that arbitrary groups produce hostility, or that the bias is large. [[romano-2021-national-parochialism]] extends the pattern to national groups in 42 nations, but nations are not arbitrary and the study shares authors with two sources above.
+So the claim holds as worded. It does not license the stronger readings: that arbitrary groups produce hostility, or that the bias is large. [[romano-2021-national-parochialism]] extends the pattern to national groups in 42 nations and found it in private as well as public choices. But nations are not arbitrary, the study shares authors with two sources above, and Crossref lists an author correction that was not opened.
 
 ## What would change the grade
 

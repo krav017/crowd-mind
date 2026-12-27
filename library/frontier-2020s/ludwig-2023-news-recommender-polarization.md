@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,8 @@ review:
     - "Full text re-opened (KIT repository copy). Checked at location: 750 respondi AG panelists aged 18 to 74, quota on age, gender and education, desktop only (Sample and Procedure); 3,827 articles from 39 outlets, 1 January 2019 to 20 October 2020 (Corpus); six recommendations, four rounds; Wagner index, 12 items folded at the mid-score, 6 perceived-polarization items (Measures); no Model 1 effect in Tables 1 to 4; negative-sentiment by time interaction significant at p <= .05 in Table 1 and balanced-sentiment by time at p <= .01 in Table 2; very small effects (Discussion); no pre-exposure measure (Limitations)."
     - "Retraction and comment search: 54 citing works in OpenAlex screened by title; none is a comment, reply or replication."
     - "Close wording: no 7-word run shared with the abstract or the full text."
+librarian_twin_r4: {date: 2026-12-27, changed: "deps line now lists the files that cite the note; body unchanged"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Diff against HEAD: only the deps line and the status fields changed. The line equals a grep of map, ledger, cases, mind, frontier, synthesis, exams, methods and applications for links to the note and its slug in source lists; three cards do cite it, as the librarian says. OpenAlex record opened: title, authors, volume, issue and pages match, not retracted. Findings not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 A plain "more of the same" news recommender did not polarize German readers in a single session. Adding sentiment to the recommender mattered only for people who spent longer with it: a negativity-weighted recommender went with more affective polarization, and a balanced-sentiment one with less ideological polarization.
@@ -54,4 +56,4 @@ Limits. The authors note there was no pre-exposure measure of polarization (Limi
 It adds a non-US test. Like the larger US studies, it finds no main effect of a similarity-based recommender on polarization. Its one positive signal, negativity weighting raising affective polarization among longer readers, is post hoc in form and rests on a self-selected moderator. Treat it as a hypothesis-generating result for sentiment-weighted ranking, not as support for the broad claim.
 
 ## Cards that depend on it
-[[engagement-ranking]], [[affective-polarization]], [[echo-chambers]].
+As of 2026-12-27 these files cite the note: cards [[engagement-ranking]], [[affective-polarization]], [[echo-chambers]]; claims [[algorithms-drive-polarization]], [[echo-chambers-enclose-most-users]]; frontier files [[frontier-feeds-and-polarization]], [[review]].

@@ -3,12 +3,12 @@ id: weak-ties-carry-novel-opportunities
 type: claim
 claim: Weak ties deliver more novel information and job opportunities than strong ties
 grade: contested
-supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion]
-opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review, park-2018-long-range-ties]
-status: verified
+supporting: [granovetter-1973-weak-ties, rajkumar-2022-weak-ties-causal, bakshy-2012-social-networks-diffusion, greenberg-2016-weak-ties-mba-job-search]
+opposing: [gee-2017-strong-ties-job-finding, gee-2017-paradox-weak-ties, aral-2011-diversity-bandwidth, kim-2023-weak-ties-review, park-2018-long-range-ties, jahani-2023-long-ties-prosperity]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 librarian_countersign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read; one removed sentence, two changed sentences and one list entry. Park sentences against the park-2018 note (Method; Key findings; Replication and critique): 11 population-scale networks of mobile phone subscribers and Twitter users, long-range ties nearly as strong as ties embedded among mutual friends, no test of jobs or of novelty of information, abstract only: match. The stale line that the study had no note is gone. Lists: 8 slugs exist, all verified true (granovetter-1973 and gee-2017-paradox-weak-ties read draft pending the g-k signatures). park-2018 as opposing is fair: it undercuts the premise that bridges are weak, and the body states what it does not test. Units: supporting 3, opposing 4; no supporting note is a replication, meta-analysis or large preregistered study. Grade contested follows. History rows for solid and contested on 2026-12-13 present. wording_check offline cross: 0 prose hits.", verdict: pass}
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
@@ -28,6 +28,7 @@ skeptic_fix_p8:
   grade_effect: none; contested stands.
   twins: 'python3 tools/twins.py --slug park-2018-long-range-ties: the copy in map/4-collective-dynamics/networks/clustering-and-weak-ties.md agrees; no other ledger copy.'
   status_change: verified to draft; reviewer_agent cleared; needs the librarian countersign.
+carryback_p8: {date: 2026-12-27, added: [dodds-2003-global-social-search, jahani-2023-long-ties-prosperity, greenberg-2016-weak-ties-mba-job-search], thin_lines_changed: 1, note: "jahani-2023 and greenberg-2016 were in the body and are now also in the lists"}
 ---
 ## Why this grade
 
@@ -37,13 +38,15 @@ As a group, weak ties win. [[bakshy-2012-social-networks-diffusion]], a field ex
 
 Tie for tie, strong ties win. The same Bakshy experiment found each strong tie more influential. Both Gee studies found a single strong tie more valuable, and [[gee-2017-paradox-weak-ties]] found that in all 55 countries studied. The two Gee papers share a team and a platform, so they count once. [[aral-2011-diversity-bandwidth]] gives the mechanism: little flows over a weak bridge.
 
-The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized experiments on more than 20 million LinkedIn members. Weaker ties raised job moves up to a point, then returns fell. Moderately weak ties did best by one measure. In less digital industries, strong ties did better. It is one platform and one algorithm, and no preregistration is stated in its abstract.
+The only causal test of jobs is [[rajkumar-2022-weak-ties-causal]]: randomized experiments on more than 20 million LinkedIn members. Weaker ties raised job moves up to a point, then returns fell. Counted by shared contacts, moderately weak ties did best. Counted by how often people interact, the weakest did best. In less digital industries, strong ties did better. It is one platform and one algorithm, and no preregistration is stated in its abstract.
 
 [[granovetter-1973-weak-ties]] is theory. [[kim-2023-weak-ties-review]] is a narrative review that raises two challenges: whether weak ties really are bridges, and whether they pass information well enough for bridging to pay. It finds limits and remaining promise, not a refutation.
 
-Solid needs a replication, a meta-analysis or a large preregistered study. None is in the library.
+Solid needs a replication, a meta-analysis or a large preregistered study of the result on jobs or novelty. None is in the library (searched: library grep for weak tie, 2026-12-27). One repeat of another study touches the point. [[dodds-2003-global-social-search]] reran the small-world search by e-mail with more than 60,000 people, and the chains that arrived ran mainly through ties of intermediate to weak strength. That is about routing a message to a stranger, not about jobs or news, so it is in neither list.
 
-New search, 2026-12-13. No replication of the LinkedIn experiment, no meta-analysis and no large preregistered study was found, so no narrow version reaches solid. Three notes were added, all read as abstracts. [[park-2018-long-range-ties]] finds long-range ties nearly as strong as embedded ones in 11 networks of phone and Twitter users; it tests neither jobs nor novelty of information (note, Key findings; Replication and critique). [[jahani-2023-long-ties-prosperity]] finds that stronger long ties go with better economic outcomes on Facebook; it is correlational. Both say the useful property is bridging, not weakness. [[greenberg-2016-weak-ties-mba-job-search]] is mixed: network offers paid 16 to 17% less than offers from formal search, but offers through weak ties were accepted more often. The per-tie reading weakens further. The grade stays contested.
+New search, 2026-12-13. No replication of the LinkedIn experiment, no meta-analysis and no large preregistered study was found, so no narrow version reaches solid. Three notes were added, all read as abstracts. [[park-2018-long-range-ties]] finds long-range ties nearly as strong as embedded ones in 11 networks of phone and Twitter users; it tests neither jobs nor novelty of information (note, Key findings; Replication and critique). [[jahani-2023-long-ties-prosperity]] finds that stronger long ties go with better economic outcomes on Facebook; it is correlational. Both say the useful property is bridging, not weakness. [[greenberg-2016-weak-ties-mba-job-search]] is mixed: network offers paid 16 to 17% less than offers from formal search, but offers through weak ties were accepted more often. The per-tie reading weakens further. The grade stays contested. Jahani is listed as opposing, because extra strength went with better outcomes. Greenberg is listed as supporting, because its authors read the acceptance result as support for the information account; on pay it gives no support.
+
+Independent lines. Supporting: Granovetter's theory and three studies with data, by three teams. Opposing: five, with the two Gee papers as one. Sinan Aral is an author on both sides, of the LinkedIn experiment and of the 2011 paper.
 
 ## What would change the grade
 

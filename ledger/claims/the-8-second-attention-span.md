@@ -5,10 +5,10 @@ claim: Human attention span has shrunk to 8 seconds, shorter than a goldfish
 grade: dead
 supporting: []
 opposing: [maybin-2017-attention-span-myth, andrzejewski-2024-flynn-effect-attention]
-status: verified
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: dead, reason: "seed grade from the build brief"}
 review:
@@ -16,6 +16,7 @@ review:
   date: 2026-12-13
   fixes:
     - "red-team 2026-12-13, minor: the file said the Microsoft report note was unverified and the Bradbury note had failed review; both notes are verified now. Text updated and the report note linked as context."
+carryback_p8: {date: 2026-12-27, added: [nguyen-2025-short-form-video], thin_lines_changed: 0}
 ---
 ## Why this grade
 
@@ -27,7 +28,7 @@ No verified source supports the claim, so the supporting list is empty. The Micr
 
 The one large data set points the other way. [[andrzejewski-2024-flynn-effect-attention]] pooled 287 samples with 21,291 people from 32 countries, tested from 1990 to 2021. Adult concentration scores rose moderately. Child scores did not rise.
 
-Fair counter-evidence. Something real sits near the myth. Children in that meta-analysis got faster and made more errors. The test measures instructed concentration over minutes, not voluntary focus on a phone. [[mark-2008-cost-interrupted-work]] shows interruptions raise stress and speed. [[lorenz-spreen-2019-accelerating-attention]] shows public topics turn over faster. Neither measures an individual span, and neither shows it shrinking. They are context, not support.
+Fair counter-evidence. Something real sits near the myth. Children in that meta-analysis got faster and made more errors. The test measures instructed concentration over minutes, not voluntary focus on a phone. [[mark-2008-cost-interrupted-work]] shows interruptions raise stress and speed. [[lorenz-spreen-2019-accelerating-attention]] shows public topics turn over faster. Neither measures an individual span, and neither shows it shrinking. They are context, not support. The nearest pooled result is [[nguyen-2025-short-form-video]], a meta-analysis of 71 studies: people who use short video more score lower on attention, r = -0.38. That is a correlation. It shows neither cause nor a fall over the years, and it gives no span in seconds. The causal version has its own file, [[short-form-video-shortens-attention]] (hypothesis).
 
 Limits. The debunk is journalism, not a study. The meta-analysis uses one test and has no independent replication. [[bradbury-2016-attention-span-lectures]] names the 8 second figure in its title, but only its abstract was read and the abstract covers the 10 to 15 minute lecture rule. It is not used as evidence here.
 

@@ -3,12 +3,12 @@ id: crowd-crushes-come-from-density-not-panic
 type: claim
 claim: Crowd disasters come from density and design failures, not from stampeding panic
 grade: contested
-supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity]
-opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush]
-status: verified
+supporting: [helbing-2007-crowd-disasters, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, de-almeida-2019-human-stampedes, hillsborough-independent-panel-2012-report, johnson-1987-who-concert, fahy-2012-panic-fire, mawson-2005-mass-panic, haghani-2019-panic-irrationality-herding, drury-2018-emergency-identity, gerlach-2021-loveparade-ursachen, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families, su-2024-itaewon-preventable, cocking-2013-talking-hillsborough, elliott-1993-football-stadia-disasters, ventre-1981-crowd-ingress, choi-2025-itaewon-bystander-cpr, barr-2023-bethnal-green]
+opposing: [helbing-2000-escape-panic, liang-2024-seoul-crowd-crush, haghani-2019-push-shove, pastor-2015-faster-is-slower]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-20
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: solid, reason: "seed grade from the build brief"}
   - {date: 2026-12-13, grade: contested, reason: "No supporting source is a replication, meta-analysis or large preregistered study, so the solid rule is not met. The evidence is case studies of a few events, one structured review and one archival report. The absolute 'not panic' wording is also stronger than the eyewitness study supports."}
@@ -86,6 +86,7 @@ countersign_r6z:
     - "Frontmatter loads under a strict YAML loader with no duplicate keys."
   advisory: "Not blocking. The hsieh-2009 and yang-2024 notes are status draft while their own corrections are signed. The facts this claim takes from them match the opened PDF and abstract directly, and neither note is in supporting or opposing."
   verdict: "signed; status verified"
+carryback_p8: {date: 2026-12-27, added: [gerlach-2021-loveparade-ursachen, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families, su-2024-itaewon-preventable, cocking-2013-talking-hillsborough, elliott-1993-football-stadia-disasters, ventre-1981-crowd-ingress, choi-2025-itaewon-bystander-cpr, haghani-2019-push-shove, barr-2023-bethnal-green, pastor-2015-faster-is-slower, garcimartin-2014-faster-is-slower, scraton-2013-legacy-hillsborough], thin_lines_changed: 1}
 ---
 ## Why this grade
 
@@ -94,10 +95,13 @@ The evidence points one way. It does not meet the rule for solid.
 Support from independent teams:
 
 - [[helbing-2007-crowd-disasters]] reads the 2006 Mina disaster from video. Flow turned from smooth to stop-and-go to turbulent, and the turbulence knocked people down. [[helbing-2012-love-parade]] finds the same in Duisburg in 2010. These two share a first author and count once.
-- [[sieben-2023-love-parade-eyewitnesses]] analysed 136 police witness statements from Duisburg. Witnesses reported fear and rejected the idea of mass panic. Helping was the most mentioned behaviour.
-- [[hillsborough-independent-panel-2012-report]] traced the 96 deaths to overcrowded pens and failed crowd management. It found no evidence that alcohol played a part.
+- [[sieben-2023-love-parade-eyewitnesses]] analysed 136 police witness statements from Duisburg. Witnesses reported fear and rejected the idea of mass panic. Helping was the most mentioned behaviour. The court-appointed expert blames uncoordinated flow control on a site unfit for the plan ([[gerlach-2021-loveparade-ursachen]]). His report was never tested in a judgment.
+- [[hillsborough-independent-panel-2012-report]] traced the 96 deaths to overcrowded pens and failed crowd management. It found no evidence that alcohol played a part. In 2016 a second inquest found unlawful killing by majority, and its jury unanimously cleared supporters of any part in the danger at the turnstiles ([[jones-2017-hillsborough-families]]). [[scraton-2013-legacy-hillsborough]] tells how the crowd was first blamed; its author sat on the panel. In [[cocking-2013-talking-hillsborough]], four survivors used the word panic for fear and blame while describing orderly conduct. An older review traced four football disasters since 1971, Hillsborough among them, to poor management of grounds and crowds ([[elliott-1993-football-stadia-disasters]]).
 - [[johnson-1987-who-concert]] found no trampling rush in Cincinnati in 1979.
 - [[de-almeida-2019-human-stampedes]] reviewed 64 publications. It reports a shift from panic to systemic failure as the named cause.
+- [[edelmann-2026-stadium-crushes]] coded 67 fatal stadium crushes from 1979 to 2025. Poor inflow control was the most common category. One author built and coded the database, and it holds fatal events only.
+- [[su-2024-itaewon-preventable]] blames the 2022 Seoul crush on complacent officials and weak prevention. It is a commentary with no new data.
+- Cause of death, where a source gives one, is loss of breath under pressure. For Cincinnati, a press report reprinted in the federal workshop proceedings has the coroner's office naming suffocation from compression, though the same office also said stampede. A crowd engineer there calls asphyxia more typical than trampling ([[ventre-1981-crowd-ingress]], PDF pp. 70 and 90). After Seoul, emergency physicians said a crush can stop people's breathing ([[choi-2025-itaewon-bystander-cpr]]). None of this is a series of autopsies.
 - [[fahy-2012-panic-fire]], [[mawson-2005-mass-panic]], [[haghani-2019-panic-irrationality-herding]] and [[drury-2018-emergency-identity]] find panic rare or undefined in emergencies. All four are reviews of emergencies in general, not studies of crushes.
 
 Against, or limiting:
@@ -108,18 +112,19 @@ Against, or limiting:
 - The review warns that the case base is a few high-profile events.
 - [[haghani-2019-panic-irrationality-herding]] cuts both ways. While panic has no agreed definition, the statement that panic is rare cannot be checked either.
 - [[liang-2024-seoul-crowd-crush]] studies the 2022 Seoul crush. Its abstract lists escalating panic among the primary causes, with crowd size and two-way flow. The study rests on mobile device data and simulation. Abstract re-opened at https://api.openalex.org/works/doi:10.1371/journal.pone.0306764.
+- Density alone does not predict a crush. In [[haghani-2019-push-shove]], 114 people reached 8 to 9 per square metre at a door for short periods with no harm. More hurry without shoving also got them out faster, the reverse of the pushing result below.
 
-Why not solid: every supporting note is a case study, a review or a report. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source measures panic as the main cause of a documented crush. The one source that names panic as a primary cause, the Seoul study, infers it from calls to the police.
+Why not solid: every supporting note is a case study, a review, a report or a list of fatal events. None is a replication, a meta-analysis or a large preregistered study. Why not dead: no opened source measures panic as the main cause of a documented crush. The one source that names panic as a primary cause, the Seoul study, infers it from calls to the police.
 
 [[feliciani-2023-crowd-accident-trends]] gives base rates. It does not test the claim.
 
-Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three event databases from other teams now have notes. Two are built from news reports. [[hsieh-2009-human-stampedes-epidemiology]] has 215 events from a LexisNexis search and English-language news sites. [[yang-2024-crowd-disaster-database]] has 293. It found 246 through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but it coded all 293 from news articles. [[vanumu-2020-human-stampedes-overview]] has 137, drawn from reports, journal papers and web searches. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. In [[liang-2024-seoul-crowd-crush]] the panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
+Follow-up search, 2026-12-13. The grade stays contested. The physical core now stands alone: three labs measured involuntary collective motion in very dense crowds, in [[helbing-2007-crowd-disasters]], [[ma-2013-crowd-quakes]] and [[gu-2025-collective-oscillations]], the last in a festival crowd with no emergency. The broader claim about causes did not gain the pooled coding it needs. Three event databases from other teams now have notes. Two are built from news reports. [[hsieh-2009-human-stampedes-epidemiology]] has 215 events from a LexisNexis search and English-language news sites. [[yang-2024-crowd-disaster-database]] has 293. It found 246 through a Factiva news search and 47 through Wikipedia and a crowd-safety website, but it coded all 293 from news articles. [[vanumu-2020-human-stampedes-overview]] has 137, drawn from reports, journal papers and web searches. Only Vanumu tallies deaths by trigger: narrow passage about 27%, overcrowding 23%, rumours 21%. So layout and density form the largest class, and rushes set off by a perceived threat are common too. In [[liang-2024-seoul-crowd-crush]] the panic cause is inferred from calls to the police; no emotion or flight was measured. [[pastor-2015-faster-is-slower]] shows with 95 volunteers that harder pushing slows flow through a door, so behaviour matters at bottlenecks. The same lab first reported this in [[garcimartin-2014-faster-is-slower]]. Vanumu cuts both ways and is in neither list. [[barr-2023-bethnal-green]] re-reads 85 witness statements from the case most often called a true stampede and finds orderly movement toward shelter plus density and an unseen blockage; its authors belong to the Sussex group. Fruin 1993 and the Ngai 2009 systematic review (doi 10.1097/dmp.0b013e3181c5b494, no abstract on OpenAlex) still have no notes.
 
 Narrow version graded solid: [[dense-crowds-move-collectively-without-intent]]
 
 ## What would change the grade
 
-Up to solid: a systematic coding of many crowd disasters, by a team outside the groups cited here, that rates density, venue design and crowd behaviour from primary records and finds design and density dominant. A pooled analysis of that kind would meet the rule. The repository could also decide that convergent case evidence from independent teams is enough; that is a rule change for the orchestrator, not a grading call.
+Up to solid: a systematic coding of many crowd disasters, by a team outside the groups cited here, that rates density, venue design and crowd behaviour from primary records and finds design and density dominant. Edelmann 2026 is the nearest held work. It covers stadiums only, has one coder, draws partly on press reports and does not rate density. A pooled analysis of that kind would meet the rule. The repository could also decide that convergent case evidence from independent teams is enough; that is a rule change for the orchestrator, not a grading call.
 
 Down: video or sensor evidence from several disasters showing that flight behaviour began at safe densities and caused the deaths.
 

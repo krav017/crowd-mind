@@ -17,7 +17,7 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,8 @@ review:
   fixes:
     - "Critique: 'a sample of committed fans' is not in the abstract; changed to 'a sample of fans'."
     - "Critique: the statement that fusion authors present it as a rival framework was not on an opened page; reworded to a statement about the construct."
+librarian_twin_r4: {date: 2026-12-27, changed: "two authors' earlier papers with the founder of the fusion line recorded from OpenAlex; outside now means outside the social identity crowd network; deps line lists the citing files"}
+skeptic_twin_r4: {date: 2026-12-27, checked: "Whole diff against HEAD. OpenAlex author lists opened: 10.1177/0963721414551363 (Swann, Buhrmester, 2015); 10.1080/15298868.2017.1296887 (Vazquez, Gomez, Ordonana, Swann, Whitehouse, 2017, twins and fusion); this paper (six authors, none on the 2009 list in the swann-2009 note). No other library note carries Newson, Buhrmester or Whitehouse as an author, so no shares_authors_with line is due. No solid grade rests on the note. wording_check 0 prose hits. Fix in place: the policing claim, which now links the note, added to the deps line.", verdict: minor}
 ---
 ## Thesis
 Football violence is driven by intense bonding with the fan group combined with a sense of standing threat from rivals. It is not a product of personal maladjustment.
@@ -41,10 +43,10 @@ Survey of 465 Brazilian football fans. Measures: identity fusion with the fan gr
 - The abstract gives no effect sizes; none are recorded here.
 
 ## Replication and critique
-No retraction on the record. The team is at Oxford and in Brazil, outside the Reicher, Drury, Stott and Spears network, and uses a different construct. Identity fusion is not the same as shared social identity: it stresses personal bonds and willingness to sacrifice, and it has its own scale and literature. So this supports the general idea that group bonds, not individual pathology, predict who acts, without confirming the specific social identity model. Limits: cross-sectional, self-reported violence, one country, a sample of fans. It speaks against the predisposition account that [[adang-2015-project-x-haren]] partly supports. No preregistration is mentioned in the abstract.
+No retraction on the record. The team is at Oxford and in Brazil, outside the Reicher, Drury, Stott and Spears network, and uses a different construct. Identity fusion is not the same as shared social identity: it stresses personal bonds and willingness to sacrifice, and it has its own scale and literature. The team is not cleanly separate from the people who started that line. William Swann and Buhrmester wrote the 2015 review "Identity Fusion" (DOI 10.1177/0963721414551363), and Whitehouse is a co-author with Swann of a 2017 paper on genes and fusion (DOI 10.1080/15298868.2017.1296887); both author lists were read on OpenAlex on 2026-12-27. Swann is first author of [[swann-2009-identity-fusion]]. No author of this survey is on that 2009 paper. The survey can therefore count as separate from the social identity crowd network, but not as an independent test of identity fusion. It supports the general idea that group bonds, not individual pathology, predict who acts, without confirming the specific social identity model. Limits: cross-sectional, self-reported violence, one country, a sample of fans. It speaks against the predisposition account that [[adang-2015-project-x-haren]] partly supports. No preregistration is mentioned in the abstract.
 
 ## What it changes in the map
-An outside team measured a group-bond variable and an individual-deficit variable in the same fans. The group variable predicted violence; the deficit variable did not. Partial answer to the request for a test against predisposition.
+A team outside the social identity crowd network, though tied to the founders of the fusion line, measured a group-bond variable and an individual-deficit variable in the same fans. The group variable predicted violence; the deficit variable did not. Partial answer to the request for a test against predisposition.
 
 ## Cards that depend on it
-Identity and crowd violence. Hooliganism. Predisposition as rival explanation.
+As of 2026-12-27 these files cite the note: cards [[social-identity-model-of-crowds]], [[identity-fusion]], [[fandoms]], [[riot-escalation]], [[sport-crowds]]; claims [[crowds-follow-shared-identity-and-norms]], [[indiscriminate-policing-escalates-crowd-conflict]].

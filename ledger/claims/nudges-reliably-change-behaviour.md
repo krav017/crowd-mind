@@ -3,23 +3,26 @@ id: nudges-reliably-change-behaviour
 type: claim
 claim: "Nudges reliably change behaviour"
 grade: contested
-supporting: [mertens-2021-effectiveness-of-nudging, jachimowicz-2019-default-effects-meta-analysis, dellavigna-2022-rcts-to-scale]
-opposing: [maier-2022-nudging-publication-bias, szaszi-2022-no-large-consistent-nudge-effects, dellavigna-2022-rcts-to-scale]
-status: verified
+supporting: [mertens-2021-effectiveness-of-nudging, jachimowicz-2019-default-effects-meta-analysis, dellavigna-2022-rcts-to-scale, bergquist-2019-social-norms-field-meta, allcott-2011-social-norms-energy]
+opposing: [maier-2022-nudging-publication-bias, szaszi-2022-no-large-consistent-nudge-effects, dellavigna-2022-rcts-to-scale, foxcroft-2015-social-norms-alcohol, allcott-2015-site-selection-bias]
+status: draft
 author_agent: skeptic
-reviewer_agent: librarian
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-27
 grade_history:
   - {date: 2026-12-13, grade: contested, reason: "seed grade from the build brief"}
+carryback_p8: {date: 2026-12-27, added: [bergquist-2019-social-norms-field-meta, foxcroft-2015-social-norms-alcohol, allcott-2011-social-norms-energy, allcott-2015-site-selection-bias], thin_lines_changed: 2}
 ---
 ## Why this grade
 The claim is true in a weak form and false in the form usually sold.
 
-For: [[mertens-2021-effectiveness-of-nudging]] pooled more than 200 studies and reported an average of d = 0.45. [[jachimowicz-2019-default-effects-meta-analysis]] pooled 58 default studies and found d = 0.68. Both are uncorrected averages from published studies. The Mertens paper also needed a publisher correction, in part for data from a retracted paper.
+For: [[mertens-2021-effectiveness-of-nudging]] pooled more than 200 studies and reported an average of d = 0.45. [[jachimowicz-2019-default-effects-meta-analysis]] pooled 58 default studies and found d = 0.68. Both headline figures are averages from the research literature with no correction for publication bias. The Mertens authors' own sensitivity checks give d = 0.31 if publication bias is moderate and d = 0.08 if it is severe. Their reply to the critics repeats those figures and agrees that the bias is a problem. The Mertens paper also needed a publisher correction, in part for data from a retracted paper.
 
-Against: two reanalyses of the Mertens data show the average collapses after correction for publication bias. [[maier-2022-nudging-publication-bias]] gets d = 0.04. [[szaszi-2022-no-large-consistent-nudge-effects]] gets values from -0.01 to 0.08 and stresses very large spread between studies. The two letters use the same dataset, so they are one line of evidence, and bias-correction models rest on assumptions.
+Against: two reanalyses of the Mertens data show the average collapses after correction for publication bias. [[maier-2022-nudging-publication-bias]] gets d = 0.04, with an interval from 0.00 to 0.14; it calls the overall evidence undecided, not proof of zero. [[szaszi-2022-no-large-consistent-nudge-effects]] gets values from -0.01 to 0.08 and stresses very large spread between studies. The two letters use the same dataset, so they are one line of evidence, and bias-correction models rest on assumptions.
 
 The decisive source cuts both ways, so it is listed on both sides. [[dellavigna-2022-rcts-to-scale]] covers all 126 trials run by two US nudge units, 23 million people, with no selective publication. The average effect was 1.4 percentage points, against 8.7 in academic journals. It is clearly above zero and about one sixth of the published figure.
+
+One kind of nudge has tests of its own: telling people what others do. A review of 91 field experiments found a positive average against no treatment; whether it corrected for publication bias was not verified ([[bergquist-2019-social-norms-field-meta]]). A Cochrane review of such messages for student drinkers found effects its authors judged too small to matter ([[foxcroft-2015-social-norms-alcohol]]). Home energy reports cut use by 2.0% on average ([[allcott-2011-social-norms-energy]]), but the first 10 sites substantially overstated what the next 101 achieved ([[allcott-2015-site-selection-bias]]). The two energy papers share one author and one programme, so they count once.
 
 Boundary: defaults hold up better. Maier found the evidence undecided for structure nudges, and Szaszi names defaults as the likely exception. The size of 0.68 is still probably too high.
 
@@ -29,4 +32,4 @@ Why not `solid`: "reliably" fails. Effects vary widely, many may be near zero, a
 - Up to `solid` for the weak form: a second complete, unselected set of trials from different units or countries that shows a small positive average, similar to [[dellavigna-2022-rcts-to-scale]]. Megastudies that test many nudges under one preregistered protocol would also count.
 - Up for defaults: a bias-corrected or registered-report meta-analysis of default effects that still finds a clear positive effect. Defaults should then get their own claim file.
 - Down to `dead` for the claim as stated: further unselected field sets show averages that cannot be told from zero, or large preregistered replications of the best-known nudges fail.
-- A method to predict in advance which nudge works in which setting, validated out of sample, would justify the word "reliably". None is in the library.
+- A method to predict in advance which nudge works in which setting, validated out of sample, would justify the word "reliably". None is in the library (searched: library/ on 2026-12-27 for nudge, megastudy and default).
