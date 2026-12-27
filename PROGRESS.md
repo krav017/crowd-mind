@@ -12,7 +12,7 @@
 > 5. **Red-team round 2**: seed 20261225, 20%, gate at 10%, details below. It is the last round.
 > 6. **Step 6, the close**, details below.
 >
-> The owner's decision on the missing studies (O3 below) is best taken before step 1, because it can change cards and claims the synthesis is written from.
+> **Step 0, before step 1: the owner APPROVED source notes for the 14 papers listed in O3 (2026-12-27).** The librarian writes them from opened sources, a skeptic signs them, then the cards and claims they touch are updated and re-graded where the rule requires it (`ledger/changelog.md`). Not started. The no-new-notes rule still holds for everything else.
 
 Owner rules (DECISIONS 2026-12-20): at most 4 agents in parallel; commit and push to `main` after every batch; no new library notes except Dutta 2021 (written); a fix that needs a new source narrows the sentence and records the search.
 
@@ -58,7 +58,7 @@ Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (s
 
 - **O1. Closed 2026-12-27.** The owner approved writing the skeptic's recorded verdicts into g-k notes that passed or were minor and had not changed since: 89 notes signed (`7ecb512`). The other 34 were reviewed afresh in R1.
 - **O2. For the hand-off.** `mellers-2014-forecasting-tournament`: the 2014 full text answers with a bot check, and the permission system refused a search for other copies. The note rests on the abstract and the same team's 2012 report. A copy supplied by the owner would settle it.
-- **O3. For the owner: studies the reviews met that have no note** (the rule is no new notes except Dutta 2021). They are named in the files without weight. Ranked by what they could change:
+- **O3. APPROVED by the owner 2026-12-27, notes not yet written: studies the reviews met that have no note** (the rule is no new notes except Dutta 2021). They are named in the files without weight. Ranked by what they could change:
   1. Dang 2025 (doi 10.1177/18344909251386084): 14 samples, 2,078 people, effect 0.31 to 0.35. Could move `ego-depletion` from `dead` to `contested`.
   2. Crabtree and Holbein 2026 (10.31235/osf.io/pbrej), the reply (10.2139/ssrn.7357040) and Dworschak 2023 (10.5129/001041523x16745900727169): decide how `nonviolent-campaigns-succeed-more-often` stands.
   3. Eisenberg 2013 (10.1002/hec.2873), Yakusheva 2011 (10.1016/j.ehb.2010.12.002), Frijters 2019 (10.1002/hec.3901), van Woerden 2020 (10.1371/journal.pone.0242681): randomly assigned peers; `network-contagion-of-obesity-and-happiness` probably needs splitting in two.
