@@ -7,11 +7,12 @@ event_date: 1720
 mechanisms: [market-reflexivity, noise-traders, limits-to-arbitrage, minsky-kindleberger-anatomy, lippmann-pseudo-environment]
 sources: [house-of-commons-1721-committee-of-secrecy, temin-2004-riding-south-sea-bubble, dale-2005-south-sea-irrational, hoppit-2002-myths-south-sea-bubble, garber-2000-famous-first-bubbles, sornette-2003-stock-markets-crash, mackay-1841-delusions, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [bree-2013-lppl-testing, chang-2006-bayesian-log-periodic], thin_lines_changed: 1, changed: "the Dale authors' reply and a second Shea paper are carried from the notes; the Mackay line no longer says more than its note; page 4 and 5 locators of the 1721 report marked as placed by position, OCR re-opened."}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. 1721 report re-opened at the Internet Archive, OCR text and the scanned heads of pp. 4 and 5: both changed who-moved-first lines (Craggs's denial, p. 4; the Countess of Platen, the Duchess of Kendal and two nieces, p. 5) stand where cited. Both Shea abstracts, Temin, Dale, Bree and Chang opened today and match. Fixed in place: the page numbers of pp. 4 and 5 are printed and were seen, so 'placed by position' is gone.", verdict: minor}
 review:
   verdict: minor
   date: 2026-12-13
@@ -28,7 +29,7 @@ review:
 ---
 ## Timeline
 
-The library holds one primary record, the 1721 report of the Commons Committee of Secrecy, and four modern studies read as abstracts. For the report, the orders of the House and printed pp. 1-6 of Report No. 1 were opened in the Internet Archive OCR text; later reports and the annexed lists were not. The OCR shows no page numbers for pp. 4 and 5, so those two are placed by position between the printed 3 and 6. The report dates the year from 25 March (old style); years below are given in new style unless marked.
+The library holds one primary record, the 1721 report of the Commons Committee of Secrecy, and four modern studies read as abstracts. For the report, the orders of the House and printed pp. 1-6 of Report No. 1 were opened in the Internet Archive OCR text; later reports and the annexed lists were not. The OCR garbles the page numbers of pp. 4 and 5; the scanned page images show both, and the text cited to them stands there. The report dates the year from 25 March (old style); years below are given in new style unless marked.
 
 - 2 February 1720 (1719 in the report's old style). The House of Commons agrees to accept the South Sea Company's proposals on the public debts and orders a Bill ([[house-of-commons-1721-committee-of-secrecy]], p. 2).
 - 4 February to 12 April 1720. The company's cash book records sales of 574,500 pounds of stock for 1,259,325 pounds, with no buyer named in any entry over those dates, per the report ([[house-of-commons-1721-committee-of-secrecy]], p. 1). The report gives the booked prices as 150 to 325 per cent, with no money, deposit or security paid ([[house-of-commons-1721-committee-of-secrecy]], p. 2).

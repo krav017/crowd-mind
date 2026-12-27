@@ -7,11 +7,12 @@ event_date: 2000
 mechanisms: [limits-to-arbitrage, market-reflexivity, institutional-herding, positioning-and-crowding, noise-traders]
 sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars, sec-2003-global-research-settlement]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [sec-2003-global-research-settlement], thin_lines_changed: 3, changed: "two lines corrected: an official record of the episode is held (research settlement, 2003), and the 2026 working paper on run-ups is given with both halves."}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. Ofek and Richardson and Goetzmann, Manninen and Tyler abstracts opened today and match. The sec.gov settlement release returned 403: NOT re-opened by me; the 28 April 2003 bullet, rival 5 and the official-record paragraph match the library note sec-2003-global-research-settlement, whose own review read the page. Fixed in place: the release does not say which investors bought, so 'it agrees that professionals were at the centre' now says what the two accounts share.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline sentence and 2 who-moved-first sentences changed. Each compared with the old sentence and with the cached OpenAlex abstracts. Griffin: 1997 to March 2000, the rise of more than five-fold, institutions buying more of the new supply than individuals, hedge funds as the most aggressive, mutual funds and independent advisors as the largest source of capital once flows are netted out, and the broad institutional sell-off at the March 2000 reversal. Brunnermeier and Nagel: hedge funds cut positions in stocks about to fall. The order of who moved is unchanged, both abstract locators stay in order, and the own-wording row adds no detail (the triage's in price is left out). Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, a return figure with its statistical name in an unchanged sentence, classed fact-string in the triage.", verdict: pass}
 review:
   verdict: minor
@@ -86,7 +87,7 @@ Individuals went the other way. Per the Griffin abstract, they accelerated their
 
 ## Strongest counter-account
 
-One official record is in the library, the 2003 research settlement ([[sec-2003-global-research-settlement]], press release, as recorded in the library note). It disagrees with this case on one point. The case explains the boom by who bought and what stopped the sellers; the regulators found that banking interests swayed the stock research the buyers read. It agrees that professionals, not small investors, were at the centre. It settles charges without a court finding, and it gives no measure of the effect on prices.
+One official record is in the library, the 2003 research settlement ([[sec-2003-global-research-settlement]], press release, as recorded in the library note). It disagrees with this case on one point. The case explains the boom by who bought and what stopped the sellers; the regulators found that banking interests swayed the stock research the buyers read. It does not say which investors bought. What the two accounts share is that both put the conduct of professionals, not small investors, at the centre. It settles charges without a court finding, and it gives no measure of the effect on prices.
 
 The strongest scholarly rival is Fama's Nobel lecture ([[fama-2014-two-pillars]], pp. 375-377), backed on valuation by [[pastor-2006-nasdaq-bubble]] (NBER working-paper abstract).
 

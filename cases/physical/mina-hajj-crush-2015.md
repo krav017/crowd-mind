@@ -7,11 +7,12 @@ event_date: 2015-09-24
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, pilgrimage-crowds, framing-effects]
 sources: [saudi-moh-2015-mina-statements, salamati-2016-mina-stampede-intervention, mehrvarz-2021-mina-trauma-management, vakili-2016-mina-news-discourse, helbing-2007-crowd-disasters, alnabulsi-2014-hajj-density-safety, ma-2013-crowd-quakes, gu-2025-collective-oscillations, barr-2023-bethnal-green, hsieh-2009-human-stampedes-epidemiology, de-almeida-2019-human-stampedes, feliciani-2023-crowd-accident-trends, vanumu-2020-human-stampedes-overview]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [vanumu-2020-human-stampedes-overview], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: both ministry pages re-opened (9 am, 700, over 860, the hedged cause, the probe); Mehrvarz, Salamati, Vakili, Helbing and Vanumu abstracts and the Iranian editorial re-opened on OpenAlex. 41 of 403, 13 and 12 match, and the abstract ties neither to compression; rumours 21% of deaths matches. Pilgrimage, framing and safety cards read: grades and wording match. Absence lines hold.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: the body is identical line for line (a script diffed everything after the frontmatter: 0 lines changed). One frontmatter record changed: in review, the strict-audit entry, fix (1) now describes the ministry page by pointer. The pointer was compared with the old record and with the cached ministry page: in the first paragraph of the minister's statement the minister repeats that a fast investigation has been ordered, and the page does not name who ordered it. Every other figure, date and paragraph number in that long record was compared old against new by script: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, lines 41 and 55, the same clock time with the act it dates (the emergency declaration), on unchanged lines.", verdict: pass}
 review:
   verdict: minor

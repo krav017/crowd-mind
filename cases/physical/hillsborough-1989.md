@@ -7,11 +7,12 @@ event_date: 1989-04-15
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, sport-crowds]
 sources: [hillsborough-independent-panel-2012-report, jones-2017-hillsborough-families, cocking-2013-talking-hillsborough, scraton-2013-legacy-hillsborough, elliott-1993-football-stadia-disasters, de-almeida-2019-human-stampedes, haghani-2023-swiss-cheese-crowd-safety, edelmann-2026-stadium-crushes]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [edelmann-2026-stadium-crushes], thin_lines_changed: 3}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed Timeline, who-moved and other sentence read at its page in the panel PDF (pp. 9, 14, 37-38, 42-43, 57, 96, 97, 99, 169, 326-327) and the Jones PDF (pp. 87, 91). Red-team S2 F1, F2, J1 and the minor cured, not over-corrected. Absence lines tried by whole-text search: panic, 2.45 to 2.59 pm, density units, 97. Edelmann facts match the note.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-27, changed: "F1: the line that no official used the word panic is replaced by pp. 326-327; F2: Part 1 now read in full (pp. 27-58) and p. 38 double-capacity figure added; J1: the 2.47pm opening and the authorised opening are separated; minor: Jones pages. Also from the pages now read: cause of death (p. 14), the forced-gate story as the first blame move (pp. 42, 99), Taylor's weighting and the 2000 defence case"}
 review:
   verdict: minor

@@ -7,9 +7,9 @@ event_date: 2014
 mechanisms: [normative-conformity, status-seeking, prestige-bias, network-degree-and-hubs, virality-drivers, attention-economy]
 sources: [ni-2014-ice-bucket-transmissibility, sohn-2017-ice-bucket-delivers, pressgrove-2017-what-is-contagious, fazio-2023-ice-bucket-prosocial, wu-2007-novelty-collective-attention, bond-1996-culture-conformity, perrin-1981-asch-child-of-time, cha-2010-million-follower-fallacy, brand-2021-domain-specific-prestige]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 Timeline sentences changed. Each compared with the old sentence and with the cached source text. Mid-July 2014: Kennedy, Frates, Boston, the former player, the social media following and the existing fundraising networks are in the Sohn feature at the passage cited as para 11; the reworded sentence has no citation of its own, as before, and the para 11 citation on the next sentence of the bullet covers it. By 1 September 2014: the three counts (over 17 million videos on Facebook alone, over 10 billion views, over 440 million people) and the second-hand attribution match the Ni full text, introduction, para 1; the Sohn note agrees on the people count. No number, name, hedge, link or locator was lost or moved. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, both in unchanged sentences and both classed generic in the triage (a sample size with a method phrase; a confidence interval).", verdict: pass}
 review:
@@ -44,6 +44,7 @@ analyst_fix_p8:
   - 'R5 line 42, Timeline, by 1 September 2014, first sentence: reworded; three counts, the second-hand attribution and the locator kept.'
   run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 carryback_p8: {date: 2026-12-27, added: [perrin-1981-asch-child-of-time, cha-2010-million-follower-fallacy, brand-2021-domain-specific-prestige], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. Perrin and Spencer, Cha 2010, Ni 2014 (OR 1.63, 1.06 to 2.50) and Watson 2021 abstracts opened today at OpenAlex and match; the other added lines match their notes. The Sohn page at nature.com answered 503 today: NOT re-opened by me; that line only rewords a sentence an earlier signed record read. No Timeline event changed. Absence counts equal their lists; labels equal today's six cards. Fixed in place: the 1981 study found almost no yielding among students but Asch-level yielding where dissent was costly, and the case gave only the first half.", verdict: minor}
 ---
 ## Timeline
 
@@ -104,7 +105,7 @@ The association's own published reports are not in the library; a librarian requ
 
 Each item names what existed before July 2014.
 
-- That a public, named ask would draw compliance. Laboratory conformity under a visible majority was pooled across 133 studies from 17 countries by 1996 ([[bond-1996-culture-conformity]], abstract; see [[normative-conformity]]). That work used face-to-face judgment tasks. The warning existed too: British students in 1981 went along on 1 of 396 critical trials ([[perrin-1981-asch-child-of-time]], abstract). Transfer to online nominations was a bet, and the card is `contested`. See also [[simple-versus-complex-contagion]].
+- That a public, named ask would draw compliance. Laboratory conformity under a visible majority was pooled across 133 studies from 17 countries by 1996 ([[bond-1996-culture-conformity]], abstract; see [[normative-conformity]]). That work used face-to-face judgment tasks. The warning existed too: British students in 1981 went along on 1 of 396 critical trials, though yielding came back where standing apart was costly ([[perrin-1981-asch-child-of-time]], abstract). Transfer to online nominations was a bet, and the card is `contested`. See also [[simple-versus-complex-contagion]].
 - That a spike would fade. Decay of collective attention to a new item among 1 million users of one site was reported in 2007 ([[wu-2007-novelty-collective-attention]], abstract; see [[attention-economy]]).
 - That many videos would carry little information. None of the four sources searched holds evidence dated before the event for this (searched: [[pressgrove-2017-what-is-contagious]], abstract; [[sohn-2017-ice-bucket-delivers]], paras 1-29; [[wu-2007-novelty-collective-attention]], abstract; [[bond-1996-culture-conformity]], abstract). It is a reading made afterwards.
 
@@ -133,6 +134,6 @@ None of the four sources searched records anyone forecasting the campaign or its
 - [[fazio-2023-ice-bucket-prosocial]]: UK effects on giving, volunteering and trust, mostly gone within a year. Abstract only.
 - [[wu-2007-novelty-collective-attention]]: decay of collective attention, published 2007. Used only for what was knowable beforehand. Abstract only.
 - [[bond-1996-culture-conformity]]: pooled conformity studies, published 1996. Used only for what was knowable beforehand. Abstract only.
-- [[perrin-1981-asch-child-of-time]]: a replication that found almost no yielding. Used only for what was knowable beforehand. Abstract only.
+- [[perrin-1981-asch-child-of-time]]: a replication that found almost no yielding among students, and yielding near Asch's level where dissent was costly. Used only for what was knowable beforehand. Abstract only.
 - [[cha-2010-million-follower-fallacy]]: follower count against retweets and mentions. Not about the event. Abstract only.
 - [[brand-2021-domain-specific-prestige]]: cited for a null result that its note records. Not about the event.

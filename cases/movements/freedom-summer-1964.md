@@ -7,9 +7,9 @@ event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
 sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process, opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 1964, first sentence). Compared with the old sentence and with the cached PDF text of the federal report, located by PDF page: on p. 5 the report places COFO among the state's most active civil rights groups, dates its voter registration drive to the summer of 1964 and gives the Freedom Summer name as the promotional label. The new sentence keeps the attribution to the federal report, COFO, the summer of 1964, the name and p. 5; the ranking of COFO is given as the report's own, which it is. The 720 and 241 of the 1986 abstract and both McAdam locators are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
@@ -53,6 +53,7 @@ analyst_fix_p8:
   - 'R5 line 51, Timeline, 1964, first sentence: reworded; COFO, the summer of 1964 and p. 5 kept.'
   run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 carryback_p8: {date: 2026-12-27, added: [opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, case read whole. Abstracts of McAdam 1986 and 1989, McAdam and Paulsen, Andrews, Opp and Gern, Mateo and Larson re-read at OpenAlex, none retracted; aral-2017 note, Key findings. Accepted now stands only where the 1989 abstract says it. The line on missing outside critique tried by grep and holds. Fixed in place: the running study lost and reversed the link with number of friends, it did not just stop mattering; Lesson 3 now says structure more than belief, as the 1986 abstract says primarily.", verdict: minor}
 ---
 ## Timeline
 
@@ -91,7 +92,7 @@ Who ran the application process, and who the first applicants were, is not in th
 
 **[[collective-action-framing]]** (`contested`). The 1986 model holds that strong identification with the movement's values disposes a person toward taking part. The abstract then names structural factors, not values, as what mainly separated goers from no-shows ([[mcadam-1986-high-risk-activism]], abstract). This matches the card's modest version: a shared frame is necessary and not sufficient.
 
-**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants ([[mcadam-1986-high-risk-activism]], abstract). The 1993 paper sharpens this: it asks which features of a tie matter and notes that a person's many ties can pull in opposite directions ([[mcadam-1993-social-ties-activism]], abstract). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only. The card also records a limit: in the one large natural experiment on a costly, repeated act, running, the number of active friends stopped mattering once the variety of their circles was held fixed ([[aral-2017-exercise-contagion]], note, Key findings).
+**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants ([[mcadam-1986-high-risk-activism]], abstract). The 1993 paper sharpens this: it asks which features of a tie matter and notes that a person's many ties can pull in opposite directions ([[mcadam-1993-social-ties-activism]], abstract). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only. The card also records a limit: in the one large natural experiment on a costly, repeated act, running, the link with the number of active friends disappeared, and turned negative, once the variety of their circles was held fixed ([[aral-2017-exercise-contagion]], note, Key findings).
 
 **[[clustering-and-weak-ties]]** (`contested`). The card says weak ties as a group carry most new information, while one strong tie is worth more than one weak tie. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants largely through weak ties, while follow-through should track strong ties. Only the second half is observed. How applicants first heard of the project is not in the pages and abstracts searched (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III); [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract).
 
@@ -140,7 +141,7 @@ No independent critique or re-analysis of the Freedom Summer data is in the libr
 
 1. To forecast turnout for a risky act, look at ties and memberships before sympathy, and ask what each tie pushes toward. See [[resource-mobilization]].
 2. Ask which of a person's circles back the decision and which oppose it. The ledger claim [[complex-contagion]] is `contested`; this case is consistent with it and does not prove it.
-3. Shared belief did not separate goers from no-shows; structure did. See [[collective-action-framing]]. Every person in the data had applied, so the data cannot show what filled the applicant pool. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers mostly intentions and self-reports, which is nearer to applying than to going.
+3. Structure, more than shared belief, separated goers from no-shows. See [[collective-action-framing]]. Every person in the data had applied, so the data cannot show what filled the applicant pool. The meta-analytic link in [[identification-predicts-collective-action-participation]] (`solid`) covers mostly intentions and self-reports, which is nearer to applying than to going.
 4. Before reading ties as influence, rule out sorting. See [[homophily]].
 5. Count the opponent as an actor with its own network. Here the violence came from a planned, organized network that included a sworn officer.
 

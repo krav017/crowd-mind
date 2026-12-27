@@ -7,12 +7,13 @@ event_date: 1637
 mechanisms: [informational-cascades, feedback-loops, minsky-kindleberger-anatomy, mcphail-critique, lippmann-pseudo-environment]
 sources: [garber-1989-tulipmania, garber-2000-famous-first-bubbles, goldgar-2007-tulipmania, thompson-2007-tulipmania-artifact, mcclure-2017-tulipmania-timing, french-2006-dutch-monetary-tulipmania, mackay-1841-delusions, sornette-2003-stock-markets-crash, ziegelmeyer-2010-fragility-cascades, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-27, changed: "Mackay steps: the November 1636 cut-off stated, absence line narrowed; Witte Croonen fall reworded; order of buyers from Jonker's review added; rival 1 lists all seven modern abstracts."}
 carryback_p8: {date: 2026-12-27, added: [ziegelmeyer-2010-fragility-cascades, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic], thin_lines_changed: 1, changed: "Jonker's reservations carried from the goldgar-2007 note into the counter-account; card wording of the cascade, feedback and pseudo-environment paragraphs brought to today's cards."}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. All 6 Timeline bullets and every who-moved-first line at their stated place: Mackay open text, the Goldgar publisher abstract, the full Jonker review (OpenAlex), the abstracts of both Garber works, McClure, Thompson, French and Ziegelmeyer, all opened today. Red-team S1 findings cured and not over-corrected: the November 1636 cut-off is stated, the shared wording is gone, Jonker's order of buyers is in, rival 1 lists the seven modern abstracts. Grades beside the links equal today's cards and claims; carryback leftovers have no bearing.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

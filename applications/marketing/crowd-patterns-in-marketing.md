@@ -2,9 +2,9 @@
 id: crowd-patterns-in-marketing
 type: note
 title: "Crowd patterns in marketing: a field manual"
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 review:
   verdict: pass
@@ -50,6 +50,7 @@ review:
         - "Row 17: 'one private analysis' replaced by 'one data company's analysis', which is what Sohn para 27 and the case report."
       result: "7 rows checked: 5 pass, 2 minor, 0 fail. Grades of all linked cards, ledger claims and cases equal their current files; all linked items are status verified; the three cited cases carry procedure: 2. No fabricated proof, impersonation or targeting outside detection; no wording close to a source."
 carryback_p8: {date: 2026-12-27, rows: [t01-r04, t02-r03, t02-r04, t02-r06, t04-r03, t04-r05, t06-r05]}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read row by row; all 30 rows, changed and unchanged, read against the Claim, Boundary conditions, Best counter-evidence, How to use it and How it fails sections of every linked card. 7 changed rows (t01-r04, t02-r03, t02-r04, t02-r06, t04-r03, t04-r05, t06-r05): each new clause is on its card or case today. Seen-in column against the 8 cited cases as they stand today (Mechanisms that fired, Who moved first): Ice Bucket 26% of 1,500 videos and follower counts not predicting transmission, Kony 66,000 to over 9 million views by the group's count, Sacco with no share tree, Meta 2020 with the two outside teams, IRA null on Twitter only. Absence lines tried by grep of library, map, cases and ledger for boycott, brand community and scarcity: held items are political boycotts, one survey of pandemic over-buying and one meta-analysis of stated intentions, so the lines hold. 65 grade labels equal today's grades (script). Rule 6: fabrication only in the detection table. carryback at score 3: no candidate. wording_check --offline --cross: 0 prose hits. No web page opened in this pass.", verdict: pass}
 ---
 # Crowd patterns in marketing: a field manual
 

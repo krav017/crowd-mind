@@ -7,9 +7,9 @@ event_date: 2019-06-09
 mechanisms: [networked-protest, elaborated-social-identity-model, policing-legitimacy, shared-fate, resource-mobilization]
 sources: [ipcc-2020-thematic-study-public-order-events, cheng-2022-total-mobilization-from-below, urman-2021-telegram-hong-kong, stott-2020-patterns-disorder-hong-kong, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, bennett-2012-connective-action, tufekci-2017-twitter-tear-gas]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 review:
   verdict: minor
@@ -27,6 +27,7 @@ review:
     - "2026-12-13 procedure 2 strict audit: 14 timeline entries and 11 who-moved-first claims checked at their locations; 6 fixed in place; verdict minor"
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 2}
 redteam_fix_r1: {date: 2026-12-27, changed: "Audit J1 applied from the source: IPCC paras 16.14-16.15 and the survey chapter behind them (paras 15.24-15.43) added to the identity-model, legitimacy, counter-account and selection lines. Both minor wordings corrected. The open Cheng full text was read and its page locators added; two absence lines narrowed."}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, case read whole. Opened today: IPCC Chapter 1 paras 1.14-1.15, Chapter 4 paras 4.5, 4.15, 4.24, 4.26-4.28, 4.104, 4.171, Chapter 15 paras 15.24-15.28 and 15.37-15.43, Chapter 16 paras 16.14-16.15; Cheng full text pp. 630, 639-646, 648-649, 651-654; abstracts of Urman and Stott. All 6 changed Timeline and first-mover lines and every survey figure match. Audit S2 J1 and both minors cured, caveat of para 16.15 kept. No dated series of dispersals and violence in Cheng (Figure 1 counts protests and protesters). Fixed in place: the two sources date the five demands differently (IPCC para 4.28; Cheng p. 642).", verdict: minor}
 ---
 ## Timeline
 
@@ -40,7 +41,7 @@ Dates and counts below come from the police watchdog's study, [[ipcc-2020-themat
 - 12 June 2019. Clashes near the legislature. Per the IPCC study, the police declared a riot at 15:30 and fired 240 rounds of tear gas that day ([[ipcc-2020-thematic-study-public-order-events]], para 4.24). It is one of six incident days the study examines, chosen for the complaints and the public concern they drew (para 1.14; para 1.15).
 - 13 June 2019. CHRF condemns the police action of 12 June on Facebook and announces a new procession for 16 June. The IPCC study says public focus now turned to the police as well as the bill ([[ipcc-2020-thematic-study-public-order-events]], para 4.26).
 - 15 June 2019. The government suspends the bill. Hours later a protester falls to his death in Admiralty, and online messages call on people to join the next day's march in his memory ([[ipcc-2020-thematic-study-public-order-events]], para 4.27).
-- 16 June 2019. Second march. CHRF says 2 million; police count 338,000 at the peak. Five demands appear in writing for the first time; one asks for accountability for the police decision to fire on 12 June ([[ipcc-2020-thematic-study-public-order-events]], para 4.28).
+- 16 June 2019. Second march. CHRF says 2 million; police count 338,000 at the peak. Per the same study, five demands appear in writing for the first time; one asks for accountability for the police decision to fire on 12 June ([[ipcc-2020-thematic-study-public-order-events]], para 4.28). Cheng and colleagues place the five demands a day earlier, on the banner of the man who died ([[cheng-2022-total-mobilization-from-below]], p. 642).
 - 4 September 2019. The Chief Executive announces withdrawal of the bill. Per the IPCC study, violent protest eased briefly, then rose again from mid-September ([[ipcc-2020-thematic-study-public-order-events]], para 4.104).
 - November 2019. Per the IPCC study, police used 9,597 rounds of tear gas that month, 59.3% of the total the study reports ([[ipcc-2020-thematic-study-public-order-events]], para 4.171).
 - 24 November 2019. District Council election. Per the IPCC study, the pan-democratic camp won 85% of contested seats, and protest intensity generally dropped afterwards ([[ipcc-2020-thematic-study-public-order-events]], para 4.208).

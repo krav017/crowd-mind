@@ -7,9 +7,9 @@ event_date: 2011-01-25
 mechanisms: [threshold-models, preference-falsification, networked-protest, riot-escalation, political-opportunity]
 sources: [hrw-2012-world-report-egypt, tufekci-2012-tahrir-participation, clarke-2018-launching-revolution, ketchley-2014-army-people-one-hand, hassanpour-2014-media-disruption, kadivar-2018-unarmed-collective-violence, tufekci-2017-twitter-tear-gas, kuran-1991-now-out-of-never, bennett-2012-connective-action]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed (Timeline, 25 January 2011, first sentence; Timeline, during the uprising, second sentence). Each compared with the old sentence and with the cached source text. HRW country chapter, opening paragraph: peaceful protests from 25 January against a president of 30 years, with three demands (social justice, democracy, an end to police brutality); the new sentence keeps Per HRW, 30 years, the three demands in a new order and the locator. Hassanpour abstract (OpenAlex): the protester survey shows the square's share of all Cairo participation falling significantly when the disruption began, on its first day; the survey, the hedge significant, day one and the abstract locator are kept. The Clarke and Kocak sentence and the 12,000 figure are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 2 hits, lines 45 and 66, the same count with its object and legal venue (12,000 civilians, military tribunals), on unchanged lines.", verdict: pass}
 review:
@@ -29,6 +29,7 @@ analyst_fix_p8:
   - 'R5 line 30, Timeline, during the uprising, second sentence: reworded; first day and abstract locator kept.'
   run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 2}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, case read whole. Clarke and Kocak opened in full: pp. 1027 notes 1 and 2, 1028, 1030-1033 with notes 17 and 18, 1036-1040 with notes 35 and 50, 1042. All 7 changed or new Timeline bullets, the absence line below them and 5 first-mover lines match; no Tahrir count and no shutdown dates in the paper. The Kadivar and Ketchley preprint was not opened (403 to the analyst); no changed line rests on it. Fixed in place: the 1,000-person figure now carries the larger protests the paper names (p. 1028, note 3); Lesson 4 no longer says non-participants were not asked.", verdict: minor}
 ---
 ## Timeline
 
@@ -99,7 +100,7 @@ Net: the case keeps its reading of a mixed crowd, on two abstract-level sources 
 ## What was foreseeable
 
 - That any such revolt would surprise observers. The theory predicted in 1991 that revolutions would keep doing so ([[kuran-1991-now-out-of-never]], abstract).
-- That some protest would come on 25 January. The call was public, with times and places ([[clarke-2018-launching-revolution]], pp. 1036-1037). Its size was not foreseeable: by the authors' account, earlier Egyptian protests had rarely passed 1,000 people ([[clarke-2018-launching-revolution]], p. 1032).
+- That some protest would come on 25 January. The call was public, with times and places ([[clarke-2018-launching-revolution]], pp. 1036-1037). Its size was not foreseeable: by the authors' account, earlier Egyptian protests had rarely passed 1,000 people ([[clarke-2018-launching-revolution]], p. 1032). The same paper names larger ones, a tax collectors' strike of 55,000 in 2007 and Muslim Brotherhood rallies, that set off no wave ([[clarke-2018-launching-revolution]], p. 1028, note 3).
 - Standing grievances. Per HRW, rights groups estimated several thousand Emergency Law detainees at the end of 2010, and protesters called for an end to police brutality ([[hrw-2012-world-report-egypt]], introduction, paras 1-2). Per HRW, a church bombing in Alexandria on 1 January 2011 killed 23 people ([[hrw-2012-world-report-egypt]], section "Freedom of Religion and Sectarian Violence", para 1).
 
 These are conditions, not a forecast. Apart from follower counts on activist pages, the sources read give no measure of opinion or protest intentions in Egypt before 25 January (searched: [[hrw-2012-world-report-egypt]], chapter, whole page; [[clarke-2018-launching-revolution]], pp. 1025-1042; [[tufekci-2012-tahrir-participation]], abstract; [[hassanpour-2014-media-disruption]], abstract; [[kuran-1991-now-out-of-never]], abstract), so little else can be called knowable in advance.
@@ -115,7 +116,7 @@ These are conditions, not a forecast. Apart from follower counts on activist pag
 1. Separate launch from spread. Platforms have evidence for the launch only ([[networked-protest]]). The ledger claim [[social-media-lowers-protest-coordination-costs]] is `contested`.
 2. A sudden revolt does not prove hidden preferences. [[preference-falsification-and-sudden-cascades]] is `contested`, and this case adds no direct measure.
 3. "Nonviolent" is a coding choice. This uprising included attacks on police stations, while the monitoring report describes the protests as peaceful. [[nonviolent-campaigns-succeed-more-often]] is `contested`.
-4. Surveys of participants cannot show what moved people. Selection stays alive until non-participants are asked ([[threshold-models]]).
+4. Surveys of participants cannot show what moved people. The national survey adds people who stayed away, but it was taken afterwards and only compares groups, so selection stays alive ([[threshold-models]]).
 5. A ruler fell; the regime did not. Turnout measured the first, not the second ([[networked-protest]]).
 6. A crowd that looks leaderless can still have planners. Look for the committee before crediting the platform ([[networked-protest]]).
 

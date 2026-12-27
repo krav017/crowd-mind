@@ -7,9 +7,9 @@ event_date: 1989
 mechanisms: [preference-falsification, informational-cascades, threshold-models, critical-mass, clustering-and-weak-ties, political-opportunity]
 sources: [bundestag-1994-enquete-sed-diktatur, lohmann-1994-informational-cascades, kuran-1991-now-out-of-never, opp-1993-dissident-groups-networks, pfaff-2003-exit-voice-dynamics, crabtree-2015-west-german-television]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 review:
   verdict: minor
@@ -33,6 +33,7 @@ review:
     - "2026-12-13 procedure 2 strict audit fix: Rival 5: 'the inquiry says only that the Soviet Union could no longer act' was wider than the pages read. Page 208 also says the Hungarian border opening showed the decay of Soviet hegemony and that the Soviet Union accepted Bonn acting for the refugees. Added with locator."
     - "2026-12-13 procedure 2 strict audit fix: What was foreseeable: the absence claim on how widely the September sentences were known listed two sources; the four other abstracts in sources were missing. Re-read and added to the searched list; none mentions the sentences."
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7, case read whole. Bundestag report opened: p. 100 (Dresden, 3 to 9 October, about 1,300 held), p. 141 (Brezhnev doctrine), pp. 91 and 207-210 for the absence lines; the keyword search repeated over all 309 pages gives no Leipzig turnout, no size of force and no date for the change of leader. April 1989 paper is in the kuran-1991 note; the earlier null result is in the crabtree note. Card statements match today. Fixed in place: pp. 100 and 141 added to one search list.", verdict: minor}
 ---
 ## Timeline
 
@@ -107,7 +108,7 @@ The strongest scholarly rival is the exit account of Pfaff and Kim. It makes emi
 ## What was foreseeable
 
 - The focal point. A regular prayer and march existed from autumn 1988 and was covered by Western reporters ([[bundestag-1994-enquete-sed-diktatur]], p. 209).
-- The cost. The party's backing of Tiananmen in June 1989 was public and read as a warning ([[bundestag-1994-enquete-sed-diktatur]], p. 207). Arrests and sentences came in September 1989, before the largest marches ([[bundestag-1994-enquete-sed-diktatur]], p. 91). How widely the sentences were known at the time is not stated in the pages read (searched: [[bundestag-1994-enquete-sed-diktatur]], pp. 91 and 207-210; [[opp-1993-dissident-groups-networks]], abstract; [[lohmann-1994-informational-cascades]], abstract; [[kuran-1991-now-out-of-never]], abstract; [[pfaff-2003-exit-voice-dynamics]], abstract; [[crabtree-2015-west-german-television]], abstract).
+- The cost. The party's backing of Tiananmen in June 1989 was public and read as a warning ([[bundestag-1994-enquete-sed-diktatur]], p. 207). Arrests and sentences came in September 1989, before the largest marches ([[bundestag-1994-enquete-sed-diktatur]], p. 91). How widely the sentences were known at the time is not stated in the pages read (searched: [[bundestag-1994-enquete-sed-diktatur]], pp. 91, 100, 141 and 207-210; [[opp-1993-dissident-groups-networks]], abstract; [[lohmann-1994-informational-cascades]], abstract; [[kuran-1991-now-out-of-never]], abstract; [[pfaff-2003-exit-voice-dynamics]], abstract; [[crabtree-2015-west-german-television]], abstract).
 - The exit wave. The August flight and the 11 September border opening were public before the autumn peak ([[bundestag-1994-enquete-sed-diktatur]], p. 208).
 - That discontent existed. How wide it was could not be read from public behaviour.
 

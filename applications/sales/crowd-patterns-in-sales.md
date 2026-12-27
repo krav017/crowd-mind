@@ -2,9 +2,9 @@
 id: crowd-patterns-in-sales
 type: note
 title: "Crowd patterns in sales: a field manual"
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 review:
   verdict: minor
@@ -69,6 +69,7 @@ analyst_fix_p8:
   - 'Section 5 ledger line: the loss-aversion label changed from solid to contested, to match the ledger. The two table rows that lean on loss framing already cite loss-aversion-model as contested; no row text changed.'
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body line changed (section 5, ledger-claims line). ledger/claims/loss-aversion.md opened: grade contested, grade_history row of 2026-12-20 solid to contested, first line of Why this grade limits the grade to direction. Card loss-aversion-model opened: grade contested. Both section 5 and detection rows that use loss framing label loss-aversion-model contested and prospect-theory solid; no row text changed and no number added. Grade labels across the file: validate.py reports no mislabelled link. wording_check --offline --cross --paths: 0 prose hits. Not re-audited: the unchanged rows and the 2026-12-13 review counts. The claim loss-aversion and the card loss-aversion-model are status draft today (second keys owed).", verdict: pass}
 carryback_p8: {date: 2026-12-27, rows: [t02-r03, t02-r05, t03-r01, t03-r03, t03-r04, t04-r06, t05-r01, t05-r05, t06-r03, t06-r04, t06-r05]}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 read row by row; all 30 rows, changed and unchanged, read against the Claim, Boundary conditions, Best counter-evidence, How to use it and How it fails sections of every linked card. 11 changed rows (t02-r03, t02-r05, t03-r01, t03-r03, t03-r04, t04-r06, t05-r01, t05-r05, t06-r03, t06-r04, t06-r05): each new clause is on its card or case today. Seen-in column against the 9 cited cases as they stand today: tower announcement that held many back, Capitol core with its own plan, Leipzig survey on repression, 1938 calls mostly checks, SVB with no link from posts to withdrawals, IRA null on Twitter only. Absence lines tried: no case of a sale, buying committee or launch in cases/; no card tests a detection method (cards behind the detection table read); no pooled evidence for commitment, liking or unity on the cialdini-principles card. 66 grade labels equal today's grades (script). Rule 6: pressure tactics and fabrication only in the detection table. carryback at score 3: no candidate. wording_check --offline --cross: 0 prose hits. No web page opened in this pass.", verdict: pass}
 ---
 # Crowd patterns in sales: a field manual
 

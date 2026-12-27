@@ -7,11 +7,12 @@ event_date: 2008
 mechanisms: [minsky-kindleberger-anatomy, market-reflexivity, narrative-economics, liquidity-cascades]
 sources: [fcic-2011-financial-crisis-inquiry-report, mian-2009-mortgage-credit-expansion, adelino-2016-middle-class-mortgage-crisis, cheng-2014-wall-street-housing-bubble, shiller-2015-irrational-exuberance, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, minsky-1986-stabilizing-unstable-economy, brunnermeier-2009-market-funding-liquidity, fama-2014-two-pillars]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [fama-2014-two-pillars], thin_lines_changed: 3, changed: "the case said no source gives a house-price peak or fall; Fama's lecture (p. 377, opened today) gives the 20-city index for July 2003, July 2006 and March 2012. Critiques of the Minsky and Schularick sources carried from their notes."}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7. Fama lecture PDF re-opened at nobelprize.org: p. 377 gives 142.99 (July 2003), 206.52 (July 2006), 134.07 (March 2012) and 6.7%; the 35% is right arithmetic. Palley, the 46-country chronology and the 2017 Mian and Sufi reply match the notes; the margin line matches the liquidity-cascades card of today. Library grep for housing, mortgage and financial crisis finds no uncited note that bears on the event. Grades equal today's cards and claims.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

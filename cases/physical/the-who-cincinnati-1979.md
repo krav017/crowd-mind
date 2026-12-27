@@ -7,11 +7,12 @@ event_date: 1979-12-03
 mechanisms: [crowd-crush, crowd-density-and-flow, panic-myth, collective-resilience, crowd-safety-engineering]
 sources: [johnson-1987-who-concert, ventre-1981-crowd-ingress, henein-2008-crowds-made-of-people, chertkoff-1999-dont-panic, ammon-1999-crowd-management-practices]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 0}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the coroner sentence read on the page image (Ventre PDF p. 90) and all changed Timeline, who-moved and other lines compared; Fruin paper p. 10 re-read (no data given for asphyxia). PDF pp. 86-90 read as images: no victim ages, no autopsy findings, so the absence line holds. Fixed: rival 1 gave two caveats and left out a patron who told a policeman people were being trampled (PDF p. 88); added, with his rejection of the word stampede.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed, both in Mechanisms that fired (crowd-crush paragraph, thesis sentence; panic-myth paragraph, Johnson sentence). No Timeline bullet or who-moved-first line moved. Each compared with the old sentence and with the abstract cached from OpenAlex, then with the note. Henein abstract: a small number of agents at the back of a crowd can produce injuries and jamming close to the front, and front-to-back communication lets agents lower force and injuries; the hedge can, both outcomes and the abstract locator are kept. Johnson abstract: the interviews show no stampede over other people by those entering, and the author judges panic and craze models of little use for this kind of event; both halves and the abstract locator are kept. The absence line at the end of the crowd-crush paragraph and its searched list are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
@@ -97,7 +98,7 @@ So the dispute is about motive at the back of the queue, not about what killed p
 
 ## Rival explanations
 
-1. **Popular account: a stampede of fans who trampled each other in a rush to get in.** It predicts running over the fallen and effort directed inward. Johnson's interviews report neither ([[johnson-1987-who-concert]], abstract). Verdict: dead as stated, on one study, with two caveats: the press account's second-hand climbing report, and the coroner's office, which used the word stampede beside suffocation.
+1. **Popular account: a stampede of fans who trampled each other in a rush to get in.** It predicts running over the fallen and effort directed inward. Johnson's interviews report neither ([[johnson-1987-who-concert]], abstract). Verdict: dead as stated, on one study, with three caveats, all from the press account: the second-hand climbing report; a patron swept out of the crush who shouted to a policeman that people were being trampled, though he later rejected the word stampede ([[ventre-1981-crowd-ingress]], appendix C, PDF p. 88); and the coroner's office, which used the word stampede beside suffocation.
 2. **A craze for choice seats.** Fruin's reading (above). Festival seating gave everyone a reason to be at the front early. It explains the early gathering better than the deaths. Against it: per the reprint, one eyewitness reported an entrance bottleneck at a fully reserved show a month earlier, because too few doors were open ([[ventre-1981-crowd-ingress]], appendix C, PDF p. 90). Verdict: alive for the gathering; weakened as the cause of the crush by Johnson's direction-of-effort finding.
 3. **Independent people responding to the same signal.** Each ticket holder came for the same concert on the same evening, and general admission rewarded arriving early. That explains why the crowd was there with no influence needed. It does not explain the deaths; those need a bottleneck. Verdict: alive for the gathering, and compatible with the crush account.
 4. **Selection, not influence.** Those interviewed were survivors, and patrons and police both had reasons to present themselves well. Helping may be over-reported. The direction-of-effort finding is harder to explain this way. Verdict: alive; weakens the resilience evidence.

@@ -7,11 +7,12 @@ event_date: 2010-07-24
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, festival-crowds]
 sources: [gerlach-2021-loveparade-ursachen, landgericht-duisburg-2020-loveparade-einstellung, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, zhao-2020-love-parade-simulation, pretorius-2013-love-parade-modelling, ma-2013-crowd-quakes, gu-2025-collective-oscillations, de-almeida-2019-human-stampedes, helbing-2007-crowd-disasters]
 procedure: 2
-status: draft
+status: verified
 author_agent: analyst
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
 carryback_p8: {date: 2026-12-27, added: [], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed line read in the Gerlach PDF at pp. 20-22, 27-28, 37-39, 41, 73-74, 76, 82, 103, 114-116; search confirms the word Panik is absent. Fixed: his hedge (probably) restored on the rail halt (p. 74); lesson 4 no longer says the waves start before anyone is afraid (p. 27 has a festive mood tipping at about 16:30). The court statement was not re-opened (connection reset); no changed line rests on it.", verdict: minor}
 review:
   verdict: minor
   date: 2026-12-13
@@ -86,7 +87,7 @@ Where it agrees with this case:
 
 Where it departs from this case's reading:
 - The cordon. The court names the third police cordon as a cause that raised the pressure on the ramp ([[landgericht-duisburg-2020-loveparade-einstellung]], p. 2), as does Gerlach for the day itself ([[gerlach-2021-loveparade-ursachen]], p. 116). This case treats the cordon as one contributor whose counterfactual weight is unsettled. Gerlach's own simulation finds that without any cordon a dense crush on the lower east ramp would still have formed with near certainty, if nothing else changed ([[gerlach-2021-loveparade-ursachen]], pp. 114-116). So the official record treats the cordon as a cause on the day but not as a necessary one: Gerlach says it was not the sole cause ([[gerlach-2021-loveparade-ursachen]], p. 37).
-- The day. The court stresses that the disaster could still have been prevented or softened on the day by coordinated flow control, closures, more stewards, pausing the floats, stopping inflow, or stopping rail traffic ([[landgericht-duisburg-2020-loveparade-einstellung]], pp. 2-3). Its expert sets a limit in time: looking back, he judges that after about 16:31 coordinated control could probably no longer prevent the deaths ([[gerlach-2021-loveparade-ursachen]], p. 103). On rail he differs: train traffic was already much reduced from 15:26, so Gerlach judges a halt would have changed the inflow little or not at all ([[gerlach-2021-loveparade-ursachen]], p. 74). This case gives design more weight in its lessons. The court statement does not rank the causes (searched: [[landgericht-duisburg-2020-loveparade-einstellung]], full text).
+- The day. The court stresses that the disaster could still have been prevented or softened on the day by coordinated flow control, closures, more stewards, pausing the floats, stopping inflow, or stopping rail traffic ([[landgericht-duisburg-2020-loveparade-einstellung]], pp. 2-3). Its expert sets a limit in time: looking back, he judges that after about 16:31 coordinated control could probably no longer prevent the deaths ([[gerlach-2021-loveparade-ursachen]], p. 103). On rail he differs: train traffic was already much reduced from 15:26, so Gerlach judges a halt would probably have changed the inflow little or not at all ([[gerlach-2021-loveparade-ursachen]], p. 74). This case gives design more weight in its lessons. The court statement does not rank the causes (searched: [[landgericht-duisburg-2020-loveparade-einstellung]], full text).
 - Foreseeability. Gerlach judges it understandable in 2010, and not open to criticism, that no full pedestrian simulation was run before the event ([[gerlach-2021-loveparade-ursachen]], p. 29), and says the site's unsuitability was not recognised beforehand ([[gerlach-2021-loveparade-ursachen]], p. 116). This tempers the case's "What was foreseeable": the capacity gap was knowable from the plans, but the tools to see it were not in routine use.
 - Blame. The court found that the defendants had tried in planning to organise a safe event, and judged their possible individual guilt small ([[landgericht-duisburg-2020-loveparade-einstellung]], p. 3). This case is about crowd dynamics and does not test guilt.
 
@@ -120,7 +121,7 @@ Independence warning: Zhao and colleagues share a co-author with Helbing and Muk
 1. Look for the bottleneck and the inflow control, not the mood ([[crowd-density-and-flow]]).
 2. Hold the claim loosely. [[crowd-crushes-come-from-density-not-panic]] is `contested`; this case supports it from three independent teams.
 3. Involuntary collective motion is the best-supported piece: [[dense-crowds-move-collectively-without-intent]] is `solid`.
-4. The push toward visible ways out can help start the waves, before anyone is afraid, and fear and competition add danger later. Do not overcorrect into "crowds always cooperate" ([[panic-myth]], [[mass-panic-in-disasters-is-rare]]).
+4. The push toward visible ways out can help start the waves while much of the crowd is still in a festive mood, and fear and competition add danger later. Do not overcorrect into "crowds always cooperate" ([[panic-myth]], [[mass-panic-in-disasters-is-rare]]).
 5. Closure orders fail when the queue behind them has nowhere to go. An order is only as strong as the space that absorbs it ([[crowd-safety-engineering]]).
 6. Counterfactual simulations depend on the modeller. Treat "X would have saved them" as a model output ([[crowd-safety-engineering]]).
 
