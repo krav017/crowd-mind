@@ -1,6 +1,6 @@
 # Progress
 
-**Phases 0 to 7 closed. Phase 8 is in progress (2026-12-27): steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix step R1 is done, R2 is running, R3 to R5 follow. The owner wants a stop before R6.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
+**Phases 0 to 7 closed. Phase 8 is in progress (2026-12-27): steps 1 to 4 done; step 5 (red-team) round 1 FAILED the gate; fix steps R1 and R2 are done, R3 is running, R4 and R5 follow. The owner wants a stop before R6.** Gates 0, 1, 2, 3, 4, 6 and 7 passed; gate 5 closed 2026-12-20 by owner decision with residual defects.
 
 ## Next action
 
@@ -39,8 +39,8 @@ Well over the 10% gate with or without judgement calls. No wrong grade and no fa
 Briefs: `work/brief-redteam-fix.md` (failed units), `work/brief-carryback.md` (sweep with `python3 tools/carryback.py --unit <slug>`).
 
 - **R1. Library: DONE 2026-12-27.** 112 changed notes reviewed from their sources by eight skeptics: 88 signed at first pass, 24 failed, corrected by the librarian and signed on a second review (`work/r1-resign-results.md`, groups in `work/r1-resign-groups.md`, brief `work/brief-r1-resign.md`).
-- **R2. Cards** (theorist): **all 136 cards swept and checked once by a skeptic; 108 signed** (`884960f`; groups in `work/r2-groups.md`; results `work/r2-sign-1to4.md`, `work/r2-sign-5to8.md`). Running: owner fixes and second key for the last 28 (27 of branches 5 to 8 plus identity-fusion; exact corrections in `work/r2-sign-5to8.md`). Hand-on lists for R3 to R5: `work/r2-notes-for-r3.md` and the section "Claims, cases and frontier files" of both sign files.
-- **R3. Claims** (brief `work/brief-r3-claims.md`) (skeptic owns the ledger): carry-back sweep of all 83 claims plus the K1 findings; then librarian countersign. Grade doubts from R2 are decided here; log any change in `ledger/changelog.md`.
+- **R2. Cards: DONE 2026-12-27.** All 136 cards swept against the library and signed by a skeptic who did not write them (first check: 80 signed, 55 failed and corrected, 1 unchanged; every fail signed on a second or third check). No grade changed. Results: `work/r2-sign-1to4.md`, `work/r2-sign-5to8.md`, `work/r2-close.md`; the later file wins where they differ (the da-2020 direction in `r2-sign-5to8.md` is wrong). Validator: 0 errors, 0 warnings.
+- **R3. Claims: RUNNING** (brief `work/brief-r3-claims.md`, groups `work/r3-groups.md`, hand-on lists `work/r2-notes-for-r3.md` and the section "Claims, cases and frontier files" of the three R2 files) (skeptic owns the ledger): carry-back sweep of all 83 claims plus the K1 findings; then librarian countersign. Grade doubts from R2 are decided here; log any change in `ledger/changelog.md`.
 - **R4. Cases and applications** (analyst): the 8 audited cases (S1, S2), carry-back on the other 32 at score 5 or more, application twins; then skeptic re-sign.
 - **R5. Frontier** (theorist): `frontier/review.md` (11 defects in `work/redteam-r1-F1.md`), the F2 files, carry-back on the 33 files; then skeptic re-sign.
 - **R6. Synthesis, mind, methods, exams** (theorist; modeler for methods): synthesis (10 defects in F1), the M1 and A1 findings, twins from R1 to R5; then skeptic re-sign. Last, because they are written from the cards.

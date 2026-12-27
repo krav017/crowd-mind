@@ -4,13 +4,14 @@ type: model-card
 title: Minsky-Kindleberger anatomy of a mania
 branch: 6
 grade: contested
-sources: [minsky-1986-stabilizing-unstable-economy, aliber-2023-manias-panics-crashes, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, goetzmann-2015-bubble-investing, garber-2000-famous-first-bubbles, fama-2014-two-pillars, greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania]
+sources: [minsky-1986-stabilizing-unstable-economy, aliber-2023-manias-panics-crashes, schularick-2012-credit-booms-gone-bust, greenwood-2022-predictable-financial-crises, gorton-2020-good-booms-bad-booms, goetzmann-2015-bubble-investing, garber-2000-famous-first-bubbles, fama-2014-two-pillars, greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania, shiller-2015-irrational-exuberance, sornette-2003-stock-markets-crash, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic, french-2006-dutch-monetary-tulipmania]
 related: [market-reflexivity, narrative-economics, collective-euphoria, collective-fear, feedback-loops, informational-cascades, limits-to-arbitrage, noise-traders, forced-selling, liquidity-cascades, crypto-cycles, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-27, added: [greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania], thin_lines_changed: 1}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f. Sign-6 fail cured. The timing line now gives the one held claim of a price signature (sornette-2003) and its two outside tests: 7 of 11 Hang Seng crashes, ranges set after the fact (bree-2013); 1987 result dependent on the information used (chang-2006); no false-alarm rate in either note. shiller-2015 (horizon of ten to twenty years, book not opened), greenwood-2019, garber-2000 and french-2006 (common bulbs, only the opening read) match their notes. Claim bubbles-are-identifiable-in-advance is contested today. Rule 7: no instruction to buy or sell. Carryback at score 3 read. wording_check --offline --cross: 0 prose hits.", verdict: pass}
+carryback_p8: {date: 2026-12-27, added: [greenwood-2019-bubbles-for-fama, goldgar-2007-tulipmania], thin_lines_changed: 1, r2_sign6: {date: 2026-12-27, added: [shiller-2015-irrational-exuberance, sornette-2003-stock-markets-crash, bree-2013-lppl-testing, chang-2006-bayesian-log-periodic, french-2006-dutch-monetary-tulipmania], thin_lines_changed: 0, changed: "the false absence line on timing rules replaced by the one held claim of a price signature before crashes and its two outside tests; the fundamentals reading of the early manias worded as an argument, with the common bulbs it does not cover"}}
 glossary:
   displacement: An outside event, such as a new technology or a policy change, that opens a new profit opportunity and starts a boom.
   hedge finance: Borrowing where income covers both interest and principal.
@@ -41,7 +42,7 @@ The stages come from Kindleberger's history. Step 3 is Minsky's addition: stabil
 
 ## Boundary conditions
 - Needs credit. A price boom paid for with cash could fall without a banking crisis; this is an inference from the model, not a tested result.
-- Holds as a statement about risk, not about dates. No source in the library gives a timing rule.
+- Holds as a statement about risk, not about dates. The model gives no timing rule. One research group, outside this tradition, claims that bubbles leave a price signature before they crash ([[sornette-2003-stock-markets-crash]]). Two outside tests give it partial support at best. On the Hang Seng index the fitted parameters fell inside the stated ranges for only 7 of 11 crashes, and those ranges had been set after the fact ([[bree-2013-lppl-testing]]). For the 1987 crash the result depended on which information was used ([[chang-2006-bayesian-log-periodic]]). Neither note gives a false-alarm rate.
 - Fails as a universal law. Many credit booms end quietly, and most price booms do not crash.
 - The stage labels are applied after the event. No source in the library tests the sequence itself.
 
@@ -56,8 +57,8 @@ Grade: contested. Two large panels from different first authors agree on one lin
 ## Best counter-evidence
 - [[gorton-2020-good-booms-bad-booms]]: credit booms are common and only some end in crisis. Booms start with a rise in productivity growth. The bad ones are those where productivity then falls faster. The trigger is lenders starting to inspect collateral. No euphoria is needed.
 - [[goetzmann-2015-bubble-investing]]: across world equity markets, a boom raises crash risk only a little. After a market doubled, the chance it gave back the gain was about 10%.
-- [[fama-2014-two-pillars]]: Fama's position in 2014 was that nobody had shown large price declines to be predictable, and that judging warnings by those that came true is selection after the fact. [[greenwood-2019-bubbles-for-fama]] tested this on industry run-ups. It agrees that average returns afterwards are not low, but finds a substantially higher chance of a crash. A 2026 working paper recorded in that note (Goetzmann, Manninen and Tyler, no source note yet; abstract opened 2026-12-27) says it repeats those findings on older data, yet it concludes that booms do not reliably predict crashes. They predict higher volatility, so large gains and large losses both become more likely. The question is open.
-- [[garber-2000-famous-first-bubbles]]: the three most famous early manias have explanations based on fundamentals.
+- [[fama-2014-two-pillars]]: Fama's position in 2014 was that nobody had shown large price declines to be predictable, and that judging warnings by those that came true is selection after the fact. Shiller holds the opposing view, but his valuation ratio is meant for horizons of ten to twenty years and dates no crash ([[shiller-2015-irrational-exuberance]]; the book was not opened). [[greenwood-2019-bubbles-for-fama]] tested Fama's position on industry run-ups. It agrees that average returns afterwards are not low, but finds a substantially higher chance of a crash. A 2026 working paper recorded in that note (Goetzmann, Manninen and Tyler, no source note yet; abstract opened 2026-12-27) says it repeats those findings on older data, yet it concludes that booms do not reliably predict crashes. They predict higher volatility, so large gains and large losses both become more likely. The question is open.
+- [[garber-2000-famous-first-bubbles]] argues that the three most famous early manias have explanations based on fundamentals. That reading is disputed. A critic says it leaves the January 1637 price spike in common bulbs unexplained, and that Garber concedes this himself ([[french-2006-dutch-monetary-tulipmania]]; only the opening of the article was read).
 - Even on the favourable number, most high-risk three-year windows end without a crisis.
 
 ## Rival explanations

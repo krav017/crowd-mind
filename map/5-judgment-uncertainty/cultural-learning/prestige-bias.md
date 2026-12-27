@@ -4,12 +4,13 @@ type: model-card
 title: Prestige-biased learning
 branch: 5
 grade: contested
-sources: [henrich-2001-evolution-of-prestige, brand-2020-prestige-online, brand-2021-domain-specific-prestige, atkisson-2012-prestige-arrowheads, chellappoo-2020-rethinking-prestige, jimenez-2019-prestige-bias-review]
+sources: [henrich-2001-evolution-of-prestige, brand-2020-prestige-online, brand-2021-domain-specific-prestige, atkisson-2012-prestige-arrowheads, chellappoo-2020-rethinking-prestige, jimenez-2019-prestige-bias-review, durkee-2020-status-allocation]
 related: [payoff-biased-learning, conformist-transmission, source-credibility, status-seeking, cumulative-advantage, social-proof, parasocial-bonds, finfluencers, epistemic-vigilance, charisma]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f. Sign-5 fail cured: the Cruz y Celis Peniche 2024 abstract opened today and the card gives its direction. The reworded Claim (fallback or rival to visible success, not settled) follows from brand-2020 (cue used when success was not visible) against atkisson-2012 (both cues used equally). durkee-2020 line matches its note and the sibling card status-seeking. Watson 2021 authors opened at OpenAlex: one author shared with both Brand papers (Morgan). Carryback at score 3 read. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Brand bullet, last sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text (two when-clauses, not two joint conditions). Compared with the Key findings of the brand-2020-prestige-online note (verified): the cue was used when it indirectly signalled success, and also when people had no direct view of who was succeeding; the note lists them as two findings, so the card's wording is the faithful one. 269 participants and the copied-count definition unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   prestige: Status that others give freely, shown by attention and deference, as opposed to status taken by force.
@@ -35,10 +36,10 @@ theorist_fix_p8:
   - 'Evidence, Brand bullet: the last sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
-carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 0, r2_sign5: {date: 2026-12-27, added: [durkee-2020-status-allocation], thin_lines_changed: 2, changed: "direction of the 2024 modelling paper corrected from its abstract (10.1163/15685373-12340196, opened 2026-12-27); fallback reading marked as unsettled in the Claim; overlap behind the empirical null stated as one shared author; challenge to the dominance half added"}}
 ---
 ## Claim
-When people cannot see who is skilled, they copy those who already receive attention and deference from others, and they do so as a fallback, not as a blanket rule.
+When people cannot see who is skilled, they copy those who already receive attention and deference from others; whether this is only a fallback, or also competes with visible success, is not settled.
 
 ## Mechanism
 1. A learner wants to copy a skilled person but cannot observe skill or results directly.
@@ -46,11 +47,11 @@ When people cannot see who is skilled, they copy those who already receive atten
 3. That attention is visible. The learner reads it as a second-hand sign of skill.
 4. The learner copies the person who draws the most attention.
 5. Copying adds to that person's attention, so the cue grows. This links to [[cumulative-advantage]].
-6. The founding theory adds an exchange: learners pay skilled models with deference to gain access, which gives the models status without force [[henrich-2001-evolution-of-prestige]]. Prestige is freely given; dominance is taken.
+6. The founding theory adds an exchange: learners pay skilled models with deference to gain access, which gives the models status without force [[henrich-2001-evolution-of-prestige]]. Prestige is freely given; dominance is taken. The dominance half is disputed: in one rating study, readiness to impose costs added little to status once readiness to give benefits was counted. Defenders of the two-route model answer that the predictors overlap too much to separate [[durkee-2020-status-allocation]].
 
 ## Boundary conditions
 - Works as a guide only when prestige tracks real competence in the relevant field. The main review treats this as an assumption to test, not a fact [[jimenez-2019-prestige-bias-review]].
-- Used mainly when direct success information is missing [[brand-2020-prestige-online]].
+- One quiz experiment found it used when direct success information was missing [[brand-2020-prestige-online]]. The arrowhead experiment from the same research group does not fit a pure fallback: with both cues on show, people leaned on prestige as much as on success [[atkisson-2012-prestige-arrowheads]].
 - Domain-bound. People prefer prestige earned on the same kind of problem. Prestige from another field beats a random label and loses to relevant expertise [[brand-2021-domain-specific-prestige]].
 - Social learning of any kind was used most by people who were doing badly; the abstract does not say this held for prestige cues in particular [[atkisson-2012-prestige-arrowheads]].
 - The predicted rise after an environmental shift did not appear [[atkisson-2012-prestige-arrowheads]].
@@ -64,9 +65,9 @@ When people cannot see who is skilled, they copy those who already receive atten
 All three experiments and the review share one author and count as one research group. None is a replication, a meta-analysis or a large preregistered study. No effect sizes are verified. The ledger claim [[conformist-and-prestige-biased-learning]] is graded contested; this card matches it.
 
 ## Best counter-evidence
-- [[chellappoo-2020-rethinking-prestige]]: a philosophical critique from outside the cultural-evolution labs. It argues that a goal-directed agent who reasons about whom to copy explains the data as well as a special bias does. It also argues that looking time and copy counts are not prestige in the ordinary sense. Its note records a 2024 modelling paper that pushes the same way: formal models of prestige and success bias reduce to direct payoff bias unless prestige cues and payoffs are highly correlated (Cruz y Celis Peniche; abstract opened by the librarian, no source note yet).
+- [[chellappoo-2020-rethinking-prestige]]: a philosophical critique from outside the cultural-evolution labs. It argues that a goal-directed agent who reasons about whom to copy explains the data as well as a special bias does. It also argues that looking time and copy counts are not prestige in the ordinary sense. Its note records a 2024 modelling paper that adds a formal doubt (Cruz y Celis Peniche, doi 10.1163/15685373-12340196; abstract opened 2026-12-27; no source note yet). It argues that existing models of prestige and success bias carry assumptions that make them act like copying payoffs directly. The two are equivalent, and prestige copying can be called adaptive, only where the cues track the model's payoffs closely.
 - [[atkisson-2012-prestige-arrowheads]]: participants used the prestige cue as much as the success cue although prestige was the less useful cue in that task. That shows pull, and it shows misuse. The authors' own prediction about environmental change failed.
-- An empirical null. An online social dilemma game found no support for prestige-biased copying; contributions fitted payoff bias better (Watson and colleagues 2021, recorded in the replication sections of [[brand-2021-domain-specific-prestige]] and [[atkisson-2012-prestige-arrowheads]]; no source note yet). It shares an author with the Brand studies, so the null comes from inside the same group. The ledger claim carries it too.
+- An empirical null. An online social dilemma game found no support for prestige-biased copying; contributions fitted payoff bias better (Watson and colleagues 2021, recorded in the replication sections of [[brand-2021-domain-specific-prestige]] and [[atkisson-2012-prestige-arrowheads]]; no source note yet). It shares one author with the Brand studies, so it is not a fully outside test. The ledger claim carries it too.
 - [[jimenez-2019-prestige-bias-review]]: almost 20 years after the theory, a review still had to weigh evidence for and against. Its abstract states no verdict.
 
 ## Rival explanations

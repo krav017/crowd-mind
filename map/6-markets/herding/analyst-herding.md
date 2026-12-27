@@ -4,13 +4,14 @@ type: model-card
 title: Analyst herding
 branch: 6
 grade: contested
-sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd, roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement]
+sources: [trueman-1994-analyst-forecasts-herding, hong-2000-analysts-career-concerns, welch-2000-herding-security-analysts, jegadeesh-2010-do-analysts-herd, clement-2005-analyst-herding, bernhardt-2006-who-herds, chen-2006-analysts-weighting, kim-2023-do-analysts-herd, roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement, da-2020-harnessing-wisdom-crowds]
 related: [reputational-herding, informational-cascades, institutional-herding, source-credibility, informational-conformity, wisdom-of-crowds, forecasting-and-calibration, status-seeking, prestige-bias]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
-carryback_p8: {date: 2026-12-27, added: [roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-27, added: [roider-2016-reputational-herding-lab, scharfstein-1990-herd-behavior-investment, chevalier-1999-career-concerns-fund-managers, sec-2003-global-research-settlement], thin_lines_changed: 1, r2_sign5: {date: 2026-12-27, added: [da-2020-harnessing-wisdom-crowds], thin_lines_changed: 1, changed: "da-2020 carried in from the note and abstract (10.1287/mnsc.2019.3294, opened 2026-12-27), with its direction corrected in the next record; the wrong-sign line limited to sell-side analysts; the career-motive line limited to field studies of analysts"}, r2_sign5_fulltext: {date: 2026-12-27, added: [], thin_lines_changed: 1, opened: "https://www3.nd.edu/~zda/Crowd.pdf (Articles in Advance PDF of 10.1287/mnsc.2019.3294): section 2 p. 4; Table 2 and section 3.1 pp. 7-8; section 4.1 and Table 5 pp. 12-13; notes 3 and 15 pp. 19-20. OpenAlex abstracts of 10.1093/rfs/hhj007 and 10.1287/stsc.2023.0116.", changed: "da-2020 direction and sizes written from the full text in Mechanism 5 and 6, Boundary conditions, Evidence, counter-evidence and failure lines; Claim and boundary line hedged for kim-2023; Mechanism 7 limited to tasks where herding wins; the 2025 award study worded as recorded in the roider-2016 note; two failure lines on bold calls and motive matched to the notes"}}
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 884960f, every changed sentence. Da and Huang full text opened (https://www3.nd.edu/~zda/Crowd.pdf, 21 pp.): point system p. 4; sell-side share 6.42%, Table 1 panel E; positive average slope and 0.424 falling by 0.274 to 0.150, 30,429 forecasts, section 3.1 and Table 2; blind arm 0.670 and -0.113, Table 5 panel C; individual accuracy and 62 of 103 releases, section 4.1; notes 3 and 15 (broad sense of herding; slope 0.18 like the Chen value). All match the card, and the wrong-direction point is cured. OpenAlex abstracts of chen-2006, da-2020 and Yan 2025 (one author) opened. The notes for all 13 sources re-read against the card; two of three held direction tests holds after a library grep. carryback.py --min-score 3: no remaining candidate bears on the Claim. Siblings: reputational-herding agrees; the ledger claim is behind and is listed for R3. All sources verified and cited; grade contested unchanged. wording_check --offline --cross: 0 prose hits; no 6-word run shared with the full text. Fix in place: the failure line on the open platform said the same average sign after gets the sign wrong, which could be read backwards; now states the direction.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Clement bullet, the accuracy sentence). Compared with the Key findings of the clement-2005-analyst-herding note (verified): bold forecasts land closer to actual earnings than herding forecasts; the card says herding forecasts are less accurate than bold ones, the same comparison, with no size (the note holds none). Grade labels beside links equal the linked grades (validate.py: no label warning). No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   consensus forecast: The average of the outstanding analyst forecasts for a firm.
@@ -39,23 +40,23 @@ theorist_fix_p8:
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
 ---
 ## Claim
-Sell-side analysts pull their stock recommendations toward what other analysts have just said, but in earnings forecasts the average analyst leans away from the consensus, so "analysts herd" holds for one task and not the other.
+Sell-side analysts pull their stock recommendations toward what other analysts have just said, but in earnings forecasts most tests show the average analyst leaning away from the consensus, so "analysts herd" holds for one task and is doubtful for the other.
 
 ## Mechanism
 1. An analyst holds private information and sees the calls already published by peers.
 2. Clients and employers cannot observe ability. They infer it from outcomes and from whether the analyst agreed with the others.
 3. Reputation model: an analyst who cares how able he looks shades toward prior expectations and toward earlier forecasts, beyond what his information justifies (see [[reputational-herding]]).
 4. Cascade model: recent revisions by others carry information. Following them is reasonable even without career motives (see [[informational-cascades]]).
-5. Counter-force: a forecast that stands out and proves right may win attention and business. That would reward overshooting the consensus. The anti-herding papers call the bias strategic; the payoff itself was not read on an opened page.
-6. Which force wins depends on the task.
-7. Result: the published consensus understates the spread of what analysts know. Prices react more to calls that leave the pack.
+5. Counter-force: a forecast that stands out and proves right may win attention and business. That would reward overshooting the consensus. The anti-herding papers call the bias strategic or driven by incentives. What sell-side analysts gain from it was not read on an opened page. On the open platform described below, points reward a bold forecast that proves right and punish one that proves wrong ([[da-2020-harnessing-wisdom-crowds]], full text, section 2).
+6. Which force wins depends on the task and, in earnings forecasts, on the side: for forecasts below the consensus the lean away from it shrinks and may flip ([[chen-2006-analysts-weighting]]). Seeing others' numbers weakens the lean away; on the open platform of step 5 it did not reverse it.
+7. Result where herding wins, as in recommendations: the published calls understate the spread of what analysts know, and prices react more to calls that leave the pack.
 
 ## Boundary conditions
 - Holds for buy, hold and sell recommendations.
-- Does not hold on average for earnings forecasts, where the measured bias runs away from consensus, at least on the favourable side.
+- Does not hold on average for the earnings forecasts of sell-side analysts in two of the three held tests of direction. In those two the bias runs away from the consensus, at least on the favourable side; [[kim-2023-do-analysts-herd]] is the exception. On an open forecasting platform the average user leans the same way, giving private information more than the efficient weight. Users who had opened the page of public numbers showed a smaller tilt, not a reversed one ([[da-2020-harnessing-wisdom-crowds]], full text, section 3.1 and Table 2).
 - In recommendations it is stronger at larger brokerages, on stocks where recommendations are less dispersed, and among analysts who revise rarely.
 - In earnings forecasts, less experienced analysts sit closer to the consensus.
-- The motive is not identified. Career risk and ability predict the same tenure pattern. The one laboratory market that compared settings with and without a reputational motive found that the motive added little herding ([[roider-2016-reputational-herding-lab]]; one unreplicated study). A 2025 field comparison logged in that note, award-winning analysts against runners-up, points the other way. Its author reads it as fitting a reputational motive, because higher reputation went with less herding.
+- The motive is not identified. Career risk and ability predict the same tenure pattern. The one laboratory market that compared settings with and without a reputational motive found that the motive added little herding ([[roider-2016-reputational-herding-lab]]; one unreplicated study). The roider-2016 note records a 2025 field comparison of award-winning analysts with runners-up that points the other way: higher reputation went with less herding, which its author reads as consistent with a reputational motive. That study has no note of its own.
 
 ## Evidence
 - [[trueman-1994-analyst-forecasts-herding]]: theory, no data. Analysts publish forecasts closer to prior expectations and to earlier forecasts than their information warrants. It applies to analysts the reputation model of [[scharfstein-1990-herd-behavior-investment]], also theory only.
@@ -63,13 +64,14 @@ Sell-side analysts pull their stock recommendations toward what other analysts h
 - [[jegadeesh-2010-do-analysts-herd]]: a different team and method. Prices react more to recommendations that move away from the consensus than toward it.
 - [[hong-2000-analysts-career-concerns]]: analysts with longer tenure forecast earlier and deviate more from the consensus. Mutual fund managers show a like pattern by age: younger ones lose the job more readily after poor results and hold more conventional portfolios ([[chevalier-1999-career-concerns-fund-managers]]). That is a parallel from another profession, not a replication.
 - [[clement-2005-analyst-herding]]: bold forecasts are more likely from analysts with experience, good past accuracy and large employers. Forecasts that herd are less accurate than bold ones.
-- [[kim-2023-do-analysts-herd]]: brokerage mergers change how many analysts cover a firm. The change in dispersion fits a strategic incentive to herd in earnings forecasts. This opposes the two anti-herding tests below, on the same task and with another method. It identifies an incentive to herd, not a career motive. A recent, little-cited paper with no replication. Hold loosely.
+- [[kim-2023-do-analysts-herd]]: brokerage mergers change how many analysts cover a firm. The change in dispersion fits a strategic incentive to herd in earnings forecasts. This opposes the two anti-herding tests below, on the same task and with another method. It identifies an incentive to herd, not a career motive. A recent, little-cited paper; the note found no replication. Hold loosely.
+- [[da-2020-harnessing-wisdom-crowds]]: Estimize, an open platform where anyone can post company earnings forecasts. These are platform users, not a sell-side sample; about 6% of them were sell-side analysts. The full text runs the same kind of test as [[chen-2006-analysts-weighting]]. It takes the slope of the forecast error on how far the forecast stands from the consensus; above zero, private information gets too much weight. The slope was 0.424 when the user had not viewed the public page and 0.150 when the user had, so the tilt shrank and kept its sign (Table 2, column 1; 30,429 forecasts). That comparison is observational. The randomized blind arm points the same way: 0.670 for blind forecasts, made with other users' numbers hidden, and 0.113 less for matched forecasts by users who could view the page (Table 5, panel C). The authors call this herding in a broad sense: giving others' numbers any positive weight (note 3). Forecasts by users who could view the page were better one by one, but the blind consensus was the more accurate one in 62 of 103 company-quarters (section 4.1). The note found no replication.
 
-No effect sizes were read in any of these notes, so none is given. Grade: contested. Recommendation herding has two independent supports but no replication or meta-analysis, and the two tasks point in opposite directions. The ledger claim [[analysts-herd-for-career-reasons]] is contested.
+No effect sizes were read in the other notes, so none is given for them. Grade: contested. Recommendation herding has two independent supports but no replication or meta-analysis, and on most tests the two tasks point in opposite directions. Within earnings forecasts the evidence is split by method. The ledger claim [[analysts-herd-for-career-reasons]] is contested.
 
 ## Best counter-evidence
-- [[bernhardt-2006-who-herds]]: a test built to allow for shared information and common earnings shocks. Analysts overshoot the consensus in the direction of their private information. The authors call the bias large and strategic. The note rests on the 2002 working paper abstract, not the journal text. It also logs two later papers that apply the test to exchange-rate and housing-starts forecasts; both report anti-herding.
-- [[chen-2006-analysts-weighting]]: a different team. Analysts overweight private information on average. The pattern is one-sided: when the forecast is less favourable than consensus they overweight less and may underweight.
+- [[bernhardt-2006-who-herds]]: a test built to allow for shared information and common earnings shocks. Analysts overshoot the consensus in the direction of their private information. The authors call the bias large and strategic. The note rests on the 2002 working paper abstract, not the journal text. The note also records two later papers that apply the test to exchange-rate and housing-starts forecasts; both report anti-herding.
+- [[chen-2006-analysts-weighting]]: a different team. Analysts overweight private information on average. The pattern is one-sided: when the forecast is less favourable than consensus they overweight less and may underweight. The platform study above repeats the test on other forecasters and finds the same average sign; its authors call their overall slope, 0.18, similar to the sell-side value in this paper ([[da-2020-harnessing-wisdom-crowds]], full text, note 15).
 - Brokerage size goes with more herding in recommendations and with more boldness in earnings forecasts. A single career story does not predict both.
 
 ## Rival explanations
@@ -87,9 +89,9 @@ The brokerage-merger setting in [[kim-2023-do-analysts-herd]]. When two brokerag
 - Marketing and sales: expert endorsements persuade through [[source-credibility]]. A list of real, independent endorsements is stronger than a long list of experts who copied each other.
 
 ## How it fails or backfires
-- Applying the recommendation result to earnings forecasts gets the sign wrong.
-- Treating every bold call as informed. Some overshooting is strategic attention-seeking.
-- Assuming the career motive. No field study with a note here observes it directly, and the laboratory test above saw little of it.
+- Applying the recommendation result to sell-side earnings forecasts. By the two anti-herding tests above, that gets the average sign wrong. On an open platform the average user also gave private information too much weight, though less when the others' numbers were in view.
+- Treating every bold call as informed. The anti-herding tests find that analysts overshoot what their private information justifies.
+- Assuming the career motive. No held field study of analysts observes it directly, and in the laboratory test above it added little herding.
 
 ## Diagnostic questions
 1. Is the output a recommendation or an earnings number?
