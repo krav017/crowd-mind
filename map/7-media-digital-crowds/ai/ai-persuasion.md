@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [holbling-2025-llm-persuasion-meta-analysis, bai-2025-llm-messages-policy, salvi-2025-conversational-persuasiveness-gpt4, huang-2023-ai-persuasion-meta-analysis, hackenburg-2025-levers-political-persuasion, hackenburg-2026-ai-out-persuades-experts, hackenburg-2024-llm-microtargeting, simon-2023-misinformation-reloaded, chen-2026-persuasion-risks-framework, velez-2026-stealth-ai-persuasion, goldstein-2024-ai-generated-propaganda, liu-2025-llm-incentivized-humans, hackenburg-2025-scaling-diminishing-returns, caffier-2026-llm-donation-appeals, lin-2025-ai-voter-persuasion, matz-2024-generative-ai-personalized-persuasion, simchon-2024-ai-political-microtargeting, rauchfleisch-2026-persuasive-intent-disclosure, costello-2024-ai-conspiracy-dialogues]
 related: [synthetic-consensus, companion-bots, elaboration-likelihood-model, source-credibility, epistemic-vigilance, propaganda, misinformation-spread, conspiracy-belief, debunking, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. Notes behind every added or changed sentence opened and compared on direction, sample, numbers and hedge, with the overlap between the two pooled analyses; the unchanged sentences on hackenburg-2025-levers and hackenburg-2026 rest on earlier records. Red-team C2 item 4 is cured. Carryback list from score 3, replication sections, the ledger claim llms-persuade-as-well-as-humans and the absence lines tried. Grade contested unchanged. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   post-training: extra training of a language model for one task, here persuasion
   microtargeting: tailoring a message to one person's demographic or political profile

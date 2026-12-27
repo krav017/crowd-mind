@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [drury-2009-london-bombings, drury-2015-chile-earthquake, dezecache-2021-mass-shooting, bauer-2016-war-cooperation, kaniasty-1993-support-deterioration, ntontis-2020-emergent-groups, elinder-2012-maritime-disasters, mawson-2005-mass-panic, grimm-2013-european-disasters, sieben-2023-love-parade-eyewitnesses, johnson-1987-who-concert, drury-2009-everyone-for-themselves, bartolucci-2021-costa-concordia, drury-2018-emergency-identity, frey-2010-titanic-lusitania, aguirre-2011-station-fire, london-assembly-2006-7-july-review]
 related: [panic-myth, shared-fate, self-categorization-theory, social-identity-model-of-crowds, bystander-intervention, crowd-crush, crowd-safety-engineering, descriptive-and-injunctive-norms]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note, the nine added sources included; the 25 and 30 minute figures traced to the London Assembly report as cited in the london-bombings-2005 case; Hager 2019, Norris and Kaniasty 1996 and Guevara Beltran 2024 match the bauer-2016, kaniasty-1993 and drury-2015 notes that record them. carryback.py at score 3, the critique sections of all cited notes and the sources of the sibling card and ledger claim read for missing items; garcia-2019 and da-costa-2023 opened and judged not to bear on people present at the event. Grade label equals the linked grade. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [grimm-2013-european-disasters, sieben-2023-love-parade-eyewitnesses, johnson-1987-who-concert, drury-2009-everyone-for-themselves, bartolucci-2021-costa-concordia, drury-2018-emergency-identity, frey-2010-titanic-lusitania, aguirre-2011-station-fire, london-assembly-2006-7-july-review], thin_lines_changed: 0}
 glossary:
   collective resilience: Mutual help and self-organisation among people caught in the same emergency, without outside direction.

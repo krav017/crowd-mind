@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [barber-2008-all-that-glitters, da-2011-in-search-of-attention, barber-2022-attention-induced-trading, hsieh-2020-attention-herding, ben-rephael-2017-institutional-attention, gargano-2018-pay-attention, welch-2022-robinhood-crowd, eaton-2022-brokerage-outages, cookson-2024-social-signal, barber-2024-resolving-paradox, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, leung-2014-systematic-trading-omxh, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance]
 related: [retail-herding, trading-apps, meme-stocks, finfluencers, attention-economy, noise-traders, limits-to-arbitrage, sentiment-measures, heuristics-and-biases, feedback-loops, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: cookson-2024 (three platforms, 2012 to 2021, attention goes with lower and tone with higher next-day returns), barber-2024 (-14.8% and 6.6% a year), hvidkjaer-2008, han-2013, leung-2014 (low later returns, no attention measure), kelley-2013 (month), boehmer-2021 (week), ardia-2025. Replication and critique sections of all 16 notes, carryback at score 3, retail-herding and the ledger claim read. Absence line (no replication, meta-analysis or preregistered test of the return half) tried by library grep. Ledger labels match today. wording_check --offline --cross: 0 prose hits. Fixed in place: the 2016 to 2021 re-run was given by half; the note also says that a second signing method backed the original result more strongly.", verdict: minor}
 carryback_p8: {date: 2026-12-27, added: [cookson-2024-social-signal, barber-2024-resolving-paradox, hvidkjaer-2008-small-trades, han-2013-speculative-retail-trading, leung-2014-systematic-trading-omxh, kelley-2013-how-wise-are-crowds, boehmer-2021-tracking-retail, ardia-2025-revisiting-retail-order-imbalance], thin_lines_changed: 1}
 glossary:
   attention-grabbing stock: A stock in the news, with unusual volume, or with an extreme one-day return.
@@ -58,7 +59,7 @@ Grade: contested. The buying half has several teams behind it. The return half l
 ## Best counter-evidence
 - [[gargano-2018-pay-attention]]: brokerage account data with a direct measure of investor attention. More attentive investors do better, and the edge comes from buying attention-grabbing stocks whose gains last up to six months. This is the direct opposite of the loss story, for a different kind of attention.
 - [[welch-2022-robinhood-crowd]]: the pooled Robinhood portfolio from mid-2018 to mid-2020 had good timing and good risk-adjusted returns. Users tilted mostly toward large, high-volume stocks.
-- Studies of all retail order flow find positive short-horizon returns after net buying: over a month in [[kelley-2013-how-wise-are-crowds]], over a week in [[boehmer-2021-tracking-retail]]. The weekly result weakened when rerun on 2016 to 2021 ([[ardia-2025-revisiting-retail-order-imbalance]]). See [[retail-herding]].
+- Studies of all retail order flow find positive short-horizon returns after net buying: over a month in [[kelley-2013-how-wise-are-crowds]], over a week in [[boehmer-2021-tracking-retail]]. The weekly result weakened when the original method was rerun on 2016 to 2021; a second way of signing trades backed it more strongly ([[ardia-2025-revisiting-retail-order-imbalance]]). See [[retail-herding]].
 
 The fair reading: the average attention-led purchase is not shown to lose. The extreme crowded ones are, mostly in one team's data.
 

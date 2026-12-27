@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [liu-2021-risks-returns-cryptocurrency, kogan-2024-cryptos-different, griffin-2020-bitcoin-untethered, aliber-2023-manias-panics-crashes, shiller-2019-narrative-economics, greenwood-2019-bubbles-for-fama, da-2011-in-search-of-attention, cornelli-2023-crypto-shocks-retail-losses, benedetti-2021-digital-tulips, goetzmann-2015-bubble-investing, cftc-2021-tether-bitfinex-order, liu-2026-terra-luna-run, roos-2024-narratives-economics, hale-2018-futures-bitcoin-prices]
 related: [market-reflexivity, feedback-loops, minsky-kindleberger-anatomy, narrative-economics, attention-driven-trading, retail-herding, noise-traders, limits-to-arbitrage, trading-apps, finfluencers, meme-stocks, diffusion-of-innovations, sentiment-measures, collective-euphoria]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: cornelli-2023 (downloads follow price by about two months, almost three quarters above 20,000 dollars, large wallets down while small ones rise), benedetti-2021, goetzmann-2015, cftc-2021, liu-2026, roos-2024, hale-2018, and Wei 2018 as the griffin-2020 note records it. Replication and critique sections of all 14 notes, carryback at score 3, the crypto-cycle-2021 and bitcoin-bubble-2017 cases and the two linked ledger claims (contested today) read. Absence lines tried by library grep for bitcoin, crypto and token. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Kogan bullet). Compared with the Method and Key findings of the kogan-2024-cryptos-different note (verified): eToro account data, the same traders contrarian in stocks and gold and momentum-like in cryptocurrencies. The card now says momentum-like, the note's word; no number is involved. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that no instruction to buy or sell follows. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   time-series momentum: The tendency of an asset's own past return to predict its next return with the same sign.
@@ -39,7 +40,7 @@ theorist_fix_p8:
   - 'Evidence, Kogan bullet: one sentence reworded in my own words. The note says momentum-like, and the card now uses that word. No other change of meaning.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
-carryback_p8: {date: 2026-12-27, added: [cornelli-2023-crypto-shocks-retail-losses, benedetti-2021-digital-tulips, goetzmann-2015-bubble-investing, cftc-2021-tether-bitfinex-order, liu-2026-terra-luna-run, roos-2024-narratives-economics, hale-2018-futures-bitcoin-prices], thin_lines_changed: 2}
+carryback_p8: {date: 2026-12-27, added: [cornelli-2023-crypto-shocks-retail-losses, benedetti-2021-digital-tulips, goetzmann-2015-bubble-investing, cftc-2021-tether-bitfinex-order, liu-2026-terra-luna-run, roos-2024-narratives-economics, hale-2018-futures-bitcoin-prices], thin_lines_changed: 2, r2_sign34: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "greenwood-2019 bullet: both halves of the 2026 working paper, counted neither way"}}
 ---
 ## Claim
 Cryptocurrency prices move in strong boom and bust cycles because retail traders treat a rising price as proof of future adoption, so attention, adoption and past returns feed each other until new buyers run out.
@@ -67,7 +68,7 @@ Cryptocurrency prices move in strong boom and bust cycles because retail traders
 - [[cornelli-2023-crypto-shocks-retail-losses]]: app and ledger data, not peer reviewed. Across 95 countries, growth in users of crypto exchange apps lagged rises in the bitcoin price by about two months on average. Almost three quarters of users downloaded an app when bitcoin was above $20,000. This supports entry after rises, from a second team and other data.
 - [[benedetti-2021-digital-tulips]]: 2,390 token sales. Buyers earned 179% on average from sale price to first market price, and token prices were related to Twitter activity. Averages from a 2018 working paper that hide the spread and predate the later fall.
 - [[da-2011-in-search-of-attention]]: in stocks, a search spike is followed by a 2-week price rise and a reversal within the year. Not a crypto result.
-- [[greenwood-2019-bubbles-for-fama]]: in stock industries, a sharp run-up raises crash probability while average returns stay ordinary. A later working paper disputes the crash result. [[goetzmann-2015-bubble-investing]] counts booms in national stock markets: after a doubling, the chance of giving back the gain was about 10%. Neither is a crypto study.
+- [[greenwood-2019-bubbles-for-fama]]: in stock industries, a sharp run-up raises crash probability while average returns stay ordinary. A 2026 working paper logged in that note, read in abstract only, says two things: the industry findings were repeated on data outside the sample, and booms are no reliable sign of a crash but of higher volatility. It is counted neither way here. [[goetzmann-2015-bubble-investing]] counts booms in national stock markets: after a doubling, the chance of giving back the gain was about 10%. Neither is a crypto study.
 - [[aliber-2023-manias-panics-crashes]]: the eighth edition gives Bitcoin its own chapter within the mania stage pattern. Only chapter titles were read.
 
 The crypto-specific studies have different teams and data. None is a replication, a meta-analysis or a large preregistered study. The ledger grades [[bubbles-are-identifiable-in-advance]] and [[retail-attention-herds-predict-poor-returns]] as contested. This card is graded contested.

@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [eisinger-1973-conditions-protest, chenoweth-2017-structural-conditions, meyer-2004-protest-opportunities, chenoweth-2011-why-civil-resistance-works, kuran-1991-now-out-of-never, anisin-2020-debunking-nonviolent-myths, lehoucq-2016-does-nonviolence-work, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, kadivar-2018-unarmed-collective-violence, onken-2021-criticisms-civil-resistance]
 related: [resource-mobilization, collective-action-framing, networked-protest, preference-falsification, threshold-models, informational-cascades, policing-legitimacy, riot-escalation, forecasting-and-calibration]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note, the nine added sources included; the recount of 48%, 61% and 30% (anisin-2020), 149 countries (onursal-2026), five countries (steinert-threlkeld-2021) and 103 non-democracies (kadivar-2018) match, and each is marked observational. The absence line on a replication or meta-analysis tried by grep over library/ (six notes name political opportunity, none a replication or a meta-analysis) and the line on no ledger claim by grep over ledger/claims/; both hold. carryback.py at score 3 and the critique sections of all cited notes read for missing items. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [anisin-2020-debunking-nonviolent-myths, lehoucq-2016-does-nonviolence-work, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, onursal-2026-arrests-delay-protest, kadivar-2018-unarmed-collective-violence, onken-2021-criticisms-civil-resistance], thin_lines_changed: 0}
 glossary:
   political opportunity structure: The features of a political system that make protest more or less likely to be tolerated and to succeed.

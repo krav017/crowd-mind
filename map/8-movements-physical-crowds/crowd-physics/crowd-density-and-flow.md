@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [seyfried-2005-fundamental-diagram, chattaraj-2009-fundamental-diagram-cultures, fruin-1971-pedestrian-planning, helbing-2007-crowd-disasters, gu-2025-collective-oscillations, haghani-2019-push-shove, garcimartin-2014-faster-is-slower, pastor-2015-faster-is-slower, templeton-2018-walking-together, ma-2013-crowd-quakes, helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, helbing-2000-escape-panic]
 related: [crowd-crush, crowd-safety-engineering, panic-myth, collective-resilience, agent-based-models, feedback-loops, pilgrimage-crowds, festival-crowds, sport-crowds, social-identity-model-of-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note (helbing-2012, sieben-2023, helbing-2000, ma-2013, chattaraj-2009, gu-2025). The two known red-team lines are cured: luggage is dropped and the counterflow sentence is marked as an inference. The conflict over faster-is-slower (garcimartin-2014 and pastor-2015 against haghani-2019) is stated on both sides. carryback.py at score 3 and the critique sections of all cited notes read for missing items. Grade label equals the linked grade. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [helbing-2012-love-parade, sieben-2023-love-parade-eyewitnesses, helbing-2000-escape-panic], thin_lines_changed: 0, note: "red-team C2 minor finding fixed from the ma-2013 and chattaraj-2009 notes: luggage dropped, the counterflow sentence marked as an inference"}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the Mina bullet in Evidence changed, one source added. Compared with the ma-2013-crowd-quakes note (verified, typed replication; Thesis, Key findings, Replication and critique): video from just before the 2010 Love Parade disaster, a congested counterflow, turbulent features in velocities and flow field, crowd pressure as a warning indicator, a team with no author in common with the Mina study, and the dispute recorded from gu-2025 over periodic or turbulent motion. Two events and two teams is what the note supports; the dispute is stated. Grade contested unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:

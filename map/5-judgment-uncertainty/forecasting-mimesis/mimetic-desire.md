@@ -6,10 +6,11 @@ branch: 5
 grade: hypothesis
 sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab, van-de-rijt-2019-self-correcting, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends]
 related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: van-de-rijt-2019 (gap between popularity and quality usually closes; new experiment with a clear quality ranking), salganik-2009 (same team, 2,930 new participants, similar results), epstein-2021 (another lab, images, 16 worlds, some analyses called underpowered). All match. Abstracts of Lebreton 2012 and Ticini 2017 re-opened on OpenAlex; the outside study found an effect for tools only and calls itself preliminary. Absence line on steps 5 and 6 tried by library grep for rivalry, scapegoat, envy and goal contagion: no held test. No ledger claim exists. Grade hypothesis unchanged, proposed test present. Sources all verified and cited; wording check clean.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Real example, the quality sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified), which holds the abstract sentence as its one quotation: the best songs seldom did badly and the worst seldom did well. The card paraphrases it, says no more than it (the triage wording about the bottom and the top was correctly not used), and does not quote it. Grade hypothesis unchanged, proposed test still present. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass

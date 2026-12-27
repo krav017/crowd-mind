@@ -6,10 +6,11 @@ branch: 7
 grade: solid
 sources: [johnson-1994-continued-influence, chan-2017-debunking-meta, walter-2019-continued-influence-meta, nyhan-2010-when-corrections-fail, wood-2019-elusive-backfire-effect, guess-2020-counter-attitudinal-backlash, swire-thompson-2020-backfire-review, nyhan-2021-backfire-durability]
 related: [prebunking, misinformation-spread, conspiracy-belief, inoculation-theory, epistemic-vigilance, source-credibility, ai-persuasion, affective-polarization, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. All eight cited notes opened, with the 2022 retest recorded in the swire-thompson-2020 note and the 2022 title recorded in another. Independent units counted for solid: chan-2017 and walter-2019 are two meta-analyses with no shared author, so the grade holds for the direction. Carryback list from score 3, replication sections, the ledger claim backfire-effect (dead, as the card says) and the absence lines tried. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   debunking: correcting a false claim after people have already met it
   continued influence effect: a corrected falsehood keeps shaping what people infer about an event

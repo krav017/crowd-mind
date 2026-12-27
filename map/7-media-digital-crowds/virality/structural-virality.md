@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [goel-2016-structural-virality, goel-2012-diffusion-structure, juul-2021-cascade-size-matching, martin-2016-limits-prediction, cheng-2014-cascades-predicted, vosoughi-2018-true-false-news, weng-2013-virality-community, bakshy-2011-everyones-influencer, watts-2007-influentials, cha-2010-million-follower-fallacy, drolsbach-2023-community-fact-checked, cinelli-2020-covid-infodemic, altay-2023-misinformation-on-misinformation]
 related: [virality-drivers, network-degree-and-hubs, simple-versus-complex-contagion, informational-cascades, cumulative-advantage, misinformation-spread, engagement-ranking, clustering-and-weak-ties]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note (watts-2007, cha-2010, drolsbach-2023, cinelli-2020, altay-2023). The known line on community fact-checked posts is cured and agrees with the drolsbach-2023 note. carryback.py at score 3 and the critique sections of all cited notes read for missing items. Both absence lines tried by grep over library/: prollochs-2021 uses structural virality as an outcome on the vosoughi-2018 data, so it is not a repeat of the measure by an outside team, and the lines hold. Four ledger labels equal the linked grades. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   structural virality: a measure of cascade shape, low for one big broadcast and high for many generations of person-to-person spread
   broadcast: spread in which one source reaches most adopters directly

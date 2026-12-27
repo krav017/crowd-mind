@@ -17,7 +17,8 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-19
+last_checked: 2026-12-27
+skeptic_twin_r3: {date: 2026-12-27, checked: "git diff 0345544 read against the full text (PMC10121227): fusion row of Table 6 (.52, .45 to .57, k 3, N 650, Q, I squared), obsessive passion, Table 12 (.48, k 2, N 416), Table 13, no fusion row in Table 7, the dual identity rows, and the Kunst 2018 samples in Table 3 (201, 215, 234), whose sums give 650 and 416. Kunst abstract opened on OpenAlex (10.1371/journal.pone.0190639): out-group fusion, as the note says. wording_check --notes: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
@@ -148,6 +149,7 @@ review_2026_12_19c:
   fixes:
   - The header of the new block now says it was read in the NCBI copy of the PMC record.
   not_opened: Europe PMC copy (the librarian reports it was cut short today; other Europe PMC requests answered HTTP 503 for the skeptic on 2026-12-19). The NCBI copy is the same PMC record.
+librarian_twin_r2: {date: 2026-12-27, changed: "identity fusion block added from Tables 3 to 13 of the full text (NCBI copy, PMC10121227): the intentions row, no behaviour row, the shifting label for attitudes and the likely single source of the three samples; map paragraph and deps line follow"}
 ---
 ## Thesis
 No single trait marks the person who radicalizes. Many risk and protective factors each add a little, and the factors most often studied are among the weakest. For behaviour, the four largest significant estimates in Table 7 are prior incarceration (.63, k = 2), male gender (.39), recent job loss (.37, k = 2) and criminal history (.35). Two of the four are crime-history factors and two are background factors, so crime-linked factors do not hold the top of the ranking alone.
@@ -182,7 +184,7 @@ Radical behaviour (section 6.3.3, Table 7):
 
 Radical attitudes (section 6.3.1, Table 5): 838 effect sizes across 100 factors; risk factors ran from r = .00 to .43. The 11 moderate factors were dehumanization, machismo, low life attachment, political extremism, police contact, thrill-seeking, similar peers, moral neutralizations, symbolic and realistic threat, and in-group superiority. Sociodemographic factors filled most of the very small tier.
 
-Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Its moderate tier lists ten entries, among them radical attitudes, moral neutralizations, anger, negative affect, past activism, activist intentions, in-group superiority, collective relative deprivation and commitment to a cause (perceived discrimination is also listed there, though the text calls it non-significant). Obsessive passion and identity fusion were large.
+Radical intentions (section 6.3.2, Table 6): 338 effect sizes across 45 factors; risk factors ran from r = .05 to .52. Its moderate tier lists ten entries, among them radical attitudes, moral neutralizations, anger, negative affect, past activism, activist intentions, in-group superiority, collective relative deprivation and commitment to a cause (perceived discrimination is also listed there, though the text calls it non-significant). Obsessive passion and identity fusion were large. The fusion row rests on three samples; see the identity fusion block below before citing it.
 
 Deprivation, migration and belonging factors, by outcome. Read on 2026-12-19 in Table 5 (attitudes, section 6.3.1), Table 6 (intentions, 6.3.2) and Table 7 (behaviour, 6.3.3). Each cell gives the pooled r, the 95% interval, k (number of effect sizes) and the combined N. Stars are the paper's own: *** for p < .001, ** for p < .01, * for p < .05. A dagger (†) is also the paper's mark; the notes to Tables 5 to 7 do not define it, and the notes to Tables 9 and 10 give it as p < .10. The label ns means not significant. The label no row means the table carries no pooled estimate for that factor and outcome.
 
@@ -239,6 +241,14 @@ Significance quest, as this review pools it (read 2026-12-19 in the NCBI copy of
 - How the authors discuss it (section 7.1.1, under the sub-heading for radical attitudes, the passage around Figure 9, which is a concept diagram of masculinity-related factors). Their argument runs through machismo. When a man feels his masculinity is under threat, above all in situations that cost him significance, he may try to reassert it; the examples they give of such situations are discrimination, job loss and other life events. They say this could feed authoritarian and fundamentalist views, radical attitudes and radical behaviour. Straight after the figure they draw the conclusion for this factor: the loss of significance, or the search that follows it, may not show the largest relationship with radicalization by itself, but it acts as a mediator for other key factors (citing Kruglanski and colleagues 2014 and 2015). They add that its role has been shown at length in studies this review left out, either for their setting (Sri Lanka is the example) or for their outcome (willingness to self-sacrifice is the example).
 - What that passage is and is not. It is the authors' interpretation, backed by citations. The review runs no mediation test, and Figure 9 is a diagram, not an estimate. The same idea returns in the behaviour paragraph of 7.1.1 (recent job loss and unemployment can bring a loss of significance), recorded above.
 
+Identity fusion, as this review pools it (read on 2026-12-27 in the NCBI copy of the same PMC record; Tables 3 to 13 parsed row by row):
+- Intentions (Table 6, large tier): r = .52***, .45 to .57, k = 3, N = 650; Q = 2.254, I-squared 11.27. It is the largest estimate in the table, next to obsessive passion (.50***, .33 to .64, k = 5, N = 922). Trim-and-fill adds nothing (Table 13). With one sample left out, r = .48 (.41 to .56, k = 2, N = 416; Table 12).
+- Behaviour: none of the 33 rows of Table 7 is for identity fusion. The review has no estimate that links it to radical acts.
+- Attitudes: the label shifts. The text of 6.3.1 puts identity fusion in the small tier, and Tables 8 and 10 have attitude rows of that name. Tables 5, 12 and 13 have no such row for attitudes. They have dual identity instead (.15***, .09 to .21, k = 7, N = 10,140), and the Table 8 row also has k = 7. Table 4 defines dual identity as being pulled between group identities that all matter to the person. It has no entry for identity fusion. So the attitudes figure is probably about dual identity. Do not cite it as fusion.
+- Whose samples. The review does not say which samples feed the .52. By this note's arithmetic they are most likely the three samples of one paper: Kunst and colleagues 2018 (PLoS ONE 13(1), e0190639, doi 10.1371/journal.pone.0190639; no note in the library; abstract at OpenAlex and methods in the open text read on 2026-12-27). Table 3 lists that paper with samples of 201, 215 and 234, all measured on intentions. They sum to 650. The first two sum to 416, the figure left in Table 12. No other intentions sample in Table 3 has 234 people. The paper is also the only item in the reference list with fusion in its title.
+- What those samples measured: fusion with an out-group, not with one's own group. The samples were American and Norwegian, the out-groups were Palestinians and Kurds, and the outcome was stated readiness for extreme protest on their behalf.
+- So the .52 is, on this reading, one team's result and not a check by the wider field. Kunst is also an author of [[varmann-2023-fusion-meta]]. The two should not be counted as independent support for identity fusion.
+
 Small mismatches between the text and the tables, noted so readers do not over-read single values:
 - Past military service is listed in the moderate tier, but Table 7 marks it only with a dagger (CI -.01 to .60). The Table 7 note does not define the dagger; the text of 6.3.1 and the moderator tables use it for p < .10. Current military service (.35) sits in the moderate band of the table but is non-significant, so the text leaves it out.
 - Anger (.20, CI -.06 to .43) is named in the text both as non-significant and in the small tier. Summing k in Table 7 gives 40 protective effect sizes, not the 39 stated in the text.
@@ -262,5 +272,7 @@ For a card on mass atomization, the review does report isolation and belonging e
 
 For a card on the significance quest, the review gives a direct pooled test, so no stand-in factor is needed. The estimates are small: .14 for radical attitudes (k = 10) and .11 for radical intentions (k = 4), with no estimate for behaviour (Tables 5 to 7). Trim-and-fill puts the attitudes figure at .09 (Table 13). On intentions the factor sits well below collective relative deprivation (.36). The authors' own reading is that the quest may matter as a link between other factors more than as a strong correlate by itself (7.1.1); the review does not test that. A card should cite the pooled values with their outcome, and should present mediation as a claim the review repeats, not one it shows.
 
+For a card on identity fusion, the review gives one figure, .52 for intentions, from three samples that most likely come from a single paper on fusion with out-groups. It gives none for behaviour. A card may report the figure with those limits. It should not call it outside confirmation of the fusion meta-analysis.
+
 ## Cards that depend on it
-Hoffer true believer; Arendt mass atomization; [[significance-quest]].
+As of 2026-12-27 these files cite the note: cards [[identity-fusion]], [[hoffer-true-believer]], [[arendt-mass-atomization]], [[significance-quest]]; frontier files [[frontier-movements-and-mobilization]], [[review]].

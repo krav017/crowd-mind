@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [quarantelli-1954-panic, dezecache-2021-mass-shooting, fahy-2012-panic-fire, aguirre-2011-station-fire, drury-2013-disaster-myths, alkalai-tavori-2026-disaster-myths-responders, haghani-2019-panic-irrationality-herding, fletcher-2024-understanding-mass-panic, cocking-2013-talking-hillsborough, proulx-1991-underground-evacuation-messages, johnson-1987-who-concert, averill-2005-wtc-occupant-behavior, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, drury-2018-emergency-identity, grimm-2013-european-disasters, van-der-wal-2021-incident-videos, dezecache-2015-contagion-limits, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, helbing-2000-escape-panic]
 related: [collective-resilience, le-bon-group-mind, what-died-and-why, crowd-crush, crowd-density-and-flow, crowd-safety-engineering, threshold-models, collective-fear, emotional-contagion-mimicry]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note, the 13 added sources included; drill times (proulx-1991), video shares of 48% and 35% (van-der-wal-2021), 803 interviews (averill-2005) and the shared author Proulx on three notes all match. carryback.py at score 3, the critique sections of all cited notes and the lists of the ledger claim read for missing items; moussaid-2016 (avatars crowding under induced stress) opened and left as an advisory. Absence lines on a replication and on a panic frequency tried by grep over library/ and hold. Three ledger labels equal the linked grades. wording_check --offline --cross: 1 hit, the name of the nightclub, exempt.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [cocking-2013-talking-hillsborough, proulx-1991-underground-evacuation-messages, johnson-1987-who-concert, averill-2005-wtc-occupant-behavior, sheppard-2006-panic-prone-public, drury-2009-everyone-for-themselves, drury-2018-emergency-identity, grimm-2013-european-disasters, van-der-wal-2021-incident-videos, dezecache-2015-contagion-limits, elinder-2012-maritime-disasters, frey-2010-titanic-lusitania, helbing-2000-escape-panic], thin_lines_changed: 1}
 glossary:
   panic flight: Flight driven by sharp fear and loss of self-control that ignores other people and reason.

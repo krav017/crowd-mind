@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [horton-1956-para-social-interaction, tukachinsky-2020-parasocial-meta-analysis, dibble-2016-parasocial-measures, wolf-2025-online-experience-sharing, goldenberg-2020-digital-emotion-contagion, garcia-2019-collective-emotions-paris, mueller-vahl-2022-social-media-illness, kross-2019-counting-emotion-words, rosenbusch-2019-emotion-transfer-youtube, conelea-2022-call-for-caution, hartung-2025-msmi-tic-followup]
 related: [fandoms, source-credibility, prestige-bias, need-to-belong, digital-emotion-contagion, collective-effervescence, finfluencers, companion-bots, social-media-induced-illness, charisma]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. All eleven cited notes opened; the added sentences on kross-2019, rosenbusch-2019, conelea-2022, hartung-2025 (null) and the 47% count, labelled as the clinic's own, compared with the notes. Carryback list from score 3, replication sections, the ledger claim parasocial-crowds-synchronize-like-physical-ones (hypothesis, as the card says) and the absence lines tried. Grade contested unchanged. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   parasocial relationship: a lasting one-sided bond that an audience member feels with a media figure
   parasocial interaction: the felt back-and-forth with a media figure during viewing

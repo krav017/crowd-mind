@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [mueller-vahl-2022-social-media-illness, martino-2022-functional-tic-registry, conelea-2022-call-for-caution, pringsheim-2021-functional-tic-like-behaviors, hull-2021-tics-tiktok, olvera-2021-tiktok-tics, bartholomew-2012-mpi-social-network, arbuckle-2022-functional-tic-vs-provisional, jack-2023-tic-incidence-covid, hartung-2025-msmi-tic-followup]
 related: [parasocial-bonds, emotional-contagion-mimicry, prestige-bias, social-proof, simple-versus-complex-contagion, collective-fear, fandoms, engagement-ranking, panic-myth, homophily]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. All ten cited notes opened; the added sentences on jack-2023 (rates 2.5, 10.3 and 13.1), hartung-2025 and the Hannover patients (first in May 2019, about half male) compared with the notes. Carryback list from score 3, replication sections, the ledger claim mass-social-media-induced-illness and the absence lines tried by grep over library. Grade contested unchanged. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: the first counter-evidence bullet changed, one source added. The old universal about comparison groups is now an absence line scoped to viewing, with its search (the library notes that mention tics or Tourette syndrome). Compared with the arbuckle-2022-functional-tic-vs-provisional note (verified; Method, Key findings, Replication and critique): 89 children with early ordinary tics seen a median of 3.6 months after the first tic, obscene words or gestures in 1 of 89 against over half of reported functional cases, functional side pooled from published case reports that favour striking cases. The card says the comparison is clinical, says nothing about viewing, and supports a distinct presentation, not a cause; that is the note's reach. Grade contested unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   mass sociogenic illness: real symptoms with no organic cause that spread through a group by social means

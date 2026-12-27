@@ -4,11 +4,12 @@ type: model-card
 title: McPhail's critique of the madding crowd
 branch: 1
 grade: contested
-sources: [mcphail-1991-madding-crowd, mcphail-1983-gatherings, mcphail-1994-dark-side-purpose, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, templeton-2018-walking-together, reicher-1984-st-pauls, postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns]
+sources: [mcphail-1991-madding-crowd, mcphail-1983-gatherings, mcphail-1994-dark-side-purpose, couch-1968-collective-behavior-stereotypes, schweingruber-2005-crowd-myths, waddington-2008-madness-mob, templeton-2018-walking-together, reicher-1984-st-pauls, postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, da-costa-2023-collective-behavior-review, baudains-2013-target-choice-london-riots, nassauer-2019-situational-breakdowns, bonnasse-gahot-2018-french-riots-contagion]
 related: [le-bon-group-mind, what-died-and-why, social-identity-model-of-crowds, elaborated-social-identity-model, deindividuation-and-side, panic-myth, riot-escalation, crowd-density-and-flow]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: huang-2016 (r = .16, 13 articles, no publication-bias test), chu-2026 (.463, 80 studies, 57,725 people), da-costa-2023 (16 reviews, two gatherings in ten violent), baudains-2013, nassauer-2019, bonnasse-gahot-2018. The absence line on tests of perception control was tried by grep over library/ and holds. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
 last_checked: 2026-12-27
 glossary:
   gathering: "Two or more people in one place at one time; McPhail's neutral replacement for 'the crowd'."
@@ -20,7 +21,7 @@ review:
   fixes:
     - "each cited source note opened; abstracts of the load-bearing sources re-fetched at OpenAlex; numbers traced; grade checked against the ledger claims"
     - "removed 'moved as a unit' from the Templeton result; the abstract reports slower, further and closer walking only"
-carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "absence line now allows for the Postmes meta-analysis cited just above it"}}
+carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, allport-1924-social-psychology, tiratelli-2021-riot-patterns], thin_lines_changed: 1, twins_14: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "absence line now allows for the Postmes meta-analysis cited just above it"}, r2_sign: {date: 2026-12-27, added: [huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, da-costa-2023-collective-behavior-review, baudains-2013-target-choice-london-riots, nassauer-2019-situational-breakdowns, bonnasse-gahot-2018-french-riots-contagion], thin_lines_changed: 1, changed: "two later poolings of anonymity added, one that agrees and one that does not; outside review of reviews, outside riot target data and outside protest comparison added; replication line restated; grade untouched"}}
 ---
 ## Claim
 Classic crowd theories explained a uniform, irrational mass that careful observation does not find: people in gatherings act with purpose, in varied and shifting combinations, so behaviour must be described and counted before it is explained.
@@ -46,17 +47,21 @@ Negative half: the mindless crowd is a myth. Positive half: individual purpose e
 - [[couch-1968-collective-behavior-stereotypes]]: an earlier conceptual critique. Many traits assigned to crowds lack evidence, or apply equally to ordinary organised groups.
 - [[schweingruber-2005-crowd-myths]]: content analysis of 20 introductory sociology textbooks, coded for seven crowd myths. Every book contained at least one; the count ran from one to five. This audits textbooks, not crowds.
 - [[waddington-2008-madness-mob]]: an independent sociologist argues, from the French riots of 2005, that even destructive crowd violence has a guiding and limiting logic.
-- [[postmes-1998-deindividuation]]: the quantitative check on the negative half. A meta-analysis of 60 laboratory studies found little support for the view that being anonymous and absorbed in a group produces norm-breaking; people moved toward the norm of the situation. Its authors belong to the identity school, and its studies are not field gatherings.
+- [[postmes-1998-deindividuation]]: the quantitative check on the negative half. A meta-analysis of 60 laboratory studies found little support for the view that being anonymous and absorbed in a group produces norm-breaking; people moved toward the norm of the situation. Its authors belong to the identity school, and its studies are not field gatherings. An outside team points the same way for online groups: [[huang-2016-anonymity-conformity-meta]] pooled 13 articles and found slightly more conformity to the group norm under anonymity (r = 0.16), with no test for publication bias. A third pooling points the other way; see Best counter-evidence.
 - [[allport-1924-social-psychology]]: the older individualist critique. Only individuals have minds, and a crowd strengthens responses its members already had. That is argument with small co-working experiments, not crowd data, and its replacement account is contested too.
+- [[da-costa-2023-collective-behavior-review]]: a review of 16 systematic reviews and meta-analyses by a team outside both schools. It reports that studies contradict the idea of one mind in a crowd: beliefs, identification and action are not unanimous. About two in ten collective events are violent. Read as an abstract.
+- [[baudains-2013-target-choice-london-riots]]: police records of detected offenders in the 2011 London riots. The choice of where to riot was far from random. That is independent support for purpose, from data that cover only the people police detected.
 
-Apart from that laboratory meta-analysis, no source here is a replication, meta-analysis or preregistered test. The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested and makes the same split.
+The three poolings above and below cover laboratory and online settings, and the review of reviews pools nothing afresh. Apart from these, no source here is a replication, meta-analysis or preregistered test. The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested and makes the same split.
 
 ## Best counter-evidence
+- [[chu-2026-anonymity-cyber-aggression]] pooled 80 studies with 57,725 participants and found anonymity correlated with cyber aggression at r = .463. Its authors read that as support for deindividuation, the older loss-of-restraint account. It is correlational, online, and does not concern gatherings; aggressive users may seek anonymity. Read as an abstract.
 - [[templeton-2018-walking-together]] tracked 280 walking trajectories. A group primed with a shared identity walked slower, further and closer together than ordinary pedestrians. That is hard to derive from individual purposes alone. Limits: one study, no random assignment, authors from the rival school.
 - [[reicher-1984-st-pauls]] reads the limits on targets in one riot as the mark of a shared identity. Description of acts does not explain why some targets were left alone.
 - [[waddington-2008-madness-mob]] was written because the group-mind idea still had academic defenders in the 2000s. The critique did not end the debate.
-- The perception control account of riots has no independent test in the library (searched 2026-12-26: library and ledger for perception control and perceptual control; the only hit is McPhail's own 1994 review).
+- The perception control account of riots has no independent test in the library (searched 2026-12-27: library and ledger for perception control and perceptual control; the only hit is McPhail's own 1994 review).
 - [[tiratelli-2021-riot-patterns]] is the independent count of events that the method asks for: 414 British riots from 1800 to 1939. It reports a loop between action and identity, which an account built on individual purpose does not supply.
+- [[nassauer-2019-situational-breakdowns]], a comparison of United States and German protests from 1960 to 2010, reports that unfolding situations can override the plans of both sides. Purpose at the start is then a weak guide to what happens.
 
 ## Rival explanations
 - Shared social identity: people act alike because they define themselves as one category and follow its norms. See [[social-identity-model-of-crowds]].
@@ -65,7 +70,7 @@ Apart from that laboratory meta-analysis, no source here is a replication, meta-
 - Multi-level accounts: structural, political, cultural and situational factors combine.
 
 ## Real example
-The French riots of October to November 2005. Public commentary described a mob out of control, and one academic proposal asked sociologists to look again at the group mind. [[waddington-2008-madness-mob]] answered with a level-by-level reading of the same events and concluded that the violence was directed and restrained.
+The French riots of October to November 2005. Public commentary described a mob out of control, and one academic proposal asked sociologists to look again at the group mind. [[waddington-2008-madness-mob]] answered with a level-by-level reading of the same events and concluded that the violence was directed and restrained. A held model of the same riots gives a rival picture: [[bonnasse-gahot-2018-french-riots-contagion]] reproduces their day-by-day spread as a wave moving out from Paris, with contagion and local deprivation as its terms and nothing for what rioters meant to do.
 
 ## How to use it
 - Analysis: before writing "the crowd did X", state what share of people did X, for how long, and from what record.

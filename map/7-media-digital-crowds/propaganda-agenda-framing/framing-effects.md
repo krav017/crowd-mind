@@ -6,10 +6,11 @@ branch: 7
 grade: solid
 sources: [tversky-1981-framing-decisions, amsalem-2020-framing-meta-analysis, chong-2007-framing-competitive-democracies, kahneman-1979-prospect-theory, kalla-2018-minimal-persuasive-effects, coppock-2020-political-advertising, ruggeri-2020-prospect-theory-replication, klein-2014-many-labs, wulff-2018-description-experience-meta, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, gal-2018-loss-of-loss-aversion]
 related: [prospect-theory, loss-aversion-model, heuristics-and-biases, agenda-setting, propaganda, collective-action-framing, source-credibility, inoculation-theory]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. All twelve cited notes opened; the added sentences on ruggeri-2020 (4,098 people, 19 countries, 94%), klein-2014 (13 effects, 10 consistent, the other three named in the note), wulff-2018, brown-2024 (1.955), walasek-2024 (1.31), gal-2018 and the two second-hand studies (d = 0.60; 15 Canadian advertisements) compared with the notes. Independent units counted for solid: the 1981 team, the Many Labs replication, chong-2007 and the amsalem-2020 meta-analysis. The grade covers the shift in stated preferences and attitudes; the card says the two limits are less secure. Carryback list from score 3, replication sections, the ledger claim loss-aversion and the absence lines tried by grep over library. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   equivalence framing: two wordings of logically identical outcomes, such as lives saved versus lives lost
   emphasis framing: two messages that stress different considerations about the same issue, such as free speech versus public safety

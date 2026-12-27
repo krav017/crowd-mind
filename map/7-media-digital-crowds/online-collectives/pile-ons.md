@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [rost-2016-online-firestorms, sawaoka-2018-paradox-viral-outrage, marwick-2021-networked-harassment, johnen-2018-digital-outcry, brady-2021-social-learning-outrage, postmes-1998-deindividuation, brady-2023-overperception-outrage, huang-2016-anonymity-conformity-meta, lindstrom-2021-reward-learning-social-media, chu-2026-anonymity-cyber-aggression]
 related: [moral-outrage, deindividuation-and-side, descriptive-and-injunctive-norms, normative-conformity, status-seeking, engagement-ranking, virality-drivers, spiral-of-silence-model, threshold-models, pluralistic-ignorance, fandoms]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. The ten cited notes opened; the added sentences (huang-2016 r = 0.16, 13 articles; lindstrom-2021; chu-2026 r = .463, 80 studies, 57,725 people) compared with the notes. Carryback list from score 3, replication sections, sibling cards and claims, and absence lines tried. wording_check --offline --cross: 0 prose hits. Fixed in place, to agree with the chu-2026 bullet the card already carried: the rival-explanation line on anonymous disinhibition and the community-design line on removing anonymity; the line that no note tests slower spread or hidden counts now says against pile-ons, because guess-2023-reshares tested removing reshares on other outcomes.", verdict: minor}
 glossary:
   pile-on: a burst of hostile messages from many accounts at one target after a perceived norm violation
   online firestorm: a sudden wave of negative comment against a person or organisation on social media
@@ -67,7 +68,7 @@ This card exists so pile-ons can be detected and resisted. Designing one is out 
 ## Rival explanations
 - Independent people responding to the same signal. A truly offensive act, widely shown, draws many separate angry replies. No group process is needed.
 - Selection, not influence. A small set of habitually hostile accounts joins every pile-on. The crowd does not make them hostile; it gathers them.
-- Anonymous disinhibition. The classic story. The evidence here runs against it.
+- Anonymous disinhibition. The classic story. The pooled studies of group norms and the petition data here run against it. The 2026 pool of correlations fits it (see Best counter-evidence).
 - Coordination. Some waves are organised or use fake accounts; see [[synthetic-consensus]].
 
 ## Real example
@@ -76,7 +77,7 @@ The petition platform studied by Rost and colleagues is the documented case. Ove
 ## How to use it
 - Marketing and communications: before replying to a wave, separate the norm claim from the volume. Count distinct accounts and check how many are customers. A real fault needs a real correction with proof. Volume alone is a poor measure of what bystanders think.
 - Trading: a pile-on against a firm is an attention event. Its link to sales or value is not established by these sources.
-- Community design: removing anonymity is a weak remedy. Slowing spread and hiding counts aim at the mechanism, and no note in the library tests either. The experiments on crowd size suggest hiding counts could cut both ways: a larger visible crowd put new commenters off ([[johnen-2018-digital-outcry]]) and made observers judge each commenter more harshly ([[sawaoka-2018-paradox-viral-outrage]]).
+- Community design: on the petition data, removing anonymity looks like a weak remedy, though the 2026 correlation leaves that open. Slowing spread and hiding counts aim at the mechanism, and no note in the library tests either against pile-ons. The experiments on crowd size suggest hiding counts could cut both ways: a larger visible crowd put new commenters off ([[johnen-2018-digital-outcry]]) and made observers judge each commenter more harshly ([[sawaoka-2018-paradox-viral-outrage]]).
 
 ## How it fails or backfires
 - For participants: observers judge them as bullies once the crowd is large.

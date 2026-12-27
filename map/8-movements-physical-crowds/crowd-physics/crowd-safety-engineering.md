@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [helbing-2005-self-organized-pedestrian, haghani-2023-swiss-cheese-crowd-safety, shiwakoti-2019-obstacle-near-exit, hillsborough-independent-panel-2012-report, de-almeida-2019-human-stampedes, feliciani-2023-crowd-accident-trends, chattaraj-2009-fundamental-diagram-cultures, helbing-2007-crowd-disasters, chowhan-2026-stampede-prevention-review, pretorius-2013-love-parade-modelling, zhao-2020-love-parade-simulation, gerlach-2021-loveparade-ursachen, ma-2013-crowd-quakes, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families]
 related: [crowd-density-and-flow, crowd-crush, panic-myth, collective-resilience, policing-legitimacy, agent-based-models, elaborated-social-identity-model, sport-crowds, festival-crowds, pilgrimage-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note (chowhan-2026, pretorius-2013, zhao-2020, gerlach-2021, ma-2013, edelmann-2026, jones-2017, feliciani-2023, haghani-2023). carryback.py at score 3, the critique sections of all cited notes and the sources of the ledger claim on crushes read for missing items. The two absence lines were tried by grep over library/ and hold. One slip fixed: the de-almeida-2019 bullet said the 2026 review found a few studies since, most of low quality; the chowhan-2026 note gives 13 studies from 2010 on, 3 high, 4 moderate and 6 low. Grade label equals the linked grade. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 carryback_p8: {date: 2026-12-27, added: [chowhan-2026-stampede-prevention-review, pretorius-2013-love-parade-modelling, zhao-2020-love-parade-simulation, gerlach-2021-loveparade-ursachen, ma-2013-crowd-quakes, edelmann-2026-stadium-crushes, jones-2017-hillsborough-families], thin_lines_changed: 1, note: "the Feliciani line narrowed to gatherings that ended in an accident, as the note says"}
 glossary:
   Swiss cheese model: Safety as several imperfect layers, where an accident needs the holes in all layers to line up.
@@ -54,7 +55,7 @@ Crowd deaths can be reduced by changing venues, schedules and management instead
 - The ledger claim [[crowd-crushes-come-from-density-not-panic]] is graded contested. This card cannot grade higher.
 
 ## Best counter-evidence
-- [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications found that prevention rests on crowd management and venue design, and that the effectiveness of these has not been studied. The 2026 review above found a few studies since, most of low quality.
+- [[de-almeida-2019-human-stampedes]]: a structured review of 64 publications found that prevention rests on crowd management and venue design, and that the effectiveness of these has not been studied. The 2026 review above kept 13 studies published from 2010 on, and rated only three of them high quality.
 - [[shiwakoti-2019-obstacle-near-exit]]: the obstacle-before-exit idea began as a simulation prediction. The review finds large uncertainty about when it helps and little testing on people. Treat that fix as a hypothesis. A fair test would run matched groups through the same door with and without the obstacle, across several widths and levels of urgency, with outflow and contact pressure as preregistered outcomes.
 - [[chattaraj-2009-fundamental-diagram-cultures]]: speed and density curves differ between countries, and handbook values differ from measurements.
 - [[edelmann-2026-stadium-crushes]]: across 67 fatal stadium crushes, operational factors such as blocked exits predicted severity in some models and not in others. One author, low power.

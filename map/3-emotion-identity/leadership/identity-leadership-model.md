@@ -4,13 +4,14 @@ type: model-card
 title: Identity leadership
 branch: 3
 grade: contested
-sources: [haslam-2020-leadership, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, van-dick-2018-identity-leadership-global, antonakis-2010-causal-claims, bos-2020-populist-identity-framing, haslam-2019-rethinking-cruelty, letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments]
+sources: [haslam-2020-leadership, hogg-2001-social-identity-leadership, steffens-2021-leader-prototypicality, barreto-2017-prototypical-leaders, van-dick-2018-identity-leadership-global, antonakis-2010-causal-claims, bos-2020-populist-identity-framing, haslam-2019-rethinking-cruelty, letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments, birney-2022-toxic-science, antonakis-2021-charismatic-speech]
 related: [social-identity-theory, self-categorization-theory, engaged-followership, charisma, demagoguery, freud-leader-identification, ingroup-and-outgroup, uncertainty-identity, source-credibility, collective-action-framing]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments], thin_lines_changed: 0}
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 against the notes: birney-2022 (two experiments for, one not; the three outside tests, with the 70-person preregistered null read in the accepted manuscript), antonakis-2021 (about 17%, mixed later tests), steffens-2021, barreto-2017, van-dick-2018. The no-failed-replication line is narrowed to prototypical leaders, carries its search, and held against a library grep. Replication and critique sections, carryback at score 3 and the linked ledger claim (contested today) read. wording_check --offline --cross: 0 prose hits.", verdict: pass}
+carryback_p8: {date: 2026-12-26, added: [letexier-2019-debunking-spe, zimbardo-2020-dehumanizing-environments], thin_lines_changed: 0, r2_sign34: {date: 2026-12-27, added: [birney-2022-toxic-science, antonakis-2021-charismatic-speech], thin_lines_changed: 1, changed: "no failed replication: narrowed to the prototypicality link, with the search on record; the nearest miss added"}}
 glossary:
   leader group prototypicality: How far followers see a leader as embodying what the group is and stands for.
   identity entrepreneurship: A leader's work of defining what "we" means so that the leader's project fits it.
@@ -50,12 +51,13 @@ A leader gains influence over a group to the degree that members see the leader 
 - The ledger claim [[identity-leadership]] is graded contested. This card follows it.
 
 ## Best counter-evidence
-No failed replication was found. The weakness is the evidence base itself. Most studies are surveys in which the same follower rates the leader and the outcome. A field-wide audit found leadership studies ignored 66% to 90% of the conditions that block a causal reading. [[antonakis-2010-causal-claims]] That audit names no specific theory; applying it here is an inference. The drop from r = .60 in surveys to r = .35 in experiments fits it. [[barreto-2017-prototypical-leaders]] Nearly all tests come from one research tradition. No adversarial or large preregistered test by outsiders exists in the library.
+No failed replication of the link between prototypical leaders and influence was found (searched 2026-12-27: `library/` for prototypical, identity leadership and failed replications). The nearest miss comes from the theory's own circle. People told that an online, Milgram-type task served a more typical kind of science completed more trials in two experiments and not in a third, and the authors explained the miss after the fact. That varies the science, not the leader. [[birney-2022-toxic-science]] The note records three outside tests of the same followership idea, none with a source note: two found no effect, one of them preregistered with 70 people, and one found support. The larger weakness is the evidence base itself. Most studies are surveys in which the same follower rates the leader and the outcome. A field-wide audit found leadership studies ignored 66% to 90% of the conditions that block a causal reading. [[antonakis-2010-causal-claims]] That audit names no specific theory; applying it here is an inference. The drop from r = .60 in surveys to r = .35 in experiments fits it. [[barreto-2017-prototypical-leaders]] Nearly all tests come from one research tradition. No adversarial or large preregistered test by outsiders exists in the library.
 
 ## Rival explanations
 - **Reverse causation.** Followers like a leader for other reasons, such as results, and then rate that leader as "one of us".
 - **Selection, not influence.** Groups pick leaders who already hold the group's views. The leader then looks influential while only voicing what members believed.
 - **Independent people responding to the same signal.** Leader and followers react to the same threat or opportunity. Their agreement needs no leadership at all.
+- **Speech, not identity.** How a leader talks can move effort without any test of who fits the group. In a field experiment, temporary workers who heard a charismatic speech produced about 17% more than those who heard a standard one. The note records mixed later tests, with an effect in person and none online. [[antonakis-2021-charismatic-speech]] See [[charisma]].
 - **Exchange.** Followers back whoever delivers benefits. The substitution finding leaves room for this. [[steffens-2021-leader-prototypicality]]
 
 ## Real example

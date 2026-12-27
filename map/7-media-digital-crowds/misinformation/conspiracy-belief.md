@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [douglas-2017-psychology-conspiracy-theories, bowes-2023-conspiratorial-mind-meta, uscinski-2022-conspiracy-beliefs-over-time, costello-2024-ai-conspiracy-dialogues, costello-2025-just-the-facts, costello-2026-llm-bunking-conspiracies, meyer-2024-street-epistemologist-chatbot, ballot-2026-chatbots-conspiracy-ai-label, costello-2026-unfolding-conspiracies, boissin-2025-ai-perceived-human, prri-2022-persistence-of-qanon, enders-2021-who-supports-qanon]
 related: [misinformation-spread, debunking, prebunking, epistemic-vigilance, uncertainty-identity, collective-narcissism, ingroup-and-outgroup, significance-quest, ai-persuasion, dual-process-thinking, collective-fear]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. All twelve cited notes opened; the added sentences on prri-2022 (14% in March, 17% in October 2021), enders-2021 (low and flat 2018 to 2020, shared authors with uscinski-2022), boissin-2025 and costello-2026-unfolding compared with the notes. Carryback list from score 3, replication sections, the ledger claim ai-dialogue-reduces-conspiracy-belief and the absence lines tried by grep over ledger and library. Grade contested unchanged. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three sentences added to the Change bullet in Evidence, one source added. Compared with the ballot-2026-chatbots-conspiracy-ai-label note (verified; Method, Key findings, Replication and critique): 554 in the final sample, COVID-19 claims, AI-labelled debate 7.88 points more than control (d = 0.63), human-labelled 13.76 points more (d = 0.87), outcome right after the chat, 87 people who doubted the human label excluded, team independent of the Costello, Pennycook and Rand group. Every figure and both limits match. Grade contested unchanged: the added study is one related test, not a replication of the two-month result. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   conspiracy theory: an account of an important event as a secret plot by a powerful, hostile group

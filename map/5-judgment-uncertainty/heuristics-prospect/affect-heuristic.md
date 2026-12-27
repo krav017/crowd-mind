@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [finucane-2000-affect-heuristic, efendic-2022-affect-heuristic-replication, sjoberg-2006-meaning-of-affect, slovic-1987-perception-of-risk, gigerenzer-2004-dread-risk, bouwmeester-2017-rrr-time-pressure-cooperation]
 related: [heuristics-and-biases, dual-process-thinking, prospect-theory, loss-aversion-model, collective-fear, collective-euphoria, emotional-contagion-appraisal, panic-myth, framing-effects, moral-outrage, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: bouwmeester-2017 (21 labs, 65.9% missed the limit, a different time-pressure study), slovic-1987 (dread factor read in a typescript, not the printed article; nothing on judged benefit), finucane-2000, efendic-2022 (information experiment only; mood result), sjoberg-2006, gigerenzer-2004 with its two follow-ups. All match; the Efendic abstract re-opened on OpenAlex. Absence lines (no meta-analysis, no ledger claim, scare against undoing not tested) tried by library grep for risk perception, perceived risk and dread, and in ledger/claims: they hold. carryback.py at min-score 3: sheppard-2006 repeats a point the card already makes. Sources all verified and cited; wording check clean.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

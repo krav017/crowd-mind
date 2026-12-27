@@ -4,13 +4,14 @@ type: model-card
 title: Collective euphoria
 branch: 3
 grade: hypothesis
-sources: [aliber-2023-manias-panics-crashes, shiller-2015-irrational-exuberance, gric-2023-sentiment-meta-analysis, hopkins-2015-explaining-effervescence, edmans-2007-sports-sentiment, bollen-2011-twitter-mood, greenwood-2019-bubbles-for-fama, garber-2000-famous-first-bubbles, leong-2025-sentiment-replication, fama-2014-two-pillars]
+sources: [aliber-2023-manias-panics-crashes, shiller-2015-irrational-exuberance, gric-2023-sentiment-meta-analysis, hopkins-2015-explaining-effervescence, edmans-2007-sports-sentiment, bollen-2011-twitter-mood, greenwood-2019-bubbles-for-fama, garber-2000-famous-first-bubbles, leong-2025-sentiment-replication, fama-2014-two-pillars, novelli-2013-crowdedness-identification, neville-2011-experience-collective-participation, goetzmann-2015-bubble-investing, sibley-2016-information-content-sentiment, da-costa-2023-collective-behavior-review, gorton-2020-good-booms-bad-booms, pizarro-2022-collective-effervescence-meta]
 related: [collective-effervescence, minsky-kindleberger-anatomy, narrative-economics, sentiment-measures, noise-traders, feedback-loops, market-reflexivity, meme-stocks, crypto-cycles, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [leong-2025-sentiment-replication, fama-2014-two-pillars], thin_lines_changed: 0}
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 against the notes: novelli-2013, neville-2011, pizarro-2022, goetzmann-2015, sibley-2016, da-costa-2023, gorton-2020, edmans-2007, bollen-2011, and greenwood-2019 for the 2026 working paper (abstract also opened on OpenAlex, 10.3386/w34903). The absence line was tried by library grep and holds. Replication and critique sections, carryback at score 3 and the two linked ledger claims read. Fixed in place: the pooled study by another team stood under connected authors; it now has its own bullet. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: minor}
+carryback_p8: {date: 2026-12-26, added: [leong-2025-sentiment-replication, fama-2014-two-pillars], thin_lines_changed: 0, r2_sign34: {date: 2026-12-27, added: [novelli-2013-crowdedness-identification, neville-2011-experience-collective-participation, goetzmann-2015-bubble-investing, sibley-2016-information-content-sentiment, da-costa-2023-collective-behavior-review, gorton-2020-good-booms-bad-booms, pizarro-2022-collective-effervescence-meta], thin_lines_changed: 3, changed: "claim limited to this library, with the search on record; 2026 working paper: both halves, counted neither way; the crowd studies are now three, not one"}}
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,7 +26,7 @@ glossary:
   mania: The stage of a boom, in narrative crisis histories, when prices detach from what assets can earn.
 ---
 ## Claim
-Shared positive emotion is proposed to pull people into a crowd or a rising market and lower their caution, but no study has measured the shared joy itself and shown that it changes collective behaviour.
+Shared positive emotion is proposed to pull people into a crowd or a rising market and lower their caution, but no study in this library has measured the shared joy itself and shown that it changes collective behaviour.
 
 ## Mechanism
 This is the proposed chain. Each step is a conjecture unless a source is cited.
@@ -44,10 +45,12 @@ This is the proposed chain. Each step is a conjecture unless a source is cited.
 
 ## Evidence
 - Crowd joy: a survey of 416 pilgrims at a month-long Hindu festival. Seeing the crowd as sharing one's identity predicted positive experience, through acting out that identity and through closeness to others. Cross-sectional self-report. No effect size verified. [[hopkins-2015-explaining-effervescence]]
+- Crowd joy, connected authors: two small surveys, 48 people recalling a beach concert more than eight years later and 112 at a protest march. Those who identified with the crowd felt less crowded, or stood nearer its centre, and through that reported more positive emotion. [[novelli-2013-crowdedness-identification]] Interviews with football fans and with student protesters, and a festival questionnaire, link shared identity to closeness with strangers and to stronger, more positive feeling. [[neville-2011-experience-collective-participation]]
+- Crowd joy, pooled by another team: a meta-analysis of 50 studies ties intense shared emotion in gatherings to positive feeling, later social integration and a sense of collective power, all as correlations between self-reports. [[pizarro-2022-collective-effervescence-meta]]
 - Sentiment and returns: a meta-analysis of 1311 estimates from 30 studies. Higher survey sentiment is followed by lower stock returns. The effect remains after correction for publication bias and is smaller than papers report. Size not verified. [[gric-2023-sentiment-meta-analysis]] For the market-based sentiment index, a replication by a team with no author in common with the original found the cross-stock effect in the original sample, 1963 to 2002, and in a new one, 2002 to 2023. It also reports that the forecasting strength of sentiment measures can shift or reverse over time, and that the effect disappears in China when its preconditions fail. Abstract only. [[leong-2025-sentiment-replication]]
-- Price run-ups: in United States industries from 1926 to 2014, a sharp rise did not predict low average returns but did predict a higher chance of a crash. The source note records a later working paper that disputes the crash result. [[greenwood-2019-bubbles-for-fama]]
+- Price run-ups: in United States industries from 1926 to 2014, a sharp rise did not predict low average returns but did predict a higher chance of a crash. [[greenwood-2019-bubbles-for-fama]] The source note records a 2026 working paper by another team, read in abstract only and without a note of its own. It says two things: the industry findings were repeated on data outside the sample, and booms predict higher volatility, not reliably a crash. It is counted neither way here. An earlier count by the first author of that paper, over national stock markets since the early 20th century, found that a boom raised the chance of a crash only a little. [[goetzmann-2015-bubble-investing]]
 
-Grade: hypothesis. The market evidence measures sentiment indexes and prices, not shared joy. The one crowd study is cross-sectional. The nearest ledger claims are both contested: [[investor-sentiment-predicts-returns]] and [[collective-effervescence-bonds-ritual-crowds]]. This card may not out-grade them and has less direct evidence than either.
+Grade: hypothesis. The market evidence measures sentiment indexes and prices, not shared joy. The crowd studies are self-report surveys and interviews, so they cannot show that joy changed what anyone did. No held study measures shared joy and then a change in collective behaviour (searched 2026-12-27: `library/` for euphoria, excitement, joy, happiness, positive emotion and positive mood). The nearest ledger claims are both contested: [[investor-sentiment-predicts-returns]] and [[collective-effervescence-bonds-ritual-crowds]]. This card may not out-grade them and has less direct evidence than either.
 
 Proposed test. Pick events that lift a group's mood without changing fundamentals, such as national tournament wins. Preregister. Measure felt emotion in a panel by experience sampling before and after. Measure a behaviour in the same people: retail trading volume, new account openings, spending. Compare with matched people who do not identify with the winning group. The hypothesis is refuted if joy rises and the behaviour does not move, or if identifiers and non-identifiers respond alike.
 
@@ -55,10 +58,11 @@ Proposed test. Pick events that lift a group's mood without changing fundamental
 - The best natural experiment finds the wrong sign. National stock indexes fell after international soccer losses, by 49 basis points the day after a World Cup elimination loss. The abstract reports no matching rise after wins. Shared gloom moved prices; no effect of shared joy is reported. The source note records one peer-reviewed follow-up by another team, which reports below-average United States market returns across World Cup periods. It is an extension with a different design, not a direct replication, and has no source note. [[edmans-2007-sports-sentiment]]
 - The founding claim that online mood forecasts the market reported 87.6% accuracy for daily direction. The source note records a failed reproduction that found no out-of-sample value, and that the mood dimension that mattered was calm, not happiness. [[bollen-2011-twitter-mood]]
 - The classic early manias have a fundamentals reading. On that account, calling an episode a mania replaces explanation with a label. [[garber-2000-famous-first-bubbles]]
-- Sentiment indexes may track the business cycle and risk, not mood. See [[sentiment-measures]].
+- Sentiment indexes may track the business cycle and risk, not mood. In one critique, ordinary business-cycle and risk variables explained about 63% of the variation in the best-known index, and that part carried most of its power to predict returns. [[sibley-2016-information-content-sentiment]] See [[sentiment-measures]].
+- A review of 16 systematic reviews and meta-analyses reports that studies contradict the picture of crowds as generally excited. [[da-costa-2023-collective-behavior-review]]
 
 ## Rival explanations
-- Independent people responding to the same signal. Low interest rates, easy credit or good earnings news reach every investor at once. Each buys for that reason. No shared emotion is needed.
+- Independent people responding to the same signal. Low interest rates, easy credit or good earnings news reach every investor at once. Each buys for that reason. No shared emotion is needed. One cross-country study explains credit booms, and why only some end in crisis, by productivity and by how closely lenders check collateral, with no role for mood. [[gorton-2020-good-booms-bad-booms]]
 - Selection, not influence. Optimists enter rising markets and pessimists leave. The crowd looks euphoric because of who stayed. Pilgrims who enjoy crowds are the ones who attend.
 - Reverse causation. Gains cause the joy. The mood is a result of the boom, not its engine.
 
@@ -66,7 +70,7 @@ Proposed test. Pick events that lift a group's mood without changing fundamental
 The United States stock boom of the late 1990s. In 1996 the chairman of the Federal Reserve used the phrase "irrational exuberance". In March 2000 Shiller published a book of that name arguing that stocks were overvalued. The episode is the standard case for the feedback account. It also shows the limit: the warning phrase came years before the book, so valuation said nothing about timing. Whether mood or fundamentals drove prices is the open question. [[shiller-2015-irrational-exuberance]] The efficient-markets reply uses the same episode: Shiller's own warning dates from December 1996, when the index stood at 1518, and at the March 2003 low after the fall it stood at 1739, about 15% above that level. The lecture chose the two cases it checks. [[fama-2014-two-pillars]]
 
 ## How to use it
-- Trading: treat "euphoria" as a label for a set of observables: fast price rise, high turnover, share issuance, new-era stories. The first three go with higher crash risk in one study, which a later working paper disputes, and not with a date. [[greenwood-2019-bubbles-for-fama]] Probabilities only; nothing here is a signal to buy or sell.
+- Trading: treat "euphoria" as a label for a set of observables: fast price rise, high turnover, share issuance, new-era stories. The first three go with higher crash risk in one study, and not with a date. [[greenwood-2019-bubbles-for-fama]] The 2026 working paper in that note says booms point to higher volatility and are no reliable sign of a crash. Probabilities only; nothing here is a signal to buy or sell.
 - Marketing: real, visible wins shared with an existing community may deepen attachment. This rests on [[collective-effervescence]], which is contested.
 
 ## How it fails or backfires

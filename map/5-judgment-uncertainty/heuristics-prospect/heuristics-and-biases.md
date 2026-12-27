@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [tversky-1974-heuristics-biases, schley-2026-anchoring-meta-analysis, gigerenzer-1996-narrow-norms, kahneman-2011-thinking-fast-slow, klein-2014-many-labs, kahneman-2017-priming-comment]
 related: [prospect-theory, loss-aversion-model, dual-process-thinking, affect-heuristic, wisdom-of-crowds, forecasting-and-calibration, informational-cascades, framing-effects, social-proof, attention-driven-trading, epistemic-vigilance]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes and three abstracts re-opened: Roseler and Schutz 2022 (g = 0.689, 0.589 to 0.789, k = 393, incentives no effect; Crossref shows no journal version), Many Labs 2 (28 effects, 125 samples, 15 significant, median d 0.15 against 0.60), Chandrashekar 2021 (N = 1,032, effect for Linda, none for the second profile). All match. Absence lines on representativeness, availability and a ledger claim for anchoring tried by library and ledger grep: they hold. Label behavioural-priming dead is right today. Sources all verified and cited; wording check clean. Fixed in place, How to use it: the flat line that paid stakes and informed buyers weaken the effect now carries the dispute the card already states, and says that informed buyers are untested here.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -67,7 +68,7 @@ The Linda problem asks whether a described woman is more likely to be a bank tel
 
 ## How to use it
 - Marketing and sales: a real reference number on the same dimension (a true former price, a true competitor price) shifts value estimates. Use only numbers that are true. Invented reference prices are fabricated proof and out of scope.
-- Expect a weaker effect on informed buyers and when stakes are paid.
+- The effect may be weaker when stakes are paid; that moderator is disputed (see Boundary conditions). No source here tests informed buyers.
 - Markets: round numbers, purchase prices and recent highs are candidate anchors for many traders at once. This describes a possible shared bias, not a signal to act on.
 - Forecasting: write your own estimate before you see anyone else's number. See [[forecasting-and-calibration]].
 

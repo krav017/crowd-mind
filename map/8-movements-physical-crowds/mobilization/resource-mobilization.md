@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [mccarthy-1977-resource-mobilization, cress-1996-mobilization-margins, piven-1991-collective-protest, chenoweth-2017-structural-conditions, vanzomeren-2008-simca, agostini-2021-collective-action-meta, mcadam-1986-high-risk-activism, oliver-1985-critical-mass, mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below, us-doj-2016-neshoba-murders-report]
 related: [political-opportunity, collective-action-framing, networked-protest, critical-mass, threshold-models, social-identity-theory, hoffer-true-believer, arendt-mass-atomization, riot-escalation, moral-outrage]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note (mcadam-1986, mcadam-1993, mateo-2022, opp-1993, cheng-2022, agostini-2021, us-doj-2016, and Robbins 2020 as recorded in the oliver-1985 note). The two known lines on Freedom Summer are cured: the purpose rests on the federal report and the 241 are applicants who withdrew. Both absence lines tried by grep over library/ and ledger/claims/ and hold. carryback.py at score 3, the critique sections of all cited notes and the sibling claim lists read for missing items; andrews-1997 and williamson-2011, held and not cited, opened and left as advisories. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [mcadam-1993-social-ties-activism, mateo-2022-belarus-pre-existing-networks, opp-1993-dissident-groups-networks, cheng-2022-total-mobilization-from-below], thin_lines_changed: 0, r2_handon: {date: 2026-12-27, added: [us-doj-2016-neshoba-murders-report], thin_lines_changed: 0, changed: "Freedom Summer: the purpose now rests on the federal report; accepted applicants is now applicants who withdrew, as the 1986 note supports"}}
 glossary:
   social movement organization: A formal group that collects and spends money, labour and contacts in pursuit of a movement's goal.

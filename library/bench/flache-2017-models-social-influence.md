@@ -17,12 +17,14 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+skeptic_twin_r3: {date: 2026-12-27, checked: "git diff 0345544 read; the two held experiments compared with their notes. Abstracts opened on OpenAlex: 10.18564/jasss.3521, 10.1073/pnas.1703695114 and 10.1371/journal.pone.0140406; the call for empirical tests and both distance results match; no retraction. wording_check --notes: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex; seven authors, year and findings match. No numbers in the note."
+librarian_twin_r2: {date: 2026-12-27, changed: "Replication and critique: the held Jayles experiments, where influence rose with opinion distance, are carried beside Chacoma 2015; deps line lists citing files"}
 ---
 ## Thesis
 Formal models of social influence have multiplied, but they are rarely compared with each other or tested against data. The field needs integration and empirical work more than new model variants.
@@ -38,10 +40,10 @@ Narrative review by seven modellers, including an author of the original bounded
 - The authors argue that empirically grounded models could inform questions such as social media and polarization.
 
 ## Replication and critique
-A review, so replication does not apply. No retraction (OpenAlex). Its central complaint matches earlier critiques: [[windrum-2007-empirical-validation-abm]] on validation in general and [[sobkowicz-2009-opinion-physics-reality]] on opinion models. Experiments that do test micro assumptions give mixed support; [[chacoma-2015-opinion-experiments]] found opinion change unrelated to initial distance, against the bounded-confidence rule.
+A review, so replication does not apply. No retraction (OpenAlex). Its central complaint matches earlier critiques: [[windrum-2007-empirical-validation-abm]] on validation in general and [[sobkowicz-2009-opinion-physics-reality]] on opinion models. Two held experiments test one micro assumption, the bounded-confidence rule that distant opinions carry less weight, and neither supports it. [[chacoma-2015-opinion-experiments]] found opinion change unrelated to initial distance. [[jayles-2017-social-information]] found that people used social information more, not less, when their own estimate was further from the group's (abstract re-opened on OpenAlex, 2026-12-27). Both concern estimates of quantities, not political views.
 
 ## What it changes in the map
 This is the best single overview for the simulation sub-branch. It sets the honest status of opinion-dynamics models: internally well understood, externally weakly tested. Cards built on them should not be graded as if the simulations were evidence about people.
 
 ## Cards that depend on it
-Agent-based models. Bounded-confidence models. Voter model. Polarization cards.
+As of 2026-12-27 these files cite the note: cards [[agent-based-models]], [[bounded-confidence-models]], [[voter-model]]; methods note [[simulation]].

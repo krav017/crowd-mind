@@ -4,12 +4,13 @@ type: model-card
 title: Social identity model of crowd behaviour (SIM)
 branch: 1
 grade: contested
-sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors]
+sources: [reicher-1984-st-pauls, vanzomeren-2008-simca, agostini-2021-collective-action-meta, templeton-2018-walking-together, adang-2015-project-x-haren, tiratelli-2021-riot-patterns, newburn-2021-urban-riot, waddington-2008-madness-mob, postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors, huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, da-costa-2023-collective-behavior-review, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, nassauer-2019-situational-breakdowns]
 related: [self-categorization-theory, social-identity-theory, elaborated-social-identity-model, mcphail-critique, deindividuation-and-side, le-bon-group-mind, riot-escalation, shared-fate, collective-effervescence]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: stott-2018 (41 accounts), drury-2020 (68 interviews, three places), huang-2016, chu-2026, da-costa-2023 (identity .34 behind .44 and .36), baudains-2013, nassauer-2019. The absence line on physical crowds was tried over the typed notes in library/ and holds. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body bullet changed (Rival explanations, multi-level accounts), now two sentences; listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Method and Key findings of the waddington-2008-madness-mob note (verified): a multivariate account in place of any single psychological cause; a loose version of the Flashpoints Model of Public Disorder. Both points, the word multivariate and the link are kept; no number in the sentence. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 glossary:
   physical crowd: "People who share a space without sharing an identity."
@@ -33,7 +34,7 @@ theorist_fix_p8:
   - 'Rival explanations, multi-level bullet: reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
-carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors], thin_lines_changed: 1}
+carryback_p8: {date: 2026-12-26, added: [postmes-1998-deindividuation, mcphail-1991-madding-crowd, schweingruber-2005-crowd-myths, simon-1998-collective-identification, sturmer-2004-collective-identification-panel, newson-2018-football-warriors], thin_lines_changed: 1, r2_sign: {date: 2026-12-27, added: [huang-2016-anonymity-conformity-meta, chu-2026-anonymity-cyber-aggression, da-costa-2023-collective-behavior-review, stott-2018-normative-dimensions-riot, drury-2020-riot-diffusion, baudains-2013-target-choice-london-riots, nassauer-2019-situational-breakdowns], thin_lines_changed: 1, changed: "two later poolings of anonymity added, one that agrees and one that does not; outside review of reviews, outside riot target data, outside protest comparison and the network's own later riot studies added; absence line dated and narrowed to physical crowds; grade untouched"}}
 ---
 ## Claim
 People in a crowd shift from personal to shared social identity, and that identity sets who joins, what the crowd does and where it stops.
@@ -59,9 +60,9 @@ The model replaces loss of self with change of self. It answers [[le-bon-group-m
 
 ## Evidence
 Conduct inside a crowd:
-- [[reicher-1984-st-pauls]]: case study of the disturbances in St Pauls, Bristol, in April 1980. Participation and crowd action were both bounded in a socially meaningful way. One author, one event, qualitative. Data sources are not verified.
+- [[reicher-1984-st-pauls]]: case study of the disturbances in St Pauls, Bristol, in April 1980. Participation and crowd action were both bounded in a socially meaningful way. One author, one event, qualitative. Data sources are not verified. The same network has since read later riots the same way, from interviews with participants in 2011 ([[stott-2018-normative-dimensions-riot]], 41 accounts from Haringey; [[drury-2020-riot-diffusion]], 68 participants in three places). That extends the model and does not confirm it independently.
 - [[templeton-2018-walking-together]]: 280 tracked trajectories. An identity-primed group walked slower, further and closer together than ordinary pedestrians. One study, two conditions, no random assignment, no effect sizes in the abstract.
-- [[postmes-1998-deindividuation]]: meta-analysis of 60 studies. Anonymous, immersed group members moved toward the norm of the situation, not toward lawlessness. Its authors are proponents of the model, and its studies are mostly laboratory experiments, not crowds.
+- [[postmes-1998-deindividuation]]: meta-analysis of 60 studies. Anonymous, immersed group members moved toward the norm of the situation, not toward lawlessness. Its authors are proponents of the model, and its studies are mostly laboratory experiments, not crowds. The one held outside pool that checks it, [[huang-2016-anonymity-conformity-meta]], covers 13 articles on online groups (23 correlations, 2,042 participants). It finds a small effect in the same direction, r = 0.16, and no clear effect for two of three kinds of anonymity.
 - The negative half, that crowds are not mindless, also has support from a separate school: [[mcphail-1991-madding-crowd]] and the textbook audit [[schweingruber-2005-crowd-myths]]. That school explains coordination by individual purposes, so it does not back the identity mechanism.
 
 Who joins:
@@ -74,18 +75,20 @@ The two meta-analyses share an author. They measure intentions and reported part
 The ledger claim [[crowds-follow-shared-identity-and-norms]] is graded contested for the same reason. The related claim [[collective-effervescence-bonds-ritual-crowds]] is also contested.
 
 ## Best counter-evidence
+- [[chu-2026-anonymity-cyber-aggression]]: a pool of 80 studies and 57,725 participants. Anonymity correlated with cyber aggression at r = .463, which its authors read as support for deindividuation, the account this model set out to replace. It is correlational and online, and its abstract does not say whether group norms were coded, so it does not test the norm reading directly.
+- [[da-costa-2023-collective-behavior-review]]: a review of 16 reviews and meta-analyses by a team outside the network. Collective identity correlates with taking part at r = 0.34, behind agreement with goals (r = 0.44) and collective efficacy (r = 0.36). The review also finds no unanimity of identification inside collective behaviour, which cuts against a strong reading of shared identity.
 - [[adang-2015-project-x-haren]]: in one Dutch riot, groups formed on the spot, which fits the model. But arrested suspects were not a cross-section. A minority fitted a profile over-represented in collective violence.
 - [[tiratelli-2021-riot-patterns]]: an independent catalogue of 414 British riots from 1800 to 1939. It finds feedback between action and identity. It also concludes that identity explains less than commonly assumed, and that its weight changes by period.
 - [[newburn-2021-urban-riot]]: riot research over-focuses on causes and neglects how riots spread, end and what follows. The review does not single out the identity models in its abstract; applying the point to them is this card's reading.
-- No replication, preregistered test or independent meta-analysis of conduct inside crowds exists in the library. The nearest outside test is [[newson-2018-football-warriors]]: among 465 Brazilian football fans, fusion with the group plus felt threat from rivals went with reported violence, and maladjustment did not. It measures identity fusion, a different construct, by self-report at one time point.
+- No replication, preregistered test or independent meta-analysis of conduct inside physical crowds is in the library (searched 2026-12-27: library notes typed meta-analysis, replication or large-preregistered that name crowd, riot, deindividuation or anonymity; the Huang and Chu pools are online). The nearest outside test that measures a group bond is [[newson-2018-football-warriors]]: among 465 Brazilian football fans, fusion with the group plus felt threat from rivals went with reported violence, and maladjustment did not. It measures identity fusion, a different construct, by self-report at one time point.
 - Retrospective accounts may present targets as selective to justify what was done.
 
 ## Rival explanations
-- Individual purpose: people with similar goals coordinate without a shared self. See [[mcphail-critique]].
+- Individual purpose: people with similar goals coordinate without a shared self. See [[mcphail-critique]]. Bounded targets do not need a shared identity: in police records of the 2011 London riots, target areas were far from random, and offenders tended to act near home and near transport hubs ([[baudains-2013-target-choice-london-riots]]).
 - Independent people responding to the same signal: a police action or a provocation gives many people the same reason to act at the same moment.
 - Selection, not influence: people who already hold the same grievance and norms are the ones who come out. The crowd's limits then reflect who attended.
 - Predisposition: a violence-prone minority does most of the damage.
-- Multi-level accounts: [[waddington-2008-madness-mob]] rejects any single psychological cause of riots. It argues for a multivariate analysis and uses the Flashpoints Model of Public Disorder as a loose guide.
+- Multi-level accounts: [[waddington-2008-madness-mob]] rejects any single psychological cause of riots. It argues for a multivariate analysis and uses the Flashpoints Model of Public Disorder as a loose guide. [[nassauer-2019-situational-breakdowns]] compares protests in two countries and puts the weight on how the situation unfolds.
 - Thresholds: people join when enough others have. See [[threshold-models]].
 
 ## Real example

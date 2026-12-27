@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [evans-2013-dual-process-theories, kahneman-2011-thinking-fast-slow, melnikoff-2018-mythical-number-two, bouwmeester-2017-rrr-time-pressure-cooperation, kahneman-2017-priming-comment, carpenter-2014-elm-argument-quality-meta]
 related: [heuristics-and-biases, affect-heuristic, prospect-theory, elaboration-likelihood-model, epistemic-vigilance, misinformation-spread, attention-economy, emotional-contagion-appraisal, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: kahneman-2017 (blog comment conceding underpowered priming studies), carpenter-2014 (134 cases, wider gap under effortful processing, induction strength did not track effect size), melnikoff-2018 (four comments listed, none opened), the De Neys 2023 critique as logged in evans-2013, and the Rand 2016 pool of 67 studies and 17.3% as logged in bouwmeester-2017. All match. Absence line on a replication or meta-analysis of the theory tried by library grep for dual-process, System 1 and 2, deliberation, time pressure and reflection: it holds. Ledger claim two-systems-fast-and-slow is contested today, as the label says. The priming notes that carryback.py lists belong to behavioural-priming. Sources all verified and cited; wording check clean.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: two body sentences changed. (1) Evidence, grade paragraph: the stale no-ledger-claim line now links two-systems-fast-and-slow; that claim read today: grade contested, supporting evans-2013 and kahneman-2011, opposing melnikoff-2018 and bouwmeester-2017, the same four sources as this card. (2) Best counter-evidence, Bouwmeester bullet: compared with the Key findings of the bouwmeester-2017 note (verified): 21 preregistered replications, -0.37 against 8.6 percentage points, the authors read the results as time pressure not causing a change in cooperation; numbers and hedge unchanged. Fixed in place, wording only: the clause saying the claim file is a draft awaiting its countersign was cut, because the librarian countersigned the claim today (status verified); the grade label beside the link is unchanged. wording_check --offline --cross: 0 prose hits.", verdict: minor}
 review:
   verdict: pass

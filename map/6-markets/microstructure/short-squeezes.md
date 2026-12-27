@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [brunnermeier-2005-predatory-trading, allen-2021-volkswagen-short-squeeze, schultz-2024-short-squeezes, shleifer-1997-limits-of-arbitrage, gromb-2010-limits-of-arbitrage, lamont-2003-carve-outs, battalio-2006-options-bubble, muravyev-2025-anomalies-short-sale-costs, sec-2021-gamestop-staff-report]
 related: [forced-selling, liquidity-cascades, positioning-and-crowding, limits-to-arbitrage, meme-stocks, retail-herding, trading-apps, noise-traders, feedback-loops]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: muravyev-2025 (borrow fees take the average anomaly return from 0.14% to -0.01% a month) and sec-2021 (short covering a small share of buy volume, sustained buying by people with a positive view), beside the older Volkswagen and base-rate lines (allen-2021, schultz-2024). Replication and critique sections of all 9 notes, carryback at score 3, the sibling microstructure and meme-stocks cards and the linked ledger claim (contested today) read. Absence line on replication and meta-analysis tried by library grep for squeeze. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Best counter-evidence, base-rate bullet). Compared with the Thesis and Key findings of the schultz-2024-short-squeezes note (verified, abstract only): a squeeze in the strict sense starts with a lender's recall and is very unlikely for most stocks; no percentage in the note and none in the card. Grade labels beside links equal the linked grades (validate.py: no label warning). How to use it states that the card gives no instruction to buy or sell. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   short sale: Selling a borrowed share in order to buy it back later at a lower price.

@@ -17,12 +17,14 @@ independence_group:
 status: verified
 author_agent: librarian
 reviewer_agent: skeptic
-last_checked: 2026-12-13
+last_checked: 2026-12-27
+skeptic_twin_r3: {date: 2026-12-27, checked: "git diff 0345544 read; the new sentences compared with the Chacoma and Jayles notes. Abstracts opened on OpenAlex: 10.1142/S0219525900000078 and 10.1073/pnas.1703695114; threshold results and the direction of the distance effect match; no retraction. wording_check --notes: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13
   notes:
     - "Record and abstract re-fetched on OpenAlex; metadata and findings match. No numbers in the note."
+librarian_twin_r2: {date: 2026-12-27, changed: "Replication and critique and map lines: the held Jayles experiments, where influence rose with opinion distance, are carried beside Chacoma 2015; deps line lists the citing file"}
 ---
 ## Thesis
 If people only adjust toward others whose views are already close to their own, a population can either merge into one opinion or freeze into separate camps. Which one happens depends on how wide the tolerance is.
@@ -38,10 +40,10 @@ Simulation model, no human data. Opinions are continuous numbers. Agents meet in
 - The abstract reports no numerical values.
 
 ## Replication and critique
-No retraction (OpenAlex). The simulation behaviour has been reproduced and extended many times; a parallel model with simultaneous averaging is [[hegselmann-2002-bounded-confidence]]. That confirms the logic of the model, not its fit to people. The key assumption is the cut-off: influence stops beyond a set distance. An experiment with human subjects, [[chacoma-2015-opinion-experiments]], found that the size of opinion change did not depend on initial distance. [[flache-2017-models-social-influence]], co-written by Deffuant, says the micro assumptions of such models still need empirical testing.
+No retraction (OpenAlex). The simulation behaviour has been reproduced and extended many times; a parallel model with simultaneous averaging is [[hegselmann-2002-bounded-confidence]]. That confirms the logic of the model, not its fit to people. The key assumption is the cut-off: influence stops beyond a set distance. Two held laboratory studies go against it. [[chacoma-2015-opinion-experiments]] found that the size of opinion change did not depend on initial distance. [[jayles-2017-social-information]] found the reverse of a cut-off: people leaned on social information more when their own estimate was further from the group's (abstract re-opened on OpenAlex, 2026-12-27). Both used estimates of quantities, not political views. [[flache-2017-models-social-influence]], co-written by Deffuant, says the micro assumptions of such models still need empirical testing.
 
 ## What it changes in the map
-Founding source for the bounded-confidence card, in its pairwise form. It shows one possible route to stable opinion clusters without any hostility between groups. Treat it as a proof of possibility. The threshold is an assumption, and the evidence for it in real opinion change is thin.
+Founding source for the bounded-confidence card, in its pairwise form. It shows one possible route to stable opinion clusters without any hostility between groups. Treat it as a proof of possibility. The threshold is an assumption, and neither laboratory test held here supports it.
 
 ## Cards that depend on it
-Bounded-confidence models. Agent-based models. Polarization and echo-chamber cards.
+As of 2026-12-27 this file cites the note: card [[bounded-confidence-models]].

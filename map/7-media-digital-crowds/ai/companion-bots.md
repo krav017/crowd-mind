@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [de-freitas-2025-ai-companions-loneliness, fang-2025-chatbot-psychosocial-rct, laestadius-2022-replika-emotional-dependence, kirk-2025-relationship-seeking-ai, ernst-2022-loneliness-meta-analysis, buecker-2021-loneliness-covid-review, tukachinsky-2020-parasocial-meta-analysis]
 related: [parasocial-bonds, need-to-belong, ai-persuasion, synthetic-consensus, source-credibility, fandoms, attention-economy, social-media-induced-illness]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. The seven cited notes opened; the Fang sentences (981 analysed of 2,539, d = 0.20 bound, 7 of 12 contrasts, coefficients 0.04 to 0.12) and the Kirk sentences (2,028 adults, wellbeing contrasts, emotional-topic arm, 23.0%, OR 1.28) compared with the notes as they stand today. Carryback list from score 3, replication sections, sibling cards and absence lines tried. wording_check --offline --cross: 0 prose hits. Fixed in place: the boundary line on harm evidence now names the randomized contrasts of the second month-long trial, which the Evidence section already carried.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Boundary conditions, the two four-week trials): the 981-person statement now cites the note that holds it. Compared with the fang-2025-chatbot-psychosocial-rct note (verified; Method: four weeks, n = 981, ChatGPT; Replication and critique: no arm without a chatbot) and with the kirk-2025-relationship-seeking-ai note (verified true; Method: N = 2,028, four weeks, five steered variants of Llama-3.1-70B compared with each other, v2 pp. 2-3). Each trial now sits with its own note. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   companion bot: a chatbot built or used for ongoing personal conversation and emotional support
@@ -87,7 +88,7 @@ A chat with a companion bot lowers loneliness in the moment because the user fee
 ## Boundary conditions
 - Benefit is shown right after a session and over one week at most.
 - Two trials ran four weeks. Both used general-purpose models, ChatGPT and a steered Llama-3.1-70B, not a companion app. The 981-person trial had no arm without a chatbot ([[fang-2025-chatbot-psychosocial-rct]], Method; Replication and critique); the 2,028-person trial compared variants of one model with each other ([[kirk-2025-relationship-seeking-ai]], Method, v2 pp. 2-3).
-- Harm evidence comes from self-selected forum posts and from correlations with use.
+- Harm evidence comes mostly from self-selected forum posts and from correlations with use. One unreviewed preprint trial adds two small randomized contrasts (see Evidence, second month-long trial).
 - Effects over months: not verified.
 
 ## Evidence

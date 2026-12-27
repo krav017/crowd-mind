@@ -4,12 +4,13 @@ type: model-card
 title: "Lippmann: pseudo-environment and stereotypes"
 branch: 1
 grade: contested
-sources: [lippmann-1922-public-opinion, mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, jussim-2015-stereotype-accuracy, bursztyn-2022-misperceptions-about-others, sparkman-2022-false-social-reality, kalla-2018-minimal-persuasive-effects, borch-2012-politics-of-crowds, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, coppock-2020-political-advertising, andre-2024-climate-action-support]
+sources: [lippmann-1922-public-opinion, mccombs-1972-agenda-setting, luo-2018-agenda-setting-meta, jussim-2015-stereotype-accuracy, bursztyn-2022-misperceptions-about-others, sparkman-2022-false-social-reality, kalla-2018-minimal-persuasive-effects, borch-2012-politics-of-crowds, king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, coppock-2020-political-advertising, andre-2024-climate-action-support, guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, dellavigna-2007-fox-news, amsalem-2020-framing-meta-analysis]
 related: [bernays-engineering-consent, ellul-total-propaganda, agenda-setting, framing-effects, pluralistic-ignorance, echo-chambers, propaganda, epistemic-vigilance, heuristics-and-biases, narrative-economics, attention-economy, what-died-and-why]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 read in full. Compared with the notes: guess-2023, gauthier-2026 (0.11, 0.08 and 0.12), dellavigna-2007 (0.4 to 0.7 points), amsalem-2020, coppock-2020 with its recorded Canadian repeat, andre-2024, the Neuman 2014 and Geiger 2025 items recorded in cited notes. The absence line on obtrusive issues was tried by grep over library/ and holds. carryback.py at score 3 read. Wording check: 0 prose hits.", verdict: pass}
+last_checked: 2026-12-27
 glossary:
   pseudo-environment: "Lippmann's term for the simplified picture of the world that stands between a person and events they cannot see."
   stereotype (Lippmann): "A ready-made picture of a group or situation that saves effort and protects the holder's position."
@@ -24,7 +25,7 @@ review:
   fixes:
     - "Evidence: \"the first test\" was not traceable; now \"an early and much-cited test\"."
     - "Evidence: \"most studies are cross-sectional\" is not in the Luo abstract; marked as the note's reading."
-carryback_p8: {date: 2026-12-26, added: [king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, coppock-2020-political-advertising, andre-2024-climate-action-support], thin_lines_changed: 0}
+carryback_p8: {date: 2026-12-26, added: [king-2017-news-media-public-expression, barbera-2019-who-leads-who-follows, coppock-2020-political-advertising, andre-2024-climate-action-support], thin_lines_changed: 0, r2_sign: {date: 2026-12-27, added: [guess-2023-feed-algorithms, gauthier-2026-x-feed-algorithm, dellavigna-2007-fox-news, amsalem-2020-framing-meta-analysis], thin_lines_changed: 1, changed: "two feed experiments replace the not-established line, with the limit that they varied ranking; held studies in which views or votes moved added beside the nulls; recorded two-way attention, Canadian and 11-country studies added; grade untouched"}}
 ---
 ## Claim
 Lippmann argued in 1922 that people act on pictures of a world they mostly cannot see, so whoever supplies the pictures steers attention; the salience part has measured support, the "distorting stereotype" part is disputed, and the step from pictures to controlled opinion is not supported.
@@ -43,14 +44,14 @@ The modern, testable version of step 6 is agenda setting: coverage moves which i
 
 ## Boundary conditions
 - Strongest for remote matters people cannot check: foreign affairs, national statistics, what strangers think.
-- Weak for matters people meet directly, such as prices or their own street.
-- Holds for attention. It does not hold as a rule for which side people take.
-- The pooled agenda-setting evidence ends in 2015. Its fit to personal feeds is not established here.
+- Weak for matters people meet directly, such as prices or their own street. Both lines follow from the argument. No held note compares media influence on near and distant matters (searched 2026-12-27: library for obtrusive issues and direct experience; the one pool that varied how close an issue is, on the spiral of silence, measured speaking up).
+- Holds best for attention. It is a poor guide to which side people take, though small shifts in views and votes are on record (see Best counter-evidence).
+- The pooled agenda-setting evidence ends in 2015. Two field experiments on feeds bear on what came after. On Facebook and Instagram in 2020, 3 months on a time-ordered feed changed what users saw and not their measured attitudes ([[guess-2023-feed-algorithms]]; two errata unread). On X, about 7 weeks on the ranked feed moved users' policy priorities 0.11 standard deviations toward the conservative agenda, and the reverse switch had no comparable effect ([[gauthier-2026-x-feed-algorithm]]). Both varied ranking, not the volume of coverage, so they bear on feeds without testing agenda setting directly.
 
 ## Evidence
 - [[mccombs-1972-agenda-setting]]: an early and much-cited test. It compared what news outlets stressed in an election campaign with what voters ranked as important. The design is a correlation at one point in time. Sample size and correlations: not verified.
 - [[luo-2018-agenda-setting-meta]]: meta-analysis of 67 studies from 1972 to 2015. Grand mean effect 0.487. Studies that correlated across content categories averaged 0.51. Correlations over a few issue categories can overstate the effect on any one person, and cross-sectional designs cannot show direction. These two limits are the source note's reading; the abstract does not state them.
-- Two held studies bear on direction. [[king-2017-news-media-public-expression]]: a randomized field experiment with 48 mostly small news outlets that published on assigned subjects on randomly assigned dates. Twitter discussion of the broad policy area rose by about 62.7% of one day's volume over the week. One experiment, no replication, and the outcome is posting, not survey salience. [[barbera-2019-who-leads-who-follows]]: an observational time-series study of one United States Congress. Legislators were more likely to follow public discussion of issues than to lead it, with media coverage controlled. So coverage can cause attention, and attention also runs upward from the public.
+- Two held studies bear on direction. [[king-2017-news-media-public-expression]]: a randomized field experiment with 48 mostly small news outlets that published on assigned subjects on randomly assigned dates. Twitter discussion of the broad policy area rose by about 62.7% of one day's volume over the week. One experiment, no replication, and the outcome is posting, not survey salience. [[barbera-2019-who-leads-who-follows]]: an observational time-series study of one United States Congress. Legislators were more likely to follow public discussion of issues than to lead it, with media coverage controlled. The luo-2018 note records a 2014 study of 29 political issues, with no note of its own, in which attention also ran both ways between traditional and social media. So coverage can cause attention, and attention also runs upward from the public.
 - [[bursztyn-2022-misperceptions-about-others]]: review pooling 434 elicited perceptions and more than one million observations. Pictures of what other people think are often wrong, lean to one side, and are worst for out-groups. This supports step 4 for one class of facts.
 - [[borch-2012-politics-of-crowds]]: history of crowd and mass theory. Context, not a test.
 
@@ -58,7 +59,8 @@ Two different first authors and one meta-analysis would meet the formal rule for
 
 ## Best counter-evidence
 - [[jussim-2015-stereotype-accuracy]]: a narrative review arguing that beliefs about groups often match measured group differences, and that this is among the most replicable results in social psychology. If so, stereotypes are often compressed information, not distortion. The review gives no pooled effect in its abstract, and the claim is itself disputed: the note records a 2017 commentary, read as an abstract only, which separates generic from statistical beliefs about groups and leaves the rationality question open.
-- [[kalla-2018-minimal-persuasive-effects]]: 40 earlier field experiments plus 9 new ones found an average effect of campaign contact on candidate choice of about zero in United States general elections. Supplying pictures does not hand over opinions. A different team found the same for advertising: 59 randomized experiments with 49 real advertisements on about 34,000 people, small effects throughout ([[coppock-2020-political-advertising]]). The ledger grades [[mass-persuasion-is-easy]] `dead`.
+- [[kalla-2018-minimal-persuasive-effects]]: 40 earlier field experiments plus 9 new ones found an average effect of campaign contact on candidate choice of about zero in United States general elections. Supplying pictures does not hand over opinions. A different team found the same for advertising: 59 randomized experiments with 49 real advertisements on about 34,000 people, small effects throughout ([[coppock-2020-political-advertising]]). That note records a 2026 Canadian repeat, with no note of its own, that also found very small effects. The ledger grades [[mass-persuasion-is-easy]] `dead`.
+- Some held studies did see views or votes move, by small amounts. The X switch above also moved views on two current events, by 0.08 and 0.12 standard deviations, while affective polarization did not move ([[gauthier-2026-x-feed-algorithm]]). Towns that gained Fox News between 1996 and 2000 shifted 0.4 to 0.7 percentage points toward its party ([[dellavigna-2007-fox-news]], observational; its note records a second team with another design that points the same way). A meta-analysis puts framing effects on political attitudes at medium size, but small when frames compete and negligible for behaviour ([[amsalem-2020-framing-meta-analysis]]). So a supplied picture can shift opinion a little; none of this is control of opinion.
 - People are not sealed inside one picture. The ledger grades [[echo-chambers-enclose-most-users]] `contested`, leaning dead.
 
 ## Rival explanations
@@ -73,7 +75,7 @@ Climate policy support in the United States. [[sparkman-2022-false-social-realit
 ## How to use it
 - Trading: prices react to the picture traders hold, which lags and simplifies the facts. Ask what the consensus picture is, who supplies it, and which checkable fact would break it. See [[narrative-economics]]. Mechanism only.
 - Marketing: coverage and visibility buy attention, not agreement. Measure salience and preference separately. See [[agenda-setting]].
-- Sales: find the buyer's existing picture of the category before presenting. A true, checkable fact that corrects a wrong picture of what peers do can move belief. The ledger grades [[pluralistic-ignorance-is-common-and-correctable]] `contested`, because behaviour often moves little and briefly.
+- Sales: find the buyer's existing picture of the category before presenting. A true, checkable fact that corrects a wrong picture of what peers do can move belief. It need not move conduct: the sparkman-2022 and andre-2024 notes record a 2025 test in 11 countries, with no note of its own, where telling people the true consensus was largely ineffective for climate action. The ledger grades [[pluralistic-ignorance-is-common-and-correctable]] `contested`, because behaviour often moves little and briefly.
 
 ## How it fails or backfires
 - Treating the audience as passive. People check messages against what they know. See [[epistemic-vigilance]].

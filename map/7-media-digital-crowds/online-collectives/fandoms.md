@@ -6,10 +6,11 @@ branch: 7
 grade: contested
 sources: [cialdini-1976-basking-reflected-glory, kwon-2022-team-identification-meta-analysis, sigelman-1986-birg-replication, tajfel-1979-intergroup-conflict, tukachinsky-2020-parasocial-meta-analysis, swann-2009-identity-fusion, balliet-2014-ingroup-favoritism-meta, varmann-2023-fusion-meta, newson-2018-football-warriors, klein-2024-fusion-outgroup-trust]
 related: [social-identity-theory, ingroup-and-outgroup, parasocial-bonds, identity-fusion, sport-crowds, need-to-belong, status-seeking, collective-effervescence, pile-ons, meme-stocks]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "diff against 81371a7 read. The ten cited notes opened: cialdini-1976 with the 2016 re-creation, kwon-2022, sigelman-1986 with the later political tests, balliet-2014 (0.42 and 0.19), varmann-2023, newson-2018 (465), klein-2024 and the rest compared with the card. Carryback list from score 3, replication sections, sibling cards and absence lines tried. wording_check --offline --cross: 0 prose hits. Fixed in place: the yard-sign study is called the earliest political test in the library, not the first test outside sport, because no opened page supports the wider word.", verdict: minor}
 glossary:
   fandom: a standing group of people who define part of themselves by shared attachment to a team, artist, show or brand
   basking in reflected glory: showing one's tie to a group more after the group wins
@@ -52,7 +53,7 @@ A fandom is a social identity built around a shared object, and the strength of 
 - Fusion. Fused people state more willingness for extreme acts for their group ([[swann-2009-identity-fusion]], a questionnaire outcome). Across 90 studies the link is strong but varies widely, and its edge over plain identification shows up mainly in published work ([[varmann-2023-fusion-meta]]). In fans: among 465 Brazilian football supporters, fusion with the fan group together with a standing threat from rivals went with self-reported violence ([[newson-2018-football-warriors]]). Another set of five studies, football teams among the groups measured, tied fusion to more trust in outsiders ([[klein-2024-fusion-outgroup-trust]]). All of this is correlational.
 
 ## Best counter-evidence
-- The first test outside sport failed. Supporters of winning candidates did not keep yard signs up longer than supporters of losers ([[sigelman-1986-birg-replication]]). Later political tests, recorded in that note, found the effect: two field studies in Flanders by one team, and one of home signs after the 2008 United States presidential election by another. None has a source note yet. A 2014 paper suggests the null arose because the contests were for low-profile offices, which is an explanation after the fact. Display after wins needs a result the public cares about; it is not shown to be automatic.
+- The earliest political test in the library failed. Supporters of winning candidates did not keep yard signs up longer than supporters of losers ([[sigelman-1986-birg-replication]]). Later political tests, recorded in that note, found the effect: two field studies in Flanders by one team, and one of home signs after the 2008 United States presidential election by another. None has a source note yet. A 2014 paper suggests the null arose because the contests were for low-profile offices, which is an explanation after the fact. Display after wins needs a result the public cares about; it is not shown to be automatic.
 - The football design has one repeat on record, and it split: clothing yes, pronouns no (see Evidence). Its authors still report more use of words like "we", but the abstract does not say compared with what. It gives no sample size and does not mention preregistration. No large preregistered direct replication was found by the librarian.
 - The meta-analysis cited here has small pools and measures intentions, with shared method variance. Cause cannot be read off.
 - The ledger grades [[parasocial-crowds-synchronize-like-physical-ones]] as hypothesis. Claims that online fandoms act like stadium crowds have no direct support.

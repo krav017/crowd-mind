@@ -6,9 +6,10 @@ branch: 5
 grade: contested
 sources: [kahneman-1979-prospect-theory, brown-2024-loss-aversion-meta-analysis, walasek-2024-loss-aversion-meta, mrkva-2020-moderating-loss-aversion, gal-2018-loss-of-loss-aversion, yechiam-2019-acceptable-losses, zeif-2022-loss-aversion-small-losses, ruggeri-2020-prospect-theory-replication]
 related: [prospect-theory, heuristics-and-biases, affect-heuristic, framing-effects, cialdini-principles, collective-fear, forced-selling, retail-herding, noise-traders, sport-crowds]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: the two 2018 commentaries compared with the gal-2018 note and with their abstracts re-opened on OpenAlex (Higgins and Liberman on reference points; Simonson and Kivetz on an overstated conclusion and a less universal effect). Both match. Bleichrodt and L'Haridon 2023 re-opened: 1.25 to 1.45, small and high stakes. The brown-2024, walasek-2024, mrkva-2020, yechiam-2019, zeif-2022 and ruggeri-2020 lines match their notes. The no-note line on Yechiam and Zeif 2025 still holds. Same evidence as the ledger claim loss-aversion, contested today. Sources all verified and cited; wording check clean. Fixed in place, Markets bullet: the statement that holders below their reference price are slower to accept a loss had no source in the library, so it is now worded as what the model suggests and marked untested here.", verdict: minor}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: three body passages and one review-note line changed. (1) Evidence, grade paragraph: the ledger claim loss-aversion read today: grade contested, grade_history entry of 2026-12-20 (solid to contested), direction only; the card's label and date agree. (2) Yechiam and Zeif 2025 bullet: compared with the walasek-2024 note, Replication and critique (verified): 84 papers, 163 estimates, n = 149,218, about 1.07 for equal-sized unordered items; the note says not significantly above 1 and the card says not reliably above 1, the wording the ledger claim also uses; same meaning. (3) Real example, car-buyer sentence: compared with the mrkva-2020 note, Key findings: more knowledge of one attribute went with lower loss aversion for that attribute only; still correlational in the card. Grade rule: contested stands on counter-evidence, not on the count. No buy or sell instruction under How to use it. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
   verdict: pass
@@ -88,7 +89,7 @@ The dispute itself is the documented case. Mrkva and colleagues measured loss av
 - Marketing and sales: stating a true cost of inaction can move more than stating the matching gain. Expect the edge to be small for low stakes and for expert buyers.
 - Trials, guarantees and return rights lower the perceived loss of trying. They must be real.
 - Retention: people defend what they already hold. A fake deadline or invented scarcity is fabricated proof and out of scope.
-- Markets: holders below their reference price are, on average, slower to accept the loss. This is a population tendency with a wide range, not a rule for any trader or asset.
+- Markets: the model suggests that holders below their reference price are slower to accept the loss. No source here tests that. It is at most a population tendency, not a rule for any trader or asset.
 
 ## How it fails or backfires
 - Heavy loss framing reads as a threat and draws reactance or distrust.

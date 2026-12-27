@@ -6,11 +6,12 @@ branch: 4
 grade: contested
 sources: [barabasi-1999-emergence-scaling, broido-2019-scale-free-rare, kim-2015-network-targeting-trial, watts-2007-influentials, aral-2012-influential-susceptible, bakshy-2011-everyones-influencer, banerjee-2013-diffusion-microfinance, cha-2010-million-follower-fallacy, beaman-2021-network-targeting, goel-2016-structural-virality, alexander-2022-seeding-urban-india]
 related: [cumulative-advantage, small-world-networks, clustering-and-weak-ties, simple-versus-complex-contagion, threshold-models, critical-mass, diffusion-of-innovations, structural-virality, finfluencers, social-proof]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
-last_checked: 2026-12-26
-carryback_p8: {date: 2026-12-26, added: [goel-2016-structural-virality, alexander-2022-seeding-urban-india], thin_lines_changed: 0}
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 and 0345544 against the notes: kim-2015, alexander-2022 (four arms, none by indegree), beaman-2021, banerjee-2013, broido-2019, goel-2016, watts-2007 for the 2011 marketing field tests, whose abstract was opened on OpenAlex (10.1509/jm.10.0088): three settings, over 200,000 customers, more activity and reach, no greater influence on peers. The seeding-trial line is cured. Replication and critique sections, carryback at score 3 and the ledger claim influencers-start-cascades (contested today) read. Fixed in place: friend nomination was called tested in villages only; the Mumbai trial that the card cites is now named there. wording_check --offline --cross: 0 prose hits.", verdict: minor}
+carryback_p8: {date: 2026-12-26, added: [goel-2016-structural-virality, alexander-2022-seeding-urban-india], thin_lines_changed: 0, r2_sign34: {date: 2026-12-27, added: [], thin_lines_changed: 1, changed: "the one randomised trial of indegree seeding limited to cluster trials held here; the 2011 marketing field tests recorded in the watts-2007 note carried beside it"}}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: Evidence, Aral bullet (sample phrase reworded); Best counter-evidence, last bullet (the Malawi seeding experiment added); a dated remark added to the old review caution; one source added. Aral phrase compared with the Method of the aral-2012-influential-susceptible note (verified): the authors' abstract gives 1.3 million users. Beaman sentences compared with the Method, Key findings and Replication and critique of the beaman-2021-network-targeting note (verified; primary-study) and with the abstract re-fetched at OpenAlex (doi 10.1257/aer.20200295, 200, not retracted): 200 Malawian villages, a field experiment; targeting network-central farmers mattered for getting diffusion started; no effect sizes in the abstract. The card says abstract only, calls it support for the weak form and says it does not test hubs on a platform. The remark on Hinz 2011 checked by grep today: no library note carries that name or DOI 10.1509/jm.10.0088 except the mention inside watts-2007-influentials, and the body does not cite it. Grade contested unchanged; the solid rule is not in play. Grade labels: no mislabelled link. wording_check --offline --cross --paths: 0 prose hits in this file.", verdict: pass}
 theorist_fix_p8:
   date: '2026-12-26'
@@ -67,10 +68,11 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 - The ledger claim [[influencers-start-cascades]] is graded contested. This card takes the same grade. Degree inequality is well supported. The causal role of hubs in spread is not settled.
 
 ## Best counter-evidence
-- [[broido-2019-scale-free-rare]] tested nearly 1000 networks. Strong scale-free structure was rare. A log-normal fit as well or better for most. This attacks the functional form. It does not deny hubs: a log-normal network still has very unequal degrees.
+- [[broido-2019-scale-free-rare]] tested nearly 1000 networks. Strong scale-free structure was rare. A log-normal fit as well or better for most. This attacks the functional form. It does not deny hubs: a log-normal network still has very unequal degrees. The note records a commentary, with no source note, which holds that much of the quarrel is about what the term means.
 - [[watts-2007-influentials]]: in simulation, large cascades usually came from a critical mass of easily influenced people, not from hubs. It is a model, not field data.
 - [[cha-2010-million-follower-fallacy]]: on Twitter, follower count said little about who was retweeted or mentioned.
-- [[kim-2015-network-targeting-trial]]: the one randomised trial of indegree seeding found no gain from targeting the best connected. No independent replication of that null was found. Two later trials from the same group again favour friend nomination and are not independent: one in 176 Honduran villages, which has no source note, and one with 2,491 women in 50 Mumbai buildings ([[alexander-2022-seeding-urban-india]]).
+- [[kim-2015-network-targeting-trial]]: the one cluster randomised trial of indegree seeding in the library found no gain from targeting the best connected. No independent replication of that null was found. Two later trials from the same group again favour friend nomination and are not independent: one in 176 Honduran villages, which has no source note, and one with 2,491 women in 50 Mumbai buildings ([[alexander-2022-seeding-urban-india]]).
+- Marketing field tests point the other way. The [[watts-2007-influentials]] note records a 2011 paper by Hinz and colleagues, with no source note: in two small field experiments and one real campaign with more than 200,000 customers, seeding well-connected people worked best. The authors credit activity and reach, not greater power to persuade.
 - The record is mixed: the weak form, that seed position matters, has field support ([[banerjee-2013-diffusion-microfinance]]). A second field experiment points the same way for a costly farm technique: across 200 villages in Malawi, choosing network-central farmers as the first to be trained mattered for getting diffusion started ([[beaman-2021-network-targeting]], Method and Key findings; abstract only, no effect sizes). It compares seeding rules. It does not test hubs on a platform.
 
 ## Rival explanations
@@ -82,8 +84,8 @@ Ties are spread very unequally, so a few hubs hold a large share of all links an
 In the Honduras trial, 5% of villagers in each village were given a health product and tickets to pass on. In villages where the seeds were the most-nominated people, 61.0% of multivitamin tickets were redeemed. In random-seed villages the figure was 66.2%. In villages seeded through friend nomination it was 74.3% ([[kim-2015-network-targeting-trial]]).
 
 ## How to use it
-- Marketing: treat large accounts as broadcast media. Price them by measured response, not by follower count. Many ordinary seeds were the more cost-effective option under a wide range of cost assumptions in [[bakshy-2011-everyones-influencer]].
-- Seeding without a network map: ask random customers to name a friend, and seed the friend. This has been tested for health products in villages, not in commercial marketing.
+- Marketing: treat large accounts as broadcast media. Price them by measured response, not by follower count. Many ordinary seeds were the more cost-effective option under a wide range of cost assumptions in [[bakshy-2011-everyones-influencer]]. One set of marketing field tests favoured well-connected seeds, because they passed on more and reached more, not because they persuaded better ([[watts-2007-influentials]], Replication and critique).
+- Seeding without a network map: ask random customers to name a friend, and seed the friend. This has been tested for health products in Honduran villages and in Mumbai residential buildings, not in commercial marketing.
 - Sales: a referral from a named friend is real proof. Use real customers only. See [[social-proof]].
 - Trading: a post by a large account is an attention shock with wide reach. Whether it moves a crowd depends on the receivers' state. Treat any single post as a low-probability trigger. See [[finfluencers]].
 

@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [pedersen-2022-game-on, lucchini-2022-reddit-committed-minorities, bradley-2024-wallstreetbets-research, barber-2022-attention-induced-trading, eaton-2022-brokerage-outages, cookson-2023-echo-chambers, welch-2022-robinhood-crowd, aliber-2023-manias-panics-crashes, bakshy-2011-everyones-influencer, desiderio-2025-gamestop-collective-action, mancini-2022-gamestop-consensus, cookson-2024-social-signal, sec-2021-gamestop-staff-report, jin-2026-learning-digital-crowd, house-financial-services-2022-game-stopped]
 related: [short-squeezes, committed-minorities, retail-herding, attention-driven-trading, trading-apps, finfluencers, social-identity-theory, shared-fate, echo-chambers, limits-to-arbitrage, minsky-kindleberger-anatomy, informational-cascades, positioning-and-crowding, narrative-economics]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes: desiderio-2025 (forum led hourly volume from 13 to 27 January, price not in the test), mancini-2022 (model not validated), cookson-2024 (signal lost, loss in joiners since January 2020, formal test at the 10% level), sec-2021 (under 10,000 to nearly 900,000 accounts, covering a small share), jin-2026, house-financial-services-2022, eaton-2022. The three Reddit timing papers share one independence group and are counted as one. Replication and critique sections of all 15 notes, carryback at score 3, the sibling retail-era cards, the forum-fame hypothesis and the three ledger claims (contested today) read. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   meme stock: A stock whose price and volume are driven for a time by coordinated attention in online communities.
   due diligence post: A forum post that presents research and a recommendation on one stock.

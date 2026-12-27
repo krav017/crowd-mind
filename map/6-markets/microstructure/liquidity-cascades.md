@@ -6,10 +6,11 @@ branch: 6
 grade: contested
 sources: [brunnermeier-2009-market-funding-liquidity, kirilenko-2017-flash-crash, brogaard-2018-hft-extreme-price-movements, brunnermeier-2005-predatory-trading, shleifer-1992-liquidation-values, stein-2009-sophisticated-investors, cftc-sec-2010-flash-crash-findings, menkveld-2019-flash-crash-fragmented, cftc-2015-sarao-spoofing-complaint, house-financial-services-2022-game-stopped, coval-2007-asset-fire-sales, wardlaw-2020-flow-pressure, andersen-2014-vpin-dispute]
 related: [forced-selling, short-squeezes, positioning-and-crowding, limits-to-arbitrage, feedback-loops, threshold-models, informational-cascades, market-reflexivity, collective-fear, panic-myth]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7 against the notes. The red-team C2 round 1 fail is cured: the single-seller account of the 2010 flash crash is now disputed in Evidence, Rival explanations and Real example with cftc-sec-2010, menkveld-2019 and cftc-2015, each matching its note; coval-2007 with wardlaw-2020, andersen-2014 and house-financial-services-2022 match too. Replication and critique sections of all 13 notes, carryback at score 3, the sibling microstructure cards and the linked ledger claim (contested today) read. Absence lines tried by library grep for flash crash, margin and liquidity spiral. No buy or sell instruction. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
   market liquidity: How easily an asset can be traded without moving its price.
   funding liquidity: How easily a trader can finance its positions.

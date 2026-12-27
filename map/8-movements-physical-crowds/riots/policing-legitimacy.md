@@ -6,10 +6,11 @@ branch: 8
 grade: contested
 sources: [sunshine-2003-procedural-justice-legitimacy, mazerolle-2013-procedural-justice-review, nagin-2017-procedural-justice-compliance, stott-2008-tackling-hooliganism, reicher-2004-integrated-approach, reicher-2007-knowledge-based-policing, gorringe-2012-facilitating-ineffective-protest, castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, stott-2025-columbus-dialogue-policing, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, nassauer-2019-situational-breakdowns, adang-2015-project-x-haren]
 related: [riot-escalation, elaborated-social-identity-model, social-identity-model-of-crowds, obedience-to-authority, engaged-followership, source-credibility, descriptive-and-injunctive-norms, ingroup-and-outgroup, sport-crowds, crowd-safety-engineering]
-status: draft
+status: verified
 author_agent: theorist
-reviewer_agent:
+reviewer_agent: skeptic
 last_checked: 2026-12-27
+skeptic_carryback_p8: {date: 2026-12-27, checked: "git diff 81371a7: every changed or added sentence compared with its note, the eight added sources included; the survey arm of castro-2022 (pages 31 to 33, print December 2025) and the Scottish trial, the panel study and the Chicago study with its correction match the mazerolle-2013, sunshine-2003 and nagin-2017 notes that record them. The red-team line on no independent test is cured: step 5 now names the outside tests and only steps 6 and 7 are said to lack one, which a grep over library/ for self-policing confirms. carryback.py at score 3, critique sections and the ledger claim lists read for missing items. Grade label equals the linked grade. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 carryback_p8: {date: 2026-12-27, added: [castro-2022-deterrence-or-defiance, steinert-threlkeld-2021-state-protester-violence, siddiqui-2025-bangladesh-repression-backfire, stott-2025-columbus-dialogue-policing, stott-1998-how-conflict-escalates, reicher-1996-battle-westminster, nassauer-2019-situational-breakdowns, adang-2015-project-x-haren], thin_lines_changed: 1}
 glossary:
   legitimacy: The belief that an authority has the right to give orders and deserves to be obeyed.
