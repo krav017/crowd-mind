@@ -1,0 +1,132 @@
+# Hand-on list from R4 to R5, R6 and the hand-off (2026-12-27)
+
+From the case and application sweep. Leads, not sources.
+
+## Twins for other owners
+
+- digital: exams/exam-explain-markets-and-digital.md line 208: quotes the old propaganda claim ('rarely converts others'). The card now limits it to those who lean against the message when they can look away. Source: the propaganda card.
+- digital: cases/movements/tea-party-2009.md line 79: quotes the old agenda-setting claim. Source: the agenda-setting card as it stands today.
+- digital: library/frontier-2020s/select-committee-2022-january-6-final-report.md: has no QAnon paragraph. Source: the report, section 6.9, pp. 525-527, and pp. 638 and 653.
+- digital: library/frontier-2020s/mueller-vahl-2022-social-media-illness.md: could add the channel's 336 videos and 315,826,001 views, the patient groups' objection of 4 June 2019, and the reply's date of 25 February 2022. Source: PMC9014744 and PMC9129092, opened 2026-12-27.
+- digital: library/bench/jouhki-2016-facebook-experiment-research-ethics.md: could add the dates 28, 29 and 30 June 2014. Source: the essay, p. 83.
+- digital: library/bench/kramer-2014-facebook-emotional-contagion.md: lacks the author-contribution line (PMC4066473) and the d values; the d values were not re-opened.
+- digital: library/frontier-2020s/dezeeuw-2020-tracing-normiefication.md: lacks the Reddit dates (removal on 12 September 2018), the platform removal dates and the finding on news spikes. Source: the paper's full text.
+- digital: library/frontier-2020s/conelea-2022-call-for-caution.md: says the rest of the letter was not read, while the TikTok case cites the full letter text held at OpenAlex.
+- digital: library/bench/ni-2014-ice-bucket-transmissibility.md: still abstract only, while the case reads the open full text (PMC4267700). Already open in the hand-off list, lines 557 and 559.
+- markets: library/frontier-2020s/lucchini-2022-reddit-committed-minorities.md lines 72, 75: the open full text gives counts the note lacks. A few dozen commitment posts a day before the board news; a tenfold rise on the day of the first price spike, 14 January; 36,128 events by 30,133 users; attention followed the price with a delay (section 2.1); a central core on 19 to 26 December (section 2.2); no hypothesis validated (section 3). Source: Europe PMC PMC8984357.
+- markets: Same fact, 'commitment rose before the first price surge' stated flat: map/6-markets/retail-era/meme-stocks.md lines 51, 74; map/3-emotion-identity/needs/status-seeking.md line 65; map/2-social-influence/minority-influence/committed-minorities.md line 135; ledger/claims/committed-minorities-flip-conventions.md line 192; frontier/frontier-retail-investors-and-social-finance.md line 170; frontier/review.md line 728; mind/playbooks/explain-a-market-move.md line 98; exams/exam-explain-markets-and-digital.md line 145. Source: PMC8984357, section 2.1.
+- markets: library/bench/fama-2014-two-pillars.md line 42: add the 20-city house-price index values, 142.99 (July 2003), 206.52 (July 2006), 134.07 (March 2012). Source: Nobel Foundation copy of the lecture, p. 377.
+- markets: library/bench/rappoport-1993-bubble-1929.md, Key findings: says the authors treat the no-bubble cointegration result as a weakness of those tests. The abstract only says the bubble component matters even though those tests find none. Source: OpenAlex abstract of 10.1017/S0022050700013486.
+- markets: library/bench/delong-1990-positive-feedback-trading.md line 35: says greenwood-2019 shows a run-up alone does not reliably predict a crash. The greenwood-2019 note says it predicts a substantially higher crash probability; only the 2026 working paper says booms do not reliably predict crashes.
+- markets: library/bench/cftc-sec-2010-flash-crash-findings.md: could record p. 5 (retail stop-loss orders pushed single stocks lower after the futures had turned) and that the text never uses the words margin, leverage or spoofing.
+- markets: library/bench/house-of-commons-1721-committee-of-secrecy.md: still lacks the 25,000 or 30,000 pounds of stock the company held (Report No. 1, p. 2) and the witness prices of about 150, 170 to 180 and about 250 per cent (pp. 4-6; pp. 4 and 5 by position).
+- markets: library/frontier-2020s/kelly-2025-rushing-to-judgment.md: lacks p. 10 (Silvergate lost about half its deposits after FTX failed) and the names of the five platforms (p. 30: Celsius, Voyager Digital, BlockFi, Genesis, FTX).
+- markets: library/frontier-2020s/cornelli-2023-crypto-shocks-retail-losses.md: could record p. 2 (about 100 million new users in late 2017, about 500 million in early 2021).
+- markets: Stale 'None yet' dependency lines: library/frontier-2020s/cornelli-2023 line 94, rose-2023 line 56, howell-2020 line 51, cftc-2022-ftx-complaint line 50, fsoc-2022 line 52, benedetti-2021 line 50, cftc-2021-tether-bitfinex-order line 54; also library/bench/sec-2003-global-research-settlement.md line 29 ('No card or case cites this note yet').
+- movements: library/bench/clarke-2018-launching-revolution.md: abstract-only, but the full text is open. Add organisers (pp. 1032-1033, 1036), turnout (p. 1027 note 2, p. 1029), surveys of 1,219 and 1,048 (p. 1031), 48% first heard through Facebook (p. 1035), Twitter shutdown (p. 1040).
+- movements: library/bench/tufekci-2012-tahrir-participation.md: sample size and sampling marked not verified. Clarke p. 1031 gives 1,048 participants, snowball sampling.
+- movements: library/bench/knuckey-2012-suppressing-protest.md: add rulings (pp. 103-105, 110), polls (p. 14), eviction arrests (p. 101), effect of force on turnout (p. 81).
+- movements: library/bench/bundestag-1994-enquete-sed-diktatur.md: add Dresden clashes (p. 100) and the end of the Brezhnev doctrine (p. 141).
+- movements: library/bench/madestam-2013-tea-party-protests.md: the Mellon 2024 abstract (https://api.openalex.org/works/doi:10.1111/ajps.12894, opened 2026-12-27) says weather used as an instrument for different variables is strong prima facie evidence of violations for all weather-instrument studies, after a review of 289 studies. The note has only the Crossref record.
+- movements: library/frontier-2020s/cheng-2022-total-mobilization-from-below.md: abstract-only, but the full text is open. Leaderless (pp. 630, 646), 487 petitions (p. 639), approval 61% to 39.4% and totals (p. 644), solidarity survey (p. 652). Its line that the leaderless point rests on Urman alone is out of date.
+- movements: library/frontier-2020s/ipcc-2020-thematic-study-public-order-events.md: add Chapter 15 surveys (paras 15.24-15.43) and paras 16.14-16.15.
+- movements: library/frontier-2020s/select-committee-2022-january-6-final-report.md: add pp. 72, 76, 112, 525-527, 585, 711.
+- movements: library/frontier-2020s/nyc-doi-2020-nypd-floyd-protests.md: add pp. 30, 34, 36, 39-41, 53.
+- movements: library/frontier-2020s/assemblee-nationale-2021-maintien-ordre.md: add the researchers' hearing of 14 October 2020 (annex).
+- movements: ledger/claims/indiscriminate-policing-escalates-crowd-conflict.md: the NYC inquiry's escalation reading quotes crowd-psychology guidance (pp. 40-41; p. 61 note 74), so it is not a fully independent test.
+- movements: map/8-movements-physical-crowds/mobilization/networked-protest.md: Tahrir's first protest was planned by a thirty-member committee of existing groups (clarke-2018, p. 1036). Cheng argues against a tactical freeze in Hong Kong (pp. 646, 654).
+- movements: map/8-movements-physical-crowds/riots/policing-legitimacy.md: before-and-after trust series (IPCC paras 15.37-15.43; cheng-2022, p. 644).
+- movements: Card elaborated-social-identity-model: tolerance of radical tactics among Hong Kong protesters rose (IPCC para 15.28).
+- movements: Card threshold-models: Egypt's turnout by major protest day (clarke-2018, p. 1027 note 2, relayed from Ketchley 2017).
+- movements: frontier/frontier-movements-and-mobilization.md line 197 (Hong Kong): the statement about what the Cheng study shows on leadership is out of date against its full text (pp. 630, 646).
+- movements: exams/exam-intervene-ethically.md line 97 and synthesis/unified-model.md line 131: still say 'accepted applicants' for Freedom Summer as of 2026-12-27. The mcadam-1986 note supports 'applicants' only; 'accepted' comes from the mcadam-1989 abstract.
+- physical: mind/playbooks/assess-a-claim-of-mass-panic.md, worked example, steps 1 and 2: says the pages read do not show officials using the word panic. Officers did write it and it was cut (hillsborough-independent-panel-2012-report, pp. 326-327, paras 2.11.83-2.11.90). It also dates the first blame story to 16-19 April 1989; it began the same afternoon (p. 99, para 2.2.91). Its search scopes are the case's old ones.
+- physical: map/8-movements-physical-crowds/crowd-physics/crowd-crush.md, line 69: calls the cause-of-death evidence one press report, one expert and one hospital team, not a series of autopsies. The held Hillsborough panel report gives causes of death, mostly traumatic or crush asphyxia, with doubt on a single rapid pattern (p. 14, paras 61-63).
+- physical: ledger/claims/crowd-crushes-come-from-density-not-panic.md, line 105: same gap, 'None of this is a series of autopsies' (same source, p. 14, paras 61-63).
+- physical: exams/exam-explain-physical-and-movements.md, line 73: 'three earlier British stadium disasters'. One was Heysel, in Brussels; the four involved British fans (elliott-1993-football-stadia-disasters note, Method).
+- physical: library/bench/elliott-1993-football-stadia-disasters.md, Thesis: 'British stadium disasters', against its own Method line.
+- physical: exams/exam-intervene-ethically.md, line 142: gives counterflow changing the flow curve as what the card says. crowd-density-and-flow now calls that an inference resting on one event (ma-2013-crowd-quakes).
+- physical: library/bench/hillsborough-independent-panel-2012-report.md: says only the first 30 PDF pages were read; the case now uses pp. 38, 42-43, 57, 95-99 and 326-327.
+- physical: library/frontier-2020s/gerlach-2021-loveparade-ursachen.md: lacks p. 38 (planned ramp width 22.0 m), p. 39 (jam noticed about 14:30), p. 73 (climbers drew followers) and p. 74 (a rail halt would have changed little).
+- physical: library/bench/baudains-2013-target-choice-london-riots.md: the Davies abstract (doi 10.1038/srep01303, read on OpenAlex) also says London's layout puts some areas at naturally higher risk. A note would let the riots case use it.
+- physical: Advisory, panic-myth card: could carry the panel's pp. 326-327 and the London Assembly review, paras 3.10-3.11 (network restriction refused partly for fear of public panic).
+- physical: Advisory, crowd-crush card: at Duisburg, movement toward visible ways up helped start the waves before fear (gerlach-2021, p. 27).
+- applications: synthesis/unified-model.md line 53: 'correction clearly worked in one study, of a one-off choice'. The pluralistic-ignorance card now records two successes (andre-2024-climate-action-support note).
+- applications: exams/exam-intervene-ethically.md line 80 (Q64): 'the card's one clear success was a one-off choice'. Same fact, same source.
+- applications: mind/06-intervention-design.md line 50: 'A visible motive to sell cuts trust'. The source-credibility card says a visible motive to persuade weakens the message (rauchfleisch-2026-persuasive-intent-disclosure).
+- applications: synthesis/unified-model.md line 227: 'a visible motive to sell cuts trust'. Same fact, same source.
+- applications: mind/playbooks/design-a-social-proof-message.md line 44: 'A visible motive to sell cuts it'. Direction holds; the evidence is one preprint experiment with a chatbot. Advisory.
+- applications: mind/playbooks/explain-a-market-move.md line 88: pooled retail flow predicts returns at short horizons, without the much weaker 2016 to 2021 re-run (ardia-2025-revisiting-retail-order-imbalance). Advisory.
+- applications: exams/exam-explain-markets-and-digital.md line 100: gives the cheap-shorting options study without the two that disagree (lamont-2003-carve-outs, ofek-2003-dotcom-mania). Advisory.
+- applications: library/bench/greenwood-2019-bubbles-for-fama.md and library/frontier-2020s/ardia-2025-revisiting-retail-order-imbalance.md, section 'Cards that depend on it': crowd-patterns-in-markets now cites both.
+
+## Open points
+
+- digital: All ten cases are now draft with reviewer_agent empty and need a second key.
+- digital: Final checks on 2026-12-27: validate.py gives 0 errors and 205 warnings. The warnings I looked at are status notes about signed files that link to draft cases; I did not read all 205. wording_check finds no long quotes. Six prose hits remain: five in older frontmatter review records and one in the covid case, line 60, which is a bare figure pair from Altay 2022 (2.3% of web traffic, 14.0% of Facebook engagement).
+- digital: Not opened: the full text of Kramer 2014 (Europe PMC timed out, PMC OAI returned 400, BioC returned 429). The d-value locators in the Facebook case stay marked as not re-opened.
+- digital: Not opened: the two errata to guess-2023-feed-algorithms. The narrow claim about the time-ordered feed stays contested in the Meta case for that reason.
+- digital: No library note exists for: Ecker 2024 and 2025, the Meta team's replies, the Wagner commentary, Fraxanet 2025, Watson 2021, the Hannover group's reply, or the ALS Association reports. The cases name those they mention only as recorded in another note, or as an index record, and give them no weight.
+- digital: Work file written: work/carryback-cases-digital.md. The changed cases are in cases/digital/.
+- markets: All ten cases are back at draft with the reviewer cleared, so the skeptic's second key is due. The validator's warnings about verified files linking draft cases come from this and from other agents' parallel work.
+- markets: Final checks: validate.py 0 errors and no warning on any case in this group; wording_check --offline --cross on the ten cases: 0 prose hits, 0 long quotes.
+- markets: Could not be opened, not worked around: the sec.gov page of the 2003 settlement (403), cited from its library note; the cftc.gov copy of the 2010 joint report (403), for which the repo's cached text of the sec.gov copy was used. One page of that cached text has no text layer.
+- markets: No library note exists for: Jonker's review of Goldgar (its points sit in the goldgar-2007 note), the FTX criminal verdict, the Terraform court outcome, the Tether issuer's response, the outcome of the 2015 spoofing case, Shea 2007 (two papers), Mian and Sufi's 2017 reply.
+- markets: The 2026 Goetzmann, Manninen and Tyler paper is still read in abstract only. It says it repeated the greenwood-2019 findings and that booms do not reliably predict crashes; the cases give both halves and count it neither way.
+- markets: The 35% house-price fall in us-housing-bubble-2008 is my own arithmetic from Fama's index values, and is marked as such in the case.
+- markets: Record file written: work/carryback-cases-markets.md
+- movements: Checks at the end: python3 tools/validate.py gives 0 errors; wording_check --offline --cross on all ten cases gives 0 prose hits and 0 long quotes. One validator warning in the last BLM pass (absence wording in line 106) was reworded and is gone. All ten cases are status draft with reviewer_agent empty and wait for the skeptic.
+- movements: Hand-off file: work/carryback-cases-movements.md.
+- movements: Could not be opened: the Kadivar and Ketchley preprint (https://osf.io/download/tdcae/) answered HTTP 403 on 2026-12-27. Not worked around; the Tahrir case still cites that paper by abstract.
+- movements: Recorded in library notes but not read: Fernandez and McAdam 1988, Van Dyke et al. 2000, Kübler 2019, Reich 2017, Mellon 2024 (abstract only), Ketchley 2017, Purbrick 2020, Kern's earlier study. The cases use them only as 'the note records' or as relayed by a cited source.
+- movements: Requests to the librarian for notes: Ketchley 2017 (daily turnout in Egypt), Reich 2017 (Occupy), Mellon 2024 (weather instruments).
+- movements: Later events the cases do not cover because their sources stop earlier: clemency for 6 January defendants, court cases in Turkey after the judgment of 10 December 2019, Egypt after 2011.
+- movements: Turnout figures in the Tahrir case are second-hand: Clarke and Kocak relay Ketchley's newspaper counts. The case says so.
+- physical: All ten cases are now draft and need a skeptic's signature. Verified exam, frontier, library, mind, synthesis and application files that link them show status warnings until then.
+- physical: Final checks: validate.py prints 0 errors. wording_check --offline --cross over all ten gave 9 prose hits, all names, places, clock times or counts; the three files edited last were re-run with 0 hits.
+- physical: Taylor interim report, 1989: not opened. The auditor's connection failed and I did not retry it. It could settle the clock time of the authorised opening of Gate C.
+- physical: No library note, so nothing from them is cited as support: the 7 July inquests, the Korean inquiry reports and the decree that sets thresholds, the Houston Police report of 2023, the Cincinnati task force report, the 97th Hillsborough death and the trials after 2016.
+- physical: Two facts are cited through the critique section of a library note, not from the source itself: the 3,103 defendants (home-office-2011 note) and the Newburn interviews (reicher-2011-mad-mobs note).
+- physical: Work file written: work/carryback-cases-physical.md
+- applications: Several studies behind the changed rows have no source note of their own: the Andre team's correction experiment, Hinz 2011, and the outside tests of engaged followership (Le and Caspar 2026; Grzyb 2025; Bègue and Vezirian 2021). The rows state them only as the cards record them.
+- applications: The old review blocks in the three manuals describe the text of 2026-12-13. They were kept as the audit trail.
+- applications: All three manuals are status draft with reviewer_agent empty and need a skeptic signature. The row table is in work/carryback-applications.md.
+- applications: Checks: validate.py 0 errors; wording_check --offline --cross 0 prose hits on each manual; 209 grade labels compared with the linked files, 0 wrong; 30 rows and 5 columns in each manual.
+
+## Declined
+
+- digital: Audit findings on the two (A) cases (facebook-emotional-contagion-2014, qanon-2017-2021): none declined; judgement calls applied too.
+- digital: covid-infodemic-2020, candidates read and not carried: juul-2021, moore-2023, bergeron-boutin-2026, deverna-2024, pfander-2025, simon-2023, stray-2026, mitts-2022. They cover election data, artificial intelligence or later events.
+- digital: ice-bucket-challenge-2014, not carried: franzen-2023, bond-2005, mori-2010, capuano-2024, lalancette-1990. They are general conformity tests that the card already carries; perrin-1981 states the null side.
+- digital: ira-troll-farm-2016, not carried: kalla-2020, amsalem-2020, chen-2026, hackenburg-2024, nyhan-2023, stray-2026, velez-2026. They cover persuasion or feeds in general, not foreign accounts.
+- digital: justine-sacco-2013, not carried: burton-2021, kim-2015, broido-2019. They bear on card steps the case does not rest on.
+- digital: meta-election-studies-2020, not carried: ferguson-2025, lemahieu-2025, thrul-2025 (well-being, not attitudes); bergeron-boutin-2026, liu-2025, ludwig-2023, rathje-2025, jaidka-2026 (not tests of the 2020 levers).
+- digital: Hand-on leads already met by the cases as they stood: Eady N = 1,496 (ira-troll-farm-2016) and W38 on the Asimovic trials (meta-election-studies-2020).
+- markets: bitcoin-bubble-2017, audit finding J2: applied in modified form. The Minsky card's own claim names easy credit, so only fraud is marked as Aliber's chapter subject; token issuance is separated from lending.
+- markets: wardlaw-2020-flow-pressure (score 5 on flash-crash, gamestop, SVB, us-housing): not carried. It tests unlevered mutual fund flows, which no case claims; the cards liquidity-cascades and forced-selling carry it.
+- markets: brogaard-2018 and kirilenko-2017 (score 3) for gamestop, SVB and us-housing: not carried. They study fast intermediaries; both are already in flash-crash-2010.
+- markets: Tulip candidates hoppit-2002, aliber-2023, ziegelmeyer-2013, bikhchandani-2024, weizsacker-2010: no bearing on the event; the cascade card carries the laboratory dispute.
+- markets: South Sea candidates aliber-2023 and goldgar-2007: neither note says anything on 1720.
+- markets: Dot-com candidates chu-2020, muravyev-2025, heemeijer-2009: general tests, not the event.
+- markets: Crypto candidate cookson-2026: bank shares in 2023, not crypto.
+- markets: Wall Street candidate shiller-2015: known from a tertiary summary, no 1929 fact.
+- markets: Klaucke 2026 (tweet tone before the 2023 bank runs) has no library note: named in the SVB case only as recorded in the frontier file, with no weight.
+- movements: No round 1 finding on the two audited cases was declined. One audit remark on Hong Kong was overtaken: it said the surveys begin in August 2019 and show no before-and-after. IPCC Chapter 15 (paras 15.24-15.43) holds May and June baselines, so the case gives the change.
+- movements: boulianne-2015 and boulianne-2020 (Gezi, Gilets jaunes, Occupy, Tahrir, Hong Kong): they pool surveys of broad participation, not these events; the networked-protest side already carries them.
+- movements: reicher-2001 and stott-2008 (Hong Kong, Gilets jaunes): general mechanism papers from the same group as stott-1998, not about the events.
+- movements: blair-2020, frye-2017, jiang-2016, shen-2021 (Leipzig, Tahrir): they measure hidden opinion in other countries. Both cases say the size of the gap was not measured there.
+- movements: anisin-2020 and enikolopov-2020 (Tahrir): a dataset study and a study of Russia; neither reports on this event beyond a data point.
+- movements: stray-2026 (Gezi): matched on a shared author only.
+- physical: No S2 audit finding was declined. One was corrected in place: in the London Assembly review the flight-mode testimony is on p. 37, not p. 36 (page re-opened).
+- physical: sheppard-2006-panic-prone-public for the World Trade Center case: its abstract does not name the five incidents, so it cannot be tied to the towers.
+- physical: tannenbaum-2015-fear-appeals-meta for the World Trade Center case: it pools message studies and does not bear on the evacuation.
+- physical: postmes-1998, schweingruber-2005, vanzomeren-2008, couch-1968 and reicher-2001 for St Pauls: they bear on the cards, not on this event.
+- physical: waddington-2008-madness-mob for the 2011 riots: argued from the French riots of 2005. It is used in the St Pauls case, which already cited it.
+- physical: eade-1991 and sieben-2023 for Mina 2015: no bearing on that event. helbing-2012 there is the same voice as helbing-2007.
+- physical: salamati-2016 and haghani-2023 for the Love Parade: a letter on Mina and an untested frame.
+- physical: edelmann-2026-stadium-crushes for Astroworld and Mina: it covers fatal stadium crushes only.
+- applications: A1 passed sales t02-r05 on 'all four failure clauses are in the card'. The card now says rigid repetition 'can read' as refusal to compromise and carries the offset, so the row was changed.
+- applications: A1 passed sales t03-r01 and marketing t06-r05. The source-credibility card no longer holds the reversal line (one experiment halved the effect and did not reverse it), so both were changed.
+- applications: Trading t03-r03 'The career motive is assumed, not observed' kept: the analyst-herding card says no held field study of analysts observes it directly, and the laboratory test added little herding.
+- applications: Marketing t04-r05 'large reach with no measured persuasion' kept: it is the case's own reading, and the row makes no claim about Facebook.
+

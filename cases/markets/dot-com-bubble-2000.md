@@ -5,12 +5,13 @@ title: "Dot-com bubble, 1995-2000"
 domain: markets
 event_date: 2000
 mechanisms: [limits-to-arbitrage, market-reflexivity, institutional-herding, positioning-and-crowding, noise-traders]
-sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars]
+sources: [griffin-2011-tech-bubble, brunnermeier-2004-hedge-funds-bubble, ofek-2003-dotcom-mania, lamont-2003-carve-outs, battalio-2006-options-bubble, pastor-2006-nasdaq-bubble, phillips-2011-explosive-behavior, greenwood-2019-bubbles-for-fama, shiller-2015-irrational-exuberance, shleifer-1997-limits-of-arbitrage, delong-1990-positive-feedback-trading, fama-2014-two-pillars, sec-2003-global-research-settlement]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [sec-2003-global-research-settlement], thin_lines_changed: 3, changed: "two lines corrected: an official record of the episode is held (research settlement, 2003), and the 2026 working paper on run-ups is given with both halves."}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 Timeline sentence and 2 who-moved-first sentences changed. Each compared with the old sentence and with the cached OpenAlex abstracts. Griffin: 1997 to March 2000, the rise of more than five-fold, institutions buying more of the new supply than individuals, hedge funds as the most aggressive, mutual funds and independent advisors as the largest source of capital once flows are netted out, and the broad institutional sell-off at the March 2000 reversal. Brunnermeier and Nagel: hedge funds cut positions in stocks about to fall. The order of who moved is unchanged, both abstract locators stay in order, and the own-wording row adds no detail (the triage's in price is left out). Grade labels equal the linked files today. wording_check --offline --cross: 1 hit, a return figure with its statistical name in an unchanged sentence, classed fact-string in the triage.", verdict: pass}
 review:
   verdict: minor
@@ -45,7 +46,7 @@ analyst_fix_p8:
 ---
 ## Timeline
 
-Page numbers for [[fama-2014-two-pillars]] are those printed in the Nobel Foundation copy of the lecture (the copy the library note records as read), not the journal pages. All other sources were read at the abstract only, except [[shiller-2015-irrational-exuberance]], which was checked at the catalogue record only.
+Page numbers for [[fama-2014-two-pillars]] are those printed in the Nobel Foundation copy of the lecture (the copy the library note records as read), not the journal pages. All other sources were read at the abstract only, with two exceptions: [[shiller-2015-irrational-exuberance]] was checked at the catalogue record only, and [[sec-2003-global-research-settlement]] is a press release read by the librarian. The page refused this case's own request on 2026-12-27 (HTTP 403), so it is cited from the library note.
 
 - Mid-1995. A recursive test for explosive prices, run years later, dates the start of explosive behaviour in the Nasdaq index to mid-1995 ([[phillips-2011-explosive-behavior]], abstract).
 - 3 to 5 December 1996. The Phillips abstract places Alan Greenspan's irrational-exuberance remark in December 1996 ([[phillips-2011-explosive-behavior]], abstract). Fama reports that Shiller's own website says Shiller warned Greenspan at a lunch on 3 December 1996 that stock prices were irrationally high, and that the speech followed two days later ([[fama-2014-two-pillars]], pp. 376-377).
@@ -58,9 +59,10 @@ Page numbers for [[fama-2014-two-pillars]] are those printed in the Nobel Founda
 - 1 September 2000. Per Fama, the CRSP wealth index peaks at 3191 ([[fama-2014-two-pillars]], p. 377).
 - August 2000 to September 2002. Fama lists this as one of the five largest declines in his month-end chart of US stock market wealth since 1925 ([[fama-2014-two-pillars]], p. 376).
 - 11 March 2003. Per Fama, the CRSP wealth index bottoms at 1739, about 15% above its 3 December 1996 level; on prices alone, without dividends, it was also higher (648 against 618) ([[fama-2014-two-pillars]], p. 377).
-- After the lockups. Per the Ofek and Richardson abstract, internet stocks earned average long-run excess returns as low as minus 33% after lockup expirations ([[ofek-2003-dotcom-mania]], abstract).
+- After the lockups. Per the Ofek and Richardson abstract, once lockups expired, long-run excess returns on internet stocks fell to an average of minus 33% at the lowest ([[ofek-2003-dotcom-mania]], abstract).
+- 28 April 2003. The US Securities and Exchange Commission announces that ten large investment firms settle charges over research swayed by their banking business, without admitting or denying them. Per the release, the conduct ran from about mid-1999 to mid-2001 or later, three firms were charged with fraudulent research reports, and the payments total about 1.4 billion US dollars ([[sec-2003-global-research-settlement]], press release, as recorded in the library note).
 
-The sources read for this case do not give the Nasdaq peak level and day, a measured size of the Nasdaq or technology-sector fall (Fama's index values on p. 377 are for the whole US market), counts of public offerings, first-day returns, firm failures, margin debt, or any role of conflicted analyst research. The Phillips abstract field carries an epigraph quoting Alan Krueger (2005) that internet stocks created and destroyed 8 trillion US dollars of wealth; that is a quotation, not a measurement by the authors, and this case does not use it as one (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract; [[lamont-2003-carve-outs]], abstract; [[battalio-2006-options-bubble]], abstract; [[pastor-2006-nasdaq-bubble]], NBER working-paper abstract; [[phillips-2011-explosive-behavior]], abstract; [[greenwood-2019-bubbles-for-fama]], abstract; [[fama-2014-two-pillars]], pp. 375-377; [[shiller-2015-irrational-exuberance]], record only; [[shleifer-1997-limits-of-arbitrage]], abstract; [[delong-1990-positive-feedback-trading]], abstract).
+The sources read for this case do not give the Nasdaq peak level and day, a measured size of the Nasdaq or technology-sector fall (Fama's index values on p. 377 are for the whole US market), counts of public offerings, first-day returns, firm failures, margin debt, or any measure of how far conflicted analyst research moved prices. The Phillips abstract field carries an epigraph quoting Alan Krueger (2005) that internet stocks created and destroyed 8 trillion US dollars of wealth; that is a quotation, not a measurement by the authors, and this case does not use it as one (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract; [[lamont-2003-carve-outs]], abstract; [[battalio-2006-options-bubble]], abstract; [[pastor-2006-nasdaq-bubble]], NBER working-paper abstract; [[phillips-2011-explosive-behavior]], abstract; [[greenwood-2019-bubbles-for-fama]], abstract; [[fama-2014-two-pillars]], pp. 375-377; [[shiller-2015-irrational-exuberance]], record only; [[shleifer-1997-limits-of-arbitrage]], abstract; [[delong-1990-positive-feedback-trading]], abstract; [[sec-2003-global-research-settlement]], press release, as recorded in the library note).
 
 ## Who moved first
 
@@ -72,7 +74,7 @@ Individuals went the other way. Per the Griffin abstract, they accelerated their
 
 ## Mechanisms that fired
 
-**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot close it. Trace: per the Lamont and Thaler abstract, parents traded below the value of their own stakes in subsidiaries, and options prices implied shorting costs high enough to remove any exploitable profit. The theory is in [[shleifer-1997-limits-of-arbitrage]]: arbitrage uses capital and is risky, so it can fail when prices are far from value (abstract). If short-sale limits held prices up across internet stocks, option-implied prices should split from stock prices. Per its abstract, [[battalio-2006-options-bubble]] looked and found almost no split, and cheap shorting through options. So the short-sale version is disputed. Risk and capital limits remain as the surviving form.
+**[[limits-to-arbitrage]]** (`contested`). The card says traders who see a gap often cannot close it. Trace: per the Lamont and Thaler abstract, parents traded below the value of their own stakes in subsidiaries, and options prices implied shorting costs high enough to remove any exploitable profit. The theory is in [[shleifer-1997-limits-of-arbitrage]]: arbitrage uses capital and is risky, so it can fail when prices are far from value (abstract). If short-sale limits held prices up across internet stocks, option-implied prices should split from stock prices. Per its abstract, [[battalio-2006-options-bubble]] looked and found almost no split, and cheap shorting through options. The Ofek and Richardson abstract says the opposite, that shorting internet stocks was substantially restricted ([[ofek-2003-dotcom-mania]], abstract). So the short-sale version is disputed. Risk and capital limits remain as the surviving form.
 
 **[[market-reflexivity]]** (`contested`). The card's step 5 says informed traders buy ahead of trend-followers instead of leaning against them. The model is [[delong-1990-positive-feedback-trading]] (abstract). Trace: per the Brunnermeier and Nagel abstract, hedge funds were heavily invested, captured the upturn and avoided much of the downturn. If the card operated, skilled money should exit near the turn. That was seen. Limit, from the library note on that paper: funds that timed it badly and closed may be missing from the data.
 
@@ -84,7 +86,9 @@ Individuals went the other way. Per the Griffin abstract, they accelerated their
 
 ## Strongest counter-account
 
-No official inquiry into the episode is in the library. The strongest primary rival is Fama's Nobel lecture ([[fama-2014-two-pillars]], pp. 375-377), backed on valuation by [[pastor-2006-nasdaq-bubble]] (NBER working-paper abstract).
+One official record is in the library, the 2003 research settlement ([[sec-2003-global-research-settlement]], press release, as recorded in the library note). It disagrees with this case on one point. The case explains the boom by who bought and what stopped the sellers; the regulators found that banking interests swayed the stock research the buyers read. It agrees that professionals, not small investors, were at the centre. It settles charges without a court finding, and it gives no measure of the effect on prices.
+
+The strongest scholarly rival is Fama's Nobel lecture ([[fama-2014-two-pillars]], pp. 375-377), backed on valuation by [[pastor-2006-nasdaq-bubble]] (NBER working-paper abstract).
 
 Where Fama disagrees with this case:
 - He says the available research gives no reliable evidence that stock market declines are ever predictable, so confident talk of bubbles rests on belief ([[fama-2014-two-pillars]], p. 375).
@@ -105,16 +109,17 @@ What his account does not address: the carve-out gaps, where the same claim trad
 2. **Prices were defensible.** [[pastor-2006-nasdaq-bubble]] argues that high uncertainty about a firm's average future profitability raises its value, and judges the uncertainty needed for peak valuations plausible (NBER working-paper abstract). It is a calibration fitted afterwards. It does not explain the carve-out gaps. Verdict: alive.
 3. **Independent people responding to the same signal.** Each investor saw the same new technology and the same rising earnings hopes. This explains shared buying with no influence. It struggles with identical claims at different prices. Verdict: alive for the rise, weakened by the carve-outs.
 4. **Selection, not influence.** The episode is studied because it fell. In Fama's check, the index at its 2003 low was still above the 1996 warning level. Hedge funds that "knew" are the ones that survived to report. Verdict: alive.
+5. **Paid signals.** Research that investors took as independent was swayed by banking interests at ten large firms, by the charges they settled in 2003 ([[sec-2003-global-research-settlement]], press release, as recorded in the library note). The card [[analyst-herding]] (`contested`) lists this incentive as a rival to copying among analysts. It could lift demand from every group at once. No held source sizes it (searched: grep of library/ for "investment banking" and "research settlement", 2026-12-27). Verdict: alive as a contributing cause.
 
 ## What was foreseeable
 
 - Elevated risk. Two warnings came in December 1996, and Shiller's book appeared in 2000. See [[bubbles-are-identifiable-in-advance]] (`contested`).
 - Mispricing in specific pairs. The carve-out gaps were visible in live prices.
-- Higher crash odds after sharp run-ups, per the [[greenwood-2019-bubbles-for-fama]] abstract. That study was published later, and the library note records a later out-of-sample working paper that weakens it.
+- Higher crash odds after sharp run-ups, per the [[greenwood-2019-bubbles-for-fama]] abstract. That study was published later. Its library note records a 2026 working paper, read in abstract, that says two things: it repeats the study's findings on data from outside the sample, and booms do not reliably predict crashes, only higher volatility. How the two fit together is not stated there.
 
 ## What stayed unpredictable
 
-- The date. The 1996 warning preceded more than three years of gains: per [[fama-2014-two-pillars]] (p. 377), the index rose from 3 December 1996 to its peak on 1 September 2000. The explosive-price test dated the start only after the event, and its abstract gives no end date.
+- The date. The 1996 warning preceded more than three years of gains: per [[fama-2014-two-pillars]] (p. 377), the index rose from 3 December 1996 to its peak on 1 September 2000. The explosive-price test dated the start only after the event, and its abstract gives no end date. A 2016 paper recorded in its library note shows that this kind of test can also signal a bubble that is not there when volatility shifts for good ([[phillips-2011-explosive-behavior]], section Replication and critique (library note)).
 - The trigger. Lockup expirations and institutional exit are both proposed after the event. None of the sources searched shows either one named in advance as the trigger (searched: [[griffin-2011-tech-bubble]], abstract; [[brunnermeier-2004-hedge-funds-bubble]], abstract; [[ofek-2003-dotcom-mania]], abstract; [[phillips-2011-explosive-behavior]], abstract; [[fama-2014-two-pillars]], pp. 375-377; [[shiller-2015-irrational-exuberance]], record only).
 
 ## Lessons
@@ -139,4 +144,5 @@ No instruction to buy or sell follows from this case.
 - [[shiller-2015-irrational-exuberance]]: the 2000 valuation book. Record only; the text was not opened.
 - [[shleifer-1997-limits-of-arbitrage]]: theory of limited arbitrage. Abstract only.
 - [[delong-1990-positive-feedback-trading]]: theory of riding a trend. Abstract only.
+- [[sec-2003-global-research-settlement]]: the official record of conflicted stock research, mid-1999 to mid-2001 or later. Press release, from the library note.
 - [[fama-2014-two-pillars]]: the index check from Shiller's December 1996 warning, the 2000-2002 decline, and the selection point. Bubble section, pp. 375-377 of the Nobel Foundation copy.

@@ -5,12 +5,12 @@ title: "Mississippi Freedom Summer, 1964"
 domain: movements
 event_date: 1964
 mechanisms: [resource-mobilization, collective-action-framing, simple-versus-complex-contagion, clustering-and-weak-ties]
-sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process]
+sources: [mcadam-1986-high-risk-activism, mcadam-1993-social-ties-activism, mcadam-1989-biographical-consequences, us-doj-2016-neshoba-murders-report, andrews-1997-movements-political-process, opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 1 body line changed (Timeline, 1964, first sentence). Compared with the old sentence and with the cached PDF text of the federal report, located by PDF page: on p. 5 the report places COFO among the state's most active civil rights groups, dates its voter registration drive to the summer of 1964 and gives the Freedom Summer name as the promotional label. The new sentence keeps the attribution to the federal report, COFO, the summer of 1964, the name and p. 5; the ranking of COFO is given as the report's own, which it is. The 720 and 241 of the 1986 abstract and both McAdam locators are untouched. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
@@ -52,10 +52,11 @@ analyst_fix_p8:
   - 'Frontmatter: status verified to draft; reviewer_agent cleared; last_checked 2026-12-26.'
   - 'R5 line 51, Timeline, 1964, first sentence: reworded; COFO, the summer of 1964 and p. 5 kept.'
   run_check: 'tools/wording_check.py --offline --cross --paths cases applications run after the edits; see work/fix-analyst-2-handoffs.md for what remains.'
+carryback_p8: {date: 2026-12-27, added: [opp-1993-dissident-groups-networks, mateo-2022-belarus-pre-existing-networks, larson-2019-networks-protest, aral-2017-exercise-contagion], thin_lines_changed: 1}
 ---
 ## Timeline
 
-The thing to explain: among people accepted for a dangerous project, why did some go and some stay home? Crime dates come from one federal cold-case report, [[us-doj-2016-neshoba-murders-report]], re-opened for this version at pp. 3-12 (introduction, factual summary and the 1964 investigation). The report says its summary rests mainly on the 1967 and 2005 trial records and two confessions (p. 5). The McAdam papers and the Andrews paper were read as abstracts.
+The thing to explain: among people who had applied to a dangerous project, why did some go and some stay home? Crime dates come from one federal cold-case report, [[us-doj-2016-neshoba-murders-report]], re-opened for this version at pp. 3-12 (introduction, factual summary and the 1964 investigation). The report says its summary rests mainly on the 1967 and 2005 trial records and two confessions (p. 5). The McAdam papers and the Andrews paper were read as abstracts.
 
 - 1964. Per the federal report, COFO, which it ranks among Mississippi's most active civil rights groups, prepares a focused drive to register Black voters in the summer of 1964, publicised as Freedom Summer ([[us-doj-2016-neshoba-murders-report]], p. 5). People apply to go before the project runs. The 1986 abstract reports applications for 720 people who went to Mississippi and 241 "no shows" ([[mcadam-1986-high-risk-activism]], abstract); the 1989 abstract describes its own no-shows as people who applied, were accepted and did not take part ([[mcadam-1989-biographical-consequences]], abstract).
 - 1964, before the church attack. A COFO organizer and a local COFO volunteer set up a community center in Meridian in 1964 ([[us-doj-2016-neshoba-murders-report]], p. 5), and before 16 June they have visited the Mount Zion church and worked with its parishioners ([[us-doj-2016-neshoba-murders-report]], p. 6). Killing the organizer is a routine topic at Klan meetings, and several weeks before the murders the state Klan leader authorizes it ([[us-doj-2016-neshoba-murders-report]], p. 5).
@@ -90,7 +91,7 @@ Who ran the application process, and who the first applicants were, is not in th
 
 **[[collective-action-framing]]** (`contested`). The 1986 model holds that strong identification with the movement's values disposes a person toward taking part. The abstract then names structural factors, not values, as what mainly separated goers from no-shows ([[mcadam-1986-high-risk-activism]], abstract). This matches the card's modest version: a shared frame is necessary and not sufficient.
 
-**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants ([[mcadam-1986-high-risk-activism]], abstract). The 1993 paper sharpens this: it asks which features of a tie matter and notes that a person's many ties can pull in opposite directions ([[mcadam-1993-social-ties-activism]], abstract). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only.
+**[[simple-versus-complex-contagion]]** (`contested`). Going to Mississippi was costly and risky, so the card predicts that one exposure is not enough and that several reinforcing contacts are needed. Goers had stronger and wider ties to other participants ([[mcadam-1986-high-risk-activism]], abstract). The 1993 paper sharpens this: it asks which features of a tie matter and notes that a person's many ties can pull in opposite directions ([[mcadam-1993-social-ties-activism]], abstract). The test would be a count of supporting contacts per applicant. That paper's results were not read, so the fit is suggestive only. The card also records a limit: in the one large natural experiment on a costly, repeated act, running, the number of active friends stopped mattering once the variety of their circles was held fixed ([[aral-2017-exercise-contagion]], note, Key findings).
 
 **[[clustering-and-weak-ties]]** (`contested`). The card says weak ties as a group carry most new information, while one strong tie is worth more than one weak tie. Stronger ties to other participants marked the goers. If the card holds, news of the project should have reached applicants largely through weak ties, while follow-through should track strong ties. Only the second half is observed. How applicants first heard of the project is not in the pages and abstracts searched (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III); [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract).
 
@@ -108,7 +109,11 @@ Where it agrees:
 - Violence came before the murders: the church attack on 16 June ([[us-doj-2016-neshoba-murders-report]], p. 6).
 - COFO, an existing organization, planned the drive and trained volunteers ([[us-doj-2016-neshoba-murders-report]], pp. 5-6), which fits [[resource-mobilization]].
 
-The strongest scholarly rival in the library comes from inside the same research program. McAdam and Paulsen say earlier tie studies were imprecise: silent on why ties matter, vague about which features of a tie count, and blind to ties that pull against taking part ([[mcadam-1993-social-ties-activism]], abstract). That cuts against a plain count of ties and memberships, which lesson 1 below recommends. It agrees that ties carry recruitment. Its results were not read, and it shares a dataset with the 1986 paper. No independent critique of the Freedom Summer findings is in the library (searched: [[mcadam-1986-high-risk-activism]], abstract and library note; [[mcadam-1993-social-ties-activism]], abstract and library note; [[mcadam-1989-biographical-consequences]], abstract and library note; [[andrews-1997-movements-political-process]], abstract and library note; full-text search of library/ for 'Freedom Summer' and 'McAdam', which finds only notes that cite McAdam 1986 in agreement); one has been requested.
+The strongest scholarly rival in the library comes from inside the same research program. McAdam and Paulsen say earlier tie studies were imprecise: silent on why ties matter, vague about which features of a tie count, and blind to ties that pull against taking part ([[mcadam-1993-social-ties-activism]], abstract). That cuts against a plain count of ties and memberships, which lesson 1 below recommends. It agrees that ties carry recruitment. Its results were not read, and it shares a dataset with the 1986 paper.
+
+Studies of other protests, by other teams, back the ties and split on the organizations. In Leipzig in 1989, friends were the main setting for joining, while opposition groups could not shape what moved people ([[opp-1993-dissident-groups-networks]], abstract). In Belarus in 2020, towns with local networks already at work rose first ([[mateo-2022-belarus-pre-existing-networks]], abstract). At a Paris march in 2015, those who went were more tied to one another than similar people who did not ([[larson-2019-networks-protest]], abstract). All three are observational, so rival 1 stays open in each.
+
+No independent critique or re-analysis of the Freedom Summer data is in the library. The notes record two more papers from the same team, of 1988 and 2000, that were not opened (searched 2026-12-27: [[mcadam-1986-high-risk-activism]], abstract and library note; [[mcadam-1993-social-ties-activism]], abstract and library note; [[mcadam-1989-biographical-consequences]], abstract and library note; [[andrews-1997-movements-political-process]], abstract and library note; full-text search of library/ for 'Freedom Summer' and 'McAdam').
 
 ## Rival explanations
 
@@ -121,7 +126,7 @@ The strongest scholarly rival in the library comes from inside the same research
 
 - That violence was likely. The church attack came five days before the murders ([[us-doj-2016-neshoba-murders-report]], p. 6). That a deputy sheriff acted with the Klan comes from a report written decades later from trial records and confessions ([[us-doj-2016-neshoba-murders-report]], p. 5). What outsiders knew of it before 21 June is not in the pages read (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III)).
 - That the organizer was a target. Inside the Klan this was discussed and approved weeks ahead ([[us-doj-2016-neshoba-murders-report]], p. 5). Whether COFO or the FBI knew before 21 June is not in the pages read; the report says the FBI learned of the plans through informants after the disappearance (searched: [[us-doj-2016-neshoba-murders-report]], pp. 2-12 (contents to section III), with the informant account at p. 11).
-- That some accepted applicants would withdraw. The 1986 paper classes the project as high-risk/cost activism ([[mcadam-1986-high-risk-activism]], abstract). What applicants knew of the risk when they applied is not in the abstracts read (searched: [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract), so this is a weak inference.
+- That some applicants would withdraw. The 1986 paper classes the project as high-risk/cost activism ([[mcadam-1986-high-risk-activism]], abstract). What applicants knew of the risk when they applied is not in the abstracts read (searched: [[mcadam-1986-high-risk-activism]], abstract; [[mcadam-1993-social-ties-activism]], abstract; [[mcadam-1989-biographical-consequences]], abstract), so this is a weak inference.
 - Which applicants would go was partly knowable from the applications themselves: the 1986 analysis draws its data from the project applications, which were filed before anyone went or withdrew ([[mcadam-1986-high-risk-activism]], abstract). The analysis was done two decades later.
 
 ## What stayed unpredictable
@@ -146,3 +151,5 @@ The strongest scholarly rival in the library comes from inside the same research
 - [[mcadam-1989-biographical-consequences]]: the 1983-84 follow-up of 212 volunteers and 118 no-shows; abstract.
 - [[us-doj-2016-neshoba-murders-report]]: the dated record of the church attack, the murders, the search and the convictions; contents page (p. 2) and pp. 3-12 read.
 - [[andrews-1997-movements-political-process]]: local organization and white counter-strategy as drivers of long-run outcomes; abstract.
+- [[opp-1993-dissident-groups-networks]], [[mateo-2022-belarus-pre-existing-networks]], [[larson-2019-networks-protest]]: ties and turnout in three other protests, by unrelated teams; abstracts.
+- [[aral-2017-exercise-contagion]]: a limit on counting contacts; about running, not protest.

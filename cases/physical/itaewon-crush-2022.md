@@ -5,12 +5,13 @@ title: "Itaewon Halloween crush, Seoul, 2022"
 domain: physical
 event_date: 2022-10-29
 mechanisms: [crowd-crush, crowd-density-and-flow, crowd-safety-engineering, panic-myth, collective-resilience, bystander-intervention, framing-effects]
-sources: [un-hrc-2023-korea-concluding-observations, choi-2025-itaewon-bystander-cpr, su-2024-itaewon-preventable, choi-2024-itaewon-victim-blaming, liang-2024-seoul-crowd-crush, kim-2026-itaewon-early-warning-index, barr-2023-bethnal-green, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends, yang-2024-crowd-disaster-database, helbing-2012-love-parade]
+sources: [un-hrc-2023-korea-concluding-observations, choi-2025-itaewon-bystander-cpr, su-2024-itaewon-preventable, choi-2024-itaewon-victim-blaming, liang-2024-seoul-crowd-crush, kim-2026-itaewon-early-warning-index, barr-2023-bethnal-green, haghani-2023-swiss-cheese-crowd-safety, feliciani-2023-crowd-accident-trends, yang-2024-crowd-disaster-database, helbing-2012-love-parade, korea-2023-disaster-safety-act-crowd-duty, ma-2013-crowd-quakes, iida-2026-rescue-breathing-non-cardiac-arrest]
 procedure: 2
-status: verified
+status: draft
 author_agent: analyst
-reviewer_agent: skeptic
-last_checked: 2026-12-26
+reviewer_agent:
+last_checked: 2026-12-27
+carryback_p8: {date: 2026-12-27, added: [korea-2023-disaster-safety-act-crowd-duty, ma-2013-crowd-quakes, iida-2026-rescue-breathing-non-cardiac-arrest], thin_lines_changed: 1}
 skeptic_recheck_p8: {date: 2026-12-26, checked: "Diff against ebc3b01 read in full: 2 body lines changed (Timeline, during the calls, last clause; Timeline, 22:18 and 22:28, first clause). Each compared with the old sentence and with the Liang full text cached from PubMed Central. During the calls: fifty personnel to police stations after the third call, officers to the station exits after the sixth and eighth calls, twenty military police officers on traffic at 21:34; each count stays with its call or its time. 22:18 and 22:28: 22:18 is the Yongsan police chief's order for all available personnel, and 22:28 is the arrival of the first emergency rescue team; neither time moved to the other actor. Per Liang and both locators are kept. A script compared numbers, links and located citations old against new: no difference. Grade labels equal the linked files today. wording_check --offline --cross: 0 hits in this file.", verdict: pass}
 review:
   verdict: minor
@@ -38,7 +39,7 @@ analyst_fix_p8:
 ---
 ## Timeline
 
-No Korean official report is in the library. The facts below come from a United Nations review, one medical paper, one survey of public attitudes, two modelling papers and one commentary. Liang paragraphs are counted from the heading of the section named, figure captions skipped; the three-item list of critical moments in the empirical section is cited as list items 1 to 3, not as paragraphs.
+No Korean official report is in the library. The facts below come from a United Nations review, one medical paper, one survey of public attitudes, two modelling papers, one commentary and the amended text of Korea's disaster law. Liang paragraphs are counted from the heading of the section named, figure captions skipped; the three-item list of critical moments in the empirical section is cited as list items 1 to 3, not as paragraphs.
 
 - Context. Su and colleagues call it South Korea's first Halloween without pandemic restrictions ([[su-2024-itaewon-preventable]], abstract; [[liang-2024-seoul-crowd-crush]], section "An empirical report of the disaster", para 1).
 - Before the night. Per Liang, relaying an official final report, the agencies involved expected a larger crowd and more emergency calls to the police, but planned mainly to enforce against illegal and unruly conduct ([[liang-2024-seoul-crowd-crush]], section "An empirical report of the disaster", para 4).
@@ -52,6 +53,7 @@ No Korean official report is in the library. The facts below come from a United 
 - Outcome. The UN Human Rights Committee records 159 dead and hundreds injured ([[un-hrc-2023-korea-concluding-observations]], para 27). Su gives the same 159 ([[su-2024-itaewon-preventable]], abstract). Per Choi 2025, the cardiac arrest registry holds 119 cases, mean age 24.5 years ([[choi-2025-itaewon-bystander-cpr]], abstract).
 - First 10 days. A two-wave survey, 185 respondents then 154 per the Choi and Seo abstract, records victim-blaming among the Korean public ([[choi-2024-itaewon-victim-blaming]], abstract).
 - 30 October 2023. The UN Human Rights Committee adopts its findings ([[un-hrc-2023-korea-concluding-observations]], para 1). It finds no sign that a full, independent inquiry into the causes had taken place ([[un-hrc-2023-korea-concluding-observations]], para 27).
+- 2023 to 2025. Korea amends its disaster law. Since 16 May 2023 officials may demand phone base-station data for places where crowding threatens a disaster ([[korea-2023-disaster-safety-act-crowd-duty]], section 74-3, para 7). The text as amended on 26 December 2023 makes local government heads plan safety for large local festivals that have no clear organiser ([[korea-2023-disaster-safety-act-crowd-duty]], section 66-11, para 1). Since 1 April 2025 they must survey designated crowded places, and may advise a crowd to disperse ([[korea-2023-disaster-safety-act-crowd-duty]], section 66-12).
 
 The sources read give no full alley dimensions beyond Liang's average width and the 18.24 square metre figure, no police headcount for the night, and no findings of the police, parliamentary or audit inquiries beyond what Liang relays (searched: [[liang-2024-seoul-crowd-crush]], abstract, introduction, sections "An empirical report of the disaster" and "Scenario setup" in full, rest of full text keyword-searched; [[su-2024-itaewon-preventable]], abstract; [[un-hrc-2023-korea-concluding-observations]], page 1 and paras 27-28; [[choi-2025-itaewon-bystander-cpr]], abstract; [[kim-2026-itaewon-early-warning-index]], abstract).
 
@@ -71,15 +73,15 @@ Who first entered the alley, and from which end, is not established in the sourc
 
 **[[crowd-crush]]** (`contested`). The card predicts confinement, inflow nobody stops, and falls and piling in one place. Seen: an alley under 4 m wide on average, calls about pushing and falls, and, per Choi 2025, 90 of 119 registry victims pronounced dead by ambulance crews. The sources read give no measured waves and no video analysis of the alley (searched: [[liang-2024-seoul-crowd-crush]], abstract and full text keyword-searched; [[choi-2025-itaewon-bystander-cpr]], abstract; [[kim-2026-itaewon-early-warning-index]], abstract). Liang's density of 7.57 people per square metre on average, 9.95 at most, is a model output, not a measurement. The Kim abstract's 9.48 agents per square metre (plus or minus 0.59) is given as the model's reproduction of a recorded peak; the abstract does not state the recorded value on its own.
 
-**[[crowd-density-and-flow]]** (`contested`). The card says head-on streams break the simple flow curve and that stopped flow feeds itself. Liang names a two-way collision as a primary cause. Su describes the crowd as cramped and static while calls went on. If the card held, density should rise for hours before the crush. The device data and the call window of more than 3.5 hours, from 18:34 to 22:11 per Liang, fit that. The 18:30 driveway decision, per Liang, raised inflow on the south side. No measured flow count for the alley is in the sources read; the Kim abstract says its model was driven by measured transit and floating-population data but reports no count (searched: [[liang-2024-seoul-crowd-crush]], abstract and full text keyword-searched; [[kim-2026-itaewon-early-warning-index]], abstract).
+**[[crowd-density-and-flow]]** (`contested`). The card says stopped flow feeds itself. That head-on streams change the flow curve is only an inference on the card, resting on the jammed counterflow filmed before the 2010 Duisburg crush ([[ma-2013-crowd-quakes]], abstract). Liang names a two-way collision as a primary cause. Su describes the crowd as cramped and static while calls went on. If the card held, density should rise for hours before the crush. The device data and the call window of more than 3.5 hours, from 18:34 to 22:11 per Liang, fit that. The 18:30 driveway decision, per Liang, raised inflow on the south side. No measured flow count for the alley is in the sources read; the Kim abstract says its model was driven by measured transit and floating-population data but reports no count (searched: [[liang-2024-seoul-crowd-crush]], abstract and full text keyword-searched; [[kim-2026-itaewon-early-warning-index]], abstract).
 
-**[[crowd-safety-engineering]]** (`contested`). The card says harm needs several layers to fail together. The UN Committee records concern that prevention and response measures were allegedly not in place (para 27). Liang's account shows three layers failing: planning aimed at enforcement, a control decision that added inflow, and monitoring that had a signal from 18:34 that the control layer did not act on at the alley. The response layer was late. The card's own limit applies: engineering is weak where no one holds a gate. The sources read do not say whether an event organiser existed or who held authority over inflow to the alley (searched: [[liang-2024-seoul-crowd-crush]], full text keyword-searched for organiser; [[su-2024-itaewon-preventable]], abstract; [[un-hrc-2023-korea-concluding-observations]], paras 27-28).
+**[[crowd-safety-engineering]]** (`contested`). The card says harm needs several layers to fail together. The UN Committee records concern that prevention and response measures were allegedly not in place (para 27). Liang's account shows three layers failing: planning aimed at enforcement, a control decision that added inflow, and monitoring that had a signal from 18:34 that the control layer did not act on at the alley. The response layer was late. The card's own limit applies: engineering is weak where no one holds a gate. The sources read do not say whether an event organiser existed or who held authority over inflow to the alley (searched: [[liang-2024-seoul-crowd-crush]], full text keyword-searched for organiser; [[su-2024-itaewon-preventable]], abstract; [[un-hrc-2023-korea-concluding-observations]], paras 27-28). The later law names a duty holder for festivals with no clear organiser. Whether it would cover a street crowd like this one depends on a decree that was not read ([[korea-2023-disaster-safety-act-crowd-duty]], section 66-11).
 
 **[[panic-myth]]** (`contested`). The card predicts that fear and haste get labelled panic. Liang lists escalating panic as a primary cause. Its basis is the police calls and one news video of the first call. Liang reports no measure of emotion or flight (searched: [[liang-2024-seoul-crowd-crush]], abstract, section "An empirical report of the disaster" in full, rest of full text keyword-searched for panic). People phoning to ask for crowd control were judging the danger correctly. The label is weakened, not refuted: nobody measured conduct in the alley.
 
 **[[collective-resilience]]** (`contested`). The card predicts help between strangers under a shared threat. Per Choi 2025, 26 online clips showed 228 bystander resuscitation attempts. The clips are what people posted, and one victim may appear in several. Shared identity was not measured.
 
-**[[bystander-intervention]]** (`contested`). The card says clear danger removes the bystander effect and that someone usually helps. That is what the counts show. The help had a limit: per Choi 2025, 217 of 228 attempts, 95.2%, were compression-only. The authors say a crush can cause respiratory arrest and ask for a protocol made for it. One registry victim survived to discharge.
+**[[bystander-intervention]]** (`contested`). The card says clear danger weakens the bystander effect and that someone usually helps. The clips show many helpers, though one victim may appear in several clips. The registry shows how few were reached: per Choi 2025, 22 of 119 victims (18.5%) got resuscitation before ambulance crews took over, 19 of them from bystanders. By that record most had none until crews came. No source here relates help to the number of people standing by (searched: [[choi-2025-itaewon-bystander-cpr]], abstract; [[liang-2024-seoul-crowd-crush]], full text keyword-searched for bystander). The help had a second limit: per Choi 2025, 217 of 228 attempts, 95.2%, were compression-only. The authors say a crush can cause respiratory arrest and ask for a protocol made for it. One registry victim survived to discharge. Whether rescue breaths would have helped is not tested for crushes. The nearest data, a Japanese registry of non-cardiac arrests, put 30-day mortality only slightly lower with breaths (adjusted risk ratio 0.98; [[iida-2026-rescue-breathing-non-cardiac-arrest]], abstract).
 
 **[[framing-effects]]** (`solid` for stated attitudes). Su reports that the President asked the public to call the disaster an accident, and to call the casualties the dead rather than victims. A rival frame, man-made disaster, appears in the Choi and Seo abstract. Neither of the two papers that report the frames measures what either frame did to opinion (searched: [[su-2024-itaewon-preventable]], abstract; [[choi-2024-itaewon-victim-blaming]], abstract). Candidate only.
 
@@ -96,7 +98,7 @@ The UN Committee is not a dissent. It agrees with the institutional reading but 
 ## Rival explanations
 
 1. **Panic.** Named by Liang, on the evidence of police calls. Verdict: weakened. See above and [[barr-2023-bethnal-green]].
-2. **Too many people came.** Liang names the large population as a cause. A 120-year press database found larger crowds no riskier per person ([[feliciani-2023-crowd-accident-trends]]). Verdict: alive as a contributor, not as a sole cause.
+2. **Too many people came.** Liang names the large population as a cause. In a 120-year press database larger crowds did not lose a larger share of their people, but it holds only gatherings that ended in an accident ([[feliciani-2023-crowd-accident-trends]], section 3.1). Verdict: alive as a contributor, not as a sole cause.
 3. **Independent people responding to the same signal.** True for the inflow. One date, one district and the end of restrictions sent people there separately. No imitation is needed.
 4. **Selection, not influence.** The victim-blaming version says the dead chose a risky place. The young age of victims, a registry mean of 24.5 years per Choi 2025, fits who attends such a night; it says nothing about conduct. Per the Choi and Seo abstract, blame tracked the blamer's general just-world belief in 185 respondents at the first wave and 154 at the second, so it is partly a property of the observer.
 5. **Accident.** The official wording, as Su reports it. Hours of prior calls count against pure chance. Verdict: weakened.
@@ -106,7 +108,7 @@ The UN Committee is not a dissent. It agrees with the institutional reading but 
 
 - Before the night: per Liang, relaying an official final report, the agencies expected a larger crowd and more calls. The size of the crowd was foreseen; the crush risk was not planned for.
 - On the night: per Liang, the calls began at 18:34 and the device data showed the surge. The danger was reported while it built.
-- The pattern: a filmed 2010 crush was traced to systemic failure, not crowd intent ([[helbing-2012-love-parade]]).
+- The pattern: a filmed 2010 crush was traced to systemic failure, not crowd intent ([[helbing-2012-love-parade]], abstract). A second team saw no deliberate pushing at its start ([[ma-2013-crowd-quakes]], abstract).
 - Crowd disasters fall into recurring types ([[yang-2024-crowd-disaster-database]]). That typology was published in 2024; it is hindsight support only.
 
 ## What stayed unpredictable
@@ -120,7 +122,7 @@ The UN Committee is not a dissent. It agrees with the institutional reading but 
 1. Read early reports from inside the crowd as sensing, not as panic ([[panic-myth]]).
 2. Layers fail together. A signal without authority to act is a hole ([[crowd-safety-engineering]], [[haghani-2023-swiss-cheese-crowd-safety]]).
 3. A control move made to add capacity can feed the bottleneck. Check where the extra flow goes ([[crowd-density-and-flow]]).
-4. Strangers do help, which fits [[mass-panic-in-disasters-is-rare]] (`contested`) and cuts against [[bystander-apathy]]. One registry victim survived to discharge. The Choi 2025 abstract does not test what the helping changed.
+4. Strangers do help, which fits [[mass-panic-in-disasters-is-rare]] (`contested`) and cuts against [[bystander-apathy]] (`contested`). They reached 19 of 119 registry victims before ambulance crews did, and one registry victim survived to discharge. The Choi 2025 abstract does not test what the helping changed.
 5. Discount crowd-blaming in the first days ([[framing-effects]]).
 6. This case adds density and counterflow evidence to [[crowd-crushes-come-from-density-not-panic]], but from models. The claim stays `contested`.
 
@@ -134,6 +136,9 @@ The UN Committee is not a dissent. It agrees with the institutional reading but 
 - [[kim-2026-itaewon-early-warning-index]]: recorded peak-loading time; limits of warning inside the corridor.
 - [[barr-2023-bethnal-green]]: archival test of the panic account of crushes.
 - [[haghani-2023-swiss-cheese-crowd-safety]]: the five-layer safety model.
-- [[feliciani-2023-crowd-accident-trends]]: base rates; crowd size and risk.
+- [[feliciani-2023-crowd-accident-trends]]: crowd size and share of people harmed, among gatherings that ended in an accident.
 - [[yang-2024-crowd-disaster-database]]: 293 disasters in nine types.
 - [[helbing-2012-love-parade]]: systemic-failure account of an earlier crush.
+- [[ma-2013-crowd-quakes]]: a second team's video analysis of that crush (abstract).
+- [[korea-2023-disaster-safety-act-crowd-duty]]: statute text on crowd safety after the crush; official Korean text, unofficial rendering.
+- [[iida-2026-rescue-breathing-non-cardiac-arrest]]: rescue breaths in non-cardiac arrests; not a crush study (abstract).
