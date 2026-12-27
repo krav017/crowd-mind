@@ -4,11 +4,11 @@ type: model-card
 title: "Forecasting and calibration"
 branch: 5
 grade: contested
-sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence]
+sources: [brier-1950-verification-probability-forecasts, mellers-2015-superforecasters, chang-2016-forecasting-training, katsagounos-2021-superforecasting-reality-check, mandel-2014-strategic-intelligence-forecasts, grossmann-2023-societal-change-forecasts, hauenstein-2024-teams-training, moore-2008-trouble-with-overconfidence, mellers-2014-forecasting-tournament, himmelstein-2021-forecasting-forecaster-accuracy, martinovici-2026-forecasting-collaborative-reproduction, benjamin-2023-hybrid-forecasting, tetlock-2015-superforecasting]
 related: [wisdom-of-crowds, heuristics-and-biases, dual-process-thinking, epistemic-vigilance, informational-cascades, analyst-herding, sentiment-measures, source-credibility, groupthink, agent-based-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: frontmatter records only (skeptic_fix_r7, Chang entry, old and why; second_key_r7, Edit 2 and out_of_unit): stored source wording replaced by pointers. No body line is in the diff. The pointer text keeps the facts of the record (under one hour, 6 to 11% against control, four-year series) and adds none. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 1 prose hit, line 117 (the Hauenstein bullet), a date phrase naming two tournament years, classed generic in work/cross-triage-rest.md; not a restatement.", verdict: pass}
 review:
@@ -85,6 +85,7 @@ theorist_fix_p8:
   - 'Frontmatter only: the stored old wording in skeptic_fix_r7 (changed, Chang bullet: old and why) and second_key_r7 (checked, Edit 2; out_of_unit) replaced by pointers. The rest of each record is kept. Body unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [mellers-2014-forecasting-tournament, himmelstein-2021-forecasting-forecaster-accuracy, martinovici-2026-forecasting-collaborative-reproduction, benjamin-2023-hybrid-forecasting, tetlock-2015-superforecasting], thin_lines_changed: 3}
 ---
 ## Claim
 Forecast accuracy can be measured with a scoring rule, some people score well year after year, and credentials alone do not predict who they are; whether short training causes the skill is disputed.
@@ -94,7 +95,7 @@ Forecast accuracy can be measured with a scoring rule, some people score well ye
 2. When the event resolves, a scoring rule compares the probability with the outcome. The Brier score squares the gap, so a confident miss costs far more than a cautious one.
 3. Scores over many questions are read for two properties, the two measured in [[mandel-2014-strategic-intelligence-forecasts]]. Calibration asks whether stated odds match observed frequencies. Resolution asks whether the forecaster separates events that happen from events that do not.
 4. Feedback from scores gives a forecaster the means to see and correct overprecision. No source here measures how much it helps.
-5. Common advice is to start from a base rate or a simple trend, adjust for the specific case, and update in small steps. No source here tests that advice directly.
+5. Common advice is to start from a base rate or a simple trend, adjust for the specific case, and update in small steps. The tournament training taught reference classes and the averaging of estimates [[mellers-2014-forecasting-tournament]], so the training results below are the nearest test. No source here isolates that advice.
 6. Pooling several independent forecasts cancels part of the personal error; see [[wisdom-of-crowds]].
 
 ## Boundary conditions
@@ -105,26 +106,29 @@ Forecast accuracy can be measured with a scoring rule, some people score well ye
 
 ## Evidence
 - [[mellers-2015-superforecasters]]: in tournaments sponsored by the United States intelligence community, the top forecasters were selected each year. They kept high accuracy 2 years in a row across hundreds of questions. Sample size not verified.
+- [[mellers-2014-forecasting-tournament]]: the same project's field experiment over 2 tournament years. Probability training, team work and grouping the top 2% each went with better calibration and resolution. The abstract gives no effect sizes, and whether assignment was random was not verified.
+- [[himmelstein-2021-forecasting-forecaster-accuracy]]: a later tournament with new forecasters and new questions. Accuracy on the first half of a season's questions predicted accuracy on the second half: correlations of 0.29 to 0.41 among 326 volunteers on 188 questions in 2018, and 0.49 to 0.66 among 547 paid forecasters in 2019. Skill persists, and rankings still move a lot. One author worked on the earlier project and the funder is the same; the two periods are halves of one season, not separate years.
 - [[katsagounos-2021-superforecasting-reality-check]]: an outside team started with 314 experts and identified consistently accurate forecasters within 9 months. A conceptual replication; no accuracy scores in the abstract. The full text, as recorded in the source note, is thinner than the headline: 195 experts stayed engaged, there were 14 questions, 2 forecasters were confirmed in the top 2% band and 38 in the top 25% band, and no significance test of persistence was found.
 - [[mandel-2014-strategic-intelligence-forecasts]]: 1,514 forecasts taken from real strategic intelligence reports. The abstract does not name the country; both authors worked at Canadian government bodies. Discrimination and calibration were both very good. The main error was underconfidence.
 - [[chang-2016-forecasting-training]]: a module under one hour gave Brier scores 6 to 11% better than control across 4 years. Same project as the Mellers paper, so not independent.
-- [[grossmann-2023-societal-change-forecasts]]: two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly forecasts for one year. On average the teams were no more accurate than simple statistical benchmarks or the pooled forecasts of 802 lay people.
+- [[grossmann-2023-societal-change-forecasts]]: two tournaments with preregistered forecasts, 86 and 120 teams of social scientists, monthly forecasts for one year. On average the teams were no more accurate than simple statistical benchmarks or the pooled forecasts of 802 lay people. A 2026 reproduction report could not rerun the authors' public code within its time budget; the authors reply that every analysis runs when the instructions are followed. The dispute is about code and neither confirms nor refutes the finding [[martinovici-2026-forecasting-collaborative-reproduction]].
 - [[moore-2008-trouble-with-overconfidence]]: theory with experiments. Overprecision is the most persistent form of overconfidence. The abstract reports reversals with task type only for the other two forms.
 
-The ledger grades [[forecasting-skill-is-real-and-trainable]] as contested, and a card may not out-grade it. The persistent-skill half is close to solid. The trainable half is not.
+The ledger grades [[forecasting-skill-is-real-and-trainable]] as contested, and a card may not out-grade it. The persistence half has its own, narrower ledger claim, [[forecasting-accuracy-differences-persist]], graded solid. The trainable half is not.
 
 ## Best counter-evidence
 - [[hauenstein-2024-teams-training]] reanalysed the first 2 years of the tournament data with item response models. Once extraneous variables were controlled, the training and teaming effects shrank, vanished or reversed. Traits tied to strategic responding also separated superforecasters from others, so what the skill consists of is unclear. No reply from the original authors was found.
-- The only outside test of training is weak, and its headline count is null. In [[katsagounos-2021-superforecasting-reality-check]], experts were assigned at random to the standard training or to the standard training plus a 20-minute session, on 14 geopolitical questions (full text PMC7333631, sections 3 and 3.1). It was not preregistered, and the arms lost members unevenly from an equal split, 86 against 109 by the Fig. 3 caption. Each arm produced 1 superforecaster. The trained arm had more forecasters in the top 10% band (9 against 7) and the top 25% band (24 against 14), but the authors find these gaps not significant on all four of their scores (section 4.3, Fig. 3). The one tested result for training is that the trained arm's whole score distribution stochastically dominated the other's (section 4.3, Fig. 5), and the authors judge the training evidence sufficient only at that level (end of section 4). The abstract reads more favourably than the body. The ledger claim [[forecasting-skill-is-real-and-trainable]] gives the same reading.
+- Two tests of training from outside the first project are held, and neither settles the question. The first is weak, and its headline count is null. In [[katsagounos-2021-superforecasting-reality-check]], experts were assigned at random to the standard training or to the standard training plus a 20-minute session, on 14 geopolitical questions (full text PMC7333631, sections 3 and 3.1). It was not preregistered, and the arms lost members unevenly from an equal split, 86 against 109 by the Fig. 3 caption. Each arm produced 1 superforecaster. The trained arm had more forecasters in the top 10% band (9 against 7) and the top 25% band (24 against 14), but the authors find these gaps not significant on all four of their scores (section 4.3, Fig. 3). The one tested result for training is that the trained arm's whole score distribution stochastically dominated the other's (section 4.3, Fig. 5), and the authors judge the training evidence sufficient only at that level (end of section 4). The abstract reads more favourably than the body. The ledger claim [[forecasting-skill-is-real-and-trainable]] gives the same reading.
+- The second favours training but is one paragraph. In a 2019 tournament run by a different team for the same funder, forecasters were assigned at random to one training session of about 30 minutes or to reading popular articles about forecasting. The trained group was more accurate afterwards, d = 0.56 (arXiv full text of [[benjamin-2023-hybrid-forecasting]], section 5.5, opened 2026-12-26). The passage gives no group sizes and no test statistic, and one author also wrote for the first project.
 - In the original project the best forecasters were also moved into elite teams. Person and setting are confounded.
 
 ## Rival explanations
 - Selection, not influence. Training and teams may not make forecasters better. Tournaments may simply find able, motivated people and keep them, while others drop out.
-- Regression to the mean and luck. Any top list after one year contains lucky scorers. Persistence into later years is the test, and it has one project and one conceptual replication behind it.
+- Regression to the mean and luck. Any top list after one year contains lucky scorers. Persistence into a later period is the test. It has one project, one conceptual replication and one later tournament behind it ([[himmelstein-2021-forecasting-forecaster-accuracy]]).
 - Independent people responding to the same signal. Forecasters who agree, and are right together, may each have read the same public trend. A simple extrapolation would score as well, which is what Grossmann and colleagues found for expert teams.
 
 ## Real example
-The forecasting tournaments sponsored by the United States intelligence community. Top performers were culled each year and grouped as superforecasters ([[mellers-2015-superforecasters]]). The abstract of [[katsagounos-2021-superforecasting-reality-check]] describes the project as having more than 5,000 participants and 260 superforecasters.
+The forecasting tournaments sponsored by the United States intelligence community. Top performers were culled each year and grouped as superforecasters ([[mellers-2015-superforecasters]]). The abstract of [[katsagounos-2021-superforecasting-reality-check]] describes the project as having more than 5,000 participants and 260 superforecasters. The project's own book-length account is [[tetlock-2015-superforecasting]]; it comes from the same group and adds no independent evidence.
 
 ## How to use it
 - Any forecast in this repository: write a probability, a date and a resolution rule. Score it. State the question set with every score.

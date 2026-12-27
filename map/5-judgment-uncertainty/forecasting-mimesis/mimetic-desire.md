@@ -4,11 +4,11 @@ type: model-card
 title: "Mimetic desire (Girard), a philosophical lens"
 branch: 5
 grade: hypothesis
-sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab]
+sources: [girard-1961-deceit-desire-novel, lebreton-2012-mimetic-desires-brain, brohmer-2021-goal-contagion-meta, corcoran-2020-goal-contagion-null, tarde-1890-laws-of-imitation, henrich-2001-evolution-of-prestige, shalizi-2011-homophily-contagion, salganik-2006-music-lab, van-de-rijt-2019-self-correcting, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends]
 related: [tarde-imitation, prestige-bias, social-proof, status-seeking, cumulative-advantage, conformist-transmission, informational-cascades, homophily, positioning-and-crowding, meme-stocks, what-died-and-why]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Real example, the quality sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text. Compared with the Key findings of the salganik-2006-music-lab note (verified), which holds the abstract sentence as its one quotation: the best songs seldom did badly and the worst seldom did well. The card paraphrases it, says no more than it (the triage wording about the bottom and the top was correctly not used), and does not quote it. Grade hypothesis unchanged, proposed test still present. wording_check --offline --cross: 0 prose hits.", verdict: pass}
 review:
@@ -36,6 +36,8 @@ theorist_fix_p8:
   - 'Real example: the quality sentence reworded in my own words, the same sentence as in cumulative-advantage. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+redteam_fix_r1: {date: 2026-12-26, changed: "Music Lab lines now carry the held self-correction critique and the two held replications."}
+carryback_p8: {date: 2026-12-26, added: [van-de-rijt-2019-self-correcting, salganik-2009-web-experiments-cultural-markets, epstein-2021-local-trends], thin_lines_changed: 1}
 ---
 ## Claim
 Girard's lens says people want things because a model wants them, and that close models turn copied wanting into rivalry; only a narrow laboratory core has been tested, and it has no independent direct replication.
@@ -56,8 +58,8 @@ This is a lens from literary criticism, not a measured model. Its steps are:
 
 ## Evidence
 - [[girard-1961-deceit-desire-novel]]: interpretation of European novels. No data. History and vocabulary only.
-- [[lebreton-2012-mimetic-desires-brain]]: laboratory experiment with brain imaging. Objects shown as the goal of another agent's action were rated more desirable than other objects. Sample and effect size not verified. The same lab found it again; no independent direct replication was found. One outside stimulation study built on the same rating task is described in the source note.
-- [[salganik-2006-music-lab]]: web experiment, 14,341 participants. Showing earlier download counts made success more unequal and less predictable. Visible wanting moved choice, with no single model and no rivalry.
+- [[lebreton-2012-mimetic-desires-brain]]: laboratory experiment with brain imaging. Objects shown as the goal of another agent's action were rated more desirable than other objects. Sample and effect size not verified. The same lab found it again; no independent direct replication was found. One outside team used a similar rating task with brain stimulation; it reports an effect for tools only and its authors call the finding preliminary (Ticini and colleagues 2017, recorded in the source note). It is not a direct replication and has no source note of its own.
+- [[salganik-2006-music-lab]]: web experiment, 14,341 participants. Showing earlier download counts made success more unequal and less predictable. Visible wanting moved choice, with no single model and no rivalry. The original team repeated the design with 2,930 new participants and got similar results [[salganik-2009-web-experiments-cultural-markets]]. Another lab adapted it to images and reports more inequality and less predictability under social influence; with 16 worlds its authors call some analyses underpowered [[epstein-2021-local-trends]].
 - [[henrich-2001-evolution-of-prestige]] and [[tarde-1890-laws-of-imitation]]: theory. Both say people copy successful or superior models. Neither is a test of Girard; see [[prestige-bias]] and [[tarde-imitation]].
 
 Grade: hypothesis. The lens as a whole is untested. The narrow core, step 3, would be contested if graded alone. No ledger claim exists yet.
@@ -76,7 +78,7 @@ Proposed test: a preregistered, multi-site direct replication of the object-rati
 - Status. An object many people chase signals rank. The desire is for rank; see [[status-seeking]].
 
 ## Real example
-The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, success became less predictable and the gap between hits and the rest widened. The authors report that the highest-quality songs seldom fared badly and the lowest-quality songs seldom fared well ([[salganik-2006-music-lab]]). It fits step 3 only. Nothing in it shows rivalry.
+The Music Lab experiment of 2006. The same unknown songs were offered in separate online worlds. Where participants saw earlier download counts, success became less predictable and the gap between hits and the rest widened. The authors report that the highest-quality songs seldom fared badly and the lowest-quality songs seldom fared well ([[salganik-2006-music-lab]]). A later critique reanalysed experiments of this kind and ran a longer one. It argues that the gap between popularity and quality usually closes once enough choices accumulate; its own experiment used options with a clear quality ranking, which songs often lack ([[van-de-rijt-2019-self-correcting]]). The Music Lab fits step 3 only. Nothing in it shows rivalry.
 
 ## How to use it
 - Use it to generate questions, not to explain. Ask who the model is, then look for evidence.

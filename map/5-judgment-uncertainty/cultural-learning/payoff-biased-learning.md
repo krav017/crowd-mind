@@ -4,12 +4,12 @@ type: model-card
 title: Payoff-biased learning
 branch: 5
 grade: contested
-sources: [schlag-1998-why-imitate, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences, morgan-2012-social-learning, atkisson-2012-prestige-arrowheads, deffner-2020-dynamic-social-learning]
+sources: [schlag-1998-why-imitate, mcelreath-2008-payoff-frequency-strategies, molleman-2014-learning-strategy-differences, morgan-2012-social-learning, atkisson-2012-prestige-arrowheads, deffner-2020-dynamic-social-learning, brand-2020-prestige-online, chellappoo-2020-rethinking-prestige]
 related: [prestige-bias, conformist-transmission, informational-cascades, diffusion-of-innovations, retail-herding, cumulative-advantage, social-proof, wisdom-of-crowds, attention-driven-trading]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   payoff-biased learning: Choosing whom or what to copy by the observed results, also called success-biased copying.
   proportional imitation: Copying a better performer with a probability that grows with the size of the payoff gap.
@@ -25,6 +25,7 @@ review:
     - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) Mechanism step 6 gave an order, payoffs first and frequency second, that the McElreath abstract does not state. Order removed. (2) A boundary bullet asserted that learners fall back on counts or prestige with no source. Marked as an inference. Abstracts of McElreath 2008, Molleman 2014, Schlag 1998, Atkisson 2012, Morgan 2012 and Deffner 2020 re-fetched; the real example matches the Atkisson abstract. Two more fixes in the same pass. (3) 'laboratory' removed from the Molleman bullet; the abstract says only that the work is experimental. (4) The Watson 2021 small-effect result, recorded in the Schlag note and re-opened on OpenAlex, was missing from the counter-evidence; added."
     - "Not in the library yet: Watson et al. 2021 (DOI 10.3390/g12040089) supports payoff bias but calls the effect small, and Mesoudi 2011 (DOI 10.1016/j.evolhumbehav.2010.12.001) says by its title that payoff copying is underused. Request to librarian for source notes."
     - "Request to skeptic and librarian: a ledger claim specific to payoff-biased learning. No buy or sell instruction; return chasing is described as a mechanism only."
+carryback_p8: {date: 2026-12-26, added: [brand-2020-prestige-online, chellappoo-2020-rethinking-prestige], thin_lines_changed: 1}
 ---
 ## Claim
 Some people choose what to copy by the results they see others get, and when many do so, better-paying options spread through the group; many people use the rule only partly or not at all.
@@ -54,14 +55,14 @@ McElreath and Molleman are independent labs, but each is a single primary study.
 
 ## Best counter-evidence
 - [[molleman-2014-learning-strategy-differences]]: some people ignored payoff information that was available to them. Payoff copying is a strategy of some, not a human constant.
-- [[atkisson-2012-prestige-arrowheads]]: participants used a prestige cue as much as a success cue although the success cue was the more useful one in that task. People underuse payoff information.
+- [[atkisson-2012-prestige-arrowheads]]: participants used a prestige cue as much as a success cue although the success cue was the more useful one in that task. People underuse payoff information. Two held notes limit this reading. A later online quiz from the same research group found prestige cues used when direct success information was missing, which sits uneasily with equal use here [[brand-2020-prestige-online]]. A critique from outside those labs argues that time spent looking at a model is not prestige in the ordinary sense [[chellappoo-2020-rethinking-prestige]].
 - [[mcelreath-2008-payoff-frequency-strategies]]: pure payoff copying was not the modal strategy; most mixed in frequency information.
-- Size. An online social dilemma experiment (Watson and colleagues 2021) found payoff bias but called the effect small next to people's general tendency to cooperate. It has no source note yet; it is recorded in the replication section of [[schlag-1998-why-imitate]].
+- Size. An online social dilemma experiment (Watson and colleagues 2021) found payoff bias but called the effect small next to people's general tendency to cooperate. It has no source note yet; it is recorded in the replication section of [[schlag-1998-why-imitate]]. That section also records a 2011 paper by Mesoudi whose title calls payoff-biased learning adaptive but underused; only its record was opened.
 
 ## Rival explanations
 - Independent people responding to the same signal. Each person learns from their own trials that an option pays. All converge without watching anyone.
 - Selection, not influence. Users of a worse option quit, fail or leave. The better option's share rises although nobody switched.
-- Prestige or popularity copying. Success, fame and adoption counts move together, so the learner may be following attention or numbers. See [[prestige-bias]].
+- Prestige or popularity copying. Success, fame and adoption counts move together, so the learner may be following attention or numbers. See [[prestige-bias]]. A 2024 modelling paper recorded in the [[chellappoo-2020-rethinking-prestige]] note argues the reduction runs the other way: formal models of prestige and success bias collapse into direct payoff bias unless prestige cues and payoffs are highly correlated (no source note yet).
 - Survivor display. Only winners show their results, so observers copy what is displayed, not what pays on average.
 
 ## Real example

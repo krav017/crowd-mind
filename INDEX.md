@@ -10,144 +10,144 @@ Map of every note, by branch and by type. Links are file slugs.
 
 **classical-crowd-theory**
 
-- [[freud-leader-identification]] · Freud: identification with the leader · `dead` · verified
-- [[le-bon-group-mind]] · Le Bon: group mind, suggestion, contagion · `dead` · verified
-- [[mcdougall-group-emotion]] · McDougall: group emotion · `contested` · verified
-- [[tarde-imitation]] · Tarde: imitation · `contested` · verified
+- [[freud-leader-identification]] · Freud: identification with the leader · `dead` · draft
+- [[le-bon-group-mind]] · Le Bon: group mind, suggestion, contagion · `dead` · draft
+- [[mcdougall-group-emotion]] · McDougall: group emotion · `contested` · draft
+- [[tarde-imitation]] · Tarde: imitation · `contested` · draft
 
 **mass-society-propaganda**
 
-- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · verified
-- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · verified
-- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · verified
-- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · verified
-- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · verified
-- [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · verified
+- [[arendt-mass-atomization]] · Arendt: atomized masses and totalitarian movements · `contested` · draft
+- [[bernays-engineering-consent]] · Bernays: engineering consent · `dead` · draft
+- [[canetti-crowd-types]] · Canetti: crowd types · `hypothesis` · draft
+- [[ellul-total-propaganda]] · Ellul: propaganda as total environment · `contested` · draft
+- [[hoffer-true-believer]] · Hoffer: the true believer · `contested` · draft
+- [[lippmann-pseudo-environment]] · Lippmann: pseudo-environment and stereotypes · `contested` · draft
 
 **modern-turn**
 
-- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · verified
-- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · verified
-- [[mcphail-critique]] · McPhail's critique of the madding crowd · `contested` · verified
-- [[self-categorization-theory]] · Self-categorization theory · `contested` · verified
-- [[social-identity-model-of-crowds]] · Social identity model of crowd behaviour (SIM) · `contested` · verified
-- [[social-identity-theory]] · Social identity theory · `contested` · verified
+- [[deindividuation-and-side]] · Deindividuation and the SIDE model · `contested` · draft
+- [[elaborated-social-identity-model]] · Elaborated social identity model (ESIM) · `contested` · draft
+- [[mcphail-critique]] · McPhail's critique of the madding crowd · `contested` · draft
+- [[self-categorization-theory]] · Self-categorization theory · `contested` · draft
+- [[social-identity-model-of-crowds]] · Social identity model of crowd behaviour (SIM) · `contested` · draft
+- [[social-identity-theory]] · Social identity theory · `contested` · draft
 
 **what-died**
 
-- [[what-died-and-why]] · What died in classic crowd theory, and why · `contested` · verified
+- [[what-died-and-why]] · What died in classic crowd theory, and why · `contested` · draft
 
 ### 2-social-influence (19)
 
 **conformity**
 
-- [[informational-conformity]] · Informational conformity (Sherif) · `contested` · verified
-- [[normative-conformity]] · Normative conformity (Asch) and its moderators · `contested` · verified
+- [[informational-conformity]] · Informational conformity (Sherif) · `contested` · draft
+- [[normative-conformity]] · Normative conformity (Asch) and its moderators · `contested` · draft
 
 **group-decisions**
 
 - [[bystander-intervention]] · Bystander intervention · `contested` · verified
-- [[group-polarization]] · Group polarization · `contested` · verified
-- [[groupthink]] · Groupthink · `contested` · verified
+- [[group-polarization]] · Group polarization · `contested` · draft
+- [[groupthink]] · Groupthink · `contested` · draft
 
 **minority-influence**
 
-- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · verified
-- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · verified
+- [[committed-minorities]] · Committed minorities and tipping of conventions · `contested` · draft
+- [[minority-influence-and-conversion]] · Minority influence and conversion · `contested` · draft
 
 **norms**
 
-- [[descriptive-and-injunctive-norms]] · Descriptive and injunctive norms · `contested` · verified
-- [[dynamic-norms]] · Dynamic norms · `contested` · verified
-- [[pluralistic-ignorance]] · Pluralistic ignorance · `contested` · verified
-- [[preference-falsification]] · Preference falsification · `contested` · verified
-- [[spiral-of-silence-model]] · Spiral of silence · `contested` · verified
+- [[descriptive-and-injunctive-norms]] · Descriptive and injunctive norms · `contested` · draft
+- [[dynamic-norms]] · Dynamic norms · `contested` · draft
+- [[pluralistic-ignorance]] · Pluralistic ignorance · `contested` · draft
+- [[preference-falsification]] · Preference falsification · `contested` · draft
+- [[spiral-of-silence-model]] · Spiral of silence · `contested` · draft
 
 **obedience**
 
-- [[engaged-followership]] · Engaged followership · `contested` · verified
-- [[obedience-to-authority]] · Obedience to authority (Milgram) · `contested` · verified
+- [[engaged-followership]] · Engaged followership · `contested` · draft
+- [[obedience-to-authority]] · Obedience to authority (Milgram) · `contested` · draft
 
 **persuasion**
 
-- [[cialdini-principles]] · Cialdini's principles of influence · `contested` · verified
-- [[elaboration-likelihood-model]] · Elaboration likelihood model · `contested` · verified
-- [[inoculation-theory]] · Inoculation theory · `contested` · verified
-- [[social-proof]] · Social proof · `contested` · verified
-- [[source-credibility]] · Source credibility · `contested` · verified
+- [[cialdini-principles]] · Cialdini's principles of influence · `contested` · draft
+- [[elaboration-likelihood-model]] · Elaboration likelihood model · `contested` · draft
+- [[inoculation-theory]] · Inoculation theory · `contested` · draft
+- [[social-proof]] · Social proof · `contested` · draft
+- [[source-credibility]] · Source credibility · `contested` · draft
 
 ### 3-emotion-identity (18)
 
 **collective-emotion**
 
-- [[collective-effervescence]] · Collective effervescence · `contested` · verified
-- [[collective-euphoria]] · Collective euphoria · `hypothesis` · verified
-- [[collective-fear]] · Collective fear · `contested` · verified
-- [[moral-outrage]] · Moral outrage · `contested` · verified
+- [[collective-effervescence]] · Collective effervescence · `contested` · draft
+- [[collective-euphoria]] · Collective euphoria · `hypothesis` · draft
+- [[collective-fear]] · Collective fear · `contested` · draft
+- [[moral-outrage]] · Moral outrage · `contested` · draft
 
 **emotional-contagion**
 
-- [[digital-emotion-contagion]] · Digital emotion contagion · `contested` · verified
-- [[emotional-contagion-appraisal]] · Emotional contagion by social appraisal · `contested` · verified
-- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · verified
+- [[digital-emotion-contagion]] · Digital emotion contagion · `contested` · draft
+- [[emotional-contagion-appraisal]] · Emotional contagion by social appraisal · `contested` · draft
+- [[emotional-contagion-mimicry]] · Emotional contagion by mimicry · `contested` · draft
 
 **identity**
 
-- [[collective-narcissism]] · Collective narcissism · `contested` · verified
-- [[identity-fusion]] · Identity fusion · `contested` · verified
-- [[ingroup-and-outgroup]] · Ingroup favouritism and outgroup bias · `solid` · verified
-- [[shared-fate]] · Shared fate · `contested` · verified
+- [[collective-narcissism]] · Collective narcissism · `contested` · draft
+- [[identity-fusion]] · Identity fusion · `contested` · draft
+- [[ingroup-and-outgroup]] · Ingroup favouritism and outgroup bias · `solid` · draft
+- [[shared-fate]] · Shared fate · `contested` · draft
 
 **leadership**
 
-- [[charisma]] · Charisma · `contested` · verified
-- [[demagoguery]] · Demagoguery · `contested` · verified
-- [[identity-leadership-model]] · Identity leadership · `contested` · verified
+- [[charisma]] · Charisma · `contested` · draft
+- [[demagoguery]] · Demagoguery · `contested` · draft
+- [[identity-leadership-model]] · Identity leadership · `contested` · draft
 
 **needs**
 
-- [[need-to-belong]] · Need to belong · `contested` · verified
-- [[significance-quest]] · Quest for significance · `contested` · verified
-- [[status-seeking]] · Status seeking · `contested` · verified
-- [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · verified
+- [[need-to-belong]] · Need to belong · `contested` · draft
+- [[significance-quest]] · Quest for significance · `contested` · draft
+- [[status-seeking]] · Status seeking · `contested` · draft
+- [[uncertainty-identity]] · Need for certainty: uncertainty-identity · `contested` · draft
 
 ### 4-collective-dynamics (18)
 
 **cascades-herding**
 
-- [[informational-cascades]] · Informational cascades · `contested` · verified
-- [[reputational-herding]] · Reputational herding · `contested` · verified
+- [[informational-cascades]] · Informational cascades · `contested` · draft
+- [[reputational-herding]] · Reputational herding · `contested` · draft
 
 **diffusion**
 
-- [[bass-diffusion-model]] · Bass diffusion model · `contested` · verified
-- [[cumulative-advantage]] · Cumulative advantage · `contested` · verified
-- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · verified
+- [[bass-diffusion-model]] · Bass diffusion model · `contested` · draft
+- [[cumulative-advantage]] · Cumulative advantage · `contested` · draft
+- [[diffusion-of-innovations]] · Diffusion of innovations (Rogers) · `contested` · draft
 
 **feedback**
 
-- [[feedback-loops]] · Feedback loops (positive and negative) · `contested` · verified
-- [[reflexivity]] · Reflexivity (beliefs that change what they describe) · `contested` · verified
+- [[feedback-loops]] · Feedback loops (positive and negative) · `contested` · draft
+- [[reflexivity]] · Reflexivity (beliefs that change what they describe) · `contested` · draft
 
 **networks**
 
-- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · verified
-- [[homophily]] · Homophily · `contested` · verified
-- [[network-degree-and-hubs]] · Degree and hubs · `contested` · verified
-- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · verified
-- [[small-world-networks]] · Small-world networks · `solid` · verified
+- [[clustering-and-weak-ties]] · Clustering and weak ties · `contested` · draft
+- [[homophily]] · Homophily · `contested` · draft
+- [[network-degree-and-hubs]] · Degree and hubs · `contested` · draft
+- [[simple-versus-complex-contagion]] · Simple versus complex contagion · `contested` · draft
+- [[small-world-networks]] · Small-world networks · `solid` · draft
 
 **simulation**
 
-- [[agent-based-models]] · Agent-based models · `contested` · verified
-- [[bounded-confidence-models]] · Bounded-confidence models · `contested` · verified
-- [[voter-model]] · Voter model · `contested` · verified
+- [[agent-based-models]] · Agent-based models · `contested` · draft
+- [[bounded-confidence-models]] · Bounded-confidence models · `contested` · draft
+- [[voter-model]] · Voter model · `contested` · draft
 
 **thresholds-tipping**
 
-- [[critical-mass]] · Critical mass · `contested` · verified
-- [[schelling-tipping]] · Schelling tipping · `contested` · verified
-- [[threshold-models]] · Threshold models (Granovetter) · `contested` · verified
+- [[critical-mass]] · Critical mass · `contested` · draft
+- [[schelling-tipping]] · Schelling tipping · `contested` · draft
+- [[threshold-models]] · Threshold models (Granovetter) · `contested` · draft
 
 ### 5-judgment-uncertainty (12)
 
@@ -505,7 +505,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[vosoughi-2018-true-false-news]] · The spread of true and false news online
 - [[watts-2002-global-cascades]] · A simple model of global cascades on random networks
 
-### Sources: bench (674)
+### Sources: bench (673)
 
 - [[abeliuk-2017-taming-unpredictability]] · Taming the Unpredictability of Cultural Markets with Social Influence
 - [[abrams-1990-self-categorization-influence]] · Knowing what to think by knowing who you are: Self-categorization and the nature of norm formation, conformity and group polarization
@@ -698,7 +698,6 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[drury-2013-disaster-myths]] · Psychological disaster myths in the perception and management of mass emergencies
 - [[drury-2015-averting-disaster-music-event]] · Managing to avert disaster: Explaining collective resilience at an outdoor music event
 - [[drury-2015-chile-earthquake]] · Emergent social identity and observing social support predict social support provided by survivors in a disaster: Solidarity in the 2010 Chile earthquake
-- [[drury-2016-chile-earthquake]] · Emergent social identity and observing social support predict social support provided by survivors in a disaster: Solidarity in the 2010 Chile earthquake
 - [[du-2018-cip-deviations]] · Deviations from Covered Interest Rate Parity
 - [[dubois-2018-echo-chamber-overstated]] · The echo chamber is overstated: the moderating effect of political interest and diverse media
 - [[durkheim-1912-elementary-forms]] · Les formes élémentaires de la vie religieuse (The Elementary Forms of the Religious Life)
@@ -1314,7 +1313,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[da-2020-harnessing-wisdom-crowds]] · Harnessing the Wisdom of Crowds
 - [[da-costa-2023-collective-behavior-review]] · Social movements and collective behavior: an integration of meta-analysis and systematic review of social psychology studies
 - [[da-silva-2023-significance-quest-meta]] · Significance Quest: A Meta-Analysis on the Association Between the Variables of the 3N Model and Violent Extremism
-- [[dahlke-2026-ai-untrustworthy-websites-2024]] · Exposure to (AI-Generated) Untrustworthy Websites in the 2024 U.S. Presidential Election
+- [[dahlke-2026-ai-untrustworthy-websites-2024]] · Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election
 - [[dang-2021-ego-depletion-multilab]] · A Multilab Replication of the Ego Depletion Effect
 - [[de-freitas-2025-ai-companions-loneliness]] · AI Companions Reduce Loneliness
 - [[deffner-2020-dynamic-social-learning]] · Dynamic social learning in temporally and spatially variable environments
@@ -1345,7 +1344,7 @@ Map of every note, by branch and by type. Links are file slugs.
 - [[epstein-2021-local-trends]] · Social Influence Leads to the Formation of Diverse Local Trends
 - [[ernst-2022-loneliness-meta-analysis]] · Loneliness before and during the COVID-19 pandemic: A systematic review with meta-analysis
 - [[everall-2025-pareto-tipping]] · The Pareto effect in tipping social networks: from minority to majority
-- [[fang-2025-chatbot-psychosocial-rct]] · How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study
+- [[fang-2025-chatbot-psychosocial-rct]] · How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use
 - [[fatfouta-2021-collective-narcissism-replication]] · Collective narcissism and explicit and implicit collective self-esteem revisited: A preregistered replication and extension
 - [[fazio-2023-ice-bucket-prosocial]] · Social media charity campaigns and pro-social behaviour. Evidence from the Ice Bucket Challenge
 - [[fed-oig-2023-svb-material-loss-review]] · Material Loss Review of Silicon Valley Bank

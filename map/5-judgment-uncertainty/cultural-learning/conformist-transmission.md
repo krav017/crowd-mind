@@ -6,10 +6,10 @@ branch: 5
 grade: contested
 sources: [henrich-1998-conformist-transmission, efferson-2008-conformists-mavericks, muthukrishna-2016-conformist-transmission, deffner-2020-dynamic-social-learning, toyokawa-2019-wisdom-madness-crowds, morgan-2012-social-learning, eriksson-2007-conformist-critique, acerbi-2016-conformity-signatures]
 related: [informational-conformity, normative-conformity, social-proof, informational-cascades, payoff-biased-learning, prestige-bias, wisdom-of-crowds, descriptive-and-injunctive-norms, threshold-models]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
-last_checked: 2026-12-13
+reviewer_agent:
+last_checked: 2026-12-26
 glossary:
   conformist transmission: Copying the most common behaviour with a probability higher than its share of the population.
   proportional copying: Copying a behaviour with a probability equal to its share; also called unbiased or random copying.
@@ -25,6 +25,7 @@ review:
     - "Red-team re-audit 2026-12-13, verdict minor, two fixes. (1) The independence sentence said four studies share authors with one school; the opened records show two separate author clusters. Reworded. (2) The Watson 2021 null result, already in two cited notes, was missing from the counter-evidence. Added after re-opening its abstract on OpenAlex. Abstracts of Deffner, Toyokawa, Muthukrishna, Efferson, Morgan, Eriksson and Acerbi re-fetched; all other statements match."
     - "Red-team re-audit 2026-12-13, same verdict, two more fixes. (3) Two Morgan 2012 statements gave a direction and a conformity reading that the opened abstract does not state; reworded to social information use in general. (4) The 2019 counting critique recorded in the Henrich note was missing from the counter-evidence; added. Grade contested unchanged."
     - "No text close to a source abstract on a 5-word overlap check. No buy or sell instruction. Fake counts named only as out of scope."
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 1}
 ---
 ## Claim
 Some learners adopt the most common behaviour around them with a probability higher than that behaviour's share, and this disproportionate copying is conditional on uncertainty, not a fixed human trait.
@@ -58,7 +59,7 @@ None of these is a replication, a meta-analysis or a large preregistered study. 
 - [[acerbi-2016-conformity-signatures]]: the S-shaped curve used as the fingerprint of conformity appears in simulations where no agent has a conformist bias.
 - An empirical null. In an online social dilemma experiment, contributions fitted payoff-biased copying better than conformity (Watson and colleagues 2021, recorded in the replication section of [[deffner-2020-dynamic-social-learning]]; no source note yet). The effect may not carry over to cooperation tasks.
 - Measurement. A 2019 model shows the majority can be counted by people or by instances of a behaviour, and the two counts can disagree. It is recorded in the replication section of [[henrich-1998-conformist-transmission]]. A test must say which count it used.
-- The founding paper was confirmed by record only. Its model details were not read, so the card cites it for definition and origin.
+- The founding paper was confirmed by record only. Its model details were not read, so the card cites it for definition and origin. The same note records a 2007 theory paper by Wakano and Aoki that revisits the model; only its record was opened, so its verdict is not known here.
 
 ## Rival explanations
 - Independent people responding to the same signal. Everyone sees the same price, weather or review and picks the same option. No copying occurs.

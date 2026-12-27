@@ -6,9 +6,9 @@ branch: 5
 grade: contested
 sources: [henrich-2001-evolution-of-prestige, brand-2020-prestige-online, brand-2021-domain-specific-prestige, atkisson-2012-prestige-arrowheads, chellappoo-2020-rethinking-prestige, jimenez-2019-prestige-bias-review]
 related: [payoff-biased-learning, conformist-transmission, source-credibility, status-seeking, cumulative-advantage, social-proof, parasocial-bonds, finfluencers, epistemic-vigilance, charisma]
-status: verified
+status: draft
 author_agent: theorist
-reviewer_agent: skeptic
+reviewer_agent:
 last_checked: 2026-12-26
 skeptic_recheck_p8: {date: 2026-12-26, checked: "git diff ebc3b01: one body sentence changed (Evidence, Brand bullet, last sentence); listed in work/fix-theorist-4-handoffs.md as a departure from the triage text (two when-clauses, not two joint conditions). Compared with the Key findings of the brand-2020-prestige-online note (verified): the cue was used when it indirectly signalled success, and also when people had no direct view of who was succeeding; the note lists them as two findings, so the card's wording is the faithful one. 269 participants and the copied-count definition unchanged. Grade labels beside links equal the linked grades (validate.py: no label warning). wording_check --offline --cross: 0 prose hits.", verdict: pass}
 glossary:
@@ -35,6 +35,7 @@ theorist_fix_p8:
   - 'Evidence, Brand bullet: the last sentence reworded in my own words. Meaning, numbers, names, hedges and links unchanged.'
   run_check: 'python3 tools/wording_check.py --offline --cross on this file after the edit: no prose hit on a changed line.'
   status_change: 'verified to draft, reviewer_agent cleared; needs the skeptic recheck.'
+carryback_p8: {date: 2026-12-26, added: [], thin_lines_changed: 0}
 ---
 ## Claim
 When people cannot see who is skilled, they copy those who already receive attention and deference from others, and they do so as a fallback, not as a blanket rule.
@@ -63,8 +64,9 @@ When people cannot see who is skilled, they copy those who already receive atten
 All three experiments and the review share one author and count as one research group. None is a replication, a meta-analysis or a large preregistered study. No effect sizes are verified. The ledger claim [[conformist-and-prestige-biased-learning]] is graded contested; this card matches it.
 
 ## Best counter-evidence
-- [[chellappoo-2020-rethinking-prestige]]: a philosophical critique from outside the cultural-evolution labs. It argues that a goal-directed agent who reasons about whom to copy explains the data as well as a special bias does. It also argues that looking time and copy counts are not prestige in the ordinary sense.
+- [[chellappoo-2020-rethinking-prestige]]: a philosophical critique from outside the cultural-evolution labs. It argues that a goal-directed agent who reasons about whom to copy explains the data as well as a special bias does. It also argues that looking time and copy counts are not prestige in the ordinary sense. Its note records a 2024 modelling paper that pushes the same way: formal models of prestige and success bias reduce to direct payoff bias unless prestige cues and payoffs are highly correlated (Cruz y Celis Peniche; abstract opened by the librarian, no source note yet).
 - [[atkisson-2012-prestige-arrowheads]]: participants used the prestige cue as much as the success cue although prestige was the less useful cue in that task. That shows pull, and it shows misuse. The authors' own prediction about environmental change failed.
+- An empirical null. An online social dilemma game found no support for prestige-biased copying; contributions fitted payoff bias better (Watson and colleagues 2021, recorded in the replication sections of [[brand-2021-domain-specific-prestige]] and [[atkisson-2012-prestige-arrowheads]]; no source note yet). It shares an author with the Brand studies, so the null comes from inside the same group. The ledger claim carries it too.
 - [[jimenez-2019-prestige-bias-review]]: almost 20 years after the theory, a review still had to weigh evidence for and against. Its abstract states no verdict.
 
 ## Rival explanations
