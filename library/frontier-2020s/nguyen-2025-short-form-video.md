@@ -14,11 +14,12 @@ access: open
 tier: frontier
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the later meta-analysis is no longer called independent; it is described as the work of a different team that likely pools many of the same primary studies, as its held note says; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Records and abstracts of this paper (10.1037/bul0000498) and of Tang 2026 (10.2196/82503) opened at Crossref and OpenAlex: no shared author, so a different team; the contrast between problematic-use scales and plain time or frequency of use matches the Tang abstract. The overlap sentence is hedged as likely and agrees with the held Tang note; the two lists of primary studies were not compared. Dependents line compared with grep. No shared run of 7 words with either abstract.", verdict: pass}
 ---
 ## Thesis
 People who use short-form video more (TikTok, Douyin, Reels, Shorts) score worse on measures of cognition and of mental health. The link with cognition is the stronger of the two.

@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: primary-study
 independence_group: 
 shares_authors_with: [liu-2025-llm-incentivized-humans]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -51,6 +51,7 @@ librarian_fix_p8:
   - 'Replication and critique: one sentence added that the two studies share an author and count as one unit.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Shared author checked on two fetched records: Crossref for doi 10.1038/s41562-025-02194-6 lists Francesco Salvi first; the arXiv API for 2505.09662 lists 40 authors with Francesco Salvi second. shares_authors_with and the new sentence agree with them. Stored old wording replaced by pointers: not checked, as the brief allows.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the Hölbling fix: the sentence on the meta-analysis now says this study is inside its pool, from the meta-analysis table opened today."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: one sentence added. Holbling 2025 full text opened at Europe PMC (PMC12705996, 200): 7 studies, 17,422 participants; its table of included studies lists this paper as S_3 with two rows, R_1 and R_2, 300 participants each, and the reference list names the Nature Human Behaviour article. The sentence and its conclusion (not separate lines of evidence) are right. The Author Correction abstract (doi 10.1038/s41562-026-02588-0) was re-opened too: +48.7%, -2.9% to +127.6%, P = 0.07 stand as the note has them. shares_authors_with unchanged. 7-word scan against the abstract, the correction and the meta-analysis: no run.", verdict: pass}
 ---
 ## Thesis
 In short live debates, GPT-4 given basic personal data about its opponent out-persuades a human debater.

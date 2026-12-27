@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-26, changed: "the whole linked copy was read today: the line on when amplification stops is corrected from pp. 7, 14 and 15, two Key findings bullets on limits added, Method says what was read; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line against the linked copy, opened today (HTTP 200, 509,155 bytes, 16 pages: 15 of text, one of references) and read in full. p. 14: even and odd counts of negative influences, strength of each loop decides for the whole system, an amplifying loop may become a counteracting one, income tax steadies capital. pp. 14-15: a culture reaches its own equilibrium. p. 7: middling mutation rate, amplification soon gives way. No quantitative rule for the switch anywhere in the text, so the narrowed line holds. The false absence line is cured. OpenAlex record W2150985179 opened: no DOI, no retraction flag. Deps line checked by grep. No run of 6 or more words shared with the copy.", verdict: pass}
 ---
 ## Thesis
 Early cybernetics studied loops that cancel a deviation, such as a thermostat. Maruyama argues that loops which enlarge a deviation are just as common and deserve their own study. He names that study the second cybernetics. Both kinds are mutual causal systems; the sign of the loop is the difference.

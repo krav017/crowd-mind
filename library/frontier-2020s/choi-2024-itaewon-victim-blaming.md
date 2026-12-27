@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Abstract re-fetched on OpenAlex; Crossref record opened: volume 28, issue 1, e12657, published online 2024-10-20. N = 185 and 154 and the 10-day window are in the abstract."
     - "OpenAlex record and citing-works list checked on 2026-12-13: no retraction flag, no comment, reply or correction found."
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the timing of the two survey waves now matches the abstract and the note's own Method line (both waves within the first 10 days, abstract re-opened on OpenAlex today); dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Abstract re-opened at https://api.openalex.org/works/doi:10.1111/ajsp.12657 (200; not retracted, 3 citing works): it puts both survey waves (185 and 154 people) inside the 10 days that followed the crush. The changed sentence now agrees with it and with the Method line, so the auditor's finding is cured. Dependents line matches a grep run today. 7-word scan against the abstract: no run.", verdict: pass}
 ---
 ## Thesis
 After the Itaewon crush, people who believe the world is generally just were more likely to blame the victims. Fatalistic thinking carried part of that link.

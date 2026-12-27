@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wording-only change.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the virtual-presence condition is now stated as the abstract gives it (OpenAlex, re-opened today); deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Abstract opened on OpenAlex (10.1037/a0023304): naive bystanders set against passive confederates or persons present only virtually; the reworded bullet keeps the comparison group and the direction (weaker effect), and no longer says imagined. Deps line compared with a grep of the repo: one card, two claims.", verdict: pass}
 ---
 ## Thesis
 The bystander effect is real on average but moderate, and it shrinks or disappears when the emergency is clearly dangerous.

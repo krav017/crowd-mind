@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "none; record re-fetched and abstract compared with the note"
     - "red-team 2026-12-13 (second pass): Thesis said the effect may come from expectations and not from the words; the abstract says both contribute. Thesis softened and the authors' reading added to Key findings"
 redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale planned-claim line replaced by the claim that cites the note today"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line: only the deps line changed. Grep of map, ledger, cases, mind, methods, frontier, synthesis, applications and exams: the claim behavioural-priming lists the note under opposing, and no card or methods file cites it. OpenAlex record and abstract re-opened today: Thesis and Key findings agree, no retraction flag.", verdict: pass}
 ---
 ## Thesis
 The famous finding that elderly-related words make people walk slowly may depend on the experimenter's expectations and not on the words alone.

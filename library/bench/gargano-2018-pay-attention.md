@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Record and abstract re-fetched by the skeptic on 2026-12-13; title, authors, venue, volume and pages match. No retraction flag in OpenAlex; no update notice in Crossref. Abstract read on OpenAlex; 'up to six months' matches."
     - "Fix: removed the statements that the data record time on the platform and come from one broker. The abstract says neither."
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the weak-returns finding is credited to barber-2022 only, since the barber-2008 note holds no return result; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. OpenAlex record and abstract opened today: title, two authors, volume, issue and pages match; attention goes with performance for portfolios and trades; the edge comes from attention-grabbing stocks, up to six months; stronger with high uncertainty and much public information. Every body sentence compared. Crossref record: no update notice; OpenAlex: no retraction flag. Changed line: the barber-2008 abstract (doi 10.1093/rfs/hhm079, opened today) reports buying only, no later returns; the held barber-2022 note reports poor returns after heavy buying. da-2011 horizon agrees with its held note. evidence_type primary-study and empty group are right. Deps line checked by grep. No run of 6 or more words shared with the abstract.", verdict: pass}
 ---
 ## Thesis
 Among individual investors, more attention goes with better results. Buying attention-grabbing stocks helped the attentive investors in this sample.

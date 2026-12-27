@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -51,6 +51,7 @@ second_key_r7:
   verdict: pass
   corrected: none
 redteam_fix_r1: {date: 2026-12-26, changed: "Thesis direction corrected from the abstract opened today on OpenAlex and IDEAS: franchise value effect ambiguous, duration always longer, which the authors link to less stability; working-paper status re-checked and dated; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review. Crossref 10.3386/w32601 and OpenAlex opened (200): report, June 2024, three authors, no update notice, not retracted. Abstract read on OpenAlex and IDEAS: outflows and pass-through both larger where a bank offers an app and brokerage; franchise value effect ambiguous, depending on servicing cost; franchise duration unambiguously up, undermining stability. Thesis and Key findings now match it, so the wrong direction is cured. No journal version: OpenAlex title search returns the NBER report and four SSRN versions. Kelly and Rose PDF re-opened (printed p. 29, footnote 90): 14-22% less valuable at the most extreme, fewer implications for runs, no above-trend rise in betas. Fascione 2025 abstract re-opened on OpenAlex: matches. benmelech-2023 line matches that note. Fixed in place, map section: 'Apps make many small savers more rate-sensitive' named a group no opened page names and read as cause; it now restates the bank-level result in Key findings. 7-word scan against the abstract, Fascione and Kelly: no run. NBER full text not opened.", verdict: minor}
 ---
 ## Thesis
 Digital banking makes deposits less sticky. When policy rates rise, banks with mobile apps lose deposits faster and must pass more of the rate rise to savers. The effect on what the deposit franchise is worth is ambiguous. Its duration always gets longer, and the authors say the longer duration undermines bank stability. The abstract does not spell out the step from longer duration to less stability, and the full text was not opened.
@@ -76,7 +77,7 @@ Record confirmed on Crossref (report, NBER, June 2024, three authors) and on Ope
 - The study is about slow outflows driven by rates ("walks"), not about the hour-by-hour panic of a run. It should not be cited as direct evidence on run speed.
 
 ## What it changes in the map
-It shows that the deposit channel itself changes how depositors move money. Apps make many small savers more rate-sensitive. The link to crowd panic is indirect: a walk is many people acting on a price signal, not on each other.
+It shows that the deposit channel itself changes how depositors move money. At banks with apps and brokerage, deposits respond more to rates. The link to crowd panic is indirect: a walk is many people acting on a price signal, not on each other.
 
 ## Cards that depend on it
 Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-retail-investors-and-social-finance]], [[review]].

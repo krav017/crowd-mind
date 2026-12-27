@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: nyu-csmap
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -60,6 +60,7 @@ review_r6sign:
     - "Held run from review_wording_r6 (8 tokens in the 1% and 70% bullet) is broken. 7-word run check of the body (quoted spans removed) against the OpenAlex and Crossref abstracts re-fetched today: no run of 7 or more; longest is 6 tokens in the Thesis."
     - "evidence_type primary-study, access open, independence_group nyu-csmap: right."
 redteam_fix_r1: {date: 2026-12-26, changed: "Sample size and survey design added from the open full text, opened today; the held observational study of contacted users is carried into Replication and critique with what it does and does not measure; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Full text opened at Europe PMC (PMC9829855, 200), Methods: a three-wave longitudinal survey run by YouGov, 1,496 US respondents who consented to give their Twitter account information. The dutta-2021 sentences compared with that held, verified note (Method, baseline and Replication and critique): posting behaviour only, no control for the calendar, contacted users heavier and more political than the baseline. The auditor's finding is cured, and the Dutta study is not made to support or oppose the null. Dependents line matches a grep run today. 7-word scan against the full text: no run.", verdict: pass}
 ---
 ## Thesis
 Exposure to the Russian influence campaign on Twitter in 2016 was narrow, landed on committed Republicans, was swamped by domestic content, and shows no meaningful link to changed attitudes or votes.

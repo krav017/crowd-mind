@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7: only the deps line changed; a grep of the repo gives exactly the card groupthink and the claim groupthink-causes-fiascos. Europe PMC record and abstract, and the Aldag and Fuller 1993 abstract on OpenAlex, re-opened: the body still matches; no note exists for the 1993 paper. wording_check offline 0 hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

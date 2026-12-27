@@ -14,10 +14,10 @@ access: paywalled
 tier: frontier
 evidence_type: large-preregistered
 independence_group: brady-lab-algorithm-norms
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -28,6 +28,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Citing-works count and its date updated from OpenAlex, opened today, with the titles screened again; dependents line corrected to the files that cite the note, with the cards that do not cite it marked as candidates."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line; two lines changed. OpenAlex opened: 31 in the work record's own count, 32 in the citing list; all 32 titles screened again, none reads as a comment, reply or replication. Crossref re-opened: no update or relation. Grep of map, cases, ledger, frontier and mind matches the dependents line; moral-outrage is the only card that cites the note, and the four candidate cards do not. The paper itself was not re-read; no finding changed.", verdict: pass}
 ---
 ## Thesis
 A feed that ranks posts by predicted engagement fills people's feeds with more political, moralized, emotional and toxic posts than a time-ordered feed. It also shifts what they think others find acceptable and how much they think the parties dislike each other. In this study it did not detectably change what users themselves chose to like, repost or reply to. A redesigned ranking that demotes toxic posts and very heavy posters cut that content without making the feed less enjoyable.

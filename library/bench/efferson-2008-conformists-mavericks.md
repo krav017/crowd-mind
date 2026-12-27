@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7. DataCite abstract (10.5167/uzh-3943) opened: both reworded bullets keep its meaning and share no run of 7 words with it; the copied 10-word sentence is gone. The acerbi-2016 sentence matches that held note (Thesis; Replication and critique). OpenAlex record: not retracted. Fix in place: deps line now also names tarde-imitation, which cites the note since 26 December.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -44,4 +45,4 @@ No retraction (OpenAlex). The study supports conformist copying as real but not 
 It gives the strict definition the map should use: conformity is disproportionate majority-copying, the kind that makes groups uniform. It also shows individual differences matter.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: cards [[voter-model]], [[conformist-transmission]]; claim [[conformist-and-prestige-biased-learning]]. Related library notes: [[richerson-2004-not-by-genes-alone]] and [[bond-1996-culture-conformity]].
+As of 2026-12-27 these files cite the note: cards [[voter-model]], [[conformist-transmission]], [[tarde-imitation]]; claim [[conformist-and-prestige-biased-learning]]. Related library notes: [[richerson-2004-not-by-genes-alone]] and [[bond-1996-culture-conformity]].

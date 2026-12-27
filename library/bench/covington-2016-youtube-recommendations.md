@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: report
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-26, changed: "Key findings bullet 1 reworded in own words from the full text (PDF re-opened today); no fact changed; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full PDF at research.google.com/pubs/archive/45530.pdf opened: objective tuned on live experiment results, usually a function of expected watch time per impression, and the clickbait reason all match the reworded bullet 1; own n-gram check against the full text found no shared run of 6 or more words. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Three Google engineers describe how YouTube picked videos for each user in 2016. The system ranks by predicted watch time, not by clicks.

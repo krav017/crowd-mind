@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: sussex-st-andrews-social-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "Abstract re-fetched on Semantic Scholar; bibliographic record on Crossref and OpenAlex. 19 residents, York, 15 months, 2015 floods and all themes match. Not retracted."
     - "Fix: 'decay within months' removed. The study interviewed once, at 15 months, and gives no decay rate."
 redteam_fix_r1: {date: 2026-12-26, changed: "link-only: the citation of the Chile earthquake survey now points to drury-2015-chile-earthquake, the one note for that DOI after the merge; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Semantic Scholar abstract in verified_via opened: 19 York residents, 15 months, 2015 floods, themes match. The repointed link resolves, and Drury is an author of all three linked notes. The no-follow-up line was tried by a library grep and an OpenAlex citing-works search: the one quantitative survey found shares the team, so the line holds. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 The solidarity that a disaster creates does not last by itself. Groups that form around a shared threat weaken when the threat stops being shared. They can be kept alive, but only by continued shared experience or deliberate collective acts.

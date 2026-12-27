@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Diff against 81371a7. Crossref and OpenAlex records of the journal DOI opened: Mobilization 30(4), pages 387-408, December 2025, one author, closed access, not retracted, no update or relation. Its abstract and the version 2 preprint abstract compared by script: same text once apostrophe characters are made alike, so the note's statement stands. Crossref dates version 2 to 22 July 2025. Citing works of both records listed at OpenAlex: four, none a reply or replication by title. Article text not opened, as the note says. Fixed in place: the dependents line said no card cites the note; the elaborated-social-identity-model card does.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-14
@@ -63,4 +64,4 @@ No published comment or replication was found. The preprint's citing works were 
 It is a within-wave, local test with short lags in a democracy. Both halves matter: severe selective tactics brought short-term mobilization, and mild tactics brought rising mobilization over a week. The media-report finding suggests news of repression spreads its effect beyond the place it happened.
 
 ## Cards that depend on it
-Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): frontier files [[frontier-movements-and-mobilization]], [[hypothesis-police-force-next-week-turnout]] (as a related test) and [[hypothesis-protest-news-not-calls]] (for the media-report result). No card cites it. Candidate cards, which do not cite it yet: [[riot-escalation]], [[policing-legitimacy]] and [[elaborated-social-identity-model]].
+Cited by, as of 2026-12-27 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): card [[elaborated-social-identity-model]]; frontier files [[frontier-movements-and-mobilization]], [[hypothesis-police-force-next-week-turnout]] (as a related test) and [[hypothesis-protest-news-not-calls]] (for the media-report result). Candidate cards, which do not cite it yet: [[riot-escalation]] and [[policing-legitimacy]].

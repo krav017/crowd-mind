@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -29,6 +29,7 @@ librarian_fix_p8:
   - 'Replication and critique: two sentences added on persistence, one field experiment that found quick correction and one natural experiment that found a lasting first-rating effect.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line. Two added sentences checked against the cached OpenAlex abstracts of doi 10.1287/mnsc.2015.2258 (experiment in a video-on-demand market with paid films, randomized per its title and open text; little lasting bias, quick return to true rank) and doi 10.1145/3178876.3186160 (observational natural experiment, two beer-rating sites, effect seen after 20 or more ratings). wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the held Reddit experiment glenski-2017 added as a partial failure to reproduce the comment result and the asymmetry; map line limited to this site; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. OpenAlex abstract of glenski-2017 (doi 10.1145/2963104) opened today: posts up 11.02% on average after a positive treatment, no such effect on comments, final ratings down 5.15% for posts and 37.4% for comments after a negative one, contrary to related work. All figures and directions agree; authors differ from this paper's. The OpenAlex abstract and Crossref record of this paper opened: 32% and 25%, asymmetric herding, one site, no update notice. The omission is cured and not over-corrected: the positive effect on posts is stated first. Minor fix in place: the card reflexivity has cited the note since commit 6693a36 and is added to the deps line.", verdict: minor}
 ---
 ## Thesis
 One arbitrary early vote shifts the later rating of online content, and the shift is lopsided: a push upward sticks, a push downward is mostly corrected.
@@ -49,4 +50,4 @@ Crossref lists no retraction. The record links a published exchange in Science (
 It moves the popularity claim from an artificial market to a live one, at scale, with random assignment. It adds a direction: on this site herding was stronger upward than downward. A Reddit test found that down-votes stuck, so the asymmetry is not a general property of rating systems.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: cards [[social-proof]], [[cumulative-advantage]], [[feedback-loops]]; claim [[social-influence-makes-hits-unpredictable]].
+As of 2026-12-27 these files cite the note: cards [[social-proof]], [[cumulative-advantage]], [[feedback-loops]], [[reflexivity]]; claim [[social-influence-makes-hits-unpredictable]].

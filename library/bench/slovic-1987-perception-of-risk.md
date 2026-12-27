@@ -14,11 +14,12 @@ access: open
 tier: bench
 evidence_type: review
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the dread factor is now recorded from the open typescript copy (opened today, pp. 8 to 9) with its status stated; Replication and critique: the held critique sjoberg-2006 and finucane-2000 linked in place of an unverified sentence; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Typescript opened at the scholarsbank.uoregon.edu address in Method (200, PDF, 21 pages, headed Risk Perception, Paul Slovic, Decision Research) and pp. 8 and 9 read: understanding, dread and, in several studies, number exposed; dread called the most important factor; higher score with higher perceived risk and more wish for reduction and strict regulation; experts follow expected annual deaths. All match, page numbers included. Abstracts opened on OpenAlex: this article (no use of the word dread; 12,500 citing works), Sjoberg 2006 (weak evidence for emotion, severity of consequences a major factor), Finucane 2000 (Slovic a co-author). No run of 6 or more words shared with the typescript or the abstracts. Deps line compared with a grep of the repo.", verdict: pass}
 ---
 ## Thesis
 Public fear of a hazard does not follow expert estimates of deaths. It follows how people characterize the hazard. To predict or manage public reaction, study those lay judgments.

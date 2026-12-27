@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: music-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched by the skeptic at https://api.openalex.org/works/doi:10.1371/journal.pone.0033785; title, authors, year, venue, pages and every number compared with the opened abstract; no retraction flag; wording is not close to the abstract"
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the link to epstein-2021 is now stated as one shared author; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. OpenAlex and Crossref records opened today (four authors, 7(5) e33785, no retraction flag or update notice), plus the open PLOS full text: about 14,000 participants, a two-step listen-then-download model, social signal acting on sampling only, position effects, influence read as informational. Every body sentence compared. Author lists opened: Pentland is the only name shared with epstein-2021 (doi 10.1145/3479553); none is shared with the Music Lab team as listed in the held note. Reuse of the Music Lab data confirms the group music-lab and the type primary-study. Deps line checked by grep: one claim, no card. No run of 6 or more words shared with the abstract.", verdict: pass}
 ---
 ## Thesis
 In the Music Lab data, popularity changed what people sampled, not whether they liked it once heard.

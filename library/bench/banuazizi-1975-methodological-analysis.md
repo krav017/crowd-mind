@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: critique
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "Bartels 2015 figure (2 of 14 textbooks) confirmed on https://api.openalex.org/works/doi:10.1177/1475725714568007"
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the DeJong 1975 comment is summarised from its opened OpenAlex abstract, the reply is marked as having no abstract; Key findings bullet 3 points to it; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. OpenAlex records opened today for this paper, for DeJong 1975 (doi 10.1037/0003-066x.30.10.1013) and for the reply (doi 10.1037/0003-066x.30.10.1016). DeJong abstract: a critique of this paper, arguing the prisoners' state was more than acting for the experiment; both new sentences agree with it. The reply's record holds no abstract, October 1975, same journal: as stated. No retraction flag on any of the three; Crossref record of this paper carries no update notice. No library note for either item (grep). Deps line checked by grep: one claim, no card. No run of 6 or more words shared with the DeJong abstract.", verdict: pass}
 ---
 ## Thesis
 The earliest published methodological critique of the Stanford Prison Experiment. The authors question the inferences drawn from it and offer another reading of what the participants did.

@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -27,6 +27,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Date of the move to 8chan corrected from the arXiv full text re-opened today: November 2017 per Table 5 and section 5.3, with the section 2.2 date marked as a likely slip; the line that awaited a second source now cites the two held notes with their limits; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. arXiv 2101.08750 version 3 opened: Table 5 dates the first 8chan post to 2017-11, section 5.3 gives growth from November 2017 and more than 10,000 posts a day in January 2018, section 2.2 prints December 2018, August 2019 and November 2019, and one tripcode is active from August 2018 until 8chan went down. The two sentences on the second sources compared with the held notes zadrozny-2018 and dezeeuw-2020. Dependents line compared with grep. No run of 7 or more words shared with the paper.", verdict: pass}
 ---
 ## Thesis
 QAnon can be studied from its source texts, the drops signed Q. The archive of drops is inconsistent across curating sites, and the writing style suggests more than one author.

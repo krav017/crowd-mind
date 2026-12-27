@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: large-preregistered
 independence_group: van-de-rijt-lab
 shares_authors_with: [frey-2021-sequential-wisdom]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -33,6 +33,7 @@ review:
         - "Grade-relevant: evidence_type large-preregistered is justified (preregistered on OSF, 4,000 people); independence_group frey-van-de-rijt is correct (Frey and van de Rijt are both authors of frey-2021)."
         - "No 7-word run shared with the abstract or full text other than the title and one marked numeric quote under 15 words. No trading advice."
 redteam_fix_r1: {date: 2026-12-26, changed: "Independence label aligned with the senior author's 2019 note and an author link added to the 2021 note, so the validator joins all three as the prose says; dependents line corrected: only frontier files cite the note."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Crossref author lists opened for this paper, van de Rijt 2019 (10.1086/702899) and Frey and van de Rijt 2021 (10.1287/mnsc.2020.3713): the group label and the author link are right, and the validator joins notes by a group or by a link in either direction. The same label is also on van-de-rijt-2014-success-breeds-success and bol-2018-matthew-effect-funding, so the joined unit is wider than the three named in the prose. No card or ledger claim cites the note (grep), so no grade moves. No library note exists for the 2026 follow-up. Dependents line compared with grep. No shared run of 7 words with the abstracts or the full text.", verdict: pass}
 ---
 ## Thesis
 Showing people how earlier raters judged a message's truth can make later raters more accurate, but only when the early raters are a political mix. When a message is first rated by people whose politics it flatters, and it is false, the visible tally pulls later raters toward the wrong verdict.

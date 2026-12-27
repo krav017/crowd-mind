@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7. OpenAlex abstracts opened: this paper (no word on cross-sectional designs, so the background label is right), barbera-2019 (legislators more likely to follow than to lead, holds after controlling for media agenda setting) and king-2017 (dates assigned at random, about 62.7% of a day's volume). Both held notes read; both match. Neuman 2014 abstract re-opened; still no note. Deps line matches a grep of the repo. wording_check offline 0 hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

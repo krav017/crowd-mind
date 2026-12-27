@@ -14,11 +14,12 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: one quantifier brought back to the abstract's wording of frequency (abstract re-opened on OpenAlex today); dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Abstract re-opened: it says the riots were often short-lived, and the note now keeps that frequency. Dependents line compared with grep. No run of 7 or more words shared with the abstract.", verdict: pass}
 ---
 ## Thesis
 Riots follow recognisable sequences over time. Identity and triggers explain part of them, and how much they explain changes across historical periods.

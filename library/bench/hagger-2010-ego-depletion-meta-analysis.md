@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: hagger-ego-depletion
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,8 @@ review:
     - "added pooled d = 0.62 with its traceable source, and the Carter and McCullough 2014 bias reanalysis"
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the two later multi-site tests held in the library (vohs-2021, dang-2021) added with their estimates; deps line lists the claim and methods guide that cite the note"}
+redteam_refix_r1: {date: 2026-12-27, changed: "Replication and critique: Dang and colleagues 2025 (14 samples, 2,078 participants, d = 0.31 to 0.35 with a long, demanding first task) added from its opened abstract; the far-below statement limited to the three estimates of 2016 and 2021"}
+skeptic_redteam_refix_r1: {date: 2026-12-27, checked: "Full diff against ebc3b01, note read whole. Dang 2025 abstract opened today (14 samples, 2,078 people, d = 0.31 to 0.35, no heterogeneity); Carter and McCullough 2014 abstract opened (0.62). vohs-2021 (36 labs, 3,531 people, 0.06 and 0.08) and dang-2021 (12 labs, 1,775 people, 0.10 and 0.16) compared with their held notes.", verdict: pass}
 ---
 ## Thesis
 Pooling the published experiments, self-control exertion reliably weakens later self-control. The authors saw this as early support for the strength model.
@@ -41,7 +43,7 @@ A meta-analysis of 83 studies, abstract read via OpenAlex. It tested the depleti
 - The authors note that motivation and fatigue remain rival explanations.
 
 ## Replication and critique
-The pooled estimate was d = 0.62, a medium effect; that figure is not in this paper's abstract and is taken from the abstract of Carter and McCullough (2014, Frontiers in Psychology, DOI 10.3389/fpsyg.2014.00823, opened at https://api.openalex.org/works/doi:10.3389/fpsyg.2014.00823), who reanalysed the same data, found very strong signs of publication bias and a corrected effect no different from zero. This analysis pooled published studies without strong correction for selective publication. [[carter-2015-depletion-meta-analysis]] reanalysed the literature with bias-sensitive methods and found very little evidence of a real effect. The same first author then led a preregistered 23-lab replication that found d = 0.04: [[hagger-2016-ego-depletion-rrr]]. So the lead author of the supporting meta-analysis also produced one of the strongest opposing results. Two later preregistered multi-site tests used other tasks. [[vohs-2021-ego-depletion-multisite]], with 36 laboratories and 3,531 participants, found d = 0.06 in its confirmatory test, not significant; an exploratory analysis of the full sample gave d = 0.08. [[dang-2021-ego-depletion-multilab]], with 12 laboratories and 1,775 participants, found d = 0.10, small and significant, and d = 0.16 after dropping participants who may have answered at random. All three multi-lab estimates are far below the d = 0.62 pooled here. OpenAlex does not flag a retraction.
+The pooled estimate was d = 0.62, a medium effect; that figure is not in this paper's abstract and is taken from the abstract of Carter and McCullough (2014, Frontiers in Psychology, DOI 10.3389/fpsyg.2014.00823, opened at https://api.openalex.org/works/doi:10.3389/fpsyg.2014.00823), who reanalysed the same data, found very strong signs of publication bias and a corrected effect no different from zero. This analysis pooled published studies without strong correction for selective publication. [[carter-2015-depletion-meta-analysis]] reanalysed the literature with bias-sensitive methods and found very little evidence of a real effect. The same first author then led a preregistered 23-lab replication that found d = 0.04: [[hagger-2016-ego-depletion-rrr]]. So the lead author of the supporting meta-analysis also produced one of the strongest opposing results. Two later preregistered multi-site tests used other tasks. [[vohs-2021-ego-depletion-multisite]], with 36 laboratories and 3,531 participants, found d = 0.06 in its confirmatory test, not significant; an exploratory analysis of the full sample gave d = 0.08. [[dang-2021-ego-depletion-multilab]], with 12 laboratories and 1,775 participants, found d = 0.10, small and significant, and d = 0.16 after dropping participants who may have answered at random. The three estimates from 2016 and 2021 are far below the d = 0.62 pooled here. A newer multi-lab study finds more. Dang and colleagues (2025, Journal of Pacific Rim Psychology 19, DOI 10.1177/18344909251386084; abstract opened on OpenAlex on 2026-12-27; no note here) argue that the first task has to be hard and long enough. They used an antisaccade task of 30 to 40 minutes and then a Go/No-Go task, in 14 samples with 2,078 participants. The effect was d = 0.31 to 0.35, with almost no variation between samples (I² = 0). That is about half the figure pooled here. The abstract does not say whether the study was preregistered, and its first author also led [[dang-2021-ego-depletion-multilab]], so the two are one team. OpenAlex does not flag a retraction.
 
 ## What it changes in the map
 It is the main supporting source for ego depletion and a case study in how a meta-analysis of a biased literature can mislead. Pair it with the preregistered tests whenever it is cited.

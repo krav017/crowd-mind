@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: large-preregistered
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; diff against ebc3b01. Crossref record, OpenAlex abstract and the open full text (PMC13061628 through NCBI efetch; nature.com answered 503) opened. Every sample, compliance, duration, effect, interval and feed-content figure in the note matched to the full text. The changed line on the feed-reranking experiment (10 days, of which 7 reranked after 3 baseline days) matched to that preprint. Supplementary Table 2.16 not opened, as the note says. Fixed in place: the claim to be the first independent test was dropped, because milli-2025-engagement-divisive-content is an earlier independent audit of ranked against time-ordered feeds on the same platform; the dependents line omitted a ledger claim, five frontier files and the synthesis file.", verdict: minor}
 review:
   verdict: minor
   date: 2026-12-13
@@ -71,7 +72,7 @@ From the abstract and the full text (results section):
 - Limits stated by the authors: one platform, one period, an owner whose preferences shape the ranker; the platform can change its algorithm mid-study without notice; compliance is self-reported for most participants; active users only, so effects may be smaller among light users. Recruited from an online panel; how far the sample matches X users is not established in the text read.
 
 ## What it changes in the map
-It is the first independent test of a platform's own ranked feed against a time-ordered feed on X, and it gives a second platform for the null on affective polarization. It shows that issue attitudes can move even when affective polarization does not, and that an on switch and an off switch need not be mirror images. For feed hypotheses, the time-ordered arm has now been run on X for seven weeks, with no change in affective polarization.
+It is an independent, randomized test of a platform's own ranked feed against a time-ordered feed on X, and it gives a second platform for the null on affective polarization. It shows that issue attitudes can move even when affective polarization does not, and that an on switch and an off switch need not be mirror images. For feed hypotheses, the time-ordered arm has now been run on X for seven weeks, with no change in affective polarization.
 
 ## Cards that depend on it
-As of 2026-12-26 the card [[engagement-ranking]], the ledger claims [[algorithms-drive-polarization]] and [[time-ordered-feed-leaves-affective-polarization-unchanged]], and the theme file [[frontier-feeds-and-polarization]] cite it.
+Cited by, as of 2026-12-27 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`, `synthesis`): cards [[engagement-ranking]]; ledger claims [[algorithms-drive-polarization]], [[time-ordered-feed-leaves-affective-polarization-unchanged]], [[us-elite-outparty-posts-draw-more-engagement]]; frontier files [[frontier-feeds-and-polarization]], [[frontier-misinformation-and-correction]], [[hypothesis-hostile-content-dose]], [[hypothesis-hostility-edge-from-ranking]], [[hypothesis-network-level-feed-effects]], [[review]]; other files `synthesis/unified-model.md`.

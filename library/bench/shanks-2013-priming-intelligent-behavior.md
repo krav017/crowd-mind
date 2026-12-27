@@ -15,16 +15,17 @@ tier: bench
 evidence_type: replication
 independence_group: 
 shares_authors_with: [odonnell-2018-professor-priming-rrr]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "none; record re-fetched and abstract compared with the note"
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the registered report is no longer called an independent team, since Crossref lists Shanks and Newell among its authors; shares_authors_with set; deps line names the claim that cites the note"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Crossref record 10.1177/1745691618755704 opened: 124 authors, Shanks and Newell among them; its abstract gives 23 labs and N = 4,493. Abstract and author list of this paper opened: 9 experiments, 475 participants, no author of the 1998 original. shares_authors_with is right, so the two notes are one unit. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Thinking about professors or soccer hooligans does not change how well people answer general knowledge questions. The intelligence-priming effect could not be produced.

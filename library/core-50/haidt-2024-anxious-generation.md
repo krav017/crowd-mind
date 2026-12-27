@@ -14,10 +14,10 @@ access: book
 tier: G
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,12 +32,13 @@ librarian_fix_p8:
   changed:
   - 'Replication and critique: the Odgers review is now linked to its note and summarized from the review text; the stale sentence that only its title could be used is cut.'
 redteam_fix_r1: {date: 2026-12-26, changed: "The author's held reply to the Odgers review and the two held pooled analyses of reduction experiments are carried into Replication and critique from their notes, with the reply marked as coming from an interested party; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. Opened: the Open Library editions record (Penguin Press, 26 March 2024; 2025 paperback subtitle), the Wikipedia summary, the World Happiness Report chapter by Haidt and Rausch (its answer to the Nature review, the longitudinal claim, its objection to the Ferguson pool), and the abstracts of Lemahieu, Ferguson, Thrul (d = 0.156 and -0.175), Capraro and Dienlin. The Nature page of the Odgers review answered 503 on every try; its sentence was compared with the held, signed note odgers-2024 and with the chapter that quotes the review. Dependents line compared with grep. No run of 7 or more words shared with the chapter, the abstracts or the summary. Fixed in place: Method said the note rests on 'the records of two reviews'; it rests on the text of one and the abstract of the other.", verdict: minor}
 ---
 ## Thesis
 Adolescent mental health worsened sharply from the early 2010s. Haidt attributes this to two linked shifts: less free, unsupervised play, and a childhood moved onto smartphones and social media. He calls the result a rewiring of childhood and says girls were hit harder. This is the author's argument, not an established finding.
 
 ## Method
-A trade book, published by Penguin Press on 26 March 2024 (Open Library edition record). Per the opened summary, it assembles trend statistics on youth mental health, time-use and sleep figures, and leaked company documents into one causal story. It is advocacy. Which study designs it draws on was not read on an opened page. This note rests on the Open Library record, the Wikipedia summary and the records of two reviews, not on a reading of the full text. A 2025 paperback edition in the same Open Library record changes the subtitle verb to "Caused".
+A trade book, published by Penguin Press on 26 March 2024 (Open Library edition record). Per the opened summary, it assembles trend statistics on youth mental health, time-use and sleep figures, and leaked company documents into one causal story. It is advocacy. Which study designs it draws on was not read on an opened page. This note rests on the Open Library record, the Wikipedia summary, the text of one review and the abstract of another, not on a reading of the book's full text. A 2025 paperback edition in the same Open Library record changes the subtitle verb to "Caused".
 
 ## Key findings
 As described in the summary opened at https://en.wikipedia.org/wiki/The_Anxious_Generation:

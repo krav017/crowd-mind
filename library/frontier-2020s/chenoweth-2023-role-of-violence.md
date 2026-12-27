@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: review
 independence_group: navco
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched at OpenAlex, Crossref, PubMed, GOV.UK, Open Library or the publisher page; metadata, numbers and wording compared with the opened record"
     - "added to Replication and critique: Dworschak 2023 replication (abstract opened at OpenAlex)"
 redteam_fix_r1: {date: 2026-12-26, changed: "The abstract's own term for unarmed violence replaces a word the abstract does not use, in the Thesis and the map section; the riot example is now attributed to a held note; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Abstract re-read at Crossref and OpenAlex: it says unarmed collective violence and does not name riots. The abstract of Kadivar and Ketchley 2018 confirms riots as its subject. Dworschak 2023 abstract re-read at OpenAlex; still no note on it in the library. Dependents line compared with grep. No run of 7 or more words shared with the abstracts.", verdict: pass}
 ---
 ## Thesis
 Movements that rely mainly on protests, strikes and boycotts often contain some violence. Organised armed violence seems to lower their chances. Unarmed collective violence has unclear effects. The abstract gives no example of it; riots are the usual one, and they are the subject of [[kadivar-2018-unarmed-collective-violence]].

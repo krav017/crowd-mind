@@ -14,16 +14,17 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "added wartime list experiments (Chapkovski and Schaub 2022; DeSisto et al. 2026)"
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the DeSisto 2026 sentence reworded in own words from its OpenAlex abstract (re-opened today); no fact changed; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "OpenAlex abstracts opened for this paper, Frye 2023, Chapkovski and Schaub 2022 (3,000; 71%; 61%) and DeSisto 2026. The reworded DeSisto sentence keeps its three points (weak preferences, higher bar in the list format, little outright lying) and the copied run is gone. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 High approval ratings for an authoritarian leader might be faked by fearful respondents. The authors test this for Vladimir Putin and conclude the ratings mostly reflect real attitudes.

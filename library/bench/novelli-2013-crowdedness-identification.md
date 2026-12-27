@@ -15,10 +15,10 @@ tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
 shares_authors_with: [drury-2015-averting-disaster-music-event]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,6 +28,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Method rewritten from the PLOS full text (Study 1 was an online recall questionnaire in 2011 about a 2002 event; Study 2 details added); recall limit added; shares_authors_with joins the note to the 2015 music-event paper by three of the same authors; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "PLOS full text opened: Study 1 online in March 2011, 48 people, 5 pounds, free beach event of 13 July 2002; Study 2 on 3 November 2007, 112 people, 56 at each point; both limitations as stated; no mention of a second use of the data. OpenAlex abstract of the 2015 music-event paper opened: N = 48, event not named. shares_authors_with confirmed from both author lists. No shared run of 7 or more words with the full text. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Dense crowds are not unpleasant in themselves. People who identify with the crowd feel less crowded, move to its densest part and enjoy it more.

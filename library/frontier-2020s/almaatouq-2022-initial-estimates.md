@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Diff against 81371a7. Open full text (PMC9530231) opened: references 9, 10, 14 and 16 are Lorenz 2011, Becker 2017, Gurcay 2015 and Becker 2019, the four reanalysed experiments; 2,885 people, 99 groups, 54 tasks. All four are held and verified notes, so the statement that the empirical part is not independent of them is right. The three ledger claims and cards that use this note are graded contested; none rests on it for a higher grade. Dependents line matches grep.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "The line that left overlap with library notes unverified is replaced: the open full text, opened today, names the four reanalysed experiments, all four are held notes, and the note now says its empirical part is not independent of them; dependents line regenerated."}
 ---
 ## Thesis

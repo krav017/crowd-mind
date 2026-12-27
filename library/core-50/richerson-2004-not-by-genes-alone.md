@@ -14,10 +14,10 @@ access: book
 tier: E
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -35,6 +35,7 @@ librarian_fix_p8:
   - 'Replication and critique: sentences added for the modelling critique of conformist bias.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. New Eriksson, Enquist and Ghirlanda sentences checked against the abstract re-fetched at OpenAlex (doi 10.1556/jep.2007.1009): two models without the assumption that all variants are known to all, random copying ahead of conformity unless cultural evolution is very slow, no strong empirical or theoretical case for a general conformist bias.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "The count of held critiques of the conformist-bias argument is corrected to two, and the second, a simulation critique of the population-level evidence, is carried in from its note; stale planned-cards wording in the dependents line replaced by the citing files."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Abstracts of Eriksson and colleagues 2007 (10.1556/jep.2007.1009) and Acerbi and colleagues 2016 (10.1038/srep36068) opened at OpenAlex: both descriptions match, including that the simulation shows what could produce an S-shaped curve and not what does. Library grep for conformist: 12 notes, and only these two are critiques of the conformist-bias argument, so the count of two is right. Book record re-opened at Crossref and OpenAlex. Dependents line compared with grep. No shared run of 7 words with the abstracts opened.", verdict: pass}
 ---
 ## Thesis
 Culture is part of human biology. It is neither a free-floating layer above individuals nor a mere servant of the genes. Humans evolved a psychology built to acquire, store and transmit complex culture, and that psychology explains both the species' ecological reach and its unusual social systems. Genes and culture evolve together and each alters the other's path.

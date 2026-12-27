@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: review
 independence_group: mcphail-observation
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7. OpenAlex abstract of Waddington 2008 (10.1111/j.1751-9020.2007.00079.x) opened: the paraphrase keeps its hedge (typically) and scope (even the most destructive acts), no quote marks, no shared run of 7 words. The reicher-2001 note does say the full text was not read, so the not-verified label is right. Abstract of this paper re-opened; body matches. Library grep for perception control finds no independent test. Deps line matches a grep of the repo.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

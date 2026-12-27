@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7: one bullet and the deps line changed. OpenAlex abstracts opened for this paper (boldness rises with brokerage size, read as fitting career concerns and ability) and for jegadeesh-2010 (10.1093/rfs/hhp093: analysts at larger brokerages more likely to herd in recommendations). Direction, outcome and the hedge hold. Deps line matches a grep of the repo. wording_check offline 0 hits.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

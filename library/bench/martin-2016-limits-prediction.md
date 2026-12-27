@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: watts-diffusion-group
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -29,6 +29,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "independence_group set to the value goel-2016, watts-2007 and bakshy-2011 carry, as the note's own text says it is not independent of them; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Author lists opened on OpenAlex: this paper (Martin, Hofman, Sharma, Anderson, Watts) and Goel 2016 (Goel, Anderson, Hofman, Watts) share three authors, so one group is right; goel-2016, watts-2007 and bakshy-2011 carry the same value watts-diffusion-group. Unit counts run with the validate.py functions: card structural-virality (contested) goes from 7 to 6 units, virality-drivers (contested) stays at 8, no solid card or claim uses the note. Deps line compared with a grep of the repo.", verdict: pass}
 ---
 ## Thesis
 Prediction error for success has two sources: too little data or weak models, and randomness built into social spreading. The second source puts a ceiling on how well cascade size can be forecast before it starts.

@@ -14,10 +14,10 @@ access: book
 tier: D
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -28,6 +28,7 @@ librarian_fix_p8:
   - 'Replication and critique: the name-and-DOI citation of the 2006 neighbourhood-choice paper became a link to its note. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the Bruch and Mare reply is now summarised from the opened PMC full text (code error, 2006 simulation result withdrawn); deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Reply opened in full at PMC4214614 (eutils efetch, 200): error in the computer code; the 2006 findings for continuous functions were wrong; realistic preferences can give high segregation; the form of the preference function still affects the dynamics; the commenters' finding of more segregation under continuous rules is put down to too few time steps. The new sentences match and do not overstate: the authors withdraw the simulation result, not the article. Comment's preprint abstract opened at arXiv 0801.0719v1: unchanged sentences match. No run of 7 or more words shared, names apart. Fixed in place: the deps line left out simulations/threshold/README.md, which lists the note as a source.", verdict: minor}
 ---
 ## Thesis
 The book argues that individual choices that each depend on what others choose add up to group patterns that nobody intended and that often nobody wants. The aggregate cannot be read back as a picture of individual motives. Schelling shows this with a small set of simple models: sorting and mixing, critical mass, tipping, and binary choices with externalities.
@@ -50,4 +51,4 @@ No retraction; this is theory, not data. The segregation model has been tested a
 It supplies the core micro-to-macro warning for every branch: do not infer what individuals want from what the crowd does. It also gives the vocabulary of critical mass and tipping used across markets, movements and adoption.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: cards [[agent-based-models]], [[schelling-tipping]]. Companion to [[granovetter-1978-threshold]].
+As of 2026-12-26 these files cite the note: cards [[agent-based-models]], [[schelling-tipping]]; simulation readme `simulations/threshold/README.md`. Companion to [[granovetter-1978-threshold]].

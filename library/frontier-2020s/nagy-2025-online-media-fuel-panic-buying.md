@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -36,6 +36,7 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; no run of 7 or more tokens in the body is shared with it."
 redteam_fix_r1: {date: 2026-12-26, changed: "A word that appears on no opened page is replaced by the abstract's own description of the setting, in the Thesis and in Replication and critique; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Abstract re-opened at https://api.openalex.org/works/doi:10.1080/10696679.2025.2449923 (200; not retracted): panic buying during a period of fixed prices, company transaction data, forums and Twitter/X ahead of news portals at the onset; the title gives Hungary and fuel. Neither says shortage, so 'a period of fixed fuel prices in Hungary' and 'one episode' are right and the auditor's finding is cured. Grep of the note for shortage: no hit in the body. Dependents line matches a grep run today. 7-word scan: no run.", verdict: pass}
 ---
 ## Thesis
 During a period of fixed fuel prices in Hungary, chatter on social media did more than online news to set off panic buying. The volume of certain keywords could forecast the buying.

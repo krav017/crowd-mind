@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: meta-analysis
 independence_group: 
 shares_authors_with: [altay-2023-misinformation-on-misinformation]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -36,6 +36,7 @@ review_wording_r6:
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits Two stored old wordings were replaced by pointers.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "The meta-analysis is no longer presented as a test from outside the founding group: the prose states the authors' ties, from the OpenAlex and Crossref records opened today, and a shared-author link to the second author's other held note is added; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. OpenAlex records opened: Pfander at the Institut Jean Nicod; Sperber and Origgi listed there on the 2010 paper. Crossref reference list opened: 13 and 14 are Altay with Mercier. Altay is an author of altay-2023, so the shared-author link is right. Full text opened (PMC12018262, NCBI efetch): the acknowledgements do thank Mercier, which confirms the line the librarian could not re-open. No solid card or claim uses this note, so the link moves no grade. Dependents line compared with grep. No shared run of 7 words with the abstract or the full text.", verdict: pass}
 ---
 ## Thesis
 Ordinary readers can separate true news from false news that has been fact-checked. When they err, they err toward doubt, not toward belief.

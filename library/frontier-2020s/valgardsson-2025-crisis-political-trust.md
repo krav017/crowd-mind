@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian
@@ -52,6 +52,7 @@ review_r6sign:
   fixes:
     - "What it changes in the map named parliaments, parties and governments as the falling institutions. The abstract names no institutions, and Key findings says so. Narrowed to 'trust in representative institutions is falling; trust in implementing institutions is not'."
 redteam_fix_r1: {date: 2026-12-26, changed: "The scope word for the global trend is narrowed to the 89 democracies of the pooled models, and the six institutions and the size of the trends are filled in from the full text, opened today at the publisher page; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Cambridge full-text PDF opened: country trends on the whole dataset; regional and global trends on 2,799 surveys in 89 countries that were liberal or electoral democracies in most years by the Varieties of Democracy measure; six institutions split as the note has them; multi-level models 1990 to 2019: parliament -8.4 points, government -7.3, police +12.5, civil service +5.2; Stimson's algorithm: parliament about 18 points lower, police about 15 higher. All match. The legal system, which the paper calls broadly trendless worldwide, fits stable or rising. OpenAlex and Crossref records re-opened. Dependents line compared with grep. No shared run of 7 words with the full text.", verdict: pass}
 ---
 ## Thesis
 Whether trust is falling depends on which institution, which country and which years are examined. The authors argue that the quarrel between a crisis of trust and trendless fluctuation comes from mixing these up.

@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: fischer-bulbulia-ritual
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review (git diff ebc3b01). OpenAlex record and abstract opened, and the open full text (Aarhus University copy, https://pure.au.dk/ws/files/48888383/pnas201016955_1..6.pdf): 38 participants (12 walkers, 9 relatives or friends, 17 unrelated), 30-minute ritual, one event, no control ritual, match with related spectators only: hold. Group: OpenAlex author lists of this paper and xygalatas-2013 share Xygalatas, Bulbulia and Roepstorff; mogan-2017 shares Bulbulia. Absence line tried: OpenAlex search gives a companion paper and one later fire-walking study, both by overlapping authors, so no independent replication. The place was a Spanish village (p. 8514), so the old wording was true; the shorter one is also true. wording_check offline 0 hits; own 7-token check against the full text 0 runs.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "independence_group set to the value xygalatas-2013 and mogan-2017 carry, since three authors are shared with the 2013 study; village wording cut to what the abstract says; deps line lists citing files"}
 ---
 ## Thesis

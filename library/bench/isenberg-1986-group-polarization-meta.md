@@ -14,16 +14,17 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched (OpenAlex, Crossref, PubMed, CORE, Semantic Scholar, Open Library or the publisher PDF); metadata, numbers and wording compared with the opened abstract or page"
 redteam_fix_r1: {date: 2026-12-26, changed: "map line: support for the laboratory effect is now marked as not read on an opened page; venue carries volume and pages from the OpenAlex record; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Fresh full review: git diff ebc3b01 read and the whole body checked. OpenAlex record and abstract opened: 50(6), 1141-1151, studies 1974 to 1982, two mechanisms, text cut off at 21 pu, so the not-read marks are right. The full abstract was looked for: Crossref has none, Semantic Scholar withholds it, ERIC and Europe PMC hold no record, PsycNET 403 (left alone). Only-meta-analysis line tried with a grep of library: holds. Abstracts opened for Schkade 2010, Gronlund 2015 and Fishkin 2021: directions match. Fixed in place: laboratory groups was stated as a fact and is not in the opened text, now marked not verified. No solid grade rests on the note; both claims already say its result is unread.", verdict: minor}
 ---
 ## Thesis
 A review and meta-analysis of the two leading explanations of group polarization: people shift to look good next to others (social comparison), and people shift because they hear new arguments for the side they already lean to (persuasive arguments).
@@ -37,7 +38,7 @@ Covers group polarization studies from 1974 to 1982 that address one or both mec
 - Secondary accounts say both mechanisms received support, with persuasive arguments the stronger. That was not read on an opened page.
 
 ## Replication and critique
-No retraction found. The pool is small and consists of laboratory groups from one eight-year period, before publication bias checks were routine. It tests mechanisms more than it tests whether polarization appears outside the laboratory. For field evidence see [[schkade-2010-deliberation-extremism]], which supports the effect, and [[gronlund-2015-enclave-deliberation]] and [[fishkin-2021-america-one-room]], which show it can be absent or reversed under structured deliberation. The earlier narrative review is [[myers-1976-group-polarization]].
+No retraction found. The pool is small and comes from one eight-year period, before publication bias checks were routine. That its groups were laboratory groups is not stated in the opened part of the abstract: not verified. It tests mechanisms more than it tests whether polarization appears outside the laboratory. For field evidence see [[schkade-2010-deliberation-extremism]], which supports the effect, and [[gronlund-2015-enclave-deliberation]] and [[fishkin-2021-america-one-room]], which show it can be absent or reversed under structured deliberation. The earlier narrative review is [[myers-1976-group-polarization]].
 
 ## What it changes in the map
 The only meta-analysis for the group polarization claim in this library. It is cited as support for the laboratory effect; the result itself was not read on an opened page, because the abstract on OpenAlex is cut off before the findings. The effect size and the mechanism ranking still need a reading of the full text.

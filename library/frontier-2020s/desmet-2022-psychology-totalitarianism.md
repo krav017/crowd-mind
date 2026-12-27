@@ -14,10 +14,10 @@ access: book
 tier: frontier
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "corrected the statement that only book reviews and a preprint use the term: one peer-reviewed narrative review adopts it (Schippers, Ioannidis and Joffe 2022, abstract opened at OpenAlex)"
     - "added to Replication and critique: Ghent University restricted use of the book in teaching in 2023 (VRT News page opened)"
 redteam_fix_r1: {date: 2026-12-26, changed: "Method: the outline is now tied to the one named source, and the unnamed second source is stated as not identifiable and not relied on; Key findings say who relayed the account; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Opened: the Open Library record; the Associated Press text on a member station's site (wptv.com), where the podcast guest gives both the account and the Nazi Germany example, as Key findings now say; the VRT News page of 7 February 2023. Two OpenAlex searches (12 and 44 titles) show no empirical test of mass formation. One 2022 item at OpenAlex, W4229001566 (HAL hal-03657141), may be the profile an earlier version used; not proven, and nothing in the note rests on it. Dependents line compared with grep. No run of 7 or more words shared with the Associated Press text.", verdict: pass}
 ---
 ## Thesis
 The book argues that modern populations can fall into mass formation, a hypnosis-like state in which isolated, anxious people fuse around one narrative and stop tolerating dissent. It applies this to the COVID-19 response. This is the claim source for the mass formation psychosis claim.

@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Diff against 81371a7. Crossref record and OpenAlex abstract opened; no update, not retracted. The new paragraph compared with the held horta-ribeiro-2023 note and that paper's OpenAlex abstract: panel users followed across sites after Parler went offline, movement to other fringe sites, no significant net change in fringe activity; rightly marked as another event and outcome and not a replication. Citing works searched again for replies: only the SSRN paper the note already names. ACM full text not opened, as the note says. Dependents line matches grep.", verdict: pass}
 review:
   verdict: minor
   date: 2026-12-13

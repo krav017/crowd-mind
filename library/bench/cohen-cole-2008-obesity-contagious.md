@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: replication
 independence_group: add-health-cohen-cole-fletcher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -32,6 +32,7 @@ librarian_fix_p8:
 librarian_wording_p8: {date: 2026-12-26, runs: 1, change: "cross-source check (R5): source wording stored in the skeptic_resign_p8 record replaced by a pointer to the note body; body, verdict and date unchanged"}
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Christakis and Fowler sentences checked against the OpenAlex abstract for doi 10.1002/sim.5408, fetched 2026-12-26: a review by the two original authors of their own research; the note's sentence on the limits of the methods agrees with the abstract's hedge (source wording not stored here; see the note body, Replication and critique). Marked as same-team in the note.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the authors' SSRN rejoinder is summarised from its opened Crossref abstract; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Crossref record of doi 10.2139/ssrn.1262249 opened today: posted content, 2008, Cohen-Cole and Fletcher, a reply to the comment on this paper; the abstract calls several of the points potentially valid and holds that the estimates are not causal because the reflection problem has no empirical solution. Both new sentences agree. Crossref records of this paper and of the published comment (27(5), 1400-1405) opened; no update notice. The reply is still unread and has no abstract on Crossref, as the note says. Minor fix in place: the deps line said no card cites the note; the card homophily has cited it since commit 6693a36, so the line is brought up to today.", verdict: minor}
 ---
 ## Thesis
 The obesity contagion estimate does not survive standard controls for shared context. Friends gain weight together because they share surroundings, not because weight spreads.
@@ -52,4 +53,4 @@ No retraction listed. PubMed links a published comment in the same issue: Fowler
 It is the closest thing to a failed independent replication of obesity contagion. It keeps the claim at contested and names shared environment as the main rival.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: claim [[network-contagion-of-obesity-and-happiness]]. No card cites it.
+As of 2026-12-27 these files cite the note: card [[homophily]]; claim [[network-contagion-of-obesity-and-happiness]].

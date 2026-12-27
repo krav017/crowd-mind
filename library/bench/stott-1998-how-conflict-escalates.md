@@ -14,14 +14,15 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: reicher-crowd-identity
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
 redteam_fix_r1: {date: 2026-12-26, changed: "Thesis: the clause about a crowd mind removed, since the abstract (re-opened today) argues only against the hooligan disposition account; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "OpenAlex abstract opened: it argues against the hooligan account only and never mentions a crowd mind, so the cut clause was unsupported and its removal is right; the rest of the Thesis matches. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 Football crowd violence is not explained by violent fans alone. It develops from the interaction between fans and police. Treating every fan as dangerous can make the prediction come true.

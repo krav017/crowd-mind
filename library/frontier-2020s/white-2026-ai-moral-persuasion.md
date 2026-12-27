@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: pennycook-rand-ai-dialogues
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Diff against 81371a7. Version 4 PDF opened, p. 4 and Method: the voucher effects of 18.4 and 7.7 points come from regressions that adjust for the baseline belief, and the raw means printed beside them are 47% against 27% and 42% against 33%, as the note now says. Dependents line matches grep; the ai-persuasion card does not cite the note. The Crossref version 4 record answered 429 today; nothing changed in this fix rests on it.", verdict: pass}
 redteam_round5:
   date: 2026-12-14
   verdict: pass

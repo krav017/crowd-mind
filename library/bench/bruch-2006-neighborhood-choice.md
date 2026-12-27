@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7. Reply full text (PMC4214614, eutils XML) opened: Introduction and Conclusion read against every changed sentence (code error found while preparing the software; findings on continuous functions wrong; strong enough response to racial mix segregates; Detroit-based functions consistent with high segregation; change from 2006 conclusion; mild and strong preference results; rejection of the higher-segregation claim): all hold. arXiv 0801.0719v1 abstract and the OpenAlex records of the 2006 paper, the comment (withdrawal notice) and the reply (no abstract) opened. Fix in place: deps line now also names schelling-tipping, which cites the note since 26 December. wording_check offline 0 hits; own 7-token check against the reply text 0 runs.", verdict: minor}
 review:
   verdict: pass
   date: 2026-12-13
@@ -46,4 +47,4 @@ No retraction (OpenAlex). The simulation result was challenged in the same journ
 It is the standard example of confronting an agent-based model with data on its micro rule. The lesson for the map: a simulation outcome can hinge on one functional form, so the rule must be measured, not assumed. The 2009 correction adds a second lesson: one coding error produced a published result, and it came to light when another team rebuilt the model and the authors prepared their code for release. It tests [[schelling-1971-dynamic-models-segregation]]; after the correction it no longer counts against it.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: card [[agent-based-models]]; methods guide [[simulation]].
+As of 2026-12-27 these files cite the note: cards [[agent-based-models]], [[schelling-tipping]]; methods guide [[simulation]].

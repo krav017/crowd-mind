@@ -14,12 +14,13 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the measure line now separates the two word-count studies from ferrara-2015, which used a sentiment algorithm (full text re-opened today); deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Fresh full review: git diff ebc3b01 read and the whole body checked. Abstract opened on OpenAlex and the open author copy (cris.maastrichtuniversity.nl, PDF, 200): 4 experience-sampling studies, no prediction either way, 3 of 6 simulation models with the wrong sign, judges' ratings predict feelings; the text names Coviello 2014 and Kramer 2014 as users of emotion-word counts and does not mention SentiStrength. PLOS full texts opened: Ferrara and Yang score tweets with SentiStrength (Methods); Coviello uses LIWC word classes. The false all-three line is gone and the new lines hold. No run of 6 or more words shared with the paper. Fixed in place: the deps line left out the card mcdougall-group-emotion, which has cited the note since the carry-back sweep.", verdict: minor}
 ---
 ## Thesis
 Counting emotion words in posts does not reveal how the writer feels. Studies of emotion on social networks rest on the assumption that it does, and this paper tests that assumption directly.
@@ -39,4 +40,4 @@ No retraction on the record. The participants were young adults and the platform
 It separates contagion of expression from contagion of feeling. The feed studies show that wording spreads. This paper shows that wording is a poor proxy for mood, so the felt-emotion claim stays unproven.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: card [[digital-emotion-contagion]]; case [[facebook-emotional-contagion-2014]]; claims [[emotional-contagion-through-feeds]], [[parasocial-crowds-synchronize-like-physical-ones]]; synthesis file [[unified-model]]; methods guide [[computational-social-science]].
+As of 2026-12-26 these files cite the note: cards [[digital-emotion-contagion]], [[mcdougall-group-emotion]]; case [[facebook-emotional-contagion-2014]]; claims [[emotional-contagion-through-feeds]], [[parasocial-crowds-synchronize-like-physical-ones]]; synthesis file [[unified-model]]; methods guide [[computational-social-science]].

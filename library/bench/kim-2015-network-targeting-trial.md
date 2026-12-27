@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: christakis-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "added the 2024 follow-up trial by the same group (Airoldi and Christakis, Science), abstract opened on OpenAlex; flagged as not independent"
     - "evidence_type large-preregistered kept: the trial is registered (NCT01672580) and covers 5773 people, but it has only 32 clusters and comes from one group"
 redteam_fix_r1: {date: 2026-12-26, changed: "evidence_type set to primary-study after the registry record and the full text were opened (first submission after the interventions; no dated analysis plan found); the two later seeding trials held in the library added to Replication and critique; independence_group now shared with alexander-2022; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review. Opened: PubMed abstract (all counts, percentages and the interval match), ClinicalTrials.gov record NCT01672580 (first submitted 2012-08-20, start August 2012, one loose primary outcome, no analysis plan), PMC4638320 full text (registered protocol, no deviation from plan, ticket redemption primary, survey after six weeks), OpenAlex abstracts of Airoldi and Christakis 2024, alexander-2022 and beaman-2021. primary-study and the shared group are right. The no-independent-replication line was tried by a library grep and an OpenAlex citing-works search: Banerjee 2019 seeds by nomination, so the line holds. The registry version history returned 403 and was left closed. Fixed in place: the last sentence of the critique now names this trial as its subject, and the deps line adds diffusion-of-innovations.", verdict: minor}
 ---
 ## Thesis
 If seeding a few people can spread a behaviour, who should be seeded? The trial compares three rules: random villagers, the best-connected villagers, and friends named by random villagers.
@@ -40,10 +41,10 @@ Cluster randomised trial in rural Honduras, registered at ClinicalTrials.gov (NC
 - Friend nomination needs no network map, so it scales.
 
 ## Replication and critique
-No retraction flag on OpenAlex. PubMed lists one published comment in the same Lancet issue; I did not open it. Limits: one region, small villages (25 to 541 people), and the nomination gain is reported for one of two products. The authors belong to the group behind [[christakis-2007-spread-obesity]], but this is a randomised design and a different dataset. Added by the skeptic: a later and larger trial from the same group, Airoldi and Christakis (2024, Science 384(6695), doi 10.1126/science.adi5147, abstract opened at https://api.openalex.org/works/doi:10.1126/science.adi5147), randomised 176 Honduran villages with 24,702 people and again found that friendship-nomination targeting cut the number of households needed to reach a given village-wide uptake. It shares an author and a region with this trial, so it is not independent confirmation, and it has no source note yet. A second later trial from the same group is [[alexander-2022-seeding-urban-india]]: 2,491 women in 50 Mumbai buildings, where targeting friends of random women and targeting pairs both raised adoption of a fortified salt. That is the friend-nomination rule again, in a city, and again not independent. No independent replication of the null result for high-indegree seeding was found. The nearest independent trial in the library points the other way for a different centrality rule: [[beaman-2021-network-targeting]], by another team in 200 Malawian villages, found that targeting network-central farmers mattered for getting diffusion of a farming technique started. Its abstract does not describe seeds chosen by raw indegree, and it gives no comparison with random seeds, so it is contrary evidence on central seeding in general and not a failed replication of the indegree null. It agrees with the simulation argument in [[watts-2007-influentials]] and conflicts with a simple reading of [[barabasi-1999-emergence-scaling]].
+No retraction flag on OpenAlex. PubMed lists one published comment in the same Lancet issue; I did not open it. Limits: one region, small villages (25 to 541 people), and the nomination gain is reported for one of two products. The authors belong to the group behind [[christakis-2007-spread-obesity]], but this is a randomised design and a different dataset. Added by the skeptic: a later and larger trial from the same group, Airoldi and Christakis (2024, Science 384(6695), doi 10.1126/science.adi5147, abstract opened at https://api.openalex.org/works/doi:10.1126/science.adi5147), randomised 176 Honduran villages with 24,702 people and again found that friendship-nomination targeting cut the number of households needed to reach a given village-wide uptake. It shares an author and a region with this trial, so it is not independent confirmation, and it has no source note yet. A second later trial from the same group is [[alexander-2022-seeding-urban-india]]: 2,491 women in 50 Mumbai buildings, where targeting friends of random women and targeting pairs both raised adoption of a fortified salt. That is the friend-nomination rule again, in a city, and again not independent. No independent replication of the null result for high-indegree seeding was found. The nearest independent trial in the library points the other way for a different centrality rule: [[beaman-2021-network-targeting]], by another team in 200 Malawian villages, found that targeting network-central farmers mattered for getting diffusion of a farming technique started. Its abstract does not describe seeds chosen by raw indegree, and it gives no comparison with random seeds, so it is contrary evidence on central seeding in general and not a failed replication of the indegree null. The indegree null in this trial agrees with the simulation argument in [[watts-2007-influentials]] and conflicts with a simple reading of [[barabasi-1999-emergence-scaling]].
 
 ## What it changes in the map
 High degree alone is a poor targeting rule. The friendship paradox (on average, a person's friends are better connected than the person) gives a cheap route to well-placed seeds.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: card [[network-degree-and-hubs]]; claim [[influencers-start-cascades]]; synthesis file [[unified-model]]; methods guide [[networks]].
+As of 2026-12-27 these files cite the note: cards [[network-degree-and-hubs]], [[diffusion-of-innovations]]; claim [[influencers-start-cascades]]; synthesis file [[unified-model]]; methods guide [[networks]].

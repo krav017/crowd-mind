@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: report
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Mechanical fix: the 5,175 crime total is for 20 forces, not 19 (footnote 6); the ten-force total of 5,112 added. Percentages marked as ten-force figures."
     - "Ministry of Justice bulletin of 13 September 2012 opened; 3,103 people before the courts by 10 August 2012 confirmed."
 redteam_fix_r1: {date: 2026-12-26, changed: "Key findings: the locator of the 20-force crime total corrected to footnote 6 on page 10 (PDF re-opened today); deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review. PDF in verified_via opened: 5,175 crimes across 20 forces is footnote 6 on page 10; 5,112, 4,105, 3,461 (68%), 15 areas with 71%, 50/36/7%, 51%, 89%, 46%, 26%, 417 (13%), 19%, the gang judgement and the warning on arrestees all match. gov.uk content API gives 24 October 2011. Ministry of Justice bulletin of 13 September 2012 opened: 3,103 people by 10 August 2012. Deps line matches a grep.", verdict: pass}
 ---
 ## Thesis
 The official statistical picture of the August 2011 disorder in England: where and when crimes were recorded, what kind they were, and who was arrested. It describes; it does not explain causes.

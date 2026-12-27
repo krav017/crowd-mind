@@ -14,10 +14,11 @@ access: book
 tier: C
 evidence_type: book
 independence_group: kuran-preference-falsification
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review (git diff ebc3b01). Open Library record (Harvard University Press, 1995) and Crossref records of four journal reviews carrying the full subtitle opened; Wikipedia article read against Thesis, Method and Key findings. OpenAlex abstracts of jiang-2016 and shen-2021 opened: DOIs match the linked notes and both summaries hold. Group: kuran-1991 has the same sole author and the same value; unit counts of the card and the claim that use both do not change. Fix in place: 'look inevitable afterwards' to 'easy to explain afterwards', which is what the opened page says. wording_check offline 0 hits; own 7-token check against the opened page 0 runs.", verdict: minor}
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -39,7 +40,7 @@ A book-length theory with historical illustrations. It combines a formal thresho
 - Public opinion (what people say) and private opinion (what they think) are separate distributions and can drift far apart.
 - Falsification stabilises unpopular arrangements and hides how fragile they are.
 - It also distorts public knowledge, because withheld views stop circulating as arguments.
-- Revolutions are hard to predict in advance yet look inevitable afterwards.
+- Revolutions are hard to predict in advance yet easy to explain afterwards.
 - No numbers recorded; the argument is qualitative and model-based.
 
 ## Replication and critique

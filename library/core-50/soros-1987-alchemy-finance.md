@@ -14,10 +14,10 @@ access: book
 tier: F
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_fix_p8:
   date: '2026-12-20'
   agent: librarian
@@ -28,6 +28,7 @@ librarian_fix_p8:
   - 'Studies named by DOI or record address are now links to their notes: notturno-2013-soros-popper. No fact changed.'
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Links that replace name-and-DOI citations: each target note exists, is verified: true and carries the same DOI; the kept sentence agrees with that note.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Two held papers from the 2013 special issue and one held review of a narrower price feedback are carried into Replication and critique from their notes, with what each keeps and drops of the theory; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. The new sentences on Cross, Hommes, Bond and Notturno compared with the held notes and their abstracts; the Hommes working paper (papers.tinbergen.nl/13206.pdf) opened for the laboratory markets: trend-following rules, prices away from the rational benchmark. That paper's footnote 2 names a similar result from another team (Asparouhova et al. 2013), which is not among the experiments it reports, so 'in one laboratory' stands for those. Open Library edition record, Bronk abstract at OpenAlex and the Wikipedia page re-opened. Dependents line compared with grep. No run of 7 or more words shared with the opened texts.", verdict: pass}
 ---
 ## Thesis
 Market participants act on flawed views, and their actions change the very facts those views are about. Soros calls this two-way loop reflexivity. Prices do not only reflect fundamentals; they also alter them, for example through the credit that rising collateral values unlock. The loop can reinforce itself for a long time, then reverse. Markets therefore tend toward boom and bust, not toward a resting point.

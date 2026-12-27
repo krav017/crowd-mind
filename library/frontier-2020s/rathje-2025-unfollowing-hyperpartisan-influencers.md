@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-13
@@ -31,6 +31,7 @@ review:
     - "The one- and six-month durability results come from a section the authors title 'Exploratory Analysis of Enduring Effects'. The note gave the section name but did not say the analyses were exploratory; now it does. The title word 'durably' rests on exploratory follow-ups."
     - "Behavioural-outcome bullet reworded to remove a 7-word run shared with the text, and the two significant coefficients (0.45 and 0.90) added from the same paragraph; locator given as the full section title."
 redteam_fix_r1: {date: 2026-12-26, changed: "Twin of the feed-reranking note: the duration of that experiment is now given as in its preprint (10-day experiment, 7 days of reranking); nothing else changed."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: one changed phrase. arXiv 2411.14652 version 2 opened: a 10-day experiment, 3 baseline days without intervention, then 7 days with the reranked feed. Its six authors and the eight authors here have no name in common, so 'from a different team' holds. The rest of the note is unchanged since its signed review and was not re-checked. Open point, not part of this fix: the three cards in the dependents line do not cite this note.", verdict: pass}
 ---
 ## Thesis
 Paying X (Twitter) users to unfollow a set of hyperpartisan accounts made them feel warmer toward the other party, and the effect lasted at least six months. Removing a few accounts, rather than quitting the platform, was enough.

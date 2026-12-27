@@ -14,10 +14,10 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched by the skeptic; metadata, numbers and wording compared with the opened record (Open Library edition OL5706190M: 206 pages, LCCN 70159312, bibliography pages 199 to 203)"
     - "catalogue record only: the note supports the book's existence and subject, no threshold or level-of-service figure"
 redteam_fix_r1: {date: 2026-12-26, changed: "Method: the thesis is no longer called doctoral (the catalogue record does not say so); Key findings: the standard-reference sentence marked not verified; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Open Library record OL5706190M opened today (HTTP 200): the notes field says the book is based on the author's thesis and does not say doctoral; 206 pages, bibliography pp. 199-203, both subject headings: as stated. The not-verified line is true as scoped: the OpenAlex abstracts of Seyfried 2005, Chattaraj 2009 and Vanumu 2017, opened today, do not name the book, and the two linked notes do not say those papers cite it. For the librarian, a source that can settle the line: the open copy of Chattaraj 2009 (arXiv 0903.0149, p. 2) calls this an often cited book, and Seyfried 2005 (arXiv physics/0506170) lists it as reference 5. Deps line checked by grep.", verdict: pass}
 ---
 ## Thesis
 Walking space can be engineered like road space. Measure how many people pass a point, how fast they walk and how much room each has, then size walkways, stairs and queues to match. This is the founding handbook of pedestrian capacity design. The thesis line is the librarian's summary of the book's catalogued subject; the text itself was not opened.

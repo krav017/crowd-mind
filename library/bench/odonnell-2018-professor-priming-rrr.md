@@ -14,10 +14,11 @@ access: open
 tier: bench
 evidence_type: large-preregistered
 independence_group: 
-status: draft
+shares_authors_with: [doyen-2012-behavioral-priming, shanks-2013-priming-intelligent-behavior]
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +27,8 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: records that Shanks and Newell are among this report's authors, so it and shanks-2013 are one unit; deps line lists citing files"}
+redteam_refix_r1: {date: 2026-12-27, changed: "shares_authors_with added for doyen-2012 and shanks-2013; Replication and critique now says that Klein and Cleeremans of the Doyen paper are also authors here, so the three notes count as one unit; single-lab changed to single-team"}
+skeptic_redteam_refix_r1: {date: 2026-12-27, checked: "Whole diff against 81371a7. Crossref author lists opened today: 124 names here, with Shanks, Newell, Klein and Cleeremans; 4 on the Doyen paper and 8 on the Shanks paper. shares_authors_with is right, so the three notes count as one unit; the claim behavioural-priming keeps 3 opposing units and stays dead. Abstract figures match.", verdict: pass}
 ---
 ## Thesis
 Priming people with the category professor does not raise their trivia scores compared with priming the category soccer hooligan. A coordinated multi-lab test found no difference.
@@ -39,7 +42,7 @@ A Registered Replication Report: many labs ran one protocol fixed in advance. Ab
 - Gender did not moderate the result, contrary to a pattern seen in unpublished pilot replications by the original authors.
 
 ## Replication and critique
-This confirms the earlier single-lab failure in [[shanks-2013-priming-intelligent-behavior]] at much larger scale and with a protocol based on the original authors' own procedure. The two are not independent units: Shanks and Newell, the first two authors of that paper, are among this report's 124 authors (Crossref record opened 2026-12-26). Together with [[doyen-2012-behavioral-priming]] it removes the two most cited demonstrations of social priming. OpenAlex does not flag a retraction. Limit: it tests one paradigm; it cannot rule out every priming effect, and [[weingarten-2016-primed-concepts-action]] still reports a small average effect in the wider literature.
+This confirms the earlier single-team failure in [[shanks-2013-priming-intelligent-behavior]] at much larger scale and with a protocol based on the original authors' own procedure. The two are not independent units: Shanks and Newell, the first two authors of that paper, are among this report's 124 authors (Crossref record opened 2026-12-26 and 2026-12-27). The same holds for [[doyen-2012-behavioral-priming]]: Klein and Cleeremans, two of its four authors, are also among the 124. So the three notes count as one unit when a grade needs independent sources, even though Doyen tested a different prime, words about old age and walking speed. Together with [[doyen-2012-behavioral-priming]] it removes the two most cited demonstrations of social priming. OpenAlex does not flag a retraction. Limit: it tests one paradigm; it cannot rule out every priming effect, and [[weingarten-2016-primed-concepts-action]] still reports a small average effect in the wider literature.
 
 ## What it changes in the map
 This is the large preregistered study the priming claim needs for grading. It supports grading the popular claim as dead for intelligence primes.

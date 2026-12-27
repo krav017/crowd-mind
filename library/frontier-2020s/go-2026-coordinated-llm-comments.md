@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: go-kim-kaist-llm-comments
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
     - "Fixed in place: the two majority-alignment items are QPost.6 and QPost.7 on p. 42386 (section J.4 starts on p. 42385); no results for them anywhere in the text. No 7-word run shared with the abstract or full text other than the title, the badge wording and table numbers. Single study, so it supports no solid grade on its own; its limits are stated fairly."
 librarian_wording_p8: {date: 2026-12-20, runs: 4, change: "reworded runs shared with the source text; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line corrected: it now lists the files that cite the note and marks the two cards that do not cite it as candidates."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. The ACL Anthology PDF opened and the figures in Method, Key findings and limits compared with it (participants and power, detector figures, the opinion shifts, 32.9% against 24.9%, 55.2/48.2/46.4%, -11.9% with its interval, the label results, d = 0.12 on p. 42380, limitations on p. 42370). Crossref (title, five authors, no update) and OpenAlex (0 citing works, not retracted) re-opened. No preregistration link in the text. Dependents line compared with grep: the two candidate cards do not cite the note. Only a string of statistics is shared with the text.", verdict: pass}
 ---
 ## Thesis
 A coordinated team of language-model accounts, posting in a news comment section, does not move the average reader more than the same number of independent AI comments. It does pull in more readers who started out disagreeing, and it narrows the spread of opinion. A per-comment "Likely AI-generated" badge makes readers rate the comments as less believable but does not reliably stop the opinion shift.

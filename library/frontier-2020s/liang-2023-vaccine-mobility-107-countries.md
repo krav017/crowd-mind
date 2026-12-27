@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-14
@@ -41,6 +41,7 @@ review_wording_r6:
   checked: "Rewording only; meaning, numbers and links unchanged against the diff."
   run_check: "OpenAlex abstract re-fetched by DOI; one shared run of 7 tokens remains, a confidence interval (number string)."
 redteam_fix_r1: {date: 2026-12-26, changed: "A one-member independence group that contradicted the label on the overlapping note is cleared, and the prose now states exactly which public data sources the two notes share and that they share no author; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. Author lists of this paper and of Petherick 2021 (10.1038/s41562-021-01181-x) opened at Crossref and OpenAlex: no shared author. Petherick abstract opened at Europe PMC: self-report from 14 countries, mobility and policy data for 124 countries, March to December 2020, so the overlap sentence is right. No other note carries the cleared group label, and no card or claim cites both notes (grep). Clearing the one-member group changes no unit count. 10 citing works in OpenAlex, as stated. Dependents line compared with grep. nature.com page of Petherick answered 503 and was not needed.", verdict: pass}
 ---
 ## Thesis
 As COVID-19 vaccine coverage rose across countries, people went out more. That extra movement gave back part of what vaccination gained against case growth. The authors read this as risk compensation (the Peltzman effect): people take more risks when they feel protected.

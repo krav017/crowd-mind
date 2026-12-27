@@ -14,16 +14,17 @@ access: book
 tier: bench
 evidence_type: book
 independence_group: social-identity-crowd-network
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
   fixes:
     - "record re-fetched at Open Library (work OL4088952W, first published 1987, Blackwell); book not read and no numbers claimed"
 redteam_fix_r1: {date: 2026-12-26, changed: "The two meta-analyses are no longer called independent support; the sentence now states their authorship ties to the theory, from this note's author field and the two held notes; dependents line regenerated."}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read line by line. The authorship sentences compared with the held notes barreto-2017 and steffens-2021 and with both abstracts; Hogg confirmed on this book (OpenAlex W1978493498 and the Open Library work record) and on the Barreto paper. The two meta-analyses are no longer offered as independent support, and the note does not go further than the two held notes do. Dependents line compared with grep. No run of 7 or more words shared with the opened abstracts.", verdict: pass}
 ---
 ## Thesis
 A group exists psychologically when people define themselves as members of the same category. The self can be categorized at different levels, from unique person to group member. When a group level is salient, people see themselves as interchangeable with fellow members and take the group's norms as their own. This is self-categorization theory.

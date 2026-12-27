@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: primary-study
 independence_group: gee-facebook-jobs
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "record re-fetched; metadata, numbers and wording compared with the opened abstract"
 librarian_wording_p8: {date: 2026-12-20, runs: 2, change: "reworded runs shared with the source text; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the kim-2023 sentence now states the two questions that review raises; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review. OpenAlex records and abstracts opened for this paper, kim-2023-weak-ties-review and rajkumar-2022-weak-ties-causal: authors, volume 133, pages, nearly 17 million ties, 55 countries, every finding and the kim-2023 sentence match; shared group with gee-2017-strong-ties-job-finding confirmed from the author lists; deps line matches a grep. Fixed in place: the map line said inequality raises the value of strong ties; the abstract reports a cross-country correlation, so the line now says that.", verdict: minor}
 ---
 ## Thesis
 Across many societies, more people end up working where a weak tie works, yet each strong tie is individually more likely to lead to a job. Weak ties win on count, not on strength.
@@ -42,7 +43,7 @@ Cross-country observational study using de-identified Facebook data. The abstrac
 No retraction (OpenAlex). Same team and same platform as [[gee-2017-strong-ties-job-finding]], so the two count as one line of evidence. The outcome is a proxy for help, and the data are correlational. [[rajkumar-2022-weak-ties-causal]] later found causal gains from moderately weak ties on LinkedIn. [[kim-2023-weak-ties-review]] asks whether weak ties are in fact bridges and whether enough information passes over them for bridging to pay off.
 
 ## What it changes in the map
-It shows the per-tie advantage of strong ties is not a United States quirk. It also adds a boundary condition: inequality raises the value of strong ties.
+It shows the per-tie advantage of strong ties is not a United States quirk. It also adds a boundary condition: a single strong tie is worth more in countries with more income inequality.
 
 ## Cards that depend on it
 The paper tests [[granovetter-1973-weak-ties]]. As of 2026-12-26 these files cite the note: card [[clustering-and-weak-ties]]; claim [[weak-ties-carry-novel-opportunities]].

@@ -14,10 +14,11 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; diff against ebc3b01. Open full text (PMC7447232 through NCBI efetch) and the Crossref record opened. Every Method and Key-findings figure matched at its section, among them the panic index values and dates for the regional average, the UK, Australia, France and Italy, the impulse responses, the Table 3 Model 2 coefficients, the case effects, the fit limits and the quoted sales figures. The reworded UK sentence matched to the open full text of the purchase-data paper (PMC8209877): staples and household supplies both peaked on 14 March. Online appendix and figure images not opened, as the note says. Dependents line matches grep.", verdict: pass}
 review:
   verdict: pass
   date: 2026-12-13

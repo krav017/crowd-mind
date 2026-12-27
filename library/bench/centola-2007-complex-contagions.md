@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: theory
 independence_group: centola-lab
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -29,6 +29,7 @@ librarian_fix_p8:
   - 'Replication and critique: sentences added for the Wan 2025 model (random networks do as well or better in most of the parameter space).'
 skeptic_resign_p8: {date: 2026-12-26, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits. Wan 2025 sentences checked against the OpenAlex abstract for doi 10.1073/pnas.2422892122, fetched 2026-12-26: random networks spread as far or farther in most cases even with reinforcement; clustered networks ahead by a 5% margin in 22% of the parameter space under their most favourable conditions. The reworded examples bullet keeps the three examples.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: ugander-2012-structural-diversity added as an empirical qualification of the clustering claim, with its limits; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Ugander 2012 abstract opened on OpenAlex and at PMC3341012: growth of Facebook, chance of joining governed by the number of connected components among contacts and not by their number, contact number a negative predictor once that is held fixed. The five added sentences match, keep the hedge usually, and state the limits (one product, observational). The auditor's omission is cured without turning the study into a reply to this paper. Fixed in place: the deps line left out simulations/contagion/README.md, which lists the note as a source.", verdict: minor}
 ---
 ## Thesis
 Weak, long ties move information fast, but that advantage does not carry over to contagions that need confirmation from more than one source. For those, long ties can slow or block spread.
@@ -49,4 +50,4 @@ No retraction (OpenAlex). The model was tested experimentally in [[centola-2010-
 Source of the terms complex contagion and wide bridge. Use it for the mechanism, not as evidence that real behaviours follow strict thresholds.
 
 ## Cards that depend on it
-As of 2026-12-26 these files cite the note: cards [[simple-versus-complex-contagion]], [[small-world-networks]]; claim [[complex-contagion]].
+As of 2026-12-26 these files cite the note: cards [[simple-versus-complex-contagion]], [[small-world-networks]]; claim [[complex-contagion]]; simulation readme `simulations/contagion/README.md`.

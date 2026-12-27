@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: mcadam-freedom-summer-applicants
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -28,12 +28,13 @@ review:
     - "\"It did not separate\" overstated the abstract, which says participants were distinguished \"primarily\" by structure; reworded."
     - "Removed \"mostly college students\" and \"broad moral support\": not on the opened page."
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the two later papers on the same applicant files held in the library are added, the Granovetter line no longer calls a 1973 paper later work; independence_group set to the value its two sibling notes carry; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "OpenAlex abstracts opened for this paper (720, 241, three factors), mcadam-1993 (three faults in earlier work, fuller model, same applicants) and mcadam-1989; Crossref record of Fernandez and McAdam 1988; pages 1373-1374 of the Granovetter 1973 full text, which carry the recruitment-through-ties point. The shared group matches both sibling notes and one applicant pool. Deps line matches a grep. Fixed in place, two cuts in Method: the voter-registration purpose and the word accepted, neither of which is in the abstract, the only text of this paper read.", verdict: minor}
 ---
 ## Thesis
 People who join dangerous activism are not isolated or adrift. They are pulled in by organizations they already belong to and by friends who are also going.
 
 ## Method
-Archival comparison. The 1964 Freedom Summer project sent volunteers to Mississippi to register Black voters. McAdam used the original project applications of 720 people who went and 241 accepted applicants who withdrew. He compared the two groups on attitudes, past activism and social ties. Only the abstract was read.
+Archival comparison. The 1964 Freedom Summer project sent volunteers to Mississippi. McAdam used the original project applications of 720 people who went and 241 applicants who withdrew. He compared the two groups on attitudes, past activism and social ties. Only the abstract was read.
 
 ## Key findings
 - Strong identification with the movement's values disposed people toward taking part. The abstract names structural factors, not values, as what mainly separated those who went from those who withdrew.

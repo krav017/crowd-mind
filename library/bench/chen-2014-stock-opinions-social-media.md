@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -39,6 +39,8 @@ librarian_fix:
   agent: librarian
   reason: "kakhbod-2023 red-team round 2: 'most had negative skill' rests on the 56% share, which only the March 2023 version reports; the 2025 revision says most are unskilled or antiskilled."
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: dim-2025-social-media-analysts-skill added as later evidence that fits the result; deps line lists citing files"}
+redteam_refix_r1: {date: 2026-12-27, changed: "Replication and critique: the dim-2025 result corrected from its abstract (a small majority of authors has some skill, 56%; a high-skill 13% earns most of the short-run return)"}
+skeptic_redteam_refix_r1: {date: 2026-12-27, checked: "Whole diff against 81371a7. Dim 2025 abstract opened today: 56% of authors skilled, a high-skill 13% at 61 basis points against 6 for the other 87%. Chen abstract re-opened on OpenAlex. Platform of the Dim study compared with its held note. No run of 7 words shared with either abstract.", verdict: pass}
 ---
 ## Thesis
 Amateur stock opinions posted online carry real information. What users write, and what readers reply, predicts later returns and earnings surprises.
@@ -52,7 +54,7 @@ Archival study using textual analysis. The authors measure the tone of articles 
 The abstract reports no effect sizes; none are recorded here.
 
 ## Replication and critique
-No retraction (OpenAlex). The study predates the influencer era. Its platform hosted long-form written analysis, a different product from short videos or posts by personalities with large followings. Predicting earnings surprises suggests information, not just price pressure, but the design is correlational. Later evidence splits. [[dim-2025-social-media-analysts-skill]], on Seeking Alpha articles up to 2019, fits this result (that note records this study's platform as the same site): it reports skill concentrated in a minority of authors on an edited long-form platform. [[bradley-2024-wallstreetbets-research]] found forum research informative until early 2021 and uninformative afterwards. [[kakhbod-2023-finfluencers]] found most influencers unskilled or negatively skilled; the 56% negatively skilled share is from its March 2023 version. [[cookson-2023-echo-chambers]] found investors select confirming voices and earn less. Together these suggest the result holds for some platforms and periods, not for social media in general.
+No retraction (OpenAlex). The study predates the influencer era. Its platform hosted long-form written analysis, a different product from short videos or posts by personalities with large followings. Predicting earnings surprises suggests information, not just price pressure, but the design is correlational. Later evidence splits. [[dim-2025-social-media-analysts-skill]], on Seeking Alpha articles up to 2019, fits this result (that note records this study's platform as the same site): on this edited long-form platform just over half of the amateur authors (56%) show some skill, and a high-skill 13% earn most of the short-run return (61 basis points in a week against 6 for the rest). [[bradley-2024-wallstreetbets-research]] found forum research informative until early 2021 and uninformative afterwards. [[kakhbod-2023-finfluencers]] found most influencers unskilled or negatively skilled; the 56% negatively skilled share is from its March 2023 version. [[cookson-2023-echo-chambers]] found investors select confirming voices and earn less. Together these suggest the result holds for some platforms and periods, not for social media in general.
 
 ## What it changes in the map
 It is the strongest counter-evidence to the claim that online financial opinion is noise or worse. A finfluencer card must state the boundary: aggregated text from many analytical contributors can be informative; advice from popular individuals often is not. Descriptive; not advice.

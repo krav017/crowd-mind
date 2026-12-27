@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -26,6 +26,7 @@ review:
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 skeptic_resign_p8: {date: 2026-12-20, checked: "git diff ebc3b01 read line by line; each reworded sentence compared with its old wording: numbers, units, names, dates, direction, comparison group and hedges unchanged, nothing added or dropped; wording_check offline: 0 prose hits, 0 quote-rule hits", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale none-yet line replaced by the case that cites the note today"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read: the deps line is the only body change. Grep of map, ledger, cases, frontier, methods, mind, synthesis and simulations: the Ice Bucket case is the only file that cites the note, and no card does. Abstract opened on OpenAlex (10.1002/nvsm.1586): 1,000 tweets and the order of the six factors match.", verdict: pass}
 ---
 ## Thesis
 Berger's six-factor account of why content spreads (emotion, stories, triggers, social currency, public visibility, practical value) can be coded in charity messages. In the Ice Bucket Challenge some factors were common and others rare.

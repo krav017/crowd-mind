@@ -14,10 +14,10 @@ access: open
 tier: bench
 evidence_type: meta-analysis
 independence_group: crsp-power-pose-special-issue
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -25,6 +25,7 @@ review:
     - "none; record re-fetched and abstract compared with the note"
 librarian_wording_p8: {date: 2026-12-20, runs: 3, change: "reworded runs shared with the source text; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "deps line: the stale planned-claim line replaced by the claim that cites the note today"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. OpenAlex and Crossref records opened today: title, six authors, 2(1) 123-138, no retraction flag or update notice. Abstract: six preregistered studies from one special issue, outcome felt power, averaging over fixed and random effects, default and informed priors, very strong evidence overall and only moderate among participants unfamiliar with the effect. The three reworded sentences keep these facts. Editorial (doi 10.1080/23743603.2017.1342447) opened on OpenAlex: 28 authors, Carney among them, stub abstract. The linked ranehill, simmons and cuddy notes agree with what is said of them. evidence_type and group are right. Deps line checked by grep. No run of 6 or more words shared with the abstract.", verdict: pass}
 ---
 ## Thesis
 Across preregistered studies, expansive poses do make people report feeling more powerful. The evidence is weaker among people who have not heard of power posing.

@@ -14,10 +14,10 @@ access: book
 tier: bench
 evidence_type: book
 independence_group:
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 librarian_wording_p8: {date: 2026-12-20, runs: 1, change: "reworded runs shared with the source text; no fact changed"}
 librarian_fix_p8:
   date: '2026-12-20'
@@ -33,6 +33,7 @@ librarian_fix_p8:
   - 'Replication and critique: bullets added for the 17-lab registered replication of the pen-in-mouth study (Wagenmakers 2016), the Parkinson 2011 review and the Dezecache 2015 opinion article.'
   - 'Replication and critique: the Many Smiles study and the Hess and Fischer review are now linked to their notes.'
 redteam_fix_r1: {date: 2026-12-26, changed: "Method: the Crossref dates are now given as print 1993 and online 2012 (record re-opened today); the pen-in-mouth result is worded as in the coles-2022 note; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Fresh full review: git diff ebc3b01 read and the whole body checked. Fixed in place: the last Replication bullet had no source and is now marked as the note-taker's reading. The three-step chain is on no opened page and the note already says so. Crossref record opened: print 1993-09-24, online 2012-06-05, three authors, Cambridge University Press. OpenAlex: publisher abstract (five fields of evidence), not retracted; the 1993 article, 2(3), 96-100. Open Library search: 1994, LCCN 93003921. Abstracts opened: Coles 2022 on PubMed 36266452 (3,878 participants, 19 countries, mimicry and voluntary action raise happiness, pen task less conclusive); Wagenmakers 2016 (17 replications, 0.03, -0.11 to 0.16, 0.82); Hess and Fischer 2013; Parkinson 2011; Dezecache 2015 on PubMed 25891260. All match. Deps line compared with a grep of the repo.", verdict: minor}
 ---
 ## Thesis
 Moods pass from person to person. The authors call the basic form primitive emotional contagion. People copy the faces, voices and postures of those around them without intending to. Feedback from the copied expression then shifts their own feeling toward the other person's.
@@ -52,7 +53,7 @@ A book-length review, not a single study. The publisher abstract says it draws e
 - Before that, [[wagenmakers-2016-facial-feedback-rrr]] pooled 17 direct replications of the original pen-in-mouth study. The smile and pout conditions differed by 0.03 units of rated funniness (95% interval -0.11 to 0.16), against 0.82 in the original.
 - [[hess-2013-emotional-mimicry-social-regulation]] argues that evidence supports mimicry of pleasant versus unpleasant tone only, not of specific emotions, and that mimicry depends on context and on the relation between the two people.
 - [[parkinson-2011-interpersonal-emotion-transfer]] reviews the evidence and concludes that the passing of emotion between people does not seem to hinge directly on mimicry; it sets social appraisal beside contagion as a second route. [[dezecache-2015-contagion-limits]], a short opinion article, probes the limits of the contagion model from the view that emotional expressions are communication.
-- Mimicry and felt convergence are often measured separately, so the full causal chain remains weakly tested.
+- Mimicry and felt convergence are often measured separately, so the full causal chain remains weakly tested. This is the note-taker's reading; it is not stated on an opened page.
 
 ## What it changes in the map
 It gives the standard name and the standard three-step mechanism for mood transfer in face-to-face groups. Treat the automatic, context-free version as contested. Treat the weaker claim, that expressed emotion shifts the emotion of observers, as better supported. Digital extensions are covered in [[goldenberg-2020-digital-emotion-contagion]].

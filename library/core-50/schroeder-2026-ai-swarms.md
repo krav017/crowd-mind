@@ -14,10 +14,11 @@ access: paywalled
 tier: G
 evidence_type: theory
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Diff against 81371a7. Crossref and OpenAlex records opened (Science 391(6783), 354-357, 22 authors, no update, not retracted); arXiv abstracts of 2506.06299, 2610.11930 and 2612.12012 opened. The two carried-in studies compared with their held notes and their opened abstracts: go-2026 (1,000 adults; +0.27, +0.29 and +0.02; p = .781; d = +0.17, p = .028; variance down 11.9%) and costello-2026 (arXiv preprint). The line that platform-scale impact is untested was tried with a library grep and three OpenAlex searches; no field test of AI swarms found. Dependents line matches grep.", verdict: pass}
 redteam_fix_r1: {date: 2026-12-26, changed: "The line on untested crowd-scale impact is narrowed to field tests at platform scale, with its search; the one held laboratory test of a coordinated campaign and a held preprint on one-to-one persuasion toward a conspiracy theory are carried in from their notes, with figures and limits; dependents line regenerated."}
 ---
 ## Thesis

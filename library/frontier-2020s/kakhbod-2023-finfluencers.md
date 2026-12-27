@@ -14,10 +14,10 @@ access: open
 tier: frontier
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: minor
   date: 2026-12-14
@@ -71,6 +71,8 @@ redteam_round2_response:
     - "Opposing evidence now links dim-2025-social-media-analysts-skill, which has its own note."
 librarian_wording_p8: {date: 2026-12-20, runs: 0, change: "quoted source spans in records cut to one, under 15 words; no fact changed"}
 redteam_fix_r1: {date: 2026-12-26, changed: "Dependents line rewritten as a plain list of the files that cite the note; the instructions to the card, which the card has already carried out, are removed."}
+redteam_refix_r1: {date: 2026-12-27, changed: "Replication and critique and map: dim-2025 corrected from the publisher PDF (it has no follower counts, but writers with more comments were more often high-skill), so the audience-against-skill result is marked as holding on one platform"}
+skeptic_redteam_refix_r1: {date: 2026-12-27, checked: "Whole diff against 81371a7. Dim 2025 publisher PDF opened today: Table 4 Panel B gives 0.1538 against 0.0965 high-type for popularity above and below the median, 5% level, one-sided bootstrap test; popularity is average comments within 2 days (Table A1); no follower counts; an editorial team checks the articles. Both EconPapers abstracts re-opened and match. No run of 7 words shared with the Dim text.", verdict: pass}
 ---
 ## Thesis
 On a finance social-media platform, audience size runs against skill. Most stock-picking influencers show no skill or negative skill, and these accounts draw bigger followings than the skilled minority. Both versions of the paper make this claim. They give different reasons for it (see Key findings).
@@ -108,10 +110,10 @@ The note's DOI (10.2139/ssrn.4428232) is the SSRN record. Crossref lists it as a
 - Whether the 2025 full text still reports the dropped figures is not verified. Cite them as figures of the March 2023 version.
 
 ## Replication and critique
-No retraction notice found (OpenAlex is_retracted false; no Crossref update notice). Neither version is peer reviewed, and no independent replication was found. The authors themselves changed the stated mechanism between versions. That is a reason to treat the association as the finding and both mechanisms as readings of it: neither abstract describes a causal test of homophily or of ranking. Skill labels come from a statistical model, so the group shares depend on its assumptions. Neither abstract says whether returns are net of trading costs. One platform is covered. Opposing evidence: [[chen-2014-stock-opinions-social-media]] found social-media stock opinions predicted returns; [[bradley-2024-wallstreetbets-research]] found forum research informative until 2021; [[dim-2025-social-media-analysts-skill]], a peer-reviewed study of Seeking Alpha writers, found a majority skilled, without measuring followers. Titles of the citing works listed by OpenAlex (cited_by_count 38; 37 returned by the cites filter, 2026-12-14) showed no critique or reanalysis.
+No retraction notice found (OpenAlex is_retracted false; no Crossref update notice). Neither version is peer reviewed, and no independent replication was found. The authors themselves changed the stated mechanism between versions. That is a reason to treat the association as the finding and both mechanisms as readings of it: neither abstract describes a causal test of homophily or of ranking. Skill labels come from a statistical model, so the group shares depend on its assumptions. Neither abstract says whether returns are net of trading costs. One platform is covered. Opposing evidence: [[chen-2014-stock-opinions-social-media]] found social-media stock opinions predicted returns; [[bradley-2024-wallstreetbets-research]] found forum research informative until 2021; [[dim-2025-social-media-analysts-skill]], a peer-reviewed study of Seeking Alpha writers, found a majority skilled (56%). It has no follower counts, but on its own measure of popularity the link runs the other way. That measure is the average number of comments a writer draws within two days. Writers above the median were more often of the high-skill type than those below it (15.4% against 9.7%; Table 4, Panel B, p. 3094; 5% level, one-sided bootstrap test; publisher PDF opened 2026-12-27). That is an association across the whole sample, on an edited site for long articles. Titles of the citing works listed by OpenAlex (cited_by_count 38; 37 returned by the cites filter, 2026-12-14) showed no critique or reanalysis.
 
 ## What it changes in the map
-It gives the core association for finfluencers: on one platform, accounts with no skill or negative skill have larger audiences than skilled ones. Both versions report this, so the association can be cited from either. The cause is open. The 2023 version points to homophily, which [[cookson-2023-echo-chambers]] measures directly as selective following on StockTwits; the 2025 version points to engagement-first ranking, the subject of [[engagement-ranking]]. A card may name both as candidate causes, attributed to their versions, and must not call either one the paper's settled mechanism. The optimistic tweets followed by price reversals in the 2025 version bear on the price-pressure-then-reversal step. The group shares, the returns and the contrarian figure must be labelled as March 2023 figures. Descriptive; the contrarian result is not advice.
+It gives the core association for finfluencers: on one platform, accounts with no skill or negative skill have larger audiences than skilled ones. Both versions report this, so the association can be cited from either. It is a result from one platform: on Seeking Alpha popularity went with skill, not against it ([[dim-2025-social-media-analysts-skill]]). Do not state it for social media in general. The cause is open. The 2023 version points to homophily, which [[cookson-2023-echo-chambers]] measures directly as selective following on StockTwits; the 2025 version points to engagement-first ranking, the subject of [[engagement-ranking]]. A card may name both as candidate causes, attributed to their versions, and must not call either one the paper's settled mechanism. The optimistic tweets followed by price reversals in the 2025 version bear on the price-pressure-then-reversal step. The group shares, the returns and the contrarian figure must be labelled as March 2023 figures. Descriptive; the contrarian result is not advice.
 
 ## Cards that depend on it
 Cited by, as of 2026-12-26 (grep of `map`, `cases`, `ledger`, `frontier`, `mind`): cards [[finfluencers]]; frontier files [[frontier-retail-investors-and-social-finance]], [[hypothesis-finfluencer-audience-ignores-accuracy]], [[hypothesis-forum-fame-dilutes-signal]], [[review]].

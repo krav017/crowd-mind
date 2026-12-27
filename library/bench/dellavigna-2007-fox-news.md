@@ -14,10 +14,10 @@ access: paywalled
 tier: bench
 evidence_type: primary-study
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -58,6 +58,7 @@ review_r6sign:
     - "Martin and Yurukoglu figures (0.3 points, 2.5 more minutes a week) re-checked on their OpenAlex abstract: match."
     - "evidence_type primary-study: right."
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the Kalla sentence now carries that note's scope, United States general elections; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Kalla and Broockman abstract opened on OpenAlex (10.1017/S0003055417000363): campaign contact and advertising, general elections, Americans' candidate choice, best estimate zero, average effect zero in the 40 earlier and the nine new field experiments: the changed sentence matches in scope and direction. This paper's own abstract re-opened: 20 percent of towns, 9,256 towns, 0.4 to 0.7 points, 3 to 28 percent. Deps line compared with a grep of the repo.", verdict: pass}
 ---
 ## Thesis
 A slanted news channel can shift votes. Towns whose cable line-up gained Fox News by 2000 moved toward the Republican candidate compared with towns where it had not.

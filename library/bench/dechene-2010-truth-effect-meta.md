@@ -14,10 +14,11 @@ access: paywalled
 tier: bench
 evidence_type: meta-analysis
 independence_group: 
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7. OpenAlex record and abstract of Ye and colleagues 2026 (10.1038/s41467-026-70041-x) opened: 182 studies, 366 effect sizes, 31,184 participants, g = 0.37 (0.30 to 0.44) after small-study correction, heterogeneity within and between studies, volume 17: all match. Abstract of this paper and of Fazio 2015 re-opened; neither the 2026 nor the 2015 paper has a note (grep). Deps line matches a grep of the repo. wording_check offline 0 hits.", verdict: pass}
 librarian_wording_r6:
   date: 2026-12-19
   agent: librarian

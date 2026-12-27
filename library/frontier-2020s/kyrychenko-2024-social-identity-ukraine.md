@@ -15,10 +15,10 @@ tier: frontier
 evidence_type: primary-study
 independence_group: cambridge-sdml
 shares_authors_with: [rathje-2021-outgroup-animosity]
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
@@ -37,6 +37,7 @@ librarian_fix_p8:
   - 'Frontmatter: shares_authors_with set to rathje-2021-outgroup-animosity (one shared author, Sander van der Linden, confirmed on two Crossref records). Body unchanged; Replication and critique already says the two papers share a co-author.'
   effect: 'Validator unit counts recomputed over every claim and card before and after: one change, supporting units of us-elite-outparty-posts-draw-more-engagement 3 to 2. No solid grade is touched.'
   status_change: 'none. The note was already draft; the skeptic re-sign it owes now also covers this field.'
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "Full fresh review; git diff ebc3b01 read line by line. shares_authors_with: three Crossref records opened; Sander van der Linden carries the same ORCID on this paper and on rathje-2021; Marks and colleagues 2025 have no author in common with the 2021 paper. The four reworded passages compared with the abstract: 1.6 million posts, 149 thousand tweets, direction, comparison groups and hedges kept. No run of 7 or more words shared with the abstract.", verdict: pass}
 ---
 ## Thesis
 In Ukraine, mentions of the out-group went with engagement before the 2022 invasion. After it, posts expressing solidarity with the in-group drew more engagement than hostile ones.

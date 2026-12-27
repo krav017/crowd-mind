@@ -14,14 +14,15 @@ access: open
 tier: bench
 evidence_type: critique
 independence_group: add-health-cohen-cole-fletcher
-status: draft
+status: verified
 author_agent: librarian
-reviewer_agent:
-last_checked: 2026-12-26
+reviewer_agent: skeptic
+last_checked: 2026-12-27
 review:
   verdict: pass
   date: 2026-12-13
 redteam_fix_r1: {date: 2026-12-26, changed: "Replication and critique: the same-issue statement now covers only the happiness paper; deps line lists citing files"}
+skeptic_redteam_fix_r1: {date: 2026-12-27, checked: "git diff 81371a7 read. Opened today on OpenAlex: this paper (BMJ 337, issue dec04 2, a2533), Fowler and Christakis 2008 (BMJ 337, issue dec04 2, a2338) and Christakis and Fowler 2007 (New England Journal of Medicine 357(4), July 2007): the same-issue line now covers the happiness paper only, and the obesity paper is a 2007 article in another journal. Deps line compared with a grep of the repo: one claim, one methods guide, no card.", verdict: pass}
 ---
 ## Thesis
 A placebo test. If the standard network model also finds contagion in traits that cannot plausibly spread between friends, the model is not measuring contagion.
